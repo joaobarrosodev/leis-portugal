@@ -3,7 +3,7 @@
  "id": "pt:dre:1124493237:por",
  "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2026-1124599875",
  "dre_path": "/dr/detalhe/portaria/227-2026-1124493237",
- "source_lastmod": "2026-08-18",
+ "source_lastmod": "2026-12-10",
  "versions": [
   {
    "date": "2026-08-05",
@@ -41,6 +41,42 @@
     "1124603275",
     "1124603475"
    ]
+  },
+  {
+   "date": "2026-12-08",
+   "future": false,
+   "acts": [
+    {
+     "id": "pt:dre:1202480845:por",
+     "title": "Portaria n.º 563/2026/1",
+     "published": "2026-12-07",
+     "dre_path": "/dr/detalhe/portaria/563-2026-1202480845"
+    }
+   ],
+   "changes": [
+    "Altera Artigo 2.º"
+   ],
+   "fragments": [
+    "1124600075",
+    "1124600275",
+    "1124600475",
+    "1203237575",
+    "1124600875",
+    "1124601075",
+    "1124601275",
+    "1154814275",
+    "1154814475",
+    "1124601875",
+    "1124602075",
+    "1124602275",
+    "1124602475",
+    "1124602675",
+    "1124602875",
+    "1154847675",
+    "1124603275",
+    "1124603475"
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -193,6 +229,16 @@
    "in_force_from": null,
    "changed_by": [],
    "markdown": "O Ministro de Estado e das Finanças, Joaquim Miranda Sarmento, em 13 de maio de 2026. - O Ministro da Agricultura e Mar, José Manuel Fernandes, em 14 de maio de 2026."
+  },
+  "1203237575": {
+   "fragment_id": "1124600575",
+   "type": 11,
+   "heading": "Artigo 2.º — Dotação orçamental global",
+   "in_force_from": "2026-12-08",
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Portaria n.º 563/2026/1 - Diário da República n.º 236/2026, Série I de 2026-12-07](https://diariodarepublica.pt/dr/detalhe/portaria/563-2026-1202480845), em vigor a partir de 2026-12-08."
+   ],
+   "markdown": "###### Artigo 2.º — Dotação orçamental global\n\nA dotação orçamental afeta aos apoios previstos no artigo anterior é de 605 000 €.\n\n> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 563/2026/1 - Diário da República n.º 236/2026, Série I de 2026-12-07](https://diariodarepublica.pt/dr/detalhe/portaria/563-2026-1202480845), em vigor a partir de 2026-12-08."
   }
  },
  "unavailable_dates": [

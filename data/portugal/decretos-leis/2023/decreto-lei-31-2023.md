@@ -47,10 +47,21 @@ legal_status_basis:
 notes: []
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-08'
+version_history:
+  file: decreto-lei-31-2023.versoes.json
+  count: 1
+  source_lastmod: '2026-12-09'
+  versions:
+  - date: '2026-12-08'
+    amending: pt:dre:1202480843:por
+    amending_title: Decreto-Lei n.º 221/2026
+    changes:
+    - Adita Artigo 12.º-A
+    - Altera Artigo 11.º
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/31/2023/05/05/p/dre/pt/html
@@ -63,20 +74,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2023-212591474
   metadata_url: https://data.dre.pt/eli/dec-lei/31/2023/05/05/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2023-212591474
-  consolidated_url: null
-  retrieved_at: '2026-10-23T03:46:52Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2023-942710420
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2023-942710420
+  retrieved_at: '2026-12-20T10:07:55Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-12-09T00:00:00Z'
 integrity:
-  source_sha256: ecaa89e86af02ab977060fee23438c583b9de5d61c77d809185a369aca3c64f0
+  source_sha256: 5ef9600e3572b512e035078ccfd57dc3e5a84ff49ff7050a5365d370b3923296
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T03:46:52Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:07:55Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-31-2023.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -106,6 +118,19 @@ subjects:
 - Supremo Tribunal Administrativo
 - Tribunal Administrativo e Fiscal
 relationships:
+- type: amended_by
+  target: pt:dre:1202480843:por
+  label: Adita Artigo 12.º-A; Altera Artigo 11.º
+  source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-2026-1202480843
+  date: '2026-12-07'
+- type: cites
+  target: celex:32016R0679
+  label: null
+  source: null
+- type: cites
+  target: celex:32024R1689
+  label: null
+  source: null
 - type: cites
   target: pt:dre:25676932:por
   label: null
@@ -131,26 +156,24 @@ relationships:
   label: null
   source: http://data.dre.pt/eli/dec-lei/11/2012/01/20/p/dre
 article_structure:
-  article_count: 19
-  section_count: 5
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  article_count: 20
+  section_count: 6
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:46:52Z'
+  checked_at: '2026-12-20T10:07:55Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 31/2023
 
-de 5 de maio
-
 O Programa do XXIII Governo Constitucional inscreve como prioridade para a área governativa da justiça o aumento da capacidade de resposta da jurisdição administrativa e tributária.
 
-A prossecução deste objetivo de otimização da eficiência dos tribunais da jurisdição administrativa e fiscal exige, entre outras medidas, uma melhoria da gestão judiciária. Essa gestão cumpre ao Conselho Superior dos Tribunais Administrativos e Fiscais (CSTAF), que detém competências em matéria de gestão e disciplina dos juízes, a gestão estratégica e a gestão processual, nos termos do disposto no Estatuto dos Tribunais Administrativos e Fiscais (ETAF), aprovado pela [Lei n.º 13/2002](https://diariodarepublica.pt/dr/detalhe/lei/13-2002-278029), de 19 de fevereiro, e na Lei da Organização do Sistema Judiciário, aprovada pela [Lei n.º 62/2013](https://diariodarepublica.pt/dr/detalhe/lei/62-2013-499514), de 26 de agosto, ambas na sua redação atual.
+A prossecução deste objetivo de otimização da eficiência dos tribunais da jurisdição administrativa e fiscal exige, entre outras medidas, uma melhoria da gestão judiciária. Essa gestão cumpre ao Conselho Superior dos Tribunais Administrativos e Fiscais (CSTAF), que detém competências em matéria de gestão e disciplina dos juízes, a gestão estratégica e a gestão processual, nos termos do disposto no Estatuto dos Tribunais Administrativos e Fiscais (ETAF), aprovado pela Lei n.º 13/2002, de 19 de fevereiro, e na Lei da Organização do Sistema Judiciário, aprovada pela Lei n.º 62/2013, de 26 de agosto, ambas na sua redação atual.
 
 Até à data, o CSTAF tem funcionado na dependência dos meios que lhe são atribuídos pelo Supremo Tribunal Administrativo, o que dificulta o pleno exercício das suas competências, indispensáveis para uma gestão da jurisdição administrativa e fiscal mais eficiente e eficaz. Para esse efeito, torna-se essencial a consagração da autonomia administrativa e financeira do CSTAF, e a definição da sua estrutura orgânica e regulação dos respetivos serviços, adequadas à natureza das suas atividades.
 
@@ -166,7 +189,7 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
-### CAPÍTULO I — Disposições gerais
+### Capítulo I — Disposições gerais
 
 ###### Artigo 1.º — Objeto
 
@@ -176,7 +199,7 @@ O presente decreto-lei consagra a autonomia administrativa e financeira do Conse
 
 O CSTAF é dotado de autonomia administrativa e financeira, dispondo de orçamento próprio, inscrito nos encargos gerais do Orçamento do Estado.
 
-### CAPÍTULO II — Regime administrativo e financeiro
+### Capítulo II — Regime administrativo e financeiro
 
 ###### Artigo 3.º — Orçamento
 
@@ -200,7 +223,7 @@ d) As multas aplicadas aos juízes qualquer que seja a situação jurídico-func
 
 e) Quaisquer outras que lhe sejam atribuídas por lei, contrato ou outro título.
 
-3 - O orçamento do CSTAF comporta adicionalmente uma dotação inscrita no Orçamento do Estado afeta ao pagamento das quantias devidas a título de cumprimento de decisões jurisdicionais, nos termos do disposto no n.º 3 do artigo 172.º do Código de Processo nos Tribunais Administrativos, aprovado em anexo à [Lei n.º 15/2002](https://diariodarepublica.pt/dr/detalhe/lei/15-2002-280920), de 22 de fevereiro, na sua redação atual (CPTA), bem como a receita consignada à dotação anual referida no n.º 7 do artigo 169.º do CPTA.
+3 - O orçamento do CSTAF comporta adicionalmente uma dotação inscrita no Orçamento do Estado afeta ao pagamento das quantias devidas a título de cumprimento de decisões jurisdicionais, nos termos do disposto no n.º 3 do artigo 172.º do Código de Processo nos Tribunais Administrativos, aprovado em anexo à Lei n.º 15/2002, de 22 de fevereiro, na sua redação atual (CPTA), bem como a receita consignada à dotação anual referida no n.º 7 do artigo 169.º do CPTA.
 
 ###### Artigo 5.º — Gestão financeira
 
@@ -216,7 +239,7 @@ e) Quaisquer outras que lhe sejam atribuídas por lei, contrato ou outro título
 
 2 - A conta de gerência é comunicada, dentro do mesmo prazo, ao membro do Governo responsável pela área da justiça.
 
-### CAPÍTULO III — Órgãos administrativos e serviços do Conselho Superior dos Tribunais Administrativos e Fiscais
+### Capítulo III — Órgãos administrativos e serviços do Conselho Superior dos Tribunais Administrativos e Fiscais
 
 ###### Artigo 7.º — Órgãos e serviços
 
@@ -230,7 +253,7 @@ c) Secretaria;
 
 d) Gabinete técnico-jurídico.
 
-2 - Junto do CSTAF funciona, também, o gabinete de apoio aos magistrados da jurisdição administrativa e fiscal, previsto no n.º 1 do artigo 56.º-A do Estatuto dos Tribunais Administrativos e Fiscais, aprovado em anexo à [Lei n.º 13/2002](https://diariodarepublica.pt/dr/detalhe/lei/13-2002-278029), de 19 de fevereiro, na sua redação atual (ETAF).
+2 - Junto do CSTAF funciona, também, o gabinete de apoio aos magistrados da jurisdição administrativa e fiscal, previsto no n.º 1 do artigo 56.º-A do Estatuto dos Tribunais Administrativos e Fiscais, aprovado em anexo à Lei n.º 13/2002, de 19 de fevereiro, na sua redação atual (ETAF).
 
 ###### Artigo 8.º — Conselho administrativo
 
@@ -328,11 +351,17 @@ d) Autorizar a realização de despesas decorrentes das deslocações dos juíze
 
 1 - A secretaria do CSTAF é a unidade orgânica de apoio técnico-administrativo necessário à preparação e execução das atividades e deliberações do CSTAF, bem como à gestão corrente dos seus serviços.
 
-2 - A secretaria compreende a direção de serviços de administração geral.
+2 - A secretaria compreende:
+
+a) A direção de serviços de administração geral;
+
+b) O núcleo de auditoria interna, risco e cibersegurança.
 
 3 - A direção de serviços de administração geral pode ser constituída por secções especializadas.
 
 4 - As secções especializadas são criadas, alteradas ou extintas, por despacho do juiz-secretário, sob a superintendência do presidente, que define as respetivas atribuições e competências, bem como a afetação ou reafetação do pessoal do respetivo mapa de pessoal.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 221/2026 - Diário da República n.º 236/2026, Série I de 2026-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-2026-1202480843), em vigor a partir de 2026-12-08.
 
 ###### Artigo 12.º — Direção de serviços de administração geral
 
@@ -352,25 +381,89 @@ d) A comunicação, cooperação e relacionamento institucional de âmbito nacio
 
 e) Exercer as demais competências previstas na lei.
 
+###### Artigo 12.º-A — Núcleo de auditoria interna, risco e cibersegurança
+
+1 - O núcleo de auditoria interna, risco e cibersegurança é uma unidade técnica especializada, integrada na secretaria, sob a superintendência do presidente do CSTAF, que assegura o controlo tecnológico, digital, documental, de risco e de segurança, transversal às áreas de auditoria interna, sendo responsável pela auditoria digital, de conformidade eletrónica e de conformidade procedimental e documental dos processos e sistemas internos do CSTAF, bem como pelo cumprimento do Regime Jurídico da Cibersegurança, aprovado pelo Decreto-Lei n.º 125/2025, de 4 de dezembro.
+
+2 - Compete ao núcleo de auditoria interna, risco e cibersegurança, no âmbito dos processos e sistemas internos do CSTAF:
+
+a) Verificar a segurança, integridade e conformidade dos sistemas e fluxos procedimentais digitais ou documentais do CSTAF;
+
+b) Realizar auditorias especializadas em ambiente digital ou documental, nas áreas financeira e de gestão de recursos humanos, bem como auditorias aos sistemas eletrónicos e digitais do CSTAF;
+
+c) Verificar a rastreabilidade e integridade dos atos administrativos praticados em ambiente eletrónico ou em ambiente documental;
+
+d) Auditar os sistemas e os fluxos administrativos ou digitais associados aos procedimentos de recursos humanos, em especial das áreas de:
+
+i) Recrutamento, constituição de vínculos e mobilidade;
+
+ii) Assiduidade, férias, faltas e licenças;
+
+iii) Registos e processamentos remuneratórios, suplementos, trabalho suplementar e outros;
+
+iv) Formação contínua;
+
+v) Avaliação de desempenho;
+
+vi) Acumulação de funções;
+
+e) Auditar os sistemas administrativos documentais ou eletrónicos de gestão financeira e execução orçamental, incluindo:
+
+i) Ciclo da despesa;
+
+ii) Registo de receita;
+
+iii) Tesouraria;
+
+iv) Sistema de Normalização Contabilística para as Administrações Públicas;
+
+v) Prevenção de fraude financeira;
+
+vi) Contratação pública digital;
+
+f) Verificar o cumprimento do Regulamento (UE) 2024/1689 do Parlamento Europeu e do Conselho, de 13 de junho de 2024 (Regulamento da Inteligência Artificial), do Regime Jurídico da Cibersegurança, aprovado pelo Decreto-Lei n.º 125/2025, de 4 de dezembro, das normas ISO relevantes, das orientações do Tribunal de Contas e das melhores práticas de controlo interno;
+
+g) Verificar o cumprimento do Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016 (Regulamento Geral sobre a Proteção de Dados), em articulação com o encarregado da proteção de dados e sem prejuízo das respetivas funções;
+
+h) Monitorizar vulnerabilidades nos sistemas informáticos e plataformas digitais;
+
+i) Realizar testes de intrusão, auditorias de segurança e análises de vulnerabilidade;
+
+j) Avaliar perfis de acesso, permissões, logs e rastreabilidade dos utilizadores;
+
+k) Elaborar planos de resposta a incidentes e assegurar a sua ativação em caso de necessidade, em cumprimento das orientações e instruções do CERT.PT, equipa nacional de resposta a incidentes de cibersegurança, e assegurando o cumprimento dos correspondentes deveres de notificação à Autoridade Nacional de Cibersegurança;
+
+l) Apresentar e submeter à decisão do CSTAF relatórios técnicos, avaliações de risco e pareceres especializados anuais.
+
+3 - Por despacho do juiz-secretário é determinada a abertura de cada auditoria interna, em execução do respetivo plano anual de auditorias previamente aprovado pelo CSTAF, sem prejuízo de poderem ser realizadas auditorias extraordinárias por decisão do presidente do CSTAF.
+
+4 - O procedimento aplicável à realização de auditorias internas é definido por despacho do juiz-secretário.
+
+5 - O núcleo de auditoria interna, risco e cibersegurança é constituído por um mínimo de três e um máximo de cinco auditores internos, devendo, no máximo, dois deles pertencer à carreira especial de especialista de sistemas e tecnologias de informação, com experiência demonstrada em segurança das infraestruturas tecnológicas e dos sistemas de informação do CSTAF.
+
+6 - O recrutamento ou a afetação de trabalhadores para o exercício de funções de auditor interno deve privilegiar os titulares de formação específica e experiência profissional relevante em auditoria interna ou auditoria externa, designadamente a adquirida no âmbito de serviços de auditoria interna e de atividades de inspeção realizadas em organismos da Administração Pública.
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 221/2026 - Diário da República n.º 236/2026, Série I de 2026-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-2026-1202480843), em vigor a partir de 2026-12-08.
+
 ###### Artigo 13.º — Gabinete técnico-jurídico
 
 1 - O CSTAF é coadjuvado, no exercício das suas competências, por um gabinete composto por cinco adjuntos que prestam o apoio jurídico e técnico que lhes seja determinado pelo CSTAF.
 
-2 - Os membros do gabinete técnico-jurídico são livremente providos e exonerados pelo presidente, sob proposta do CSTAF, sendo aplicável aos mesmos, com as necessárias adaptações, o disposto no [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro.
+2 - Os membros do gabinete técnico-jurídico são livremente providos e exonerados pelo presidente, sob proposta do CSTAF, sendo aplicável aos mesmos, com as necessárias adaptações, o disposto no Decreto-Lei n.º 11/2012, de 20 de janeiro.
 
 3 - Podem ser providos, em comissão de serviço, como adjuntos do gabinete técnico-jurídico do CSTAF até três juízes dos tribunais administrativos e fiscais, nos termos do respetivo estatuto, não determinando esse provimento abertura de vaga no lugar de origem ou naquele para que, entretanto, tenham sido nomeados.
 
 4 - A comissão de serviço referida no artigo anterior é considerada, para todos os efeitos, como comissão de serviço de natureza judicial.
 
-### CAPÍTULO IV — Dos recursos humanos
+### Capítulo IV — Dos recursos humanos
 
 ###### Artigo 14.º — Regime
 
-1 - Os juízes e demais trabalhadores ao serviço do CSTAF regem-se pelo disposto no presente decreto-lei, pelos respetivos diplomas estatutários quando se trate de magistrados judiciais ou funcionários de justiça, e em tudo o que não for com eles incompatível, pela Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual (LTFP).
+1 - Os juízes e demais trabalhadores ao serviço do CSTAF regem-se pelo disposto no presente decreto-lei, pelos respetivos diplomas estatutários quando se trate de magistrados judiciais ou funcionários de justiça, e em tudo o que não for com eles incompatível, pela Lei Geral do Trabalho em Funções Públicas, aprovada pela Lei n.º 35/2014, de 20 de junho, na sua redação atual (LTFP).
 
 2 - O mapa de pessoal é elaborado e aprovado nos termos da LTFP.
 
-3 - O mapa de pessoal do CSTAF pode integrar pessoal da carreira de regime especial de oficial de justiça, o qual exerce funções neste conselho em regime de comissão de serviço de acordo com o estabelecido no Estatuto dos Funcionários de Justiça, aprovado pelo [Decreto-Lei n.º 343/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/343-1999-428653), de 26 de agosto, na sua redação atual.
+3 - O mapa de pessoal do CSTAF pode integrar pessoal da carreira de regime especial de oficial de justiça, o qual exerce funções neste conselho em regime de comissão de serviço de acordo com o estabelecido no Estatuto dos Funcionários de Justiça, aprovado pelo Decreto-Lei n.º 343/99, de 26 de agosto, na sua redação atual.
 
 4 - O mapa de pessoal dirigente do CSTAF consta do anexo ao presente decreto-lei e do qual faz parte integrante.
 
@@ -378,7 +471,7 @@ e) Exercer as demais competências previstas na lei.
 
 Os trabalhadores do CSTAF têm direito ao uso de cartão de identificação, conforme modelo a ser aprovado pelo CSTAF.
 
-### CAPÍTULO V — Disposições finais e transitórias
+### Capítulo V — Disposições finais e transitórias
 
 ###### Artigo 16.º — Reafetação de trabalhadores
 
@@ -412,8 +505,6 @@ Referendado em 2 de maio de 2023.
 
 O Primeiro-Ministro, António Luís Santos da Costa.
 
-## ANEXO — Mapa a que se refere o n.º 4 do artigo 14.º
+## Anexo — Mapa a que se refere o n.º 4 do artigo 14.º
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2023/05/08700/0001000016.pdf)
-
-116425094
+(ver documento original)

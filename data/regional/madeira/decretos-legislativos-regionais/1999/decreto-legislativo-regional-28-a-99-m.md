@@ -38,10 +38,33 @@ legal_status: in_force
 notes: []
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2015-08-14'
+version_history:
+  file: decreto-legislativo-regional-28-a-99-m.versoes.json
+  count: 1
+  source_lastmod: '2026-11-30'
+  versions:
+  - date: '2015-08-14'
+    amending: pt:dre:70007184:por
+    amending_title: Decreto Legislativo Regional n.º 6/2015/M
+    changes:
+    - Altera Artigo 6.º
+    - Altera Secção I
+    - Altera Artigo 7.º
+    - Altera Artigo 11.º
+    - Altera Secção III
+    - Altera Artigo 16.º
+    - Revoga Artigo 15.º
+    - Revoga Artigo 19.º
+    - Revoga Artigo 20.º
+    - Revoga Artigo 21.º
+    - Revoga Artigo 22.º
+    - Revoga Artigo 24.º
+    - Revoga Capítulo IV
+    - Revoga Artigo 25.º
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/declegreg/28-a/1999/11/30/m/dre/pt/html
@@ -54,20 +77,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-a-1999-484577
   metadata_url: https://data.dre.pt/eli/declegreg/28-a/1999/11/30/m/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-a-1999-484577
-  consolidated_url: null
-  retrieved_at: '2026-10-23T15:39:42Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/1999-1009146883
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/1999-1009146883
+  retrieved_at: '2026-12-20T10:06:08Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-11-30T00:00:00Z'
 integrity:
-  source_sha256: 5b09051752e23d0fe04db211013158be155c74267e4e1f1dacade5292a17651e
+  source_sha256: f6a5d288790f72c40442bfe192ab132daa7ef185c79593a58fed12b2af36bf21
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T15:39:42Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:06:08Z'
+  notes: 1 versão(ões); histórico completo em decreto-legislativo-regional-28-a-99-m.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -135,21 +159,19 @@ relationships:
   source: http://data.dre.pt/eli/declegreg/2/1996/02/13/m/dre
 article_structure:
   article_count: 42
-  section_count: 10
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 11
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T15:39:42Z'
+  checked_at: '2026-12-20T10:06:08Z'
   warnings: []
   errors: []
 ---
 
 # Decreto Legislativo Regional n.º 28-A/99/M
-
-Cria o Instituto de Desenvolvimento Empresarial da Região Autónoma da Madeira e aprova o respectivo estatuto
 
 A experiência adquirida ao longo dos últimos anos e os novos desafios que se têm vindo a colocar às empresas, nomeadamente a necessidade da sua modernização e internacionalização, aconselham, hoje, a que se proceda à concentração dos diversos sistemas de incentivos numa só entidade.
 
@@ -165,7 +187,7 @@ O IDE-RAM englobará, assim, no seu âmbito a gestão dos programas de incentivo
 
 Contudo, pela sua natureza e especificidade, não será cometida a esta entidade a gestão dos sistemas de incentivos à formação profissional.
 
-Através do presente diploma terá, pois, de proceder-se aos ajustamentos orgânicos e estruturais que a criação desta nova pessoa jurídica impõe, nomeadamente à extinção do Serviço de Apoio às Pequenas e Médias Empresas Industriais (SAPMEI), criado pelo [Decreto Regulamentar Regional n.º 11/81/M](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/11-1981-565186), de 3 de Setembro. Entidade a que foram cometidas as competências transferidas para a Região Autónoma da Madeira pelo [Decreto-Lei n.º 268/80](https://diariodarepublica.pt/dr/detalhe/decreto-lei/268-1980-470420), de 9 de Agosto, e que cabiam ao Instituto de Apoio às Pequenas e Médias Empresas Industriais (IAPMEI) que, por força do [Decreto-Lei n.º 387/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/387-1988-354114), de 25 de Outubro, passou a abranger também no seu objecto o sector terciário e a designar-se por Instituto de Apoio às Pequenas e Médias Empresas e ao Investimento.
+Através do presente diploma terá, pois, de proceder-se aos ajustamentos orgânicos e estruturais que a criação desta nova pessoa jurídica impõe, nomeadamente à extinção do Serviço de Apoio às Pequenas e Médias Empresas Industriais (SAPMEI), criado pelo Decreto Regulamentar Regional n.º 11/81/M, de 3 de Setembro. Entidade a que foram cometidas as competências transferidas para a Região Autónoma da Madeira pelo Decreto-Lei n.º 268/80, de 9 de Agosto, e que cabiam ao Instituto de Apoio às Pequenas e Médias Empresas Industriais (IAPMEI) que, por força do Decreto-Lei n.º 387/88, de 25 de Outubro, passou a abranger também no seu objecto o sector terciário e a designar-se por Instituto de Apoio às Pequenas e Médias Empresas e ao Investimento.
 
 Esta alteração também se verificou a nível regional.
 
@@ -175,11 +197,13 @@ Finalmente, importa referir que o presente diploma trata de matéria relativa à
 
 Assim:
 
-A Assembleia Legislativa Regional decreta, ao abrigo da alínea a) do n.º 1 do artigo 227.º da Constituição e da alínea c) do n.º 1 do artigo 37.º da [Lei n.º 130/99](https://diariodarepublica.pt/dr/detalhe/lei/130-1999-434224), de 21 de Agosto, o seguinte:
+A Assembleia Legislativa Regional decreta, ao abrigo da alínea a) do n.º 1 do artigo 227.º da Constituição e da alínea c) do n.º 1 do artigo 37.º da Lei n.º 130/99, de 21 de Agosto, o seguinte:
+
+> Nota: [Artigo 6.º, Decreto Legislativo Regional n.º 6/2015/M - Diário da República n.º 157/2015, Série I de 2015-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2015-70007184) Todas as referências feitas no presente Decreto Legislativo Regional, ao conselho de administração consideram-se feitas ao conselho diretivo.
 
 ###### Artigo 1.º
 
-1 - É criado, sob a tutela da Secretaria Regional de Economia e Cooperação Externa, o Instituto de Desenvolvimento Empresarial da Região Autónoma da Madeira, adiante apenas designado por IDE-RAM, dotado, nos termos do artigo 6.º da [Lei n.º 8/90](https://diariodarepublica.pt/dr/detalhe/lei/8-1990-332895), de 20 de Fevereiro, de autonomia administrativa e financeira, de património próprio e de personalidade jurídica.
+1 - É criado, sob a tutela da Secretaria Regional de Economia e Cooperação Externa, o Instituto de Desenvolvimento Empresarial da Região Autónoma da Madeira, adiante apenas designado por IDE-RAM, dotado, nos termos do artigo 6.º da Lei n.º 8/90, de 20 de Fevereiro, de autonomia administrativa e financeira, de património próprio e de personalidade jurídica.
 
 2 - São aprovados os estatutos do IDE-RAM, publicados em anexo ao presente diploma, do qual fazem parte integrante.
 
@@ -193,11 +217,11 @@ A Assembleia Legislativa Regional decreta, ao abrigo da alínea a) do n.º 1 do 
 
 3 - Consideram-se, também, reportadas ao IDE-RAM todas as referências efectuadas, em leis ou regulamentos, aos diversos departamentos do Governo Regional em matéria de gestão dos programas de incentivos a que se refere o n.º 2 do presente artigo.
 
-4 - São, igualmente, transferidas para o IDE-RAM as competências atribuídas pelo [Decreto Legislativo Regional n.º 2/96/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-1996-620079), de 13 de Fevereiro, à Unidade de Gestão do POPRAM II, à Direcção Regional de Planeamento e ao SAPMEI relativamente à gestão do Sistema de Incentivos ao Desenvolvimento Empresarial da Região Autónoma da Madeira (SIDERAM).
+4 - São, igualmente, transferidas para o IDE-RAM as competências atribuídas pelo Decreto Legislativo Regional n.º 2/96/M, de 13 de Fevereiro, à Unidade de Gestão do POPRAM II, à Direcção Regional de Planeamento e ao SAPMEI relativamente à gestão do Sistema de Incentivos ao Desenvolvimento Empresarial da Região Autónoma da Madeira (SIDERAM).
 
 ###### Artigo 3.º
 
-1 - A partir do 1.º dia do mês seguinte ao da entrada em vigor do presente diploma, cessa o funcionamento do SAPMEI, criado pelo [Decreto Regulamentar Regional n.º 11/81/M](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/11-1981-565186), de 3 de Setembro, transmitindo-se para o IDE-RAM todos os direitos e obrigações detidos pelo SAPMEI.
+1 - A partir do 1.º dia do mês seguinte ao da entrada em vigor do presente diploma, cessa o funcionamento do SAPMEI, criado pelo Decreto Regulamentar Regional n.º 11/81/M, de 3 de Setembro, transmitindo-se para o IDE-RAM todos os direitos e obrigações detidos pelo SAPMEI.
 
 2 - As competências atribuídas e as referências feitas ao SAPMEI nos diversos diplomas legais e regulamentares em vigor consideram-se atribuídas e reportadas ao IDE-RAM.
 
@@ -211,7 +235,7 @@ O presente diploma aplica-se aos processos pendentes.
 
 ###### Artigo 6.º
 
-São revogados o [Decreto Regulamentar Regional n.º 11/81/M](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/11-1981-565186), de 3 de Setembro, e todas as demais normas legais e regulamentares que contrariem o disposto no presente diploma.
+São revogados o Decreto Regulamentar Regional n.º 11/81/M, de 3 de Setembro, e todas as demais normas legais e regulamentares que contrariem o disposto no presente diploma.
 
 ###### Artigo 7.º
 
@@ -227,9 +251,9 @@ Publique-se.
 
 O Ministro da República para a Região Autónoma da Madeira, Antero Alves Monteiro Diniz.
 
-## ANEXO — Estatutos do Instituto de Desenvolvimento Empresarial da Região Autónoma da Madeira - IDE-RAM
+## Anexo — Estatutos do Instituto de Desenvolvimento Empresarial da Região Autónoma da Madeira - IDE-RAM
 
-### CAPÍTULO I — Denominação, natureza, regime, sede e delegação
+### Capítulo I — Denominação, natureza, regime, sede e delegação
 
 ###### Artigo 1.º — Natureza
 
@@ -247,7 +271,7 @@ O Ministro da República para a Região Autónoma da Madeira, Antero Alves Monte
 
 O IDE-RAM tem a sua sede no Funchal, podendo dispor de delegações, núcleos ou outras formas de representação em qualquer local do território nacional.
 
-### CAPÍTULO II — Objecto e atribuições
+### Capítulo II — Objecto e atribuições
 
 ###### Artigo 4.º — Objecto
 
@@ -297,23 +321,29 @@ f) Prestação de garantias;
 
 g) Participações no capital.
 
-### CAPÍTULO III — Órgãos do IDE-RAM
+### Capítulo III — Órgãos do IDE-RAM
 
 ###### Artigo 6.º — Órgãos do IDE-RAM
 
-São os seguintes os órgãos do IDE-RAM:
+São órgãos do IDE-RAM:
 
-a) O conselho de administração;
+a) O conselho diretivo;
 
 b) O conselho consultivo;
 
-c) A comissão de fiscalização.
+c) O fiscal único.
 
-#### SECÇÃO I — Conselho de administração
+> Alterado pelo/a Artigo 6.º do/a [Decreto Legislativo Regional n.º 6/2015/M - Diário da República n.º 157/2015, Série I de 2015-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2015-70007184), em vigor a partir de 2015-08-14, com efeitos a partir de 2015-09-01.
+
+#### Secção I — Conselho diretivo
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto Legislativo Regional n.º 6/2015/M - Diário da República n.º 157/2015, Série I de 2015-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2015-70007184), em vigor a partir de 2015-08-14, com efeitos a partir de 2015-09-01.
 
 ###### Artigo 7.º — Composição
 
-O conselho de administração do IDE-RAM é constituído por um presidente e dois vogais, nomeados e exonerados pelo Conselho de Governo, sob proposta do secretário regional da tutela.
+O conselho diretivo é composto por um presidente e dois vogais, designados pelo membro do Governo da tutela, nos termos da lei.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto Legislativo Regional n.º 6/2015/M - Diário da República n.º 157/2015, Série I de 2015-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2015-70007184), em vigor a partir de 2015-08-14, com efeitos a partir de 2015-09-01.
 
 ###### Artigo 8.º — Competência
 
@@ -361,11 +391,13 @@ b) Assegurar as relações do IDE-RAM com o Governo Regional.
 
 4 - O presidente será substituído, nas suas ausências e impedimentos, pelo vogal para esse efeito por ele designado.
 
-###### Artigo 11.º — Remuneração e regime
+###### Artigo 11.º — Regime
 
-Os membros do conselho de administração ficam sujeitos ao Estatuto do Gestor Público, sendo equiparados, para efeitos de remuneração e demais regalias, aos gestores das empresas públicas do grupo C, sendo o grau de complexidade de gestão definido por resolução do Conselho do Governo.
+Os membros do conselho diretivo regem-se pelo disposto no Decreto Legislativo Regional n.º 17/2007/M, de 12 de novembro, alterado pelos Decretos Legislativos Regionais n.os 24/2012/M, de 30 de agosto, e 2/2013/M, de 2 de janeiro, e, subsidiariamente, pelo Estatuto do Pessoal Dirigente da Administração Pública.
 
-#### SECÇÃO II — Conselho consultivo
+> Alterado pelo/a Artigo 6.º do/a [Decreto Legislativo Regional n.º 6/2015/M - Diário da República n.º 157/2015, Série I de 2015-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2015-70007184), em vigor a partir de 2015-08-14, com efeitos a partir de 2015-09-01.
+
+#### Secção II — Conselho consultivo
 
 ###### Artigo 12.º — Composição
 
@@ -401,11 +433,23 @@ O conselho consultivo reúne ordinariamente uma vez por semestre e extraordinari
 
 Os membros do conselho consultivo que não sejam simultaneamente membros do conselho de administração têm direito a uma senha de presença, cujo valor será fixado em despacho conjunto dos secretários regionais da tutela e do que tiver a tutela das finanças.
 
-#### SECÇÃO III — Comissão de fiscalização
+> Revogado pelo/a Artigo 6.º do/a [Decreto Legislativo Regional n.º 6/2015/M - Diário da República n.º 157/2015, Série I de 2015-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2015-70007184), em vigor a partir de 2015-08-14, com efeitos a partir de 2015-09-01.
 
-###### Artigo 16.º — Composição
+#### Secção III — Fiscal único
 
-A comissão de fiscalização do IDE-RAM é composta por três membros, um presidente e dois vogais, nomeados pelo secretário regional que tiver a tutela das finanças, um dos quais será, obrigatoriamente, revisor oficial de contas.
+> Alterado pelo/a Artigo 6.º do/a [Decreto Legislativo Regional n.º 6/2015/M - Diário da República n.º 157/2015, Série I de 2015-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2015-70007184), em vigor a partir de 2015-08-14, com efeitos a partir de 2015-09-01.
+
+###### Artigo 16.º — Função, designação, remuneração e mandato
+
+1 - O fiscal único é o órgão responsável pelo controlo da legalidade, da regularidade e da boa gestão financeira e patrimonial do IDE-RAM.
+
+2 - O fiscal único é designado por despacho dos membros do Governo responsáveis pelas áreas das finanças e da tutela obrigatoriamente de entre os auditores registados na Comissão do Mercado de Valores Mobiliários ou, quando tal não se mostrar adequado, de entre os revisores oficiais de contas ou sociedades de revisores oficiais de contas inscritos na respetiva lista da Ordem dos Revisores Oficiais de Contas.
+
+3 - Atendendo ao grau de complexidade e exigência inerente ao exercício do cargo.
+
+4 - O mandato do fiscal único tem a duração de três anos podendo ser renovado uma única vez através de despacho dos membros do Governo referidos no n.º 2.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto Legislativo Regional n.º 6/2015/M - Diário da República n.º 157/2015, Série I de 2015-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2015-70007184), em vigor a partir de 2015-08-14, com efeitos a partir de 2015-09-01.
 
 ###### Artigo 17.º — Competência
 
@@ -439,11 +483,15 @@ b) Guardar sigilo dos factos de que tiverem conhecimento em razão das suas fun�
 
 A comissão de fiscalização reúne ordinariamente uma vez por trimestre e extraordinariamente sempre que for convocada por um dos seus membros.
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto Legislativo Regional n.º 6/2015/M - Diário da República n.º 157/2015, Série I de 2015-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2015-70007184), em vigor a partir de 2015-08-14, com efeitos a partir de 2015-09-01.
+
 ###### Artigo 20.º — Remuneração
 
 Os membros da comissão de fiscalização têm direito a uma remuneração idêntica à fixada para as comissões de fiscalização das empresas públicas.
 
-#### SECÇÃO IV — Disposições comuns aos órgãos
+> Revogado pelo/a Artigo 6.º do/a [Decreto Legislativo Regional n.º 6/2015/M - Diário da República n.º 157/2015, Série I de 2015-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2015-70007184), em vigor a partir de 2015-08-14, com efeitos a partir de 2015-09-01.
+
+#### Secção IV — Disposições comuns aos órgãos
 
 ###### Artigo 21.º — Mandatos
 
@@ -452,6 +500,8 @@ Os membros da comissão de fiscalização têm direito a uma remuneração idên
 2 - Após terminarem os respectivos mandatos, os membros dos órgãos mantêm-se no exercício das suas funções até efectiva substituição ou declaração de cessação de funções.
 
 3 - Os órgãos do IDE-RAM consideram-se constituídos, para todos os efeitos, desde que se encontre nomeada a maioria dos seus membros.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Legislativo Regional n.º 6/2015/M - Diário da República n.º 157/2015, Série I de 2015-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2015-70007184), em vigor a partir de 2015-08-14, com efeitos a partir de 2015-09-01.
 
 ###### Artigo 22.º — Deliberações
 
@@ -462,6 +512,8 @@ Os membros da comissão de fiscalização têm direito a uma remuneração idên
 3 - Não é permitido o voto por procuração.
 
 4 - Serão lavradas actas de todas as reuniões dos órgãos do IDE-RAM, as quais serão assinadas por todos os membros que nelas participem.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Legislativo Regional n.º 6/2015/M - Diário da República n.º 157/2015, Série I de 2015-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2015-70007184), em vigor a partir de 2015-08-14, com efeitos a partir de 2015-09-01.
 
 ###### Artigo 23.º — Convocações
 
@@ -483,7 +535,11 @@ d) Compareçam à reunião.
 
 Os membros dos órgãos têm direito, nas suas deslocações em serviço, aos abonos fixados por regulamento interno a aprovar pelo secretário regional da tutela.
 
-### CAPÍTULO IV — Vinculação do IDE-RAM
+> Revogado pelo/a Artigo 6.º do/a [Decreto Legislativo Regional n.º 6/2015/M - Diário da República n.º 157/2015, Série I de 2015-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2015-70007184), em vigor a partir de 2015-08-14, com efeitos a partir de 2015-09-01.
+
+### Capítulo IV — Vinculação do IDE-RAM
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Legislativo Regional n.º 6/2015/M - Diário da República n.º 157/2015, Série I de 2015-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2015-70007184), em vigor a partir de 2015-08-14, com efeitos a partir de 2015-09-01.
 
 ###### Artigo 25.º — Vinculação
 
@@ -499,7 +555,9 @@ d) Pela assinatura de procurador legalmente constituído, nos termos e no âmbit
 
 2 - Os actos de mero expediente que não constituam o IDE-RAM em obrigação podem ser assinados por qualquer dos membros do conselho de administração ou pelos empregados a quem tal poder tenha sido conferido.
 
-### CAPÍTULO V — Gestão patrimonial e financeira
+> Revogado pelo/a Artigo 6.º do/a [Decreto Legislativo Regional n.º 6/2015/M - Diário da República n.º 157/2015, Série I de 2015-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2015-70007184), em vigor a partir de 2015-08-14, com efeitos a partir de 2015-09-01.
+
+### Capítulo V — Gestão patrimonial e financeira
 
 ###### Artigo 26.º — Património
 
@@ -555,7 +613,7 @@ b) Ao julgamento do Tribunal de Contas.
 
 2 - Para a cobrança coerciva dos créditos referidos no número anterior, constitui título executivo a certidão de dívida emitida pelo IDE-RAM, acompanhada de cópia dos contratos ou outros documentos a eles referentes.
 
-### CAPÍTULO VI — Pessoal
+### Capítulo VI — Pessoal
 
 ###### Artigo 31.º — Quadro de pessoal
 

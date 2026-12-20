@@ -42,15 +42,20 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2016-07-12'
+  consolidation_date: '2026-11-25'
 version_history:
   file: portaria-428-2012.versoes.json
-  count: 1
-  source_lastmod: '2026-09-02'
+  count: 2
+  source_lastmod: '2026-11-24'
   versions:
   - date: '2016-07-12'
     amending: pt:dre:74915208:por
     amending_title: Portaria n.º 183/2016
+    changes:
+    - Altera Anexo
+  - date: '2026-11-25'
+    amending: pt:dre:1197651191:por
+    amending_title: Portaria n.º 531/2026/1
     changes:
     - Altera Anexo
 identifiers:
@@ -67,19 +72,19 @@ source:
   metadata_url: https://data.dre.pt/eli/port/428/2012/12/31/p/dre/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2012-960825381
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2012-960825381
-  retrieved_at: '2026-11-23T15:29:47Z'
+  retrieved_at: '2026-12-20T10:03:17Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
-  source_modified_at: '2026-09-02T00:00:00Z'
+  source_modified_at: '2026-11-24T00:00:00Z'
 integrity:
-  source_sha256: d83e7c81ea1985c8237bcf4cf1d81cafeb052113906f1e6f3cee246d4186430a
+  source_sha256: 4d54541cac3e2efa80047a0d8b3ce10aa5993fb6b8f73fc974f94c60b5f801a1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-11-23T15:29:47Z'
-  notes: 1 versão(ões); histórico completo em portaria-428-2012.versoes.json.
+  generated_at: '2026-12-20T10:03:17Z'
+  notes: 2 versão(ões); histórico completo em portaria-428-2012.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -98,6 +103,11 @@ relationships:
   label: Altera Anexo
   source: https://diariodarepublica.pt/dr/detalhe/portaria/183-2016-74915208
   date: '2016-07-11'
+- type: amended_by
+  target: pt:dre:1197651191:por
+  label: Altera Anexo
+  source: https://diariodarepublica.pt/dr/detalhe/portaria/531-2026-1197651191
+  date: '2026-11-24'
 - type: cites
   target: pt:dre:489755:por
   label: null
@@ -115,7 +125,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-11-23T15:29:47Z'
+  checked_at: '2026-12-20T10:03:17Z'
   warnings: []
   errors: []
 ---
@@ -280,7 +290,7 @@ c) Possuir contabilidade organizada e situação regularizada em matéria de obr
 
 14 - Formalização e instrução do pedido de apoio para as instituições referidas na alínea b) do n.º 3.1
 
-14.1 - Os pedidos de apoio para as instituições referidas na alínea b) do n.º 3.1 formalizam-se mediante apresentação de requerimento pela instituição requerente em formulário de modelo próprio, que consta em anexo ao presente regulamento e dele faz parte integrante, disponibilizado pelo ISS, I.P., através do seu site oficial, devidamente preenchido e assinado por quem tenha competência para o ato nos termos da lei e ou dos estatutos.
+14.1 - Os pedidos de apoio para as instituições referidas na alínea b) do n.º 3.1 formalizam-se mediante apresentação de requerimento pela instituição requerente em formulário de modelo próprio, que consta em anexo ao presente regulamento e dele faz parte integrante, devidamente preenchido e assinado por quem tenha competência para o ato nos termos da lei e ou dos estatutos, sendo o formulário disponibilizado pelo Instituto da Segurança Social, I. P., pelo Instituto da Segurança Social dos Açores, IPRA, e pelo Instituto de Segurança Social da Madeira, IP-RAM, através dos respetivos sites oficiais.
 
 14.2 - Ao requerimento referido no número anterior deve a instituição juntar os seguintes documentos:
 
@@ -326,17 +336,17 @@ b) Identificação das principais rubricas impulsionadoras do reequilíbrio econ
 
 c) Calendarização da implementação das principais alterações estruturais planeadas pela instituição.
 
-14.3 - Nos casos em que a instituição requerente não esteja obrigada à prestação de contas ao ISS, I.P., devem ainda ser juntos os elementos referentes à prestação de contas dos três últimos exercícios da instituição.
+14.3 - Nos casos em que a instituição requerente não esteja obrigada à prestação de contas, devem ainda ser remetidos ao Instituto da Segurança Social, I. P., ao Instituto da Segurança Social dos Açores, IPRA, e ao Instituto de Segurança Social da Madeira, IPRAM, consoante o caso, os elementos referentes à prestação de contas dos três últimos exercícios da instituição.
 
 14.4 - Nos casos em que a instituição não seja uma IPSS ou equiparada, deve ainda ser junto a certidão do registo ou de matrícula e cópia dos respetivos estatutos.
 
-14.5 - Para efeitos do disposto nos números anteriores pode, ainda, o ISS, I.P., solicitar à instituição requerente a apresentação de outros elementos que considere necessários.
+14.5 - Para efeitos do disposto nos números anteriores pode, ainda, o Instituto da Segurança Social, I. P., o Instituto da Segurança Social dos Açores, IPRA, e o Instituto de Segurança Social da Madeira, IP-RAM, consoante o caso, solicitar à instituição requerente a apresentação de outros elementos que considerem necessários.
 
 14.6 - Não é permitida a solicitação de novo pedido de apoio antes de decorrido um ano a contar da data do pedido anterior.
 
 15 - Apreciação dos pedidos de apoio
 
-15.1 - Aos serviços do ISS, I.P., compete:
+15.1 - Aos serviços do Instituto da Segurança Social, I. P., do Instituto da Segurança Social dos Açores, IPRA, e do Instituto de Segurança Social da Madeira, IP-RAM, consoante a localização da sede da instituição requerente, compete:
 
 a) Verificar as condições de acesso ao FSS;
 
@@ -346,17 +356,21 @@ c) Emitir parecer fundamentado sobre os pedidos apresentados.
 
 15.2 - Após a apreciação do pedido nos termos do disposto no número anterior, o ISS,I.P., no prazo máximo de 60 dias, remete o respetivo processo ao membro do governo responsável pela área da segurança social para decisão sobre a concessão do apoio.
 
-15.3 - Os pedidos de apoio que não reúnam as condições e os requisitos previstos no presente regulamento são indeferidos pelo ISS, I.P., sem prejuízo do disposto no Código do Procedimento Administrativo.
+15.3 - Os pedidos de apoio que não reúnam as condições e os requisitos presentes no presente regulamento são indeferidos, sem prejuízo do disposto no Código do Procedimento Administrativo.
 
 15.4 - Sem prejuízo do disposto no número anterior, presume-se indeferido o pedido quando não for proferida decisão no prazo de 180 dias a contar da data da entrada do pedido.
 
+15.5 - Os pedidos de apoio que, nos termos do n.º 15.1, forem apreciados pelos serviços do Instituto da Segurança Social dos Açores, IPRA, e pelos serviços do Instituto de Segurança Social da Madeira, IP-RAM, são remetidos, no prazo máximo de 30 dias, ao membro do Governo Regional responsável pela área da segurança social.
+
+15.6 - O membro do Governo Regional emite parecer no prazo máximo de 30 dias e envia os processos para o membro do Governo da República responsável pela área da segurança social, para decisão final.
+
 16 - Pagamento do apoio concedido
 
-16.1 - A entrega do apoio far-se-á segundo as necessidades efetivas competindo ao ISS, I.P., a avaliação das mesmas e da sua correta aplicação financeira e técnica.
+16.1 - A entrega do apoio far-se-á segundo as necessidades efetivas, competindo ao Instituto da Segurança Social, I. P., ao Instituto da Segurança Social dos Açores, IPRA, ou ao Instituto de Segurança Social da Madeira, IP-RAM, consoante a localização da sede da instituição beneficiária, a avaliação das mesmas e da sua correta aplicação financeira e técnica.
 
 16.2 - O FSS procederá diretamente à entrega do apoio determinado, de acordo com o despacho de concessão do mesmo.
 
-16.3 - A entrega do apoio para equilíbrio financeiro poderá ser feita de forma faseada, em função do cumprimento da execução do plano de equilíbrio financeiro entregue pela instituição, competindo ao ISS, I.P., a avaliação da sua correta aplicação.
+16.3 - A entrega do apoio para equilíbrio financeiro poderá ser feita de forma faseada, em função do cumprimento da execução do plano de equilíbrio financeiro entregue pela instituição, competindo ao Instituto da Segurança Social, I. P., ao Instituto da Segurança Social dos Açores, IPRA, ou ao Instituto de Segurança Social da Madeira, IP-RAM, consoante a localização da sede da instituição beneficiária, a avaliação da sua correta aplicação.
 
 17 - Execução do apoio
 
@@ -374,9 +388,9 @@ d) De acordo com o disposto no despacho de concessão do apoio, nos casos de equ
 
 17.3 - Sem prejuízo do disposto nos números anteriores, pode ser admitida pelo membro do governo responsável pela área da segurança social uma única prorrogação do período de execução do apoio por prazo não superior ao inicialmente concedido.
 
-17.4 - O pedido de prorrogação do apoio deve ser devidamente fundamentado e exige apreciação e emissão de parecer prévio pelo ISS, I.P., para a sua concessão.
+17.4 - O pedido de prorrogação do apoio deve ser devidamente fundamentado e exige apreciação e emissão de parecer prévio pelo Instituto da Segurança Social, I. P., pelo Instituto da Segurança Social dos Açores, IPRA, ou pelo Instituto de Segurança Social da Madeira, IP-RAM, consoante a localização da sede da instituição beneficiária, para a sua concessão.
 
-17.5 - O ISS, I.P., acompanha e avalia a correta execução dos apoios concedidos.
+17.5 - O Instituto da Segurança Social, I. P., o Instituto da Segurança Social dos Açores, IPRA, ou o Instituto de Segurança Social da Madeira, IP-RAM, consoante a localização da sede da instituição beneficiária, acompanha e avalia a correta execução dos apoios concedidos.
 
 17.6 - Ainda que possam decorrer da execução do apoio concedido, no âmbito do FSS não são consideradas as seguintes despesas:
 
@@ -389,5 +403,7 @@ b) Prémios, multas, sanções financeiras e encargos com processos judiciais.
 a que se refere o n.º 14.1
 
 (ver documento original)
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 531/2026/1 - Diário da República n.º 228/2026, Série I de 2026-11-24](https://diariodarepublica.pt/dr/detalhe/portaria/531-2026-1197651191), em vigor a partir de 2026-11-25.
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 183/2016 - Diário da República n.º 131/2016, Série I de 2016-07-11](https://diariodarepublica.pt/dr/detalhe/portaria/183-2016-74915208), em vigor a partir de 2016-07-12.

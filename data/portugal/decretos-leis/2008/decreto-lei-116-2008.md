@@ -42,16 +42,21 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2008-07-04'
+  consolidation_date: '2026-12-20'
 version_history:
   file: decreto-lei-116-2008.versoes.json
-  count: 1
+  count: 2
   source_lastmod: '2024-06-25'
   versions:
   - date: '2008-07-04'
     amending: null
     amending_title: null
     changes: []
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/116/2008/p/cons/20080825/pt/html
@@ -66,19 +71,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/116/2008/p/cons/20080825/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34504075
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34504075
-  retrieved_at: '2026-10-22T11:46:39Z'
+  retrieved_at: '2026-12-20T10:28:31Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 50dd0575a2b754d80bc5ec5068e1416440411932214c0e83bd6018566b6900cd
+  source_sha256: 49280345becbd0e51307c684c870a6b3dbde9bb6152771cc6205adcaee869a6d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:46:39Z'
-  notes: 1 versão(ões); histórico completo em decreto-lei-116-2008.versoes.json.
+  generated_at: '2026-12-20T10:28:31Z'
+  notes: 2 versão(ões); histórico completo em decreto-lei-116-2008.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -160,7 +165,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:46:39Z'
+  checked_at: '2026-12-20T10:28:31Z'
   warnings: []
   errors: []
 ---
@@ -415,7 +420,7 @@ Artigo 26.º
 
 1 - Ficam arquivados pela ordem das apresentações os documentos que serviram de base à realização dos registos, bem como o comprovativo do pedido.
 
-2 - Se as condições técnicas permitirem o seu arquivo em suporte electrónico, os documentos que basearam actos de registo, bem como as certidões que contenham elementos que possam ser recolhidos por acesso às respectivas bases de dados, são restituídos aos interessados.
+2 -  Se as condições técnicas permitirem o seu arquivo em suporte electrónico, os documentos que basearam actos de registo, bem como as certidões que contenham elementos que não possam ser recolhidos por acesso às respectivas bases de dados, são restituídos aos interessados.
 
 3 - Por despacho do presidente do Instituto dos Registos e do Notariado, I. P., pode ser determinado o arquivo dos documentos em suporte electrónico.
 
@@ -433,9 +438,9 @@ Artigo 28.º
 
 Harmonização
 
-1 - Sem prejuízo do disposto no número seguinte, deve haver harmonização, quanto à localização, à área e ao artigo da matriz, entre a descrição e a inscrição matricial ou o pedido de rectificação ou alteração desta.
+1 -Sem prejuízo do disposto no número seguinte, deve haver harmonização quanto à localização, à área e ao artigo da matriz, entre a descrição e a inscrição matricial ou o pedido de rectificação ou alteração desta.
 
-2 - Na descrição dos prédios urbanos e dos prédios rústicos ainda não submetidos ao cadastro geométrico, a exigência de harmonização é limitada aos artigos matriciais e à área dos prédios.
+2 - Na descrição dos prédios urbanos e dos prédios rústicos ainda não submetidos ao cadastro geométrico a exigência de harmonização é limitada aos artigos matriciais e à área dos prédios.
 
 3 - Nos títulos respeitantes a factos sujeitos a registo deve haver harmonização com a matriz, nos termos dos n.os 1 e 2, e com a respectiva descrição, salvo se quanto a esta os interessados esclarecerem que a divergência resulta de alteração superveniente ou de simples erro de medição.
 
@@ -551,7 +556,7 @@ Elementos do pedido
 
 6 - ...
 
-7 - Se o registo recair sobre quota-parte de prédio indiviso, não descrito, deve declarar-se complementarmente o nome, o estado e a residência de todos os comproprietários.
+7 - Se o registo recair sobre quota-parte de prédio indiviso não descrito, deve declarar-se complementarmente o nome, o estado e a residência de todos os comproprietários.
 
 8 - (Revogado.)
 
@@ -719,11 +724,11 @@ Artigo 61.º
 
 a) O número de ordem, a data, a hora da apresentação em UTC (Universal Time, Coordinated) e a modalidade do pedido;
 
-b) O nome do apresentante ou o seu cargo, quando se trate de entidade oficial que nessa qualidade formule o pedido de registo;
+b) O nome do apresentante e o seu cargo, quando se trate de entidade oficial que nessa qualidade formule o pedido de registo;
 
 c) ...
 
-d) O número da descrição ou das descrições a que o facto respeita ou, tratando-se de prédio não descrito, o número da inscrição matricial;
+d) O número da descrição ou das descrições a que o facto respeita, freguesia e concelho, ou, tratando-se de prédio não descrito, o número da inscrição matricial, natureza, freguesia e concelho;
 
 e) ...
 
@@ -737,7 +742,7 @@ Artigo 64.º
 
 Comprovativo da apresentação
 
-Salvo se for efectuado por via electrónica, por cada pedido de registo é emitido um documento comprovativo da apresentação, do qual consta a identificação do apresentante, o número de ordem e a data daquela, o facto, os documentos e as quantias entregues, bem como o pedido de urgência, se for caso disso.
+Salvo se for efectuado por via electrónica, por cada pedido de registo é emitido um documento comprovativo da apresentação, do qual constam a identificação do apresentante, o número de ordem, a data e a hora daquela, o facto, os documentos e as quantias entregues, bem como o pedido de urgência, se for caso disso.
 
 Artigo 66.º
 
@@ -1103,7 +1108,7 @@ c) Caso a inscrição seja provisória, a menção de que o é por natureza ou p
 
 d) ...
 
-e) A identificação dos sujeitos activos do facto inscrito, pela menção do nome completo, numero de identificação fiscal, estado e residência das pessoas singulares, ou da denominação ou firma, número de pessoa colectiva e sede das pessoas colectivas, bem como a menção do nome do cônjuge e do regime de bens do casamento, se os sujeitos forem casados, ou, sendo solteiros, a indicação de serem maiores ou menores;
+e) A identificação dos sujeitos activos do facto inscrito, pela menção do nome completo, número de identificação fiscal, estado e residência das pessoas singulares, ou da denominação ou firma, número de pessoa colectiva e sede das pessoas colectivas, bem como a menção do nome do cônjuge e do regime de bens do casamento, se os sujeitos forem casados, ou, sendo solteiros, a indicação de serem maiores ou menores;
 
 f) Respeitando o facto a diversos prédios, a menção dessa circunstância;
 
@@ -1263,7 +1268,7 @@ Artigo 102.º
 
 1 - O averbamento deve conter os seguintes elementos:
 
-a) O número e data da apresentação ou, se desta não depender, a data em que é feito;
+a)  O número, a data e a hora da apresentação ou, se desta não depender, a data em que é feito
 
 b) A data da inscrição a que respeita;
 
@@ -1419,7 +1424,7 @@ Artigo 112.º
 
 a) A reprodução das descrições e dos actos de registo em vigor respeitantes aos prédios em causa, salvo se tiverem sido pedidas com referência a todos os actos de registo;
 
-b) A menção das apresentações e dos pedidos de registo pendentes sobre o prédio em causa;
+b)  A menção das apresentações pendentes sobre o prédio em causa
 
 c) As irregularidades ou deficiências de registo não rectificadas;
 
@@ -1557,7 +1562,7 @@ Instrução, decisão e publicação
 
 6 - Tornando-se a decisão definitiva, são efectuados oficiosamente os consequentes registos.
 
-7 - A decisão definitiva do processo de justificação é publicada, oficiosa e imediatamente, num sítio na Internet, em termos a definir por portaria do membro do Governo responsável pela área da justiça.
+7 -A decisão do processo de justificação é publicada, oficiosa e imediatamente, num sítio na Internet, em termos a definir por portaria do membro do Governo responsável pela área da justiça.
 
 Artigo 117.º-I
 
@@ -1889,6 +1894,8 @@ Pagamento dos emolumentos e taxas
 
 8 - Não obsta ao disposto no número anterior, a eventual incobrabilidade da conta de custas ou o benefício de apoio judiciário do requerente.»
 
+> Retificado pelo/a [Declaração de Rectificação n.º 47/2008 - Diário da República n.º 163/2008, Série I de 2008-08-25](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/47-2008-453573), produz efeitos a partir de 2008-07-21
+
 ###### Artigo 2.º — Aditamento ao Código do Registo Predial
 
 São aditados os artigos 8.º-A, 8.º-B, 8.º-C, 8.º-D, 16.º-A, 28.º-A, 28.º-B, 28.º-C, 41.º-B, 41.º-C, 41.º-D, 41.º-E, 42.º-A, 48.º-A, 53.º-A, 59.º-A, 59.º-B, 75.º-A, 90.º-A, 110.º-A, 142.º-A e 153.º-A ao Código do Registo Predial, aprovado pelo Decreto-Lei n.º 224/84, de 6 de Julho, e alterado pelos Decretos-Leis n.os 355/85, de 2 de Setembro, 60/90, de 14 de Fevereiro, 80/92, de 7 de Maio, 30/93, de 12 de Fevereiro, 255/93, de 15 de Julho, 227/94, de 8 de Setembro, 267/94, de 25 de Outubro, 67/96, de 31 de Maio, 375-A/99, de 20 de Setembro, 533/99, de 11 de Dezembro, 273/2001, de 13 de Outubro, 322-A/2001, de 14 de Dezembro, 323/2001, de 17 de Dezembro, 38/2003, de 8 de Março, e 194/2003, de 23 de Agosto, pela Lei n.º 6/2006, de 27 de Fevereiro, e pelos Decretos-Leis n.os 263-A/2007, de 23 de Julho, e 34/2008, de 26 de Fevereiro, com a seguinte redacção:
@@ -1931,7 +1938,7 @@ e) As instituições de crédito e as sociedades financeiras quando intervenham 
 
 f) As demais entidades que sejam sujeitos activos do facto sujeito a registo.
 
-2 - No caso de, em resultado da aplicação das alíneas do número anterior, deverem estar obrigadas a promover o registo do mesmo facto a mais de uma entidade, a obrigação de registar compete apenas àquela que figurar em primeiro lugar na ordem ali estabelecida.
+2 -  No caso de, em resultado da aplicação das alíneas do número anterior, deverem estar obrigadas a promover o registo do mesmo facto mais de uma entidade, a obrigação de registar compete apenas àquela que figurar em primeiro lugar na ordem ali estabelecida.
 
 3 - Estão ainda obrigados a promover o registo:
 
@@ -2111,7 +2118,7 @@ h) Averbamentos à descrição de factos que constem de documento oficial;
 
 i) Actualização da inscrição quanto à identificação dos sujeitos dos factos inscritos;
 
-j) Desanexação dos lotes individualizados em operação de loteamento inscrita e abertura das respectivas descrições;
+j)  Desanexação dos lotes individualizados em operação de transformação fundiária decorrente de loteamento inscrito e abertura das respectivas descrições;
 
 l) Abertura das descrições subordinadas da propriedade horizontal inscrita;
 
@@ -2170,6 +2177,8 @@ Tramitação electrónica
 2 - As notificações e outras comunicações efectuadas pelos serviços de registo são realizadas, preferencialmente por via electrónica, nos termos da portaria referida no número anterior.
 
 3 - A portaria referida no n.º 1 deve prever as medidas de segurança determinadas pela Lei da Protecção de Dados Pessoais.»
+
+> Retificado pelo/a [Declaração de Rectificação n.º 47/2008 - Diário da República n.º 163/2008, Série I de 2008-08-25](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/47-2008-453573), produz efeitos a partir de 2008-07-21
 
 ###### Artigo 3.º — Alteração à organização sistemática do Código do Registo Predial
 
@@ -2689,7 +2698,7 @@ Notificação
 
 3 - A notificação realiza-se por via electrónica, nos termos a definir por portaria do membro do Governo responsável pela área da justiça ou, não sendo possível, por carta registada com aviso de recepção.
 
-4 - Se não for possível realizar a notificação pela forma prevista no n.º 3, por esta ter sido devolvida ou por o aviso de recepção não ter sido assinado por o destinatário se ter recusado a recebê-lo, é publicado um aviso, nos termos do n.º 1 do artigo 167.º do Código das Sociedades Comerciais.
+4 -  Se for possível realizar a notificação pela forma prevista no n.º 3 é publicado um aviso, nos termos do n.º 1 do artigo 167.º do Código das Sociedades Comerciais.
 
 5 - Não é devida taxa pela publicação referida no número anterior.
 
@@ -2780,6 +2789,8 @@ Artigo 112.º
 1 - No caso de recusa, julgado procedente o recurso hierárquico ou a impugnação judicial, deve anotar-se a caducidade dos registos provisórios incompatíveis com o acto inicialmente recusado e converter-se oficiosamente os registos dependentes, salvo se outra for a consequência da requalificação do registo dependente.
 
 2 - Verificando-se a caducidade do direito de impugnação ou qualquer dos factos previstos no n.º 2 do artigo anterior, é anotada a caducidade dos registos dependentes e são convertidos os registos incompatíveis, salvo se outra for a consequência da requalificação do registo dependente.»
+
+> Retificado pelo/a [Declaração de Rectificação n.º 47/2008 - Diário da República n.º 163/2008, Série I de 2008-08-25](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/47-2008-453573), produz efeitos a partir de 2008-07-21
 
 ###### Artigo 10.º — Aditamento ao Código do Registo Comercial
 
@@ -3245,31 +3256,31 @@ Artigo 21.º
 
 [...]
 
-1 - Os emolumentos previstos neste artigo têm um valor único, relativo a todos os actos de registo decorrentes ou conexos com o pedido de registo e desde que respeitantes ao mesmo prédio, incluindo:
+1 - Os emolumentos previstos neste artigo têm um valor único, relativo a todos os actos de registo decorrentes ou conexos com o pedido de registo e desde que respeitantes aos mesmos prédios, incluindo:
 
 1.1 - A abertura de descrições genéricas e subordinadas;
 
 1.2 - Os averbamentos à descrição;
 
-1.3 - Os averbamentos de cancelamento de hipoteca existentes sobre o prédio e, em geral, os averbamentos às inscrições;
+1.3 - Os averbamentos de cancelamento de hipotecas existentes sobre o prédio e, em geral, os averbamentos às inscrições;
 
 1.4 - Os montantes a pagar a título de emolumentos pessoais, quando estes sejam devidos.
 
 2 - São devidos pelos pedidos de registo:
 
-2.1 - De aquisição, designadamente tendo por base contrato de contrato de compra e venda, e hipoteca - (euro) 500;
+2.1 - De aquisição, designadamente tendo por base contrato de compra e venda, e hipotecas - (euro) 500;
 
-2.2 - De aquisição, designadamente tendo por base contrato de contrato de compra e venda, e hipoteca, sendo o título autenticado no serviço de registo - (euro) 650;
+2.2 - De aquisição, designadamente tendo por base contrato de compra e venda, e hipotecas, sendo o título autenticado no serviço de registo - (euro) 650;
 
-2.3 - De aquisição, designadamente tendo por base contrato de contrato de compra e venda - (euro) 250;
+2.3 - De aquisição, designadamente tendo por base contrato de compra e venda - (euro) 250;
 
-2.4 - De aquisição, designadamente tendo por base contrato de contrato de compra e venda, sendo o título autenticado no serviço de registo - (euro) 350;
+2.4 - De aquisição, designadamente tendo por base contrato de compra e venda, sendo o título autenticado no serviço de registo - (euro) 350;
 
 2.5 - De hipoteca - (euro) 250;
 
 2.6 - De hipoteca, sendo o título autenticado no serviço de registo - (euro) 350;
 
-2.7 - De penhora, arresto, arrolamentos e outras providências cautelares, não especificadas - (euro) 250;
+2.7 - De penhora, arresto, arrolamentos e outras providências cautelares, não especificadas - (euro) 100;
 
 2.8 - De acção e de procedimento cautelar - (euro) 250;
 
@@ -3283,7 +3294,7 @@ Artigo 21.º
 
 2.13 - De outros factos registados por inscrição ou por subinscrição, sendo o título autenticado no serviço de registo - (euro) 350;
 
-2.14 - De quaisquer factos registados por inscrição ou por subinscrição, relativos apenas a prédios rústicos - (euro) 50.
+2.14 - De quaisquer factos registados por inscrição, subinscrição ou averbamento à inscrição, relativos apenas a prédios rústicos - (euro) 50.
 
 3 - Averbamento à inscrição - (euro) 100.
 
@@ -3485,6 +3496,8 @@ Artigo 28.º
 
 29 - ...»
 
+> Retificado pelo/a [Declaração de Rectificação n.º 47/2008 - Diário da República n.º 163/2008, Série I de 2008-08-25](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/47-2008-453573), produz efeitos a partir de 2008-07-21
+
 ###### Artigo 21.º — Alteração ao Decreto-Lei n.º 8/2007, de 17 de Janeiro
 
 O artigo 10.º do Decreto-Lei n.º 8/2007, de 17 de Janeiro, alterado pelo Decreto-Lei n.º 73/2008, de 16 de Abril, passa a ter a seguinte redacção:
@@ -3587,11 +3600,13 @@ O registo deve ser recusado quando o serviço de registo for territorialmente in
 
 a) O pedido de registo pode ser apresentado em qualquer uma das conservatórias competentes;
 
-b) O registo é efectuado em todas as conservatórias na parte respectiva.
+b) O registo é efectuado em todas as conservatórias.
 
 3 - No caso previsto na alínea a) do número anterior, após a recepção do pedido, a conservatória promove, de imediato e oficiosamente, o registo gratuito do facto nas demais conservatórias competentes, com o envio da cópia do pedido e dos documentos que o instruem.
 
 4 - Tratando-se de concessões em vias de comunicação, a conservatória competente é a correspondente ao ponto inicial, indicado pelo ministério competente.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 47/2008 - Diário da República n.º 163/2008, Série I de 2008-08-25](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/47-2008-453573), produz efeitos a partir de 2008-07-21
 
 ###### Artigo 30.º — Alteração da área da conservatória
 
@@ -3681,7 +3696,21 @@ e) O artigo 20.º na parte em que altera os n.os 2.2, 2.4, 2.6, 2.10 e 2.13 do a
 
 f) Os artigos 22.º a 25.º
 
-## Anexo — (republicação do Decreto-Lei n.º 224/84, de 6 de Julho) CÓDIGO DO REGISTO PREDIAL
+Visto e aprovado em Conselho de Ministros de 30 de Abril de 2008. - José Sócrates Carvalho Pinto de Sousa - Emanuel Augusto dos Santos - Alberto Bernardes Costa - Francisco Carlos da Graça Nunes Correia.
+
+Promulgado em 11 de Junho de 2008.
+
+Publique-se.
+
+O Presidente da República, Aníbal Cavaco Silva.
+
+Referendado em 16 de Junho de 2008.
+
+O Primeiro-Ministro, José Sócrates Carvalho Pinto de Sousa.
+
+## Anexo — Republicação do Decreto-Lei n.º 224/84, de 6 de Julho
+
+CÓDIGO DO REGISTO PREDIAL
 
 ## Título I — Da natureza e valor do registo
 

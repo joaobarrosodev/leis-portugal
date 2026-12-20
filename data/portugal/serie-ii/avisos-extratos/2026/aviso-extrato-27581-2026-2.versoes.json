@@ -1,0 +1,43 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:1191166650:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/aviso-extrato/2026-1196992675",
+ "dre_path": "/dr/detalhe/aviso-extrato/27581-2026-1191166650",
+ "source_lastmod": "2026-11-20",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1196995175",
+    "1196993075"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1196995175": {
+   "fragment_id": "1196992775",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 976/2026/2 - Diário da República n.º 219/2026, Série II de 2026-11-11](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/976-2026-1193824053), com efeitos a partir de 2026-11-05."
+   ],
+   "markdown": "Procedimento concursal comum para o preenchimento de 1 (um) posto de trabalho no Agrupamento de Escolas de Santo André, mediante celebração de contrato de trabalho em funções públicas por tempo indeterminado, na carreira/categoria de Técnico Superior (Terapeuta da Fala)\n\nNos termos das disposições conjugadas dos artigos 30.º e 33.º, ambos da Lei Geral do Trabalho em Funções Públicas (LTFP), aprovada em anexo pela Lei n.º 35/2014, de 20 de junho, na sua atual redação, e do artigo 11.º da Portaria n.º 233/2022, de 9 de setembro (doravante designada por Portaria), torna-se público que, por despacho da Diretora do Agrupamento de Escolas de Santo André, de 30/10/2026, no uso das competências que lhe foram subdelegadas pelo Despacho n.º 4240-C/2026, de 31/03/2026, da Senhora Secretária de Estado da Administração Escolar, publicado na 2.ª série do Diário da República, n.º 63, de 31/03/2026, se encontra aberto, pelo prazo de 10 (dez) dias úteis, a contar do dia seguinte à publicação do presente aviso, o procedimento concursal comum para o preenchimento de 1 (um) posto de trabalho previsto e não ocupado, mediante celebração de contrato de trabalho em funções públicas por tempo indeterminado, na carreira/categoria de Técnico Superior (Terapeuta da fala), a afetar no Agrupamento de Escolas de Santo André.\n\nA publicitação dos resultados obtidos em cada método de seleção é efetuada através de lista, ordenada alfabeticamente, afixada em local visível e público das instalações da escola e disponibilizada na página eletrónica: https://aesa.edu.pt/edu/\n\nA versão integral do presente aviso encontra-se publicada na Bolsa de Emprego Público (BEP) acessível em www.bep.gov.pt.\n\n> Retificado pelo/a [Declaração de Retificação n.º 976/2026/2 - Diário da República n.º 219/2026, Série II de 2026-11-11](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/976-2026-1193824053), com efeitos a partir de 2026-11-05."
+  },
+  "1196993075": {
+   "fragment_id": "1196992975",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "30 de outubro de 2026. - A Diretora, Maria Dulce Militão Marques Ferreira."
+  }
+ },
+ "unavailable_dates": [
+  "2026-11-05"
+ ]
+}

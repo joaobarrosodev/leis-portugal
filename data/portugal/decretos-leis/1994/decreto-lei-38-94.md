@@ -41,16 +41,21 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '1994-02-08'
+  consolidation_date: '2026-12-20'
 version_history:
   file: decreto-lei-38-94.versoes.json
-  count: 1
+  count: 2
   source_lastmod: '2024-06-25'
   versions:
   - date: '1994-02-08'
     amending: null
     amending_title: null
     changes: []
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/38/1994/p/cons/19940331/pt/html
@@ -65,19 +70,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/38/1994/p/cons/19940331/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1994-34525675
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1994-34525675
-  retrieved_at: '2026-10-22T11:48:48Z'
+  retrieved_at: '2026-12-20T10:30:22Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: ea193153ac7522e4d8bf3596e828591a62a6f633f6bdcb06384d7ba83340a71b
+  source_sha256: 979a83972cbb8af3bded277e82060ce253ee588f56a07b1d1b18c4ed666e7ddc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:48:48Z'
-  notes: 1 versão(ões); histórico completo em decreto-lei-38-94.versoes.json.
+  generated_at: '2026-12-20T10:30:22Z'
+  notes: 2 versão(ões); histórico completo em decreto-lei-38-94.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -103,7 +108,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:48:48Z'
+  checked_at: '2026-12-20T10:30:22Z'
   warnings: []
   errors: []
 ---
@@ -178,7 +183,9 @@ e) Casas afectas a exploração em regime de turismo de habitação, incluindo o
 
 6 - A Comissão de Utilidade Turística deve informar as repartições de finanças e os governos civis competentes e a Direcção-Geral dos Espectáculos e das Artes do facto previsto no n.º 4.
 
-7 - A utilidade turística abrange a totalidade dos elementos componentes ou integrantes dos empreendimentos, sem prejuízo do disposto no n.º 3.
+7 - Aos empreendimentos desclassificados não poderá ser novamente atribuída utilidade turística ao abrigo do n.º 1.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 39/94 - Diário da República n.º 76/1994, 2º Suplemento, Série I-A de 1994-03-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/39-1994-197283), produz efeitos a partir de 1994-02-13
 
 ###### Artigo 3.º
 
@@ -197,3 +204,17 @@ Artigo 16.º - 1 - ...
 4 - Para os efeitos da alínea b) do n.º 1, o despacho de atribuição da utilidade turística definirá, sob proposta da Comissão de Utilidade Turística, a medida e o prazo dos benefícios a conceder.
 
 5 - ...
+
+> Retificado pelo/a [Declaração de Rectificação n.º 39/94 - Diário da República n.º 76/1994, 2º Suplemento, Série I-A de 1994-03-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/39-1994-197283), produz efeitos a partir de 1994-02-13
+
+Visto e aprovado em Conselho de Ministros de 16 de Dezembro de 1993. - Aníbal António Cavaco Silva - Eduardo de Almeida Catroga - Fernando Manuel Barbosa Faria de Oliveira.
+
+Promulgado em 21 de Janeiro de 1994.
+
+Publique-se.
+
+O Presidente da República, MÁRIO SOARES.
+
+Referendado em 24 de Janeiro de 1994.
+
+O Primeiro-Ministro, Aníbal António Cavaco Silva.

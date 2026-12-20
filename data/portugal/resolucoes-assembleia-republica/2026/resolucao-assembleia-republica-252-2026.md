@@ -29,10 +29,20 @@ legal_status: unknown
 notes: []
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: resolucao-assembleia-republica-252-2026.versoes.json
+  count: 1
+  source_lastmod: '2026-12-10'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/resolassrep/252/2026/10/06/p/dre/pt/html
@@ -45,20 +55,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/252-2026-1177471463
   metadata_url: https://data.dre.pt/eli/resolassrep/252/2026/10/06/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/252-2026-1177471463
-  consolidated_url: null
-  retrieved_at: '2026-10-22T18:54:24Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/resolucao-assembleia-republica/2026-1177818075
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/resolucao-assembleia-republica/2026-1177818075
+  retrieved_at: '2026-12-20T10:08:16Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-12-10T00:00:00Z'
 integrity:
-  source_sha256: a557df780b0de6fc86ff03e0cbf89b2a8c3e90906decd43a9d8a7340be86d1b7
+  source_sha256: ce47aa2892be0c6787580765f4b3584e113d5537b35714980d37cdcd1a0e575e
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-22T18:54:24Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:08:16Z'
+  notes: 1 versão(ões); histórico completo em resolucao-assembleia-republica-252-2026.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -88,25 +99,23 @@ relationships:
   source: http://data.dre.pt/eli/dec-lei/105/2025/09/12/p/dre
 article_structure:
   article_count: 0
-  section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 4
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T18:54:24Z'
+  checked_at: '2026-12-20T10:08:16Z'
   warnings: []
   errors: []
 ---
 
 # Resolução da Assembleia da República n.º 252/2026
 
-Comissão Parlamentar de Inquérito às decisões, contratações e responsabilidades na conceção e execução da classificação digital dos exames nacionais de 2025 e 2026
+> Retificado pelo/a [Declaração de Retificação n.º 43/2026/1 - Diário da República n.º 231/2026, Série I de 2026-11-27](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/43-2026-1200412674), com efeitos a partir de 2026-10-06.
 
-A Assembleia da República resolve, nos termos do n.º 5 do artigo 166.º e do n.º 1 do artigo 178.º da Constituição e da alínea a) do n.º 1 do artigo 2.º da [Lei n.º 5/93](https://diariodarepublica.pt/dr/detalhe/lei/5-1993-626806), de 1 de março, constituir uma comissão parlamentar de inquérito às decisões, contratações e responsabilidades na conceção e execução da classificação digital dos exames nacionais de 2025 e 2026, incluindo os efeitos da reorganização orgânica do Ministério da Educação, Ciência e Inovação nesse processo e as suas consequências para os alunos, designadamente no acesso ao ensino superior, professores e restante comunidade educativa, com o seguinte objeto:
-
-Eixo A - Apuramento factual
+## Eixo A - Apuramento factual
 
 1 - Apurar o número, a tipologia e o destino de todas as provas afetadas por falhas de digitalização, de atribuição ou de associação de perfis na 1.ª fase dos exames nacionais de 2026, designadamente digitalizações ilegíveis, respostas a preto, páginas em branco, folhas de continuação em falta ou trocadas, respostas cortadas, perfis de classificador trocados, itens desaparecidos, reatribuídos ou apresentados como classificados por terceiros, e os procedimentos adotados em cada situação.
 
@@ -116,9 +125,9 @@ Eixo A - Apuramento factual
 
 4 - Apurar se os registos da Plataforma de Classificação e Supervisão garantem a exclusividade da atribuição das respostas e a rastreabilidade integral de quem classificou cada resposta, mediante acesso aos registos de auditoria do sistema, e se alguma classificação submetida a homologação resultou de registos duplicados, substituídos ou perdidos.
 
-Eixo B - Apuramento técnico-contratual e financeiro
+## Eixo B - Apuramento técnico-contratual e financeiro
 
-5 - Identificar todas as entidades responsáveis pela conceção, desenvolvimento, fornecimento, manutenção, alojamento, suporte e operação da Plataforma de Classificação e Supervisão e dos sistemas e serviços de digitalização, tratamento e disponibilização das provas, bem como todos os contratos, protocolos, encomendas, acordos, subcontratos e demais instrumentos jurídicos celebrados para o efeito desde 2023, apurando os respetivos objetos, valores, adjudicatários, subcontratados, procedimentos pré-contratuais e fundamentos legais, incluindo o eventual recurso ao regime excecional previsto no [Decreto-Lei n.º 105/2025](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2025-935098429), de 12 de setembro, e verificando a existência de eventual fracionamento do objeto contratual, recurso indevido a procedimentos não concorrenciais ou execução de prestações sem prévia cobertura contratual.
+5 - Identificar todas as entidades responsáveis pela conceção, desenvolvimento, fornecimento, manutenção, alojamento, suporte e operação da Plataforma de Classificação e Supervisão e dos sistemas e serviços de digitalização, tratamento e disponibilização das provas, bem como todos os contratos, protocolos, encomendas, acordos, subcontratos e demais instrumentos jurídicos celebrados para o efeito desde 2023, apurando os respetivos objetos, valores, adjudicatários, subcontratados, procedimentos pré-contratuais e fundamentos legais, incluindo o eventual recurso ao regime excecional previsto no Decreto-Lei n.º 105/2025, de 12 de setembro, e verificando a existência de eventual fracionamento do objeto contratual, recurso indevido a procedimentos não concorrenciais ou execução de prestações sem prévia cobertura contratual.
 
 6 - Apurar as condições de execução, acompanhamento e fiscalização dos contratos referidos no número anterior, identificando os respetivos gestores, os requisitos técnicos e níveis de serviço contratualizados, os testes de aceitação realizados, as falhas e desconformidades registadas, as modificações contratuais e serviços adicionais determinados, os pagamentos efetuados e as penalidades, garantias ou mecanismos de responsabilidade contratual acionados ou omitidos.
 
@@ -126,15 +135,7 @@ Eixo B - Apuramento técnico-contratual e financeiro
 
 8 - Apurar o enquadramento jurídico do tratamento, circulação e conservação das provas e dos dados pessoais associados ao processo de classificação digital, incluindo a repartição de responsabilidades entre as entidades intervenientes, a existência de avaliações de impacto, os mecanismos de controlo de acesso e rastreabilidade, a cadeia de custódia das provas físicas e digitais e as consequências jurídicas de eventuais perdas, trocas, duplicações, alterações ou associações incorretas de respostas e classificações.
 
-Eixo C - Apuramento procedimental decisório
-
-9 - Apurar o processo de decisão que conduziu à generalização da classificação digital em 2026, incluindo os relatórios de avaliação do projeto-piloto de Filosofia de 2025, os pareceres técnicos, as avaliações de risco e os avisos internos produzidos ou recebidos pelo Instituto de Avaliação Educativa, IP (IAVE, IP), pelo EduQA, IP, pelo JNE, pela INCM, SA, pelo Ministério e por organizações relevantes do setor, identificando quem os conheceu e as decisões tomadas em consequência.
-
-10 - Apurar em que medida a reorganização orgânica do Ministério da Educação, Ciência e Inovação - a extinção das estruturas com competências na coordenação dos exames, a transferência de atribuições, a redução de pessoal e a devolução de docentes às escolas, a centralização da digitalização e a redução das delegações do JNE - condicionou a preparação e a execução do processo de classificação de 2026, e que avaliação de risco operacional precedeu essas decisões.
-
-11 - Apurar as circunstâncias da falha verificada no enunciado do Exame Nacional de Português de 2026, o teor integral do relatório da auditoria da Inspeção-Geral de Educação e Ciência e as condições de elaboração do parecer de equidade do EduQA, IP, designadamente a alegada não participação dos conselheiros científicos do instituto.
-
-Eixo D - Apuramento da responsabilidade política
+## Eixo D - Apuramento da responsabilidade política
 
 12 - Apurar a conformidade entre as declarações públicas prestadas pelos membros do Governo, designadamente quanto à inexistência de percalços, à falsidade da maioria das denúncias, à responsabilidade das escolas pelas convocatórias, ao cumprimento do calendário e à garantia de que nenhum aluno seria prejudicado, e a informação de que o Governo dispunha em cada momento.
 
@@ -144,8 +145,14 @@ Eixo D - Apuramento da responsabilidade política
 
 15 - Apurar as responsabilidades políticas, administrativas e, se for o caso, financeiras, a todos os níveis de decisão, pelos factos objeto do inquérito.
 
+## Eixo C - Apuramento procedimental decisório
+
+9 - Apurar o processo de decisão que conduziu à generalização da classificação digital em 2026, incluindo os relatórios de avaliação do projeto-piloto de Filosofia de 2025, os pareceres técnicos, as avaliações de risco e os avisos internos produzidos ou recebidos pelo Instituto de Avaliação Educativa, IP (IAVE, IP), pelo EduQA, IP, pelo JNE, pela INCM, SA, pelo Ministério e por organizações relevantes do setor, identificando quem os conheceu e as decisões tomadas em consequência.
+
+10 - Apurar em que medida a reorganização orgânica do Ministério da Educação, Ciência e Inovação - a extinção das estruturas com competências na coordenação dos exames, a transferência de atribuições, a redução de pessoal e a devolução de docentes às escolas, a centralização da digitalização e a redução das delegações do JNE - condicionou a preparação e a execução do processo de classificação de 2026, e que avaliação de risco operacional precedeu essas decisões.
+
+11 - Apurar as circunstâncias da falha verificada no enunciado do Exame Nacional de Português de 2026, o teor integral do relatório da auditoria da Inspeção-Geral de Educação e Ciência e as condições de elaboração do parecer de equidade do EduQA, IP, designadamente a alegada não participação dos conselheiros científicos do instituto.
+
 Aprovada em 18 de setembro de 2026.
 
 O Presidente da Assembleia da República, José Pedro Aguiar-Branco.
-
-119949678

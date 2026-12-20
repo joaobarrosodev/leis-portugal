@@ -79,7 +79,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/312/2003/p/cons/20091029/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-34495775
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-34495775
-  retrieved_at: '2026-10-22T11:45:44Z'
+  retrieved_at: '2026-12-20T10:27:36Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -90,7 +90,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:45:44Z'
+  generated_at: '2026-12-20T10:27:36Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-312-2003.versoes.json.
 reuse:
   status: permitted
@@ -158,7 +158,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:45:44Z'
+  checked_at: '2026-12-20T10:27:36Z'
   warnings: []
   errors: []
 ---
@@ -180,6 +180,8 @@ Foi dado cumprimento ao disposto na Lei n.º 67/98, de 26 de Outubro.
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Revogado pelo/a Artigo 44.º do/a [Decreto-Lei n.º 315/2009 - Diário da República n.º 210/2009, Série I de 2009-10-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2009-483402), em vigor a partir de 2010-01-01
 
 ### Capítulo I — Âmbito e definições
 

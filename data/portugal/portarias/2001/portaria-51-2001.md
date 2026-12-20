@@ -40,10 +40,23 @@ legal_status: in_force
 notes: []
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2001-09-20'
+version_history:
+  file: portaria-51-2001.versoes.json
+  count: 1
+  source_lastmod: '2026-11-25'
+  versions:
+  - date: '2001-09-20'
+    amending: pt:dre:650304:por
+    amending_title: Portaria n.º 1103-B/2001
+    changes:
+    - Altera Artigo 1.º
+    - Altera Artigo 6.º
+    - Altera Artigo 10.º
+    - Altera Artigo 17.º
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/port/51/2001/01/29/p/dre/pt/html
@@ -56,20 +69,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/51-2001-315110
   metadata_url: https://data.dre.pt/eli/port/51/2001/01/29/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/51-2001-315110
-  consolidated_url: null
-  retrieved_at: '2026-10-23T14:32:42Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2001-1003479284
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2001-1003479284
+  retrieved_at: '2026-12-20T10:03:27Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-11-25T00:00:00Z'
 integrity:
-  source_sha256: b10f431111cc066a1923d185d2e340962c037fefd7b98c3e9375e6488f28e55a
+  source_sha256: aeb054d32bb89add2cf25209056bd191f2fdef5da0da2a50b235889d077432c2
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T14:32:42Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:03:27Z'
+  notes: 1 versão(ões); histórico completo em portaria-51-2001.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -108,27 +122,25 @@ relationships:
   source: http://data.europa.eu/eli/reg/1999/1257/oj
 article_structure:
   article_count: 17
-  section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 2
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T14:32:42Z'
+  checked_at: '2026-12-20T10:03:27Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 51/2001
 
-de 29 de Janeiro
-
 A importância da floresta é, hoje, por todos reconhecida, não só em termos económicos mas também como garante da conservação da qualidade de recursos naturais vitais para a sobrevivência da humanidade, como sejam a água, o ar, o solo e a biodiversidade, assim como da qualidade da paisagem, da amenização climática e da disponibilização de espaços de lazer.
 
 Devido ao característico desfasamento temporal entre os encargos com o estabelecimento e respectiva manutenção da floresta e a obtenção de proveitos, as rentabilidades da actividade florestal são, genericamente, baixas e muito sensíveis ao aumento dos custos devido a dificuldades físicas ou climáticas e à diminuição de receitas resultantes da imposição de condicionalismos ambientais. Quando algum destes factores se agrava, frequentes vezes, a actividade florestal deixa de ser economicamente justificável do ponto de vista do proprietário.
 
-Sendo uma parte importante da floresta europeia propriedade privada, situação que em Portugal atinge uma percentagem expressiva, e localizando-se essa floresta, frequentemente, em condições em que a exploração não tem interesse para os proprietários ou em que a importância ecológica e ou social deverão condicionar a sua gestão, o artigo 32.º do Regulamento (CE) n.º [1257/99](http://data.europa.eu/eli/reg/1999/1257/oj?locale=pt) introduz a possibilidade de apoio a acções de valorização e conservação dos espaços florestais de interesse público.
+Sendo uma parte importante da floresta europeia propriedade privada, situação que em Portugal atinge uma percentagem expressiva, e localizando-se essa floresta, frequentemente, em condições em que a exploração não tem interesse para os proprietários ou em que a importância ecológica e ou social deverão condicionar a sua gestão, o artigo 32.º do Regulamento (CE) n.º 1257/99 introduz a possibilidade de apoio a acções de valorização e conservação dos espaços florestais de interesse público.
 
 Assim, ao abrigo do n.º 2 do artigo 22.º do Decreto-Lei n.º 163-A/2000, de 27 de Julho:
 
@@ -138,13 +150,15 @@ Em 29 de Dezembro de 2000.
 
 A Ministra do Planeamento, Elisa Maria da Costa Guimarães Ferreira. - O Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, Luís Manuel Capoulas Santos.
 
-REGULAMENTO DE APLICAÇÃO DA SUBACÇÃO 3.5, «VALORIZAÇÃO E CONSERVAÇÃO DOS ESPAÇOS FLORESTAIS DE INTERESSE PÚBLICO»
+## Anexo — REGULAMENTO DE APLICAÇÃO DA SUBACÇÃO 3.5, «VALORIZAÇÃO E CONSERVAÇÃO DOS ESPAÇOS FLORESTAIS DE INTERESSE PÚBLICO»
 
 ###### Artigo 1.º — Objecto
 
 1 - O presente Regulamento estabelece o regime de aplicação da subacção n.º 3.5, «Valorização e conservação dos espaços florestais de interesse público», da medida AGRIS.
 
-2 - O disposto neste Regulamento não se aplica na área geográfica abrangida pela Acção Integrada de Base Territorial do Pinhal Interior da medida AGRIS.
+2 - O disposto neste Regulamento não se aplica na área geográfica abrangida pela Acção Integrada de Base Territorial do Pinhal Interior, do Programa Operacional Regional do Centro.
+
+> Alterado pelo/a Artigo 6.º do/a [Portaria n.º 1103-B/2001 - Diário da República n.º 215/2001, 2º Suplemento, Série I-B de 2001-09-15](https://diariodarepublica.pt/dr/detalhe/portaria/1103-b-2001-650304), em vigor a partir de 2001-09-20.
 
 ###### Artigo 2.º — Objectivos
 
@@ -184,15 +198,19 @@ d) Autarquias locais.
 
 1 - Não são elegíveis as intervenções a executar em:
 
-a) Superfícies que sejam objecto de apoios agro-ambientais;
+a) Áreas florestais pertencentes ao património do Estado ou de pessoas colectivas cujo capital seja detido em, pelo menos, 50% pelo Estado;
 
-b) Povoamentos susceptíveis de serem explorados através de desbastes com fins comerciais ou cortes finais nos próximos 10 anos;
+b) Superfícies elegíveis no âmbito dos apoios agro-ambientais previstos na medida n.º 4.1 do Plano de Desenvolvimento Rural (RURIS);
 
-c) Povoamentos que tenham sido objecto de ajudas públicas nos últimos cinco anos;
+c) Povoamentos susceptíveis de serem explorados através de desbastes com fins comerciais ou cortes finais nos próximos 10 anos;
 
-d) Povoamentos que sejam susceptíveis de apoio no âmbito da acção «Restabelecimento do potencial de produção silvícola» do Programa AGRO.
+d) Povoamentos que tenham sido objecto de ajudas públicas nos últimos cinco anos;
 
-2 - Não são ainda elegíveis as intervenções que visem prioritariamente a prevenção de incêndios florestais ou que tenham sido alvo de candidatura à arborização ou beneficiação no âmbito da acção «Apoio à silvicultura» do Programa AGRO, à subacção «Prevenção de riscos provocados por agentes bióticos e abióticos» da medida AGRIS ou aos apoios previstos no Regulamento (CEE) n.º [2158/92](http://data.europa.eu/eli/reg/1992/2158/oj?locale=pt), do Conselho, de 23 de Julho.
+e) Povoamentos que sejam susceptíveis de apoio no âmbito da acção «Restabelecimento do potencial de produção silvícola» do Programa AGRO.
+
+2 - Não são ainda elegíveis as intervenções que visem prioritariamente a prevenção de incêndios florestais ou que tenham sido alvo de candidatura à arborização ou beneficiação no âmbito da acção «Apoio à silvicultura» do Programa AGRO, à subacção «Prevenção de riscos provocados por agentes bióticos e abióticos» da medida AGRIS ou aos apoios previstos no Regulamento (CEE) n.º 2158/92, do Conselho, de 23 de Julho.
+
+> Alterado pelo/a Artigo 6.º do/a [Portaria n.º 1103-B/2001 - Diário da República n.º 215/2001, 2º Suplemento, Série I-B de 2001-09-15](https://diariodarepublica.pt/dr/detalhe/portaria/1103-b-2001-650304), em vigor a partir de 2001-09-20.
 
 ###### Artigo 7.º — Condições de acesso
 
@@ -242,7 +260,11 @@ l) Operações de controlo da erosão, nomeadamente pela recuperação de galeri
 
 ###### Artigo 10.º — Apresentação das candidaturas
 
-As candidaturas serão apresentadas nas direcções regionais de agricultura durante o mês de Junho de cada ano, em formulário próprio e acompanhadas dos elementos indicados nas respectivas instruções.
+1 - As candidaturas são apresentadas nas direcções regionais de agricultura durante o mês de Junho de cada ano, em formulário próprio e acompanhadas dos elementos indicados nas respectivas instruções.
+
+2 - Em 2001 o período de candidatura decorre excepcionalmente durante o mês de Outubro.
+
+> Alterado pelo/a Artigo 6.º do/a [Portaria n.º 1103-B/2001 - Diário da República n.º 215/2001, 2º Suplemento, Série I-B de 2001-09-15](https://diariodarepublica.pt/dr/detalhe/portaria/1103-b-2001-650304), em vigor a partir de 2001-09-20.
 
 ###### Artigo 11.º — Análise das candidaturas
 
@@ -294,6 +316,10 @@ Os beneficiários ficam obrigados a cumprir os planos de gestão florestal no qu
 
 2 - Os pedidos de pagamento serão apresentados ao coordenador da medida AGRIS através das direcções regionais de agricultura que, após análise dos mesmos, procederá ao envio ao IFADAP de um recapitulativo de despesas, com base no qual se procederá ao pagamento.
 
-## ANEXO — Ficha para a classificação do interesse público de um espaço florestal
+3 - Podem ser estabelecidos contratualmente mecanismos de adiantamento das ajudas.
 
-[(ver quadros no documento original)](https://files.diariodarepublica.pt/1s/2001/01/024b00/04580462.pdf)
+> Alterado pelo/a Artigo 6.º do/a [Portaria n.º 1103-B/2001 - Diário da República n.º 215/2001, 2º Suplemento, Série I-B de 2001-09-15](https://diariodarepublica.pt/dr/detalhe/portaria/1103-b-2001-650304), em vigor a partir de 2001-09-20.
+
+## Anexo — Ficha para a classificação do interesse público de um espaço florestal
+
+(ver quadros no documento original)

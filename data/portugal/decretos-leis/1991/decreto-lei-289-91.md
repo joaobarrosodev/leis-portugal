@@ -39,10 +39,49 @@ legal_status: not_in_force
 notes: []
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2009-03-09'
+version_history:
+  file: decreto-lei-289-91.versoes.json
+  count: 3
+  source_lastmod: '2026-12-17'
+  versions:
+  - date: '1999-10-18'
+    amending: pt:dre:662127:por
+    amending_title: Decreto-Lei n.º 396/99
+    changes:
+    - Altera Artigo 1.º
+    - Altera Artigo 2.º
+    - Altera Artigo 4.º
+    - Altera Artigo 5.º
+    - Altera Artigo 6.º
+    - Altera Artigo 7.º
+    - Altera Artigo 8.º
+    - Altera Artigo 9.º
+    - Altera Artigo 10.º
+    - Altera Artigo 13.º
+    - Altera Artigo 14.º
+    - Altera Artigo 15.º
+    - Altera Artigo 16.º
+    - Elimina Anexo
+  - date: '2003-04-15'
+    amending: pt:dre:226805:por
+    amending_title: Decreto-Lei n.º 71/2003
+    changes:
+    - Adita Artigo 6.º-B
+    - Altera Artigo 2.º
+    - Altera Artigo 3.º
+    - Altera Artigo 4.º
+    - Altera Artigo 9.º
+    - Altera Artigo 15.º
+    - Altera Artigo 16.º
+  - date: '2009-03-09'
+    amending: pt:dre:604779:por
+    amending_title: Lei n.º 9/2009
+    changes:
+    - Revoga Diploma
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/289/1991/08/10/p/dre/pt/html
@@ -55,20 +94,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/289-1991-680630
   metadata_url: https://data.dre.pt/eli/dec-lei/289/1991/08/10/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/289-1991-680630
-  consolidated_url: null
-  retrieved_at: '2026-10-23T01:10:32Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1991-1049618860
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1991-1049618860
+  retrieved_at: '2026-12-20T10:10:23Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-12-17T00:00:00Z'
 integrity:
-  source_sha256: 083b7394a8e72ffabebc8ee0cf9be2c68412da93699e29065712ce0b6647fcad
+  source_sha256: 4e30ec2786a8b7365ccdc6a0ec910a646c7a9ec7afa00cfb101e7a54e8fcfbc4
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T01:10:32Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:10:23Z'
+  notes: 3 versão(ões); histórico completo em decreto-lei-289-91.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -100,34 +140,41 @@ relationships:
     \ DR.IS-A [85]\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/decreto-lei/71-2003-226805
   date: '2003-04-10'
+- type: amended_by
+  target: pt:dre:604779:por
+  label: Revoga Diploma
+  source: https://diariodarepublica.pt/dr/detalhe/lei/9-2009-604779
+  date: '2009-03-04'
 - type: cites
   target: celex:31989L0048
   label: null
   source: http://data.europa.eu/eli/dir/1989/48/oj
+- type: cites
+  target: celex:32001L0019
+  label: null
+  source: null
 - type: repealed_by
   target: pt:dre:604779:por
   label: Revogado, nos termos do nº 2 do art. 55.º, pela LEI.9/2009.04.03.2009.AR, DR.IS [44] de 04.03.2009
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/lei/9-2009-604779
   date: '2009-03-04'
 article_structure:
-  article_count: 16
+  article_count: 19
   section_count: 5
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:10:32Z'
+  checked_at: '2026-12-20T10:10:23Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 289/91
 
-de 10 de Agosto
-
-Com a adopção da Directiva n.º [89/48/CEE](https://data.europa.eu/eli/dir/1989/48/oj?locale=pt), de 21 de Dezembro de 1988, o Conselho das Comunidades Europeias introduziu nos Estados membros um sistema geral de reconhecimento de diplomas de ensino superior que sancionam formações profissionais com a duração mínima de três anos.
+Com a adopção da Directiva n.º 89/48/CEE, de 21 de Dezembro de 1988, o Conselho das Comunidades Europeias introduziu nos Estados membros um sistema geral de reconhecimento de diplomas de ensino superior que sancionam formações profissionais com a duração mínima de três anos.
 
 Aprovada em cumprimento do disposto nos artigos 49.º, 57.º e 66.º do Tratado de Roma, a referida directiva veio facultar aos nacionais dos Estados membros o exercício de uma profissão, em regime de trabalho independente ou subordinado, em Estado membro diverso daquele onde hajam adquirido as respectivas qualificações profissionais, constituindo assim um relevante instrumento de abolição dos obstáculos à livre circulação de pessoas e serviços no interior da Comunidade.
 
@@ -139,23 +186,51 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
 
-### CAPÍTULO I — Disposições introdutórias
+> Revogado pelo/a Artigo 55.º do/a [Lei n.º 9/2009 - Diário da República n.º 44/2009, Série I de 2009-03-04](https://diariodarepublica.pt/dr/detalhe/lei/9-2009-604779), em vigor a partir de 2009-03-09.
+
+### Capítulo I — Disposições introdutórias
+
+> Revogado pelo/a Artigo 55.º do/a [Lei n.º 9/2009 - Diário da República n.º 44/2009, Série I de 2009-03-04](https://diariodarepublica.pt/dr/detalhe/lei/9-2009-604779), em vigor a partir de 2009-03-09.
 
 ###### Artigo 1.º — Âmbito e objecto
 
-O presente decreto-lei aplica-se aos cidadãos nacionais de Estados membros das Comunidades Europeias, adiante abreviadamente designados por cidadãos comunitários, que sejam titulares de um diploma de nível superior sancionando uma formação profissional com a duração mínima de três anos e pretendam exercer em território português, como trabalhadores independentes ou por conta de outrem, actividade compreendida no domínio de uma profissão regulamentada.
+O presente decreto-lei aplica-se aos nacionais dos Estados membros da União Europeia e aos dos Estados signatários do Acordo sobre o Espaço Económico Europeu, adiante, genericamente, designados cidadãos europeus, que sejam titulares de um diploma de nível superior como tal definido no artigo 3.º e pretendam exercer em território português, como trabalhadores independentes ou por conta de outrem, actividade compreendida no domínio de uma profissão regulamentada.
+
+> Revogado pelo/a Artigo 55.º do/a [Lei n.º 9/2009 - Diário da República n.º 44/2009, Série I de 2009-03-04](https://diariodarepublica.pt/dr/detalhe/lei/9-2009-604779), em vigor a partir de 2009-03-09.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 396/99 - Diário da República n.º 239/1999, Série I-A de 1999-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/396-1999-662127), em vigor a partir de 1999-10-18.
 
 ###### Artigo 2.º — Profissão regulamentada
 
-1 - Para efeitos do presente diploma, entende-se por profissão regulamentada a actividade profissional ou conjunto de actividades profissionais cujo acesso esteja subordinado à posse de um diploma ou cujo exercício se processe a coberto de um título profissional reservado a quem satisfaça certas condições de qualificação e não seja, em qualquer dos casos, objecto de uma directiva específica.
+1 - Para efeitos do presente diploma, entende-se por profissão regulamentada a actividade profissional ou conjunto de actividades profissionais cujo acesso esteja subordinado à posse de um diploma ou cujo exercício se processe a coberto de um título profissional reservado a quem satisfaça certas condições de qualificação.
 
-2 - As profissões regulamentadas abrangidas por este decreto-lei são as constantes do mapa anexo.
+2 - As profissões regulamentadas a que se aplica o presente decreto-lei constam de lista aprovada por portaria conjunta dos Ministros da Ciência e do Ensino Superior e da Segurança Social e do Trabalho.
+
+> Revogado pelo/a Artigo 55.º do/a [Lei n.º 9/2009 - Diário da República n.º 44/2009, Série I de 2009-03-04](https://diariodarepublica.pt/dr/detalhe/lei/9-2009-604779), em vigor a partir de 2009-03-09.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 71/2003 - Diário da República n.º 85/2003, Série I-A de 2003-04-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2003-226805), em vigor a partir de 2003-04-15.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 396/99 - Diário da República n.º 239/1999, Série I-A de 1999-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/396-1999-662127), em vigor a partir de 1999-10-18.
+
+###### Artigo 2.º-A — Formação regulamentada
+
+1 - Para efeitos do presente diploma, entende-se por formação regulamentada qualquer formação que, cumulativamente, reúna as seguintes condições:
+
+a) Seja directamente orientada para o exercício de uma determinada profissão;
+
+b) Compreenda um ciclo de estudos pós-secundários com uma duração mínima de três anos ou com uma duração equivalente a tempo parcial, ministrado num estabelecimento de ensino superior ou noutro estabelecimento com um nível de formação equivalente e, se for o caso, a formação profissional, estágio profissional ou prática profissional exigidos para além daquele ciclo de estudos.
+
+2 - A estrutura e o nível da formação profissional, do estágio profissional ou da prática profissional devem ser determinados pelas disposições legislativas, regulamentares ou administrativas do Estado membro interessado ou objecto de aprovação pela autoridade competente para esse efeito.
+
+> Revogado pelo/a Artigo 55.º do/a [Lei n.º 9/2009 - Diário da República n.º 44/2009, Série I de 2009-03-04](https://diariodarepublica.pt/dr/detalhe/lei/9-2009-604779), em vigor a partir de 2009-03-09.
+
+> Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 71/2003 - Diário da República n.º 85/2003, Série I-A de 2003-04-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2003-226805).
 
 ###### Artigo 3.º — Diploma
 
 1 - Para efeitos do presente decreto-lei, entende-se por diploma todo o documento ou conjunto de documentos que, com essa designação, a de certificado ou outra, tenha sido emitido por uma entidade competente de um Estado membro das Comunidades Europeias e permita verificar que o seu titular, cumulativamente:
 
-a) Concluiu, com aproveitamento, em estabelecimento de nível superior, um ciclo de estudos pós-secundários com a duração mínima de três anos e, se for o caso, a formação profissional exigida em complemento daqule ciclo de estudos;
+a) Concluiu com aproveitamento, num estabelecimento de ensino superior ou noutro estabelecimento com um nível de formação equivalente, um ciclo de estudos pós-secundários com uma duração mínima de três anos ou com uma duração equivalente a tempo parcial e, se for o caso, que concluiu com aproveitamento a formação profissional exigida para além daquele ciclo de estudos;
 
 b) Possui a qualificação profissional requerida para o acesso ou para o exercício de uma profissão regulamentada nesse Estado membro;
 
@@ -167,47 +242,99 @@ a) Sanciona uma formação adquirida na Comunidade e reconhecida como sendo de n
 
 b) Confere, no Estado membro que o emitiu, os mesmos direitos de acesso a uma profissão regulamentada ou os mesmos direitos de exercício dessa profissão.
 
-### CAPÍTULO II — Apresentação, apreciação e decisão do pedido
+> Revogado pelo/a Artigo 55.º do/a [Lei n.º 9/2009 - Diário da República n.º 44/2009, Série I de 2009-03-04](https://diariodarepublica.pt/dr/detalhe/lei/9-2009-604779), em vigor a partir de 2009-03-09.
 
-#### SECÇÃO I — Disposições gerais
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 71/2003 - Diário da República n.º 85/2003, Série I-A de 2003-04-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2003-226805), em vigor a partir de 2003-04-15.
+
+### Capítulo II — Apresentação, apreciação e decisão do pedido
+
+> Revogado pelo/a Artigo 55.º do/a [Lei n.º 9/2009 - Diário da República n.º 44/2009, Série I de 2009-03-04](https://diariodarepublica.pt/dr/detalhe/lei/9-2009-604779), em vigor a partir de 2009-03-09.
+
+#### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 55.º do/a [Lei n.º 9/2009 - Diário da República n.º 44/2009, Série I de 2009-03-04](https://diariodarepublica.pt/dr/detalhe/lei/9-2009-604779), em vigor a partir de 2009-03-09.
 
 ###### Artigo 4.º — Requerentes
 
-1 - Pode requerer autorização para exercer uma das profissões abrangidas por este decreto-lei todo o cidadão comunitário que, alternativamente:
+1 - Pode requerer autorização para exercer uma das profissões abrangidas por este decreto-lei todo o cidadão europeu que, alternativamente:
 
 a) Possua o diploma exigido por um Estado membro para ter acesso a essa mesma profissão no seu território ou nele a tiver exercido e obtido aquele diploma noutro Estado membro;
 
 b) Tenha exercido essa profissão a tempo inteiro durante dois anos, no decurso dos 10 precedentes, num Estado membro que a não regulamente e esteja habilitado com um ou vários títulos de formação que satisfaçam os requisitos estabelecidos no artigo 3.º
 
-2 - Considera-se equiparado ao título de formação referido na alínea b) do número anterior qualquer outro, ou conjunto de outros, emitido por uma entidade competente de um Estado membro, desde que sancione uma formação adquirida na Comunidade e seja reconhecido por esse Estado membro com sendo de nível equivalente, na condição de que os restantes Estados membros e a Comissão hajam sido notificados desse reconhecimento.
+2 - Todavia, os dois anos de experiência profissional referidos na alínea b) do número anterior não podem ser exigidos se o ou os títulos de formação que o requerente possui sancionarem uma formação regulamentada.
+
+3 - Considera-se equiparado ao título de formação referido na alínea b) do n.º 1 qualquer outro, ou conjunto de outros, emitido por uma entidade competente de um Estado membro, desde que sancione uma formação adquirida na Comunidade e seja reconhecido por esse Estado membro como sendo de nível equivalente, na condição de que os restantes Estados membros e a Comissão hajam sido notificados desse reconhecimento.
+
+> Revogado pelo/a Artigo 55.º do/a [Lei n.º 9/2009 - Diário da República n.º 44/2009, Série I de 2009-03-04](https://diariodarepublica.pt/dr/detalhe/lei/9-2009-604779), em vigor a partir de 2009-03-09.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 71/2003 - Diário da República n.º 85/2003, Série I-A de 2003-04-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2003-226805), em vigor a partir de 2003-04-15.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 396/99 - Diário da República n.º 239/1999, Série I-A de 1999-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/396-1999-662127), em vigor a partir de 1999-10-18.
 
 ###### Artigo 5.º — Pedido
 
-1 - O requerimento apresentado nas condições do artigo 4.º deste decreto-lei tem de ser redigido em língua portuguesa e conter os seguintes elementos:
+1 - O requerimento apresentado nas condições do artigo 4.º tem de ser redigido em língua portuguesa e conter os seguintes elementos:
 
-a) Nome completo, nacionalidade, data de nascimento, Estado de proveniência e domicílio em Portugal;
+a) Nome completo, nacionalidade, data de nascimento, Estado de proveniência e, para efeitos de comunicação, domicílio;
 
-b) Indicação dos diplomas, certificados ou outros títulos possuídos, do Estado que os concedeu, bem como, se for o caso, daquele que os reconheceu, e respectivas datas.
+b) Indicação dos diplomas, certificados ou outros títulos de que o requerente seja titular, do Estado que os emitiu, bem como, se for o caso, daquele que os reconheceu, e respectivas datas.
 
 2 - O requerimento é instruído com:
 
 a) Documento oficial de identificação, com menção da nacionalidade;
 
-b) Cópia autenticada dos documentos referidos na alínea b) do número anterior;
+b) Cópia autenticada dos documentos referidos na alínea b) do número anterior, quando não forem entregues os documentos originais ou não sejam apresentados presencialmente;
 
-c) Prova de idoneidade, quando exigida.
+c) Cópia autenticada ou documento original, emitido pela autoridade competente do Estado membro de origem ou de proveniência, comprovativo de que o requerente reúne as condições exigidas por esse Estado para aí exercer a mesma profissão;
 
-3 - Os documentos mencionados no n.º 2 devem, em caso de justificada necessidade, ser acompanhados de tradução feita por notário ou autenticada por funcionário diplomático ou consular.
+d) Prova de idoneidade, quando exigida;
+
+e) Verba emolumentar e para despesas processuais.
+
+3 - Os documentos mencionados no n.º 2 devem, quando tal se justifique, ser acompanhados de tradução feita por notário ou tradutor oficial legalmente reconhecido ou autenticada por funcionário diplomático ou consular.
+
+> Revogado pelo/a Artigo 55.º do/a [Lei n.º 9/2009 - Diário da República n.º 44/2009, Série I de 2009-03-04](https://diariodarepublica.pt/dr/detalhe/lei/9-2009-604779), em vigor a partir de 2009-03-09.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 396/99 - Diário da República n.º 239/1999, Série I-A de 1999-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/396-1999-662127), em vigor a partir de 1999-10-18.
 
 ###### Artigo 6.º — Idoneidade
 
-1 - A idoneidade exigível pode reportar-se à saúde física e mental, bem como à honorabilidade, à boa conduta e à inverificação de qualquer facto suspensivo ou impeditivo do exercício da profissão em causa, considerando-se que dela se produz prova bastante através da junção de:
+1 - Quando seja exigível na regulamentação de acesso ou de exercício de uma profissão em Portugal prova da idoneidade, os requerentes referidos no artigo 4.º deverão satisfazer essa condição.
 
-a) Documento exigido no Estado membro de origem ou de proveniência ou, quando nele não exigido, certificado emitido por uma entidade competente do mesmo, sempre que a posse da saúde física e mental for exigida pela autoridade competente portuguesa aos seus nacionais;
+2 - A idoneidade exigível pode reportar-se à saúde física e mental, bem como à honorabilidade, à boa conduta e à não verificação de qualquer facto suspensivo ou impeditivo do exercício da profissão em causa, considerando-se que dela se produz prova bastante através da junção ao pedido de:
 
-b) Certificado do registo criminal ou documento equivalente passado pela entidade competente do Estado membro de origem ou de proveniência, quando a honorabilidade, a boa conduta ou a inverificação de facto suspensivo ou impeditivo do exercício da profissão for exigível pela autoridade competente portuguesa aos seus nacionais.
+a) Documento exigido no Estado membro de origem ou de proveniência ou, quando nele não exigido, certificado emitido por uma entidade competente do mesmo, no caso de requisito de saúde física ou mental;
 
-2 - Se o Estado membro de origem ou de proveniência não exigir nem emitir documento da natureza do referido na alínea b) do número anterior para o acesso à profissão em causa ou para o seu exercício, a prova poderá ser produzida por um atestado fazendo fé de declaração que o requerente haja prestado, nesse Estado, sob juramento ou perante autoridade judicial ou administrativa, notário ou organismo profissional qualificado.
+b) Certificado do registo criminal ou documento equivalente, passado por entidade competente do Estado membro de proveniência, no caso da prova de honorabilidade e de boa conduta.
+
+3 - Os documentos previstos no número anterior não poderão ter sido emitidos há mais de 90 dias.
+
+4 - Se o Estado membro de proveniência não exigir ou emitir documento da natureza do referido na alínea b) do n.º 2 para o acesso ou exercício da profissão em causa, a prova poderá ser substituída por declaração feita, sob juramento, pelo requerente, perante autoridade judicial ou administrativa, notário ou organismo profissional qualificado desse Estado membro que emitirá um atestado, fazendo fé dessa declaração.
+
+> Revogado pelo/a Artigo 55.º do/a [Lei n.º 9/2009 - Diário da República n.º 44/2009, Série I de 2009-03-04](https://diariodarepublica.pt/dr/detalhe/lei/9-2009-604779), em vigor a partir de 2009-03-09.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 396/99 - Diário da República n.º 239/1999, Série I-A de 1999-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/396-1999-662127), em vigor a partir de 1999-10-18.
+
+###### Artigo 6.º-A — Capacidade financeira
+
+Sempre que, para efeitos do acesso a uma profissão regulamentada ou ao seu exercício, seja exigida prova de capacidade financeira, os certificados emitidos pelos bancos do Estado membro de origem ou de proveniência serão considerados equivalentes aos emitidos no território nacional.
+
+> Revogado pelo/a Artigo 55.º do/a [Lei n.º 9/2009 - Diário da República n.º 44/2009, Série I de 2009-03-04](https://diariodarepublica.pt/dr/detalhe/lei/9-2009-604779), em vigor a partir de 2009-03-09.
+
+> Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 71/2003 - Diário da República n.º 85/2003, Série I-A de 2003-04-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2003-226805).
+
+###### Artigo 6.º-B — Responsabilidade profissional
+
+1 - Sempre que, para efeitos de acesso a uma profissão regulamentada ou ao seu exercício, seja exigida prova de que os interessados se encontram cobertos por um seguro contra os riscos pecuniários decorrentes da sua responsabilidade profissional, os certificados emitidos por seguradoras de outros Estados membros são considerados equivalentes aos emitidos em território nacional.
+
+2 - Os certificados a que se refere o número anterior devem precisar que a seguradora respeitou os requisitos legais e regulamentares vigentes no território nacional no que se refere às modalidades e ao âmbito dessa garantia.
+
+3 - Os certificados a que se refere o n.º 1 não podem, à data da sua apresentação, ter sido emitidos há mais de três meses.
+
+> Revogado pelo/a Artigo 55.º do/a [Lei n.º 9/2009 - Diário da República n.º 44/2009, Série I de 2009-03-04](https://diariodarepublica.pt/dr/detalhe/lei/9-2009-604779), em vigor a partir de 2009-03-09.
+
+> Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 71/2003 - Diário da República n.º 85/2003, Série I-A de 2003-04-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2003-226805), em vigor a partir de 2003-04-15.
 
 ###### Artigo 7.º — Decisão
 
@@ -225,29 +352,31 @@ c) Indeferimento.
 
 a) Comprovação da experiência profissional exigida;
 
-b) Submissão à realização de um estágio de adaptação, de duração não inferior a três anos, ou à prestação de uma prova de aptidão.
+b) Submissão à realização de um estágio de adaptação, de duração adequada variável, não superior a três anos, ou à prestação de uma prova de aptidão.
 
 4 - O indeferimento apenas é admissível em caso de manifesta inviabilidade do pedido, entendendo-se como tal todo aquele em que o requerente:
 
-a) For nacional de Estado não pertencente à Comunidade;
+a) Pretenda exercer profissão diversa das constantes na regulamentação publicada ao abrigo do artigo 2.º;
 
-b) Pretenda exercer profissão diversa das abrangidas pelo artigo 2.º;
+b) Não possua uma habilitação e formação que satisfaça os requisitos fixados no artigo 3.º;
 
-c) Possua uma habilitação ou formação que não satisfaça os requisitos fixados no artigo 3.º;
+c) Não se enquadre numa das situações previstas no artigo 4.º;
 
-d) Não se enquadre numa das situações previstas no artigo 4.º
+d) Não esteja abrangido pelo âmbito definido no artigo 1.º
 
 5 - O prazo de proferimento da decisão é de quatro meses, contados a partir da data de conclusão da instrução do pedido.
 
-6 - Decorrido o prazo fixado no número anterior sem que lhe haja sido comunicada qualquer decisão, o requerente tem a faculdade de presumir, para todos os efeitos, o indeferimento do pedido.
+6 - Do indeferimento, expresso ou tácito, cabe recurso para os tribunais, nos termos gerais.
 
-7 - Do indeferimento, expresso ou tácito, cabe recurso, nos termos gerais, para os tribunais administrativos.
+> Revogado pelo/a Artigo 55.º do/a [Lei n.º 9/2009 - Diário da República n.º 44/2009, Série I de 2009-03-04](https://diariodarepublica.pt/dr/detalhe/lei/9-2009-604779), em vigor a partir de 2009-03-09.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 396/99 - Diário da República n.º 239/1999, Série I-A de 1999-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/396-1999-662127), em vigor a partir de 1999-10-18.
 
 ###### Artigo 8.º — Experiência profissional
 
-1 - Pode haver lugar à comprovação da experiência profissional quando a duração da formação atestada nos termos das alíneas a) e b) do n.º 1 do artigo 4.º for inferior em, pelo menos, um ano à exigida em Portugal.
+1 - Deverá ser feita comprovação de experiência profissional quando a duração da formação atestada nos termos das alíneas a) e b) do n.º 1 do artigo 4.º for inferior em, pelo menos, um ano à exigida em Portugal.
 
-2 - Verificado o condicionalismo previsto no número anterior, a duração da experiência profissional exigível não poderá, contudo, exceder:
+2 - Verificado o condicionalismo previsto no número anterior, na análise do pedido do requerente será tida em consideração a experiência profissional adquirida após a obtenção do diploma; nesse caso, a duração da experiência profissional exigível não pode exceder:
 
 a) O dobro do período de formação em falta, se esse período se referir ao ciclo de estudos pós-secundários e ou a um estágio profissional efectuado sob a supervisão de um orientador e sancionado por um exame;
 
@@ -257,9 +386,13 @@ c) Em caso algum, quatro anos.
 
 3 - Tratando-se de titulares de um diploma com a natureza prevista no n.º 2 do artigo 3.º, a duração da formação reconhecida como equivalente calcula-se em função da formação definida na alínea a) do n.º 1 do mesmo artigo.
 
+> Revogado pelo/a Artigo 55.º do/a [Lei n.º 9/2009 - Diário da República n.º 44/2009, Série I de 2009-03-04](https://diariodarepublica.pt/dr/detalhe/lei/9-2009-604779), em vigor a partir de 2009-03-09.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 396/99 - Diário da República n.º 239/1999, Série I-A de 1999-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/396-1999-662127), em vigor a partir de 1999-10-18.
+
 ###### Artigo 9.º — Estágio de adaptação e prova de aptidão
 
-1 - É admissível a submissão do requerente à frequência de um estágio de adaptação ou à prestação de uma prova de aptidão quando:
+1 - É admissível a submissão do requerente à frequência de um estágio de adaptação, de duração adequada, mas não superior a três anos, ou à prestação de uma prova de aptidão, na qual será tida em consideração a qualificação profissional do requerente no Estado membro de origem ou proveniência, quando:
 
 a) As matérias compreendidas na formação que recebeu nos termos das alíneas a) e b) do n.º 1 do artigo 4.º forem substancialmente diferentes das abrangidas pelo diploma exigido em Portugal;
 
@@ -267,19 +400,33 @@ b) No caso previsto na alínea a) do n.º 1 do artigo 4.º, a profissão que pre
 
 c) No caso previsto na alínea b) do n.º 1 do artigo 4.º, a profissão que pretenda exercer em Portugal abranja uma ou várias actividades profissionais regulamentadas que não existam na profissão exercida no Estado de origem ou de proveniência e essa divergência se caracterize por uma formação específica exigida em Portugal e diga respeito a matérias substancialmente diferentes das abrangidas pelo título ou títulos apresentados.
 
-2 - É ao próprio requerente que cabe proceder à escolha entre a frequência do estágio de adaptação e a prestação da prova de aptidão.
+2 - Caso seja exigido que o requerente efectue um estágio de adaptação ou se submeta a uma prova de aptidão, deve ser verificado, antes de mais, se os conhecimentos adquiridos pelo requerente durante a sua actividade profissional podem colmatar total ou parcialmente as diferenças substanciais referidas na alínea a) do número anterior.
 
-3 - Cessa o direito de escolha conferido no número anterior, com a consequente imposição ao requerente de uma daquelas obrigações, quando:
+3 - É ao próprio requerente que cabe proceder à escolha entre a frequência do estágio de adaptação e a prestação da prova de aptidão.
+
+4 - Cessa o direito de escolha conferido no número anterior, com a consequente imposição ao requerente de uma daquelas obrigações, quando:
 
 a) A profissão que se pretenda exercer requeira um conhecimento preciso do direito positivo português;
 
 b) Excepcionalmente o preveja a regulamentação que se refere o artigo 16.º
 
-#### SECÇÃO II — Disposições especialmente aplicáveis à prestação de serviços
+> Revogado pelo/a Artigo 55.º do/a [Lei n.º 9/2009 - Diário da República n.º 44/2009, Série I de 2009-03-04](https://diariodarepublica.pt/dr/detalhe/lei/9-2009-604779), em vigor a partir de 2009-03-09.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 71/2003 - Diário da República n.º 85/2003, Série I-A de 2003-04-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2003-226805), em vigor a partir de 2003-04-15.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 396/99 - Diário da República n.º 239/1999, Série I-A de 1999-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/396-1999-662127), em vigor a partir de 1999-10-18.
+
+#### Secção II — Disposições especialmente aplicáveis à prestação de serviços
+
+> Revogado pelo/a Artigo 55.º do/a [Lei n.º 9/2009 - Diário da República n.º 44/2009, Série I de 2009-03-04](https://diariodarepublica.pt/dr/detalhe/lei/9-2009-604779), em vigor a partir de 2009-03-09.
 
 ###### Artigo 10.º — Admissibilidade
 
-Ao cidadão comunitário não estabelecido em Portugal que esteja habilitado com um diploma nas condições definidas no artigo 3.º pode ser autorizada a realização de meras prestações de serviços, com os mesmos direitos e obrigações, nomeadamente de ordem disciplinar, dos profissionais residentes.
+Ao cidadão europeu não estabelecido em Portugal que esteja habilitado com um diploma nas condições definidas no artigo 3.º pode ser autorizada a realização de meras prestações de serviços, com os mesmos direitos e obrigações, nomeadamente de ordem disciplinar, dos profissionais residentes.
+
+> Revogado pelo/a Artigo 55.º do/a [Lei n.º 9/2009 - Diário da República n.º 44/2009, Série I de 2009-03-04](https://diariodarepublica.pt/dr/detalhe/lei/9-2009-604779), em vigor a partir de 2009-03-09.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 396/99 - Diário da República n.º 239/1999, Série I-A de 1999-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/396-1999-662127), em vigor a partir de 1999-10-18.
 
 ###### Artigo 11.º — Formalidades
 
@@ -295,27 +442,37 @@ b) Possui o diploma ou diplomas exigidos para a prestação de serviços em caus
 
 4 - A inscrição a que houver lugar nos termos do número anterior não pode, em caso algum, atrasar ou dificultar a prestação de serviços nem acarretar despesas suplementares ao interessado.
 
+> Revogado pelo/a Artigo 55.º do/a [Lei n.º 9/2009 - Diário da República n.º 44/2009, Série I de 2009-03-04](https://diariodarepublica.pt/dr/detalhe/lei/9-2009-604779), em vigor a partir de 2009-03-09.
+
 ###### Artigo 12.º — Infracção disciplinar
 
 Sendo, nos termos do artigo 10.º, aplicada qualquer medida disciplinar ou conhecida a prática de infracção punível nesse foro, a autoridade competente portuguesa contrai, de imediato, a obrigação de informar o Estado membro onde o interessado estiver estabelecido.
 
-### CAPÍTULO III — Disposições finais
+> Revogado pelo/a Artigo 55.º do/a [Lei n.º 9/2009 - Diário da República n.º 44/2009, Série I de 2009-03-04](https://diariodarepublica.pt/dr/detalhe/lei/9-2009-604779), em vigor a partir de 2009-03-09.
+
+### Capítulo III — Disposições finais
+
+> Revogado pelo/a Artigo 55.º do/a [Lei n.º 9/2009 - Diário da República n.º 44/2009, Série I de 2009-03-04](https://diariodarepublica.pt/dr/detalhe/lei/9-2009-604779), em vigor a partir de 2009-03-09.
 
 ###### Artigo 13.º — Uso de títulos de formação e de títulos profissionais
 
-1 - Aos cidadãos comunitários que preencham as condições de acesso ou de exercício a uma das profissões abrangidas pelo presente decreto-lei é reconhecido o direito ao uso em território português:
+1 - Aos cidadãos europeus que preencham as condições de acesso ou de exercício a uma das profissões abrangidas pelo presente decreto-lei é reconhecido o direito ao uso em território português:
 
 a) Do título profissional nele atribuído com referência a essa profissão;
 
-b) Do título legal de formação do Estado membro de origem ou de proveniência, na língua desse Estado e, eventualmente, de uma sua abreviatura, desde que esse título seja seguido do nome e local do estabelecimento ou do júri que o concedeu.
+b) Do título legal de formação do Estado membro de origem ou de proveniência, na língua desse Estado, e, eventualmente, de uma sua abreviatura, desde que esse título seja seguido do nome e local do estabelecimento ou do júri que o concedeu.
 
 2 - Tratando-se, porém, de profissão que em Portugal se encontre disciplinada por uma associação pública, o reconhecimento do direito mencionado no número anterior depende ainda de o requerente provar que tem a qualidade de membro dessa associação.
 
 3 - Sempre que o título de formação referido na alínea b) do n.º 1 for susceptível de confusão com qualquer outro existente em Portugal que exija uma formação complementar não adquirida pelo migrante em causa, este só pode usá-lo em território português sob fórmula adequada.
 
+> Revogado pelo/a Artigo 55.º do/a [Lei n.º 9/2009 - Diário da República n.º 44/2009, Série I de 2009-03-04](https://diariodarepublica.pt/dr/detalhe/lei/9-2009-604779), em vigor a partir de 2009-03-09.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 396/99 - Diário da República n.º 239/1999, Série I-A de 1999-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/396-1999-662127), em vigor a partir de 1999-10-18.
+
 ###### Artigo 14.º — Autoridades competentes
 
-1 - A competência para receber, apreciar e decidir dos pedidos formulados no âmbito e com o objecto assinalados ao presente diploma pertence à autoridade que, para cada profissão, vai igualmente indicada no mapa anexo a que se refere o artigo 2.º, n.º 2.
+1 - A competência para receber, apreciar e decidir dos pedidos formulados no âmbito e com o objectivo assinalados no presente diploma pertence à autoridade que, para cada profissão, consta do diploma a que se refere o n.º 2 do artigo 2.º
 
 2 - A essas autoridades incumbe também, pelo menos:
 
@@ -333,13 +490,31 @@ f) Esclarecer ou encaminhar o requerente de modo que este possa obter todas as i
 
 g) Confirmar junto da autoridade competente do Estado membro de origem ou de proveniência do requerente a autenticidade dos documentos por este apresentados, quando dela haja justificadas dúvidas.
 
+> Revogado pelo/a Artigo 55.º do/a [Lei n.º 9/2009 - Diário da República n.º 44/2009, Série I de 2009-03-04](https://diariodarepublica.pt/dr/detalhe/lei/9-2009-604779), em vigor a partir de 2009-03-09.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 396/99 - Diário da República n.º 239/1999, Série I-A de 1999-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/396-1999-662127), em vigor a partir de 1999-10-18.
+
 ###### Artigo 15.º — Coordenação da informação
 
-Sem prejuízo do disposto na alínea f) do n.º 2 do artigo anterior, compete ao Centro de Informação sobre o Reconhecimento Académico de Diplomas do Ministério da Educação a prestação de esclarecimentos de natureza geral acerca da matéria contemplada no presente decreto-lei.
+Sem prejuízo do disposto na alínea f) do n.º 2 do artigo anterior, compete à Direcção-Geral do Ensino Superior, do Ministério da Ciência e do Ensino Superior, a prestação de esclarecimentos de natureza geral acerca da matéria contemplada no presente decreto-lei.
+
+> Revogado pelo/a Artigo 55.º do/a [Lei n.º 9/2009 - Diário da República n.º 44/2009, Série I de 2009-03-04](https://diariodarepublica.pt/dr/detalhe/lei/9-2009-604779), em vigor a partir de 2009-03-09.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 71/2003 - Diário da República n.º 85/2003, Série I-A de 2003-04-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2003-226805), em vigor a partir de 2003-04-15.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 396/99 - Diário da República n.º 239/1999, Série I-A de 1999-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/396-1999-662127), em vigor a partir de 1999-10-18.
 
 ###### Artigo 16.º — Regulamentação
 
-O regime de acesso, por parte de cidadãos comunitários, às profissões ou ao exercício das profissões abrangidas por este decreto-lei é, para cada uma delas, objecto de regulamentação própria, emitida pelo departamento governamental dotado de poder hierárquico ou de tutela sobre a correspondente autoridade competente e obrigatoriamente inserta no instrumento legal regulador do estatuto da profissão considerada, sempre que esta seja disciplinada por uma associação pública.
+1 - O regime de acesso às profissões ou ao exercício das profissões abrangidas por este decreto-lei é, para cada uma delas, objecto de regulamentação própria, emitida pelo departamento governamental em que se insere a correspondente autoridade competente e, obrigatoriamente, integrada no instrumento legal regulador do estatuto da profissão considerada.
+
+2 - Enquanto não se proceder à regulamentação ou adaptação da regulamentação de acesso às profissões por parte dos cidadãos europeus, as autoridades competentes a que se refere o diploma previsto no n.º 2 do artigo 2.º devem receber, apreciar e decidir os pedidos formulados ao abrigo da Directiva n.º 89/48/CEE, do Conselho, de 21 de Dezembro de 1988, alterada pela Directiva n.º 2001/19/CE, do Parlamento Europeu e do Conselho, de 14 de Maio, de acordo com o disposto nos artigos 3.º a 9.º deste decreto-lei.
+
+> Revogado pelo/a Artigo 55.º do/a [Lei n.º 9/2009 - Diário da República n.º 44/2009, Série I de 2009-03-04](https://diariodarepublica.pt/dr/detalhe/lei/9-2009-604779), em vigor a partir de 2009-03-09.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 71/2003 - Diário da República n.º 85/2003, Série I-A de 2003-04-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2003-226805), em vigor a partir de 2003-04-15.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 396/99 - Diário da República n.º 239/1999, Série I-A de 1999-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/396-1999-662127), em vigor a partir de 1999-10-18.
 
 Visto e aprovado em Conselho de Ministros de 23 de Maio de 1991. - Aníbal António Cavaco Silva - Luís Miguel Couceiro Pizarro Beleza - Álvaro José Brilhante Laborinho Lúcio - Luís Fernando Mira Amaral - Roberto Artur da Luz Carneiro - Joaquim Martins Ferreira do Amaral - Arlindo Gomes de Carvalho - José Albino da Silva Peneda - Fernando Manuel Barbosa Faria de Oliveira.
 
@@ -353,4 +528,4 @@ Referendado em 17 de Julho de 1991.
 
 Pelo Primeiro-Ministro, Joaquim Fernando Nogueira, Ministro da Presidência e da Defesa Nacional.
 
-## ANEXO — [(ver documento original)](https://files.diariodarepublica.pt/1s/1991/08/183a00/40444049.pdf)
+> Revogado pelo/a Artigo 55.º do/a [Lei n.º 9/2009 - Diário da República n.º 44/2009, Série I de 2009-03-04](https://diariodarepublica.pt/dr/detalhe/lei/9-2009-604779), em vigor a partir de 2009-03-09.

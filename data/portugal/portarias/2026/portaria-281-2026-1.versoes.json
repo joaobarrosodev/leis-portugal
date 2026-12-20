@@ -1,0 +1,292 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:1139897695:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2026-1140047475",
+ "dre_path": "/dr/detalhe/portaria/281-2026-1139897695",
+ "source_lastmod": "2026-12-15",
+ "versions": [
+  {
+   "date": "2026-12-16",
+   "future": false,
+   "acts": [
+    {
+     "id": "pt:dre:1204759030:por",
+     "title": "Portaria n.º 565/2026/1",
+     "published": "2026-12-15",
+     "dre_path": "/dr/detalhe/portaria/565-2026-1204759030"
+    }
+   ],
+   "changes": [
+    "Adita Artigo 5.º-A",
+    "Altera Artigo 2.º",
+    "Altera Artigo 3.º",
+    "Altera Artigo 4.º",
+    "Altera Artigo 5.º",
+    "Altera Artigo 6.º",
+    "Altera Artigo 7.º",
+    "Altera Artigo 8.º",
+    "Altera Artigo 9.º",
+    "Altera Artigo 10.º",
+    "Altera Artigo 11.º",
+    "Altera Artigo 13.º",
+    "Altera Artigo 14.º",
+    "Altera Artigo 15.º",
+    "Revoga Artigo 12.º"
+   ],
+   "fragments": [
+    "1140047675",
+    "1140047875",
+    "1140048175",
+    "1204915475",
+    "1140048575",
+    "1204915675",
+    "1204915875",
+    "1204916075",
+    "1204918475",
+    "1140049475",
+    "1204916275",
+    "1204916475",
+    "1204916675",
+    "1204916875",
+    "1204917075",
+    "1204917275",
+    "1204918175",
+    "1204917475",
+    "1140051275",
+    "1204917675",
+    "1204917875",
+    "1140051875",
+    "1140052075",
+    "1140052275"
+   ],
+   "acts_without_text_change": []
+  }
+ ],
+ "fragments": {
+  "1140047675": {
+   "fragment_id": "1140047575",
+   "type": 15,
+   "heading": "Diploma",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": ""
+  },
+  "1140047875": {
+   "fragment_id": "1140047775",
+   "type": 8,
+   "heading": "Secção I — DISPOSIÇÕES GERAIS",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "#### Secção I — DISPOSIÇÕES GERAIS"
+  },
+  "1140048175": {
+   "fragment_id": "1140048075",
+   "type": 11,
+   "heading": "Artigo 1.º — Objeto",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 1.º — Objeto\n\nA presente portaria define as regras e procedimentos aplicáveis ao pagamento de atividade assistencial em regime de produção adicional e de produção externalizada."
+  },
+  "1204915475": {
+   "fragment_id": "1140048275",
+   "type": 11,
+   "heading": "Artigo 2.º — Definições",
+   "in_force_from": "2026-12-16",
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Portaria n.º 565/2026/1 - Diário da República n.º 241/2026, Série I de 2026-12-15](https://diariodarepublica.pt/dr/detalhe/portaria/565-2026-1204759030), em vigor a partir de 2026-12-16, com efeitos a partir de 2027-01-01."
+   ],
+   "markdown": "###### Artigo 2.º — Definições\n\n1 - Para efeitos de pagamento de prestações de saúde classificável em GDH aplica-se o agrupador de GDH All Patient Refined DRG, versão 36.0, que corresponde à versão ICD10CM/PCS.\n\n2 - Os diagnósticos e procedimentos relevantes são codificados de acordo com a ICD10CM/PCS, na versão em vigor, conforme o estipulado pela Administração Central do Sistema de Saúde, I. P. (ACSS, I. P.)\n\n3 - Concorrem para o apuramento dos GDH referidos no número anterior apenas os códigos de ICD de diagnóstico presentes à data de admissão aos tratamentos e que interferem com os cuidados a prestar.\n\n4 - O preço a pagar pela produção classificável em GDH corresponde aos preços estabelecidos nas colunas O e P da tabela i do anexo ii da portaria que regulamenta as Tabelas de Preços das Instituições e Serviços Integrados no SNS, consoante se trate de atividade de internamento ou ambulatório.\n\n5 - Nas situações em que o GDH gerado seja de natureza médica, não constando nas colunas O ou P da tabela i do anexo ii da portaria que regulamenta as tabelas de preços das instituições e serviços integrados no SNS, o valor do GDH apurado corresponde a 70 % do preço estabelecido nas colunas F ou H da tabela i do mesmo anexo ii.\n\n6 - No caso de tratamentos cirúrgicos, só concorrem para o apuramento dos GDH os procedimentos relativos à cirurgia relacionados com os diagnósticos previstos no n.º 3, pelo que eventuais procedimentos acessórios destinados à resolução de complicações que ocorram na cirurgia, ou em data posterior, não são considerados para este efeito.\n\n7 - Para efeitos da presente portaria, entende-se por procedimentos independentes ou por unidades nosológicas o mesmo que intervenções cirúrgicas, ou seja, um ou mais atos cirúrgicos, realizado(s) por médico cirurgião em sala operatória na mesma sessão e que, de acordo com o estado da arte, podem ser efetuados em episódios diferidos ou distintos. Nos restantes conceitos subjacentes, é aplicável o estabelecido nas pertinentes disposições vigentes ou que vierem a ser regulamentadas.\n\n8 - O valor final dos episódios correspondentes a cada GDH em produção adicional do SNS ou externalizada deve ser feito de acordo com as seguintes regras:\n\na) O valor a pagar é o que vigora na data da conclusão do episódio;\n\nb) O valor a pagar por cada episódio de internamento ou de ambulatório é efetuado por doente saído, com recurso ao apuramento de todos os GDH referentes a intervenções cirúrgicas, procedimentos independentes ou unidades nosológicas distintas, considerando-se principal aquela a que corresponda o preço mais elevado;\n\nc) [Revogado.]\n\nd) No GDH 363 - Procedimentos na mama exceto mastectomia, para o nível de severidade 1, quando os procedimentos e diagnósticos efetuados corresponderem aos indicados na tabela i do anexo ii portaria que regulamenta as Tabelas de Preços das Instituições e Serviços Integrados no SNS, e forem decorrentes de doença maligna, o preço a faturar é da severidade 2 deste GDH.\n\ne) Em regime de produção adicional interna ou de produção externalizada, a severidade a pagar respeita ao nível 1, exceto nos episódios cuja conclusão resulte num nível de severidade 2 por conta exclusivamente do diagnóstico e procedimento principais, caso em que o limite máximo de severidade a pagar é o nível 2; nos episódios cirúrgicos cuja conclusão resulte no nível de severidade 3 ou 4, aplica-se, para efeitos de remuneração da equipa, o valor correspondente ao nível de severidade 2;\n\nf) À remuneração do tratamento cirúrgico da obesidade realizado em produção adicional interna ou externalizada é aplicável o disposto da Portaria n.º 245/2018, de 3 de setembro.\n\n9 - Para todos os efeitos previstos na presente portaria, entende-se por equipa o conjunto de profissionais de saúde e de outros profissionais que, independentemente da sua categoria profissional, especialidade, vínculo contratual ou função, participem, direta ou indiretamente, na realização da atividade assistencial prevista, desde que a sua intervenção seja necessária ou contribua efetivamente para a prestação, organização, execução ou conclusão dos cuidados de saúde correspondentes à atividade em causa.\n\n10 - Para efeitos do disposto no número anterior, no caso das cirurgias realizadas em regime de produção adicional interna ou de produção externalizada, o valor de referência para pagamento deve considerar os recursos humanos clinicamente necessários à realização do procedimento, tendo por base a equipa-tipo cirúrgica definida em orientação técnica nacional aprovada pela(s) entidade(s) competente(s), nos termos das suas atribuições, sem prejuízo dos requisitos de qualidade e segurança clínica aplicáveis.\n\n11 - Nas situações em que, pela natureza do procedimento, técnica cirúrgica ou necessidade de monitorização, se verifique que os recursos habitualmente necessários são inferiores aos considerados na determinação do preço de referência do respetivo GDH, a entidade competente pode aplicar uma dedução até ao limite máximo de 70 % do valor a pagar, independentemente da entidade prestadora ou do regime de produção.\n\n12 - Em situações específicas, os preços previstos na tabela i do anexo ii da portaria que regulamenta as tabelas de preços das instituições e serviços integrados no SNS podem ser alterados pela entidade competente, com autorização prévia do membro do Governo responsável pela área da saúde.\n\n13 - O pagamento da produção adicional interna ou externalizada depende da existência do correspondente registo no SI-SINACC ou, enquanto este não se encontre implementado para a atividade em causa, nos sistemas informáticos hospitalares em utilização, em termos que assegurem a identificação, rastreabilidade, monitorização e auditoria dos atos realizados.\n\n14 - Para efeitos do disposto na presente portaria, é aplicável o artigo 3.º do anexo i da portaria que regulamenta as tabelas de preços das instituições e serviços integrados no SNS.\n\n15 - A codificação dos episódios deve refletir a atividade assistencial efetivamente realizada e observar critérios clínicos objetivos, verificáveis e auditáveis, não podendo ser determinada ou condicionada pelo valor remuneratório correspondente.\n\n> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 565/2026/1 - Diário da República n.º 241/2026, Série I de 2026-12-15](https://diariodarepublica.pt/dr/detalhe/portaria/565-2026-1204759030), em vigor a partir de 2026-12-16, com efeitos a partir de 2027-01-01."
+  },
+  "1140048575": {
+   "fragment_id": "1140048475",
+   "type": 8,
+   "heading": "Secção II — PRODUÇÃO ADICIONAL NO SNS",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "#### Secção II — PRODUÇÃO ADICIONAL NO SNS"
+  },
+  "1204915675": {
+   "fragment_id": "1140048675",
+   "type": 11,
+   "heading": "Artigo 3.º — Âmbito de aplicação objetivo",
+   "in_force_from": "2026-12-16",
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Portaria n.º 565/2026/1 - Diário da República n.º 241/2026, Série I de 2026-12-15](https://diariodarepublica.pt/dr/detalhe/portaria/565-2026-1204759030), em vigor a partir de 2026-12-16, com efeitos a partir de 2027-01-01."
+   ],
+   "markdown": "###### Artigo 3.º — Âmbito de aplicação objetivo\n\n1 - A presente secção aplica-se à produção adicional realizada no âmbito do SNS.\n\n2 - A produção adicional interna prevista no número anterior refere-se à atividade prevista no Sistema Nacional de Acesso a Consulta e Cirurgia (SINACC) e a meios complementares de diagnóstico e terapêutica (MCDT) realizada pelas entidades de origem por equipas de profissionais fora do horário de trabalho e paga por unidade de produção, independentemente do tempo afeto à mesma.\n\n3 - Para efeitos de contabilização da produção adicional, são considerados todos os procedimentos realizados por especialidade, incluindo os constantes da lista cirúrgica e da lista de procedimentos terapêuticos.\n\n> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 565/2026/1 - Diário da República n.º 241/2026, Série I de 2026-12-15](https://diariodarepublica.pt/dr/detalhe/portaria/565-2026-1204759030), em vigor a partir de 2026-12-16, com efeitos a partir de 2027-01-01."
+  },
+  "1204915875": {
+   "fragment_id": "1140048875",
+   "type": 11,
+   "heading": "Artigo 4.º — Âmbito de aplicação subjetivo",
+   "in_force_from": "2026-12-16",
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Portaria n.º 565/2026/1 - Diário da República n.º 241/2026, Série I de 2026-12-15](https://diariodarepublica.pt/dr/detalhe/portaria/565-2026-1204759030), em vigor a partir de 2026-12-16, com efeitos a partir de 2027-01-01."
+   ],
+   "markdown": "###### Artigo 4.º — Âmbito de aplicação subjetivo\n\n1 - São abrangidas as entidades públicas prestadoras de cuidados de saúde, sem prejuízo das regras constantes dos respetivos contratos-programa, com exceção das entidades em regime de parceria público-privada.\n\n2 - Quando existam assimetrias na disponibilidade de recursos para a constituição das equipas, a atividade assistencial poderá ser efetuada com apenas alguns elementos afetos à equipa a serem remunerados em regime de produção adicional, por realizarem esta atividade fora dos seus horários de trabalho.\n\n3 - Para assegurar a atividade assistencial, compete ao conselho de administração definir e regulamentar internamente os critérios aplicáveis às situações em que, por assimetria na disponibilidade de recursos humanos, a mesma equipa integre profissionais que exercem a atividade no respetivo horário normal de trabalho e profissionais que a exercem fora desse horário, sendo apenas estes últimos remunerados em regime de produção adicional.\n\n4 - Cabe ao diretor do serviço responsável, de acordo com critérios objetivos previamente definidos pelo conselho de administração, determinar, no momento do agendamento de cada episódio, a sua integração na produção base ou na produção adicional, ficando a decisão e os respetivos fundamentos devidamente registados para efeitos de monitorização, controlo e auditoria.\n\n5 - Na produção adicional interna:\n\na) A definição da produção base anual prevista no SINACC e MCDT para cada serviço é estabelecida pelo conselho de administração, em sede de contratualização interna;\n\nb) A realização de atividade adicional está condicionada ao cumprimento da produção base contratualizada;\n\nc) Para efeitos do disposto na presente portaria, compete ao conselho de administração de cada entidade determinar, através de regulamento o seguinte:\n\ni) Indicadores de eficiência na atividade base;\n\nii) O plano com os procedimentos a realizar em produção adicional interna, que não poderão exceder, globalmente, o número de procedimentos realizados no âmbito do SINACC, aferidos ao mesmo período temporal, em produção base;\n\niii) A aprovação, sob proposta do diretor de serviço, das regras de distribuição das verbas apuradas a pagar às equipas pela produção adicional interna realizada, considerando as funções exercidas por cada elemento e a sua participação na produção realizada;\n\nd) O regulamento previsto na alínea anterior é comunicado à entidade competente, no prazo de 10 dias após a sua aprovação, a qual dispõe de 30 dias para emissão de parecer, sem efeitos suspensivos, sobre a conformidade do mesmo.\n\ne) A realização de produção adicional externa, em cada serviço, fica dependente do cumprimento de indicadores definidos em sede de contratualização, referentes à percentagem de episódios/pedidos em espera fora do TMRG.\n\n6 - Quando, numa determinada especialidade ou atividade assistencial abrangida pela presente portaria, mais de 15 % dos utentes inscritos e elegíveis se encontrem com o respetivo tempo máximo de resposta garantido (TMRG) ultrapassado, o plano de produção adicional interna deve identificar:\n\na) As causas do incumprimento dos TMRG;\n\nb) A dimensão e a antiguidade da lista de espera, incluindo a percentagem e o número de utentes com TMRG ultrapassado;\n\nc) A produção base contratualizada e efetivamente realizada;\n\nd) O volume de produção adicional considerado necessário para a redução da lista de espera e do incumprimento dos TMRG;\n\ne) As metas de redução da percentagem de utentes com TMRG ultrapassado e dos respetivos tempos de espera;\n\nf) O período previsto para o cumprimento das metas estabelecidas.\n\n7 - Nas situações previstas no número anterior, o limite estabelecido na subalínea ii) da alínea c) do n.º 5 pode ser excecionalmente ultrapassado quando tal se revele necessário à recuperação do acesso, mediante decisão fundamentada do conselho de administração que demonstre a necessidade, adequação e proporcionalidade da produção adicional programada, atendendo, designadamente, à execução da produção base, à dimensão e antiguidade da lista de espera, à evolução da procura e aos TMRG aplicáveis.\n\n8 - A manutenção da produção adicional nas situações previstas no n.º 6 fica sujeita a monitorização e avaliação mensal da evolução dos TMRG, da lista de espera, da execução da produção base e da produção adicional realizada, devendo a ausência de melhoria determinar a reavaliação trimestral, pelo conselho de administração, do volume e das condições da produção adicional autorizada.\n\n9 - Para efeitos do número anterior, considera-se melhoria a redução efetiva e progressiva da percentagem de utentes com TMRG ultrapassado ou dos respetivos tempos de espera, tendo em consideração as metas estabelecidas no plano de produção adicional interna.\n\n10 - Na avaliação prevista nos n.os 8 e 9 são consideradas as circunstâncias extraordinárias, objetivamente demonstradas e não imputáveis ao serviço, que tenham condicionado de forma relevante o cumprimento das metas estabelecidas, designadamente referenciação extraordinária de utentes ou indisponibilidade temporária de recursos essenciais.\n\n> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 565/2026/1 - Diário da República n.º 241/2026, Série I de 2026-12-15](https://diariodarepublica.pt/dr/detalhe/portaria/565-2026-1204759030), em vigor a partir de 2026-12-16, com efeitos a partir de 2027-01-01."
+  },
+  "1204916075": {
+   "fragment_id": "1140049075",
+   "type": 11,
+   "heading": "Artigo 5.º — Valor a pagar às equipas",
+   "in_force_from": "2026-12-16",
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Portaria n.º 565/2026/1 - Diário da República n.º 241/2026, Série I de 2026-12-15](https://diariodarepublica.pt/dr/detalhe/portaria/565-2026-1204759030), em vigor a partir de 2026-12-16, com efeitos a partir de 2027-01-01."
+   ],
+   "markdown": "###### Artigo 5.º — Valor a pagar às equipas\n\n1 - A codificação não pode ser realizada por elementos da equipa que realizaram a atividade em regime de adicional.\n\n2 - [Revogado.]\n\n3 - Na produção adicional externa o valor a pagar às equipas por produção adicional é negociado, em sede de contratualização interna, com base no valor recebido pela entidade de destino pela atividade.\n\n4 - Na produção adicional interna, o valor a pagar às equipas tem os seguintes limites:\n\na) Em consulta, o valor a pagar às equipas por produção adicional interna é definida por percentagem não podendo ultrapassar os 80 % do valor definido no artigo 16.º do anexo i da portaria que regulamenta as tabelas de preços das instituições e serviços integrados no SNS, para consultas, primeiras e subsequentes, independentemente da sua origem.\n\ni) Para efeitos do disposto no número anterior, a percentagem do valor a pagar por consulta é determinada em função do grau de cumprimento dos seguintes indicadores, de forma cumulativa, aferidos no final de cada semestre, de acordo com a periodicidade e o método de apuramento aplicáveis a cada indicador, por referência à produção realizada no âmbito do programa contratualizado no respetivo semestre:\n\n| Valor a pagar % | Primeira consulta oncológica/muito prioritária/ prioritária dentro do TMRG * | Indicador de cumprimento da antiguidade de consultas ** |\n| --- | --- | --- |\n| 80 % | 100 % | ≥ 70 % |\n| 70 % | ≥ 95 % | ≥ 60 % |\n| 65 % | ≥ 90 % | ≥ 50 % |\n| 60 % | ≥ 85 % | ≥ 40 % |\n| 55 % | ≥ 80 % | ≥ 30 % |\n\n* TMRG - tempo máximo de resposta garantida.\n\n** Fórmula de cálculo a aplicar:\n\nNúmero de consultas por antiguidade\n\nIndicador de cumprimento da antiguidade de consulta = Número total de consultas com maior antiguidade × 100\n\nem que:\n\nNúmero de consultas por antiguidade = número de doentes incluídos no denominador que realizaram a primeira consulta de especialidade hospitalar no semestre em avaliação, em regime de produção base ou adicional.\n\nNúmero de inscritos em consulta de maior antiguidade = número de doentes de prioridade normal que, no primeiro dia do semestre em avaliação, integravam os 5 % de doentes com maior antiguidade de inscrição na lista de espera para consulta da respetiva especialidade.\n\nii) O valor a pagar por consulta que não se enquadre no disposto na subalínea i) da alínea anterior, pode variar entre 20 % e 54 % do valor definido no artigo 16.º do anexo i da portaria que regulamenta as tabelas de preços das instituições e serviços integrados no SNS, para consultas, primeiras e subsequentes, independentemente da sua origem, competindo ao conselho de administração fixar a respetiva percentagem, por especialidade, acompanhada da respetiva fundamentação.\n\niii) Para efeitos de consultas de patologia oncológica a utentes com suspeita ou confirmação de doença oncológica, o valor a pagar pela produção realizada corresponde, no mínimo, a 65 % do preço aplicável, podendo atingir a percentagem de um dos escalões superiores previstos na alínea c) do n.º 4 do presente artigo, desde que o serviço hospitalar cumpra, cumulativamente, os indicadores fixados para esse escalão.\n\nb) Para efeitos do disposto na alínea a) compete ao conselho de administração determinar o rácio de primeiras consultas/consultas subsequentes, a realizar em produção adicional interna, em função das listas existentes e dos serviços que a elas se proponham.\n\nc) Nos procedimentos cirúrgicos ou terapêuticos, o valor a pagar às equipas pela produção adicional interna não pode exceder 80 % do valor dos episódios agrupados em GDH, sendo determinado, relativamente à produção realizada em cada semestre no âmbito do programa contratualizado, em função do grau de cumprimento, de forma cumulativa, pelo respetivo serviço hospitalar, dos seguintes indicadores, aferidos no final desse semestre:\n\n| Valor a pagar % | Procedimentos oncológicos/prioritários dentro do TMRG * | Indicador de cumprimento da antiguidade de procedimentos ** |\n| --- | --- | --- |\n| 80 % | 100 % | ≥ 70 % |\n| 70 % | ≥ 95 % | ≥ 60 % |\n| 65 % | ≥ 90 % | ≥ 50 % |\n| 60 % | ≥ 85 % | ≥ 40 % |\n| 55 % | ≥ 80 % | ≥ 30 % |\n\n* TMRG - tempo máximo de resposta garantida.\n\n** Fórmula de cálculo a aplicar:\n\nIndicador de cumprimento da antiguidade de procedimentos = Número de procedimentos realizados por antiguidade × 100\n\nNúmero de procedimentos de maior antiguidade\n\nem que:Número de procedimentos realizados por antiguidade = número de doentes incluídos no denominador que realizaram procedimentos de especialidade hospitalar no semestre em avaliação, em regime de produção base ou adicional;\n\nNúmero de procedimentos de maior antiguidade = número de doentes de prioridade normal que, no primeiro dia do semestre em avaliação, se encontrem elegíveis para agendamento e integrem os 5 % de doentes com maior antiguidade de inscrição na respetiva especialidade, considerando o universo total da lista de inscritos para cirurgia ou da lista de procedimentos terapêuticos.\n\ni) Para os procedimentos cirúrgicos e terapêuticos que não cumpram o disposto na alínea c), o valor a pagar às equipas do respetivo serviço hospitalar pode variar entre 20 % e 54 % do valor definido no n.º 4 do artigo 2.º da presente portaria, competindo ao conselho de administração fixar a respetiva percentagem, desde que acompanhada da devida fundamentação.\n\nii) Nos procedimentos com confirmação de doença oncológica, o valor a pagar pela produção realizada corresponde, no mínimo, a 65 % do preço aplicável, podendo atingir a percentagem de um dos escalões superiores previstos na alínea c) do n.º 4 do presente artigo, desde que o serviço hospitalar cumpra, cumulativamente, os indicadores fixados para esse escalão.\n\niii) Nos GDH 73, 170, 171, 176, 301, 302, 303, 304, 310, 313, 321 ou 363, o valor máximo a pagar à equipa está limitado a 65 % do preço definido, independentemente do patamar atingido pelo serviço.\n\niv) Nas situações em que se verifique a realização de intervenções com múltiplos procedimentos independentes, ou múltiplas intervenções, compete ao conselho de administração definir a percentagem do acréscimo do valor a pagar, o qual pode corresponder ao somatório de 45 % do valor dos GDH que lhes correspondam, até ao limite máximo acumulado de 60 % do valor do GDH considerado principal;\n\nd) Meios complementares de diagnóstico e terapêutica:\n\ni) MCDT com preço na coluna «Preço de produção adicional interno» na tabela do anexo iii: aplica-se uma remuneração de 20 % a 80 % do valor da coluna «Preço de produção adicional interno»;\n\nii) MCDT sem preço na coluna «preço de produção adicional interno» na tabela do anexo iii: aplica-se uma remuneração de 20 % a 80 %, de 80 % do valor da coluna «Preço (euros)», desde que seja demonstrado o custo benefício para a instituição e autorizado pelo conselho de administração;\n\niii) MCDT sem preço na coluna «Preço (euros)» que geram GDH de ambulatório: aplica-se a remuneração até 45 % do valor referente ao GDH apurado que consta da coluna P da tabela i do anexo ii da portaria que regulamenta as Tabelas de Preços das Instituições e Serviços Integrados no SNS.\n\ne) Os indicadores previstos nas alíneas a) e c) são apurados no último dia de cada semestre, por referência à atividade acumulada desse semestre, determinando a percentagem a aplicar à produção adicional interna a realizar no semestre seguinte.\n\nf) Outros atos ou procedimentos:\n\ni) Nas situações em que o GDH gerado seja de natureza médica, só há lugar a pagamento de atividade adicional, quando existir preço na coluna O ou P tabela i do anexo ii da portaria que regulamenta as Tabelas de Preços das Instituições e Serviços Integrados no SNS, aplicando-se a remuneração até 45 % do respetivo valor;\n\n5 - A realização e o pagamento de produção adicional interna em outras linhas de atividade assistencial não previstas na presente portaria carece de autorização do membro do Governo responsável pela área da saúde, cabendo a análise do pedido à entidade competente, devendo ser descrito o programa de atividade adicional em causa, a fundamentação que originou essa necessidade excecional, bem como a demonstração do respetivo custo-benefício.\n\n6 - Para efeitos do disposto no número anterior, sempre que tal se revele necessário para assegurar o acesso dos utentes aos cuidados de saúde, o despacho de autorização pode ainda, em circunstâncias excecionais devidamente fundamentadas, estabelecer regimes específicos de remuneração da produção adicional interna, incluindo para atividades assistenciais previstas na presente portaria.\n\n7 - Nos casos previstos na subalínea i) da alínea c) do n.º 4 do presente artigo, o conselho de administração pode majorar a remuneração das equipas pela atividade assistencial realizada em regime de produção adicional quando dessa atividade resulte uma melhoria efetiva da taxa de cumprimento dos TMRG aplicáveis à atividade assistencial em causa, aferida por comparação com a taxa verificada no período de referência anterior ao início da atividade em regime de produção adicional.\n\n8 - A majoração prevista no número anterior incide sobre a percentagem de remuneração da equipa apurada nos termos do presente artigo e corresponde a um acréscimo máximo de 10 pontos percentuais, ao valor do episódio ou procedimento que constitua a respetiva base de cálculo, aplicando-se, caso sejam ultrapassados 54 %, os patamares e respetivos indicadores da tabela prevista na alínea c).\n\n9 - Nas situações em que os cuidados de saúde a prestar envolvam técnicas cirúrgicas invasivas percutâneas endovasculares guiadas por imagem, a realizar em contexto de urgência, envolvendo a resposta a ativações no contexto das Vias Verdes Coronária e AVC, ou em outras situações urgentes, mediante autorização prévia do membro do Governo responsável pela área da saúde, o valor a atribuir a cada profissional, sem prejuízo do regime de prevenção, quando aplicável, será definido através de despacho do membro do Governo responsável pela área da saúde.\n\n10 - [Revogado.]\n\n11 - Os prestadores de serviço podem realizar produção adicional e ser remunerados nos mesmos termos dos demais colaboradores que integram a equipa, desde que se encontrem vinculados ao estabelecimento por um contrato para prestação de produção programada e que seja cumprida a legislação que enquadra a respetiva contratação de serviços.\n\n> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 565/2026/1 - Diário da República n.º 241/2026, Série I de 2026-12-15](https://diariodarepublica.pt/dr/detalhe/portaria/565-2026-1204759030), em vigor a partir de 2026-12-16, com efeitos a partir de 2027-01-01."
+  },
+  "1204918475": {
+   "fragment_id": "1204918375",
+   "type": 11,
+   "heading": "Artigo 5.º-A — Acompanhamento e avaliação do regime",
+   "in_force_from": "2026-12-16",
+   "changed_by": [
+    "Aditado pelo/a Artigo 3.º do/a [Portaria n.º 565/2026/1 - Diário da República n.º 241/2026, Série I de 2026-12-15](https://diariodarepublica.pt/dr/detalhe/portaria/565-2026-1204759030), em vigor a partir de 2026-12-16, com efeitos a partir de 2027-01-01."
+   ],
+   "markdown": "###### Artigo 5.º-A — Acompanhamento e avaliação do regime\n\n1 - A aplicação do regime previsto no artigo anterior é objeto de acompanhamento, avaliação e registo trimestral dos respetivos resultados pela entidade competente, tendo em vista a monitorização da sua execução e a aferição da sua adequação aos objetivos prosseguidos pela presente portaria.\n\n2 - A avaliação prevista no número anterior incide, designadamente, sobre os efeitos do regime em matéria de acesso, atividade assistencial, desempenho e sustentabilidade, considerando os objetivos e indicadores aplicáveis.\n\n3 - Sempre que os resultados da avaliação evidenciem a necessidade de ajustamento do regime, podem ser promovidas as alterações à presente portaria que se revelem adequadas, nos termos legalmente aplicáveis.\n\n> Aditado pelo/a Artigo 3.º do/a [Portaria n.º 565/2026/1 - Diário da República n.º 241/2026, Série I de 2026-12-15](https://diariodarepublica.pt/dr/detalhe/portaria/565-2026-1204759030), em vigor a partir de 2026-12-16, com efeitos a partir de 2027-01-01."
+  },
+  "1140049475": {
+   "fragment_id": "1140049375",
+   "type": 8,
+   "heading": "Secção III — PRODUÇÃO CIRÚRGICA EXTERNALIZADA",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "#### Secção III — PRODUÇÃO CIRÚRGICA EXTERNALIZADA"
+  },
+  "1204916275": {
+   "fragment_id": "1140049575",
+   "type": 11,
+   "heading": "Artigo 6.º — Âmbito de aplicação objetivo",
+   "in_force_from": "2026-12-16",
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Portaria n.º 565/2026/1 - Diário da República n.º 241/2026, Série I de 2026-12-15](https://diariodarepublica.pt/dr/detalhe/portaria/565-2026-1204759030), em vigor a partir de 2026-12-16, com efeitos a partir de 2027-01-01."
+   ],
+   "markdown": "###### Artigo 6.º — Âmbito de aplicação objetivo\n\n1 - A presente secção aplica-se à produção externalizada, quando se trate de atividade prevista no SINACC e MCDT realizados pelas entidades de destino do setor social, privado ou SNS, devendo, neste último caso, nas situações aplicáveis, ser assegurada por equipas de profissionais fora do respetivo horário de trabalho e remunerada por unidade de produção, independentemente do tempo afeto à mesma.\n\n2 - A presente secção consagra ainda as regras relativas aos encargos com transportes no âmbito da externalização de produção para entidades de destino.\n\n3 - A faturação da prestação de serviços fica dependente da existência do correspondente registo nos sistemas informáticos em prática.\n\n4 - Nas situações em que se verifique a realização de intervenções com múltiplos procedimentos independentes, ou múltiplas intervenções, ao valor a pagar acresce o somatório de 45 % do valor dos GDH que lhes correspondam, até ao limite máximo acumulado de 60 % do valor do GDH considerado principal.\n\n5 - Na produção externalizada, as entidades de destino devem dar precedência aos utentes encaminhados que integrem os 5 % com maior antiguidade na respetiva lista de espera de prioridade normal da entidade de origem, sem prejuízo da prioridade clínica e dos TMRG aplicáveis.\n\n> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 565/2026/1 - Diário da República n.º 241/2026, Série I de 2026-12-15](https://diariodarepublica.pt/dr/detalhe/portaria/565-2026-1204759030), em vigor a partir de 2026-12-16, com efeitos a partir de 2027-01-01."
+  },
+  "1204916475": {
+   "fragment_id": "1140049775",
+   "type": 11,
+   "heading": "Artigo 7.º — Âmbito de aplicação subjetivo",
+   "in_force_from": "2026-12-16",
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Portaria n.º 565/2026/1 - Diário da República n.º 241/2026, Série I de 2026-12-15](https://diariodarepublica.pt/dr/detalhe/portaria/565-2026-1204759030), em vigor a partir de 2026-12-16, com efeitos a partir de 2027-01-01."
+   ],
+   "markdown": "###### Artigo 7.º — Âmbito de aplicação subjetivo\n\nSão abrangidas pela presente portaria as entidades privadas ou sociais com convenções estabelecidas no âmbito do sistema de gestão do acesso em vigor e as entidades públicas prestadoras de cuidados de saúde, sem prejuízo das regras constantes dos respetivos contratos-programa.\n\n> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 565/2026/1 - Diário da República n.º 241/2026, Série I de 2026-12-15](https://diariodarepublica.pt/dr/detalhe/portaria/565-2026-1204759030), em vigor a partir de 2026-12-16, com efeitos a partir de 2027-01-01."
+  },
+  "1204916675": {
+   "fragment_id": "1140049975",
+   "type": 11,
+   "heading": "Artigo 8.º — Preço",
+   "in_force_from": "2026-12-16",
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Portaria n.º 565/2026/1 - Diário da República n.º 241/2026, Série I de 2026-12-15](https://diariodarepublica.pt/dr/detalhe/portaria/565-2026-1204759030), em vigor a partir de 2026-12-16, com efeitos a partir de 2027-01-01."
+   ],
+   "markdown": "###### Artigo 8.º — Preço\n\n1 - O valor da produção previsto nos n.os 4 e 5 do artigo 2.º da secção i inclui, até ao limite de 60 dias, os cuidados de saúde prestados ao utente diretamente relacionados com o tratamento prescrito no plano terapêutico validado e durante o período de acompanhamento pós-terapêutico.\n\n2 - O valor referido no número anterior inclui, quando clinicamente necessário e desde que diretamente relacionado com a patologia tratada:\n\na) A cedência de ajudas técnicas, por um período até 15 dias após a alta hospitalar;\n\nb) Os transportes do utente decorrentes do tratamento realizado;\n\nc) Os MCDT necessários à avaliação da evolução clínica da patologia tratada;\n\nd) O tratamento das complicações decorrentes da patologia tratada, detetadas e reportadas após a conclusão do episódio terapêutico, bem como o transporte do doente por elas motivado.\n\n3 - Excluem-se do disposto nos números anteriores os cuidados de saúde, os medicamentos e dispositivos médicos, que não estejam relacionados com a patologia tratada no âmbito do episódio, os quais são assegurados e faturados nos termos gerais aplicáveis, não sendo exigíveis à entidade de destino.\n\n> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 565/2026/1 - Diário da República n.º 241/2026, Série I de 2026-12-15](https://diariodarepublica.pt/dr/detalhe/portaria/565-2026-1204759030), em vigor a partir de 2026-12-16, com efeitos a partir de 2027-01-01."
+  },
+  "1204916875": {
+   "fragment_id": "1140050175",
+   "type": 11,
+   "heading": "Artigo 9.º — Critérios específicos de cálculo de preço",
+   "in_force_from": "2026-12-16",
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Portaria n.º 565/2026/1 - Diário da República n.º 241/2026, Série I de 2026-12-15](https://diariodarepublica.pt/dr/detalhe/portaria/565-2026-1204759030), em vigor a partir de 2026-12-16, com efeitos a partir de 2027-01-01."
+   ],
+   "markdown": "###### Artigo 9.º — Critérios específicos de cálculo de preço\n\n1 - Nas situações que envolvam colocação de dispositivos médicos implantáveis cujo valor exceda os 200 € (IVA não incluído), ao valor previsto no n.º 4 do artigo 2.º da secção i da presente portaria acresce o valor do dispositivo médico.\n\n2 - O pedido de autorização de dispositivos médicos implantáveis é efetuado pela entidade de destino à entidade de origem, previamente à cirurgia.\n\n3 - Para efeitos do disposto no número anterior, a entidade de origem tem até 10 dias para se pronunciar relativamente ao pedido efetuado pela entidade de destino, para episódios de prioridade normal não oncológica.\n\n4 - O tempo de pronúncia da entidade de origem para as restantes situações é, no máximo, de cinco dias.\n\n5 - O pedido efetuado pela entidade de destino à entidade de origem deve conter os seguintes elementos relativos aos dispositivos médicos implantáveis: designação, modelo/marca, quantidade, identificação e orçamento do fornecedor.\n\n6 - Na ausência de resposta por parte da entidade de origem, no prazo estipulado, o pedido presume-se tacitamente autorizado.\n\n7 - Os pedidos recusados por parte da entidade de origem são obrigatoriamente acompanhados de uma fundamentação enviada à entidade de destino, com conhecimento à equipa responsável na entidade competente.\n\n8 - No caso da recusa mencionada no número anterior, a entidade de destino pode:\n\na) Realizar a cirurgia sem encargos adicionais à entidade de origem; ou\n\nb) Devolver o episódio.\n\n9 - Nos episódios devolvidos pelas entidades de destino às entidades de origem por motivo de recusa do pedido de dispositivos médicos implantados, a entidade de origem tem de proceder à resolução cirúrgica do episódio, impreterivelmente, até ao limite máximo de 30 dias após a data de devolução do episódio.\n\n10 - Excetuam-se do previsto no n.º 1: as situações em que o GDH gerado corresponda ao valor 73, 170, 171, 176, 301, 302, 303, 304, 310, 313, 321 ou 363, vigorando o valor previsto no n.º 4 do artigo 2.º da secção i da presente portaria.\n\n11 - A responsabilidade financeira pelo internamento em unidades de cuidados intensivos cabe à entidade de destino.\n\n12 - Pela especial complexidade envolvida, o valor referido no n.º 4 do artigo 2.º da secção i da presente portaria é acrescido de 20 % quando o procedimento realizado seja algum dos constantes de Circular Normativa a publicar pela ACSS, I. P., sobre esta matéria.\n\n13 - [Revogado.]\n\n14 - Sem prejuízo dos preços estabelecidos nas alíneas anteriores e no artigo 2.º da secção i da presente portaria, podem ser acordados descontos através de protocolos celebrados entre a ACSS, I. P., e entidades do setor social ou privado.\n\n> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 565/2026/1 - Diário da República n.º 241/2026, Série I de 2026-12-15](https://diariodarepublica.pt/dr/detalhe/portaria/565-2026-1204759030), em vigor a partir de 2026-12-16, com efeitos a partir de 2027-01-01."
+  },
+  "1204917075": {
+   "fragment_id": "1140050375",
+   "type": 11,
+   "heading": "Artigo 10.º — Regras de faturação e pagamento",
+   "in_force_from": "2026-12-16",
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Portaria n.º 565/2026/1 - Diário da República n.º 241/2026, Série I de 2026-12-15](https://diariodarepublica.pt/dr/detalhe/portaria/565-2026-1204759030), em vigor a partir de 2026-12-16, com efeitos a partir de 2027-01-01."
+   ],
+   "markdown": "###### Artigo 10.º — Regras de faturação e pagamento\n\n1 - A entidade de destino assegura, no prazo máximo de 10 dias após a realização da prestação de cuidados de saúde, o registo completo dos elementos clínicos e administrativos necessários à conclusão, validação e faturação do episódio.\n\n2 - A entidade de origem procede à validação dos elementos clínicos e administrativos disponibilizados pela entidade de destino no prazo máximo de 20 dias após a sua disponibilização.\n\n3 - Concluída a validação prevista no número anterior, a entidade de destino procede à emissão da respetiva fatura, devendo esta ser emitida em tempo útil para que o processo de faturação e pagamento do episódio fique integralmente concluído no prazo máximo de 60 dias contado da data da realização da prestação de cuidados de saúde.\n\n4 - Para efeitos do disposto nos números anteriores, os procedimentos de registo, validação, faturação e pagamento devem ser assegurados entre as entidades intervenientes, não podendo qualquer atraso imputável a uma dessas entidades determinar a ultrapassagem do prazo máximo de 60 dias.\n\n5 - O processamento da remuneração devida aos profissionais integrados nas equipas de produção adicional é efetuado após a validação da atividade, devendo a informação individual permitir identificar o episódio ou atividade realizada, o valor de referência, a percentagem aplicável, o critério de distribuição e as deduções, reduções ou majorações que determinaram o valor final apurado.\n\n6 - Os episódios externalizados são faturados pelas entidades de destino, públicas, privadas ou do setor social, à entidade de origem, pelos preços definidos nas colunas O e P da tabela i do anexo ii da portaria que regulamenta as tabelas de preços das instituições e serviços integrados no Serviço Nacional de Saúde, da qual faz parte integrante.\n\n7 - Quando a entidade de destino seja uma entidade do SNS integrada no universo das entidades públicas empresariais (EPE), a atividade transferida é faturada como atividade extracontratual, não ficando sujeita aos limites de produção ou de financiamento estabelecidos no respetivo contrato-programa.\n\n8 - Excetuam-se do disposto no n.º 6 os episódios externalizados cuja entidade de origem seja uma entidade em parceria público-privada ou uma entidade do setor social com acordo de cooperação no âmbito da atividade do SINACC, os quais são faturados à ACSS, I. P., após validação da respetiva faturação pela DE-SNS, I. P.\n\n9 - O prazo máximo de 60 dias previsto no presente artigo aplica-se a todos os episódios externalizados, independentemente da natureza da prestação de cuidados de saúde, designadamente aos realizados em regime de internamento, ambulatório ou no âmbito da atividade cirúrgica.\n\n> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 565/2026/1 - Diário da República n.º 241/2026, Série I de 2026-12-15](https://diariodarepublica.pt/dr/detalhe/portaria/565-2026-1204759030), em vigor a partir de 2026-12-16, com efeitos a partir de 2027-01-01."
+  },
+  "1204917275": {
+   "fragment_id": "1140050575",
+   "type": 11,
+   "heading": "Artigo 11.º — Transferência de doentes",
+   "in_force_from": "2026-12-16",
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Portaria n.º 565/2026/1 - Diário da República n.º 241/2026, Série I de 2026-12-15](https://diariodarepublica.pt/dr/detalhe/portaria/565-2026-1204759030), em vigor a partir de 2026-12-16, com efeitos a partir de 2027-01-01."
+   ],
+   "markdown": "###### Artigo 11.º — Transferência de doentes\n\n1 - No contexto dos processos de externalização todos os encargos associados aos transportes do utente que ocorram até à realização da cirurgia são da responsabilidade da entidade de origem e, após cirurgia da entidade de destino.\n\n2 - Nos casos em que o utente opte por uma entidade de destino distinta das opções existentes, os encargos com os transportes são da responsabilidade do utente.\n\n3 - Nas situações de devolução do episódio por motivo não imputável à entidade de destino, os atos praticados pela entidade de destino, designadamente os meios complementares de diagnóstico e consultas necessárias à correta avaliação do episódio bem como eventuais atos adicionais solicitados pela entidade de destino e autorizados pela entidade de origem, devem ser faturados à entidade de origem.\n\n4 - Os motivos não imputáveis à entidade de destino são a desistência do utente para com a cirurgia, recusa do utente para com a entidade de destino, óbito do utente não sustentado em ações danosas perpetuadas pela entidade de destino ou quando a entidade de origem é responsável pela devolução do episódio.\n\n5 - A faturação pela entidade de destino prevista no n.º 3 do presente artigo é efetuada à entidade de origem de acordo com os preços constantes no artigo 16.º do anexo I da portaria que regulamenta as Tabelas de Preços das Instituições e Serviços Integrados no SNS e nas tabelas de preços aprovadas no anexo iii dessa mesma portaria.\n\n6 - Se a entidade de destino não puder realizar a cirurgia inscrita por entender que a proposta cirúrgica deve ser reformulada ou que o processo clínico do utente não contém informação suficiente, nomeadamente no que se refere a meios complementares de diagnóstico, deve, justificando a sua pretensão, solicitar esta alteração ou informação à entidade de origem.\n\n7 - Nas situações identificadas no número anterior, a entidade de origem dispõe de 10 dias para episódios de prioridade normal não oncológica ou 5 dias para os restantes após a solicitação para providenciar resposta ao pedido solicitado ou para contestar a pretensão.\n\n8 - No caso da contestação prevista no número anterior, a entidade de destino pode:\n\na) Efetuar os exames que considere necessários, sem encargos para a entidade de origem; ou\n\nb) Devolver o episódio.\n\n9 - Ultrapassado o prazo a que se refere o n.º 7, e na ausência de resposta por parte da entidade de origem, no prazo estipulado, o pedido fica tacitamente autorizado.\n\n10 - A não comparência do utente à realização dos meios complementares de diagnóstico ou consultas agendadas na entidade de destino, por motivos não justificados, dita a devolução do episódio à entidade de origem, para avaliação e eventual cancelamento de inscrição.\n\n11 - Os atos praticados pela entidade de destino, autorizados pela entidade de origem ou decorrentes do n.º 9, devem ser faturados à entidade de origem ao valor respetivo constante da tabela de preços no anexo iii da portaria que regulamenta as Tabelas de Preços das Instituições e Serviços Integrados no SNS.\n\n12 - Considera-se responsabilidade da entidade de destino a realização dos meios complementares de diagnóstico inerentes às rotinas pré-operatórias e contemplados no valor do episódio, sendo os seguintes:\n\na) Radiografia convencional do tórax;\n\nb) Hemograma;\n\nc) Glicemia;\n\nd) Uremia;\n\ne) Creatininémia;\n\nf) Tempo de protrombina; tempo parcial de tromboplastina (ativado);\n\ng) Ionograma;\n\nh) Proteinograma;\n\ni) TGO (ASAT - aspartato aminotransférase);\n\nj) TGP (ALAT - alanina aminotransférase);\n\nk) Gama glutamil transpeptidase;\n\nl) Urina tipo II e Teste de gravidez (mulheres em idade fértil);\n\nm) Serologia da hepatite vírica;\n\nn) Serologia do HIV;\n\no) Eletrocardiograma;\n\np) Outros exames que venham a ser considerados necessários pelas entidades competentes.\n\n> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 565/2026/1 - Diário da República n.º 241/2026, Série I de 2026-12-15](https://diariodarepublica.pt/dr/detalhe/portaria/565-2026-1204759030), em vigor a partir de 2026-12-16, com efeitos a partir de 2027-01-01."
+  },
+  "1204918175": {
+   "fragment_id": "1140050775",
+   "type": 11,
+   "heading": "Artigo 12.º — Não conformidades",
+   "in_force_from": "2026-12-16",
+   "changed_by": [
+    "Revogado pelo/a Artigo 4.º do/a [Portaria n.º 565/2026/1 - Diário da República n.º 241/2026, Série I de 2026-12-15](https://diariodarepublica.pt/dr/detalhe/portaria/565-2026-1204759030), em vigor a partir de 2026-12-16, com efeitos a partir de 2027-01-01."
+   ],
+   "markdown": "###### Artigo 12.º — Não conformidades\n\n1 - As não conformidades aplicáveis no âmbito do presente regulamento, assim como os valores pecuniários aplicáveis, são definidas através de despacho do membro do Governo responsável pela área da saúde.\n\n2 - Até à publicação do despacho previsto no número anterior, vigoram as regras atuais relativas a não conformidades, em tudo o que lhes for aplicável.\n\n> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 565/2026/1 - Diário da República n.º 241/2026, Série I de 2026-12-15](https://diariodarepublica.pt/dr/detalhe/portaria/565-2026-1204759030), em vigor a partir de 2026-12-16, com efeitos a partir de 2027-01-01."
+  },
+  "1204917475": {
+   "fragment_id": "1140050975",
+   "type": 11,
+   "heading": "Artigo 13.º — Incumprimento de indicadores de desempenho pela entidade de destino",
+   "in_force_from": "2026-12-16",
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Portaria n.º 565/2026/1 - Diário da República n.º 241/2026, Série I de 2026-12-15](https://diariodarepublica.pt/dr/detalhe/portaria/565-2026-1204759030), em vigor a partir de 2026-12-16, com efeitos a partir de 2027-01-01."
+   ],
+   "markdown": "###### Artigo 13.º — Incumprimento de indicadores de desempenho pela entidade de destino\n\nO incumprimento de indicadores associados ao desempenho imputáveis à entidade de destino, pode dar lugar à aplicação de sanções por parte da entidade competente para o efeito nos termos de regulamentação específica a aprovar pelo membro do governo responsável pela área da saúde, no prazo de 90 dias após a publicação da presente portaria.\n\n> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 565/2026/1 - Diário da República n.º 241/2026, Série I de 2026-12-15](https://diariodarepublica.pt/dr/detalhe/portaria/565-2026-1204759030), em vigor a partir de 2026-12-16, com efeitos a partir de 2027-01-01."
+  },
+  "1140051275": {
+   "fragment_id": "1140051175",
+   "type": 8,
+   "heading": "Secção IV — DISPOSIÇÕES COMPLEMENTARES",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "#### Secção IV — DISPOSIÇÕES COMPLEMENTARES"
+  },
+  "1204917675": {
+   "fragment_id": "1140051375",
+   "type": 11,
+   "heading": "Artigo 14.º — Regularização de faturação SIGIC",
+   "in_force_from": "2026-12-16",
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Portaria n.º 565/2026/1 - Diário da República n.º 241/2026, Série I de 2026-12-15](https://diariodarepublica.pt/dr/detalhe/portaria/565-2026-1204759030), em vigor a partir de 2026-12-16, com efeitos a partir de 2027-01-01."
+   ],
+   "markdown": "###### Artigo 14.º — Regularização de faturação SIGIC\n\n1 - Nas situações de faturação pendente relativas a episódios no âmbito do SIGIC para pagamento de atividade adicional interna e externalizada, no período de 1 de janeiro de 2013 a 31 de agosto de 2018, as conclusões de episódio são executadas de acordo com o estabelecido na Portaria n.º 271/2012, de 4 de setembro, sendo os GDH determinados com base na classificação de diagnósticos e procedimentos em ICD9C e no agrupador AP27.\n\n2 - Nas situações de faturação pendente relativas a episódios no âmbito do SIGIC para pagamento de atividade adicional interna e externalizada, no período de 1 de setembro de 2018 até à produção de efeitos da presente portaria, as conclusões de episódio são executadas de acordo com o estabelecido na Portaria n.º 207/2017, de 11 de julho, nas suas diversas alterações, sendo os GDH determinados com base na classificação de diagnósticos e procedimentos em ICD10-CM/PCS e no agrupador APR31.\n\n3 - Às majorações previstas no artigo 7.º do anexo i à Portaria n.º 271/2012, de 4 de setembro, à determinação do preço dos GDH nas situações previstas nos n.os 3 e 5 do artigo 8.º do mesmo anexo e ainda nos casos em que se obtenha um GDH que não conste no anexo ii à referida portaria aplica-se os preços previstos na Portaria n.º 163/2013, de 24 de abril, para episódios com alta concedida de 1 de janeiro de 2013 a 31 de dezembro de 2013, e na Portaria n.º 20/2014, de 29 de janeiro, para episódios com alta concedida de 1 de janeiro de 2014 a 31 de agosto de 2018 e na Portaria n.º 207/2017, de 11 de julho, para episódios desde 1 de setembro até à entrada em vigor da presente portaria.\n\n4 - As situações previstas nos números anteriores devem ser regularizadas no prazo de 60 dias contados da data da publicação da presente portaria.\n\n> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 565/2026/1 - Diário da República n.º 241/2026, Série I de 2026-12-15](https://diariodarepublica.pt/dr/detalhe/portaria/565-2026-1204759030), em vigor a partir de 2026-12-16, com efeitos a partir de 2027-01-01."
+  },
+  "1204917875": {
+   "fragment_id": "1140051575",
+   "type": 11,
+   "heading": "Artigo 15.º — Disposição transitória",
+   "in_force_from": "2026-12-16",
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Portaria n.º 565/2026/1 - Diário da República n.º 241/2026, Série I de 2026-12-15](https://diariodarepublica.pt/dr/detalhe/portaria/565-2026-1204759030), em vigor a partir de 2026-12-16, com efeitos a partir de 2027-01-01."
+   ],
+   "markdown": "###### Artigo 15.º — Disposição transitória\n\n1 - Apenas no primeiro semestre de 2027, os valores de referência dos indicadores previstos no artigo 5.º da presente portaria, aplicáveis à produção adicional realizada no âmbito do programa contratualizado, correspondem aos resultados obtidos no melhor trimestre de 2026.\n\n2 - Até à entrada em funcionamento efetiva das funcionalidades do SI-SINACC previstas na presente portaria, a produção adicional interna ou externalizada é registada nos sistemas informáticos hospitalares existentes e em produção na data da publicação da presente portaria, em termos que assegurem a identificação, rastreabilidade, monitorização e auditoria dos atos realizados.\n\n3 - Para efeitos do disposto na presente portaria, mantêm-se em vigor as normas técnicas e ou regulamentares emitidas ao abrigo da legislação agora revogada, desde que não contrariem o disposto na presente portaria.\n\n> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 565/2026/1 - Diário da República n.º 241/2026, Série I de 2026-12-15](https://diariodarepublica.pt/dr/detalhe/portaria/565-2026-1204759030), em vigor a partir de 2026-12-16, com efeitos a partir de 2027-01-01."
+  },
+  "1140051875": {
+   "fragment_id": "1140051775",
+   "type": 11,
+   "heading": "Artigo 16.º — Norma revogatória",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 16.º — Norma revogatória\n\nÉ revogada a Portaria n.º 207/2017, de 11 de julho."
+  },
+  "1140052075": {
+   "fragment_id": "1140051975",
+   "type": 11,
+   "heading": "Artigo 17.º — Entrada em vigor",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 17.º — Entrada em vigor\n\nA presente portaria entra em vigor no primeiro dia do mês seguinte à publicação."
+  },
+  "1140052275": {
+   "fragment_id": "1140052175",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "A Ministra da Saúde, Ana Paula Martins, em 14 de junho de 2026."
+  }
+ },
+ "unavailable_dates": [
+  "2026-06-29"
+ ]
+}

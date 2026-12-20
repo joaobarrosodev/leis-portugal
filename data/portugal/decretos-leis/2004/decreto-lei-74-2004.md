@@ -43,10 +43,10 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2012-02-23'
+  consolidation_date: '2026-12-20'
 version_history:
   file: decreto-lei-74-2004.versoes.json
-  count: 6
+  count: 7
   source_lastmod: '2024-06-25'
   versions:
   - date: '2004-03-26'
@@ -88,6 +88,11 @@ version_history:
     changes:
     - Altera Artigo 11.º
     - Altera Artigo 15.º
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/74/2004/p/cons/20120705/pt/html
@@ -102,19 +107,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/74/2004/p/cons/20120705/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2004-34441375
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2004-34441375
-  retrieved_at: '2026-10-22T11:41:40Z'
+  retrieved_at: '2026-12-20T10:22:02Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: f0176df53ab9c0302286bb8d40ced09106cbc2c93c140b0f286a3c1ca3e9371d
+  source_sha256: 17f5495e244f6ad0a2ef65149728796c4f5425131db0e5bbfabe6a571cf5ed2c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:41:40Z'
-  notes: 6 versão(ões); histórico completo em decreto-lei-74-2004.versoes.json.
+  generated_at: '2026-12-20T10:22:02Z'
+  notes: 7 versão(ões); histórico completo em decreto-lei-74-2004.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -205,7 +210,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:41:40Z'
+  checked_at: '2026-12-20T10:22:02Z'
   warnings: []
   errors: []
 ---
@@ -250,13 +255,21 @@ Assim:
 
 No desenvolvimento do regime jurídico estabelecido na alínea e) do n.º 1 do artigo 59.º da Lei n.º 46/86, de 14 de Outubro, na redacção que lhe foi dada pela Lei n.º 115/97, de 19 de Setembro, e nos termos da alínea c) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
+> Nota: [Decreto-Lei n.º 139/2012 - Diário da República n.º 129/2012, Série I de 2012-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2012-178548) A revogação do presente Decreto-Lei, produz efeitos a partir do ano letivo de 2012-2013.
+
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 139/2012 - Diário da República n.º 129/2012, Série I de 2012-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2012-178548)
+
 ### Capítulo I — Princípios gerais
+
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 139/2012 - Diário da República n.º 129/2012, Série I de 2012-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2012-178548)
 
 ###### Artigo 1.º — Objecto e âmbito
 
 1 - O presente diploma estabelece os princípios orientadores da organização e da gestão do currículo, bem como da avaliação das aprendizagens, referentes ao nível secundário de educação.
 
 2 - As disposições constantes do presente diploma aplicam-se aos cursos de nível secundário, nomeadamente aos cursos científico-humanísticos, aos cursos tecnológicos e aos cursos artísticos especializados, incluindo os de ensino recorrente, bem como aos cursos profissionais, ministrados em estabelecimentos de ensino público, particular e cooperativo que ofereçam o nível secundário de educação.
+
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 139/2012 - Diário da República n.º 129/2012, Série I de 2012-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2012-178548)
 
 ###### Artigo 2.º — Currículo
 
@@ -268,6 +281,8 @@ No desenvolvimento do regime jurídico estabelecido na alínea e) do n.º 1 do a
 
 4 - As estratégias de desenvolvimento do currículo nacional são objecto de um projecto curricular de escola, integrado no respectivo projecto educativo.
 
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 139/2012 - Diário da República n.º 129/2012, Série I de 2012-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2012-178548)
+
 ###### Artigo 3.º — Organização do ano escolar
 
 1 - O ano escolar é o período compreendido entre o dia 1 de Setembro de cada ano e o dia 31 de Agosto do ano seguinte.
@@ -276,9 +291,13 @@ No desenvolvimento do regime jurídico estabelecido na alínea e) do n.º 1 do a
 
 3 - O calendário escolar anual é definido por despacho do Ministro da Educação.
 
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 139/2012 - Diário da República n.º 129/2012, Série I de 2012-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2012-178548)
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 50/2011 - Diário da República n.º 70/2011, Série I de 2011-04-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2011-276832), em vigor a partir de 2011-04-13
 
 ### Capítulo II — Organização e gestão do currículo
+
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 139/2012 - Diário da República n.º 129/2012, Série I de 2012-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2012-178548)
 
 ###### Artigo 4.º — Princípios orientadores
 
@@ -307,6 +326,8 @@ j) Racionalidade da carga horária lectiva semanal;
 l) Alargamento da duração dos tempos lectivos, de forma a permitir maior diversidade de metodologias e estratégias de ensino e melhor consolidação das aprendizagens.
 
 m) Introdução opcional da língua estrangeira de iniciação nos cursos de nível secundário de educação.
+
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 139/2012 - Diário da República n.º 129/2012, Série I de 2012-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2012-178548)
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 24/2006 - Diário da República n.º 26/2006, Série I-A de 2006-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2006-551873), em vigor a partir de 2006-02-07
 
@@ -340,6 +361,8 @@ c) Cursos artísticos especializados.
 
 7 - O funcionamento dos cursos de nível secundário previstos no presente diploma depende de parecer favorável das direcções regionais de educação, no âmbito da constituição da rede nacional de oferta formativa, com base em critérios definidos pelos competentes serviços centrais do Ministério da Educação.
 
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 139/2012 - Diário da República n.º 129/2012, Série I de 2012-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2012-178548)
+
 > Retificado pelo/a [Declaração de Rectificação n.º 44/2004 - Diário da República n.º 122/2004, Série I-A de 2004-05-25](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/44-2004-252206), produz efeitos a partir de 2004-03-31
 
 ###### Artigo 6.º — Organização
@@ -368,6 +391,8 @@ e) As componentes de formação tecnológica, técnico-artística e técnica, re
 
 7 - As matrizes curriculares dos cursos que se inscrevem no âmbito dos percursos de educação e formação previstos no n.º 3 do artigo 5.º são aprovadas pelo despacho conjunto dos Ministros da Educação e da Segurança Social e do Trabalho que determina a respectiva criação.
 
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 139/2012 - Diário da República n.º 129/2012, Série I de 2012-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2012-178548)
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 50/2011 - Diário da República n.º 70/2011, Série I de 2011-04-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2011-276832), em vigor a partir de 2011-04-13
 
 ###### Artigo 7.º — Gestão
@@ -375,6 +400,8 @@ e) As componentes de formação tecnológica, técnico-artística e técnica, re
 1 - O acompanhamento e a avaliação da oferta formativa de cada escola competem aos respectivos órgãos de administração e gestão, aos quais incumbe desenvolver os mecanismos que considerem adequados para o efeito.
 
 2 - Em complemento das actividades curriculares do nível secundário de educação, compete às escolas organizar e realizar, valorizando a participação dos alunos, acções de formação cultural e de educação artística, de educação física e de desporto escolar, de formação cívica, de inserção e de participação na vida comunitária, visando especialmente a utilização criativa e formativa dos tempos livres, e orientadas, em geral, para a formação integral e para a realização pessoal dos alunos.
+
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 139/2012 - Diário da República n.º 129/2012, Série I de 2012-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2012-178548)
 
 ###### Artigo 8.º — Promoção do sucesso escolar
 
@@ -388,13 +415,19 @@ c) Acções de apoio ao crescimento e desenvolvimento pessoal e social dos aluno
 
 2 - É ainda desenvolvida acção social escolar destinada a compensar os alunos economicamente mais carenciados, mediante critérios objectivos e de discriminação positiva, previstos na lei.
 
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 139/2012 - Diário da República n.º 129/2012, Série I de 2012-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2012-178548)
+
 ###### Artigo 9.º — Permeabilidade
 
 1 - É assegurada a permeabilidade entre cursos com afinidade de planos de estudos, com vista a facilitar ao aluno a alteração do seu percurso formativo e o prosseguimento de estudos noutro curso, no ano de escolaridade subsequente.
 
 2 - O regime da permeabilidade entre cursos é regulado em diploma próprio.
 
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 139/2012 - Diário da República n.º 129/2012, Série I de 2012-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2012-178548)
+
 ### Capítulo III — Avaliação
+
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 139/2012 - Diário da República n.º 129/2012, Série I de 2012-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2012-178548)
 
 ###### Artigo 10.º — Avaliação das aprendizagens
 
@@ -403,6 +436,8 @@ c) Acções de apoio ao crescimento e desenvolvimento pessoal e social dos aluno
 2 - A avaliação tem por objecto a aferição de conhecimentos, competências e capacidades dos alunos e a verificação do grau de cumprimento dos objectivos globalmente fixados para o nível secundário de educação, bem como para os cursos, disciplinas e áreas não disciplinares nele integrados.
 
 3 - O regime de avaliação é regulado em diploma próprio, em função da natureza dos cursos de nível secundário de educação.
+
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 139/2012 - Diário da República n.º 129/2012, Série I de 2012-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2012-178548)
 
 > Retificado pelo/a [Declaração de Rectificação n.º 44/2004 - Diário da República n.º 122/2004, Série I-A de 2004-05-25](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/44-2004-252206), produz efeitos a partir de 2004-03-31
 
@@ -430,6 +465,8 @@ c) Em duas disciplinas bienais da componente de formação específica, ou numa 
 
 6 - Os alunos dos cursos científico-humanísticos de ensino recorrente que pretendam prosseguir estudos no ensino superior ficam igualmente sujeitos à avaliação sumativa externa, nos termos do n.º 4.
 
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 139/2012 - Diário da República n.º 129/2012, Série I de 2012-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2012-178548)
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 42/2012 - Diário da República n.º 38/2012, Série I de 2012-02-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-2012-542849), em vigor a partir de 2012-02-23
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 50/2011 - Diário da República n.º 70/2011, Série I de 2011-04-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2011-276832), em vigor a partir de 2011-04-13
@@ -448,9 +485,13 @@ c) Em duas disciplinas bienais da componente de formação específica, ou numa 
 
 3 - A classificação obtida na disciplina de Educação Moral e Religiosa não é considerada para efeitos de transição de ano e de conclusão do nível secundário de educação.
 
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 139/2012 - Diário da República n.º 129/2012, Série I de 2012-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2012-178548)
+
 ###### Artigo 13.º — Classificações
 
 Em todas as disciplinas e áreas não disciplinares constantes dos planos de estudo são atribuídas classificações na escala de 0 a 20 valores.
+
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 139/2012 - Diário da República n.º 129/2012, Série I de 2012-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2012-178548)
 
 ###### Artigo 14.º — Conclusão
 
@@ -463,6 +504,8 @@ b) Na prova de aptidão artística e, consoante a área artística, na formaçã
 c) Na prova de aptidão tecnológica e na prova de aptidão artística, respectivamente, nos cursos tecnológicos e nos cursos artísticos especializados do ensino recorrente;
 
 d) Na formação em contexto de trabalho e na prova de aptidão profissional, nos cursos profissionais.
+
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 139/2012 - Diário da República n.º 129/2012, Série I de 2012-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2012-178548)
 
 ###### Artigo 15.º — Certificação
 
@@ -500,6 +543,8 @@ c) Em duas disciplinas bienais da componente de formação específica, ou numa 
 
 11 - A certificação dos cursos de nível secundário de educação não dispensa o aluno, para efeitos de candidatura ao ensino superior, do cumprimento dos restantes requisitos a que estiver sujeito.
 
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 139/2012 - Diário da República n.º 129/2012, Série I de 2012-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2012-178548)
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 42/2012 - Diário da República n.º 38/2012, Série I de 2012-02-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-2012-542849), em vigor a partir de 2012-02-23
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 4/2008 - Diário da República n.º 4/2008, Série I de 2008-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2008-386872), em vigor a partir de 2008-01-12
@@ -508,17 +553,23 @@ c) Em duas disciplinas bienais da componente de formação específica, ou numa 
 
 ### Capítulo IV — Disposições finais e transitórias
 
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 139/2012 - Diário da República n.º 129/2012, Série I de 2012-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2012-178548)
+
 ###### Artigo 16.º — Grupos de docência e distribuição de serviço
 
 1 - A reorganização dos grupos de docência é realizada através de portaria do Ministro da Educação, de forma a corresponder aos princípios que regem o presente diploma em matéria de organização e gestão do currículo.
 
 2 - Até à publicação da portaria a que se refere o número anterior, a distribuição de serviço aos docentes em cada escola deve obedecer a uma lógica de gestão integrada de recursos humanos, no respeito pelos princípios referidos no número anterior.
 
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 139/2012 - Diário da República n.º 129/2012, Série I de 2012-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2012-178548)
+
 > Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 50/2011 - Diário da República n.º 70/2011, Série I de 2011-04-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2011-276832), em vigor a partir de 2011-04-13
 
 ###### Artigo 17.º — Regiões Autónomas dos Açores e da Madeira
 
 A aplicação do presente diploma às Regiões Autónomas dos Açores e da Madeira é realizada sem prejuízo das competências em matéria de educação dos respectivos órgãos de governo.
+
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 139/2012 - Diário da República n.º 129/2012, Série I de 2012-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2012-178548)
 
 ###### Artigo 18.º — Produção de efeitos
 
@@ -539,6 +590,8 @@ c) 2006-2007, no que respeita ao 12.º ano de escolaridade.
 5 - Para o ensino profissional o presente diploma produz efeitos a partir do ano lectivo de 2004-2005, aplicando-se aos cursos criados após a sua entrada em vigor.
 
 6 - Os mecanismos de transição para os planos de estudo aprovados na sequência da entrada em vigor do presente diploma são definidos por despacho do Ministro da Educação.
+
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 139/2012 - Diário da República n.º 129/2012, Série I de 2012-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2012-178548)
 
 ###### Artigo 19.º — Norma revogatória
 
@@ -576,6 +629,8 @@ m) Os n.os 4, 5 e 9 do despacho n.º 65/SERE/90, de 17 de Setembro, publicado no
 
 n) Os artigos 6.º, 7.º e 8.º do Decreto-Lei n.º 4/98, de 8 de Janeiro.
 
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 139/2012 - Diário da República n.º 129/2012, Série I de 2012-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2012-178548)
+
 Visto e aprovado em Conselho de Ministros de 7 de Janeiro de 2004. - José Manuel Durão Barroso - Maria Manuela Dias Ferreira Leite - José David Gomes Justino - Maria da Graça Martins da Silva Carvalho - António José de Castro Bagão Félix.
 
 Promulgado em 9 de Março de 2004.
@@ -588,11 +643,15 @@ Referendado em 11 de Março de 2004.
 
 O Primeiro-Ministro, José Manuel Durão Barroso.
 
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 139/2012 - Diário da República n.º 129/2012, Série I de 2012-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2012-178548)
+
 ## Anexo
 
 (ver mapas no documento original)
 
 > Nota: [Artigo 3.º, Decreto-Lei n.º 24/2006 - Diário da República n.º 26/2006, Série I-A de 2006-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2006-551873) As alterações introduzidas nos anexos, produzem efeitos a partir do início do ano lectivo de 2006-2007.
+
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 139/2012 - Diário da República n.º 129/2012, Série I de 2012-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2012-178548)
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 50/2011 - Diário da República n.º 70/2011, Série I de 2011-04-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2011-276832), em vigor a partir de 2011-04-13
 

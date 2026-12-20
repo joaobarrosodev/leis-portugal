@@ -29,19 +29,15 @@ notes: []
 language: por
 version:
   kind: consolidated
-  label: 'Versão consolidada pelo leis-portugal, sem valor oficial: alterações aplicadas com um LLM e verificadas às cegas'
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '1976-06-09'
+  consolidation_date: '1976-06-10'
 version_history:
   file: decreto-lei-651-75.versoes.json
-  count: 2
-  source_lastmod: null
+  count: 1
+  source_lastmod: '2026-12-11'
   versions:
-  - date: '1975-11-19'
-    amending: null
-    amending_title: null
-    changes: []
-  - date: '1976-06-09'
+  - date: '1976-06-10'
     amending: pt:dre:305375:por
     amending_title: Decreto-Lei n.º 462-A/76
     changes:
@@ -58,21 +54,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/651-1975-310414
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/651-1975-310414
-  consolidated_url: null
-  retrieved_at: '2026-10-22T22:46:40Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1975-1101661175
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1975-1101661175
+  retrieved_at: '2026-12-20T10:08:51Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-12-11T00:00:00Z'
 integrity:
-  source_sha256: 8e2a3cd2a37cb371ad38d850aa2d6fe60522d2edce65c092d3026e3da86da1ce
+  source_sha256: 0bbf17e136cbdc153b73ada7a972f06c1430593ac9acc6c4f88b06ee7d96be43
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-22T22:46:40Z'
-  notes: 'Texto em vigor consolidado pelo leis-portugal com as alterações publicadas em: Decreto-Lei n.º 462-A/76. Método
-    e verificação: consolidacao/README.md e consolidacao/piloto/portugal/decretos-leis/1975/decreto-lei-651-75.alteracoes.json'
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:08:51Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-651-75.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -106,26 +102,24 @@ relationships:
   label: null
   source: null
 article_structure:
-  article_count: 0
+  article_count: 3
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T22:46:40Z'
+  checked_at: '2026-12-20T10:08:51Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 651/75
 
-de 19 de Novembro
-
 Considerando a premente necessidade de serem adoptadas medidas urgentes e eficazes contra a detenção, posse e uso de material considerado de guerra;
 
-Considerando o disposto no n.º 9 do artigo 1.º da [Lei n.º 3/75](https://diariodarepublica.pt/dr/detalhe/lei/3-1975-175813), de 19 de Fevereiro;
+Considerando o disposto no n.º 9 do artigo 1.º da Lei n.º 3/75, de 19 de Fevereiro;
 
 Nestes termos:
 
@@ -133,19 +127,19 @@ Usando dos poderes conferidos pelo artigo 6.º da Lei Constitucional n.º 5/75, 
 
 ###### Artigo 1.º
 
-O artigo 6.º do [Decreto-Lei n.º 207-A/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-a-1975-146881), de 17 de Abril, passa a ter a seguinte redacção:
+O artigo 6.º do Decreto-Lei n.º 207-A/75, de 17 de Abril, passa a ter a seguinte redacção:
 
 O conhecimento das infracções previstas neste diploma pertence ao foro militar, excepto quando se trate de infracções respeitantes a armas das referidas no n.º 1 do artigo 1.º que não tenham conexão com crimes sujeitos ao foro militar.
 
 ###### Artigo 2.º
 
-Os agentes das infracções previstas no [Decreto-Lei n.º 207-A/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-a-1975-146881), de 17 de Abril, quando detidos em flagrante delito, continuarão nessa situação até ao final do julgamento, salvo quando:
+Os agentes das infracções previstas no Decreto-Lei n.º 207-A/75, de 17 de Abril, quando detidos em flagrante delito, continuarão nessa situação até ao final do julgamento, salvo quando:
 
 a) Por confissão espontânea ou por qualquer outro modo, tenham contribuído para a descoberta e apreensão das armas;
 
 b) Sejam meros portadores ou simples detentores, sem terem feito ou esboçado a intenção de deles fazerem uso proibido, de armas brancas ou outros instrumentos que, embora susceptíveis de ser usados como arma de agressão, possam, pelo seu formato e dimensões, ser considerados de porte frequente.
 
-> Alterado pelo/a [Decreto-Lei n.º 462-A/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/462-a-1976-305375), publicado em 1976-06-09.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 462-A/76 - Diário da República n.º 135/1976, 1º Suplemento, Série I de 1976-06-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/462-a-1976-305375), em vigor a partir de 1976-06-10.
 
 ###### Artigo 3.º
 

@@ -46,11 +46,11 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2022-08-02'
+  consolidation_date: '2026-12-20'
 version_history:
   file: decreto-legislativo-regional-26-2008-a.versoes.json
-  count: 4
-  source_lastmod: '2024-06-25'
+  count: 5
+  source_lastmod: '2026-11-25'
   versions:
   - date: '2008-07-24'
     amending: null
@@ -78,6 +78,11 @@ version_history:
     amending_title: Decreto Legislativo Regional n.º 19/2022/A
     changes:
     - Altera Artigo 6.º
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/declegreg/26/2008/a/cons/20220801/pt/html
@@ -92,19 +97,19 @@ source:
   metadata_url: https://data.dre.pt/eli/declegreg/26/2008/a/cons/20220801/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2008-116740608
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2008-116740608
-  retrieved_at: '2026-10-22T12:21:53Z'
+  retrieved_at: '2026-12-20T10:03:34Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
-  source_modified_at: '2024-06-25T00:00:00Z'
+  source_modified_at: '2026-11-25T00:00:00Z'
 integrity:
-  source_sha256: b2b2e025b6e1ed05f6837435bacea9f8c14c101afaa18750365f890c62c86bd9
+  source_sha256: 453d300af8bb261cd94f1e1d4bbff3b317b84af4d83212e7eb86d001c5cd5bc6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:21:53Z'
-  notes: 4 versão(ões); histórico completo em decreto-legislativo-regional-26-2008-a.versoes.json.
+  generated_at: '2026-12-20T10:03:34Z'
+  notes: 5 versão(ões); histórico completo em decreto-legislativo-regional-26-2008-a.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -197,16 +202,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:21:53Z'
+  checked_at: '2026-12-20T10:03:34Z'
   warnings: []
   errors: []
 ---
 
 # Decreto Legislativo Regional n.º 26/2008/A
-
-Decreto Legislativo Regional n.º 26/2008/A
-
-Adapta à administração pública regional dos Açores a Lei n.º 12-A/2008, de 27 de Fevereiro (estabelece os regimes de vinculação, de carreiras e de remunerações dos trabalhadores que exercem funções públicas).
 
 A Lei n.º 12-A/2008, de 27 de Fevereiro, veio definir e regular os regimes de vinculação, de carreiras e de remunerações dos trabalhadores que exercem funções públicas, preceituando o seu n.º 2 do artigo 3.º que a sua adaptação às Regiões Autónomas seja efectivada mediante decreto legislativo regional.
 
@@ -288,23 +289,37 @@ O regime de mobilidade dos trabalhadores da administração regional autónoma �
 
 6 - A determinação do posicionamento remuneratório nos termos do artigo 55.º da Lei n.º 12-A/2008, de 27 de Fevereiro, é antecedida de parecer favorável dos membros do Governo Regional responsáveis pelas áreas das finanças e da Administração Pública, quando esteja em causa posição remuneratória superior à do início de cada carreira ou categoria.
 
-7 - A tramitação do procedimento concursal, incluindo a do destinado a constituir reservas de recrutamento em entidade centralizada, bem como a referente a carreiras especiais à qual aquela tramitação se revele desadequada, é regulamentada por resolução do Governo Regional.
+7 - A tramitação do procedimento concursal, incluindo a do procedimento destinado à constituição de reservas de recrutamento para satisfação de necessidades futuras do empregador público e a do procedimento destinado a constituir reservas de recrutamento em entidade centralizada, é regulamentada por resolução do Governo Regional.
 
-8 - Sem prejuízo do disposto nos números seguintes, nos procedimentos concursais para constituição de vínculos de emprego público por tempo indeterminado, a termo ou nomeação transitória, os métodos de seleção obrigatórios são, exclusivamente, a prova de conhecimentos e a avaliação curricular.
+8 - O recrutamento é efetuado, por regra, mediante procedimento de recrutamento centralizado, destinado à constituição de reservas de recrutamento, tendo em vista a sua futura utilização por um conjunto de empregadores públicos regionais, para satisfação de necessidades, permanentes ou transitórias, transversais à administração pública regional autónoma, ou de um departamento governamental, para satisfação de necessidades específicas de determinados órgãos, serviços ou unidades orgânicas.
 
-9 - Para além dos métodos de seleção obrigatórios, face à natureza das tarefas e responsabilidades inerentes aos postos de trabalho a ocupar e ao perfil de competências previamente definido, pode igualmente ser adotada uma prova específica, desde que prevista na lei e devidamente fundamentada, com exceção da entrevista profissional de seleção, desde que esta não seja obrigatória em legislação nacional específica.
+9 - O procedimento de recrutamento centralizado é conduzido pela Comissão de Recrutamento e Seleção para a Administração Pública Regional dos Açores (CReSAPRA), entidade independente que funciona junto do membro do Governo Regional com competência na área da Administração Pública, nos termos dos respetivos estatutos, e é realizado em plataforma eletrónica disponibilizada pela CReSAPRA.
 
-10 - A prova de conhecimentos a realizar no âmbito do procedimento concursal, quando assuma a forma escrita, é efetuada após o sorteio, realizado na presença dos candidatos, de três propostas fechadas apresentadas em envelope branco e opaco.
+10 - O procedimento a que se refere o número anterior é publicitado na plataforma eletrónica da CReSAPRA e na BEP-Açores.
 
-11 - A ponderação para a valoração final dos métodos de seleção obrigatórios, prova de conhecimentos e avaliação curricular, é de 70 % e 30 %, respetivamente.
+11 - Sem prejuízo do disposto no número seguinte, nos procedimentos concursais para constituição de vínculos de emprego público por tempo indeterminado, a termo ou nomeação transitória, e no procedimento de recrutamento centralizado, os métodos de seleção obrigatórios são, exclusivamente, a prova de conhecimentos e ou a prova de competências e a avaliação curricular.
 
-12 - No caso previsto no n.º 9, a ponderação para a valoração final dos métodos de seleção, prova de conhecimentos e avaliação curricular, não pode ser inferior, respetivamente, a 50 % e 30 %.
+12 - Para além dos métodos de seleção obrigatórios, face à natureza das tarefas e responsabilidades inerentes aos postos de trabalho a ocupar e ao perfil de competências previamente definido, pode igualmente ser adotada uma prova específica, desde que prevista na lei e devidamente fundamentada, com exceção da entrevista profissional de seleção, desde que esta não seja obrigatória em legislação nacional específica.
 
-13 - Para efeitos de correção da prova de conhecimentos prevista no n.º 8, na forma escrita, é garantido o anonimato da mesma.
+13 - A prova de conhecimentos, quando assuma a forma escrita, é efetuada após escolha aleatória de questões, previamente elaboradas, e realizada através de meios informáticos, a regulamentar por resolução do Governo Regional.
 
-14 - Na tramitação do procedimento concursal não se aplica o disposto na alínea d) do n.º 1 do artigo 54.º da Lei n.º 12-A/2008, de 27 de Fevereiro.
+14 - No âmbito do procedimento concursal para constituição de vínculos de emprego público por tempo indeterminado, a termo ou nomeação transitória, quando não estejam reunidas as condições para a realização de prova escrita nos termos do número anterior, a mesma é efetuada após o sorteio, realizado na presença dos candidatos, de três propostas fechadas apresentadas em envelope branco e opaco.
+
+15 - A ponderação para a valoração final dos métodos de seleção obrigatórios, prova de conhecimentos ou prova de competências e avaliação curricular não pode ser inferior, respetivamente, a 50 % e 30 %.
+
+16 - A ponderação para a valoração final dos métodos de seleção obrigatórios, prova de conhecimentos, prova de competências e avaliação curricular não pode ser inferior, respetivamente, a 30 % cada um.
+
+17 - Na situação prevista no n.º 12, a ponderação para a valoração final da prova de conhecimentos e da prova de competências é de 30 % cada, no caso da aplicação de ambos os métodos de seleção, e de 60 %, no caso de aplicação de apenas um deles; a ponderação para a valoração final da avaliação curricular é de 30 %.
+
+18 - Para efeitos de correção da prova de conhecimentos, na forma escrita, prevista nos n.os 13 e 14, é garantido o anonimato da mesma.
+
+19 - Na tramitação do procedimento concursal não se aplica o disposto na alínea d) do n.º 1 do artigo 54.º da Lei n.º 12-A/2008, de 27 de Fevereiro.
+
+> Nota: [Artigo 11.º, Decreto Legislativo Regional n.º 20/2026/A - Diário da República n.º 226/2026, Série I de 2026-11-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2026-1196863270) A alteração ao presente artigo entra em vigor com o Orçamento da Região Autónoma dos Açores para 2027.
 
 > Nota: [Artigo 3.º, Decreto Legislativo Regional n.º 19/2022/A - Diário da República n.º 147/2022, Série I de 2022-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2022-186869051) determina que o disposto no n.º 13 do presente artigo aplica-se aos procedimentos concursais que venham a ser desencadeados após 02-08-2022.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 20/2026/A - Diário da República n.º 226/2026, Série I de 2026-11-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2026-1196863270).
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 19/2022/A - Diário da República n.º 147/2022, Série I de 2022-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2022-186869051), em vigor a partir de 2022-08-02
 

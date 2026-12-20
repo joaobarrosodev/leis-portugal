@@ -72,7 +72,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/523/1999/p/cons/20060329/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-34559775
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-34559775
-  retrieved_at: '2026-10-22T11:52:44Z'
+  retrieved_at: '2026-12-20T10:35:00Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -83,7 +83,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:52:44Z'
+  generated_at: '2026-12-20T10:35:00Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-523-99.versoes.json.
 reuse:
   status: permitted
@@ -125,7 +125,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:52:44Z'
+  checked_at: '2026-12-20T10:35:00Z'
   warnings: []
   errors: []
 ---
@@ -143,6 +143,8 @@ Pretende-se, igualmente, criar mecanismos que permitam uma cada vez maior respon
 Foram ouvidos o lNSCOOP - Instituto António Sérgio do Sector Cooperativo e a UCREPA - Federação Nacional das Cooperativas de Retalhistas de Produtos Alimentares, F. C. R. L.
 
 Assim, nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:
+
+> Alterado pelo/a Artigo 64.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, Suplemento n.º 1, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
 
 ###### Artigo 1.º — Âmbito
 

@@ -443,8 +443,10 @@
    "type": 15,
    "heading": "Diploma — Lei Quadro do Sistema de Informações da República Portuguesa",
    "in_force_from": "2014-09-12",
-   "changed_by": [],
-   "markdown": "A Assembleia da República decreta, nos termos da alínea d) do Artigo 164.º e do n.º 2 do artigo 169.º da Constituição, o seguinte:"
+   "changed_by": [
+    "Alterado pelo/a Artigo 5.º do/a [Lei Orgânica n.º 4/2014 - Diário da República n.º 155/2014, Série I de 2014-08-13](https://diariodarepublica.pt/dr/detalhe/lei-organica/4-2014-56057575), em vigor a partir de 2014-09-12"
+   ],
+   "markdown": "A Assembleia da República decreta, nos termos da alínea d) do Artigo 164.º e do n.º 2 do artigo 169.º da Constituição, o seguinte:\n\n> Alterado pelo/a Artigo 5.º do/a [Lei Orgânica n.º 4/2014 - Diário da República n.º 155/2014, Série I de 2014-08-13](https://diariodarepublica.pt/dr/detalhe/lei-organica/4-2014-56057575), em vigor a partir de 2014-09-12"
   },
   "48977575": {
    "fragment_id": "35836675",
@@ -947,16 +949,20 @@
    "type": 11,
    "heading": "Artigo 32.º — Segredo de Estado",
    "in_force_from": "1995-02-26",
-   "changed_by": [],
-   "markdown": "###### Artigo 32.º — Segredo de Estado\n\n1 - São abrangidos pelo segredo de Estado os dados e as informações cuja difusão seja susceptível de causar dano à unidade e integridade do Estado, à defesa das instituições democráticas estabelecidas na Constituição, ao livre exercício das respectivas funções pelos órgãos de soberania, à segurança interna, à independência nacional e à preparação da defesa militar.\n\n2 - Consideram-se abrangidos pelo segredo de Estado os registos, documentos, dossiers e arquivos dos serviços de informações relativos às matérias mencionadas no número anterior, não podendo ser requisitados ou examinados por qualquer entidade estranha aos serviços, sem prejuízo do disposto nos artigos 26.º e 27.º\n\n3 - As informações e elementos de prova respeitantes a factos indiciários da prática de crimes contra a segurança do Estado, devem ser comunicados às entidades competentes para a sua investigação ou instrução.\n\n4 - No caso previsto no número anterior, o Primeiro-Ministro pode autorizar que seja retardada a comunicação pelo tempo estritamente necessário à salvaguarda da segurança interna ou externa do Estado."
+   "changed_by": [
+    "Alterado pelo/a Artigo 1.º do/a [Lei n.º 4/95 - Diário da República n.º 44/1995, Série I-A de 1995-02-21](https://diariodarepublica.pt/dr/detalhe/lei/75-a-1997-354560), em vigor a partir de 1995-02-26"
+   ],
+   "markdown": "###### Artigo 32.º — Segredo de Estado\n\n1 - São abrangidos pelo segredo de Estado os dados e as informações cuja difusão seja susceptível de causar dano à unidade e integridade do Estado, à defesa das instituições democráticas estabelecidas na Constituição, ao livre exercício das respectivas funções pelos órgãos de soberania, à segurança interna, à independência nacional e à preparação da defesa militar.\n\n2 - Consideram-se abrangidos pelo segredo de Estado os registos, documentos, dossiers e arquivos dos serviços de informações relativos às matérias mencionadas no número anterior, não podendo ser requisitados ou examinados por qualquer entidade estranha aos serviços, sem prejuízo do disposto nos artigos 26.º e 27.º\n\n3 - As informações e elementos de prova respeitantes a factos indiciários da prática de crimes contra a segurança do Estado, devem ser comunicados às entidades competentes para a sua investigação ou instrução.\n\n4 - No caso previsto no número anterior, o Primeiro-Ministro pode autorizar que seja retardada a comunicação pelo tempo estritamente necessário à salvaguarda da segurança interna ou externa do Estado.\n\n> Alterado pelo/a Artigo 1.º do/a [Lei n.º 4/95 - Diário da República n.º 44/1995, Série I-A de 1995-02-21](https://diariodarepublica.pt/dr/detalhe/lei/75-a-1997-354560), em vigor a partir de 1995-02-26"
   },
   "57343104": {
    "fragment_id": "37383575",
    "type": 11,
    "heading": "Artigo 33.º — Prestação de depoimento ou de declarações",
    "in_force_from": "1995-02-26",
-   "changed_by": [],
-   "markdown": "###### Artigo 33.º — Prestação de depoimento ou de declarações\n\n1 - Nenhum funcionário ou agente dos serviços de informações chamado a depor ou a prestar declarações perante autoridades judiciais pode revelar factos abrangidos pelo segredo de Estado e, no tocante aos factos sobre os quais possa depor ou prestar declarações, não deve revelar as fontes de informação nem deve ser inquirido sobre as mesmas, bem como sobre o resultado de análises ou sobre elementos contidos nos centros de dados ou nos arquivos.\n\n2 - Se a autoridade judicial considerar injustificada a recusa do funcionário ou agente em depor ou prestar declarações adoptada nos termos do número anterior, comunicará os factos ao Primeiro-Ministro, que confirmará ou não tal recusa.\n\n3 - A violação pelo funcionário ou agente do dever previsto no n.º 1 constitui falta disciplinar grave, punível com sanção que pode ir até à pena de demissão ou outra medida que implique a imediata cessação de funções do infractor, sem prejuízo do disposto nos artigos 28.º e 30.º"
+   "changed_by": [
+    "Alterado pelo/a Artigo 1.º do/a [Lei n.º 4/95 - Diário da República n.º 44/1995, Série I-A de 1995-02-21](https://diariodarepublica.pt/dr/detalhe/lei/75-a-1997-354560), em vigor a partir de 1995-02-26"
+   ],
+   "markdown": "###### Artigo 33.º — Prestação de depoimento ou de declarações\n\n1 - Nenhum funcionário ou agente dos serviços de informações chamado a depor ou a prestar declarações perante autoridades judiciais pode revelar factos abrangidos pelo segredo de Estado e, no tocante aos factos sobre os quais possa depor ou prestar declarações, não deve revelar as fontes de informação nem deve ser inquirido sobre as mesmas, bem como sobre o resultado de análises ou sobre elementos contidos nos centros de dados ou nos arquivos.\n\n2 - Se a autoridade judicial considerar injustificada a recusa do funcionário ou agente em depor ou prestar declarações adoptada nos termos do número anterior, comunicará os factos ao Primeiro-Ministro, que confirmará ou não tal recusa.\n\n3 - A violação pelo funcionário ou agente do dever previsto no n.º 1 constitui falta disciplinar grave, punível com sanção que pode ir até à pena de demissão ou outra medida que implique a imediata cessação de funções do infractor, sem prejuízo do disposto nos artigos 28.º e 30.º\n\n> Alterado pelo/a Artigo 1.º do/a [Lei n.º 4/95 - Diário da República n.º 44/1995, Série I-A de 1995-02-21](https://diariodarepublica.pt/dr/detalhe/lei/75-a-1997-354560), em vigor a partir de 1995-02-26"
   },
   "48981775": {
    "fragment_id": "35837275",
@@ -1239,16 +1245,22 @@
    "type": 11,
    "heading": "Artigo 32.º — Segredo de Estado",
    "in_force_from": "1995-02-26",
-   "changed_by": [],
-   "markdown": "###### Artigo 32.º — Segredo de Estado\n\n1 - São abrangidos pelo segredo de Estado os dados e as informações cuja difusão seja susceptível de causar dano à unidade e integridade do Estado, à defesa das instituições democráticas estabelecidas na Constituição, ao livre exercício das respectivas funções pelos órgãos de soberania, à segurança interna, à independência nacional e à preparação da defesa militar.\n\n2 - Consideram-se abrangidos pelo segredo de Estado os registos, documentos, dossiers e arquivos dos serviços de informações relativos às matérias mencionadas no número anterior, não podendo ser requisitados ou examinados por qualquer entidade estranha aos serviços, sem prejuízo do disposto nos artigos 26.º e 27.º\n\n3 - As informações e elementos de prova respeitantes a factos indiciários da prática de crimes contra a segurança do Estado, devem ser comunicados às entidades competentes para a sua investigação ou instrução.\n\n4 - No caso previsto no número anterior, o Primeiro-Ministro pode autorizar que seja retardada a comunicação pelo tempo estritamente necessário à salvaguarda da segurança interna ou externa do Estado."
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 4/2004 - Diário da República n.º 261/2004, Série I-A de 2004-11-06](https://diariodarepublica.pt/dr/detalhe/lei-organica/4-2004-547652), em vigor a partir de 1995-02-26",
+    "Alterado pelo/a Artigo 1.º do/a [Lei n.º 4/95 - Diário da República n.º 44/1995, Série I-A de 1995-02-21](https://diariodarepublica.pt/dr/detalhe/lei/75-a-1997-354560), em vigor a partir de 1995-02-26"
+   ],
+   "markdown": "###### Artigo 32.º — Segredo de Estado\n\n1 - São abrangidos pelo segredo de Estado os dados e as informações cuja difusão seja susceptível de causar dano à unidade e integridade do Estado, à defesa das instituições democráticas estabelecidas na Constituição, ao livre exercício das respectivas funções pelos órgãos de soberania, à segurança interna, à independência nacional e à preparação da defesa militar.\n\n2 - Consideram-se abrangidos pelo segredo de Estado os registos, documentos, dossiers e arquivos dos serviços de informações relativos às matérias mencionadas no número anterior, não podendo ser requisitados ou examinados por qualquer entidade estranha aos serviços, sem prejuízo do disposto nos artigos 26.º e 27.º\n\n3 - As informações e elementos de prova respeitantes a factos indiciários da prática de crimes contra a segurança do Estado, devem ser comunicados às entidades competentes para a sua investigação ou instrução.\n\n4 - No caso previsto no número anterior, o Primeiro-Ministro pode autorizar que seja retardada a comunicação pelo tempo estritamente necessário à salvaguarda da segurança interna ou externa do Estado.\n\n> Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 4/2004 - Diário da República n.º 261/2004, Série I-A de 2004-11-06](https://diariodarepublica.pt/dr/detalhe/lei-organica/4-2004-547652), em vigor a partir de 1995-02-26\n\n> Alterado pelo/a Artigo 1.º do/a [Lei n.º 4/95 - Diário da República n.º 44/1995, Série I-A de 1995-02-21](https://diariodarepublica.pt/dr/detalhe/lei/75-a-1997-354560), em vigor a partir de 1995-02-26"
   },
   "57343151": {
    "fragment_id": "37383575",
    "type": 11,
    "heading": "Artigo 33.º — Prestação de depoimento ou de declarações",
    "in_force_from": "1995-02-26",
-   "changed_by": [],
-   "markdown": "###### Artigo 33.º — Prestação de depoimento ou de declarações\n\n1 - Nenhum funcionário ou agente dos serviços de informações chamado a depor ou a prestar declarações perante autoridades judiciais pode revelar factos abrangidos pelo segredo de Estado e, no tocante aos factos sobre os quais possa depor ou prestar declarações, não deve revelar as fontes de informação nem deve ser inquirido sobre as mesmas, bem como sobre o resultado de análises ou sobre elementos contidos nos centros de dados ou nos arquivos.\n\n2 - Se a autoridade judicial considerar injustificada a recusa do funcionário ou agente em depor ou prestar declarações adoptada nos termos do número anterior, comunicará os factos ao Primeiro-Ministro, que confirmará ou não tal recusa.\n\n3 - A violação pelo funcionário ou agente do dever previsto no n.º 1 constitui falta disciplinar grave, punível com sanção que pode ir até à pena de demissão ou outra medida que implique a imediata cessação de funções do infractor, sem prejuízo do disposto nos artigos 28.º e 30.º"
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 4/2004 - Diário da República n.º 261/2004, Série I-A de 2004-11-06](https://diariodarepublica.pt/dr/detalhe/lei-organica/4-2004-547652), em vigor a partir de 1995-02-26",
+    "Alterado pelo/a Artigo 1.º do/a [Lei n.º 4/95 - Diário da República n.º 44/1995, Série I-A de 1995-02-21](https://diariodarepublica.pt/dr/detalhe/lei/75-a-1997-354560), em vigor a partir de 1995-02-26"
+   ],
+   "markdown": "###### Artigo 33.º — Prestação de depoimento ou de declarações\n\n1 - Nenhum funcionário ou agente dos serviços de informações chamado a depor ou a prestar declarações perante autoridades judiciais pode revelar factos abrangidos pelo segredo de Estado e, no tocante aos factos sobre os quais possa depor ou prestar declarações, não deve revelar as fontes de informação nem deve ser inquirido sobre as mesmas, bem como sobre o resultado de análises ou sobre elementos contidos nos centros de dados ou nos arquivos.\n\n2 - Se a autoridade judicial considerar injustificada a recusa do funcionário ou agente em depor ou prestar declarações adoptada nos termos do número anterior, comunicará os factos ao Primeiro-Ministro, que confirmará ou não tal recusa.\n\n3 - A violação pelo funcionário ou agente do dever previsto no n.º 1 constitui falta disciplinar grave, punível com sanção que pode ir até à pena de demissão ou outra medida que implique a imediata cessação de funções do infractor, sem prejuízo do disposto nos artigos 28.º e 30.º\n\n> Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 4/2004 - Diário da República n.º 261/2004, Série I-A de 2004-11-06](https://diariodarepublica.pt/dr/detalhe/lei-organica/4-2004-547652), em vigor a partir de 1995-02-26\n\n> Alterado pelo/a Artigo 1.º do/a [Lei n.º 4/95 - Diário da República n.º 44/1995, Série I-A de 1995-02-21](https://diariodarepublica.pt/dr/detalhe/lei/75-a-1997-354560), em vigor a partir de 1995-02-26"
   },
   "57343148": {
    "fragment_id": "57304601",
@@ -1447,8 +1459,12 @@
    "type": 11,
    "heading": "Artigo 32.º — Segredo de Estado",
    "in_force_from": "2014-09-12",
-   "changed_by": [],
-   "markdown": "###### Artigo 32.º — Segredo de Estado\n\n1 - São abrangidos pelo segredo de Estado os dados e as informações cuja difusão seja suscetível de causar dano aos interesses fundamentais do Estado tal como definidos na lei que estabelece o regime do segredo de Estado.\n\n2 - Consideram-se abrangidos pelo segredo de Estado os registos, documentos, dossiers e arquivos dos serviços de informações relativos às matérias mencionadas no número anterior, não podendo ser requisitados ou examinados por qualquer entidade estranha aos serviços, sem prejuízo do disposto nos artigos 26.º e 27.º\n\n3 - As informações e elementos de prova respeitantes a factos indiciários da prática de crimes contra a segurança do Estado, devem ser comunicados às entidades competentes para a sua investigação ou instrução.\n\n4 - No caso previsto no número anterior, o Primeiro-Ministro pode autorizar que seja retardada a comunicação pelo tempo estritamente necessário à salvaguarda da segurança interna ou externa do Estado."
+   "changed_by": [
+    "Alterado pelo/a Artigo 1.º do/a [Lei Orgânica n.º 4/2014 - Diário da República n.º 155/2014, Série I de 2014-08-13](https://diariodarepublica.pt/dr/detalhe/lei-organica/4-2014-56057575), em vigor a partir de 2014-09-12",
+    "Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 4/2004 - Diário da República n.º 261/2004, Série I-A de 2004-11-06](https://diariodarepublica.pt/dr/detalhe/lei-organica/4-2004-547652), em vigor a partir de 1995-02-26",
+    "Alterado pelo/a Artigo 1.º do/a [Lei n.º 4/95 - Diário da República n.º 44/1995, Série I-A de 1995-02-21](https://diariodarepublica.pt/dr/detalhe/lei/75-a-1997-354560), em vigor a partir de 1995-02-26"
+   ],
+   "markdown": "###### Artigo 32.º — Segredo de Estado\n\n1 - São abrangidos pelo segredo de Estado os dados e as informações cuja difusão seja suscetível de causar dano aos interesses fundamentais do Estado tal como definidos na lei que estabelece o regime do segredo de Estado.\n\n2 - Consideram-se abrangidos pelo segredo de Estado os registos, documentos, dossiers e arquivos dos serviços de informações relativos às matérias mencionadas no número anterior, não podendo ser requisitados ou examinados por qualquer entidade estranha aos serviços, sem prejuízo do disposto nos artigos 26.º e 27.º\n\n3 - As informações e elementos de prova respeitantes a factos indiciários da prática de crimes contra a segurança do Estado, devem ser comunicados às entidades competentes para a sua investigação ou instrução.\n\n4 - No caso previsto no número anterior, o Primeiro-Ministro pode autorizar que seja retardada a comunicação pelo tempo estritamente necessário à salvaguarda da segurança interna ou externa do Estado.\n\n> Alterado pelo/a Artigo 1.º do/a [Lei Orgânica n.º 4/2014 - Diário da República n.º 155/2014, Série I de 2014-08-13](https://diariodarepublica.pt/dr/detalhe/lei-organica/4-2014-56057575), em vigor a partir de 2014-09-12\n\n> Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 4/2004 - Diário da República n.º 261/2004, Série I-A de 2004-11-06](https://diariodarepublica.pt/dr/detalhe/lei-organica/4-2004-547652), em vigor a partir de 1995-02-26\n\n> Alterado pelo/a Artigo 1.º do/a [Lei n.º 4/95 - Diário da República n.º 44/1995, Série I-A de 1995-02-21](https://diariodarepublica.pt/dr/detalhe/lei/75-a-1997-354560), em vigor a partir de 1995-02-26"
   },
   "58790255": {
    "fragment_id": "58788742",
@@ -1465,8 +1481,12 @@
    "type": 11,
    "heading": "Artigo 33.º — Prestação de depoimento ou de declarações",
    "in_force_from": "2014-09-12",
-   "changed_by": [],
-   "markdown": "###### Artigo 33.º — Prestação de depoimento ou de declarações\n\n1 - Nenhum funcionário, agente ou dirigente dos serviços de informações, das estruturas comuns e do gabinete do Secretário-Geral chamado a depor ou a prestar declarações perante autoridades judiciais pode revelar factos abrangidos pelo segredo de Estado e, no tocante aos factos sobre os quais possa depor ou prestar declarações, não deve revelar as fontes de informação nem deve ser inquirido sobre as mesmas, bem como sobre o resultado de análises ou sobre elementos contidos nos centros de dados ou nos arquivos.\n\n2 - Se a autoridade judicial considerar injustificada a recusa do funcionário, agente ou dirigente dos serviços de informações em depor ou prestar declarações adotada nos termos do número anterior, comunicará o facto ao Primeiro-Ministro, que confirmará ou não tal recusa.\n\n3 - A violação pelo funcionário ou agente do dever previsto no n.º 1 constitui falta disciplinar grave, punível com sanção que pode ir até à pena de demissão ou outra medida que implique a imediata cessação de funções do infractor, sem prejuízo do disposto nos artigos 28.º e 30.º"
+   "changed_by": [
+    "Alterado pelo/a Artigo 1.º do/a [Lei Orgânica n.º 4/2014 - Diário da República n.º 155/2014, Série I de 2014-08-13](https://diariodarepublica.pt/dr/detalhe/lei-organica/4-2014-56057575), em vigor a partir de 2014-09-12",
+    "Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 4/2004 - Diário da República n.º 261/2004, Série I-A de 2004-11-06](https://diariodarepublica.pt/dr/detalhe/lei-organica/4-2004-547652), em vigor a partir de 1995-02-26",
+    "Alterado pelo/a Artigo 1.º do/a [Lei n.º 4/95 - Diário da República n.º 44/1995, Série I-A de 1995-02-21](https://diariodarepublica.pt/dr/detalhe/lei/75-a-1997-354560), em vigor a partir de 1995-02-26"
+   ],
+   "markdown": "###### Artigo 33.º — Prestação de depoimento ou de declarações\n\n1 - Nenhum funcionário, agente ou dirigente dos serviços de informações, das estruturas comuns e do gabinete do Secretário-Geral chamado a depor ou a prestar declarações perante autoridades judiciais pode revelar factos abrangidos pelo segredo de Estado e, no tocante aos factos sobre os quais possa depor ou prestar declarações, não deve revelar as fontes de informação nem deve ser inquirido sobre as mesmas, bem como sobre o resultado de análises ou sobre elementos contidos nos centros de dados ou nos arquivos.\n\n2 - Se a autoridade judicial considerar injustificada a recusa do funcionário, agente ou dirigente dos serviços de informações em depor ou prestar declarações adotada nos termos do número anterior, comunicará o facto ao Primeiro-Ministro, que confirmará ou não tal recusa.\n\n3 - A violação pelo funcionário ou agente do dever previsto no n.º 1 constitui falta disciplinar grave, punível com sanção que pode ir até à pena de demissão ou outra medida que implique a imediata cessação de funções do infractor, sem prejuízo do disposto nos artigos 28.º e 30.º\n\n> Alterado pelo/a Artigo 1.º do/a [Lei Orgânica n.º 4/2014 - Diário da República n.º 155/2014, Série I de 2014-08-13](https://diariodarepublica.pt/dr/detalhe/lei-organica/4-2014-56057575), em vigor a partir de 2014-09-12\n\n> Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 4/2004 - Diário da República n.º 261/2004, Série I-A de 2004-11-06](https://diariodarepublica.pt/dr/detalhe/lei-organica/4-2004-547652), em vigor a partir de 1995-02-26\n\n> Alterado pelo/a Artigo 1.º do/a [Lei n.º 4/95 - Diário da República n.º 44/1995, Série I-A de 1995-02-21](https://diariodarepublica.pt/dr/detalhe/lei/75-a-1997-354560), em vigor a partir de 1995-02-26"
   },
   "58790257": {
    "fragment_id": "58788743",
@@ -1518,5 +1538,12 @@
    ],
    "markdown": "###### Artigo 33.º-E — Responsabilidade\n\nA violação dos artigos 33.º-C e 33.º-D por parte de funcionários, agentes e dirigentes dos serviços de informações, das estruturas comuns e do gabinete do Secretário-Geral implica a impossibilidade de desempenho de funções na Administração Pública direta, indireta ou autónoma, a qualquer título, durante um período de cinco anos, bem como uma sanção pecuniária que poderá ascender ao montante correspondente à remuneração auferida nos últimos cinco anos de exercício de funções públicas.\n\n> Aditado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 4/2014 - Diário da República n.º 155/2014, Série I de 2014-08-13](https://diariodarepublica.pt/dr/detalhe/lei-organica/4-2014-56057575), em vigor a partir de 2014-09-12"
   }
- }
+ },
+ "suspect_dates": [
+  {
+   "act": "Lei Orgânica n.º 4/2004",
+   "date": "1995-02-26",
+   "published": "2004-11-06"
+  }
+ ]
 }

@@ -407,7 +407,8 @@
     "44811775",
     "44811875",
     "44811975"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -416,8 +417,10 @@
    "type": 15,
    "heading": "Diploma — Aprova o novo Código de Justiça Militar e revoga a legislação existente sobre a matéria",
    "in_force_from": "2004-09-14",
-   "changed_by": [],
-   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, para valer como lei geral da República, o seguinte:"
+   "changed_by": [
+    "Alterado pelo/a [Declaração de Rectificação n.º 2/2004 - Diário da República n.º 2/2004, Série I-A de 2004-01-03](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/2-2004-240274), em vigor a partir de 2004-09-14"
+   ],
+   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, para valer como lei geral da República, o seguinte:\n\n> Alterado pelo/a [Declaração de Rectificação n.º 2/2004 - Diário da República n.º 2/2004, Série I-A de 2004-01-03](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/2-2004-240274), em vigor a partir de 2004-09-14"
   },
   "44793275": {
    "fragment_id": "35330675",

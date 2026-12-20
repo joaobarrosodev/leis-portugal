@@ -1,0 +1,43 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:1173180274:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/aviso/2026-1195148775",
+ "dre_path": "/dr/detalhe/aviso/23675-2026-1173180274",
+ "source_lastmod": "2026-11-12",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1195149875",
+    "1195149175"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1195149875": {
+   "fragment_id": "1195148875",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 981/2026/2 - Diário da República n.º 219/2026, Série II de 2026-11-11](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/981-2026-1194527598), com efeitos a partir de 2026-09-24."
+   ],
+   "markdown": "Torna-se público que foi autorizada, pelo meu Despacho n.º 2874/VJT/2026, de 26 de agosto de 2026, a consolidação definitiva da mobilidade interna na categoria da trabalhadora Carla Sofia Silva Madeira, Assistente Técnica, com efeitos a 10 de agosto de 2026, nos termos previstos no artigo 99.º da Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à Lei n.º 35/2014, de 20 de junho, passando a referida trabalhadora a integrar o mapa de pessoal desta Câmara Municipal e mantendo o posicionamento remuneratório detido na situação jurídico-funcional de origem.\n\n> Retificado pelo/a [Declaração de Retificação n.º 981/2026/2 - Diário da República n.º 219/2026, Série II de 2026-11-11](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/981-2026-1194527598), com efeitos a partir de 2026-09-24."
+  },
+  "1195149175": {
+   "fragment_id": "1195149075",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "18 de setembro de 2026. - O Vereador do Pelouro do Urbanismo, Recursos Humanos, Obras Municipais, Mobilidade, Energia e Proteção Civil, Joaquim Carlos Coelho Tavares.\n\n320044456"
+  }
+ },
+ "unavailable_dates": [
+  "2026-09-24"
+ ]
+}

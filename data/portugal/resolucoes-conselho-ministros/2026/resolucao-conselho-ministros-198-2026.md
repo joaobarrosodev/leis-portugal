@@ -39,10 +39,20 @@ legal_status: unknown
 notes: []
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: resolucao-conselho-ministros-198-2026.versoes.json
+  count: 1
+  source_lastmod: '2026-11-26'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/resolconsmin/198/2026/10/14/p/dre/pt/html
@@ -55,20 +65,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/198-2026-1180100661
   metadata_url: https://data.dre.pt/eli/resolconsmin/198/2026/10/14/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/198-2026-1180100661
-  consolidated_url: null
-  retrieved_at: '2026-10-22T18:54:51Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/resolucao-conselho-ministros/2026-1180734575
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/resolucao-conselho-ministros/2026-1180734575
+  retrieved_at: '2026-12-20T10:04:40Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-11-26T00:00:00Z'
 integrity:
-  source_sha256: 78ed64a400c3bf510b72e2440288288b92c310720ce5063a3057514b48cd6a33
+  source_sha256: 278c3930c427e3f9d568325d2ca3a26b965159c2359ac12000d107454a737c5f
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-22T18:54:51Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:04:40Z'
+  notes: 1 versão(ões); histórico completo em resolucao-conselho-ministros-198-2026.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -139,49 +150,25 @@ relationships:
   source: http://data.dre.pt/eli/dec-lei/4/2015/01/07/p/dre
 article_structure:
   article_count: 0
-  section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 1
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T18:54:51Z'
+  checked_at: '2026-12-20T10:04:40Z'
   warnings: []
   errors: []
 ---
 
 # Resolução do Conselho de Ministros n.º 198/2026
 
-A Entidade de Serviços Partilhados da Administração Pública, I. P. (ESPAP, I. P.), é a entidade gestora do Sistema Nacional de Compras Públicas (SNCP), nos termos previstos no [Decreto-Lei n.º 117-A/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-a-2012-411608), de 14 de junho, conjugado com o [Decreto-Lei n.º 37/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2007-517987), de 19 de fevereiro.
-
-O SNCP assenta no princípio orientador da segregação das funções necessárias ao desenvolvimento dos procedimentos pré-contratuais e das funções de execução dos contratos ao nível administrativo e financeiro. Com este propósito, a ESPAP, I. P., adota procedimentos centralizados, através da agregação de necessidades transversais e indispensáveis à Administração Pública e disponibiliza acordos-quadro, enquanto instrumentos reguladores de relações contratuais futuras, por grupos de categorias de bens e serviços transversais à Administração Pública para as entidades compradoras, quer vinculadas, quer voluntárias, que integram o SNCP, em especial para que estas possam beneficiar desses instrumentos na adoção de procedimentos centralizados, gerando um efeito de escala gerador de poupança na despesa pública e nos encargos administrativos que, de outro modo, seriam suportados por cada uma das entidades em processos individuais de compras.
-
-A [Resolução do Conselho de Ministros n.º 78/2017](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/78-2017-107477149), de 6 de junho, centralizou na ESPAP, I. P., a categoria de compra de energia que compreende eletricidade, combustível rodoviário e gás natural para as entidades compradoras vinculadas do SNCP, podendo a ela aderir, igualmente, as entidades compradoras voluntárias do SNCP.
-
-No âmbito do acordo-quadro de fornecimento de combustíveis rodoviários (AQ-CR-2023), 220 entidades pertencentes à administração direta, indireta e autónoma demonstraram interesse em participar no procedimento centralizado a desencadear pela ESPAP, I. P., para o ano de 2027, o que se traduz num montante global máximo de 44 958 100,30 €, a que acresce o imposto sobre o valor acrescentado, à taxa legal em vigor.
-
-Ainda que o prazo de vigência dos contratos a celebrar não ultrapasse a duração de um ano, os encargos a assumir configuram um compromisso plurianual por constituírem a obrigação de efetuar pagamentos em ano económico distinto do ano em que o compromisso é assumido, em conformidade com a alínea b) do artigo 3.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, e o n.º 3 do artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho.
-
-Por fim, uma vez que os procedimentos centralizados a desencadear pela ESPAP, I. P., incluem uma diversidade de entidades da Administração Pública direta e indireta, importa garantir, quanto a estas entidades, num único ato, as autorizações da despesa e dos encargos plurianuais, evitando que as mesmas tenham de assegurar por si a prática daqueles atos de acordo com as normas de competência que, a cada caso, são aplicáveis, com exceção das entidades da administração autónoma que se encontram sujeitas a regime próprio de autorização da despesa.
-
-Assim:
-
-Nos termos da alínea e) do n.º 1 do artigo 17.º, do n.º 1 do artigo 22.º e do artigo 22.º-A do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, da alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, do n.º 1 do artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, dos artigos 44.º a 47.º do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, dos artigos 106.º e 109.º do Código dos Contratos Públicos, aprovado em anexo ao [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, e da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
-
-1 - Autorizar as entidades adquirentes, identificadas no anexo à presente resolução e da qual faz parte integrante, a assumir os encargos orçamentais e a realizar as despesas inerentes à contratação de combustíveis rodoviários, desde que os respetivos procedimentos concursais sejam conduzidos pela Entidade de Serviços Partilhados da Administração Pública, I. P. (ESPAP, I. P.), ao abrigo do acordo-quadro de fornecimento de combustíveis rodoviários (AQ-CR-2023), com os valores máximos constantes do anexo à presente resolução.
-
-2 - Determinar que os encargos financeiros previstos para o ano de 2027 são integralmente suportados por verbas a inscrever nos respetivos programas orçamentais, competindo a cada uma das entidades adquirentes identificadas no anexo à presente resolução assegurar a existência de dotação orçamental suficiente para fazer face aos encargos previstos, bem como o cumprimento dos requisitos gerais legalmente aplicáveis à realização da despesa, não havendo lugar, para este efeito, a qualquer reforço orçamental com recurso à dotação provisional ou outras dotações centralizadas do Ministério das Finanças, nem com recurso ao capítulo 60, gerido pela Entidade do Tesouro e Finanças, durante a execução orçamental.
-
-3 - Delegar, com faculdade de subdelegação, no membro do Governo responsável pela área das finanças a competência para a prática dos atos necessários ao prosseguimento da presente resolução, designadamente os procedimentos de contratação centralizada ao abrigo do AQ-CR-2023.
-
-4 - Delegar, com faculdade de subdelegação, nos respetivos membros do Governo com poderes de direção, superintendência ou tutela sobre as entidades identificadas no anexo à presente resolução, a competência para a outorga dos respetivos contratos de fornecimento ao abrigo do AQ-CR-2023, sem prejuízo das regras legalmente estabelecidas para a representação das entidades na outorga dos contratos.
-
-5 - Determinar que a presente resolução produz efeitos a partir da data da sua aprovação.
+> Retificado pelo/a [Declaração de Retificação n.º 41/2026/1 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/41-2026-1200778175), com efeitos a partir de 2026-10-01.
 
 Presidência do Conselho de Ministros, 1 de outubro de 2026. - O Primeiro-Ministro, Luís Montenegro.
 
-## ANEXO — (a que se referem os n.os 1, 2 e 4)
+## Anexo — (a que se referem os n.os 1, 2 e 4)
 
 | Número de identificação de pessoa coletiva | Designação da entidade | Valor sem IVA 2027 |
 | --- | --- | --- |
@@ -424,6 +411,6 @@ Presidência do Conselho de Ministros, 1 de outubro de 2026. - O Primeiro-Minist
 |  | Tribunais (órgão de soberania) |  |
 | 600006638 | Supremo Tribunal Administrativo | 16 385,00 € |
 | 600019039 | Supremo Tribunal de Justiça | 3 607,40 € |
-|  | **Total (sem IVA)** | **44 958 100,30 €** |
+|  | **Total (sem IVA)** | **44 964 174,98 €** |
 
-119949702
+> Retificado pelo/a [Declaração de Retificação n.º 41/2026/1 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/41-2026-1200778175), com efeitos a partir de 2026-10-01.

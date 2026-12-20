@@ -40,10 +40,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: resolucao-conselho-ministros-190-2026.versoes.json
+  count: 1
+  source_lastmod: '2026-10-26'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/resolconsmin/190/2026/09/30/p/dre/pt/html
@@ -56,20 +66,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/190-2026-1175177138
   metadata_url: https://data.dre.pt/eli/resolconsmin/190/2026/09/30/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/190-2026-1175177138
-  consolidated_url: null
-  retrieved_at: '2026-10-22T18:54:10Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/resolucao-conselho-ministros/2026-1175653175
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/resolucao-conselho-ministros/2026-1175653175
+  retrieved_at: '2026-12-20T09:55:15Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-10-26T00:00:00Z'
 integrity:
-  source_sha256: adefb379aa422b87b9107a48a09c55f3b27e172c3b594e8b7a8d36f04459aa46
+  source_sha256: 0dd9f63f4acedf3038cb08d4b0ce21a7d67b1814c7c769403bffe14158f4c59c
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-22T18:54:10Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:55:15Z'
+  notes: 1 versão(ões); histórico completo em resolucao-conselho-ministros-190-2026.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -119,59 +130,25 @@ relationships:
   source: http://data.dre.pt/eli/resolconsmin/128/2025/09/03/p/dre
 article_structure:
   article_count: 0
-  section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 6
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T18:54:10Z'
+  checked_at: '2026-12-20T09:55:15Z'
   warnings: []
   errors: []
 ---
 
 # Resolução do Conselho de Ministros n.º 190/2026
 
-Tendo em vista melhorar a prestação de cuidados de saúde e reforçar o acesso das populações abrangidas, garantindo que todos os cidadãos tenham acesso a cuidados de saúde de qualidade e de forma tempestiva e equitativa, o Governo tem procurado implementar um conjunto de medidas que reforcem a capacidade de resposta do Serviço Nacional de Saúde (SNS).
-
-Para se alcançar este desiderato, ou seja, fortalecer a capacidade de resposta das entidades integradas no SNS, é necessário que a respetiva gestão seja assegurada por um conselho de administração capaz de adotar estratégias eficazes, quer de planeamento quer de gestão eficiente dos recursos disponíveis.
-
-Atendendo a que os atuais membros do conselho de administração da Unidade Local de Saúde do Algarve, E. P. E., cessaram funções a 31 de dezembro de 2025, torna-se necessário proceder à composição de um novo órgão estatutário.
-
-A remuneração dos membros do conselho de administração do Unidade Local de Saúde do Algarve, E. P. E., obedece ao disposto no n.º 5 da [Resolução do Conselho de Ministros n.º 18/2012](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/18-2012-542993), de 21 de fevereiro, e à classificação atribuída pela [Resolução do Conselho de Ministros n.º 36/2012](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/36-2012-553924), de 26 de março.
-
-Para o efeito, são renovados os mandatos do presidente do conselho de administração, Tiago Botelho Martins da Silva, e da vogal executiva, Ana Maria Duarte Inácio Marreiros, ambos conforme o [Despacho n.º 13290/2024](https://diariodarepublica.pt/dr/detalhe/despacho/13290-2024-895967342), de 8 de novembro, e do vogal executivo, enfermeiro-diretor, José Fernando Vieira dos Santos, conforme a [Resolução do Conselho de Ministros n.º 128/2025](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/128-2025-934054876), de 3 de setembro, procedendo-se à designação, pela primeira vez, dos restantes membros.
-
-Foi ouvida, quando a estes últimos, nos termos do n.º 3 do artigo 13.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de março, a Comissão de Recrutamento e Seleção para a Administração Pública, que se pronunciou favoravelmente sobre as designações constantes da presente resolução.
-
-Assim:
-
-Nos termos dos n.os2, 4 e 5 do artigo 69.º e do n.º 1 do artigo 77.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, do artigo 12.º, dos n.os1 a 3 do artigo 13.º, do artigo 15.º, da alínea c) do n.º 3 do artigo 20.º e do n.º 8 do artigo 28.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de março, e das alíneas d) e g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
-
-1 - Designar, para exercerem funções no conselho de administração da Unidade Local de Saúde do Algarve, E. P. E., o presidente e cinco vogais executivos, incluindo o vogal indicado pela Comunidade Intermunicipal Algarve, para um mandato de três anos, cuja idoneidade, experiência e competências profissionais para o desempenho dos cargos são evidenciadas nas respetivas notas curriculares, que constam do anexo à presente resolução e da qual faz parte integrante:
-
-a) Presidente do conselho de administração - Tiago Botelho Martins da Silva;
-
-b) Vogal executiva, diretora clínica para a área dos cuidados de saúde hospitalares - Lígia Helena Alves da Silva Campos Pires;
-
-c) Vogal executivo, diretor clínico para a área dos cuidados de saúde primários - Nelson Romão de Brito;
-
-d) Vogal executivo - Pedro Nuno Alfarroba Alves;
-
-e) Vogal executiva - Ana Maria Duarte Inácio Marreiros;
-
-f) Vogal executivo, enfermeiro-diretor - José Fernando Vieira dos Santos.
-
-2 - Determinar que Pedro Nuno Alfarroba Alves exerce funções como vogal executivo com o pelouro financeiro, e com as competências previstas no n.º 4 do artigo 31.º do [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215), de 3 de outubro.
-
-3 - Autorizar os designados Tiago Botelho Martins da Silva, Lígia Helena Alves da Silva Campos Pires, Nelson Romão de Brito e Ana Maria Duarte Inácio Marreiros a exercer a atividade de docência em estabelecimentos de ensino superior público ou de interesse público, devendo a acumulação de funções ora autorizada ser exercida em horário e de forma a não colidir com o exercício das funções para as quais estão a ser designados.
-
-4 - Determinar que a presente resolução entra em vigor no dia seguinte ao da sua publicação.
+> Retificado pelo/a [Declaração de Retificação n.º 39/2026/1 - Diário da República n.º 207/2026, Série I de 2026-10-26](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-2026-1185031833), com efeitos a partir de 2026-10-01.
 
 Presidência do Conselho de Ministros, 24 de setembro de 2026. - Pelo Primeiro-Ministro, Joaquim Miranda Sarmento, Ministro de Estado e das Finanças.
 
-## ANEXO — (a que se refere o n.º 1)
+## Anexo — (a que se refere o n.º 1)
 
 Notas curriculares
 
@@ -193,7 +170,7 @@ Na Administração Regional de Saúde do Algarve, IP, foi vogal do conselho dire
 
 Foi vice-presidente da Assembleia Intermunicipal da AMAL - Comunidade Intermunicipal do Algarve, em representação da Assembleia Municipal de Faro, a qual integrou de 2017 a 2024.
 
-Lígia Helena Alves da Silva Campos Pires
+## Anexo — Lígia Helena Alves da Silva Campos Pires
 
 Nascida em Lisboa em 1973.
 
@@ -213,7 +190,7 @@ Ao longo do percurso profissional, destacou-se também pela participação em or
 
 Profissional com forte perfil de liderança, experiência em gestão de equipas multidisciplinares, e dedicação à excelência clínica, investigação e inovação em saúde.
 
-Nelson Romão de Brito
+## Anexo — Nelson Romão de Brito
 
 Nasceu em 1980, em Faro.
 
@@ -253,7 +230,7 @@ Tem sido membro de vários órgãos regionais e sub-regionais da Ordem dos Médi
 
 Foi revisor da Revista Portuguesa de Medicina Geral e Familiar.
 
-Pedro Nuno Alfarroba Alves
+## Anexo — Pedro Nuno Alfarroba Alves
 
 Nasceu em 1975 e reside em Tavira.
 
@@ -267,18 +244,16 @@ Licenciado em Economia pela Universidade do Algarve, pós-graduado em Gestão Fi
 
 Foi gestor de área na LIDL Portugal; gestor de Área de Vendas no Super Bock Group; diretor comercial de FMCG (Hipermercados & Supermercados) na Drink In, SA; administrador-delegado na Empresa Municipal VRSA SGU, EM SA; diretor executivo do Agrupamento de Centros de Saúde do Algarve III - Sotavento na Administração Regional de Saúde do Algarve, IP; diretor de Unidade no Hospital Particular do Algarve, SA; diretor-geral da Omnibees (Portugal & Internacional); Presidente do Conselho Fiscal da Caixa de Crédito Agrícola Mútuo do Sotavento do Algarve; founder & CEO da Life Plan Resorts Group.
 
-Ana Maria Duarte Inácio Marreiros
+## Anexo — Ana Maria Duarte Inácio Marreiros
 
 Tem uma carreira académica relacionada com a área da Matemática Aplicada - Estatística e Investigação Operacional, e em Métodos Quantitativos aplicados à Economia e à Gestão. Tem mais de 20 anos de experiência em tratamento de dados e docência na área da estatística. Foi subdiretora da Faculdade de Medicina e Ciências Biomédicas da Universidade do Algarve onde é professora auxiliar e onde foi também coordenadora da Unidade de Educação Médica. Tem contribuído na investigação clínica nas áreas da neurologia, ortopedia e oncologia. O seu interesse de investigação foca-se no desenvolvimento de algoritmos de decisão, assentes em estatística multivariada, aplicados à investigação clínica e à educação médica.
 
 Atualmente é vogal do conselho de administração da Unidade Local de Saúde do Algarve, EPE, e membro dos órgãos sociais do Centro Académico Clínico - Algarve Biomedical Center e da Associação para o Desenvolvimento do ABC.
 
-José Fernando Vieira dos Santos
+## Anexo — José Fernando Vieira dos Santos
 
 Enfermeiro com uma longa e consolidada carreira na área da saúde, marcada por uma vasta experiência assistencial, formativa e de gestão. Iniciou funções em 1980 na Marinha de Guerra Portuguesa, tendo posteriormente exercido em diversas instituições hospitalares, nomeadamente no Hospital de Ponta Delgada, Hospital Egas Moniz, Hospital de Santa Maria e, de forma mais prolongada, no Hospital de Faro.
 
 Ao longo do seu percurso profissional, desempenhou múltiplas funções de elevada responsabilidade, com destaque para a coordenação e chefia em vários serviços clínicos, a monitorização de formação e, sobretudo, a liderança de unidades hospitalares. Foi enfermeiro-coordenador e enfermeiro-chefe nos serviços de Cirurgia Geral e de Consulta Externa Geral do Hospital de Faro, entre 1995 e 2011. Posteriormente, assumiu funções como adjunto do enfermeiro-diretor, e mais tarde integrou conselhos de administração como enfermeiro-diretor do Hospital de Faro e, após a criação do Centro Hospitalar do Algarve, como enfermeiro-diretor desta nova unidade. Entre 2016 e 2020, assumiu a posição de enfermeiro gestor em funções de direção no Departamento de Urgência, Emergência e Cuidados Intensivos do Centro Hospitalar e Universitário do Algarve, tendo, entre 2020 e 2025, assumido funções de enfermeiro-gestor no Serviço de Psiquiatria da mesma instituição, agora Unidade Local de Saúde do Algarve. Atualmente e desde 2025 desempenha as funções de enfermeiro-diretor na ULS Algarve.
 
 Em paralelo com o exercício profissional, desenvolveu um percurso académico e formativo orientado para a liderança e gestão em saúde. Concluiu o Curso de Enfermagem Geral na Escola de Enfermagem da Armada Portuguesa e obteve a especialização em Enfermagem de Saúde Pública pela Escola Superior de Enfermagem Artur Ravara. Frequentou ainda diversos programas de formação avançada, entre os quais se destacam o Curso de Gestão e Administração da Saúde (Universidade do Algarve), o Curso de Liderança de Elevado Desempenho na Saúde (AESE), o Programa de Formação em Gestão Pública (INA), e formações nas áreas do Balanced Scorecard, gestão de conflitos, liderança em enfermagem e formação pedagógica.
-
-119949665

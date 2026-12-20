@@ -1,0 +1,43 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:1175177116:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/aviso/2026-1179169775",
+ "dre_path": "/dr/detalhe/aviso/24197-2026-1175177116",
+ "source_lastmod": "2026-10-14",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1179170875",
+    "1179170175"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1179170875": {
+   "fragment_id": "1179169875",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 866/2026/2 - Diário da República n.º 196/2026, Série II de 2026-10-09](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/866-2026-1178601517), com efeitos a partir de 2026-09-30."
+   ],
+   "markdown": "Celebração de contrato de trabalho em funções públicas por tempo indeterminado, na carreira e categoria de assistente técnico\n\nPara os devidos e legais efeitos e em conformidade com a alínea b) do n.º 1 do artigo 4.º da Lei n.º 35/2014, de 20 de junho, torna-se público que foi celebrado com Karine Costa de Azevedo, com efeitos reportados a 01 de setembro de 2026, contrato de trabalho em funções públicas por tempo indeterminado, na carreira e categoria de Assistente Técnico, 1.ª posição, nível 7, da tabela remuneratória única, a que corresponde o montante de € 1035,63 (mil e trinta e cinco euros e sessenta e três cêntimos), com fundamento nas respetivas disposições dos artigos 38.º e 144.º da Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à Lei n.º 35/2014, de 20 de junho e demais legislação aplicável, nomeadamente, o Decreto-Lei n.º 29-A/2026, de 30 de janeiro, no âmbito do procedimento concursal cujo aviso de abertura foi publicado sob o n.º 6634/2026/2, no Diário da República, 2.ª série, n.º 58, datado de 24 de março de 2026 (Refª D).\n\nA lista unitária de ordenação final foi homologada por despacho datado de 18 de agosto de 2026, encontrando-se disponível para consulta na página eletrónica desta Associação em www.aintar.pt.\n\n> Retificado pelo/a [Declaração de Retificação n.º 866/2026/2 - Diário da República n.º 196/2026, Série II de 2026-10-09](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/866-2026-1178601517), com efeitos a partir de 2026-09-30."
+  },
+  "1179170175": {
+   "fragment_id": "1179170075",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "25 de setembro de 2026. - O Presidente da Direção da AINTAR, Paulo Jorge Catalino de Almeida Ferraz.\n\n320046759"
+  }
+ },
+ "unavailable_dates": [
+  "2026-09-30"
+ ]
+}

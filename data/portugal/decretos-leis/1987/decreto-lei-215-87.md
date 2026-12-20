@@ -41,16 +41,21 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '1987-05-29'
+  consolidation_date: '2026-12-20'
 version_history:
   file: decreto-lei-215-87.versoes.json
-  count: 1
+  count: 2
   source_lastmod: '2024-06-25'
   versions:
   - date: '1987-05-29'
     amending: null
     amending_title: null
     changes: []
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/215/1987/p/cons/20070817/pt/html
@@ -65,19 +70,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/215/1987/p/cons/20070817/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1987-34492675
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1987-34492675
-  retrieved_at: '2026-10-22T11:45:36Z'
+  retrieved_at: '2026-12-20T10:27:15Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 939d741c7c9a4c0725ed7fadd0587be6eb1eb5510a7815f7cbce3b11e61ec58d
+  source_sha256: 6578e8bc8e6f94c85b45b0c86df9889aad6281a4fe26ebb52dce65ecfe05d2b2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:45:36Z'
-  notes: 1 versão(ões); histórico completo em decreto-lei-215-87.versoes.json.
+  generated_at: '2026-12-20T10:27:15Z'
+  notes: 2 versão(ões); histórico completo em decreto-lei-215-87.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -114,7 +119,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:45:36Z'
+  checked_at: '2026-12-20T10:27:15Z'
   warnings: []
   errors: []
 ---
@@ -152,6 +157,8 @@ A concessão de pensões prevista nos artigos 27.º e 28.º do Decreto-Lei n.º 
 ###### Artigo 2.º
 
 A concessão de pensões prevista no Decreto-Lei n.º 171/77, de 30 de Abril, é efectuada por despacho conjunto do Primeiro-Ministro e do Ministro das Finanças.
+
+> Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 189/2003 - Diário da República n.º 193/2003, Série I-A de 2003-08-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/189-2003-656088), produz efeitos a partir de 2003-08-23
 
 ###### Artigo 3.º
 
@@ -247,6 +254,8 @@ A ratificação dos regulamentos de polícia a que se refere o § 7.º do artigo
 
 Independentemente dos fins que prossigam, compete ao Ministro da Administração Interna, cuja competência pode ser delegada, o reconhecimento das fundações nos termos e para os efeitos dos artigos 158.º, n.º 2, e 188.º do Código Civil.
 
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 284/2007 - Diário da República n.º 158/2007, Série I de 2007-08-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/284-2007-636972), produz efeitos a partir de 2007-08-18
+
 ###### Artigo 18.º
 
 A nomeação dos elementos do conselho distrital a que se refere a alínea c) do n.º 1 do artigo 88.º da Lei n.º 79/77, de 25 de Setembro, é efectuada por despacho conjunto dos Ministros da Administração Interna e do Plano e da Administração do Território.
@@ -254,3 +263,15 @@ A nomeação dos elementos do conselho distrital a que se refere a alínea c) do
 ###### Artigo 19.º
 
 O regime de transferência de verbas para as autarquias locais constantes do Decreto-Lei n.º 410-B/79, de 27 de Setembro, é aplicável a todas as eleições gerais, sendo os valores determinantes dos montantes das parcelas X, Y e Z a que se refere o seu artigo 1.º fixados por despacho conjunto dos Ministros das Finanças e da Administração Interna na 1.ª série do Diário da República, respeitando-se os critérios ali fixados.
+
+Visto e aprovado em Conselho de Ministros de 31 de Março de 1987. - Eurico Silva Teixeira de Melo - José António da Silveira Godinho - Miguel José Ribeiro Cadilhe - Eurico Silva Teixeira de Melo - Luís Francisco Valente de Oliveira - Mário Ferreira Bastos Raposo - Jorge Manuel Águas da Ponte Silva Marques - João de Deus Rogado Salvador Pinheiro - João Maria Leitão de Oliveira Martins.
+
+Promulgado em 13 de Maio de 1987.
+
+Publique-se.
+
+O Presidente da República, MÁRIO SOARES.
+
+Referendado em 18 de Maio de 1987.
+
+O Primeiro-Ministro, Aníbal António Cavaco Silva.

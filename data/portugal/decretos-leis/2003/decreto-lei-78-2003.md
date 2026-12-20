@@ -84,7 +84,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/78/2003/p/cons/20120614/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-34449975
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-34449975
-  retrieved_at: '2026-10-22T11:42:34Z'
+  retrieved_at: '2026-12-20T10:22:55Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -95,7 +95,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:42:34Z'
+  generated_at: '2026-12-20T10:22:55Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-78-2003.versoes.json.
 reuse:
   status: permitted
@@ -152,7 +152,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:42:34Z'
+  checked_at: '2026-12-20T10:22:55Z'
   warnings: []
   errors: []
 ---
@@ -174,6 +174,10 @@ Foram observados os procedimentos decorrentes da Lei n.º 23/98, de 26 de Maio.
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Alterado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 117-A/2012 - Diário da República n.º 114/2012, 1º Suplemento, Série I de 2012-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-a-2012-411608), em vigor a partir de 2012-06-15, produz efeitos a partir de 2012-06-15
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 40/2008 - Diário da República n.º 49/2008, Série I de 2008-03-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2008-247223), em vigor a partir de 2008-03-11
 
 ###### Artigo 1.º — Objecto
 

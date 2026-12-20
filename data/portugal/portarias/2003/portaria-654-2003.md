@@ -41,10 +41,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: portaria-654-2003.versoes.json
+  count: 1
+  source_lastmod: '2026-06-05'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/port/654/2003/07/30/p/dre/pt/html
@@ -57,20 +67,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/654-2003-651733
   metadata_url: https://data.dre.pt/eli/port/654/2003/07/30/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/654-2003-651733
-  consolidated_url: null
-  retrieved_at: '2026-10-23T14:50:29Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2003-991172769
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2003-991172769
+  retrieved_at: '2026-12-20T09:51:17Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-06-05T00:00:00Z'
 integrity:
-  source_sha256: 783d287b5432cd4b4c03d81bc99f130a3b38f7849bb12c18f97332e033ffc85e
+  source_sha256: f97e1e73b2b66f4fca878efe01a38e0daebbff937695c4a5d4916f4bf9995aab
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T14:50:29Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:51:17Z'
+  notes: 1 versão(ões); histórico completo em portaria-654-2003.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -105,43 +116,57 @@ relationships:
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/declaracao-rectificacao/11-d-2003-179481
   date: '2003-08-25'
 article_structure:
-  article_count: 0
+  article_count: 6
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T14:50:29Z'
+  checked_at: '2026-12-20T09:51:17Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 654/2003
 
-de 30 de Julho
+Manda o Governo, pela Ministra da Justiça, ao abrigo do disposto nos artigos 36.º, 37.º e 44.º do Decreto-Lei n.º 87/2001, de 17 de Março, e 2.º do Decreto-Lei n.º 50/95, de 16 de Março, o seguinte:
 
-Manda o Governo, pela Ministra da Justiça, ao abrigo do disposto nos artigos 36.º, 37.º e 44.º do [Decreto-Lei n.º 87/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2001-388183), de 17 de Março, e 2.º do [Decreto-Lei n.º 50/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-1995-185918), de 16 de Março, o seguinte:
+###### 1.º
 
-1.º É criada a 2.ª Conservatória do Registo Predial, de 1.ª classe, no concelho de Coimbra.
+É criada a 2.ª Conservatória do Registo Predial, de 1.ª classe, no concelho de Coimbra.
 
-2.º O quadro de pessoal é o seguinte:
+###### 2.º
 
-[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2003/07/174b00/44784478.pdf)](https://files.diariodarepublica.pt/1s/2003/07/174b00/44784478.pdf)
+O quadro de pessoal é o seguinte:
 
-3.º A área de competência territorial passa a ser:
+(ver quadro no documento original)
+
+###### 3.º
+
+A área de competência territorial passa a ser:
 
 1.ª Conservatória do Registo Predial de Coimbra - freguesias de Sé Velha-Almedina, Antuzede, Botão, Brasfemes, Lamarosa, Santo António dos Olivais, São Bartolomeu, São João do Campo, São Martinho de Árvore, São Paulo de Frades, São Silvestre, Sé Nova, Souselas, Torre de Vilela, Torres do Mondego, Trouxemil e Vil de Matos;
 
 2.ª Conservatória do Registo Predial de Coimbra - freguesias de Almalaguês, Ameal, Antanhol, Arzila, Assafarge, Castelo Viegas, Ceira, Cernache, Eiras, Ribeira de Frades, Santa Clara, Santa Cruz, São Martinho do Bispo e Taveiro.
 
-4.º Com a entrada em funcionamento da 2.ª Conservatória do Registo Predial de Coimbra a 1.ª Conservatória do Registo Predial do mesmo concelho passa a ter o seguinte quadro de pessoal:
+###### Artigo 4.º
 
-[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2003/07/174b00/44784478.pdf)](https://files.diariodarepublica.pt/1s/2003/07/174b00/44784478.pdf)
+Com a entrada em funcionamento da 2.ª Conservatória do Registo Predial de Coimbra a 1.ª Conservatória do Registo Predial do mesmo concelho passa a ter o seguinte quadro de pessoal:
 
-5.º A data da entrada em funcionamento da nova conservatória é fixada por despacho do director-geral dos Registos e do Notariado.
+(ver quadro no documento original)
 
-6.º É revogada a [Portaria n.º 634/88](https://diariodarepublica.pt/dr/detalhe/portaria/634-1988-355950), de 15 de Setembro, no que se refere aos serviços do registo predial de Coimbra.
+> Nota: [Diploma, Declaração de Rectificação n.º 11-D/2003 - Diário da República n.º 200/2003, 6º Suplemento, Série I-B de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/11-d-2003-179481) No quadro de pessoal, onde se lê «Primeiro-ajudante - 1» deve ler-se «Primeiro-ajudante - 2».
+
+> Retificado pelo/a [Declaração de Rectificação n.º 11-D/2003 - Diário da República n.º 200/2003, 6º Suplemento, Série I-B de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/11-d-2003-179481), com efeitos a partir de 2003-08-04.
+
+###### 5.º
+
+A data da entrada em funcionamento da nova conservatória é fixada por despacho do director-geral dos Registos e do Notariado.
+
+###### 6.º
+
+É revogada a Portaria n.º 634/88, de 15 de Setembro, no que se refere aos serviços do registo predial de Coimbra.
 
 Pela Ministra da Justiça, Miguel Bento Martins da Costa Macedo e Silva, Secretário de Estado da Justiça, em 11 de Julho de 2003.

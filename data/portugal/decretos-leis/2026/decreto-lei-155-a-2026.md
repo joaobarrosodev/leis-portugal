@@ -41,10 +41,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: decreto-lei-155-a-2026.versoes.json
+  count: 1
+  source_lastmod: '2026-09-21'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/155-a/2026/07/31/p/dre/pt/html
@@ -57,20 +67,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-a-2026-1153967375
   metadata_url: https://data.dre.pt/eli/dec-lei/155-a/2026/07/31/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-a-2026-1153967375
-  consolidated_url: null
-  retrieved_at: '2026-10-22T18:48:42Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2026-1154086375
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2026-1154086375
+  retrieved_at: '2026-12-20T09:52:58Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-09-21T00:00:00Z'
 integrity:
-  source_sha256: bd97f60ccfcbd34238534145e057f303c2ee06300db7a6cec0ec79f9eb062299
+  source_sha256: e200ab8721be575cf0ec8bd31b11ae66d61ba279d8411e3a4c50e79f6e327861
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-22T18:48:42Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:52:58Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-155-a-2026.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -116,20 +127,18 @@ relationships:
 article_structure:
   article_count: 6
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T18:48:42Z'
+  checked_at: '2026-12-20T09:52:58Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 155-A/2026
-
-de 31 de julho
 
 A gestão eficiente dos fluxos de tráfego constitui um elemento essencial para a mobilidade, a segurança rodoviária e a sustentabilidade ambiental, especialmente em regiões com elevada densidade populacional e forte pressão sobre as infraestruturas de transporte.
 
@@ -137,11 +146,11 @@ A Via de Cintura Interna do Porto (VCI), que integra troços das autoestradas A1
 
 A VCI apresenta atualmente um dos maiores volumes de tráfego a nível nacional, com elevados níveis de congestionamento, com graves efeitos na acessibilidade e circulação na zona da Área Metropolitana do Porto, bem como nas condições de segurança da via.
 
-Deste cenário resultam consequências sociais, ambientais e económicas cada vez mais gravosas para a população e para os municípios da Área Metropolitana do Porto, nomeadamente impacte ambiental significativo com emissões de CO2 e poluição sonora crescente, bem como atrasos, custos económicos e impactos na mobilidade dos cidadãos.
+Deste cenário resultam consequências sociais, ambientais e económicas cada vez mais gravosas para a população e para os municípios da Área Metropolitana do Porto, nomeadamente impacte ambiental significativo com emissões de CO<sup>2</sup> e poluição sonora crescente, bem como atrasos, custos económicos e impactos na mobilidade dos cidadãos.
 
 Por outro lado, verifica-se a existência de outras vias que, na generalidade, apresentam uma capacidade excedentária, em particular a A41/IC24, designada por Circular Regional Exterior do Porto (CREP), que deve ser usada na distribuição de tráfego para os vários eixos rodoviários, tanto do Grande Porto, como do norte e sul do país, auxiliando a resolução do estrangulamento de mobilidade urbana que é patente na VCI.
 
-Perante este contexto, o Governo iniciou, em março de 2025, um estudo técnico que incluiu a avaliação dos fluxos de tráfego nas referidas vias e que visou avaliar várias soluções que potenciem o descongestionamento da VCI, nomeadamente através de alterações na cobrança de portagens e proibições de circulação, estudo esse que está em linha com o que é referido pela alínea a) do n.º 1 do artigo 204.º da [Lei n.º 73-A/2025](https://diariodarepublica.pt/dr/detalhe/lei/73-a-2025-993270096), de 30 de dezembro.
+Perante este contexto, o Governo iniciou, em março de 2025, um estudo técnico que incluiu a avaliação dos fluxos de tráfego nas referidas vias e que visou avaliar várias soluções que potenciem o descongestionamento da VCI, nomeadamente através de alterações na cobrança de portagens e proibições de circulação, estudo esse que está em linha com o que é referido pela alínea a) do n.º 1 do artigo 204.º da Lei n.º 73-A/2025, de 30 de dezembro.
 
 Assim, o presente decreto-lei implementa uma solução global na Área Metropolitana do Porto, sustentada no referido estudo, que visa regular o fluxo de tráfego na VCI e, por sua vez, promover a circulação na rede com capacidade excedentária, designadamente na CREP, mediante, por um lado, a proibição de circulação de determinados veículos pesados na VCI e, por outro, a aplicação de um regime de isenção do pagamento das taxas de portagem para o mesmo tipo de veículos na CREP.
 
@@ -149,7 +158,7 @@ Com efeito, reconhece-se que os veículos pesados visados pelo presente decreto-
 
 Em qualquer caso, as medidas ora instituídas, que se sustentam no estudo técnico especializado desenvolvido para o efeito, referido acima, serão objeto de monitorização contínua, designadamente para efeitos de avaliação da sua eficácia e, se necessário, adequação das mesmas através de medidas complementares.
 
-Por último, cumpre referir que, uma vez que o estudo suprarreferido está em linha com o que estabelece a alínea a) do n.º 1 do artigo 204.º da [Lei n.º 73-A/2025](https://diariodarepublica.pt/dr/detalhe/lei/73-a-2025-993270096), de 30 de dezembro, e com a implementação da acima mencionada solução para a Área Metropolitana do Porto por via do presente decreto-lei, cessa o regime de suspensão de cobrança de taxas de portagem aos veículos pesados que utilizam a A41 determinado pelo n.º 2 do artigo 204.º da referida lei.
+Por último, cumpre referir que, uma vez que o estudo suprarreferido está em linha com o que estabelece a alínea a) do n.º 1 do artigo 204.º da Lei n.º 73-A/2025, de 30 de dezembro, e com a implementação da acima mencionada solução para a Área Metropolitana do Porto por via do presente decreto-lei, cessa o regime de suspensão de cobrança de taxas de portagem aos veículos pesados que utilizam a A41 determinado pelo n.º 2 do artigo 204.º da referida lei.
 
 Assim:
 
@@ -167,7 +176,7 @@ b) O regime de isenção do pagamento das taxas de portagem a praticar nos lanç
 
 1 - Os veículos pesados de mercadorias estão proibidos de circular na VCI nos dias úteis, entre as 07h00 e as 21h00.
 
-2 - A proibição estabelecida no número anterior é sinalizada de acordo com o disposto no Regulamento de Sinalização de Trânsito, aprovado pelo [Decreto Regulamentar n.º 22-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/22-a-1998-302974), de 1 de outubro.
+2 - A proibição estabelecida no número anterior é sinalizada de acordo com o disposto no Regulamento de Sinalização de Trânsito, aprovado pelo Decreto Regulamentar n.º 22-A/98, de 1 de outubro.
 
 3 - Para efeitos do presente decreto-lei, entende-se por «veículos pesados de mercadorias» os veículos com peso bruto superior a 3500 kg, com três ou mais eixos, e com altura, medida na vertical do primeiro eixo, igual ou superior a 1,1 m, que se destinam ao transporte de carga.
 
@@ -175,9 +184,11 @@ b) O regime de isenção do pagamento das taxas de portagem a praticar nos lanç
 
 a) Os veículos pesados de mercadorias que tenham como origem ou destino os municípios do Porto ou de Vila Nova de Gaia, para efeitos de carga ou descarga de mercadorias nesses municípios, desde que habilitados nos termos do artigo seguinte; e
 
-b) Os veículos pesados de mercadorias que sejam objeto de autorização especial de trânsito, emitida pelo Instituto da Mobilidade e dos Transportes, I. P., ao abrigo do Regulamento de Autorizações Especiais de Trânsito, aprovado pela [Portaria n.º 387/99](https://diariodarepublica.pt/dr/detalhe/portaria/387-1999-316941), de 26 de maio.
+b) Os veículos pesados de mercadorias que sejam objeto de autorização especial de trânsito, emitida pelo Instituto da Mobilidade e dos Transportes, I. P., ao abrigo do Regulamento de Autorizações Especiais de Trânsito, aprovado pela Portaria n.º 472/2007, de 22 de junho publicada no Diário da República, n.º 119/2007, 2.ª série.
 
 5 - O disposto no n.º 1 não se aplica aos veículos da propriedade do Estado ou dos municípios do Porto ou de Vila Nova de Gaia.
+
+> Retificado pelo/a [Declaração de Retificação n.º 33/2026/1 - Diário da República n.º 178/2026, Série I de 2026-09-14](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/33-2026-1170726640), com efeitos a partir de 2026-09-15.
 
 ###### Artigo 3.º — Regime de habilitação de circulação na Via de Cintura Interna do Porto
 
@@ -187,7 +198,7 @@ b) Os veículos pesados de mercadorias que sejam objeto de autorização especia
 
 3 - A habilitação a que se refere o n.º 1 deve ser obtida através da Plataforma, antes do início de circulação na VCI, nos seguintes termos:
 
-a) O processo de habilitação inclui, para além do preenchimento de um formulário, a submissão de um documento de transporte, tal como definido na alínea b) do n.º 1 do artigo 2.º do anexo ao [Decreto-Lei n.º 147/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2003-667554), de 11 de julho;
+a) O processo de habilitação inclui, para além do preenchimento de um formulário, a submissão de um documento de transporte, tal como definido na alínea b) do n.º 1 do artigo 2.º do anexo ao Decreto-Lei n.º 147/2003, de 11 de julho;
 
 b) O documento de transporte referido na alínea anterior deve indicar, pelo menos, o local de carga e descarga da mercadoria, a data e hora em que se inicia o transporte, a matrícula do respetivo veículo e o código de identificação atribuído pela Autoridade Tributária e Aduaneira;
 
@@ -203,7 +214,7 @@ d) A eventual anulação de um processo de habilitação efetuado na Plataforma 
 
 ###### Artigo 4.º — Contraordenações
 
-1 - Constitui contraordenação, punível nos termos fixados no n.º 4 do artigo 10.º do Código da Estrada, aprovado pelo [Decreto-Lei n.º 114/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-1994-250659), de 3 de maio, a violação do regime de proibição da circulação previsto no presente decreto-lei.
+1 - Constitui contraordenação, punível nos termos fixados no n.º 4 do artigo 10.º do Código da Estrada, aprovado pelo Decreto-Lei n.º 114/94, de 3 de maio, a violação do regime de proibição da circulação previsto no presente decreto-lei.
 
 2 - Ao processamento das contraordenações a que se refere o número anterior aplica-se o Código da Estrada, a legislação rodoviária complementar ou especial e, subsidiariamente, o regime geral das contraordenações.
 
@@ -234,5 +245,3 @@ O Presidente da República, António José Martins Seguro.
 Referendado em 27 de julho de 2026.
 
 O Primeiro-Ministro, Luís Montenegro.
-
-119949250

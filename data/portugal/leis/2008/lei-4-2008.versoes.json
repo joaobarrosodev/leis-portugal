@@ -282,7 +282,8 @@
     "175120363",
     "175120364",
     "175120365"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -291,8 +292,10 @@
    "type": 15,
    "heading": "Diploma — Aprova o regime dos contratos de trabalho dos profissionais de espectáculos",
    "in_force_from": "2022-01-01",
-   "changed_by": [],
-   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:\n\n> Nota: [Artigo 12.º, Decreto-Lei n.º 105/2021 - Diário da República n.º 231/2021, Série I de 2021-11-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2021-175043505) As disposições previstas no capítulo v do Estatuto produzem efeitos a partir do dia 1 de julho de 2022, com exceção do disposto nos artigos 45.º e 49.º do Estatuto, que produz efeitos a partir de 1 de outubro de 2022."
+   "changed_by": [
+    "Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 105/2021 - Diário da República n.º 231/2021, Série I de 2021-11-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2021-175043505), em vigor a partir de 2022-01-01"
+   ],
+   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:\n\n> Nota: [Artigo 12.º, Decreto-Lei n.º 105/2021 - Diário da República n.º 231/2021, Série I de 2021-11-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2021-175043505) As disposições previstas no capítulo v do Estatuto produzem efeitos a partir do dia 1 de julho de 2022, com exceção do disposto nos artigos 45.º e 49.º do Estatuto, que produz efeitos a partir de 1 de outubro de 2022.\n\n> Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 105/2021 - Diário da República n.º 231/2021, Série I de 2021-11-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2021-175043505), em vigor a partir de 2022-01-01"
   },
   "50875375": {
    "fragment_id": "36076975",

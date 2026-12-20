@@ -1,0 +1,49 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:942430125:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/aviso-extrato/2025-1198030075",
+ "dre_path": "/dr/detalhe/aviso-extrato/26996-2025-942430125",
+ "source_lastmod": "2026-11-25",
+ "versions": [
+  {
+   "date": "2025-10-28",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1198048675"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1198048675",
+    "1198046275"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1198048675": {
+   "fragment_id": "1198030175",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 19/2026/2 - Diário da República n.º 5/2026, Série II de 2026-01-08](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/19-2026-1001066499), com efeitos a partir de 2025-10-28."
+   ],
+   "markdown": "Em cumprimento do disposto na alínea b) do n.º 1 do artigo 4.º da Lei n.º 35/2014, de 20 de junho, torna-se público que, na sequência da consolidação da situação de mobilidade na categoria, foi celebrado contrato de trabalho em funções públicas, por tempo indeterminado, com os seguintes trabalhadores do mapa de pessoal do ICNF, I. P.\n\nAssistente técnico:\n\n| Nome | Posição remuneratória | Nível remuneratório | Data de produção de efeitos |\n| --- | --- | --- | --- |\n| Ana Filipa Sá Correia Carvalho | 3.ª | 9 | 01/11/2024 |\n| Henrique Miguel Bessa Vieira | 2.ª | 8 | 01/02/2025 |\n\nTécnico Superior:\n\n| Nome | Posição remuneratória | Nível remuneratório | Data de produção de efeitos |\n| --- | --- | --- | --- |\n| Abílio Manuel Pires Fidalgo | 1.ª | 16 | 01/01/2025 |\n| António José Rodrigues Guiomar Cano de Brito | 1.ª | 16 | 01/04/2024 |\n| Carla Gisela da Cruz e Silva | 10.ª | 45 | 06/01/2022 |\n| Helena Filipa Ferreira Silva | Entre a 3.ª e 4.ª | 28 | 01/01/2025 |\n| Maria Francisca Magalhães Pavia Cumbre da Costa Lima | Entre a 2.ª e 3.ª | 24 | 01/04/2024 |\n| Sandra Maria Melo dos Santos Caldas | 4.ª | 23 | 01/11/2021 |\n| Jorge Humberto da Fonseca Freitas Dias | 8.ª | 39 | 01/04/2021 |\n\n> Retificado pelo/a [Declaração de Retificação n.º 19/2026/2 - Diário da República n.º 5/2026, Série II de 2026-01-08](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/19-2026-1001066499), com efeitos a partir de 2025-10-28."
+  },
+  "1198046275": {
+   "fragment_id": "1198046175",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "20 de outubro de 2025. - O Presidente do Conselho Diretivo, Nuno Banza.\n\n319689266"
+  }
+ }
+}

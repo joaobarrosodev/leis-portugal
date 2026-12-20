@@ -721,8 +721,11 @@
    "type": 15,
    "heading": "Diploma — Aprova o Código das Expropriações",
    "in_force_from": "2008-09-05",
-   "changed_by": [],
-   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, para valer como lei geral da República, o seguinte:"
+   "changed_by": [
+    "Alterado pelo/a Artigo 5.º do/a [Lei n.º 56/2008 - Diário da República n.º 171/2008, Série I de 2008-09-04](https://diariodarepublica.pt/dr/detalhe/lei/56-2008-453988), em vigor a partir de 2008-09-05",
+    "Alterado pelo/a Artigo 163.º do/a [Lei n.º 53-A/2006 - Diário da República n.º 249/2006, Suplemento n.º 1, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/lei/53-a-2006-197511), em vigor a partir de 2007-01-01"
+   ],
+   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, para valer como lei geral da República, o seguinte:\n\n> Alterado pelo/a Artigo 5.º do/a [Lei n.º 56/2008 - Diário da República n.º 171/2008, Série I de 2008-09-04](https://diariodarepublica.pt/dr/detalhe/lei/56-2008-453988), em vigor a partir de 2008-09-05\n\n> Alterado pelo/a Artigo 163.º do/a [Lei n.º 53-A/2006 - Diário da República n.º 249/2006, Suplemento n.º 1, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/lei/53-a-2006-197511), em vigor a partir de 2007-01-01"
   },
   "44406575": {
    "fragment_id": "35303175",
@@ -1865,5 +1868,12 @@
    ],
    "markdown": "###### Artigo 14.º — Competência para a declaração de utilidade pública\n\n1 - Salvo nos casos previstos no número seguinte, é da competência do ministro a cujo departamento compete a apreciação final do processo:\n\na) A declaração de utilidade pública da expropriação dos bens imóveis e direitos a eles inerentes;\n\nb) A declaração de utilidade pública do resgate, não prevista nos respectivos contratos, das concessões ou privilégios outorgados para a exploração de obras ou serviços de utilidade pública e ainda da expropriação dos bens ou direitos a eles relativos referidos no artigo 7.º\n\n2 - A competência para a declaração de utilidade pública das expropriações, incluindo com carácter de urgência, da iniciativa da administração local autárquica é da respetiva assembleia municipal, sob proposta fundamentada da câmara municipal, nos termos do disposto no artigo 10.º\n\n3 - Nos casos de iniciativa da administração local autárquica em que a expropriação se sobreponha aos limites geográficos de dois ou mais municípios, a declaração de utilidade pública exige a deliberação das respetivas assembleias municipais, sob proposta fundamentada das respetivas câmaras municipais, nos termos do disposto no artigo 10.º\n\n4 - A deliberação da assembleia municipal prevista nos n.os 2 e 3 deve ser tomada por maioria dos membros em efetividade de funções.\n\n5 - Nos casos previstos no n.º 3, a utilidade pública da expropriação tem-se por declarada à data em que for tomada a última deliberação da assembleia municipal legalmente exigida.\n\n6 - A deliberação referida nos n.os 2 e 3 é comunicada, a título meramente informativo, ao membro do Governo responsável pela área da administração local, sem prejuízo dos poderes de tutela inspetiva conferidos por lei.\n\n7 - O reconhecimento do interesse público requerido pelas empresas e a declaração de utilidade pública da expropriação dos imóveis necessários à instalação, ampliação, reorganização ou reconversão das suas unidades industriais ou dos respectivos acessos é da competência do ministro a cujo departamento compete a apreciação final do processo.\n\n8 - Nos casos em que não seja possível determinar o departamento a que compete a apreciação final do processo ou que não sejam abrangidos pelo disposto nos números anteriores é competente o Primeiro-Ministro, com a faculdade de delegar no ministro responsável pelo ordenamento do território.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 160/2026 - Diário da República n.º 149/2026, Série I de 2026-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/160-2026-1154275217), em vigor a partir de 2026-08-09."
   }
- }
+ },
+ "suspect_dates": [
+  {
+   "act": "Declaração de Rectificação n.º 18/2002",
+   "date": "1999-11-17",
+   "published": "2002-04-12"
+  }
+ ]
 }

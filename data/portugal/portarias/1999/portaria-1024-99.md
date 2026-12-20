@@ -39,23 +39,19 @@ notes: []
 language: por
 version:
   kind: consolidated
-  label: 'Versão consolidada pelo leis-portugal, sem valor oficial: alterações aplicadas com um LLM e verificadas às cegas'
+  label: Versão consolidada pelo DRE
   language: por
   consolidation_date: '2000-03-17'
 version_history:
   file: portaria-1024-99.versoes.json
-  count: 2
-  source_lastmod: null
+  count: 1
+  source_lastmod: '2026-11-30'
   versions:
-  - date: '1999-11-18'
-    amending: null
-    amending_title: null
-    changes: []
   - date: '2000-03-17'
     amending: pt:dre:514775:por
     amending_title: Portaria n.º 153/2000
     changes:
-    - Altera Artigo unidades 65-83
+    - Altera Anexo
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/port/1024/1999/11/18/p/dre/pt/html
@@ -68,21 +64,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1024-1999-684850
   metadata_url: https://data.dre.pt/eli/port/1024/1999/11/18/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1024-1999-684850
-  consolidated_url: null
-  retrieved_at: '2026-10-23T14:12:36Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/1999-1010402153
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/1999-1010402153
+  retrieved_at: '2026-12-20T10:06:13Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-11-30T00:00:00Z'
 integrity:
-  source_sha256: 7589bfd01893b657f8f6a6fb1d0591739f0c814b9157f6d4bd46cd136d49ddd2
+  source_sha256: 916619e5c8245cc2afe004ce45f4dce623e849428addd59a1314b70016fc2ea9
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T14:12:36Z'
-  notes: 'Texto em vigor consolidado pelo leis-portugal com as alterações publicadas em: Portaria n.º 153/2000. Método e verificação:
-    consolidacao/README.md e consolidacao/piloto/portugal/portarias/1999/portaria-1024-99.alteracoes.json'
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:06:13Z'
+  notes: 1 versão(ões); histórico completo em portaria-1024-99.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -117,22 +113,20 @@ relationships:
   label: null
   source: http://data.dre.pt/eli/port/695/1995/06/30/p/dre
 article_structure:
-  article_count: 0
-  section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  article_count: 2
+  section_count: 1
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T14:12:36Z'
+  checked_at: '2026-12-20T10:06:13Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 1024/99
-
-de 18 de Novembro
 
 As crescentes exigências e responsabilidades postas no exercício das actividades médicas e cirúrgicas especializadas, agora potenciadas pela livre circulação de profissionais na Comunidade Europeia, requerem elevados níveis de formação pós-graduada.
 
@@ -140,17 +134,21 @@ Com esse objectivo, e através da reformulação do regime legal dos internatos 
 
 Assim, sob proposta da Ordem dos Médicos e do Conselho Nacional dos Internatos Médicos;
 
-Ao abrigo do disposto nos artigos 7.º e 8.º do [Decreto-Lei n.º 128/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-1992-288258), de 4 de Julho, bem como nos artigos 23.º, 24.º e 79.º do Regulamento dos Internatos Complementares, aprovado pela [Portaria n.º 695/95](https://diariodarepublica.pt/dr/detalhe/portaria/695-1995-476721), de 30 de Junho:
+Ao abrigo do disposto nos artigos 7.º e 8.º do Decreto-Lei n.º 128/92, de 4 de Julho, bem como nos artigos 23.º, 24.º e 79.º do Regulamento dos Internatos Complementares, aprovado pela Portaria n.º 695/95, de 30 de Junho:
 
 Manda o Governo, pela Ministra da Saúde, o seguinte:
 
-1.º É aprovado o programa de formação do internato complementar da especialidade médica de otorrinolaringologia, constante do anexo à presente portaria, da qual faz parte integrante.
+###### 1.º
 
-2.º A aplicação e desenvolvimento dos programas referidos no número anterior compete aos órgãos e agentes responsáveis pela formação nos internatos, devendo assegurar a maior uniformidade a nível nacional.
+É aprovado o programa de formação do internato complementar da especialidade médica de otorrinolaringologia, constante do anexo à presente portaria, da qual faz parte integrante.
+
+###### 2.º
+
+A aplicação e desenvolvimento dos programas referidos no número anterior compete aos órgãos e agentes responsáveis pela formação nos internatos, devendo assegurar a maior uniformidade a nível nacional.
 
 Pela Ministra da Saúde, Francisco Ventura Ramos, Secretário de Estado da Saúde, em 15 de Setembro de 1999.
 
-PROGRAMA DE FORMAÇÃO DO INTERNATO COMPLEMENTAR DE OTORRINOLARINGOLOGIA
+## Anexo — PROGRAMA DE FORMAÇÃO DO INTERNATO COMPLEMENTAR DE OTORRINOLARINGOLOGIA
 
 1 - Duração do internato - o internato de otorrinolaringologia tem a duração de 60 meses;
 
@@ -296,8 +294,6 @@ Cirurgia do pescoço:
 
 Cirurgia cervical - 5.
 
-> Alterado pelo/a [Portaria n.º 153/2000](https://diariodarepublica.pt/dr/detalhe/portaria/153-2000-514775), publicado em 2000-03-16.
-
 12 - Avaliação dos estágios - a avaliação dos estágios formaliza-se anualmente, terminados os estágios de ORL ou de ORL e opcional.
 
 A classificação do estágio resulta da média aritmética simples da classificação de desempenho e de conhecimentos. Quando a classificação de desempenho diga respeito a um estágio de ORL e a um estágio opcional, a classificação de desempenho resulta da média ponderada por tempo de cada um dos estágios.
@@ -325,3 +321,5 @@ Cada um dos parâmetros considerados será classificado de 0 a 20 valores e post
 13.1 - Este programa aplica-se aos internos que iniciem o internato em 1 de Janeiro de 2000.
 
 13.2 - Poderá, facultativamente, abranger internos que iniciaram o seu internato anteriormente, devendo os interessados, neste caso, entregar na direcção do internato do seu hospital, no prazo de dois meses a partir da publicação oficial deste programa, uma declaração em que conste a sua pretensão, com a concordância averbada dos respectivos director de serviço e orientador de formação.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 153/2000 - Diário da República n.º 64/2000, Série I-B de 2000-03-16](https://diariodarepublica.pt/dr/detalhe/portaria/153-2000-514775), em vigor a partir de 2000-03-17.

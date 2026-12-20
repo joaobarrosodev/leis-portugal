@@ -1,56 +1,142 @@
 {
  "schema": "leis-portugal/versoes/1",
  "id": "pt:dre:300004:por",
- "consolidated_url": null,
- "consolidated_by": "leis-portugal (consolidacao/, fase 2 do PLANO-RAG.md)",
- "source_lastmod": null,
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2000-1008557264",
+ "dre_path": "/dr/detalhe/portaria/274-2000-300004",
+ "source_lastmod": "2026-05-26",
  "versions": [
   {
-   "date": "2000-05-22",
+   "date": "2026-12-20",
    "future": false,
    "acts": [],
    "changes": [],
    "fragments": [
-    "867405dd6beb5439"
-   ]
-  },
-  {
-   "date": "2000-05-31",
-   "future": false,
-   "acts": [
-    {
-     "id": "pt:dre:522259:por",
-     "title": "Declaração de Rectificação n.º 6-M/2000",
-     "published": "2000-05-31",
-     "dre_path": "/dr/detalhe/declaracao-rectificacao/6-m-2000-522259"
-    }
+    "1008721375",
+    "1123996775",
+    "1123995575",
+    "1123995775",
+    "1123995975",
+    "1123996175",
+    "1123996975",
+    "1123996375",
+    "1123997175",
+    "1123998575",
+    "1123998775",
+    "1123998975",
+    "1123997275"
    ],
-   "changes": [
-    "Altera Artigo unidades 27-27"
-   ],
-   "fragments": [
-    "1acd6508f7db74e6"
-   ]
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
   }
  ],
  "fragments": {
-  "867405dd6beb5439": {
-   "fragment_id": null,
-   "type": null,
-   "heading": null,
+  "1008721375": {
+   "fragment_id": "1008721275",
+   "type": 15,
+   "heading": "Ato",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "de 22 de Maio\n\nA Escola Profissional de Agricultura de Abrantes foi criada, em 1989, com estatuto de natureza pública, por contrato-programa celebrado ao abrigo do [Decreto-Lei n.º 26/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-1989-609609), de 21 de Janeiro.\n\nO [Decreto-Lei n.º 4/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-1998-224851), de 8 de Janeiro, que veio consagrar um novo regime jurídico das escolas profissionais, preconiza uma reestruturação deste subsistema de ensino, tendo clarificado alguns aspectos que mais dúvidas havia suscitado a aplicação do regime legal anterior, como o da indefinição da natureza pública ou privada das referidas escolas, decorrente da forma comum da sua criação por contrato-programa, bem como dos relativos à sua organização e aos respectivos modelos de gestão e de financiamento.\n\nApesar da aposta clara na iniciativa privada para a criação das escolas profissionais, o Estado não poderá dispensar-se de, subsidiariamente, assegurar a cobertura das necessidades deste tipo de formação não cobertas pela rede existente, criando estabelecimentos públicos nas regiões do País deles carecidos.\n\nTal criação passa, igualmente, pela transformação de estabelecimentos de ensino já em funcionamento, procedendo-se, através de portaria, à clarificação do estatuto público de tais escolas, bem como à definição dos cursos aí ministrados e das regras por que deve passar a pautar-se a sua organização e funcionamento.\n\nAssim, reconhecendo-se a relevância da experiência levada a efeito pela Escola Profissional de Agricultura de Abrantes, dado o importante contributo do seu projecto pedagógico para a formação de jovens na área agrícola e para o desenvolvimento económico-social da região onde se insere, e atendendo à intenção manifestada pela própria Escola e pelas entidades promotoras originais:\n\nNestes termos e ao abrigo do disposto no artigo 24.º do [Decreto-Lei n.º 4/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-1998-224851), de 8 de Janeiro:\n\nManda o Governo, pelos Ministros das Finanças e da Educação, o seguinte:\n\n1.º É criada a Escola Profissional de Desenvolvimento Rural de Abrantes, a seguir abreviadamente designada por Escola, que resulta da transformação da Escola Profissional de Agricultura de Abrantes, criada por contrato-programa ao abrigo do [Decreto-Lei n.º 26/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-1989-609609), de 21 de Janeiro.\n\n2.º A Escola tem natureza pública e integra-se na rede de estabelecimentos de ensino oficial do Ministério da Educação.\n\n3.º Os quadros de pessoal docente e não docente da Escola são definidos por portaria conjunta dos Ministros das Finanças e da Educação e do membro do Governo que tem a seu cargo a Administração Pública, tendo em conta o disposto no artigo 26.º do [Decreto-Lei n.º 4/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-1998-224851), de 8 de Janeiro.\n\n4.º Na Escola são ministrados os cursos seguintes:\n\na) Curso Técnico de Gestão Agrícola, nível 3, aprovado pela [Portaria n.º 846/94](https://diariodarepublica.pt/dr/detalhe/portaria/846-1994-587844), de 21 de Setembro;\n\nb) Curso Técnico de Gestão Equina, nível 3, aprovado pela [Portaria n.º 1076/95](https://diariodarepublica.pt/dr/detalhe/portaria/1076-1995-546844), de 1 de Setembro;\n\nc) Curso Técnico Florestal, nível 3, aprovado pela [Portaria n.º 1366/95](https://diariodarepublica.pt/dr/detalhe/portaria/1366-1995-690648), de 21 de Novembro;\n\nd) Curso Técnico de Turismo Ambiental e Rural, nível 3, aprovado pela [Portaria n.º 732/96](https://diariodarepublica.pt/dr/detalhe/portaria/732-1996-187309), de 11 de Dezembro;\n\ne) Curso Técnico de Gestão e Recuperação de Espaços Verdes, nível 3, aprovado pela [Portaria n.º 970/97](https://diariodarepublica.pt/dr/detalhe/portaria/970-1997-649095), de 15 de Setembro.\n\n5.º Os planos de estudo dos cursos referidos no número anterior são os constantes das portarias que procederam à aprovação dos mesmos cursos.\n\n6.º Além dos cursos a que se referem os números anteriores, poderão ainda ser ministrados na Escola os cursos e as actividades de formação previstos no artigo 10.º do [Decreto-Lei n.º 4/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-1998-224851), de 8 de Janeiro, desde que autorizados pelos serviços competentes do Ministério da Educação.\n\n7.º A Escola rege-se pelo regime de autonomia, administração e gestão dos estabelecimentos públicos de educação e ensino, aprovado pelo [Decreto-Lei n.º 115-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-a-1998-155636), de 4 de Maio, com as alterações introduzidas pela [Lei n.º 24/99](https://diariodarepublica.pt/dr/detalhe/lei/24-1999-534636), de 22 de Abril.\n\n8.º A Escola entra em regime de instalação, aplicando-se-lhe, com as necessárias adaptações, o regime de instalação estabelecido no [Decreto-Lei n.º 215/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-1997-208255), de 18 de Agosto.\n\n9.º A comissão instaladora é nomeada por despacho do director regional de Educação de Lisboa.\n\n10.º A presente portaria produz os seus efeitos a partir de 1 de Janeiro de 2000, sem prejuízo do início de o mandato da comissão instaladora se reportar, para todos os efeitos, a 1 de Setembro de 1999.\n\n11.º A presente portaria entra em vigor no dia seguinte ao da sua publicação.\n\nEm 29 de Fevereiro de 2000.\n\nPelo Ministro da Educação, Joaquim Manuel dos Santos Vigário Pacheco, Secretário de Estado do Orçamento. - O Ministro da Educação, Guilherme d'Oliveira Martins."
+   "markdown": "A Escola Profissional de Agricultura de Abrantes foi criada, em 1989, com estatuto de natureza pública, por contrato-programa celebrado ao abrigo do Decreto-Lei n.º 26/89, de 21 de Janeiro.\n\nO Decreto-Lei n.º 4/98, de 8 de Janeiro, que veio consagrar um novo regime jurídico das escolas profissionais, preconiza uma reestruturação deste subsistema de ensino, tendo clarificado alguns aspectos que mais dúvidas havia suscitado a aplicação do regime legal anterior, como o da indefinição da natureza pública ou privada das referidas escolas, decorrente da forma comum da sua criação por contrato-programa, bem como dos relativos à sua organização e aos respectivos modelos de gestão e de financiamento.\n\nApesar da aposta clara na iniciativa privada para a criação das escolas profissionais, o Estado não poderá dispensar-se de, subsidiariamente, assegurar a cobertura das necessidades deste tipo de formação não cobertas pela rede existente, criando estabelecimentos públicos nas regiões do País deles carecidos.\n\nTal criação passa, igualmente, pela transformação de estabelecimentos de ensino já em funcionamento, procedendo-se, através de portaria, à clarificação do estatuto público de tais escolas, bem como à definição dos cursos aí ministrados e das regras por que deve passar a pautar-se a sua organização e funcionamento.\n\nAssim, reconhecendo-se a relevância da experiência levada a efeito pela Escola Profissional de Agricultura de Abrantes, dado o importante contributo do seu projecto pedagógico para a formação de jovens na área agrícola e para o desenvolvimento económico-social da região onde se insere, e atendendo à intenção manifestada pela própria Escola e pelas entidades promotoras originais:\n\nNestes termos e ao abrigo do disposto no artigo 24.º do Decreto-Lei n.º 4/98, de 8 de Janeiro:\n\nManda o Governo, pelos Ministros das Finanças e da Educação, o seguinte:"
   },
-  "1acd6508f7db74e6": {
-   "fragment_id": null,
-   "type": null,
-   "heading": null,
-   "in_force_from": "2000-05-31",
+  "1123996775": {
+   "fragment_id": "1123996675",
+   "type": 11,
+   "heading": "1.º",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### 1.º\n\nÉ criada a Escola Profissional de Desenvolvimento Rural de Abrantes, a seguir abreviadamente designada por Escola, que resulta da transformação da Escola Profissional de Agricultura de Abrantes, criada por contrato-programa ao abrigo do Decreto-Lei n.º 26/89, de 21 de Janeiro."
+  },
+  "1123995575": {
+   "fragment_id": "1123995475",
+   "type": 11,
+   "heading": "2.º",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### 2.º\n\nA Escola tem natureza pública e integra-se na rede de estabelecimentos de ensino oficial do Ministério da Educação."
+  },
+  "1123995775": {
+   "fragment_id": "1123995675",
+   "type": 11,
+   "heading": "3.º",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### 3.º\n\nOs quadros de pessoal docente e não docente da Escola são definidos por portaria conjunta dos Ministros das Finanças e da Educação e do membro do Governo que tem a seu cargo a Administração Pública, tendo em conta o disposto no artigo 26.º do Decreto-Lei n.º 4/98, de 8 de Janeiro."
+  },
+  "1123995975": {
+   "fragment_id": "1123995875",
+   "type": 11,
+   "heading": "4.º",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### 4.º\n\nNa Escola são ministrados os cursos seguintes:\n\na) Curso Técnico de Gestão Agrícola, nível 3, aprovado pela Portaria n.º 846/94, de 21 de Setembro;\n\nb) Curso Técnico de Gestão Equina, nível 3, aprovado pela Portaria n.º 1076/95, de 1 de Setembro;\n\nc) Curso Técnico Florestal, nível 3, aprovado pela Portaria n.º 1366/95, de 21 de Novembro;\n\nd) Curso Técnico de Turismo Ambiental e Rural, nível 3, aprovado pela Portaria n.º 732/96, de 11 de Dezembro;\n\ne) Curso Técnico de Gestão e Recuperação de Espaços Verdes, nível 3, aprovado pela Portaria n.º 970/97, de 15 de Setembro."
+  },
+  "1123996175": {
+   "fragment_id": "1123996075",
+   "type": 11,
+   "heading": "5.º",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### 5.º\n\nOs planos de estudo dos cursos referidos no número anterior são os constantes das portarias que procederam à aprovação dos mesmos cursos."
+  },
+  "1123996975": {
+   "fragment_id": "1123996875",
+   "type": 11,
+   "heading": "6.º",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### 6.º\n\nAlém dos cursos a que se referem os números anteriores, poderão ainda ser ministrados na Escola os cursos e as actividades de formação previstos no artigo 10.º do Decreto-Lei n.º 4/98, de 8 de Janeiro, desde que autorizados pelos serviços competentes do Ministério da Educação."
+  },
+  "1123996375": {
+   "fragment_id": "1123996275",
+   "type": 11,
+   "heading": "7.º",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### 7.º\n\nA Escola rege-se pelo regime de autonomia, administração e gestão dos estabelecimentos públicos de educação e ensino, aprovado pelo Decreto-Lei n.º 115-A/98, de 4 de Maio, com as alterações introduzidas pela Lei n.º 24/99, de 22 de Abril."
+  },
+  "1123997175": {
+   "fragment_id": "1123997075",
+   "type": 11,
+   "heading": "8.º",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### 8.º\n\nA Escola entra em regime de instalação, aplicando-se-lhe, com as necessárias adaptações, o regime de instalação estabelecido no Decreto-Lei n.º 215/97, de 18 de Agosto."
+  },
+  "1123998575": {
+   "fragment_id": "1123998475",
+   "type": 11,
+   "heading": "9.º",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### 9.º\n\nA comissão instaladora é nomeada por despacho do director regional de Educação de Lisboa."
+  },
+  "1123998775": {
+   "fragment_id": "1123998675",
+   "type": 11,
+   "heading": "10.º",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### 10.º\n\nA presente portaria produz os seus efeitos a partir de 1 de Janeiro de 2000, sem prejuízo do início de o mandato da comissão instaladora se reportar, para todos os efeitos, a 1 de Setembro de 1999."
+  },
+  "1123998975": {
+   "fragment_id": "1123998875",
+   "type": 11,
+   "heading": "11.º",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### 11.º\n\n11.º A presente portaria entra em vigor no dia seguinte ao da sua publicação."
+  },
+  "1123997275": {
+   "fragment_id": "1008721475",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
    "changed_by": [
-    "Alterado pelo/a [Declaração de Rectificação n.º 6-M/2000](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/6-m-2000-522259), publicado em 2000-05-31."
+    "Retificado pelo/a [Declaração de Rectificação n.º 6-M/2000 - Diário da República n.º 126/2000, 3º Suplemento, Série I-B de 2000-05-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/6-m-2000-522259), com efeitos a partir de 2000-05-23."
    ],
-   "markdown": "de 22 de Maio\n\nA Escola Profissional de Agricultura de Abrantes foi criada, em 1989, com estatuto de natureza pública, por contrato-programa celebrado ao abrigo do [Decreto-Lei n.º 26/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-1989-609609), de 21 de Janeiro.\n\nO [Decreto-Lei n.º 4/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-1998-224851), de 8 de Janeiro, que veio consagrar um novo regime jurídico das escolas profissionais, preconiza uma reestruturação deste subsistema de ensino, tendo clarificado alguns aspectos que mais dúvidas havia suscitado a aplicação do regime legal anterior, como o da indefinição da natureza pública ou privada das referidas escolas, decorrente da forma comum da sua criação por contrato-programa, bem como dos relativos à sua organização e aos respectivos modelos de gestão e de financiamento.\n\nApesar da aposta clara na iniciativa privada para a criação das escolas profissionais, o Estado não poderá dispensar-se de, subsidiariamente, assegurar a cobertura das necessidades deste tipo de formação não cobertas pela rede existente, criando estabelecimentos públicos nas regiões do País deles carecidos.\n\nTal criação passa, igualmente, pela transformação de estabelecimentos de ensino já em funcionamento, procedendo-se, através de portaria, à clarificação do estatuto público de tais escolas, bem como à definição dos cursos aí ministrados e das regras por que deve passar a pautar-se a sua organização e funcionamento.\n\nAssim, reconhecendo-se a relevância da experiência levada a efeito pela Escola Profissional de Agricultura de Abrantes, dado o importante contributo do seu projecto pedagógico para a formação de jovens na área agrícola e para o desenvolvimento económico-social da região onde se insere, e atendendo à intenção manifestada pela própria Escola e pelas entidades promotoras originais:\n\nNestes termos e ao abrigo do disposto no artigo 24.º do [Decreto-Lei n.º 4/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-1998-224851), de 8 de Janeiro:\n\nManda o Governo, pelos Ministros das Finanças e da Educação, o seguinte:\n\n1.º É criada a Escola Profissional de Desenvolvimento Rural de Abrantes, a seguir abreviadamente designada por Escola, que resulta da transformação da Escola Profissional de Agricultura de Abrantes, criada por contrato-programa ao abrigo do [Decreto-Lei n.º 26/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-1989-609609), de 21 de Janeiro.\n\n2.º A Escola tem natureza pública e integra-se na rede de estabelecimentos de ensino oficial do Ministério da Educação.\n\n3.º Os quadros de pessoal docente e não docente da Escola são definidos por portaria conjunta dos Ministros das Finanças e da Educação e do membro do Governo que tem a seu cargo a Administração Pública, tendo em conta o disposto no artigo 26.º do [Decreto-Lei n.º 4/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-1998-224851), de 8 de Janeiro.\n\n4.º Na Escola são ministrados os cursos seguintes:\n\na) Curso Técnico de Gestão Agrícola, nível 3, aprovado pela [Portaria n.º 846/94](https://diariodarepublica.pt/dr/detalhe/portaria/846-1994-587844), de 21 de Setembro;\n\nb) Curso Técnico de Gestão Equina, nível 3, aprovado pela [Portaria n.º 1076/95](https://diariodarepublica.pt/dr/detalhe/portaria/1076-1995-546844), de 1 de Setembro;\n\nc) Curso Técnico Florestal, nível 3, aprovado pela [Portaria n.º 1366/95](https://diariodarepublica.pt/dr/detalhe/portaria/1366-1995-690648), de 21 de Novembro;\n\nd) Curso Técnico de Turismo Ambiental e Rural, nível 3, aprovado pela [Portaria n.º 732/96](https://diariodarepublica.pt/dr/detalhe/portaria/732-1996-187309), de 11 de Dezembro;\n\ne) Curso Técnico de Gestão e Recuperação de Espaços Verdes, nível 3, aprovado pela [Portaria n.º 970/97](https://diariodarepublica.pt/dr/detalhe/portaria/970-1997-649095), de 15 de Setembro.\n\n5.º Os planos de estudo dos cursos referidos no número anterior são os constantes das portarias que procederam à aprovação dos mesmos cursos.\n\n6.º Além dos cursos a que se referem os números anteriores, poderão ainda ser ministrados na Escola os cursos e as actividades de formação previstos no artigo 10.º do [Decreto-Lei n.º 4/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-1998-224851), de 8 de Janeiro, desde que autorizados pelos serviços competentes do Ministério da Educação.\n\n7.º A Escola rege-se pelo regime de autonomia, administração e gestão dos estabelecimentos públicos de educação e ensino, aprovado pelo [Decreto-Lei n.º 115-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-a-1998-155636), de 4 de Maio, com as alterações introduzidas pela [Lei n.º 24/99](https://diariodarepublica.pt/dr/detalhe/lei/24-1999-534636), de 22 de Abril.\n\n8.º A Escola entra em regime de instalação, aplicando-se-lhe, com as necessárias adaptações, o regime de instalação estabelecido no [Decreto-Lei n.º 215/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-1997-208255), de 18 de Agosto.\n\n9.º A comissão instaladora é nomeada por despacho do director regional de Educação de Lisboa.\n\n10.º A presente portaria produz os seus efeitos a partir de 1 de Janeiro de 2000, sem prejuízo do início de o mandato da comissão instaladora se reportar, para todos os efeitos, a 1 de Setembro de 1999.\n\n11.º A presente portaria entra em vigor no dia seguinte ao da sua publicação.\n\nEm 29 de Fevereiro de 2000.\n\nPelo Ministro das Finanças, Fernando Manuel dos Santos Vigário Pacheco, Secretário de Estado do Orçamento. - O Ministro da Educação, Guilherme d'Oliveira Martins.\n\n> Alterado pelo/a [Declaração de Rectificação n.º 6-M/2000](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/6-m-2000-522259), publicado em 2000-05-31."
+   "markdown": "Em 29 de Fevereiro de 2000.\n\nPelo Ministro das Finanças, Fernando Manuel dos Santos Vigário Pacheco, Secretário de Estado do Orçamento. - O Ministro da Educação, Guilherme d'Oliveira Martins.\n\n> Retificado pelo/a [Declaração de Rectificação n.º 6-M/2000 - Diário da República n.º 126/2000, 3º Suplemento, Série I-B de 2000-05-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/6-m-2000-522259), com efeitos a partir de 2000-05-23."
   }
- }
+ },
+ "unavailable_dates": [
+  "2000-05-22"
+ ]
 }

@@ -41,25 +41,19 @@ notes:
 language: por
 version:
   kind: consolidated
-  label: 'Versão consolidada pelo leis-portugal, sem valor oficial: alterações aplicadas por regra e verificadas às cegas'
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2026-04-14'
+  consolidation_date: '2026-12-20'
 version_history:
   file: decreto-lei-31-c-2026.versoes.json
-  count: 2
-  source_lastmod: null
+  count: 1
+  source_lastmod: '2026-04-16'
   versions:
-  - date: '2026-02-05'
+  - date: '2026-12-20'
     amending: null
     amending_title: null
     changes: []
-  - date: '2026-04-14'
-    amending: pt:dre:1084346068:por
-    amending_title: Lei n.º 12/2026
-    changes:
-    - Altera Artigo 22.º
-    - Adita Artigo 22.º-A
-    - Adita Artigo 36.º-A
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/31-c/2026/02/05/p/dre/pt/html
@@ -72,21 +66,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-c-2026-1039107607
   metadata_url: https://data.dre.pt/eli/dec-lei/31-c/2026/02/05/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-c-2026-1039107607
-  consolidated_url: null
-  retrieved_at: '2026-10-22T18:31:32Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2026-1039107635
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2026-1039107635
+  retrieved_at: '2026-12-20T09:49:49Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-04-16T00:00:00Z'
 integrity:
-  source_sha256: c283fda71fa06584ed3a0042cae88005a2fb4bf6c27d1626ece6964f0606ac64
+  source_sha256: 108ffa58c128cfff4151ec40247dff725ad65661dbcae71c202cc5a609e74e31
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-22T18:31:32Z'
-  notes: 'Texto em vigor consolidado pelo leis-portugal com as alterações publicadas em: Lei n.º 12/2026. Método e verificação:
-    consolidacao/README.md e consolidacao/piloto/portugal/decretos-leis/2026/decreto-lei-31-c-2026.alteracoes.json'
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:49:49Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-31-c-2026.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -162,24 +156,22 @@ relationships:
   label: null
   source: http://data.dre.pt/eli/dec-lei/26/2015/02/06/p/dre
 article_structure:
-  article_count: 41
+  article_count: 43
   section_count: 8
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T18:31:32Z'
+  checked_at: '2026-12-20T09:49:49Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 31-C/2026
 
-de 5 de fevereiro
-
-Através das Resoluções do Conselho de Ministros n.o[15-B/2026](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/15-b-2026-1031784677), de 30 de janeiro e n.º [15-C/2026](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/15-c-2026-1031784680), de 1 de fevereiro, foi declarada e posteriormente prorrogada a situação de calamidade na sequência dos danos causados pela tempestade «Kristin» e dos eventos meteorológicos que se seguiram, sem prejuízo de nova prorrogação em caso de justificada necessidade, ficando igualmente delimitados concelhos abrangidos por essa situação.
+Através das Resoluções do Conselho de Ministros n.<sup>o </sup>15-B/2026, de 30 de janeiro e n.º 15-C/2026, de 1 de fevereiro, foi declarada e posteriormente prorrogada a situação de calamidade na sequência dos danos causados pela tempestade «Kristin» e dos eventos meteorológicos que se seguiram, sem prejuízo de nova prorrogação em caso de justificada necessidade, ficando igualmente delimitados concelhos abrangidos por essa situação.
 
 No âmbito das referidas resoluções do Conselho de Ministros, foram definidas algumas medidas excecionais e apoios a atribuir às populações afetadas, que, face à extensão e gravidade da situação, cumpre atualizar, alargando as medidas e apoios.
 
@@ -187,11 +179,11 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
-### CAPÍTULO I — DISPOSIÇÕES GERAIS
+### Capítulo I — DISPOSIÇÕES GERAIS
 
 ###### Artigo 1.º — Objeto e âmbito de aplicação
 
-1 - O presente decreto-lei estabelece medidas excecionais e temporárias em resposta à declaração de situação de calamidade de acordo com o âmbito temporal e geográfico definidos nas Resoluções do Conselho de Ministros n.º [15-B/2026](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/15-b-2026-1031784677), de 30 de janeiro e n.º [15-C/2026](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/15-c-2026-1031784680), de 1 de fevereiro, bem como de eventuais prorrogações e alargamento geográfico, designadamente:
+1 - O presente decreto-lei estabelece medidas excecionais e temporárias em resposta à declaração de situação de calamidade de acordo com o âmbito temporal e geográfico definidos nas Resoluções do Conselho de Ministros n.º 15-B/2026, de 30 de janeiro e n.º 15-C/2026, de 1 de fevereiro, bem como de eventuais prorrogações e alargamento geográfico, designadamente:
 
 a) Apoios às famílias em situação de carência ou de perda de rendimento;
 
@@ -207,9 +199,9 @@ e) Apoios no domínio do emprego e da formação profissional aos trabalhadores 
 
 3 - As condições dos apoios previstos no presente decreto-lei podem ser objeto de regulamentação, por portaria ou despacho, conforme aplicável, dos membros do Governo responsáveis pelo âmbito material dos respetivos apoios.
 
-### CAPÍTULO II — MEDIDAS DE APOIO E MITIGAÇÃO
+### Capítulo II — MEDIDAS DE APOIO E MITIGAÇÃO
 
-#### SECÇÃO I — APOIOS ÀS FAMÍLIAS EM SITUAÇÃO DE CARÊNCIA OU DE PERDA DE RENDIMENTO
+#### Secção I — APOIOS ÀS FAMÍLIAS EM SITUAÇÃO DE CARÊNCIA OU DE PERDA DE RENDIMENTO
 
 ###### Artigo 2.º — Apoios às famílias em situação de carência ou de perda de rendimento
 
@@ -255,7 +247,7 @@ c) Diretamente ao fornecedor do bem ou do serviço, mediante autorização expre
 
 2 - A inobservância do dever previsto no número anterior determina a reposição das importâncias indevidamente recebidas.
 
-#### SECÇÃO II — APOIOS A INSTITUIÇÕES PARTICULARES DE SOLIDARIEDADE SOCIAL E EQUIPARADAS
+#### Secção II — APOIOS A INSTITUIÇÕES PARTICULARES DE SOLIDARIEDADE SOCIAL E EQUIPARADAS
 
 ###### Artigo 7.º — Apoios a instituições particulares de solidariedade social e equiparadas
 
@@ -281,7 +273,7 @@ c) Diretamente ao fornecedor do bem ou do serviço, mediante autorização expre
 
 2 - O relatório deve conter, designadamente, a informação sobre a execução física e financeira dos subsídios requeridos e atribuídos.
 
-#### SECÇÃO III — ISENÇÃO DE PAGAMENTO DE CONTRIBUIÇÕES À SEGURANÇA SOCIAL
+#### Secção III — ISENÇÃO DE PAGAMENTO DE CONTRIBUIÇÕES À SEGURANÇA SOCIAL
 
 ###### Artigo 10.º — Isenção de pagamento de contribuições à segurança social
 
@@ -307,9 +299,9 @@ A isenção parcial do pagamento de contribuições prevista na alínea b) do ar
 
 ###### Artigo 13.º — Trabalhadores abrangidos
 
-1 - A isenção parcial do pagamento de contribuições à segurança social destina-se à contratação de trabalhadores que se encontrem em situação de desemprego por motivo diretamente causado pela situação de calamidade, identificadas nas Resoluções do Conselho de Ministros n.os[15-B/2026](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/15-b-2026-1031784677), de 30 de janeiro, e [15-C/2026](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/15-c-2026-1031784680) de 1 de fevereiro, bem como de eventuais prorrogações e alargamento geográfico.
+1 - A isenção parcial do pagamento de contribuições à segurança social destina-se à contratação de trabalhadores que se encontrem em situação de desemprego por motivo diretamente causado pela situação de calamidade, identificadas nas Resoluções do Conselho de Ministros n.<sup>os </sup>15-B/2026, de 30 de janeiro, e 15-C/2026 de 1 de fevereiro, bem como de eventuais prorrogações e alargamento geográfico.
 
-2 - Para efeitos do disposto no número anterior, são consideradas as contratações efetuadas no período de um ano a contar da data de entrada em vigor do presente decreto-lei, sem prejuízo das contratações efetuadas a partir da data da entrada em vigor da [Resolução do Conselho de Ministros n.º 15-B/2026](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/15-b-2026-1031784677), de 30 de janeiro.
+2 - Para efeitos do disposto no número anterior, são consideradas as contratações efetuadas no período de um ano a contar da data de entrada em vigor do presente decreto-lei, sem prejuízo das contratações efetuadas a partir da data da entrada em vigor da Resolução do Conselho de Ministros n.º 15-B/2026, de 30 de janeiro.
 
 ###### Artigo 14.º — Condições de acesso para a isenção parcial do pagamento de contribuições à segurança social
 
@@ -347,7 +339,7 @@ b) No caso de isenção parcial do pagamento de contribuições, no prazo de 15 
 
 1 - O deferimento do requerimento determina a aplicação do regime excecional requerido com efeitos à data do pedido.
 
-2 - O empregador beneficiário do apoio mantém o pagamento da totalidade das contribuições relativas aos trabalhadores que exerçam funções fora do âmbito territorial delimitado pela da [Resolução do Conselho de Ministros n.º 15-B/2026](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/15-b-2026-1031784677), de 30 de janeiro.
+2 - O empregador beneficiário do apoio mantém o pagamento da totalidade das contribuições relativas aos trabalhadores que exerçam funções fora do âmbito territorial delimitado pela da Resolução do Conselho de Ministros n.º 15-B/2026, de 30 de janeiro.
 
 ###### Artigo 18.º — Efeitos da decisão de indeferimento
 
@@ -375,7 +367,7 @@ A prestação de falsas declarações para obtenção das isenções previstas n
 
 A isenção do pagamento de contribuições dos trabalhadores independentes, nos termos do n.º 3 do artigo 11.º, determina o registo de remunerações por equivalência à entrada de contribuições de acordo com a base de incidência contributiva que lhes for aplicável.
 
-### CAPÍTULO III — REGIME SIMPLIFICADO DE REDUÇÃO OU SUSPENSÃO DE ATIVIDADE EM SITUAÇÃO DE CRISE EMPRESARIAL
+### Capítulo III — REGIME SIMPLIFICADO DE REDUÇÃO OU SUSPENSÃO DE ATIVIDADE EM SITUAÇÃO DE CRISE EMPRESARIAL
 
 ###### Artigo 22.º — Regime simplificado de redução ou suspensão de atividade em situação de crise empresarial
 
@@ -395,7 +387,9 @@ d) Número e categorias profissionais dos trabalhadores a abranger.
 
 4 - Nos termos do presente artigo, a compensação retributiva a que trabalhador tem direito corresponde a 100 % da sua retribuição normal ilíquida, sendo paga pelo empregador, até ao limite de três vezes a remuneração mínima mensal garantida.
 
-> Alterado pelo/a Artigo 2.º do/a [Lei n.º 12/2026](https://diariodarepublica.pt/dr/detalhe/lei/12-2026-1084346068), publicado em 2026-04-14.
+> Nota: [Artigo 4.º, Lei n.º 12/2026 - Diário da República n.º 72/2026, Série I de 2026-04-14](https://diariodarepublica.pt/dr/detalhe/lei/12-2026-1084346068) O acréscimo de despesa que decorra das alterações introduzidas pela Lei n.º 12/2026, de 14 de abril, entra em vigor com o Orçamento do Estado para 2027.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 12/2026 - Diário da República n.º 72/2026, Série I de 2026-04-14](https://diariodarepublica.pt/dr/detalhe/lei/12-2026-1084346068).
 
 ###### Artigo 22.º-A — Pagamento da compensação retributiva
 
@@ -403,9 +397,11 @@ d) Número e categorias profissionais dos trabalhadores a abranger.
 
 2 - Findo o período mencionado no número anterior, a compensação retributiva é paga em 70 % do seu montante pelo serviço público competente da área da segurança social e em 30 % pelo empregador.
 
-> Aditado pelo/a Artigo 3.º do/a [Lei n.º 12/2026](https://diariodarepublica.pt/dr/detalhe/lei/12-2026-1084346068), publicado em 2026-04-14.
+> Nota: [Artigo 4.º, Lei n.º 12/2026 - Diário da República n.º 72/2026, Série I de 2026-04-14](https://diariodarepublica.pt/dr/detalhe/lei/12-2026-1084346068) O acréscimo de despesa que decorra das alterações introduzidas pela Lei n.º 12/2026, de 14 de abril, entra em vigor com o Orçamento do Estado para 2027.
 
-### CAPÍTULO IV — Apoios no domínio do emprego e formação profissional aos trabalhadores dependentes e independentes
+> Aditado pelo/a Artigo 3.º do/a [Lei n.º 12/2026 - Diário da República n.º 72/2026, Série I de 2026-04-14](https://diariodarepublica.pt/dr/detalhe/lei/12-2026-1084346068).
+
+### Capítulo IV — Apoios no domínio do emprego e formação profissional aos trabalhadores dependentes e independentes
 
 ###### Artigo 23.º — Âmbito de aplicação
 
@@ -429,13 +425,13 @@ d) Plano de Qualificação e Formação Profissional extraordinário destinado a
 
 ###### Artigo 25.º — Incentivo financeiro extraordinário aos trabalhadores independentes
 
-É concedido um incentivo financeiro extraordinário, por um período de até três meses, com possibilidade de prorrogação, mediante avaliação pelo IEFP, I. P., aos trabalhadores independentes, na medida em que o seu rendimento tenha sido diretamente afetado pela declaração da situação de calamidade prevista na [Resolução do Conselho de Ministros n.º 15-B/2026](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/15-b-2026-1031784677), de 30 de janeiro.
+É concedido um incentivo financeiro extraordinário, por um período de até três meses, com possibilidade de prorrogação, mediante avaliação pelo IEFP, I. P., aos trabalhadores independentes, na medida em que o seu rendimento tenha sido diretamente afetado pela declaração da situação de calamidade prevista na Resolução do Conselho de Ministros n.º 15-B/2026, de 30 de janeiro.
 
 ###### Artigo 26.º — Destinatários
 
-1 - São destinatários do incentivo extraordinário os trabalhadores por conta de outrem dos empregadores elegíveis que se mantenham ao seu serviço e que pertençam aos estabelecimentos afetados em virtude da declaração da situação de calamidade prevista na [Resolução do Conselho de Ministros n.º 15-B/2026](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/15-b-2026-1031784677), de 30 de janeiro, bem como os trabalhadores independentes cuja capacidade produtiva ou perda de rendimento tenha sido afetada nos mesmos termos.
+1 - São destinatários do incentivo extraordinário os trabalhadores por conta de outrem dos empregadores elegíveis que se mantenham ao seu serviço e que pertençam aos estabelecimentos afetados em virtude da declaração da situação de calamidade prevista na Resolução do Conselho de Ministros n.º 15-B/2026, de 30 de janeiro, bem como os trabalhadores independentes cuja capacidade produtiva ou perda de rendimento tenha sido afetada nos mesmos termos.
 
-2 - Os trabalhadores por conta de outrem abrangidos pelo incentivo extraordinário podem, a título temporário, ser encarregues de exercer funções não compreendidas na atividade contratada para prevenir ou reparar prejuízo grave para a empresa ou para a sua viabilidade em resultado da declaração da situação de calamidade prevista na [Resolução do Conselho de Ministros n.º 15-B/2026](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/15-b-2026-1031784677), de 30 de janeiro, nos termos do artigo 120.º do Código do Trabalho.
+2 - Os trabalhadores por conta de outrem abrangidos pelo incentivo extraordinário podem, a título temporário, ser encarregues de exercer funções não compreendidas na atividade contratada para prevenir ou reparar prejuízo grave para a empresa ou para a sua viabilidade em resultado da declaração da situação de calamidade prevista na Resolução do Conselho de Ministros n.º 15-B/2026, de 30 de janeiro, nos termos do artigo 120.º do Código do Trabalho.
 
 3 - Sempre que o trabalhador esteja impedido de exercer funções, incluindo as referidas no número anterior, durante a totalidade ou parte do período normal de trabalho, por razões imputadas aos danos causados em virtude da declaração da situação de calamidade, deve o mesmo, sempre que possível, ser enquadrado no plano de qualificação e formação profissional extraordinário.
 
@@ -451,9 +447,9 @@ b) Frequentar o plano de qualificação e formação profissional extraordinári
 
 1 - Podem candidatar-se ao incentivo extraordinário os empregadores de natureza jurídica privada, que sejam pessoas singulares ou coletivas, com fins lucrativos, e as cooperativas.
 
-2 - São elegíveis as entidades previstas no número anterior que tenham aderido a processo especial de revitalização, nos termos previstos no Código da Insolvência e da Recuperação de Empresas (CIRE), aprovado pelo [Decreto-Lei n.º 53/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2004-538423), de 18 de março, na sua redação atual, ao Regime Extrajudicial de Recuperação de Empresas (RERE), aprovado pela [Lei n.º 8/2018](https://diariodarepublica.pt/dr/detalhe/lei/8-2018-114796179), de 2 de março, ou ao Sistema de Recuperação de Empresas por Via Extrajudicial, criado pelo [Decreto-Lei n.º 178/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-2012-179028), de 3 de agosto, alterado pelo [Decreto-Lei n.º 26/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2015-66443115), de 6 de fevereiro, em curso antes da entrada em vigor do RERE.
+2 - São elegíveis as entidades previstas no número anterior que tenham aderido a processo especial de revitalização, nos termos previstos no Código da Insolvência e da Recuperação de Empresas (CIRE), aprovado pelo Decreto-Lei n.º 53/2004, de 18 de março, na sua redação atual, ao Regime Extrajudicial de Recuperação de Empresas (RERE), aprovado pela Lei n.º 8/2018, de 2 de março, ou ao Sistema de Recuperação de Empresas por Via Extrajudicial, criado pelo Decreto-Lei n.º 178/2012, de 3 de agosto, alterado pelo Decreto-Lei n.º 26/2015, de 6 de fevereiro, em curso antes da entrada em vigor do RERE.
 
-3 - Podem ainda candidatar-se ao incentivo extraordinário os trabalhadores independentes afetados em virtude da declaração da situação de calamidade prevista na [Resolução do Conselho de Ministros n.º 15-B/2026](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/15-b-2026-1031784677), de 30 de janeiro, que demonstrem a necessidade do apoio para assegurar a manutenção da sua atividade profissional.
+3 - Podem ainda candidatar-se ao incentivo extraordinário os trabalhadores independentes afetados em virtude da declaração da situação de calamidade prevista na Resolução do Conselho de Ministros n.º 15-B/2026, de 30 de janeiro, que demonstrem a necessidade do apoio para assegurar a manutenção da sua atividade profissional.
 
 ###### Artigo 28.º — Condições de atribuição
 
@@ -463,7 +459,7 @@ a) Dificuldade na manutenção dos postos de trabalho, nomeadamente pela reduç�
 
 b) Cumprimento das obrigações retributivas devidas aos trabalhadores e manutenção dos postos de trabalho, quando aplicável;
 
-c) Não ter iniciado processos de despedimento após o início do mês em que ocorreu a situação de calamidade, exceto por facto imputável ao trabalhador, ou celebrados acordos de revogação de contrato de trabalho com fundamento em motivos que permitam o recurso ao despedimento coletivo ou por extinção de posto de trabalho, nos termos do disposto no n.º 4 do artigo 10.º do [Decreto-Lei n.º 220/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2006-546202), de 3 de novembro, na sua redação atual, quando aplicável;
+c) Não ter iniciado processos de despedimento após o início do mês em que ocorreu a situação de calamidade, exceto por facto imputável ao trabalhador, ou celebrados acordos de revogação de contrato de trabalho com fundamento em motivos que permitam o recurso ao despedimento coletivo ou por extinção de posto de trabalho, nos termos do disposto no n.º 4 do artigo 10.º do Decreto-Lei n.º 220/2006, de 3 de novembro, na sua redação atual, quando aplicável;
 
 d) Ter participado o sinistro junto da respetiva seguradora, sempre que o empregador ou o trabalhador independente sejam titulares de contrato de seguro cuja cobertura preveja uma prestação decorrente da ocorrência de tempestades com a mesma finalidade dos apoios previstos no presente decreto-lei;
 
@@ -527,7 +523,7 @@ O incentivo extraordinário tem a duração máxima de três meses, sem prejuíz
 
 1 - Durante o período de concessão dos apoios, incluindo o período de prorrogação a que haja lugar, o empregador que beneficie do incentivo extraordinário deve cumprir os deveres decorrentes do contrato de trabalho, da lei e de instrumento de regulamentação coletiva de trabalho, quando aplicável, bem como:
 
-a) Não realizar despedimentos ou iniciar os respetivos procedimentos, exceto por facto imputável ao trabalhador, bem como celebrar acordos de revogação fundamentados em motivo que permita o despedimento coletivo ou extinção de posto de trabalho, nos termos do disposto no n.º 4 do artigo 10.º do [Decreto-Lei n.º 220/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2006-546202), de 3 de novembro, na sua redação atual;
+a) Não realizar despedimentos ou iniciar os respetivos procedimentos, exceto por facto imputável ao trabalhador, bem como celebrar acordos de revogação fundamentados em motivo que permita o despedimento coletivo ou extinção de posto de trabalho, nos termos do disposto no n.º 4 do artigo 10.º do Decreto-Lei n.º 220/2006, de 3 de novembro, na sua redação atual;
 
 b) Manter o nível de emprego existente no dia 1 do mês em que ocorreu a tempestade «Kristin»;
 
@@ -567,7 +563,7 @@ c) Manter as situações contributiva e tributária regularizadas.
 
 1 - A data de abertura do período para requerer o incentivo extraordinário é definida por deliberação do conselho diretivo do IEFP, I. P., e divulgada no sítio eletrónico gov.pt www.iefp.pt no prazo de 5 dias úteis.
 
-2 - O pedido de apoio é apresentado presencialmente, ou através de correio eletrónico, no centro de emprego e formação profissional do IEFP, I. P., localizado numa das freguesias identificadas na [Resolução do Conselho de Ministros n.º 15-B/2026](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/15-b-2026-1031784677), de 30 de janeiro, através de formulário próprio, a definir e divulgar nos sítios gov.pt e do IEFP, I. P. disponível em www.iefp.pt, com a identificação dos trabalhadores a apoiar e, quando aplicável, dos trabalhadores a ser enquadrados no plano de qualificação e formação profissional extraordinário.
+2 - O pedido de apoio é apresentado presencialmente, ou através de correio eletrónico, no centro de emprego e formação profissional do IEFP, I. P., localizado numa das freguesias identificadas na Resolução do Conselho de Ministros n.º 15-B/2026, de 30 de janeiro, através de formulário próprio, a definir e divulgar nos sítios gov.pt e do IEFP, I. P. disponível em www.iefp.pt, com a identificação dos trabalhadores a apoiar e, quando aplicável, dos trabalhadores a ser enquadrados no plano de qualificação e formação profissional extraordinário.
 
 3 - O pedido deve ser acompanhado, dos seguintes documentos:
 
@@ -587,7 +583,7 @@ b) Proposta de plano de qualificação e formação profissional extraordinário
 
 9 - No caso do apoio aos trabalhadores independentes, o pedido de prorrogação do período de concessão do apoio é apresentado nos termos previstos no n.º 5.
 
-10 - O IEFP, I. P., profere decisão sobre os pedidos de prorrogação do período de concessão do apoio previsto nos n.os7 e 9, no prazo máximo de 10 dias úteis, contados a partir da data da sua apresentação, devendo o empregador ou o trabalhador independente remeter um aditamento ao termo de aceitação previsto no n.º 6.
+10 - O IEFP, I. P., profere decisão sobre os pedidos de prorrogação do período de concessão do apoio previsto nos n.<sup>os </sup>7 e 9, no prazo máximo de 10 dias úteis, contados a partir da data da sua apresentação, devendo o empregador ou o trabalhador independente remeter um aditamento ao termo de aceitação previsto no n.º 6.
 
 ###### Artigo 33.º — Pagamento dos apoios
 
@@ -633,7 +629,7 @@ f) Por prestação de falsas declarações.
 
 6 - Não sendo a situação regularizada voluntariamente, nos termos do número anterior, é instaurado o competente processo de cobrança coerciva, nos termos da legislação em vigor.
 
-7 - Em tudo o que não se encontrar previsto no presente artigo é aplicável o disposto no artigo 22.º do [Decreto-Lei n.º 13/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2015-66325237), de 26 de janeiro.
+7 - Em tudo o que não se encontrar previsto no presente artigo é aplicável o disposto no artigo 22.º do Decreto-Lei n.º 13/2015, de 26 de janeiro.
 
 ###### Artigo 35.º — Cumulação de apoios
 
@@ -653,7 +649,7 @@ O incentivo extraordinário previsto no presente capítulo é cumulável com out
 
 2 - É assegurada a divulgação pública agregada dos montantes atribuídos por concelho e tipologia de apoio, salvaguardando a proteção de dados pessoais.
 
-> Aditado pelo/a Artigo 3.º do/a [Lei n.º 12/2026](https://diariodarepublica.pt/dr/detalhe/lei/12-2026-1084346068), publicado em 2026-04-14.
+> Aditado pelo/a Artigo 3.º do/a [Lei n.º 12/2026 - Diário da República n.º 72/2026, Série I de 2026-04-14](https://diariodarepublica.pt/dr/detalhe/lei/12-2026-1084346068).
 
 ###### Artigo 37.º — Prioridade nas medidas ativas de emprego
 
@@ -683,11 +679,11 @@ São desenvolvidas, sob coordenação do membro do Governo responsável pela ár
 
 9 - As horas de formação previstas no plano de qualificação e formação profissional extraordinário são consideradas para efeitos do cumprimento da obrigação de promoção de formação contínua obrigatória, prevista no artigo 131.º do Código do Trabalho.
 
-### CAPÍTULO V — DISPOSIÇÕES FINAIS
+### Capítulo V — DISPOSIÇÕES FINAIS
 
 ###### Artigo 40.º — Financiamento
 
-1 - O financiamento dos subsídios de carácter eventual destinados aos fins previstos no n.º 3 do artigo 2.º é efetuado nos termos da Lei de Bases da Segurança Social e do [Decreto-Lei n.º 367/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/367-2007-629416), de 2 de novembro, alterado pelas Leis n.os[3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de abril, e [55-A/2010](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), de 31 de dezembro, que estabelece o quadro genérico do financiamento do sistema de segurança social.
+1 - O financiamento dos subsídios de carácter eventual destinados aos fins previstos no n.º 3 do artigo 2.º é efetuado nos termos da Lei de Bases da Segurança Social e do Decreto-Lei n.º 367/2007, de 2 de novembro, alterado pelas Leis n.<sup>os </sup>3-B/2010, de 28 de abril, e 55-A/2010, de 31 de dezembro, que estabelece o quadro genérico do financiamento do sistema de segurança social.
 
 2 - O financiamento do regime excecional e temporário de pagamento de contribuições previsto no capítulo iv é efetuado por transferências do Orçamento do Estado, nos termos do n.º 3 do artigo 100.º do Código dos Regimes Contributivos do Sistema Previdencial de Segurança Social.
 
@@ -706,5 +702,3 @@ O Presidente da República, Marcelo Rebelo de Sousa.
 Referendado em 5 de fevereiro de 2026.
 
 O Primeiro-Ministro, Luís Montenegro.
-
-119947603

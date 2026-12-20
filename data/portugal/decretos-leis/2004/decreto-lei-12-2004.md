@@ -119,18 +119,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/12/2004/p/cons/20150603/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2004-34450875
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2004-34450875
-  retrieved_at: '2026-10-22T11:42:37Z'
+  retrieved_at: '2026-12-20T10:23:02Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 4cae36849851c3390c0a2b767fba8736c84117ed9bde17336b7328beeebb21b7
+  source_sha256: 0463438b8e220fc1dbcd004c9845acf6c9a26fcbb61d0e5092d79cb153bc250f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:42:37Z'
+  generated_at: '2026-12-20T10:23:02Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-12-2004.versoes.json.
 reuse:
   status: permitted
@@ -210,16 +210,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:42:37Z'
+  checked_at: '2026-12-20T10:23:02Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 12/2004
-
-Decreto-Lei n.º 12/2004
-
-de 9 de Janeiro
 
 Um dos aspectos mais relevantes para uma regulação eficaz da actividade da construção é o que se prende com a definição das regras de acesso e permanência na actividade.
 
@@ -270,6 +266,10 @@ Assim:
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
 > Nota: [Artigo 7.º, Decreto-Lei n.º 69/2011 - Diário da República n.º 114/2011, Série I de 2011-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2011-670018) Onde se lê «Instituto dos Mercados de Obras Públicas e Particulares e do Imobiliário (IMOPPI)» deve ler -se «Instituto da Construção e do Imobiliário, I. P. (InCI, I. P.)», onde se lê «conselho de administração» e «presidente do conselho de administração» deve ler -se «conselho directivo» e «presidente do conselho directivo», respectivamente, onde se lê «Ministro das Obras Públicas, Transportes e Habitação» deve ler -se «membro do Governo responsável pelo sector da construção» e onde se lê «conselho geral» deve ler -se «conselho consultivo»].
+
+> Revogado pelo/a Artigo 54.º do/a [Lei n.º 41/2015 - Diário da República n.º 107/2015, Série I de 2015-06-03](https://diariodarepublica.pt/dr/detalhe/lei/41-2015-67377968), em vigor a partir de 2015-07-03
+
+> Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
 
 ### Capítulo I — Disposições gerais
 

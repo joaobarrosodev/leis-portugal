@@ -1,0 +1,686 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:175304:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2012-73321203",
+ "dre_path": "/dr/detalhe/lei/30-2012-175304",
+ "source_lastmod": "2026-12-17",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "73325983",
+    "73325984",
+    "1205176875",
+    "73325986",
+    "73325987",
+    "73325988",
+    "73325989",
+    "73326055",
+    "73325990",
+    "73325991",
+    "73325992",
+    "73325993",
+    "73325994",
+    "73325995",
+    "73325996",
+    "73325997",
+    "73325998",
+    "1206175675",
+    "73326000",
+    "73326001",
+    "73326002",
+    "73326003",
+    "73326004",
+    "73326005",
+    "73326006",
+    "73326007",
+    "73326008",
+    "73326009",
+    "73326010",
+    "73326011",
+    "73326012",
+    "73326013",
+    "73326014",
+    "73326015",
+    "73326016",
+    "73326017",
+    "73326018",
+    "73326019",
+    "73326020",
+    "73326021",
+    "73326022",
+    "1205179975",
+    "73326024",
+    "73326025",
+    "73326026",
+    "73326027",
+    "73326028",
+    "73326029",
+    "73326030",
+    "73326031",
+    "73326032",
+    "73326033",
+    "73326034",
+    "73326035",
+    "73326036",
+    "73326037",
+    "73326038",
+    "73326039",
+    "73326040",
+    "73326041",
+    "73326042",
+    "73326043",
+    "73326044",
+    "73326045",
+    "73326046",
+    "73326047",
+    "73326048",
+    "73326049",
+    "73326050",
+    "73326051",
+    "73326052",
+    "73326053",
+    "73326054"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "73325983": {
+   "fragment_id": "73321204",
+   "type": 15,
+   "heading": "Diploma",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "de 14 de agosto\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:"
+  },
+  "73325984": {
+   "fragment_id": "73321205",
+   "type": 11,
+   "heading": "Artigo 1.º — Objeto",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 1.º — Objeto\n\nA presente lei altera o regime jurídico das obras em prédios arrendados, aprovado pelo Decreto-Lei n.º 157/2006, de 8 agosto, alterado pelo Decreto-Lei n.º 306/2009, de 23 de outubro."
+  },
+  "1205176875": {
+   "fragment_id": "73321206",
+   "type": 11,
+   "heading": "Artigo 2.º — Alteração ao Decreto-Lei n.º 157/2006, de 8 agosto",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 59-B/2012 - Diário da República n.º 198/2012, 1º Suplemento, Série I de 2012-10-12](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/59-b-2012-406280), com efeitos a partir de 2012-11-12."
+   ],
+   "markdown": "###### Artigo 2.º — Alteração ao Decreto-Lei n.º 157/2006, de 8 agosto\n\nOs artigos 1.º, 3.º, 4.º, 6.º a 8.º, 12.º a 15.º, 17.º a 21.º, 23.º, 25.º, 26.º, 30.º a 33.º, 45.º e 46.º do Decreto-Lei n.º 157/2006, de 8 agosto, alterado pelo Decreto-Lei n.º 306/2009, de 23 de outubro, passam a ter a seguinte redação:\n\n«Artigo 1.º\n\nÂmbito\n\n1 - ...\n\na) À denúncia do contrato de arrendamento para demolição ou realização de obras de remodelação ou restauro profundos, nos termos do n.º 11 do artigo 1103.º do Código Civil, nomeadamente em área de reabilitação urbana;\n\nb) À realização de obras coercivas;\n\nc) ...\n\nd) (Revogada.)\n\n2 - O presente decreto-lei estabelece ainda o regime aplicável nos contratos de arrendamento para fim habitacional celebrados antes da vigência do Regime do Arrendamento Urbano (RAU), aprovado pelo Decreto-Lei n.º 321-B/90, de 15 de outubro:\n\na) À denúncia ou suspensão do contrato de arrendamento para demolição ou realização de obras de remodelação ou restauro profundos, quando o arrendatário tiver idade igual ou superior a 65 anos ou deficiência com grau comprovado de incapacidade superior a 60 %;\n\nb) À realização de obras pelo arrendatário.\n\nArtigo 3.º\n\n[...]\n\nNo caso de o senhorio não efetuar as obras a que está obrigado, o município ou a entidade gestora da operação de reabilitação urbana podem intimá-lo à sua realização, bem como proceder à sua realização coerciva.\n\nArtigo 4.º\n\n[...]\n\n1 - ...\n\n2 - (Revogado.)\n\n3 - (Revogado.)\n\n4 - As obras referidas no n.º 1 podem decorrer de intervenções urbanísticas realizadas em área de reabilitação urbana, no âmbito do regime jurídico da reabilitação urbana.\n\nArtigo 6.º\n\n[...]\n\n1 - A denúncia do contrato de duração indeterminada para realização de obra de remodelação ou restauro profundos, nos termos da alínea b) do artigo 1101.º do Código Civil, obriga o senhorio, mediante acordo e em alternativa:\n\na) Ao pagamento de uma indemnização correspondente a um ano de renda;\n\nb) A garantir o realojamento do arrendatário por período não inferior a dois anos.\n\n2 - Caso as partes não cheguem a acordo no prazo de 30 dias a contar da receção da comunicação prevista no n.º 1 do artigo 1103.º do Código Civil, aplica-se o disposto na alínea a) do n.º 1.\n\n3 - O realojamento do arrendatário previsto na alínea b) do n.º 1 é feito em condições análogas às que aquele já detinha, quer quanto ao local, quer quanto ao valor da renda e encargos.\n\n4 - Para efeitos do disposto no número anterior, considera-se realojamento em condição análogas quanto ao local o realojamento do arrendatário na área da mesma freguesia ou de freguesia limítrofe, em fogo em estado de conservação igual ou superior ao do locado primitivo e adequado às necessidades do agregado familiar do arrendatário.\n\n5 - Para efeitos do disposto nos n.os 3 e 4, presume-se adequado às necessidades do agregado familiar do arrendatário o fogo cujo tipo se situe entre o mínimo e o máximo previstos no quadro seguinte, de modo que não se verifique sobreocupação:\n\n(ver documento original)\n\n6 - ...\n\nArtigo 7.º\n\n[...]\n\n1 - Quando o senhorio denunciar o contrato para demolição do locado, nos termos da alínea b) do artigo 1101.º do Código Civil, aplica-se o regime previsto no artigo anterior.\n\n2 - ...\n\na) Seja ordenada nos termos do n.º 3 do artigo 89.º do regime jurídico da urbanização e da edificação ou do artigo 57.º do regime jurídico da reabilitação urbana;\n\nb) Seja necessária por força da degradação do prédio, a atestar pelo município;\n\nc) [Anterior alínea b).]\n\n3 - Quando a ordem ou a necessidade de demolição previstas nas alíneas a) e b) do número anterior resultem de ação ou omissão culposa do proprietário ou de terceiro, o arrendatário tem direito a ser indemnizado pelo responsável, nos termos gerais.\n\nArtigo 8.º\n\n[...]\n\n1 - A denúncia do contrato é feita mediante comunicação ao arrendatário com antecedência não inferior a seis meses sobre a data pretendida para a desocupação e da qual conste, de forma expressa e sob pena de ineficácia, o fundamento da denúncia.\n\n2 - A comunicação referida no número anterior é acompanhada, sob pena de ineficácia da denúncia:\n\na) De comprovativo de que foi iniciado, junto da entidade competente, procedimento de controlo prévio da operação urbanística a efetuar no locado, bem como de termo de responsabilidade do técnico autor do projeto legalmente habilitado que declare que a operação urbanística obriga à desocupação do locado, quando se trate de operação urbanística sujeita a controlo prévio; ou\n\nb) De descritivo da operação urbanística a efetuar no locado, indicando que a operação urbanística está isenta de controlo prévio e as razões pelas quais a mesma obriga à desocupação do locado, quando se trate de operação urbanística isenta de controlo prévio.\n\n3 - Estando a operação urbanística a efetuar no locado sujeita a procedimento de controlo prévio, a denúncia a que se referem os números anteriores é confirmada, sob pena de ineficácia, mediante comunicação ao arrendatário, acompanhada de comprovativo de deferimento do correspondente pedido, no caso de operação urbanística sujeita a licença administrativa, ou de que a pretensão não foi rejeitada, no caso de operação urbanística sujeita a comunicação prévia.\n\n4 - No caso previsto no número anterior, a desocupação tem lugar no prazo de 15 dias contados da receção da confirmação, salvo se não se encontrar decorrido o prazo previsto no n.º 1, caso em que a desocupação tem lugar até ao termo do último prazo.\n\n5 - A indemnização devida pela denúncia deve ser paga no momento da entrega do locado, sob pena de ineficácia da denúncia.\n\n6 - (Revogado.)\n\n7 - Nas situações previstas no n.º 2 do artigo 24.º, bem como nas operações de reabilitação urbana no âmbito do respetivo regime, os documentos a que se refere o n.º 2 são substituídos por certidão emitida pelo município ou pela entidade gestora da operação de reabilitação urbana, consoante os casos, que ateste a necessidade de realização de obras de remodelação ou restauro profundos e ou de demolição, não sendo aplicável o disposto nos n.os 3 e 4.\n\nArtigo 12.º\n\n[...]\n\nO disposto na presente subsecção aplica-se às obras coercivas executadas em prédios total ou parcialmente arrendados:\n\na) Pelo município, nos termos do regime jurídico da urbanização e da edificação;\n\nb) Pelo município ou pela entidade gestora da operação de reabilitação urbana, nos termos do regime jurídico da reabilitação urbana.\n\nArtigo 13.º\n\nPoderes do município e da entidade gestora da operação de reabilitação urbana\n\nPara os efeitos previstos no artigo anterior, a entidade promotora das obras coercivas pode proceder ao despejo administrativo e ocupar o prédio ou fogos, total ou parcialmente, até ao período de um ano após a data da conclusão das obras, após o qual tal ocupação cessa automaticamente.\n\nArtigo 14.º\n\n[...]\n\n1 - O início das obras é precedido da elaboração de um orçamento do respetivo custo, a comunicar ao senhorio, por escrito.\n\n2 - O valor a suportar é acrescido do custo dos trabalhos a mais, decorrentes de circunstâncias imprevisíveis à data da elaboração do orçamento, que se mostrem indispensáveis para a conclusão da obra, com o limite estabelecido no n.º 3 do artigo 370.º do Código dos Contratos Públicos, aprovado pelo Decreto-Lei n.º 18/2008, de 29 de janeiro, na redação que lhe foi dada pelo Decreto-Lei n.º 278/2009, de 2 de Outubro.\n\nArtigo 15.º\n\n[...]\n\n1 - A entidade promotora das obras coercivas não pode proceder ao despejo administrativo sem assegurar simultaneamente o realojamento temporário dos arrendatários existentes, sendo aplicável o disposto nos n.os 3 a 5 do artigo 6.º\n\n2 - ...\n\n3 - No caso de arrendamento não habitacional, não sendo possível o realojamento ou não concordando o arrendatário com as condições oferecidas, a entidade promotora das obras coercivas indemniza o arrendatário nos termos da alínea a) do n.º 1 do artigo 6.º, tendo o direito de arrendar o local após as obras, nos termos do artigo 20.º, para se ressarcir do valor da indemnização paga.\n\nArtigo 17.º\n\n[...]\n\nA entidade promotora das obras coercivas comunica ao arrendatário o fim das obras, devendo o arrendatário reocupar o locado no prazo de três meses, salvo justo impedimento, sob pena de caducidade do contrato de arrendamento.\n\nArtigo 18.º\n\n[...]\n\n1 - O ressarcimento do custo das obras coercivas, nos termos do artigo 14.º, e, sendo caso disso, do realojamento temporário dos arrendatários existentes, é feito através do recebimento das rendas.\n\n2 - Quando o senhorio o requeira, demonstrando que as rendas são indispensáveis para o sustento do seu agregado familiar ou para a sustentabilidade económica da pessoa coletiva, a entidade promotora das obras coercivas pode autorizar o levantamento de 50 % do valor dos depósitos da renda vigente aquando do início das obras, acrescida das atualizações ordinárias anuais, revertendo o restante para a entidade promotora das obras coercivas.\n\n3 - A autorização referida no número anterior é emitida no prazo de 10 dias após a apresentação do requerimento, acompanhado dos elementos de prova necessários.\n\nArtigo 19.º\n\n[...]\n\n1 - O arrendatário deposita a renda, nos termos dos artigos 17.º e seguintes do NRAU, enquanto a entidade promotora das obras coercivas não se encontrar totalmente ressarcida.\n\n2 - No prazo de 10 dias após o ressarcimento integral, a entidade promotora das obras coercivas notifica os arrendatários da cessação do dever de depositar a renda.\n\nArtigo 20.º\n\nArrendamento pela entidade promotora das obras coercivas\n\n1 - Sem prejuízo do disposto no n.º 4, existindo fogos devolutos no prédio reabilitado, pode a entidade promotora das obras coercivas arrendá-los, mediante concurso público, pelo prazo de dois anos, renovável nos termos do artigo 1096.º do Código Civil.\n\n2 - Existindo arrendamento nos termos do número anterior, o proprietário só tem o direito de se opor à renovação do contrato quando o fim do respetivo prazo se verifique após o ressarcimento integral da entidade promotora das obras coercivas.\n\n3 - A renda a praticar nos contratos referidos nos números anteriores é determinada de acordo com os critérios previstos nas alíneas a) e b) do n.º 2 do artigo 35.º do NRAU.\n\n4 - O disposto no n.º 1 não é aplicável se o proprietário arrendar os fogos devolutos, por valor não inferior ao previsto no número anterior, no prazo de quatro meses após a ocupação do prédio pela entidade promotora das obras coercivas ou após a conclusão das obras.\n\n5 - ...\n\nArtigo 21.º\n\n[...]\n\n1 - ...\n\n2 - ...\n\na) ...\n\nb) ...\n\nc) ...\n\nd) Os bens arrolados ficam depositados à guarda da entidade promotora das obras coercivas e são entregues ao respetivo dono, a requerimento deste, sem prejuízo de só poderem ser repostos no fogo despejando após a conclusão das respetivas obras;\n\ne) ...\n\n3 - O arrendatário é responsável pelas despesas resultantes do despejo.\n\n4 - O dono dos bens é responsável pelas despesas resultantes do depósito e arrolamento daqueles.\n\nArtigo 23.º\n\n[...]\n\n1 - O disposto na presente secção aplica-se apenas aos contratos de arrendamento para habitação celebrados antes da entrada em vigor do RAU, aprovado pelo Decreto-Lei n.º 321-B/90, de 15 de outubro.\n\n2 - ...\n\nArtigo 25.º\n\nDenúncia de contrato com arrendatário com idade igual ou superior a 65 anos, ou com deficiência com grau de incapacidade superior a 60 %\n\n1 - A denúncia do contrato de duração indeterminada para demolição ou realização de obra de remodelação ou restauro profundos, nos termos da alínea b) do artigo 1101.º do Código Civil, quando o arrendatário tiver idade igual ou superior a 65 anos ou deficiência com grau comprovado de incapacidade superior a 60 %, obriga o senhorio, na falta de acordo entre as partes, a garantir o realojamento do arrendatário em condições análogas às que este já detinha, nos termos previstos nos n.os 3 a 5 do artigo 6.º, devendo o local a tal destinado encontrar-se em estado de conservação médio ou superior.\n\n2 - Para efeitos do disposto no número anterior, na comunicação a que se refere o n.º 1 do artigo 8.º, o senhorio indica o local destinado ao realojamento e a respetiva renda propostos, bem como o prazo legalmente previsto para a resposta e a consequência prevista no n.º 7 para a falta de resposta.\n\n3 - No prazo de 30 dias a contar da receção da comunicação prevista no n.º 1 do artigo 8.º, o arrendatário pode optar pelo realojamento, nos termos do presente artigo, ou pelo recebimento de indemnização, nos termos da alínea a) do n.º 1 do artigo 6.º e do n.º 5 do artigo 8.º\n\n4 - Se o arrendatário optar pelo realojamento, deve ainda na sua resposta, sendo caso disso, invocar que o rendimento anual bruto corrigido (RABC) do seu agregado familiar é inferior a cinco retribuições mínimas nacionais anuais (RMNA), sendo aplicável o disposto no artigo 32.º do NRAU.\n\n5 - Caso o arrendatário invoque e comprove que o RABC do seu agregado familiar é inferior a cinco RMNA, o senhorio pode ainda, no prazo de 10 dias a contar da receção da resposta a que se refere o número anterior, comunicar ao arrendatário que, em alternativa à denúncia do contrato, quando esta tenha por fundamento a realização de obra de remodelação ou restauro profundos, opta por suspender a execução desse contrato pelo período necessário à execução das obras, ficando obrigado a garantir o realojamento do arrendatário durante esse período, nos termos previstos no artigo seguinte.\n\n6 - Na comunicação a que se refere o número anterior, o senhorio informa o arrendatário:\n\na) Do local e das condições do realojamento fornecido;\n\nb) Da data de início e duração previsível das obras;\n\nc) Da data para a entrega da chave do local de realojamento temporário e para a desocupação do locado.\n\n7 - A falta de resposta do arrendatário no prazo previsto no n.º 3 vale como opção pelo realojamento e aceitação do local a tal destinado e renda propostos pelo senhorio.\n\n8 - No caso de haver lugar ao realojamento nos termos do n.º 1, deve ser celebrado novo contrato de arrendamento no prazo de 30 dias, a contar da receção pelo senhorio da resposta do arrendatário a que se refere o n.º 3 ou, verificando-se o disposto no n.º 7, do termo do prazo a que se refere o n.º 3, sob pena de ineficácia da denúncia do contrato primitivo.\n\n9 - O novo contrato de arrendamento é celebrado por duração indeterminada, nos termos e condições previstos no n.º 1, não sendo aplicável o disposto na alínea c) do artigo 1101.º do Código Civil.\n\n10 - À renda a pagar pelo novo contrato de arrendamento é aplicável, com as necessárias adaptações, o disposto nas alíneas a) e b) do n.º 2 do artigo 35.º do NRAU ou, tratando-se de arrendatário cujo agregado familiar tenha RABC inferior a cinco RMNA, nos n.os 7, 9 e 10 do artigo 36.º do NRAU.\n\n11 - (Anterior n.º 7.)\n\n12 - A obrigação de realojamento prevista nos números anteriores existe somente quando o arrendatário tenha no locado a sua residência permanente ou quando a falta de residência permanente for devida a caso de força maior ou doença.\n\nArtigo 26.º\n\nSuspensão do contrato para remodelação ou restauro\n\n1 - Se optar pela suspensão da execução do contrato nos termos do n.º 5 do artigo anterior, o senhorio fica obrigado a garantir o realojamento do arrendatário durante esse período, aplicando-se o disposto no n.º 1 do artigo anterior quanto às condições do realojamento ou, se for caso disso, no artigo 73.º do regime jurídico da reabilitação urbana.\n\n2 - Sem prejuízo da manutenção da obrigação de pagamento da renda, o contrato de arrendamento suspende-se no momento da desocupação do locado pelo arrendatário.\n\n3 - O senhorio comunica ao arrendatário a conclusão das obras, devendo o arrendatário reocupar o locado no prazo de três meses, salvo justo impedimento, sob pena de caducidade do contrato de arrendamento.\n\n4 - À desocupação do locado em consequência da suspensão da execução do contrato nos termos dos números anteriores é aplicável, com as necessárias adaptações, o disposto nos artigos 15.º-A a 15.º-S do NRAU.\n\n5 - Para efeitos do disposto no número anterior, o requerimento de despejo a que se refere o artigo 15.º-B do NRAU deve ser acompanhado da comunicação prevista nos n.os 5 e 6 do artigo anterior.\n\nArtigo 30.º\n\n[...]\n\n1 - Quando ao locado tenha sido atribuído nível de conservação mau ou péssimo, nos termos definidos em diploma próprio, o arrendatário pode intimar o senhorio à realização das obras necessárias à obtenção de um nível médio ou superior.\n\n2 - ...\n\n3 - ...\n\n4 - ...\n\nArtigo 31.º\n\n[...]\n\n1 - ...\n\n2 - ...\n\n3 - ...\n\n4 - O arrendatário só pode realizar as obras necessárias para se atingir o nível médio de conservação, nos termos definidos em diploma próprio.\n\n5 - Encontrando-se o edifício constituído em propriedade horizontal, o arrendatário pode substituir-se ao senhorio na execução de obras nas partes comuns, determinadas pela assembleia de condóminos ou impostas nos termos previstos no artigo 89.º do regime jurídico da urbanização e da edificação, aprovado pelo Decreto-Lei n.º 555/99, de 16 de dezembro, e no artigo 55.º do regime jurídico da reabilitação urbana, aprovado pelo Decreto-Lei n.º 307/2009, de 23 de outubro.\n\nArtigo 32.º\n\n[...]\n\n1 - O início das obras pelo arrendatário depende de prévia comunicação dessa intenção ao senhorio.\n\n2 - ...\n\nArtigo 33.º\n\nCompensação\n\n1 - ...\n\n2 - ...\n\n3 - ...\n\n4 - (Anterior n.º 2 do artigo 34.º)\n\nArtigo 45.º\n\nResponsabilidade contraordenacional\n\n1 - Sem prejuízo da responsabilidade civil, criminal ou disciplinar, são puníveis como contraordenação as falsas declarações dos técnicos autores de projetos no termo de responsabilidade previsto na alínea a) do n.º 2 do artigo 8.º\n\n2 - A contraordenação prevista no número anterior é punível com coima de (euro) 3000 a (euro) 200 000.\n\n3 - A negligência é punível, sendo os limites mínimos e máximos das coimas reduzidos para metade.\n\n4 - A tentativa é punível com a coima aplicável à contraordenação consumada, especialmente atenuada.\n\n5 - Consoante a gravidade da contraordenação e a culpa do agente, pode ser aplicada, simultaneamente com a coima, a sanção acessória de interdição do exercício, até ao máximo de quatro anos, da profissão ou atividade conexas com a infração praticada.\n\n6 - As sanções previstas nos números anteriores são comunicadas à ordem ou associação profissional respetiva, quando exista.\n\n7 - Sem prejuízo das competências atribuídas por lei a outras autoridades policiais e fiscalizadoras, a competência para determinar a instauração dos processos de contraordenação, para designar o instrutor e para aplicar as coimas e as sanções acessórias pertence ao presidente da câmara municipal ou, se houver delegação de competências, aos vereadores.\n\n8 - O produto da aplicação das coimas reverte a favor do município, inclusive quando as mesmas sejam cobradas em juízo.\n\nArtigo 46.º\n\nResponsabilidade criminal\n\n1 - As falsas declarações ou informações prestadas no termo de responsabilidade previsto na alínea a) do n.º 2 do artigo 8.º pelos técnicos autores de projetos são puníveis nos termos do artigo 256.º do Código Penal.\n\n2 - O disposto no número anterior não prejudica a aplicação do artigo 277.º do Código Penal.»\n\n> Retificado pelo/a [Declaração de Retificação n.º 59-B/2012 - Diário da República n.º 198/2012, 1º Suplemento, Série I de 2012-10-12](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/59-b-2012-406280), com efeitos a partir de 2012-11-12."
+  },
+  "73325986": {
+   "fragment_id": "73321207",
+   "type": 11,
+   "heading": "Artigo 3.º — Alteração à organização sistemática do Decreto-Lei n.º 157/2006, de 8 agosto",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 3.º — Alteração à organização sistemática do Decreto-Lei n.º 157/2006, de 8 agosto\n\nSão introduzidas as seguintes alterações à organização sistemática do Decreto-Lei n.º 157/2006, de 8 agosto, alterado pelo Decreto-Lei n.º 306/2009, de 23 de outubro:\n\na) A subsecção ii da secção ii passa a denominar-se «Iniciativa do município ou da entidade gestora da operação de reabilitação urbana»;\n\nb) É criada uma nova secção iv, com a epígrafe «Disposições sancionatórias», composta pelos artigos 45.º e 46.º;\n\nc) A anterior secção iv passa a constituir a secção v, mantendo a epígrafe «Disposições finais e transitórias»."
+  },
+  "73325987": {
+   "fragment_id": "73321208",
+   "type": 11,
+   "heading": "Artigo 4.º — Norma revogatória",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 4.º — Norma revogatória\n\nSão revogados a alínea d) do n.º 1 do artigo 1.º, os n.os 2 e 3 do artigo 4.º, o artigo 5.º, o n.º 6 do artigo 8.º e os artigos 9.º, 10.º, 27.º, 28.º e 34.º a 44.º do Decreto-Lei n.º 157/2006, de 8 agosto, alterado pelo Decreto-Lei n.º 306/2009, de 23 de outubro."
+  },
+  "73325988": {
+   "fragment_id": "73321209",
+   "type": 11,
+   "heading": "Artigo 5.º — Republicação",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 5.º — Republicação\n\nÉ republicado em anexo à presente lei, da qual faz parte integrante, o Decreto-Lei n.º 157/2006, de 8 de agosto, com a redação atual."
+  },
+  "73325989": {
+   "fragment_id": "73321210",
+   "type": 11,
+   "heading": "Artigo 6.º — Entrada em vigor e produção de efeitos",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 6.º — Entrada em vigor e produção de efeitos\n\nA presente lei entra em vigor simultaneamente com a lei que procede à revisão do regime jurídico do arrendamento urbano, alterando o Código Civil, o Código de Processo Civil e a Lei n.º 6/2006, de 27 de fevereiro."
+  },
+  "73326055": {
+   "fragment_id": "73325076",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "Aprovada em 1 de junho de 2012.\n\nA Presidente da Assembleia da República, Maria da Assunção A. Esteves.\n\nPromulgada em 29 de julho de 2012.\n\nPublique-se.\n\nO Presidente da República, Aníbal Cavaco Silva.\n\nReferendada em 31 de julho de 2012.\n\nO Primeiro-Ministro, Pedro Passos Coelho."
+  },
+  "73325990": {
+   "fragment_id": "73321211",
+   "type": 14,
+   "heading": "Anexo — (a que se refere o artigo 5.º)",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "## Anexo — (a que se refere o artigo 5.º)\n\nRepublicação do Decreto-Lei n.º 157/2006, de 8 agosto, que aprova o regime jurídico das obras em prédios arrendados"
+  },
+  "73325991": {
+   "fragment_id": "73321212",
+   "type": 8,
+   "heading": "Secção I — Disposições comuns",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "#### Secção I — Disposições comuns"
+  },
+  "73325992": {
+   "fragment_id": "73321213",
+   "type": 11,
+   "heading": "Artigo 1.º — Âmbito",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 1.º — Âmbito\n\n1 - O presente decreto-lei aprova o regime jurídico aplicável:\n\na) À denúncia do contrato de arrendamento para demolição ou realização de obras de remodelação ou restauro profundos, nos termos do n.º 11 do artigo 1103.º do Código Civil, nomeadamente em área de reabilitação urbana;\n\nb) À realização de obras coercivas;\n\nc) À edificação em prédio rústico arrendado e não sujeito a regime especial;\n\nd) (Revogada.)\n\n2 - O presente decreto-lei estabelece ainda o regime aplicável nos contratos de arrendamento para fim habitacional celebrados antes da vigência do Regime do Arrendamento Urbano (RAU), aprovado pelo Decreto-Lei n.º 321-B/90, de 15 de outubro:\n\na) À denúncia ou suspensão do contrato de arrendamento para demolição ou realização de obras de remodelação ou restauro profundos, quando o arrendatário tiver idade igual ou superior a 65 anos ou deficiência com grau comprovado de incapacidade superior a 60 %;\n\nb) À realização de obras pelo arrendatário."
+  },
+  "73325993": {
+   "fragment_id": "73321214",
+   "type": 11,
+   "heading": "Artigo 2.º — Regra geral",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 2.º — Regra geral\n\nCabe ao senhorio efetuar as obras necessárias à manutenção do estado de conservação do prédio arrendado, nos termos dos artigos 1074.º e 1111.º do Código Civil, bem como da legislação urbanística aplicável, nomeadamente do regime jurídico da urbanização e da edificação e do regime jurídico da reabilitação urbana."
+  },
+  "73325994": {
+   "fragment_id": "73321215",
+   "type": 11,
+   "heading": "Artigo 3.º — Obras coercivas",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 3.º — Obras coercivas\n\nNo caso de o senhorio não efetuar as obras a que está obrigado, o município ou a entidade gestora da operação de reabilitação urbana podem intimá-lo à sua realização, bem como proceder à sua realização coerciva."
+  },
+  "73325995": {
+   "fragment_id": "73321216",
+   "type": 8,
+   "heading": "Secção II — Regime geral",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "#### Secção II — Regime geral"
+  },
+  "73325996": {
+   "fragment_id": "73321217",
+   "type": 3,
+   "heading": "Subsecção I — Iniciativa do senhorio",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "##### Subsecção I — Iniciativa do senhorio"
+  },
+  "73325997": {
+   "fragment_id": "73321218",
+   "type": 11,
+   "heading": "Artigo 4.º — Remodelação ou restauro profundos",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 4.º — Remodelação ou restauro profundos\n\n1 - As obras, nomeadamente de conservação e reconstrução, que obrigam, para a sua realização, à desocupação do locado são consideradas, para efeitos do presente decreto-lei, obras de remodelação ou restauro profundos.\n\n2 - (Revogado.)\n\n3 - (Revogado.)\n\n4 - As obras referidas no n.º 1 podem decorrer de intervenções urbanísticas realizadas em área de reabilitação urbana, no âmbito do regime jurídico da reabilitação urbana."
+  },
+  "73325998": {
+   "fragment_id": "73321219",
+   "type": 11,
+   "heading": "Artigo 5.º — Vicissitudes contratuais em caso de remodelação, restauro ou demolição do locado",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 5.º — Vicissitudes contratuais em caso de remodelação, restauro ou demolição do locado\n\n(Revogado.)"
+  },
+  "1206175675": {
+   "fragment_id": "73321220",
+   "type": 11,
+   "heading": "Artigo 6.º — Denúncia para remodelação ou restauro",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 59-B/2012 - Diário da República n.º 198/2012, 1º Suplemento, Série I de 2012-10-12](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/59-b-2012-406280)."
+   ],
+   "markdown": "###### Artigo 6.º — Denúncia para remodelação ou restauro\n\n1 - A denúncia do contrato de duração indeterminada para realização de obra de remodelação ou restauro profundos, nos termos da alínea b) do artigo 1101.º do Código Civil, obriga o senhorio, mediante acordo e em alternativa:\n\na) Ao pagamento de uma indemnização correspondente a um ano de renda;\n\nb) A garantir o realojamento do arrendatário por período não inferior a dois anos.\n\n2 - Caso as partes não cheguem a acordo no prazo de 30 dias a contar da receção da comunicação prevista no n.º 1 do artigo 1103.º do Código Civil, aplica-se o disposto na alínea a) do n.º 1.\n\n3 - O realojamento do arrendatário previsto na alínea b) do n.º 1 é feito em condições análogas às que aquele já detinha, quer quanto ao local, quer quanto ao valor da renda e encargos.\n\n4 - Para efeitos do disposto no número anterior, considera-se realojamento em condição análogas quanto ao local o realojamento do arrendatário na área da mesma freguesia ou de freguesia limítrofe, em fogo em estado de conservação igual ou superior ao do locado primitivo e adequado às necessidades do agregado familiar do arrendatário.\n\n5 - Para efeitos do disposto nos n.os 3 e 4, presume-se adequado às necessidades do agregado familiar do arrendatário o fogo cujo tipo se situe entre o mínimo e o máximo previstos no quadro seguinte, de modo que não se verifique sobreocupação:\n\n(ver documento original)\n\n6 - Tratando-se de obra realizada no âmbito do regime da reabilitação urbana aplica-se o disposto no artigo 73.º daquele regime.\n\n> Retificado pelo/a [Declaração de Retificação n.º 59-B/2012 - Diário da República n.º 198/2012, 1º Suplemento, Série I de 2012-10-12](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/59-b-2012-406280)."
+  },
+  "73326000": {
+   "fragment_id": "73321221",
+   "type": 11,
+   "heading": "Artigo 7.º — Denúncia para demolição",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 7.º — Denúncia para demolição\n\n1 - Quando o senhorio denunciar o contrato para demolição do locado, nos termos da alínea b) do artigo 1101.º do Código Civil, aplica-se o regime previsto no artigo anterior.\n\n2 - Excetuam-se do disposto no número anterior as situações em que a demolição:\n\na) Seja ordenada nos termos do n.º 3 do artigo 89.º do regime jurídico da urbanização e da edificação ou do artigo 57.º do regime jurídico da reabilitação urbana;\n\nb) Seja necessária por força da degradação do prédio, a atestar pelo município;\n\nc) Decorra de plano de pormenor de reabilitação urbana.\n\n3 - Quando a ordem ou a necessidade de demolição previstas nas alíneas a) e b) do número anterior resultem de ação ou omissão culposa do proprietário ou de terceiro, o arrendatário tem direito a ser indemnizado pelo responsável, nos termos gerais."
+  },
+  "73326001": {
+   "fragment_id": "73321222",
+   "type": 11,
+   "heading": "Artigo 8.º — Efetivação da denúncia",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 8.º — Efetivação da denúncia\n\n1 - A denúncia do contrato é feita mediante comunicação ao arrendatário com antecedência não inferior a seis meses sobre a data pretendida para a desocupação e da qual conste, de forma expressa e sob pena de ineficácia, o fundamento da denúncia.\n\n2 - A comunicação referida no número anterior é acompanhada, sob pena de ineficácia da denúncia:\n\na) De comprovativo de que foi iniciado, junto da entidade competente, procedimento de controlo prévio da operação urbanística a efetuar no locado, bem como de termo de responsabilidade do técnico autor do projeto legalmente habilitado que declare que a operação urbanística obriga à desocupação do locado, quando se trate de operação urbanística sujeita a controlo prévio; ou\n\nb) De descritivo da operação urbanística a efetuar no locado, indicando que a operação urbanística está isenta de controlo prévio e as razões pelas quais a mesma obriga à desocupação do locado, quando se trate de operação urbanística isenta de controlo prévio.\n\n3 - Estando a operação urbanística a efetuar no locado sujeita a procedimento de controlo prévio, a denúncia a que se referem os números anteriores é confirmada, sob pena de ineficácia, mediante comunicação ao arrendatário, acompanhada de comprovativo de deferimento do correspondente pedido, no caso de operação urbanística sujeita a licença administrativa, ou de que a pretensão não foi rejeitada, no caso de operação urbanística sujeita a comunicação prévia.\n\n4 - No caso previsto no número anterior, a desocupação tem lugar no prazo de 15 dias contados da receção da confirmação, salvo se não se encontrar decorrido o prazo previsto no n.º 1, caso em que a desocupação tem lugar até ao termo do último prazo.\n\n5 - A indemnização devida pela denúncia deve ser paga no momento da entrega do locado, sob pena de ineficácia da denúncia.\n\n6 - (Revogado.)\n\n7 - Nas situações previstas no n.º 2 do artigo 24.º, bem como nas operações de reabilitação urbana no âmbito do respetivo regime, os documentos a que se refere o n.º 2 são substituídos por certidão emitida pelo município ou pela entidade gestora da operação de reabilitação urbana, consoante os casos, que ateste a necessidade de realização de obras de remodelação ou restauro profundos e ou de demolição, não sendo aplicável o disposto nos n.os 3 e 4."
+  },
+  "73326002": {
+   "fragment_id": "73321223",
+   "type": 11,
+   "heading": "Artigo 9.º — Suspensão",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 9.º — Suspensão\n\n(Revogado.)"
+  },
+  "73326003": {
+   "fragment_id": "73321224",
+   "type": 11,
+   "heading": "Artigo 10.º — Efetivação da suspensão",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 10.º — Efetivação da suspensão\n\n(Revogado.)"
+  },
+  "73326004": {
+   "fragment_id": "73321225",
+   "type": 11,
+   "heading": "Artigo 11.º — Edificação em prédio rústico",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 11.º — Edificação em prédio rústico\n\nO disposto na presente subsecção é aplicável, com as necessárias adaptações, à denúncia de arrendamento de prédio rústico quando o senhorio pretenda aí construir um edifício."
+  },
+  "73326005": {
+   "fragment_id": "73321226",
+   "type": 3,
+   "heading": "Subsecção II — Iniciativa do município ou da entidade gestora da operação de reabilitação urbana",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "##### Subsecção II — Iniciativa do município ou da entidade gestora da operação de reabilitação urbana"
+  },
+  "73326006": {
+   "fragment_id": "73321227",
+   "type": 11,
+   "heading": "Artigo 12.º — Âmbito",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 12.º — Âmbito\n\nO disposto na presente subsecção aplica-se às obras coercivas executadas em prédios total ou parcialmente arrendados:\n\na) Pelo município, nos termos do regime jurídico da urbanização e da edificação;\n\nb) Pelo município ou pela entidade gestora da operação de reabilitação urbana, nos termos do regime jurídico da reabilitação urbana."
+  },
+  "73326007": {
+   "fragment_id": "73321228",
+   "type": 11,
+   "heading": "Artigo 13.º — Poderes do município e da entidade gestora da operação de reabilitação urbana",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 13.º — Poderes do município e da entidade gestora da operação de reabilitação urbana\n\nPara os efeitos previstos no artigo anterior, a entidade promotora das obras coercivas pode proceder ao despejo administrativo e ocupar o prédio ou fogos, total ou parcialmente, até ao período de um ano após a data da conclusão das obras, após o qual tal ocupação cessa automaticamente."
+  },
+  "73326008": {
+   "fragment_id": "73321229",
+   "type": 11,
+   "heading": "Artigo 14.º — Orçamento",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 14.º — Orçamento\n\n1 - O início das obras é precedido da elaboração de um orçamento do respetivo custo, a comunicar ao senhorio, por escrito.\n\n2 - O valor a suportar é acrescido do custo dos trabalhos a mais, decorrentes de circunstâncias imprevisíveis à data da elaboração do orçamento, que se mostrem indispensáveis para a conclusão da obra, com o limite estabelecido no n.º 3 do artigo 370.º do Código dos Contratos Públicos, aprovado pelo Decreto-Lei n.º 18/2008, de 29 de janeiro, na redação que lhe foi dada pelo Decreto-Lei n.º 278/2009, de 2 de Outubro."
+  },
+  "73326009": {
+   "fragment_id": "73321230",
+   "type": 11,
+   "heading": "Artigo 15.º — Realojamento ou indemnização",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 15.º — Realojamento ou indemnização\n\n1 - A entidade promotora das obras coercivas não pode proceder ao despejo administrativo sem assegurar simultaneamente o realojamento temporário dos arrendatários existentes, sendo aplicável o disposto nos n.os 3 a 5 do artigo 6.º\n\n2 - Durante o realojamento mantém-se a obrigação de pagamento da renda, havendo lugar ao seu depósito, nos termos do artigo 19.º\n\n3 - No caso de arrendamento não habitacional, não sendo possível o realojamento ou não concordando o arrendatário com as condições oferecidas, a entidade promotora das obras coercivas indemniza o arrendatário nos termos da alínea a) do n.º 1 do artigo 6.º, tendo o direito de arrendar o local após as obras, nos termos do artigo 20.º, para se ressarcir do valor da indemnização paga."
+  },
+  "73326010": {
+   "fragment_id": "73321231",
+   "type": 11,
+   "heading": "Artigo 16.º — Comunicação ao arrendatário",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 16.º — Comunicação ao arrendatário\n\nCom antecedência não inferior a 30 dias, o arrendatário é notificado, por carta registada ou por afixação de edital na porta da respetiva casa e na sede da junta de freguesia:\n\na) Da data do despejo administrativo;\n\nb) Do local de realojamento que lhe foi destinado;\n\nc) Da obrigação de retirar todos os bens do local despejando;\n\nd) Da duração previsível das obras;\n\ne) Da obrigação de depositar as rendas, nos termos do artigo 19.º"
+  },
+  "73326011": {
+   "fragment_id": "73321232",
+   "type": 11,
+   "heading": "Artigo 17.º — Reocupação pelo arrendatário",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 17.º — Reocupação pelo arrendatário\n\nA entidade promotora das obras coercivas comunica ao arrendatário o fim das obras, devendo o arrendatário reocupar o locado no prazo de três meses, salvo justo impedimento, sob pena de caducidade do contrato de arrendamento."
+  },
+  "73326012": {
+   "fragment_id": "73321233",
+   "type": 11,
+   "heading": "Artigo 18.º — Compensação",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 18.º — Compensação\n\n1 - O ressarcimento do custo das obras coercivas, nos termos do artigo 14.º, e, sendo caso disso, do realojamento temporário dos arrendatários existentes, é feito através do recebimento das rendas.\n\n2 - Quando o senhorio o requeira, demonstrando que as rendas são indispensáveis para o sustento do seu agregado familiar ou para a sustentabilidade económica da pessoa coletiva, a entidade promotora das obras coercivas pode autorizar o levantamento de 50 % do valor dos depósitos da renda vigente aquando do início das obras, acrescida das atualizações ordinárias anuais, revertendo o restante para a entidade promotora das obras coercivas.\n\n3 - A autorização referida no número anterior é emitida no prazo de 10 dias após a apresentação do requerimento, acompanhado dos elementos de prova necessários."
+  },
+  "73326013": {
+   "fragment_id": "73321234",
+   "type": 11,
+   "heading": "Artigo 19.º — Depósito das rendas",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 19.º — Depósito das rendas\n\n1 - O arrendatário deposita a renda, nos termos dos artigos 17.º e seguintes do NRAU, enquanto a entidade promotora das obras coercivas não se encontrar totalmente ressarcida.\n\n2 - No prazo de 10 dias após o ressarcimento integral, a entidade promotora das obras coercivas notifica os arrendatários da cessação do dever de depositar a renda."
+  },
+  "73326014": {
+   "fragment_id": "73321235",
+   "type": 11,
+   "heading": "Artigo 20.º — Arrendamento pela entidade promotora das obras coercivas",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 20.º — Arrendamento pela entidade promotora das obras coercivas\n\n1 - Sem prejuízo do disposto no n.º 4, existindo fogos devolutos no prédio reabilitado, pode a entidade promotora das obras coercivas arrendá-los, mediante concurso público, pelo prazo de dois anos, renovável nos termos do artigo 1096.º do Código Civil.\n\n2 - Existindo arrendamento nos termos do número anterior, o proprietário só tem o direito de se opor à renovação do contrato quando o fim do respetivo prazo se verifique após o ressarcimento integral da entidade promotora das obras coercivas.\n\n3 - A renda a praticar nos contratos referidos nos números anteriores é determinada de acordo com os critérios previstos nas alíneas a) e b) do n.º 2 do artigo 35.º do NRAU.\n\n4 - O disposto no n.º 1 não é aplicável se o proprietário arrendar os fogos devolutos, por valor não inferior ao previsto no número anterior, no prazo de quatro meses após a ocupação do prédio pela entidade promotora das obras coercivas ou após a conclusão das obras.\n\n5 - Aos titulares dos contratos de arrendamento previstos neste artigo é aplicável o disposto no artigo anterior, cabendo ao senhorio o direito previsto no n.º 2 do artigo 18.º"
+  },
+  "73326015": {
+   "fragment_id": "73321236",
+   "type": 11,
+   "heading": "Artigo 21.º — Arrolamento de bens",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 21.º — Arrolamento de bens\n\n1 - Se, no momento da ocupação, forem encontrados bens no local a ocupar, proceder-se-á ao seu arrolamento.\n\n2 - Para efeitos do arrolamento referido no número anterior, procede-se da seguinte forma:\n\na) É lavrado auto em que se descrevem os bens, em verbas numeradas, e se mencionam quaisquer ocorrências relevantes;\n\nb) O auto é assinado pelo funcionário que o lavrar e pelo possuidor dos bens, se existir, devendo intervir duas testemunhas quando não for assinado por este último;\n\nc) Ao ato de arrolamento assiste o possuidor ou detentor dos bens, sempre que queira e esteja no local ou seja possível chamá-lo, podendo fazer-se representar por mandatário judicial;\n\nd) Os bens arrolados ficam depositados à guarda da entidade promotora das obras coercivas e são entregues ao respetivo dono, a requerimento deste, sem prejuízo de só poderem ser repostos no fogo despejando após a conclusão das respetivas obras;\n\ne) São aplicáveis ao arrolamento as disposições relativas à penhora, com as devidas adaptações, em tudo que não contrarie o estabelecido neste artigo.\n\n3 - O arrendatário é responsável pelas despesas resultantes do despejo.\n\n4 - O dono dos bens é responsável pelas despesas resultantes do depósito e arrolamento daqueles."
+  },
+  "73326016": {
+   "fragment_id": "73321237",
+   "type": 11,
+   "heading": "Artigo 22.º — Obras por iniciativa de outras entidades",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 22.º — Obras por iniciativa de outras entidades\n\nO disposto na presente subsecção é aplicável, com as devidas adaptações, à realização de obras em prédios arrendados por entidade à qual a lei confira esse direito, nomeadamente sociedades de reabilitação urbana, fundos de investimento imobiliário e fundos de pensões."
+  },
+  "73326017": {
+   "fragment_id": "73321238",
+   "type": 8,
+   "heading": "Secção III — Regime especial transitório",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "#### Secção III — Regime especial transitório"
+  },
+  "73326018": {
+   "fragment_id": "73321239",
+   "type": 3,
+   "heading": "Subsecção I — Disposições gerais",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "##### Subsecção I — Disposições gerais"
+  },
+  "73326019": {
+   "fragment_id": "73321240",
+   "type": 11,
+   "heading": "Artigo 23.º — Âmbito de aplicação",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 23.º — Âmbito de aplicação\n\n1 - O disposto na presente secção aplica-se apenas aos contratos de arrendamento para habitação celebrados antes da entrada em vigor do RAU, aprovado pelo Decreto-Lei n.º 321-B/90, de 15 de outubro.\n\n2 - Em tudo o não previsto na presente secção aplica-se o disposto na secção anterior."
+  },
+  "73326020": {
+   "fragment_id": "73321241",
+   "type": 3,
+   "heading": "Subsecção II — Iniciativa do senhorio",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "##### Subsecção II — Iniciativa do senhorio"
+  },
+  "73326021": {
+   "fragment_id": "73321242",
+   "type": 11,
+   "heading": "Artigo 24.º — Denúncia para demolição",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 24.º — Denúncia para demolição\n\n1 - A faculdade de demolição tem lugar quando se verifiquem uma das situações previstas no n.º 2 do artigo 7.º\n\n2 - Existe ainda a faculdade de demolição quando esta for considerada pelo município a solução tecnicamente mais adequada ou a demolição seja necessária à execução de plano municipal de ordenamento do território ou aprovação de área de reabilitação urbana."
+  },
+  "73326022": {
+   "fragment_id": "73321243",
+   "type": 11,
+   "heading": "Artigo 25.º — Denúncia do contrato com arrendatário com idade igual ou superior a 65 anos, ou com deficiência com grau de incapacidade superior a 60 %",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 25.º — Denúncia do contrato com arrendatário com idade igual ou superior a 65 anos, ou com deficiência com grau de incapacidade superior a 60 %\n\n1 - A denúncia do contrato de duração indeterminada para demolição ou realização de obra de remodelação ou restauro profundos, nos termos da alínea b) do artigo 1101.º do Código Civil, quando o arrendatário tiver idade igual ou superior a 65 anos ou deficiência com grau comprovado de incapacidade superior a 60 %, obriga o senhorio, na falta de acordo entre as partes, a garantir o realojamento do arrendatário em condições análogas às que este já detinha, nos termos previstos nos n.os 3 a 5 do artigo 6.º, devendo o local a tal destinado encontrar-se em estado de conservação médio ou superior.\n\n2 - Para efeitos do disposto no número anterior, na comunicação a que se refere o n.º 1 do artigo 8.º, o senhorio indica o local destinado ao realojamento e a respetiva renda propostos, bem como o prazo legalmente previsto para a resposta e a consequência prevista no n.º 7 para a falta de resposta.\n\n3 - No prazo de 30 dias a contar da receção da comunicação prevista no n.º 1 do artigo 8.º, o arrendatário pode optar pelo realojamento, nos termos do presente artigo, ou pelo recebimento de indemnização nos termos da alínea a) do n.º 1 do artigo 6.º e do n.º 5 do artigo 8.º\n\n4 - Se o arrendatário optar pelo realojamento, deve ainda na sua resposta, sendo caso disso, invocar que o rendimento anual bruto corrigido (RABC) do seu agregado familiar é inferior a cinco retribuições mínimas nacionais anuais (RMNA), sendo aplicável o disposto no artigo 32.º do NRAU.\n\n5 - Caso o arrendatário invoque e comprove que o RABC do seu agregado familiar é inferior a cinco RMNA, o senhorio pode ainda, no prazo de 10 dias a contar da receção da resposta a que se refere o número anterior, comunicar ao arrendatário que, em alternativa à denúncia do contrato, quando esta tenha por fundamento a realização de obra de remodelação ou restauro profundos, opta por suspender a execução desse contrato pelo período necessário à execução das obras, ficando obrigado a garantir o realojamento do arrendatário durante esse período, nos termos previstos no artigo seguinte.\n\n6 - Na comunicação a que se refere o número anterior, o senhorio informa o arrendatário:\n\na) Do local e das condições do realojamento fornecido;\n\nb) Da data de início e duração previsível das obras;\n\nc) Da data para a entrega da chave do local de realojamento temporário e para a desocupação do locado.\n\n7 - A falta de resposta do arrendatário no prazo previsto no n.º 3 vale como opção pelo realojamento e aceitação do local a tal destinado e renda propostos pelo senhorio.\n\n8 - No caso de haver lugar ao realojamento nos termos do n.º 1, deve ser celebrado novo contrato de arrendamento no prazo de 30 dias, a contar da receção pelo senhorio da resposta do arrendatário a que se refere o n.º 3 ou, verificando-se o disposto no n.º 7, do termo do prazo a que se refere o n.º 3, sob pena de ineficácia da denúncia do contrato primitivo.\n\n9 - O novo contrato de arrendamento é celebrado por duração indeterminada, nos termos e condições previstos no n.º 1, não sendo aplicável o disposto na alínea c) do artigo 1101.º do Código Civil.\n\n10 - À renda a pagar pelo novo contrato de arrendamento é aplicável, com as necessárias adaptações, o disposto nas alíneas a) e b) do n.º 2 do artigo 35.º do NRAU ou, tratando-se de arrendatário cujo agregado familiar tenha RABC inferior a cinco RMNA, nos n.os 7, 9 e 10 do artigo 36.º do NRAU.\n\n11 - A morte do arrendatário realojado é causa de caducidade do contrato de arrendamento referido no número anterior, devendo o locado ser restituído no prazo de seis meses a contar do decesso.\n\n12 - A obrigação de realojamento prevista nos números anteriores existe somente quando o arrendatário tenha no locado a sua residência permanente ou quando a falta de residência permanente for devida a caso de força maior ou doença."
+  },
+  "1205179975": {
+   "fragment_id": "73321244",
+   "type": 11,
+   "heading": "Artigo 26.º — Suspensão do contrato para remodelação ou restauro",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 59-B/2012 - Diário da República n.º 198/2012, 1º Suplemento, Série I de 2012-10-12](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/59-b-2012-406280), com efeitos a partir de 2012-11-12."
+   ],
+   "markdown": "###### Artigo 26.º — Suspensão do contrato para remodelação ou restauro\n\n1 - Se optar pela suspensão da execução do contrato nos termos do n.º 5 do artigo anterior, o senhorio fica obrigado a garantir o realojamento do arrendatário durante esse período, aplicando-se o disposto no n.º 1 do artigo anterior quanto às condições do realojamento ou, se for caso disso, no artigo 73.º do regime jurídico da reabilitação urbana.\n\n2 - Sem prejuízo da manutenção da obrigação de pagamento da renda, o contrato de arrendamento suspende-se no momento da desocupação do locado pelo arrendatário.\n\n3 - O senhorio comunica ao arrendatário a conclusão das obras, devendo o arrendatário reocupar o locado no prazo de três meses, salvo justo impedimento, sob pena de caducidade do contrato de arrendamento.\n\n4 - À desocupação do locado em consequência da suspensão da execução do contrato nos termos dos números anteriores é aplicável, com as necessárias adaptações, o disposto nos artigos 15.º-A a 15.º-S do NRAU.\n\n5 - Para efeitos do disposto no número anterior, o requerimento de despejo a que se refere o artigo 15.º-B do NRAU deve ser acompanhado da comunicação prevista nos n.os 5 e 6 do artigo anterior.\n\n> Retificado pelo/a [Declaração de Retificação n.º 59-B/2012 - Diário da República n.º 198/2012, 1º Suplemento, Série I de 2012-10-12](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/59-b-2012-406280), com efeitos a partir de 2012-11-12."
+  },
+  "73326024": {
+   "fragment_id": "73321245",
+   "type": 11,
+   "heading": "Artigo 27.º — Atualização da renda",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 27.º — Atualização da renda\n\n(Revogado.)"
+  },
+  "73326025": {
+   "fragment_id": "73321246",
+   "type": 3,
+   "heading": "Subsecção III — Iniciativa do município",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "##### Subsecção III — Iniciativa do município"
+  },
+  "73326026": {
+   "fragment_id": "73321247",
+   "type": 11,
+   "heading": "Artigo 28.º — Atualização da renda",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 28.º — Atualização da renda\n\n(Revogado.)"
+  },
+  "73326027": {
+   "fragment_id": "73321248",
+   "type": 3,
+   "heading": "Subsecção IV — Iniciativa do arrendatário",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "##### Subsecção IV — Iniciativa do arrendatário"
+  },
+  "73326028": {
+   "fragment_id": "73321249",
+   "type": 9,
+   "heading": "Divisão I — Âmbito de aplicação",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "##### Divisão I — Âmbito de aplicação"
+  },
+  "73326029": {
+   "fragment_id": "73321250",
+   "type": 11,
+   "heading": "Artigo 29.º — Responsabilidade pelas obras ou pelos danos",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 29.º — Responsabilidade pelas obras ou pelos danos\n\nO disposto na presente subsecção aplica-se apenas quando:\n\na) As obras de conservação do locado não estejam a cargo do arrendatário, salvo quando estejam em causa obras a realizar em outras partes do prédio, nomeadamente partes comuns;\n\nb) A degradação do prédio não se deva a atuação ilícita do arrendatário."
+  },
+  "73326030": {
+   "fragment_id": "73321251",
+   "type": 9,
+   "heading": "Divisão II — Manutenção do arrendamento",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "##### Divisão II — Manutenção do arrendamento"
+  },
+  "73326031": {
+   "fragment_id": "73321252",
+   "type": 11,
+   "heading": "Artigo 30.º — Atuação do arrendatário",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 30.º — Atuação do arrendatário\n\n1 - Quando ao locado tenha sido atribuído nível de conservação mau ou péssimo, nos termos definidos em diploma próprio, o arrendatário pode intimar o senhorio à realização das obras necessárias à obtenção de um nível médio ou superior.\n\n2 - Se o senhorio, sendo a tal intimado, não iniciar as obras dentro do prazo de seis meses ou declarar não o pretende fazer dentro desse prazo, o arrendatário pode solicitar ao município competente a realização de obras coercivas ou tomar a iniciativa da sua realização, nos termos dos artigos seguintes.\n\n3 - Cessa o disposto no número anterior quando o senhorio não der início à obra por motivo imputável à Administração Pública, nomeadamente por demora no licenciamento da obra ou na decisão sobre a atribuição de apoio à reabilitação do prédio.\n\n4 - A intimação para obras e a declaração de não pretender realizá-las só são eficazes quando efetuadas por escrito."
+  },
+  "73326032": {
+   "fragment_id": "73321253",
+   "type": 11,
+   "heading": "Artigo 31.º — Legitimidade",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 31.º — Legitimidade\n\n1 - Além do caso previsto no n.º 2 do artigo anterior, o arrendatário pode realizar obras de conservação quando o senhorio, a tal instado pelo município, a elas não proceda dentro do prazo estabelecido.\n\n2 - O arrendatário pode ainda realizar obras no caso de o senhorio ter suspendido a execução de obras anteriormente iniciadas e não as ter retomado no prazo de 90 dias a contar da suspensão, desde que o arrendatário tenha posteriormente intimado o senhorio a retomá-las em prazo não superior a 30 dias, sendo também aqui aplicável o disposto no n.º 3 do artigo anterior.\n\n3 - Havendo pluralidade de arrendatários em prédio não sujeito a propriedade horizontal, a realização de obras, relativamente às partes comuns, depende do assentimento de, pelo menos, metade deles, ficando os restantes vinculados a tal decisão e aos correspondentes encargos.\n\n4 - O arrendatário só pode realizar as obras necessárias para se atingir o nível médio de conservação, nos termos definidos em diploma próprio.\n\n5 - Encontrando-se o edifício constituído em propriedade horizontal, o arrendatário pode substituir-se ao senhorio na execução de obras nas partes comuns, determinadas pela assembleia de condóminos ou impostas nos termos previstos no artigo 89.º do regime jurídico da urbanização e da edificação, aprovado pelo Decreto-Lei n.º 555/99, de 16 de dezembro, e no artigo 55.º do regime jurídico da reabilitação urbana, aprovado pelo Decreto-Lei n.º 307/2009, de 23 de outubro."
+  },
+  "73326033": {
+   "fragment_id": "73321254",
+   "type": 11,
+   "heading": "Artigo 32.º — Procedimento",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 32.º — Procedimento\n\n1 - O início das obras pelo arrendatário depende de prévia comunicação dessa intenção ao senhorio.\n\n2 - A comunicação referida no número anterior é feita com o mínimo de um mês de antecedência face ao início das obras e contém o respetivo orçamento e a exposição dos factos que conferem o direito de as efetuar."
+  },
+  "73326034": {
+   "fragment_id": "73321255",
+   "type": 11,
+   "heading": "Artigo 33.º — Compensação",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 33.º — Compensação\n\n1 - O arrendatário que efetue obras no locado compensa o valor despendido com as obras com o valor da renda, a partir do início daquelas.\n\n2 - O valor das obras a ter em conta para efeitos de compensação é o correspondente às despesas efetuadas e orçamentadas e respetivos juros, acrescidos de 5 % destinados a despesas de administração.\n\n3 - Cessando, por qualquer causa, o contrato de arrendamento antes do ressarcimento completo do arrendatário, este tem o direito de receber o valor em falta.\n\n4 - Durante o período de duração da compensação, o senhorio tem o direito de receber o valor correspondente a 50 % da renda vigente aquando do início das obras, acrescida das atualizações ordinárias anuais."
+  },
+  "73326035": {
+   "fragment_id": "73321256",
+   "type": 11,
+   "heading": "Artigo 34.º — Compensação e valor da renda",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 34.º — Compensação e valor da renda\n\n(Revogado.)"
+  },
+  "73326036": {
+   "fragment_id": "73321257",
+   "type": 9,
+   "heading": "Divisão III — Aquisição do locado pelo arrendatário",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "##### Divisão III — Aquisição do locado pelo arrendatário"
+  },
+  "73326037": {
+   "fragment_id": "73321258",
+   "type": 11,
+   "heading": "Artigo 35.º — Legitimidade",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 35.º — Legitimidade\n\n(Revogado.)"
+  },
+  "73326038": {
+   "fragment_id": "73321259",
+   "type": 11,
+   "heading": "Artigo 36.º — Ação de aquisição",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 36.º — Ação de aquisição\n\n(Revogado.)"
+  },
+  "73326039": {
+   "fragment_id": "73321260",
+   "type": 11,
+   "heading": "Artigo 37.º — Legitimidade passiva",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 37.º — Legitimidade passiva\n\n(Revogado.)"
+  },
+  "73326040": {
+   "fragment_id": "73321261",
+   "type": 11,
+   "heading": "Artigo 38.º — Valor da aquisição",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 38.º — Valor da aquisição\n\n(Revogado.)"
+  },
+  "73326041": {
+   "fragment_id": "73321262",
+   "type": 11,
+   "heading": "Artigo 39.º — Obrigação de reabilitação e manutenção",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 39.º — Obrigação de reabilitação e manutenção\n\n(Revogado.)"
+  },
+  "73326042": {
+   "fragment_id": "73321263",
+   "type": 11,
+   "heading": "Artigo 40.º — Reversão",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 40.º — Reversão\n\n(Revogado.)"
+  },
+  "73326043": {
+   "fragment_id": "73321264",
+   "type": 11,
+   "heading": "Artigo 41.º — Registo predial",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 41.º — Registo predial\n\n(Revogado.)"
+  },
+  "73326044": {
+   "fragment_id": "73321265",
+   "type": 11,
+   "heading": "Artigo 42.º — Prédios constituídos em propriedade horizontal",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 42.º — Prédios constituídos em propriedade horizontal\n\n(Revogado.)"
+  },
+  "73326045": {
+   "fragment_id": "73321266",
+   "type": 11,
+   "heading": "Artigo 43.º — Prédios não constituídos em propriedade horizontal",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 43.º — Prédios não constituídos em propriedade horizontal\n\n(Revogado.)"
+  },
+  "73326046": {
+   "fragment_id": "73321267",
+   "type": 11,
+   "heading": "Artigo 44.º — Aquisição de outras frações",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 44.º — Aquisição de outras frações\n\n(Revogado.)"
+  },
+  "73326047": {
+   "fragment_id": "73321268",
+   "type": 8,
+   "heading": "Secção IV — Disposições sancionatórias",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "#### Secção IV — Disposições sancionatórias"
+  },
+  "73326048": {
+   "fragment_id": "73321269",
+   "type": 11,
+   "heading": "Artigo 45.º — Responsabilidade contraordenacional",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 45.º — Responsabilidade contraordenacional\n\n1 - Sem prejuízo da responsabilidade civil, criminal ou disciplinar, são puníveis como contraordenação as falsas declarações dos técnicos autores de projetos no termo de responsabilidade previsto na alínea a) do n.º 2 do artigo 8.º\n\n2 - A contraordenação prevista no número anterior é punível com coima de (euro) 3000 a (euro) 200 000.\n\n3 - A negligência é punível, sendo os limites mínimos e máximos das coimas reduzidos para metade.\n\n4 - A tentativa é punível com a coima aplicável à contraordenação consumada, especialmente atenuada.\n\n5 - Consoante a gravidade da contraordenação e a culpa do agente, pode ser aplicada, simultaneamente com a coima, a sanção acessória de interdição do exercício, até ao máximo de quatro anos, da profissão ou atividade conexas com a infração praticada.\n\n6 - As sanções previstas nos números anteriores são comunicadas à ordem ou associação profissional respetiva, quando exista.\n\n7 - Sem prejuízo das competências atribuídas por lei a outras autoridades policiais e fiscalizadoras, a competência para determinar a instauração dos processos de contraordenação, para designar o instrutor e para aplicar as coimas e as sanções acessórias pertence ao presidente da câmara municipal ou, se houver delegação de competências, aos vereadores.\n\n8 - O produto da aplicação das coimas reverte a favor do município, inclusive quando as mesmas sejam cobradas em juízo."
+  },
+  "73326049": {
+   "fragment_id": "73321270",
+   "type": 11,
+   "heading": "Artigo 46.º — Responsabilidade criminal",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 46.º — Responsabilidade criminal\n\n1 - As falsas declarações ou informações prestadas no termo de responsabilidade previsto na alínea a) do n.º 2 do artigo 8.º pelos técnicos autores de projetos são puníveis nos termos do artigo 256.º do Código Penal.\n\n2 - O disposto no número anterior não prejudica a aplicação do artigo 277.º do Código Penal."
+  },
+  "73326050": {
+   "fragment_id": "73321271",
+   "type": 8,
+   "heading": "Secção V — Disposições finais e transitórias",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "#### Secção V — Disposições finais e transitórias"
+  },
+  "73326051": {
+   "fragment_id": "73321272",
+   "type": 11,
+   "heading": "Artigo 47.º — Comunicações",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 47.º — Comunicações\n\nÀs comunicações entre senhorio e arrendatário previstas no presente decreto-lei aplica-se o disposto nos artigos 9.º a 12.º do NRAU."
+  },
+  "73326052": {
+   "fragment_id": "73321273",
+   "type": 11,
+   "heading": "Artigo 48.º — Alteração ao Decreto-Lei n.º 555/99, de 16 de dezembro",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 48.º — Alteração ao Decreto-Lei n.º 555/99, de 16 de dezembro\n\n1 - O artigo 92.º do Decreto-Lei n.º 555/99, de 16 de dezembro, passa a ter a seguinte redação:\n\n«Artigo 92.º\n\nDespejo administrativo\n\n1 - ...\n\n2 - ...\n\n3 - ...\n\n4 - ...\n\n5 - Ao despejo de ocupante titular de contrato de arrendamento aplica-se o disposto no Decreto-Lei n.º 157/2006, de 8 de agosto.»\n\n2 - O prazo previsto no n.º 2 do artigo 71.º do Decreto-Lei n.º 555/99, de 16 de dezembro, para requerer a emissão do alvará não corre na pendência das ações de aquisição ou denúncia previstas neste decreto-lei."
+  },
+  "73326053": {
+   "fragment_id": "73321274",
+   "type": 11,
+   "heading": "Artigo 49.º — Norma revogatória",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 49.º — Norma revogatória\n\nÉ revogada a Lei n.º 2088, de 3 de junho de 1957."
+  },
+  "73326054": {
+   "fragment_id": "73325075",
+   "type": 11,
+   "heading": "Artigo 50.º — Entrada em vigor",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 50.º — Entrada em vigor\n\nO presente decreto-lei entra em vigor no 30.º dia seguinte ao da sua publicação."
+  }
+ },
+ "unavailable_dates": [
+  "2012-08-14"
+ ]
+}

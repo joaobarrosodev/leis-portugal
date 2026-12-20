@@ -1,0 +1,43 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:1180337919:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/despacho-extrato/2026-1195271575",
+ "dre_path": "/dr/detalhe/despacho-extrato/12526-2026-1180337919",
+ "source_lastmod": "2026-11-13",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1195272575",
+    "1195271975"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1195272575": {
+   "fragment_id": "1195271675",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 962/2026/2 - Diário da República n.º 216/2026, Série II de 2026-11-06](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/962-2026-1191644592), com efeitos a partir de 2026-10-15."
+   ],
+   "markdown": "Nos termos do n.º 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela Lei n.º 28/2003, de 30 de julho, na sua atual redação, por despacho, datado de 25 de setembro de 2026, do presidente do Grupo Parlamentar do Partido Social Democrata, deputado Hugo Soares, é nomeada para o cargo de assessora, Sónia Alexandra Martins Simões, com efeitos a partir de 1 de outubro de 2026.\n\nA nomeada está autorizada a exercer atividades de docência em instituições de ensino superior, bem como exercer atividades compreendidas na respetiva especialidade profissional, nos termos das alíneas a) e b) do n.º 3 do artigo 7.º do Decreto-Lei n.º 11/2012, de 20 de janeiro.\n\nFica ainda autorizada a exercer as suas funções em regime de teletrabalho, se assim lhe for determinado e impuserem as necessidades de serviço.\n\n> Retificado pelo/a [Declaração de Retificação n.º 962/2026/2 - Diário da República n.º 216/2026, Série II de 2026-11-06](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/962-2026-1191644592), com efeitos a partir de 2026-10-15."
+  },
+  "1195271975": {
+   "fragment_id": "1195271875",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "29 de setembro de 2026. - A Secretária-Geral, Anabela Cabral Ferreira.\n\n320051205"
+  }
+ },
+ "unavailable_dates": [
+  "2026-10-15"
+ ]
+}

@@ -42,11 +42,11 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2024-11-28'
+  consolidation_date: '2026-12-20'
 version_history:
   file: resolucao-conselho-ministros-32-2021.versoes.json
-  count: 2
-  source_lastmod: '2024-11-27'
+  count: 3
+  source_lastmod: '2026-12-09'
   versions:
   - date: '2021-03-24'
     amending: null
@@ -59,6 +59,11 @@ version_history:
     - Altera 1.º
     - Altera 2.º
     - Altera 5.º
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/resolconsmin/32/2021/p/cons/20241127/pt/html
@@ -73,19 +78,19 @@ source:
   metadata_url: https://data.dre.pt/eli/resolconsmin/32/2021/p/cons/20241127/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/resolucao-conselho-ministros/2021-898053195
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/resolucao-conselho-ministros/2021-898053195
-  retrieved_at: '2026-10-22T13:19:41Z'
+  retrieved_at: '2026-12-20T10:08:02Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
-  source_modified_at: '2024-11-27T00:00:00Z'
+  source_modified_at: '2026-12-09T00:00:00Z'
 integrity:
-  source_sha256: 8c3042feb49b25717f6bb8c5017e7f395c24b3b3c8b0243b9cfef82e86208e4f
+  source_sha256: acc0354b7b3eab53a2061f1db0d8534a767707749576108faa1152cef301cc53
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:19:41Z'
-  notes: 2 versão(ões); histórico completo em resolucao-conselho-ministros-32-2021.versoes.json.
+  generated_at: '2026-12-20T10:08:02Z'
+  notes: 3 versão(ões); histórico completo em resolucao-conselho-ministros-32-2021.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -132,16 +137,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:19:41Z'
+  checked_at: '2026-12-20T10:08:02Z'
   warnings: []
   errors: []
 ---
 
 # Resolução do Conselho de Ministros n.º 32/2021
-
-Resolução do Conselho de Ministros n.º 32/2021
-
-Sumário: Autoriza a Universidade de Coimbra a realizar a despesa com a celebração do contrato de empreitada da construção do edifício MIA Portugal - Centro de Excelência em Investigação do Envelhecimento.
 
 O projeto MIA-Portugal (Multidisciplinary Institute of Ageing), que mereceu a aprovação da União Europeia, constitui-se como o primeiro centro de investigação de excelência nesta área no sul da Europa e, sendo um projeto estratégico para a Universidade de Coimbra, vai juntar várias disciplinas em torno do mesmo objetivo: o envelhecimento ativo e saudável.
 
@@ -155,7 +156,9 @@ Nos termos da alínea e) do n.º 1 do artigo 17.º e do n.º 1 do artigo 22.º d
 
 ###### 1.º
 
-Autorizar a Universidade de Coimbra a realizar a despesa decorrente da celebração do contrato de empreitada da obra pública de construção das instalações do MIA Portugal - Centro de Excelência em Investigação do Envelhecimento, até ao montante global máximo de € 25 103 468,23, ao qual acresce o imposto sobre o valor acrescentado (IVA), à taxa legal em vigor.
+Autorizar a Universidade de Coimbra a realizar a despesa decorrente da celebração do contrato de empreitada da obra pública de construção das instalações do MIA Portugal - Centro de Excelência em Investigação do Envelhecimento, até ao montante global máximo de 25 307 353,63 €, ao qual acresce o imposto sobre o valor acrescentado (IVA) à taxa legal em vigor.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 238/2026 - Diário da República n.º 237/2026, Série I de 2026-12-09](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/238-2026-1202922853), com efeitos a partir de 2026-01-01.
 
 > Alterado pelo/a 1.º do/a [Resolução do Conselho de Ministros n.º 168/2024 - Diário da República n.º 230/2024, Série I de 2024-11-27](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/168-2024-897994593), em vigor a partir de 2024-11-28
 
@@ -163,15 +166,19 @@ Autorizar a Universidade de Coimbra a realizar a despesa decorrente da celebraç
 
 Determinar que os encargos orçamentais com a despesa referida no número anterior não podem exceder, em cada ano económico, os seguintes montantes, aos quais acresce o IVA à taxa legal em vigor:
 
-a) 2021 - (euro) 1 951 530,00;
+a) 2021 - 51 833,85 €;
 
-b) 2022 - € 4 103 944,37;
+b) 2022 - 4 197 092,34 €;
 
-c) 2023 - € 9 744 828,42;
+c) 2023 - 10 139 629,72 €;
 
-d) 2024 - € 10 702 861,59;
+d) 2024 - 8 829 106,94 €;
 
-e) 2025 - € 500 000,00.
+e) 2025 - 1 633 713,76 €;
+
+f) 2026 - 455 977,02 €.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 238/2026 - Diário da República n.º 237/2026, Série I de 2026-12-09](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/238-2026-1202922853), com efeitos a partir de 2026-01-01.
 
 > Alterado pelo/a 1.º do/a [Resolução do Conselho de Ministros n.º 168/2024 - Diário da República n.º 230/2024, Série I de 2024-11-27](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/168-2024-897994593), em vigor a partir de 2024-11-28
 
@@ -181,7 +188,9 @@ Estabelecer que o montante fixado no número anterior, para cada ano económico,
 
 ###### 4.º
 
-Determinar que os encargos financeiros decorrentes da presente resolução são suportados maioritariamente através de fundos europeus, por receitas provenientes do Fundo Europeu de Desenvolvimento Regional, no âmbito do Programa Operacional Regional do Centro, e a correspondente contrapartida pública nacional por receitas próprias do orçamento da Universidade de Coimbra.
+Determinar que os encargos financeiros decorrentes da presente resolução são suportados através de fundos da União Europeia, por receitas provenientes do Fundo Europeu de Desenvolvimento Regional, no âmbito do Programa Operacional Regional do Centro, e a correspondente contrapartida pública nacional por receitas próprias do orçamento da Universidade de Coimbra.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 238/2026 - Diário da República n.º 237/2026, Série I de 2026-12-09](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/238-2026-1202922853), com efeitos a partir de 2026-01-01.
 
 ###### 5.º
 

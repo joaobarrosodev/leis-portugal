@@ -1,0 +1,43 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:207056277:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/despacho/2023-1180839875",
+ "dre_path": "/dr/detalhe/despacho/1802-2023-207056277",
+ "source_lastmod": "2026-10-20",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1180841875",
+    "1180840275"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1180841875": {
+   "fragment_id": "1180839975",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 155/2023 - Diário da República n.º 42/2023, Série II de 2023-02-28](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/155-2023-207925506), com efeitos a partir de 2023-02-06."
+   ],
+   "markdown": "Sumário: Autoriza o Major-General Teodorico Dias Lopes a aceitar a condecoração estrangeira.\n\nNos termos do disposto no n.º 2 do artigo 61.º da Lei n.º 5/2011, de 2 de março, com a redação dada pelo Decreto-Lei n.º 55/2021, de 29 de junho - Lei das Ordens Honoríficas Portuguesas, autorizo a entidade abaixo indicada a aceitar a seguinte condecoração:\n\nComendador da Ordem do Mérito Aeronáutico, da República Federativa do Brasil\n\nMajor-General Teodorico Dias Lopes.\n\n> Retificado pelo/a [Declaração de Retificação n.º 155/2023 - Diário da República n.º 42/2023, Série II de 2023-02-28](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/155-2023-207925506), com efeitos a partir de 2023-02-06."
+  },
+  "1180840275": {
+   "fragment_id": "1180840175",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "23 de janeiro de 2023. - O Presidente da República, Marcelo Rebelo de Sousa.\n\n316116581"
+  }
+ },
+ "unavailable_dates": [
+  "2023-02-06"
+ ]
+}

@@ -41,10 +41,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: decreto-lei-1-2012.versoes.json
+  count: 1
+  source_lastmod: '2026-11-18'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/1/2012/01/11/p/dre/pt/html
@@ -57,20 +67,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2012-477146
   metadata_url: https://data.dre.pt/eli/dec-lei/1/2012/01/11/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2012-477146
-  consolidated_url: null
-  retrieved_at: '2026-10-23T03:16:17Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-962954914
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-962954914
+  retrieved_at: '2026-12-20T10:01:31Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-11-18T00:00:00Z'
 integrity:
-  source_sha256: 3fda6538acf32c1972a0f63afdd2326c0f1e915a6011f07ac88e78c22b92244d
+  source_sha256: f3b0340f7cdb858f3fd2531f8e75f45cc08c5620df31dbda46c65894d1aace49
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T03:16:17Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:01:31Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-1-2012.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -120,25 +131,31 @@ relationships:
     Série I de 2017-12-11
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/decreto-lei/152-d-2017-114337042
   date: '2017-12-11'
+- type: transposes
+  target: celex:32000L0053
+  label: null
+  source: null
+- type: transposes
+  target: celex:32011L0037
+  label: null
+  source: null
 article_structure:
   article_count: 3
-  section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 2
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:16:17Z'
+  checked_at: '2026-12-20T10:01:31Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 1/2012
 
-de 11 de janeiro
-
-O presente diploma procede à 5.ª alteração ao Decreto-Lei n.º 196/2003, de 23 de Agosto, que transpõe para a ordem jurídica nacional a Directiva n.º [200/53/CE](https://data.europa.eu/eli/dir/2000/53/oj?locale=pt), do Parlamento Europeu e do Conselho, de 18 de Setembro, relativa aos veículos em fim de vida e transpõe para a ordem jurídica interna a Directiva n.º [2011/37/UE](https://data.europa.eu/eli/dir/2011/37/oj?locale=pt), da Comissão, de 30 de Março de 2011, que altera o anexo ii da Directiva n.º [2000/53/CE](https://data.europa.eu/eli/dir/2000/53/oj?locale=pt), do Parlamento Europeu e do Conselho, de 18 de Setembro de 2000.
+O presente diploma procede à 5.ª alteração ao Decreto-Lei n.º 196/2003, de 23 de Agosto, que transpõe para a ordem jurídica nacional a Diretiva n.º 2000/53/CE, do Parlamento Europeu e do Conselho, de 18 de Setembro, relativa aos veículos em fim de vida e transpõe para a ordem jurídica interna a Directiva n.º 2011/37/UE, da Comissão, de 30 de Março de 2011, que altera o anexo ii da Directiva n.º 2000/53/CE, do Parlamento Europeu e do Conselho, de 18 de Setembro de 2000.
 
 Pretende-se, assim, alterar o anexo i do Decreto-Lei n.º 196/2003, de 23 de Agosto, prorrogando-se o prazo de isenção da proibição imposta à utilização de materiais e componentes de veículos enumerados no referido anexo, que contenham chumbo, cádmio, mercúrio e crómio hexavalente.
 
@@ -150,11 +167,13 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
+> Retificado pelo/a [Declaração de Retificação n.º 12-A/2012 - Diário da República n.º 50/2012, 1º Suplemento, Série I de 2012-03-09](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/12-a-2012-565266), com efeitos a partir de 2012-01-12.
+
 ###### Artigo 1.º — Objecto
 
-1 - O presente diploma procede à 5.ª alteração ao Decreto-Lei n.º 196/2003, de 23 de Agosto, alterado pelos Decretos-Lei n.º 178/2006, de 5 de Setembro, 64/2008, de 8 de Abril, 98/2010, de 11 de Agosto, 73/2011, de 17 de Junho, que transpõe para a ordem jurídica nacional a Directiva n.º [200/53/CE](https://data.europa.eu/eli/dir/2000/53/oj?locale=pt), do Parlamento Europeu e do Conselho, de 18 de Setembro, relativa aos veículos em fim de vida.
+1 - O presente diploma procede à 5.ª alteração ao Decreto-Lei n.º 196/2003, de 23 de Agosto, alterado pelos Decretos-Lei n.º 178/2006, de 5 de Setembro, 64/2008, de 8 de Abril, 98/2010, de 11 de Agosto, 73/2011, de 17 de Junho, que transpõe para a ordem jurídica nacional a Directiva n.º 200/53/CE, do Parlamento Europeu e do Conselho, de 18 de Setembro, relativa aos veículos em fim de vida.
 
-2 - O presente diploma procede, ainda, à transposição da Directiva n.º [2011/37/UE](https://data.europa.eu/eli/dir/2011/37/oj?locale=pt) da Comissão, de 30 de Março de 2011, que altera o anexo ii da Directiva n.º [2000/53/CE](https://data.europa.eu/eli/dir/2000/53/oj?locale=pt) do Parlamento Europeu e do Conselho, relativa aos veículos em fim de vida.
+2 - O presente diploma procede, ainda, à transposição da Directiva n.º 2011/37/UE da Comissão, de 30 de Março de 2011, que altera o anexo ii da Directiva n.º 2000/53/CE do Parlamento Europeu e do Conselho, relativa aos veículos em fim de vida.
 
 ###### Artigo 2.º — Alteração ao Decreto-Lei n.º 196/2003, de 23 de Agosto
 
@@ -176,8 +195,12 @@ Referendado em 28 de Dezembro de 2011.
 
 O Primeiro-Ministro, Pedro Passos Coelho.
 
-## ANEXO — (a que se refere o artigo 2.º)
+## Anexo — (a que se refere o artigo 2.º)
 
-## ANEXO I — Materiais e componentes isentos da aplicação do disposto no n.º 2 do artigo 6.º
+(ver documento original)
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2012/01/00800/0008000083.pdf)
+## Anexo I — Materiais e componentes isentos da aplicação do disposto no n.º 2 do artigo 6.º
+
+(ver documento original)
+
+> Retificado pelo/a [Declaração de Retificação n.º 12-A/2012 - Diário da República n.º 50/2012, 1º Suplemento, Série I de 2012-03-09](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/12-a-2012-565266), com efeitos a partir de 2012-01-12.

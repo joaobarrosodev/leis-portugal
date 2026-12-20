@@ -152,7 +152,8 @@
     "44380775",
     "44380875",
     "44380975"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -161,8 +162,10 @@
    "type": 15,
    "heading": "Diploma — Direito de participação procedimental e de acção popular",
    "in_force_from": "1995-10-12",
-   "changed_by": [],
-   "markdown": "A Assembleia da República decreta, nos termos dos artigos 52.º, n.º 3, 164.º, alínea d), e 169.º, n.º 3, da Constituição, o seguinte:"
+   "changed_by": [
+    "Alterado pelo/a [Rectificação n.º 4/95 - Diário da República n.º 236/1995, Série I-A de 1995-10-12](https://diariodarepublica.pt/dr/detalhe/rectificacao/4-1995-663769), em vigor a partir de 1995-10-12"
+   ],
+   "markdown": "A Assembleia da República decreta, nos termos dos artigos 52.º, n.º 3, 164.º, alínea d), e 169.º, n.º 3, da Constituição, o seguinte:\n\n> Alterado pelo/a [Rectificação n.º 4/95 - Diário da República n.º 236/1995, Série I-A de 1995-10-12](https://diariodarepublica.pt/dr/detalhe/rectificacao/4-1995-663769), em vigor a partir de 1995-10-12"
   },
   "44377675": {
    "fragment_id": "35300575",

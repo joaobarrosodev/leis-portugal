@@ -46,8 +46,8 @@ version:
   consolidation_date: '2025-04-16'
 version_history:
   file: portaria-236-a-2024-1.versoes.json
-  count: 2
-  source_lastmod: '2025-04-15'
+  count: 3
+  source_lastmod: '2026-12-14'
   versions:
   - date: '2024-09-27'
     amending: null
@@ -59,6 +59,11 @@ version_history:
     changes:
     - Altera Artigo 1.º
     - Altera Artigo 3.º
+  - date: '2027-01-01'
+    amending: pt:dre:1204392196:por
+    amending_title: Portaria n.º 564/2026/1
+    changes:
+    - Altera Artigo 5.º
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/port/236-a/2024/p/cons/20250415/pt/html
@@ -73,19 +78,19 @@ source:
   metadata_url: https://data.dre.pt/eli/port/236-a/2024/p/cons/20250415/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2024-915235693
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2024-915235693
-  retrieved_at: '2026-10-22T13:25:19Z'
+  retrieved_at: '2026-12-20T10:09:42Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
-  source_modified_at: '2025-04-15T00:00:00Z'
+  source_modified_at: '2026-12-14T00:00:00Z'
 integrity:
-  source_sha256: bde5e66a6388b1702370de646a63947a02b1a52ae85e28e479dc262acbde6180
+  source_sha256: 3a8cda0613b9e74b21abd5150abdf0e2d9c1ce3c625c3da110e1f0e20860649e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:25:19Z'
-  notes: 2 versão(ões); histórico completo em portaria-236-a-2024-1.versoes.json.
+  generated_at: '2026-12-20T10:09:42Z'
+  notes: 3 versão(ões); histórico completo em portaria-236-a-2024-1.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -114,6 +119,11 @@ relationships:
   label: Altera Artigo 1.º; Altera Artigo 3.º
   source: https://diariodarepublica.pt/dr/detalhe/portaria/187-2025-915072122
   date: '2025-04-15'
+- type: amended_by
+  target: pt:dre:1204392196:por
+  label: Altera Artigo 5.º
+  source: https://diariodarepublica.pt/dr/detalhe/portaria/564-2026-1204392196
+  date: '2026-12-14'
 - type: cites
   target: celex:31995L0046
   label: null
@@ -143,16 +153,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:25:19Z'
+  checked_at: '2026-12-20T10:09:42Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 236-A/2024/1
-
-Portaria n.º 236-A/2024/1
-
-de 27 de setembro
 
 O Decreto-Lei n.º 44/2024, de 10 de julho, estabelece as condições em que o Estado pode prestar uma garantia pessoal a instituições de crédito, com vista à viabilização de concessão de crédito à habitação própria permanente a jovens até aos 35 anos.
 

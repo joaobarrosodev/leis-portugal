@@ -3,7 +3,7 @@
  "id": "pt:dre:115440317:por",
  "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2018-115868810",
  "dre_path": "/dr/detalhe/decreto-lei/37-2018-115440317",
- "source_lastmod": "2024-06-25",
+ "source_lastmod": "2026-12-11",
  "versions": [
   {
    "date": "2018-06-04",
@@ -1247,6 +1247,139 @@
     "912533092",
     "115883288"
    ]
+  },
+  {
+   "date": "2026-12-11",
+   "future": false,
+   "acts": [
+    {
+     "id": "pt:dre:1203683810:por",
+     "title": "Decreto-Lei n.º 226-A/2026",
+     "published": "2026-12-10",
+     "dre_path": "/dr/detalhe/decreto-lei/226-a-2026-1203683810"
+    }
+   ],
+   "changes": [
+    "Altera Artigo 83.º"
+   ],
+   "fragments": [
+    "115883075",
+    "115883076",
+    "115883077",
+    "115883078",
+    "115883079",
+    "202613935",
+    "912533113",
+    "115883082",
+    "115883083",
+    "115883084",
+    "942639330",
+    "115883086",
+    "144575874",
+    "115883088",
+    "202613937",
+    "115883290",
+    "202613941",
+    "115883092",
+    "115883093",
+    "115883094",
+    "213703381",
+    "115883096",
+    "144581777",
+    "115883098",
+    "144581778",
+    "912533115",
+    "115883101",
+    "115883102",
+    "942639331",
+    "115883104",
+    "115883105",
+    "115883106",
+    "144581781",
+    "144581782",
+    "115883109",
+    "115883110",
+    "115883111",
+    "115883112",
+    "115883113",
+    "115883114",
+    "144581783",
+    "144581784",
+    "115883117",
+    "912533117",
+    "115883119",
+    "115883120",
+    "115883121",
+    "115883122",
+    "115883123",
+    "115883124",
+    "115883125",
+    "202613940",
+    "115883127",
+    "115883128",
+    "115883129",
+    "202613942",
+    "144581787",
+    "115883132",
+    "115883133",
+    "115883134",
+    "202613943",
+    "122777494",
+    "122777495",
+    "115883138",
+    "115883139",
+    "144581788",
+    "202613944",
+    "115883142",
+    "115883143",
+    "115883144",
+    "115883145",
+    "122777496",
+    "115883147",
+    "144581790",
+    "202613945",
+    "115883150",
+    "115883151",
+    "161231076",
+    "202613946",
+    "115883154",
+    "202613947",
+    "115883156",
+    "161231077",
+    "144581794",
+    "161231078",
+    "115883160",
+    "122777498",
+    "115883162",
+    "202613951",
+    "115883292",
+    "202613948",
+    "115883166",
+    "115883167",
+    "115883168",
+    "115883169",
+    "912533118",
+    "912533119",
+    "912533120",
+    "115883173",
+    "144581800",
+    "213703383",
+    "115883276",
+    "115883277",
+    "115883278",
+    "115883279",
+    "115883280",
+    "115883281",
+    "912533121",
+    "1204083875",
+    "942639333",
+    "912533089",
+    "912533090",
+    "912533091",
+    "912533092",
+    "115883288"
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -1256,7 +1389,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Decreto-Lei n.º 37/2018\n\nde 4 de junho\n\nO XXI Governo Constitucional reconheceu, no âmbito das suas prioridades políticas, o papel central da habitação e da reabilitação para a melhoria da qualidade de vida das populações, para a revitalização e competitividade das cidades e para a coesão social e territorial.\n\nDe facto, apesar de uma redução quantitativa das carências habitacionais, persistem problemas de natureza estrutural no setor da habitação, com efeitos ao nível do acesso a uma habitação condigna por parte da população. As profundas alterações verificadas nos modos de vida e nas condições socioeconómicas das populações e os efeitos da conjugação de anteriores políticas de habitação e da mudança de paradigma no acesso ao mercado de habitação, precipitada pela crise económica e financeira internacional, geraram uma combinação de carências conjunturais com necessidades de habitação de natureza estrutural a que importa dar resposta, assegurando simultaneamente o equilíbrio entre os vários segmentos de ofertas habitacionais e a funcionalidade global do sistema.\n\nA esse fenómeno aliaram-se deficiências na qualificação do edificado e lacunas no domínio da coesão socioterritorial, apenas superáveis mediante a implementação de dinâmicas de revitalização social e de reestruturação urbana e através da prevenção de fenómenos de segregação socioterritorial, gentrificação, despovoamento dos centros urbanos e periferização habitacional.\n\nOs múltiplos desafios que se colocam à política de habitação e à reabilitação exigem ademais uma abordagem integrada ao nível das políticas setoriais, das escalas territoriais e do envolvimento dos vários atores, a par com a flexibilidade para a adequação às especificidades próprias do edificado, dos territórios e das comunidades.\n\nNessa medida, a Nova Geração de Políticas de Habitação (NGPH), aprovada pela Resolução do Conselho de Ministros n.º 50-A/2018, de 2 de maio, é orientada no sentido de acomodar o aumento da população excluída do acesso à habitação por situações de grave carência e vulnerabilidade várias, incentivando, nomeadamente, uma oferta alargada de habitação para arrendamento público.\n\nAs questões da habitação e da reabilitação, bem como do arrendamento, exigem, assim, uma implementação segura e estruturada de soluções e respostas de política pública no setor da habitação que garantam o acesso a uma habitação adequada às pessoas que vivem em condições indignas e cuja situação de carência financeira as impede de aceder a soluções habitacionais no mercado.\n\nDestaca-se nesse palco o papel imprescindível e instrumental das autarquias locais na construção e implementação de respostas mais eficazes e eficientes, dada a sua relação de proximidade com os cidadãos e com o território, que lhes permite ter uma noção mais precisa dos desafios e dos recursos passíveis de mobilização.\n\nNo quadro das soluções e respostas de política pública prosseguidas pela NGPH, o presente decreto-lei cria um novo programa de apoio público, o 1.º Direito - Programa de Apoio ao Acesso à Habitação, orientado para assegurar o acesso a uma habitação adequada às pessoas que vivem em situações indignas e que não dispõem de capacidade financeira para aceder, sem apoio, a uma solução habitacional adequada.\n\nA resposta, para além do apoio direto às pessoas, assenta numa dinâmica promocional predominantemente dirigida à reabilitação do edificado e ao arrendamento e em abordagens integradas e participativas que promovam a inclusão social e territorial, mediante uma forte cooperação entre políticas e organismos setoriais, entre as administrações central, regional e local e entre os setores público, privado e cooperativo, bem como uma maior proximidade às populações.\n\nForam ouvidos os órgãos de governo próprio das Regiões Autónomas e a Associação Nacional de Municípios Portugueses.\n\nAssim:\n\nNos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:"
+   "markdown": "O XXI Governo Constitucional reconheceu, no âmbito das suas prioridades políticas, o papel central da habitação e da reabilitação para a melhoria da qualidade de vida das populações, para a revitalização e competitividade das cidades e para a coesão social e territorial.\n\nDe facto, apesar de uma redução quantitativa das carências habitacionais, persistem problemas de natureza estrutural no setor da habitação, com efeitos ao nível do acesso a uma habitação condigna por parte da população. As profundas alterações verificadas nos modos de vida e nas condições socioeconómicas das populações e os efeitos da conjugação de anteriores políticas de habitação e da mudança de paradigma no acesso ao mercado de habitação, precipitada pela crise económica e financeira internacional, geraram uma combinação de carências conjunturais com necessidades de habitação de natureza estrutural a que importa dar resposta, assegurando simultaneamente o equilíbrio entre os vários segmentos de ofertas habitacionais e a funcionalidade global do sistema.\n\nA esse fenómeno aliaram-se deficiências na qualificação do edificado e lacunas no domínio da coesão socioterritorial, apenas superáveis mediante a implementação de dinâmicas de revitalização social e de reestruturação urbana e através da prevenção de fenómenos de segregação socioterritorial, gentrificação, despovoamento dos centros urbanos e periferização habitacional.\n\nOs múltiplos desafios que se colocam à política de habitação e à reabilitação exigem ademais uma abordagem integrada ao nível das políticas setoriais, das escalas territoriais e do envolvimento dos vários atores, a par com a flexibilidade para a adequação às especificidades próprias do edificado, dos territórios e das comunidades.\n\nNessa medida, a Nova Geração de Políticas de Habitação (NGPH), aprovada pela Resolução do Conselho de Ministros n.º 50-A/2018, de 2 de maio, é orientada no sentido de acomodar o aumento da população excluída do acesso à habitação por situações de grave carência e vulnerabilidade várias, incentivando, nomeadamente, uma oferta alargada de habitação para arrendamento público.\n\nAs questões da habitação e da reabilitação, bem como do arrendamento, exigem, assim, uma implementação segura e estruturada de soluções e respostas de política pública no setor da habitação que garantam o acesso a uma habitação adequada às pessoas que vivem em condições indignas e cuja situação de carência financeira as impede de aceder a soluções habitacionais no mercado.\n\nDestaca-se nesse palco o papel imprescindível e instrumental das autarquias locais na construção e implementação de respostas mais eficazes e eficientes, dada a sua relação de proximidade com os cidadãos e com o território, que lhes permite ter uma noção mais precisa dos desafios e dos recursos passíveis de mobilização.\n\nNo quadro das soluções e respostas de política pública prosseguidas pela NGPH, o presente decreto-lei cria um novo programa de apoio público, o 1.º Direito - Programa de Apoio ao Acesso à Habitação, orientado para assegurar o acesso a uma habitação adequada às pessoas que vivem em situações indignas e que não dispõem de capacidade financeira para aceder, sem apoio, a uma solução habitacional adequada.\n\nA resposta, para além do apoio direto às pessoas, assenta numa dinâmica promocional predominantemente dirigida à reabilitação do edificado e ao arrendamento e em abordagens integradas e participativas que promovam a inclusão social e territorial, mediante uma forte cooperação entre políticas e organismos setoriais, entre as administrações central, regional e local e entre os setores público, privado e cooperativo, bem como uma maior proximidade às populações.\n\nForam ouvidos os órgãos de governo próprio das Regiões Autónomas e a Associação Nacional de Municípios Portugueses.\n\nAssim:\n\nNos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:"
   },
   "115883076": {
    "fragment_id": "115868812",
@@ -1336,7 +1469,7 @@
    "heading": "Artigo 7.º — Exclusões",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 7.º — Exclusões\n\n1 - Ainda que se encontrem preenchidos os requisitos de elegibilidade previstos no artigo anterior, está excluído do apoio ao abrigo do 1.º Direito a pessoa, ou o agregado que integre uma pessoa, que esteja numa das seguintes situações:\n\na) Seja detentor de título, como de propriedade, usufruto ou arrendamento, que lhe confere, e ao seu agregado, o direito a utilizar uma habitação adequada;\n\nb) Tenha beneficiado de apoio público a fundo perdido ou de uma indemnização no âmbito de regimes especiais de apoio a programas municipais de realojamento e não seja dependente ou deficiente;\n\nc) Seja cidadão estrangeiro com autorização de residência temporária para o exercício de determinadas atividades de curta e média duração, como são os casos de intercâmbio estudantil, voluntariado ou estágio profissional.\n\n2 - O título relativo a uma outra habitação não constitui causa de exclusão quando a distância mais curta entre a mesma e o local de trabalho da pessoa ou dos titulares do agregado habitacional seja superior a 100 km, nem quando for comprovado que a habitação está ocupada por terceiros com título legítimo para sua utilização como residência permanente ou em situações de violência doméstica, cabendo, em qualquer dos casos, ao município competente avaliar a situação e decidir sobre a mesma.\n\n3 - O disposto nos números anteriores não prejudica a definição de outras causas de exclusão por parte do município competente, no exercício do seu poder regulamentar.\n\n> Nota: [Artigo 3.º, Decreto-Lei n.º 116/2025 - Diário da República n.º 207/2025, Série I de 2025-10-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2025-942401304) As alterações introduzidas ao presente Decreto-Lei são aplicáveis aos atos e contratos a realizar após a data da sua entrada em vigor, bem como às relações jurídicas já constituídas e às candidaturas que tenham sido tempestivamente submetidas ao abrigo do Aviso n.º 01/CO2-i01/2021."
+   "markdown": "###### Artigo 7.º — Exclusões\n\n1 - Ainda que se encontrem preenchidos os requisitos de elegibilidade previstos no artigo anterior, está excluído do apoio ao abrigo do 1.º Direito a pessoa, ou o agregado que integre uma pessoa, que esteja numa das seguintes situações:\n\na) Seja detentor de título, como de propriedade, usufruto ou arrendamento, que lhe confere, e ao seu agregado, o direito a utilizar uma habitação adequada;\n\nb) Tenha beneficiado de apoio público a fundo perdido ou de uma indemnização no âmbito de regimes especiais de apoio a programas municipais de realojamento e não seja dependente ou deficiente;\n\nc) Seja cidadão estrangeiro com autorização de residência temporária para o exercício de determinadas atividades de curta e média duração, como são os casos de intercâmbio estudantil, voluntariado ou estágio profissional.\n\n2 - O título relativo a uma outra habitação não constitui causa de exclusão quando a distância mais curta entre a mesma e o local de trabalho da pessoa ou dos titulares do agregado habitacional seja superior a 100 km, nem quando for comprovado que a habitação está ocupada por terceiros com título legítimo para sua utilização como residência permanente ou em situações de violência doméstica, cabendo, em qualquer dos casos, ao município competente avaliar a situação e decidir sobre a mesma.\n\n3 - O disposto nos números anteriores não prejudica a definição de outras causas de exclusão por parte do município competente, no exercício do seu poder regulamentar."
   },
   "115883086": {
    "fragment_id": "115868822",
@@ -1448,7 +1581,7 @@
    "heading": "Artigo 18.º — Condições gerais dos financiamentos",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 18.º — Condições gerais dos financiamentos\n\n1 - Os financiamentos podem ser constituídos por comparticipação, por empréstimo ou por comparticipação e empréstimo e, em qualquer dos casos, têm como limite máximo o valor de referência estabelecido para cada solução habitacional nos termos do presente decreto-lei, sem prejuízo dos limites específicos relativos a cada uma dessas soluções.\n\n2 - O montante total do financiamento à promoção de soluções habitacionais através de aquisição, de aquisição e reabilitação, de reabilitação ou de construção não pode exceder 90 % do valor de referência aplicável ou do valor total das despesas elegíveis, se este for inferior, sem prejuízo do disposto no número seguinte.\n\n3 - Nos casos de financiamento a beneficiários diretos ou de financiamento de soluções habitacionais relativas às situações a que se referem os artigos 10.º, 11.º e 12.º, o montante máximo do financiamento corresponde ao valor total das despesas elegíveis ou ao valor de referência aplicável ao caso, se este for inferior.\n\n> Nota: [Artigo 13.º, Decreto-Lei n.º 81/2020 - Diário da República n.º 193/2020, Série I de 2020-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2020-144454578) O disposto no n.º 4 do artigo 18.º do Decreto-Lei n.º 37/2018, de 4 de junho, na redação introduzida pelo presente decreto-lei, é aplicável aos edifícios e empreendimentos já financiados ao abrigo do 1.º Direito, bem como a obras em curso cujo nível de execução o IHRU, I. P., entenda ainda o justificar."
+   "markdown": "###### Artigo 18.º — Condições gerais dos financiamentos\n\n1 - Os financiamentos podem ser constituídos por comparticipação, por empréstimo ou por comparticipação e empréstimo e, em qualquer dos casos, têm como limite máximo o valor de referência estabelecido para cada solução habitacional nos termos do presente decreto-lei, sem prejuízo dos limites específicos relativos a cada uma dessas soluções.\n\n2 - O montante total do financiamento à promoção de soluções habitacionais através de aquisição, de aquisição e reabilitação, de reabilitação ou de construção não pode exceder 90 % do valor de referência aplicável ou do valor total das despesas elegíveis, se este for inferior, sem prejuízo do disposto no número seguinte.\n\n3 - Nos casos de financiamento a beneficiários diretos ou de financiamento de soluções habitacionais relativas às situações a que se referem os artigos 10.º, 11.º e 12.º, o montante máximo do financiamento corresponde ao valor total das despesas elegíveis ou ao valor de referência aplicável ao caso, se este for inferior."
   },
   "115883100": {
    "fragment_id": "115868836",
@@ -1480,7 +1613,7 @@
    "heading": "Artigo 22.º — Disponibilização dos apoios",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 22.º — Disponibilização dos apoios\n\n1 - As obras de reabilitação e de construção são financiadas sob a forma conjugada de comparticipação e, se for o caso, de empréstimo, sendo as correspondentes verbas disponibilizados na medida da obra executada e do cumprimento do plano de trabalhos ou, no caso de outras despesas elegíveis, contra a apresentação dos respetivos comprovativos, sem prejuízo das alterações decorrentes da antecipação das verbas necessárias para pagamento de quantias devidas pelos adiantamentos do preço das empreitadas que forem contratualmente estabelecidos.\n\n2 - As comparticipações e os empréstimos à aquisição são disponibilizados no ato de celebração das escrituras, sem prejuízo da possibilidade de adiantamento das verbas necessárias para pagamento de quantias devidas a título de sinal ou de princípio de pagamento de contratos-promessa.\n\n3 - O IHRU, I. P., pode fazer depender cada libertação de verbas da apresentação de documentos que comprovem a boa aplicação dos montantes recebidos.\n\n> Nota: [Artigo 3.º, Decreto-Lei n.º 116/2025 - Diário da República n.º 207/2025, Série I de 2025-10-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2025-942401304) As alterações introduzidas ao presente Decreto-Lei são aplicáveis aos atos e contratos a realizar após a data da sua entrada em vigor, bem como às relações jurídicas já constituídas e às candidaturas que tenham sido tempestivamente submetidas ao abrigo do Aviso n.º 01/CO2-i01/2021."
+   "markdown": "###### Artigo 22.º — Disponibilização dos apoios\n\n1 - As obras de reabilitação e de construção são financiadas sob a forma conjugada de comparticipação e, se for o caso, de empréstimo, sendo as correspondentes verbas disponibilizados na medida da obra executada e do cumprimento do plano de trabalhos ou, no caso de outras despesas elegíveis, contra a apresentação dos respetivos comprovativos, sem prejuízo das alterações decorrentes da antecipação das verbas necessárias para pagamento de quantias devidas pelos adiantamentos do preço das empreitadas que forem contratualmente estabelecidos.\n\n2 - As comparticipações e os empréstimos à aquisição são disponibilizados no ato de celebração das escrituras, sem prejuízo da possibilidade de adiantamento das verbas necessárias para pagamento de quantias devidas a título de sinal ou de princípio de pagamento de contratos-promessa.\n\n3 - O IHRU, I. P., pode fazer depender cada libertação de verbas da apresentação de documentos que comprovem a boa aplicação dos montantes recebidos."
   },
   "115883104": {
    "fragment_id": "115868840",
@@ -1880,7 +2013,7 @@
    "heading": "Artigo 59.º — Pedidos de apoio",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 59.º — Pedidos de apoio\n\n1 - As pessoas singulares, isoladamente ou enquanto titulares de um agregado, e as entidades a que se referem as alíneas c), d) e e) do artigo 26.º que pretendam candidatar-se a apoio para soluções habitacionais ao abrigo do 1.º Direito devem entregar os seus pedidos junto do município competente.\n\n2 - No que respeita aos pedidos a que se refere o número anterior, o município, considerando o enquadramento dos mesmos no âmbito da estratégia por ele definida para o seu território, pode optar por:\n\na) Atribuir uma habitação municipal;\n\nb) Incluir o pedido no âmbito de uma candidatura própria do município à promoção de uma solução habitacional ao abrigo do 1.º Direito; ou\n\nc) Considerar o pedido como candidatura individualizada.\n\n3 - Os pedidos de apoio nos casos referidos nos artigos 11.º e 12.º devem incluir informação do município quanto às especificidades do projeto que, sendo relativas a características específicas de reabilitação das frações ou dos prédios e ou da respetiva organização espacial, implicam a sua aceitação quanto às propostas de manutenção do existente e de demolições ou ampliações previstas.\n\n> Nota: [Artigo 13.º, Decreto-Lei n.º 81/2020 - Diário da República n.º 193/2020, Série I de 2020-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2020-144454578) O disposto nos n.os 4 a 9 do artigo 59.º do Decreto-Lei n.º 37/2018, de 4 de junho, na redação dada pelo presente decreto-lei, é aplicável no caso da Estratégia Local de Habitação cuja concordância, à data de entrada em vigor do presente decreto-lei, já tenha sido aprovada pelo IHRU, I. P., devendo a comunicação aos beneficiários diretos prevista no n.º 4 desse artigo 59.º ser efetuada pelos municípios abrangidos no prazo máximo de 120 dias a contar da referida data."
+   "markdown": "###### Artigo 59.º — Pedidos de apoio\n\n1 - As pessoas singulares, isoladamente ou enquanto titulares de um agregado, e as entidades a que se referem as alíneas c), d) e e) do artigo 26.º que pretendam candidatar-se a apoio para soluções habitacionais ao abrigo do 1.º Direito devem entregar os seus pedidos junto do município competente.\n\n2 - No que respeita aos pedidos a que se refere o número anterior, o município, considerando o enquadramento dos mesmos no âmbito da estratégia por ele definida para o seu território, pode optar por:\n\na) Atribuir uma habitação municipal;\n\nb) Incluir o pedido no âmbito de uma candidatura própria do município à promoção de uma solução habitacional ao abrigo do 1.º Direito; ou\n\nc) Considerar o pedido como candidatura individualizada.\n\n3 - Os pedidos de apoio nos casos referidos nos artigos 11.º e 12.º devem incluir informação do município quanto às especificidades do projeto que, sendo relativas a características específicas de reabilitação das frações ou dos prédios e ou da respetiva organização espacial, implicam a sua aceitação quanto às propostas de manutenção do existente e de demolições ou ampliações previstas."
   },
   "115883154": {
    "fragment_id": "115883190",
@@ -2120,7 +2253,7 @@
    "heading": "Artigo 83.º — Disposições transitórias",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 83.º — Disposições transitórias\n\n1 - Até à revisão do regime de habitação de custos controlados, estabelecido pela Portaria n.º 500/97, de 22 de julho, e exceto no caso a que se refere o n.º 13 dessa portaria, os encargos com o terreno não são considerados para efeito dos limites máximos ali previstos, sendo estes limites majorados em 10 % quando a construção incorpore soluções de sustentabilidade ambiental e de acessibilidades.\n\n2 - Até à implementação da funcionalidade do sítio na Internet do Portal da Habitação relativa ao 1.º Direito, os atos cuja realização o presente decreto-lei prevê são realizados por outros meios de comunicação admitidos nos termos legais aplicáveis.\n\n> Nota: [Artigo 3.º, Decreto-Lei n.º 116/2025 - Diário da República n.º 207/2025, Série I de 2025-10-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2025-942401304) As alterações introduzidas ao presente Decreto-Lei são aplicáveis aos atos e contratos a realizar após a data da sua entrada em vigor, bem como às relações jurídicas já constituídas e às candidaturas que tenham sido tempestivamente submetidas ao abrigo do Aviso n.º 01/CO2-i01/2021."
+   "markdown": "###### Artigo 83.º — Disposições transitórias\n\n1 - Até à revisão do regime de habitação de custos controlados, estabelecido pela Portaria n.º 500/97, de 22 de julho, e exceto no caso a que se refere o n.º 13 dessa portaria, os encargos com o terreno não são considerados para efeito dos limites máximos ali previstos, sendo estes limites majorados em 10 % quando a construção incorpore soluções de sustentabilidade ambiental e de acessibilidades.\n\n2 - Até à implementação da funcionalidade do sítio na Internet do Portal da Habitação relativa ao 1.º Direito, os atos cuja realização o presente decreto-lei prevê são realizados por outros meios de comunicação admitidos nos termos legais aplicáveis."
   },
   "115883284": {
    "fragment_id": "115883220",
@@ -3099,6 +3232,20 @@
     "Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 44/2025 - Diário da República n.º 61/2025, Série I de 2025-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2025-912653921), em vigor a partir de 2025-04-01"
    ],
    "markdown": "###### Artigo 83.º-A — Conversão de candidaturas e contratos\n\n1 - A conversão de candidaturas prevista no artigo anterior obedece aos requisitos previstos no presente decreto-lei e a respetiva ordenação decorre do estado de desenvolvimento das soluções habitacionais, devidamente evidenciado pelos beneficiários.\n\n2 - As candidaturas previstas no n.º 3 do artigo anterior são ordenadas, até ao limite da respetiva dotação orçamental e independentemente da respetiva modalidade, de acordo com a seguinte ordem de prioridades:\n\na) Soluções habitacionais concretizadas, com contrato de arrendamento celebrado, quando aplicável;\n\nb) Soluções habitacionais em fase de obra, em processo de aquisição ou de arrendamento para subarrendamento, com previsão de concretização ou de celebração de contrato de arrendamento, quando aplicável, até junho de 2025;\n\nc) Soluções habitacionais em fase de obra, em processo de aquisição ou de arrendamento para subarrendamento com previsão de conclusão da solução habitacional, incluindo a celebração de contrato de arrendamento se aplicável, até 30 de junho de 2026;\n\nd) Soluções habitacionais com previsão de conclusão da obra, incluindo a celebração de contrato de arrendamento, se aplicável, até 30 de junho de 2026 que se encontrem numa das seguintes fases anteriores ao início da obra:\n\ni) Com concurso de empreitada a decorrer; ou\n\nii) Com empreitada orçamentada, quando a obra não seja sujeita a concurso; ou\n\niii) Com os projetos concluídos.\n\n3 - A ordenação das candidaturas em sede de cada prioridade definida no número anterior é efetuada de acordo com a antiguidade da respetiva data de submissão.\n\n4 - As candidaturas submetidas ao abrigo do Aviso n.º 01/CO2-i01/2021 podem ser convertidas para o regime do 1.º Direito, mediante comunicação do beneficiário ou proposta do IHRU, I. P., podendo recorrer-se ao termo de responsabilidade e aceitação aprovado em anexo à Portaria n.º 138-C/2021, de 30 de junho, com as necessárias adaptações.\n\n5 - No caso de instrumentos contratuais já celebrados ao abrigo do Aviso n.º 01/CO2-i01/2021 e do artigo 3.º-A da Portaria n.º 138-C/2021, de 30 de junho, que sejam convertidos para o regime do 1.º Direito, é dispensada a apresentação de nova candidatura, sendo os referidos instrumentos objeto de aditamento, nos termos previstos no n.º 1 do artigo 19.º do Decreto-Lei n.º 175/2012, de 2 de agosto, alterado pelos Decretos-Leis n.os 102/2015, de 5 de junho, e 81/2020, de 2 de outubro, pela Lei n.º 12/2021, de 10 de março, e pelo Decreto-Lei n.º 74/2022, de 24 de outubro, por simples troca de correspondência.\n\n6 - Mantêm-se válidos para o efeito da conversão prevista nos n.os 3, 4 e 5 do artigo anterior todas as aquisições e demais atos anteriormente praticados no âmbito das candidaturas apresentadas e dos contratos celebrados nos termos do Aviso n.º 01/CO2-i01/2021, ao abrigo das disposições constantes do Decreto-Lei n.º 53-B/2021, de 23 de junho, alterado pela Lei n.º 24-D/2022, de 30 de dezembro, e pelos Decretos-Leis n.os 10/2023, de 8 de fevereiro, 61/2023, de 24 de julho, e 17/2024, de 29 de janeiro, que estabelece o regime excecional de execução orçamental e de simplificação de procedimentos dos projetos aprovados no âmbito do PRR, e da Lei n.º 30/2021, de 21 de maio, que aprova medidas especiais de contratação pública em matéria de projetos financiados ou cofinanciados por fundos europeus.\n\n> Nota: [Artigo 3.º, Decreto-Lei n.º 116/2025 - Diário da República n.º 207/2025, Série I de 2025-10-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2025-942401304) As alterações introduzidas ao presente Decreto-Lei são aplicáveis aos atos e contratos a realizar após a data da sua entrada em vigor, bem como às relações jurídicas já constituídas e às candidaturas que tenham sido tempestivamente submetidas ao abrigo do Aviso n.º 01/CO2-i01/2021.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 116/2025 - Diário da República n.º 207/2025, Série I de 2025-10-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2025-942401304), em vigor a partir de 2025-11-01\n\n> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 44/2025 - Diário da República n.º 61/2025, Série I de 2025-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2025-912653921), em vigor a partir de 2025-04-01"
+  },
+  "1204083875": {
+   "fragment_id": "115883219",
+   "type": 11,
+   "heading": "Artigo 83.º — Regime especial de financiamento",
+   "in_force_from": "2026-12-11",
+   "changed_by": [
+    "Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 226-A/2026 - Diário da República n.º 238/2026, Suplemento, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2026-1203683810), em vigor a partir de 2026-12-11, com efeitos a partir de 2026-09-04.",
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 116/2025 - Diário da República n.º 207/2025, Série I de 2025-10-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2025-942401304), em vigor a partir de 2025-11-01",
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 44/2025 - Diário da República n.º 61/2025, Série I de 2025-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2025-912653921), em vigor a partir de 2025-04-01",
+    "Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 74/2022 - Diário da República n.º 205/2022, Série I de 2022-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2022-202552707), em vigor a partir de 2022-10-25",
+    "Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 81/2020 - Diário da República n.º 193/2020, Série I de 2020-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2020-144454578), em vigor a partir de 2020-11-02"
+   ],
+   "markdown": "###### Artigo 83.º — Regime especial de financiamento\n\n1 - (Revogado.)\n\n2 - (Revogado.)\n\n3 - As candidaturas que tenham sido submetidas dentro do prazo, ao abrigo do Aviso n.º 01/CO2-i01/2021, mas que, apesar de cumprirem os respetivos requisitos de acesso e de atribuição, não tenham sido abrangidas por financiamento com verbas do PRR, podem ser convertidas para o regime especial do 1.º Direito, mediante comunicação da intenção de conversão, remetida por escrito ao IHRU, I. P., no prazo concedido por este para o efeito, beneficiando, até ao limite da dotação orçamental definida, de uma comparticipação de 100 % das despesas elegíveis até aos respetivos valores de referência, quando a conclusão da solução habitacional, incluindo a celebração do contrato de arrendamento se aplicável, se verifique até 30 de junho de 2026.\n\n4 - Uma vez esgotada a dotação orçamental disponibilizada para a comparticipação prevista no número anterior, as candidaturas que tenham sido submetidas dentro do prazo, ao abrigo do Aviso n.º 01/CO2-i01/2021, mas que, apesar de cumprirem os respetivos requisitos de acesso e de atribuição, não tenham sido abrangidas por financiamento com verbas do PRR, podem ser convertidas para o regime do 1.º Direito, mediante comunicação da intenção de conversão, remetida por escrito ao IHRU, I. P., no prazo concedido por este para o efeito, beneficiando, até ao limite da dotação orçamental definida, de uma comparticipação de 60 % das despesas elegíveis até aos respetivos valores de referência, quando a conclusão da solução habitacional, incluindo a celebração do contrato de arrendamento se aplicável, se verifique até 31 de dezembro de 2030.\n\n5 - As candidaturas submetidas até ao cumprimento da meta constante do Aviso n.º 01/CO2-i01/2021, aprovadas ou contratadas ao abrigo do Aviso n.º 01/CO2-i01/2021, que cumpram os respetivos requisitos de acesso e de atribuição do financiamento, mas cujo estado de execução comprometa o cumprimento das metas e marcos previstos para o investimento RE-C02-i01 do PRR, e cujos beneficiários comuniquem a intenção de conversão, por escrito, ao IHRU, I. P., no prazo concedido por este para o efeito, podem ser convertidas para o regime do 1.º Direito, beneficiando, até ao limite da dotação disponibilizada, das seguintes percentagens de comparticipação:\n\na) 85 % das despesas elegíveis até aos respetivos valores de referência, quando a conclusão da solução habitacional, incluindo a celebração do contrato de arrendamento se aplicável, se verifique até 31 de dezembro de 2026;\n\nb) 75 % das despesas elegíveis até aos respetivos valores de referência, quando a conclusão da solução habitacional, incluindo a celebração do contrato de arrendamento se aplicável, se verifique até 30 de junho de 2027;\n\nc) 65 % das despesas elegíveis até aos respetivos valores de referência, quando a conclusão da solução habitacional, incluindo a celebração do contrato de arrendamento se aplicável, se verifique até 31 de dezembro de 2027;\n\nd) 60 % das despesas elegíveis até aos respetivos valores de referência, quando a conclusão da solução habitacional, incluindo a celebração do contrato de arrendamento se aplicável, se verifique até 31 de dezembro de 2030.\n\n6 - Sempre que o IHRU, I. P., conclua existirem vicissitudes ou atrasos na execução das soluções habitacionais financiadas nos termos do presente artigo que impliquem o incumprimento dos prazos previstos nos n.os 3 e 5, pode, após audição dos beneficiários, aprovar a redução das percentagens de comparticipação de acordo com a data da conclusão daquelas soluções, que lhes é comunicada nos termos previstos no n.º 1 do artigo 19.º do Decreto-Lei n.º 175/2012, de 2 de agosto, na sua redação atual, por simples troca de correspondência.\n\n7 - Em qualquer caso, as soluções habitacionais cujo prazo de conclusão, incluindo a celebração do contrato de arrendamento se aplicável, seja posterior a 31 de dezembro de 2030, podem ser convertidas para o regime geral de financiamento previsto no presente decreto-lei.\n\n8 - A disponibilização das comparticipações relativas a candidaturas previstas nos n.os 3, 4, 5 e 10 obedece ao disposto no artigo 22.º\n\n9 - Nos investimentos financiados pelo Plano de Recuperação e Resiliência, ao programa regulado no presente decreto-lei é aplicado com as condições especiais constantes da Portaria n.º 138-C/2021, de 30 de junho, o Aviso de Publicitação n.º 01/CO2-i01/2021, de 27 de dezembro.\n\n10 - Às soluções habitacionais destinadas a arrendamento de renda de cariz social, designadamente o arrendamento apoiado, a renda apoiada ou a renda social, objeto de candidatura e de aprovação no âmbito do Portugal 2030, podem ser determinadas majorações às percentagens de comparticipação a que se referem os n.os 4 e 5, bem como ser determinada a aplicação do presente regime especial de financiamento quando as mesmas não tenham sido submetidas a candidatura ao abrigo do Aviso n.º 01/CO2-i01/2021, nos termos definidos por resolução do Conselho de Ministros.\n\n> Nota: [Artigo 3.º, Decreto-Lei n.º 116/2025 - Diário da República n.º 207/2025, Série I de 2025-10-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2025-942401304) As alterações introduzidas ao presente Decreto-Lei são aplicáveis aos atos e contratos a realizar após a data da sua entrada em vigor, bem como às relações jurídicas já constituídas e às candidaturas que tenham sido tempestivamente submetidas ao abrigo do Aviso n.º 01/CO2-i01/2021.\n\n> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 226-A/2026 - Diário da República n.º 238/2026, Suplemento, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2026-1203683810), em vigor a partir de 2026-12-11, com efeitos a partir de 2026-09-04.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 116/2025 - Diário da República n.º 207/2025, Série I de 2025-10-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2025-942401304), em vigor a partir de 2025-11-01\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 44/2025 - Diário da República n.º 61/2025, Série I de 2025-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2025-912653921), em vigor a partir de 2025-04-01\n\n> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 74/2022 - Diário da República n.º 205/2022, Série I de 2022-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2022-202552707), em vigor a partir de 2022-10-25\n\n> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 81/2020 - Diário da República n.º 193/2020, Série I de 2020-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2020-144454578), em vigor a partir de 2020-11-02"
   }
  }
 }

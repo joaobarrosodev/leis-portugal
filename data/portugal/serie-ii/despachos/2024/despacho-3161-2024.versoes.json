@@ -1,0 +1,43 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:857146467:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/despacho/2024-1189838575",
+ "dre_path": "/dr/detalhe/despacho/3161-2024-857146467",
+ "source_lastmod": "2026-11-02",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1189888575",
+    "1189838975"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1189888575": {
+   "fragment_id": "1189838675",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 169/2025/2 - Diário da República n.º 32/2025, Série II de 2025-02-14](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/169-2025-907468427), com efeitos a partir de 2024-03-25."
+   ],
+   "markdown": "Ao abrigo do disposto na alínea b) do n.º 1 e do n.º 2 do artigo 4.º da Lei n.º 35/2014, de 20 de junho, que aprovou a Lei Geral do Trabalho em Funções Públicas (LTFP), e do artigo 99.º da LTFP, torna-se público que, na sequência do acordo do órgão de origem e do trabalhador, foi consolidada, no mapa de pessoal do Tribunal Constitucional, a mobilidade na carreira/categoria do Técnico Superior Joaquim Manuel Mendes Mil-Homens, tendo-se procedido à celebração do respetivo contrato de trabalho em funções públicas por tempo indeterminado, ficando colocado entre a 2.ª e a 3.ª posição remuneratória e no nível remuneratório 20 da carreira e categoria de técnico superior.\n\n> Retificado pelo/a [Declaração de Retificação n.º 169/2025/2 - Diário da República n.º 32/2025, Série II de 2025-02-14](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/169-2025-907468427), com efeitos a partir de 2024-03-25."
+  },
+  "1189838975": {
+   "fragment_id": "1189838875",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "4 de março de 2024. - O Secretário-Geral do Tribunal Constitucional, Victor Mendes.\n\n317433455"
+  }
+ },
+ "unavailable_dates": [
+  "2024-03-25"
+ ]
+}

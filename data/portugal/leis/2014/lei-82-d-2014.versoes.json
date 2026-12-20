@@ -507,7 +507,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Lei n.º 82-D/2014\n\nde 31 de dezembro\n\nProcede à alteração das normas fiscais ambientais nos sectores da energia e emissões, transportes, água, resíduos, ordenamento do território, florestas e biodiversidade, introduzindo ainda um regime de tributação dos sacos de plástico e um regime de incentivo ao abate de veículos em fim de vida, no quadro de uma reforma da fiscalidade ambiental.\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:"
+   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:"
   },
   "66633177": {
    "fragment_id": "66624402",
@@ -1602,5 +1602,12 @@
    "changed_by": [],
    "markdown": "A Presidente da Assembleia da República, Maria da Assunção A. Esteves.\n\nPromulgada em 31 de dezembro de 2014.\n\nPublique-se.\n\nO Presidente da República, Aníbal Cavaco Silva.\n\nReferendada em 31 de dezembro de 2014.\n\nO Primeiro-Ministro, Pedro Passos Coelho."
   }
- }
+ },
+ "suspect_dates": [
+  {
+   "act": "Declaração de Retificação n.º 6/2015",
+   "date": "2015-01-01",
+   "published": "2015-02-27"
+  }
+ ]
 }

@@ -41,10 +41,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: portaria-815-2004.versoes.json
+  count: 1
+  source_lastmod: '2026-06-03'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/port/815/2004/07/15/p/dre/pt/html
@@ -57,20 +67,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/815-2004-527197
   metadata_url: https://data.dre.pt/eli/port/815/2004/07/15/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/815-2004-527197
-  consolidated_url: null
-  retrieved_at: '2026-10-23T15:01:29Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2004-1123551275
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2004-1123551275
+  retrieved_at: '2026-12-20T09:50:22Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-06-03T00:00:00Z'
 integrity:
-  source_sha256: 7e3c2bf701bc4e8d175d92d2b0502cd88ab6fb432325e0dc685f1fb3c18305cf
+  source_sha256: e1693d28a64f0c120ed5cc189a7d79989ea84763d59d9990253d89af01c81297
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T15:01:29Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:50:22Z'
+  notes: 1 versão(ões); histórico completo em portaria-815-2004.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -127,62 +138,52 @@ relationships:
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/declaracao-rectificacao/66-2004-515193
   date: '2004-07-23'
 article_structure:
-  article_count: 0
-  section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  article_count: 2
+  section_count: 1
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T15:01:29Z'
+  checked_at: '2026-12-20T09:50:22Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 815/2004
 
+Portaria n.º 815/2004
+
 de 15 de Julho
 
-Considerando o disposto no Estatuto do Ensino Superior Particular e Cooperativo (aprovado pelo [Decreto-Lei n.º 16/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-1994-512030), de 22 de Janeiro, alterado, por ratificação, pela [Lei n.º 37/94](https://diariodarepublica.pt/dr/detalhe/lei/37-1994-533820), de 11 de Novembro, e pelo [Decreto-Lei n.º 94/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-1999-150335), de 23 de Março), nomeadamente no artigo 8.º, na alínea h) do artigo 9.º, nos artigos 14.º a 16.º e nos artigos 30.º, 35.º e 61.º;
+Considerando o disposto no Estatuto do Ensino Superior Particular e Cooperativo (aprovado pelo Decreto-Lei n.º 16/94, de 22 de Janeiro, alterado, por ratificação, pela Lei n.º 37/94, de 11 de Novembro, e pelo Decreto-Lei n.º 94/99, de 23 de Março), nomeadamente no artigo 8.º, na alínea h) do artigo 9.º, nos artigos 14.º a 16.º e nos artigos 30.º, 35.º e 61.º;
 
-Considerando o disposto nos artigos 5.º e 29.º do [Decreto-Lei n.º 296-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-a-1998-173481), de 25 de Setembro, alterado pelos Decretos-Leis n.os [99/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-1999-138571), de 30 de Março, [26/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2003-199778), de 7 de Fevereiro, [76/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2004-210421), de 27 de Março, e [158/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/158-2004-517468), de 30 de Junho;
+Considerando o disposto nos artigos 5.º e 29.º do Decreto-Lei n.º 296-A/98, de 25 de Setembro, alterado pelos Decretos-Leis n.os 99/99, de 30 de Março, 26/2003, de 7 de Fevereiro, 76/2004, de 27 de Março, e 158/2004, de 30 de Junho;
 
 Considerando as propostas apresentadas pelos órgãos legal e estatutariamente competentes das instituições de ensino superior particular e cooperativo;
 
 Considerando os limites fixados no acto de autorização de funcionamento dos cursos;
 
-Ao abrigo do disposto na alínea b) do n.º 1 do artigo 5.º do [Decreto-Lei n.º 296-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-a-1998-173481):
+Ao abrigo do disposto na alínea b) do n.º 1 do artigo 5.º do Decreto-Lei n.º 296-A/98:
 
 Manda o Governo, pela Ministra da Ciência e do Ensino Superior, o seguinte:
 
-1.º
-
-Pares estabelecimento/curso abrangidos pelos concursos institucionais
-
-Os pares estabelecimento/curso abrangidos pelos concursos institucionais para ingresso nos cursos ministrados em estabelecimentos de ensino superior particular e cooperativo no ano lectivo de 2004-2005, a que se refere o artigo 29.º do [Decreto-Lei n.º 296-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-a-1998-173481), de 25 de Setembro, alterado pelos Decretos-Leis n.os [99/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-1999-138571), de 30 de Março, [26/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2003-199778), de 7 de Fevereiro, [76/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2004-210421), de 27 de Março, e [158/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/158-2004-517468), de 30 de Junho, são os fixados no anexo desta portaria.
-
-2.º
-
-Vagas para os concursos institucionais de acesso
+Os pares estabelecimento/curso abrangidos pelos concursos institucionais para ingresso nos cursos ministrados em estabelecimentos de ensino superior particular e cooperativo no ano lectivo de 2004-2005, a que se refere o artigo 29.º do Decreto-Lei n.º 296-A/98, de 25 de Setembro, alterado pelos Decretos-Leis n.os 99/99, de 30 de Março, 26/2003, de 7 de Fevereiro, 76/2004, de 27 de Março, e 158/2004, de 30 de Junho, são os fixados no anexo desta portaria.
 
 As vagas para os concursos institucionais para ingresso nos cursos ministrados em estabelecimentos de ensino superior particular e cooperativo no ano lectivo de 2004-2005 são as constantes do anexo desta portaria.
 
-3.º
-
-Novos pares estabelecimento/curso
+###### 3.º — Novos pares estabelecimento/curso
 
 As vagas referentes a pares estabelecimento/curso cujo funcionamento no ano lectivo de 2004-2005 venha ainda a ser autorizado são objecto de diplomas separados.
 
-4.º
-
-Entrada em vigor
+###### 4.º — Entrada em vigor
 
 Esta portaria entra em vigor no dia imediato ao da sua publicação.
 
 A Ministra da Ciência e do Ensino Superior, Maria da Graça Martins da Silva Carvalho, em 30 de Junho de 2004.
 
-## ANEXO
+## Anexo
 
 O grau conferido por cada curso é indicado à frente do nome do curso da seguinte forma:
 
@@ -196,10 +197,12 @@ I - Universidades
 
 (incluindo unidades orgânicas de ensino politécnico nelas integradas)
 
-[[(ver tabela no documento original)](https://files.diariodarepublica.pt/1s/2004/07/165b00/42994306.pdf)](https://files.diariodarepublica.pt/1s/2004/07/165b00/42994306.pdf)
+(ver tabela no documento original)
 
 II - Outros estabelecimentos
 
 (escolas universitárias não integradas, institutos politécnicos e escolas politécnicas não integradas)
 
-[[(ver tabela no documento original)](https://files.diariodarepublica.pt/1s/2004/07/165b00/42994306.pdf)](https://files.diariodarepublica.pt/1s/2004/07/165b00/42994306.pdf)
+(ver tabela no documento original)
+
+> Nota: [Ato, Declaração de Rectificação n.º 66/2004 - Diário da República n.º 182/2004, Série I-B de 2004-08-04](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/66-2004-515193) É retificado o presente anexo, nos seguintes termos: Onde se lê «Escola Superior de Saúde Jean Piaget - Nordeste [...] Fisioterapia (B + L)» deve ler-se «Escola Superior de Saúde Jean Piaget - Nordeste [...] Fisioterapia (B)» e onde se lê «Instituto Superior de Serviço Social de Lisboa (Beja)» deve ler-se «Instituto Superior de Serviço Social de Lisboa (Beja) (a)».

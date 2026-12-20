@@ -1,0 +1,892 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:570293:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-1011377300",
+ "dre_path": "/dr/detalhe/decreto-lei/360-1999-570293",
+ "source_lastmod": "2026-12-11",
+ "versions": [
+  {
+   "date": "2001-12-15",
+   "future": false,
+   "acts": [
+    {
+     "id": "pt:dre:576276:por",
+     "title": "Decreto-Lei n.º 315/2001",
+     "published": "2001-12-10",
+     "dre_path": "/dr/detalhe/decreto-lei/315-2001-576276"
+    }
+   ],
+   "changes": [
+    "Altera Artigo 2.º",
+    "Altera Artigo 11.º"
+   ],
+   "fragments": [
+    "1011446875",
+    "1011447075",
+    "1011447275",
+    "1197651475",
+    "1011447675",
+    "1011447875",
+    "1011448075",
+    "1011448275",
+    "1011448475",
+    "1011448675",
+    "1011448875",
+    "1011449075",
+    "1011449275",
+    "1011449475",
+    "1011449675",
+    "1197651675",
+    "1011450075",
+    "1011450275",
+    "1011450475",
+    "1011450675",
+    "1011450875",
+    "1011451075",
+    "1011451275",
+    "1011451475",
+    "1011451675",
+    "1011451875",
+    "1011452075",
+    "1011452275",
+    "1011452475",
+    "1011452675",
+    "1011452875",
+    "1011453075",
+    "1011453275",
+    "1011453475",
+    "1011453675",
+    "1011453875",
+    "1197114275",
+    "1011454275"
+   ]
+  },
+  {
+   "date": "2002-11-26",
+   "future": false,
+   "acts": [
+    {
+     "id": "pt:dre:448153:por",
+     "title": "Decreto-Lei n.º 262/2002",
+     "published": "2002-11-25",
+     "dre_path": "/dr/detalhe/decreto-lei/262-2002-448153"
+    }
+   ],
+   "changes": [
+    "Altera Artigo 10.º",
+    "Revoga Artigo 11.º"
+   ],
+   "fragments": [
+    "1011446875",
+    "1011447075",
+    "1011447275",
+    "1197651475",
+    "1011447675",
+    "1011447875",
+    "1011448075",
+    "1011448275",
+    "1011448475",
+    "1011448675",
+    "1011448875",
+    "1011449075",
+    "1011449275",
+    "1011449475",
+    "1201026875",
+    "1201884875",
+    "1011450075",
+    "1011450275",
+    "1011450475",
+    "1011450675",
+    "1011450875",
+    "1011451075",
+    "1011451275",
+    "1011451475",
+    "1011451675",
+    "1011451875",
+    "1011452075",
+    "1011452275",
+    "1011452475",
+    "1011452675",
+    "1011452875",
+    "1011453075",
+    "1011453275",
+    "1011453475",
+    "1011453675",
+    "1011453875",
+    "1197114275",
+    "1011454275"
+   ]
+  },
+  {
+   "date": "2007-04-01",
+   "future": false,
+   "acts": [
+    {
+     "id": "pt:dre:520466:por",
+     "title": "Decreto-Lei n.º 82/2007",
+     "published": "2007-03-29",
+     "dre_path": "/dr/detalhe/decreto-lei/82-2007-520466"
+    }
+   ],
+   "changes": [
+    "Altera Artigo 22.º",
+    "Revoga Artigo 20.º",
+    "Revoga Artigo 21.º",
+    "Revoga Capítulo I",
+    "Revoga Artigo 1.º",
+    "Revoga Artigo 2.º",
+    "Revoga Artigo 3.º",
+    "Revoga Capítulo II",
+    "Revoga Artigo 4.º",
+    "Revoga Artigo 5.º",
+    "Revoga Artigo 6.º",
+    "Revoga Artigo 7.º",
+    "Revoga Capítulo III",
+    "Revoga Artigo 8.º",
+    "Revoga Secção I",
+    "Revoga Artigo 9.º",
+    "Revoga Artigo 10.º",
+    "Revoga Artigo 11.º",
+    "Revoga Secção II",
+    "Revoga Artigo 12.º",
+    "Revoga Subsecção I",
+    "Revoga Artigo 13.º",
+    "Revoga Artigo 14.º",
+    "Revoga Artigo 15.º",
+    "Revoga Artigo 16.º",
+    "Revoga Subsecção II",
+    "Revoga Artigo 17.º",
+    "Revoga Artigo 18.º",
+    "Revoga Artigo 19.º",
+    "Revoga Capítulo V",
+    "Revoga Artigo 23.º",
+    "Revoga Artigo 24.º",
+    "Revoga Artigo 25.º",
+    "Revoga Artigo 26.º",
+    "Revoga Artigo 27.º"
+   ],
+   "fragments": [
+    "1011446875",
+    "1203563475",
+    "1203563975",
+    "1203564175",
+    "1203564375",
+    "1203564575",
+    "1203565175",
+    "1203565375",
+    "1203565575",
+    "1203565775",
+    "1203565975",
+    "1203567675",
+    "1203567875",
+    "1203568075",
+    "1203568275",
+    "1203568475",
+    "1203629775",
+    "1203629975",
+    "1203630175",
+    "1203630375",
+    "1203630575",
+    "1203630775",
+    "1203630975",
+    "1203631175",
+    "1203631375",
+    "1203631575",
+    "1203631775",
+    "1011452275",
+    "1011452475",
+    "1011452675",
+    "1203628675",
+    "1203632875",
+    "1203633575",
+    "1203633775",
+    "1203633975",
+    "1203634175",
+    "1203634375",
+    "1011454275"
+   ],
+   "acts_without_text_change": [
+    {
+     "id": "pt:dre:626048:por",
+     "title": "Portaria n.º 1067/2004",
+     "published": "2004-08-26",
+     "dre_path": "/dr/detalhe/portaria/1067-2004-626048",
+     "date": "2007-04-24"
+    }
+   ]
+  }
+ ],
+ "fragments": {
+  "1011446875": {
+   "fragment_id": "1011446775",
+   "type": 15,
+   "heading": "Diploma",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "A Direcção-Geral das Alfândegas e dos Impostos Especiais sobre o Consumo (DGAIEC) ocupa, pelas suas atribuições, inserção e posicionamento no aparelho do Estado, uma situação destacada no âmbito da Administração Pública.\n\nCom efeito, a DGAIEC tem como missão exercer o controlo da fronteira externa comunitária e do território aduaneiro nacional para fins fiscais, económicos e de protecção da sociedade, designadamente no âmbito da cultura, do ambiente e da segurança e saúde públicas, bem como administrar o imposto automóvel e os impostos especiais sobre o consumo.\n\nAs últimas reestruturações orgânicas da DGAIEC estiveram associadas às fases de integração de Portugal na Comunidade Europeia. A actual estrutura orgânica encontra-se essencialmente vertida no Decreto-Lei n.º 324/93, de 25 de Setembro, com as alterações introduzidas pelo Decreto-Lei n.º 286/94, de 14 de Novembro.\n\nEssa reestruturação orgânica teve como ponto de partida a supressão das fronteiras internas da Comunidade Europeia e o estabelecimento em 1 de Janeiro de 1993 do mercado interno.\n\nEste facto histórico levou a que a acção primacial das alfândegas se orientasse para o controlo da fronteira externa da Comunidade e para a gestão de áreas novas que lhe foram então cometidas, nomeadamente no domínio dos impostos especiais sobre o consumo.\n\nA dualidade orgânica assim esquematizada, que engloba a área vocacional e tradicional das alfândegas e uma vertente fiscal cada vez mais acentuada, se, por um lado, veio enriquecer o seu tecido orgânico, por outro, não evitou problemas de disfuncionamento e de articulação com outros organismos cuja acção se situa igualmente no sector tributário do Estado.\n\nEste quadro de referência da actual estrutura orgânica que correspondeu a um determinado momento histórico não se encontra dotado da necessária flexibilidade no plano legislativo, o que impede o seu reajustamento e adaptação frequentes às condições económicas e sociais e sobretudo político-legislativas.\n\nAcresce que o enquadramento financeiro de Portugal se alterou radicalmente, sobretudo em virtude das implicações resultantes da União Económica e Monetária. O caminho que levou à integração de Portugal tem exigido um esforço grande à DGAIEC no domínio da consolidação da União Aduaneira e na captação de receitas. A continuação e o aprofundamento de tal esforço obriga a uma nova adaptação à mudança.\n\nO presente diploma estabelece uma reestruturação orgânica da DGAIEC que repousa em três eixos fundamentais. Em primeiro lugar, estabelece-se apenas em decreto-lei a estrutura organizativa básica, sendo os demais aspectos organizativos estabelecidos por portaria, o que permite uma melhor adaptação às condições económicas, sociais e políticas, não se perturbando em nada as relações jurídicas da função pública, que são matéria distinta e não tratada neste diploma. Em segundo lugar, a estrutura básica central é estabelecida segundo um critério de funcionalidade adequada às atribuições do Estado que a DGAIEC deve prosseguir. Em terceiro lugar, esta reorganização faz-se em conjunto com a reorganização da DGCI, segundo os mesmos critérios, e com a criação da administração geral tributária, em formas organizativas homogéneas e de sentido convergente, no reconhecimento da acrescida importância da organização destes serviços da Administração Pública, que, no seu conjunto, integram a administração tributária.\n\nTendo em conta a necessidade de preparação cuidadosa da regulamentação e início de funcionamento da DGAIEC, bem como o da AGT e da DGCI, prevê-se que o presente diploma entre em vigor no dia 1 de Janeiro de 2000, salvo as normas legais de habilitação de poder regulamentar, as quais entram em vigor no 5.º dia após a sua publicação.\n\nForam observados os procedimentos decorrentes da Lei n.º 23/98, de 26 de Maio.\n\nAssim:\n\nNos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:"
+  },
+  "1011447075": {
+   "fragment_id": "1011446975",
+   "type": 1,
+   "heading": "Capítulo I — Natureza, missão, âmbito de intervenção e princípios",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo I — Natureza, missão, âmbito de intervenção e princípios"
+  },
+  "1011447275": {
+   "fragment_id": "1011447175",
+   "type": 11,
+   "heading": "Artigo 1.º — Natureza e missão",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 1.º — Natureza e missão\n\nA Direcção-Geral das Alfândegas e dos Impostos Especiais sobre o Consumo, a seguir abreviadamente designada por DGAIEC, é o serviço do Ministério das Finanças que tem por missão exercer o controlo da fronteira externa comunitária e do território aduaneiro nacional para fins fiscais, económicos e de protecção da sociedade, designadamente no âmbito da cultura, do ambiente e da segurança e saúde públicas, bem como administrar os impostos especiais sobre o consumo e os demais impostos indirectos que lhe estão cometidos."
+  },
+  "1197651475": {
+   "fragment_id": "1011447375",
+   "type": 11,
+   "heading": "Artigo 2.º — Âmbito de intervenção",
+   "in_force_from": "2001-12-15",
+   "changed_by": [
+    "Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 315/2001 - Diário da República n.º 284/2001, Série I-A de 2001-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2001-576276), em vigor a partir de 2001-12-15."
+   ],
+   "markdown": "###### Artigo 2.º — Âmbito de intervenção\n\n1 - Cabe em geral à DGAIEC, relativamente aos impostos que lhe incumbe administrar:\n\na) Assegurar a liquidação, cobrança e contabilização dos direitos de importação e exportação, dos impostos especiais sobre o consumo e dos demais impostos indirectos que lhe estão cometidos;\n\nb) Exercer a acção de inspecção tributária, prevenindo e combatendo a fraude e evasão fiscais, designadamente controlando as trocas de mercadorias e os meios de transporte para fins fiscais, económicos e de protecção da sociedade, através da aplicação de procedimentos e controlos relacionados com a entrada, saída e circulação das mercadorias no território aduaneiro nacional, procedendo à realização de controlos, designadamente verificações, varejos, inspecções e auditorias, com vista a garantir a correcta aplicação da regulamentação aduaneira e fiscal e prevenindo e reprimindo a fraude e a evasão aduaneiras e fiscais e os tráficos ilícitos, designadamente de estupefacientes, substâncias psicotrópicas e seus precursores, produtos estratégicos e outros produtos sujeitos a proibições ou restrições;\n\nc) Assegurar a representação da Fazenda Pública junto dos tribunais;\n\nd) Cooperar e articular com outros serviços, organismos comunitários e internacionais, no âmbito das actividades referidas na alínea b), nomeadamente através da assistência mútua e da coordenação com as administrações aduaneiras dos demais Estados membros e com a Comissão das Comunidades Europeias, com vista à troca regular de informações sobre questões da sua competência e participar nas negociações sobre matérias comunitárias;\n\ne) Informar os particulares sobre as respectivas obrigações aduaneiras e fiscais e apoiá-los no cumprimento das mesmas, designadamente assegurar aos agentes económicos e sociais informação concreta e orientada para o esclarecimento das questões suscitadas pelo exercício das suas missões e, nomeadamente, pelo funcionamento do mercado único;\n\nf) Garantir a aplicação das normas a que se encontram sujeitas as mercadorias introduzidas no território aduaneiro da Comunidade, até que lhes seja atribuído um destino aduaneiro;\n\ng) Garantir a atribuição de um destino aduaneiro às mercadorias nos termos da legislação em vigor;\n\nh) Assegurar a participação nos trabalhos dos órgãos e instituições competentes das organizações internacionais de que Portugal seja parte, bem como nos de qualquer reunião nacional ou internacional que trate matérias com interesse para a DGAIEC;\n\ni) Solicitar para os fins e domínios referidos na alínea b) a intervenção de serviços policiais e forças de segurança;\n\nj) Exercer outras funções que lhe sejam atribuídas por lei ou determinadas superiormente.\n\nl) Assegurar o licenciamento do comércio externo de produtos agrícolas, de produtos industriais, de bens e tecnologias de dupla utilização, exceptuando os bens e tecnologias militares sujeitos a licenciamento pelo Ministério da Defesa Nacional, de estupefacientes e substâncias psicotrópicas e gerir os regimes restritivos do comércio externo desses produtos.\n\n2 - Relativamente aos impostos que lhe incumbe administrar, a DGAIEC tem por objectivos fundamentais estudar, propor, coordenar, executar e avaliar os programas e medidas de política aduaneira, os relativos ao regime fiscal dos impostos indirectos que lhe estão cometidos, bem como os respeitantes à prevenção e repressão da fraude aduaneira e fiscal, garantindo a aplicação da regulamentação comunitária e nacional, por forma a assegurar a execução das políticas comunitárias e nacionais e a protecção dos direitos ou interesses legítimos dos cidadãos e dos operadores económicos, bem como os interesses financeiros comunitários e nacionais, e a coerência interna das políticas comunitárias susceptíveis de interacções no mercado único.\n\n3 - No desempenho das suas atribuições, a DGAIEC actua em coordenação institucional com a Direcção-Geral dos Impostos e com a Direcção-Geral de Informática e Apoio aos Serviços Tributários e Aduaneiros, colabora com outros serviços públicos que intervenham na área aduaneira e recebe a especial cooperação da Guarda Nacional Republicana (GNR), em particular da sua Brigada Fiscal (BF).\n\n> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 315/2001 - Diário da República n.º 284/2001, Série I-A de 2001-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2001-576276), em vigor a partir de 2001-12-15."
+  },
+  "1011447675": {
+   "fragment_id": "1011447575",
+   "type": 11,
+   "heading": "Artigo 3.º — Princípios organizativos",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 3.º — Princípios organizativos\n\n1 - A DGAIEC rege-se pelos seguintes princípios:\n\na) Legalidade;\n\nb) Flexibilidade organizativa;\n\nc) Desburocratização;\n\nd) Desconcentração;\n\ne) Valorização dos recursos humanos;\n\nf) Coordenação interadministrativa;\n\ng) Duplo grau de decisão administrativa.\n\n2 - O princípio da legalidade implica que a prossecução das suas atribuições deve pautar-se pela rigorosa observância das disposições legais e no respeito pelas garantias dos obrigados fiscais e aduaneiros.\n\n3 - O princípio da flexibilidade organizativa visa optimizar permanentemente a adequação das unidades de trabalho operativas aos objectivos a prosseguir em cada momento, através de normativos regulamentares e de decisões administrativas.\n\n4 - O princípio da desburocratização visa racionalizar os procedimentos administrativos relativos ao cumprimento das obrigações tributárias, através, designadamente, da redução e simplificação dos suportes de informação a fornecer pelos operadores e contribuintes e da maior comodidade destes nos contactos com os serviços, quer pela difusão de unidades de atendimento e apoio, quer pela intensificação da utilização de meios electrónicos de comunicação.\n\n5 - O princípio da desconcentração visa cometer, tendencialmente, aos serviços periféricos as tarefas operativas e aos serviços centrais as tarefas de concepção, planeamento, regulamentação, avaliação e controlo e, bem assim, as tarefas operativas que não possam ser desenvolvidas a outro nível sem diminuição de qualidade ou não o devam ser em razão de ganhos de eficiência significativos alcançados através de meios tecnológicos.\n\n6 - O princípio da valorização dos recursos humanos visa aumentar a motivação e a participação activa dos trabalhadores, através, designadamente, da sua formação permanente, de formas de organização do trabalho que lhes permitam pôr à prova a sua capacidade e criatividade, da mobilidade profissional e de planos de carreira que favoreçam os mais aptos.\n\n7 - O princípio da coordenação interadministrativa significa que os serviços e as actividades da DGAIEC serão objecto de coordenação comum com os organismos mencionados no n.º 3 do artigo anterior.\n\n8 - Princípio do duplo grau de decisão administrativa significa que as decisões tomadas por qualquer instância da DGAIEC, no uso de competência própria, delegada ou subdelegada, somente podem ser objecto de recurso administrativo para o superior hierárquico imediato; a decisão deste apenas pode ser objecto de impugnação judicial."
+  },
+  "1011447875": {
+   "fragment_id": "1011447775",
+   "type": 1,
+   "heading": "Capítulo II — Órgãos",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo II — Órgãos"
+  },
+  "1011448075": {
+   "fragment_id": "1011447975",
+   "type": 11,
+   "heading": "Artigo 4.º — Direcção",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 4.º — Direcção\n\nSão órgãos superiores de administração da DGAIEC:\n\na) O director-geral;\n\nb) Conselho de administração aduaneira, abreviadamente designado por CAA;\n\nc) O Conselho Técnico-Aduaneiro."
+  },
+  "1011448275": {
+   "fragment_id": "1011448175",
+   "type": 11,
+   "heading": "Artigo 5.º — Director-geral",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 5.º — Director-geral\n\n1 - Ao director-geral compete a direcção superior dos serviços da DGAIEC.\n\n2 - Incumbe em especial ao director-geral:\n\na) Colaborar na elaboração de políticas públicas em matéria aduaneira e fiscal, preparando e apresentando ao Ministro das Finanças a informação necessária para o efeito;\n\nb) Promover a correcta execução da política e da regulamentação aduaneira e fiscal;\n\nc) Propor a criação e a alteração das leis e regulamentos necessários à eficácia e eficiência do sistema aduaneiro e fiscal quanto aos tributos administrados pela DGAIEC;\n\nd) Zelar pelos interesses da Fazenda Pública, no respeito pelos direitos e garantias dos operadores e obrigados fiscais aduaneiros;\n\ne) Exercer a função de representação da DGAIEC, junto das organizações nacionais e internacionais na área aduaneira;\n\nf) Dirigir e controlar os serviços da DGAIEC e superintender na gestão dos recursos à mesma afectos, em ordem a promover a sua eficácia e eficiência e a qualidade das respectivas prestações.\n\n3 - Ao director-geral incumbe, ainda, exercer as competências que a legislação aduaneira e fiscal e demais legislação lhe atribuírem, as que nele forem delegadas ou subdelegadas, bem como o exercício dos poderes fixados na lei geral para os directores-gerais.\n\n4 - O director-geral é coadjuvado por cinco subdirectores-gerais, nos quais pode delegar a sua competência.\n\n5 - Um dos subdirectores-gerais pode ser designado para coadjuvar o director-geral na actividade de coordenação e substituí-lo nas suas faltas ou impedimentos, podendo ou não exercer as funções referidas no artigo 11.º"
+  },
+  "1011448475": {
+   "fragment_id": "1011448375",
+   "type": 11,
+   "heading": "Artigo 6.º — Conselho de administração aduaneira",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 6.º — Conselho de administração aduaneira\n\n1 - O CAA é constituído pelo director-geral, que será o seu presidente, e pelos subdirectores-gerais e tem competências decisórias e competências consultivas.\n\n2 - São competências decisórias do CAA:\n\na) Aprovar os regulamentos internos da DGAIEC, incluindo o seu próprio regimento;\n\nb) Aprovar os projectos do plano e do relatório de actividades;\n\nc) Aprovar a proposta de orçamento;\n\nd) Aprovar o projecto de plano anual de formação profissional;\n\ne) Aprovar o projecto de balanço social.\n\n3 - As competências consultivas do CAA concretizam-se através da emissão de parecer, nas seguintes matérias:\n\na) Criação, modificação ou extinção de serviços e fixação dos respectivos níveis, quando for caso disso;\n\nb) Gestão do pessoal, nomeadamente quanto aos critérios de afectação, mobilidade de pessoal e fixação de quadros de pessoal;\n\nc) Alterações ao regime do pessoal;\n\nd) Identificação das necessidades de informação dos contribuintes e agentes económicos nas suas relações com a Direcção-Geral e tratar o resultado de audição das suas sugestões relativamente aos serviços prestados pela DGAIEC;\n\ne) Sugestão de ideias, metodologias e acções que permitam melhorar a relação com os agentes económicos e que possibilitem a racionalização e simplificação dos procedimentos administrativos;\n\nf) Pronunciar-se sobre quaisquer outros assuntos que o director-geral entenda submeter-lhe.\n\n4 - Compete, ainda, ao CAA acompanhar a execução do plano de actividades e do orçamento, bem como pronunciar-se sobre quaisquer assuntos, a pedido do Ministro das Finanças ou do director-geral.\n\n5 - As competências do CAA são indelegáveis."
+  },
+  "1011448675": {
+   "fragment_id": "1011448575",
+   "type": 11,
+   "heading": "Artigo 7.º — Conselho Técnico-Aduaneiro",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 7.º — Conselho Técnico-Aduaneiro\n\n1 - Ao Conselho Técnico-Aduaneiro, na dependência do director-geral, compete decidir sobre as contestações de carácter técnico suscitadas no acto de verificação das mercadorias ou posteriormente ao seu desalfandegamento, relacionadas com a classificação pautal, origem ou valor das mercadorias.\n\n2 - A constituição e o funcionamento do Conselho Técnico-Aduaneiro, bem como a tramitação dos processos de contestação sobre a classificação pautal, origem e valor das mercadorias, é o que consta do Decreto-Lei n.º 281/91, de 9 de Agosto, com as alterações que lhe foram introduzidas pelo artigo 68.º do Decreto-Lei n.º 324/93, de 25 de Setembro.\n\n3 - Os vogais aduaneiros permanentes do Conselho Técnico-Aduaneiro são equiparados, para efeitos remuneratórios, a directores de serviços."
+  },
+  "1011448875": {
+   "fragment_id": "1011448775",
+   "type": 1,
+   "heading": "Capítulo III — Organização",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo III — Organização"
+  },
+  "1011449075": {
+   "fragment_id": "1011448975",
+   "type": 11,
+   "heading": "Artigo 8.º — Estrutura territorial",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 8.º — Estrutura territorial\n\nNo âmbito territorial, a DGAIEC dispõe dos seguintes serviços:\n\na) Serviços centrais;\n\nb) Serviços periféricos."
+  },
+  "1011449275": {
+   "fragment_id": "1011449175",
+   "type": 8,
+   "heading": "Secção I — Serviços centrais",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "#### Secção I — Serviços centrais"
+  },
+  "1011449475": {
+   "fragment_id": "1011449375",
+   "type": 11,
+   "heading": "Artigo 9.º — Âmbito de intervenção",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 9.º — Âmbito de intervenção\n\nOs serviços centrais funcionam junto do director-geral, competindo-lhes, em geral, a preparação das decisões relacionadas com a aplicação da política e das leis aduaneiras e fiscais, o exercício, no âmbito nacional das actividades de orientação, planeamento, coordenação e controlo da administração aduaneira e dos respectivos serviços, a execução das actividades conexas com as atribuições da DGAIEC ou com o seu funcionamento que, por lei ou decisão superior, devam ser asseguradas a nível central, bem como o desempenho de tarefas operativas que, por virtude de tratamento da informação ou por razões de eficácia e eficiência administrativas, devam ser centralizadas."
+  },
+  "1011449675": {
+   "fragment_id": "1011449575",
+   "type": 11,
+   "heading": "Artigo 10.º — Estrutura básica central",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 10.º — Estrutura básica central\n\n1 - Os serviços centrais integram os seguintes departamentos:\n\na) Departamento de Gestão Aduaneira;\n\nb) Departamento de Gestão dos Impostos Especiais sobre o Consumo;\n\nc) Departamento de Inspecção e Fiscalização Aduaneira;\n\nd) Departamento de Gestão de Recursos Humanos, Financeiros e Materiais.\n\n2 - Os serviços centrais compreendem, ainda, unidades de apoio para as seguintes áreas:\n\na) Serviços de consultadoria jurídica e do contencioso;\n\nb) Planeamento e organização;\n\nc) Relações internacionais;\n\nd) Documentação e relações públicas;\n\ne) Laboratório.\n\n3 - Os Departamentos a que se refere o n.º 1 são dirigidos por subdirectores-gerais, nos termos previstos em delegação e subdelegação de competências do director-geral.\n\n4 - As unidades de apoios referidas no n.º 2 podem possuir o nível de direcção de serviços, podendo, no todo ou em parte, ser colocadas, por despacho do director-geral, na dependência de um subdirector-geral."
+  },
+  "1197651675": {
+   "fragment_id": "1011449775",
+   "type": 11,
+   "heading": "Artigo 11.º — Competências gerais dos Departamentos dos serviços centrais",
+   "in_force_from": "2001-12-15",
+   "changed_by": [
+    "Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 315/2001 - Diário da República n.º 284/2001, Série I-A de 2001-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2001-576276), em vigor a partir de 2001-12-15."
+   ],
+   "markdown": "###### Artigo 11.º — Competências gerais dos Departamentos dos serviços centrais\n\nIncumbe, em geral, aos departamentos a que se refere o artigo anterior no âmbito de intervenção definido no artigo 9.º do presente diploma:\n\na) Ao Departamento de Gestão Aduaneira, o desempenho de actividades relacionadas com o quadro normativo e os procedimentos técnicos relativos às trocas externas de mercadorias e aplicação de medidas de carácter pautal e outras medidas de política comercial da União Europeia, bem como relacionadas com a competência a que se refere a alínea l) do n.º 1 do artigo 2.º;\n\nb) Ao Departamento de Gestão dos Impostos Especiais sobre o Consumo, o desempenho das actividades relacionadas com a concepção do quadro normativo e dos procedimentos técnicos relativos aos impostos especiais sobre o consumo e outros impostos indirectos cometidos à DGAIEC;\n\nc) Ao Departamento de Inspecção e Fiscalização Aduaneira, o desempenho das actividades que têm por objectivo a investigação das irregularidades aduaneiras e fiscais, a prevenção e repressão da fraude aduaneira e fiscal e o combate contra o tráfico de estupefacientes e das substâncias psicotrópicas;\n\nd) Ao Departamento de Gestão de Recursos Humanos, Financeiros e Materiais, o desempenho das actividades relacionadas com a gestão dos recursos humanos, com a gestão orçamental e contabilidade e com a gestão do material e das instalações.\n\n> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 315/2001 - Diário da República n.º 284/2001, Série I-A de 2001-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2001-576276), em vigor a partir de 2001-12-15."
+  },
+  "1011450075": {
+   "fragment_id": "1011449975",
+   "type": 8,
+   "heading": "Secção II — Serviços periféricos",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "#### Secção II — Serviços periféricos"
+  },
+  "1011450275": {
+   "fragment_id": "1011450175",
+   "type": 11,
+   "heading": "Artigo 12.º — Natureza e tipos",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 12.º — Natureza e tipos\n\n1 - Os serviços periféricos constituem unidades orgânicas desconcentradas da DGAIEC, no plano regional e local, que visam assegurar a prossecução das suas atribuições na respectiva área de jurisdição.\n\n2 - São serviços periféricos:\n\na) As alfândegas;\n\nb) As delegações aduaneiras;\n\nc) Os postos aduaneiros."
+  },
+  "1011450475": {
+   "fragment_id": "1011450375",
+   "type": 3,
+   "heading": "Subsecção I — Alfândegas",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "##### Subsecção I — Alfândegas"
+  },
+  "1011450675": {
+   "fragment_id": "1011450575",
+   "type": 11,
+   "heading": "Artigo 13.º — Natureza",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 13.º — Natureza\n\nAs alfândegas são unidades orgânicas de carácter regional, criadas e extintas por portaria do Ministro das Finanças."
+  },
+  "1011450875": {
+   "fragment_id": "1011450775",
+   "type": 11,
+   "heading": "Artigo 14.º — Âmbito de intervenção",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 14.º — Âmbito de intervenção\n\n1 - Às alfândegas incumbe, em geral, na respectiva área de jurisdição, assegurar a execução das actividades de natureza operativa e de gestão corrente conexas com as atribuições da DGAIEC que, por lei ou decisão superior, devam ser prosseguidas a nível regional.\n\n2 - Com fundamento na natureza das mercadorias ou no regime aduaneiro a que devam ser sujeitas, pode o Ministro das Finanças determinar por despacho, sob proposta do director-geral, que algumas alfândegas assumam uma natureza especializada, prosseguindo apenas parcelarmente as atribuições de natureza operativa da DGAIEC.\n\n3 - Com base na racionalização de procedimentos, pode igualmente o Ministro das Finanças determinar, por portaria, que algumas atribuições cometidas às alfândegas de uma determinada área sejam prosseguidas por uma unidade orgânica específica."
+  },
+  "1011451075": {
+   "fragment_id": "1011450975",
+   "type": 11,
+   "heading": "Artigo 15.º — Direcção",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 15.º — Direcção\n\n1 - As alfândegas são dirigidas por directores de alfândegas, hierarquicamente dependentes do director-geral, sem prejuízo da dependência funcional relativamente aos subdirectores-gerais que dirijam os departamentos da DGAIEC.\n\n2 - Os directores de alfândegas podem ser coadjuvados, no exercício das suas funções, por directores de alfândegas-adjuntos, que exercerão as funções que neles forem delegadas ou subdelegadas por aqueles dirigentes."
+  },
+  "1011451275": {
+   "fragment_id": "1011451175",
+   "type": 11,
+   "heading": "Artigo 16.º — Estrutura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 16.º — Estrutura\n\n1 - As alfândegas dispõem de serviços operativos e serviços de apoio.\n\n2 - A estrutura das alfândegas será adequada à respectiva área de jurisdição, bem como ao número de contribuintes e à especificidade, natureza e volume do serviço, e reflectirá, com as devidas adaptações, a estrutura funcional correspondente aos serviços centrais."
+  },
+  "1011451475": {
+   "fragment_id": "1011451375",
+   "type": 3,
+   "heading": "Subsecção II — Delegações e postos aduaneiros",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "##### Subsecção II — Delegações e postos aduaneiros"
+  },
+  "1011451675": {
+   "fragment_id": "1011451575",
+   "type": 11,
+   "heading": "Artigo 17.º — Natureza",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 17.º — Natureza\n\nAs delegações e postos aduaneiros são unidades orgânicas de carácter local dos serviços periféricos da DGAIEC, criados e extintos por portaria do Ministério das Finanças."
+  },
+  "1011451875": {
+   "fragment_id": "1011451775",
+   "type": 11,
+   "heading": "Artigo 18.º — Âmbito de intervenção",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 18.º — Âmbito de intervenção\n\nÀs delegações e postos aduaneiros incumbe, em geral, executar as actividades de natureza operativa e de gestão corrente da DGAIEC, que, por lei ou decisão superior, devam ser prosseguidas a nível local no âmbito da área de jurisdição de uma alfândega."
+  },
+  "1011452075": {
+   "fragment_id": "1011451975",
+   "type": 11,
+   "heading": "Artigo 19.º — Chefia",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 19.º — Chefia\n\n1 - As delegações são dirigidas por chefes de delegação, directamente dependentes dos directores de alfândega.\n\n2 - Os postos aduaneiros são dirigidos por coordenadores, directamente dependentes dos directores de alfândega ou dos chefes de delegação."
+  },
+  "1011452275": {
+   "fragment_id": "1011452175",
+   "type": 1,
+   "heading": "Capítulo IV — Regime financeiro e instrumento de gestão",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo IV — Regime financeiro e instrumento de gestão"
+  },
+  "1011452475": {
+   "fragment_id": "1011452375",
+   "type": 11,
+   "heading": "Artigo 20.º — Regime financeiro",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 20.º — Regime financeiro\n\nO regime financeiro da DGAIEC é o de autonomia administrativa."
+  },
+  "1011452675": {
+   "fragment_id": "1011452575",
+   "type": 11,
+   "heading": "Artigo 21.º — Instrumentos de gestão",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 21.º — Instrumentos de gestão\n\nSão instrumentos de gestão da DGAIEC:\n\na) O plano anual de actividades;\n\nb) O orçamento;\n\nc) O relatório anual de actividades;\n\nd) O plano de formação profissional;\n\ne) O balanço social."
+  },
+  "1011452875": {
+   "fragment_id": "1011452775",
+   "type": 11,
+   "heading": "Artigo 22.º — Equipas de projecto",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 22.º — Equipas de projecto\n\n1 - Quando a natureza ou a especificidade das tarefas temporárias a desenvolver o aconselhem, poderão ser constituídas equipas de projecto com carácter transitório, por despacho do Ministro das Finanças e do membro do Governo que tenha a seu cargo a Administração Pública, que fixará os seus objectivos, composição e duração.\n\n2 - Os funcionários designados para a chefia de equipas de projecto terão direito a um acréscimo salarial correspondente a 30 pontos indiciários, até ao limite do estatuto remuneratório de chefe de divisão.\n\n3 - Os despachos que criaram equipas de trabalho e de projecto ou qualquer unidade informal caducam no prazo de 60 dias, a contar daquela data."
+  },
+  "1011453075": {
+   "fragment_id": "1011452975",
+   "type": 1,
+   "heading": "Capítulo V — Disposições finais e transitórias",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo V — Disposições finais e transitórias"
+  },
+  "1011453275": {
+   "fragment_id": "1011453175",
+   "type": 11,
+   "heading": "Artigo 23.º — Regulamentação complementar",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 23.º — Regulamentação complementar\n\n1 - A estrutura, competências específicas e demais aspectos organizativos e funcionais dos serviços centrais e periféricos da DGAIEC constarão de portaria do Ministro das Finanças.\n\n2 - Até à entrada em vigor do diploma mencionado no número anterior, mantém-se a actual estrutura e competências dos referidos serviços."
+  },
+  "1011453475": {
+   "fragment_id": "1011453375",
+   "type": 11,
+   "heading": "Artigo 24.º — Concursos e estágios pendentes",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 24.º — Concursos e estágios pendentes\n\nMantêm-se válidos todos os concursos e estágios a decorrer à data da entrada em vigor do presente diploma."
+  },
+  "1011453675": {
+   "fragment_id": "1011453575",
+   "type": 11,
+   "heading": "Artigo 25.º — Quadros de pessoal",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 25.º — Quadros de pessoal\n\nOs quadros de pessoal dos serviços centrais, regionais e locais serão fixados por portaria conjunta do Ministro das Finanças e do membro do Governo que tenha a seu cargo a Administração Pública, tendo em conta as suas reais necessidades em matéria de recursos humanos, quer quantitativas quer qualitativas."
+  },
+  "1011453875": {
+   "fragment_id": "1011453775",
+   "type": 11,
+   "heading": "Artigo 26.º — Norma revogatória",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 26.º — Norma revogatória\n\n1 - São revogados os artigos 1.º, 2.º, 5.º, 8.º e 12.º do Decreto-Lei n.º 324/93, de 25 de Setembro.\n\n2 - A partir da entrada em vigor da portaria a que se refere o artigo 23.º, são revogados:\n\na) Os artigos 4.º, 6.º, 7.º, 9.º, 10.º, 11.º, 13.º a 52.º, 62.º a 65.º e 67.º do Decreto-Lei n.º 324/93, de 25 de Setembro;\n\nb) Os capítulos II, IV, V e VI do título II do livro II da Reforma Aduaneira, aprovada pelo Decreto-Lei n.º 46311, de 27 de Abril de 1965."
+  },
+  "1197114275": {
+   "fragment_id": "1011453975",
+   "type": 11,
+   "heading": "Artigo 27.º — Entrada em vigor",
+   "in_force_from": null,
+   "changed_by": [
+    "Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 3/2000 - Diário da República n.º 24/2000, Série I-A de 2000-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/3-2000-405937), com efeitos a partir de 2000-01-01."
+   ],
+   "markdown": "###### Artigo 27.º — Entrada em vigor\n\nO presente diploma entra em vigor no dia 1 de Maio de 2000, salvo as normas legais de habilitação de poder regulamentar.\n\n> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 3/2000 - Diário da República n.º 24/2000, Série I-A de 2000-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/3-2000-405937), com efeitos a partir de 2000-01-01."
+  },
+  "1011454275": {
+   "fragment_id": "1011454175",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "Visto e aprovado em Conselho de Ministros de 24 de Junho de 1999. - Jaime José Matos da Gama - António Luciano Pacheco de Sousa Franco - Fausto de Sousa Correia.\n\nPromulgado em 30 de Agosto de 1999.\n\nPublique-se.\n\nO Presidente da República, JORGE SAMPAIO.\n\nReferendado em 2 de Setembro de 1999.\n\nO Primeiro-Ministro, António Manuel de Oliveira Guterres."
+  },
+  "1201026875": {
+   "fragment_id": "1011449575",
+   "type": 11,
+   "heading": "Artigo 10.º — Estrutura básica central",
+   "in_force_from": "2002-11-26",
+   "changed_by": [
+    "Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 262/2002 - Diário da República n.º 272/2002, Série I-A de 2002-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-2002-448153), em vigor a partir de 2002-11-26."
+   ],
+   "markdown": "###### Artigo 10.º — Estrutura básica central\n\n1 - Os serviços centrais integram direcções de serviços nas seguintes áreas:\n\na) Gestão aduaneira, para o desempenho de actividades relacionadas com o quadro normativo e os procedimentos técnicos relativos às trocas externas de mercadorias e à aplicação de medidas de carácter pautal e outras medidas de política comercial da União Europeia, bem como relacionadas com o licenciamento do comércio externo a que se refere a alínea l) do n.º 1 do artigo 2.º;\n\nb) Gestão dos impostos especiais sobre o consumo, para o desempenho das actividades relacionadas com a concepção do quadro normativo e dos procedimentos técnicos relativos aos impostos especiais sobre o consumo e outros impostos indirectos cometidos à DGAIEC;\n\nc) Inspecção e fiscalização aduaneira, para o desempenho das actividades que têm por objectivo a investigação das irregularidades aduaneiras e fiscais, a prevenção e repressão da fraude aduaneira e fiscal e o combate contra o tráfico de estupefacientes e das substâncias psicotrópicas.\n\n2 - Os serviços centrais compreendem, ainda, unidades de apoio para as seguintes áreas:\n\na) Gestão e formação de recursos humanos;\n\nb) Gestão de recursos financeiros e materiais;\n\nc) Consultadoria jurídica e do contencioso;\n\nd) Planeamento e organização;\n\ne) Relações internacionais;\n\nf) Documentação e relações públicas;\n\ng) Laboratório;\n\nh) Auditoria interna;\n\ni) Estudos aduaneiros.\n\n3 - As unidades de apoio referidas nas alíneas a) a g) do n.º 2 podem possuir o nível de direcção de serviços e as previstas nas alíneas h) e i) do mesmo número constituem núcleos.\n\n4 - Os núcleos previstos no número anterior dependem directamente do director-geral e são coordenados por técnicos superiores aduaneiros, no mínimo com a categoria de reverificador assessor, designados por despacho do director-geral pelo período de um ano, renovável, tendo direito à remuneração prevista no n.º 2 do artigo 22.º do presente diploma.\n\n> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 262/2002 - Diário da República n.º 272/2002, Série I-A de 2002-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-2002-448153), em vigor a partir de 2002-11-26."
+  },
+  "1201884875": {
+   "fragment_id": "1011449775",
+   "type": 11,
+   "heading": "Artigo 11.º — Competências gerais dos Departamentos dos serviços centrais",
+   "in_force_from": "2002-11-26",
+   "changed_by": [
+    "Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 262/2002 - Diário da República n.º 272/2002, Série I-A de 2002-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-2002-448153), em vigor a partir de 2002-11-26.",
+    "Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 315/2001 - Diário da República n.º 284/2001, Série I-A de 2001-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2001-576276), em vigor a partir de 2001-12-15."
+   ],
+   "markdown": "###### Artigo 11.º — Competências gerais dos Departamentos dos serviços centrais\n\nIncumbe, em geral, aos departamentos a que se refere o artigo anterior no âmbito de intervenção definido no artigo 9.º do presente diploma:\n\na) Ao Departamento de Gestão Aduaneira, o desempenho de actividades relacionadas com o quadro normativo e os procedimentos técnicos relativos às trocas externas de mercadorias e aplicação de medidas de carácter pautal e outras medidas de política comercial da União Europeia, bem como relacionadas com a competência a que se refere a alínea l) do n.º 1 do artigo 2.º;\n\nb) Ao Departamento de Gestão dos Impostos Especiais sobre o Consumo, o desempenho das actividades relacionadas com a concepção do quadro normativo e dos procedimentos técnicos relativos aos impostos especiais sobre o consumo e outros impostos indirectos cometidos à DGAIEC;\n\nc) Ao Departamento de Inspecção e Fiscalização Aduaneira, o desempenho das actividades que têm por objectivo a investigação das irregularidades aduaneiras e fiscais, a prevenção e repressão da fraude aduaneira e fiscal e o combate contra o tráfico de estupefacientes e das substâncias psicotrópicas;\n\nd) Ao Departamento de Gestão de Recursos Humanos, Financeiros e Materiais, o desempenho das actividades relacionadas com a gestão dos recursos humanos, com a gestão orçamental e contabilidade e com a gestão do material e das instalações.\n\n> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 262/2002 - Diário da República n.º 272/2002, Série I-A de 2002-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-2002-448153), em vigor a partir de 2002-11-26.\n\n> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 315/2001 - Diário da República n.º 284/2001, Série I-A de 2001-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2001-576276), em vigor a partir de 2001-12-15."
+  },
+  "1203563475": {
+   "fragment_id": "1011446975",
+   "type": 1,
+   "heading": "Capítulo I — Natureza, missão, âmbito de intervenção e princípios",
+   "in_force_from": "2007-04-01",
+   "changed_by": [
+    "Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+   ],
+   "markdown": "### Capítulo I — Natureza, missão, âmbito de intervenção e princípios\n\n> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+  },
+  "1203563975": {
+   "fragment_id": "1011447175",
+   "type": 11,
+   "heading": "Artigo 1.º — Natureza e missão",
+   "in_force_from": "2007-04-01",
+   "changed_by": [
+    "Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+   ],
+   "markdown": "###### Artigo 1.º — Natureza e missão\n\nA Direcção-Geral das Alfândegas e dos Impostos Especiais sobre o Consumo, a seguir abreviadamente designada por DGAIEC, é o serviço do Ministério das Finanças que tem por missão exercer o controlo da fronteira externa comunitária e do território aduaneiro nacional para fins fiscais, económicos e de protecção da sociedade, designadamente no âmbito da cultura, do ambiente e da segurança e saúde públicas, bem como administrar os impostos especiais sobre o consumo e os demais impostos indirectos que lhe estão cometidos.\n\n> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+  },
+  "1203564175": {
+   "fragment_id": "1011447375",
+   "type": 11,
+   "heading": "Artigo 2.º — Âmbito de intervenção",
+   "in_force_from": "2007-04-01",
+   "changed_by": [
+    "Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01.",
+    "Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 315/2001 - Diário da República n.º 284/2001, Série I-A de 2001-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2001-576276), em vigor a partir de 2001-12-15."
+   ],
+   "markdown": "###### Artigo 2.º — Âmbito de intervenção\n\n1 - Cabe em geral à DGAIEC, relativamente aos impostos que lhe incumbe administrar:\n\na) Assegurar a liquidação, cobrança e contabilização dos direitos de importação e exportação, dos impostos especiais sobre o consumo e dos demais impostos indirectos que lhe estão cometidos;\n\nb) Exercer a acção de inspecção tributária, prevenindo e combatendo a fraude e evasão fiscais, designadamente controlando as trocas de mercadorias e os meios de transporte para fins fiscais, económicos e de protecção da sociedade, através da aplicação de procedimentos e controlos relacionados com a entrada, saída e circulação das mercadorias no território aduaneiro nacional, procedendo à realização de controlos, designadamente verificações, varejos, inspecções e auditorias, com vista a garantir a correcta aplicação da regulamentação aduaneira e fiscal e prevenindo e reprimindo a fraude e a evasão aduaneiras e fiscais e os tráficos ilícitos, designadamente de estupefacientes, substâncias psicotrópicas e seus precursores, produtos estratégicos e outros produtos sujeitos a proibições ou restrições;\n\nc) Assegurar a representação da Fazenda Pública junto dos tribunais;\n\nd) Cooperar e articular com outros serviços, organismos comunitários e internacionais, no âmbito das actividades referidas na alínea b), nomeadamente através da assistência mútua e da coordenação com as administrações aduaneiras dos demais Estados membros e com a Comissão das Comunidades Europeias, com vista à troca regular de informações sobre questões da sua competência e participar nas negociações sobre matérias comunitárias;\n\ne) Informar os particulares sobre as respectivas obrigações aduaneiras e fiscais e apoiá-los no cumprimento das mesmas, designadamente assegurar aos agentes económicos e sociais informação concreta e orientada para o esclarecimento das questões suscitadas pelo exercício das suas missões e, nomeadamente, pelo funcionamento do mercado único;\n\nf) Garantir a aplicação das normas a que se encontram sujeitas as mercadorias introduzidas no território aduaneiro da Comunidade, até que lhes seja atribuído um destino aduaneiro;\n\ng) Garantir a atribuição de um destino aduaneiro às mercadorias nos termos da legislação em vigor;\n\nh) Assegurar a participação nos trabalhos dos órgãos e instituições competentes das organizações internacionais de que Portugal seja parte, bem como nos de qualquer reunião nacional ou internacional que trate matérias com interesse para a DGAIEC;\n\ni) Solicitar para os fins e domínios referidos na alínea b) a intervenção de serviços policiais e forças de segurança;\n\nj) Exercer outras funções que lhe sejam atribuídas por lei ou determinadas superiormente.\n\nl) Assegurar o licenciamento do comércio externo de produtos agrícolas, de produtos industriais, de bens e tecnologias de dupla utilização, exceptuando os bens e tecnologias militares sujeitos a licenciamento pelo Ministério da Defesa Nacional, de estupefacientes e substâncias psicotrópicas e gerir os regimes restritivos do comércio externo desses produtos.\n\n2 - Relativamente aos impostos que lhe incumbe administrar, a DGAIEC tem por objectivos fundamentais estudar, propor, coordenar, executar e avaliar os programas e medidas de política aduaneira, os relativos ao regime fiscal dos impostos indirectos que lhe estão cometidos, bem como os respeitantes à prevenção e repressão da fraude aduaneira e fiscal, garantindo a aplicação da regulamentação comunitária e nacional, por forma a assegurar a execução das políticas comunitárias e nacionais e a protecção dos direitos ou interesses legítimos dos cidadãos e dos operadores económicos, bem como os interesses financeiros comunitários e nacionais, e a coerência interna das políticas comunitárias susceptíveis de interacções no mercado único.\n\n3 - No desempenho das suas atribuições, a DGAIEC actua em coordenação institucional com a Direcção-Geral dos Impostos e com a Direcção-Geral de Informática e Apoio aos Serviços Tributários e Aduaneiros, colabora com outros serviços públicos que intervenham na área aduaneira e recebe a especial cooperação da Guarda Nacional Republicana (GNR), em particular da sua Brigada Fiscal (BF).\n\n> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01.\n\n> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 315/2001 - Diário da República n.º 284/2001, Série I-A de 2001-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2001-576276), em vigor a partir de 2001-12-15."
+  },
+  "1203564375": {
+   "fragment_id": "1011447575",
+   "type": 11,
+   "heading": "Artigo 3.º — Princípios organizativos",
+   "in_force_from": "2007-04-01",
+   "changed_by": [
+    "Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+   ],
+   "markdown": "###### Artigo 3.º — Princípios organizativos\n\n1 - A DGAIEC rege-se pelos seguintes princípios:\n\na) Legalidade;\n\nb) Flexibilidade organizativa;\n\nc) Desburocratização;\n\nd) Desconcentração;\n\ne) Valorização dos recursos humanos;\n\nf) Coordenação interadministrativa;\n\ng) Duplo grau de decisão administrativa.\n\n2 - O princípio da legalidade implica que a prossecução das suas atribuições deve pautar-se pela rigorosa observância das disposições legais e no respeito pelas garantias dos obrigados fiscais e aduaneiros.\n\n3 - O princípio da flexibilidade organizativa visa optimizar permanentemente a adequação das unidades de trabalho operativas aos objectivos a prosseguir em cada momento, através de normativos regulamentares e de decisões administrativas.\n\n4 - O princípio da desburocratização visa racionalizar os procedimentos administrativos relativos ao cumprimento das obrigações tributárias, através, designadamente, da redução e simplificação dos suportes de informação a fornecer pelos operadores e contribuintes e da maior comodidade destes nos contactos com os serviços, quer pela difusão de unidades de atendimento e apoio, quer pela intensificação da utilização de meios electrónicos de comunicação.\n\n5 - O princípio da desconcentração visa cometer, tendencialmente, aos serviços periféricos as tarefas operativas e aos serviços centrais as tarefas de concepção, planeamento, regulamentação, avaliação e controlo e, bem assim, as tarefas operativas que não possam ser desenvolvidas a outro nível sem diminuição de qualidade ou não o devam ser em razão de ganhos de eficiência significativos alcançados através de meios tecnológicos.\n\n6 - O princípio da valorização dos recursos humanos visa aumentar a motivação e a participação activa dos trabalhadores, através, designadamente, da sua formação permanente, de formas de organização do trabalho que lhes permitam pôr à prova a sua capacidade e criatividade, da mobilidade profissional e de planos de carreira que favoreçam os mais aptos.\n\n7 - O princípio da coordenação interadministrativa significa que os serviços e as actividades da DGAIEC serão objecto de coordenação comum com os organismos mencionados no n.º 3 do artigo anterior.\n\n8 - Princípio do duplo grau de decisão administrativa significa que as decisões tomadas por qualquer instância da DGAIEC, no uso de competência própria, delegada ou subdelegada, somente podem ser objecto de recurso administrativo para o superior hierárquico imediato; a decisão deste apenas pode ser objecto de impugnação judicial.\n\n> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+  },
+  "1203564575": {
+   "fragment_id": "1011447775",
+   "type": 1,
+   "heading": "Capítulo II — Órgãos",
+   "in_force_from": "2007-04-01",
+   "changed_by": [
+    "Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+   ],
+   "markdown": "### Capítulo II — Órgãos\n\n> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+  },
+  "1203565175": {
+   "fragment_id": "1011447975",
+   "type": 11,
+   "heading": "Artigo 4.º — Direcção",
+   "in_force_from": "2007-04-01",
+   "changed_by": [
+    "Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+   ],
+   "markdown": "###### Artigo 4.º — Direcção\n\nSão órgãos superiores de administração da DGAIEC:\n\na) O director-geral;\n\nb) Conselho de administração aduaneira, abreviadamente designado por CAA;\n\nc) O Conselho Técnico-Aduaneiro.\n\n> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+  },
+  "1203565375": {
+   "fragment_id": "1011448175",
+   "type": 11,
+   "heading": "Artigo 5.º — Director-geral",
+   "in_force_from": "2007-04-01",
+   "changed_by": [
+    "Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+   ],
+   "markdown": "###### Artigo 5.º — Director-geral\n\n1 - Ao director-geral compete a direcção superior dos serviços da DGAIEC.\n\n2 - Incumbe em especial ao director-geral:\n\na) Colaborar na elaboração de políticas públicas em matéria aduaneira e fiscal, preparando e apresentando ao Ministro das Finanças a informação necessária para o efeito;\n\nb) Promover a correcta execução da política e da regulamentação aduaneira e fiscal;\n\nc) Propor a criação e a alteração das leis e regulamentos necessários à eficácia e eficiência do sistema aduaneiro e fiscal quanto aos tributos administrados pela DGAIEC;\n\nd) Zelar pelos interesses da Fazenda Pública, no respeito pelos direitos e garantias dos operadores e obrigados fiscais aduaneiros;\n\ne) Exercer a função de representação da DGAIEC, junto das organizações nacionais e internacionais na área aduaneira;\n\nf) Dirigir e controlar os serviços da DGAIEC e superintender na gestão dos recursos à mesma afectos, em ordem a promover a sua eficácia e eficiência e a qualidade das respectivas prestações.\n\n3 - Ao director-geral incumbe, ainda, exercer as competências que a legislação aduaneira e fiscal e demais legislação lhe atribuírem, as que nele forem delegadas ou subdelegadas, bem como o exercício dos poderes fixados na lei geral para os directores-gerais.\n\n4 - O director-geral é coadjuvado por cinco subdirectores-gerais, nos quais pode delegar a sua competência.\n\n5 - Um dos subdirectores-gerais pode ser designado para coadjuvar o director-geral na actividade de coordenação e substituí-lo nas suas faltas ou impedimentos, podendo ou não exercer as funções referidas no artigo 11.º\n\n> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+  },
+  "1203565575": {
+   "fragment_id": "1011448375",
+   "type": 11,
+   "heading": "Artigo 6.º — Conselho de administração aduaneira",
+   "in_force_from": "2007-04-01",
+   "changed_by": [
+    "Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+   ],
+   "markdown": "###### Artigo 6.º — Conselho de administração aduaneira\n\n1 - O CAA é constituído pelo director-geral, que será o seu presidente, e pelos subdirectores-gerais e tem competências decisórias e competências consultivas.\n\n2 - São competências decisórias do CAA:\n\na) Aprovar os regulamentos internos da DGAIEC, incluindo o seu próprio regimento;\n\nb) Aprovar os projectos do plano e do relatório de actividades;\n\nc) Aprovar a proposta de orçamento;\n\nd) Aprovar o projecto de plano anual de formação profissional;\n\ne) Aprovar o projecto de balanço social.\n\n3 - As competências consultivas do CAA concretizam-se através da emissão de parecer, nas seguintes matérias:\n\na) Criação, modificação ou extinção de serviços e fixação dos respectivos níveis, quando for caso disso;\n\nb) Gestão do pessoal, nomeadamente quanto aos critérios de afectação, mobilidade de pessoal e fixação de quadros de pessoal;\n\nc) Alterações ao regime do pessoal;\n\nd) Identificação das necessidades de informação dos contribuintes e agentes económicos nas suas relações com a Direcção-Geral e tratar o resultado de audição das suas sugestões relativamente aos serviços prestados pela DGAIEC;\n\ne) Sugestão de ideias, metodologias e acções que permitam melhorar a relação com os agentes económicos e que possibilitem a racionalização e simplificação dos procedimentos administrativos;\n\nf) Pronunciar-se sobre quaisquer outros assuntos que o director-geral entenda submeter-lhe.\n\n4 - Compete, ainda, ao CAA acompanhar a execução do plano de actividades e do orçamento, bem como pronunciar-se sobre quaisquer assuntos, a pedido do Ministro das Finanças ou do director-geral.\n\n5 - As competências do CAA são indelegáveis.\n\n> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+  },
+  "1203565775": {
+   "fragment_id": "1011448575",
+   "type": 11,
+   "heading": "Artigo 7.º — Conselho Técnico-Aduaneiro",
+   "in_force_from": "2007-04-01",
+   "changed_by": [
+    "Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+   ],
+   "markdown": "###### Artigo 7.º — Conselho Técnico-Aduaneiro\n\n1 - Ao Conselho Técnico-Aduaneiro, na dependência do director-geral, compete decidir sobre as contestações de carácter técnico suscitadas no acto de verificação das mercadorias ou posteriormente ao seu desalfandegamento, relacionadas com a classificação pautal, origem ou valor das mercadorias.\n\n2 - A constituição e o funcionamento do Conselho Técnico-Aduaneiro, bem como a tramitação dos processos de contestação sobre a classificação pautal, origem e valor das mercadorias, é o que consta do Decreto-Lei n.º 281/91, de 9 de Agosto, com as alterações que lhe foram introduzidas pelo artigo 68.º do Decreto-Lei n.º 324/93, de 25 de Setembro.\n\n3 - Os vogais aduaneiros permanentes do Conselho Técnico-Aduaneiro são equiparados, para efeitos remuneratórios, a directores de serviços.\n\n> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+  },
+  "1203565975": {
+   "fragment_id": "1011448775",
+   "type": 1,
+   "heading": "Capítulo III — Organização",
+   "in_force_from": "2007-04-01",
+   "changed_by": [
+    "Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+   ],
+   "markdown": "### Capítulo III — Organização\n\n> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+  },
+  "1203567675": {
+   "fragment_id": "1011448975",
+   "type": 11,
+   "heading": "Artigo 8.º — Estrutura territorial",
+   "in_force_from": "2007-04-01",
+   "changed_by": [
+    "Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+   ],
+   "markdown": "###### Artigo 8.º — Estrutura territorial\n\nNo âmbito territorial, a DGAIEC dispõe dos seguintes serviços:\n\na) Serviços centrais;\n\nb) Serviços periféricos.\n\n> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+  },
+  "1203567875": {
+   "fragment_id": "1011449175",
+   "type": 8,
+   "heading": "Secção I — Serviços centrais",
+   "in_force_from": "2007-04-01",
+   "changed_by": [
+    "Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+   ],
+   "markdown": "#### Secção I — Serviços centrais\n\n> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+  },
+  "1203568075": {
+   "fragment_id": "1011449375",
+   "type": 11,
+   "heading": "Artigo 9.º — Âmbito de intervenção",
+   "in_force_from": "2007-04-01",
+   "changed_by": [
+    "Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+   ],
+   "markdown": "###### Artigo 9.º — Âmbito de intervenção\n\nOs serviços centrais funcionam junto do director-geral, competindo-lhes, em geral, a preparação das decisões relacionadas com a aplicação da política e das leis aduaneiras e fiscais, o exercício, no âmbito nacional das actividades de orientação, planeamento, coordenação e controlo da administração aduaneira e dos respectivos serviços, a execução das actividades conexas com as atribuições da DGAIEC ou com o seu funcionamento que, por lei ou decisão superior, devam ser asseguradas a nível central, bem como o desempenho de tarefas operativas que, por virtude de tratamento da informação ou por razões de eficácia e eficiência administrativas, devam ser centralizadas.\n\n> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+  },
+  "1203568275": {
+   "fragment_id": "1011449575",
+   "type": 11,
+   "heading": "Artigo 10.º — Estrutura básica central",
+   "in_force_from": "2007-04-01",
+   "changed_by": [
+    "Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01.",
+    "Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1067/2004 - Diário da República n.º 201/2004, Série I-B de 2004-08-26](https://diariodarepublica.pt/dr/detalhe/portaria/1067-2004-626048), em vigor a partir de 2007-04-24.",
+    "Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 262/2002 - Diário da República n.º 272/2002, Série I-A de 2002-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-2002-448153), em vigor a partir de 2002-11-26."
+   ],
+   "markdown": "###### Artigo 10.º — Estrutura básica central\n\n1 - Os serviços centrais integram direcções de serviços nas seguintes áreas:\n\na) Gestão aduaneira, para o desempenho de actividades relacionadas com o quadro normativo e os procedimentos técnicos relativos às trocas externas de mercadorias e à aplicação de medidas de carácter pautal e outras medidas de política comercial da União Europeia, bem como relacionadas com o licenciamento do comércio externo a que se refere a alínea l) do n.º 1 do artigo 2.º;\n\nb) Gestão dos impostos especiais sobre o consumo, para o desempenho das actividades relacionadas com a concepção do quadro normativo e dos procedimentos técnicos relativos aos impostos especiais sobre o consumo e outros impostos indirectos cometidos à DGAIEC;\n\nc) Inspecção e fiscalização aduaneira, para o desempenho das actividades que têm por objectivo a investigação das irregularidades aduaneiras e fiscais, a prevenção e repressão da fraude aduaneira e fiscal e o combate contra o tráfico de estupefacientes e das substâncias psicotrópicas.\n\n2 - Os serviços centrais compreendem, ainda, unidades de apoio para as seguintes áreas:\n\na) Auditoria interna;\n\nb) Gestão e formação de recursos humanos;\n\nc) Gestão de recursos financeiros e materiais;\n\nd) Consultadoria jurídica e do contencioso;\n\ne) Planeamento e organização;\n\nf) Relações internacionais;\n\ng) Documentação e relações públicas;\n\nh) Laboratório;\n\ni) Auditoria interna;\n\nj) Estudos aduaneiros.\n\n3 - As unidades referidas nas alíneas a) a h) do n.º 2 podem possuir o nível de direcção de serviços e a prevista na alínea i) do mesmo número constitui um núcleo.\n\n4 - O núcleo a que se refere o número anterior está na directa dependência do director-geral, que, por despacho, fixa as suas competências e é coordenado por um técnico superior aduaneiro, no mínimo com a categoria de reverificador assessor, tendo direito à remuneração prevista no n.º 2 do artigo 22.º do presente diploma.\n\n5 - O coordenador do núcleo referido nos números anteriores é designado por despacho do director-geral, independentemente de qualquer outra formalidade, pelo período de um ano, automaticamente renovável por iguais períodos, excepto se o interessado ou o director-geral, com a antecedência de 30 dias relativamente ao termo do período, manifestarem expressamente a vontade de não o renovar.\n\n> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01.\n\n> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1067/2004 - Diário da República n.º 201/2004, Série I-B de 2004-08-26](https://diariodarepublica.pt/dr/detalhe/portaria/1067-2004-626048), em vigor a partir de 2007-04-24.\n\n> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 262/2002 - Diário da República n.º 272/2002, Série I-A de 2002-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-2002-448153), em vigor a partir de 2002-11-26."
+  },
+  "1203568475": {
+   "fragment_id": "1011449775",
+   "type": 11,
+   "heading": "Artigo 11.º — Competências gerais dos Departamentos dos serviços centrais",
+   "in_force_from": "2007-04-01",
+   "changed_by": [
+    "Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01.",
+    "Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 262/2002 - Diário da República n.º 272/2002, Série I-A de 2002-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-2002-448153), em vigor a partir de 2002-11-26.",
+    "Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 315/2001 - Diário da República n.º 284/2001, Série I-A de 2001-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2001-576276), em vigor a partir de 2001-12-15."
+   ],
+   "markdown": "###### Artigo 11.º — Competências gerais dos Departamentos dos serviços centrais\n\nIncumbe, em geral, aos departamentos a que se refere o artigo anterior no âmbito de intervenção definido no artigo 9.º do presente diploma:\n\na) Ao Departamento de Gestão Aduaneira, o desempenho de actividades relacionadas com o quadro normativo e os procedimentos técnicos relativos às trocas externas de mercadorias e aplicação de medidas de carácter pautal e outras medidas de política comercial da União Europeia, bem como relacionadas com a competência a que se refere a alínea l) do n.º 1 do artigo 2.º;\n\nb) Ao Departamento de Gestão dos Impostos Especiais sobre o Consumo, o desempenho das actividades relacionadas com a concepção do quadro normativo e dos procedimentos técnicos relativos aos impostos especiais sobre o consumo e outros impostos indirectos cometidos à DGAIEC;\n\nc) Ao Departamento de Inspecção e Fiscalização Aduaneira, o desempenho das actividades que têm por objectivo a investigação das irregularidades aduaneiras e fiscais, a prevenção e repressão da fraude aduaneira e fiscal e o combate contra o tráfico de estupefacientes e das substâncias psicotrópicas;\n\nd) Ao Departamento de Gestão de Recursos Humanos, Financeiros e Materiais, o desempenho das actividades relacionadas com a gestão dos recursos humanos, com a gestão orçamental e contabilidade e com a gestão do material e das instalações.\n\n> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01.\n\n> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 262/2002 - Diário da República n.º 272/2002, Série I-A de 2002-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-2002-448153), em vigor a partir de 2002-11-26.\n\n> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 315/2001 - Diário da República n.º 284/2001, Série I-A de 2001-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2001-576276), em vigor a partir de 2001-12-15."
+  },
+  "1203629775": {
+   "fragment_id": "1011449975",
+   "type": 8,
+   "heading": "Secção II — Serviços periféricos",
+   "in_force_from": "2007-04-01",
+   "changed_by": [
+    "Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+   ],
+   "markdown": "#### Secção II — Serviços periféricos\n\n> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+  },
+  "1203629975": {
+   "fragment_id": "1011450175",
+   "type": 11,
+   "heading": "Artigo 12.º — Natureza e tipos",
+   "in_force_from": "2007-04-01",
+   "changed_by": [
+    "Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+   ],
+   "markdown": "###### Artigo 12.º — Natureza e tipos\n\n1 - Os serviços periféricos constituem unidades orgânicas desconcentradas da DGAIEC, no plano regional e local, que visam assegurar a prossecução das suas atribuições na respectiva área de jurisdição.\n\n2 - São serviços periféricos:\n\na) As alfândegas;\n\nb) As delegações aduaneiras;\n\nc) Os postos aduaneiros.\n\n> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+  },
+  "1203630175": {
+   "fragment_id": "1011450375",
+   "type": 3,
+   "heading": "Subsecção I — Alfândegas",
+   "in_force_from": "2007-04-01",
+   "changed_by": [
+    "Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+   ],
+   "markdown": "##### Subsecção I — Alfândegas\n\n> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+  },
+  "1203630375": {
+   "fragment_id": "1011450575",
+   "type": 11,
+   "heading": "Artigo 13.º — Natureza",
+   "in_force_from": "2007-04-01",
+   "changed_by": [
+    "Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+   ],
+   "markdown": "###### Artigo 13.º — Natureza\n\nAs alfândegas são unidades orgânicas de carácter regional, criadas e extintas por portaria do Ministro das Finanças.\n\n> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+  },
+  "1203630575": {
+   "fragment_id": "1011450775",
+   "type": 11,
+   "heading": "Artigo 14.º — Âmbito de intervenção",
+   "in_force_from": "2007-04-01",
+   "changed_by": [
+    "Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+   ],
+   "markdown": "###### Artigo 14.º — Âmbito de intervenção\n\n1 - Às alfândegas incumbe, em geral, na respectiva área de jurisdição, assegurar a execução das actividades de natureza operativa e de gestão corrente conexas com as atribuições da DGAIEC que, por lei ou decisão superior, devam ser prosseguidas a nível regional.\n\n2 - Com fundamento na natureza das mercadorias ou no regime aduaneiro a que devam ser sujeitas, pode o Ministro das Finanças determinar por despacho, sob proposta do director-geral, que algumas alfândegas assumam uma natureza especializada, prosseguindo apenas parcelarmente as atribuições de natureza operativa da DGAIEC.\n\n3 - Com base na racionalização de procedimentos, pode igualmente o Ministro das Finanças determinar, por portaria, que algumas atribuições cometidas às alfândegas de uma determinada área sejam prosseguidas por uma unidade orgânica específica.\n\n> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+  },
+  "1203630775": {
+   "fragment_id": "1011450975",
+   "type": 11,
+   "heading": "Artigo 15.º — Direcção",
+   "in_force_from": "2007-04-01",
+   "changed_by": [
+    "Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+   ],
+   "markdown": "###### Artigo 15.º — Direcção\n\n1 - As alfândegas são dirigidas por directores de alfândegas, hierarquicamente dependentes do director-geral, sem prejuízo da dependência funcional relativamente aos subdirectores-gerais que dirijam os departamentos da DGAIEC.\n\n2 - Os directores de alfândegas podem ser coadjuvados, no exercício das suas funções, por directores de alfândegas-adjuntos, que exercerão as funções que neles forem delegadas ou subdelegadas por aqueles dirigentes.\n\n> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+  },
+  "1203630975": {
+   "fragment_id": "1011451175",
+   "type": 11,
+   "heading": "Artigo 16.º — Estrutura",
+   "in_force_from": "2007-04-01",
+   "changed_by": [
+    "Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+   ],
+   "markdown": "###### Artigo 16.º — Estrutura\n\n1 - As alfândegas dispõem de serviços operativos e serviços de apoio.\n\n2 - A estrutura das alfândegas será adequada à respectiva área de jurisdição, bem como ao número de contribuintes e à especificidade, natureza e volume do serviço, e reflectirá, com as devidas adaptações, a estrutura funcional correspondente aos serviços centrais.\n\n> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+  },
+  "1203631175": {
+   "fragment_id": "1011451375",
+   "type": 3,
+   "heading": "Subsecção II — Delegações e postos aduaneiros",
+   "in_force_from": "2007-04-01",
+   "changed_by": [
+    "Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+   ],
+   "markdown": "##### Subsecção II — Delegações e postos aduaneiros\n\n> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+  },
+  "1203631375": {
+   "fragment_id": "1011451575",
+   "type": 11,
+   "heading": "Artigo 17.º — Natureza",
+   "in_force_from": "2007-04-01",
+   "changed_by": [
+    "Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01.",
+    "Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1067/2004 - Diário da República n.º 201/2004, Série I-B de 2004-08-26](https://diariodarepublica.pt/dr/detalhe/portaria/1067-2004-626048), em vigor a partir de 2007-04-24."
+   ],
+   "markdown": "###### Artigo 17.º — Natureza\n\nAs delegações e postos aduaneiros são unidades orgânicas flexíveis dos serviços periféricos da DGAIEC, criadas e extintas por despacho do director-geral a publicar na 2.ª série do Diário da República.\n\n> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01.\n\n> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1067/2004 - Diário da República n.º 201/2004, Série I-B de 2004-08-26](https://diariodarepublica.pt/dr/detalhe/portaria/1067-2004-626048), em vigor a partir de 2007-04-24."
+  },
+  "1203631575": {
+   "fragment_id": "1011451775",
+   "type": 11,
+   "heading": "Artigo 18.º — Âmbito de intervenção",
+   "in_force_from": "2007-04-01",
+   "changed_by": [
+    "Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+   ],
+   "markdown": "###### Artigo 18.º — Âmbito de intervenção\n\nÀs delegações e postos aduaneiros incumbe, em geral, executar as actividades de natureza operativa e de gestão corrente da DGAIEC, que, por lei ou decisão superior, devam ser prosseguidas a nível local no âmbito da área de jurisdição de uma alfândega.\n\n> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+  },
+  "1203631775": {
+   "fragment_id": "1011451975",
+   "type": 11,
+   "heading": "Artigo 19.º — Chefia",
+   "in_force_from": "2007-04-01",
+   "changed_by": [
+    "Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+   ],
+   "markdown": "###### Artigo 19.º — Chefia\n\n1 - As delegações são dirigidas por chefes de delegação, directamente dependentes dos directores de alfândega.\n\n2 - Os postos aduaneiros são dirigidos por coordenadores, directamente dependentes dos directores de alfândega ou dos chefes de delegação.\n\n> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+  },
+  "1203628675": {
+   "fragment_id": "1011452775",
+   "type": 11,
+   "heading": "Artigo 22.º — Equipas de projecto",
+   "in_force_from": "2007-04-01",
+   "changed_by": [
+    "Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+   ],
+   "markdown": "###### Artigo 22.º — Equipas de projecto\n\n1 - Quando a natureza ou a especificidade das tarefas temporárias a desenvolver o aconselhem, poderão ser constituídas equipas de projecto com carácter transitório, por despacho do Ministro das Finanças e do membro do Governo que tenha a seu cargo a Administração Pública, que fixará os seus objectivos, composição e duração.\n\n2 - Os funcionários designados para a chefia de equipas de projecto terão direito a um acréscimo salarial correspondente a 30 pontos indiciários, até ao limite do estatuto remuneratório de chefe de divisão.\n\n3 - (Revogado.)\n\n> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+  },
+  "1203632875": {
+   "fragment_id": "1011452975",
+   "type": 1,
+   "heading": "Capítulo V — Disposições finais e transitórias",
+   "in_force_from": "2007-04-01",
+   "changed_by": [
+    "Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+   ],
+   "markdown": "### Capítulo V — Disposições finais e transitórias\n\n> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+  },
+  "1203633575": {
+   "fragment_id": "1011453175",
+   "type": 11,
+   "heading": "Artigo 23.º — Regulamentação complementar",
+   "in_force_from": "2007-04-01",
+   "changed_by": [
+    "Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+   ],
+   "markdown": "###### Artigo 23.º — Regulamentação complementar\n\n1 - A estrutura, competências específicas e demais aspectos organizativos e funcionais dos serviços centrais e periféricos da DGAIEC constarão de portaria do Ministro das Finanças.\n\n2 - Até à entrada em vigor do diploma mencionado no número anterior, mantém-se a actual estrutura e competências dos referidos serviços.\n\n> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+  },
+  "1203633775": {
+   "fragment_id": "1011453375",
+   "type": 11,
+   "heading": "Artigo 24.º — Concursos e estágios pendentes",
+   "in_force_from": "2007-04-01",
+   "changed_by": [
+    "Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+   ],
+   "markdown": "###### Artigo 24.º — Concursos e estágios pendentes\n\nMantêm-se válidos todos os concursos e estágios a decorrer à data da entrada em vigor do presente diploma.\n\n> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+  },
+  "1203633975": {
+   "fragment_id": "1011453575",
+   "type": 11,
+   "heading": "Artigo 25.º — Quadros de pessoal",
+   "in_force_from": "2007-04-01",
+   "changed_by": [
+    "Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+   ],
+   "markdown": "###### Artigo 25.º — Quadros de pessoal\n\nOs quadros de pessoal dos serviços centrais, regionais e locais serão fixados por portaria conjunta do Ministro das Finanças e do membro do Governo que tenha a seu cargo a Administração Pública, tendo em conta as suas reais necessidades em matéria de recursos humanos, quer quantitativas quer qualitativas.\n\n> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+  },
+  "1203634175": {
+   "fragment_id": "1011453775",
+   "type": 11,
+   "heading": "Artigo 26.º — Norma revogatória",
+   "in_force_from": "2007-04-01",
+   "changed_by": [
+    "Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+   ],
+   "markdown": "###### Artigo 26.º — Norma revogatória\n\n1 - São revogados os artigos 1.º, 2.º, 5.º, 8.º e 12.º do Decreto-Lei n.º 324/93, de 25 de Setembro.\n\n2 - A partir da entrada em vigor da portaria a que se refere o artigo 23.º, são revogados:\n\na) Os artigos 4.º, 6.º, 7.º, 9.º, 10.º, 11.º, 13.º a 52.º, 62.º a 65.º e 67.º do Decreto-Lei n.º 324/93, de 25 de Setembro;\n\nb) Os capítulos II, IV, V e VI do título II do livro II da Reforma Aduaneira, aprovada pelo Decreto-Lei n.º 46311, de 27 de Abril de 1965.\n\n> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01."
+  },
+  "1203634375": {
+   "fragment_id": "1011453975",
+   "type": 11,
+   "heading": "Artigo 27.º — Entrada em vigor",
+   "in_force_from": "2007-04-01",
+   "changed_by": [
+    "Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01.",
+    "Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 3/2000 - Diário da República n.º 24/2000, Série I-A de 2000-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/3-2000-405937), com efeitos a partir de 2000-01-01."
+   ],
+   "markdown": "###### Artigo 27.º — Entrada em vigor\n\nO presente diploma entra em vigor no dia 1 de Maio de 2000, salvo as normas legais de habilitação de poder regulamentar.\n\n> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 82/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), em vigor a partir de 2007-04-01.\n\n> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 3/2000 - Diário da República n.º 24/2000, Série I-A de 2000-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/3-2000-405937), com efeitos a partir de 2000-01-01."
+  }
+ },
+ "unavailable_dates": [
+  "1999-09-16"
+ ]
+}

@@ -211,7 +211,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/480/1999/p/cons/20241107/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-34575575
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-34575575
-  retrieved_at: '2026-10-22T11:53:51Z'
+  retrieved_at: '2026-12-20T10:13:47Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -222,7 +222,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:53:51Z'
+  generated_at: '2026-12-20T10:13:47Z'
   notes: 10 versão(ões); histórico completo em decreto-lei-480-99.versoes.json.
 reuse:
   status: permitted
@@ -355,7 +355,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:53:51Z'
+  checked_at: '2026-12-20T10:13:47Z'
   warnings: []
   errors: []
 ---
@@ -467,6 +467,14 @@ Eis por que se revoga, na íntegra, o Código em vigor, sem embargo do aproveita
 Assim:
 
 No uso da autorização legislativa concedida pela Lei n.º 42/99, de 9 de Junho, e nos termos das alíneas a) e b) do n.º 1 do artigo 198.º da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:
+
+> Alterado pelo/a [Declaração de Rectificação n.º 86/2009 - Diário da República n.º 227/2009, Série I de 2009-11-23](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/86-2009-482598), em vigor a partir de 2010-01-01
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 295/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-2009-491731), em vigor a partir de 2010-01-01
+
+> Alterado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 38/2003 - Diário da República n.º 57/2003, Série I-A de 2003-03-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2003-220944), em vigor a partir de 2003-09-15
+
+> Alterado pelo/a [Decreto-Lei n.º 323/2001 - Diário da República n.º 290/2001, Série I-A de 2001-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/323-2001-540216), em vigor a partir de 2001-12-22
 
 ###### Artigo 1.º
 

@@ -41,10 +41,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: decreto-lei-64-2012.versoes.json
+  count: 1
+  source_lastmod: '2026-11-19'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/64/2012/03/15/p/dre/pt/html
@@ -57,20 +67,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2012-553468
   metadata_url: https://data.dre.pt/eli/dec-lei/64/2012/03/15/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2012-553468
-  consolidated_url: null
-  retrieved_at: '2026-10-23T03:19:47Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-56350177
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-56350177
+  retrieved_at: '2026-12-20T10:01:44Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-11-19T00:00:00Z'
 integrity:
-  source_sha256: 6a832485d361f675d33a07890c62e1996c6ef976e5820df749a8e8f8f6ca3b4c
+  source_sha256: c22872c4ed489a1c066a500f66c764093915e74e17cdd7d482fce32090e3c231
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T03:19:47Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:01:44Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-64-2012.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -182,13 +193,13 @@ relationships:
 article_structure:
   article_count: 8
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:19:47Z'
+  checked_at: '2026-12-20T10:01:44Z'
   warnings: []
   errors: []
 ---
@@ -225,15 +236,15 @@ Foram ouvidos os órgãos de governo próprio das Regiões Autónomas.
 
 Assim:
 
-No desenvolvimento do regime jurídico estabelecido pela [Lei n.º 4/2007](https://diariodarepublica.pt/dr/detalhe/lei/4-2007-522781), de 16 de janeiro, e nos termos das alíneas a) e c) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+No desenvolvimento do regime jurídico estabelecido pela Lei n.º 4/2007, de 16 de janeiro, e nos termos das alíneas a) e c) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
 ###### Artigo 1.º — Objeto
 
-O presente decreto-lei estabelece um regime transitório e excecional de apoio aos desempregados com filhos a cargo e procede à quarta alteração ao [Decreto-Lei n.º 220/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2006-546202), de 3 de novembro, alterado pelo [Decreto-Lei n.º 68/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2009-605538), de 20 de março, pela [Lei n.º 5/2010](https://diariodarepublica.pt/dr/detalhe/lei/5-2010-613928), de 5 de maio, e pelo [Decreto-Lei n.º 72/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2010-335467), de 18 de junho.
+O presente decreto-lei estabelece um regime transitório e excecional de apoio aos desempregados com filhos a cargo e procede à quarta alteração ao Decreto-Lei n.º 220/2006, de 3 de novembro, alterado pelo Decreto-Lei n.º 68/2009, de 20 de março, pela Lei n.º 5/2010, de 5 de maio, e pelo Decreto-Lei n.º 72/2010, de 18 de junho.
 
 ###### Artigo 2.º — Majoração do montante do subsídio de desemprego
 
-1 - O montante diário do subsídio de desemprego calculado nos termos dos artigos 28.º e 29.º do [Decreto-Lei n.º 220/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2006-546202), de 3 de novembro, é majorado em 10 % nas situações seguintes:
+1 - O montante diário do subsídio de desemprego calculado nos termos dos artigos 28.º e 29.º do Decreto-Lei n.º 220/2006, de 3 de novembro, é majorado em 10 % nas situações seguintes:
 
 a) Quando no mesmo agregado familiar ambos os cônjuges ou pessoas que vivam em união de facto sejam titulares do subsídio de desemprego e tenham filhos ou equiparados a cargo;
 
@@ -241,7 +252,7 @@ b) Quando no agregado monoparental o parente único seja titular do subsídio de
 
 2 - A majoração referida na alínea a) do número anterior é de 10 % para cada um dos beneficiários.
 
-3 - Para efeitos do disposto na alínea b) do n.º 1, considera-se agregado monoparental o previsto no artigo 8.º-A do [Decreto-Lei n.º 176/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/176-2003-652702), de 2 de agosto, com a redação que lhe foi dada pelo [Decreto-Lei n.º 70/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2010-335683), de 16 de junho.
+3 - Para efeitos do disposto na alínea b) do n.º 1, considera-se agregado monoparental o previsto no artigo 8.º-A do Decreto-Lei n.º 176/2003, de 2 de agosto, com a redação que lhe foi dada pelo Decreto-Lei n.º 70/2010, de 16 de junho.
 
 4 - A majoração prevista no n.º 1 depende de requerimento e da prova das condições de atribuição.
 
@@ -253,9 +264,9 @@ b) Cujos requerimentos para atribuição de subsídio de desemprego estejam depe
 
 c) Que apresentem o requerimento para atribuição do subsídio de desemprego durante o período de vigência da norma.
 
-###### Artigo 3.º — Alteração ao [Decreto-Lei n.º 220/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2006-546202), de 3 de novembro
+###### Artigo 3.º — Alteração ao Decreto-Lei n.º 220/2006, de 3 de novembro
 
-Os artigos 9.º, 10.º, 12.º, 17.º, 20.º, 22.º, 24.º, 28.º, 29.º, 34.º, 37.º, 38.º, 45.º, 49.º, 60.º, 63.º, 70.º, 72.º, 76.º, 80.º e 82.º do [Decreto-Lei n.º 220/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2006-546202), de 3 de novembro, alterado pelo [Decreto-Lei n.º 68/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2009-605538), de 20 de março, pela [Lei n.º 5/2010](https://diariodarepublica.pt/dr/detalhe/lei/5-2010-613928), de 5 de maio, e pelo [Decreto-Lei n.º 72/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2010-335467), de 18 de junho, passam a ter a seguinte redação:
+Os artigos 9.º, 10.º, 12.º, 17.º, 20.º, 22.º, 24.º, 28.º, 29.º, 34.º, 37.º, 38.º, 45.º, 49.º, 60.º, 63.º, 70.º, 72.º, 76.º, 80.º e 82.º do Decreto-Lei n.º 220/2006, de 3 de novembro, alterado pelo Decreto-Lei n.º 68/2009, de 20 de março, pela Lei n.º 5/2010, de 5 de maio, e pelo Decreto-Lei n.º 72/2010, de 18 de junho, passam a ter a seguinte redação:
 
 «Artigo 9.º
 
@@ -333,7 +344,7 @@ e)...
 
 f)...
 
-3 - As medidas ativas de emprego previstas nas alíneas a), b), c) e e) do número anterior devem ser adequadas ao candidato a emprego, considerando, nomeadamente, as suas aptidões físicas, habilitações escolares, formação profissional, competências e experiências profissionais, ainda que se situem em setor de atividade ou profissão distinta da ocupação anterior ao momento do desemprego.
+3 - As diligências de procura ativa de emprego previstas nas alíneas a), b), c) e e) do número anterior devem ser adequadas ao candidato a emprego, considerando, nomeadamente, as suas aptidões físicas, habilitações escolares, formação profissional, competências e experiências profissionais, ainda que se situem em setor de atividade ou profissão distinta da ocupação anterior ao momento do desemprego.
 
 4 - (Anterior n.º 3.)
 
@@ -677,9 +688,11 @@ b)...
 
 4 - (Revogado.)»
 
-###### Artigo 4.º — Aditamento ao [Decreto-Lei n.º 220/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2006-546202), de 3 de novembro
+> Retificado pelo/a [Declaração de Retificação n.º 23/2012 - Diário da República n.º 92/2012, Série I de 2012-05-11](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/23-2012-552031), com efeitos a partir de 2012-04-01.
 
-É aditado ao [Decreto-Lei n.º 220/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2006-546202), de 3 de novembro, alterado pelo [Decreto-Lei n.º 68/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2009-605538), de 20 de março, pela [Lei n.º 5/2010](https://diariodarepublica.pt/dr/detalhe/lei/5-2010-613928), de 5 de maio, e pelo [Decreto-Lei n.º 72/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2010-335467), de 18 de junho, o artigo 34.º-A, com a seguinte redação:
+###### Artigo 4.º — Aditamento ao Decreto-Lei n.º 220/2006, de 3 de novembro
+
+É aditado ao Decreto-Lei n.º 220/2006, de 3 de novembro, alterado pelo Decreto-Lei n.º 68/2009, de 20 de março, pela Lei n.º 5/2010, de 5 de maio, e pelo Decreto-Lei n.º 72/2010, de 18 de junho, o artigo 34.º-A, com a seguinte redação:
 
 «Artigo 34.º-A
 
@@ -691,7 +704,7 @@ Pagamento parcial do montante único das prestações de desemprego
 
 ###### Artigo 5.º — Norma revogatória
 
-É revogado o n.º 4 do artigo 82.º do [Decreto-Lei n.º 220/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2006-546202), de 3 de novembro, alterado pelo [Decreto-Lei n.º 68/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2009-605538), de 20 de março, pela [Lei n.º 5/2010](https://diariodarepublica.pt/dr/detalhe/lei/5-2010-613928), de 5 de maio, e pelo [Decreto-Lei n.º 72/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2010-335467), de 18 de junho.
+É revogado o n.º 4 do artigo 82.º do Decreto-Lei n.º 220/2006, de 3 de novembro, alterado pelo Decreto-Lei n.º 68/2009, de 20 de março, pela Lei n.º 5/2010, de 5 de maio, e pelo Decreto-Lei n.º 72/2010, de 18 de junho.
 
 ###### Artigo 6.º — Salvaguarda de direitos
 
@@ -699,15 +712,15 @@ Na primeira situação de desemprego subsidiado, ocorrida após a data da entrad
 
 ###### Artigo 7.º — Produção de efeitos
 
-1 - O disposto nos artigos 12.º, 17.º, 20.º, 24.º, 34.º, 34.º-A, 45.º, 49.º, 60.º, 70.º, 72.º e 76.º do [Decreto-Lei n.º 220/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2006-546202), de 3 de novembro, na redação dada pelo presente decreto-lei, aplica-se às relações jurídicas prestacionais constituídas ao abrigo da legislação anterior.
+1 - O disposto nos artigos 12.º, 17.º, 20.º, 24.º, 34.º, 34.º-A, 45.º, 49.º, 60.º, 70.º, 72.º e 76.º do Decreto-Lei n.º 220/2006, de 3 de novembro, na redação dada pelo presente decreto-lei, aplica-se às relações jurídicas prestacionais constituídas ao abrigo da legislação anterior.
 
-2 - Na primeira situação de desemprego subsidiado ocorrida após a data da entrada em vigor do presente decreto-lei, que beneficie do disposto no artigo 6.º, não é aplicável o disposto no n.º 2 do artigo 38.º do [Decreto-Lei n.º 220/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2006-546202), de 3 de novembro, na redação dada pelo presente diploma, sendo o período de concessão do subsídio social de desemprego nestes casos igual a metade do período de concessão do subsídio de desemprego inicial a que o beneficiário teve direito.
+2 - Na primeira situação de desemprego subsidiado ocorrida após a data da entrada em vigor do presente decreto-lei, que beneficie do disposto no artigo 6.º, não é aplicável o disposto no n.º 2 do artigo 38.º do Decreto-Lei n.º 220/2006, de 3 de novembro, na redação dada pelo presente diploma, sendo o período de concessão do subsídio social de desemprego nestes casos igual a metade do período de concessão do subsídio de desemprego inicial a que o beneficiário teve direito.
 
 ###### Artigo 8.º — Vigência
 
 1 - O presente decreto-lei entra em vigor no 1.º dia do mês seguinte ao da sua publicação, salvo o disposto no número seguinte.
 
-2 - O disposto no n.º 1 do artigo 22.º do [Decreto-Lei n.º 220/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2006-546202), de 3 de novembro, na redação dada pelo presente decreto-lei, só produz efeitos a partir de 1 de julho de 2012.
+2 - O disposto no n.º 1 do artigo 22.º do Decreto-Lei n.º 220/2006, de 3 de novembro, na redação dada pelo presente decreto-lei, só produz efeitos a partir de 1 de julho de 2012.
 
 3 - O disposto no artigo 2.º do presente decreto-lei vigora até 31 de dezembro de 2012.
 

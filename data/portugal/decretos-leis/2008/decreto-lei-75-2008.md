@@ -115,7 +115,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/75/2008/p/cons/20120702/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34457775
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34457775
-  retrieved_at: '2026-10-22T11:43:04Z'
+  retrieved_at: '2026-12-20T10:23:46Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -126,7 +126,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:43:04Z'
+  generated_at: '2026-12-20T10:23:46Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-75-2008.versoes.json.
 reuse:
   status: permitted
@@ -214,7 +214,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:43:04Z'
+  checked_at: '2026-12-20T10:23:46Z'
   warnings: []
   errors: []
 ---
@@ -264,6 +264,8 @@ Foram ouvidos o Conselho Nacional de Educação, o Conselho de Escolas, a Associ
 Assim:
 
 No desenvolvimento do regime jurídico estabelecido pelo artigo 48.º e pela alínea d) do n.º 1 do artigo 62.º da Lei de Bases do Sistema Educativo, aprovada pela Lei n.º 46/86, de 14 de Outubro, e alterada pelas Leis n.os 115/97, de 19 de Setembro, e 49/2005, de 30 de Agosto, e nos termos da alínea c) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 224/2009 - Diário da República n.º 177/2009, Série I de 2009-09-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/224-2009-489733), em vigor a partir de 2009-09-12
 
 ### Capítulo I — Disposições gerais
 

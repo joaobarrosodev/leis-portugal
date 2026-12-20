@@ -1,0 +1,43 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:936377463:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/despacho/2025-1178250275",
+ "dre_path": "/dr/detalhe/despacho/11245-2025-936377463",
+ "source_lastmod": "2026-10-07",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1178219275",
+    "1178250675"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1178219275": {
+   "fragment_id": "1178250375",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 882-A/2025/2 - Diário da República n.º 185/2025, Suplemento, Série II de 2025-09-25](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/882-a-2025-936770291), com efeitos a partir de 2025-09-24."
+   ],
+   "markdown": "Ao abrigo das competências que me foram delegadas, nos termos da alínea d) do n.º 5 do ponto iii do Despacho n.º 9301/2025, de 31 de julho, publicado no Diário da República, 2.ª série, n.º 150, de 6 de agosto de 2025, da Ministra da Administração Interna, conjugado com o n.º 1 do artigo 109.º do Código dos Contratos Públicos (CCP), no âmbito do procedimento n.º 53/ANEPC/225 - Aquisição de serviços de capacidade computacional on-prem, suporte à atualização do SADO - Sistema de Apoio à Decisão Operacional e atualização dos sistemas críticos conexos da ANEPC - Autoridade Nacional de Emergência e Proteção Civil, enquadrado na componente C19 do Plano de Recuperação e Resiliência (PRR), no âmbito do investimento TD-C19i04: «Infraestruturas críticas digitais eficientes, seguras e partilhadas/SGMAI», mais precisamente no subinvestimento C19-i04.02 que engloba a medida 05 - Sistema de apoio à decisão operacional (SADO 2.0), e de acordo com os fundamentos constantes da informação n.º TE-CN/04/2025, de 17 de setembro de 2025, do Gabinete do Secretário de Estado da Proteção Civil:\n\na) Subdelego no presidente da ANEPC, nos termos do n.º 2 do artigo 5.º do Decreto-Lei n.º 53-B/2021, de 23 de junho, a competência para autorização da despesa relativa ao subinvestimento do PRR acima indicado, até ao montante global de € 4 000 000,00, acrescido do IVA à taxa legal em vigor;\n\nb) Subdelego no presidente da ANEPC, nos termos do n.º 1 do artigo 109.º do CCP, as demais competências inerentes ao órgão competente para a decisão de contratar, designadamente a abertura do procedimento de concurso público, a aprovação das peças do concurso, a decisão de adjudicação ou não adjudicação, a designação do júri que conduzirá o procedimento, a aprovação da minuta do contrato e a outorga do contrato.\n\n> Retificado pelo/a [Declaração de Retificação n.º 882-A/2025/2 - Diário da República n.º 185/2025, Suplemento, Série II de 2025-09-25](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/882-a-2025-936770291), com efeitos a partir de 2025-09-24."
+  },
+  "1178250675": {
+   "fragment_id": "1178250575",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "18 de setembro de 2025. - O Secretário de Estado da Proteção Civil, Rui Alexandre Novo e Rocha.\n\n319556011"
+  }
+ },
+ "unavailable_dates": [
+  "2025-09-24"
+ ]
+}

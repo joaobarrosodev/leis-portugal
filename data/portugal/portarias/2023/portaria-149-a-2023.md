@@ -40,10 +40,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: portaria-149-a-2023.versoes.json
+  count: 1
+  source_lastmod: '2025-12-16'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/port/149-a/2023/06/02/p/dre/pt/html
@@ -56,20 +66,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/149-a-2023-213940447
   metadata_url: https://data.dre.pt/eli/port/149-a/2023/06/02/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/149-a-2023-213940447
-  consolidated_url: null
-  retrieved_at: '2026-10-23T15:58:32Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2023-942501723
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2023-942501723
+  retrieved_at: '2026-12-20T09:49:21Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2025-12-16T00:00:00Z'
 integrity:
-  source_sha256: 70e6ae2213152de61435f4ec862684eb77eb16ed9672d05428131342503a3852
+  source_sha256: 40d123313ede79e939e56c54a7827921188f00aadf5d4688e0b7425fc1d5114e
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T15:58:32Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:49:21Z'
+  notes: 1 versão(ões); histórico completo em portaria-149-a-2023.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -103,21 +114,21 @@ relationships:
   source: http://data.dre.pt/eli/dec-lei/122/2002/05/04/p/dre
 article_structure:
   article_count: 0
-  section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 1
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T15:58:32Z'
+  checked_at: '2026-12-20T09:49:21Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 149-A/2023
 
-de 2 de junho
+Sumário: Cria uma nova série de certificados de aforro, designada «série F».
 
 Atentas as circunstâncias verificadas nos mercados financeiros, nomeadamente a subida rápida e acentuada das taxas de juro do mercado monetário, o que tem causado um desalinhamento entre a remuneração dos certificados de aforro «série E» e as restantes fontes de financiamento da República Portuguesa, justifica-se proceder à criação de uma nova série de certificados de aforro, adaptada ao atual contexto de custo de financiamento. Procurando garantir o equilíbrio entre os objetivos definidos para a gestão da dívida pública e o incentivo à poupança de longo prazo das famílias, procede-se à criação de uma nova série de certificados de aforro, designada «série F», com as características constantes do anexo à presente portaria.
 
@@ -125,9 +136,9 @@ Atentas as circunstâncias verificadas nos mercados financeiros, nomeadamente a 
 
 Assim:
 
-Nos termos do disposto no artigo 4.º do [Decreto-Lei n.º 122/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2002-370864), de 4 de maio, manda o Governo, através do Ministro das Finanças, o seguinte:
+Nos termos do disposto no artigo 4.º do Decreto-Lei n.º 122/2002, de 4 de maio, manda o Governo, através do Ministro das Finanças, o seguinte:
 
-1 - É terminada a subscrição da «série E» de certificados de aforro, criada pela [Portaria n.º 329-A/2017](https://diariodarepublica.pt/dr/detalhe/portaria/329-a-2017-114127379), de 30 de outubro.
+1 - É terminada a subscrição da «série E» de certificados de aforro, criada pela Portaria n.º 329-A/2017, de 30 de outubro.
 
 2 - É criada uma nova série de certificados de aforro, designada «série F», com as características constantes da ficha técnica anexa à presente portaria, com início de subscrição no dia 5 de junho de 2023.
 
@@ -135,9 +146,7 @@ Nos termos do disposto no artigo 4.º do [Decreto-Lei n.º 122/2002](https://dia
 
 O Ministro das Finanças, Fernando Medina Maciel Almeida Correia, em 2 de junho de 2023.
 
-## ANEXO
-
-Certificados de aforro - «Série F»
+## Anexo — Certificados de aforro - «Série F»
 
 Ficha técnica
 
@@ -149,9 +158,9 @@ Mínimo de subscrição - 10 unidades;
 
 Mínimo de certificados da «série F» por conta aforro - 100 unidades;
 
-Máximo de certificados da «série F» por conta aforro - 50 000 unidades. Este valor poderá ser alterado por despacho do membro do Governo responsável pela área das finanças;
+Máximo de certificados da «série F» por conta aforro - 250 000 unidades. Este valor poderá ser alterado por despacho do membro do Governo responsável pela área das finanças;
 
-Máximo de certificados da «série F» acumulado com certificados da «série E» por conta aforro - 250 000 unidades. Este valor poderá ser alterado por despacho do membro do Governo responsável pela área das finanças.
+Máximo de certificados da «série F» acumulado com certificados da «série E» por conta aforro - 500 000 unidades. Este valor poderá ser alterado por despacho do membro do Governo responsável pela área das finanças.
 
 Prazo e juros:
 
@@ -211,4 +220,6 @@ Garantia de capital:
 
 Garantia da totalidade do capital.
 
-116543476
+> Alterado pelo/a [Despacho n.º 5392/2026 - Diário da República n.º 80/2026, Série II de 2026-04-24](https://diariodarepublica.pt/dr/detalhe/despacho/5392-2026-1090467338), com efeitos a partir de 2026-04-21.
+
+> Alterado pelo/a [Despacho n.º 11797/2024 - Diário da República n.º 194/2024, Série II de 2024-10-07](https://diariodarepublica.pt/dr/detalhe/despacho/11797-2024-889940193), produz efeitos a partir de 2024-09-18

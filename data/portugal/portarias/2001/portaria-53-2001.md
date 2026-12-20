@@ -40,10 +40,24 @@ legal_status: in_force
 notes: []
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2001-09-20'
+version_history:
+  file: portaria-53-2001.versoes.json
+  count: 1
+  source_lastmod: '2026-11-25'
+  versions:
+  - date: '2001-09-20'
+    amending: pt:dre:650304:por
+    amending_title: Portaria n.º 1103-B/2001
+    changes:
+    - Altera Artigo 5.º
+    - Altera Artigo 6.º
+    - Altera Artigo 7.º
+    - Altera Artigo 8.º
+    - Altera Artigo 10.º
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/port/53/2001/01/29/p/dre/pt/html
@@ -56,20 +70,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/53-2001-315107
   metadata_url: https://data.dre.pt/eli/port/53/2001/01/29/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/53-2001-315107
-  consolidated_url: null
-  retrieved_at: '2026-10-23T14:32:50Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2001-1003479282
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2001-1003479282
+  retrieved_at: '2026-12-20T10:03:26Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-11-25T00:00:00Z'
 integrity:
-  source_sha256: fa0f616bd8c6a6cdd9c117a534c738500a9170e77eadb1077b01ef534325c3dd
+  source_sha256: 37a4311dbdd9b3f2d84a7c2548d2f72701de52784bfd9f1af68fa95cc8bc9871
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T14:32:50Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:03:26Z'
+  notes: 1 versão(ões); histórico completo em portaria-53-2001.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -106,23 +121,21 @@ relationships:
   source: http://data.europa.eu/eli/reg/1999/1257/oj
 article_structure:
   article_count: 17
-  section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 2
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T14:32:50Z'
+  checked_at: '2026-12-20T10:03:26Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 53/2001
 
-de 29 de Janeiro
-
-O Regulamento (CE) n.º [1257/1999](http://data.europa.eu/eli/reg/1999/1257/oj?locale=pt), de 17 de Maio, relativo ao apoio do Fundo Europeu de Orientação e de Garantia Agrícola (FEOGA) ao desenvolvimento rural, prevê, no artigo 33.º, a concessão de apoios para a criação de serviços de substituição e gestão de explorações agrícolas.
+O Regulamento (CE) n.º 1257/1999, de 17 de Maio, relativo ao apoio do Fundo Europeu de Orientação e de Garantia Agrícola (FEOGA) ao desenvolvimento rural, prevê, no artigo 33.º, a concessão de apoios para a criação de serviços de substituição e gestão de explorações agrícolas.
 
 A melhoria da viabilidade das explorações agrícolas num contexto económico e social mais exigente e fortemente condicionado pela globalização só se afigura possível através de intervenções que, por um lado, garantam a modernização das mesmas e, por outro, perspectivem soluções inovadoras numa óptica de diversificação de actividades e de rendimentos.
 
@@ -138,7 +151,7 @@ Em 29 de Dezembro de 2000.
 
 A Ministra do Planeamento, Elisa Maria da Costa Guimarães Ferreira. - O Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, Luís Manuel Capoulas Santos.
 
-## ANEXO
+## Anexo
 
 REGULAMENTO DE APLICAÇÃO DA SUBACÇÃO n.º 4.1, «INSTALAÇÃO DE SERVIÇOS DE SUBSTITUIÇÃO E GESTÃO DAS EXPLORAÇÕES AGRÍCOLAS».
 
@@ -182,6 +195,10 @@ b) Organizações interprofissionais de âmbito regional, com ligação ao secto
 
 c) Associações e outras pessoas colectivas vocacionadas para o desenvolvimento rural de 1.º grau.
 
+d) Sociedades de agricultura de grupo de integração parcial e formas associativas congéneres, apenas no caso de serviços produtivos comuns.
+
+> Alterado pelo/a Artigo 7.º do/a [Portaria n.º 1103-B/2001 - Diário da República n.º 215/2001, 2º Suplemento, Série I-B de 2001-09-15](https://diariodarepublica.pt/dr/detalhe/portaria/1103-b-2001-650304), em vigor a partir de 2001-09-20.
+
 ###### Artigo 6.º — Condições de acesso
 
 1 - Para efeitos de acesso às presentes ajudas, os beneficiários têm de reunir as seguintes condições:
@@ -196,7 +213,7 @@ d) Não terem beneficiado anteriormente de ajudas para despesas elegíveis equiv
 
 e) Disporem de contabilidade organizada com centro de custos específico para a actividade a desenvolver;
 
-f) Terem um número de associados não inferior a 10 agricultores;
+f) Terem um número de associados não inferior a 10, ou a 5, quando se trate das entidades referidas na alínea d) do artigo anterior;
 
 g) Empregarem, pelo menos, um agente a tempo inteiro com qualificação adequada à actividade a desenvolver;
 
@@ -224,6 +241,8 @@ f) Orçamento previsional.
 
 5 - O plano de acção deve ser plurianual e ter uma duração entre dois e cinco anos.
 
+> Alterado pelo/a Artigo 7.º do/a [Portaria n.º 1103-B/2001 - Diário da República n.º 215/2001, 2º Suplemento, Série I-B de 2001-09-15](https://diariodarepublica.pt/dr/detalhe/portaria/1103-b-2001-650304), em vigor a partir de 2001-09-20.
+
 ###### Artigo 7.º — Despesas elegíveis
 
 1 - No âmbito deste Regulamento são elegíveis despesas com:
@@ -250,7 +269,9 @@ c) Despesas com garantias: até 2% do total das despesas elegíveis.
 
 4 - As despesas com viaturas só são consideradas desde que associadas a um contrato de leasing e não excedam 50% do conjunto das despesas referidas na alínea a) do n.º 2 sem consideração do acréscimo previsto no número anterior.
 
-5 - Só são elegíveis as despesas efectuadas após a apresentação da candidatura, com excepção das despesas de constituição, desde que efectuadas, no máximo, um ano antes daquela data.
+5 - Só são elegíveis as despesas efectuadas a partir do dia 1 de Janeiro do ano seguinte ao da apresentação da candidatura, com excepção das despesas de constituição, desde que efectuadas, no máximo, um ano antes da data da apresentação da candidatura.
+
+> Alterado pelo/a Artigo 7.º do/a [Portaria n.º 1103-B/2001 - Diário da República n.º 215/2001, 2º Suplemento, Série I-B de 2001-09-15](https://diariodarepublica.pt/dr/detalhe/portaria/1103-b-2001-650304), em vigor a partir de 2001-09-20.
 
 ###### Artigo 8.º — Forma, valor e limite das ajudas
 
@@ -260,9 +281,11 @@ a) 50%, relativamente às despesas com a constituição, instalações, equipame
 
 b) 100% das despesas com recursos humanos realizadas no primeiro ano, com redução anual de 20 pontos percentuais.
 
-2 - O montante máximo anual da ajuda é definido em função do número e grau de qualificação dos agentes empregues a tempo inteiro em cada um dos anos de aplicação do plano de acção, de acordo com a tabela constante do anexo a este Regulamento.
+2 - O montante anual máximo da ajuda é definido em função do número e grau de qualificação dos agentes empregues a tempo inteiro em cada um dos anos de aplicação do plano de acção, de acordo com a tabela constante do anexo a este Regulamento, excluídas as despesas previstas no n.º 3 do artigo anterior.
 
 3 - Ao abrigo deste regime de ajudas só pode ser apresentada uma candidatura por beneficiário.
+
+> Alterado pelo/a Artigo 7.º do/a [Portaria n.º 1103-B/2001 - Diário da República n.º 215/2001, 2º Suplemento, Série I-B de 2001-09-15](https://diariodarepublica.pt/dr/detalhe/portaria/1103-b-2001-650304), em vigor a partir de 2001-09-20.
 
 ###### Artigo 9.º — Apresentação das candidaturas
 
@@ -270,7 +293,11 @@ As candidaturas são entregues nas direcções regionais de agricultura (DRA) du
 
 ###### Artigo 10.º — Análise das candidaturas
 
-A análise das candidaturas compete ao coordenador da medida AGRIS, que as remete ao gestor da intervenção operacional regional, nos termos do artigo 30.º do Decreto-Lei n.º 54-A/2000, de 7 de Abril.
+1 - As candidaturas são entregues nas direcções regionais de agricultura (DRA) durante o mês de Setembro, em formulário próprio e acompanhadas dos elementos indicados nas respectivas instruções.
+
+2 - Excepcionalmente, em 2001 o período de candidatura decorre durante o mês de Outubro.
+
+> Alterado pelo/a Artigo 7.º do/a [Portaria n.º 1103-B/2001 - Diário da República n.º 215/2001, 2º Suplemento, Série I-B de 2001-09-15](https://diariodarepublica.pt/dr/detalhe/portaria/1103-b-2001-650304), em vigor a partir de 2001-09-20.
 
 ###### Artigo 11.º — Parecer da unidade de gestão
 
@@ -330,8 +357,8 @@ b) Apresentar um relatório anual das actividades desenvolvidas.
 
 4 - A partir do 2.º ano, os pagamentos ficam condicionados à avaliação da realização do plano de acção.
 
-## ANEXO — (a que se refere o n.º 2 do artigo 8.º)
+## Anexo — Nível máximo das ajudas anuais, por agente empregue a tempo inteiro
 
-Nível máximo das ajudas anuais, por agente empregue a tempo inteiro
+(a que se refere o n.º 2 do artigo 8.º)
 
-[(ver tabela no documento original)](https://files.diariodarepublica.pt/1s/2001/01/024b00/04650468.pdf)
+(ver tabela no documento original)

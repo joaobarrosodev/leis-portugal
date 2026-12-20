@@ -157,7 +157,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/349/1998/p/cons/20170623/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1998-34448075
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1998-34448075
-  retrieved_at: '2026-10-22T11:42:25Z'
+  retrieved_at: '2026-12-20T10:22:45Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -168,7 +168,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:42:25Z'
+  generated_at: '2026-12-20T10:22:45Z'
   notes: 10 versão(ões); histórico completo em decreto-lei-349-98.versoes.json.
 reuse:
   status: permitted
@@ -289,7 +289,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:42:25Z'
+  checked_at: '2026-12-20T10:22:45Z'
   warnings: []
   errors: []
 ---
@@ -311,6 +311,10 @@ Foram ouvidos os órgãos de governo próprios das Regiões Autónomas dos Açor
 Assim:
 
 Nos termos do n.º 5 do artigo 112.º e da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 137-B/99 - Diário da República n.º 94/1999, Suplemento n.º 1, Série I-A de 1999-04-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-b-1999-265086), em vigor a partir de 1999-04-27
+
+> Alterado pelo/a [Declaração de Rectificação n.º 22-L/98 - Diário da República n.º 301/1998, Suplemento n.º 7, Série I-A de 1998-12-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/22-l-1998-570516), em vigor a partir de 1998-11-12
 
 ### Capítulo I — Disposições comuns
 

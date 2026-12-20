@@ -581,5 +581,12 @@
    "changed_by": [],
    "markdown": "Aprovada em 17 de Dezembro de 1998.\n\nO Presidente da Assembleia da República, António de Almeida Santos.\n\nPromulgada em 5 de Janeiro de 1999.\n\nPublique-se.\n\nO Presidente da República, JORGE SAMPAIO.\n\nReferendada em 6 de Janeiro de 1999.\n\nO Primeiro-Ministro, António Manuel de Oliveira Guterres."
   }
- }
+ },
+ "suspect_dates": [
+  {
+   "act": "Declaração de Rectificação n.º 114/2007",
+   "date": "2007-11-11",
+   "published": "2007-12-20"
+  }
+ ]
 }

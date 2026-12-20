@@ -170,7 +170,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/314/1978/p/cons/20150908/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1978-34475575
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1978-34475575
-  retrieved_at: '2026-10-22T11:44:03Z'
+  retrieved_at: '2026-12-20T10:25:11Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -181,7 +181,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:44:03Z'
+  generated_at: '2026-12-20T10:25:11Z'
   notes: 10 versão(ões); histórico completo em decreto-lei-314-78.versoes.json.
 reuse:
   status: permitted
@@ -259,7 +259,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:44:03Z'
+  checked_at: '2026-12-20T10:25:11Z'
   warnings: []
   errors: []
 ---
@@ -329,6 +329,10 @@ Dado, porém, que se trata de matéria sujeita a frequentes alterações e que i
 Assim:
 
 Usando das autorizações concedidas pelas Leis n.º 17/78, de 28 de Março, e n.º 48/78, de 22 de Julho, o Governo decreta, nos termos das alíneas b) e c) do n.º 1 do artigo 201.º da Constituição, o seguinte:
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 141/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/141-2015-70215245), em vigor a partir de 2015-10-08
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 32/1979, Série I de 1979-02-07](https://diariodarepublica.pt/dr/detalhe/declaracao/1979-393182), em vigor a partir de 1979-02-07
 
 ## Título I — Dos tribunais de menores
 

@@ -32,23 +32,19 @@ notes:
 language: por
 version:
   kind: consolidated
-  label: 'Versão consolidada pelo leis-portugal, sem valor oficial: alterações aplicadas com um LLM e verificadas às cegas'
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2001-12-18'
+  consolidation_date: '2026-12-20'
 version_history:
   file: decreto-presidente-republica-58-2001.versoes.json
-  count: 2
-  source_lastmod: null
+  count: 1
+  source_lastmod: '2026-10-14'
   versions:
-  - date: '2001-11-15'
+  - date: '2026-12-20'
     amending: null
     amending_title: null
     changes: []
-  - date: '2001-12-18'
-    amending: pt:dre:539622:por
-    amending_title: Declaração de Rectificação n.º 21/2001
-    changes:
-    - Altera Artigo unidades 8-8
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/decpresrep/58/2001/11/15/p/dre/pt/html
@@ -61,21 +57,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-presidente-republica/58-2001-604407
   metadata_url: https://data.dre.pt/eli/decpresrep/58/2001/11/15/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-presidente-republica/58-2001-604407
-  consolidated_url: null
-  retrieved_at: '2026-10-23T04:39:48Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-presidente-republica/2001-1001269064
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-presidente-republica/2001-1001269064
+  retrieved_at: '2026-12-20T09:54:35Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-10-14T00:00:00Z'
 integrity:
-  source_sha256: c12fc8e9491c279648580a304d3f931dcf3508a97170d1c8d84e1733f769a1d1
+  source_sha256: 3ebcefcb55289d139d7aa1b7a7d7f0b0bddc06252347704726f4d6564ca5e6d4
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T04:39:48Z'
-  notes: 'Texto em vigor consolidado pelo leis-portugal com as alterações publicadas em: Declaração de Rectificação n.º 21/2001.
-    Método e verificação: consolidacao/README.md e consolidacao/piloto/portugal/decretos-presidente-republica/2001/decreto-presidente-republica-58-2001.alteracoes.json'
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:54:35Z'
+  notes: 1 versão(ões); histórico completo em decreto-presidente-republica-58-2001.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -106,20 +102,18 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:39:48Z'
+  checked_at: '2026-12-20T09:54:35Z'
   warnings: []
   errors: []
 ---
 
 # Decreto do Presidente da República n.º 58/2001
-
-de 15 de Novembro
 
 O Presidente da República decreta, nos termos do artigo 135.º, alínea b), da Constituição, o seguinte:
 
@@ -133,8 +127,6 @@ O agente do crime for encontrado em Portugal;
 
 Os factos cometidos forem puníveis também pela legislação do lugar em que tiverem sido praticados, salvo se nesse lugar não se exercer poder punitivo;
 
-> Alterado pelo/a [Declaração de Rectificação n.º 21/2001](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/21-2001-539622), publicado em 2001-12-18.
-
 Constituírem, para além disso, crimes que admitem extradição e esta não possa ser concedida;
 
 b) Não aplicará a regra de competência da alínea c) do n.º 1 do artigo 7.º da Convenção.
@@ -142,6 +134,8 @@ b) Não aplicará a regra de competência da alínea c) do n.º 1 do artigo 7.º
 3 - Nos termos e para os efeitos do n.º 4 do artigo 12.º, a República Portuguesa declara aceitar a competência do Tribunal de Justiça para decidir a título prejudicial sobre a interpretação da presente Convenção, nos termos do n.º 3 do artigo 12.º da Convenção.
 
 4 - Nos termos e para os efeitos do n.º 4 do artigo 13.º da Convenção, a República Portuguesa aplica a presente Convenção nas suas relações com outros Estados-Membros que tenham feito declaração idêntica.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 21/2001 - Diário da República n.º 291/2001, Série I-A de 2001-12-18](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/21-2001-539622), com efeitos a partir de 2001-11-15.
 
 Assinado em 24 de Outubro de 2001.
 

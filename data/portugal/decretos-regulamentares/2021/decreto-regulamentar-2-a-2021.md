@@ -75,18 +75,18 @@ source:
   metadata_url: https://data.dre.pt/eli/decregul/2-a/2021/p/cons/20210908/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar/2021-171037578
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar/2021-171037578
-  retrieved_at: '2026-10-22T11:40:52Z'
+  retrieved_at: '2026-12-20T10:20:38Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 71756744c6e5ee416c2be25ef9594642109784b294d20908d990229f170e6bff
+  source_sha256: 92e408c5372315f13ad514fc18873007d351f08f3ed60def511c567947bbecde
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:40:52Z'
+  generated_at: '2026-12-20T10:20:38Z'
   notes: 2 versão(ões); histórico completo em decreto-regulamentar-2-a-2021.versoes.json.
 reuse:
   status: permitted
@@ -139,18 +139,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:40:52Z'
+  checked_at: '2026-12-20T10:20:38Z'
   warnings: []
   errors: []
 ---
 
 # Decreto Regulamentar n.º 2-A/2021
-
-Decreto Regulamentar n.º 2-A/2021
-
-de 28 de maio
-
-Sumário: Define o âmbito e as condições específicas de funcionamento do programa «IVAucher».
 
 A economia portuguesa teve, ao longo do último ano, um impacto negativo inesperado resultante da pandemia da doença COVID-19, com repercussões a nível mundial. Neste contexto, a evolução da pandemia da doença COVID-19 alterou, de forma radical, o curso de crescimento económico de Portugal que, nos cinco anos anteriores, subia acima da média da área do euro e registava um desemprego historicamente baixo.
 

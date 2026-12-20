@@ -41,11 +41,11 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2025-01-01'
+  consolidation_date: '2026-12-11'
 version_history:
   file: decreto-lei-165-2006.versoes.json
-  count: 5
-  source_lastmod: '2024-06-25'
+  count: 6
+  source_lastmod: '2026-12-10'
   versions:
   - date: '2006-08-11'
     amending: null
@@ -98,6 +98,11 @@ version_history:
     amending_title: Lei n.º 45-A/2024
     changes:
     - Altera Artigo 5.º
+  - date: '2026-12-11'
+    amending: pt:dre:1203684887:por
+    amending_title: Decreto-Lei n.º 226/2026
+    changes:
+    - Revoga Diploma
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/165/2006/p/cons/20241231/pt/html
@@ -112,19 +117,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/165/2006/p/cons/20241231/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34529175
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34529175
-  retrieved_at: '2026-10-22T11:49:40Z'
+  retrieved_at: '2026-12-20T10:08:39Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
-  source_modified_at: '2024-06-25T00:00:00Z'
+  source_modified_at: '2026-12-10T00:00:00Z'
 integrity:
-  source_sha256: 7899c0acd6166d37311c375df230dae630ae4f3d60351d17ee0bc8e6deec1c6b
+  source_sha256: f17412679ae277061e2ef1aae56431b5f9d6799aeabb621471babd5d097dc220
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:49:40Z'
-  notes: 5 versão(ões); histórico completo em decreto-lei-165-2006.versoes.json.
+  generated_at: '2026-12-20T10:08:39Z'
+  notes: 6 versão(ões); histórico completo em decreto-lei-165-2006.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -169,6 +174,11 @@ relationships:
   label: Altera Artigo 5.º
   source: https://diariodarepublica.pt/dr/detalhe/lei/45-a-2024-901667918
   date: '2024-12-31'
+- type: amended_by
+  target: pt:dre:1203684887:por
+  label: Revoga Diploma
+  source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887
+  date: '2026-12-10'
 - type: cites
   target: pt:dre:182837:por
   label: null
@@ -214,16 +224,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:49:40Z'
+  checked_at: '2026-12-20T10:08:39Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 165/2006
-
-Decreto-Lei n.º 165/2006
-
-de 11 de Agosto
 
 Assegurar o ensino e a valorização permanente da língua portuguesa, defender o seu uso e fomentar a sua difusão internacional constituem tarefas fundamentais do Estado, tal como se encontram definidas na Constituição. Por força das disposições constitucionais, o Estado está ainda incumbido da defesa e promoção da cultura portuguesa no estrangeiro e de facultar aos filhos dos portugueses residentes no estrangeiro o acesso a essa cultura, bem como ao ensino da língua materna.
 
@@ -255,9 +261,17 @@ Assim:
 
 No desenvolvimento do regime jurídico estabelecido no artigo 25.º e nas alíneas c) e j) do n.º 1 do artigo 62.º da Lei n.º 46/86, de 14 de Outubro, na redacção que lhe foi dada pelas Leis n.os 115/97, de 19 de Setembro, e 49/2005, de 30 de Agosto, e nos termos da alínea c) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
+> Nota: [Artigo 54.º, Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887) 1. Aos trabalhadores do ensino português no estrangeiro cujas comissões de serviço se encontrem em curso a 11 de dezembro de 2026, iniciadas até ao ano letivo 2025/2026 inclusive, não é aplicável o limite de renovações previsto no n.º 3 do artigo 34.º do Decreto-Lei n.º 226/2026, de 10 de dezembro, mantendo-se em vigor o regime de renovações regulado nos artigos 15.º e 20.º do presente diploma; 2. Os contratos celebrados ao abrigo do artigo 32.º do presente diploma, caducam no seu termo, sem possibilidade de renovação.
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
+
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
+
 #### Secção I — Objecto e âmbito
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
 
 ###### Artigo 1.º — Objecto e âmbito de aplicação
 
@@ -267,6 +281,8 @@ No desenvolvimento do regime jurídico estabelecido no artigo 25.º e nas alíne
 
 3 - (Revogado.)
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 165-C/2009 - Diário da República n.º 144/2009, 1º Suplemento, Série I de 2009-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646), em vigor a partir de 2006-08-12
 
 ###### Artigo 2.º — Objectivos
@@ -275,11 +291,15 @@ No desenvolvimento do regime jurídico estabelecido no artigo 25.º e nas alíne
 
 2 - O ensino português no estrangeiro destina-se também a proporcionar a aprendizagem da língua, da história, da geografia e da cultura nacionais, em particular às comunidades portuguesas.
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
+
 ###### Artigo 3.º — Princípios
 
 1 - O ensino português no estrangeiro assenta nos princípios da promoção do ensino da língua portuguesa e em língua portuguesa e da relevância, qualidade e reconhecimento das aprendizagens.
 
 2 - Na organização do ensino português no estrangeiro, prevalece o princípio da sua integração nas actividades reconhecidas dos sistemas de ensino dos países estrangeiros.
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
 
 ###### Artigo 4.º — Responsabilidade do Estado
 
@@ -292,6 +312,8 @@ b) A promoção e divulgação do estudo da história, da geografia e da cultura
 c) A qualificação e dignificação do ensino e da aprendizagem da língua e da cultura portuguesas no mundo.
 
 2 - Para o cabal cumprimento desta responsabilidade, deve o Estado estabelecer e desenvolver a colaboração com as organizações da sociedade civil, designadamente com instituições ou associações com vocação cultural e educativa, bem como parcerias com instituições de ensino estrangeiras e organizações internacionais.
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 165-C/2009 - Diário da República n.º 144/2009, 1º Suplemento, Série I de 2009-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646), em vigor a partir de 2006-08-12
 
@@ -331,6 +353,8 @@ i) Apoio à produção, aquisição e utilização dos recursos referidos na al�
 
 8 - Sempre que possível o Estado desenvolve as acções e actividades referidas no n.º 1 em cooperação com os restantes Estados membros da Comunidade dos Países de Língua Portuguesa.
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
+
 > Alterado pelo/a Artigo 322.º do/a [Lei n.º 45-A/2024 - Diário da República n.º 253/2024, Suplemento, Série I de 2024-12-31](https://diariodarepublica.pt/dr/detalhe/lei/45-a-2024-901667918), em vigor a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 65-A/2016 - Diário da República n.º 205/2016, 1º Suplemento, Série I de 2016-10-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-a-2016-75603289), em vigor a partir de 2016-10-26
@@ -361,11 +385,15 @@ h) A distância ou por meio da utilização de suportes electrónicos e multimed
 
 2 - Constitui, ainda, modalidade de organização do ensino português no estrangeiro a criação de escolas portuguesas nos países de língua oficial portuguesa, as quais se regem pelos próprios estatutos, sob tutela do Ministério da Educação.
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 165-C/2009 - Diário da República n.º 144/2009, 1º Suplemento, Série I de 2009-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646), em vigor a partir de 2006-08-12
 
 ###### Artigo 7.º — Definição da rede
 
 A rede de cursos do ensino português no estrangeiro referidos no n.º 1 do artigo 5.º é aprovada por despacho dos membros do Governo responsáveis pelas áreas dos negócios estrangeiros e da educação, publicado no Diário da República, mediante proposta do Camões, I. P., ouvidas as estruturas de coordenação referidas no capítulo ii.
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 234/2012 - Diário da República n.º 210/2012, Série I de 2012-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-2012-191541), em vigor a partir de 2012-10-31
 
@@ -373,7 +401,11 @@ A rede de cursos do ensino português no estrangeiro referidos no n.º 1 do arti
 
 ### Capítulo II — Coordenações do ensino português no estrangeiro
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
+
 #### Secção I — Estruturas de coordenação
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
 
 ###### Artigo 8.º — Coordenadores
 
@@ -382,6 +414,8 @@ A rede de cursos do ensino português no estrangeiro referidos no n.º 1 do arti
 2 - As estruturas de coordenação são dirigidas por um coordenador.
 
 3 - Os coordenadores atuam no desenvolvimento da atividade pedagógica sob a direção do presidente do Camões, I. P., de acordo com as orientações emanadas do Ministério da Educação e da Ciência, sem prejuízo do estabelecido no n.º 2 do artigo 13.º da Lei Orgânica do Ministério dos Negócios Estrangeiros, aprovada pelo Decreto-Lei n.º 121/2011, de 29 de dezembro.
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 234/2012 - Diário da República n.º 210/2012, Série I de 2012-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-2012-191541), em vigor a partir de 2012-10-31
 
@@ -425,6 +459,8 @@ f) Na coordenação das acções de divulgação da língua e culturas portugues
 
 3 - Em matéria de gestão orçamental e financeira, o coordenador exerce as competências previstas na lei para os directores-gerais, nos termos previstos no regime jurídico e financeiro dos serviços externos do Ministério dos Negócios Estrangeiros.
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 65-A/2016 - Diário da República n.º 205/2016, 1º Suplemento, Série I de 2016-10-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-a-2016-75603289), em vigor a partir de 2016-10-26
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 165-C/2009 - Diário da República n.º 144/2009, 1º Suplemento, Série I de 2009-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646), em vigor a partir de 2006-08-12
@@ -436,6 +472,8 @@ f) Na coordenação das acções de divulgação da língua e culturas portugues
 2 - O adjunto exerce as competências que lhe forem delegadas pelo respetivo coordenador ou pelo presidente do Camões, I. P.
 
 3 - (Revogado.)
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 234/2012 - Diário da República n.º 210/2012, Série I de 2012-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-2012-191541), em vigor a partir de 2012-10-31
 
@@ -449,11 +487,15 @@ f) Na coordenação das acções de divulgação da língua e culturas portugues
 
 3 - O exercício efectivo das funções de apoio pedagógico dá lugar à redução da componente lectiva do horário de trabalho nos termos definidos no despacho previsto no artigo 7.º
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 165-C/2009 - Diário da República n.º 144/2009, 1º Suplemento, Série I de 2009-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646), em vigor a partir de 2006-08-12
 
 ###### Artigo 12.º — Constituição das estruturas de coordenação
 
 As estruturas de coordenação do ensino português no estrangeiro são constituídas por portaria dos membros do Governo responsáveis pelas áreas dos negócios estrangeiros, das finanças e da educação, mediante proposta do presidente do Camões, I. P.
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 165-C/2009 - Diário da República n.º 144/2009, 1º Suplemento, Série I de 2009-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646), em vigor a partir de 2006-08-12
 
@@ -461,13 +503,19 @@ As estruturas de coordenação do ensino português no estrangeiro são constitu
 
 O chefe da missão diplomática ou posto consular disponibiliza apoio logístico e administrativo para o desempenho das funções dos responsáveis pela coordenação do ensino português no estrangeiro.
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
+
 #### Secção II — Funcionamento
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
 
 ###### Artigo 14.º — Coordenadores
 
 1 - Os coordenadores do ensino português no estrangeiro gozam dos direitos e estão sujeitos aos deveres dos secretários de embaixada da carreira diplomática, com as especificidades constantes do presente decreto-lei.
 
 2 - Os coordenadores e os adjuntos de coordenação do ensino português no estrangeiro têm direito ao uso de passaporte especial, nos termos previstos na respectiva lei reguladora, sendo os custos correspondentes suportados pelo Camões, I. P.
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 165-C/2009 - Diário da República n.º 144/2009, 1º Suplemento, Série I de 2009-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646), em vigor a partir de 2006-08-12
 
@@ -485,6 +533,8 @@ O chefe da missão diplomática ou posto consular disponibiliza apoio logístico
 
 6 - Aos coordenadores e adjuntos de coordenação aplica-se, relativamente ao exercício do poder disciplinar, o disposto no capítulo vii da Lei Geral do Trabalho em Funções Públicas (LTFP), aprovada pela Lei n.º 35/2014, de 20 de junho, alterada pelas Leis n.os 82-B/2014, de 31 de dezembro, 84/2015, de 7 de agosto, e 18/2016, de 20 de junho.
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 65-A/2016 - Diário da República n.º 205/2016, 1º Suplemento, Série I de 2016-10-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-a-2016-75603289), em vigor a partir de 2016-10-26
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 165-C/2009 - Diário da República n.º 144/2009, 1º Suplemento, Série I de 2009-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646), em vigor a partir de 2006-08-12
@@ -501,6 +551,8 @@ O chefe da missão diplomática ou posto consular disponibiliza apoio logístico
 
 5 - Os docentes de apoio pedagógico são recrutados por escolha e designados por despacho do presidente do Camões, I. P., com base na proposta do respectivo coordenador, devendo o recrutamento ser feito de entre os docentes do ensino português no estrangeiro em exercício de funções no respectivo país.
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 234/2012 - Diário da República n.º 210/2012, Série I de 2012-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-2012-191541), em vigor a partir de 2012-10-31
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 165-C/2009 - Diário da República n.º 144/2009, 1º Suplemento, Série I de 2009-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646), em vigor a partir de 2006-08-12
@@ -510,6 +562,8 @@ O chefe da missão diplomática ou posto consular disponibiliza apoio logístico
 1 - O tempo de serviço prestado no exercício das funções de coordenador, adjunto de coordenação e docente de apoio pedagógico releva para todos os efeitos legais como prestado na relação jurídica de emprego público de origem.
 
 2 - Nos casos em que o docente de apoio pedagógico não seja titular de uma relação jurídica de emprego público por tempo indeterminado previamente estabelecida e venha a integrar a carreira docente do ensino não superior, o tempo de serviço prestado nessas funções é contado como tempo de serviço efectivo prestado em funções docentes.
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 165-C/2009 - Diário da República n.º 144/2009, 1º Suplemento, Série I de 2009-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646), em vigor a partir de 2006-08-12
 
@@ -529,6 +583,8 @@ b) Subsídio de viagem correspondente ao reembolso das despesas efectuadas com a
 
 5 - O montante pecuniário do subsídio de instalação é fixado no decreto regulamentar a que se refere o n.º 1, tendo por referência o abono mensal de habitação de secretário de embaixada da carreira diplomática e o índice de custo de vida fixado pela Organização para a Cooperação e Desenvolvimento Económico do país de acolhimento.
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 165-C/2009 - Diário da República n.º 144/2009, 1º Suplemento, Série I de 2009-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646), em vigor a partir de 2006-08-12
 
 ###### Artigo 18.º-A — Deveres de apresentação e informação
@@ -538,6 +594,8 @@ b) Subsídio de viagem correspondente ao reembolso das despesas efectuadas com a
 2 - A ausência do coordenador da área consular onde exerce funções por período superior a três dias é sujeita a autorização do presidente do Camões, I. P., e comunicada com a devida antecedência, salvo caso de força maior, ao chefe da missão diplomática ou a ele equiparado.
 
 3 - A ausência do adjunto de coordenação da área consular onde exerce funções por período superior a três dias é sujeita a autorização do coordenador da respetiva área ou do presidente do Camões, I. P.
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 234/2012 - Diário da República n.º 210/2012, Série I de 2012-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-2012-191541), em vigor a partir de 2012-10-31
 
@@ -557,9 +615,13 @@ b) Do adjunto de coordenação, o coordenador.
 
 4 - A adaptação das regras do processo de avaliação à organização do serviço e necessidades de gestão é aprovada em regulamento interno do Camões, I. P., nos termos do n.º 4 do artigo 3.º da Lei n.º 66-B/2007, de 28 de Dezembro.
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
+
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 165-C/2009 - Diário da República n.º 144/2009, 1º Suplemento, Série I de 2009-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646), em vigor a partir de 2006-08-12
 
 ### Capítulo III — Pessoal docente
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
 
 ###### Artigo 19.º — Âmbito de aplicação
 
@@ -573,9 +635,13 @@ b) Leitor, ao nível do ensino superior.
 
 3 - O pessoal docente do ensino português no estrangeiro contribui para a concretização dos objectivos da política cultural externa portuguesa, através da promoção, divulgação e docência da língua e cultura portuguesas, da história e da geografia, e do apoio e participação activa nas iniciativas de índole cultural dos serviços de representação externa do Estado, exercendo as suas funções com responsabilidade profissional e autonomia técnica e científica, no respeito pelas orientações que lhe sejam dadas.
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 165-C/2009 - Diário da República n.º 144/2009, 1º Suplemento, Série I de 2009-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646), em vigor a partir de 2006-08-12
 
 #### Secção I — Direitos e deveres
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 165-C/2009 - Diário da República n.º 144/2009, 1º Suplemento, Série I de 2009-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646), em vigor a partir de 2006-08-12
 
@@ -589,6 +655,8 @@ b) Leitor, ao nível do ensino superior.
 
 4 - Sem prejuízo da subordinação hierárquica ao presidente do Camões, I. P, e ao respectivo coordenador, compete ao docente actuar no quadro e em obediência aos regulamentos e demais regras de funcionamento das instituições onde exerce funções.
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
+
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 165-C/2009 - Diário da República n.º 144/2009, 1º Suplemento, Série I de 2009-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646), em vigor a partir de 2006-08-12
 
 ###### Artigo 19.º-B — Formação
@@ -599,11 +667,15 @@ b) Leitor, ao nível do ensino superior.
 
 3 - Sem prejuízo do disposto no número anterior, ao pessoal docente podem ser concedidas dispensas de serviço para participação em actividades de formação destinadas à respectiva actualização, nas condições a definir por despacho do presidente do Camões, I. P., tendo presente as regras e os princípios que regem a formação profissional na Administração Pública.
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
+
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 165-C/2009 - Diário da República n.º 144/2009, 1º Suplemento, Série I de 2009-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646), em vigor a partir de 2006-08-12
 
 ###### Artigo 19.º-C — Passaporte especial
 
 O pessoal docente tem direito ao uso de passaporte especial, nos termos previstos na respectiva lei reguladora, sendo os respectivos custos suportados pelo Camões, I. P.
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 165-C/2009 - Diário da República n.º 144/2009, 1º Suplemento, Série I de 2009-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646), em vigor a partir de 2006-08-12
 
@@ -618,6 +690,8 @@ O pessoal docente tem direito ao uso de passaporte especial, nos termos previsto
 a) Ao coordenador ou, na sua falta, ao presidente do Camões, I. P.; e
 
 b) À embaixada ou consulado da respetiva área.
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 65-A/2016 - Diário da República n.º 205/2016, 1º Suplemento, Série I de 2016-10-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-a-2016-75603289), em vigor a partir de 2016-10-26
 
@@ -641,11 +715,15 @@ c) Plano de trabalho escolar e de formação pessoal.
 
 4 - Os elementos a que se refere a alínea b) do número anterior, bem como o plano de trabalho escolar referido na alínea c) do número anterior, devem ser facultados aos pais e encarregados de educação dos alunos do ensino não superior.
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 234/2012 - Diário da República n.º 210/2012, Série I de 2012-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-2012-191541), em vigor a partir de 2012-10-31
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 165-C/2009 - Diário da República n.º 144/2009, 1º Suplemento, Série I de 2009-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646), em vigor a partir de 2006-08-12
 
 #### Secção II — Modalidade de vinculação e prestação de trabalho
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 165-C/2009 - Diário da República n.º 144/2009, 1º Suplemento, Série I de 2009-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646), em vigor a partir de 2006-08-12
 
@@ -664,6 +742,8 @@ c) Plano de trabalho escolar e de formação pessoal.
 6 - (Revogado.)
 
 7 - (Revogado.)
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 65-A/2016 - Diário da República n.º 205/2016, 1º Suplemento, Série I de 2016-10-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-a-2016-75603289), em vigor a partir de 2016-10-26
 
@@ -686,6 +766,8 @@ c) Plano de trabalho escolar e de formação pessoal.
 2 - Sem prejuízo do número anterior, o serviço prestado como docente do ensino português no estrangeiro é considerado, para todos os demais efeitos legais, tempo de serviço efetivo em funções docentes no ensino público.
 
 3 - A tabela de conversão de horários lectivos incompletos para efeitos de contagem de tempo de serviço consta de despacho membros do Governo responsáveis pelas áreas dos negócios estrangeiros, das finanças e da educação.
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 88/2019 - Diário da República n.º 125/2019, Série I de 2019-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2019-122869973), em vigor a partir de 2019-07-04
 
@@ -743,6 +825,8 @@ e) Insuficiente - de 1 a 4,9 valores.
 
 15 - A adaptação das regras do processo de avaliação à organização do serviço e necessidades de gestão é aprovada em regulamento interno do Camões, I. P., nos termos do n.º 4 do artigo 3.º da Lei n.º 66-B/2007, de 28 de Dezembro.
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 234/2012 - Diário da República n.º 210/2012, Série I de 2012-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-2012-191541), em vigor a partir de 2012-10-31
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 165-C/2009 - Diário da República n.º 144/2009, 1º Suplemento, Série I de 2009-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646), em vigor a partir de 2006-08-12
@@ -752,6 +836,8 @@ e) Insuficiente - de 1 a 4,9 valores.
 1 - O pessoal docente está sujeito à prestação de 35 horas semanais de serviço.
 
 2 - O horário semanal dos docentes integra a componente lectiva e a componente não lectiva, desenvolvendo-se, por regra, em cinco dias de trabalho.
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 165-C/2009 - Diário da República n.º 144/2009, 1º Suplemento, Série I de 2009-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646), em vigor a partir de 2006-08-12
 
@@ -793,6 +879,8 @@ iii) O exercício de funções de apoio e formação a docentes e alunos do mesm
 
 7 - O docente não pode prestar diariamente mais de cinco horas lectivas consecutivas.
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 234/2012 - Diário da República n.º 210/2012, Série I de 2012-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-2012-191541), em vigor a partir de 2012-10-31
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 165-C/2009 - Diário da República n.º 144/2009, 1º Suplemento, Série I de 2009-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646), em vigor a partir de 2006-08-12
@@ -820,6 +908,8 @@ b) A difusão de informação e o intercâmbio de conhecimentos e experiências 
 c) O apoio aos alunos na realização de actividades científicas e culturais e respectiva avaliação, em conformidade com os procedimentos fixados pelas autoridades académicas competentes;
 
 d) A tutoria dos cursos de ensino à distância promovidos pelo Camões, I. P.
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 165-C/2009 - Diário da República n.º 144/2009, 1º Suplemento, Série I de 2009-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646), em vigor a partir de 2006-08-12
 
@@ -849,6 +939,8 @@ i) A substituição por períodos inferiores a 30 dias de outros docentes coloca
 
 3 - A componente não lectiva do horário dos leitores compreende ainda a elaboração do plano de actividades culturais a desenvolver em cada ciclo lectivo, bem como a proposta do respectivo financiamento e a sua execução técnica e financeira.
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 165-C/2009 - Diário da República n.º 144/2009, 1º Suplemento, Série I de 2009-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646), em vigor a partir de 2006-08-12
 
 ###### Artigo 27.º — Férias, feriados, faltas e licenças
@@ -863,6 +955,8 @@ i) A substituição por períodos inferiores a 30 dias de outros docentes coloca
 
 5 - No caso de o docente leccionar igual número de cursos em áreas geográficas diferentes, opta por um dos respectivos calendários escolares.
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 65-A/2016 - Diário da República n.º 205/2016, 1º Suplemento, Série I de 2016-10-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-a-2016-75603289), em vigor a partir de 2016-10-26
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 165-C/2009 - Diário da República n.º 144/2009, 1º Suplemento, Série I de 2009-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646), em vigor a partir de 2006-08-12
@@ -876,6 +970,8 @@ i) A substituição por períodos inferiores a 30 dias de outros docentes coloca
 3 - O período ou períodos de férias são marcados em articulação com o estabelecimento de educação ou de ensino onde o docente presta serviço.
 
 4 - As férias são comunicadas ao Camões, I. P., com conhecimento ao coordenador, ou, nos casos em que não exista estrutura de coordenação, ao representante diplomático ou consular.
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 165-C/2009 - Diário da República n.º 144/2009, 1º Suplemento, Série I de 2009-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646), em vigor a partir de 2006-08-12
 
@@ -895,6 +991,8 @@ b) A reuniões de avaliação dos alunos.
 
 5 - A ausência do docente a outras reuniões de natureza pedagógica convocadas nos termos da lei é considerada falta a dois tempos lectivos.
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
+
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 165-C/2009 - Diário da República n.º 144/2009, 1º Suplemento, Série I de 2009-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646), em vigor a partir de 2006-08-12
 
 ###### Artigo 28.º — Acumulações
@@ -902,6 +1000,8 @@ b) A reuniões de avaliação dos alunos.
 1 - O exercício das funções de docente do ensino português no estrangeiro pode ser acumulado com outras funções nos termos da LTFP, mediante despacho de autorização do presidente do Camões, I. P., obtida a concordância da instituição em que preste serviço.
 
 2 - Ao leitor da rede do ensino português no estrangeiro pode ser cometida, pelo presidente do Camões, I. P., a gestão de um centro de língua portuguesa e a inerente responsabilidade pela elaboração e execução do correspondente plano anual de atividades, bem como a direção de um centro cultural português.
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 65-A/2016 - Diário da República n.º 205/2016, 1º Suplemento, Série I de 2016-10-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-a-2016-75603289), em vigor a partir de 2016-10-26
 
@@ -914,6 +1014,8 @@ b) A reuniões de avaliação dos alunos.
 1 - Aos docentes do ensino português no estrangeiro aplica-se, relativamente ao exercício do poder disciplinar, o disposto no capítulo VII da LTFP.
 
 2 - (Revogado.)
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 65-A/2016 - Diário da República n.º 205/2016, 1º Suplemento, Série I de 2016-10-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-a-2016-75603289), em vigor a partir de 2016-10-26
 
@@ -957,6 +1059,8 @@ b) Dois dias de remuneração base por cada mês de duração do vínculo no cas
 
 3 - A identificação das doenças incapacitantes referidas na subalínea iv) da alínea f) do n.º 1 é efectuada por despacho dos membros do Governo responsáveis pelas áreas dos negócios estrangeiros, das finanças, da Administração Pública e da saúde, publicado no Diário da República, e deve ser justificada com relatório médico que a ateste e comprove.
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 65-A/2016 - Diário da República n.º 205/2016, 1º Suplemento, Série I de 2016-10-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-a-2016-75603289), em vigor a partir de 2016-10-26
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 234/2012 - Diário da República n.º 210/2012, Série I de 2012-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-2012-191541), em vigor a partir de 2012-10-31
@@ -964,6 +1068,8 @@ b) Dois dias de remuneração base por cada mês de duração do vínculo no cas
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 165-C/2009 - Diário da República n.º 144/2009, 1º Suplemento, Série I de 2009-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646), em vigor a partir de 2006-08-12
 
 #### Secção III — Recrutamento, selecção e provimento
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 165-C/2009 - Diário da República n.º 144/2009, 1º Suplemento, Série I de 2009-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646), em vigor a partir de 2006-08-12
 
@@ -1041,6 +1147,8 @@ b) Os métodos e critérios de seleção;
 
 c) A composição e identificação do júri.
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 65-A/2016 - Diário da República n.º 205/2016, 1º Suplemento, Série I de 2016-10-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-a-2016-75603289), em vigor a partir de 2016-10-26
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 234/2012 - Diário da República n.º 210/2012, Série I de 2012-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-2012-191541), em vigor a partir de 2012-10-31
@@ -1050,6 +1158,8 @@ c) A composição e identificação do júri.
 ###### Artigo 31.º-A — Provimento no cargo
 
 Os docentes de língua e cultura portuguesa são providos no cargo de professor ou de leitor em regime de comissão de serviço, nos termos definidos no presente decreto-lei, mediante despacho do presidente do Camões, I. P., findo o procedimento de recrutamento previsto no artigo anterior.
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 165-C/2009 - Diário da República n.º 144/2009, 1º Suplemento, Série I de 2009-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646), em vigor a partir de 2006-08-12
 
@@ -1069,6 +1179,8 @@ c) Estar devidamente habilitado para a docência de português e dominar a líng
 
 4 - À contratação local a termo resolutivo aplica-se a LTFP, com as especificidades constantes do presente decreto-lei, com exceção do direito ao suplemento remuneratório referido no n.º 5 do artigo 34.º e ao regime das despesas previstas nos n.os 1 e 2 do artigo 34.º-A.
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 65-A/2016 - Diário da República n.º 205/2016, 1º Suplemento, Série I de 2016-10-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-a-2016-75603289), em vigor a partir de 2016-10-26
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 234/2012 - Diário da República n.º 210/2012, Série I de 2012-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-2012-191541), em vigor a partir de 2012-10-31
@@ -1082,6 +1194,8 @@ Os concursos referidos nos artigos anteriores situam-se no mesmo plano de recrut
 > Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 165-C/2009 - Diário da República n.º 144/2009, 1º Suplemento, Série I de 2009-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646), em vigor a partir de 2006-08-12
 
 #### Secção IV — Remunerações e outras prestações
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
 
 > Aditado pelo/a [Decreto-Lei n.º 165-C/2009 - Diário da República n.º 144/2009, 1º Suplemento, Série I de 2009-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646), em vigor a partir de 2006-08-12
 
@@ -1099,6 +1213,8 @@ Os concursos referidos nos artigos anteriores situam-se no mesmo plano de recrut
 
 6 - O montante pecuniário do suplemento remuneratório de instalação é fixado no decreto regulamentar previsto no n.º 1, tendo por referência o valor do subsídio da mesma natureza atribuído aos coordenadores e o índice de custo de vida fixado pela Organização para a Cooperação e Desenvolvimento Económico do país de acolhimento.
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 165-C/2009 - Diário da República n.º 144/2009, 1º Suplemento, Série I de 2009-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646), em vigor a partir de 2006-08-12
 
 ###### Artigo 34.º-A — Despesas de viagens e de transportes
@@ -1110,6 +1226,8 @@ Os concursos referidos nos artigos anteriores situam-se no mesmo plano de recrut
 3 - Em caso de cessação da comissão de serviço por iniciativa do docente antes do final do ano lectivo, este deve suportar os custos de viagem e de transporte de bagagem.
 
 4 - Constituem encargo do Camões, I. P., as despesas com transportes e estada dos docentes que prestem serviço, em regime de acumulação, nos termos previstos no presente decreto-lei.
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 165-C/2009 - Diário da República n.º 144/2009, 1º Suplemento, Série I de 2009-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646), em vigor a partir de 2006-08-12
 
@@ -1123,6 +1241,8 @@ Os concursos referidos nos artigos anteriores situam-se no mesmo plano de recrut
 
 4 - Quando o docente utilizar viatura própria nas deslocações entre locais onde ministra os cursos, ou em outras devidamente autorizadas, é reembolsado nos termos do regime jurídico das ajudas de custo e de transporte para deslocação em serviço público e de acordo com os montantes que venham a ser fixados por portaria dos membros do Governo responsáveis pelas áreas dos negócios estrangeiros e das finanças.
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 234/2012 - Diário da República n.º 210/2012, Série I de 2012-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-2012-191541), em vigor a partir de 2012-10-31
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 165-C/2009 - Diário da República n.º 144/2009, 1º Suplemento, Série I de 2009-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646), em vigor a partir de 2006-08-12
@@ -1132,6 +1252,8 @@ Os concursos referidos nos artigos anteriores situam-se no mesmo plano de recrut
 1 - Salvo motivo de força maior, o docente que interrompa a sua comissão de serviço, sem a necessária autorização, perde o direito a remunerações e outras atribuições patrimoniais, ficando obrigado a reembolsar o Camões, I. P., das quantias recebidas sem contrapartida de serviço efectivamente prestado.
 
 2 - É igualmente determinado o reembolso das quantias pagas antecipadamente na situação prevista na alínea c) do n.º 1 do artigo 30.º
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 165-C/2009 - Diário da República n.º 144/2009, 1º Suplemento, Série I de 2009-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646), em vigor a partir de 2006-08-12
 
@@ -1153,6 +1275,8 @@ Os concursos referidos nos artigos anteriores situam-se no mesmo plano de recrut
 
 8 - O Camões, I. P., comparticipa as despesas de saúde dos coordenadores, adjuntos de coordenação e pessoal docente, bem como do respectivo agregado familiar, nos países onde não haja ou não seja possível o acesso a um sistema de saúde, nos termos constantes de regulamento interno.
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 165-C/2009 - Diário da República n.º 144/2009, 1º Suplemento, Série I de 2009-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646), em vigor a partir de 2006-08-12
 
 ###### Artigo 36.º-A — Protecção no desemprego
@@ -1163,15 +1287,21 @@ a) Ser opositor aos procedimentos de recrutamento do pessoal docente;
 
 b) Aceitar, fazendo uso das suas habilitações, emprego docente no âmbito dos agrupamentos de escolas ou escolas não agrupadas do concelho que abranja a sua residência ou da área consular onde exerceu funções;
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
+
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 165-C/2009 - Diário da República n.º 144/2009, 1º Suplemento, Série I de 2009-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646), em vigor a partir de 2006-08-12
 
 ###### Artigo 36.º-B — Docentes contratados
 
 Aos docentes contratados por outras entidades ao abrigo de protocolos de cooperação nos termos do presente decreto-lei não se aplicam as normas constantes da presente secção.
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
+
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 65-A/2016 - Diário da República n.º 205/2016, 1º Suplemento, Série I de 2016-10-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-a-2016-75603289), em vigor a partir de 2016-10-26
 
 ### Capítulo IV — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
 
 ###### Artigo 37.º — Regime transitório
 
@@ -1221,6 +1351,8 @@ Até à designação de novos coordenadores, nos termos do presente decreto-lei,
 
 9 - Aos educadores de infância e aos professores do 1.º ciclo do ensino básico dos quadros do Ministério da Educação, em regime de monodocência e no exercício de funções docentes no ensino português no estrangeiro no mesmo regime, continua a ser aplicável o regime transitório de aposentação previsto no Decreto-Lei n.º 229/2005, de 29 de Dezembro, ou outro mais favorável, desde que abrangidos pelas suas regras.
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 165-C/2009 - Diário da República n.º 144/2009, 1º Suplemento, Série I de 2009-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646), em vigor a partir de 2006-08-12
 
 ###### Artigo 42.º — Direito subsidiário
@@ -1230,6 +1362,8 @@ Em tudo o que não se encontrar especialmente previsto no presente decreto-lei e
 a) A LTFP;
 
 b) O Estatuto da Carreira Docente.
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 65-A/2016 - Diário da República n.º 205/2016, 1º Suplemento, Série I de 2016-10-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-a-2016-75603289), em vigor a partir de 2016-10-26
 
@@ -1253,6 +1387,8 @@ c) O Decreto-Lei n.º 30/99, de 29 de Janeiro, sem prejuízo do disposto no arti
 
 d) O Decreto-Lei n.º 176/2002, de 31 de Julho.
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
+
 ###### Artigo 45.º — Entrada em vigor
 
 O presente decreto-lei entra em vigor no dia seguinte ao da sua publicação.
@@ -1268,3 +1404,5 @@ O Presidente da República, ANÍBAL CAVACO SILVA.
 Referendado em 25 de Julho de 2006.
 
 O Primeiro-Ministro, José Sócrates Carvalho Pinto de Sousa.
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.

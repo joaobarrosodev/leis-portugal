@@ -1,0 +1,49 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:939528885:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/aviso/2025-1200659375",
+ "dre_path": "/dr/detalhe/aviso/25355-2025-939528885",
+ "source_lastmod": "2026-11-30",
+ "versions": [
+  {
+   "date": "2025-10-13",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1200657575"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1200657575",
+    "1200659775"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1200657575": {
+   "fragment_id": "1200659475",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 958/2025/2 - Diário da República n.º 203/2025, Série II de 2025-10-21](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/958-2025-940951459), com efeitos a partir de 2025-10-13."
+   ],
+   "markdown": "Por despacho de 26 de setembro de 2025 da Subdiretora-Geral da Área de Recursos Humanos e Formação (proferido no uso de competência delegada pela Diretora-Geral da Autoridade Tributária e Aduaneira) e após anuência da Universidade do Algarve, foi autorizada a consolidação definitiva da mobilidade na categoria da Técnica Superior Rosália de Jesus Martins Fragoso Dionísio, no mapa de pessoal da Autoridade Tributária e Aduaneira, colocada na Direção de Finanças de Faro, nos termos do disposto no artigo 99.º da Lei Geral do Trabalho em Funções Públicas (LTFP), aprovada pela Lei n.º 35/2014, de 20 de junho.\n\n> Retificado pelo/a [Declaração de Retificação n.º 958/2025/2 - Diário da República n.º 203/2025, Série II de 2025-10-21](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/958-2025-940951459), com efeitos a partir de 2025-10-13."
+  },
+  "1200659775": {
+   "fragment_id": "1200659675",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "6 de outubro de 2025. - A Diretora de Serviços, Maria João Rocha.\n\n319619038"
+  }
+ }
+}

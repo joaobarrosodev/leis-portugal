@@ -38,10 +38,20 @@ legal_status: in_force
 notes: []
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '1991-01-15'
+version_history:
+  file: decreto-lei-387-e-87.versoes.json
+  count: 1
+  source_lastmod: '2026-12-11'
+  versions:
+  - date: '1991-01-15'
+    amending: pt:dre:694035:por
+    amending_title: Decreto-Lei n.º 17/91
+    changes:
+    - Revoga Artigo 1.º
 identifiers:
   celex: null
   eli: null
@@ -54,20 +64,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/387-e-1987-670286
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/387-e-1987-670286
-  consolidated_url: null
-  retrieved_at: '2026-10-23T00:22:22Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1987-34573275
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1987-34573275
+  retrieved_at: '2026-12-20T10:09:02Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-12-11T00:00:00Z'
 integrity:
-  source_sha256: 3bd7df7a11ef0ee3197e43544dd91795c16c1027d8c329be0517a47a51e4b607
+  source_sha256: b4807c8953b44a7286f2a28d33e63c11ddeb8c5a09fe7c6025bd2362523d5ff5
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T00:22:22Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:09:02Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-387-e-87.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -81,6 +92,11 @@ relationships:
   target: pt:dre:140431165:por
   label: Última alteração registada na importação inicial
   source: null
+- type: amended_by
+  target: pt:dre:694035:por
+  label: Revoga Artigo 1.º
+  source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-1991-694035
+  date: '1991-01-10'
 - type: amended_by
   target: pt:dre:626590:por
   label: "Alterado o art. 16.º do Código de Processo Penal aprovado pelo Dec Lei 78/87 de 17-Fev, na redacção do presente\
@@ -119,24 +135,22 @@ relationships:
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/decreto-lei/17-1991-694035
   date: '1991-01-10'
 article_structure:
-  article_count: 2
+  article_count: 5
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:22:22Z'
+  checked_at: '2026-12-20T10:09:02Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 387-E/87
 
-de 29 de Dezembro
-
-O processamento das transgressões e contravenções foi previsto no [Decreto-Lei n.º 78/87](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-1987-662562), de 17 de Fevereiro, que aprovou o Código de Processo Penal, mediante a remissão, salvo algumas especificidades, para as formas de processo admitidas por aquele Código.
+O processamento das transgressões e contravenções foi previsto no Decreto-Lei n.º 78/87, de 17 de Fevereiro, que aprovou o Código de Processo Penal, mediante a remissão, salvo algumas especificidades, para as formas de processo admitidas por aquele Código.
 
 Trata-se de previsão temporária, destinada a vigorar enquanto não se consumar o movimento de conversão das transgressões e contravenções ainda subsistentes em contra-ordenações.
 
@@ -146,11 +160,13 @@ Está nomeadamente em causa a possibilidade de oblação voluntária, fora do me
 
 São institutos tradicionais do nosso Direito, cuja subsistência - excepcional e temporária, volta a acentuar-se - não se pode dispensar.
 
-Aproveita-se, ainda, o ensejo para se proceder à rectificação de alguns lapsos detectados no texto do [Decreto-Lei n.º 78/87](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-1987-662562), de 17 de Fevereiro, que aprovou o novo Código de Processo Penal.
+Aproveita-se, ainda, o ensejo para se proceder à rectificação de alguns lapsos detectados no texto do Decreto-Lei n.º 78/87, de 17 de Fevereiro, que aprovou o novo Código de Processo Penal.
 
-Nestes termos, e no uso da autorização concedida pela [Lei n.º 42/87](https://diariodarepublica.pt/dr/detalhe/lei/42-1987-631195), o Governo decreta, nos termos da alínea b) do n.º 1 do artigo 201.º da Constituição da República, o seguinte:
+Nestes termos, e no uso da autorização concedida pela Lei n.º 42/87, o Governo decreta, nos termos da alínea b) do n.º 1 do artigo 201.º da Constituição da República, o seguinte:
 
-Artigo 1.º - 1 - As transgressões ou contravenções puníveis só com pena de multa ou com medida de segurança não detentiva seguem a tramitação processual prevista no artigo 3.º do [Decreto-Lei n.º 78/87](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-1987-662562), de 17 de Fevereiro, com as seguintes especialidades:
+###### Artigo 1.º
+
+1 - As transgressões ou contravenções puníveis só com pena de multa ou com medida de segurança não detentiva seguem a tramitação processual prevista no artigo 3.º do Decreto-Lei n.º 78/87, de 17 de Fevereiro, com as seguintes especialidades:
 
 a) A remessa a tribunal, pelos órgãos de polícia criminal, dos autos de notícia levantados equivale ao requerimento previsto na alínea a) do n.º 2 daquele artigo desde que contenham os elementos nele previstos;
 
@@ -162,9 +178,13 @@ d) Para os efeitos da alínea anterior, a secretaria, recebido o auto de notíci
 
 e) Não tendo havido pagamento voluntário no prazo determinado, o juiz designa dia para julgamento, que se efectua nos termos da alínea c) do n.º 2 do mencionado artigo, não sendo obrigatória a presença do arguido, que pode fazer-se representar por advogado, nomeando-lhe o juiz defensor, caso o não tenha.
 
-2 - Não se aplicam aos processos a que se refere o número anterior o disposto nos artigos 390.º, 395.º, 396.º, 397.º e 398.º do Código de Processo Penal nem a alínea b) do n.º 2 do artigo 3.º do [Decreto-Lei n.º 78/87](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-1987-662562), de 17 de Fevereiro.
+2 - Não se aplicam aos processos a que se refere o número anterior o disposto nos artigos 390.º, 395.º, 396.º, 397.º e 398.º do Código de Processo Penal nem a alínea b) do n.º 2 do artigo 3.º do Decreto-Lei n.º 78/87, de 17 de Fevereiro.
 
-Art. 2.º O artigo 5.º, n.º 2, do Código de Processo Penal, aprovado pelo [Decreto-Lei n.º 78/87](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-1987-662562), de 17 de Fevereiro, passa a ter a seguinte redacção:
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 17/91 - Diário da República n.º 8/1991, Série I-A de 1991-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-1991-694035), em vigor a partir de 1991-01-15.
+
+###### Artigo 2.º
+
+O artigo 5.º, n.º 2, do Código de Processo Penal, aprovado pelo Decreto-Lei n.º 78/87, de 17 de Fevereiro, passa a ter a seguinte redacção:
 
 A lei processual penal não se aplica aos processos iniciados anteriormente à sua vigência quando da sua aplicabilidade imediata possa resultar:
 
@@ -172,9 +192,13 @@ a) ...
 
 b) ...
 
-Art. 3.º O artigo 12.º, n.º 1, do Código de Processo Penal, aprovado pelo [Decreto-Lei n.º 78/87](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-1987-662562), de 17 de Fevereiro, passa a ter a seguinte redacção:
+###### Artigo 3.º
 
-###### Artigo 12.º — Competência das relações
+O artigo 12.º, n.º 1, do Código de Processo Penal, aprovado pelo Decreto-Lei n.º 78/87, de 17 de Fevereiro, passa a ter a seguinte redacção:
+
+Artigo 12.º
+
+Competência das relações
 
 1 - ...
 
@@ -182,9 +206,13 @@ a) ...
 
 b) Exercer as demais atribuições conferidas por lei.
 
-Art. 4.º O artigo 16.º do Código de Processo Penal, aprovado pelo [Decreto-Lei n.º 78/87](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-1987-662562), de 17 de Fevereiro, passa a ter a seguinte redacção:
+###### Artigo 4.º
 
-###### Artigo 16.º — Competência do tribunal singular
+O artigo 16.º do Código de Processo Penal, aprovado pelo Decreto-Lei n.º 78/87, de 17 de Fevereiro, passa a ter a seguinte redacção:
+
+Artigo 16.º
+
+Competência do tribunal singular
 
 1 - Compete ao tribunal singular, em matéria penal, julgar os processos que por lei não couberem na competência dos tribunais de outra espécie.
 
@@ -200,7 +228,9 @@ c) Cuja pena máxima, abstractamente aplicável, for igual ou inferior a três a
 
 4 - (O actual n.º 3.)
 
-Art. 5.º O presente diploma entra em vigor na mesma data em que começar a vigorar o Código de Processo Penal, aprovado pelo [Decreto-Lei n.º 78/87](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-1987-662562), de 17 de Fevereiro.
+###### Artigo 5.º
+
+O presente diploma entra em vigor na mesma data em que começar a vigorar o Código de Processo Penal, aprovado pelo Decreto-Lei n.º 78/87, de 17 de Fevereiro.
 
 Visto e aprovado em Conselho de Ministros de 29 de Dezembro de 1987. - Aníbal António Cavaco Silva - Joaquim Fernando Nogueira.
 

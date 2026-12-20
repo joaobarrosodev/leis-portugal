@@ -41,10 +41,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: portaria-288-2010.versoes.json
+  count: 1
+  source_lastmod: '2026-09-16'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/port/288/2010/05/27/p/dre/pt/html
@@ -57,20 +67,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/288-2010-332694
   metadata_url: https://data.dre.pt/eli/port/288/2010/05/27/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/288-2010-332694
-  consolidated_url: null
-  retrieved_at: '2026-10-23T15:46:28Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2010-967512523
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2010-967512523
+  retrieved_at: '2026-12-20T09:52:24Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-09-16T00:00:00Z'
 integrity:
-  source_sha256: da415b188bfd1bfa8f569652c95dcb9f328590cf48ecaf0382afeefaf121f330
+  source_sha256: 7e3d819b96f6c9a1ebff5685557cc26e00cbc0bc1836e99cbce183e82c9fddcf
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T15:46:28Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:52:24Z'
+  notes: 1 versão(ões); histórico completo em portaria-288-2010.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -104,23 +115,21 @@ relationships:
   source: http://data.dre.pt/eli/dec-lei/201/2005/11/24/p/dre
 article_structure:
   article_count: 4
-  section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 1
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T15:46:28Z'
+  checked_at: '2026-12-20T09:52:24Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 288/2010
 
-de 27 de Maio
-
-O n.º 2 do artigo 3.º do [Decreto-Lei n.º 202/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2004-480704), de 18 de Agosto, com a redacção que lhe foi conferida pelo [Decreto-Lei n.º 201/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), de 24 de Novembro, e com a alteração do [Decreto-Lei n.º 9/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2009-396926), de 9 de Janeiro, estabelece que em cada época venatória só é permitido o exercício da caça às espécies cinegéticas identificadas em portaria do Ministro da Agricultura, do Desenvolvimento Rural e das Pescas.
+O n.º 2 do artigo 3.º do Decreto-Lei n.º 202/2004, de 18 de Agosto, com a redacção que lhe foi conferida pelo Decreto-Lei n.º 201/2005, de 24 de Novembro, e com a alteração do Decreto-Lei n.º 9/2009, de 9 de Janeiro, estabelece que em cada época venatória só é permitido o exercício da caça às espécies cinegéticas identificadas em portaria do Ministro da Agricultura, do Desenvolvimento Rural e das Pescas.
 
 O artigo 91.º do mesmo decreto-lei estabelece ainda que nessa mesma portaria são fixados os períodos, os processos e outros condicionamentos venatórios para cada época venatória, bem como os limites diários de abate autorizados para cada espécie cinegética.
 
@@ -128,13 +137,13 @@ Considerando as regras definidas pela Directiva Aves, e todo o conhecimento cien
 
 Considerando que face ao panorama europeu actual, e à grande incidência de saturnismo no nosso país, se impõe que se inicie a supressão progressiva da utilização do chumbo na caça;
 
-Considerando ainda os limites impostos pelos artigos 91.º a 106.º do [Decreto-Lei n.º 202/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2004-480704), de 18 de Agosto:
+Considerando ainda os limites impostos pelos artigos 91.º a 106.º do Decreto-Lei n.º 202/2004, de 18 de Agosto:
 
 Impõe-se agora a definição das espécies cinegéticas às quais é permitido o exercício da caça na época venatória de 2010-2011 e ainda fixar os períodos, os processos e outros condicionamentos para essa mesma época.
 
 Assim:
 
-Ao abrigo do disposto nos artigos 3.º e 91.º a 106.º do [Decreto-Lei n.º 202/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2004-480704), de 18 de Agosto, com a redacção que lhe foi conferida pelo [Decreto-Lei n.º 201/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), de 24 de Novembro, e com a alteração do [Decreto-Lei n.º 9/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2009-396926), de 9 de Janeiro, manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
+Ao abrigo do disposto nos artigos 3.º e 91.º a 106.º do Decreto-Lei n.º 202/2004, de 18 de Agosto, com a redacção que lhe foi conferida pelo Decreto-Lei n.º 201/2005, de 24 de Novembro, e com a alteração do Decreto-Lei n.º 9/2009, de 9 de Janeiro, manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
 ###### Artigo 1.º — Espécies cinegéticas
 
@@ -214,15 +223,11 @@ jj) Muflão (Ovis ammon).
 
 ###### Artigo 2.º — Processos
 
-1 - Na época venatória de 2010-2011 os processos de caça às espécies cinegéticas referidas no artigo anterior são os permitidos nos artigos 92.º a 106.º do [Decreto-Lei n.º 202/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2004-480704), de 18 de Agosto.
+1 - Na época venatória de 2010-2011 os processos de caça às espécies cinegéticas referidas no artigo anterior são os permitidos nos artigos 92.º a 106.º do Decreto-Lei n.º 202/2004, de 18 de Agosto.
 
-2 - Na época venatória de 2010-2011 não é permitida a utilização de cartuchos carregados com granalha de chumbo no acto venatório:
+2 - Na época venatória de 2010-2011 não é permitida a utilização de cartuchos carregados com granalha de chumbo na caça às aves aquáticas, quando em zonas húmidas incluídas em áreas classificadas.
 
-a) Na caça às aves aquáticas, independentemente do local;
-
-b) Nas zonas húmidas incluídas em áreas classificadas.
-
-3 - As zonas húmidas incluídas em áreas classificadas a que se refere a alínea b) do número anterior são, nomeadamente:
+3 - As zonas húmidas incluídas em áreas classificadas a que se refere o número anterior são, nomeadamente:
 
 a) Açude da Murta;
 
@@ -240,7 +245,7 @@ g) Estuário do Tejo;
 
 h) Fernão Ferro/lagoa de Albufeira;
 
-i) Lagoa pequena;
+i) Lagoa Pequena;
 
 j) Lagoas de Bertiandos e de São Pedro dos Arcos;
 
@@ -272,11 +277,13 @@ w) Rio Vouga;
 
 x) Sapal de Castro Marim e Vila Real de Santo António.
 
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 556/2010 - Diário da República n.º 141/2010, Série I de 2010-07-22](https://diariodarepublica.pt/dr/detalhe/portaria/556-2010-334110), com efeitos a partir de 2010-07-23.
+
 ###### Artigo 3.º — Períodos e limites diários
 
 1 - Os períodos e os limites de abate para as espécies cinegéticas referidas no artigo 1.º desta portaria, bem como outros condicionalismos venatórios, são os constantes do anexo a esta portaria, e que dela faz parte integrante.
 
-2 - Exceptuam-se do disposto no número anterior, em terrenos cinegéticos ordenados, os limites de abate fixados para as espécies cinegéticas sedentárias que obedecem ao previsto nos planos anuais de exploração no caso de zonas de caça municipais ou nos planos de ordenamento e exploração cinegética no caso das zonas de caça associativas e turísticas, como dispõe o n.º 4 do artigo 91.º do [Decreto-Lei n.º 202/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2004-480704), de 18 de Agosto.
+2 - Exceptuam-se do disposto no número anterior, em terrenos cinegéticos ordenados, os limites de abate fixados para as espécies cinegéticas sedentárias que obedecem ao previsto nos planos anuais de exploração no caso de zonas de caça municipais ou nos planos de ordenamento e exploração cinegética no caso das zonas de caça associativas e turísticas, como dispõe o n.º 4 do artigo 91.º do Decreto-Lei n.º 202/2004, de 18 de Agosto.
 
 ###### Artigo 4.º — Produção de efeitos
 
@@ -284,4 +291,8 @@ Esta portaria produz efeitos a partir do dia 1 de Junho de 2010.
 
 Pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, Rui Pedro de Sousa Barreiro, Secretário de Estado das Florestas e Desenvolvimento Rural, em 21 de Maio de 2010.
 
-## ANEXO — [(ver documento original)](https://files.diariodarepublica.pt/1s/2010/05/10300/0183201835.pdf)
+## Anexo
+
+(ver documento original)
+
+> Alterado pelo/a Anexo do/a [Portaria n.º 556/2010 - Diário da República n.º 141/2010, Série I de 2010-07-22](https://diariodarepublica.pt/dr/detalhe/portaria/556-2010-334110), com efeitos a partir de 2010-07-22.

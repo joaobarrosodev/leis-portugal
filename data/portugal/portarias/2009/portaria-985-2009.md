@@ -104,18 +104,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/985/2009/p/cons/20150528/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2009-34513675
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2009-34513675
-  retrieved_at: '2026-10-22T11:47:50Z'
+  retrieved_at: '2026-12-20T10:29:47Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: ad7c4942e7e67d90d50f8d510528e2655ee8c9129aa0d998e36dd8af3d8cb587
+  source_sha256: 0e120944646adcc06134570478e6a31c5616628287f762df72a6fa620e5263bc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:47:50Z'
+  generated_at: '2026-12-20T10:29:47Z'
   notes: 4 versão(ões); histórico completo em portaria-985-2009.versoes.json.
 reuse:
   status: permitted
@@ -185,16 +185,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:47:50Z'
+  checked_at: '2026-12-20T10:29:47Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 985/2009
-
-Portaria n.º 985/2009
-
-de 4 de Setembro
 
 Os apoios à criação de novas empresas por parte de desempregados, jovens à procura do primeiro emprego e outros públicos em situação de desfavorecimento face ao mercado de trabalho, bem como o apoio à criação do próprio emprego por beneficiários de prestações de desemprego, são essenciais à criação de emprego e ao crescimento económico, nomeadamente por via do investimento.
 
@@ -211,6 +207,8 @@ Ao sistema nacional de garantia mútua compete um papel de relevo na prestação
 Assim:
 
 Ao abrigo do disposto nos n.os 2 e 3 do artigo 21.º, conjugado com o n.º 1 do artigo 17.º, do Decreto-Lei n.º 132/99, de 21 de Abril, manda o Governo, pelo Secretário de Estado do Emprego e da Formação Profissional, o seguinte:
+
+> Alterado pelo/a Artigo 7.º do/a [Portaria n.º 58/2011 - Diário da República n.º 20/2011, Série I de 2011-01-28](https://diariodarepublica.pt/dr/detalhe/portaria/58-2011-280186), em vigor a partir de 2011-01-29
 
 ### Capítulo I — Disposições gerais
 

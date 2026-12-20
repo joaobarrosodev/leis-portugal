@@ -89,7 +89,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/7/2003/p/cons/20190130/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-34435875
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-34435875
-  retrieved_at: '2026-10-22T11:41:23Z'
+  retrieved_at: '2026-12-20T10:21:26Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -100,7 +100,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:41:23Z'
+  generated_at: '2026-12-20T10:21:26Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-7-2003.versoes.json.
 reuse:
   status: permitted
@@ -173,7 +173,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:41:23Z'
+  checked_at: '2026-12-20T10:21:26Z'
   warnings: []
   errors: []
 ---
@@ -197,6 +197,8 @@ Foram ouvidos os órgãos de governo próprio das Regiões Autónomas.
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:
+
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 21/2019 - Diário da República n.º 21/2019, Série I de 2019-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2019-118748848), em vigor a partir de 2019-02-04, produz efeitos a partir de 2019-01-01
 
 ### Capítulo I — Âmbito
 

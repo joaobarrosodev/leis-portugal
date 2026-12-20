@@ -3,7 +3,7 @@
  "id": "pt:dre:205994956:por",
  "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2023-896613472",
  "dre_path": "/dr/detalhe/decreto-lei/4-2023-205994956",
- "source_lastmod": "2024-11-14",
+ "source_lastmod": "2026-12-15",
  "versions": [
   {
    "date": "2023-01-11",
@@ -74,6 +74,44 @@
     "896727348",
     "896727349"
    ]
+  },
+  {
+   "date": "2026-12-11",
+   "future": false,
+   "acts": [
+    {
+     "id": "pt:dre:1203683810:por",
+     "title": "Decreto-Lei n.º 226-A/2026",
+     "published": "2026-12-10",
+     "dre_path": "/dr/detalhe/decreto-lei/226-a-2026-1203683810"
+    }
+   ],
+   "changes": [
+    "Altera Artigo 12.º"
+   ],
+   "fragments": [
+    "896727300",
+    "896727350",
+    "896727302",
+    "896727303",
+    "896727351",
+    "896727305",
+    "896727352",
+    "896727353",
+    "896727308",
+    "896727309",
+    "896727354",
+    "896727311",
+    "1203920475",
+    "896727313",
+    "896727356",
+    "896727315",
+    "896727346",
+    "896727347",
+    "896727348",
+    "896727349"
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -83,7 +121,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Decreto-Lei n.º 4/2023\n\nde 11 de janeiro\n\nSumário: Aprova o Sistema de Apoio à Reposição das Capacidades Produtivas e da Competitividade.\n\nO Regulamento (UE) n.º 651/2014, da Comissão, de 16 de junho de 2014, na sua redação atual, e o Regulamento (UE) n.º 1407/2013, da Comissão, de 18 de dezembro de 2013, na sua redação atual, definem certas categorias de auxílio compatíveis com o mercado interno, em aplicação dos artigos 107.º e 108.º do Tratado sobre o Funcionamento da União Europeia, entre as quais, o regime de auxílios destinados a remediar os danos causados por certas calamidades naturais e o regime de auxílios de minimis, respetivamente.\n\nEm Portugal têm ocorrido pontualmente situações adversas que afetam com particular severidade territórios mais vulneráveis a riscos naturais, ou com atividade económica menos competitiva e ou com fraca capacidade de atração de investimento, pelo que os seus efeitos assumem impactos sociais e económicos mais significativos. Importa, por isso, a criação de um regime específico para apoio ao restabelecimento das capacidades produtivas e da competitividade das empresas afetadas, total ou parcialmente, por estas situações adversas, nomeadamente incêndios, inundações, deslizamento de terras, tornados, terramotos, furacões, entre outros.\n\nO Sistema de Apoio à Reposição das Capacidades Produtivas e da Competitividade tem como objetivo permitir o restabelecimento rápido das condições de produção das empresas diretamente afetadas com prejuízos diretos, sendo apoiadas, nomeadamente, a aquisição de máquinas, de ativos biológicos, de equipamentos, de material circulante de utilização produtiva, de stocks e as despesas associadas aos projetos de arquitetura e de engenharia e a obras de construção necessárias à reposição das respetivas capacidades produtivas.\n\nA concessão dos auxílios e as situações adversas em causa devem ser definidas por resolução do Conselho de Ministros.\n\nAssim:\n\nNos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:"
+   "markdown": "O Regulamento (UE) n.º 651/2014, da Comissão, de 16 de junho de 2014, na sua redação atual, e o Regulamento (UE) n.º 1407/2013, da Comissão, de 18 de dezembro de 2013, na sua redação atual, definem certas categorias de auxílio compatíveis com o mercado interno, em aplicação dos artigos 107.º e 108.º do Tratado sobre o Funcionamento da União Europeia, entre as quais, o regime de auxílios destinados a remediar os danos causados por certas calamidades naturais e o regime de auxílios de minimis, respetivamente.\n\nEm Portugal têm ocorrido pontualmente situações adversas que afetam com particular severidade territórios mais vulneráveis a riscos naturais, ou com atividade económica menos competitiva e ou com fraca capacidade de atração de investimento, pelo que os seus efeitos assumem impactos sociais e económicos mais significativos. Importa, por isso, a criação de um regime específico para apoio ao restabelecimento das capacidades produtivas e da competitividade das empresas afetadas, total ou parcialmente, por estas situações adversas, nomeadamente incêndios, inundações, deslizamento de terras, tornados, terramotos, furacões, entre outros.\n\nO Sistema de Apoio à Reposição das Capacidades Produtivas e da Competitividade tem como objetivo permitir o restabelecimento rápido das condições de produção das empresas diretamente afetadas com prejuízos diretos, sendo apoiadas, nomeadamente, a aquisição de máquinas, de ativos biológicos, de equipamentos, de material circulante de utilização produtiva, de stocks e as despesas associadas aos projetos de arquitetura e de engenharia e a obras de construção necessárias à reposição das respetivas capacidades produtivas.\n\nA concessão dos auxílios e as situações adversas em causa devem ser definidas por resolução do Conselho de Ministros.\n\nAssim:\n\nNos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:"
   },
   "896727301": {
    "fragment_id": "896613474",
@@ -324,6 +362,17 @@
    "in_force_from": null,
    "changed_by": [],
    "markdown": "## Anexo — (a que se refere o n.º 4 do artigo 10.º)\n\nEstimativa dos custos resultantes dos danos incorridos em consequência direta de calamidade natural ou de ocorrências excecionais\n\n(ver documento original)\n\n116044523"
+  },
+  "1203920475": {
+   "fragment_id": "896727685",
+   "type": 11,
+   "heading": "Artigo 12.º — Procedimentos de análise, seleção e decisão das candidaturas",
+   "in_force_from": "2026-12-11",
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 226-A/2026 - Diário da República n.º 238/2026, Suplemento, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2026-1203683810), em vigor a partir de 2026-12-11, com efeitos a partir de 2023-03-23.",
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 88/2024 - Diário da República n.º 221/2024, Série I de 2024-11-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2024-896613427), em vigor a partir de 2024-11-19"
+   ],
+   "markdown": "###### Artigo 12.º — Procedimentos de análise, seleção e decisão das candidaturas\n\n1 - Compete às CCDR a responsabilidade pela gestão e coordenação global da aplicação dos apoios previstos no presente decreto-lei, no respetivo âmbito regional, sem prejuízo da articulação necessária com outra entidade responsável pelo instrumento de financiamento aplicável ao apoio em causa, definida pela resolução do Conselho de Ministros a que alude o artigo 3.º\n\n2 - As candidaturas são submetidas através de formulário próprio, disponível no sítio das CCDR, no prazo estipulado nos respetivos avisos de candidatura.\n\n3 - A competência para a análise técnica, o acompanhamento dos projetos e a aprovação das candidaturas pertence à respetiva CCDR.\n\n4 - Os projetos são decididos no prazo de 30 dias úteis após a receção das candidaturas.\n\n5 - A aceitação da decisão da concessão do apoio é feita mediante a assinatura do termo de aceitação, a qual é submetida eletronicamente à respetiva CCDR.\n\n6 - Para os efeitos previstos no número anterior, deve ser privilegiada a assinatura com recurso a assinaturas eletrónicas qualificadas, incluindo as do Cartão de Cidadão e Chave Móvel Digital, com possibilidade de recurso ao Sistema de Certificação de Atributos Profissionais, ou outras que constem da Lista Europeia de Serviços de Confiança, sem prejuízo do disposto no artigo 4.º da Lei n.º 37/2014, de 26 de junho, na sua redação atual.\n\n7 - O termo de aceitação devidamente assinado pelo beneficiário tem a natureza jurídica de um contrato escrito.\n\n8 - A decisão de aprovação caduca caso o termo de aceitação não seja assinado no prazo máximo de 30 dias úteis a contar da data da notificação da decisão, salvo motivo justificado não imputável ao candidato e aceite pela respetiva CCDR.\n\n9 - Os instrumentos de financiamento adotados ao abrigo do presente decreto-lei podem ser cofinanciados através dos fundos europeus abrangidos pelo Decreto-Lei n.º 20-A/2023, de 22 de março.\n\n10 - Para os efeitos previstos no número anterior, cabe às CCDR apresentar as candidaturas aos avisos lançados pelas autoridades de gestão dos programas financiadores no âmbito do período de programação 2021-2027, assumindo a qualidade de beneficiárias de políticas públicas nacionais, nos termos do n.º 2 do artigo 13.º do Decreto-Lei n.º 20-A/2023, de 22 de março, não ficando as respetivas operações sujeitas à exceção constante daquele n.º 2, atento o carácter urgente e prioritário destes apoios por força dos impactos sociais e económicos dos danos advenientes das situações adversas a remediar.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 226-A/2026 - Diário da República n.º 238/2026, Suplemento, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2026-1203683810), em vigor a partir de 2026-12-11, com efeitos a partir de 2023-03-23.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 88/2024 - Diário da República n.º 221/2024, Série I de 2024-11-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2024-896613427), em vigor a partir de 2024-11-19"
   }
  }
 }

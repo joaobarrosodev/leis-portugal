@@ -1,0 +1,289 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:212591474:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2023-942710420",
+ "dre_path": "/dr/detalhe/decreto-lei/31-2023-212591474",
+ "source_lastmod": "2026-12-09",
+ "versions": [
+  {
+   "date": "2026-12-08",
+   "future": false,
+   "acts": [
+    {
+     "id": "pt:dre:1202480843:por",
+     "title": "Decreto-Lei n.º 221/2026",
+     "published": "2026-12-07",
+     "dre_path": "/dr/detalhe/decreto-lei/221-2026-1202480843"
+    }
+   ],
+   "changes": [
+    "Adita Artigo 12.º-A",
+    "Altera Artigo 11.º"
+   ],
+   "fragments": [
+    "942847775",
+    "942847975",
+    "942848175",
+    "942848375",
+    "942848575",
+    "942848775",
+    "942848975",
+    "942849175",
+    "942849375",
+    "942849575",
+    "942849775",
+    "942849975",
+    "942850175",
+    "942850375",
+    "1203236475",
+    "942850775",
+    "1203236775",
+    "1203236975",
+    "942851175",
+    "942851375",
+    "942851575",
+    "942851775",
+    "942851975",
+    "942852175",
+    "942852375",
+    "942852575",
+    "942852775",
+    "942852975"
+   ],
+   "acts_without_text_change": []
+  }
+ ],
+ "fragments": {
+  "942847775": {
+   "fragment_id": "942847675",
+   "type": 15,
+   "heading": "Diploma",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "O Programa do XXIII Governo Constitucional inscreve como prioridade para a área governativa da justiça o aumento da capacidade de resposta da jurisdição administrativa e tributária.\n\nA prossecução deste objetivo de otimização da eficiência dos tribunais da jurisdição administrativa e fiscal exige, entre outras medidas, uma melhoria da gestão judiciária. Essa gestão cumpre ao Conselho Superior dos Tribunais Administrativos e Fiscais (CSTAF), que detém competências em matéria de gestão e disciplina dos juízes, a gestão estratégica e a gestão processual, nos termos do disposto no Estatuto dos Tribunais Administrativos e Fiscais (ETAF), aprovado pela Lei n.º 13/2002, de 19 de fevereiro, e na Lei da Organização do Sistema Judiciário, aprovada pela Lei n.º 62/2013, de 26 de agosto, ambas na sua redação atual.\n\nAté à data, o CSTAF tem funcionado na dependência dos meios que lhe são atribuídos pelo Supremo Tribunal Administrativo, o que dificulta o pleno exercício das suas competências, indispensáveis para uma gestão da jurisdição administrativa e fiscal mais eficiente e eficaz. Para esse efeito, torna-se essencial a consagração da autonomia administrativa e financeira do CSTAF, e a definição da sua estrutura orgânica e regulação dos respetivos serviços, adequadas à natureza das suas atividades.\n\nNeste enquadramento, o ETAF estabelece que o CSTAF dispõe de uma secretaria, bem como de um gabinete de apoio destinado a assegurar assessoria e consultoria técnica aos magistrados da jurisdição administrativa e fiscal.\n\nÀ semelhança do regime adotado para o Conselho Superior da Magistratura, torna-se também imperioso consagrar a autonomia administrativa e financeira do CSTAF, que passa, assim, a dispor de orçamento próprio a inscrever nos encargos gerais do Estado, dotando-o dos meios e organização necessários ao exercício pleno das suas competências.\n\nForam ouvidos o Conselho Superior dos Tribunais Administrativos e Fiscais, o Conselho Superior da Magistratura, a Ordem dos Advogados, a Ordem dos Solicitadores e dos Agentes de Execução, a Ordem dos Contabilistas Certificados e a Associação Sindical dos Juízes Portugueses.\n\nFoi promovida a audição do Conselho Superior do Ministério Público, do Conselho dos Oficiais de Justiça, do Sindicato dos Magistrados do Ministério Público, do Sindicato dos Funcionários Judiciais e do Sindicato dos Oficiais de Justiça.\n\nAssim:\n\nNos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:"
+  },
+  "942847975": {
+   "fragment_id": "942847875",
+   "type": 1,
+   "heading": "Capítulo I — Disposições gerais",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo I — Disposições gerais"
+  },
+  "942848175": {
+   "fragment_id": "942848075",
+   "type": 11,
+   "heading": "Artigo 1.º — Objeto",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 1.º — Objeto\n\nO presente decreto-lei consagra a autonomia administrativa e financeira do Conselho Superior dos Tribunais Administrativos e Fiscais (CSTAF) e define a organização dos seus serviços."
+  },
+  "942848375": {
+   "fragment_id": "942848275",
+   "type": 11,
+   "heading": "Artigo 2.º — Autonomia administrativa e financeira",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 2.º — Autonomia administrativa e financeira\n\nO CSTAF é dotado de autonomia administrativa e financeira, dispondo de orçamento próprio, inscrito nos encargos gerais do Orçamento do Estado."
+  },
+  "942848575": {
+   "fragment_id": "942848475",
+   "type": 1,
+   "heading": "Capítulo II — Regime administrativo e financeiro",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo II — Regime administrativo e financeiro"
+  },
+  "942848775": {
+   "fragment_id": "942848675",
+   "type": 11,
+   "heading": "Artigo 3.º — Orçamento",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 3.º — Orçamento\n\n1 - O orçamento do CSTAF destina-se a suportar as despesas com os seus membros, com o pessoal afeto aos seus serviços, e com os juízes dos tribunais administrativos e fiscais de 1.ª instância e as demais despesas correntes e de capital necessárias ao exercício das suas competências e ao funcionamento dos respetivos serviços.\n\n2 - O CSTAF elabora o projeto de orçamento e apresenta-o ao Governo nos prazos determinados para a elaboração da proposta de lei do Orçamento do Estado, devendo ainda fornecer à Assembleia da República os elementos que esta lhe solicite sobre esta matéria."
+  },
+  "942848975": {
+   "fragment_id": "942848875",
+   "type": 11,
+   "heading": "Artigo 4.º — Receitas",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 4.º — Receitas\n\n1 - O CSTAF dispõe das receitas provenientes de dotações do Orçamento do Estado e de transferências provenientes do Instituto de Gestão Financeira e Equipamentos da Justiça, I. P.\n\n2 - O CSTAF dispõe ainda das seguintes receitas próprias:\n\na) O saldo de gerência do ano anterior;\n\nb) O produto da venda de publicações editadas;\n\nc) Os emolumentos por atos praticados pela secretaria;\n\nd) As multas aplicadas aos juízes qualquer que seja a situação jurídico-funcional dos mesmos na data da aplicação da sanção disciplinar;\n\ne) Quaisquer outras que lhe sejam atribuídas por lei, contrato ou outro título.\n\n3 - O orçamento do CSTAF comporta adicionalmente uma dotação inscrita no Orçamento do Estado afeta ao pagamento das quantias devidas a título de cumprimento de decisões jurisdicionais, nos termos do disposto no n.º 3 do artigo 172.º do Código de Processo nos Tribunais Administrativos, aprovado em anexo à Lei n.º 15/2002, de 22 de fevereiro, na sua redação atual (CPTA), bem como a receita consignada à dotação anual referida no n.º 7 do artigo 169.º do CPTA."
+  },
+  "942849175": {
+   "fragment_id": "942849075",
+   "type": 11,
+   "heading": "Artigo 5.º — Gestão financeira",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 5.º — Gestão financeira\n\n1 - Cabem ao presidente do CSTAF, em matéria de gestão financeira e orçamental, poderes idênticos aos que integram a competência ministerial.\n\n2 - O presidente do CSTAF pode delegar no juiz-secretário a competência para autorizar a realização de despesas até ao limite das competências de diretor-geral.\n\n3 - São autorizadas pelo CSTAF as despesas que, pela sua realização ou montante, ultrapassem a competência do presidente referida no n.º 1 e, bem assim, as que o presidente entenda submeter ao CSTAF."
+  },
+  "942849375": {
+   "fragment_id": "942849275",
+   "type": 11,
+   "heading": "Artigo 6.º — Conta de gerência",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 6.º — Conta de gerência\n\n1 - A conta de gerência anual do CSTAF é aprovada pelo conselho administrativo, sendo submetida, nos termos e prazo legais, ao Tribunal de Contas e ao Ministério das Finanças.\n\n2 - A conta de gerência é comunicada, dentro do mesmo prazo, ao membro do Governo responsável pela área da justiça."
+  },
+  "942849575": {
+   "fragment_id": "942849475",
+   "type": 1,
+   "heading": "Capítulo III — Órgãos administrativos e serviços do Conselho Superior dos Tribunais Administrativos e Fiscais",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo III — Órgãos administrativos e serviços do Conselho Superior dos Tribunais Administrativos e Fiscais"
+  },
+  "942849775": {
+   "fragment_id": "942849675",
+   "type": 11,
+   "heading": "Artigo 7.º — Órgãos e serviços",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 7.º — Órgãos e serviços\n\n1 - O CSTAF dispõe dos seguintes órgãos e serviços:\n\na) Conselho administrativo;\n\nb) Núcleo de acompanhamento da gestão dos tribunais;\n\nc) Secretaria;\n\nd) Gabinete técnico-jurídico.\n\n2 - Junto do CSTAF funciona, também, o gabinete de apoio aos magistrados da jurisdição administrativa e fiscal, previsto no n.º 1 do artigo 56.º-A do Estatuto dos Tribunais Administrativos e Fiscais, aprovado em anexo à Lei n.º 13/2002, de 19 de fevereiro, na sua redação atual (ETAF)."
+  },
+  "942849975": {
+   "fragment_id": "942849875",
+   "type": 11,
+   "heading": "Artigo 8.º — Conselho administrativo",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 8.º — Conselho administrativo\n\n1 - O conselho administrativo é o órgão deliberativo em matéria de gestão financeira e patrimonial.\n\n2 - O conselho administrativo é composto pelos seguintes membros:\n\na) O presidente do CSTAF;\n\nb) Dois membros do CSTAF eleitos anualmente de entre os seus membros;\n\nc) O juiz-secretário do CSTAF;\n\nd) O diretor de serviços de administração geral.\n\n3 - Compete ao conselho administrativo:\n\na) Dar parecer sobre os planos anuais de atividades e sobre os respetivos relatórios de execução;\n\nb) Emitir parecer sobre o projeto de orçamento anual e respetivas alterações, submetendo-os à aprovação do CSTAF;\n\nc) Aprovar as contas de gerência e promover o seu envio ao Tribunal de Contas e às demais entidades nos termos da lei;\n\nd) Autorizar as despesas que não devam ser autorizadas pelo presidente;\n\ne) Fiscalizar a organização da contabilidade e zelar pela sua execução;\n\nf) Pronunciar-se sobre qualquer assunto de gestão financeira e patrimonial que lhe seja submetido;\n\ng) Exercer as demais funções previstas na lei.\n\n4 - O conselho administrativo reúne, ordinariamente, uma vez por mês, e extraordinariamente, sempre que convocado pelo presidente.\n\n5 - Para a validade das deliberações do conselho administrativo é necessária a presença de, pelo menos, três dos seus membros, entre os quais o presidente ou, nos casos previstos na alínea d) do n.º 3, um dos membros do CSTAF identificado na alínea b) do n.º 2.\n\n6 - As reuniões são secretariadas por um trabalhador designado pelo presidente."
+  },
+  "942850175": {
+   "fragment_id": "942850075",
+   "type": 11,
+   "heading": "Artigo 9.º — Núcleo de acompanhamento da gestão dos tribunais",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 9.º — Núcleo de acompanhamento da gestão dos tribunais\n\n1 - O núcleo de acompanhamento da gestão dos tribunais é composto pelo presidente, que coordena, por dois membros do CSTAF, um dos quais obrigatoriamente magistrado de categoria superior à de juiz de direito, e pelo juiz-secretário do CSTAF.\n\n2 - Compete ao núcleo de acompanhamento da gestão dos tribunais:\n\na) Analisar e acompanhar a gestão dos tribunais e a informação relativa à situação de cada um deles;\n\nb) Realizar estudos e pareceres relativos ao funcionamento dos tribunais;\n\nc) Tratar a informação facultada pelos serviços de inspeção;\n\nd) Recolher informação relativa à situação de cada um dos tribunais administrativos e fiscais e divulgá-la junto dos membros do CSTAF;\n\ne) Propor junto do CSTAF medidas para solucionar dificuldades de funcionamento detetadas nos tribunais, designadamente na gestão das nomeações, colocações, transferências e substituições dos juízes e colaborar na execução das medidas que venham a ser adotadas;\n\nf) Coordenar a elaboração do relatório anual de atividades do CSTAF;\n\ng) Coordenar a elaboração do relatório anual sobre o estado dos serviços e a qualidade da resposta nos Tribunais Administrativos e Fiscais e nos Tribunais Centrais Administrativos;\n\nh) Assegurar a apreciação dos requerimentos e reclamações relativos ao funcionamento dos tribunais da jurisdição administrativa e fiscal;\n\ni) Estabelecer os contactos entre os presidentes dos Tribunais Administrativos e Fiscais e dos Tribunais Centrais Administrativos e o CSTAF, recebendo, preparando e orientando o seguimento das exposições apresentadas;\n\nj) Apoiar os presidentes dos tribunais no exercício das competências que a lei lhes confere em matéria de acompanhamento do movimento processual.\n\nk) Acompanhar as atividades de formação inicial e de formação contínua realizadas pelo Centro de Estudos Judiciários (CEJ), assegurando uma eficaz ligação entre este e o CSTAF;\n\nl) Apresentar sugestões e propostas relativamente a planos de estudo e de atividades destinadas à formação inicial e contínua de juízes, indicando ainda, quanto a esta, áreas prioritárias e objetivos anuais, a submeter ao CSTAF, cabendo-lhe dar execução às decisões deste;\n\nm) Coordenar os trâmites da designação de juízes para júris de concurso de ingresso na formação inicial e para formadores do CEJ, bem como para outras atividades no âmbito da formação realizada por este estabelecimento, de acordo com o previsto na lei;\n\nn) Assegurar a articulação com o CEJ nos processos de nomeação de juízes para docentes deste estabelecimento;\n\no) Coordenar os procedimentos de nomeação dos juízes em regime de estágio e assegurar a articulação com o CEJ na fase de estágios, nos termos da lei;\n\np) Exercer as demais competências que venham a ser conferidas pelo CSTAF.\n\n3 - O núcleo de acompanhamento da gestão dos tribunais é coadjuvado, no exercício das suas competências, pelo gabinete técnico-jurídico, previsto no artigo 13.º"
+  },
+  "942850375": {
+   "fragment_id": "942850275",
+   "type": 11,
+   "heading": "Artigo 10.º — Juiz-secretário",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 10.º — Juiz-secretário\n\n1 - Para o exercício das suas funções de orientação e direção dos serviços da secretaria, sob a superintendência do presidente, o juiz-secretário do CSTAF dispõe das competências dos titulares de cargos de direção superior de 1.º grau relativamente às instalações, ao equipamento e ao pessoal.\n\n2 - Para além das competências previstas no artigo 81.º do ETAF compete, ainda, ao juiz-secretário:\n\na) Ouvido o conselho administrativo, autorizar a abertura de procedimentos para o recrutamento de pessoal, celebrar, prorrogar, renovar e rescindir contratos de pessoal, autorizar comissões de serviço, mobilidade e cedências de interesse público, nos termos da lei vigente;\n\nb) Autorizar o pagamento das despesas qualquer que seja a entidade que tenha concedido a respetiva autorização;\n\nc) Autorizar a constituição de fundos de maneio para o pagamento de pequenas despesas, estabelecendo as regras a que obedece o seu controlo;\n\nd) Autorizar a realização de despesas decorrentes das deslocações dos juízes para a sua instalação, recolocação, exercício de funções e as que decorram do gozo de férias pessoais, prestação de serviço de turno e para formação.\n\n3 - Ao juiz-secretário do CSTAF são abonadas despesas de representação no montante fixado para o cargo de diretor-geral."
+  },
+  "1203236475": {
+   "fragment_id": "942850475",
+   "type": 11,
+   "heading": "Artigo 11.º — Secretaria",
+   "in_force_from": "2026-12-08",
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 221/2026 - Diário da República n.º 236/2026, Série I de 2026-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-2026-1202480843), em vigor a partir de 2026-12-08."
+   ],
+   "markdown": "###### Artigo 11.º — Secretaria\n\n1 - A secretaria do CSTAF é a unidade orgânica de apoio técnico-administrativo necessário à preparação e execução das atividades e deliberações do CSTAF, bem como à gestão corrente dos seus serviços.\n\n2 - A secretaria compreende:\n\na) A direção de serviços de administração geral;\n\nb) O núcleo de auditoria interna, risco e cibersegurança.\n\n3 - A direção de serviços de administração geral pode ser constituída por secções especializadas.\n\n4 - As secções especializadas são criadas, alteradas ou extintas, por despacho do juiz-secretário, sob a superintendência do presidente, que define as respetivas atribuições e competências, bem como a afetação ou reafetação do pessoal do respetivo mapa de pessoal.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 221/2026 - Diário da República n.º 236/2026, Série I de 2026-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-2026-1202480843), em vigor a partir de 2026-12-08."
+  },
+  "942850775": {
+   "fragment_id": "942850675",
+   "type": 11,
+   "heading": "Artigo 12.º — Direção de serviços de administração geral",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 12.º — Direção de serviços de administração geral\n\n1 - À direção de serviços de administração geral compete assegurar as funções relativas à gestão dos juízes dos tribunais administrativos e fiscais, à prossecução das competências administrativas e financeiras do CSTAF e ao desenvolvimento das competências tecnológicas e de documentação, informação e comunicação do CSTAF.\n\n2 - A direção de serviços de administração geral é dirigida por um dirigente intermédio de 1.º grau, que depende hierárquica e funcionalmente do juiz-secretário.\n\n3 - À direção de serviços de administração geral compete, designadamente:\n\na) A execução das ações e funções inerentes à colocação, deslocação e permanente atualização do cadastro dos juízes dos tribunais administrativos e fiscais, bem como o expediente relativo às mesmas;\n\nb) A execução das ações e funções relativas ao desenvolvimento das competências administrativas e financeiras do CSTAF;\n\nc) A organização e arquivo da documentação, bem como o planeamento e gestão dos sistemas de informação e o tratamento e atualização de bases de dados jurídicas;\n\nd) A comunicação, cooperação e relacionamento institucional de âmbito nacional e internacional;\n\ne) Exercer as demais competências previstas na lei."
+  },
+  "1203236775": {
+   "fragment_id": "1203236675",
+   "type": 11,
+   "heading": "Artigo 12.º-A — Núcleo de auditoria interna, risco e cibersegurança",
+   "in_force_from": "2026-12-08",
+   "changed_by": [
+    "Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 221/2026 - Diário da República n.º 236/2026, Série I de 2026-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-2026-1202480843), em vigor a partir de 2026-12-08."
+   ],
+   "markdown": "###### Artigo 12.º-A — Núcleo de auditoria interna, risco e cibersegurança\n\n1 - O núcleo de auditoria interna, risco e cibersegurança é uma unidade técnica especializada, integrada na secretaria, sob a superintendência do presidente do CSTAF, que assegura o controlo tecnológico, digital, documental, de risco e de segurança, transversal às áreas de auditoria interna, sendo responsável pela auditoria digital, de conformidade eletrónica e de conformidade procedimental e documental dos processos e sistemas internos do CSTAF, bem como pelo cumprimento do Regime Jurídico da Cibersegurança, aprovado pelo Decreto-Lei n.º 125/2025, de 4 de dezembro.\n\n2 - Compete ao núcleo de auditoria interna, risco e cibersegurança, no âmbito dos processos e sistemas internos do CSTAF:\n\na) Verificar a segurança, integridade e conformidade dos sistemas e fluxos procedimentais digitais ou documentais do CSTAF;\n\nb) Realizar auditorias especializadas em ambiente digital ou documental, nas áreas financeira e de gestão de recursos humanos, bem como auditorias aos sistemas eletrónicos e digitais do CSTAF;\n\nc) Verificar a rastreabilidade e integridade dos atos administrativos praticados em ambiente eletrónico ou em ambiente documental;\n\nd) Auditar os sistemas e os fluxos administrativos ou digitais associados aos procedimentos de recursos humanos, em especial das áreas de:\n\ni) Recrutamento, constituição de vínculos e mobilidade;\n\nii) Assiduidade, férias, faltas e licenças;\n\niii) Registos e processamentos remuneratórios, suplementos, trabalho suplementar e outros;\n\niv) Formação contínua;\n\nv) Avaliação de desempenho;\n\nvi) Acumulação de funções;\n\ne) Auditar os sistemas administrativos documentais ou eletrónicos de gestão financeira e execução orçamental, incluindo:\n\ni) Ciclo da despesa;\n\nii) Registo de receita;\n\niii) Tesouraria;\n\niv) Sistema de Normalização Contabilística para as Administrações Públicas;\n\nv) Prevenção de fraude financeira;\n\nvi) Contratação pública digital;\n\nf) Verificar o cumprimento do Regulamento (UE) 2024/1689 do Parlamento Europeu e do Conselho, de 13 de junho de 2024 (Regulamento da Inteligência Artificial), do Regime Jurídico da Cibersegurança, aprovado pelo Decreto-Lei n.º 125/2025, de 4 de dezembro, das normas ISO relevantes, das orientações do Tribunal de Contas e das melhores práticas de controlo interno;\n\ng) Verificar o cumprimento do Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016 (Regulamento Geral sobre a Proteção de Dados), em articulação com o encarregado da proteção de dados e sem prejuízo das respetivas funções;\n\nh) Monitorizar vulnerabilidades nos sistemas informáticos e plataformas digitais;\n\ni) Realizar testes de intrusão, auditorias de segurança e análises de vulnerabilidade;\n\nj) Avaliar perfis de acesso, permissões, logs e rastreabilidade dos utilizadores;\n\nk) Elaborar planos de resposta a incidentes e assegurar a sua ativação em caso de necessidade, em cumprimento das orientações e instruções do CERT.PT, equipa nacional de resposta a incidentes de cibersegurança, e assegurando o cumprimento dos correspondentes deveres de notificação à Autoridade Nacional de Cibersegurança;\n\nl) Apresentar e submeter à decisão do CSTAF relatórios técnicos, avaliações de risco e pareceres especializados anuais.\n\n3 - Por despacho do juiz-secretário é determinada a abertura de cada auditoria interna, em execução do respetivo plano anual de auditorias previamente aprovado pelo CSTAF, sem prejuízo de poderem ser realizadas auditorias extraordinárias por decisão do presidente do CSTAF.\n\n4 - O procedimento aplicável à realização de auditorias internas é definido por despacho do juiz-secretário.\n\n5 - O núcleo de auditoria interna, risco e cibersegurança é constituído por um mínimo de três e um máximo de cinco auditores internos, devendo, no máximo, dois deles pertencer à carreira especial de especialista de sistemas e tecnologias de informação, com experiência demonstrada em segurança das infraestruturas tecnológicas e dos sistemas de informação do CSTAF.\n\n6 - O recrutamento ou a afetação de trabalhadores para o exercício de funções de auditor interno deve privilegiar os titulares de formação específica e experiência profissional relevante em auditoria interna ou auditoria externa, designadamente a adquirida no âmbito de serviços de auditoria interna e de atividades de inspeção realizadas em organismos da Administração Pública.\n\n> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 221/2026 - Diário da República n.º 236/2026, Série I de 2026-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-2026-1202480843), em vigor a partir de 2026-12-08."
+  },
+  "1203236975": {
+   "fragment_id": "942850875",
+   "type": 11,
+   "heading": "Artigo 13.º — Gabinete técnico-jurídico",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 13.º — Gabinete técnico-jurídico\n\n1 - O CSTAF é coadjuvado, no exercício das suas competências, por um gabinete composto por cinco adjuntos que prestam o apoio jurídico e técnico que lhes seja determinado pelo CSTAF.\n\n2 - Os membros do gabinete técnico-jurídico são livremente providos e exonerados pelo presidente, sob proposta do CSTAF, sendo aplicável aos mesmos, com as necessárias adaptações, o disposto no Decreto-Lei n.º 11/2012, de 20 de janeiro.\n\n3 - Podem ser providos, em comissão de serviço, como adjuntos do gabinete técnico-jurídico do CSTAF até três juízes dos tribunais administrativos e fiscais, nos termos do respetivo estatuto, não determinando esse provimento abertura de vaga no lugar de origem ou naquele para que, entretanto, tenham sido nomeados.\n\n4 - A comissão de serviço referida no artigo anterior é considerada, para todos os efeitos, como comissão de serviço de natureza judicial."
+  },
+  "942851175": {
+   "fragment_id": "942851075",
+   "type": 1,
+   "heading": "Capítulo IV — Dos recursos humanos",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo IV — Dos recursos humanos"
+  },
+  "942851375": {
+   "fragment_id": "942851275",
+   "type": 11,
+   "heading": "Artigo 14.º — Regime",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 14.º — Regime\n\n1 - Os juízes e demais trabalhadores ao serviço do CSTAF regem-se pelo disposto no presente decreto-lei, pelos respetivos diplomas estatutários quando se trate de magistrados judiciais ou funcionários de justiça, e em tudo o que não for com eles incompatível, pela Lei Geral do Trabalho em Funções Públicas, aprovada pela Lei n.º 35/2014, de 20 de junho, na sua redação atual (LTFP).\n\n2 - O mapa de pessoal é elaborado e aprovado nos termos da LTFP.\n\n3 - O mapa de pessoal do CSTAF pode integrar pessoal da carreira de regime especial de oficial de justiça, o qual exerce funções neste conselho em regime de comissão de serviço de acordo com o estabelecido no Estatuto dos Funcionários de Justiça, aprovado pelo Decreto-Lei n.º 343/99, de 26 de agosto, na sua redação atual.\n\n4 - O mapa de pessoal dirigente do CSTAF consta do anexo ao presente decreto-lei e do qual faz parte integrante."
+  },
+  "942851575": {
+   "fragment_id": "942851475",
+   "type": 11,
+   "heading": "Artigo 15.º — Cartão de identificação",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 15.º — Cartão de identificação\n\nOs trabalhadores do CSTAF têm direito ao uso de cartão de identificação, conforme modelo a ser aprovado pelo CSTAF."
+  },
+  "942851775": {
+   "fragment_id": "942851675",
+   "type": 1,
+   "heading": "Capítulo V — Disposições finais e transitórias",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo V — Disposições finais e transitórias"
+  },
+  "942851975": {
+   "fragment_id": "942851875",
+   "type": 11,
+   "heading": "Artigo 16.º — Reafetação de trabalhadores",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 16.º — Reafetação de trabalhadores\n\n1 - Os trabalhadores do Supremo Tribunal Administrativo que, à data da publicação do presente decreto-lei, se encontrem a exercer funções de apoio ao CSTAF transitam para o mapa de pessoal a que se refere o n.º 2 do artigo 14.º, para a mesma carreira, categoria e posição remuneratória.\n\n2 - Mantêm-se as comissões de serviço existentes à data da entrada em vigor do presente decreto-lei.\n\n3 - A adaptação dos serviços de apoio ao CSTAF existentes à organização dos serviços constante do presente decreto-lei deve concluir-se dentro de três anos após a sua entrada em vigor."
+  },
+  "942852175": {
+   "fragment_id": "942852075",
+   "type": 11,
+   "heading": "Artigo 17.º — Direito subsidiário",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 17.º — Direito subsidiário\n\nSão subsidiariamente aplicáveis ao CSTAF e aos seus membros as disposições legais relativas ao Conselho Superior da Magistratura, em tudo o que não se encontre expressamente regulado no ETAF e no presente decreto-lei, com as necessárias adaptações."
+  },
+  "942852375": {
+   "fragment_id": "942852275",
+   "type": 11,
+   "heading": "Artigo 18.º — Norma transitória",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 18.º — Norma transitória\n\nAté ao final de 2023, o orçamento do CSTAF é assegurado por verbas inscritas e a inscrever no orçamento do Supremo Tribunal Administrativo."
+  },
+  "942852575": {
+   "fragment_id": "942852475",
+   "type": 11,
+   "heading": "Artigo 19.º — Entrada em vigor",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 19.º — Entrada em vigor\n\nO presente decreto-lei entra em vigor no primeiro dia do mês seguinte ao da sua publicação."
+  },
+  "942852775": {
+   "fragment_id": "942852675",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "Visto e aprovado em Conselho de Ministros de 13 de abril de 2023. - Mariana Guimarães Vieira da Silva - Mariana Guimarães Vieira da Silva - Catarina Teresa Rola Sarmento e Castro - Fernando Medina Maciel Almeida Correia.\n\nPromulgado em 28 de abril de 2023.\n\nPublique-se.\n\nO Presidente da República, Marcelo Rebelo de Sousa.\n\nReferendado em 2 de maio de 2023.\n\nO Primeiro-Ministro, António Luís Santos da Costa."
+  },
+  "942852975": {
+   "fragment_id": "942852875",
+   "type": 14,
+   "heading": "Anexo — Mapa a que se refere o n.º 4 do artigo 14.º",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "## Anexo — Mapa a que se refere o n.º 4 do artigo 14.º\n\n(ver documento original)"
+  }
+ },
+ "unavailable_dates": [
+  "2023-05-05"
+ ]
+}

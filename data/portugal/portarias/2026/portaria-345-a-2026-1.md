@@ -42,10 +42,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: portaria-345-a-2026-1.versoes.json
+  count: 1
+  source_lastmod: '2026-09-21'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/port/345-a/2026/08/14/p/dre/pt/html
@@ -58,20 +68,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/345-a-2026-1159035444
   metadata_url: https://data.dre.pt/eli/port/345-a/2026/08/14/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/345-a-2026-1159035444
-  consolidated_url: null
-  retrieved_at: '2026-10-22T18:50:08Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2026-1159303375
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2026-1159303375
+  retrieved_at: '2026-12-20T09:53:06Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-09-21T00:00:00Z'
 integrity:
-  source_sha256: 94e83cd9a14d1ec93462690f2dc9f8ca468a95c1c2d6e86ea1b7594605979eca
+  source_sha256: 57bddf2b58eaa8b37d90222695eb7fc975e4b5cd2c56dbf2fbe91f7e6cce78d5
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-22T18:50:08Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:53:06Z'
+  notes: 1 versão(ões); histórico completo em portaria-345-a-2026-1.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -113,27 +124,25 @@ relationships:
   date: '2021-07-12'
 article_structure:
   article_count: 66
-  section_count: 20
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 23
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T18:50:08Z'
+  checked_at: '2026-12-20T09:53:06Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 345-A/2026/1
 
-de 14 de agosto
+O Decreto-Lei n.º 103/2017, de 24 de agosto, estabelece o regime de atribuição de apoios financeiros do Estado, através da Direção-Geral das Artes, a entidades que exerçam atividades profissionais nas áreas das artes visuais, das artes performativas, do cruzamento disciplinar e demais áreas abrangidas pelo respetivo regime legal.
 
-O [Decreto-Lei n.º 103/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2017-108051992), de 24 de agosto, estabelece o regime de atribuição de apoios financeiros do Estado, através da Direção-Geral das Artes, a entidades que exerçam atividades profissionais nas áreas das artes visuais, das artes performativas, do cruzamento disciplinar e demais áreas abrangidas pelo respetivo regime legal.
+A recente alteração do Decreto-Lei n.º 103/2017, de 24 de agosto, com a criação de novas áreas artísticas a apoiar e programas de apoio, a experiência acumulada de aplicação da Portaria n.º 146/2021, de 13 de julho, a evolução das práticas artísticas e culturais e os contributos recolhidos junto dos agentes do setor, evidenciaram a necessidade de proceder a uma revisão do regulamento dos programas de apoio às artes, reforçando a clareza, a previsibilidade, a transparência e a capacidade de avaliação dos apoios públicos atribuídos.
 
-A recente alteração do [Decreto-Lei n.º 103/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2017-108051992), de 24 de agosto, com a criação de novas áreas artísticas a apoiar e programas de apoio, a experiência acumulada de aplicação da [Portaria n.º 146/2021](https://diariodarepublica.pt/dr/detalhe/portaria/146-2021-167133020), de 13 de julho, a evolução das práticas artísticas e culturais e os contributos recolhidos junto dos agentes do setor, evidenciaram a necessidade de proceder a uma revisão do regulamento dos programas de apoio às artes, reforçando a clareza, a previsibilidade, a transparência e a capacidade de avaliação dos apoios públicos atribuídos.
-
-A presente portaria aprova, por isso, um novo Regulamento dos Programas de Apoio às Artes, revogando a [Portaria n.º 146/2021](https://diariodarepublica.pt/dr/detalhe/portaria/146-2021-167133020), de 13 de julho, e reúne, num único instrumento, as soluções que permanecem adequadas e as novas respostas normativas introduzidas pela revisão do [Decreto-Lei n.º 103/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2017-108051992), de 24 de agosto.
+A presente portaria aprova, por isso, um novo Regulamento dos Programas de Apoio às Artes, revogando a Portaria n.º 146/2021, de 13 de julho, e reúne, num único instrumento, as soluções que permanecem adequadas e as novas respostas normativas introduzidas pela revisão do Decreto-Lei n.º 103/2017, de 24 de agosto.
 
 Esta opção permite assegurar maior coerência sistemática do regime aplicável, tornando mais acessível a sua interpretação pelas entidades beneficiárias, pelos agentes culturais e pela Administração Pública.
 
@@ -151,7 +160,7 @@ São igualmente regulamentados os novos instrumentos de política pública, desi
 
 Estes programas permitem alargar a resposta pública à renovação artística, à internacionalização da cultura portuguesa e à salvaguarda, transmissão e inovação dos saberes-fazer tradicionais.
 
-Procede-se igualmente ao reforço das garantias de independência, especialização e imparcialidade das comissões de apreciação e acompanhamento, através de novas regras de seleção, funcionamento, incompatibilidades, impedimentos e prevenção de conflitos de interesses, aplicando-se as mesmas garantias à comissão de renovação, criada aquando da alteração ao [Decreto-Lei n.º 103/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2017-108051992), de 24 de agosto.
+Procede-se igualmente ao reforço das garantias de independência, especialização e imparcialidade das comissões de apreciação e acompanhamento, através de novas regras de seleção, funcionamento, incompatibilidades, impedimentos e prevenção de conflitos de interesses, aplicando-se as mesmas garantias à comissão de renovação, criada aquando da alteração ao Decreto-Lei n.º 103/2017, de 24 de agosto.
 
 O novo regulamento reforça ainda os mecanismos de acompanhamento e de auditoria e prevenção do duplo financiamento, promovendo uma gestão mais transparente e responsável dos recursos públicos afetos às artes.
 
@@ -159,23 +168,25 @@ A presente portaria foi objeto de consulta pública.
 
 Assim:
 
-Nos termos do n.º 3 do artigo 12.º-B e do n.º 1 do artigo 24.º do [Decreto-Lei n.º 103/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2017-108051992), de 24 de agosto, na sua redação atual, manda o Governo, pela Ministra da Cultura, Juventude e Desporto, o seguinte:
+Nos termos do n.º 3 do artigo 12.º-B e do n.º 1 do artigo 24.º do Decreto-Lei n.º 103/2017, de 24 de agosto, na sua redação atual, manda o Governo, pela Ministra da Cultura, Juventude e Desporto, o seguinte:
 
 ###### Artigo 1.º — Objeto
 
-A presente portaria aprova o Regulamento dos Programas de Apoio às Artes, no âmbito do regime de atribuição de apoios financeiros do Estado às artes previsto no [Decreto-Lei n.º 103/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2017-108051992), de 24 de agosto, na sua redação atual, o qual é anexo à presente portaria e da qual faz parte integrante.
+A presente portaria aprova o Regulamento dos Programas de Apoio às Artes, no âmbito do regime de atribuição de apoios financeiros do Estado às artes previsto no Decreto-Lei n.º 103/2017, de 24 de agosto, na sua redação atual, o qual é anexo à presente portaria e da qual faz parte integrante.
 
 ###### Artigo 2.º — Norma transitória
 
-1 - Em relação aos programas de apoio constantes da declaração anual de 2026, as majorações específicas previstas no n.º 3 do artigo 5.º do [Decreto-Lei n.º 103/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2017-108051992), de 24 de agosto, e no Regulamento dos Programas de Apoio às Artes, aprovado pela presente portaria, são definidas nos avisos de abertura a publicar pela Direção-Geral das Artes (DGARTES), não afetando a dotação global dos respetivos concursos.
+1 - Em relação aos programas de apoio constantes da declaração anual de 2026, as majorações específicas previstas no n.º 3 do artigo 5.º do Decreto-Lei n.º 103/2017, de 24 de agosto, e no Regulamento dos Programas de Apoio às Artes, aprovado pela presente portaria, são definidas nos avisos de abertura a publicar pela Direção-Geral das Artes (DGARTES), não afetando a dotação global dos respetivos concursos.
 
-2 - O prazo previsto no n.º 5 do artigo 27.º do Regulamento dos Programas de Apoio às Artes não é aplicável até 1 de novembro de 2026, sendo o aviso de abertura publicitado com uma antecedência de 10 dias consecutivos relativamente à abertura formal dos concursos.
+2 - O prazo previsto no n.º 4 do artigo 27.º do Regulamento dos Programas de Apoio às Artes não é aplicável até 1 de novembro de 2026, sendo o aviso de abertura publicitado com uma antecedência de 10 dias consecutivos relativamente à abertura formal dos concursos.
 
 3 - O disposto no artigo 37.º do Regulamento aplica-se às renovações em curso à data da entrada em vigor da presente portaria dos apoios sustentados na modalidade quadrienal atribuídos a entidades sediadas nas Regiões Autónomas dos Açores e da Madeira, sendo-lhes aplicáveis a taxa de majoração, a base de incidência, os limites máximos e as demais condições fixados no aviso de abertura do concurso de apoio sustentado, na modalidade quadrienal, a publicar ao abrigo da declaração anual de apoios de 2026.
 
+> Retificado pelo/a [Declaração de Retificação n.º 34/2026/1 - Diário da República n.º 179/2026, Série I de 2026-09-15](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/34-2026-1171008706), com efeitos a partir de 2026-08-15.
+
 ###### Artigo 3.º — Norma revogatória
 
-É revogada a [Portaria n.º 146/2021](https://diariodarepublica.pt/dr/detalhe/portaria/146-2021-167133020), de 13 de julho.
+É revogada a Portaria n.º 146/2021, de 13 de julho.
 
 ###### Artigo 4.º — Entrada em vigor e produção de efeitos
 
@@ -183,15 +194,15 @@ A presente portaria entra em vigor no dia seguinte ao da sua publicação, produ
 
 A Ministra da Cultura, Juventude e Desporto, Margarida Balseiro Lopes, em 13 de agosto de 2026.
 
-## ANEXO — (a que se refere o artigo 1.º)
+## Anexo — Regulamento dos Programas de Apoio às Artes
 
-Regulamento dos Programas de Apoio às Artes
+(a que se refere o artigo 1.º)
 
-### CAPÍTULO I — DISPOSIÇÕES GERAIS
+### Capítulo I — DISPOSIÇÕES GERAIS
 
 ###### Artigo 1.º — Objeto
 
-1 - O presente Regulamento estabelece as normas aplicáveis à atribuição pelo Estado, através da Direção-Geral das Artes (DGARTES), dos apoios financeiros no âmbito do regime previsto no [Decreto-Lei n.º 103/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2017-108051992), de 24 de agosto, abrangendo os seguintes programas e instrumentos:
+1 - O presente Regulamento estabelece as normas aplicáveis à atribuição pelo Estado, através da Direção-Geral das Artes (DGARTES), dos apoios financeiros no âmbito do regime previsto no Decreto-Lei n.º 103/2017, de 24 de agosto, abrangendo os seguintes programas e instrumentos:
 
 a) Programa de apoio sustentado;
 
@@ -205,7 +216,7 @@ e) Programa de apoio à Ação Cultural Externa;
 
 f) Programa de apoio às artes e ofícios tradicionais, no âmbito do Programa Nacional Saber Fazer.
 
-2 - Os apoios a conceder nos termos do presente Regulamento têm por objeto projetos ou atividades desenvolvidas em Portugal ou no estrangeiro pelas entidades candidatas previstas no artigo 2.º do [Decreto-Lei n.º 103/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2017-108051992), de 24 de agosto, que exerçam, a título predominante, atividades profissionais nas seguintes áreas:
+2 - Os apoios a conceder nos termos do presente Regulamento têm por objeto projetos ou atividades desenvolvidas em Portugal ou no estrangeiro pelas entidades candidatas previstas no artigo 2.º do Decreto-Lei n.º 103/2017, de 24 de agosto, que exerçam, a título predominante, atividades profissionais nas seguintes áreas:
 
 a) Arquitetura, artes plásticas, design, fotografia e banda desenhada, no âmbito das artes visuais;
 
@@ -225,9 +236,9 @@ f) Artes digitais.
 
 ###### Artigo 2.º — Códigos de atividade
 
-1 - Para efeitos do disposto nas alíneas a) e b) do n.º 4 do artigo 2.º do [Decreto-Lei n.º 103/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2017-108051992), de 24 de agosto, consideram-se adequados os códigos de atividade económica e os códigos da tabela de atividades constantes do anexo i do presente Regulamento, aferidos em função da relação concreta entre a atividade exercida, a área artística, o domínio de atividade e a candidatura apresentada.
+1 - Para efeitos do disposto nas alíneas a) e b) do n.º 4 do artigo 2.º do Decreto-Lei n.º 103/2017, de 24 de agosto, consideram-se adequados os códigos de atividade económica e os códigos da tabela de atividades constantes do anexo i do presente Regulamento, aferidos em função da relação concreta entre a atividade exercida, a área artística, o domínio de atividade e a candidatura apresentada.
 
-2 - A inscrição nos códigos referidos no número anterior constitui meio de demonstração do exercício de atividade profissional nas áreas artísticas abrangidas pelo [Decreto-Lei n.º 103/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2017-108051992), de 24 de agosto, sem prejuízo da demonstração do exercício profissional efetivo através dos demais elementos previstos no n.º 4 do artigo 2.º do [Decreto-Lei n.º 103/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2017-108051992), de 24 de agosto.
+2 - A inscrição nos códigos referidos no número anterior constitui meio de demonstração do exercício de atividade profissional nas áreas artísticas abrangidas pelo Decreto-Lei n.º 103/2017, de 24 de agosto, sem prejuízo da demonstração do exercício profissional efetivo através dos demais elementos previstos no n.º 4 do artigo 2.º do Decreto-Lei n.º 103/2017, de 24 de agosto.
 
 ###### Artigo 3.º — Comunicações
 
@@ -235,13 +246,13 @@ f) Artes digitais.
 
 2 - As notificações e comunicações consideram-se efetuadas nos termos do regime jurídico aplicável às notificações administrativas eletrónicas.
 
-### CAPÍTULO II — FINS DE INTERESSE PÚBLICO CULTURAL, OBJETIVOS ESTRATÉGICOS, ESPECÍFICOS E DOMÍNIOS ARTÍSTICOS DE ATIVIDADE
+### Capítulo II — FINS DE INTERESSE PÚBLICO CULTURAL, OBJETIVOS ESTRATÉGICOS, ESPECÍFICOS E DOMÍNIOS ARTÍSTICOS DE ATIVIDADE
 
 ###### Artigo 4.º — Fins, objetivos estratégicos e dimensão artística
 
-1 - Os programas de apoio às artes prosseguem os fins de interesse público previstos no n.º 1 do artigo 3.º do [Decreto-Lei n.º 103/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2017-108051992), de 24 de agosto.
+1 - Os programas de apoio às artes prosseguem os fins de interesse público previstos no n.º 1 do artigo 3.º do Decreto-Lei n.º 103/2017, de 24 de agosto.
 
-2 - Para efeitos do presente Regulamento, os objetivos estratégicos previstos no n.º 2 do artigo 3.º do [Decreto-Lei n.º 103/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2017-108051992), de 24 de agosto, são concretizados nas seguintes dimensões:
+2 - Para efeitos do presente Regulamento, os objetivos estratégicos previstos no n.º 2 do artigo 3.º do Decreto-Lei n.º 103/2017, de 24 de agosto, são concretizados nas seguintes dimensões:
 
 a) Igualdade, diversidade e democratização do acesso, da criação e da participação cultural;
 
@@ -321,7 +332,7 @@ f) No programa de apoio às artes e ofícios tradicionais, promover a salvaguard
 
 ###### Artigo 6.º — Domínios artísticos de atividade
 
-Os domínios de atividade previstos no artigo 6.º do [Decreto-Lei n.º 103/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2017-108051992), de 24 de agosto, têm o seguinte alcance e subdomínios de atividade:
+Os domínios de atividade previstos no artigo 6.º do Decreto-Lei n.º 103/2017, de 24 de agosto, têm o seguinte alcance e subdomínios de atividade:
 
 a) Criação, entendendo-se como tal o processo de elaboração criativa, em diferentes fases, que origina o objeto artístico, material ou imaterial, e que pode integrar:
 
@@ -371,13 +382,13 @@ h) Formação, entendendo-se como tal as ações de valorização e qualificaç�
 
 i) Arquivo, entendendo-se como tal as atividades de organização, preservação, documentação, digitalização e valorização pública de acervos, registos e memória da criação e da atividade artística.
 
-### CAPÍTULO III — PROGRAMAS DE APOIO E RESPETIVAS MODALIDADES
+### Capítulo III — PROGRAMAS DE APOIO E RESPETIVAS MODALIDADES
 
-#### SECÇÃO I — APOIO SUSTENTADO
+#### Secção I — APOIO SUSTENTADO
 
 ###### Artigo 7.º — Caracterização e abertura do programa de apoio
 
-1 - A abertura do programa de apoio sustentado ocorre no ano civil anterior àquele a que reporta o início da sua atribuição, por forma a assegurar a contratação dos apoios até ao final do terceiro trimestre desse ano, em conformidade com o que estiver inscrito na declaração anual prevista no artigo 8.º do [Decreto-Lei n.º 103/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2017-108051992), de 24 de agosto.
+1 - A abertura do programa de apoio sustentado ocorre no ano civil anterior àquele a que reporta o início da sua atribuição, por forma a assegurar a contratação dos apoios até ao final do terceiro trimestre desse ano, em conformidade com o que estiver inscrito na declaração anual prevista no artigo 8.º do Decreto-Lei n.º 103/2017, de 24 de agosto.
 
 2 - Sem prejuízo do disposto no artigo 9.º, as modalidades bienal e quadrienal correspondem ao período de concessão de apoio por dois ou quatro anos, respetivamente.
 
@@ -397,7 +408,7 @@ c) O projeto de gestão, no qual se aprecia a qualidade e viabilidade aferidas p
 
 d) A repercussão social, analisada através do alcance e visibilidade aferidos pela diversidade de públicos-alvo e condições de acessibilidade, pela estimativa de adesão de participantes, espetadores e visitantes das atividades, bem como pela inovação e eficácia do plano de comunicação, a que corresponde a valoração de 7,5 %;
 
-e) O contributo da candidatura para a prossecução dos fins de interesse público previstos no [Decreto-Lei n.º 103/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2017-108051992), de 24 de agosto, na sua redação atual, e para a concretização dos objetivos específicos e estratégicos aplicáveis, a que corresponde a valoração de 7,5 %.
+e) O contributo da candidatura para a prossecução dos fins de interesse público previstos no Decreto-Lei n.º 103/2017, de 24 de agosto, na sua redação atual, e para a concretização dos objetivos específicos e estratégicos aplicáveis, a que corresponde a valoração de 7,5 %.
 
 2 - Em aviso de abertura, a DGARTES procede à densificação dos critérios de apreciação, através de subcritérios, de ponderações e de escalas de avaliação.
 
@@ -431,13 +442,13 @@ b) Da apresentação do plano de atividades para o novo período de financiament
 
 c) Da manutenção dos princípios estruturais das candidaturas, nomeadamente da orientação estratégica, dos responsáveis pela direção artística e das instalações indicados na candidatura original, sem prejuízo de serem admitidas alterações, desde que fundamentadas.
 
-#### SECÇÃO II — APOIO A PROJETOS
+#### Secção II — APOIO A PROJETOS
 
 ###### Artigo 10.º — Caracterização e abertura do programa de apoio
 
 1 - O programa de apoio a projetos prevê linhas de financiamento direcionadas a uma atividade ou a um projeto particulares, de ocorrência pontual ou intermitente, bem como a um conjunto de atividades até ao limite de execução de 18 meses, que contemplem o conjunto das ações necessárias à sua concretização.
 
-2 - A abertura deste programa de apoio ocorre, no mínimo, uma vez por ano, e em conformidade com o que tiver sido inscrito na declaração anual prevista no artigo 8.º do [Decreto-Lei n.º 103/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2017-108051992), de 24 de agosto, por forma a assegurar a contratação dos apoios até 15 dias úteis antes do início das atividades a apoiar.
+2 - A abertura deste programa de apoio ocorre, no mínimo, uma vez por ano, e em conformidade com o que tiver sido inscrito na declaração anual prevista no artigo 8.º do Decreto-Lei n.º 103/2017, de 24 de agosto, por forma a assegurar a contratação dos apoios até 15 dias úteis antes do início das atividades a apoiar.
 
 ###### Artigo 11.º — Apoio complementar a projetos
 
@@ -475,7 +486,7 @@ a, b e c correspondem à pontuação atribuída a cada critério de apreciação
 
 8 - Os critérios fixados no presente artigo podem não se aplicar ao apoio complementar a projetos previamente selecionados por concurso.
 
-#### SECÇÃO III — APOIO EM PARCERIA
+#### Secção III — APOIO EM PARCERIA
 
 ###### Artigo 13.º — Caracterização e âmbito
 
@@ -499,7 +510,7 @@ a, b e c correspondem à pontuação atribuída a cada critério de apreciação
 
 2 - Os critérios de apreciação devem basear-se nos critérios definidos no presente Regulamento para o programa de apoio sustentado ou para o programa de apoio a projetos, consoante as suas características se aproximem de um ou de outro, sem prejuízo de outros considerados relevantes pelas entidades parceiras.
 
-#### SECÇÃO IV — APOIO A NOVOS CRIADORES E PRIMEIRAS OBRAS
+#### Secção IV — APOIO A NOVOS CRIADORES E PRIMEIRAS OBRAS
 
 ###### Artigo 15.º — Caracterização e âmbito
 
@@ -519,7 +530,7 @@ a) O mérito e a originalidade do projeto ou da ação a realizar, bem como o po
 
 b) A coerência do projeto em termos da sua viabilidade e adequação orçamental.
 
-#### SECÇÃO V — APOIO À AÇÃO CULTURAL EXTERNA
+#### Secção V — APOIO À AÇÃO CULTURAL EXTERNA
 
 ###### Artigo 16.º — Caracterização e modalidades do programa de apoio
 
@@ -555,7 +566,7 @@ d) A qualidade das contrapartidas, nomeadamente de índole financeira, logístic
 
 3 - A concessão dos apoios previstos nos números anteriores é operacionalizada no âmbito do programa de apoio a projetos referido no artigo 10.º
 
-#### SECÇÃO VI — APOIO ÀS ARTES E OFÍCIOS TRADICIONAIS
+#### Secção VI — APOIO ÀS ARTES E OFÍCIOS TRADICIONAIS
 
 ###### Artigo 19.º — Caracterização e âmbito
 
@@ -619,7 +630,7 @@ j) A documentação exigida.
 
 2 - Os critérios de apreciação são fixados no aviso de abertura, nos termos do artigo 27.º, e consideram, designadamente, a relevância temática face aos objetivos e domínios de atuação do Programa Nacional Saber Fazer, nomeadamente a salvaguarda, o reconhecimento e promoção da produção artesanal tradicional, o seu impacto territorial, e a cooperação entre as entidades, bem como o envolvimento comunitário.
 
-### CAPÍTULO IV — FORMAS DE ATRIBUIÇÃO DO APOIO
+### Capítulo IV — FORMAS DE ATRIBUIÇÃO DO APOIO
 
 ###### Artigo 22.º — Concurso
 
@@ -653,7 +664,7 @@ j) A documentação exigida.
 
 A atribuição de apoio mediante instrumento de cooperação internacional prevista no presente Regulamento é formalizada através de um acordo de cooperação para o desenvolvimento, nomeadamente de atividades artísticas ou de intercâmbio, definindo objetivos, responsabilidades, financiamento e mecanismos de execução.
 
-### CAPÍTULO V — TRAMITAÇÃO PROCEDIMENTAL
+### Capítulo V — TRAMITAÇÃO PROCEDIMENTAL
 
 ###### Artigo 26.º — Sítio na Internet
 
@@ -689,13 +700,13 @@ a) 30 dias úteis, no programa de apoio sustentado;
 
 b) 15 dias úteis, no programa de apoio a projetos, no programa de apoio em parceria e no programa de apoio a novos criadores e primeiras obras.
 
-2 - Para além dos elementos previstos no artigo 9.º do [Decreto-Lei n.º 103/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2017-108051992), de 24 de agosto, o aviso de abertura pode especificar:
+2 - Para além dos elementos previstos no artigo 9.º do Decreto-Lei n.º 103/2017, de 24 de agosto, o aviso de abertura pode especificar:
 
 a) A dotação financeira global disponível;
 
 b) O montante máximo e/ou mínimo a atribuir a cada área artística e/ou domínio de atividade;
 
-c) O montante máximo e/ou mínimo a atribuir a cada circunscrição territorial, nos termos do n.º 2 do artigo 5.º do [Decreto-Lei n.º 103/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2017-108051992), de 24 de agosto;
+c) O montante máximo e/ou mínimo a atribuir a cada circunscrição territorial, nos termos do n.º 2 do artigo 5.º do Decreto-Lei n.º 103/2017, de 24 de agosto;
 
 d) O montante máximo de apoio a atribuir por candidatura;
 
@@ -713,9 +724,11 @@ j) O número limite de apresentação de candidaturas por entidade;
 
 k) No âmbito do programa de apoio às artes e ofícios tradicionais, a definição dos respetivos objetivos específicos, destinatários, despesas elegíveis, critérios de apreciação e condições particulares de execução.
 
-3 - Os requisitos de admissibilidade referidos na alínea d) do número anterior podem incluir o desenvolvimento sustentável, a diversidade, a quantidade, a amplitude e o âmbito territorial das atividades, o tipo de despesas admitidas, a percentagem máxima de apoio sobre o custo total do plano de atividades proposto ou do projeto, os comprovativos de apoios estruturantes e complementares e/ou recursos próprios, bem como a relação contratual com trabalhadores.
+3 - Os requisitos de admissibilidade referidos na alínea f) do número anterior podem incluir o desenvolvimento sustentável, a diversidade, a quantidade, a amplitude e o âmbito territorial das atividades, o tipo de despesas admitidas, a percentagem máxima de apoio sobre o custo total do plano de atividades proposto ou do projeto, os comprovativos de apoios estruturantes e complementares e/ou recursos próprios, bem como a relação contratual com trabalhadores.
 
 4 - O aviso de abertura é publicitado com uma antecedência mínima de 15 dias úteis ao início do prazo para a apresentação das candidaturas.
+
+> Retificado pelo/a [Declaração de Retificação n.º 34/2026/1 - Diário da República n.º 179/2026, Série I de 2026-09-15](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/34-2026-1171008706), com efeitos a partir de 2026-08-15.
 
 ###### Artigo 28.º — Apresentação de candidaturas
 
@@ -755,7 +768,7 @@ iii) Receitas estimadas distintas do apoio solicitado, incluindo receitas própr
 
 d) Indicação da situação regularizada perante a administração fiscal e a segurança social;
 
-e) Comprovativo do apoio dos municípios à atividade apoiada, nos termos do n.º 5 do artigo 10.º do [Decreto-Lei n.º 103/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2017-108051992), de 24 de agosto;
+e) Comprovativo do apoio dos municípios à atividade apoiada, nos termos do n.º 5 do artigo 10.º do Decreto-Lei n.º 103/2017, de 24 de agosto;
 
 f) Outros elementos considerados relevantes.
 
@@ -845,7 +858,7 @@ b) Não pode ser exigida apenas com fundamento genérico na prossecução dos ob
 
 a) Se apresentadas fora do prazo;
 
-b) Se apresentadas em desconformidade com o estabelecido no artigo 2.º do [Decreto-Lei n.º 103/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2017-108051992), de 24 de agosto;
+b) Se apresentadas em desconformidade com o estabelecido no artigo 2.º do Decreto-Lei n.º 103/2017, de 24 de agosto;
 
 c) Se a proposta não se encontrar instruída nos termos previstos no artigo 28.º, sem prejuízo do n.º 2 do artigo 30.º;
 
@@ -885,7 +898,7 @@ b) Não tenham beneficiado de apoio financeiro no âmbito do procedimento concur
 
 2 - A Declaração de Interesse Cultural certifica que o projeto:
 
-a) Foi submetido a procedimento concursal público promovido pela DGARTES, nos termos do [Decreto-Lei n.º 103/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2017-108051992), de 24 de agosto;
+a) Foi submetido a procedimento concursal público promovido pela DGARTES, nos termos do Decreto-Lei n.º 103/2017, de 24 de agosto;
 
 b) Obteve avaliação positiva da comissão de apreciação, tendo alcançado uma pontuação igual ou superior a 60 % da pontuação máxima possível;
 
@@ -909,7 +922,7 @@ c) Não beneficiou de apoio financeiro no âmbito do procedimento concursal.
 
 4 - É permitido à comissão rever a apreciação das candidaturas quando se julgue necessário, em resultado da análise prevista no número anterior.
 
-### CAPÍTULO VI — DETERMINAÇÃO DO APOIO E TERRITORIALIZAÇÃO
+### Capítulo VI — DETERMINAÇÃO DO APOIO E TERRITORIALIZAÇÃO
 
 ###### Artigo 35.º — Determinação do apoio financeiro
 
@@ -919,7 +932,7 @@ c) Não beneficiou de apoio financeiro no âmbito do procedimento concursal.
 
 ###### Artigo 36.º — Distribuição territorial dos apoios
 
-1 - No programa de apoio sustentado, no programa de apoio a projetos, no programa de apoio a novos criadores e primeiras obras e nos demais programas de apoio, sempre que a forma de concessão de apoio seja o concurso público, o aviso de abertura estabelece a forma de distribuição territorial dos apoios, que deve ser prioritária e autónoma face à distribuição global nacional, nos termos do despacho do membro do Governo responsável pela área da cultura previsto no n.º 2 do artigo 5.º do [Decreto-Lei n.º 103/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2017-108051992), de 24 de agosto.
+1 - No programa de apoio sustentado, no programa de apoio a projetos, no programa de apoio a novos criadores e primeiras obras e nos demais programas de apoio, sempre que a forma de concessão de apoio seja o concurso público, o aviso de abertura estabelece a forma de distribuição territorial dos apoios, que deve ser prioritária e autónoma face à distribuição global nacional, nos termos do despacho do membro do Governo responsável pela área da cultura previsto no n.º 2 do artigo 5.º do Decreto-Lei n.º 103/2017, de 24 de agosto.
 
 2 - A definição das regiões corresponde à circunscrição territorial correspondente ao nível ii da Nomenclatura das Unidades Territoriais para Fins Estatísticos (NUTS II), ou à circunscrição territorial ou grupo de circunscrições territoriais correspondentes ao nível iii da mesma nomenclatura, devendo o aviso de abertura identificar a circunscrição territorial considerada.
 
@@ -931,13 +944,13 @@ c) Não beneficiou de apoio financeiro no âmbito do procedimento concursal.
 
 ###### Artigo 37.º — Majorações
 
-1 - As majorações específicas previstas no n.º 3 do artigo 5.º do [Decreto-Lei n.º 103/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2017-108051992), de 24 de agosto, destinadas a compensar os custos acrescidos decorrentes da insularidade e da descontinuidade territorial das Regiões Autónomas dos Açores e da Madeira, são fixadas, para cada programa de apoio, em percentagem não inferior a 5 % nem superior a 15 %, na declaração anual de apoios.
+1 - As majorações específicas previstas no n.º 3 do artigo 5.º do Decreto-Lei n.º 103/2017, de 24 de agosto, destinadas a compensar os custos acrescidos decorrentes da insularidade e da descontinuidade territorial das Regiões Autónomas dos Açores e da Madeira, são fixadas, para cada programa de apoio, em percentagem não inferior a 5 % nem superior a 15 %, na declaração anual de apoios.
 
 2 - Nos procedimentos de apoio, o aviso de abertura identifica a taxa de majoração aplicável, a respetiva base de incidência, os limites máximos, os elementos de prova exigíveis e, quando aplicável, os critérios de diferenciação territorial.
 
 3 - As majorações incidem sobre o montante do apoio ou sobre o patamar de financiamento atribuído ou renovado, nos termos definidos na declaração anual de apoios.
 
-### CAPÍTULO VII — FORMALIZAÇÃO E EXECUÇÃO DO APOIO
+### Capítulo VII — FORMALIZAÇÃO E EXECUÇÃO DO APOIO
 
 ###### Artigo 38.º — Formalização do apoio
 
@@ -989,7 +1002,7 @@ k) Os termos aplicáveis à divulgação e comunicação das atividades apoiadas
 
 2 - O contrato pode prever mecanismos de ajustamento nos termos do presente Regulamento.
 
-###### Artigo 40.º — Direito de utilização de obras artísticas apoiadas pelo Estado no âmbito de representações oficiais de Portugal em iniciativas internacionais
+###### Artigo 40.º — Direito de utilização de obras artísticas apoiadas pelo Estado no âmbito de representaçõesoficiais de Portugal em iniciativas internacionais
 
 1 - No âmbito dos programas de apoio às artes geridos pelas DGARTES, relativamente às obras de arte contemporânea, de arquitetura, de artes cénicas, de artes performativas ou outras criações artísticas desenvolvidas para integração em representações oficiais de Portugal em iniciativas internacionais promovidas ou financiadas pelo Estado Português, assiste ao Estado, através da DGARTES, o direito de utilização das obras, designadamente para efeitos expositivos ou para outros fins de interesse público cultural, mediante acordo entre as partes a ser firmado no contrato de apoio financeiro dos programas de apoio.
 
@@ -1011,7 +1024,7 @@ k) Os termos aplicáveis à divulgação e comunicação das atividades apoiadas
 
 2 - Nos programas de apoio que incluam o domínio da circulação internacional, para efeitos de avaliação da atividade desenvolvida, as entidades beneficiárias entregam também uma declaração emitida pela entidade de acolhimento do projeto ou outro meio de prova equivalente adequado à comprovação da realização da atividade.
 
-### CAPÍTULO VIII — ACOMPANHAMENTO, AVALIAÇÃO E AUDITORIA
+### Capítulo VIII — ACOMPANHAMENTO, AVALIAÇÃO E AUDITORIA
 
 ###### Artigo 43.º — Acompanhamento da execução
 
@@ -1075,7 +1088,7 @@ e) Elaborar relatório fundamentado sobre a execução do contrato, nos termos d
 
 3 - Os resultados das auditorias ou diligências de controlo são notificados à entidade beneficiária, para efeitos de pronúncia.
 
-### CAPÍTULO IX — RENOVAÇÃO DO APOIO SUSTENTADO
+### Capítulo IX — RENOVAÇÃO DO APOIO SUSTENTADO
 
 ###### Artigo 46.º — Procedimento de renovação
 
@@ -1101,7 +1114,9 @@ e) Da aprovação do plano de atividades proposto para o primeiro ano do períod
 
 f) Da demonstração do cumprimento dos compromissos assumidos no plano de atividades, tendo em conta os objetivos específicos do programa e os objetivos estratégicos selecionados.
 
-2 - Desde que devidamente fundamentado pela entidade beneficiária, as condições previstas no número anterior podem não ser integralmente cumpridas, cabendo à comissão de renovação aferir se os motivos são atendíveis perante os elementos constantes do n.º 4 do artigo 9.º, desde que tal não determine a perda dos requisitos de elegibilidade nem dos requisitos mínimos que determinaram o acesso ao respetivo patamar de financiamento.
+2 - Desde que devidamente fundamentado pela entidade beneficiária, as condições previstas no número anterior podem não ser integralmente cumpridas, cabendo à comissão de renovação aferir se os motivos são atendíveis perante os elementos constantes do n.º 3 do artigo 9.º, desde que tal não determine a perda dos requisitos de elegibilidade nem dos requisitos mínimos que determinaram o acesso ao respetivo patamar de financiamento.
+
+> Retificado pelo/a [Declaração de Retificação n.º 34/2026/1 - Diário da República n.º 179/2026, Série I de 2026-09-15](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/34-2026-1171008706), com efeitos a partir de 2026-08-15.
 
 ###### Artigo 48.º — Decisão sobre a renovação
 
@@ -1141,7 +1156,7 @@ d) A possibilidade de reafetação da dotação financeira correspondente em cas
 
 8 - A caducidade é declarada por despacho do diretor-geral da DGARTES, após verificação do respetivo fundamento e precedida de audiência da entidade beneficiária, salvo quando resulte de renúncia expressa.
 
-### CAPÍTULO X — INCUMPRIMENTO CONTRATUAL
+### Capítulo X — INCUMPRIMENTO CONTRATUAL
 
 ###### Artigo 50.º — Suspensão dos pagamentos
 
@@ -1187,9 +1202,9 @@ a) Nos três anos civis subsequentes, se não entregar o relatório de atividade
 
 b) Enquanto não proceder à reposição da quantia recebida correspondente ao plano de atividades não cumprido.
 
-### CAPÍTULO XI — COMISSÕES, BOLSA DE ESPECIALISTAS E GARANTIAS DE IMPARCIALIDADE
+### Capítulo XI — COMISSÕES, BOLSA DE ESPECIALISTAS E GARANTIAS DE IMPARCIALIDADE
 
-#### SECÇÃO I — REGRAS GERAIS
+#### Secção I — REGRAS GERAIS
 
 ###### Artigo 53.º — Seleção dos membros das comissões
 
@@ -1199,7 +1214,7 @@ b) Enquanto não proceder à reposição da quantia recebida correspondente ao p
 
 a) Independência;
 
-b) Imparcialidade, nos termos do artigo 54.º do presente Regulamento;
+b) Imparcialidade, nos termos do artigo 55.º do presente Regulamento;
 
 c) Competência especializada;
 
@@ -1212,6 +1227,8 @@ e) Transparência.
 4 - Os membros das comissões de acompanhamento não podem integrar a comissão de apreciação do concurso subsequente nem a comissão de renovação relativa às entidades por si acompanhadas, com exceção dos membros da DGARTES.
 
 5 - A DGARTES publica no seu sítio na Internet, no prazo de 10 dias úteis após a constituição de cada comissão, o nome dos respetivos membros, a respetiva área de especialização e uma síntese do percurso relevante.
+
+> Retificado pelo/a [Declaração de Retificação n.º 34/2026/1 - Diário da República n.º 179/2026, Série I de 2026-09-15](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/34-2026-1171008706), com efeitos a partir de 2026-08-15.
 
 ###### Artigo 54.º — Bolsa de consultores e especialistas
 
@@ -1291,19 +1308,21 @@ d) Comunicar à DGARTES qualquer impedimento, incompatibilidade, escusa, suspei�
 
 3 - A substituição ou recomposição da comissão é publicitada nos termos previstos no n.º 7 do artigo 58.º
 
-#### SECÇÃO II — COMISSÕES DE APRECIAÇÃO E DE RENOVAÇÃO
+#### Secção II — COMISSÕES DE APRECIAÇÃO E DE RENOVAÇÃO
 
 ###### Artigo 57.º — Composição e nomeação das comissões de apreciação e renovação
 
 1 - As comissões de apreciação e de renovação são nomeadas pelo membro do Governo responsável pela área da cultura, sob proposta da DGARTES.
 
-2 - As comissões são constituídas por consultores ou especialistas inscritos na bolsa prevista no artigo 53.º e integram, pelo menos, um trabalhador da DGARTES, que assegura a respetiva coordenação técnica.
+2 - As comissões são constituídas por consultores ou especialistas inscritos na bolsa prevista no artigo 54.º e integram, pelo menos, um trabalhador da DGARTES, que assegura a respetiva coordenação técnica.
 
 3 - Cada comissão de apreciação é composta por um mínimo de 3 e um máximo de 15 membros efetivos e até 4 suplentes, devendo integrar especialistas adequados às áreas artísticas, domínios de atividade, modalidades de apoio e objetivos do programa em causa.
 
 4 - A comissão de renovação é composta por um mínimo de 5 e um máximo de 15 membros efetivos e até 3 suplentes, devendo assegurar uma composição adequada às áreas artísticas e domínios de atividade abrangidos pelos pedidos de renovação.
 
 5 - Cada membro pode apreciar mais do que uma área artística ou domínio de atividade, desde que detenha as competências técnicas adequadas.
+
+> Retificado pelo/a [Declaração de Retificação n.º 34/2026/1 - Diário da República n.º 179/2026, Série I de 2026-09-15](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/34-2026-1171008706), com efeitos a partir de 2026-08-15.
 
 ###### Artigo 58.º — Procedimento de designação das comissões de apreciação e renovação
 
@@ -1341,7 +1360,7 @@ g) Apreciar as pronúncias apresentadas em sede de audiência dos interessados e
 
 h) Sempre que solicitado pela DGARTES, formular recomendações destinadas ao aperfeiçoamento dos procedimentos de atribuição dos apoios às artes.
 
-2 - As comissões de apreciação exercem as suas competências com autonomia técnica e independência de apreciação, dentro dos limites definidos pelo [Decreto-Lei n.º 103/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2017-108051992), de 24 de agosto, na redação atual, pelo presente Regulamento e pelo aviso de abertura.
+2 - As comissões de apreciação exercem as suas competências com autonomia técnica e independência de apreciação, dentro dos limites definidos pelo Decreto-Lei n.º 103/2017, de 24 de agosto, na redação atual, pelo presente Regulamento e pelo aviso de abertura.
 
 3 - As comissões de apreciação só podem deliberar quando esteja presente a maioria dos seus membros efetivos ou respetivos suplentes, quando chamados a substituí-los.
 
@@ -1353,7 +1372,7 @@ h) Sempre que solicitado pela DGARTES, formular recomendações destinadas ao ap
 
 1 - Compete à comissão de renovação:
 
-a) Apreciar os pedidos de renovação do apoio sustentado, nos termos do [Decreto-Lei n.º 103/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2017-108051992), de 24 de agosto, e do presente Regulamento;
+a) Apreciar os pedidos de renovação do apoio sustentado, nos termos do Decreto-Lei n.º 103/2017, de 24 de agosto, e do presente Regulamento;
 
 b) Assegurar a uniformidade da apreciação dos pedidos de renovação, sem prejuízo da ponderação das especificidades próprias das áreas artísticas e domínios de atividade;
 
@@ -1365,7 +1384,7 @@ e) Submeter a proposta de decisão ao diretor-geral da DGARTES para homologaçã
 
 2 - No exercício das suas competências, a comissão de renovação atua com autonomia, sem prejuízo da consideração dos elementos instrutórios constantes do processo de renovação.
 
-#### SECÇÃO III — COMISSÕES DE ACOMPANHAMENTO
+#### Secção III — COMISSÕES DE ACOMPANHAMENTO
 
 ###### Artigo 61.º — Composição e nomeação das comissões de acompanhamento
 
@@ -1373,19 +1392,21 @@ e) Submeter a proposta de decisão ao diretor-geral da DGARTES para homologaçã
 
 2 - As comissões de acompanhamento são nomeadas pelo diretor-geral das Artes, sob proposta fundamentada dos respetivos serviços.
 
-3 - As comissões são constituídas por consultores ou especialistas inscritos na bolsa prevista no artigo 53.º e integram, pelo menos, um trabalhador da DGARTES, que assegura a respetiva coordenação técnica.
+3 - As comissões são constituídas por consultores ou especialistas inscritos na bolsa prevista no artigo 54.º e integram, pelo menos, um trabalhador da DGARTES, que assegura a respetiva coordenação técnica.
 
 4 - Para efeitos da constituição das comissões de acompanhamento, a DGARTES comunica às Regiões Autónomas ou à CCDR territorialmente competente os perfis técnicos considerados adequados às funções a exercer.
 
 5 - As entidades referidas no número anterior podem indicar à DGARTES, no prazo por esta fixado, personalidades que correspondam aos perfis identificados no número anterior.
 
-6 - As personalidades indicadas pelas Regiões Autónomas ou pela CCDR territorialmente competente podem ser admitidas à bolsa, nos termos previstos nos n.os8 e 9 do artigo 54.º
+6 - As personalidades indicadas pelas Regiões Autónomas ou pela CCDR territorialmente competente podem ser admitidas à bolsa, nos termos previstos nos n.os 8 e 9 do artigo 54.º
 
 7 - A falta de indicação pelas Regiões Autónomas ou pela CCDR territorialmente competente não impede a constituição nem o funcionamento da comissão.
 
 8 - É designada, no mínimo, uma comissão de acompanhamento para cada circunscrição territorial correspondente ao nível ii da Nomenclatura das Unidades Territoriais para Fins Estatísticos, sem prejuízo da possibilidade de constituição de comissões especializadas por área artística, domínio de atividade, programa de apoio ou conjunto de contratos.
 
 9 - Cada membro pode acompanhar mais do que uma área artística ou domínio de atividade, desde que detenha as competências técnicas adequadas.
+
+> Retificado pelo/a [Declaração de Retificação n.º 34/2026/1 - Diário da República n.º 179/2026, Série I de 2026-09-15](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/34-2026-1171008706), com efeitos a partir de 2026-08-15.
 
 ###### Artigo 62.º — Articulação institucional e territorial
 
@@ -1397,9 +1418,9 @@ e) Submeter a proposta de decisão ao diretor-geral da DGARTES para homologaçã
 
 4 - Os contributos recolhidos junto das entidades referidas nos números anteriores têm natureza informativa e não vinculativa, integrando-se, quando relevante, os elementos considerados no processo de acompanhamento e avaliação.
 
-## ANEXO I — (a que se refere o artigo 2.º)
+## Anexo I — Códigos de atividade económica e códigos da tabela de atividades do artigo 151.º do Código do IRS
 
-Códigos de atividade económica e códigos da tabela de atividades do artigo 151.º do Código do IRS
+(a que se refere o artigo 2.º)
 
 1 - Para efeitos do artigo 2.º, consideram-se, designadamente, os seguintes códigos da Classificação Portuguesa das Atividades Económicas, Revisão 4:
 
@@ -1463,9 +1484,9 @@ l) 2015 - Outros artistas;
 
 m) 2019 - Cantores.
 
-## ANEXO II — (a que se refere o n.º 2 do artigo 55.º)
+## Anexo II — Modelo de declaração de inexistência de conflito de interesses
 
-Modelo de declaração de inexistência de conflito de interesses
+(a que se refere o n.º 2 do artigo 55.º)
 
 ... (nome, número de documento de identificação e morada), na qualidade de ... (dirigente, trabalhador, ou prestador de serviço atuando em nome da DGARTES), participando (como membro da comissão de ...) no procedimento de apoio (designação) n.º ... relativo a ... (tipologia do apoio), declara não estar abrangido, na presente data, por quaisquer conflitos de interesses relacionados com o objeto ou com os participantes no procedimento em causa.
 

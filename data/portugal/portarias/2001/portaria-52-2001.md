@@ -40,10 +40,32 @@ legal_status: not_in_force
 notes: []
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2003-04-26'
+version_history:
+  file: portaria-52-2001.versoes.json
+  count: 3
+  source_lastmod: '2026-11-30'
+  versions:
+  - date: '2001-09-20'
+    amending: pt:dre:650304:por
+    amending_title: Portaria n.º 1103-B/2001
+    changes:
+    - Altera Artigo 1.º
+    - Altera Artigo 7.º
+  - date: '2002-03-12'
+    amending: pt:dre:250412:por
+    amending_title: Portaria n.º 204/2002
+    changes:
+    - Altera Artigo 15.º
+    - Altera Artigo 18.º
+  - date: '2003-04-26'
+    amending: pt:dre:239653:por
+    amending_title: Portaria n.º 327/2003
+    changes:
+    - Revoga Diploma
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/port/52/2001/01/29/p/dre/pt/html
@@ -56,20 +78,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/52-2001-315109
   metadata_url: https://data.dre.pt/eli/port/52/2001/01/29/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/52-2001-315109
-  consolidated_url: null
-  retrieved_at: '2026-10-23T14:32:45Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2001-1003479283
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2001-1003479283
+  retrieved_at: '2026-12-20T10:06:03Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-11-30T00:00:00Z'
 integrity:
-  source_sha256: fc712a216a19fabaf9fd391678ddd7b55f88bd71ad8c04f8fcde4ea1acde9aa2
+  source_sha256: 8719843c5e0db48b511991c161e8739cdc3d860f448d1fa8834c0be405e91b89
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T14:32:45Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:06:03Z'
+  notes: 3 versão(ões); histórico completo em portaria-52-2001.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -104,6 +127,11 @@ relationships:
   label: "Alterados os arts. 15º e 18º do Regulamento, pela PORT.204/2002.2002.03.07.MPLA, DR.IS-B [56]\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/portaria/204-2002-250412
   date: '2002-03-07'
+- type: amended_by
+  target: pt:dre:239653:por
+  label: Revoga Diploma
+  source: https://diariodarepublica.pt/dr/detalhe/portaria/327-2003-239653
+  date: '2003-04-21'
 - type: cites
   target: celex:31992R2158
   label: null
@@ -119,51 +147,61 @@ relationships:
   date: '2003-04-21'
 article_structure:
   article_count: 22
-  section_count: 4
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 6
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T14:32:45Z'
+  checked_at: '2026-12-20T10:06:03Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 52/2001
 
-de 29 de Janeiro
-
 As condições climatéricas estivais e o tipo de floresta de Portugal continental, reflexo, este último, de um conjunto de factores complexo, do qual sobressaem a estrutura fundiária fragmentada e a ausência de gestão em importantes áreas, determinam a ocorrência cíclica de acidentes provocados por agentes abióticos e bióticos, cuja frequência e gravidade são passíveis de ser alteradas através de intervenções nos povoamentos.
 
 A evolução dos sistemas agro-florestais conduziu à existência de inúmeras áreas florestais, nomeadamente no norte e centro do País mas, também, nalgumas serras do sul, que, em consequência da diminuição da actividade agro-pecuária ou do total abandono da terra, se encontram hoje em condições de acumulação de biomassa, ocorrência de árvores mortas ou doentes e deficientes condições vegetativas, propícias à ocorrência de incêndios florestais ou ataques graves de pragas ou doenças. Acresce que este risco não afecta apenas as áreas sem gestão florestal, na medida em que é susceptível de provocar danos importantes em áreas próximas em produção, sujeitas a uma gestão florestal regular.
 
-A silvicultura implementada na região mediterrânica, na qual se inclui grande parte do território nacional, integra, necessariamente, uma concepção dos povoamentos florestais de carácter preventivo contra o fogo e, estando aqueles adaptados à estação, apresentarão uma resistência natural às pragas e doenças ocorrentes nas nossas condições. Assim, é normal que as acções de carácter preventivo sejam apoiadas no âmbito de outros dispositivos de apoio à actividade florestal, tal como é previsto pelo 6.º travessão do n.º 1 do artigo 30.º do Regulamento (CE) n.º [1257/1999](http://data.europa.eu/eli/reg/1999/1257/oj?locale=pt), pelo que há que distinguir quais as situações abrangidas especificamente pela presente portaria.
+A silvicultura implementada na região mediterrânica, na qual se inclui grande parte do território nacional, integra, necessariamente, uma concepção dos povoamentos florestais de carácter preventivo contra o fogo e, estando aqueles adaptados à estação, apresentarão uma resistência natural às pragas e doenças ocorrentes nas nossas condições. Assim, é normal que as acções de carácter preventivo sejam apoiadas no âmbito de outros dispositivos de apoio à actividade florestal, tal como é previsto pelo 6.º travessão do n.º 1 do artigo 30.º do Regulamento (CE) n.º 1257/1999, pelo que há que distinguir quais as situações abrangidas especificamente pela presente portaria.
 
 Assim, ao abrigo do n.º 2 do artigo 22.º do Decreto-Lei n.º 163-A/2000, de 27 de Julho:
 
 Manda o Governo, pelos Ministros do Planeamento e da Agricultura, do Desenvolvimento Rural e das Pescas, que seja aprovado o Regulamento de Aplicação da Subacção n.º 3.4, «Prevenção de Riscos Provocados por Agentes Bióticos e Abióticos», da acção n.º 3, «Gestão sustentável e estabilidade ecológica das florestas», da medida Agricultura e Desenvolvimento Rural, abreviadamente designada medida AGRIS, em anexo ao presente diploma e do qual faz parte integrante.
 
+> Revogado pelo/a Artigo do/a [Portaria n.º 327/2003 - Diário da República n.º 93/2003, Série I-B de 2003-04-21](https://diariodarepublica.pt/dr/detalhe/portaria/327-2003-239653), em vigor a partir de 2003-04-26.
+
 Em 29 de Dezembro de 2000.
 
 A Ministra do Planeamento, Elisa Maria da Costa Guimarães Ferreira. - O Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, Luís Manuel Capoulas Santos.
 
-## ANEXO
+> Revogado pelo/a Artigo do/a [Portaria n.º 327/2003 - Diário da República n.º 93/2003, Série I-B de 2003-04-21](https://diariodarepublica.pt/dr/detalhe/portaria/327-2003-239653), em vigor a partir de 2003-04-26.
 
-REGULAMENTO DE APLICAÇÃO DA SUBACÇÃO N.º 3.4, «PREVENÇÃO DE RISCOS PROVOCADOS POR AGENTES BIÓTICOS E ABIÓTICOS».
+## Anexo — REGULAMENTO DE APLICAÇÃO DA SUBACÇÃO N.º 3.4, «PREVENÇÃO DE RISCOS PROVOCADOS POR AGENTES BIÓTICOS E ABIÓTICOS».
 
-### CAPÍTULO I — Disposições gerais
+> Revogado pelo/a Artigo do/a [Portaria n.º 327/2003 - Diário da República n.º 93/2003, Série I-B de 2003-04-21](https://diariodarepublica.pt/dr/detalhe/portaria/327-2003-239653), em vigor a partir de 2003-04-26.
+
+### Capítulo I — Disposições gerais
+
+> Revogado pelo/a Artigo do/a [Portaria n.º 327/2003 - Diário da República n.º 93/2003, Série I-B de 2003-04-21](https://diariodarepublica.pt/dr/detalhe/portaria/327-2003-239653), em vigor a partir de 2003-04-26.
 
 ###### Artigo 1.º — Objecto
 
 1 - O presente Regulamento estabelece o regime de aplicação da subaccção n.º 3.4, «Prevenção de riscos provocados por agentes bióticos e abióticos», da medida AGRIS.
 
-2 - O disposto neste Regulamento não se aplica na área geográfica abrangida pela Acção Integrada de Base Territorial do Pinhal Interior, da medida AGRIS.
+2 - O disposto neste Regulamento não se aplica na área geográfica abrangida pela Acção Integrada de Base Territorial do Pinhal Interior do Programa Operacional Regional do Centro.
+
+> Revogado pelo/a Artigo do/a [Portaria n.º 327/2003 - Diário da República n.º 93/2003, Série I-B de 2003-04-21](https://diariodarepublica.pt/dr/detalhe/portaria/327-2003-239653), em vigor a partir de 2003-04-26.
+
+> Alterado pelo/a Artigo 5.º do/a [Portaria n.º 1103-B/2001 - Diário da República n.º 215/2001, 2º Suplemento, Série I-B de 2001-09-15](https://diariodarepublica.pt/dr/detalhe/portaria/1103-b-2001-650304), em vigor a partir de 2001-09-20.
 
 ###### Artigo 2.º — Objectivos
 
 Esta subacção tem como objectivo apoiar intervenções que contribuam para a preservação e melhoria da estabilidade ecológica das florestas, quando se verifiquem condições favoráveis à ocorrência de fenómenos com potencial destruidor, como sejam incêndios ou ataques graves de pragas ou doenças.
+
+> Revogado pelo/a Artigo do/a [Portaria n.º 327/2003 - Diário da República n.º 93/2003, Série I-B de 2003-04-21](https://diariodarepublica.pt/dr/detalhe/portaria/327-2003-239653), em vigor a partir de 2003-04-26.
 
 ###### Artigo 3.º — Definições
 
@@ -189,6 +227,8 @@ ii) Apresente uma projecção horizontal das copas superior a 15% da área total
 
 iii) Tenha sido objecto de financiamento público no âmbito de anteriores programas de apoio à arborização ou beneficiação florestal, incluindo a florestação de terrenos agrícolas.
 
+> Revogado pelo/a Artigo do/a [Portaria n.º 327/2003 - Diário da República n.º 93/2003, Série I-B de 2003-04-21](https://diariodarepublica.pt/dr/detalhe/portaria/327-2003-239653), em vigor a partir de 2003-04-26.
+
 ###### Artigo 4.º — Beneficiários
 
 Podem beneficiar das ajudas previstas neste Regulamento:
@@ -205,21 +245,29 @@ e) Autarquias locais;
 
 f) Organismos da Administração Pública.
 
-### CAPÍTULO II — Prevenção de riscos provocados por agentes bióticos
+> Revogado pelo/a Artigo do/a [Portaria n.º 327/2003 - Diário da República n.º 93/2003, Série I-B de 2003-04-21](https://diariodarepublica.pt/dr/detalhe/portaria/327-2003-239653), em vigor a partir de 2003-04-26.
+
+### Capítulo II — Prevenção de riscos provocados por agentes bióticos
+
+> Revogado pelo/a Artigo do/a [Portaria n.º 327/2003 - Diário da República n.º 93/2003, Série I-B de 2003-04-21](https://diariodarepublica.pt/dr/detalhe/portaria/327-2003-239653), em vigor a partir de 2003-04-26.
 
 ###### Artigo 5.º — Investimentos elegíveis
 
 São considerados elegíveis no âmbito deste capítulo os investimentos relativos à execução de planos orientadores de prevenção que tenham por objecto medidas de protecção fitossanitária ou operações de silvicultura preventiva.
 
+> Revogado pelo/a Artigo do/a [Portaria n.º 327/2003 - Diário da República n.º 93/2003, Série I-B de 2003-04-21](https://diariodarepublica.pt/dr/detalhe/portaria/327-2003-239653), em vigor a partir de 2003-04-26.
+
 ###### Artigo 6.º — Investimentos excluídos
 
 Não são concedidas ajudas a intervenções em povoamentos que sejam elegíveis no âmbito da acção Restabelecimento do Potencial de Produção Silvícola, do Programa AGRO.
+
+> Revogado pelo/a Artigo do/a [Portaria n.º 327/2003 - Diário da República n.º 93/2003, Série I-B de 2003-04-21](https://diariodarepublica.pt/dr/detalhe/portaria/327-2003-239653), em vigor a partir de 2003-04-26.
 
 ###### Artigo 7.º — Condições de acesso
 
 1 - Para acesso às presentes ajudas, os beneficiários têm de apresentar-se em parceria com uma entidade competente em matéria de sanidade florestal.
 
-2 - Para efeitos de acesso às presentes ajudas, os beneficiários devem apresentar um plano orientador de prevenção que inclua um diagnóstico da situação e o conjunto de acções a realizar por um período mínimo de dois anos, que garanta uma intervenção preventiva coerente com o diagnóstico e eficaz face aos riscos em presença.
+2 - Para efeitos de acesso às presentes ajudas, os beneficiários devem apresentar um plano orientador de prevenção que inclua um diagnóstico da situação e o conjunto de acções a realizar por um período de três anos, que garanta uma intervenção preventiva coerente com o diagnóstico e eficaz face aos riscos em presença.
 
 3 - As áreas a submeter a intervenções no âmbito desta portaria deverão reunir as seguintes condições:
 
@@ -227,9 +275,15 @@ a) Ter uma dimensão adequada face ao agente em causa e aos objectivos a atingir
 
 b) Não confinar com áreas que apresentem riscos ou problemas fitossanitários semelhantes, a menos que seja estabelecida uma área de transição adequada face ao agente em causa.
 
+> Revogado pelo/a Artigo do/a [Portaria n.º 327/2003 - Diário da República n.º 93/2003, Série I-B de 2003-04-21](https://diariodarepublica.pt/dr/detalhe/portaria/327-2003-239653), em vigor a partir de 2003-04-26.
+
+> Alterado pelo/a Artigo 5.º do/a [Portaria n.º 1103-B/2001 - Diário da República n.º 215/2001, 2º Suplemento, Série I-B de 2001-09-15](https://diariodarepublica.pt/dr/detalhe/portaria/1103-b-2001-650304), em vigor a partir de 2001-09-20.
+
 ###### Artigo 8.º — Forma e nível das ajudas
 
 As ajudas são atribuídas sob a forma de incentivo não reembolsável no valor de 80% das despesas elegíveis.
+
+> Revogado pelo/a Artigo do/a [Portaria n.º 327/2003 - Diário da República n.º 93/2003, Série I-B de 2003-04-21](https://diariodarepublica.pt/dr/detalhe/portaria/327-2003-239653), em vigor a partir de 2003-04-26.
 
 ###### Artigo 9.º — Despesas elegíveis
 
@@ -249,11 +303,17 @@ e) Cartografia digital do projecto.
 
 3 - Os valores máximos a considerar para as despesas referidas no n.º 1 são fixados por despacho do Ministro da Agricultura, do Desenvolvimento Rural e das Pescas.
 
-### CAPÍTULO III — Prevenção de riscos provocados por agentes abióticos
+> Revogado pelo/a Artigo do/a [Portaria n.º 327/2003 - Diário da República n.º 93/2003, Série I-B de 2003-04-21](https://diariodarepublica.pt/dr/detalhe/portaria/327-2003-239653), em vigor a partir de 2003-04-26.
+
+### Capítulo III — Prevenção de riscos provocados por agentes abióticos
+
+> Revogado pelo/a Artigo do/a [Portaria n.º 327/2003 - Diário da República n.º 93/2003, Série I-B de 2003-04-21](https://diariodarepublica.pt/dr/detalhe/portaria/327-2003-239653), em vigor a partir de 2003-04-26.
 
 ###### Artigo 10.º — Investimentos elegíveis
 
 São considerados elegíveis no âmbito deste capítulo os investimentos relativos à execução de planos orientadores de prevenção que visem a redução do risco de deflagração e o retardamento da progressão de incêndios florestais.
+
+> Revogado pelo/a Artigo do/a [Portaria n.º 327/2003 - Diário da República n.º 93/2003, Série I-B de 2003-04-21](https://diariodarepublica.pt/dr/detalhe/portaria/327-2003-239653), em vigor a partir de 2003-04-26.
 
 ###### Artigo 11.º — Investimentos excluídos
 
@@ -263,7 +323,9 @@ a) Em áreas que sejam objecto de operações silvícolas regulares ou de acçõ
 
 b) Em povoamentos que sejam elegíveis no âmbito da acção Restabelecimento do Potencial de Produção Silvícola, do Programa AGRO;
 
-c) Em áreas que tenham sido objecto de apoio público no âmbito da subacção Valorização e Conservação dos Espaços Florestais de Interesse Público, da medida AGRIS ou do Regulamento (CEE) n.º [2158/92](http://data.europa.eu/eli/reg/1992/2158/oj?locale=pt), do Conselho, de 23 de Julho.
+c) Em áreas que tenham sido objecto de apoio público no âmbito da subacção Valorização e Conservação dos Espaços Florestais de Interesse Público, da medida AGRIS ou do Regulamento (CEE) n.º 2158/92, do Conselho, de 23 de Julho.
+
+> Revogado pelo/a Artigo do/a [Portaria n.º 327/2003 - Diário da República n.º 93/2003, Série I-B de 2003-04-21](https://diariodarepublica.pt/dr/detalhe/portaria/327-2003-239653), em vigor a partir de 2003-04-26.
 
 ###### Artigo 12.º — Condições de acesso
 
@@ -273,15 +335,19 @@ a) Ser apresentado um plano orientador de prevenção, geograficamente delimitad
 
 b) A área objecto de intervenção deve ser contínua e apresentar como resultado da intervenção uma clara descontinuidade de coberto e cama de combustível relativamente a áreas adjacentes com graus de risco de fogo semelhantes ou superiores;
 
-c) O conjunto de acções a desenvolver deverá ser compatível com o estabelecido no Plano de Protecção da Floresta contra Incêndios, elaborado nos termos do Regulamento (CEE) n.º [2158/92](http://data.europa.eu/eli/reg/1992/2158/oj?locale=pt), do Conselho, de 23 de Julho, ou nos planos municipais ou intermunicipais de intervenção na floresta para a diminuição do risco de incêndio, e demais legislação e planos em vigor sobre a matéria.
+c) O conjunto de acções a desenvolver deverá ser compatível com o estabelecido no Plano de Protecção da Floresta contra Incêndios, elaborado nos termos do Regulamento (CEE) n.º 2158/92, do Conselho, de 23 de Julho, ou nos planos municipais ou intermunicipais de intervenção na floresta para a diminuição do risco de incêndio, e demais legislação e planos em vigor sobre a matéria.
 
 2 - A intervenção deve incidir sobre um espaço florestal com relevância territorial adequada aos objectivos a atingir, avaliada em função, nomeadamente, da orografia e das características do coberto vegetal, e em que, pelo menos, 50% da área seja considerada superfície florestal.
 
 3 - Os projectos apresentados por produtores florestais devem abranger áreas pertencentes a, pelo menos, cinco produtores, não podendo nenhum deles ser titular de mais de 50% da área total de intervenção.
 
+> Revogado pelo/a Artigo do/a [Portaria n.º 327/2003 - Diário da República n.º 93/2003, Série I-B de 2003-04-21](https://diariodarepublica.pt/dr/detalhe/portaria/327-2003-239653), em vigor a partir de 2003-04-26.
+
 ###### Artigo 13.º — Forma e nível das ajudas
 
 As ajudas são atribuídas sob a forma de incentivo não reembolsável, no valor de 80% das despesas elegíveis.
+
+> Revogado pelo/a Artigo do/a [Portaria n.º 327/2003 - Diário da República n.º 93/2003, Série I-B de 2003-04-21](https://diariodarepublica.pt/dr/detalhe/portaria/327-2003-239653), em vigor a partir de 2003-04-26.
 
 ###### Artigo 14.º — Despesas elegíveis
 
@@ -315,21 +381,33 @@ m) Cartografia digital do projecto.
 
 3 - Os montantes máximos a considerar para as despesas elegíveis no âmbito do presente artigo serão estabelecidos por despacho do Ministro da Agricultura, do Desenvolvimento Rural e das Pescas.
 
-### CAPÍTULO IV — Normas processuais
+> Revogado pelo/a Artigo do/a [Portaria n.º 327/2003 - Diário da República n.º 93/2003, Série I-B de 2003-04-21](https://diariodarepublica.pt/dr/detalhe/portaria/327-2003-239653), em vigor a partir de 2003-04-26.
+
+### Capítulo IV — Normas processuais
+
+> Revogado pelo/a Artigo do/a [Portaria n.º 327/2003 - Diário da República n.º 93/2003, Série I-B de 2003-04-21](https://diariodarepublica.pt/dr/detalhe/portaria/327-2003-239653), em vigor a partir de 2003-04-26.
 
 ###### Artigo 15.º — Apresentação das candidaturas
 
-1 - As candidaturas serão apresentadas nas direcções regionais de agricultura durante o mês de Setembro de cada ano, em formulário próprio e acompanhadas dos elementos indicados nas respectivas instruções.
+1 - As candidaturas são apresentadas nas direcções regionais de agricultura, em formulário próprio e acompanhadas dos elementos indicados nas respectivas instruções.
 
-2 - Excepcionalmente, em 2001, o prazo para apresentação das candidaturas será definido por despacho do Ministro da Agricultura, do Desenvolvimento Rural e das Pescas.
+2 - As candidaturas são objecto de análise e deliberação entre 1 de Maio e 30 de Junho ou entre 1 de Novembro e 31 de Dezembro de cada ano, consoante se trate, respectivamente, da prevenção de riscos provocados por agentes bióticos ou por agentes abióticos.
+
+> Revogado pelo/a Artigo do/a [Portaria n.º 327/2003 - Diário da República n.º 93/2003, Série I-B de 2003-04-21](https://diariodarepublica.pt/dr/detalhe/portaria/327-2003-239653), em vigor a partir de 2003-04-26.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 204/2002 - Diário da República n.º 56/2002, Série I-B de 2002-03-07](https://diariodarepublica.pt/dr/detalhe/portaria/204-2002-250412), em vigor a partir de 2002-03-12.
 
 ###### Artigo 16.º — Análise das candidaturas
 
 A análise das candidaturas compete ao coordenador da medida AGRIS, que as remeterá ao gestor da intervenção operacional regional.
 
+> Revogado pelo/a Artigo do/a [Portaria n.º 327/2003 - Diário da República n.º 93/2003, Série I-B de 2003-04-21](https://diariodarepublica.pt/dr/detalhe/portaria/327-2003-239653), em vigor a partir de 2003-04-26.
+
 ###### Artigo 17.º — Parecer da unidade de gestão
 
 O gestor formula as propostas de decisão sobre as candidaturas e submete-as a parecer da unidade de gestão.
+
+> Revogado pelo/a Artigo do/a [Portaria n.º 327/2003 - Diário da República n.º 93/2003, Série I-B de 2003-04-21](https://diariodarepublica.pt/dr/detalhe/portaria/327-2003-239653), em vigor a partir de 2003-04-26.
 
 ###### Artigo 18.º — Decisão sobre as candidaturas
 
@@ -340,6 +418,10 @@ O gestor formula as propostas de decisão sobre as candidaturas e submete-as a p
 3 - As candidaturas são aprovadas em função da dotação orçamental deste regime de ajudas.
 
 4 - São recusadas as candidaturas que não sejam aprovadas por insuficiência orçamental em três períodos de decisão consecutivos.
+
+> Revogado pelo/a Artigo do/a [Portaria n.º 327/2003 - Diário da República n.º 93/2003, Série I-B de 2003-04-21](https://diariodarepublica.pt/dr/detalhe/portaria/327-2003-239653), em vigor a partir de 2003-04-26.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 204/2002 - Diário da República n.º 56/2002, Série I-B de 2002-03-07](https://diariodarepublica.pt/dr/detalhe/portaria/204-2002-250412), em vigor a partir de 2002-03-12.
 
 ###### Artigo 19.º — Critérios de prioridade
 
@@ -353,15 +435,21 @@ b) Integradas em regiões (NUS III) com taxas de arborização superiores à mé
 
 c) Da Rede NATURA 2000 ou da Rede Nacional de Áreas Protegidas.
 
+> Revogado pelo/a Artigo do/a [Portaria n.º 327/2003 - Diário da República n.º 93/2003, Série I-B de 2003-04-21](https://diariodarepublica.pt/dr/detalhe/portaria/327-2003-239653), em vigor a partir de 2003-04-26.
+
 ###### Artigo 20.º — Contrato de atribuição de ajudas
 
 1 - A atribuição das ajudas previstas neste Regulamento faz-se ao abrigo de contratos a celebrar entre o IFADAP e os beneficiários, no prazo máximo de 30 dias a contar da data de notificação ao interessado e àquele Instituto da aprovação da candidatura.
 
 2 - Pode ser exigida a constituição de garantias a favor do IFADAP, para segurança do reembolso das ajudas atribuídas.
 
+> Revogado pelo/a Artigo do/a [Portaria n.º 327/2003 - Diário da República n.º 93/2003, Série I-B de 2003-04-21](https://diariodarepublica.pt/dr/detalhe/portaria/327-2003-239653), em vigor a partir de 2003-04-26.
+
 ###### Artigo 21.º — Obrigações dos beneficiários
 
 Os beneficiários ficam obrigados a cumprir o plano orientador de prevenção, devendo nele estar incluídas as operações alvo de ajuda pública no âmbito da presente portaria e pelo período estabelecido pelo contrato.
+
+> Revogado pelo/a Artigo do/a [Portaria n.º 327/2003 - Diário da República n.º 93/2003, Série I-B de 2003-04-21](https://diariodarepublica.pt/dr/detalhe/portaria/327-2003-239653), em vigor a partir de 2003-04-26.
 
 ###### Artigo 22.º — Pagamento das ajudas
 
@@ -369,6 +457,10 @@ Os beneficiários ficam obrigados a cumprir o plano orientador de prevenção, d
 
 2 - Os pedidos de pagamento serão apresentados ao coordenador da medida AGRIS, através das direcções regionais de agricultura, que, após análise dos mesmos, procederá ao envio ao IFADAP de um recapitulativo de despesas, com base no qual se procederá ao pagamento.
 
-## ANEXO — [a que se refere o ponto i) da alínea g) do artigo 3.º]
+> Revogado pelo/a Artigo do/a [Portaria n.º 327/2003 - Diário da República n.º 93/2003, Série I-B de 2003-04-21](https://diariodarepublica.pt/dr/detalhe/portaria/327-2003-239653), em vigor a partir de 2003-04-26.
 
-[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2001/01/024b00/04620465.pdf)
+## Anexo — [a que se refere o ponto i) da alínea g) do artigo 3.º]
+
+(ver quadro no documento original)
+
+> Revogado pelo/a Artigo do/a [Portaria n.º 327/2003 - Diário da República n.º 93/2003, Série I-B de 2003-04-21](https://diariodarepublica.pt/dr/detalhe/portaria/327-2003-239653), em vigor a partir de 2003-04-26.

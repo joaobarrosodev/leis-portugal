@@ -41,10 +41,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: decreto-lei-155-2003.versoes.json
+  count: 1
+  source_lastmod: '2026-05-26'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/155/2003/07/17/p/dre/pt/html
@@ -57,20 +67,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-2003-671024
   metadata_url: https://data.dre.pt/eli/dec-lei/155/2003/07/17/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-2003-671024
-  consolidated_url: null
-  retrieved_at: '2026-10-23T02:37:54Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-909981358
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-909981358
+  retrieved_at: '2026-12-20T09:49:58Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-05-26T00:00:00Z'
 integrity:
-  source_sha256: 1c89fa7ca8b42dd476d31ebb8a01ea8727656cc1d1d469160d90bf76303d1111
+  source_sha256: c4da5a3e99a336098682e53cc1b6950212c9070146446a043ec4572bc0eb1729
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T02:37:54Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:49:58Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-155-2003.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -114,35 +125,45 @@ relationships:
   label: "Rectificado pela DECL-RECT.11-A/2003.2003.08.27.PCM, DR.IS-A [200]5ºSupl de 30/Ago/2003\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/declaracao-rectificacao/11-a-2003-426742
   date: '2003-08-27'
+- type: transposes
+  target: celex:31998L0095
+  label: null
+  source: null
+- type: transposes
+  target: celex:32002L0035
+  label: null
+  source: null
 article_structure:
   article_count: 4
-  section_count: 30
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 31
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:37:54Z'
+  checked_at: '2026-12-20T09:49:58Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 155/2003
 
+Decreto-Lei n.º 155/2003
+
 de 17 de Julho
 
 A Convenção Internacional de Torremolinos para a Segurança das Embarcações de Pesca, de 1977, bem como o seu Protocolo adoptado pela Conferência de Torremolinos, de 1993, realizadas no âmbito da IMO - Organização Marítima Internacional, nunca entraram internacionalmente em vigor devido ao insuficiente número de ratificações por parte dos Estados signatários.
 
-Com o objectivo de estabelecer normas comuns de segurança para as embarcações de pesca, baseadas no referido Protocolo à Convenção de Torremolinos e para reforçar a segurança da frota pesqueira comunitária, de modo a evitar distorções na concorrência, traduzidas pela opção de diferentes padrões de segurança, conforme o país, foi adoptada a nível da União Europeia a Directiva n.º [97/70/CE](https://data.europa.eu/eli/dir/1997/70/oj?locale=pt), do Conselho, de 11 de Dezembro, que veio estabelecer um regime de segurança harmonizado para os navios de pesca de comprimento igual ou superior a 24 m, a qual foi alterada pela Directiva n.º [1999/19/CE](https://data.europa.eu/eli/dir/1999/19/oj?locale=pt), da Comissão, de 18 de Março.
+Com o objectivo de estabelecer normas comuns de segurança para as embarcações de pesca, baseadas no referido Protocolo à Convenção de Torremolinos e para reforçar a segurança da frota pesqueira comunitária, de modo a evitar distorções na concorrência, traduzidas pela opção de diferentes padrões de segurança, conforme o país, foi adoptada a nível da União Europeia a Directiva n.º 97/70/CE, do Conselho, de 11 de Dezembro, que veio estabelecer um regime de segurança harmonizado para os navios de pesca de comprimento igual ou superior a 24 m, a qual foi alterada pela Directiva n.º 1999/19/CE, da Comissão, de 18 de Março.
 
-Através do Decreto-Lei n.º 248/2000, de 3 de Outubro, foram transpostas para a ordem jurídica interna as citadas Directivas n.os [97/70/CE](https://data.europa.eu/eli/dir/1997/70/oj?locale=pt) e [1999/19/CE](https://data.europa.eu/eli/dir/1999/19/oj?locale=pt), e, em simultâneo, publicado em anexo o texto consolidado das regras anexas à Convenção Internacional de Torremolinos para a Segurança dos Navios de Pesca, de 1977, tal como modificado pelo Protocolo de Torremolinos de 1993.
+Através do Decreto-Lei n.º 248/2000, de 3 de Outubro, foram transpostas para a ordem jurídica interna as citadas Directivas n.os 97/70/CE e 1999/19/CE, e, em simultâneo, publicado em anexo o texto consolidado das regras anexas à Convenção Internacional de Torremolinos para a Segurança dos Navios de Pesca, de 1977, tal como modificado pelo Protocolo de Torremolinos de 1993.
 
 Como na publicação daquele anexo se verificou que algumas normas não tinham sido publicadas, o Decreto-Lei n.º 306/2001, de 6 de Dezembro, veio proceder a algumas correcções ao texto do anexo I do Decreto-Lei n.º 248/2000, de 3 de Outubro.
 
-Entretanto, com vista a assegurar coerência na aplicação das regras do Protocolo de Torremolinos, conforme previsto na Directiva n.º [97/70/CE](https://data.europa.eu/eli/dir/1997/70/oj?locale=pt), foi adoptada, a nível da União Europeia, a Directiva n.º [2002/35/CE](https://data.europa.eu/eli/dir/2002/35/oj?locale=pt), da Comissão, de 25 de Abril, que vem determinar uma harmonização da interpretação de algumas disposições do anexo daquele protocolo, aplicável apenas às embarcações de pesca construídas em ou após 1 de Janeiro de 2003.
+Entretanto, com vista a assegurar coerência na aplicação das regras do Protocolo de Torremolinos, conforme previsto na Directiva n.º 97/70/CE, foi adoptada, a nível da União Europeia, a Directiva n.º 2002/35/CE, da Comissão, de 25 de Abril, que vem determinar uma harmonização da interpretação de algumas disposições do anexo daquele protocolo, aplicável apenas às embarcações de pesca construídas em ou após 1 de Janeiro de 2003.
 
-Logo, impõe-se transpor para o direito interno as disposições contidas na Directiva n.º [2002/35/CE](https://data.europa.eu/eli/dir/2002/35/oj?locale=pt), da Comissão, de 25 de Abril, o que é feito através do presente diploma, ao mesmo tempo que se considera a conveniência de reunir num único texto o anexo do Protocolo de Torremolinos, actualmente disperso pelo Decreto-Lei n.º 248/2000, de 3 de Outubro, e pelo Decreto-Lei n.º 306/2001, de 6 de Dezembro, para uma melhor interpretação, utilização e aplicação de todas estas normas técnicas, pelo que se procede à republicação de todo o texto consolidado.
+Logo, impõe-se transpor para o direito interno as disposições contidas na Directiva n.º 2002/35/CE, da Comissão, de 25 de Abril, o que é feito através do presente diploma, ao mesmo tempo que se considera a conveniência de reunir num único texto o anexo do Protocolo de Torremolinos, actualmente disperso pelo Decreto-Lei n.º 248/2000, de 3 de Outubro, e pelo Decreto-Lei n.º 306/2001, de 6 de Dezembro, para uma melhor interpretação, utilização e aplicação de todas estas normas técnicas, pelo que se procede à republicação de todo o texto consolidado.
 
 Foram ouvidos os órgãos de governo próprio das Regiões Autónomas.
 
@@ -152,7 +173,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto e âmbito
 
-O presente diploma transpõe para a ordem jurídica nacional a Directiva n.º [2002/35/CE](https://data.europa.eu/eli/dir/2002/35/oj?locale=pt), da Comissão, de 25 de Abril, e aplica-se às embarcações sujeitas ao regime do Decreto-Lei n.º 248/2000, de 3 de Outubro, construídas em ou após 1 de Janeiro de 2003.
+O presente diploma transpõe para a ordem jurídica nacional a Directiva n.º 2002/35/CE, da Comissão, de 25 de Abril, e aplica-se às embarcações sujeitas ao regime do Decreto-Lei n.º 248/2000, de 3 de Outubro, construídas em ou após 1 de Janeiro de 2003.
 
 ###### Artigo 2.º — Definição
 
@@ -172,11 +193,15 @@ iii) Se tenha iniciado a montagem compreendendo pelo menos 50 t ou 1% do peso es
 
 ###### Artigo 3.º — Regime especial
 
-Às embarcações de pesca construídas em ou após 1 de Janeiro de 2003, aplicam-se as regras do anexo do Protocolo de Torremolinos a que se refere o n.º 4 do artigo 2.º do Decreto-Lei n.º 248/2002, de 3 de Outubro, com as alterações constantes do anexo I ao presente diploma que dele faz parte integrante.
+Às embarcações de pesca construídas em ou após 1 de Janeiro de 2003, aplicam-se as regras do anexo do Protocolo de Torremolinos a que se refere o n.º 4 do artigo 2.º do Decreto-Lei n.º 248/2000, de 3 de Outubro, com as alterações constantes do anexo I ao presente diploma que dele faz parte integrante.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 11-A/2003 - Diário da República n.º 200/2003, 5º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/11-a-2003-426742), com efeitos a partir de 2003-07-22.
 
 ###### Artigo 4.º — Republicação
 
-É republicado em anexo ao presente diploma (anexo II), dele fazendo parte integrante, o texto consolidado das regras anexas à Convenção Internacional de Torremolinos para a Segurança dos Navios de Pesca, de 1977, tal como modificado pelo Protocolo de Torremolinos de 1993, publicado no anexo I ao Decreto-Lei n.º 248/2002, com as alterações introduzidas pelo Decreto-Lei n.º 306/2001, de 6 de Dezembro.
+É republicado em anexo ao presente diploma (anexo II), dele fazendo parte integrante, o texto consolidado das regras anexas à Convenção Internacional de Torremolinos para a Segurança dos Navios de Pesca, de 1977, tal como modificado pelo Protocolo de Torremolinos de 1993, publicado no anexo I do Decreto-Lei n.º 248/2000, de 3 de Outubro, com as alterações introduzidas pelo Decreto-Lei n.º 306/2001, de 6 de Dezembro.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 11-A/2003 - Diário da República n.º 200/2003, 5º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/11-a-2003-426742), com efeitos a partir de 2003-07-22.
 
 Visto e aprovado em Conselho de Ministros de 24 de Abril de 2003. - José Manuel Durão Barroso - Paulo Sacadura Cabral Portas - António Manuel de Mendonça Martins da Cruz - Maria Celeste Ferreira Lopes Cardona - Armando José Cordeiro Sevinate Pinto - António Pedro de Nobre Carmona Rodrigues.
 
@@ -190,13 +215,15 @@ Referendado em 18 de Junho de 2003.
 
 O Primeiro-Ministro, José Manuel Durão Barroso.
 
-## ANEXO I
+## Anexo I
+
+ANEXO I
 
 Adaptações aplicáveis às embarcações de pesca novas construídas em ou após 1 de Janeiro de 2003, referentes ao anexo I do Decreto-Lei n.º 248/2000, de 3 de Outubro, alterado pelo Decreto-Lei n.º 306/2001, de 6 de Dezembro.
 
 O texto das regras que se seguem deve ler-se conforme indicado:
 
-### CAPÍTULO I — Disposições gerais
+### Capítulo I — Disposições gerais
 
 ...
 
@@ -226,7 +253,7 @@ Vistorias
 
 c) As vistorias intermédias, regulamentadas pela portaria prevista no n.º 3 do artigo 7.º do Decreto-Lei n.º 248/2000, são efectuadas com uma tolerância de mais ou menos três meses, em relação à data em que são devidas.
 
-### CAPÍTULO II — Construção, integridade à água e equipamento
+### Capítulo II — Construção, integridade à água e equipamento
 
 Regra 1
 
@@ -284,7 +311,7 @@ Equipamento de fundear e de amarração
 
 Deve ser previsto um aparelho de fundear concebido de modo a poder ser utilizado com rapidez e segurança, consistindo em âncora, amarras ou cabos metálicos, mordedouros e um molinete ou outro dispositivo que permita largar e recolher a âncora e manter a embarcação fundeada em todas as condições de serviço previsíveis. As embarcações devem igualmente dispor de equipamento de amarração adequado, que lhes permita uma amarração segura em todas as condições de serviço. O aparelho de fundear e o equipamento de amarração devem satisfazer as regras de uma organização reconhecida.
 
-### CAPÍTULO III — Estabilidade e condições de navegabilidade correspondentes
+### Capítulo III — Estabilidade e condições de navegabilidade correspondentes
 
 Regra 1
 
@@ -382,7 +409,7 @@ Subdivisão e estabilidade em avaria
 
 As embarcações de comprimento igual ou superior a 100 m em que o número total de pessoas embarcadas seja igual ou superior a 100 devem poder manter-se a flutuar com estabilidade positiva após alagamento de um qualquer compartimento considerado em avaria, tendo em conta o tipo de embarcação, o serviço a que se destina e a área de operação (ver nota 5). Os cálculos serão efectuados de acordo com as orientações referidas na nota de fim de documento n.º 5.
 
-### CAPÍTULO IV — Máquinas e instalações eléctricas e locais de máquinas periodicamente não atendidas
+### Capítulo IV — Máquinas e instalações eléctricas e locais de máquinas periodicamente não atendidas
 
 Regra 3
 
@@ -466,11 +493,13 @@ Fonte principal de energia eléctrica
 
 ...
 
-### CAPÍTULO V — Prevenção, detecção e extinção de incêndios e equipamento de combate a incêndios
+### Capítulo V — Prevenção, detecção e extinção de incêndios e equipamento de combate a incêndios
 
 (v. também a regra 19 do capítulo IV)
 
-## PARTE A — Disposições gerais
+PARTE A
+
+Disposições gerais
 
 Regra 1
 
@@ -754,7 +783,7 @@ O teor de tal plano deve obedecer ao disposto nas Resoluções A.654(16), «Grap
 
 O IPTM pode dispensar desta obrigação as embarcações de comprimento inferior a 45 m.
 
-### CAPÍTULO VI — Protecção da tripulação
+### Capítulo VI — Protecção da tripulação
 
 ...
 
@@ -774,7 +803,7 @@ Escadas inclinadas e verticais
 
 Para segurança da tripulação devem ser previstas escadas, incluindo escadas de mão, de dimensão e resistência suficientes e munidas de corrimão e degraus antiderrapantes, construídas de acordo com as normas ISO pertinentes.
 
-### CAPÍTULO VII — Meios de salvação
+### Capítulo VII — Meios de salvação
 
 ...
 
@@ -844,15 +873,13 @@ c) O número de pessoas que uma embarcação de socorro estará autorizada a tra
 
 (nota 8) International Code for Application of Fire Test Procedures (Código FTP), adoptado pelo Comité de Segurança Marítima da Organização Marítima Internacional por meio da Resolução MSC.61(67).
 
-(nota 9) O Decreto-Lei n.º 167/99 transpôs a Directiva n.º [96/98](https://data.europa.eu/eli/dir/1996/98/oj?locale=pt), do Conselho, de 20 de Novembro, com a alteração introduzida pela Directiva n.º [98/95/CE](https://data.europa.eu/eli/dir/1998/95/oj?locale=pt), da Comissão, de 11 de Novembro.
+(nota 9) O Decreto-Lei n.º 167/99 transpôs a Directiva n.º 96/98, do Conselho, de 20 de Novembro, com a alteração introduzida pela Directiva n.º 98/95/CE, da Comissão, de 11 de Novembro.
 
-## ANEXO II
+## Anexo II — REGRAS PARA A CONSTRUÇÃO E EQUIPAMENTO DE NAVIOS DE PESCA
 
 Texto consolidado das regras anexas à Convenção Internacional de Torremolinos para a segurança dos navios de pesca, 1977, tal como modificado pelo Protocolo de Torremolinos de 1993.
 
-REGRAS PARA A CONSTRUÇÃO E EQUIPAMENTO DE NAVIOS DE PESCA
-
-### CAPÍTULO I — Disposições gerais
+### Capítulo I — Disposições gerais
 
 Regra 1
 
@@ -1074,7 +1101,7 @@ b) Se o certificado não for endossado de acordo com as presentes regras;
 
 c) Se houver mudança de bandeira do navio para a de outro Estado. Um novo certificado deve ser emitido unicamente quando o Governo que o emite achar que o navio satisfaz todos os requisitos das alíneas a) e b) do n.º 3 da regra 6. No caso de transferência entre Partes, o Governo do Estado cuja bandeira o navio estava anteriormente autorizado a arvorar deve, se solicitado nos três meses seguintes à transferência, fornecer à nova Administração, o mais cedo possível, cópia dos certificados que o navio possuía à data da transferência bem como cópia dos respectivos relatórios de vistoria, se estiverem disponíveis.
 
-### CAPÍTULO II — Construção, integridade à água e equipamento
+### Capítulo II — Construção, integridade à água e equipamento
 
 Regra 1
 
@@ -1266,7 +1293,7 @@ Equipamento de fundear e de amarração
 
 Deve ser previsto um equipamento de fundear concebido de modo a poder ser operado rapidamente e com toda a segurança, constituído pela âncora, amarras ou cabos metálicos, mordedouros e um molinete ou outros dispositivos que permitam largar e recolher a âncora e manter o navio fundeado, em todas as condições de serviço previsíveis. Os navios devem também ser dotados de um sistema de amarração adequado que lhes permita uma amarração segura em todas as condições de serviço. O aparelho de fundear e o sistema de amarração devem ser considerados a contendo da Administração (ver nota 1).
 
-### CAPÍTULO III — Estabilidade e condições de navegabilidade correspondentes
+### Capítulo III — Estabilidade e condições de navegabilidade correspondentes
 
 Regra 1
 
@@ -1408,9 +1435,9 @@ Subdivisão e estabilidade em avaria
 
 Os navios de comprimento igual ou superior a 100 m, em que o número total de pessoas embarcadas seja igual ou superior a 100, devem poder, a contento da Administração, manter-se a flutuar com estabilidade positiva após alagamento de um qualquer compartimento que se considere em avaria, tendo em consideração o tipo do navio, o serviço a que se destina e a área de navegação (ver nota 10).
 
-### CAPÍTULO IV — Máquinas e instalações eléctricas e locais de máquinas periodicamente não atendidas
+### Capítulo IV — Máquinas e instalações eléctricas e locais de máquinas periodicamente não atendidas
 
-## PARTE A — Disposições gerais
+## Parte A — Disposições gerais
 
 Regra 1
 
@@ -1498,7 +1525,7 @@ Locais de máquinas periodicamente não atendidas:
 
 10 - Os navios devem dispor de documentação que a Administração considere satisfatória para demonstrar que está em condições de operar com locais de máquinas periodicamente não atendidas.
 
-## PARTE B — Instalações de máquinas
+## Parte B — Instalações de máquinas
 
 (v. também regra 3)
 
@@ -1624,7 +1651,7 @@ Instalações de esgoto
 
 b) As bombas de esgoto de accionamento mecânico devem ser capazes de imprimir à água uma velocidade não inferior a 2 m/s no colector de esgoto, cujo diâmetro interno deve ser, pelo menos:
 
-[[[(ver fórmula no documento original)](https://files.diariodarepublica.pt/1s/2003/07/163a00/40334118.pdf)](https://files.diariodarepublica.pt/1s/2003/07/163a00/40334118.pdf)](https://files.diariodarepublica.pt/1s/2003/07/163a00/40334118.pdf)
+(ver fórmula no documento original)
 
 No entanto, o actual diâmetro interno do colector de esgoto principal pode ser arredondado ao tamanho normalizado mais próximo, desde que tal seja aceite pela Administração.
 
@@ -1702,7 +1729,7 @@ b) Quando for impossível na prática realizar este sistema de contenção de fu
 
 7 - Devem ser afixadas a bordo do navio instruções adequadas sobre métodos de condução das instalações frigoríficas e procedimentos de emergência.
 
-## PARTE C — Instalações eléctricas
+## Parte C — Instalações eléctricas
 
 (v. também a regra 3)
 
@@ -1844,7 +1871,7 @@ d) Exista um certificado de aprovação para utilização segura numa atmosfera 
 
 11 - Devem ser montados pára-raios em todos os mastros e mastaréus de madeira. Nos navios construídos em materiais não condutores, os pára-raios devem ser ligados, por condutores apropriados, a uma chapa de cobre fixada no casco do navio bastante abaixo da linha de água.
 
-## PARTE D — Locais de máquinas periodicamente não atendidas
+## Parte D — Locais de máquinas periodicamente não atendidas
 
 (v. também regra 3)
 
@@ -1950,11 +1977,11 @@ Sistemas de segurança
 
 Deve existir um sistema de segurança que, em caso de deficiência grave de funcionamento das máquinas ou das caldeiras que constitua um perigo imediato, desencadeie a paragem automática da parte ameaçada da instalação e faça soar um alarme. O aparelho propulsor não deve parar automaticamente, salvo quando existir risco de avaria grave, colapso completo ou explosão. Quando existir um dispositivo para neutralizar a paragem do aparelho propulsor principal, ele deve ser concebido de maneira a não poder ser accionado inadvertidamente. Deve haver um indicador visual que permita constatar se este dispositivo foi ou não accionado.
 
-### CAPÍTULO V — Protecção contra incêndios, detecção, extinção e combate a incêndios
+### Capítulo V — Protecção contra incêndios, detecção, extinção e combate a incêndios
+
+## Parte A — Disposições gerais
 
 (v. também a regra 19 do capítulo IV)
-
-## PARTE A — Disposições gerais
 
 Regra 1
 
@@ -2056,7 +2083,7 @@ ou os que contêm uma caldeira alimentada a combustível líquido ou uma instala
 
 15 - «Locais de máquinas» são todos os locais de máquinas de categoria A e todos os outros locais que contenham o aparelho propulsor, caldeiras, instalações de tratamento de combustível, máquinas a vapor e motores de combustão interna, geradores, aparelho de governo, máquinas eléctricas principais, estações de embarque de combustível, máquinas frigoríficas, de estabilização, de ventilação e de condicionamento de ar e outros locais semelhantes assim como os respectivos troncos de acesso.
 
-## PARTE B — Medidas de segurança contra incêndio aplicáveis aos navios de comprimento igual ou superior a 60 m
+## Parte B — Medidas de segurança contra incêndio aplicáveis aos navios de comprimento igual ou superior a 60 m
 
 Regra 3
 
@@ -2156,7 +2183,7 @@ Locais descobertos situados fora das superstruturas e das casotas.
 
 O título de cada categoria é mais de carácter típico do que restritivo. O número entre parêntesis que se segue ao título de cada categoria refere-se à coluna ou à linha correspondente das tabelas.
 
-[(ver Tabela n.º 1 e Tabela n.º2 no documento original)](https://files.diariodarepublica.pt/1s/2003/07/163a00/40334118.pdf)
+(ver Tabela n.º 1 e Tabela n.º2 no documento original)
 
 3 - Os forros ou revestimentos contínuos da classe B, juntamente com os respectivos pavimentos e anteparas, podem ser aceites como contributo, no todo ou em parte, para o isolamento e resistência exigidos para uma divisória.
 
@@ -2402,7 +2429,7 @@ Bombas de incêndio
 
 3 - a) As bombas de incêndio que não sejam bombas de emergência devem ter potência suficiente para fornecer, para efeitos de combate a incêndio, água a uma pressão mínima de 0,25 N/mm3, com um caudal total (Q) não inferior a:
 
-[[[(ver fórmula no documento original)](https://files.diariodarepublica.pt/1s/2003/07/163a00/40334118.pdf)](https://files.diariodarepublica.pt/1s/2003/07/163a00/40334118.pdf)](https://files.diariodarepublica.pt/1s/2003/07/163a00/40334118.pdf)
+(ver fórmula no documento original)
 
 Contudo, não é necessário que o caudal total das bombas de incêndio seja superior a 180 m3/h
 
@@ -2526,7 +2553,7 @@ União internacional de ligação a terra
 
 2 - As flanges da união internacional de ligação a terra devem ter as dimensões normalizadas indicadas na seguinte tabela:
 
-[(ver tabela no documento original)](https://files.diariodarepublica.pt/1s/2003/07/163a00/40334118.pdf)
+(ver tabela no documento original)
 
 3 - Esta união deve ser construída de material adequado para uma pressão de 1,0 N/mm2.
 
@@ -2560,9 +2587,7 @@ Aceitação de equipamento diferente do especificado
 
 Cada vez que for previsto, na presente parte, um determinado tipo de dispositivo, aparelho, agente extintor ou instalação, pode-se utilizar qualquer outro tipo de dispositivo, aparelho, etc., desde que a Administração não o considere menos eficaz.
 
-## PARTE C — Medidas de segurança contra incêndio em navios de comprimento igual ou superior a 45 m mas inferior a 60 m
-
-Regra 28
+## Parte C — Medidas de segurança contra incêndio em navios de comprimento igual ou superior a 45 m mas inferior a 60 m
 
 Protecção estrutural contra incêndio
 
@@ -2726,7 +2751,7 @@ b) Uma bomba de accionamento mecânico movido pelas máquinas principais com a c
 
 7 - O caudal total (Q) das bombas de incêndio principais de accionamento mecânico deve ser pelo menos igual a:
 
-[[[(ver fórmula no documento original)](https://files.diariodarepublica.pt/1s/2003/07/163a00/40334118.pdf)](https://files.diariodarepublica.pt/1s/2003/07/163a00/40334118.pdf)](https://files.diariodarepublica.pt/1s/2003/07/163a00/40334118.pdf)
+(ver fórmula no documento original)
 
 8 - Quando se instalem duas bombas independentes de accionadas mecanicamente, o caudal de cada bomba não deve ser inferior a 40% do caudal prescrito no n.º 7.
 
@@ -2840,7 +2865,7 @@ Aceitação de equipamento diferente do especificado
 
 Cada vez que for previsto, na presente parte, um determinado tipo de material, aparelho, agente extintor ou dispositivo, qualquer outro tipo de material, etc., pode ser autorizado desde que a Administração considere que ele não é menos eficaz.
 
-### CAPÍTULO VI — Protecção da tripulação
+### Capítulo VI — Protecção da tripulação
 
 Regra 1
 
@@ -2884,9 +2909,9 @@ Escadas inclinadas e verticais
 
 A fim de garantir a segurança da tripulação, devem prever-se escadas inclinadas e verticais de dimensões e de resistência suficientes, munidas de corrimãos e de degraus antiderrapantes e que sejam consideradas satisfatórias pela Administração.
 
-### CAPÍTULO VII — Meios de salvação
+### Capítulo VII — Meios de salvação
 
-## PARTE A — Disposições gerais
+## Parte A — Disposições gerais
 
 Regra 1
 
@@ -2948,229 +2973,7 @@ Realização de provas durante a fabricação
 
 A Administração deve obrigar, se necessário, a que os meios de salvação sejam submetidos a ensaios durante a produção, afim de assegurar que a sua fabricação está de acordo com os padrões e protótipos aprovados.
 
-## PARTE B — Requisitos relativos ao navio
-
-Regra 5
-
-Número e tipos de embarcações de sobrevivência e de socorro
-
-1 - Todos os navios devem ter, pelo menos, duas embarcações de sobrevivência.
-
-2 - O número, capacidade e tipo da embarcação de sobrevivência e de socorro dos navios com um comprimento igual ou superior a 75 m devem estar de acordo com o seguinte:
-
-a) Uma ou mais embarcações de sobrevivência com capacidade conjunta suficiente para acomodar a cada bordo do navio, pelo menos, o número total das pessoas embarcadas.
-
-Contudo, a Administração pode reduzir o número e a capacidade conjunta das embarcações de sobrevivência desde que o navio cumpra os requisitos prescritos na regra 14 do capítulo III e no capítulo V e adicionalmente os requisitos de compartimentação, os critérios de estabilidade em avaria e de reforço estrutural de protecção contra incêndios, se considerar que tal redução não vai afectar a segurança.
-
-Apesar disso, as embarcações de sobrevivência devem ter uma capacidade conjunta suficiente para acomodar, a cada bordo do navio, pelo menos, 50% do número total das pessoas embarcadas.
-
-Adicionalmente, deve existir a bordo uma ou mais jangadas com capacidade conjunta suficiente para acomodar, pelo menos, 50% do total das pessoas embarcadas; e
-
-b) deve existir a bordo uma embarcação de socorro, a menos que o navio esteja munido de uma embarcação salva-vidas, que preencha os requisitos de uma embarcação de socorro e seja recuperável após a operação de salvamento.
-
-3 - Os navios de comprimento inferior a 75 m devem ter:
-
-a) Uma ou mais embarcações de sobrevivência de capacidade suficiente para acomodar, a cada bordo do navio, pelo menos, o número total das pessoas embarcadas; e
-
-b) Uma embarcação de socorro, a menos que o navio disponha de uma embarcação de sobrevivência adequada que seja recuperável após uma operação de salvamento.
-
-4 - Em vez de obedecerem aos requisitos prescritos na alínea a) dos n.os 2 ou 3, os navios podem comportar uma ou mais embarcações salva-vidas, capazes de serem colocadas na água por queda livre, pela popa, com capacidade suficiente para acomodar o número total das pessoas embarcadas e jangadas com a mesma capacidade.
-
-5 - O número de embarcações salva-vidas e de socorro existentes a bordo deve ser suficiente de modo a assegurar que, numa situação de abandono do navio pelo número total das pessoas embarcadas, cada embarcação salva-vidas ou de socorro não tenha de reunir mais de nove jangadas.
-
-6 - As embarcações salva-vidas e de socorro devem satisfazer os requisitos prescritos nas regras 17 a 23, inclusive.
-
-Regra 6
-
-Colocação a bordo e locais de embarque das embarcações de sobrevivência e de socorro
-
-1 - As embarcações de sobrevivência devem:
-
-a):
-
-i) Estar prontamente disponíveis em caso de emergência;
-
-ii) Poder ser colocadas na água, com segurança e rapidez, de acordo com as condições requeridas pela alínea a) do n.º 1 da regra 32; e
-
-iii) Poder ser facilmente recuperadas, quando satisfaçam também os requisitos das embarcações de socorro;
-
-b) Estar colocadas a bordo de modo a:
-
-i) Não impedir a reunião das pessoas nos locais de embarque;
-
-ii) Não impedir a sua utilização imediata;
-
-iii) Que o embarque se possa processar de forma rápida e ordenada; e
-
-iv) Não interferir com a operacionalidade de qualquer outra embarcação de sobrevivência.
-
-2 - Quando a distância do convés de embarque à linha de flutuação, na condição de navio leve, exceder os 4,5 m, as embarcações de sobrevivência, excepto as jangadas pneumáticas de libertação automática, devem poder ser arriadas por turcos, levando a bordo a lotação completa, ou dispor de meios aprovados de embarque equivalentes.
-
-3 - As embarcações de sobrevivência e os respectivos dispositivos de colocação na água devem ser mantidos em boas condições de serviço de modo a estarem disponíveis para uso imediato antes de que o navio se faça ao mar, e mantidos permanentemente desse modo durante a viagem.
-
-4 - a) As embarcações de sobrevivência devem estar estivadas a bordo, de modo a satisfazer os requisitos impostos pela Administração, para esse efeito.
-
-b) Cada embarcação salva-vidas deve estar instalada num conjunto próprio de turcos ou noutro sistema aprovado de colocação na água.
-
-c) As embarcações de sobrevivência devem estar localizadas a bordo, tão próximo quanto possível dos alojamentos e locais de serviço do navio e estivadas de modo a poderem ser arriadas de modo seguro tendo especial atenção a distância do hélice. As embarcações salva-vidas que se destinem a ser arriadas por qualquer dos bordos do navio devem estar posicionadas tendo em conta o encolamento do casco, de modo a assegurar, tanto quanto possível, que a colocação na água se processe de forma aprumada e paralelamente ao costado. Se forem colocadas à proa, a respectiva montagem deve ser efectuada a ré da antepara de colisão, numa posição abrigada, devendo a Administração, nestes casos, prestar especial atenção à resistência dos turcos.
-
-d) O processo de colocação na água e de recuperação das embarcações de socorro deve ser aprovado tendo em consideração o peso da embarcação, incluindo o seu equipamento e 50% do número das pessoas que estão autorizadas a nelas embarcar de acordo com o respectivo certificado descrito na subalínea ii) da alínea b) e da alínea c) do n.º 1 da regra 23, a construção e dimensões bem como o local onde estão instaladas, acima da linha de flutuação, na condição de navio leve. Contudo, qualquer embarcação de socorro, colocada a bordo a uma altura superior a 4,5 m acima da linha de flutuação na condição de navio leve, deve ser dotada de dispositivo aprovado de colocação na água e de recuperação.
-
-e) Os dispositivos de embarque e lançamento à água devem cumprir os requisitos da regra 32.
-
-f):
-
-i) As jangadas pneumáticas devem estar montadas de forma a permitir a sua utilização rápida em caso de emergência, e poderem libertar-se automaticamente do seu dispositivo de fixação, flutuar livremente e insuflar-se automaticamente quando o navio se afunde. Contudo, as jangadas pneumáticas cuja colocação na água é efectuada por turcos não necessitam de possuir sistema de libertação automática;
-
-ii) Se a fixação das jangadas pneumáticas ao navio for efectuada por peias, estas devem dispor de um sistema (hidrostático) de libertação automática, de tipo aprovado.
-
-g) A Administração, se considerar que as características estruturais do navio e o método de pesca utilizado na respectiva faina podem tornar impraticável e sem sentido a aplicação das medidas prescritas, designadamente neste número, pode aceitar que o cumprimento das mesmas se processe de forma não tão rigorosa desde que o navio esteja munido de dispositivos alternativos de lançamento e recuperação das embarcações de sobrevivência, adequados ao serviço para o qual foi destinado. Neste caso, a Administração deve informar a Organização sobre as especificações dos referidos dispositivos alternativos, para posterior informação às outras partes.
-
-Regra 7
-
-Embarque nas embarcações de sobrevivência
-
-Devem existir meios adequados de embarque nas embarcações de sobrevivência, incluindo:
-
-a) Pelo menos, uma escada ou outro meio aprovado, a cada bordo do navio, para permitir o acesso às embarcações de sobrevivência quando colocadas na água, excepto se a Administração considerar que a distância do local de embarque à embarcação a flutuar é tal que torne desnecessária a existência de escada;
-
-b) Meios de iluminação no piso das embarcações de sobrevivência para iluminação destas e respectivo dispositivo de colocação na água, durante a preparação e a realização da manobra de arriar, da zona em que sejam colocadas a flutuar, até que a manobra se dê por concluída. A energia para tal deve ser fornecida pela fonte de energia de emergência, exigida na regra 17 do capítulo IV;
-
-c) Meios para avisar todas as pessoas da situação de abandono do navio; e
-
-d) Meios para evitar qualquer descarga de água para o interior da embarcação de sobrevivência.
-
-Regra 8
-
-Coletes de salvação
-
-1 - Por cada pessoa embarcada, deve existir a bordo um colete de salvação de modelo aprovado de acordo com os requisitos da regra 24.
-
-2 - Os coletes de salvação devem estar acondicionados de modo a poderem ser rapidamente utilizados e a respectiva localização deve estar devidamente assinalada.
-
-Regra 9
-
-Fatos de imersão e ajudas térmicas
-
-1 - Deve existir a bordo, para todos os tripulantes da embarcação de socorro, um fato de imersão de modelo aprovado, de tamanho adequado e que preencha os requisitos da regra 25.
-
-2 - Os navios que preencham os requisitos dos n.os 2 e 3 da regra 5 devem dispor de fatos de imersão, que cumpram os requisitos estipulados na regra 25, para todas as pessoas a bordo que não constem da tripulação das:
-
-a) Embarcações salva-vidas; ou
-
-b) Jangadas cuja colocação na água se processe por meio de turcos; ou
-
-c) Jangadas cuja colocação na água se processe por meios equivalentes aprovados de tal modo que para se embarcar nas mesmas não se torne necessário entrar na água.
-
-3 - Para além de cumprirem com o disposto na alínea a) do n.º 2, os navios devem dispor, por cada embarcação salva-vidas, pelo menos, de três fatos de imersão em conformidade com os requisitos estipulados na regra 25.
-
-Além das ajudas térmicas exigidas na alínea xxxi) do n.º 8 da regra 17, os navios devem estar munidos de ajudas térmicas que cumpram os requisitos da regra 26, para as pessoas que embarquem nas embarcações salva-vidas e que não disponham de fatos de imersão.
-
-Os fatos de imersão e ajudas térmicas não são exigidos se o navio estiver equipado com embarcações salva-vidas cobertas, de capacidade total conjunta para acomodar em ambos os bordos do navio, pelo menos, o número total das pessoas embarcadas ou com embarcações salva-vidas de colocação na água por queda livre, de capacidade suficiente para acomodar o número total das pessoas embarcadas.
-
-4 - Os requisitos dos n.os 2 e 3 acima mencionados não se aplicam aos navios que operam constantemente em climas quentes onde, de acordo com o parecer da Administração, são desnecessários fatos de imersão e ajudas térmicas.
-
-5 - Os fatos de imersão exigidos nos n.os 2 e 3 podem ser tidos em conta para cumprimento do disposto no n.º 1.
-
-Regra 10
-
-Bóias de salvação
-
-1 - O número de bóias de salvação em conformidade com os requisitos descritos na regra 27 que devem existir a bordo dos navios deve corresponder, pelo menos, ao seguinte:
-
-a) 8 bóias de salvação nos navios de comprimento igual ou superior a 75 m;
-
-b) 6 bóias de salvação em navios de comprimento inferior a 75 m.
-
-2 - Pelo menos, metade do número de bóias de salvação mencionadas no número anterior devem dispor de sinais luminosos de auto-ignição que cumpram os requisitos do n.º 2 da regra 27.
-
-3 - Pelo menos, duas das bóias munidas de sinais luminosos de auto-ignição em conformidade com o n.º 2 devem dispor de sinais fumígenos de auto-ignição que cumpram os requisitos do n.º 3 da regra 17 e devem poder ser lançadas à água, da ponte, por disparo rápido, sempre que tal for viável.
-
-4 - Pelo menos, uma bóia de salvação a cada bordo do navio deve dispor de uma retinida flutuante que cumpra os requisitos do n.º 4 da regra 27, de comprimento igual ou superior ao dobro da distância em altura entre o local onde está colocada e a linha de flutuação, na condição de navio leve e nunca inferior a 30 m. Estas bóias de salvação não devem possuir fachos de sinais luminosos de auto-ignição.
-
-5 - Todas as bóias de salvação devem estar colocadas de modo a poderem ser utilizadas por qualquer pessoa embarcada e se soltarem rapidamente, não devendo ser fixadas permanentemente ao navio em situação alguma.
-
-Regra 11
-
-Aparelho lança-cabos
-
-Todos os navios devem dispor de um aparelho lança-cabos de tipo aprovado que cumpra os requisitos descritos na regra 28.
-
-Regra 12
-
-Sinais de socorro
-
-1 - Todos os navios devem dispor, a contento da Administração, de meios que permitam fazer sinais de socorro eficazes, de dia ou de noite, incluindo, pelo menos, 12 sinais de pára-quedas de luz vermelha que cumpram os requisitos descritos na regra 29.
-
-2 - Os sinais de socorro devem ser de tipo aprovado. Devem ser colocados de modo a poderem ser utilizados rapidamente e a sua localização deve estar claramente assinalada.
-
-Regra 13
-
-Comunicações
-
-1 - Todos os navios devem estar munidos de, pelo menos, três aparelhos portáteis de ondas métricas (VHF). Estes aparelhos devem estar de acordo com as especificações de funcionamento não inferiores às adoptadas pela Organização (ver nota 34). Se uma embarcação de sobrevivência estiver munida de um aparelho fixo de radiocomunicações de VHF, que permita transmitir e receber, este deve estar de acordo com as especificações de funcionamento não inferiores às adoptadas pela Organização (ver nota 35).
-
-2 - Os aparelhos de radiocomunicações de VHF, que permitam transmitir e receber, que equipam navios existentes e que não cumpram as especificações de funcionamento adoptadas pela Organização, podem ser aceites pela Administração até 1 de Fevereiro de 1999, ou até à data de entrada em vigor do presente Protocolo, se esta ocorrer depois, desde que a Administração considere que são compatíveis com aparelhos de radiocomunicações de VHF, que permitam transmitir e receber, de modelo aprovado.
-
-Regra 14
-
-Respondedores de radar
-
-Os navios devem estar munidos de, pelo menos, um respondedor de radar a cada bordo. Estes respondedores de radar devem estar de acordo com as especificações de funcionamento, os quais não devem ser inferiores aos adoptados pela Organização (ver nota 36).
-
-Os respondedores de radar devem estar colocados de modo a poderem ser rapidamente levados para bordo de qualquer embarcação de sobrevivência. Em alternativa, deve ser colocado um respondedor de radar em cada embarcação de sobrevivência.
-
-Regra 15
-
-Materiais retro-reflectores
-
-As embarcações de sobrevivência e de socorro, coletes e bóias de salvação devem estar equipados com materiais retro-reflectores de acordo com as recomendações da Organização (ver nota 37).
-
-Regra 16
-
-Operacionalidade, manutenção e inspecção
-
-1 - Operacionalidade permanente - antes de o navio largar do porto, e durante a viagem, todos os meios de salvação devem estar operacionais e prontos para utilização imediata.
-
-2 - Manutenção:
-
-a) Devem existir a bordo instruções de manutenção dos meios de salvação, aprovadas pela Administração, de modo que a manutenção dos referidos meios se processe de acordo com aquelas instruções;
-
-b) Em vez das instruções exigidas na alínea anterior, a Administração pode aceitar um programa de manutenção planeada para os meios de salvação do navio.
-
-3 - Manutenção dos cabos - os cabos utilizados nos dispositivos de colocação na água devem ser virados em intervalos que não excedam 30 meses e renovados quando necessário devido a deterioração ou em intervalos não superiores a cinco anos, se este prazo for mais curto.
-
-4 - Sobresselentes e equipamento de reparação - devem existir sobressalentes e equipamento para efectuar reparações nos dispositivos de meios de salvação e seus componentes, que estejam submetidos a intenso desgaste, deterioração e que necessitem de substituição periódica.
-
-5 - Inspecção semanal - devem ser efectuados, semanalmente, os seguintes ensaios e inspecções:
-
-a) A todas as embarcações de sobrevivência, de socorro e aos dispositivos de lançamento à água deve ser feita uma vistoria visual para confirmar a sua prontidão para uso;
-
-b) Os motores das embarcações de sobrevivência e de socorro devem trabalhar pelo menos durante três minutos, em marcha a vante e a ré, tendo em atenção que a temperatura ambiente deve estar acima da temperatura requerida para o arranque do motor;
-
-c) O sistema de alarme geral de emergência deve ser testado.
-
-6 - Inspecções mensais - devem ser efectuadas mensalmente inspecções aos equipamentos dos meios de salvação, incluindo o equipamento das embarcações salva-vidas, utilizando uma lista, a fim de verificar que os referidos equipamentos estão completos e em boas condições. Esta inspecção deve ser mencionada no diário de navegação, incluindo a informação correspondente.
-
-7 - Revisão periódica às jangadas pneumáticas, coletes de salvação insufláveis e embarcações de socorro insufláveis:
-
-a) As jangadas pneumáticas e os coletes insufláveis devem ser revistos periodicamente:
-
-i) Em intervalos de tempo que não excedam 12 meses. Contudo, a Administração poderá prorrogar este período até aos 17 meses, nos casos em que tal prorrogação se justifique e seja razoável;
-
-ii) Numa estação de serviço aprovada que seja credenciada para as reinspeccionar, disponha de instalações de serviço adequadas e utilize somente pessoal credenciado (ver nota 38);
-
-b) Todas as reparações e revisões periódicas das embarcações de socorro insufláveis devem ser efectuadas de acordo com as instruções do fabricante. Poderão ser efectuadas reparações de emergência a bordo; contudo as revisões periódicas devem ser realizadas por uma estação de serviço aprovada.
-
-8 - Revisões periódicas dos dispositivos hidrostáticos de libertação automática - os dispositivos hidrostáticos de libertação automática devem ser substituídos logo que seja atingido o respectivo prazo de validade. Se não forem descartáveis, devem ser inspeccionados periodicamente:
-
-i) Em intervalos de tempo que não excedam 12 meses. Contudo, a Administração poderá prorrogar este período até aos 17 meses, nos casos em que tal prorrogação se justifique e seja razoável;
-
-ii) Numa estação de serviço que seja credenciada para os inspeccionar, disponha de instalações de serviço adequadas e utilize somente pessoal credenciado.
-
-9 - Nos navios cuja faina de pesca possa originar dificuldade no cumprimento dos requisitos dos n.os 7 e 8, a Administração pode permitir a extensão dos intervalos de assistência dos equipamentos até aos 24 meses, desde que considere que os mesmos são concebidos de modo que se mantenham em condições satisfatórias até ao próximo período de revisão.
-
-## PARTE C — Requisitos dos meios de salvação
+## Parte C — Requisitos dos meios de salvação
 
 Regra 17
 
@@ -3212,7 +3015,7 @@ i) Ao número de pessoas embarcadas com peso médio de 75 kg, envergando coletes
 
 ii) Ao número de lugares que se obtêm de acordo com a disposição dos assentos conforme mostra a figura 1. O tracejado pode ser sobreposto como está indicado, desde que sejam instalados apoios para os pés, e haja suficiente espaço para as pernas e a separação vertical entre os assentos superiores e inferiores seja, pelo menos, de 350 mm:
 
-[(ver figura no documento original)](https://files.diariodarepublica.pt/1s/2003/07/163a00/40334118.pdf)
+(ver figura no documento original)
 
 c) Os assentos das embarcações salva-vidas devem estar claramente identificados.
 
@@ -4314,7 +4117,229 @@ iv) Devem estar separados uns dos outros com intervalos iguais de 300 mm como m�
 
 c) Os dois cabos laterais da escada devem ser de manila simples sem forro, com uma bitola não inferior a 65 mm, cada um. Cada cabo deve ser inteiro, sem nós, ou uniões, desde o degrau superior. Podem ser utilizados outros materiais com a condição de que as dimensões, resistência à rotura, características de durabilidade, alongamento e aderência às mãos sejam, pelo menos, equivalentes ao cabo de manila. Todos os extremos dos cabos devem possuir costuras de modo a impedir o desfiamento.
 
-### CAPÍTULO VIII — Procedimentos de emergência, chamadas e exercícios
+## Parte B — Requisitos relativos ao navio
+
+Regra 5
+
+Número e tipos de embarcações de sobrevivência e de socorro
+
+1 - Todos os navios devem ter, pelo menos, duas embarcações de sobrevivência.
+
+2 - O número, capacidade e tipo da embarcação de sobrevivência e de socorro dos navios com um comprimento igual ou superior a 75 m devem estar de acordo com o seguinte:
+
+a) Uma ou mais embarcações de sobrevivência com capacidade conjunta suficiente para acomodar a cada bordo do navio, pelo menos, o número total das pessoas embarcadas.
+
+Contudo, a Administração pode reduzir o número e a capacidade conjunta das embarcações de sobrevivência desde que o navio cumpra os requisitos prescritos na regra 14 do capítulo III e no capítulo V e adicionalmente os requisitos de compartimentação, os critérios de estabilidade em avaria e de reforço estrutural de protecção contra incêndios, se considerar que tal redução não vai afectar a segurança.
+
+Apesar disso, as embarcações de sobrevivência devem ter uma capacidade conjunta suficiente para acomodar, a cada bordo do navio, pelo menos, 50% do número total das pessoas embarcadas.
+
+Adicionalmente, deve existir a bordo uma ou mais jangadas com capacidade conjunta suficiente para acomodar, pelo menos, 50% do total das pessoas embarcadas; e
+
+b) deve existir a bordo uma embarcação de socorro, a menos que o navio esteja munido de uma embarcação salva-vidas, que preencha os requisitos de uma embarcação de socorro e seja recuperável após a operação de salvamento.
+
+3 - Os navios de comprimento inferior a 75 m devem ter:
+
+a) Uma ou mais embarcações de sobrevivência de capacidade suficiente para acomodar, a cada bordo do navio, pelo menos, o número total das pessoas embarcadas; e
+
+b) Uma embarcação de socorro, a menos que o navio disponha de uma embarcação de sobrevivência adequada que seja recuperável após uma operação de salvamento.
+
+4 - Em vez de obedecerem aos requisitos prescritos na alínea a) dos n.os 2 ou 3, os navios podem comportar uma ou mais embarcações salva-vidas, capazes de serem colocadas na água por queda livre, pela popa, com capacidade suficiente para acomodar o número total das pessoas embarcadas e jangadas com a mesma capacidade.
+
+5 - O número de embarcações salva-vidas e de socorro existentes a bordo deve ser suficiente de modo a assegurar que, numa situação de abandono do navio pelo número total das pessoas embarcadas, cada embarcação salva-vidas ou de socorro não tenha de reunir mais de nove jangadas.
+
+6 - As embarcações salva-vidas e de socorro devem satisfazer os requisitos prescritos nas regras 17 a 23, inclusive.
+
+Regra 6
+
+Colocação a bordo e locais de embarque das embarcações de sobrevivência e de socorro
+
+1 - As embarcações de sobrevivência devem:
+
+a):
+
+i) Estar prontamente disponíveis em caso de emergência;
+
+ii) Poder ser colocadas na água, com segurança e rapidez, de acordo com as condições requeridas pela alínea a) do n.º 1 da regra 32; e
+
+iii) Poder ser facilmente recuperadas, quando satisfaçam também os requisitos das embarcações de socorro;
+
+b) Estar colocadas a bordo de modo a:
+
+i) Não impedir a reunião das pessoas nos locais de embarque;
+
+ii) Não impedir a sua utilização imediata;
+
+iii) Que o embarque se possa processar de forma rápida e ordenada; e
+
+iv) Não interferir com a operacionalidade de qualquer outra embarcação de sobrevivência.
+
+2 - Quando a distância do convés de embarque à linha de flutuação, na condição de navio leve, exceder os 4,5 m, as embarcações de sobrevivência, excepto as jangadas pneumáticas de libertação automática, devem poder ser arriadas por turcos, levando a bordo a lotação completa, ou dispor de meios aprovados de embarque equivalentes.
+
+3 - As embarcações de sobrevivência e os respectivos dispositivos de colocação na água devem ser mantidos em boas condições de serviço de modo a estarem disponíveis para uso imediato antes de que o navio se faça ao mar, e mantidos permanentemente desse modo durante a viagem.
+
+4 - a) As embarcações de sobrevivência devem estar estivadas a bordo, de modo a satisfazer os requisitos impostos pela Administração, para esse efeito.
+
+b) Cada embarcação salva-vidas deve estar instalada num conjunto próprio de turcos ou noutro sistema aprovado de colocação na água.
+
+c) As embarcações de sobrevivência devem estar localizadas a bordo, tão próximo quanto possível dos alojamentos e locais de serviço do navio e estivadas de modo a poderem ser arriadas de modo seguro tendo especial atenção a distância do hélice. As embarcações salva-vidas que se destinem a ser arriadas por qualquer dos bordos do navio devem estar posicionadas tendo em conta o encolamento do casco, de modo a assegurar, tanto quanto possível, que a colocação na água se processe de forma aprumada e paralelamente ao costado. Se forem colocadas à proa, a respectiva montagem deve ser efectuada a ré da antepara de colisão, numa posição abrigada, devendo a Administração, nestes casos, prestar especial atenção à resistência dos turcos.
+
+d) O processo de colocação na água e de recuperação das embarcações de socorro deve ser aprovado tendo em consideração o peso da embarcação, incluindo o seu equipamento e 50% do número das pessoas que estão autorizadas a nelas embarcar de acordo com o respectivo certificado descrito na subalínea ii) da alínea b) e da alínea c) do n.º 1 da regra 23, a construção e dimensões bem como o local onde estão instaladas, acima da linha de flutuação, na condição de navio leve. Contudo, qualquer embarcação de socorro, colocada a bordo a uma altura superior a 4,5 m acima da linha de flutuação na condição de navio leve, deve ser dotada de dispositivo aprovado de colocação na água e de recuperação.
+
+e) Os dispositivos de embarque e lançamento à água devem cumprir os requisitos da regra 32.
+
+f):
+
+i) As jangadas pneumáticas devem estar montadas de forma a permitir a sua utilização rápida em caso de emergência, e poderem libertar-se automaticamente do seu dispositivo de fixação, flutuar livremente e insuflar-se automaticamente quando o navio se afunde. Contudo, as jangadas pneumáticas cuja colocação na água é efectuada por turcos não necessitam de possuir sistema de libertação automática;
+
+ii) Se a fixação das jangadas pneumáticas ao navio for efectuada por peias, estas devem dispor de um sistema (hidrostático) de libertação automática, de tipo aprovado.
+
+g) A Administração, se considerar que as características estruturais do navio e o método de pesca utilizado na respectiva faina podem tornar impraticável e sem sentido a aplicação das medidas prescritas, designadamente neste número, pode aceitar que o cumprimento das mesmas se processe de forma não tão rigorosa desde que o navio esteja munido de dispositivos alternativos de lançamento e recuperação das embarcações de sobrevivência, adequados ao serviço para o qual foi destinado. Neste caso, a Administração deve informar a Organização sobre as especificações dos referidos dispositivos alternativos, para posterior informação às outras partes.
+
+Regra 7
+
+Embarque nas embarcações de sobrevivência
+
+Devem existir meios adequados de embarque nas embarcações de sobrevivência, incluindo:
+
+a) Pelo menos, uma escada ou outro meio aprovado, a cada bordo do navio, para permitir o acesso às embarcações de sobrevivência quando colocadas na água, excepto se a Administração considerar que a distância do local de embarque à embarcação a flutuar é tal que torne desnecessária a existência de escada;
+
+b) Meios de iluminação no piso das embarcações de sobrevivência para iluminação destas e respectivo dispositivo de colocação na água, durante a preparação e a realização da manobra de arriar, da zona em que sejam colocadas a flutuar, até que a manobra se dê por concluída. A energia para tal deve ser fornecida pela fonte de energia de emergência, exigida na regra 17 do capítulo IV;
+
+c) Meios para avisar todas as pessoas da situação de abandono do navio; e
+
+d) Meios para evitar qualquer descarga de água para o interior da embarcação de sobrevivência.
+
+Regra 8
+
+Coletes de salvação
+
+1 - Por cada pessoa embarcada, deve existir a bordo um colete de salvação de modelo aprovado de acordo com os requisitos da regra 24.
+
+2 - Os coletes de salvação devem estar acondicionados de modo a poderem ser rapidamente utilizados e a respectiva localização deve estar devidamente assinalada.
+
+Regra 9
+
+Fatos de imersão e ajudas térmicas
+
+1 - Deve existir a bordo, para todos os tripulantes da embarcação de socorro, um fato de imersão de modelo aprovado, de tamanho adequado e que preencha os requisitos da regra 25.
+
+2 - Os navios que preencham os requisitos dos n.os 2 e 3 da regra 5 devem dispor de fatos de imersão, que cumpram os requisitos estipulados na regra 25, para todas as pessoas a bordo que não constem da tripulação das:
+
+a) Embarcações salva-vidas; ou
+
+b) Jangadas cuja colocação na água se processe por meio de turcos; ou
+
+c) Jangadas cuja colocação na água se processe por meios equivalentes aprovados de tal modo que para se embarcar nas mesmas não se torne necessário entrar na água.
+
+3 - Para além de cumprirem com o disposto na alínea a) do n.º 2, os navios devem dispor, por cada embarcação salva-vidas, pelo menos, de três fatos de imersão em conformidade com os requisitos estipulados na regra 25.
+
+Além das ajudas térmicas exigidas na alínea xxxi) do n.º 8 da regra 17, os navios devem estar munidos de ajudas térmicas que cumpram os requisitos da regra 26, para as pessoas que embarquem nas embarcações salva-vidas e que não disponham de fatos de imersão.
+
+Os fatos de imersão e ajudas térmicas não são exigidos se o navio estiver equipado com embarcações salva-vidas cobertas, de capacidade total conjunta para acomodar em ambos os bordos do navio, pelo menos, o número total das pessoas embarcadas ou com embarcações salva-vidas de colocação na água por queda livre, de capacidade suficiente para acomodar o número total das pessoas embarcadas.
+
+4 - Os requisitos dos n.os 2 e 3 acima mencionados não se aplicam aos navios que operam constantemente em climas quentes onde, de acordo com o parecer da Administração, são desnecessários fatos de imersão e ajudas térmicas.
+
+5 - Os fatos de imersão exigidos nos n.os 2 e 3 podem ser tidos em conta para cumprimento do disposto no n.º 1.
+
+Regra 10
+
+Bóias de salvação
+
+1 - O número de bóias de salvação em conformidade com os requisitos descritos na regra 27 que devem existir a bordo dos navios deve corresponder, pelo menos, ao seguinte:
+
+a) 8 bóias de salvação nos navios de comprimento igual ou superior a 75 m;
+
+b) 6 bóias de salvação em navios de comprimento inferior a 75 m.
+
+2 - Pelo menos, metade do número de bóias de salvação mencionadas no número anterior devem dispor de sinais luminosos de auto-ignição que cumpram os requisitos do n.º 2 da regra 27.
+
+3 - Pelo menos, duas das bóias munidas de sinais luminosos de auto-ignição em conformidade com o n.º 2 devem dispor de sinais fumígenos de auto-ignição que cumpram os requisitos do n.º 3 da regra 17 e devem poder ser lançadas à água, da ponte, por disparo rápido, sempre que tal for viável.
+
+4 - Pelo menos, uma bóia de salvação a cada bordo do navio deve dispor de uma retinida flutuante que cumpra os requisitos do n.º 4 da regra 27, de comprimento igual ou superior ao dobro da distância em altura entre o local onde está colocada e a linha de flutuação, na condição de navio leve e nunca inferior a 30 m. Estas bóias de salvação não devem possuir fachos de sinais luminosos de auto-ignição.
+
+5 - Todas as bóias de salvação devem estar colocadas de modo a poderem ser utilizadas por qualquer pessoa embarcada e se soltarem rapidamente, não devendo ser fixadas permanentemente ao navio em situação alguma.
+
+Regra 11
+
+Aparelho lança-cabos
+
+Todos os navios devem dispor de um aparelho lança-cabos de tipo aprovado que cumpra os requisitos descritos na regra 28.
+
+Regra 12
+
+Sinais de socorro
+
+1 - Todos os navios devem dispor, a contento da Administração, de meios que permitam fazer sinais de socorro eficazes, de dia ou de noite, incluindo, pelo menos, 12 sinais de pára-quedas de luz vermelha que cumpram os requisitos descritos na regra 29.
+
+2 - Os sinais de socorro devem ser de tipo aprovado. Devem ser colocados de modo a poderem ser utilizados rapidamente e a sua localização deve estar claramente assinalada.
+
+Regra 13
+
+Comunicações
+
+1 - Todos os navios devem estar munidos de, pelo menos, três aparelhos portáteis de ondas métricas (VHF). Estes aparelhos devem estar de acordo com as especificações de funcionamento não inferiores às adoptadas pela Organização (ver nota 34). Se uma embarcação de sobrevivência estiver munida de um aparelho fixo de radiocomunicações de VHF, que permita transmitir e receber, este deve estar de acordo com as especificações de funcionamento não inferiores às adoptadas pela Organização (ver nota 35).
+
+2 - Os aparelhos de radiocomunicações de VHF, que permitam transmitir e receber, que equipam navios existentes e que não cumpram as especificações de funcionamento adoptadas pela Organização, podem ser aceites pela Administração até 1 de Fevereiro de 1999, ou até à data de entrada em vigor do presente Protocolo, se esta ocorrer depois, desde que a Administração considere que são compatíveis com aparelhos de radiocomunicações de VHF, que permitam transmitir e receber, de modelo aprovado.
+
+Regra 14
+
+Respondedores de radar
+
+Os navios devem estar munidos de, pelo menos, um respondedor de radar a cada bordo. Estes respondedores de radar devem estar de acordo com as especificações de funcionamento, os quais não devem ser inferiores aos adoptados pela Organização (ver nota 36).
+
+Os respondedores de radar devem estar colocados de modo a poderem ser rapidamente levados para bordo de qualquer embarcação de sobrevivência. Em alternativa, deve ser colocado um respondedor de radar em cada embarcação de sobrevivência.
+
+Regra 15
+
+Materiais retro-reflectores
+
+As embarcações de sobrevivência e de socorro, coletes e bóias de salvação devem estar equipados com materiais retro-reflectores de acordo com as recomendações da Organização (ver nota 37).
+
+Regra 16
+
+Operacionalidade, manutenção e inspecção
+
+1 - Operacionalidade permanente - antes de o navio largar do porto, e durante a viagem, todos os meios de salvação devem estar operacionais e prontos para utilização imediata.
+
+2 - Manutenção:
+
+a) Devem existir a bordo instruções de manutenção dos meios de salvação, aprovadas pela Administração, de modo que a manutenção dos referidos meios se processe de acordo com aquelas instruções;
+
+b) Em vez das instruções exigidas na alínea anterior, a Administração pode aceitar um programa de manutenção planeada para os meios de salvação do navio.
+
+3 - Manutenção dos cabos - os cabos utilizados nos dispositivos de colocação na água devem ser virados em intervalos que não excedam 30 meses e renovados quando necessário devido a deterioração ou em intervalos não superiores a cinco anos, se este prazo for mais curto.
+
+4 - Sobresselentes e equipamento de reparação - devem existir sobressalentes e equipamento para efectuar reparações nos dispositivos de meios de salvação e seus componentes, que estejam submetidos a intenso desgaste, deterioração e que necessitem de substituição periódica.
+
+5 - Inspecção semanal - devem ser efectuados, semanalmente, os seguintes ensaios e inspecções:
+
+a) A todas as embarcações de sobrevivência, de socorro e aos dispositivos de lançamento à água deve ser feita uma vistoria visual para confirmar a sua prontidão para uso;
+
+b) Os motores das embarcações de sobrevivência e de socorro devem trabalhar pelo menos durante três minutos, em marcha a vante e a ré, tendo em atenção que a temperatura ambiente deve estar acima da temperatura requerida para o arranque do motor;
+
+c) O sistema de alarme geral de emergência deve ser testado.
+
+6 - Inspecções mensais - devem ser efectuadas mensalmente inspecções aos equipamentos dos meios de salvação, incluindo o equipamento das embarcações salva-vidas, utilizando uma lista, a fim de verificar que os referidos equipamentos estão completos e em boas condições. Esta inspecção deve ser mencionada no diário de navegação, incluindo a informação correspondente.
+
+7 - Revisão periódica às jangadas pneumáticas, coletes de salvação insufláveis e embarcações de socorro insufláveis:
+
+a) As jangadas pneumáticas e os coletes insufláveis devem ser revistos periodicamente:
+
+i) Em intervalos de tempo que não excedam 12 meses. Contudo, a Administração poderá prorrogar este período até aos 17 meses, nos casos em que tal prorrogação se justifique e seja razoável;
+
+ii) Numa estação de serviço aprovada que seja credenciada para as reinspeccionar, disponha de instalações de serviço adequadas e utilize somente pessoal credenciado (ver nota 38);
+
+b) Todas as reparações e revisões periódicas das embarcações de socorro insufláveis devem ser efectuadas de acordo com as instruções do fabricante. Poderão ser efectuadas reparações de emergência a bordo; contudo as revisões periódicas devem ser realizadas por uma estação de serviço aprovada.
+
+8 - Revisões periódicas dos dispositivos hidrostáticos de libertação automática - os dispositivos hidrostáticos de libertação automática devem ser substituídos logo que seja atingido o respectivo prazo de validade. Se não forem descartáveis, devem ser inspeccionados periodicamente:
+
+i) Em intervalos de tempo que não excedam 12 meses. Contudo, a Administração poderá prorrogar este período até aos 17 meses, nos casos em que tal prorrogação se justifique e seja razoável;
+
+ii) Numa estação de serviço que seja credenciada para os inspeccionar, disponha de instalações de serviço adequadas e utilize somente pessoal credenciado.
+
+9 - Nos navios cuja faina de pesca possa originar dificuldade no cumprimento dos requisitos dos n.os 7 e 8, a Administração pode permitir a extensão dos intervalos de assistência dos equipamentos até aos 24 meses, desde que considere que os mesmos são concebidos de modo que se mantenham em condições satisfatórias até ao próximo período de revisão.
+
+### Capítulo VIII — Procedimentos de emergência, chamadas e exercícios
 
 Regra 1
 
@@ -4580,9 +4605,9 @@ iii) Conhecimento da localização das portas contra incêndio; e
 
 iv) Utilização dos aparelhos respiratórios.
 
-### CAPÍTULO IX — Radiocomunicações
+### Capítulo IX — Radiocomunicações
 
-## PARTE A — Aplicação e definições
+## Parte A — Aplicação e definições
 
 Regra 1
 
@@ -4674,7 +4699,7 @@ h) Transmitir e receber radiocomunicações gerais de e para os sistemas ou rede
 
 i) Transmitir e receber comunicações ponte-a-ponte.
 
-## PARTE B — Requisitos aplicáveis aos navios
+## Parte B — Requisitos aplicáveis aos navios
 
 Regra 5
 
@@ -4982,7 +5007,7 @@ Registos de radioeléctricos
 
 Deve ser mantido a bordo um registo que satisfaça à Administração e aos requisitos do Regulamento das Radiocomunicações, contendo as ocorrências que digam respeito às radiocomunicações que possam ter importância para a salvaguarda da vida humana no mar.
 
-### CAPÍTULO X — Equipamento e dispositivos de navegação a bordo
+### Capítulo X — Equipamento e dispositivos de navegação a bordo
 
 Regra 1
 
@@ -5288,4 +5313,6 @@ iv) Deve existir sempre, independentemente das condições climatéricas, uma bo
 
 No que concerne à unificação dos sinais do ARPA, ver a circular n.º 563 do MSC e a publicação n.º 872 do IEC.
 
-## Anexo — [(ver modelos no documento original)](https://files.diariodarepublica.pt/1s/2003/07/163a00/40334118.pdf)
+Anexo
+
+(ver modelos no documento original)

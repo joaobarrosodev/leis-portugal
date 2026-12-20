@@ -42,11 +42,11 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2026-07-07'
+  consolidation_date: '2026-07-21'
 version_history:
   file: despacho-normativo-3-2026.versoes.json
-  count: 2
-  source_lastmod: '2026-09-01'
+  count: 3
+  source_lastmod: '2026-12-18'
   versions:
   - date: '2026-02-23'
     amending: null
@@ -56,8 +56,13 @@ version_history:
     amending: pt:dre:1144685820:por
     amending_title: Despacho n.º 8548-B/2026 - 2.ª Série
     changes:
-    - Altera Parte Quadro I
+    - Altera Quadro I
     - Altera Parte Quadro II
+  - date: '2026-07-21'
+    amending: pt:dre:1149477737:por
+    amending_title: Despacho Normativo n.º 8-A/2026 - 2.ª Série
+    changes:
+    - Adita Artigo 62.º-A
 identifiers:
   celex: null
   eli: null
@@ -72,19 +77,19 @@ source:
   metadata_url: null
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/despacho-normativo/2026-1164804275
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/despacho-normativo/2026-1164804275
-  retrieved_at: '2026-10-22T13:52:01Z'
+  retrieved_at: '2026-12-20T10:10:39Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
-  source_modified_at: '2026-09-01T00:00:00Z'
+  source_modified_at: '2026-12-18T00:00:00Z'
 integrity:
-  source_sha256: 78ab777602310bef0f08b09b2a01fab22b63a7c15c7baba0222eb4d82674951d
+  source_sha256: 3b10804fc83b0e270b745d995f6b38d1a6ed8a74856bb6fe2771ae1ab9929468
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:52:01Z'
-  notes: 2 versão(ões); histórico completo em despacho-normativo-3-2026.versoes.json.
+  generated_at: '2026-12-20T10:10:39Z'
+  notes: 3 versão(ões); histórico completo em despacho-normativo-3-2026.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -102,12 +107,17 @@ relationships:
   label: Altera Parte Quadro I; Altera Parte Quadro II
   source: https://diariodarepublica.pt/dr/detalhe/despacho/8548-b-2026-1144685820
   date: '2026-07-06'
+- type: amended_by
+  target: pt:dre:1149477737:por
+  label: Adita Artigo 62.º-A
+  source: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/8-a-2026-1149477737
+  date: '2026-07-20'
 - type: cites
   target: celex:32016R0679
   label: null
   source: null
 article_structure:
-  article_count: 103
+  article_count: 104
   section_count: 26
   extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
@@ -115,7 +125,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:52:01Z'
+  checked_at: '2026-12-20T10:10:39Z'
   warnings: []
   errors: []
 ---
@@ -1048,6 +1058,28 @@ Os exames a nível de escola de línguas estrangeiras equivalentes a exames fina
 
 4 - A consulta do original da prova, quando solicitada pelo requerente, só pode ser efetuada na presença do diretor de escola, subdiretor, adjunto do diretor ou do coordenador do secretariado de exames, no prazo referido no n.º 3.
 
+###### Artigo 62.º-A — Provas digitalizadas
+
+1 - No caso de o encarregado de educação ou o aluno, quando maior de idade, verificar que a digitalização da prova que lhe foi enviada não corresponde à prova de exame que realizou, na totalidade ou em parte, deve requerer junto dos serviços de administração escolar da escola onde foram afixados os resultados a correção da informação em falta no ficheiro disponibilizado, nos dois dias úteis seguintes à receção das cópias da prova nos termos do n.º 3 do artigo 62.º
+
+2 - Sendo apresentado o requerimento a que se refere o número anterior, compete ao diretor de escola promover a correta organização do processo e submetê-lo online para os serviços competentes do JNE.
+
+3 - Compete ao JNE a apreciação do requerimento a que se refere o n.º 1 e a correção das desconformidades que existam.
+
+4 - A correção da informação do ficheiro disponibilizado pode implicar nova classificação da prova, a qual pode ser inferior, igual ou superior à inicial, não podendo, no entanto, implicar, em caso algum, a reprovação do aluno, quando este já tiver sido aprovado com base na classificação inicial, caso em que a nova classificação será a mínima necessária para garantir a aprovação.
+
+5 - O JNE, após a decisão, devolve à escola, via online, todo o processo, incluindo a decisão tomada e, quando aplicável, o ficheiro disponibilizado com a correção da informação desconforme.
+
+6 - A escola comunica ao encarregado de educação ou o aluno, quando maior de idade, todos os elementos recebidos nos termos do número anterior.
+
+7 - Após a receção da comunicação prevista no número anterior, o encarregado de educação ou o aluno, quando maior de idade, dispõe dos dois dias úteis seguintes para, querendo, requerer a reapreciação da prova, nos termos do artigo 63.º, não sendo aplicável o prazo previsto no n.º 1 do referido artigo.
+
+8 - Todos os procedimentos realizados nos termos do presente artigo são gratuitos.
+
+> Nota: [Artigo 3.º, Despacho Normativo n.º 8-A/2026 - Diário da República n.º 138/2026, Suplemento, Série II de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/8-a-2026-1149477737) No ano letivo de 2025-2026, a contagem do prazo previsto na parte final do n.º 1 do presente artigo inicia-se em 21 de julho de 2026.
+
+> Aditado pelo/a Artigo 2.º do/a [Despacho Normativo n.º 8-A/2026 - Diário da República n.º 138/2026, Suplemento, Série II de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/8-a-2026-1149477737), em vigor a partir de 2026-07-21.
+
 ###### Artigo 63.º — Requerimento de reapreciação de exames
 
 1 - Após a consulta da prova, o interessado pode apresentar requerimento para reapreciação da prova, o qual é entregue, nos serviços de administração escolar, nos dois dias úteis seguintes ao prazo mencionado no n.º 3 do artigo anterior e fazendo, no ato da entrega e mediante recibo, depósito da quantia de € 25 (vinte e cinco euros).
@@ -1672,7 +1704,7 @@ b) Por despacho do Ministro da Educação, Ciência e Inovação, ser decidida a
 
 Os montantes devidos pela reapreciação e reclamação das provas e exames dos ensinos básico e secundário são estabelecidos por despacho do membro do governo que tutela a área.
 
-## Parte Quadro I — Prazos de inscrição para as provas do ensino básico
+## Quadro I — Prazos de inscrição para as provas do ensino básico
 
 | Condições de admissão às provas finais, às provas a nível de escola do 3.º ciclo e às provas de equivalência à frequência dos 1.º, 2.º e 3.º ciclos do ensino básico | 2026 | 2027 | 2028 |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1694,7 +1726,7 @@ Os montantes devidos pela reapreciação e reclamação das provas e exames dos 
 
 > Alterado pelo/a Artigo 2.º do/a [Despacho n.º 8548-B/2026 - Diário da República n.º 128/2026, Suplemento, Série II de 2026-07-06](https://diariodarepublica.pt/dr/detalhe/despacho/8548-b-2026-1144685820), em vigor a partir de 2026-07-07.
 
-## Parte Quadro II — Prazos de inscrição para provas e exames do ensino secundário
+## Quadro II — Prazos de inscrição para provas e exames do ensino secundário
 
 | Condições de admissão a exames finais nacionais, exames a nível de escola de línguas estrangeiras equivalentes a exames finais nacionais, provas de equivalência à frequência e provas a nível de escola | 2026 | 2027 | 2028 |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1746,19 +1778,7 @@ Tipo de prova e respetiva duração
 | Educação Visual (66) - 6.º ano | – | – | P | 105 | – | – |
 | Ciências Naturais (60) - 6.º ano | – | – | – | – | E | 105 |
 
-(a) Os alunos posicionados no nível de proficiência linguística de nível intermédio (B2) realizam a prova ModA de Português (41/61).
-
-(b) As provas ModA de Português Língua Segunda (44/62) destinam-se apenas a situações de surdez severa a profunda.
-
-(c) Provas a realizar apenas pelos alunos de PLNM sinalizados como alunos de nível zero ou posicionados no nível de proficiência linguística de iniciação (A1/A2) em substituição da prova ModA de Português (41/61).
-
-(d) Provas a realizar apenas pelos alunos de PLNM posicionados no nível de proficiência linguística intermédio (B1) em substituição da prova ModA de Português (41/61).
-
-(e) A duração da prova oral não deve ultrapassar os 5 minutos.
-
-(f) A duração da prova oral não deve ultrapassar os 10 minutos.
-
-(g) Cada escola deve garantir que todos os seus alunos realizam as provas no mesmo dia.
+(a) Os alunos posicionados no nível de proficiência linguística de nível intermédio (B2) realizam a prova ModA de Português (41/61).(b) As provas ModA de Português Língua Segunda (44/62) destinam-se apenas a situações de surdez severa a profunda.(c) Provas a realizar apenas pelos alunos de PLNM sinalizados como alunos de nível zero ou posicionados no nível de proficiência linguística de iniciação (A1/A2) em substituição da prova ModA de Português (41/61).(d) Provas a realizar apenas pelos alunos de PLNM posicionados no nível de proficiência linguística intermédio (B1) em substituição da prova ModA de Português (41/61).(e) A duração da prova oral não deve ultrapassar os 5 minutos.(f) A duração da prova oral não deve ultrapassar os 10 minutos.(g) Cada escola deve garantir que todos os seus alunos realizam as provas no mesmo dia.
 
 ## Quadro IV — Provas finais do ensino básico
 
@@ -1772,23 +1792,11 @@ Tipo de prova e respetiva duração
 | Português Língua Não Materna (94) - nível B1 (b) | E + O | 75 + 15 |  |
 | Português Língua Segunda (95) (d) | E | 90 |  |
 
-(a) As provas orais a realizar pelos alunos autopropostos referidos no quadro I, à exceção dos mencionados no n.º 13 do referido quadro, não devem ultrapassar a duração de 15 minutos e são abertas à assistência do público.
-
-(b) Provas a realizar apenas pelos alunos internos de PLNM e pelos alunos autopropostos de PLNM referidos nos n.
-
-os
-
-3, 8 e 9 do quadro I, em substituição da prova final do ensino básico de Português (91).
-
-(c) Os alunos que estejam sinalizados como alunos de nível zero ou posicionados no nível de proficiência de iniciação (A1/A2) realizam obrigatoriamente a prova de PLNM (93), à exceção das situações previstas no n.º 5 artigo 18.º
-
-(d) A prova final do ensino básico de Português Língua Segunda (95) destina-se apenas a situações de surdez severa a profunda.
+(a) As provas orais a realizar pelos alunos autopropostos referidos no quadro I, à exceção dos mencionados no n.º 13 do referido quadro, não devem ultrapassar a duração de 15 minutos e são abertas à assistência do público.(b) Provas a realizar apenas pelos alunos internos de PLNM e pelos alunos autopropostos de PLNM referidos nos n.os 3, 8 e 9 do quadro I, em substituição da prova final do ensino básico de Português (91).(c) Os alunos que estejam sinalizados como alunos de nível zero ou posicionados no nível de proficiência de iniciação (A1/A2) realizam obrigatoriamente a prova de PLNM (93), à exceção das situações previstas no n.º 5 artigo 18.º(d) A prova final do ensino básico de Português Língua Segunda (95) destina-se apenas a situações de surdez severa a profunda.
 
 ## Quadro V — Provas de Equivalência à Frequência dos 1.º, 2.º e 3.º ciclos
 
-Tabela A - 1.º Ciclo do ensino básico
-
-Tipo de prova e respetiva duração
+Tabela A - 1.º Ciclo do ensino básicoTipo de prova e respetiva duração
 
 | Disciplina | Tipo de prova | Duração (minutos) |
 | --- | --- | --- |
@@ -1802,27 +1810,7 @@ Tipo de prova e respetiva duração
 | Educação Artística (47) | P | 45 |
 | Cidadania e Desenvolvimento (48) (a) | O | 15 |
 
-(a) A duração da prova oral não deve ultrapassar os 15 minutos, sendo aberta à assistência do público.
-
-(b) Prova a realizar pelos alunos autopropostos do 4.º ano referidos no quadro I nos n.
-
-os
-
-3, 4, 6 e 7.
-
-(c) Provas a realizar apenas pelos alunos autopropostos de PLNM do 4.º ano mencionados nos n.
-
-os
-
-3 e 6 do quadro I.
-
-(d) Os alunos posicionados no nível de proficiência de iniciação (A1/A2) realizam obrigatoriamente a prova de PLNM (43).
-
-(e) A prova de equivalência à frequência de Educação Física do 4.º ano é realizada por todos os alunos, à exceção dos referidos no n.º 4 do quadro I.
-
-Tabela B - 2.º Ciclo do ensino básico
-
-Tipo de prova e respetiva duração
+(a) A duração da prova oral não deve ultrapassar os 15 minutos, sendo aberta à assistência do público.(b) Prova a realizar pelos alunos autopropostos do 4.º ano referidos no quadro I nos n.os 3, 4, 6 e 7.(c) Provas a realizar apenas pelos alunos autopropostos de PLNM do 4.º ano mencionados nos n.os 3 e 6 do quadro I.(d) Os alunos posicionados no nível de proficiência de iniciação (A1/A2) realizam obrigatoriamente a prova de PLNM (43).(e) A prova de equivalência à frequência de Educação Física do 4.º ano é realizada por todos os alunos, à exceção dos referidos no n.º 4 do quadro I.Tabela B - 2.º Ciclo do ensino básicoTipo de prova e respetiva duração
 
 | Disciplina | Tipo de prova | Duração (minutos) |
 | --- | --- | --- |
@@ -1840,27 +1828,7 @@ Tipo de prova e respetiva duração
 | Cidadania e Desenvolvimento (65) (a) | O | 15 |
 | Tecnologias da Informação e Comunicação (66) | E | 90 |
 
-(a) A duração da prova oral não deve ultrapassar os 15 minutos, sendo aberta à assistência do público.
-
-(b) Prova a realizar pelos alunos autopropostos do 6.º ano referidos no quadro I, nos n.
-
-os
-
-3, 4, 5, 6 e 7.
-
-(c) Provas são realizadas pelos alunos autopropostos de PLNM do 6.º ano mencionados nos n.
-
-os
-
-3 e 6 do quadro I.
-
-(d) Os alunos de PLNM posicionados no nível de proficiência de iniciação (A1/A2) realizam obrigatoriamente a prova de PLNM (63)
-
-(e) A prova de equivalência à frequência de Educação Física do 6.º ano é realizada por todos os alunos, à exceção dos referidos na alínea b) do n.º 4 do quadro I.
-
-Tabela C - 3.º Ciclo do ensino básico
-
-Tipo de provas e respetiva duração
+(a) A duração da prova oral não deve ultrapassar os 15 minutos, sendo aberta à assistência do público.(b) Prova a realizar pelos alunos autopropostos do 6.º ano referidos no quadro I, nos n.os 3, 4, 5, 6 e 7.(c) Provas são realizadas pelos alunos autopropostos de PLNM do 6.º ano mencionados nos n.os 3 e 6 do quadro I.(d) Os alunos de PLNM posicionados no nível de proficiência de iniciação (A1/A2) realizam obrigatoriamente a prova de PLNM (63)(e) A prova de equivalência à frequência de Educação Física do 6.º ano é realizada por todos os alunos, à exceção dos referidos na alínea b) do n.º 4 do quadro I.Tabela C - 3.º Ciclo do ensino básicoTipo de provas e respetiva duração
 
 | Disciplina | Tipo de Prova | Duração (minutos) |
 | --- | --- | --- |
@@ -1876,21 +1844,7 @@ Tipo de provas e respetiva duração
 | Tecnologias da Informação e Comunicação (24) | E | 90 |
 | Educação Física (26) (b) | P | 45 |
 
-(a) A duração da prova oral não deve ultrapassar os 15 minutos, sendo aberta à assistência do público. Estas provas são realizadas pelos alunos autopropostos referidos no quadro I, nos n.
-
-os
-
-3, 4, 5, 8, 9 e 10.
-
-(b) A prova de equivalência à frequência de Educação Física do 9.º ano é realizada por todos os alunos, à exceção dos referidos na alínea b) do n.º 4 do quadro I.
-
-Nota. - Nos 1.º, 2.º e 3.º ciclos do ensino básico, as provas de equivalência à frequência podem ser de um dos seguintes tipos, de acordo com as características de cada disciplina e em função de parâmetros previamente definidos:
-
-Prova escrita (E), cuja realização implica um registo escrito ou um registo bidimensional ou tridimensional e a possível utilização de diferentes materiais;
-
-Prova oral (O), que implica, com eventual recurso a um guião, a produção e interação orais na presença de um júri e a utilização, por este, de um registo de observação do desempenho do aluno;
-
-Prova prática (P), que implica a realização de tarefas objeto de avaliação performativa, em situações de organização individual ou em grupo, a manipulação de materiais, instrumentos e equipamentos, com eventual produção escrita, que incide sobre o trabalho prático e ou experimental produzido, implicando a presença de um júri e a utilização, por este, de um registo de observação do desempenho do aluno.
+(a) A duração da prova oral não deve ultrapassar os 15 minutos, sendo aberta à assistência do público. Estas provas são realizadas pelos alunos autopropostos referidos no quadro I, nos n.os 3, 4, 5, 8, 9 e 10.(b) A prova de equivalência à frequência de Educação Física do 9.º ano é realizada por todos os alunos, à exceção dos referidos na alínea b) do n.º 4 do quadro I.Nota. - Nos 1.º, 2.º e 3.º ciclos do ensino básico, as provas de equivalência à frequência podem ser de um dos seguintes tipos, de acordo com as características de cada disciplina e em função de parâmetros previamente definidos:Prova escrita (E), cuja realização implica um registo escrito ou um registo bidimensional ou tridimensional e a possível utilização de diferentes materiais;Prova oral (O), que implica, com eventual recurso a um guião, a produção e interação orais na presença de um júri e a utilização, por este, de um registo de observação do desempenho do aluno;Prova prática (P), que implica a realização de tarefas objeto de avaliação performativa, em situações de organização individual ou em grupo, a manipulação de materiais, instrumentos e equipamentos, com eventual produção escrita, que incide sobre o trabalho prático e ou experimental produzido, implicando a presença de um júri e a utilização, por este, de um registo de observação do desempenho do aluno.
 
 ## Quadro VI — Exames finais nacionais
 
@@ -1919,17 +1873,7 @@ Tipo de prova e respetiva duração
 | Português Língua Segunda (138) (b) | Científico-Humanísticos/12.º | E | 120 |  |
 | Português Língua Não Materna (839) (c) | Científico-Humanísticos/12.º | E + O | 120 105 + 15 (máx.) |  |
 
-(a) O exame final nacional de Inglês (550) é realizado com a valência de prova de ingresso e de PEF da disciplina de Inglês (continuação) da componente de formação geral.
-
-(b) O exame final nacional de Português Língua Segunda (138) destina-se apenas a situações de surdez severa a profunda.
-
-(c) O exame final nacional de PLNM (839) não se constitui como prova de ingresso, para acesso ao ensino superior.
-
-Nota. - No ensino secundário, os exames finais nacionais podem ser de um dos seguintes tipos, de acordo com as características de cada disciplina e em função de parâmetros previamente definidos:
-
-Prova escrita (E), cuja realização implica um registo escrito ou um registo bidimensional ou tridimensional e a possível utilização de diferentes materiais;
-
-Prova oral (O), que implica, com eventual recurso a um guião, a produção e interação orais na presença de um júri e a utilização, por este, de um registo de observação do desempenho do aluno.
+(a) O exame final nacional de Inglês (550) é realizado com a valência de prova de ingresso e de PEF da disciplina de Inglês (continuação) da componente de formação geral.(b) O exame final nacional de Português Língua Segunda (138) destina-se apenas a situações de surdez severa a profunda.(c) O exame final nacional de PLNM (839) não se constitui como prova de ingresso, para acesso ao ensino superior.Nota. - No ensino secundário, os exames finais nacionais podem ser de um dos seguintes tipos, de acordo com as características de cada disciplina e em função de parâmetros previamente definidos:Prova escrita (E), cuja realização implica um registo escrito ou um registo bidimensional ou tridimensional e a possível utilização de diferentes materiais;Prova oral (O), que implica, com eventual recurso a um guião, a produção e interação orais na presença de um júri e a utilização, por este, de um registo de observação do desempenho do aluno.
 
 ## Quadro VII — Exames a nível de escola de línguas estrangeiras equivalentes a exames finais nacionais para efeitos de conclusão do ensino secundário
 
@@ -1939,13 +1883,7 @@ Prova oral (O), que implica, com eventual recurso a um guião, a produção e in
 | Francês (317 - iniciação) | Científico-Humanístico de Línguas e Humanidades/11.º | E + O | 120 105 + 15 (máx.) |  |
 | Inglês (450 - iniciação) (a) | Científico-Humanístico de Línguas e Humanidades/11.º | E + O | 120 105 + 15 (máx.) |  |
 
-a) Esta prova destina-se exclusivamente a alunos provenientes de sistemas educativos estrangeiros que não tenham frequentado a disciplina de Inglês como Língua Estrangeira I no seu percurso escolar equivalente ao ensino básico.
-
-Nota. - No ensino secundário, os exames finais nacionais podem ser de um dos seguintes tipos, de acordo com as características de cada disciplina e em função de parâmetros previamente definidos:
-
-Prova escrita (E), cuja realização implica um registo escrito ou um registo bidimensional ou tridimensional e a possível utilização de diferentes materiais;
-
-Prova oral (O), que implica, com eventual recurso a um guião, a produção e interação orais na presença de um júri e a utilização, por este, de um registo de observação do desempenho do aluno.
+a) Esta prova destina-se exclusivamente a alunos provenientes de sistemas educativos estrangeiros que não tenham frequentado a disciplina de Inglês como Língua Estrangeira I no seu percurso escolar equivalente ao ensino básico.Nota. - No ensino secundário, os exames finais nacionais podem ser de um dos seguintes tipos, de acordo com as características de cada disciplina e em função de parâmetros previamente definidos:Prova escrita (E), cuja realização implica um registo escrito ou um registo bidimensional ou tridimensional e a possível utilização de diferentes materiais;Prova oral (O), que implica, com eventual recurso a um guião, a produção e interação orais na presença de um júri e a utilização, por este, de um registo de observação do desempenho do aluno.
 
 ## Quadro VIII — Provas de equivalência à frequência dos cursos científico-humanísticos do ensino secundário
 
@@ -1979,17 +1917,7 @@ Tipo de prova e respetiva duração
 | Sociologia (344) | Línguas e Humanidades /12.ºCiências Socioeconómicas/12.º | E | 90 |
 | Teatro (348) | Científico-humanístico/12.º | P | 90 |
 
-(a) A componente prática das disciplinas de Biologia, Física, Geologia e Química tem uma tolerância de 30 minutos.
-
-(b) A PEF de Inglês (continuação) da componente de formação geral é substituída pelo exame final nacional de Inglês (550).
-
-Nota. - No ensino secundário, os exames finais nacionais podem ser de um dos seguintes tipos, de acordo com as características de cada disciplina e em função de parâmetros previamente definidos:
-
-Prova escrita (E), cuja realização implica um registo escrito ou um registo bidimensional ou tridimensional e a possível utilização de diferentes materiais;
-
-Prova oral (O), que implica, com eventual recurso a um guião, a produção e interação orais na presença de um júri e a utilização, por este, de um registo de observação do desempenho do aluno.
-
-Prova prática (P), que implica a realização de tarefas objeto de avaliação performativa, em situações de organização individual ou em grupo, a manipulação de materiais, instrumentos e equipamentos, com eventual produção escrita, que incide sobre o trabalho prático e ou experimental produzido, implicando a presença de um júri e a utilização, por este, de um registo de observação do desempenho do aluno.
+(a) A componente prática das disciplinas de Biologia, Física, Geologia e Química tem uma tolerância de 30 minutos.(b) A PEF de Inglês (continuação) da componente de formação geral é substituída pelo exame final nacional de Inglês (550).Nota. - No ensino secundário, os exames finais nacionais podem ser de um dos seguintes tipos, de acordo com as características de cada disciplina e em função de parâmetros previamente definidos:Prova escrita (E), cuja realização implica um registo escrito ou um registo bidimensional ou tridimensional e a possível utilização de diferentes materiais;Prova oral (O), que implica, com eventual recurso a um guião, a produção e interação orais na presença de um júri e a utilização, por este, de um registo de observação do desempenho do aluno.Prova prática (P), que implica a realização de tarefas objeto de avaliação performativa, em situações de organização individual ou em grupo, a manipulação de materiais, instrumentos e equipamentos, com eventual produção escrita, que incide sobre o trabalho prático e ou experimental produzido, implicando a presença de um júri e a utilização, por este, de um registo de observação do desempenho do aluno.
 
 ## Quadro IX — Provas de equivalência à frequência dos cursos artísticos especializados
 
@@ -2015,27 +1943,7 @@ Tipo de prova e respetiva duração
 | Português Língua Não Materna (738 - nível A2) (838 - nível B1) | Comunicação Audiovisual/12.ºDesign de Comunicação/12.ºDesign de Produto/12.ºProdução Artística/12.ºMúsica/12.ºDança/12.ºCanto/12.ºCanto Gregoriano/12.º | E+O | 90+25 |
 | Projeto e Tecnologias (c) | Comunicação Audiovisual/12.ºDesign de Comunicação/12.ºDesign de Produto /12.ºProdução Artística/12.º | P | 120 |
 
-(a) A PEF de Inglês (continuação) da componente de formação geral é substituída pelo exame final nacional de Inglês (550).
-
-(b) O tipo de PEF das disciplinas de Oferta de Escola realiza-se de acordo com a natureza da disciplina, conforme as opções E, E+P ou P.
-
-(c) A disciplina de Projeto e Tecnologias assume as seguintes especializações:
-
-Comunicação Audiovisual: Cinema e Vídeo; Fotografia; Luz; Multimédia; Som;
-
-Design de Comunicação: Design Gráfico; Multimédia;
-
-Design de Produto: Cerâmica; Equipamento; Ourivesaria; Têxteis;
-
-Produção Artística: Cerâmica; Gravura/Serigrafia; Ourivesaria; Pintura Decorativa; Realização Plástica do Espetáculo; Têxteis.
-
-Nota. - No ensino Secundário, as PEF podem ser de um dos seguintes tipos, de acordo com as características de cada disciplina e em função de parâmetros previamente definidos:
-
-Prova escrita (E), cuja realização implica um registo escrito ou um registo bidimensional ou tridimensional e a possível utilização de diferentes materiais;
-
-Prova oral (O), que implica, com eventual recurso a um guião, a produção e interação orais na presença de um júri e a utilização, por este, de um registo de observação do desempenho do aluno;
-
-Prova prática (P), que implica a realização de tarefas objeto de avaliação performativa, em situações de organização individual ou em grupo, a manipulação de materiais, instrumentos e equipamentos, com eventual produção escrita, que incide sobre o trabalho prático e ou experimental produzido, implicando a presença de um júri e a utilização, por este, de um registo de observação do desempenho do aluno.
+(a) A PEF de Inglês (continuação) da componente de formação geral é substituída pelo exame final nacional de Inglês (550).(b) O tipo de PEF das disciplinas de Oferta de Escola realiza-se de acordo com a natureza da disciplina, conforme as opções E, E+P ou P.(c) A disciplina de Projeto e Tecnologias assume as seguintes especializações:Comunicação Audiovisual: Cinema e Vídeo; Fotografia; Luz; Multimédia; Som;Design de Comunicação: Design Gráfico; Multimédia;Design de Produto: Cerâmica; Equipamento; Ourivesaria; Têxteis;Produção Artística: Cerâmica; Gravura/Serigrafia; Ourivesaria; Pintura Decorativa; Realização Plástica do Espetáculo; Têxteis.Nota. - No ensino Secundário, as PEF podem ser de um dos seguintes tipos, de acordo com as características de cada disciplina e em função de parâmetros previamente definidos:Prova escrita (E), cuja realização implica um registo escrito ou um registo bidimensional ou tridimensional e a possível utilização de diferentes materiais;Prova oral (O), que implica, com eventual recurso a um guião, a produção e interação orais na presença de um júri e a utilização, por este, de um registo de observação do desempenho do aluno;Prova prática (P), que implica a realização de tarefas objeto de avaliação performativa, em situações de organização individual ou em grupo, a manipulação de materiais, instrumentos e equipamentos, com eventual produção escrita, que incide sobre o trabalho prático e ou experimental produzido, implicando a presença de um júri e a utilização, por este, de um registo de observação do desempenho do aluno.
 
 ## Quadro X — Ponderação das componentes escrita, oral e prática
 
@@ -2047,9 +1955,7 @@ Tabela A - Exames a nível de escola de línguas estrangeiras equivalentes a exa
 | Francês (317- iniciação) | Científico-Humanístico de Línguas e Humanidades | 80 | 20 |
 | Inglês (450 - iniciação) (a) | Científico-Humanístico de Línguas e Humanidades | 80 | 20 |
 
-(a) Esta prova destina-se exclusivamente a alunos provenientes de sistemas educativos estrangeiros que não tenham frequentado a disciplina de Inglês como Língua Estrangeira I no seu percurso escolar equivalente ao ensino básico.
-
-Tabela B - Provas de equivalência à frequência dos cursos científico-humanísticos e dos cursos artísticos especializados do ensino secundário
+(a) Esta prova destina-se exclusivamente a alunos provenientes de sistemas educativos estrangeiros que não tenham frequentado a disciplina de Inglês como Língua Estrangeira I no seu percurso escolar equivalente ao ensino básico.Tabela B - Provas de equivalência à frequência dos cursos científico-humanísticos e dos cursos artísticos especializados do ensino secundário
 
 | Disciplina | Curso | Componente escrita % | Componente prática % |
 | --- | --- | --- | --- |

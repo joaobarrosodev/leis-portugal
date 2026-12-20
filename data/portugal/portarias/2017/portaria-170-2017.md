@@ -39,10 +39,20 @@ legal_status: unknown
 notes: []
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: portaria-170-2017.versoes.json
+  count: 1
+  source_lastmod: '2026-12-09'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/port/170/2017/05/25/p/dre/pt/html
@@ -55,20 +65,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/170-2017-107078025
   metadata_url: https://data.dre.pt/eli/port/170/2017/05/25/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/170-2017-107078025
-  consolidated_url: null
-  retrieved_at: '2026-10-27T00:53:33Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2017-107078029
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2017-107078029
+  retrieved_at: '2026-12-20T10:07:57Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-12-09T00:00:00Z'
 integrity:
-  source_sha256: 68b1ef5f0ccde55b450b3e8495a0292e9a9cd17b9f4d8fa90b0fc5c999c7f944
+  source_sha256: cbfd52451d20c92992ee8d0e6c94f90c35c27ef8563a65e1b3b7e6f4d516818c
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-27T00:53:33Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:07:57Z'
+  notes: 1 versão(ões); histórico completo em portaria-170-2017.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -141,20 +152,18 @@ relationships:
 article_structure:
   article_count: 6
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-27T00:53:33Z'
+  checked_at: '2026-12-20T10:07:57Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 170/2017
-
-de 25 de maio
 
 O XXI Governo Constitucional tem vindo a implementar um alargado conjunto de medidas que permitem tornar a Justiça mais ágil e transparente.
 
@@ -174,7 +183,7 @@ Assegura-se deste modo uma maior acessibilidade a cerca de 700 mil processos exe
 
 A possibilidade de o cidadão poder consultar um processo judicial (neste caso executivo) a partir de sua casa, por exemplo, é, sem dúvida, um momento de relevo para o sistema judicial português e, em particular para o projeto de desmaterialização dos processos judiciais em curso no Ministério da Justiça há vários anos. Trata-se de mais um passo num projeto que não se concretiza num único momento, que resulta de várias ações concertadas, que envolve o esforço de disponibilização de novos e sucessivos desenvolvimentos das aplicações informáticas que o suportam e que depende, para o seu sucesso, de formação inicial e permanente dos seus utilizadores.
 
-A presente portaria prevê, no entanto, outro passo importante para o projeto de desmaterialização dos processos judiciais, ao determinar a aplicação do regime de tramitação eletrónica previsto na [Portaria n.º 280/2013](https://diariodarepublica.pt/dr/detalhe/portaria/280-2013-499513), de 26 de agosto, aos processos judiciais que até agora não se encontravam abrangidos pelo mesmo, designadamente aos processos penais (a partir da fase de julgamento), aos processos de contraordenação (apenas a partir do momento em que os autos são presentes ao juiz) e aos processos de promoção e proteção de crianças e jovens em perigo (a partir da receção do requerimento para abertura da fase jurisdicional).
+A presente portaria prevê, no entanto, outro passo importante para o projeto de desmaterialização dos processos judiciais, ao determinar a aplicação do regime de tramitação eletrónica previsto na Portaria n.º 280/2013, de 26 de agosto, aos processos judiciais que até agora não se encontravam abrangidos pelo mesmo, designadamente aos processos penais (a partir da fase de julgamento), aos processos de contraordenação (apenas a partir do momento em que os autos são presentes ao juiz) e aos processos de promoção e proteção de crianças e jovens em perigo (a partir da receção do requerimento para abertura da fase jurisdicional).
 
 Após praticamente uma década de utilização do sistema informático de suporte à atividade dos tribunais (Citius), em resultado das medidas de reforço do sistema implementadas pelo Ministério da Justiça e mostrando-se totalmente ultrapassados os problemas que afetaram esse sistema anteriormente, encontram-se reunidas as condições para a sua utilização em todas as áreas da responsabilidade dos tribunais judiciais, mesmo àquelas que se revestem de maior sensibilidade. Assim, e a partir de 1 de julho, será possível aos mandatários, por exemplo, remeterem as suas peças processuais através do sistema informático Citius, permitindo-se também por essa via efetuar as notificações entre mandatários, com as respetivas vantagens associadas.
 
@@ -200,15 +209,15 @@ Foi promovida a audição da Comissão Nacional de Proteção de Dados.
 
 Assim:
 
-Ao abrigo do disposto no n.º 2 do artigo 140.º da [Lei n.º 62/2013](https://diariodarepublica.pt/dr/detalhe/lei/62-2013-499514), de 26 de agosto, no n.º 1 do artigo 132.º, no n.º 4 do artigo 145.º, no n.º 3 do artigo 163.º, no n.º 4 do artigo 552.º e no n.º 1 do artigo 570.º do Código de Processo Civil, aprovado pela [Lei n.º 41/2013](https://diariodarepublica.pt/dr/detalhe/lei/41-2013-497406), de 26 de junho, na alínea a) do n.º 1 e no n.º 2 do artigo 14.º e nos n.os 2 e 8 do artigo 32.º do Regulamento das Custas Processuais, aprovado pelo [Decreto-Lei n.º 34/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2008-247448), de 26 de fevereiro, e n.º 2 do artigo 17.º da [Lei n.º 46/2011](https://diariodarepublica.pt/dr/detalhe/lei/46-2011-670368), de 24 de junho, manda o Governo, pela Secretária de Estado da Justiça, o seguinte:
+Ao abrigo do disposto no n.º 2 do artigo 140.º da Lei n.º 62/2013, de 26 de agosto, no n.º 1 do artigo 132.º, no n.º 4 do artigo 145.º, no n.º 3 do artigo 163.º, no n.º 4 do artigo 552.º e no n.º 1 do artigo 570.º do Código de Processo Civil, aprovado pela Lei n.º 41/2013, de 26 de junho, na alínea a) do n.º 1 e no n.º 2 do artigo 14.º e nos n.os 2 e 8 do artigo 32.º do Regulamento das Custas Processuais, aprovado pelo Decreto-Lei n.º 34/2008, de 26 de fevereiro, e n.º 2 do artigo 17.º da Lei n.º 46/2011, de 24 de junho, manda o Governo, pela Secretária de Estado da Justiça, o seguinte:
 
 ###### Artigo 1.º — Objeto
 
-A presente portaria procede à primeira alteração à [Portaria n.º 280/2013](https://diariodarepublica.pt/dr/detalhe/portaria/280-2013-499513), de 26 de agosto, que regula vários aspetos da tramitação eletrónica dos processos judiciais.
+A presente portaria procede à primeira alteração à Portaria n.º 280/2013, de 26 de agosto, que regula vários aspetos da tramitação eletrónica dos processos judiciais.
 
-###### Artigo 2.º — Alteração à [Portaria n.º 280/2013](https://diariodarepublica.pt/dr/detalhe/portaria/280-2013-499513), de 26 de agosto
+###### Artigo 2.º — Alteração à Portaria n.º 280/2013, de 26 de agosto
 
-Os artigos 1.º, 4.º, 5.º, 8.º, 9.º, 10.º, 17.º, 27.º e 28.º da [Portaria n.º 280/2013](https://diariodarepublica.pt/dr/detalhe/portaria/280-2013-499513), de 26 de agosto, passam a ter a seguinte redação:
+Os artigos 1.º, 4.º, 5.º, 8.º, 9.º, 10.º, 17.º, 27.º e 28.º da Portaria n.º 280/2013, de 26 de agosto, passam a ter a seguinte redação:
 
 «Artigo 1.º
 
@@ -220,7 +229,7 @@ Objeto e âmbito
 
 3 - No que respeita à tramitação eletrónica nos tribunais judiciais de 1.ª instância das impugnações judiciais das decisões e das demais medidas das autoridades administrativas tomadas em processo de contraordenação, o regime previsto na presente portaria é aplicável apenas a partir do momento em que os autos são presentes ao juiz.
 
-4 - No que respeita à tramitação eletrónica dos processos tutelares educativos nos tribunais judiciais de 1.ª instância, o regime previsto na presente portaria é aplicável apenas a partir da receção do requerimento para abertura da fase jurisdicional nos termos do artigo 92.º-A da Lei Tutelar Educativa, aprovada pela [Lei n.º 166/99](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), de 14 de setembro.
+4 - No que respeita à tramitação eletrónica dos processos tutelares educativos nos tribunais judiciais de 1.ª instância, o regime previsto na presente portaria é aplicável apenas a partir da receção do requerimento para abertura da fase jurisdicional nos termos do artigo 92.º-A da Lei Tutelar Educativa, aprovada pela Lei n.º 166/99, de 14 de setembro.
 
 5 - O disposto nos números anteriores abrange as ações principais, os procedimentos cautelares, os incidentes, as notificações judiciais avulsas e quaisquer outros procedimentos que corram por apenso ou de forma autónoma.
 
@@ -346,13 +355,37 @@ Artigo 28.º
 
 [...]
 
-1 - Do suporte físico do processo apenas devem constar os atos, as peças, os autos e os termos do processo produzidos, enviados ou recebidos eletronicamente determinados pelo juiz em função da sua relevância para a decisão material da causa.
+1 - Do suporte físico do processo apenas devem constar as peças, os autos e os termos processuais que, sendo relevantes para a decisão material da causa, sejam indicados pelo juiz, em despacho fundamentado em cada processo, considerando-se como não sendo relevantes, designadamente:
+
+a) Requerimentos para alteração da marcação de audiência de julgamento;
+
+b) Despachos de expediente e respetivos atos de cumprimento, que visem atos de mera gestão processual e respostas obtidas, tais como:
+
+i) Despachos que ordenem a citação ou notificação das partes;
+
+ii) Despachos de marcação de audiência de julgamento;
+
+iii) Despachos de remessa de um processo ao Ministério Público;
+
+iv) Despachos de realização de diligências entre serviços, nomeadamente órgãos de polícia criminal, conservatórias de registos, Instituto Nacional de Medicina Legal e Ciências Forenses, I. P., Direção-Geral de Reinserção e Serviços Prisionais e Direção-Geral da Segurança Social;
+
+v) Vistos em fiscalização e em correição;
+
+c) Aceitação da designação do agente de execução para efetuar a citação;
+
+d) Comunicações internas;
+
+e) Certidões negativas resultantes da consulta às bases de dados de serviços da Administração Pública através de meios eletrónicos;
+
+f) Atos próprios, comunicações ou notificações do agente de execução.
 
 2 - (Revogado.)»
 
-###### Artigo 3.º — Aditamento à [Portaria n.º 280/2013](https://diariodarepublica.pt/dr/detalhe/portaria/280-2013-499513), de 26 de agosto
+> Retificado pelo/a [Declaração de Retificação n.º 16/2017 - Diário da República n.º 109/2017, Série I de 2017-06-06](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/16-2017-107477151), com efeitos a partir de 2017-05-29.
 
-É aditado à [Portaria n.º 280/2013](https://diariodarepublica.pt/dr/detalhe/portaria/280-2013-499513), de 26 de agosto, passando a fazer parte do seu capítulo VI, o artigo 27.º-A, com a seguinte redação:
+###### Artigo 3.º — Aditamento à Portaria n.º 280/2013, de 26 de agosto
+
+É aditado à Portaria n.º 280/2013, de 26 de agosto, passando a fazer parte do seu capítulo VI, o artigo 27.º-A, com a seguinte redação:
 
 «Artigo 27.º-A
 
@@ -370,13 +403,13 @@ Consulta de processos executivos pelas partes
 
 ###### Artigo 4.º — Aplicação no tempo
 
-1 - O disposto no artigo 1.º da [Portaria n.º 280/2013](https://diariodarepublica.pt/dr/detalhe/portaria/280-2013-499513), de 29 de agosto, na redação dada pela presente portaria, e a revogação do artigo 2.º da mesma portaria previsto no artigo seguinte aplicam-se a partir do dia 1 de julho de 2017.
+1 - O disposto no artigo 1.º da Portaria n.º 280/2013, de 29 de agosto, na redação dada pela presente portaria, e a revogação do artigo 2.º da mesma portaria previsto no artigo seguinte aplicam-se a partir do dia 1 de julho de 2017.
 
-2 - O disposto no artigo 5.º da [Portaria n.º 280/2013](https://diariodarepublica.pt/dr/detalhe/portaria/280-2013-499513), de 29 de agosto, na redação dada pela presente portaria, aplica-se a partir de 1 de setembro de 2017.
+2 - O disposto no artigo 5.º da Portaria n.º 280/2013, de 29 de agosto, na redação dada pela presente portaria, aplica-se a partir de 1 de setembro de 2017.
 
-3 - O disposto no artigo 9.º da [Portaria n.º 280/2013](https://diariodarepublica.pt/dr/detalhe/portaria/280-2013-499513), de 29 de agosto, na redação dada pela presente portaria, aplica-se a partir de 18 de setembro de 2017.
+3 - O disposto no artigo 9.º da Portaria n.º 280/2013, de 29 de agosto, na redação dada pela presente portaria, aplica-se a partir de 18 de setembro de 2017.
 
-4 - A consulta de processos a que se refere o artigo 27.º-A da [Portaria n.º 280/2013](https://diariodarepublica.pt/dr/detalhe/portaria/280-2013-499513), de 29 de agosto, aditado pela presente portaria, é efetuada:
+4 - A consulta de processos a que se refere o artigo 27.º-A da Portaria n.º 280/2013, de 29 de agosto, aditado pela presente portaria, é efetuada:
 
 a) A partir do dia 29 de maio de 2017 relativamente aos processos executivos instaurados desde o dia 1 de setembro de 2013 que se encontrem pendentes ou que estejam findos há menos de seis meses e não se encontrem ainda arquivados;
 
@@ -390,7 +423,7 @@ d) A partir do dia 1 de março de 2018, relativamente aos processos executivos i
 
 ###### Artigo 5.º — Norma revogatória
 
-São revogados o artigo 2.º, o n.º 4 do artigo 17.º e o n.º 2 do artigo 28.º da [Portaria n.º 280/2013](https://diariodarepublica.pt/dr/detalhe/portaria/280-2013-499513), de 26 de agosto.
+São revogados o artigo 2.º, o n.º 4 do artigo 17.º e o n.º 2 do artigo 28.º da Portaria n.º 280/2013, de 26 de agosto.
 
 ###### Artigo 6.º — Entrada em vigor
 

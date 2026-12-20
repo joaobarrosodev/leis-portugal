@@ -1,0 +1,43 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:1124604326:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/despacho/2026-1191674275",
+ "dre_path": "/dr/detalhe/despacho/6464-2026-1124604326",
+ "source_lastmod": "2026-11-10",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1191679175",
+    "1191674675"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1191679175": {
+   "fragment_id": "1191674375",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 670/2026/2 - Diário da República n.º 150/2026, Série II de 2026-08-05](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/670-2026-1154310729), com efeitos a partir de 2026-05-21."
+   ],
+   "markdown": "Atribuição do estatuto de utilidade pública\n\nA Fundação Renato de Albuquerque, pessoa coletiva de direito privado n.º 516478451, com sede em Sintra, instituída por escritura pública de 28 de maio de 2021 retificada em 24 de agosto de 2021, e reconhecida por despacho do Secretário de Estado da Presidência do Conselho de Ministros n.º 9873/2021, publicado no Diário da República, 2.ª série, n.º 198, de 12 de outubro de 2021, desenvolve a sua atividade no âmbito cultural e artístico.\n\nNa prossecução dos seus fins, coopera com a Câmara Municipal de Sintra, bem como com entidades privadas.\n\nPor evidenciar, face às razões da sua existência e aos fins que visa prosseguir, manifesta relevância social, dispensa-se o prazo de 3 anos de atividade efetiva para a atribuição do estatuto de utilidade pública.\n\nVerificando que se encontram preenchidos todos os pressupostos e requisitos legais, conforme exposto na informação dos serviços n.º I/1382/2026/CEJURE, que integra o processo administrativo n.º PROC/216/2026, no uso dos poderes que me foram subdelegados pelo Ministro da Presidência, através do Despacho n.º 10321/2025, publicado no Diário da República, 2.ª série, n.º 167, de 1 de setembro de 2025, atribuo o estatuto de utilidade pública à Fundação Renato de Albuquerque, nos termos da Lei-Quadro do Estatuto de Utilidade Pública, aprovada pela Lei n.º 36/2021, de 14 de junho.\n\nNos termos do n.º 1 do artigo 18.º daquela lei-quadro, o estatuto de utilidade pública é atribuído pelo prazo de 10 anos a partir da publicação deste despacho.\n\n> Retificado pelo/a [Declaração de Retificação n.º 670/2026/2 - Diário da República n.º 150/2026, Série II de 2026-08-05](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/670-2026-1154310729), com efeitos a partir de 2026-05-21."
+  },
+  "1191674675": {
+   "fragment_id": "1191674575",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "13 de maio de 2026. - O Secretário de Estado da Presidência do Conselho de Ministros, Tiago Meneses Moutinho Macieirinha.\n\n320000518"
+  }
+ },
+ "unavailable_dates": [
+  "2026-05-21"
+ ]
+}

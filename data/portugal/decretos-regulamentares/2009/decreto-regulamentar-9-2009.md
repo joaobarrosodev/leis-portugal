@@ -70,7 +70,7 @@ source:
   metadata_url: https://data.dre.pt/eli/decregul/9/2009/p/cons/20190927/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar/2009-34518875
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar/2009-34518875
-  retrieved_at: '2026-10-22T11:48:22Z'
+  retrieved_at: '2026-12-20T10:30:10Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -81,7 +81,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:48:22Z'
+  generated_at: '2026-12-20T10:30:10Z'
   notes: 2 versão(ões); histórico completo em decreto-regulamentar-9-2009.versoes.json.
 reuse:
   status: permitted
@@ -123,7 +123,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:48:22Z'
+  checked_at: '2026-12-20T10:30:10Z'
   warnings: []
   errors: []
 ---
@@ -141,6 +141,10 @@ Foram ouvidos os órgãos de governo próprio das Regiões Autónomas e a Associ
 Assim:
 
 Nos termos da alínea c) do artigo 199.º da Constituição e ao abrigo do disposto na alínea c) do n.º 2 do artigo 155.º do Decreto-Lei n.º 380/99, de 22 de Setembro, o Governo decreta o seguinte:
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar n.º 5/2019 - Diário da República n.º 186/2019, Série I de 2019-09-27](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/5-2019-125009062), em vigor a partir de 2019-09-28
+
+> Alterado pelo/a [Declaração de Rectificação n.º 53/2009 - Diário da República n.º 144/2009, Série I de 2009-07-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/53-2009-492751), em vigor a partir de 2009-05-30
 
 ###### Artigo 1.º — Âmbito
 

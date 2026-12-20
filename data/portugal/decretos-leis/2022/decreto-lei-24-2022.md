@@ -47,10 +47,20 @@ legal_status_basis:
 notes: []
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-11-30'
+version_history:
+  file: decreto-lei-24-2022.versoes.json
+  count: 1
+  source_lastmod: '2026-12-11'
+  versions:
+  - date: '2026-11-30'
+    amending: pt:dre:1197651238:por
+    amending_title: Decreto-Lei n.º 216/2026
+    changes:
+    - Altera Anexo
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/24/2022/03/04/p/dre/pt/html
@@ -63,20 +73,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2022-179993083
   metadata_url: https://data.dre.pt/eli/dec-lei/24/2022/03/04/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2022-179993083
-  consolidated_url: null
-  retrieved_at: '2026-10-27T01:28:47Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2022-179990084
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2022-179990084
+  retrieved_at: '2026-12-20T10:08:44Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-12-11T00:00:00Z'
 integrity:
-  source_sha256: 5a6eda649159b429cab7262545218df7a8624f2aeca0821a3ba527ea83788b38
+  source_sha256: 8c819f25704f24b17df4f499a2a327e3f18e2ca953bd4675f4afd9ac3a39f0b6
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-27T01:28:47Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:08:44Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-24-2022.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -94,6 +105,11 @@ subjects:
 - Transferência de Competências
 - Transporte Ferroviário
 relationships:
+- type: amended_by
+  target: pt:dre:1197651238:por
+  label: Altera Anexo
+  source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/216-2026-1197651238
+  date: '2026-11-25'
 - type: cites
   target: celex:32017R2177
   label: null
@@ -132,23 +148,21 @@ relationships:
   source: null
 article_structure:
   article_count: 10
-  section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 1
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-27T01:28:47Z'
+  checked_at: '2026-12-20T10:08:44Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 24/2022
 
-de 4 de março
-
-O conceito legal de porto seco estabelecido pelo [Decreto-Lei n.º 53/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2019-122124254), de 17 de abril, potencia a concentração e o desembaraço das mercadorias que circulam entre armazéns de depósito temporário, aumentando a competitividade dos portos e do setor exportador e importador nacional.
+O conceito legal de porto seco estabelecido pelo Decreto-Lei n.º 53/2019, de 17 de abril, potencia a concentração e o desembaraço das mercadorias que circulam entre armazéns de depósito temporário, aumentando a competitividade dos portos e do setor exportador e importador nacional.
 
 A implementação do conceito de porto seco comporta benefícios ao nível do incremento da capacidade de as autoridades competentes atuarem sobre a execução dos processos de transporte, dada a maior visibilidade de toda a cadeia logística, da otimização das operações multimodais, por via da partilha da informação, e da redução dos custos de contexto, designadamente do número global de viagens em vazio e de tempos de espera e congestionamento da saída das mercadorias.
 
@@ -170,7 +184,7 @@ Simultaneamente, tal como consta dos objetivos estratégicos da APDL, S. A., o r
 
 Contudo, a instalação destas infraestruturas de proximidade, em tudo semelhantes a um porto marítimo, pressupõe a articulação com o transporte ferroviário, numa ótica de concertação com os terminais de receção de carga/mercadoria em Leixões, para o qual concorrerá a intervenção da APDL, S. A., a fim de viabilizar e otimizar todo o processo logístico.
 
-Para levar a cabo esta transformação, pelo presente decreto-lei opera-se a afetação dos bens do domínio público ferroviário - o terminal ferroviário de mercadorias da Guarda - à APDL, S. A., com a devida salvaguarda de todos os direitos e deveres contratuais e legais até hoje assumidos pela IP, S. A., que são também transferidos. Por outro lado, expandem-se as competências próprias da APDL, S. A., acrescentando-se nos seus diplomas orgânicos aquelas respeitantes ao estatuto de gestor de infraestruturas ferroviárias. Tal significa que a APDL, S. A., fica habilitada a praticar todos os atos de administração desses bens, em plena integração com a restante área de jurisdição portuária. Mas também significa que essas competências serão plenamente exercidas dentro do quadro legal aplicável à gestão da rede ferroviária, composto, entre outros, pelo [Decreto-Lei n.º 270/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/270-2003-466832), de 28 de outubro, na sua redação atual, pelo [Decreto-Lei n.º 276/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/276-2003-468652), de 4 de novembro, na sua redação atual, e pelo [Decreto-Lei n.º 217/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/217-2015-70476205), de 7 de outubro, na sua redação atual.
+Para levar a cabo esta transformação, pelo presente decreto-lei opera-se a afetação dos bens do domínio público ferroviário - o terminal ferroviário de mercadorias da Guarda - à APDL, S. A., com a devida salvaguarda de todos os direitos e deveres contratuais e legais até hoje assumidos pela IP, S. A., que são também transferidos. Por outro lado, expandem-se as competências próprias da APDL, S. A., acrescentando-se nos seus diplomas orgânicos aquelas respeitantes ao estatuto de gestor de infraestruturas ferroviárias. Tal significa que a APDL, S. A., fica habilitada a praticar todos os atos de administração desses bens, em plena integração com a restante área de jurisdição portuária. Mas também significa que essas competências serão plenamente exercidas dentro do quadro legal aplicável à gestão da rede ferroviária, composto, entre outros, pelo Decreto-Lei n.º 270/2003, de 28 de outubro, na sua redação atual, pelo Decreto-Lei n.º 276/2003, de 4 de novembro, na sua redação atual, e pelo Decreto-Lei n.º 217/2015, de 7 de outubro, na sua redação atual.
 
 Assim:
 
@@ -182,9 +196,9 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 a) Das competências de gestor de infraestruturas ferroviárias no terminal ferroviário da Guarda, nos termos das disposições legais e regulamentares aplicáveis;
 
-b) Das responsabilidades atribuídas ao Estado relativamente ao terminal ferroviário de mercadorias da Guarda, que integra o domínio público ferroviário, nos termos do [Decreto-Lei n.º 276/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/276-2003-468652), de 4 de novembro, na sua redação atual, afetando-o e incluindo-o na sua área de jurisdição portuária.
+b) Das responsabilidades atribuídas ao Estado relativamente ao terminal ferroviário de mercadorias da Guarda, que integra o domínio público ferroviário, nos termos do Decreto-Lei n.º 276/2003, de 4 de novembro, na sua redação atual, afetando-o e incluindo-o na sua área de jurisdição portuária.
 
-2 - O presente decreto-lei procede ainda à quarta alteração ao [Decreto-Lei n.º 335/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/335-1998-223011), de 3 de novembro, alterado pelos [Decretos-Leis n.os 334/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/334-2001-536639), de 24 de dezembro, [46/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2002-251873), de 2 de março, e [83/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2015-67250267), de 21 de maio, que aprova os Estatutos da APDL, S. A. (Estatutos da APDL, S. A.).
+2 - O presente decreto-lei procede ainda à quarta alteração ao Decreto-Lei n.º 335/98, de 3 de novembro, alterado pelos Decretos-Leis n.os 334/2001, de 24 de dezembro, 46/2002, de 2 de março, e 83/2015, de 21 de maio, que aprova os Estatutos da APDL, S. A. (Estatutos da APDL, S. A.).
 
 ###### Artigo 2.º — Afetação e transmissão do terminal ferroviário da Guarda
 
@@ -196,9 +210,7 @@ b) Das responsabilidades atribuídas ao Estado relativamente ao terminal ferrovi
 
 4 - O presente decreto-lei constitui título bastante para a comprovação do estabelecido nos números anteriores, para todos os efeitos legais, incluindo os de registo.
 
-###### Artigo 3.º
-
-Integração na área de jurisdição portuária da APDL - Administração dos Portos do Douro, Leixões e Viana do Castelo, S. A.
+###### Artigo 3.º — Integração na área de jurisdição portuária da APDL - Administração dos Portos do Douro, Leixões e Viana do Castelo, S. A.
 
 1 - A APDL, S. A., prossegue o seu objeto e atribuições nas suas áreas de jurisdição, passando estas a integrar o terminal ferroviário da Guarda sito nos terrenos delimitados pelos contornos e linhas definidos na planta constante do anexo ao presente decreto-lei e do qual faz parte integrante.
 
@@ -218,7 +230,7 @@ Integração na área de jurisdição portuária da APDL - Administração dos P
 
 ###### Artigo 5.º — Competências de gestão de infraestruturas ferroviárias
 
-1 - A APDL, S. A., exerce todas as competências de gestão das infraestruturas ferroviárias previstas nas disposições legais e regulamentares aplicáveis, nomeadamente no [Decreto-Lei n.º 270/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/270-2003-466832), de 28 de outubro, na sua redação atual, e no [Decreto-Lei n.º 217/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/217-2015-70476205), de 7 de outubro, na sua redação atual, relativamente ao terminal ferroviário da Guarda, designadamente:
+1 - A APDL, S. A., exerce todas as competências de gestão das infraestruturas ferroviárias previstas nas disposições legais e regulamentares aplicáveis, nomeadamente no Decreto-Lei n.º 270/2003, de 28 de outubro, na sua redação atual, e no Decreto-Lei n.º 217/2015, de 7 de outubro, na sua redação atual, relativamente ao terminal ferroviário da Guarda, designadamente:
 
 a) Assegurar a disponibilização das infraestruturas e gerir a respetiva capacidade, bem como a gestão dos sistemas de comando, controlo de circulação e segurança;
 
@@ -228,7 +240,7 @@ c) Assegurar o acesso equitativo e não discriminatório de empresas de serviço
 
 d) Decidir sobre a tarifação da utilização das infraestruturas, incluindo a determinação e a cobrança das taxas;
 
-e) Administrar os bens do domínio púbico ferroviário que lhe estão afetos, nos termos do disposto no [Decreto-Lei n.º 276/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/276-2003-468652), de 4 de novembro, na sua redação atual;
+e) Administrar os bens do domínio púbico ferroviário que lhe estão afetos, nos termos do disposto no Decreto-Lei n.º 276/2003, de 4 de novembro, na sua redação atual;
 
 f) Promover e incentivar as atividades relacionadas com o terminal ferroviário da Guarda, divulgando a sua imagem junto dos agentes económicos, gerindo os recursos e contribuindo para o desenvolvimento da região;
 
@@ -236,17 +248,17 @@ g) Cooperar com outros gestores de infraestruturas ferroviárias no sentido de v
 
 h) Coordenar as intervenções de outras entidades públicas ou privadas com impacto na gestão do terminal ferroviário da Guarda;
 
-i) Cumprir o disposto no [Regulamento de Execução (UE) 2017/2177](https://diariodarepublica.pt/application/external/eurolex?17R2177), da Comissão, de 22 de novembro de 2017, como operadora de instalação de serviço, nomeadamente no que diz respeito às condições de acesso e serviços prestados no terminal ferroviário de mercadorias, vinculando-se aos deveres de informação e adotando as regras e princípios de gestão constantes do referido regulamento.
+i) Cumprir o disposto no Regulamento de Execução (UE) 2017/2177, da Comissão, de 22 de novembro de 2017, como operadora de instalação de serviço, nomeadamente no que diz respeito às condições de acesso e serviços prestados no terminal ferroviário de mercadorias, vinculando-se aos deveres de informação e adotando as regras e princípios de gestão constantes do referido regulamento.
 
 2 - Por efeito do presente decreto-lei, a IP, S. A., deixa de ter quaisquer responsabilidades como gestor da infraestrutura do terminal ferroviário da Guarda.
 
 ###### Artigo 6.º — Domínio público ferroviário
 
-A APDL, S. A., conserva os direitos e assume as responsabilidades atribuídas ao Estado relativamente aos bens do domínio púbico ferroviário que lhe estão afetos, nos termos das disposições legais e regulamentares aplicáveis, nomeadamente no [Decreto-Lei n.º 276/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/276-2003-468652), de 4 de novembro, na sua redação atual.
+A APDL, S. A., conserva os direitos e assume as responsabilidades atribuídas ao Estado relativamente aos bens do domínio púbico ferroviário que lhe estão afetos, nos termos das disposições legais e regulamentares aplicáveis, nomeadamente no Decreto-Lei n.º 276/2003, de 4 de novembro, na sua redação atual.
 
-###### Artigo 7.º — Alteração ao [Decreto-Lei n.º 335/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/335-1998-223011), de 3 de novembro
+###### Artigo 7.º — Alteração ao Decreto-Lei n.º 335/98, de 3 de novembro
 
-Os artigos 3.º e 7.º do [Decreto-Lei n.º 335/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/335-1998-223011), de 3 de novembro, na sua redação atual, passam a ter a seguinte redação:
+Os artigos 3.º e 7.º do Decreto-Lei n.º 335/98, de 3 de novembro, na sua redação atual, passam a ter a seguinte redação:
 
 «Artigo 3.º
 
@@ -296,11 +308,9 @@ Artigo 7.º
 
 3 - [...]
 
-4 - A APDL, S. A., prossegue o seu objeto e as suas atribuições, igualmente, nas áreas de jurisdição identificadas no artigo 5.º do [Decreto-Lei n.º 83/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2015-67250267), de 21 de maio, e no artigo 3.º do Decreto-Lei n.º 24/2022, de 4 de março.»
+4 - A APDL, S. A., prossegue o seu objeto e as suas atribuições, igualmente, nas áreas de jurisdição identificadas no artigo 5.º do Decreto-Lei n.º 83/2015, de 21 de maio, e no artigo 3.º do Decreto-Lei n.º 24/2022, de 4 de março.»
 
-###### Artigo 8.º
-
-Alteração aos Estatutos da APDL - Administração dos Portos do Douro, Leixões e Viana do Castelo, S. A.
+###### Artigo 8.º — Alteração aos Estatutos da APDL - Administração dos Portos do Douro, Leixões e Viana do Castelo, S. A.
 
 Os artigos 3.º, 10.º e 17.º a 19.º dos Estatutos da APDL, S. A., passam a ter a seguinte redação:
 
@@ -448,10 +458,10 @@ Referendado em 25 de fevereiro de 2022.
 
 O Primeiro-Ministro, António Luís Santos da Costa.
 
-## ANEXO — (a que se refere o n.º 1 do artigo 3.º)
+## Anexo — (a que se refere o n.º 1 do artigo 3.º)
 
 Planta
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2022/03/04500/0000600014.pdf)
+![A imagem não se encontra disponível.](https://dre.pt/application/file/1197562067)
 
-115068247
+> Alterado pelo/a Anexo do/a [Decreto-Lei n.º 216/2026 - Diário da República n.º 229/2026, Série I de 2026-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/216-2026-1197651238), em vigor a partir de 2026-11-30, com efeitos a partir de 2022-03-05.

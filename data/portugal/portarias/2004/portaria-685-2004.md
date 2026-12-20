@@ -40,10 +40,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: portaria-685-2004.versoes.json
+  count: 1
+  source_lastmod: '2026-07-24'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/port/685/2004/06/19/p/dre/pt/html
@@ -56,20 +66,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/685-2004-272615
   metadata_url: https://data.dre.pt/eli/port/685/2004/06/19/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/685-2004-272615
-  consolidated_url: null
-  retrieved_at: '2026-10-23T15:00:38Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2004-990181805
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2004-990181805
+  retrieved_at: '2026-12-20T09:51:42Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-07-24T00:00:00Z'
 integrity:
-  source_sha256: f0ddbadbe19a3f77532d1ac1b59ac4d7cba15753e502dc3a7cba70e617885c44
+  source_sha256: 648daaa112155ee8abfad2752e820b07b46c23fad7cacef3d710734c9a2a3107
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T15:00:38Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:51:42Z'
+  notes: 1 versão(ões); histórico completo em portaria-685-2004.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -106,29 +117,27 @@ relationships:
   date: '2004-07-19'
 article_structure:
   article_count: 0
-  section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 2
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T15:00:38Z'
+  checked_at: '2026-12-20T09:51:42Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 685/2004
 
-de 19 de Junho
-
-De acordo com o estabelecido na [Lei n.º 46/85](https://diariodarepublica.pt/dr/detalhe/lei/46-1985-177451), de 20 de Setembro, importa proceder à fixação das tabelas do subsídio de renda limite para vigorarem durante o ano civil de 2004, uma vez publicados os coeficientes de correcção extraordinária das rendas a aplicar a partir de Janeiro do mesmo ano.
+De acordo com o estabelecido na Lei n.º 46/85, de 20 de Setembro, importa proceder à fixação das tabelas do subsídio de renda limite para vigorarem durante o ano civil de 2004, uma vez publicados os coeficientes de correcção extraordinária das rendas a aplicar a partir de Janeiro do mesmo ano.
 
 A metodologia utilizada para o cálculo do subsídio foi exactamente a mesma que a seguida em anos anteriores, tendo-se agora considerado os rendimentos de 2002 e as rendas corrigidas a partir de 1 de Janeiro de 2004.
 
 Assim:
 
-Manda o Governo, pelas Secretárias de Estado da Segurança Social e da Habitação, ouvidas as associações de inquilinos, nos termos e em execução do disposto no artigo 26.º da [Lei n.º 46/85](https://diariodarepublica.pt/dr/detalhe/lei/46-1985-177451), de 20 de Setembro, e no n.º 2 do artigo 2.º do [Decreto-Lei n.º 68/86](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-1986-196194), de 27 de Março, por força do artigo 12.º do [Decreto-Lei n.º 321-B/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/321-b-1990-667147), de 15 de Outubro, o seguinte:
+Manda o Governo, pelas Secretárias de Estado da Segurança Social e da Habitação, ouvidas as associações de inquilinos, nos termos e em execução do disposto no artigo 26.º da Lei n.º 46/85, de 20 de Setembro, e no n.º 2 do artigo 2.º do Decreto-Lei n.º 68/86, de 27 de Março, por força do artigo 12.º do Decreto-Lei n.º 321-B/90, de 15 de Outubro, o seguinte:
 
 1.º As tabelas de subsídio da renda de casa para vigorarem no ano civil de 2004 são as que constam do anexo I.
 
@@ -138,8 +147,14 @@ Em 17 de Maio de 2004.
 
 A Secretária de Estado da Segurança Social, Teresa Margarida Figueiredo Vasconcelos Caeiro. - A Secretária de Estado da Habitação, Maria do Rosário Cardoso Águas.
 
-## ANEXO I — [[(ver tabela no documento original)](https://files.diariodarepublica.pt/1s/2004/06/143b00/37793780.pdf)](https://files.diariodarepublica.pt/1s/2004/06/143b00/37793780.pdf)
+## Anexo I
 
-## ANEXO II — Tabela de rendas limite para 2004
+(ver tabelas no documento original)
 
-[[(ver tabela no documento original)](https://files.diariodarepublica.pt/1s/2004/06/143b00/37793780.pdf)](https://files.diariodarepublica.pt/1s/2004/06/143b00/37793780.pdf)
+> Retificado pelo/a [Declaração de Rectificação n.º 65/2004 - Diário da República n.º 179/2004, Série I-B de 2004-07-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/65-2004-501218), com efeitos a partir de 2004-06-24.
+
+## Anexo II
+
+Tabela de rendas limite para 2004
+
+(ver tabela no documento original)

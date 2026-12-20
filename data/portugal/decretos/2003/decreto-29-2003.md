@@ -41,10 +41,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: decreto-29-2003.versoes.json
+  count: 1
+  source_lastmod: '2026-05-26'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec/29/2003/07/18/p/dre/pt/html
@@ -57,20 +67,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/29-2003-670525
   metadata_url: https://data.dre.pt/eli/dec/29/2003/07/18/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/29-2003-670525
-  consolidated_url: null
-  retrieved_at: '2026-10-22T21:15:07Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto/2003-991753360
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto/2003-991753360
+  retrieved_at: '2026-12-20T09:50:01Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-05-26T00:00:00Z'
 integrity:
-  source_sha256: 519feaee90a525ffeb3a688fc31b330c93e93faabdcdb9c6f5abd395059aba72
+  source_sha256: 7b6d59c14a71593b36b05404425081bc268e84a245a33a043e8d9694767a573c
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-22T21:15:07Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:50:01Z'
+  notes: 1 versão(ões); histórico completo em decreto-29-2003.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -101,23 +112,21 @@ relationships:
   date: '2003-09-16'
 article_structure:
   article_count: 2
-  section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 1
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T21:15:07Z'
+  checked_at: '2026-12-20T09:50:01Z'
   warnings: []
   errors: []
 ---
 
 # Decreto n.º 29/2003
 
-de 18 de Julho
-
-A Câmara Municipal de Alcobaça solicitou a exclusão do regime florestal parcial de uma área total de 74598 m2, integrada na Alva de Pataias, na Alva da Senhora da Vitória e na Alva da Mina de Azeche, as quais foram constituídas pelo [Decreto n.º 3264](https://diariodarepublica.pt/dr/detalhe/decreto/3264-1917-497209), de 27 de Julho de 1917, publicado no Diário do Governo, 1.ª série, n.º 123, de 27 de Julho de 1917.
+A Câmara Municipal de Alcobaça solicitou a exclusão do regime florestal parcial de uma área total de 74598 m2, integrada na Alva de Pataias, na Alva da Senhora da Vitória e na Alva da Mina de Azeche, as quais foram constituídas pelo Decreto n.º 3264, de 27 de Julho de 1917, publicado no Diário do Governo, 1.ª série, n.º 123, de 27 de Julho de 1917.
 
 O terreno é propriedade da Câmara Municipal de Alcobaça e destina-se à construção da estrada atlântica no troço entre os limites dos concelhos da Nazaré e da Marinha Grande e ligação de Paredes da Vitória a Pataias, que consiste no alargamento do traçado das vias já existentes, pavimentadas a betuminoso há longos anos, e na construção de uma pista para ciclistas.
 
@@ -135,15 +144,17 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Governo decreta o seguinte:
 
-###### Artigo 1.º — Exclusão do regime florestal parcial
+###### Artigo 1 — Exclusão do regime florestal parcial
 
-1 - É excluída do regime florestal parcial, ao qual foi submetida pelo [Decreto n.º 3264](https://diariodarepublica.pt/dr/detalhe/decreto/3264-1917-497209), de 27 de Julho de 1917, uma área total de 74598 m2, a qual está integrada na Alva de Pataias, na Alva da Senhora da Vitória e na Alva da Mina de Azeche, conforme a planta em anexo ao presente diploma, do qual faz parte integrante.
+1 - É excluída do regime florestal parcial, ao qual foi submetida pelo Decreto n.º 3264, de 27 de Julho de 1917, uma área total de 74598 m2, a qual está integrada na Alva de Pataias, na Alva da Senhora da Vitória e na Alva da Mina de Azeche, conforme as plantas em anexo ao presente diploma, do qual fazem parte integrante.
 
 2 - A área total de 74598 m2 é constituída pelas parcelas de 23256 m2, pertencente à Alva de Pataias, 26466 m2, pertencente à Alva da Senhora da Vitória, e 24876 m2, pertencente à Alva da Mina de Azeche.
 
 3 - As parcelas de terreno referidas nos números anteriores são propriedade da Câmara Municipal de Alcobaça e destinam-se à construção da estrada atlântica no troço entre os limites dos concelhos da Nazaré e da Marinha Grande e ligação de Paredes da Vitória a Pataias, que consiste no alargamento do traçado das vias já existentes, pavimentadas a betuminoso há longos anos, e na construção de uma pista para ciclistas.
 
-###### Artigo 2.º — Medidas a adoptar
+> Retificado pelo/a [Declaração de Rectificação n.º 11-F/2003 - Diário da República n.º 214/2003, 1º Suplemento, Série I-B de 2003-09-16](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/11-f-2003-648933), com efeitos a partir de 2003-07-23.
+
+###### Artigo 2 — Medidas a adoptar
 
 1 - A retirada do material lenhoso existente na parcela de terreno referida só será concretizada após a Direcção Regional de Agricultura do Ribatejo e Oeste proceder à sua venda e respectiva repartição de receitas, nos termos previstos por lei.
 
@@ -161,4 +172,8 @@ Referendado em 30 de Junho de 2003.
 
 O Primeiro-Ministro, José Manuel Durão Barroso.
 
-[(ver planta no documento original)](https://files.diariodarepublica.pt/1s/2003/07/164b00/41904190.pdf)
+## Anexo
+
+(ver planta no documento original)
+
+> Retificado pelo/a Anexo do/a [Declaração de Rectificação n.º 11-F/2003 - Diário da República n.º 214/2003, 1º Suplemento, Série I-B de 2003-09-16](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/11-f-2003-648933), com efeitos a partir de 2003-07-23.

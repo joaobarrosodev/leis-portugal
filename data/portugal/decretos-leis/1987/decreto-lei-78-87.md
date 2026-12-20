@@ -571,7 +571,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/78/1987/p/cons/20260728/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1987-34570075
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1987-34570075
-  retrieved_at: '2026-10-22T13:53:00Z'
+  retrieved_at: '2026-12-20T10:14:58Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2026-08-24T00:00:00Z'
@@ -582,7 +582,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:53:00Z'
+  generated_at: '2026-12-20T10:14:58Z'
   notes: 40 versão(ões); histórico completo em decreto-lei-78-87.versoes.json.
 reuse:
   status: permitted
@@ -926,7 +926,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:53:00Z'
+  checked_at: '2026-12-20T10:14:58Z'
   warnings: []
   errors: []
 ---
@@ -9234,6 +9234,8 @@ c) Relatório social contendo outros elementos com interesse para a decisão sob
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 317/95 - Diário da República n.º 275/1995, Série I-A de 1995-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-1995-626590), em vigor a partir de 1995-12-03
 
 ### Capítulo III — Da execução da prisão por dias livres e em regime de semidetenção
+
+> Retificado pelo/a [Declaração de Rectificação n.º 100-A/2007 - Diário da República n.º 207/2007, 1º Suplemento, Série I de 2007-10-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/100-a-2007-243885)
 
 ###### Artigo 487.º — Conteúdo da decisão e início do cumprimento
 

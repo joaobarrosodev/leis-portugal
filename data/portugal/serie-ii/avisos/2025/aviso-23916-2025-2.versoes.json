@@ -1,0 +1,49 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:936944834:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/aviso/2025-1200660475",
+ "dre_path": "/dr/detalhe/aviso/23916-2025-936944834",
+ "source_lastmod": "2026-11-30",
+ "versions": [
+  {
+   "date": "2025-09-29",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1200660975"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1200660975",
+    "1200660875"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1200660975": {
+   "fragment_id": "1200660575",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 929/2025/2 - Diário da República n.º 197/2025, Série II de 2025-10-13](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/929-2025-939528887), com efeitos a partir de 2025-09-29."
+   ],
+   "markdown": "Por despacho da Senhora Diretora-Geral da Autoridade Tributária e Aduaneira de 29.08.2025 proferido nos termos do artigo 33.º, do Decreto-Lei n.º 132/2019, de 30 de agosto, foram nomeados:\n\nRui Manuel Macareno Lopes, em regime de substituição Chefe de Finanças nível 2, do Serviço de Finanças Borba, por vacatura do lugar, com efeitos a 01-09-2025.\n\nMaria Eugénia Brito Trindade, em regime de substituição Chefe de Finanças nível 2, do Serviço de Finanças Vila Viçosa, por vacatura do lugar, com efeitos a 01-09-2025.\n\nMaria Fernanda Lopes Rodrigues, em regime de substituição Chefe de Finanças nível 2, do Serviço de Finanças Arraiolos, por vacatura do lugar, com efeitos a 01-09-2025.\n\nIsabel Maria dos Santos Simões Monteiro Ferreira Brito, em regime de substituição Chefe de Finanças nível 2, do Serviço de Finanças Sines, por vacatura do lugar, com efeitos a 01-09-2025.\n\nJorge Fernando dos Santos Morgado, em regime de substituição Chefe de Finanças nível 1, do Serviço de Finanças Rio Maior, por vacatura do lugar, com efeitos a 01-09-2025.\n\nMaria Adelaide Filomena Correia Pinto de Abreu e Sousa, em regime de substituição Chefe de Finanças nível 1, do Serviço de Finanças Seixal 1, por vacatura do lugar, em regime de acumulação com o cargo de Chefe de Finanças nível 1 do Serviço de Finanças de Seixal 2, com efeitos a 01-09-2025.\n\nJosé Luís de Matos de Oliveira Guerreiro, em regime de substituição Chefe de Finanças nível 1, do Serviço de Finanças Setúbal 1, por vacatura do lugar, em regime de acumulação com o cargo de Chefe de Finanças nível 1 do Serviço de Finanças de Setúbal 2, com efeitos a 01-09-2025.\n\nMarta Cristina dos Santos Marques, em regime de substituição Chefe de Finanças nível 1, do Serviço de Finanças Ovar, por vacatura do lugar, com efeitos 01-09-2025.\n\nFrancisco José Neves Verdasca, em regime de substituição Chefe de Finanças nível 2, do Serviço de Finanças Vendas Novas, por vacatura do lugar, em regime de acumulação com o cargo de Chefe de Finanças nível 2 do Serviço de Finanças de Mora, com efeitos a 01-09-2025.\n\nJoão Luís Claudino Martinho, em regime de substituição Chefe de Finanças nível 2, do Serviço de Finanças Crato, por vacatura do lugar, em regime de acumulação com o cargo de Chefe de Finanças nível 2 do Serviço de Finanças de Alter do Chão, com efeitos a 18-08-2025.\n\nPaulo do Carmo Rocha Correia, em regime de substituição Chefe de Finanças nível 2, do Serviço de Finanças Redondo, por vacatura do lugar, com efeitos a 01-09-2025.\n\nPedro Miguel Aires Januário, em regime de substituição Chefe de Finanças nível 2, do Serviço de Finanças Ferreira do Zêzere, por vacatura do lugar, com efeitos a 01-09-2025.\n\nPatrícia Sampaio da Silva, em regime de substituição Chefe de Finanças nível 2, do Serviço de Finanças Alfandega da Fé, por vacatura do lugar, com efeitos a 01-09-2025.\n\nJosé Manuel Azougado Moura, em regime de substituição Chefe de Finanças nível 2, do Serviço de Finanças Portel, por vacatura do lugar, com efeitos a 01-09-2025.\n\nMaria da Conceição do Monte Beira Macedo, em regime de substituição Chefe de Finanças Adjunta nível 2, do Serviço de Finanças Redondo, por vacatura do lugar, com efeitos a 01-092025.\n\nFrancisco José Tabarra Canhoto, em regime de substituição, Chefe de Finanças Adjunto nível 2, do Serviço de Finanças Vila Viçosa, por impedimento do titular do lugar, com efeitos a 01-092025.\n\nManuel António Caeiro Roque Runa, em regime de substituição Chefe de Finanças Adjunto nível 2, do Serviço de Finanças Portel, por vacatura do lugar, com efeitos a 01-09-2025.\n\nAna Margarida Duarte Damásio, em regime de substituição Chefe de Finanças Adjunta nível 1, do Serviço de Finanças Grândola, por vacatura do lugar, com efeitos a 01-09-2025.\n\nSérgio Manuel Guinote Vieira, em regime de substituição Chefe de Finanças Adjunto nível 1, do Serviço de Finanças Lagoa, por vacatura do lugar, com efeitos a 01-09-2025.\n\nNuno Manuel Piteira Martins, em regime de substituição Chefe de Finanças Adjunto nível 1, do Serviço de Finanças Évora, por vacatura do lugar, com efeitos a 01-09-2025.\n\nLuísa Cristina da Cruz Gomes, em regime de substituição Chefe de Finanças Adjunta nível 1, do Serviço de Finanças Santarém, por vacatura do lugar, com efeitos a 01-09-2025.\n\nCarlos Manuel Brito Palma, em regime de substituição Chefe de Finanças Adjunto nível 2, do Serviço de Finanças Castro Verde, por vacatura do lugar, com efeitos a 01-09-2025.\n\nCarlos Manuel Brito Palma, em regime de substituição Chefe de Finanças Adjunto nível 2, do Serviço de Finanças Aljustrel, por vacatura do lugar, em regime de acumulação com o cargo de Chefe de Finanças Adjunto nível 2 do Serviço de Finanças de Castro Verde, com efeitos a 01-09-2025.\n\nJoão Matias Marreiros Rainha, em regime de substituição Chefe de Finanças Adjunto nível 2, do Serviço de Finanças Sines, por vacatura do lugar, em regime de acumulação com o cargo de Chefe de Finanças Adjunto nível 2 do Serviço de Finanças de Grândola, com efeitos a 01-092025.\n\nPedro Miguel Remígio Ferreira, em regime de substituição Chefe de Finanças Adjunto nível 2, por impedimento do titular do lugar, do Serviço de Finanças Borba, com efeitos a 01-09-2025.\n\nMaria Helena Simões dos Santos Catita, em regime de substituição Chefe de Finanças Adjunta nível 2, do Serviço de Finanças Arraiolos, por impedimento do titular do lugar, com efeitos a 0109-2025.\n\nRui Miguel Carvalho de Morais, em regime de substituição Chefe da Delegação Aduaneira de Angra Heroísmo nível 1, por vacatura do lugar, com efeitos a 01-10-2025.\n\n> Retificado pelo/a [Declaração de Retificação n.º 929/2025/2 - Diário da República n.º 197/2025, Série II de 2025-10-13](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/929-2025-939528887), com efeitos a partir de 2025-09-29."
+  },
+  "1200660875": {
+   "fragment_id": "1200660775",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "23 de setembro de 2025. - A Diretora de Serviços, Maria João Rocha.\n\n319567085"
+  }
+ }
+}

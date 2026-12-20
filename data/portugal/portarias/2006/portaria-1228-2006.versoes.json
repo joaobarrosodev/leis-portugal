@@ -112,8 +112,10 @@
    "type": 15,
    "heading": "Diploma",
    "in_force_from": "2006-11-16",
-   "changed_by": [],
-   "markdown": "Considerando a necessidade de garantir às associações de jovens e grupos informais de jovens a possibilidade de inscrição no Registo Nacional do Associativismo Jovem, a fim de beneficiarem dos programas de apoio ao associativismo previsto na Lei n.º 23/2006, de 23 de Junho;\n\nConsiderando a entrada em vigor do novo regime do associativismo jovem e a disciplina de novos procedimentos para efeito de registo das associações de jovens e grupos informais de jovens;\n\nConsiderando, ainda, a necessidade de regulamentação do Registo Nacional do Associativismo Jovem (RNAJ), nos termos da lei, com consequente revogação do actual Registo Nacional das Associações Juvenis;\n\nOuvido o Conselho Consultivo da Juventude:\n\nManda o Governo, pelo Secretário de Estado da Juventude e do Desporto, em cumprimento do disposto no n.º 1 do artigo 34.º, no n.º 1 do artigo 36.º e no n.º 1 do artigo 37.º da Lei n.º 23/2006, de 23 de Junho, e ao abrigo do n.º 2 do artigo 2.º do Decreto-Lei n.º 70/96, de 4 de Junho, o seguinte:"
+   "changed_by": [
+    "Alterado pelo/a [Declaração de Rectificação n.º 2/2007 - Diário da República n.º 1/2007, Série I de 2007-01-02](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/2-2007-262283), em vigor a partir de 2006-11-16"
+   ],
+   "markdown": "Considerando a necessidade de garantir às associações de jovens e grupos informais de jovens a possibilidade de inscrição no Registo Nacional do Associativismo Jovem, a fim de beneficiarem dos programas de apoio ao associativismo previsto na Lei n.º 23/2006, de 23 de Junho;\n\nConsiderando a entrada em vigor do novo regime do associativismo jovem e a disciplina de novos procedimentos para efeito de registo das associações de jovens e grupos informais de jovens;\n\nConsiderando, ainda, a necessidade de regulamentação do Registo Nacional do Associativismo Jovem (RNAJ), nos termos da lei, com consequente revogação do actual Registo Nacional das Associações Juvenis;\n\nOuvido o Conselho Consultivo da Juventude:\n\nManda o Governo, pelo Secretário de Estado da Juventude e do Desporto, em cumprimento do disposto no n.º 1 do artigo 34.º, no n.º 1 do artigo 36.º e no n.º 1 do artigo 37.º da Lei n.º 23/2006, de 23 de Junho, e ao abrigo do n.º 2 do artigo 2.º do Decreto-Lei n.º 70/96, de 4 de Junho, o seguinte:\n\n> Alterado pelo/a [Declaração de Rectificação n.º 2/2007 - Diário da República n.º 1/2007, Série I de 2007-01-02](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/2-2007-262283), em vigor a partir de 2006-11-16"
   },
   "51359075": {
    "fragment_id": "36168075",
@@ -531,5 +533,12 @@
    "changed_by": [],
    "markdown": "###### Artigo 20.º — Aplicação subsidiária\n\nA Lei n.º 23/2006, de 23 de Junho, aplica-se subsidiariamente à presente portaria."
   }
- }
+ },
+ "suspect_dates": [
+  {
+   "act": "Declaração de Rectificação n.º 2/2007",
+   "date": "2006-11-16",
+   "published": "2007-01-02"
+  }
+ ]
 }

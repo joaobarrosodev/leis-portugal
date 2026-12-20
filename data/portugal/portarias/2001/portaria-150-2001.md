@@ -43,23 +43,19 @@ notes:
 language: por
 version:
   kind: consolidated
-  label: 'Versão consolidada pelo leis-portugal, sem valor oficial: alterações aplicadas com um LLM e verificadas às cegas'
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2001-03-31'
+  consolidation_date: '2026-12-20'
 version_history:
   file: portaria-150-2001.versoes.json
-  count: 2
-  source_lastmod: null
+  count: 1
+  source_lastmod: '2026-05-26'
   versions:
-  - date: '2001-03-03'
+  - date: '2026-12-20'
     amending: null
     amending_title: null
     changes: []
-  - date: '2001-03-31'
-    amending: pt:dre:621327:por
-    amending_title: Declaração de Rectificação n.º 9-R/2001
-    changes:
-    - Altera Artigo unidades 11-11
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/port/150/2001/03/03/p/dre/pt/html
@@ -72,21 +68,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/150-2001-372982
   metadata_url: https://data.dre.pt/eli/port/150/2001/03/03/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/150-2001-372982
-  consolidated_url: null
-  retrieved_at: '2026-10-23T14:30:24Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2001-1004861241
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2001-1004861241
+  retrieved_at: '2026-12-20T09:50:05Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-05-26T00:00:00Z'
 integrity:
-  source_sha256: a12e569017de1530d1053781c58e4b0fd9c56352a6bb32b05a35ef497885f708
+  source_sha256: 9f7933104010f683e0d74db75cf27d44d5a5faa89beef920f429e773f27d1765
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T14:30:24Z'
-  notes: 'Texto em vigor consolidado pelo leis-portugal com as alterações publicadas em: Declaração de Rectificação n.º 9-R/2001.
-    Método e verificação: consolidacao/README.md e consolidacao/piloto/portugal/portarias/2001/portaria-150-2001.alteracoes.json'
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:50:05Z'
+  notes: 1 versão(ões); histórico completo em portaria-150-2001.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -139,52 +135,46 @@ relationships:
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/declaracao-rectificacao/9-r-2001-621327
   date: '2001-03-28'
 article_structure:
-  article_count: 0
-  section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  article_count: 2
+  section_count: 1
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T14:30:24Z'
+  checked_at: '2026-12-20T09:50:05Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 150/2001
 
-de 3 de Março
-
 Sob proposta do Instituto Politécnico de Santarém e da sua Escola Superior de Educação;
 
-Considerando o disposto no artigo 31.º da Lei de Bases do Sistema Educativo ([Lei n.º 46/86](https://diariodarepublica.pt/dr/detalhe/lei/46-1986-222418), de 14 de Outubro, alterada pela [Lei n.º 115/97](https://diariodarepublica.pt/dr/detalhe/lei/115-1997-653145), de 19 de Setembro);
+Considerando o disposto no artigo 31.º da Lei de Bases do Sistema Educativo (Lei n.º 46/86, de 14 de Outubro, alterada pela Lei n.º 115/97, de 19 de Setembro);
 
-Considerando o disposto na [Portaria n.º 760-A/98](https://diariodarepublica.pt/dr/detalhe/portaria/760-a-1998-302098), de 14 de Setembro;
+Considerando o disposto na Portaria n.º 760-A/98, de 14 de Setembro;
 
-Considerando o disposto na [Portaria n.º 281-B/99](https://diariodarepublica.pt/dr/detalhe/portaria/281-b-1999-651148), de 24 de Abril;
+Considerando o disposto na Portaria n.º 281-B/99, de 24 de Abril;
 
-Ao abrigo do disposto na Lei do Estatuto e Autonomia dos Estabelecimentos de Ensino Superior Politécnico ([Lei n.º 54/90](https://diariodarepublica.pt/dr/detalhe/lei/54-1990-556606), de 5 de Setembro), no [Decreto-Lei n.º 255/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/255-1998-438070), de 11 de Agosto, e no capítulo III do [Decreto-Lei n.º 316/83](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-1983-453184), de 2 de Julho:
+Ao abrigo do disposto na Lei do Estatuto e Autonomia dos Estabelecimentos de Ensino Superior Politécnico (Lei n.º 54/90, de 5 de Setembro), no Decreto-Lei n.º 255/98, de 11 de Agosto, e no capítulo III do Decreto-Lei n.º 316/83, de 2 de Julho:
 
 Manda o Governo, pelo Ministro da Educação, o seguinte:
 
-1.º
+###### 1.º — Plano de estudos
 
-Plano de estudos
+É aprovado o plano de estudos do curso de qualificação para o exercício de outras funções educativas na área de Supervisão Pedagógica e Formação de Formadores da Escola Superior de Educação de Santarém, criado pela Portaria n.º 281-B/99, de 24 de Abril, nos termos do anexo à presente portaria.
 
-É aprovado o plano de estudos do curso de qualificação para o exercício de outras funções educativas na área de Supervisão Pedagógica e Formação de Formadores da Escola Superior de Educação de Santarém, criado pela [Portaria n.º 281-B/99](https://diariodarepublica.pt/dr/detalhe/portaria/281-b-1999-651148), de 24 de Abril, nos termos do anexo à presente portaria.
+> Retificado pelo/a [Declaração de Rectificação n.º 9-R/2001 - Diário da República n.º 77/2001, 3º Suplemento, Série I-B de 2001-03-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/9-r-2001-621327), com efeitos a partir de 2001-02-12.
 
-> Alterado pelo/a [Declaração de Rectificação n.º 9-R/2001](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/9-r-2001-621327), publicado em 2001-03-31.
-
-2.º
-
-Aplicação
+###### 2.º — Aplicação
 
 O disposto no presente diploma aplica-se a partir do ano lectivo de 1999-2000, inclusive.
 
 Pelo Ministro da Educação, José Joaquim Dinis Reis, Secretário de Estado do Ensino Superior, em 7 de Fevereiro de 2001.
 
-## ANEXO — Instituto Politécnico de Santarém
+## Anexo — Instituto Politécnico de Santarém
 
 Escola Superior de Educação
 
@@ -198,10 +188,10 @@ QUADRO N.º 1
 
 1.º ano
 
-[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2001/03/053b00/11821182.pdf)](https://files.diariodarepublica.pt/1s/2001/03/053b00/11821182.pdf)
+(ver quadro no documento original)
 
 QUADRO N.º 2
 
 2.º ano
 
-[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2001/03/053b00/11821182.pdf)](https://files.diariodarepublica.pt/1s/2001/03/053b00/11821182.pdf)
+(ver quadro no documento original)

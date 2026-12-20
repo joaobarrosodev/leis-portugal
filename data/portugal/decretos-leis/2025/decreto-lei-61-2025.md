@@ -42,23 +42,19 @@ notes:
 language: por
 version:
   kind: consolidated
-  label: 'Versão consolidada pelo leis-portugal, sem valor oficial: alterações aplicadas com um LLM e verificadas às cegas'
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2026-09-27'
+  consolidation_date: '2026-12-20'
 version_history:
   file: decreto-lei-61-2025.versoes.json
-  count: 2
-  source_lastmod: null
+  count: 1
+  source_lastmod: '2026-09-24'
   versions:
-  - date: '2025-04-02'
+  - date: '2026-12-20'
     amending: null
     amending_title: null
     changes: []
-  - date: '2026-09-27'
-    amending: pt:dre:1172319753:por
-    amending_title: Decreto-Lei n.º 193/2026
-    changes:
-    - Altera Artigo 2.º
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/61/2025/04/02/p/dre/pt/html
@@ -71,21 +67,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/61-2025-913224267
   metadata_url: https://data.dre.pt/eli/dec-lei/61/2025/04/02/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/61-2025-913224267
-  consolidated_url: null
-  retrieved_at: '2026-10-23T03:52:41Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2025-913504484
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2025-913504484
+  retrieved_at: '2026-12-20T09:53:13Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-09-24T00:00:00Z'
 integrity:
-  source_sha256: a5265341c01bb2528714ee8bc63c357de9df45f5d47200f1f4583c3d9a625162
+  source_sha256: 3b94b835fb8258c3584ad09a4e604c01ac6e9c8e82372a9c8ea55dce21867de6
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T03:52:41Z'
-  notes: 'Texto em vigor consolidado pelo leis-portugal com as alterações publicadas em: Decreto-Lei n.º 193/2026. Método
-    e verificação: consolidacao/README.md e consolidacao/piloto/portugal/decretos-leis/2025/decreto-lei-61-2025.alteracoes.json'
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:53:13Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-61-2025.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -185,21 +181,19 @@ relationships:
   source: http://data.dre.pt/eli/dec-lei/54/2025/03/28/p/dre
 article_structure:
   article_count: 25
-  section_count: 10
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 17
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:52:41Z'
+  checked_at: '2026-12-20T09:53:13Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 61/2025
-
-de 2 de abril
 
 No âmbito da reforma da organização, governação e prestação do setor público prevista no seu Programa, o XXIV Governo Constitucional estabeleceu como prioridade a «agregação de serviços dispersos em unidades, serviços, direções-gerais e inspeções», bem como o desenvolvimento dos centros de competência existentes, com os principais objetivos de melhorar o serviço prestado aos cidadãos e criar instituições eficazes e eficientes, transparentes, sustentáveis, inclusivas e mais próximas dos cidadãos e das empresas, garantindo o funcionamento de atividades críticas e transversais do Estado. Esta alteração no funcionamento e organização interna da Administração Pública é também uma das reformas relevantes no contexto do Plano de Recuperação e Resiliência (PRR) dirigido à Administração Pública - componente C19 «Administração Pública - Capacitação, Digitalização e Interoperabilidade e Cibersegurança».
 
@@ -217,13 +211,13 @@ Para o efeito, o presente decreto-lei procede à criação da carreira de regime
 
 A estrutura remuneratória da carreira de regime especial de técnico superior especialista em coordenação transversal de administração e políticas públicas é idêntica à das carreiras de técnico superior especialista em orçamento e finanças do Ministério das Finanças (MF) e de técnico superior especialista em estatísticas do INE, I. P.
 
-Por outro lado, prevê-se a possibilidade de os trabalhadores da carreira geral de técnico superior que pertençam aos mapas de pessoal do GPEARI, da Direção-Geral do Orçamento (DGO) e da Direção-Geral do Tesouro e Finanças (DGTF), transitarem para a carreira de regime especial de técnico superior especialista em orçamento e finanças do MF, criada pelo [Decreto-Lei n.º 58/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2015-67040487), de 21 de abril.
+Por outro lado, prevê-se a possibilidade de os trabalhadores da carreira geral de técnico superior que pertençam aos mapas de pessoal do GPEARI, da Direção-Geral do Orçamento (DGO) e da Direção-Geral do Tesouro e Finanças (DGTF), transitarem para a carreira de regime especial de técnico superior especialista em orçamento e finanças do MF, criada pelo Decreto-Lei n.º 58/2015, de 21 de abril.
 
-Idêntica possibilidade de transição é prevista para os trabalhadores da carreira geral de técnico superior que pertençam ao mapa de pessoal do INE, I. P., no que respeita à carreira de regime especial de técnico superior especialista em estatísticas do INE, I. P., criada pelo [Decreto-Lei n.º 187/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-2015-70196968), de 7 de setembro.
+Idêntica possibilidade de transição é prevista para os trabalhadores da carreira geral de técnico superior que pertençam ao mapa de pessoal do INE, I. P., no que respeita à carreira de regime especial de técnico superior especialista em estatísticas do INE, I. P., criada pelo Decreto-Lei n.º 187/2015, de 7 de setembro.
 
 Estabelece-se, ainda, no que respeita à transição dos trabalhadores da carreira geral de técnico superior para as carreiras de regime especial de técnico superior especialista em orçamento e finanças do MF, de técnico superior especialista em estatísticas do INE, I. P., e de técnico superior especialista em coordenação transversal de administração e políticas públicas, a aplicação de idêntico regime que, à data da criação das duas primeiras carreiras, ficou previsto para os trabalhadores da carreira geral de técnico superior que pertenciam aos mapas de pessoal do GPEARI, da DGO, da DGTF e do INE, I. P.
 
-Pelo presente decreto-lei procede-se ainda à alteração dos níveis remuneratórios da tabela remuneratória única correspondentes às 1.ª, 2.ª e 12.ª posições remuneratórias da estrutura remuneratória das carreiras de técnico superior especialista em orçamento e finanças do MF e de técnico superior especialista em estatísticas do INE, I. P., bem como à eliminação das posições remuneratórias transitórias 8.ª-A e 11.ª-A, sendo os trabalhadores reposicionados, respetivamente, nas posições remuneratórias 9.ª e 12.ª da estrutura remuneratória das referidas carreiras. Nesta sequência, são introduzidas alterações aos referidos Decretos-Leis n.os[58/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2015-67040487), de 21 de abril, e [187/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-2015-70196968), de 7 de setembro, ambos na sua redação atual.
+Pelo presente decreto-lei procede-se ainda à alteração dos níveis remuneratórios da tabela remuneratória única correspondentes às 1.ª, 2.ª e 12.ª posições remuneratórias da estrutura remuneratória das carreiras de técnico superior especialista em orçamento e finanças do MF e de técnico superior especialista em estatísticas do INE, I. P., bem como à eliminação das posições remuneratórias transitórias 8.ª-A e 11.ª-A, sendo os trabalhadores reposicionados, respetivamente, nas posições remuneratórias 9.ª e 12.ª da estrutura remuneratória das referidas carreiras. Nesta sequência, são introduzidas alterações aos referidos Decretos-Leis n.<sup>os </sup>58/2015, de 21 de abril, e 187/2015, de 7 de setembro, ambos na sua redação atual.
 
 Pelo presente decreto-lei, e conforme referido anteriormente, com o objetivo de atrair e reter trabalhadores com competências e conhecimento relevantes e especializados e que asseguram o cumprimento das missões dos organismos e a prossecução das suas atribuições consideradas como críticas e transversais ao funcionamento do Estado é criado um suplemento remuneratório pelo exercício de funções técnicas especializadas associadas à definição, condução e controlo da política financeira e de Administração Pública do Estado, à coordenação e apoio ao planeamento estratégico, à assessoria e apoio jurídico e às demais atividades críticas e transversais do Estado, em regime de isenção de horário e associado ao desempenho dos organismos, atribuído aos trabalhadores integrados nas carreiras de técnico superior especialista em orçamento e finanças do MF, de técnico superior especialista em estatísticas do INE, I. P., de técnico superior especialista em coordenação transversal de administração e políticas públicas e de especialista de sistemas e tecnologias de informação.
 
@@ -231,17 +225,17 @@ Pelo presente decreto-lei, e conforme referido anteriormente, com o objetivo de 
 
 Por último, aos cargos dirigentes do GPEARI e da Secretaria-Geral da Presidência da República (SGPR) é atribuído o estatuto remuneratório legalmente previsto para os cargos dirigentes da SG-Gov, da EO, da ETF, do CEPAP, do PLANAPP e do CEJURE.
 
-Foram observados os procedimentos decorrentes da Lei Geral do Trabalho em Funções Públicas (LTFP), aprovada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual.
+Foram observados os procedimentos decorrentes da Lei Geral do Trabalho em Funções Públicas (LTFP), aprovada em anexo à Lei n.º 35/2014, de 20 de junho, na sua redação atual.
 
 Assim:
 
-Ao abrigo do disposto no artigo 84.º da Lei Geral do Trabalho em Funções Públicas (LTFP), aprovada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual, e nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+Ao abrigo do disposto no artigo 84.º da Lei Geral do Trabalho em Funções Públicas (LTFP), aprovada em anexo à Lei n.º 35/2014, de 20 de junho, na sua redação atual, e nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
-### CAPÍTULO I — DISPOSIÇÃO GERAL
+### Capítulo I — DISPOSIÇÃO GERAL
 
 ###### Artigo 1.º — Objeto
 
-1 - No âmbito da reforma funcional e orgânica da Administração Pública, prevista no [Decreto-Lei n.º 43-B/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-b-2024-870757938), de 2 de julho, na sua redação atual, o presente decreto-lei procede:
+1 - No âmbito da reforma funcional e orgânica da Administração Pública, prevista no Decreto-Lei n.º 43-B/2024, de 2 de julho, na sua redação atual, o presente decreto-lei procede:
 
 a) À criação da carreira de regime especial de técnico superior especialista em coordenação transversal de administração e políticas públicas, aprovada no anexo i do presente decreto-lei e do qual faz parte integrante;
 
@@ -261,19 +255,17 @@ h) À alteração do estatuto remuneratório dos cargos dirigentes da Secretaria
 
 2 - Para efeitos do disposto nas alíneas e) e h) do número anterior, o presente decreto-lei procede ainda:
 
-a) À terceira alteração ao [Decreto-Lei n.º 58/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2015-67040487), de 21 de abril, alterado pelos Decretos-Leis n.os [110-A/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-a-2023-224966780), de 28 de novembro, e [13/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2024-836437685), de 10 de janeiro, que cria a carreira de técnico superior especialista em orçamento e finanças públicas do MF;
+a) À terceira alteração ao Decreto-Lei n.º 58/2015, de 21 de abril, alterado pelos Decretos-Leis n.os 110-A/2023, de 28 de novembro, e 13/2024, de 10 de janeiro, que cria a carreira de técnico superior especialista em orçamento e finanças públicas do MF;
 
-b) À terceira alteração ao [Decreto-Lei n.º 187/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-2015-70196968), de 7 de setembro, alterado pelos Decretos-Leis n.os [110-A/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-a-2023-224966780), de 28 de novembro, e [13/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2024-836437685), de 10 de janeiro, que procede à revisão das carreiras do INE, I. P., e à criação da carreira de técnico superior especialista em estatística do INE, I. P.;
+b) À terceira alteração ao Decreto-Lei n.º 187/2015, de 7 de setembro, alterado pelos Decretos-Leis n.os 110-A/2023, de 28 de novembro, e 13/2024, de 10 de janeiro, que procede à revisão das carreiras do INE, I. P., e à criação da carreira de técnico superior especialista em estatística do INE, I. P.;
 
-c) À segunda alteração ao [Decreto Regulamentar n.º 7/2018](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/7-2018-115692917), de 13 de julho, alterado pelo [Decreto-Lei n.º 54/2025](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2025-912820662), de 28 de março, que aprova a orgânica do Gabinete de Planeamento, Estratégia, Avaliação e Relações Internacionais;
+c) À segunda alteração ao Decreto Regulamentar n.º 7/2018, de 13 de julho, alterado pelo Decreto-Lei n.º 54/2025, de 28 de março, que aprova a orgânica do Gabinete de Planeamento, Estratégia, Avaliação e Relações Internacionais;
 
-d) À quinta alteração ao [Decreto-Lei n.º 288/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/288-2000-615796), de 13 de novembro, na sua redação atual, que aprova a Lei Orgânica e o quadro de pessoal da Secretaria-Geral da Presidência da República (SGPR).
+d) À quinta alteração ao Decreto-Lei n.º 288/2000, de 13 de novembro, na sua redação atual, que aprova a Lei Orgânica e o quadro de pessoal da Secretaria-Geral da Presidência da República (SGPR).
 
-### CAPÍTULO II — TRANSIÇÃO PARA A CARREIRA DE REGIME ESPECIAL DE TÉCNICO SUPERIOR ESPECIALISTA EM ORÇAMENTO E FINANÇAS DO MINISTÉRIO DAS FINANÇAS
+### Capítulo II — TRANSIÇÃO PARA A CARREIRA DE REGIME ESPECIAL DE TÉCNICO SUPERIOR ESPECIALISTA EM ORÇAMENTO E FINANÇAS DO MINISTÉRIO DAS FINANÇAS
 
-###### Artigo 2.º
-
-Trabalhadores da carreira geral de técnico superior que integram os mapas de pessoal do Gabinete de Planeamento, Estratégia, Avaliação e Relações Internacionais, da Direção-Geral do Orçamento e da Direção-Geral do Tesouro e Finanças
+###### Artigo 2.º — Trabalhadores da carreira geral de técnico superior que integram os mapas de pessoal do Gabinete de Planeamento, Estratégia, Avaliação e Relações Internacionais, da Direção-Geral do Orçamento e da Direção-Geral do Tesouro e Finanças
 
 1 - Transitam para a carreira de técnico superior especialista em orçamento e finanças públicas do Ministério das Finanças, sem necessidade de quaisquer outras formalidades, os trabalhadores da carreira geral de técnico superior que integram os mapas de pessoal do GPEARI, da DGO e da DGTF, ou que venham a integrá-los na sequência da reafetação de pessoal decorrente do processo de fusão da Secretaria-Geral do Ministério das Finanças.
 
@@ -281,7 +273,7 @@ Trabalhadores da carreira geral de técnico superior que integram os mapas de pe
 
 3 - O exercício do direito previsto no número anterior deve ser efetuado através de requerimento remetido aos dirigentes máximos, respetivamente, do GPEARI, da DGO e da DGTF.
 
-> Alterado pelo/a [Decreto-Lei n.º 193/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/193-2026-1172319753), publicado em 2026-09-22.
+> Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 193/2026 - Diário da República n.º 184/2026, Série I de 2026-09-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/193-2026-1172319753), com efeitos a partir de 2026-10-01.
 
 ###### Artigo 3.º — Reposicionamento remuneratório
 
@@ -289,7 +281,7 @@ Trabalhadores da carreira geral de técnico superior que integram os mapas de pe
 
 2 - Quando do reposicionamento referido no n.º 1 resultar um acréscimo remuneratório inferior a 52 €, o trabalhador é reposicionado na posição remuneratória seguinte à referida no número anterior, se a mesma existir.
 
-### CAPÍTULO III — TRANSIÇÃO PARA A CARREIRA DE REGIME ESPECIAL DE TÉCNICO SUPERIOR ESPECIALISTA EM ESTATÍSTICAS DO INSTITUTO NACIONAL DE ESTATÍSTICA, I. P.
+### Capítulo III — TRANSIÇÃO PARA A CARREIRA DE REGIME ESPECIAL DE TÉCNICO SUPERIOR ESPECIALISTA EM ESTATÍSTICAS DO INSTITUTO NACIONAL DE ESTATÍSTICA, I. P.
 
 ###### Artigo 4.º — Trabalhadores da carreira geral de técnico superior que integram o mapa de pessoal do Instituto Nacional de Estatística, I. P.
 
@@ -305,9 +297,9 @@ Trabalhadores da carreira geral de técnico superior que integram os mapas de pe
 
 2 - Quando do reposicionamento referido no n.º 1 resultar um acréscimo remuneratório inferior a 52 €, o trabalhador é reposicionado na posição remuneratória seguinte à referida no número anterior, se a mesma existir.
 
-### CAPÍTULO IV — SUPLEMENTOS REMUNERATÓRIOS
+### Capítulo IV — SUPLEMENTOS REMUNERATÓRIOS
 
-#### SECÇÃO I — SUPLEMENTO PELO EXERCÍCIO DE FUNÇÕES TÉCNICAS ESPECIALIZADAS ASSOCIADAS A ATIVIDADES CRÍTICAS E TRANSVERSAIS DO ESTADO
+#### Secção I — SUPLEMENTO PELO EXERCÍCIO DE FUNÇÕES TÉCNICAS ESPECIALIZADAS ASSOCIADAS A ATIVIDADES CRÍTICAS E TRANSVERSAIS DO ESTADO
 
 ###### Artigo 6.º — Fundamento, montante e condições de atribuição do suplemento
 
@@ -337,15 +329,15 @@ c) Depende do exercício efetivo de funções na SG-Gov, na EO, na ETF, no CEPAP
 
 10 - Aplica-se o disposto no número anterior, quanto à declaração e produção de efeitos, quando os trabalhadores pretendam deixar de estar sujeitos ao regime previsto no presente artigo.
 
-11 - A atribuição do suplemento pelo exercício de funções técnicas especializadas associadas a atividades críticas e transversais do Estado não é acumulável com outros suplementos de idêntica natureza, designadamente os que se encontrem a ser auferidos nos termos do disposto no artigo 13.º do [Decreto-Lei n.º 187/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-2015-70196968), de 7 de setembro, na sua redação atual.
+11 - A atribuição do suplemento pelo exercício de funções técnicas especializadas associadas a atividades críticas e transversais do Estado não é acumulável com outros suplementos de idêntica natureza, designadamente os que se encontrem a ser auferidos nos termos do disposto no artigo 13.º do Decreto-Lei n.º 187/2015, de 7 de setembro, na sua redação atual.
 
 12 - Quando legalmente prevista, a opção pelo vencimento ou estatuto remuneratório de origem inclui o suplemento pelo exercício de funções técnicas especializadas associadas a atividades críticas e transversais do Estado.
 
 13 - Este suplemento não se aplica aos trabalhadores dos órgãos e serviços da PR.
 
-14 - O disposto no presente artigo não prejudica a atribuição de prémios de desempenho ao abrigo da [Lei n.º 66-B/2007](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2007-227271), de 28 de dezembro, na sua redação atual.
+14 - O disposto no presente artigo não prejudica a atribuição de prémios de desempenho ao abrigo da Lei n.º 66-B/2007, de 28 de dezembro, na sua redação atual.
 
-#### SECÇÃO II — SUPLEMENTO PELO EXERCÍCIO DE CARGOS DIRIGENTES EM ORGANISMOS QUE ASSEGURAM ATIVIDADES CRÍTICAS E TRANSVERSAIS DO ESTADO
+#### Secção II — SUPLEMENTO PELO EXERCÍCIO DE CARGOS DIRIGENTES EM ORGANISMOS QUE ASSEGURAM ATIVIDADES CRÍTICAS E TRANSVERSAIS DO ESTADO
 
 ###### Artigo 7.º — Fundamento, montante e condições de atribuição do suplemento
 
@@ -377,15 +369,15 @@ b) Depende do exercício efetivo de funções na SG-Gov, na EO, na ETF, no CEPAP
 
 8 - Este suplemento não se aplica aos dirigentes da SGPR.
 
-9 - O disposto no presente artigo não prejudica a atribuição de prémios de desempenho ao abrigo da [Lei n.º 66-B/2007](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2007-227271), de 28 de dezembro, na sua redação atual.
+9 - O disposto no presente artigo não prejudica a atribuição de prémios de desempenho ao abrigo da Lei n.º 66-B/2007, de 28 de dezembro, na sua redação atual.
 
-### CAPÍTULO V — ALTERAÇÕES LEGISLATIVAS
+### Capítulo V — ALTERAÇÕES LEGISLATIVAS
 
-###### Artigo 8.º — Alteração ao [Decreto-Lei n.º 58/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2015-67040487), de 21 de abril
+###### Artigo 8.º — Alteração ao Decreto-Lei n.º 58/2015, de 21 de abril
 
-1 - O anexo i do [Decreto-Lei n.º 58/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2015-67040487), de 21 de abril, na sua redação atual, é alterado com a redação constante do anexo ii do presente decreto-lei e do qual faz parte integrante.
+1 - O anexo i do Decreto-Lei n.º 58/2015, de 21 de abril, na sua redação atual, é alterado com a redação constante do anexo ii do presente decreto-lei e do qual faz parte integrante.
 
-2 - Os artigos 1.º e 2.º do [Decreto-Lei n.º 58/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2015-67040487), de 21 de abril, na sua redação atual, passam a ter a seguinte redação:
+2 - Os artigos 1.º e 2.º do Decreto-Lei n.º 58/2015, de 21 de abril, na sua redação atual, passam a ter a seguinte redação:
 
 «Artigo 1.º
 
@@ -399,17 +391,17 @@ Artigo 2.º
 
 O presente decreto-lei aplica-se aos trabalhadores da carreira de regime especial de técnico superior especialista em orçamento e finanças públicas do MF integrados nos mapas de pessoal da Entidade Orçamental (EO), da Entidade do Tesouro e Finanças (ETF) e do Gabinete de Planeamento, Estratégia, Avaliação e Relações Internacionais (GPEARI), doravante designados por Entidades.»
 
-###### Artigo 9.º — Alteração ao [Decreto-Lei n.º 187/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-2015-70196968), de 7 de setembro
+###### Artigo 9.º — Alteração ao Decreto-Lei n.º 187/2015, de 7 de setembro
 
-O anexo i do [Decreto-Lei n.º 187/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-2015-70196968), de 7 de setembro, na sua redação atual, é alterado com a redação constante do anexo iii do presente decreto-lei e do qual faz parte integrante.
+O anexo i do Decreto-Lei n.º 187/2015, de 7 de setembro, na sua redação atual, é alterado com a redação constante do anexo iii do presente decreto-lei e do qual faz parte integrante.
 
-###### Artigo 10.º — Alteração ao [Decreto Regulamentar n.º 7/2018](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/7-2018-115692917), de 13 de julho
+###### Artigo 10.º — Alteração ao Decreto Regulamentar n.º 7/2018, de 13 de julho
 
-O anexo ao [Decreto Regulamentar n.º 7/2018](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/7-2018-115692917), de 13 de julho, é alterado com a redação constante do anexo iv do presente decreto-lei e do qual faz parte integrante.
+O anexo ao Decreto Regulamentar n.º 7/2018, de 13 de julho, é alterado com a redação constante do anexo iv do presente decreto-lei e do qual faz parte integrante.
 
-###### Artigo 11.º — Aditamento ao [Decreto Regulamentar n.º 7/2018](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/7-2018-115692917), de 13 de julho
+###### Artigo 11.º — Aditamento ao Decreto Regulamentar n.º 7/2018, de 13 de julho
 
-1 - É aditado o artigo 4.º-A ao [Decreto Regulamentar n.º 7/2018](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/7-2018-115692917), de 13 de julho, com a seguinte redação:
+1 - É aditado o artigo 4.º-A ao Decreto Regulamentar n.º 7/2018, de 13 de julho, com a seguinte redação:
 
 «Artigo 4.º-A
 
@@ -417,11 +409,11 @@ Estatuto remuneratório dos cargos dirigentes
 
 O estatuto remuneratório dos cargos dirigentes do GPEARI consta do mapa anexo ao presente decreto regulamentar e do qual faz parte integrante.»
 
-2 - É ainda aditado um anexo ao [Decreto Regulamentar n.º 7/2018](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/7-2018-115692917), de 13 de julho, com a redação constante do anexo iv do presente decreto-lei e do qual faz parte integrante.
+2 - É ainda aditado um anexo ao Decreto Regulamentar n.º 7/2018, de 13 de julho, com a redação constante do anexo iv do presente decreto-lei e do qual faz parte integrante.
 
-###### Artigo 12.º — Aditamento ao [Decreto-Lei n.º 288/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/288-2000-615796), de 13 de novembro
+###### Artigo 12.º — Aditamento ao Decreto-Lei n.º 288/2000, de 13 de novembro
 
-1 - É aditado o artigo 11.º-A ao [Decreto-Lei n.º 288/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/288-2000-615796), de 13 de novembro, com a seguinte redação:
+1 - É aditado o artigo 11.º-A ao Decreto-Lei n.º 288/2000, de 13 de novembro, com a seguinte redação:
 
 «Artigo 11.º-A
 
@@ -429,13 +421,11 @@ Estatuto remuneratório dos cargos dirigentes
 
 O estatuto remuneratório dos cargos dirigentes da Secretaria-Geral consta do mapa anexo ao presente decreto-lei e do qual faz parte integrante.»
 
-2 - É aditado um anexo ao [Decreto-Lei n.º 288/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/288-2000-615796), de 13 de novembro, com a redação constante do anexo v do presente decreto-lei e do qual faz parte integrante.
+2 - É aditado um anexo ao Decreto-Lei n.º 288/2000, de 13 de novembro, com a redação constante do anexo v do presente decreto-lei e do qual faz parte integrante.
 
-### CAPÍTULO VI — DISPOSIÇÕES FINAIS E TRANSITÓRIAS
+### Capítulo VI — DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
-###### Artigo 13.º
-
-Reposicionamento remuneratório decorrente das alterações introduzidas à estrutura remuneratória das carreiras de técnico superior especialista em orçamento e finanças do Ministério das Finanças e de técnico superior especialista em estatísticas do Instituto Nacional de Estatística, I. P.
+###### Artigo 13.º — Reposicionamento remuneratório decorrente das alterações introduzidas à estrutura remuneratória das carreiras de técnico superior especialista em orçamento e finanças do Ministério das Finanças e de técnico superior especialista em estatísticas do Instituto Nacional de Estatística, I. P.
 
 Os trabalhadores que, à data da produção de efeitos do presente decreto-lei, estejam integrados nas carreiras de técnico superior especialista em orçamento e finanças do MF e de técnico superior especialista em estatística do INE, I. P., são reposicionados, em virtude das alterações introduzidas pelos artigos 8.º, n.º 1, e 9.º do presente decreto-lei, na nova estrutura remuneratória, nos seguintes termos:
 
@@ -453,9 +443,7 @@ b) Da alteração dos níveis remuneratórios da tabela remuneratória única co
 
 c) Da eliminação das posições remuneratórias transitórias 8.ª-A e 11.ª-A da estrutura remuneratória das carreiras de técnico superior especialista em orçamento e finanças do MF e de técnico superior especialista em estatísticas do INE, I. P.
 
-###### Artigo 15.º
-
-Suplementos pelo exercício de funções técnicas especializadas associadas a atividades críticas e transversais do Estado e pelo exercício de cargos dirigentes em organismos que asseguram atividades críticas e transversais do Estado
+###### Artigo 15.º — Suplementos pelo exercício de funções técnicas especializadas associadas a atividades críticas e transversais do Estado e pelo exercício de cargos dirigentes em organismos que asseguram atividades críticas e transversais do Estado
 
 Até 31 de dezembro de 2026, consideram-se cumpridos os indicadores associados ao desempenho dos organismos a que se referem os artigos 6.º e 7.º do presente decreto-lei.
 
@@ -475,11 +463,11 @@ Referendado em 27 de março de 2025.
 
 O Primeiro-Ministro, Luís Montenegro.
 
-## ANEXO I — [a que se refere a alínea a) do n.º 1 do artigo 1.º]
+## Anexo I — Carreira de regime especial de técnico superior especialista em coordenação transversal de administração e políticas públicas
 
-Carreira de regime especial de técnico superior especialista em coordenação transversal de administração e políticas públicas
+[a que se refere a alínea a) do n.º 1 do artigo 1.º]
 
-### CAPÍTULO I — REGIME DA CARREIRA
+### Capítulo I — REGIME DA CARREIRA
 
 ###### Artigo 1.º — Modalidade de vínculo e estrutura da carreira
 
@@ -491,7 +479,7 @@ Carreira de regime especial de técnico superior especialista em coordenação t
 
 ###### Artigo 2.º — Procedimento concursal
 
-1 - A tramitação do procedimento concursal para acesso à carreira de técnico superior especialista em coordenação transversal de administração e políticas públicas é regulada pelo presente anexo e pela Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual.
+1 - A tramitação do procedimento concursal para acesso à carreira de técnico superior especialista em coordenação transversal de administração e políticas públicas é regulada pelo presente anexo e pela Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à Lei n.º 35/2014, de 20 de junho, na sua redação atual.
 
 2 - A caracterização dos postos de trabalho para o exercício de funções na Secretaria-Geral do Governo (SG-Gov), nos órgãos e serviços da Presidência da República (PR), no Centro de Pessoas e Administração Pública (CEPAP), no Centro de Planeamento e de Avaliação de Políticas Públicas (PLANAPP), no Centro Jurídico do Estado (CEJURE), e na Agência para o Desenvolvimento e Coesão, I. P. (Agência, I. P.), doravante designados por organismos, constante do regulamento interno dos mesmos, pode prever especiais conhecimentos ou experiência exigidos ao respetivo titular, casos em que, no procedimento concursal destinado ao recrutamento para as referidas funções, são estabelecidos requisitos especiais relativos à área de formação académica e à experiência ou formação profissionais.
 
@@ -519,11 +507,9 @@ Os níveis remuneratórios da tabela remuneratória única correspondentes às p
 
 O conteúdo funcional da carreira de técnico superior especialista em coordenação transversal de administração e políticas públicas consta do quadro ii do presente anexo e do qual faz parte integrante.
 
-### CAPÍTULO II — TRANSIÇÃO PARA A CARREIRA DE TÉCNICO SUPERIOR ESPECIALISTA EM COORDENAÇÃO TRANSVERSAL DE ADMINISTRAÇÃO E POLÍTICAS PÚBLICAS
+### Capítulo II — TRANSIÇÃO PARA A CARREIRA DE TÉCNICO SUPERIOR ESPECIALISTA EM COORDENAÇÃO TRANSVERSAL DE ADMINISTRAÇÃO E POLÍTICAS PÚBLICAS
 
-###### Artigo 7.º
-
-Trabalhadores da carreira geral de técnico superior que integram os mapas de pessoal da Direção-Geral da Administração e do Emprego Público, dos Serviços Sociais da Administração Pública, do Instituto Nacional de Administração, I. P., e da Agência para o Desenvolvimento e Coesão, I. P.
+###### Artigo 7.º — Trabalhadores da carreira geral de técnico superior que integram os mapas de pessoal da Direção-Geral da Administração e do Emprego Público, dos Serviços Sociais da Administração Pública, do Instituto Nacional de Administração, I. P., e da Agência para o Desenvolvimento e Coesão, I. P.
 
 1 - Transitam para a carreira de técnico superior especialista em coordenação transversal de administração e políticas públicas, sem necessidade de quaisquer outras formalidades, os trabalhadores da carreira geral de técnico superior que integram os mapas de pessoal da DGAEP, dos SSAP, do INA, I. P., e da Agência, I. P.
 
@@ -531,9 +517,7 @@ Trabalhadores da carreira geral de técnico superior que integram os mapas de pe
 
 3 - O exercício do direito previsto no número anterior deve ser efetuado através de requerimento remetido aos dirigentes máximos, respetivamente, da DGAEP, dos SSAP, do INA, I. P., e da Agência, I. P.
 
-###### Artigo 8.º
-
-Trabalhadores da carreira geral de técnico superior que integram os mapas de pessoal da Secretaria-Geral do Governo, dos órgãos e serviços da PR, do Centro de Planeamento e de Avaliação de Políticas Públicas e do Centro Jurídico do Estado
+###### Artigo 8.º — Trabalhadores da carreira geral de técnico superior que integram os mapas de pessoal da Secretaria-Geral do Governo, dos órgãos e serviços da PR, do Centro de Planeamento e de Avaliação de Políticas Públicas e do Centro Jurídico do Estado
 
 1 - Transitam para a carreira de técnico superior especialista em coordenação transversal de administração e políticas públicas, sem necessidade de quaisquer outras formalidades, os trabalhadores da carreira geral de técnico superior que integram os mapas de pessoal da SG-Gov, dos órgãos e serviços da PR, do PLANAPP e do CEJURE, ou que venham a integrá-los na sequência da reafetação de pessoal decorrente dos processos de fusão e reestruturação das secretarias-gerais.
 
@@ -547,52 +531,56 @@ Trabalhadores da carreira geral de técnico superior que integram os mapas de pe
 
 2 - Quando do reposicionamento referido no n.º 1 resultar um acréscimo remuneratório inferior a 52 €, o trabalhador é reposicionado na posição remuneratória seguinte à referida no n.º 1, se a mesma existir.
 
-QUADRO I
+## QUADRO I — Estrutura da carreira de técnico superior especialista em coordenação transversal de administração e políticas públicas
 
 (a que se referem o n.º 3 do artigo 1.º e o artigo 4.º)
-
-Estrutura da carreira de técnico superior especialista em coordenação transversal de administração e políticas públicas
 
 | Posições remuneratórias | 1.ª | 2.ª | 3.ª | 4.ª | 5.ª | 6.ª | 7.ª | 8.ª | 9.ª | 10.ª | 11.ª | 12.ª |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Níveis remuneratórios da tabela remuneratória única | 19 | 23 | 27 | 31 | 35 | 39 | 43 | 47 | 51 | 55 | 59 | 63 |
 
-QUADRO II
+## QUADRO II — Conteúdo funcional da carreira de técnico superior especialista em coordenação transversal de administração e políticas públicas
 
 (a que se referem o artigo 6.º)
 
-Conteúdo funcional da carreira de técnico superior especialista em coordenação transversal de administração e políticas públicas
+Exercício de funções de assessoria técnica de elevado grau de qualificação, responsabilidade, autonomia e especialização, nas áreas de Administração Pública, gestão de recursos humanos, sociologia, psicologia, economia, gestão, relações públicas, protocolo de Estado, arquitetura e design de interiores, biblioteca e documentação, arquivo e planeamento, museologia, prospeção e planeamento de políticas públicas, direito com especial incidência nos domínios constitucional, administrativo e laboral, designadamente:
 
-| Exercício de funções de assessoria técnica de elevado grau de qualificação, responsabilidade, autonomia e especialização, nas áreas de Administração Pública, gestão de recursos humanos, sociologia, psicologia, economia, gestão, relações públicas, protocolo de Estado, arquitetura e design de interiores, biblioteca e documentação, arquivo e planeamento, museologia, prospeção e planeamento de políticas públicas, direito com especial incidência nos domínios constitucional, administrativo e laboral, designadamente:a) Apoio técnico, protocolar, administrativo, relações-públicas e logístico ao Conselho de Ministros, ao Primeiro-Ministro e aos demais membros do Governo, na função de encarregado de proteção de dados do Governo, no Código de Conduta do Governo e do plano de prevenção de riscos, na adoção, implementação e execução dos Planos de Continuidade do Governo e do Conselho de Ministros e na gestão de instalações críticas do Governo;b) Organização e gestão dos regimes de emprego e da gestão dos recursos humanos, da orgânica funcional e das entidades da Administração Pública e do Estado, da comunicação interna transversal sobre políticas de gestão de talento à Administração Pública, do planeamento, recrutamento e atração de profissionais com elevado potencial para as entidades da Administração Pública, do desenvolvimento e requalificação de competências, da política de proposta de valor aos trabalhadores do Estado, incluindo benefícios e compensações, do bem-estar laboral e serviços de apoio e desenvolvimento social, assegurando a informação e dinamização das medidas adotadas e contribuir para a avaliação da sua execução;c) Prospeção, planeamento, monitorização, avaliação e análise de impactos das políticas públicas estruturantes e associadas às diferentes áreas governativas, em particular onde essa resposta não exista ou seja ainda incipiente, dando assim também cumprimento aos objetivos de reforço dos serviços com funções estratégicas, de estudo, planeamento e avaliação e suporte à implementação da reforma financeira do Estado;d) Apoio jurídico e contencioso aos membros do Governo, assim como no apoio jurídico e contencioso aos órgãos e serviços integrados na administração direta do Estado ou a outras entidades da Administração Pública, excluindo as matérias relacionadas com o pré-contencioso e contencioso da União Europeia, direito internacional, diplomático e consular, arbitragem internacional e serviços periféricos externos;e) Coordenação da política de desenvolvimento regional, bem como coordenação geral dos fundos europeus; |
-| --- |
-| f) Elaboração de informações, pareceres, estudos, projetos na área jurídica e na área das atribuições do serviço, nomeadamente em matéria de âmbito organizacional, de recursos humanos, planeamento financeiro, de arquitetura e engenharia e planeamento, gestão e investigação na área da conservação e decoração de interiores, bem como estudos e consultadoria em matéria de comunicação social, informação e apoio de nível técnico no âmbito da respetiva formação e assessoria técnica na área de relações públicas, ao Presidente da República e aos demais membros dos órgãos e serviços da Presidência da República, designadamente no apoio ao planeamento e acompanhamento de preparação de cerimónias oficiais, banquetes, visitas guiadas, atendimento e encaminhamento do público em geral, bem como organização, manutenção e gestão da Biblioteca e documentação, arquivo e planeamento, gestão e investigação na área da museologia. |
+a) Apoio técnico, protocolar, administrativo, relações-públicas e logístico ao Conselho de Ministros, ao Primeiro-Ministro e aos demais membros do Governo, na função de encarregado de proteção de dados do Governo, no Código de Conduta do Governo e do plano de prevenção de riscos, na adoção, implementação e execução dos Planos de Continuidade do Governo e do Conselho de Ministros e na gestão de instalações críticas do Governo;
 
-## ANEXO II — (a que se refere o artigo 8.º)
+b) Organização e gestão dos regimes de emprego e da gestão dos recursos humanos, da orgânica funcional e das entidades da Administração Pública e do Estado, da comunicação interna transversal sobre políticas de gestão de talento à Administração Pública, do planeamento, recrutamento e atração de profissionais com elevado potencial para as entidades da Administração Pública, do desenvolvimento e requalificação de competências, da política de proposta de valor aos trabalhadores do Estado, incluindo benefícios e compensações, do bem-estar laboral e serviços de apoio e desenvolvimento social, assegurando a informação e dinamização das medidas adotadas e contribuir para a avaliação da sua execução;
 
-## ANEXO I — Estrutura da carreira de técnico superior especialista em orçamento e finanças públicas do Ministério das Finanças
+c) Prospeção, planeamento, monitorização, avaliação e análise de impactos das políticas públicas estruturantes e associadas às diferentes áreas governativas, em particular onde essa resposta não exista ou seja ainda incipiente, dando assim também cumprimento aos objetivos de reforço dos serviços com funções estratégicas, de estudo, planeamento e avaliação e suporte à implementação da reforma financeira do Estado;
 
+d) Apoio jurídico e contencioso aos membros do Governo, assim como no apoio jurídico e contencioso aos órgãos e serviços integrados na administração direta do Estado ou a outras entidades da Administração Pública, excluindo as matérias relacionadas com o pré-contencioso e contencioso da União Europeia, direito internacional, diplomático e consular, arbitragem internacional e serviços periféricos externos;
+
+e) Coordenação da política de desenvolvimento regional, bem como coordenação geral dos fundos europeus;
+
+f) Elaboração de informações, pareceres, estudos, projetos na área jurídica e na área das atribuições do serviço, nomeadamente em matéria de âmbito organizacional, de recursos humanos, planeamento financeiro, de arquitetura e engenharia e planeamento, gestão e investigação na área da conservação e decoração de interiores, bem como estudos e consultadoria em matéria de comunicação social, informação e apoio de nível técnico no âmbito da respetiva formação e assessoria técnica na área de relações públicas, ao Presidente da República e aos demais membros dos órgãos e serviços da Presidência da República, designadamente no apoio ao planeamento e acompanhamento de preparação de cerimónias oficiais, banquetes, visitas guiadas, atendimento e encaminhamento do público em geral, bem como organização, manutenção e gestão da Biblioteca e documentação, arquivo e planeamento, gestão e investigação na área da museologia.
+
+## Anexo II — (a que se refere o artigo 8.º)
+
+ANEXO I
 (a que se referem o n.º 3 do artigo 3.º e o artigo 6.º)
+Estrutura da carreira de técnico superior especialista em orçamento e finanças públicas do Ministério das Finanças
 
 | Posições remuneratórias | 1.ª | 2.ª | 3.ª | 4.ª | 5.ª | 6.ª | 7.ª | 8.ª | 9.ª | 10.ª | 11.ª | 12.ª |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Níveis remuneratórios da tabela remuneratória única | 19 | 23 | [...] | [...] | [...] | [...] | [...] | [...] | [...] | [...] | [...] | 63 |
 
-## ANEXO III — (a que se refere o artigo 9.º)
+## Anexo III — (a que se refere o artigo 9.º)
 
-## ANEXO I — Estrutura da carreira de técnico superior especialista em estatística do Instituto Nacional de Estatística, I. P.
-
+ANEXO I
+Estrutura da carreira de técnico superior especialista em estatística do Instituto Nacional de Estatística, I. P.
 (a que se referem o n.º 3 do artigo 2.º e o artigo 5.º)
 
 | Posições remuneratórias | 1.ª | 2.ª | 3.ª | 4.ª | 5.ª | 6.ª | 7.ª | 8.ª | 9.ª | 10.ª | 11.ª | 12.ª |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Níveis remuneratórios da tabela remuneratória única | 19 | 23 | [...] | [...] | [...] | [...] | [...] | [...] | [...] | [...] | [...] | 63 |
 
-## ANEXO IV — (a que se refere o artigo 10.º)
+## Anexo IV — (a que se refere o artigo 10.º)
 
 «ANEXO
-
 (a que se referem os artigos 4.º-A e 9.º)
-
 Estatuto remuneratório do pessoal dirigente
 
 | Cargo | Remuneração base mensal (RBM) | Despesas de representação (percentagem da RBM do respetivo cargo) |
@@ -603,14 +591,14 @@ Estatuto remuneratório do pessoal dirigente
 | Chefe de divisão | 70 % da RBM/DG | 10 % |
 
 Mapa de pessoal dirigente
-
 [...]»
 
-## ANEXO V — (a que se refere o artigo 12.º)
+## Anexo V — (a que se refere o artigo 12.º)
 
-## ANEXO — (a que se refere o artigo 11.º-A)
+ANEXO
 
 Estatuto remuneratório do pessoal dirigente
+(a que se refere o artigo 11.º-A)
 
 | Cargo | Remuneração base mensal (RBM) | Despesas de representação (percentagem da RBM do respetivo cargo) |
 | --- | --- | --- |

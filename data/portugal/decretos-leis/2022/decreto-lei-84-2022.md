@@ -42,11 +42,11 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2023-04-06'
+  consolidation_date: '2026-12-14'
 version_history:
   file: decreto-lei-84-2022.versoes.json
-  count: 2
-  source_lastmod: '2024-06-25'
+  count: 3
+  source_lastmod: '2026-12-04'
   versions:
   - date: '2022-12-09'
     amending: null
@@ -78,6 +78,11 @@ version_history:
     - Altera Anexo I
     - Altera Anexo II
     - Altera Anexo III
+  - date: '2026-12-14'
+    amending: pt:dre:1202480792:por
+    amending_title: Decreto-Lei n.º 219-A/2026
+    changes:
+    - Revoga Diploma
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/84/2022/p/cons/20250624/pt/html
@@ -92,19 +97,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/84/2022/p/cons/20250624/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2022-204553396
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2022-204553396
-  retrieved_at: '2026-10-22T12:53:52Z'
+  retrieved_at: '2026-12-20T10:07:18Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
-  source_modified_at: '2024-06-25T00:00:00Z'
+  source_modified_at: '2026-12-04T00:00:00Z'
 integrity:
-  source_sha256: 9d412c24c3b2e37ed8682b3c1acbd809a071838de1b160c6b2b56eb5f0894cce
+  source_sha256: 294feeb3dadbf9b46c96b0a7c7f22ef68dcfe97b17d5f162ac672f2e3d7f3a44
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:53:52Z'
-  notes: 2 versão(ões); histórico completo em decreto-lei-84-2022.versoes.json.
+  generated_at: '2026-12-20T10:07:18Z'
+  notes: 3 versão(ões); histórico completo em decreto-lei-84-2022.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -163,6 +168,11 @@ relationships:
     Altera Artigo 58.º; Altera Anexo I
   source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2023-211443515
   date: '2023-04-05'
+- type: amended_by
+  target: pt:dre:1202480792:por
+  label: Revoga Diploma
+  source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792
+  date: '2026-12-03'
 - type: cites
   target: celex:31999R2018
   label: null
@@ -260,18 +270,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:53:52Z'
+  checked_at: '2026-12-20T10:07:18Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 84/2022
-
-Decreto-Lei n.º 84/2022
-
-de 9 de dezembro
-
-Sumário: Estabelece metas relativas ao consumo de energia proveniente de fontes renováveis, transpondo parcialmente a Diretiva (UE) 2018/2001.
 
 A Diretiva (UE) 2018/2001 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2018, relativa à promoção da utilização de energia de fontes renováveis [Diretiva (UE) 2018/2001], que veio reformular a Diretiva 2009/28/CE do Parlamento Europeu e do Conselho, de 23 de abril de 2009, traça metas ambiciosas para incentivar a produção e consumo de energias renováveis, de modo a reduzir a dependência dos Estados-Membros da União Europeia das energias fósseis e, bem assim, a emissão de gases com efeito de estufa.
 
@@ -297,7 +301,11 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
+
 ### Capítulo I — Disposições gerais
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
 
 ###### Artigo 1.º — Objeto
 
@@ -322,6 +330,8 @@ iv) Produção de energia em instalações de cogeração de elevada eficiência
 e) Define mecanismos de promoção de biocombustíveis e biogás nos transportes;
 
 f) Procede à primeira alteração à Lei n.º 6/2015, de 16 de janeiro.
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
 
 ###### Artigo 2.º — Definições
 
@@ -375,9 +385,13 @@ w) «Valor real», a redução de emissões de GEE resultante de todas ou alguma
 
 2 - Para efeitos do disposto no presente decreto-lei, são, ainda, aplicáveis as definições constantes das alíneas 1), 2), 3), 5), 6), 7), 8), 9), 13), 19), 20), 25), 26), 27), 30), 31), 32), 33), 36), 39), 40), 41), 42), 43), 44), 46) e 47) do artigo 2.º e das alíneas a) e b) do n.º 4 do artigo 29.º da Diretiva (UE) 2018/2001.
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 23/2023 - Diário da República n.º 68/2023, Série I de 2023-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2023-211443515), em vigor a partir de 2023-04-06
 
 ### Capítulo II — Metas e cálculo da energia proveniente de fontes renováveis
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
 
 ###### Artigo 3.º — Metas nacionais
 
@@ -394,6 +408,8 @@ c) Em 2028, um consumo igual ou superior a 44 %.
 3 - A quota de utilização de energia de fontes renováveis no consumo final bruto de energia não deve ser inferior a 31 %.
 
 4 - A verificação do cumprimento das metas previstas no presente artigo é competência da DGEG.
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
 
 ###### Artigo 4.º — Cálculo da quota de utilização de energia proveniente de fontes renováveis
 
@@ -443,6 +459,8 @@ b) Objeto de notificação para a sua contabilização na meta nacional prevista
 
 11 - A metodologia e as definições utilizadas no cálculo da quota de energia proveniente de fontes renováveis são as estabelecidas no Regulamento (CE) n.º 1099/2008, do Parlamento Europeu e do Conselho, de 22 de outubro de 2008, relativo às estatísticas da energia.
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 23/2023 - Diário da República n.º 68/2023, Série I de 2023-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2023-211443515), em vigor a partir de 2023-04-06
 
 ###### Artigo 5.º — Quota mínima de energia proveniente de fontes renováveis no consumo final bruto de energia no setor dos transportes
@@ -466,6 +484,8 @@ i) A partir de 2025, 75 %;
 ii) A partir de 2030, 100 %.
 
 > Nota: [Artigo 3.º, Decreto-Lei n.º 85/2025 - Diário da República n.º 119/2025, Série I de 2025-06-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2025-922231851) As remissões feitas para o presente artigo têm-se por referentes, com as devidas adaptações, ao n.º 1 do artigo 22.º-A e aos n.ºs 1 e 2 do artigo 25.º da Diretiva (UE) 2018/2001.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 85/2025 - Diário da República n.º 119/2025, Série I de 2025-06-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2025-922231851), produz efeitos a partir de 2025-12-21
 
 ###### Artigo 6.º — Cálculo da quota de energia proveniente de fontes renováveis no setor dos transportes
 
@@ -509,6 +529,8 @@ a) No setor dos transportes marítimos, por portaria dos membros do Governo resp
 
 b) No setor dos transportes aéreos, por portaria dos membros do Governo responsáveis pelas áreas da energia e dos transportes.
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 23/2023 - Diário da República n.º 68/2023, Série I de 2023-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2023-211443515), em vigor a partir de 2023-04-06
 
 ###### Artigo 7.º — Regras específicas para a contabilização de eletricidade renovável no setor dos transportes
@@ -528,6 +550,8 @@ i) For explorada depois ou ao mesmo tempo que a instalação que produz os combu
 ii) Não estiver ligada à rede ou estiver ligada à rede, mas apresentar provas de que a respetiva eletricidade foi produzida exclusivamente a partir de fontes renováveis, assegurando que essa eletricidade foi contabilizada apenas uma vez e apenas num setor de utilização final.
 
 2 - O disposto na alínea d) do número anterior é regulamentado por despacho do membro do Governo responsável pela área da energia, em função dos atos delegados a adotar pela Comissão previstos no último parágrafo do n.º 3 do artigo 27.º da Diretiva (UE) 2018/2001.
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
 
 ###### Artigo 8.º — Metas de incorporação de combustíveis de baixo teor em carbono para transportes
 
@@ -577,6 +601,10 @@ b) A quota de biocombustíveis e biogás produzidos a partir das matérias-prima
 
 c) Aplica-se o multiplicador referido na alínea f) do n.º 3 do artigo 6.º aos TdB relativos aos combustíveis de baixo carbono destinados aos transportes marítimos e aéreos.
 
+> Nota: [Artigo 3.º, Decreto-Lei n.º 85/2025 - Diário da República n.º 119/2025, Série I de 2025-06-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2025-922231851) As remissões feitas para o presente artigo têm-se por referentes, com as devidas adaptações, ao n.º 1 do artigo 22.º-A e aos n.ºs 1 e 2 do artigo 25.º da Diretiva (UE) 2018/2001.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 85/2025 - Diário da República n.º 119/2025, Série I de 2025-06-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2025-922231851), produz efeitos a partir de 2025-12-21
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 23/2023 - Diário da República n.º 68/2023, Série I de 2023-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2023-211443515), em vigor a partir de 2023-04-06
 
 ###### Artigo 9.º — Verificação da contribuição para as metas de incorporação de combustíveis de baixo teor em carbono nos transportes
@@ -589,9 +617,13 @@ b) Os importadores de combustíveis de baixo teor em carbono para transportes in
 
 c) Os fornecedores de combustíveis informam sobre a quantidade de TdB e TdC que acompanham os combustíveis de baixo teor de carbono adquiridos, as transações de TdB bonificados efetuadas com outros operadores económicos, bem como as quantidades de combustíveis rodoviários introduzidas no consumo e quantidades de combustíveis de baixo teor em carbono neles incorporados.
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 23/2023 - Diário da República n.º 68/2023, Série I de 2023-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2023-211443515), em vigor a partir de 2023-04-06
 
 ### Capítulo III — Critérios de sustentabilidade e de redução das emissões de gases com efeito de estufa
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
 
 ###### Artigo 10.º — Critérios gerais de sustentabilidade e de redução das emissões de gases com efeitos de estufa
 
@@ -607,11 +639,15 @@ b) Os combustíveis de carbono reciclado e os combustíveis líquidos e gasosos 
 
 4 - Para efeitos das metas previstas no presente decreto-lei, a eletricidade, o aquecimento e o arrefecimento produzidos a partir de resíduos sólidos urbanos não estão sujeitos aos critérios previstos no artigo 15.º
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 23/2023 - Diário da República n.º 68/2023, Série I de 2023-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2023-211443515), em vigor a partir de 2023-04-06
 
 ###### Artigo 11.º — Biomassa agrícola residual
 
 Para efeitos das metas previstas no presente decreto-lei, apenas são considerados os biocombustíveis, biolíquidos e combustíveis biomássicos a partir de resíduos e detritos provenientes da exploração de terras agrícolas em que seja assegurada a implementação, pelos operadores ou autoridades nacionais competentes, de planos de monitorização ou gestão para gerir impactos sobre a qualidade dos solos e o carbono dos solos.
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
 
 ###### Artigo 12.º — Produção de biomassa agrícola em terrenos ricos em biodiversidade
 
@@ -626,6 +662,8 @@ b) Áreas integradas no Sistema Nacional de Áreas Classificadas, de acordo com 
 c) Outras áreas de proteção de espécies ou ecossistemas raros, ameaçados ou em risco de extinção, reconhecidas por acordos internacionais, ou incluídas em listas elaboradas por organizações intergovernamentais, ou pela União Internacional para a Conservação da Natureza, como tal reconhecidas pela Comissão Europeia, a menos que se comprove que a produção das referidas matérias-primas não afetou ou afeta os respetivos fins de conservação da natureza;
 
 d) Terrenos de pastagem ricos em biodiversidade com mais de um hectare, independentemente de serem classificados como terrenos de pastagem naturais ou terrenos de pastagem não naturais, nos termos a regulamentar por portaria dos membros do Governo responsáveis pelas áreas do ambiente e da agricultura.
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
 
 ###### Artigo 13.º — Produção de biomassa agrícola em terrenos com elevado teor de carbono
 
@@ -644,6 +682,8 @@ c) Terrenos com uma extensão superior a 1 ha com árvores de mais de 5 m de alt
 a) A biocombustíveis, biolíquidos e combustíveis biomássicos produzidos a partir de matérias-primas provenientes de terrenos que, em janeiro de 2008, detivessem o estatuto de zona húmida, se o cultivo e a colheita das matérias-primas em causa não implicarem a drenagem de solo anteriormente não drenado;
 
 b) Se, no momento da obtenção da matéria-prima, o terreno mantiver o estatuto detido em janeiro de 2008.
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 23/2023 - Diário da República n.º 68/2023, Série I de 2023-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2023-211443515), em vigor a partir de 2023-04-06
 
@@ -679,6 +719,8 @@ b) Caso as provas referidas na alínea anterior não estejam disponíveis, exist
 
 4 - Para efeitos do disposto no presente artigo, considera-se que a biomassa extraída em Portugal de forma conforme com a legislação nacional em vigor, cumpre os critérios definidos nos números anteriores.
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
+
 ###### Artigo 15.º — Critério de redução das emissões de gases com efeito de estufa
 
 1 - Para efeitos das metas previstas no presente decreto-lei, a redução de emissões de GEE resultantes da utilização de biocombustíveis e de biogás consumidos no setor dos transportes e de biolíquidos deve, em comparação com o combustível que visam substituir, corresponder a:
@@ -698,6 +740,8 @@ b) Pelo menos de 80 %, para instalações que entrem em funcionamento a partir d
 3 - Para efeitos do disposto nos números anteriores, considera-se que uma instalação se encontra em funcionamento quando deu início à produção física de biocombustíveis ou de biogás consumidos no setor dos transportes e de biolíquidos, e à produção física de aquecimento e arrefecimento e de eletricidade a partir de combustíveis biomássicos.
 
 4 - A redução das emissões de GEE resultante da utilização de combustíveis líquidos e gasosos renováveis de origem não biológica para os transportes deve, em comparação com o combustível que visam substituir, corresponder a, pelo menos, 70 %.
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
 
 ###### Artigo 16.º — Requisitos para o cumprimento dos critérios de sustentabilidade e de redução das emissões de gases com efeito de estuda
 
@@ -725,6 +769,8 @@ b) Caso o lote de matéria-prima processado origine mais do que um produto desti
 
 5 - As obrigações estabelecidas nos n.os 3 e 4 aplicam-se, independentemente do país de produção, aos biocombustíveis, aos biolíquidos, aos combustíveis biomássicos, aos combustíveis líquidos e gasosos renováveis de origem não biológica para transportes ou aos combustíveis de carbono reciclado.
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
+
 ###### Artigo 17.º — Cálculo do impacto do valor de redução das emissões de gases com efeito de estufa
 
 1 - Para efeitos do n.º 1 do artigo 15.º, o valor da redução de emissões de GEE resultante da utilização de biocombustíveis e de biolíquidos é calculado de acordo com a metodologia a definir por portaria do membro do Governo responsável pela área da energia.
@@ -734,6 +780,8 @@ b) Caso o lote de matéria-prima processado origine mais do que um produto desti
 3 - Podem ser utilizados os valores de emissões de GEE típicos do cultivo de matérias-primas agrícolas incluídos nos relatórios submetidos à Comissão Europeia, nos termos do n.º 2 do artigo 31.º da Diretiva (UE) 2018/2001, pelos Estados-Membros, ou nos relatórios equivalentes, elaborados por organismos competentes no caso dos territórios fora da União.
 
 4 - A metodologia para determinar a quota de biocombustível e de biogás para transportes, resultante do tratamento de biomassa com combustíveis fósseis num processo comum, e para o cálculo das emissões de GEE dos combustíveis de carbono reciclado e dos combustíveis líquidos e gasosos renováveis de origem não biológica para os transportes é estabelecida por despacho do membro do Governo responsável pela área da energia, em função dos atos delegados a adotar pela Comissão nos termos do disposto no n.º 5 do artigo 28.º da Diretiva (UE) 2018/2001.
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
 
 ###### Artigo 18.º — Entidade coordenadora do cumprimento dos critérios de sustentabilidade
 
@@ -771,6 +819,8 @@ m) Supervisionar o funcionamento dos organismos de certificação que estejam a 
 
 4 - O registo na ECS e a verificação do cumprimento dos critérios de sustentabilidade e de emissões de GEE estão sujeitas ao pagamento das taxas previstas no regulamento previsto no n.º 2.
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 23/2023 - Diário da República n.º 68/2023, Série I de 2023-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2023-211443515), em vigor a partir de 2023-04-06
 
 ###### Artigo 19.º — Verificação do cumprimento dos critérios de sustentabilidade e de redução de emissões de gases com efeito de estufa
@@ -789,9 +839,13 @@ m) Supervisionar o funcionamento dos organismos de certificação que estejam a 
 
 7 - Os operadores económicos mencionados nos números anteriores devem comunicar à ECS e à ENSE, E. P. E., as auditorias independentes agendadas nas suas instalações a realizar pelos organismos de certificação ao abrigo de um regime voluntário, com uma antecedência mínima prévia de sete dias úteis face à data da sua realização.
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 23/2023 - Diário da República n.º 68/2023, Série I de 2023-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2023-211443515), em vigor a partir de 2023-04-06
 
 ### Capítulo IV — Transferências estatísticas, projetos conjuntos e regime de apoio comum
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
 
 ###### Artigo 20.º — Transferências estatísticas entre Estados-Membros
 
@@ -812,6 +866,8 @@ d) A sua duração, que não deve ser inferior a um ano.
 4 - O disposto no número anterior não é aplicável às transferências estatísticas finalizadas na plataforma de desenvolvimento da energia renovável da União (PDERU), com a indicação das Partes envolvidas e das transferências acordadas, no prazo máximo de doze meses a contar do final do ano em que produzam efeitos.
 
 5 - As transferências estatísticas acordadas nos termos do n.º 1 produzem efeitos, consoante o caso, após a notificação prevista no n.º 3 por parte de todos os Estados-Membros envolvidos ou uma vez reunidas as condições de compensação da PDERU.
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
 
 ###### Artigo 21.º — Projetos conjuntos entre Portugal e outro Estado-Membro
 
@@ -838,6 +894,8 @@ f) A sua duração.
 5 - A comunicação prevista no número anterior deve corresponder a instalações de produção de eletricidade, aquecimento e arrefecimento a partir de fontes renováveis que tenham entrado em funcionamento após 25 de junho de 2009 ou a aumentos de capacidade de instalações existentes, realizados após a mesma data.
 
 6 - As receitas geradas pela contabilização da energia produzida para as metas nacionais de outros Estados-Membros revertem, líquidas dos custos incorridos pelo Estado português com a transação, a favor dos promotores dos projetos conjuntos, exceto se os referidos projetos beneficiarem de um regime de apoio atribuído em território nacional ao abrigo da lei ou regulamentos em vigor, caso em que as receitas líquidas devem reverter em benefício do Sistema Elétrico Nacional (SEN), no montante correspondente ao valor do referido regime de apoio concedido ou na proporção da participação do SEN no regime de apoio direto ao preço atribuído à energia produzida.
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
 
 ###### Artigo 22.º — Pedido de apreciação prévia de projetos conjuntos realizados em território nacional
 
@@ -867,6 +925,8 @@ e) Especificação do período, em anos civis completos, durante o qual a energi
 
 8 - Caso a pronúncia proferida nos termos do n.º 6 seja favorável à contabilização da energia produzida para a meta nacional do outro Estado-Membro, os interessados devem juntar, no pedido de atribuição de licença de produção ou na comunicação prévia, documentos comprovativos do acordo do referido Estado-Membro a esse respeito.
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
+
 ###### Artigo 23.º — Notificação de projetos conjuntos
 
 1 - No prazo máximo de três meses a contar da emissão da licença de produção ou da aceitação da comunicação prévia de um projeto conjunto realizado em território nacional ao abrigo de um acordo com outro Estado-Membro nos termos do artigo 21.º ou que tenha merecido uma pronúncia favorável ao abrigo do artigo anterior, o membro do Governo responsável pela área da energia notifica a Comissão Europeia da realização, no território nacional, do referido projeto conjunto.
@@ -882,6 +942,8 @@ b) A quantidade total de eletricidade, aquecimento ou arrefecimento produzida du
 4 - O membro do Governo responsável pela área da energia deve remeter cópia das notificações realizadas ao abrigo dos n.os 2 e 3 às autoridades competentes do Estado-Membro a favor do qual foram efetuadas as referidas notificações.
 
 5 - Os promotores de projetos conjuntos devem fornecer à DGEG a informação prevista no n.º 3, no prazo máximo de um mês a contar do final de cada ano compreendido no período previsto na alínea e) do n.º 3 do artigo anterior.
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
 
 ###### Artigo 24.º — Projetos conjuntos com países terceiros
 
@@ -917,6 +979,8 @@ d) Após entrar em serviço, a interligação ser utilizada para a exportação 
 
 e) O pedido ser relativo a um projeto conjunto que preencha os critérios previstos nas alíneas b) e c) do número anterior, e que venha a utilizar a interligação quando esta entrar em serviço, e para uma quantidade de eletricidade não superior à quantidade que venha a ser exportada para a União depois de a interligação entrar em serviço.
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
+
 ###### Artigo 25.º — Notificação de projetos conjuntos realizados em países terceiros
 
 1 - Na sequência da celebração de um acordo ao abrigo do disposto no artigo anterior, o membro do Governo responsável pela área da energia remete à Comissão Europeia uma notificação com os seguintes elementos:
@@ -943,7 +1007,11 @@ c) Elementos comprovativos do cumprimento do disposto no n.º 4 do artigo anteri
 
 4 - Os operadores privados que promovam projetos conjuntos nos termos do artigo anterior devem fornecer à DGEG a informação prevista no n.º 2, no prazo máximo de um mês a contar do final de cada ano compreendido no período previsto na alínea d) do n.º 1.
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
+
 ### Capítulo V — Promoção da utilização de energia proveniente de fontes renováveis
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
 
 ###### Artigo 26.º — Utilização de equipamentos e sistemas de energias renováveis na urbanização e edificação
 
@@ -969,13 +1037,19 @@ d) No caso da energia solar térmica, de equipamentos e sistemas certificados, b
 
 7 - Os edifícios públicos novos e os edifícios públicos existentes que sejam sujeitos a obras de alteração profundas devem contribuir para o cumprimento dos objetivos do presente decreto-lei.
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
+
 ###### Artigo 27.º — Divulgação de medidas de apoio e programas de informação
 
 1 - Os fornecedores de equipamentos ou sistemas de aquecimento, arrefecimento e produção de eletricidade a partir de fontes de energia renováveis devem obrigatoriamente prestar aos respetivos clientes a adequada informação relativa às características, ao custo, à contribuição para uma maior eficiência energética e aos benefícios em termos líquidos dos referidos equipamentos e sistemas.
 
 2 - Compete à DGEG, em articulação com as entidades públicas competentes, promover a realização de campanhas de sensibilização relativamente aos benefícios da utilização da energia proveniente de fontes renováveis, bem como de ações de informação e esclarecimento especificamente destinadas aos profissionais do setor da construção no que respeita à utilização, no projeto e construção de zonas industriais e residenciais, de fontes de energia renováveis e de tecnologias de elevada eficiência, designadamente no que respeita ao aquecimento e arrefecimento urbano.
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
+
 ### Capítulo VI — Garantias de origem
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
 
 ###### Artigo 28.º — Garantias de origem da produção de energia a partir de fontes renováveis
 
@@ -1000,6 +1074,8 @@ d) No caso da energia solar térmica, de equipamentos e sistemas certificados, b
 10 - A DGEG pode transacionar as garantias de origem recebidas ao abrigo do número anterior, através de um mecanismo de leilão competitivo, com regras definidas e aprovadas pelo diretor-geral de Energia e Geologia, ouvida a ERSE, sendo os resultados líquidos de tal atividade deduzidos aos sobrecustos com a aquisição de energia elétrica aos produtores de eletricidade a partir de fontes de energia renováveis, nos termos previstos no Regulamento Tarifário.
 
 11 - A informação, a prestar pelos comercializadores aos consumidores finais, relativa a garantias de origem utilizadas ao abrigo do n.º 2, incluindo a forma de acesso às mesmas garantias de origem, é prestada nos termos de regulamentação da ERSE.
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
 
 ###### Artigo 29.º — Forma e emissão das garantias de origem
 
@@ -1047,6 +1123,8 @@ h) Um número de identificação único.
 
 9 - As regras aplicáveis à emissão das garantias de origem pela EEGO e à entrega das referidas garantias de origem à DGEG, para os efeitos previstos nos n.os 9 e 10 do artigo anterior e para a disponibilização ao público em geral da informação que sustenta a emissão das referidas garantias de origem, são aprovadas por despacho do diretor-geral de energia e geologia.
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
+
 ###### Artigo 30.º — Garantia de origem da produção de eletricidade em instalações de cogeração de elevada eficiência
 
 1 - A garantia de origem da produção de eletricidade em instalações de cogeração de elevada eficiência destina-se, ainda, a certificar que a instalação permite a obtenção de uma poupança de energia primária calculada de acordo com o estabelecido no anexo iii do Decreto-Lei n.º 23/2010, de 25 de março, na sua redação atual.
@@ -1065,6 +1143,8 @@ e) A poupança de energia primária, calculada nos termos do anexo iii do Decret
 
 f) A eficiência elétrica e térmica nominal da instalação de cogeração.
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
+
 ###### Artigo 31.º — Garantia de origem da produção de gases de baixo teor de carbono
 
 As garantias de origem de gases de baixo teor de carbono devem especificar, para além do disposto no n.º 4 do artigo 29.º, o seguinte:
@@ -1079,9 +1159,13 @@ d) As emissões evitadas de CO(índice 2) por quilograma produzido de gases, qua
 
 e) Informações complementares que venham a ser estabelecidas por despacho do diretor-geral de Energia e Geologia, ouvidas as entidades especializadas do Sistema Científico e Tecnológico Nacional (SCTN).
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
+
 ###### Artigo 32.º — Garantia de origem da produção de gases de origem renovável
 
 As garantias de origem de gases de origem renovável devem especificar o disposto no n.º 4 do artigo 29.º e nas alíneas a), b) e e) do artigo anterior.
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
 
 ###### Artigo 33.º — Entidade responsável pela emissão de garantias de origem
 
@@ -1095,6 +1179,8 @@ As garantias de origem de gases de origem renovável devem especificar o dispost
 
 5 - A EEGO está sujeita à fiscalização da ENSE, E. P. E.
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
+
 ###### Artigo 34.º — Auditorias
 
 1 - A EEGO realiza, anualmente, pelo menos, ações de auditoria a um terço das instalações e equipamentos de produção de energia em cogeração.
@@ -1102,6 +1188,8 @@ As garantias de origem de gases de origem renovável devem especificar o dispost
 2 - Nos anos em que não seja realizada auditoria à instalação, a garantia e o certificado de origem apenas podem ser emitidos com base nos dados obtidos com o licenciamento da cogeração, ou nos dados obtidos na última auditoria realizada, conforme o caso.
 
 3 - Nos casos em que, num dado trimestre, venha a ocorrer diferença face aos valores relevantes determinados na última auditoria que impliquem a alteração do valor da poupança de energia primária em mais de cinco pontos percentuais, o cogerador deve informar a EEGO, por meios eletrónicos.
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
 
 ###### Artigo 35.º — Obrigações dos produtores
 
@@ -1120,6 +1208,8 @@ c) Permitir e cooperar na realização de ações de auditoria e monitorização
 4 - Para efeitos do disposto no n.º 1, os produtores de gases de baixo teor de carbono e de gases de origem renovável devem instalar sistemas de monitorização e controlo das características e propriedades dos gases que permitam e assegurem a certificação da origem da energia produzida, nos termos previstos na legislação e regulamentação aplicável.
 
 5 - Excetuam-se do disposto no número anterior os centros produtores que não injetem energia nas redes do SEN e os produtores em baixa tensão cuja atividade seja regulada pelos regimes jurídicos da atividade de produção de eletricidade através de unidades de microprodução e de miniprodução.
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
 
 ###### Artigo 36.º — Obrigações de informação dos cogeradores
 
@@ -1145,7 +1235,11 @@ h) As potências instaladas em cogeração;
 
 i) O número de horas de funcionamento do equipamento em cogeração.
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
+
 ### Capítulo VII — Combustíveis de baixo teor em carbono para transportes
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
 
 ###### Artigo 37.º — Produção de eletricidade a partir de combustíveis biomássicos
 
@@ -1163,6 +1257,8 @@ iv) É produzida com captura e armazenamento de CO(índice 2) proveniente da bio
 
 b) As instalações exclusivamente elétricas a combustíveis biomássicos não podem utilizar combustíveis fósseis como combustível principal e só podem entrar em funcionamento se não existir um potencial de rendibilidade para a aplicação da cogeração de elevada eficiência, nos termos do artigo 26.º do Decreto-Lei n.º 23/2010, de 25 de março, na sua redação atual, aplicável às instalações.
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
+
 ###### Artigo 38.º — Comercialização de biocombustíveis
 
 1 - Os biocombustíveis podem ser comercializados no estado puro ou incorporados em combustíveis fósseis.
@@ -1178,6 +1274,8 @@ a) A verificação da conformidade da qualidade do biocombustível a incorporar,
 b) A qualidade e homogeneidade do combustível final;
 
 c) A determinação do teor em biocombustível e o cumprimento das especificações técnicas, previstas no Decreto-Lei n.º 89/2008, de 30 de maio, na sua redação atual.
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
 
 ###### Artigo 39.º — Comercialização de novos combustíveis para consumo nos transportes
 
@@ -1195,6 +1293,8 @@ b) Garantia de que as emissões produzidas por estes produtos emergentes, quando
 
 5 - A composição e o regulamento de funcionamento do conselho técnico referido no número anterior são aprovados por portaria do membro do Governo responsável pela área energia, mediante proposta da DGEG.
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
+
 ###### Artigo 40.º — Títulos de biocombustíveis e títulos de baixo carbono
 
 1 - Cada TdB é representativo de 1 tonelada equivalente de petróleo (tep) de biocombustíveis e biogás destinados ao mercado nacional para consumo em todos os modos de transporte e que cumprem os critérios de sustentabilidade e de redução de emissões de GEE previstos no presente decreto-lei, sem prejuízo do disposto no artigo seguinte.
@@ -1208,6 +1308,8 @@ b) Garantia de que as emissões produzidas por estes produtos emergentes, quando
 5 - Os TdB e TdC simples são transacionáveis associados ao respetivo produto físico, por produtores e importadores de combustíveis de baixo teor em carbono para transportes e por fornecedores de combustíveis.
 
 6 - Excetuam-se do disposto no número anterior os TdB relativos a combustíveis de baixo teor em carbono para transportes vendidos no estado puro para a sua utilização em frotas de transporte de passageiros ou mercadorias.
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
 
 ###### Artigo 41.º — Emissão de títulos de biocombustível e de títulos de baixo carbono
 
@@ -1231,6 +1333,8 @@ b) Garantia de que as emissões produzidas por estes produtos emergentes, quando
 
 10 - A emissão de TdB e TdC, está sujeita ao pagamento das taxas previstas no regulamento referido no n.º 2 do artigo 18.º
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 23/2023 - Diário da República n.º 68/2023, Série I de 2023-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2023-211443515), em vigor a partir de 2023-04-06
 
 ###### Artigo 42.º — Atribuição de quotas de reserva de títulos de biocombustível bonificados
@@ -1245,6 +1349,8 @@ b) Caso no requerimento apresentado nos termos do n.º 1 seja indicada uma previ
 
 3 - Até ao final do mês de novembro de cada ano, a DGEG comunica o resultado da distribuição da quantidade máxima anual de TdB bonificados, bem como a distribuição das respetivas quotas de TdB destinados a transação na bolsa de títulos identificada no artigo seguinte para o ano seguinte a cada um dos interessados, bem como à ECS e à ENSE, E. P. E.
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 23/2023 - Diário da República n.º 68/2023, Série I de 2023-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2023-211443515), em vigor a partir de 2023-04-06
 
 ###### Artigo 43.º — Plataforma de transação de títulos de biocombustível bonificados
@@ -1254,6 +1360,8 @@ b) Caso no requerimento apresentado nos termos do n.º 1 seja indicada uma previ
 2 - A plataforma referida no número anterior é gerida pela ENSE, E. P. E.
 
 3 - O regulamento de funcionamento da plataforma referida no n.º 1 é elaborado pela ENSE, E. P. E., aprovado por portaria do membro do governo responsável pela área da energia e publicado na plataforma disponibilizada e no sítio na Internet da ENSE, E. P. E.
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 23/2023 - Diário da República n.º 68/2023, Série I de 2023-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2023-211443515), em vigor a partir de 2023-04-06
 
@@ -1287,6 +1395,8 @@ d) Cumpra os requisitos de sustentabilidade previstos nos artigos 10.º a 16.º
 
 6 - O reconhecimento como PPD é objeto de despacho conjunto do diretor-geral da AT e do diretor-geral da DGEG.
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 23/2023 - Diário da República n.º 68/2023, Série I de 2023-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2023-211443515), em vigor a partir de 2023-04-06
 
 ###### Artigo 45.º — Leilões de título de biocombustível
@@ -1307,13 +1417,19 @@ b) Em 40 % para DGEG.
 
 6 - Os avisos de cada leilão são elaborados com o apoio e após consulta da ENSE, E. P. E., e da ECS.
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 23/2023 - Diário da República n.º 68/2023, Série I de 2023-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2023-211443515), em vigor a partir de 2023-04-06
 
 ###### Artigo 46.º — Deveres de informação à Autoridade Tributária e Aduaneira
 
 Para efeitos do disposto no n.º 11 do artigo 90.º do CIEC, a ENSE, E. P. E., envia, mensalmente, para a AT, a informação necessária à validação da atribuição da isenção do ISP associado às quantidades de biocombustíveis avançados e biogás produzidas a partir das matérias-primas enumeradas na parte A do anexo i do presente decreto-lei, e incorporadas nos combustíveis fósseis para transportes ou introduzidas no consumo em estado puro para utilização nos transportes, correspondente ao mês anterior.
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
+
 ### Capítulo VIII — Fiscalização e regime sancionatório
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
 
 ###### Artigo 47.º — Entidades competentes
 
@@ -1338,6 +1454,8 @@ g) O acompanhamento das auditorias independentes, realizadas por organismos de c
 h) A prestação de informação aos regimes voluntários das eventuais inconformidades detetadas aquando das ações de fiscalização realizadas.
 
 3 - Compete à DGEG supervisionar os procedimentos efetuados pela ECS.
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
 
 ###### Artigo 48.º — Contraordenações simples
 
@@ -1365,6 +1483,8 @@ h) O incumprimento da obrigação de facultar à DGEG as informações previstas
 
 4 - Às contraordenações previstas no presente artigo é aplicável, subsidiariamente, o regime geral do ilícito de mera ordenação social, aprovado pelo Decreto-Lei n.º 433/82, de 27 de outubro, na sua redação atual.
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 23/2023 - Diário da República n.º 68/2023, Série I de 2023-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2023-211443515), em vigor a partir de 2023-04-06
 
 ###### Artigo 49.º — Sanções acessórias
@@ -1383,6 +1503,8 @@ d) O encerramento de estabelecimento, quando a infração tenha sido praticada n
 
 3 - A autoridade que tomou a decisão condenatória pode determinar a sua publicidade, a expensas do infrator.
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
+
 ###### Artigo 50.º — Contraordenações ambientais
 
 1 - Constituem contraordenações ambientais muito graves, nos termos da lei-quadro das contraordenações ambientais, aprovada pela Lei n.º 50/2006, de 29 de agosto, na sua redação atual, a entrega de documentação ou certificados falsos, ou que tenham por base informação falsa, para efeitos do cumprimento do disposto no artigo 19.º
@@ -1394,6 +1516,8 @@ d) O encerramento de estabelecimento, quando a infração tenha sido praticada n
 4 - A tentativa e a negligência são puníveis.
 
 5 - Às contraordenações previstas no presente artigo é aplicável, subsidiariamente, a lei-quadro das contraordenações ambientais, aprovada pela Lei n.º 50/2006, de 29 de agosto, na sua redação atual.
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
 
 ###### Artigo 51.º — Instrução de decisão e produto das coimas
 
@@ -1408,6 +1532,8 @@ a) 60 % para o Estado;
 b) 40 % para a ENSE, E. P. E.
 
 4 - A afetação dos montantes resultantes da aplicação das coimas por contraordenações ambientais previstas no artigo anterior é feita nos termos do artigo 73.º da Lei n.º 50/2006, de 29 de agosto, na sua redação atual.
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 23/2023 - Diário da República n.º 68/2023, Série I de 2023-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2023-211443515), em vigor a partir de 2023-04-06
 
@@ -1435,9 +1561,13 @@ b) Requerer à ENSE, E. P. E., autorização para cumprir a obrigação de incor
 
 9 - O produto proveniente das compensações previstas no presente artigo reverte para o Fundo Ambiental.
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 23/2023 - Diário da República n.º 68/2023, Série I de 2023-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2023-211443515), em vigor a partir de 2023-04-06
 
 ### Capítulo IX — Disposições complementares, transitórias e finais
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
 
 ###### Artigo 53.º — Balcão Único da Energia
 
@@ -1469,6 +1599,8 @@ k) O acesso à plataforma pelos seus utilizadores é feito por mecanismos de aut
 
 l) Os documentos submetidos pelas entidades requerentes devem ser assinados com recurso a assinaturas eletrónicas qualificadas, incluindo as do cartão de cidadão e Chave Móvel Digital, com possibilidade de recurso ao SCAP, ou outras que constem da Lista Europeia de Serviços de Confiança, sem prejuízo do disposto no artigo 4.º da Lei n.º 37/2014, de 26 de junho, na sua redação atual.
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
+
 ###### Artigo 54.º — Alteração à Lei n.º 6/2015, de 16 de janeiro
 
 O artigo 3.º da Lei n.º 6/2015, de 16 de janeiro, passa a ter a seguinte redação:
@@ -1485,11 +1617,15 @@ O artigo 3.º da Lei n.º 6/2015, de 16 de janeiro, passa a ter a seguinte reda�
 
 4 - A comercialização de misturas de biocombustíveis com gasolina e gasóleo rodoviário, com concentrações de biocombustíveis superiores às previstas no n.º 1 do artigo 10.º do Decreto-Lei n.º 89/2008, de 30 de maio, na sua redação atual, fica isenta do cumprimento do n.º 1, desde que devidamente identificados e que os biocombustíveis presentes nessas misturas cumpram os critérios de sustentabilidade e redução de gases com efeito de estufa legalmente previstos.»
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
+
 ###### Artigo 55.º — Comunicação à Comissão Europeia
 
 1 - Para efeitos de cumprimento das obrigações de comunicação à Comissão Europeia no âmbito do Regulamento (UE) n.º 2018/1999, do Parlamento Europeu e do Conselho, de 11 de dezembro de 2018, relativo à Governação da União da Energia e da Ação Climática, bem como às demais obrigações de reporte a instâncias internacionais, é concedido à DGEG o acesso às plataformas referidas no presente decreto-lei.
 
 2 - O acesso previsto no número anterior deve ser concretizado através de protocolo a celebrar entre as várias entidades envolvidas.
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
 
 ###### Artigo 56.º — Regulamentação
 
@@ -1505,6 +1641,8 @@ O artigo 3.º da Lei n.º 6/2015, de 16 de janeiro, passa a ter a seguinte reda�
 
 6 - (Revogado.)
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 23/2023 - Diário da República n.º 68/2023, Série I de 2023-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2023-211443515), em vigor a partir de 2023-04-06
 
 ###### Artigo 57.º — Norma revogatória
@@ -1514,6 +1652,8 @@ Sem prejuízo do disposto no artigo seguinte, são revogados:
 a) O Decreto-Lei n.º 117/2010, de 25 de outubro, na sua redação atual;
 
 b) O Decreto-Lei n.º 141/2010, de 31 de dezembro, na sua redação atual.
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
 
 ###### Artigo 58.º — Regime transitório
 
@@ -1527,15 +1667,21 @@ b) O Decreto-Lei n.º 141/2010, de 31 de dezembro, na sua redação atual.
 
 5 - Para efeitos do cumprimento das metas referidas no artigo 8.º, admite-se a utilização dos TdB emitidos ao abrigo do Decreto-Lei n.º 117/2010, de 25 de outubro, na sua redação atual, contanto que se mantenham válidos à data de entrada em vigor do presente decreto-lei.
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 23/2023 - Diário da República n.º 68/2023, Série I de 2023-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2023-211443515), em vigor a partir de 2023-04-06
 
 ###### Artigo 59.º — Produção de efeitos
 
 O disposto no artigo 26.º, no que respeita aos planos intermunicipais e planos municipais de ordenamento do território, aos regulamentos municipais e às demais normas regulamentares em matéria de construção, produz efeitos a 1 de janeiro de 2024.
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
+
 ###### Artigo 60.º — Entrada em vigor
 
 O presente decreto-lei entra em vigor no dia seguinte ao da sua publicação.
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
 
 Visto e aprovado em Conselho de Ministros de 24 de novembro de 2022. - António Luís Santos da Costa - Fernando Medina Maciel Almeida Correia - José Duarte Piteira Rica Silvestre Cordeiro - Maria do Céu de Oliveira Antunes.
 
@@ -1549,7 +1695,11 @@ Referendado em 5 de dezembro de 2022.
 
 O Primeiro-Ministro, António Luís Santos da Costa.
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
+
 ## Anexo I — [a que se referem a alínea b) do n.º 1 do artigo 2.º, a subalínea ii) da alínea a) do n.º 1 e a alínea c) do n.º 3 do artigo 6.º, o n.º 3 do artigo 8.º, as alíneas j) e k) do n.º 3 do artigo 18.º, os n.os 4 a 7 do artigo 41.º, o n.º 1 e a alínea b) do n.º 2 do artigo 42.º e a alínea b) do n.º 1 e a alínea b) do n.º 2 do artigo 44.º]
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 23/2023 - Diário da República n.º 68/2023, Série I de 2023-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2023-211443515), em vigor a partir de 2023-04-06
 
@@ -1558,6 +1708,8 @@ O Primeiro-Ministro, António Luís Santos da Costa.
 (a que se referem os n.ºs 5 e 6 do artigo 8.º, o n.º 5 do artigo 45.º e o artigo 46.º)
 
 (ver documento original)
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 23/2023 - Diário da República n.º 68/2023, Série I de 2023-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2023-211443515), em vigor a partir de 2023-04-06
 
@@ -1572,5 +1724,7 @@ Os montantes de compensações previstas no artigo 52.º, devem ter atenção o 
 3 - Para efeitos do disposto nos números anteriores, no caso das importações de biocombustível ou biogás pelos fornecedores de combustível elegíveis à emissão de TdB, serão tidas em atenção as faturas de aquisição referentes essas importações.
 
 115945534
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-14.
 
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 23/2023 - Diário da República n.º 68/2023, Série I de 2023-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2023-211443515), em vigor a partir de 2023-04-06

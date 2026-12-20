@@ -30,10 +30,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: regulamento-39-2025.versoes.json
+  count: 1
+  source_lastmod: '2026-09-15'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: null
@@ -46,20 +56,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/regulamento/39-2025-902793265
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/regulamento/39-2025-902793265
-  consolidated_url: null
-  retrieved_at: '2026-10-26T11:13:27Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/regulamento/2025-1170421375
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/regulamento/2025-1170421375
+  retrieved_at: '2026-12-20T09:52:00Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-09-15T00:00:00Z'
 integrity:
-  source_sha256: 7c62abe6bf128d3e0a4b07edcd029f3aa2977c2e153f148a0eb2b9833957a3af
+  source_sha256: add5b6a1fdf060b723b13b477de983aece9fbfe7e21ae669d0b72051332bbbaa
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-26T11:13:27Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:52:00Z'
+  notes: 1 versão(ões); histórico completo em regulamento-39-2025.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -95,43 +106,45 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-26T11:13:27Z'
+  checked_at: '2026-12-20T09:52:00Z'
   warnings: []
   errors: []
 ---
 
 # Regulamento n.º 39/2025
 
-| ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/902793265/902793342.png) |
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/902793342) |
 | --- |
 
-| ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/902793265/902793343.png) |
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/902793343) |
 | --- |
 
-| ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/902793265/902793344.png) |
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/902793344) |
 | --- |
 
-| ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/902793265/902793345.png) |
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/902793345) |
 | --- |
 
-| ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/902793265/902793346.png) |
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/902793346) |
 | --- |
 
-| ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/902793265/902793347.png) |
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/902793347) |
 | --- |
 
-| ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/902793265/902793348.png) |
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/902793348) |
 | --- |
 
-| ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/902793265/902793349.png) |
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/902793349) |
 | --- |
 
-20 de dezembro de 2024. - O Conselho de Administração: Pedro Verdelho, presidente - Ricardo Loureiro, vogal - Isabel Apolinário, vogal.
+16 de dezembro de 2024. - O Conselho de Administração: Pedro Verdelho, presidente - Ricardo Loureiro, vogal - Isabel Apolinário, vogal.
 
 318501586
+
+> Retificado pelo/a [Declaração de Retificação n.º 159/2025/2 - Diário da República n.º 30/2025, Série II de 2025-02-12](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/159-2025-907095400), com efeitos a partir de 2025-01-10.

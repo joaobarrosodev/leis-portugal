@@ -1,0 +1,79 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:1177471463:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/resolucao-assembleia-republica/2026-1177818075",
+ "dre_path": "/dr/detalhe/resolucao-assembleia-republica/252-2026-1177471463",
+ "source_lastmod": "2026-12-10",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1201307675",
+    "1177818475",
+    "1201304375",
+    "1201305075",
+    "1201304775",
+    "1177819275"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1201307675": {
+   "fragment_id": "1177818175",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 43/2026/1 - Diário da República n.º 231/2026, Série I de 2026-11-27](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/43-2026-1200412674), com efeitos a partir de 2026-10-06."
+   ],
+   "markdown": "> Retificado pelo/a [Declaração de Retificação n.º 43/2026/1 - Diário da República n.º 231/2026, Série I de 2026-11-27](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/43-2026-1200412674), com efeitos a partir de 2026-10-06."
+  },
+  "1177818475": {
+   "fragment_id": "1177818375",
+   "type": 14,
+   "heading": "Eixo A - Apuramento factual",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "## Eixo A - Apuramento factual\n\n1 - Apurar o número, a tipologia e o destino de todas as provas afetadas por falhas de digitalização, de atribuição ou de associação de perfis na 1.ª fase dos exames nacionais de 2026, designadamente digitalizações ilegíveis, respostas a preto, páginas em branco, folhas de continuação em falta ou trocadas, respostas cortadas, perfis de classificador trocados, itens desaparecidos, reatribuídos ou apresentados como classificados por terceiros, e os procedimentos adotados em cada situação.\n\n2 - Apurar as condições de montagem e operação do centro de digitalização instalado na Imprensa Nacional-Casa da Moeda, SA (INCM, SA), e em quaisquer outras instalações utilizadas, incluindo o número de trabalhadores envolvidos, as formas de recrutamento, os vínculos, a formação ministrada, os horários praticados e o recurso a trabalho suplementar, bem como a autoria e o teor das instruções recebidas, e ainda a existência e aplicação de mecanismos de prevenção de conflitos de interesses, designadamente a verificação de que os trabalhadores com acesso às provas não tinham familiares a realizar exames nacionais, à semelhança da declaração exigida aos professores classificadores.\n\n3 - Apurar o processo de constituição das bolsas de classificadores e de emissão das convocatórias para 2026, incluindo o número de classificadores convocados, as causas das convocatórias erradas documentadas e a repartição de responsabilidades entre o Júri Nacional de Exames (JNE), o Instituto de Educação, Qualidade e Avaliação, IP (EduQA, IP), e as escolas, à luz do Regulamento do JNE.\n\n4 - Apurar se os registos da Plataforma de Classificação e Supervisão garantem a exclusividade da atribuição das respostas e a rastreabilidade integral de quem classificou cada resposta, mediante acesso aos registos de auditoria do sistema, e se alguma classificação submetida a homologação resultou de registos duplicados, substituídos ou perdidos."
+  },
+  "1201304375": {
+   "fragment_id": "1201304275",
+   "type": 14,
+   "heading": "Eixo B - Apuramento técnico-contratual e financeiro",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "## Eixo B - Apuramento técnico-contratual e financeiro\n\n5 - Identificar todas as entidades responsáveis pela conceção, desenvolvimento, fornecimento, manutenção, alojamento, suporte e operação da Plataforma de Classificação e Supervisão e dos sistemas e serviços de digitalização, tratamento e disponibilização das provas, bem como todos os contratos, protocolos, encomendas, acordos, subcontratos e demais instrumentos jurídicos celebrados para o efeito desde 2023, apurando os respetivos objetos, valores, adjudicatários, subcontratados, procedimentos pré-contratuais e fundamentos legais, incluindo o eventual recurso ao regime excecional previsto no Decreto-Lei n.º 105/2025, de 12 de setembro, e verificando a existência de eventual fracionamento do objeto contratual, recurso indevido a procedimentos não concorrenciais ou execução de prestações sem prévia cobertura contratual.\n\n6 - Apurar as condições de execução, acompanhamento e fiscalização dos contratos referidos no número anterior, identificando os respetivos gestores, os requisitos técnicos e níveis de serviço contratualizados, os testes de aceitação realizados, as falhas e desconformidades registadas, as modificações contratuais e serviços adicionais determinados, os pagamentos efetuados e as penalidades, garantias ou mecanismos de responsabilidade contratual acionados ou omitidos.\n\n7 - Apurar os custos totais, diretos e indiretos, da operação de classificação digital de 2026, incluindo os custos do recuo de 3 de julho, e confrontá-los com as poupanças reivindicadas pelo Governo no âmbito da reorganização do Ministério da Educação, Ciência e Inovação.\n\n8 - Apurar o enquadramento jurídico do tratamento, circulação e conservação das provas e dos dados pessoais associados ao processo de classificação digital, incluindo a repartição de responsabilidades entre as entidades intervenientes, a existência de avaliações de impacto, os mecanismos de controlo de acesso e rastreabilidade, a cadeia de custódia das provas físicas e digitais e as consequências jurídicas de eventuais perdas, trocas, duplicações, alterações ou associações incorretas de respostas e classificações."
+  },
+  "1201305075": {
+   "fragment_id": "1201304975",
+   "type": 14,
+   "heading": "Eixo D - Apuramento da responsabilidade política",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "## Eixo D - Apuramento da responsabilidade política\n\n12 - Apurar a conformidade entre as declarações públicas prestadas pelos membros do Governo, designadamente quanto à inexistência de percalços, à falsidade da maioria das denúncias, à responsabilidade das escolas pelas convocatórias, ao cumprimento do calendário e à garantia de que nenhum aluno seria prejudicado, e a informação de que o Governo dispunha em cada momento.\n\n13 - Apurar as consequências do processo e das alterações de calendário para os alunos, designadamente no acesso ao ensino superior, emissão da ficha ENES (Exames Nacionais do Ensino Secundário), prazos de inscrição na 2.ª fase, articulação com o Concurso Nacional de Acesso e com os prazos de reapreciação, bem como as medidas adotadas ou omitidas para as prevenir e mitigar, incluindo a ausência de recalibração do calendário do concurso, por contraste com o precedente de 2020.\n\n14 - Apurar as condições impostas aos professores classificadores, prazos efetivos de classificação, ausência de remuneração, apresentação de escusas de responsabilidade, e o tratamento dado pelo EduQA, IP, pelo JNE e pelo Ministério às comunicações formais que lhes foram dirigidas.\n\n15 - Apurar as responsabilidades políticas, administrativas e, se for o caso, financeiras, a todos os níveis de decisão, pelos factos objeto do inquérito."
+  },
+  "1201304775": {
+   "fragment_id": "1201304675",
+   "type": 14,
+   "heading": "Eixo C - Apuramento procedimental decisório",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "## Eixo C - Apuramento procedimental decisório\n\n9 - Apurar o processo de decisão que conduziu à generalização da classificação digital em 2026, incluindo os relatórios de avaliação do projeto-piloto de Filosofia de 2025, os pareceres técnicos, as avaliações de risco e os avisos internos produzidos ou recebidos pelo Instituto de Avaliação Educativa, IP (IAVE, IP), pelo EduQA, IP, pelo JNE, pela INCM, SA, pelo Ministério e por organizações relevantes do setor, identificando quem os conheceu e as decisões tomadas em consequência.\n\n10 - Apurar em que medida a reorganização orgânica do Ministério da Educação, Ciência e Inovação - a extinção das estruturas com competências na coordenação dos exames, a transferência de atribuições, a redução de pessoal e a devolução de docentes às escolas, a centralização da digitalização e a redução das delegações do JNE - condicionou a preparação e a execução do processo de classificação de 2026, e que avaliação de risco operacional precedeu essas decisões.\n\n11 - Apurar as circunstâncias da falha verificada no enunciado do Exame Nacional de Português de 2026, o teor integral do relatório da auditoria da Inspeção-Geral de Educação e Ciência e as condições de elaboração do parecer de equidade do EduQA, IP, designadamente a alegada não participação dos conselheiros científicos do instituto."
+  },
+  "1177819275": {
+   "fragment_id": "1177819175",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "Aprovada em 18 de setembro de 2026.\n\nO Presidente da Assembleia da República, José Pedro Aguiar-Branco."
+  }
+ },
+ "unavailable_dates": [
+  "2026-10-06"
+ ]
+}

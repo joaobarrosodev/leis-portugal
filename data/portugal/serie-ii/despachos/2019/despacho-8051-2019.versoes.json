@@ -1,0 +1,43 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:124609205:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/despacho/2019-1194544275",
+ "dre_path": "/dr/detalhe/despacho/8051-2019-124609205",
+ "source_lastmod": "2026-11-11",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1194545375",
+    "1194544675"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1194545375": {
+   "fragment_id": "1194544375",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 729/2019 - Diário da República n.º 182/2019, Série II de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/729-2019-124903246), com efeitos a partir de 2019-09-11."
+   ],
+   "markdown": "Sumário: Designação da Juíza de Direito Georgina Maria Fragoso de Abreu Fernandes Camacho como Adjunta do Gabinete do Presidente do Supremo Tribunal de Justiça.\n\nNos termos do disposto nos artigos 1.º e 5.º do Decreto-Lei n.º 188/2000, de 12 de agosto, nomeio para o lugar de adjunta do meu Gabinete, com efeitos a 01 de setembro de 2019, a senhora Juíza de Direito Georgina Maria Fragoso de Abreu Fernandes Camacho.\n\nA nomeada foi autorizada a exercer as funções por deliberação do Conselho Superior da Magistratura na sessão plenária ordinária do dia 09 de julho de 2019, nos termos dos artigos 53.º da Lei n.º 21/85, de 30 de julho (EMJ).\n\nAo exercício do cargo é aplicável, com as devidas adaptações, o regime de nomeação, exoneração, garantias, deveres e vencimento aplicável aos membros dos gabinetes ministeriais previsto no Decreto-Lei n.º 11/2012, de 20 de janeiro.\n\n> Retificado pelo/a [Declaração de Retificação n.º 729/2019 - Diário da República n.º 182/2019, Série II de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/729-2019-124903246), com efeitos a partir de 2019-09-11."
+  },
+  "1194544675": {
+   "fragment_id": "1194544575",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "30 de agosto de 2019. - O Presidente do Supremo Tribunal de Justiça, António Joaquim Piçarra.\n\n312566319"
+  }
+ },
+ "unavailable_dates": [
+  "2019-09-11"
+ ]
+}

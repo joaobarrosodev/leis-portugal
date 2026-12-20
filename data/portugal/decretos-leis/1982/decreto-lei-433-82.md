@@ -134,7 +134,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/433/1982/p/cons/20251217/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1982-34484875
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1982-34484875
-  retrieved_at: '2026-10-22T11:44:58Z'
+  retrieved_at: '2026-12-20T10:26:22Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -145,7 +145,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:44:58Z'
+  generated_at: '2026-12-20T10:26:22Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-433-82.versoes.json.
 reuse:
   status: permitted
@@ -207,7 +207,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:44:58Z'
+  checked_at: '2026-12-20T10:26:22Z'
   warnings: []
   errors: []
 ---
@@ -239,6 +239,8 @@ Assim, usando da faculdade conferida pela Lei n.º 24/82, de 23 de Agosto, o Gov
 I PARTE
 
 Da contra-ordenação e da coima em geral
+
+> Retificado pelo/a [Declaração - Diário da República n.º 4/1983, Série I de 1983-01-06](https://diariodarepublica.pt/dr/detalhe/declaracao/1983-540672), em vigor a partir de 1982-11-01
 
 ### I Parte — Da contra-ordenação e da coima em geral
 
@@ -513,6 +515,8 @@ c) Estiver pendente a partir da notificação do despacho que procede ao exame p
 2 - Nos casos previstos nas alíneas b) e c) do número anterior, a suspensão não pode ultrapassar seis meses.
 
 > Alterado pelo/a Artigo único do/a [Lei n.º 109/2001 - Diário da República n.º 296/2001, Série I-A de 2001-12-24](https://diariodarepublica.pt/dr/detalhe/lei/109-2001-536642), em vigor a partir de 2001-12-29
+
+> Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 244/95 - Diário da República n.º 213/1995, Série I-A de 1995-09-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/244-1995-563986), em vigor a partir de 1990-01-15
 
 ###### Artigo 28.º — (Interrupção da prescrição)
 
@@ -834,6 +838,8 @@ b) A indicação de que em caso de impossibilidade de pagamento tempestivo deve 
 
 3 - O recurso é feito por escrito e apresentado à autoridade administrativa que aplicou a coima no prazo de 20 dias após o seu conhecimento pelo arguido, devendo constar de alegações e conclusões.
 
+> Nota: [Acórdão n.º 265/2001 - Diário da República n.º 163/2001, Série I-A de 2001-07-16](https://diariodarepublica.pt/dr/detalhe/acordao/265-2001-395970) Declarada a inconstituticionalidade, com força obrigatória geral, da norma que resulta das disposições conjugadas constantes do nº 3 do art. 59º e do nº 1 do art. 63º deste diploma
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 244/95 - Diário da República n.º 213/1995, Série I-A de 1995-09-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/244-1995-563986), em vigor a partir de 1995-10-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 356/89 - Diário da República n.º 239/1989, Série I de 1989-10-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/356-1989-549005), em vigor a partir de 1990-01-15
@@ -997,6 +1003,8 @@ e) O tribunal decidir através de despacho não obstante o recorrente se ter opo
 3 - Nestes casos, a decisão sobre o requerimento constitui questão prévia, que será resolvida por despacho não fundamentado do tribunal, equivalendo o seu indeferimento à retirada do recurso.
 
 4 - O recurso seguirá a tramitação do recurso em processo penal, tendo em conta as especialidades que resultam deste diploma.
+
+> Nota: [Acórdão n.º 27/2006 - Diário da República n.º 45/2006, Série I-A de 2006-03-03](https://diariodarepublica.pt/dr/detalhe/acordao/27-2006-693064) Declara a inconstitucionalidade, com força obrigatória geral, da norma constante do n.º 1 do artigo 74.º do Decreto-Lei n.º 433/82, de 27 de Outubro, conjugada com o artigo 411.º do Código de Processo Penal, quando dela decorre que, em processo contra-ordenacional, o prazo para o recorrente motivar o recurso é mais curto do que o prazo da correspondente resposta.
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 244/95 - Diário da República n.º 213/1995, Série I-A de 1995-09-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/244-1995-563986), em vigor a partir de 1995-10-01
 

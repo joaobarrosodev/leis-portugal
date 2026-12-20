@@ -106,7 +106,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/111/2005/p/cons/20110307/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-34448575
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-34448575
-  retrieved_at: '2026-10-22T11:42:26Z'
+  retrieved_at: '2026-12-20T10:22:44Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -117,7 +117,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:42:26Z'
+  generated_at: '2026-12-20T10:22:44Z'
   notes: 6 versão(ões); histórico completo em decreto-lei-111-2005.versoes.json.
 reuse:
   status: permitted
@@ -238,7 +238,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:42:26Z'
+  checked_at: '2026-12-20T10:22:44Z'
   warnings: []
   errors: []
 ---
@@ -264,6 +264,18 @@ Foram promovidas as diligências necessárias à audição da Ordem dos Advogado
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 33/2011 - Diário da República n.º 46/2011, Série I de 2011-03-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2011-279421), em vigor a partir de 2011-04-06
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 99/2010 - Diário da República n.º 171/2010, Série I de 2010-09-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2010-344272), em vigor a partir de 2010-10-01
+
+> Alterado pelo/a Artigo 48.º do/a [Decreto-Lei n.º 247-B/2008 - Diário da República n.º 251/2008, Suplemento n.º 1, Série I de 2008-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-b-2008-487360), em vigor a partir de 2008-12-31
+
+> Alterado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 318/2007 - Diário da República n.º 186/2007, Série I de 2007-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/318-2007-642051), em vigor a partir de 2007-09-27
+
+> Alterado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 125/2006 - Diário da República n.º 124/2006, Série I-A de 2006-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2006-356373), em vigor a partir de 2006-07-14
+
+> Alterado pelo/a Artigo 64.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, Suplemento n.º 1, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
 
 ### Capítulo I — Regime especial de constituição imediata de sociedades
 

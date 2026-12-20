@@ -3,7 +3,7 @@
  "id": "pt:dre:889277003:por",
  "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2024-915235693",
  "dre_path": "/dr/detalhe/portaria/236-a-2024-889277003",
- "source_lastmod": "2025-04-15",
+ "source_lastmod": "2026-12-14",
  "versions": [
   {
    "date": "2024-09-27",
@@ -113,6 +113,73 @@
     "915235616",
     "915235617"
    ]
+  },
+  {
+   "date": "2027-01-01",
+   "future": true,
+   "acts": [
+    {
+     "id": "pt:dre:1204392196:por",
+     "title": "Portaria n.º 564/2026/1",
+     "published": "2026-12-14",
+     "dre_path": "/dr/detalhe/portaria/564-2026-1204392196"
+    }
+   ],
+   "changes": [
+    "Altera Artigo 5.º"
+   ],
+   "fragments": [
+    "915235596",
+    "915239778",
+    "915235598",
+    "915239779",
+    "915235600",
+    "1204637075",
+    "915235602",
+    "915235603",
+    "915235604",
+    "915235605",
+    "915235606",
+    "915235607",
+    "915235608",
+    "915235609",
+    "915235610",
+    "915235618",
+    "915235619",
+    "915235620",
+    "915235621",
+    "915235622",
+    "915235623",
+    "915235624",
+    "915235625",
+    "915235626",
+    "915235627",
+    "915235628",
+    "915235630",
+    "915235631",
+    "915235632",
+    "915235649",
+    "915235656",
+    "915235657",
+    "915235658",
+    "915235659",
+    "915235660",
+    "915235661",
+    "915235662",
+    "915235663",
+    "915235664",
+    "915235665",
+    "915235666",
+    "915235667",
+    "915235668",
+    "915235611",
+    "915235612",
+    "915235613",
+    "915235614",
+    "915235615",
+    "915235616",
+    "915235617"
+   ]
   }
  ],
  "fragments": {
@@ -122,7 +189,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Portaria n.º 236-A/2024/1\n\nde 27 de setembro\n\nO Decreto-Lei n.º 44/2024, de 10 de julho, estabelece as condições em que o Estado pode prestar uma garantia pessoal a instituições de crédito, com vista à viabilização de concessão de crédito à habitação própria permanente a jovens até aos 35 anos.\n\nNos termos do artigo 4.º do referido decreto-lei, compete aos membros do Governo responsáveis pelas áreas das finanças, da habitação e da juventude aprovar a regulamentação necessária ao disposto nesse decreto-lei. Deste modo, importa fixar as regras aplicáveis à concessão da garantia pessoal do Estado às operações de crédito que reúnam as condições estipuladas nesse diploma legislativo.\n\nForam ouvidos o Banco de Portugal e a Associação Portuguesa de Bancos.\n\nAssim:\n\nAo abrigo do disposto no artigo 4.º do Decreto-Lei n.º 44/2024, de 10 de julho, manda o Governo, pelo Ministro de Estado e das Finanças, pelo Ministro das Infraestruturas e Habitação e pela Ministra da Juventude e Modernização, o seguinte:"
+   "markdown": "O Decreto-Lei n.º 44/2024, de 10 de julho, estabelece as condições em que o Estado pode prestar uma garantia pessoal a instituições de crédito, com vista à viabilização de concessão de crédito à habitação própria permanente a jovens até aos 35 anos.\n\nNos termos do artigo 4.º do referido decreto-lei, compete aos membros do Governo responsáveis pelas áreas das finanças, da habitação e da juventude aprovar a regulamentação necessária ao disposto nesse decreto-lei. Deste modo, importa fixar as regras aplicáveis à concessão da garantia pessoal do Estado às operações de crédito que reúnam as condições estipuladas nesse diploma legislativo.\n\nForam ouvidos o Banco de Portugal e a Associação Portuguesa de Bancos.\n\nAssim:\n\nAo abrigo do disposto no artigo 4.º do Decreto-Lei n.º 44/2024, de 10 de julho, manda o Governo, pelo Ministro de Estado e das Finanças, pelo Ministro das Infraestruturas e Habitação e pela Ministra da Juventude e Modernização, o seguinte:"
   },
   "915235597": {
    "fragment_id": "915235695",
@@ -535,6 +602,16 @@
    "in_force_from": null,
    "changed_by": [],
    "markdown": "## Anexo I — Garantia de Carteira\n\nContrato de Garantia\n\nEntre:\n\nO Estado Português, no presente contrato representado pela diretora-geral do Tesouro e Finanças, ..., nos termos do disposto no n.º 2 do artigo 5.º da Portaria n.º… de …, e no artigo 17.º da Lei n.º 112/97, de 16 de setembro, na sua redação atual, a seguir designado por:\n\nO Garante, como primeiro outorgante; e\n\nO ..., pessoa coletiva n.º ..., com sede ..., representado por ..., que outorgam o presente contrato na qualidade de ..., a seguir designado por a instituição ou IC, como segunda outorgante.\n\nConsiderando:\n\nO Decreto-Lei n.º 44/2024, de 10 de julho, que estabelece as condições em que o Estado pode prestar garantia pessoal a instituições de crédito com vista à viabilização de concessão de crédito à habitação própria permanente;\n\nA Portaria n.º …, que regulamenta as condições da concessão de garantia pessoal pelo Estado para assegurar a realização, por parte de instituições de crédito, e sucursais em Portugal de instituições de crédito com sede no estrangeiro, de operações de crédito com vista à aquisição da primeira habitação própria permanente;\n\nO despacho do Ministro de Estado e das Finanças que autorizou a concessão da garantia de carteira …;\n\nQue a garantia pessoal do Estado é prestada através da Direção-Geral do Tesouro e Finanças:"
+  },
+  "1204637075": {
+   "fragment_id": "915235699",
+   "type": 11,
+   "heading": "Artigo 5.º — Requisitos de acesso à garantia",
+   "in_force_from": "2027-01-01",
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Portaria n.º 564/2026/1 - Diário da República n.º 240/2026, Série I de 2026-12-14](https://diariodarepublica.pt/dr/detalhe/portaria/564-2026-1204392196), em vigor a partir de 2027-01-01."
+   ],
+   "markdown": "###### Artigo 5.º — Requisitos de acesso à garantia\n\n1 - Os procedimentos a observar entre a DGTF e as instituições relativos à garantia constam do Protocolo, cuja minuta é aprovada em anexo à presente portaria, ao qual as instituições podem aderir no prazo de 30 dias, contado a partir da entrada em vigor da presente portaria.\n\n2 - Para a formalização da garantia à carteira das operações elegíveis nos termos definidos no Decreto-Lei n.º 44/2024, de 10 de julho, e na presente portaria, bem como dos procedimentos a observar relativos à disponibilização do financiamento garantido pelo Estado a favor dos mutuários, e a respetiva gestão, controlo e execução da garantia, recuperação do crédito executado e prestação de informação periódica ao Estado, incluindo à entidade fiscalizadora e aos mutuários, serão celebrados Contratos de Garantia (\"Garantia de Carteira\" ou \"Garantia\") entre o Estado, através da DGTF, e as instituições aderentes ao Protocolo.\n\n3 - Os contratos de crédito garantidos pelo Estado devem ser celebrados entre os mutuários e a instituição após a data da adesão ao Protocolo e da assinatura da Garantia referidos no número anterior.\n\n4 - Para beneficiar da garantia pessoal concedida pelo Estado, os contratos de crédito entre as instituições e os mutuários devem ser formalizados até ao dia 31 de dezembro de 2027.\n\n5 - O prazo referido no número anterior pode ser prorrogado após avaliação do impacto da medida.\n\n> Nota: [Artigo 3.º, Portaria n.º 187/2025/1 - Diário da República n.º 74/2025, Série I de 2025-04-15](https://diariodarepublica.pt/dr/detalhe/portaria/187-2025-915072122) Para efeitos de adesão ao Protocolo das instituições a que se refere a alínea b) do n.º 1 do artigo 1.º da presente Portaria, o prazo a que se refere o n.º 1 do presente artigo conta-se a partir de 16/04/2025.\n\n> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 564/2026/1 - Diário da República n.º 240/2026, Série I de 2026-12-14](https://diariodarepublica.pt/dr/detalhe/portaria/564-2026-1204392196), em vigor a partir de 2027-01-01."
   }
  }
 }

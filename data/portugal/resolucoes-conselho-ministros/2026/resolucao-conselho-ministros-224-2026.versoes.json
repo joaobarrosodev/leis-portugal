@@ -1,0 +1,943 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:1195884750:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/resolucao-conselho-ministros/2026-1196265075",
+ "dre_path": "/dr/detalhe/resolucao-conselho-ministros/224-2026-1195884750",
+ "source_lastmod": "2026-12-10",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1203899675",
+    "1196265475",
+    "1196265675",
+    "1196265875",
+    "1196266075",
+    "1196266275",
+    "1196266475",
+    "1196266675",
+    "1196276875",
+    "1196277075",
+    "1196277275",
+    "1196277475",
+    "1196277675",
+    "1196277875",
+    "1196278075",
+    "1196278275",
+    "1196278475",
+    "1196278675",
+    "1196278875",
+    "1196279075",
+    "1196279275",
+    "1196279475",
+    "1196279675",
+    "1196279875",
+    "1196280075",
+    "1196280275",
+    "1196280475",
+    "1196280675",
+    "1196280875",
+    "1196281075",
+    "1196281275",
+    "1196281475",
+    "1196281675",
+    "1196281875",
+    "1196282075",
+    "1196282275",
+    "1196282475",
+    "1196282675",
+    "1196282875",
+    "1196283075",
+    "1196283275",
+    "1196283475",
+    "1196283675",
+    "1196283875",
+    "1196284075",
+    "1196284275",
+    "1196284475",
+    "1196284675",
+    "1196284875",
+    "1196285075",
+    "1196285275",
+    "1196285475",
+    "1196285675",
+    "1196285875",
+    "1196286075",
+    "1196286275",
+    "1196286475",
+    "1196286675",
+    "1196286875",
+    "1196287075",
+    "1196287275",
+    "1196287475",
+    "1196287675",
+    "1196287875",
+    "1196288075",
+    "1196288275",
+    "1196288475",
+    "1196288675",
+    "1196288875",
+    "1196289075",
+    "1196289275",
+    "1196289475",
+    "1196289675",
+    "1196289875",
+    "1196290075",
+    "1196290275",
+    "1196290475",
+    "1196290675",
+    "1196290875",
+    "1196291075",
+    "1196291275",
+    "1196291475",
+    "1196291675",
+    "1196291875",
+    "1196292075",
+    "1196292275",
+    "1196292475",
+    "1196292675",
+    "1196292875",
+    "1196293075",
+    "1196293275",
+    "1196293475",
+    "1196293675",
+    "1196293875",
+    "1196294075",
+    "1196294275",
+    "1196294475",
+    "1196294675",
+    "1196294875",
+    "1196295075",
+    "1196295275",
+    "1196295475"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1203899675": {
+   "fragment_id": "1196265175",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 44/2026/1 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/44-2026-1203684888), com efeitos a partir de 2026-11-23."
+   ],
+   "markdown": "> Retificado pelo/a [Declaração de Retificação n.º 44/2026/1 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/44-2026-1203684888), com efeitos a partir de 2026-11-23."
+  },
+  "1196265475": {
+   "fragment_id": "1196265375",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "Presidência do Conselho de Ministros, 5 de novembro de 2026. - Pelo Primeiro-Ministro, Joaquim Miranda Sarmento, Ministro de Estado e das Finanças."
+  },
+  "1196265675": {
+   "fragment_id": "1196265575",
+   "type": 14,
+   "heading": "Anexo — (a que se refere o n.º 1)",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "## Anexo — (a que se refere o n.º 1)"
+  },
+  "1196265875": {
+   "fragment_id": "1196265775",
+   "type": 14,
+   "heading": "Anexo — Regulamento Municipal de Organização e Funcionamento da Polícia Municipal de Loulé",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "## Anexo — Regulamento Municipal de Organização e Funcionamento da Polícia Municipal de Loulé"
+  },
+  "1196266075": {
+   "fragment_id": "1196265975",
+   "type": 13,
+   "heading": "Título I — DISPOSIÇÕES GERAIS",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "## Título I — DISPOSIÇÕES GERAIS"
+  },
+  "1196266275": {
+   "fragment_id": "1196266175",
+   "type": 1,
+   "heading": "Capítulo I — OBJETIVOS",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo I — OBJETIVOS"
+  },
+  "1196266475": {
+   "fragment_id": "1196266375",
+   "type": 11,
+   "heading": "Artigo 1.º — Lei habilitante",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 1.º — Lei habilitante\n\nO presente Regulamento é aprovado nos termos e para os efeitos previstos nos artigos 112.º, n.º 7, 237.º e 241.º da Constituição da República Portuguesa, no uso das competências conferidas pela alínea o) do n.º 2 do artigo 23.º e pelas alíneas g), m), o) e w) do n.º 1 do artigo 25.º, ambos da Lei n.º 75/2013, de 12 de setembro, e em cumprimento do disposto na Lei n.º 19/2004, de 20 de maio, no Decreto-Lei n.º 197/2008, de 7 de outubro, no Decreto-Lei n.º 239/2009, de 16 de setembro, e no artigo 146.º do Código de Procedimento Administrativo."
+  },
+  "1196266675": {
+   "fragment_id": "1196266575",
+   "type": 11,
+   "heading": "Artigo 2.º — Objeto",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 2.º — Objeto\n\nO presente Regulamento tem por objeto a definição da organização e funcionamento do Serviço de Polícia Municipal de Loulé."
+  },
+  "1196276875": {
+   "fragment_id": "1196266775",
+   "type": 11,
+   "heading": "Artigo 3.º — Competência territorial",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 3.º — Competência territorial\n\n1 - A Polícia Municipal de Loulé exerce as suas competências na área do município, que é constituído por 9 freguesias, inseridas numa extensão de 764,39 km<sup>2</sup> com uma população de 72 373 habitantes.\n\n2 - Os agentes de Polícia Municipal não podem atuar fora da área de circunscrição do Município de Loulé, exceto em situação de flagrante delito ou em situação de emergência mediante solicitação da autoridade competente."
+  },
+  "1196277075": {
+   "fragment_id": "1196276975",
+   "type": 1,
+   "heading": "Capítulo II — NATUREZA E COMPETÊNCIAS",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo II — NATUREZA E COMPETÊNCIAS"
+  },
+  "1196277275": {
+   "fragment_id": "1196277175",
+   "type": 11,
+   "heading": "Artigo 4.º — Natureza e atribuições",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 4.º — Natureza e atribuições\n\n1 - A Polícia Municipal de Loulé é um serviço de polícia administrativa, com poderes de autoridade, estrutura, organização e hierarquia próprias nos termos da Lei n.º 19/2004 de 20 de maio, dependendo diretamente do Presidente da Câmara Municipal de Loulé.\n\n2 - No exercício das funções de polícia administrativa, compete à Polícia Municipal fiscalizar, na área da sua jurisdição, o cumprimento das leis e regulamentos que disciplinam matérias relativas às atribuições da autarquia e à competência dos seus órgãos e demais competências que a lei lhe atribua.\n\n3 - A Polícia Municipal de Loulé coopera com as Forças de Segurança na manutenção da tranquilidade pública e na proteção das comunidades locais.\n\n4 - À Polícia Municipal é vedado o exercício das atividades previstas na legislação sobre Segurança Interna e nas leis orgânicas das Forças de Segurança, sem prejuízo do disposto no presente Regulamento."
+  },
+  "1196277475": {
+   "fragment_id": "1196277375",
+   "type": 11,
+   "heading": "Artigo 5.º — Funções da Polícia Municipal",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 5.º — Funções da Polícia Municipal\n\n1 - A Polícia Municipal de Loulé exerce as suas funções, nomeadamente, em matéria de:\n\na) Fiscalização do cumprimento das normas regulamentares municipais;\n\nb) Fiscalização do cumprimento das normas de âmbito nacional ou regional cuja competência de aplicação ou fiscalização caiba ao município;\n\nc) Aplicação efetiva das decisões das autoridades municipais.\n\n2 - Exerce ainda funções nos seguintes domínios:\n\na) Vigilância de espaços públicos ou abertos ao público, designadamente de áreas circundantes de escolas, em coordenação com as forças de segurança;\n\nb) Vigilância nos transportes urbanos locais, em coordenação com as forças de segurança;\n\nc) Intervenção em programas destinados à ação das polícias junto das escolas ou grupos específicos de cidadãos;\n\nd) Guarda de edifícios e equipamentos municipais, em colaboração com o Gabinete de Vigilância e Proteção do Património;\n\ne) Regulação e fiscalização do trânsito rodoviário e pedonal na área de jurisdição municipal.\n\n3 - Para os efeitos referidos no n.º 1, os órgãos e agentes da Polícia Municipal têm competência para o levantamento de auto ou o desenvolvimento de inquérito por ilícito de mera ordenação social, de transgressão ou criminal por factos estritamente conexos com violação de lei ou recusa da prática de ato legalmente devido no âmbito das relações administrativas.\n\n4 - Quando, por efeito do exercício dos poderes de autoridade previstos no n.º 1 e no n.º 2, os órgãos e agentes da Polícia Municipal verifiquem diretamente o cometimento de qualquer crime podem proceder à identificação e revista dos suspeitos no local do cometimento do ilícito, bem como à sua imediata condução à autoridade judiciária ou ao órgão de polícia criminal competente.\n\n5 - Sem prejuízo do disposto nos números anteriores, é vedado às polícias municipais o exercício de competências próprias dos órgãos de polícia criminal."
+  },
+  "1196277675": {
+   "fragment_id": "1196277575",
+   "type": 11,
+   "heading": "Artigo 6.º — Competências",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 6.º — Competências\n\n1 - A Polícia Municipal, no exercício das suas funções, é competente em matéria de:\n\na) Fiscalização do cumprimento dos regulamentos municipais e da aplicação das normas legais, designadamente nos domínios do urbanismo, da construção, da defesa e proteção da natureza e do ambiente, do património cultural e dos recursos cinegéticos;\n\nb) Apreensão provisória de objetos que serviram ou estavam destinados a servir para a prática de uma contraordenação, ou que por esta sejam produzidos, e bem assim quaisquer outros suscetíveis de servir de prova, nos termos e para os efeitos do ilícito de mera ordenação social e respetivo processo;\n\nc) Fiscalização do cumprimento das normas de estacionamento de veículos e de circulação rodoviária, incluindo a participação de acidentes de viação, que não envolvam procedimento criminal;\n\nd) Execução coerciva, nos termos da lei, dos atos administrativos das autoridades municipais;\n\ne) Adoção das providências organizativas apropriadas aquando da realização de eventos na via pública que impliquem restrições à circulação, em coordenação com as forças de segurança competentes, quando necessário;\n\nf) Detenção e entrega imediata, a autoridade judiciária ou a entidade policial, de suspeitos de crime punível com pena de prisão, em caso de flagrante delito, nos termos da lei processual penal;\n\ng) Denúncia dos crimes de que tiverem conhecimento no exercício das suas funções, e por causa delas, e competente do levantamento do auto, bem como da prática dos atos cautelares necessários e urgentes para assegurar os meios de prova, nos termos da lei processual penal, até à chegada do órgão de polícia criminal competente;\n\nh) Elaboração de autos de notícia, autos de contraordenação ou transgressão por infrações às normas referidas no artigo anterior;\n\ni) Elaboração dos autos de notícia, com remessa à autoridade competente, por infrações cuja fiscalização não seja da competência do município, nos casos em que a lei o imponha ou permita;\n\nj) Ações de polícia ambiental;\n\nk) Ações de polícia mortuária;\n\nl) Garantia no cumprimento das leis e regulamentos que envolvam competências municipais de fiscalização.\n\n2 - A Polícia Municipal, por determinação da Câmara Municipal, promove, por si ou em colaboração com outras entidades, ações de sensibilização e divulgação de matérias de relevante interesse social no município, designadamente nos domínios da proteção do ambiente, utilização dos espaços públicos, e no âmbito da proteção civil, e cooperam com outras entidades, sempre que se justifique, nomeadamente forças de segurança, na prevenção e segurança rodoviária.\n\n3 - A Polícia Municipal pode ainda proceder à execução de comunicações, notificações e pedidos de averiguações por ordem das autoridades judiciárias e de outras tarefas locais de natureza administrativa, mediante protocolo do Governo com o Município.\n\n4 - A Polícia Municipal de Loulé integra, em situação de crise ou de calamidade pública, o Serviço Municipal de Proteção Civil."
+  },
+  "1196277875": {
+   "fragment_id": "1196277775",
+   "type": 11,
+   "heading": "Artigo 7.º — Competências específicas no domínio de circulação rodoviária e do estacionamento de veículos",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 7.º — Competências específicas no domínio de circulação rodoviária e do estacionamento de veículos\n\nNo domínio da circulação rodoviária e do estacionamento de veículos, a Polícia Municipal exerce, nomeadamente, as seguintes competências específicas:\n\na) Fiscalização, em geral, do cumprimento das disposições do Código da Estrada e legislação complementar nas vias públicas sob jurisdição municipal;\n\nb) Fiscalização dos limites de velocidade fixados para vigorar nas vias públicas sob jurisdição municipal;\n\nc) Regulação do trânsito rodoviário e pedonal, na área de jurisdição municipal;\n\nd) Fiscalização do estacionamento de veículos em lugares públicos sob jurisdição municipal;\n\ne) Adoção de providências organizativas apropriadas, aquando da realização de eventos na via pública que impliquem restrições à circulação, em coordenação com as Forças de Segurança competentes, quando necessário."
+  },
+  "1196278075": {
+   "fragment_id": "1196277975",
+   "type": 11,
+   "heading": "Artigo 8.º — Competências específicas no domínio da edificação e da urbanização",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 8.º — Competências específicas no domínio da edificação e da urbanização\n\nSem prejuízo do previsto no artigo 5.º do presente Regulamento, no domínio da edificação e da urbanização, a Polícia Municipal, por determinação do Presidente da Câmara ou em cumprimento de deliberações camarárias, pode, ainda, exercer as seguintes competências específicas:\n\na) Elaborar autos de notícia por violação das normas do Regime Jurídico da Urbanização e Edificação (RJUE) e das demais normas legais e regulamentares aplicáveis;\n\nb) Proceder à selagem de estaleiros de obras e respetivos equipamentos;\n\nc) Garantir a execução coerciva das ordens de demolição total ou parcial das construções que ameacem ruína ou ofereçam perigo para a saúde pública e para a segurança das pessoas;\n\nd) Garantir a execução coerciva, com tomada de posse administrativa dos respetivos imóveis, de obras impostas pela Câmara Municipal, designadamente de correção de más condições de segurança ou de salubridade, bem como, em caso de incumprimento, de quaisquer medidas de tutela da legalidade urbanística previstas na lei;\n\ne) Garantir a execução coerciva de despejo sumário dos prédios ou parte dos prédios nos quais haja de realizar-se obras de conservação necessárias à correção de más condições de segurança ou de salubridade ou de demolição, sempre que tal se mostre necessário à execução das mesmas, bem como no caso de utilização ilegal dos edifícios ou frações;\n\nf) Apreender objetos, no âmbito da aplicação de sanções acessórias decididas, em processos de contraordenação da competência da Câmara."
+  },
+  "1196278275": {
+   "fragment_id": "1196278175",
+   "type": 1,
+   "heading": "Capítulo III — DIREITOS E DEVERES DOS AGENTES DE POLÍCIA MUNICIPAL",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo III — DIREITOS E DEVERES DOS AGENTES DE POLÍCIA MUNICIPAL"
+  },
+  "1196278475": {
+   "fragment_id": "1196278375",
+   "type": 11,
+   "heading": "Artigo 9.º — Princípio geral",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 9.º — Princípio geral\n\n1 - Os agentes de Polícia Municipal gozam de todos os direitos e estão sujeitos aos deveres e incompatibilidades consignados na Constituição e no estatuto disciplinar dos trabalhadores que exercem funções públicas, sem prejuízo do regime próprio previsto no presente Regulamento, e no Decreto-Lei n.º 239/2009, de 16 de setembro.\n\n2 - São agentes de Polícia Municipal todos os que prestam serviço na carreira de Polícia Municipal.\n\n3 - São ainda agentes de Polícia Municipal outros quadros dirigentes, caso existam."
+  },
+  "1196278675": {
+   "fragment_id": "1196278575",
+   "type": 11,
+   "heading": "Artigo 10.º — Exercício das funções de agente de Polícia Municipal",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 10.º — Exercício das funções de agente de Polícia Municipal\n\n1 - No exercício das funções de Polícia Municipal os agentes estão obrigados ao uso de uniforme e de cartão de identificação pessoal.\n\n2 - No exercício das suas funções, os agentes da Polícia Municipal têm a faculdade de entrar livremente em todos os lugares públicos, onde o acesso do público dependa do pagamento de uma entrada ou da realização de certa despesa, dos quais se encontram dispensados.\n\n3 - Os agentes da Polícia Municipal podem, ainda, no desempenho das suas funções de vigilância, circular livremente nos transportes públicos, na área da sua competência, desde que devidamente uniformizados e identificados."
+  },
+  "1196278875": {
+   "fragment_id": "1196278775",
+   "type": 11,
+   "heading": "Artigo 11.º — Recurso a meios coercivos",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 11.º — Recurso a meios coercivos\n\n1 - Os agentes da Polícia Municipal só podem utilizar os meios coercivos previstos na lei que tenham sido superiormente colocados à sua disposição, na estrita medida das necessidades decorrentes do exercício das suas funções, da sua legítima defesa ou de terceiros de acordo com os condicionalismos legais, nos seguintes casos:\n\na) Para repelir uma agressão ilícita, atual ou iminente de interesses ou direitos juridicamente protegidos, em defesa própria ou de terceiros;\n\nb) Para vencer a resistência à execução de um serviço no exercício das suas funções, depois de ter feito aos resistentes intimação formal de obediência e esgotados que tenham sido quaisquer outros meios para o conseguir.\n\n2 - À utilização de armas de defesa por agentes da Polícia Municipal são aplicáveis, com as devidas adaptações decorrentes das especiais competências exercidas por este serviço municipal, as restrições e demais regras previstas no decreto-lei que regula as situações de recurso a arma de fogo em ação policial.\n\n3 - Quando o interesse público determine a indispensabilidade do uso de meios coercivos não autorizados ou não disponíveis para a Polícia Municipal, os agentes devem solicitar a intervenção das forças de segurança territorialmente competentes."
+  },
+  "1196279075": {
+   "fragment_id": "1196278975",
+   "type": 11,
+   "heading": "Artigo 12.º — Poderes de autoridade",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 12.º — Poderes de autoridade\n\n1 - Quem faltar à obediência devida a ordem ou mandado legal e legítimo que tenham sido regularmente comunicados e emanados de agente da Polícia Municipal incorre na prática de crime de desobediência, previsto e punido nos termos da lei penal.\n\n2 - Quando necessário ao exercício das suas funções de fiscalização ou na elaboração de autos para que são competentes, os agentes da Polícia Municipal podem identificar os infratores, bem como solicitar a apresentação de documentos de identificação necessários à ação de fiscalização, nos termos da lei."
+  },
+  "1196279275": {
+   "fragment_id": "1196279175",
+   "type": 11,
+   "heading": "Artigo 13.º — Direitos dos agentes de Polícia Municipal",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 13.º — Direitos dos agentes de Polícia Municipal\n\n1 - Para além dos direitos gerais previstos no n.º 1 do artigo 9.º deste Regulamento, são ainda direitos dos agentes de Polícia Municipal:\n\na) O direito de acesso e livre-trânsito;\n\nb) O direito de detenção, uso e porte de arma fora do serviço;\n\nc) O direito a regime penitenciário especial.\n\n2 - Os direitos acima descritos têm o seu conteúdo material definido no Decreto-Lei n.º 239/2009, de 16 de setembro."
+  },
+  "1196279475": {
+   "fragment_id": "1196279375",
+   "type": 11,
+   "heading": "Artigo 14.º — Deveres dos agentes de Polícia Municipal",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 14.º — Deveres dos agentes de Polícia Municipal\n\n1 - São deveres dos agentes de Polícia Municipal:\n\na) O dever de obediência hierárquica;\n\nb) O dever de sigilo profissional;\n\nc) O dever de denúncia;\n\nd) O dever de uso de uniforme;\n\ne) O dever de identificação.\n\n2 - Os deveres acima descritos têm o seu conteúdo material definido no Decreto-Lei n.º 239/2009, de 16 de setembro."
+  },
+  "1196279675": {
+   "fragment_id": "1196279575",
+   "type": 13,
+   "heading": "Título II — ESTRUTURA E ORGANIZAÇÃO",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "## Título II — ESTRUTURA E ORGANIZAÇÃO"
+  },
+  "1196279875": {
+   "fragment_id": "1196279775",
+   "type": 1,
+   "heading": "Capítulo I — ASPETOS GERAIS",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo I — ASPETOS GERAIS"
+  },
+  "1196280075": {
+   "fragment_id": "1196279975",
+   "type": 11,
+   "heading": "Artigo 15.º — Estrutura da Polícia Municipal",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 15.º — Estrutura da Polícia Municipal\n\n1 - A Polícia Municipal de Loulé enquadra-se, nos termos legais, na estrutura orgânica dos serviços municipais e depende diretamente do Presidente da Câmara Municipal.\n\n2 - O Serviço de Polícia Municipal é dirigido por um Comandante equiparado para todos os efeitos a cargo de dirigente intermédio de 1.º grau nos termos da lei e da estrutura orgânica dos serviços municipais.\n\n3 - O Comandante do Serviço de Polícia Municipal é coadjuvado por um Adjunto de Comando, equiparado para todos os efeitos a cargo de dirigente intermédio de 2.º grau nos termos da lei e da estrutura orgânica dos serviços municipais."
+  },
+  "1196280275": {
+   "fragment_id": "1196280175",
+   "type": 11,
+   "heading": "Artigo 16.º — Competências do Comandante da Polícia Municipal",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 16.º — Competências do Comandante da Polícia Municipal\n\nAo Comandante da Polícia Municipal de Loulé compete:\n\na) Dirigir, coordenar e fiscalizar todos os Serviços da Polícia Municipal;\n\nb) Ditar as ordens e instruções que estime convenientes para o melhor funcionamento dos serviços em causa;\n\nc) Exercer o comando, sobre todo o pessoal do Serviço, mediante as estruturas hierárquicas estabelecidas;\n\nd) Promover a ação disciplinar;\n\ne) Propor à Câmara Municipal de Loulé a atribuição de prémios e recompensas ao pessoal;\n\nf) Elaborar um relatório anual de atividades e resultados a submeter à apreciação da Câmara Municipal de Loulé;\n\ng) Representar o Serviço de Polícia Municipal de Loulé perante autoridades e organismos, sem prejuízo da representação que corresponda ao presidente da Câmara Municipal de Loulé;\n\nh) Promover a vigilância dos edifícios municipais que, por razões especiais, não possa ser garantida por outros meios;\n\ni) Promover a fiscalização do cumprimento de regulamentos e outros normativos de âmbito municipal;\n\nj) Cumprir qualquer outra função que lhe seja atribuída por ordenamento jurídico, ou por determinação do presidente da Câmara Municipal."
+  },
+  "1196280475": {
+   "fragment_id": "1196280375",
+   "type": 11,
+   "heading": "Artigo 17.º — Adjunto de Comando",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 17.º — Adjunto de Comando\n\nCompete ao Adjunto de Comando coadjuvar o Comandante da Polícia Municipal na gestão operacional no âmbito das atividades da Polícia Municipal."
+  },
+  "1196280675": {
+   "fragment_id": "1196280575",
+   "type": 11,
+   "heading": "Artigo 18.º — Coordenação da Polícia Municipal com as forças de segurança",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 18.º — Coordenação da Polícia Municipal com as forças de segurança\n\nA coordenação entre a Polícia Municipal e as forças de segurança é assegurada, em articulação, pelo presidente da Câmara e pelos Comandantes das forças de segurança na área do município."
+  },
+  "1196280875": {
+   "fragment_id": "1196280775",
+   "type": 1,
+   "heading": "Capítulo II — PESSOAL",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo II — PESSOAL"
+  },
+  "1196281075": {
+   "fragment_id": "1196280975",
+   "type": 11,
+   "heading": "Artigo 19.º — Constituição do Serviço da Polícia Municipal",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 19.º — Constituição do Serviço da Polícia Municipal\n\n1 - O Serviço de Polícia Municipal de Loulé é constituído por pessoal uniformizado e pessoal não uniformizado, nos termos do presente regulamento.\n\n2 - O pessoal não uniformizado integrado no Serviço de Polícia Municipal desempenhará as suas funções de acordo com a categoria profissional."
+  },
+  "1196281275": {
+   "fragment_id": "1196281175",
+   "type": 11,
+   "heading": "Artigo 20.º — Efetivos",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 20.º — Efetivos\n\nO número máximo de efetivos da Polícia Municipal de Loulé é fixado de acordo com os fatores previstos no artigo 4.º do Decreto-Lei n.º 197/2008, de 7 de outubro."
+  },
+  "1196281475": {
+   "fragment_id": "1196281375",
+   "type": 11,
+   "heading": "Artigo 21.º — Mapa de pessoal",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 21.º — Mapa de pessoal\n\nA carreira e categoria da Polícia Municipal de Loulé são as constantes do anexo i ao presente Regulamento."
+  },
+  "1196281675": {
+   "fragment_id": "1196281575",
+   "type": 11,
+   "heading": "Artigo 22.º — Funções não específicas",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 22.º — Funções não específicas\n\nAs funções de apoio administrativo podem ser desempenhadas por pessoal administrativo não policial."
+  },
+  "1196281875": {
+   "fragment_id": "1196281775",
+   "type": 11,
+   "heading": "Artigo 23.º — Distribuição do pessoal",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 23.º — Distribuição do pessoal\n\nA distribuição do pessoal no âmbito de cada unidade orgânica é da competência do respetivo Comandante."
+  },
+  "1196282075": {
+   "fragment_id": "1196281975",
+   "type": 11,
+   "heading": "Artigo 24.º — Recrutamento e formação",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 24.º — Recrutamento e formação\n\nO regime de recrutamento dos agentes de polícia municipal é constante do quadro legal regulador da matéria, sem prejuízo da transição para a polícia municipal dos fiscais municipais que preencham as condições exigidas."
+  },
+  "1196282275": {
+   "fragment_id": "1196282175",
+   "type": 11,
+   "heading": "Artigo 25.º — Ações de formação",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 25.º — Ações de formação\n\nA Câmara Municipal promove ações de formação adequadas ao bom desempenho da atividade da Polícia Municipal de Loulé."
+  },
+  "1196282475": {
+   "fragment_id": "1196282375",
+   "type": 11,
+   "heading": "Artigo 26.º — Transição de fiscais municipais",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 26.º — Transição de fiscais municipais\n\n1 - Os fiscais municipais podem transitar para a carreira de polícia municipal desde que satisfaçam, cumulativamente, as seguintes condições:\n\na) Estejam habilitados, no mínimo, com o 12.º ano de escolaridade ou equivalente;\n\nb) Frequentem, com aproveitamento, um curso de formação profissional na área de Polícia Municipal, com duração não inferior a três meses, ministrado pelas entidades legalmente competentes para o efeito;\n\nc) Comprovem possuir a robustez física para o exercício das funções previstas na carreira, mediante exame médico de seleção;\n\nd) Obtenham relatório favorável em exame psicológico de seleção.\n\n2 - A transição do pessoal a que se refere o número anterior efetua-se no escalão em que o trabalhador se encontra posicionado e de acordo com as seguintes regras:\n\na) Fiscal municipal especialista principal para agente graduado principal;\n\nb) Fiscal municipal especialista para agente graduado;\n\nc) Fiscal municipal de 1.ª classe para agente municipal de 1.ª classe;\n\nd) Fiscal municipal de 2.ª classe para agente municipal de 2.ª classe.\n\n3 - O previsto no número anterior não se aplica aos fiscais municipais principais que transitarão nos termos do n.º 4 e do n.º 5.\n\n4 - Os trabalhadores detentores da categoria de fiscal municipal principal transitam para a categoria de agente graduado.\n\n5 - A transição a que se refere o número anterior faz-se com observância do disposto na lei em vigor.\n\n6 - Nas situações previstas no n.º 2, o tempo de serviço prestado na anterior categoria da carreira fiscal municipal conta, para todos os efeitos legais, designadamente para promoção na carreira de polícia municipal e progressão na categoria para a qual o funcionário venha a transitar."
+  },
+  "1196282675": {
+   "fragment_id": "1196282575",
+   "type": 1,
+   "heading": "Capítulo III — REGIME DISCIPLINAR",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo III — REGIME DISCIPLINAR"
+  },
+  "1196282875": {
+   "fragment_id": "1196282775",
+   "type": 11,
+   "heading": "Artigo 27.º — Princípio geral",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 27.º — Princípio geral\n\n1 - Ao efetivo do Corpo de Polícia Municipal é aplicável o Regime Disciplinar dos Trabalhadores em Funções Públicas.\n\n2 - O Regime Disciplinar dos Trabalhadores em Funções Públicas é ainda aplicável ao pessoal e outros serviços que desempenhe funções de comando ou direção nas polícias municipais, por conveniência para o interesse público, ou que ali se encontre em comissão de serviço, salvo se houver lugar à aplicação de regime disciplinar especial ao abrigo do estatuto do lugar de origem."
+  },
+  "1196283075": {
+   "fragment_id": "1196282975",
+   "type": 13,
+   "heading": "Título III — UNIFORMES, ARMAMENTO E EQUIPAMENTO",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "## Título III — UNIFORMES, ARMAMENTO E EQUIPAMENTO"
+  },
+  "1196283275": {
+   "fragment_id": "1196283175",
+   "type": 1,
+   "heading": "Capítulo I — UNIFORMES",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo I — UNIFORMES"
+  },
+  "1196283475": {
+   "fragment_id": "1196283375",
+   "type": 11,
+   "heading": "Artigo 28.º — Uniforme e distintivos heráldicos",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 28.º — Uniforme e distintivos heráldicos\n\n1 - Existem dois tipos de distintivos:\n\na) De identificação profissional ou de posto;\n\nb) De identificação de veículos.\n\n2 - Os Agentes de Polícia Municipal consideram-se identificados quando devidamente uniformizados.\n\n3 - Sem prejuízo do disposto no número anterior, os Agentes de Polícia Municipal devem exibir prontamente o cartão de identificação pessoal, sempre que isso seja solicitado ou as circunstâncias do serviço exijam, para certificar a sua qualidade.\n\n4 - Os distintivos heráldicos e gráficos, próprios da Polícia Municipal, a exibir nos uniformes e nas viaturas, têm por finalidade a identificação externa dos elementos da Polícia Municipal, conforme definidos no anexo ii ao presente regulamento, nos termos da Portaria n.º 304-A/2015, de 22 de setembro.\n\n5 - É da responsabilidade do município o fornecimento e substituição dos uniformes e seus componentes, bem como o suporte dos seus custos.\n\n6 - Os encargos resultantes da alteração do fardamento serão suportados pelo Município.\n\n7 - Os modelos de uniforme e distintivos heráldicos e gráficos são aqueles que estão definidos na Portaria n.º 304-A/2015, de 22 de setembro, não sendo permitido introduzir quaisquer modificações, acessórios, insígnias, emblemas, enfeites ou outras peças ao uniforme que não estejam previstos na referida portaria.\n\n8 - Os membros da Polícia Municipal terão de manter em bom estado de conservação, cuidado e limpeza, o vestuário, equipamento e armamento, zelando pela sua adequada conservação, sendo individualmente responsáveis pelo seu estado.\n\n9 - O boné deve usar-se permanentemente e segundo as regras sociais.\n\n10 - O fornecimento e substituição das peças encontra-se estipulado no anexo vi e no n.º 1 do artigo 7.º da Portaria n.º 304-A/2015, de 22 de setembro."
+  },
+  "1196283675": {
+   "fragment_id": "1196283575",
+   "type": 11,
+   "heading": "Artigo 29.º — Obrigatoriedade do uso do uniforme",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 29.º — Obrigatoriedade do uso do uniforme\n\n1 - O uniforme é de uso obrigatório para todos os Agentes da Polícia Municipal durante a prestação do serviço estando proibida a utilização incompleta do mesmo e o uso complementar de peças ou símbolos que a ele não pertençam.\n\n2 - Está proibido o uso de qualquer peça do uniforme fora do horário de serviço ou dos atos e representações vinculadas à função policial."
+  },
+  "1196283875": {
+   "fragment_id": "1196283775",
+   "type": 11,
+   "heading": "Artigo 30.º — Modo de utilização",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 30.º — Modo de utilização\n\n1 - O uniforme regulamentar deve ser utilizado corretamente, nos termos do artigo 6.º da Portaria n.º 304-A/2015, de 22 de setembro, sendo proibida a inclusão de aditamentos ou modificações.\n\n2 - As peças de uniforme deverão ser utilizadas com o maior cuidado e limpeza, sendo responsáveis pelo seu estado cada um dos agentes de Polícia Municipal e pela respetiva verificação o seu imediato superior hierárquico."
+  },
+  "1196284075": {
+   "fragment_id": "1196283975",
+   "type": 11,
+   "heading": "Artigo 31.º — Uniforme de cerimónia",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 31.º — Uniforme de cerimónia\n\nO uniforme de cerimónia é utilizado em atos oficiais e públicos ou em cerimónias em representação da instituição."
+  },
+  "1196284275": {
+   "fragment_id": "1196284175",
+   "type": 11,
+   "heading": "Artigo 32.º — Danos no vestuário ou equipamento",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 32.º — Danos no vestuário ou equipamento\n\nNos casos de perda, roubo ou deterioração prematura de algum componente do vestuário ou equipamento, ou outros bens municipais a seu cargo, o titular deverá dar conhecimento imediato ao seu superior hierárquico direto, que, por escrito, dará conhecimento ao Comandante, a quem caberá tomar as medidas adequadas a cada caso, sem prejuízo da reposição imediata do objeto ou peças, pelo serviço correspondente, por forma a garantir a continuidade do trabalho nas devidas condições."
+  },
+  "1196284475": {
+   "fragment_id": "1196284375",
+   "type": 11,
+   "heading": "Artigo 33.º — Aspeto pessoal dos agentes",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 33.º — Aspeto pessoal dos agentes\n\n1 - Os agentes do sexo masculino, quando em serviço, devem cuidar do seu aspeto pessoal, usar cabelo curto, sem uso de adornos, que pela sua forma ou tamanho possam ser obstáculo à prestação do serviço ou constituir um risco físico para as pessoas.\n\n2 - Os agentes do sexo feminino, quando em serviço, devem usar o cabelo apanhado e devidamente cuidado, podendo usar adornos excetuando os que pela sua forma ou tamanho possam constituir obstáculo à prestação do serviço ou risco físico para as pessoas."
+  },
+  "1196284675": {
+   "fragment_id": "1196284575",
+   "type": 11,
+   "heading": "Artigo 34.º — Troca de uniforme entre estações do ano",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 34.º — Troca de uniforme entre estações do ano\n\n1 - A troca de uniforme entre estações do ano será determinada pelo Comandante, tendo em consideração as condições climatéricas do momento.\n\n2 - Em qualquer caso o pessoal de serviço externo utilizará o mesmo tipo de uniforme."
+  },
+  "1196284875": {
+   "fragment_id": "1196284775",
+   "type": 11,
+   "heading": "Artigo 35.º — Fiscalização do uso do uniforme",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 35.º — Fiscalização do uso do uniforme\n\n1 - Todas as chefias do Corpo da Polícia Municipal zelarão pelo correto uso do uniforme dos subordinados.\n\n2 - Compete ao Comandante a revista geral de todo o pessoal e a determinação de outras formas de verificação do disposto no presente artigo."
+  },
+  "1196285075": {
+   "fragment_id": "1196284975",
+   "type": 11,
+   "heading": "Artigo 36.º — Finalidade dos elementos heráldicos e gráficos",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 36.º — Finalidade dos elementos heráldicos e gráficos\n\nOs emblemas, distintivos heráldicos e gráficos próprios da Polícia Municipal a exibir nos uniformes e nas viaturas, nos termos definidos nos artigos 2.º e 12.º da Portaria n.º 304-A/2015, de 22 de setembro."
+  },
+  "1196285275": {
+   "fragment_id": "1196285175",
+   "type": 11,
+   "heading": "Artigo 37.º — Crachá e cartão de identificação",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 37.º — Crachá e cartão de identificação\n\nOs agentes da Polícia Municipal usam crachá e cartão de identificação, nos termos e para os efeitos previstos, respetivamente, nos artigos 8.º e 9.º da Portaria n.º 304-A/2015, de 22 de setembro, distinguindo-os dos demais corpos de segurança."
+  },
+  "1196285475": {
+   "fragment_id": "1196285375",
+   "type": 11,
+   "heading": "Artigo 38.º — Emblema de braço e peito",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 38.º — Emblema de braço e peito\n\nDo emblema de braço e do peito fará parte o emblema da cidade de Loulé, que deverá estar no caso do braço na parte superior da manga direita e no caso do peito na parte superior direita em todas as peças de uniforme de uso externo."
+  },
+  "1196285675": {
+   "fragment_id": "1196285575",
+   "type": 11,
+   "heading": "Artigo 39.º — Placa de identificação",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 39.º — Placa de identificação\n\nOs agentes da Polícia Municipal usam uma placa de identificação pessoal, onde conste o seu nome, em conformidade com o artigo 4.º da Portaria n.º 304-A/2015, de 22 de setembro."
+  },
+  "1196285875": {
+   "fragment_id": "1196285775",
+   "type": 11,
+   "heading": "Artigo 40.º — Distintivos de categoria",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 40.º — Distintivos de categoria\n\nOs agentes da Polícia Municipal usam distintivos que se destinam à respetiva identificação e a revelar a sua categoria profissional, nos termos definidos do artigo 5.º da Portaria n.º 304-A/2015, de 22 de setembro."
+  },
+  "1196286075": {
+   "fragment_id": "1196285975",
+   "type": 1,
+   "heading": "Capítulo II — ARMAMENTO E EQUIPAMENTO",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo II — ARMAMENTO E EQUIPAMENTO"
+  },
+  "1196286275": {
+   "fragment_id": "1196286175",
+   "type": 11,
+   "heading": "Artigo 41.º — Meios coercivos",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 41.º — Meios coercivos\n\n1 - Os agentes da Polícia Municipal, no exercício das suas funções, só podem utilizar os meios coercivos fornecidos pelo município na estrita medida das necessidades decorrentes do exercício das suas funções, da sua legítima defesa ou de terceiros.\n\n2 - Compete ao Comandante decidir se os elementos do serviço devem desempenhar as suas funções armados ou desarmados."
+  },
+  "1196286475": {
+   "fragment_id": "1196286375",
+   "type": 11,
+   "heading": "Artigo 42.º — Do equipamento",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 42.º — Do equipamento\n\n1 - A Câmara Municipal de Loulé dotará o pessoal do Corpo de Polícia Municipal do correspondente armamento e equipamento definidos no artigo 18.º do Decreto-Lei n.º 239/2009, de 16 de setembro, e no artigo 11.º da Portaria n.º 304-A/2015, de 22 de setembro.\n\n2 - O equipamento de serviço operacional dos agentes da Polícia Municipal é constituído por:\n\na) Bastão curto em borracha e pala de suporte para o bastão;\n\nb) Arma de fogo e coldre;\n\nc) Algemas;\n\nd) Apito;\n\ne) Emissor-recetor portátil ou equivalente;\n\nf) Coletes de proteção balística, em situações em que tal se justifique;\n\ng) Aerossóis de defesa, homologados de acordo com a legislação europeia (que não possam ser confundíveis com armas de outra classe ou com outros objetos);\n\nh) Armas elétricas até 200 000 V, com mecanismo de segurança (que não sejam iguais a armas de outra classe ou a outros objetos);\n\ni) Outras armas de fogo e suas munições, de produção industrial, unicamente aptas a disparar balas não metálicas ou a impulsionar dispositivos, concebidas de origem para eliminar qualquer possibilidade de agressão letal e que tenham merecido homologação por parte da Direção Nacional da PSP.\n\n3 - O calibre das armas de fogo de defesa, a disponibilizar nos termos do número anterior, é definido pela câmara municipal, o qual não pode ser superior a 7,65 mm.\n\n4 - Todo o equipamento ao serviço da Polícia Municipal deverá ser utilizado com o máximo de zelo de forma a evitar o seu extravio ou danificação.\n\n5 - A cada agente da Polícia Municipal compete a manutenção em bom estado de todos os equipamentos que lhe estiverem confiados, sendo obrigatório incluir no relatório diário a deterioração ou mau funcionamento de qualquer um deles, assim como a causa que lhe deu origem."
+  },
+  "1196286675": {
+   "fragment_id": "1196286575",
+   "type": 11,
+   "heading": "Artigo 43.º — Uso e porte de arma",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 43.º — Uso e porte de arma\n\n1 - Os Agentes de Polícia Municipal podem, quando em serviço, deter e usar a arma de fogo a disponibilizar pelo Município, e nas condições definidas no Regime Jurídico das Armas e Munições.\n\n2 - O recurso a arma de fogo só é permitido em caso de absoluta necessidade, como medida extrema, quando outros meios menos perigosos se mostrem ineficazes, e desde que proporcionado às circunstâncias.\n\n3 - Em tal caso, o agente de Polícia Municipal deve esforçar-se por reduzir ao mínimo as lesões e danos, respeitando e preservando a vida humana.\n\n4 - Ficará proibido aos agentes da Polícia Municipal o uso ou porte de quaisquer dos equipamentos constantes na Portaria n.º 304-A/2015, de 22 de setembro, fora do exercício das suas funções.\n\n5 - Fica proibido aos agentes da Polícia Municipal o uso ou porte de qualquer armamento e equipamento da Polícia Municipal de Loulé fora do exercício das suas funções."
+  },
+  "1196286875": {
+   "fragment_id": "1196286775",
+   "type": 11,
+   "heading": "Artigo 44.º — Provas psicotécnicas para a posse de arma",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 44.º — Provas psicotécnicas para a posse de arma\n\n1 - O pessoal a quem tenha sido atribuído armamento, além de efetuar as práticas periódicas de tiro e manejo, deve submeter-se a provas psicotécnicas que a Câmara estabeleça, com o fim de determinar a conveniência ou não de continuarem na posse da arma.\n\n2 - A periodicidade geral ou individual das provas é determinada por proposta do respetivo Comandante ou no seguimento dos serviços de medicina no trabalho."
+  },
+  "1196287075": {
+   "fragment_id": "1196286975",
+   "type": 11,
+   "heading": "Artigo 45.º — Exceção ao uso de arma",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 45.º — Exceção ao uso de arma\n\n1 - Em casos excecionais, em que a posse de arma possa constituir perigo para o agente ou para terceiros, poderá o Comandante ordenar a imediata entrega da arma no armeiro.\n\n2 - Da ocorrência será lavrado auto, que depois de fundamentado será enviado ao Presidente da Câmara de Loulé para ulterior avaliação."
+  },
+  "1196287275": {
+   "fragment_id": "1196287175",
+   "type": 11,
+   "heading": "Artigo 46.º — Depósito e manutenção da arma",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 46.º — Depósito e manutenção da arma\n\n1 - A Polícia Municipal disporá de um armeiro, dotado de sistema de vigilância e segurança próprios, para armazenamento das armas pertencentes aos agentes de Polícia Municipal.\n\n2 - Os agentes de Polícia Municipal depositarão a sua arma no armeiro, findo o serviço.\n\n3 - Os agentes de Polícia Municipal serão responsáveis pela manutenção, lubrificação e limpeza das armas que lhe forem distribuídas, apresentando-as à revista sempre que lhes for ordenado."
+  },
+  "1196287475": {
+   "fragment_id": "1196287375",
+   "type": 11,
+   "heading": "Artigo 47.º — Armas em reparação ou em depósito",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 47.º — Armas em reparação ou em depósito\n\nTodas as armas não distribuídas que estejam em reparação ou se encontrem em depósito, bem como as depositadas em virtude do disposto no artigo anterior, devem estar no armeiro, guardadas em caixas de segurança, inventariadas e sob a supervisão do pessoal encarregado do armamento."
+  },
+  "1196287675": {
+   "fragment_id": "1196287575",
+   "type": 11,
+   "heading": "Artigo 48.º — Organização do ficheiro de armas",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 48.º — Organização do ficheiro de armas\n\nSob o controlo do Comandante da Polícia Municipal, ou do responsável pelo serviço de armas com poderes delegados, será organizado um ficheiro onde constará um registo identificativo e atualizado das armas de defesa e dos respetivos utilizadores."
+  },
+  "1196287875": {
+   "fragment_id": "1196287775",
+   "type": 11,
+   "heading": "Artigo 49.º — Anomalias nas armas",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 49.º — Anomalias nas armas\n\nAo serem observadas anomalias ou defeitos no funcionamento da arma, o titular da mesma comunicará tal circunstância à sua chefia direta fazendo a entrega imediata da arma ao armeiro, mediante guia de entrega, abstendo-se de manipular ou de efetuar tentativas de reparação."
+  },
+  "1196288075": {
+   "fragment_id": "1196287975",
+   "type": 11,
+   "heading": "Artigo 50.º — Obrigatoriedade de práticas de tiro",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 50.º — Obrigatoriedade de práticas de tiro\n\n1 - Pelo menos duas vezes por ano, realizar-se-ão, com caráter obrigatório, práticas de tiro em locais destinados a tal fim, com as medidas de segurança estabelecidas na legislação vigente.\n\n2 - As práticas de tiro serão planeadas e orientadas por instrutor ou instrutores de tiro, designados para o efeito."
+  },
+  "1196288275": {
+   "fragment_id": "1196288175",
+   "type": 11,
+   "heading": "Artigo 51.º — Recurso a arma de fogo",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 51.º — Recurso a arma de fogo\n\n1 - Só é permitido o recurso a arma de fogo contra pessoas, quando a respetiva finalidade não possa ser alcançada através do recurso a meios menos gravosos e, cumulativamente, se verifique uma das circunstâncias a seguir taxativamente enumeradas:\n\na) Para repelir a agressão atual ilícita dirigida contra o agente de Polícia Municipal ou terceiros, se houver perigo iminente de morte ou ofensa à integridade física;\n\nb) Para prevenir a prática de crime particularmente grave que ameace vidas humanas;\n\nc) Para proceder à detenção de pessoa que represente essa ameaça ou para impedir a sua fuga.\n\n2 - Ninguém pode ser objeto de intimidação através de tiro de arma de fogo.\n\n3 - O recurso a arma de fogo é efetuado de acordo com as ordens ou instruções de quem comandar a respetiva operação, salvo se o agente de Polícia Municipal se encontre isolado, ou perante circunstâncias absolutamente impeditivas de aguardar por aquelas ordens ou instruções."
+  },
+  "1196288475": {
+   "fragment_id": "1196288375",
+   "type": 11,
+   "heading": "Artigo 52.º — Advertência",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 52.º — Advertência\n\n1 - O recurso a arma de fogo deve ser precedido de advertência claramente percetível, sempre que a natureza do serviço e as circunstâncias o permitam.\n\n2 - A advertência pode consistir em tiro para o ar, desde que seja de supor que ninguém venha a ser atingido, e que a intimação ou advertência prévia não possa ser clara e imediatamente percetível.\n\n3 - Contra um ajuntamento de pessoas a advertência deve ser repetida."
+  },
+  "1196288675": {
+   "fragment_id": "1196288575",
+   "type": 11,
+   "heading": "Artigo 53.º — Obrigação de socorro",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 53.º — Obrigação de socorro\n\nO agente de Polícia Municipal que tenha recorrido a arma de fogo é obrigado a socorrer ou tomar medidas de socorro dos feridos logo que lhe seja possível."
+  },
+  "1196288875": {
+   "fragment_id": "1196288775",
+   "type": 11,
+   "heading": "Artigo 54.º — Dever de relato",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 54.º — Dever de relato\n\nO recurso a arma de fogo é imediatamente comunicado aos superiores hierárquicos, comunicação sucedida, no mais curto prazo possível, de um relato escrito, se não tiver sido desde logo utilizada essa via."
+  },
+  "1196289075": {
+   "fragment_id": "1196288975",
+   "type": 13,
+   "heading": "Título IV — VEÍCULOS, COMUNICAÇÕES E INSTALAÇÕES",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "## Título IV — VEÍCULOS, COMUNICAÇÕES E INSTALAÇÕES"
+  },
+  "1196289275": {
+   "fragment_id": "1196289175",
+   "type": 1,
+   "heading": "Capítulo I — VEÍCULOS",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo I — VEÍCULOS"
+  },
+  "1196289475": {
+   "fragment_id": "1196289375",
+   "type": 11,
+   "heading": "Artigo 55.º — Tipos de veículos",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 55.º — Tipos de veículos\n\nO município colocará à disposição do Corpo da Polícia Municipal veículos de duas ou quatro rodas assim como outros veículos necessários ao desempenho eficaz e eficiente das suas atribuições."
+  },
+  "1196289675": {
+   "fragment_id": "1196289575",
+   "type": 11,
+   "heading": "Artigo 56.º — Livro de registos",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 56.º — Livro de registos\n\n1 - Cada veículo tem um livro de registos no qual devem constar os seguintes elementos:\n\na) O condutor que o utiliza;\n\nb) A quilometragem registada no conta-quilómetros, antes e após o serviço efetuado;\n\nc) Combustível e outros consumíveis gastos pelo veículo;\n\nd) Outras situações que devam ser registadas, nomeadamente anomalias e avarias da viatura.\n\n2 - Ao iniciar e acabar um serviço, o condutor do veículo deve atualizar os dados do livro de registos, nomeadamente, no que concerne a:\n\na) Estado do veículo;\n\nb) Anomalias observadas na carroçaria, habitáculo ou acessórios;\n\nc) Avarias mecânicas;\n\nd) Quilometragem efetuada.\n\n3 - Cabe ao Comandante estabelecer a forma de controlo dos veículos pelo livro de registos, sem prejuízo da verificação a realizar pelo responsável a que está afeto o veículo."
+  },
+  "1196289875": {
+   "fragment_id": "1196289775",
+   "type": 11,
+   "heading": "Artigo 57.º — Utilização e manutenção dos veículos",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 57.º — Utilização e manutenção dos veículos\n\n1 - As viaturas policiais apenas podem ser conduzidas pelos agentes nomeados condutores diariamente, salvo casos excecionais, que devem ser transmitidos ao responsável de serviço.\n\n2 - O condutor a quem tenha sido entregue o veículo é responsável pela sua utilização e manutenção.\n\n3 - Antes de iniciar o patrulhamento, o condutor deve fazer inspeção à viatura, verificando possíveis anomalias, bem como as condições de limpeza da mesma, transmitindo de imediato qualquer anomalia detetada e ponderando a imobilização da viatura até à sua reparação, se tal se demonstrar adequado ou necessário.\n\n4 - No final de cada turno, o condutor nomeado deve fazer o devido preenchimento de todos os campos do livro de registo da viatura, sendo o mesmo entregue nas instalações de funcionamento do serviço da Polícia Municipal.\n\n5 - A lavagem e limpeza das viaturas é realizada durante a semana e sempre que seja considerado necessário pelo condutor ou definida pelo superior hierárquico."
+  },
+  "1196290075": {
+   "fragment_id": "1196289975",
+   "type": 11,
+   "heading": "Artigo 58.º — Regras na condução das viaturas",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 58.º — Regras na condução das viaturas\n\nNa condução das viaturas, os agentes de Polícia Municipal deverão observar as normas do Código da Estrada e seus regulamentos."
+  },
+  "1196290275": {
+   "fragment_id": "1196290175",
+   "type": 1,
+   "heading": "Capítulo II — TELECOMUNICAÇÕES",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo II — TELECOMUNICAÇÕES"
+  },
+  "1196290475": {
+   "fragment_id": "1196290375",
+   "type": 11,
+   "heading": "Artigo 59.º — Sistema e redes de telecomunicações",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 59.º — Sistema e redes de telecomunicações\n\nPara o eficaz exercício das suas funções e cumprimento eficiente da respetiva missão, a Polícia Municipal conta com sistemas e redes de telecomunicações internas e externas adequados."
+  },
+  "1196290675": {
+   "fragment_id": "1196290575",
+   "type": 11,
+   "heading": "Artigo 60.º — Central de comunicações",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 60.º — Central de comunicações\n\n1 - Existirá uma central de comunicações responsável pela centralização de informações e correspondência eletrónica operacional recebidas ou emitidas de ou para a Polícia Municipal, sendo da sua exclusiva responsabilidade o controlo e o registo destas.\n\n2 - Compete à central de comunicações a gestão e exploração dos meios de rádio utilizados pela Polícia Municipal.\n\n3 - A Polícia Municipal detém uma rede de rádio própria, conectada com as redes de rádio locais das forças de segurança, bombeiros e proteção civil.\n\n4 - A central de comunicações deverá estar sempre inteirada de qualquer acontecimento importante que ocorra nos serviços e deverá dar conhecimento do mesmo, com a brevidade possível, ao seu chefe direto, que por sua vez o transmitirá ao comandante."
+  },
+  "1196290875": {
+   "fragment_id": "1196290775",
+   "type": 11,
+   "heading": "Artigo 61.º — Uso e manutenção do material de transmissões",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 61.º — Uso e manutenção do material de transmissões\n\n1 - Dada a sua especificidade, o uso e manutenção do material de transmissões deverá ser extremamente cuidadoso.\n\n2 - Ao iniciar o serviço, os elementos aos quais seja distribuído emissor/recetor, de veículo ou portátil, deverão comprovar o seu funcionamento e serão responsáveis pelos mesmos até à sua entrega, no fim do serviço, devendo comunicar ao superior hierárquico, por escrito, qualquer anomalia identificada.\n\n3 - Quando existir canal de reserva, este será unicamente utilizado para os casos de justificada necessidade."
+  },
+  "1196291075": {
+   "fragment_id": "1196290975",
+   "type": 11,
+   "heading": "Artigo 62.º — Regras de utilização das comunicações via rádio",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 62.º — Regras de utilização das comunicações via rádio\n\n1 - No exercício das suas funções, os agentes da Polícia Municipal deverão respeitar o silêncio via rádio, sendo apenas permitidas comunicações de serviço e de acordo com as regras de comunicação.\n\n2 - As mensagens deverão ser rápidas, curtas e expressas de forma clara, utilizando sempre a linguagem de código e de transmissões."
+  },
+  "1196291275": {
+   "fragment_id": "1196291175",
+   "type": 1,
+   "heading": "Capítulo III — INSTALAÇÕES E OUTRO MATERIAL",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo III — INSTALAÇÕES E OUTRO MATERIAL"
+  },
+  "1196291475": {
+   "fragment_id": "1196291375",
+   "type": 11,
+   "heading": "Artigo 63.º — Instalações",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 63.º — Instalações\n\nO município dotará o Serviço de Polícia Municipal de instalações, devidamente equipadas e dotadas de material apropriado ao bom desempenho das suas atribuições."
+  },
+  "1196291675": {
+   "fragment_id": "1196291575",
+   "type": 11,
+   "heading": "Artigo 64.º — Cuidados nas instalações e do material",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 64.º — Cuidados nas instalações e do material\n\n1 - Todos os elementos devem ser extremamente cuidadosos com as instalações e material a cargo da Polícia Municipal.\n\n2 - Quando detetarem alguma anomalia no material, danos nas instalações ou funcionamento incorreto destas, devem informar imediatamente os seus superiores hierárquicos."
+  },
+  "1196291875": {
+   "fragment_id": "1196291775",
+   "type": 13,
+   "heading": "Título V — NORMA DE FUNCIONAMENTO",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "## Título V — NORMA DE FUNCIONAMENTO"
+  },
+  "1196292075": {
+   "fragment_id": "1196291975",
+   "type": 1,
+   "heading": "Capítulo I — NORMAS DE FUNCIONAMENTO INTERNO",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo I — NORMAS DE FUNCIONAMENTO INTERNO"
+  },
+  "1196292275": {
+   "fragment_id": "1196292175",
+   "type": 11,
+   "heading": "Artigo 65.º — Informação aos meios de comunicação social",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 65.º — Informação aos meios de comunicação social\n\n1 - As informações a prestar aos meios de comunicação social das atuações e/ou temas relacionados com a Polícia Municipal serão canalizados para o presidente da Câmara Municipal de Loulé podendo em situações em que os critérios de oportunidade requeiram uma resposta imediata, ser feitas pelo Comandante da Polícia Municipal.\n\n2 - A comunicação com os meios de comunicação social realizar-se-á através do Gabinete de Comunicação do Município."
+  },
+  "1196292475": {
+   "fragment_id": "1196292375",
+   "type": 11,
+   "heading": "Artigo 66.º — Comunicações ao superior hierárquico",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 66.º — Comunicações ao superior hierárquico\n\nSem prejuízo das comunicações obrigatórias, o subordinado deve comunicar ao superior hierárquico o estado de desenvolvimento do serviço que desempenha."
+  },
+  "1196292675": {
+   "fragment_id": "1196292575",
+   "type": 11,
+   "heading": "Artigo 67.º — Cumprimento de atos processuais, judiciais ou outros",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 67.º — Cumprimento de atos processuais, judiciais ou outros\n\nO cumprimento de atos processuais, judiciais ou outros deve ser antecedido de comunicação ao seu superior hierárquico."
+  },
+  "1196292875": {
+   "fragment_id": "1196292775",
+   "type": 11,
+   "heading": "Artigo 68.º — A continência",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 68.º — A continência\n\n1 - A continência como expressão de respeito e acatamento à Constituição da República Portuguesa e aos símbolos e instituições nela contidos é também manifesto de respeito e consideração aos superiores hierárquicos, aos seus semelhantes e subordinados, consistindo num ato de educação perante os cidadãos.\n\n2 - Todos os agentes da Polícia Municipal estão obrigados a efetuar a continência nas situações manifestas neste artigo e subsequente."
+  },
+  "1196293075": {
+   "fragment_id": "1196292975",
+   "type": 11,
+   "heading": "Artigo 69.º — Direito à continência",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 69.º — Direito à continência\n\n1 - A Bandeira, o Estandarte e o Hino Nacional, como símbolos da pátria, estão acima de toda a hierarquia, sendo que todos os agentes de Polícia Municipal têm por obrigação fazer-lhes a continência, quando uniformizados, e de se descobrirem e perfilarem, quando em traje civil.\n\n2 - Têm igualmente direito a continência o Presidente da República, o Presidente da Assembleia da República, ministros, o presidente da Assembleia Municipal, o presidente da Câmara Municipal e seus vereadores.\n\n3 - Todos os agentes da Polícia Municipal estão obrigados a efetuar a continência aos seus superiores hierárquicos."
+  },
+  "1196293275": {
+   "fragment_id": "1196293175",
+   "type": 1,
+   "heading": "Capítulo II — HORÁRIO E DISPONIBILIDADE DE SERVIÇO",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo II — HORÁRIO E DISPONIBILIDADE DE SERVIÇO"
+  },
+  "1196293475": {
+   "fragment_id": "1196293375",
+   "type": 11,
+   "heading": "Artigo 70.º — Período normal de trabalho e organização temporal",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 70.º — Período normal de trabalho e organização temporal\n\nCom o objetivo de cumprir com a necessária permanência no serviço, e tendo em conta as particularidades de cada unidade e sua incidência no mesmo, estabelece-se o seguinte:\n\na) A duração semanal de trabalho do pessoal da carreira de polícia municipal é a prevista para os trabalhadores em funções públicas;\n\nb) São considerados dias normais de trabalho todos os dias da semana, incluindo sábados, domingos e feriados;\n\nc) As situações de trabalho suplementar, de descanso semanal e descanso complementar, bem como a fixação da modalidade de horário, serão definidas na programação de serviço a estabelecer mensalmente pelas unidades orgânicas de Polícia Municipal, devendo, pelo menos uma vez por mês, fazer coincidir aqueles dias de descanso com o sábado e o domingo;\n\nd) As situações de trabalho suplementar e a prestação de trabalho em dias de descanso semanal e descanso complementar são igualmente remunerados nos termos da lei."
+  },
+  "1196293675": {
+   "fragment_id": "1196293575",
+   "type": 1,
+   "heading": "Capítulo III — RECOMPENSAS, LOUVORES E CONDECORAÇÕES",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo III — RECOMPENSAS, LOUVORES E CONDECORAÇÕES"
+  },
+  "1196293875": {
+   "fragment_id": "1196293775",
+   "type": 11,
+   "heading": "Artigo 71.º — Recompensas",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 71.º — Recompensas\n\n1 - Aos elementos do pessoal da Polícia Municipal que se distingam no exercício das suas funções por exemplar comportamento ou atos de especial mérito, bravura, relevo social ou profissional podem ser atribuídas, separada ou cumulativamente, dispensas de serviço até seis dias por ano, bem como louvores e condecorações.\n\n2 - As recompensas atribuídas são publicadas no boletim da autarquia ou locais de estilo e registadas no processo individual do elemento contemplado.\n\n3 - As dispensas de serviço, os louvores e as condecorações são concedidas pela Câmara Municipal, sob proposta do Comandante da Polícia Municipal ou por iniciativa do presidente da Câmara Municipal."
+  },
+  "1196294075": {
+   "fragment_id": "1196293975",
+   "type": 11,
+   "heading": "Artigo 72.º — Atribuição de medalhas",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 72.º — Atribuição de medalhas\n\nA atribuição de medalhas aos agentes de Polícia Municipal e demais pessoal da Polícia Municipal rege-se pelo disposto no Regulamento Interno de Atribuição de Medalhas da Polícia Municipal."
+  },
+  "1196294275": {
+   "fragment_id": "1196294175",
+   "type": 11,
+   "heading": "Artigo 73.º — Uso de medalhas ou louvores",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 73.º — Uso de medalhas ou louvores\n\nAs medalhas concedidas ao pessoal da Polícia Municipal podem ser utilizadas no uniforme de cerimónia, nos termos da legislação em vigor, substituindo-se as mesmas pelos passadores regulamentares no uniforme diário."
+  },
+  "1196294475": {
+   "fragment_id": "1196294375",
+   "type": 13,
+   "heading": "Título VI — DISPOSIÇÕES FINAIS",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "## Título VI — DISPOSIÇÕES FINAIS"
+  },
+  "1196294675": {
+   "fragment_id": "1196294575",
+   "type": 11,
+   "heading": "Artigo 74.º — Enquadramento legal e casos omissos",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 74.º — Enquadramento legal e casos omissos\n\n1 - As referências efetuadas no presente regulamento para os diversos diplomas legais serão consideradas automaticamente feitas para a legislação em vigor, em caso de alteração ou revogação destes.\n\n2 - Aos casos não previstos no presente regulamento aplica-se a legislação em vigor em matéria de organização e funcionamento da Polícia Municipal."
+  },
+  "1196294875": {
+   "fragment_id": "1196294775",
+   "type": 11,
+   "heading": "Artigo 75.º — Revogação",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 75.º — Revogação\n\nO presente regulamento revoga o Regulamento Municipal de Organização e Funcionamento da Polícia Municipal de Loulé, aprovado por deliberação da Assembleia Municipal, de 18 de maio de 2001."
+  },
+  "1196295075": {
+   "fragment_id": "1196294975",
+   "type": 11,
+   "heading": "Artigo 76.º — Entrada em vigor",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 76.º — Entrada em vigor\n\nO presente regulamento entra em vigor no dia imediato ao da sua publicação, nos termos legais."
+  },
+  "1196295275": {
+   "fragment_id": "1196295175",
+   "type": 14,
+   "heading": "Anexo I — Polícia Municipal de Loulé",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "## Anexo I — Polícia Municipal de Loulé\n\nMapa de pessoal\n\n| Carreira | Categoria/Cargo | Postos de trabalho |\n| --- | --- | --- |\n| n.a | Comandante (dirigente intermédio 1.º grau) | 1 |\n| Adjunto do Comando (dirigente intermédio 2.º grau) | 1 |  |\n| Outros dirigentes intermédios | 2 |  |\n| Técnicos superiores | Técnicos | 5 |\n| Polícia municipal | Graduado-coordenador | 60 |\n| Agente graduado principal |  |  |\n| Agente graduado |  |  |\n| Carreiras especiais/subsistentes/não revistas | Agente municipal de 1.ª classe |  |\n| Agente municipal de 2.ª classe |  |  |\n| Agente municipal estagiário |  |  |\n| Assistentes técnicos | Coordenador | 2 |\n| Assistente técnico | 20 |  |\n| Assistente operacional | Assistente operacional | 5 |"
+  },
+  "1196295475": {
+   "fragment_id": "1196295375",
+   "type": 14,
+   "heading": "Anexo II — Identificação Heráldica da Polícia Municipal de Loulé",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "## Anexo II — Identificação Heráldica da Polícia Municipal de Loulé\n\n| ![A imagem não se encontra disponível.](https://dre.pt/application/file/###IMAGE_ID###119949897#Img-DR126-00164985-119949897-Aversao_final_Page_38_Image_0001.jpg###IMAGE_ID###) |\n| --- |\n\nCrachá de peito: Assume um formato oval de 5,5 cm de largura e 7,5 cm de altura, onde a fundo preto com raiado cinzento se enquadra o brasão da cidade de Loulé (escudo de negro, com castelo de prata aberto e iluminado de púrpura, a torre central carregada de uma cruz da Ordem de Santiago, de vermelho e rematada por um loureiro de verde, frutado de ouro; acantonadas em chefe, duas cabeças, uma de rei cristão, coroada de ouro, e outra de rei mouro, fotada de prata. Coroa mural de prata de cinco torres. Listel branco, com os dizeres a negro «LOULÉ», possuindo no topo a inscrição Polícia Municipal a preto sob um fundo branco.\nCrachá de boné: As mesmas indicações que o crachá de peito com as devidas adaptações de tamanho de acordo com a peça de uniforme.\n\n| ![A imagem não se encontra disponível.](https://dre.pt/application/file/###IMAGE_ID###119949897#Img-DR126-00164985-119949897-Aversao_final_Page_39_Image_0001.jpg###IMAGE_ID###) |\n| --- |\n\nEmblema de braço: Assume um formato de um trapézio com as bordas arredondadas com o brasão da cidade de Loulé ao centro e no topo a inscrição Polícia Municipal a branco sob um fundo preto. Placa com a identificação: assume uma forma retangular com cerca de 6 cm de largura e 1,5 cm de altura, de fundo cinzento e letras pretas, com a inscrição Ag. seguida do primeiro e último nome de cada elemento.\nO crachá e cartão de identificação, as divisas e o modelo de caracterização das viaturas encontram-se definidos na Portaria n.º 304-A/2015, devendo a estes ser acrescentado o brasão da cidade de Loulé, conforme descrito em cima.\n119949897"
+  }
+ },
+ "unavailable_dates": [
+  "2026-11-18"
+ ]
+}

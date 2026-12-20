@@ -1,0 +1,43 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:938604493:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/despacho/2025-1185274475",
+ "dre_path": "/dr/detalhe/despacho/11804-2025-938604493",
+ "source_lastmod": "2026-10-23",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1185275675",
+    "1185274875"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1185275675": {
+   "fragment_id": "1185274575",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 957/2025/2 - Diário da República n.º 203/2025, Série II de 2025-10-21](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/957-2025-940951444), com efeitos a partir de 2025-10-08."
+   ],
+   "markdown": "1 - Nos termos do n.º 5 do artigo 18.º do Decreto-Lei n.º 40-A/98, de 27 de fevereiro - aplicável por força do disposto no n.º 1 do artigo 99.º do Decreto-Lei n.º 21/2025, de 18 de março - , e no âmbito do concurso aberto pelo Aviso n.º 22262/2024/2, de 8 de outubro, e tendo presente a lista de classificação final homologada pelo Ministro de Estado e dos Negócios Estrangeiros a 10 de dezembro de 2025, publicada pelo Despacho n.º 15152/2024, de 27 de dezembro, no Diário da República, 2.ª série, n.º 251, e ao abrigo do disposto na alínea c) do n.º 4 do artigo 24.º do Decreto-Lei n.º 204/2006, de 27 de outubro, mantido em vigor por força do disposto no artigo 30.º do Decreto-Lei n.º 121/2011, de 29 de dezembro, na sua redação atual, e no n.º 1 do artigo 99.º do Decreto-Lei n.º 21/2025, de 18 de março, são nomeados, na categoria de Conselheiro de Embaixada, os seguintes Secretários de Embaixada:\n\na) Com efeitos a 2 de janeiro de 2025:\n\nBernardino Manuel Dantas Machado de Azevedo Fernandes\n\nb) Com efeitos a 3 de janeiro de 2025:\n\nJoão Nuno Sousa de Albuquerque\n\nc) Com efeitos a 6 de janeiro de 2025:\n\nEurico Daniel Lagoa de Matos\n\nd) Com efeitos a 29 de janeiro de 2025:\n\nTiago Silva Cabrita de Sousa\n\ne) Com efeitos a 17 de setembro de 2025:\n\nDuarte de Agorreta de Alpuim Gagliardini Graça\n\nPedro Miguel Teixeira de Sousa Marcelo Curto\n\nJoana Franco Nogueira Calçada Estrela\n\nTiago Landeiro Leitão Santos Marques\n\nDuarte Maria Salgado da Cruz Bucho\n\nGraça Maria Araújo Fonseca\n\nJoão Daniel Correia Camilo\n\nDuarte Nuno Gonçalves Jorge Pinto da Rocha\n\n2 - É revogado o Despacho n.º 1569/2025, de 4 de fevereiro.\n\n> Retificado pelo/a [Declaração de Retificação n.º 957/2025/2 - Diário da República n.º 203/2025, Série II de 2025-10-21](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/957-2025-940951444), com efeitos a partir de 2025-10-08."
+  },
+  "1185274875": {
+   "fragment_id": "1185274775",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "30 de setembro de 2025. - O Secretário-Geral, Francisco Ribeiro Telles.\n\n319599275"
+  }
+ },
+ "unavailable_dates": [
+  "2025-10-08"
+ ]
+}

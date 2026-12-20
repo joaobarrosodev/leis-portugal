@@ -1,0 +1,45 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:476764:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-presidente-republica/2000-1005970269",
+ "dre_path": "/dr/detalhe/decreto-presidente-republica/57-a-2000-476764",
+ "source_lastmod": "2026-10-09",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1178588275",
+    "1178588475"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1178588275": {
+   "fragment_id": "1006203175",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Rectificação n.º 2/2001 - Diário da República n.º 15/2001, Série I-A de 2001-01-18](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/2-2001-338991), com efeitos a partir de 2000-12-11."
+   ],
+   "markdown": "O Presidente da República decreta, nos termos do artigo 133.º, alínea h), da Constituição, o seguinte:\n\nÉ exonerado, a seu pedido e sob proposta do Primeiro-Ministro, o Dr. Ricardo Paixão Moreira Sá Fernandes do cargo de Secretário de Estado dos Assuntos Fiscais.\n\n> Retificado pelo/a [Declaração de Rectificação n.º 2/2001 - Diário da República n.º 15/2001, Série I-A de 2001-01-18](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/2-2001-338991), com efeitos a partir de 2000-12-11."
+  },
+  "1178588475": {
+   "fragment_id": "1006203375",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Rectificação n.º 2/2001 - Diário da República n.º 15/2001, Série I-A de 2001-01-18](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/2-2001-338991), com efeitos a partir de 2000-12-11."
+   ],
+   "markdown": "Assinado em 6 de Dezembro de 2000.\n\nPublique-se.\n\nO Presidente da República, JORGE SAMPAIO.\n\nReferendado em 11 de Dezembro de 2000.\n\nO Primeiro-Ministro, António Manuel de Oliveira Guterres.\n\n> Retificado pelo/a [Declaração de Rectificação n.º 2/2001 - Diário da República n.º 15/2001, Série I-A de 2001-01-18](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/2-2001-338991), com efeitos a partir de 2000-12-11."
+  }
+ },
+ "unavailable_dates": [
+  "2000-12-11"
+ ]
+}

@@ -94,7 +94,8 @@
     "51046375",
     "51046475",
     "51046575"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -103,8 +104,11 @@
    "type": 15,
    "heading": "Diploma",
    "in_force_from": "2010-03-20",
-   "changed_by": [],
-   "markdown": "A inserção na vida activa dos jovens, em especial os recém-saídos dos sistemas de educação e formação, é uma preocupação do Governo, que pressupõe uma actuação concertada e consistente, que articule, entre outras, a política educativa e a política de formação profissional.\n\nA Administração Pública, sendo globalmente o maior empregador nacional e o sector onde há mais diversidade de profissões, não pode alhear-se da política nacional de emprego. Deve, pelo contrário, afirmar-se como uma estrutura ao serviço do desenvolvimento harmonioso do País, das necessidades da sociedade em geral e dos cidadãos e agentes económicos em particular.\n\nEste contexto justifica um contributo específico das instituições públicas para a política de emprego, traduzido na atribuição de estágios remunerados na Administração Pública, distribuídos por áreas funcionais, permitindo o pleno aproveitamento do investimento nacional na formação de recursos humanos qualificados.\n\nForam observados os procedimentos decorrentes da Lei n.º 23/98, de 23 de Maio, e, bem assim, ouvidos os órgãos de governo próprios das Regiões Autónomas, a Associação Nacional de Municípios Portugueses e a Associação Nacional de Freguesias.\n\nAssim:\n\nNos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:"
+   "changed_by": [
+    "Alterado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 18/2010 - Diário da República n.º 55/2010, Série I de 2010-03-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2010-611493), em vigor a partir de 2010-03-20",
+    "Alterado pelo/a Artigo 118.º do/a [Lei n.º 12-A/2008 - Diário da República n.º 41/2008, Suplemento n.º 1, Série I de 2008-02-27](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), em vigor a partir de 2009-01-01"
+   ],
+   "markdown": "A inserção na vida activa dos jovens, em especial os recém-saídos dos sistemas de educação e formação, é uma preocupação do Governo, que pressupõe uma actuação concertada e consistente, que articule, entre outras, a política educativa e a política de formação profissional.\n\nA Administração Pública, sendo globalmente o maior empregador nacional e o sector onde há mais diversidade de profissões, não pode alhear-se da política nacional de emprego. Deve, pelo contrário, afirmar-se como uma estrutura ao serviço do desenvolvimento harmonioso do País, das necessidades da sociedade em geral e dos cidadãos e agentes económicos em particular.\n\nEste contexto justifica um contributo específico das instituições públicas para a política de emprego, traduzido na atribuição de estágios remunerados na Administração Pública, distribuídos por áreas funcionais, permitindo o pleno aproveitamento do investimento nacional na formação de recursos humanos qualificados.\n\nForam observados os procedimentos decorrentes da Lei n.º 23/98, de 23 de Maio, e, bem assim, ouvidos os órgãos de governo próprios das Regiões Autónomas, a Associação Nacional de Municípios Portugueses e a Associação Nacional de Freguesias.\n\nAssim:\n\nNos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:\n\n> Alterado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 18/2010 - Diário da República n.º 55/2010, Série I de 2010-03-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2010-611493), em vigor a partir de 2010-03-20\n\n> Alterado pelo/a Artigo 118.º do/a [Lei n.º 12-A/2008 - Diário da República n.º 41/2008, Suplemento n.º 1, Série I de 2008-02-27](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), em vigor a partir de 2009-01-01"
   },
   "51045175": {
    "fragment_id": "36113475",

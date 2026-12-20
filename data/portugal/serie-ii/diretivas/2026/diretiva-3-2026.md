@@ -30,10 +30,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: diretiva-3-2026.versoes.json
+  count: 1
+  source_lastmod: '2026-11-10'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: null
@@ -46,20 +56,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/diretiva/3-2026-1159784501
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/diretiva/3-2026-1159784501
-  consolidated_url: null
-  retrieved_at: '2026-10-26T13:41:23Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/diretiva/2026-1192109675
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/diretiva/2026-1192109675
+  retrieved_at: '2026-12-20T09:56:24Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-11-10T00:00:00Z'
 integrity:
-  source_sha256: dca2917c318cf38ceb6ff04fc67dea5d7227156dabc264c147f6229ed584ee4e
+  source_sha256: 99ca5945847280a2a95aa97e60caa02ab93bd3aea84561af3705d2e007d25692
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-26T13:41:23Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:56:24Z'
+  notes: 1 versão(ões); histórico completo em diretiva-3-2026.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -89,13 +100,13 @@ relationships:
 article_structure:
   article_count: 12
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-26T13:41:23Z'
+  checked_at: '2026-12-20T09:56:24Z'
   warnings: []
   errors: []
 ---
@@ -112,13 +123,13 @@ Com o objetivo de preparar a atualização dos períodos horários, a ERSE divul
 
 A presente Diretiva define regulamentarmente os novos períodos horários, que serão tidos em consideração nas Diretivas anuais de fixação de tarifas e preços regulados de eletricidade. Os períodos horários agora definidos, mantendo a estrutura prevista no Regulamento Tarifário do setor elétrico, alteram as localizações horárias, fruto das conclusões do estudo técnico integrado na consulta pública.
 
-O procedimento regulamentar desenvolveu-se nos termos dos n.os1 a 4 do artigo 10.º dos Estatutos da ERSE, aprovados pelo [Decreto-Lei n.º 97/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2002-303200), de 12 de abril, na redação vigente, tendo a proposta, acompanhada dos respetivos documentos de enquadramento e justificativo, sido submetida a parecer do Conselho Tarifário, do Conselho Consultivo e a consulta pública.
+O procedimento regulamentar desenvolveu-se nos termos dos n.<sup>os </sup>1 a 4 do artigo 10.º dos Estatutos da ERSE, aprovados pelo Decreto-Lei n.º 97/2002, de 12 de abril, na redação vigente, tendo a proposta, acompanhada dos respetivos documentos de enquadramento e justificativo, sido submetida a parecer do Conselho Tarifário, do Conselho Consultivo e a consulta pública.
 
-Os pareceres recebidos dos referidos Conselhos e os comentários dos interessados, bem como a análise da ERSE aos mesmos, estão disponíveis no site da ERSE. Assim, ao abrigo das disposições conjugadas do 36.º do Regulamento Tarifário do setor elétrico, aprovado pelo [Regulamento n.º 1218/2025](https://diariodarepublica.pt/dr/detalhe/regulamento/1218-2025-944873898), de 7 de novembro, da alínea f) do artigo 235.º, do artigo 241.º e do n.º 1 do artigo 246.º do [Decreto-Lei n.º 15/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), de 14 de janeiro, na redação vigente, do n.º 1 e da subalínea iii) da alínea a) do n.º 2 do artigo 9.º, do artigo 10.º e da alínea c) do n.º 2 do artigo 31.º, todos dos Estatutos da ERSE, o Conselho de Administração da ERSE aprovou, por deliberação de 31-07-2026, a seguinte Diretiva:
+Os pareceres recebidos dos referidos Conselhos e os comentários dos interessados, bem como a análise da ERSE aos mesmos, estão disponíveis no site da ERSE. Assim, ao abrigo das disposições conjugadas do 36.º do Regulamento Tarifário do setor elétrico, aprovado pelo Regulamento n.º 1218/2025, de 7 de novembro, da alínea f) do artigo 235.º, do artigo 241.º e do n.º 1 do artigo 246.º do Decreto-Lei n.º 15/2022, de 14 de janeiro, na redação vigente, do n.º 1 e da subalínea iii) da alínea a) do n.º 2 do artigo 9.º, do artigo 10.º e da alínea c) do n.º 2 do artigo 31.º, todos dos Estatutos da ERSE, o Conselho de Administração da ERSE aprovou, por deliberação de 31-07-2026, a seguinte Diretiva:
 
 ###### Artigo 1.º — Objeto
 
-A presente Diretiva aprova os períodos horários aplicáveis à entrega de energia elétrica em Portugal continental, considerando o previsto no artigo 36.º do Regulamento Tarifário, aprovado pelo [Regulamento n.º 1218/2025](https://diariodarepublica.pt/dr/detalhe/regulamento/1218-2025-944873898), de 7 de novembro.
+A presente Diretiva aprova os períodos horários aplicáveis à entrega de energia elétrica em Portugal continental, considerando o previsto no artigo 36.º do Regulamento Tarifário, aprovado pelo Regulamento n.º 1218/2025, de 7 de novembro.
 
 ###### Artigo 2.º — Períodos horários em Portugal continental
 
@@ -130,22 +141,22 @@ A presente Diretiva aprova os períodos horários aplicáveis à entrega de ener
 
 4 - O ciclo semanal, aplicável a todos os níveis de tensão e tipos de fornecimento, é o seguinte:
 
-| ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1159784501/1159784441.png) |
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/1159784441) |
 | --- |
 
 5 - O ciclo semanal por épocas, a aplicar na opção tarifária por épocas da tarifa de Acesso às Redes, para as Áreas de Rede A e B, é o seguinte:
 
-| ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1159784501/1159784442.png) |
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/1159784442) |
 | --- |
 
 6 - O ciclo semanal por épocas, a aplicar na opção tarifária por épocas da tarifa de Acesso às Redes, para a Área de Rede C, é o seguinte:
 
-| ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1159784501/1159784443.png) |
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/1159784443) |
 | --- |
 
 7 - O ciclo diário, aplicável às entregas a clientes em BTN e BTE, é o seguinte:
 
-| ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1159784501/1159784444.png) |
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/1159784444) |
 | --- |
 
 8 - O período horário de vazio aplicável nas tarifas com dois e três períodos horários engloba os períodos horários de vazio normal e de super vazio.
@@ -232,13 +243,15 @@ c) O número de alterações realizadas a pedido do cliente; e
 
 d) O número de alterações decorrentes da mudança para uma opção tarifária com dois ou três períodos horários.
 
-1 - A partir de janeiro de 2028, o reporte previsto no n.º 1 passa a ter periodicidade trimestral, até a implementação dos novos períodos horários estar concluída.
+3 - A partir de janeiro de 2028, o reporte previsto no n.º 1 passa a ter periodicidade trimestral, até a implementação dos novos períodos horários estar concluída.
 
-2 - Os prazos indicados nos números anteriores são também aplicáveis ao reporte da execução do plano de comunicação, devendo os operadores das redes prestar à ERSE informação que permita a monitorização das ações realizadas.
+4 - Os prazos indicados nos números anteriores são também aplicáveis ao reporte da execução do plano de comunicação, devendo os operadores das redes prestar à ERSE informação que permita a monitorização das ações realizadas.
 
-3 - As obrigações de reporte do acompanhamento e monitorização do plano de implementação e do plano de comunicação, pelos operadores das redes, iniciam-se no prazo de 45 dias após a aprovação dos respetivos planos pela ERSE.
+5 - As obrigações de reporte do acompanhamento e monitorização do plano de implementação e do plano de comunicação, pelos operadores das redes, iniciam-se no prazo de 45 dias após a aprovação dos respetivos planos pela ERSE.
 
-4 - Os comercializadores devem comunicar à ERSE, até 31 de dezembro de 2026, o número de clientes titulares de contratos plurianuais relativamente aos quais a aplicação dos novos períodos horários não produza alterações automáticas, bem como as medidas de informação previstas para esses clientes, sendo obrigatório a apresentação ao cliente do impacte da alteração dos períodos horários ao contrato vigente, com identificação das componentes contratuais afetadas.
+6 - Os comercializadores devem comunicar à ERSE, até 31 de dezembro de 2026, o número de clientes titulares de contratos plurianuais relativamente aos quais a aplicação dos novos períodos horários não produza alterações automáticas, bem como as medidas de informação previstas para esses clientes, sendo obrigatório a apresentação ao cliente do impacte da alteração dos períodos horários ao contrato vigente, com identificação das componentes contratuais afetadas.
+
+> Retificado pelo/a [Declaração de Retificação n.º 889/2026/2 - Diário da República n.º 202/2026, Série II de 2026-10-19](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/889-2026-1182870619), com efeitos a partir de 2026-08-20.
 
 ###### Artigo 10.º — Efeitos contratuais da aplicação dos períodos horários
 

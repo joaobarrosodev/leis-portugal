@@ -75,18 +75,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/216-b/2008/p/cons/20240229/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2008-34452175
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2008-34452175
-  retrieved_at: '2026-10-22T11:42:47Z'
+  retrieved_at: '2026-12-20T10:23:13Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: f8910d6bb900276303d2e10ef403bd6f7c5ed345a7a732c155786ea2a231ad41
+  source_sha256: c3fc317ce28fef966633075cbb728080ab83a9eb28365ee7bc4596e2a06b3da6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:42:47Z'
+  generated_at: '2026-12-20T10:23:13Z'
   notes: 2 versão(ões); histórico completo em portaria-216-b-2008.versoes.json.
 reuse:
   status: permitted
@@ -128,16 +128,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:42:47Z'
+  checked_at: '2026-12-20T10:23:13Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 216-B/2008
-
-Portaria n.º 216-B/2008
-
-de 3 de Março
 
 O Decreto-Lei n.º 555/99, de 16 de Dezembro, na redacção que lhe foi conferida pela Lei n.º 60/2007, de 4 de Setembro, veio prever que os projectos de loteamento devem prever áreas destinadas à implantação de espaços verdes e de utilização colectiva, infra-estruturas viárias e equipamentos, cujos parâmetros de dimensionamento são os que estiverem definidos em plano municipal de ordenamento do território
 
@@ -148,6 +144,8 @@ Assim:
 Nos termos do disposto no n.º 3 do artigo 6.º da Lei n.º 60/2007, de 4 de Setembro:
 
 Manda o Governo, pelo Secretário de Estado do Ordenamento do Território e das Cidades, o seguinte:
+
+> Alterado pelo/a [Declaração de Rectificação n.º 24/2008 - Diário da República n.º 85/2008, Série I de 2008-05-02](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/24-2008-249525), em vigor a partir de 2008-03-03
 
 ###### Artigo 1.º
 

@@ -41,10 +41,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: decreto-lei-96-2026.versoes.json
+  count: 1
+  source_lastmod: '2026-06-03'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/96/2026/05/04/p/dre/pt/html
@@ -57,20 +67,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2026-1103934892
   metadata_url: https://data.dre.pt/eli/dec-lei/96/2026/05/04/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2026-1103934892
-  consolidated_url: null
-  retrieved_at: '2026-10-22T18:40:09Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2026-1106830175
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2026-1106830175
+  retrieved_at: '2026-12-20T09:51:05Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-06-03T00:00:00Z'
 integrity:
-  source_sha256: 69ae6f0b2c53f277456fece240ac4c58b254a688b97800b5a560c78fd7e96f14
+  source_sha256: 2723f6c8e9f894dfd8d930f0494bfebd67331980d974a0fa59cd696c6cff06cf
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-22T18:40:09Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:51:05Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-96-2026.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -125,39 +136,45 @@ relationships:
   target: celex:32010L0063
   label: null
   source: null
+- type: transposes
+  target: celex:32024L1262
+  label: null
+  source: null
 article_structure:
   article_count: 8
-  section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 2
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T18:40:09Z'
+  checked_at: '2026-12-20T09:51:05Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 96/2026
 
+Decreto-Lei n.º 96/2026
+
 de 4 de maio
 
-O [Decreto-Lei n.º 113/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2013-498488), de 7 de agosto, alterado pelo [Decreto-Lei n.º 1/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2019-117663336), de 10 de janeiro, transpõe para a ordem jurídica interna a [Diretiva 2010/63/UE](https://data.europa.eu/eli/dir/2010/63/oj?locale=pt), do Parlamento Europeu e do Conselho, de 22 de setembro de 2010, relativa à proteção dos animais utilizados para fins científicos.
+O Decreto-Lei n.º 113/2013, de 7 de agosto, alterado pelo Decreto-Lei n.º 1/2019, de 10 de janeiro, transpõe para a ordem jurídica interna a Diretiva 2010/63/UE, do Parlamento Europeu e do Conselho, de 22 de setembro de 2010, relativa à proteção dos animais utilizados para fins científicos.
 
-Em 2024, foi aprovada a Diretiva Delegada (UE) [2024/1262](https://data.europa.eu/eli/dir/2024/1262/oj?locale=pt), da Comissão, de 13 de março de 2024, que altera a [Diretiva 2010/63/UE](https://data.europa.eu/eli/dir/2010/63/oj?locale=pt), no respeitante aos requisitos relativos a estabelecimentos e à prestação de cuidados e alojamento dos animais bem como aos métodos de occisão de animais (Diretiva Delegada (UE) [2024/1262](https://data.europa.eu/eli/dir/2024/1262/oj?locale=pt)).
+Em 2024, foi aprovada a Diretiva Delegada (UE) 2024/1262, da Comissão, de 13 de março de 2024, que altera a Diretiva 2010/63/UE, no respeitante aos requisitos relativos a estabelecimentos e à prestação de cuidados e alojamento dos animais bem como aos métodos de occisão de animais (Diretiva Delegada (UE) 2024/1262).
 
-Atendendo que é necessário adotar as disposições legislativas com vista à transposição da Diretiva Delegada (UE) [2024/1262](https://data.europa.eu/eli/dir/2024/1262/oj?locale=pt), é aprovado o presente decreto-lei, o qual procede à segunda alteração ao [Decreto-Lei n.º 113/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2013-498488), de 7 de agosto.
+Atendendo que é necessário adotar as disposições legislativas com vista à transposição da Diretiva Delegada (UE) 2024/1262, é aprovado o presente decreto-lei, o qual procede à segunda alteração ao Decreto-Lei n.º 113/2013, de 7 de agosto.
 
 Neste enquadramento, as modificações introduzidas centram-se, essencialmente, na alteração aos métodos de occisão de animais e aos requisitos relativos à prestação de cuidados e ao alojamento de determinadas espécies de animais, tendo por base novos conhecimentos científicos.
 
-Com efeito, desde a adoção da [Diretiva 2010/63/UE](https://data.europa.eu/eli/dir/2010/63/oj?locale=pt), foram obtidos avanços científicos sobre aquelas que devem ser as condições adequadas em matéria de alojamento e de prestação de cuidados para determinadas espécies animais, tais como cefalópodes, peixes-zebra e aves passeriformes. De igual modo, foram reconhecidos métodos para a occisão de cefalópodes, tendo em vista a minimização de dor, sofrimento e angústia.
+Com efeito, desde a adoção da Diretiva 2010/63/UE, foram obtidos avanços científicos sobre aquelas que devem ser as condições adequadas em matéria de alojamento e de prestação de cuidados para determinadas espécies animais, tais como cefalópodes, peixes-zebra e aves passeriformes. De igual modo, foram reconhecidos métodos para a occisão de cefalópodes, tendo em vista a minimização de dor, sofrimento e angústia.
 
 Relativamente à occisão de roedores, considera-se, ainda, inadequada a utilização de gases inertes, nomeadamente de árgon e de azoto, devendo esta prática deixar de ser permitida.
 
-Acresce que os estudos recentes consideram que o choque hipotérmico é um método adequado para a occisão de peixes-zebra, pelo que este método deve ser autorizado para a occisão desta espécie de animais, evitando-se, desta forma, encargos administrativos desnecessários decorrentes de isenções regulares concedidas ao abrigo da alínea a) do n.º 5 do artigo 6.º do [Decreto-Lei n.º 113/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2013-498488), de 7 de agosto.
+Acresce que os estudos recentes consideram que o choque hipotérmico é um método adequado para a occisão de peixes-zebra, pelo que este método deve ser autorizado para a occisão desta espécie de animais, evitando-se, desta forma, encargos administrativos desnecessários decorrentes de isenções regulares concedidas ao abrigo da alínea a) do n.º 5 do artigo 6.º do Decreto-Lei n.º 113/2013, de 7 de agosto.
 
-Introduzem-se, ainda, algumas melhorias ao diploma vigente, com o objetivo de assegurar a aplicação adequada de requisitos que não ficaram devidamente acautelados na primeira alteração ao decreto-lei, assim como introduzir uma atualização normativa para dar cumprimento ao disposto no [Regulamento (UE) 2019/1010](https://data.europa.eu/eli/reg/2019/1010/oj?locale=pt), do Parlamento Europeu e do Conselho, de 5 de junho de 2019.
+Introduzem-se, ainda, algumas melhorias ao diploma vigente, com o objetivo de assegurar a aplicação adequada de requisitos que não ficaram devidamente acautelados na primeira alteração ao decreto-lei, assim como introduzir uma atualização normativa para dar cumprimento ao disposto no Regulamento (UE) 2019/1010, do Parlamento Europeu e do Conselho, de 5 de junho de 2019.
 
 Foram ouvidos os órgãos de governo próprio das Regiões Autónomas.
 
@@ -167,11 +184,11 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objeto
 
-O presente decreto-lei procede à segunda alteração ao [Decreto-Lei n.º 113/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2013-498488), de 7 de agosto, alterado pelo [Decreto-Lei n.º 1/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2019-117663336), de 10 de janeiro, e transpõe para a ordem jurídica nacional a Diretiva Delegada (UE) [2024/1262](https://data.europa.eu/eli/dir/2024/1262/oj?locale=pt), da Comissão, de 13 de março de 2024, que altera a [Diretiva 2010/63/UE](https://data.europa.eu/eli/dir/2010/63/oj?locale=pt), do Parlamento Europeu e do Conselho, no respeitante aos requisitos relativos a estabelecimentos e à prestação de cuidados de alojamento dos animais, bem como aos métodos de occisão de animais.
+O presente decreto-lei procede à segunda alteração ao Decreto-Lei n.º 113/2013, de 7 de agosto, alterado pelo Decreto-Lei n.º 1/2019, de 10 de janeiro, e transpõe para a ordem jurídica nacional a Diretiva Delegada (UE) 2024/1262, da Comissão, de 13 de março de 2024, que altera a Diretiva 2010/63/UE, do Parlamento Europeu e do Conselho, no respeitante aos requisitos relativos a estabelecimentos e à prestação de cuidados de alojamento dos animais, bem como aos métodos de occisão de animais.
 
-###### Artigo 2.º — Alteração ao [Decreto-Lei n.º 113/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2013-498488), de 7 de agosto
+###### Artigo 2.º — Alteração ao Decreto-Lei n.º 113/2013, de 7 de agosto
 
-Os artigos 31.º, 43.º, 49.º, 56.º e 62.º do [Decreto-Lei n.º 113/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2013-498488), de 7 de agosto, passam a ter a seguinte redação:
+Os artigos 31.º, 43.º, 49.º, 56.º e 62.º do Decreto-Lei n.º 113/2013, de 7 de agosto, passam a ter a seguinte redação:
 
 «Artigo 31.º
 
@@ -197,7 +214,7 @@ b) Curriculum vitae que comprove a experiência na manipulação e utilização 
 
 c) Comprovativo de participação em ações de formação na área da ciência dos animais de laboratório.
 
-8 - O pedido de autorização deve ser efetuado, preferencialmente, por via eletrónica, através do balcão único eletrónico dos serviços a que se refere o artigo 6.º do [Decreto-Lei n.º 92/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2010-334094), de 26 de julho.
+8 - O pedido de autorização deve ser efetuado, preferencialmente, por via eletrónica, através do balcão único eletrónico dos serviços a que se refere o artigo 6.º do Decreto-Lei n.º 92/2010, de 26 de julho.
 
 Artigo 43.º
 
@@ -207,7 +224,7 @@ Artigo 43.º
 
 2 - [...]
 
-3 - O pedido de autorização dos projetos deve ser efetuado, preferencialmente, por via eletrónica, através do balcão único eletrónico dos serviços a que se refere o artigo 6.º do [Decreto-Lei n.º 92/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2010-334094), de 26 de julho.
+3 - O pedido de autorização dos projetos deve ser efetuado, preferencialmente, por via eletrónica, através do balcão único eletrónico dos serviços a que se refere o artigo 6.º do Decreto-Lei n.º 92/2010, de 26 de julho.
 
 Artigo 49.º
 
@@ -289,17 +306,17 @@ Artigo 62.º
 
 2 - [...]»
 
-###### Artigo 3.º — Alteração ao anexo ii do [Decreto-Lei n.º 113/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2013-498488), de 7 de agosto
+###### Artigo 3.º — Alteração ao anexo ii do Decreto-Lei n.º 113/2013, de 7 de agosto
 
-O anexo ii ao [Decreto-Lei n.º 113/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2013-498488), de 7 de agosto, é alterado com a redação constante do anexo i ao presente decreto-lei e do qual faz parte integrante.
+O anexo ii ao Decreto-Lei n.º 113/2013, de 7 de agosto, é alterado com a redação constante do anexo i ao presente decreto-lei e do qual faz parte integrante.
 
-###### Artigo 4.º — Alteração ao anexo v do [Decreto-Lei n.º 113/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2013-498488), de 7 de agosto
+###### Artigo 4.º — Alteração ao anexo v do Decreto-Lei n.º 113/2013, de 7 de agosto
 
-O anexo v ao [Decreto-Lei n.º 113/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2013-498488), de 7 de agosto, é alterado com a redação constante do anexo ii ao presente decreto-lei e do qual faz parte integrante.
+O anexo v ao Decreto-Lei n.º 113/2013, de 7 de agosto, é alterado com a redação constante do anexo ii ao presente decreto-lei e do qual faz parte integrante.
 
-###### Artigo 5.º — Aditamento ao [Decreto-Lei n.º 113/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2013-498488), de 7 de agosto
+###### Artigo 5.º — Aditamento ao Decreto-Lei n.º 113/2013, de 7 de agosto
 
-É aditado ao [Decreto-Lei n.º 113/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2013-498488), de 7 de agosto, o artigo 38.º-A, com a seguinte redação:
+É aditado ao Decreto-Lei n.º 113/2013, de 7 de agosto, o artigo 38.º-A, com a seguinte redação:
 
 «Artigo 38.º-A
 
@@ -311,11 +328,11 @@ Informações sobre a apresentação de dados estatísticos
 
 ###### Artigo 6.º — Norma revogatória
 
-É revogado o n.º 4 do artigo 49.º do [Decreto-Lei n.º 113/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2013-498488), de 7 de agosto.
+É revogado o n.º 4 do artigo 49.º do Decreto-Lei n.º 113/2013, de 7 de agosto.
 
 ###### Artigo 7.º — Norma transitória
 
-O pessoal que exerce funções de occisão de animais deve requerer a autorização referida no n.º 5 do artigo 31.º do [Decreto-Lei n.º 113/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2013-498488), de 7 de agosto, na redação conferida pelo presente diploma, no prazo de 60 dias a contar da data da entrada em vigor do presente decreto-lei.
+O pessoal que exerce funções de occisão de animais deve requerer a autorização referida no n.º 5 do artigo 31.º do Decreto-Lei n.º 113/2013, de 7 de agosto, na redação conferida pelo presente diploma, no prazo de 60 dias a contar da data da entrada em vigor do presente decreto-lei.
 
 ###### Artigo 8.º — Entrada em vigor e produção de efeitos
 
@@ -335,161 +352,91 @@ Referendado em 27 de abril de 2026.
 
 O Primeiro-Ministro, Luís Montenegro.
 
-## ANEXO I — (a que se refere o artigo 3.º)
+## Anexo I — (a que se refere o artigo 3.º)
 
 «ANEXO II
-
 [...]
-
 1 - [...]
-
-2 - [...]
-
+2 - A occisão dos animais é completada por:
 a) [...]
-
 b) [...]
-
 c) [...]
-
 d) [...]
-
 e) [...]
-
 Os métodos de confirmação da morte do animal devem ser adequados à espécie a occisar.
-
 3 - Quadro:
 
-| ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1103934892/1103940879.png) |
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/1103940879) |
 | --- |
 
 4 - [...]
-
 1) [...]
-
 2) [...]
-
 3) [...]
-
 4) [...]
-
 5) [...]
-
 6) [...]
-
 7) [...]
-
 8) [...]
-
 9) [...]
-
 10) [...]
-
 11) [...]
-
 12) [...]
-
 13) [...]
-
 14) [...]
-
 15) [...]
-
 16) [...]
-
 17) A utilizar unicamente para peixes-zebra (Danio rerio) ≥ 16 dias após a fertilização (dpf) e com um comprimento máximo do corpo de 5 cm. A temperatura do choque hipotérmico deve ser ≤ 4ºC e a diferença de temperatura em relação à temperatura de conservação deve ser ≥ 20ºC. Os peixes não devem ter contacto direto com gelo. O tempo mínimo de exposição deve ser de 5 minutos.»
 
-## ANEXO II — (a que se refere o artigo 4.º)
+> Retificado pelo/a [Declaração de Retificação n.º 25-A/2026/1 - Diário da República n.º 127/2026, Suplemento, Série I de 2026-07-03](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/25-a-2026-1143343952), com efeitos a partir de 2026-07-03.
+
+## Anexo II — (a que se refere o artigo 4.º)
 
 «ANEXO V
-
 [...]
-
 SECÇÃO A
-
 [...]
-
 1 - [...]
-
 2 - [...]
-
 2.1 - [...]
-
 2.2 - [...]
-
 2.3 - Ruído e vibrações:
-
 a) [...]
-
 b) [...]
-
 c) [...]
-
 d) No que respeita aos animais aquáticos, os equipamentos que geram ruídos ou vibrações, tais como geradores elétricos ou sistemas de filtração, não podem prejudicar o bem-estar dos animais.
-
 2.4 - Sistemas de alarme e planos de contingência:
-
 a) [...]
-
 b) [...]
-
 c) [...]
-
 d) Existem planos de contingência eficazes para assegurar a saúde e o bem-estar dos animais em caso de falha nos elementos zootécnicos essenciais.
-
 3 - [...]
-
 SECÇÃO B
-
 [...]
-
 1 - [...]
-
 2 - [...]
-
 3 - [...]
-
 4 - [...]
-
 5 - [...]
-
 6 - [...]
-
 7 - [...]
-
 8 - [...]
-
 No que respeita ao alojamento de aves retiradas do meio natural, sempre que estas forem mantidas por períodos superiores a 24 horas, são aplicáveis os espaços previstos nos quadros 8.1 a 8.10. Sempre que as aves forem mantidas por períodos mais curtos, são tomadas medidas para minimizar os riscos para o bem-estar dos animais.
-
 QUADRO N.º 8.1
-
 [...]
-
 QUADRO N.º 8.2
-
 [...]
-
 QUADRO N.º 8.3
-
 [...]
-
 QUADRO N.º 8.4
-
 [...]
-
 QUADRO N.º 8.5
-
 [...]
-
 QUADRO N.º 8.6
-
 [...]
-
 QUADRO N.º 8.7
-
 [...]
-
 QUADRO N.º 8.8
-
 Estorninhos
 
 | Dimensão do grupo | Dimensão mínima do compartimento (m2) | Altura mínima (cm) | Comprimento mínimo do espaço de comedouro por ave (cm) | Comprimento mínimo do poleiro por ave (cm) |
@@ -501,7 +448,6 @@ Estorninhos
 | Por cada ave adicional para além das 50 | 0,15 |  | 5 | 30 |
 
 QUADRO N.º 8.9
-
 Pardais-comuns
 
 | Dimensão do grupo na ausência de barreiras visuais | Dimensão do grupo na presença de barreiras visuais | Dimensão mínima do compartimento (m2) | Altura mínima (cm) |
@@ -512,7 +458,6 @@ Pardais-comuns
 | Por cada ave adicional para além das 30 | por cada ave adicional para além das 60 | 0,11 |  |
 
 QUADRO N.º 8.10
-
 Chapins-reais e chapins-azuis
 
 | Dimensão do grupo | Dimensão mínima do compartimento por ave (m2) | Altura mínima (cm) | Número mínimo de comedouros | Comprimento mínimo do poleiro por ave (cm) |
@@ -522,41 +467,23 @@ Chapins-reais e chapins-azuis
 | 1 fêmea+1 macho | 2 | 180 | 2 | 100 |
 
 (*) Não são permitidos grupos com mais de 10 animais sem um programa de monitorização definido e com uma frequência suficiente para detetar e atenuar agressões.
-
 9 - [...]
-
 10 - [...]
-
 11 - [...]
-
 11.1 - [...]
-
 É proporcionado um abastecimento adequado e permanente de água de qualidade apropriada. O débito de água em sistemas de recirculação ou a filtração nos tanques é suficiente para assegurar que os parâmetros de qualidade da água sejam mantidos dentro de níveis aceitáveis, de acordo com as características do sistema zootécnico, a espécie e os requisitos da fase de desenvolvimento. Quando necessário, a água fornecida é filtrada ou tratada a fim de eliminar substâncias prejudiciais para os peixes. Os parâmetros de qualidade da água mantêm-se permanentemente dentro da gama aceitável para a atividade e fisiologia normais da espécie em causa e da sua fase de desenvolvimento. O débito de água permite aos peixes nadarem corretamente e manterem um comportamento normal. Os peixes dispõem de um período adequado para se aclimatarem e adaptarem às alterações das condições de qualidade da água. São tomadas medidas adequadas para minimizar alterações bruscas nos vários parâmetros que afetam a qualidade da água. A adequação do débito e do nível de água é assegurada e monitorizada.
-
-11.2 - [...]
-
+11.2 - Oxigénio, compostos azotados, dióxido de carbono, pH e salinidade
 A concentração de oxigénio é apropriada à espécie e ao contexto em que os peixes são mantidos. Se necessário, é fornecido um arejamento suplementar à água do tanque, em função do sistema zootécnico. As concentrações de dióxido de carbono e de compostos azotados, nomeadamente amoníaco, nitritos e nitratos, são mantidas abaixo dos níveis nocivos. A qualidade da água é monitorizada por meio de um programa de ensaios definido e com uma frequência suficiente para detetar alterações nestes parâmetros críticos, e são tomadas medidas para a atenuação de eventuais alterações.
-
 O nível de pH é adaptado à espécie em causa e monitorizado para se manter tão estável quanto possível. A salinidade é adaptada às necessidades da espécie e à fase de desenvolvimento dos peixes. As alterações da salinidade ocorrem gradualmente.
-
 11.3 - Temperatura e iluminação
-
 A temperatura é mantida no intervalo de valores ideal para a espécie em causa e as suas fases de desenvolvimento e num valor tão estável quanto possível. As alterações da temperatura ocorrem gradualmente. Os peixes são mantidos num fotoperíodo apropriado.
-
 11.4 - [...]
-
 11.5 - [...]
-
 Os peixes recebem uma alimentação adequada, fornecida a um nível e a uma frequência adequados. É dada especial atenção à alimentação dos peixes em estado larvar durante qualquer transição que se faça de dietas com alimentos vivos para dietas artificiais. Se for necessário um jejum por razões não relacionadas com procedimentos (por exemplo, transporte), o mesmo dura o menos possível e tem em conta a dimensão dos peixes e a temperatura da água.
-
 Sempre que possível, os peixes são manuseados sem remoção da água. O manuseamento dos peixes dentro e fora da água é reduzido ao mínimo e o equipamento em contacto direto com os peixes é humedecido. Os peixes não podem ser manuseados se forem atingidos os extremos dos intervalos de temperatura da água que são capazes de tolerar.
-
 11.6 - Peixes-zebra
-
 11.6.1 - Qualidade da água
-
 QUADRO N.º 11.1
-
 Requisitos relativos aos parâmetros da água nos sistemas de alojamento dos peixes-zebra
 
 | Parâmetros da água | Requisitos mínimos e máximos |
@@ -565,62 +492,41 @@ Requisitos relativos aos parâmetros da água nos sistemas de alojamento dos pei
 | Condutividade | 150-1700 μS/cm2 |
 | Dureza total | 40-250 mg/L CaCO3 |
 | pH | 6,5-8 |
-| Compostos de azoto | NH3/NH4+< 0,1 (*) mg/L, NO2-< 0,3 mg/L,NO3-< 25 mg/L |
+| Compostos de azoto | NH3/NH4+< 0,1 (*) mg/L, NO2-< 0,3 mg/L, NO3-< 25 mg/L |
 | Oxigénio dissolvido | >5 mg/L |
 
 (*) ou abaixo do limite de deteção. 0,1 mg/L indica o total de amoníaco, NH3/NH4+. Tal corresponde a 0,002 mg/L de NH3 a 28ºC e com pH 7,5.
-
 11.6.2 - Iluminação
-
 Durante a fase luminosa, os níveis de luz devem ser constantes, exceto durante transições curtas do amanhecer/anoitecer, quando utilizadas. A fase escura deve ser completamente escura.
-
 11.6.3 - Densidade populacional e complexidade ambiental
-
 Os volumes de água não podem ser inferiores a 1 litro para peixes-zebra adultos. A densidade populacional não pode exceder 10 peixes adultos por litro. A dimensão e a forma dos tanques permitem que os peixes desempenhem o seu comportamento natural e a sua atividade de natação.
-
 Evita-se o alojamento individual prolongado.
-
 12 - Cefalópodes
-
 12.1 - Abastecimento e qualidade da água
-
 É proporcionado um abastecimento adequado e permanente de água de qualidade apropriada.
-
 A conceção dos tanques e o débito de água satisfazem as necessidades do animal, incluindo uma oxigenação adequada à sua dimensão, fase de desenvolvimento e necessidades comportamentais. A temperatura da água, a salinidade, o pH e os níveis de compostos azotados adequam-se às necessidades da espécie e formas de vida. Evitam-se as fugas e a introdução involuntária de elementos estranhos através da utilização de coberturas, sempre que necessário.
-
 Os cefalópodes dispõem de um período adequado para se aclimatarem e adaptarem às alterações das condições de qualidade da água.
-
 12.2 - Iluminação
-
 A intensidade luminosa e o fotoperíodo correspondem aos requisitos da espécie.
-
 12.3 - Dieta
-
 Os cefalópodes recebem uma dieta adequada à espécie, às suas fases de desenvolvimento e às suas necessidades comportamentais.
-
 12.4 - Enriquecimento e manuseamento
-
 Os cefalópodes recebem uma quantidade adequada e suficiente de estímulos físicos, cognitivos e sensoriais para permitir uma vasta gama de comportamentos específicos à espécie. As condições de alojamento têm em conta as necessidades sociais específicas à espécie (hábitos de vida em grupo ou solitários). Providenciam-se abrigos ou refúgios, sempre que adequado para a espécie em causa.
-
 Sempre que possível, os cefalópodes são manuseados sem remoção da água. O manuseamento dos cefalópodes fora da água é reduzido ao mínimo e o equipamento em contacto direto com os animais é humedecido.
-
 QUADRO N.º 12.1
-
 Cefalópodes
 
 | Família | Grupo | Comprimento do corpo (cm) (*) | Superfície mínima de água (cm2) | Superfície mínima de água por animal adicional no alojamento em grupo (cm2) | Profundidade mínima da água (cm) |
 | --- | --- | --- | --- | --- | --- |
-| Sepiidae | Chocos | até 2> 2-6> 6-12> 12 | 10060012002500 | 402004001000 | 7152025 |
-| Sepiolidae | Sepiolídeos (**) | até 1> 1-3> 3 | 50120150 | 550100 | 5812 |
-| Loliginidae | Lulas (***) (****) | até 15> 15-25> 25 | 200045006000 | 4009001200 | 609090 |
-| Octopodidae | Polvos (****) | até 10> 10-20> 20 | 200026004000 | 6007001200 | 405050 |
+| Sepiidae | Chocos | até 2 > 2-6 > 6-12 > 12 | 100 600 1200 2500 | 40 200 400 1000 | 7 15 20 25 |
+| Sepiolidae | Sepiolídeos (**) | até 1 > 1-3 > 3 | 50 120 150 | 5 50 100 | 5 8 12 |
+| Loliginidae | Lulas (***) (****) | até 15 > 15-25 > 25 | 2000 4500 6000 | 400 900 1200 | 60 90 90 |
+| Octopodidae | Polvos (****) | até 10 > 10-20 > 20 | 2000 2600 4000 | 600 700 1200 | 40 50 50 |
 
 (*) Comprimento do manto (dorsal).
-
 (**) Grupos com o máximo de 40 animais.
-
 (***) É dada preferência a tanques cilíndricos. Os valores mínimos são aumentados em 5 % se se utilizarem tanques não cilíndricos.
-
 (****) Durante a fase juvenil e paralarval, as lulas e os polvos são alojados em tanques cilíndricos, com um máximo de 20 indivíduos recém-eclodidos por litro, e adotam-se métodos para limitar a interação visual.»
-
 119948388
+
+> Retificado pelo/a [Declaração de Retificação n.º 25-A/2026/1 - Diário da República n.º 127/2026, Suplemento, Série I de 2026-07-03](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/25-a-2026-1143343952), com efeitos a partir de 2026-07-03.

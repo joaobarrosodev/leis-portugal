@@ -212,6 +212,10 @@ relationships:
   target: pt:dre:659917:por
   label: null
   source: null
+- type: cited_by
+  target: pt:dre:680630:por
+  label: null
+  source: null
 - type: cites
   target: celex:11997E039
   label: null

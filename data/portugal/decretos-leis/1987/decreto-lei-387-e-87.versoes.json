@@ -1,0 +1,97 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:670286:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1987-34573275",
+ "dre_path": "/dr/detalhe/decreto-lei/387-e-1987-670286",
+ "source_lastmod": "2026-12-11",
+ "versions": [
+  {
+   "date": "1991-01-15",
+   "future": false,
+   "acts": [
+    {
+     "id": "pt:dre:694035:por",
+     "title": "Decreto-Lei n.º 17/91",
+     "published": "1991-01-10",
+     "dre_path": "/dr/detalhe/decreto-lei/17-1991-694035"
+    }
+   ],
+   "changes": [
+    "Revoga Artigo 1.º"
+   ],
+   "fragments": [
+    "50973175",
+    "1204126975",
+    "50973375",
+    "50973475",
+    "50973575",
+    "50973675",
+    "50973775"
+   ],
+   "acts_without_text_change": []
+  }
+ ],
+ "fragments": {
+  "50973175": {
+   "fragment_id": "35193075",
+   "type": 15,
+   "heading": "Diploma",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "O processamento das transgressões e contravenções foi previsto no Decreto-Lei n.º 78/87, de 17 de Fevereiro, que aprovou o Código de Processo Penal, mediante a remissão, salvo algumas especificidades, para as formas de processo admitidas por aquele Código.\n\nTrata-se de previsão temporária, destinada a vigorar enquanto não se consumar o movimento de conversão das transgressões e contravenções ainda subsistentes em contra-ordenações.\n\nO carácter necessariamente moroso dessa conversão implica, porém, que, para além daquelas normas de processamento já aprovadas, outras se decretem, quer para adequada regulamentação daquelas, quer para assegurar o desbloqueamento funcional dos tribunais incumbidos do julgamento de tais infracções.\n\nEstá nomeadamente em causa a possibilidade de oblação voluntária, fora do mecanismo do artigo 396.º do Código, a equivalência à acusação da remessa a juízo dos autos de notícia e a eventualidade de julgamento sem a presença do arguido.\n\nSão institutos tradicionais do nosso Direito, cuja subsistência - excepcional e temporária, volta a acentuar-se - não se pode dispensar.\n\nAproveita-se, ainda, o ensejo para se proceder à rectificação de alguns lapsos detectados no texto do Decreto-Lei n.º 78/87, de 17 de Fevereiro, que aprovou o novo Código de Processo Penal.\n\nNestes termos, e no uso da autorização concedida pela Lei n.º 42/87, o Governo decreta, nos termos da alínea b) do n.º 1 do artigo 201.º da Constituição da República, o seguinte:"
+  },
+  "1204126975": {
+   "fragment_id": "36091675",
+   "type": 11,
+   "heading": "Artigo 1.º",
+   "in_force_from": "1991-01-15",
+   "changed_by": [
+    "Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 17/91 - Diário da República n.º 8/1991, Série I-A de 1991-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-1991-694035), em vigor a partir de 1991-01-15."
+   ],
+   "markdown": "###### Artigo 1.º\n\n1 - As transgressões ou contravenções puníveis só com pena de multa ou com medida de segurança não detentiva seguem a tramitação processual prevista no artigo 3.º do Decreto-Lei n.º 78/87, de 17 de Fevereiro, com as seguintes especialidades:\n\na) A remessa a tribunal, pelos órgãos de polícia criminal, dos autos de notícia levantados equivale ao requerimento previsto na alínea a) do n.º 2 daquele artigo desde que contenham os elementos nele previstos;\n\nb) Se o auto não satisfizer os requisitos legais, o juiz devolve-o para regularização;\n\nc) O arguido pode, em qualquer altura do processo, pagar voluntariamente a multa, que lhe será liquidada pelo mínimo, salvo no caso de reincidência, em que a liquidação é feita pelo dobro deste valor, aumentada do imposto de justiça e demais quantias que devam acrescer;\n\nd) Para os efeitos da alínea anterior, a secretaria, recebido o auto de notícia e independentemente de despacho, avisa o arguido de que poderá efectuar o pagamento voluntário no prazo de quinze dias e, efectuado este, junta ao processo guia comprovativa;\n\ne) Não tendo havido pagamento voluntário no prazo determinado, o juiz designa dia para julgamento, que se efectua nos termos da alínea c) do n.º 2 do mencionado artigo, não sendo obrigatória a presença do arguido, que pode fazer-se representar por advogado, nomeando-lhe o juiz defensor, caso o não tenha.\n\n2 - Não se aplicam aos processos a que se refere o número anterior o disposto nos artigos 390.º, 395.º, 396.º, 397.º e 398.º do Código de Processo Penal nem a alínea b) do n.º 2 do artigo 3.º do Decreto-Lei n.º 78/87, de 17 de Fevereiro.\n\n> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 17/91 - Diário da República n.º 8/1991, Série I-A de 1991-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-1991-694035), em vigor a partir de 1991-01-15."
+  },
+  "50973375": {
+   "fragment_id": "36091775",
+   "type": 11,
+   "heading": "Artigo 2.º",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 2.º\n\nO artigo 5.º, n.º 2, do Código de Processo Penal, aprovado pelo Decreto-Lei n.º 78/87, de 17 de Fevereiro, passa a ter a seguinte redacção:\n\nA lei processual penal não se aplica aos processos iniciados anteriormente à sua vigência quando da sua aplicabilidade imediata possa resultar:\n\na) ...\n\nb) ..."
+  },
+  "50973475": {
+   "fragment_id": "36091875",
+   "type": 11,
+   "heading": "Artigo 3.º",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 3.º\n\nO artigo 12.º, n.º 1, do Código de Processo Penal, aprovado pelo Decreto-Lei n.º 78/87, de 17 de Fevereiro, passa a ter a seguinte redacção:\n\nArtigo 12.º\n\nCompetência das relações\n\n1 - ...\n\na) ...\n\nb) Exercer as demais atribuições conferidas por lei."
+  },
+  "50973575": {
+   "fragment_id": "36091975",
+   "type": 11,
+   "heading": "Artigo 4.º",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 4.º\n\nO artigo 16.º do Código de Processo Penal, aprovado pelo Decreto-Lei n.º 78/87, de 17 de Fevereiro, passa a ter a seguinte redacção:\n\nArtigo 16.º\n\nCompetência do tribunal singular\n\n1 - Compete ao tribunal singular, em matéria penal, julgar os processos que por lei não couberem na competência dos tribunais de outra espécie.\n\n2 - Compete também ao tribunal singular, em matéria penal, julgar os processos que respeitarem a crimes:\n\na) Previstos no capítulo II do título V do livro II do Código Penal;\n\nb) De emissão de cheque sem provisão; ou\n\nc) Cuja pena máxima, abstractamente aplicável, for igual ou inferior a três anos de prisão.\n\n3 - Compete ainda ao tribunal singular julgar os processos por crimes previstos no artigo 14.º, n.º 2, mesmo em caso de concurso de infracções, quando o Ministério Público, na acusação, ou em requerimento, quando for superveniente o conhecimento do concurso, entender que não deve ser aplicada, em concreto, pena de prisão superior a três anos ou medida de segurança de internamento por mais do que esse tempo.\n\n4 - (O actual n.º 3.)"
+  },
+  "50973675": {
+   "fragment_id": "36092075",
+   "type": 11,
+   "heading": "Artigo 5.º",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 5.º\n\nO presente diploma entra em vigor na mesma data em que começar a vigorar o Código de Processo Penal, aprovado pelo Decreto-Lei n.º 78/87, de 17 de Fevereiro."
+  },
+  "50973775": {
+   "fragment_id": "36092175",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "Visto e aprovado em Conselho de Ministros de 29 de Dezembro de 1987. - Aníbal António Cavaco Silva - Joaquim Fernando Nogueira.\n\nPromulgado em 29 de Dezembro de 1987.\n\nPublique-se.\n\nO Presidente da República, MÁRIO SOARES.\n\nReferendado em 29 de Dezembro de 1987.\n\nO Primeiro-Ministro, Aníbal António Cavaco Silva."
+  }
+ },
+ "unavailable_dates": [
+  "1987-12-29"
+ ]
+}

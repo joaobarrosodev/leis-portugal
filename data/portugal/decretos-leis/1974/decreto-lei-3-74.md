@@ -102,7 +102,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/3/1974/p/cons/19990521/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1974-34469075
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1974-34469075
-  retrieved_at: '2026-10-22T11:43:32Z'
+  retrieved_at: '2026-12-20T10:24:29Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -113,7 +113,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:43:32Z'
+  generated_at: '2026-12-20T10:24:29Z'
   notes: 6 versão(ões); histórico completo em decreto-lei-3-74.versoes.json.
 reuse:
   status: permitted
@@ -163,7 +163,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:43:32Z'
+  checked_at: '2026-12-20T10:24:29Z'
   warnings: []
   errors: []
 ---
@@ -185,6 +185,16 @@ Em consequência, instituiu-se, para todo o conjunto das bebidas espirituosas, u
 Nestes termos:
 
 Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 178/99 - Diário da República n.º 118/1999, Série I-A de 1999-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-1999-321573), em vigor a partir de 2000-01-12
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 376/97 - Diário da República n.º 296/1997, Série I-A de 1997-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/376-1997-421633), em vigor a partir de 1999-02-28
+
+> Alterado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 117/92 - Diário da República n.º 141/1992, Suplemento n.º 1, Série I-A de 1992-06-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-1992-437210), em vigor a partir de 1993-01-01
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 58/84 - Diário da República n.º 44/1984, Série I de 1984-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-1984-661498), em vigor a partir de 1984-05-21
+
+> Alterado pelo/a [Lei n.º 61/79 - Diário da República n.º 216/1979, Série I de 1979-09-18](https://diariodarepublica.pt/dr/detalhe/lei/61-1979-369838), em vigor a partir de 1979-09-23
 
 ###### Artigo 1.º
 

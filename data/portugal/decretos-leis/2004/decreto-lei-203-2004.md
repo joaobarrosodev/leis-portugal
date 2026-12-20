@@ -125,7 +125,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/203/2004/p/cons/20180226/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2004-34510475
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2004-34510475
-  retrieved_at: '2026-10-22T11:47:22Z'
+  retrieved_at: '2026-12-20T10:29:09Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -136,7 +136,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:47:22Z'
+  generated_at: '2026-12-20T10:29:09Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-203-2004.versoes.json.
 reuse:
   status: permitted
@@ -212,7 +212,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:47:22Z'
+  checked_at: '2026-12-20T10:29:09Z'
   warnings: []
   errors: []
 ---
@@ -244,10 +244,6 @@ Foram observados os procedimentos decorrentes da Lei n.º 23/98, de 26 de Maio.
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
-
-> Nota: [Artigo 43.º, Decreto-Lei n.º 13/2018 - Diário da República n.º 40/2018, Série I de 2018-02-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2018-114766032) O Decreto-Lei n.º 13/2018, de 2018-02-26, estabelece, no artigo 43.º, que, "Em matéria remuneratória, incluindo suplementos, mantém-se em vigor o regime definido no Decreto-Lei n.º 203/2004, de 18 de agosto, com a redação atual".
-
-> Nota: [Artigo 36.º, Decreto-Lei n.º 86/2015 - Diário da República n.º 98/2015, Série I de 2015-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2015-67250272) O presente diploma encontra-se revogado. no entanto, o Decreto-Lei n.º 86/2015, de 2015-05-21, estabelece, no n.º 2 do artigo 36.º, que, "Em matéria remuneratória, incluindo suplementos, mantém-se o regime definido no Decreto-Lei n.º 203/2004, de 18 de agosto, alterado pelos Decretos-Leis n.os 11/2005, de 6 de janeiro, 60/2007, de 13 de março, 45/2009, de 13 de fevereiro, e 177/2009, de 4 de agosto".
 
 ### Capítulo I — Âmbito de aplicação
 

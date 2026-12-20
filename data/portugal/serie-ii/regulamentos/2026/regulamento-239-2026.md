@@ -40,10 +40,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: regulamento-239-2026.versoes.json
+  count: 1
+  source_lastmod: '2026-09-18'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: null
@@ -56,20 +66,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/regulamento/239-2026-1070764305
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/regulamento/239-2026-1070764305
-  consolidated_url: null
-  retrieved_at: '2026-10-26T11:19:09Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/regulamento/2026-1133563475
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/regulamento/2026-1133563475
+  retrieved_at: '2026-12-20T09:52:45Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-09-18T00:00:00Z'
 integrity:
-  source_sha256: 6ed8be5cb78c88bcd9b4b6e2de15e2fbf9f88bf4a58e70b100f2faeccba79391
+  source_sha256: 4a76e2b9c613ee097028d3eb55f1d3ff76be2b65edafc0190219ac9095a09756
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-26T11:19:09Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:52:45Z'
+  notes: 1 versão(ões); histórico completo em regulamento-239-2026.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -88,14 +99,14 @@ relationships:
   source: null
 article_structure:
   article_count: 12
-  section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 1
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-26T11:19:09Z'
+  checked_at: '2026-12-20T09:52:45Z'
   warnings: []
   errors: []
 ---
@@ -112,27 +123,21 @@ O apoio de emergência da ação social no ensino superior é um apoio pecuniár
 
 Com base nestes pressupostos e para garantir que nenhum estudante abandona os seus estudos no Instituto Politécnico de Lisboa, ao enfrentar dificuldades económicas repentinas e graves, os serviços de apoio a estudantes, nomeadamente os Serviços de Ação Social do Instituto Politécnico de Lisboa, através do seu Conselho de Ação Social, aprovaram a criação de uma medida de apoio social de emergência, designada de PAS2E, plasmada no presente Regulamento, tendo em consideração as melhores práticas de gestão.
 
-Assim, ao abrigo do disposto no artigo 11.º n.º 2 do [Decreto-Lei n.º 129/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/129-1993-692654), de 22 de abril, do artigo 7.º n.º 5 dos Estatutos dos Serviços de Ação Social do Instituto Politécnico de Lisboa, publicitados através do [Anúncio n.º 13258/2012](https://diariodarepublica.pt/dr/detalhe/anuncio/13258-2012-3514310), de 17 de julho, e demais legislação aplicável, determina-se o seguinte:
+Assim, ao abrigo do disposto no artigo 11.º n.º 2 do Decreto-Lei n.º 129/93, de 22 de abril, do artigo 7.º n.º 5 dos Estatutos dos Serviços de Ação Social do Instituto Politécnico de Lisboa, publicitados através do Anúncio n.º 13258/2012, de 17 de julho, e demais legislação aplicável, determina-se o seguinte:
 
-Regulamento do Programa de Apoio a Situações de Emergência para Estudantes do IPL (PAS2E)
+> Retificado pelo/a [Declaração de Retificação n.º 348/2026/2 - Diário da República n.º 80/2026, Série II de 2026-04-24](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/348-2026-1090795734), com efeitos a partir de 2026-03-13.
 
-Preâmbulo
+## Anexo — Regulamento do Programa de Apoio a Situações de Emergência para Estudantes do IPL (PAS2E)
 
-O enquadramento da Lei da ação social no ensino superior determina que os respetivos serviços proporcionem aos estudantes melhores condições de qualidade de vida, de bem-estar e de estudo, através da prestação de serviços e concessão de apoios de distinta natureza, garantindo o princípio de que o ensino superior deve ser acessível e equitativo.
-
-No espírito desta Lei, os apoios sociais, culturais, psicológicos, de integração e de inclusão, entre outros, não só devem contribuir para a melhoria da qualidade do ecossistema de vida dos estudantes dentro da comunidade académica, mas assegurar, sobretudo, que nenhum estudante seja impedido de frequentar e concluir o ensino superior por dificuldades socioeconómicas, pois a redução da pressão financeira e a melhoria das condições de vida, aumentam a probabilidade de permanência e de conclusão dos estudos.
-
-Neste contexto e para além dos apoios existentes, a referida Lei, impele que as instituições de ensino superior, possam conceder apoios diretos de caráter de emergência, reforçando o apoio no âmbito da ação social, destinados a estudantes que enfrentem situações económicas especialmente graves ou súbitas.
-
-O apoio de emergência da ação social no ensino superior é um apoio pecuniário financeiro excecional e extraordinário, para responder rapidamente a dificuldades económicas graves que surjam durante o ano letivo e que exijam respostas imediatas, como a perda súbita de rendimentos do agregado familiar, o desemprego de um dos responsáveis do agregado, doença inesperada, rutura familiar ou outras situações comprovadas que comprometam a continuidade dos estudos.
-
-Com base nestes pressupostos e para garantir que nenhum estudante abandona os seus estudos no Instituto Politécnico de Lisboa (IPL), ao enfrentar dificuldades económicas repentinas e graves, os serviços de apoio a estudantes, nomeadamente os Serviços de Ação Social do Instituto Politécnico de Lisboa (SAS/IPL), aprovaram a criação de uma medida de apoio social de emergência, designada de PAS2E, através do presente Regulamento, tendo em consideração as melhores práticas de gestão.
+> Retificado pelo/a [Declaração de Retificação n.º 348/2026/2 - Diário da República n.º 80/2026, Série II de 2026-04-24](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/348-2026-1090795734), com efeitos a partir de 2026-03-13.
 
 ###### Artigo 1.º — Natureza e âmbito
 
 1 - O Programa de Apoio a Situações de Emergência para Estudantes, adiante designado por PAS2E, representa uma medida de apoio, promovida pelos Serviços de Ação Social do Instituto Politécnico de Lisboa (SAS/IPL), que visa complementar os apoios sociais diretos e indiretos vigentes.
 
 2 - O PAS2E concede apoios pecuniários aos estudantes, inscritos e matriculados no Instituto Politécnico de Lisboa (IPL), que se deparem com alguma situação pontual decorrente de dificuldades económicas inesperadas e que possa ter impacto negativo no seu desempenho académico.
+
+> Retificado pelo/a [Declaração de Retificação n.º 348/2026/2 - Diário da República n.º 80/2026, Série II de 2026-04-24](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/348-2026-1090795734), com efeitos a partir de 2026-03-13.
 
 ###### Artigo 2.º — Objetivos
 
@@ -255,5 +260,3 @@ c) De receitas provenientes de atividades realizadas em nome deste Programa pelo
 O presente Regulamento do PAS2E entra em vigor no dia seguinte ao da sua publicação no Diário da República.
 
 5 de março de 2026. - O Administrador dos Serviços de Ação Social do Instituto Politécnico de Lisboa, Professor João Carlos Gomes Lobato.
-
-319972447

@@ -1,0 +1,43 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:1167595113:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/aviso-extrato/2026-1196993775",
+ "dre_path": "/dr/detalhe/aviso-extrato/22053-2026-1167595113",
+ "source_lastmod": "2026-11-20",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1196997275",
+    "1196994175"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1196997275": {
+   "fragment_id": "1196993875",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 977/2026/2 - Diário da República n.º 219/2026, Série II de 2026-11-11](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/977-2026-1194527298), com efeitos a partir de 2026-09-07."
+   ],
+   "markdown": "Por despacho do reitor da Universidade da Madeira, Prof. Doutor José Sílvio Moreira Fernandes, de 12 de maio de 2026, foi autorizada, a seu pedido, a denúncia do contrato de trabalho em funções públicas por tempo indeterminado do licenciado José Luciano Andrade dos Reis, técnico superior da Universidade da Madeira, com efeitos a partir de 14 de julho de 2026.\n\n> Retificado pelo/a [Declaração de Retificação n.º 977/2026/2 - Diário da República n.º 219/2026, Série II de 2026-11-11](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/977-2026-1194527298), com efeitos a partir de 2026-09-07."
+  },
+  "1196994175": {
+   "fragment_id": "1196994075",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "31 de agosto de 2026. - O Reitor, Prof. Doutor José Sílvio Moreira Fernandes."
+  }
+ },
+ "unavailable_dates": [
+  "2026-09-07"
+ ]
+}

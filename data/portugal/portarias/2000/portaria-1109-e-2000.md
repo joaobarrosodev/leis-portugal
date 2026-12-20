@@ -40,29 +40,19 @@ notes: []
 language: por
 version:
   kind: consolidated
-  label: 'Versão consolidada pelo leis-portugal, sem valor oficial: alterações aplicadas com um LLM e verificadas às cegas'
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2003-10-18'
+  consolidation_date: '2001-09-20'
 version_history:
   file: portaria-1109-e-2000.versoes.json
-  count: 2
-  source_lastmod: null
+  count: 1
+  source_lastmod: '2026-12-11'
   versions:
-  - date: '2000-11-27'
-    amending: null
-    amending_title: null
-    changes: []
-  - date: '2003-10-18'
+  - date: '2001-09-20'
     amending: pt:dre:650304:por
-    amending_title: Portaria n.º 1103-B/2001; Portaria n.º 1196/2003
+    amending_title: Portaria n.º 1103-B/2001
     changes:
-    - Altera Artigo ANEXO::3.º
-    - Altera Artigo ANEXO::4.º
-    - Altera Artigo ANEXO::6.º
-    - Altera Artigo ANEXO::20.º
-    - Revoga Artigo ANEXO::23.º
-    - Revoga Artigo ANEXO::24.º
-    - Altera Artigo ANEXO::8.º
+    - Altera Artigo 8.º
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/port/1109-e/2000/11/27/p/dre/pt/html
@@ -75,21 +65,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1109-e-2000-554466
   metadata_url: https://data.dre.pt/eli/port/1109-e/2000/11/27/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1109-e-2000-554466
-  consolidated_url: null
-  retrieved_at: '2026-10-23T14:19:50Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2000-1005970515
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2000-1005970515
+  retrieved_at: '2026-12-20T10:09:12Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-12-11T00:00:00Z'
 integrity:
-  source_sha256: 66074cebc44d788ed99af2679fc8024a3fc32cf25d0e98011fb24f213cfae0ff
+  source_sha256: c99007c24c9bb3923f150ce6114c714bc734e6968ea4551b3bb1a8f84d1e6edd
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T14:19:50Z'
-  notes: 'Texto em vigor consolidado pelo leis-portugal com as alterações publicadas em: Portaria n.º 1103-B/2001; Portaria
-    n.º 1196/2003. Método e verificação: consolidacao/README.md e consolidacao/piloto/portugal/portarias/2000/portaria-1109-e-2000.alteracoes.json'
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:09:12Z'
+  notes: 1 versão(ões); histórico completo em portaria-1109-e-2000.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -149,44 +139,44 @@ relationships:
   label: null
   source: http://data.dre.pt/eli/port/533-h/2000/08/01/p/dre
 article_structure:
-  article_count: 24
-  section_count: 4
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  article_count: 26
+  section_count: 5
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T14:19:50Z'
+  checked_at: '2026-12-20T10:09:12Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 1109-E/2000
 
-de 27 de Novembro
-
 No âmbito do III Quadro Comunitário de Apoio para o período de 2000 a 2006, foi aprovado o Programa Operacional Agricultura e Desenvolvimento Rural, bem como a medida «Agricultura e desenvolvimento rural» dos programas operacionais de âmbito regional (medida AGRIS).
 
-Nesta medida AGRIS inclui-se a acção «Diversificação na pequena agricultura», que se enquadra nos artigos 4.º e 5.º do Regulamento (CE) n.º [1257/99](http://data.europa.eu/eli/reg/1999/1257/oj?locale=pt), do Conselho, de 17 de Maio.
+Nesta medida AGRIS inclui-se a acção «Diversificação na pequena agricultura», que se enquadra nos artigos 4.º e 5.º do Regulamento (CE) n.º 1257/99, do Conselho, de 17 de Maio.
 
 Assim, ao abrigo do n.º 2 do artigo 22.º do Decreto-Lei n.º 163-A/2000, de 27 de Julho:
 
 Manda o Governo, pelos Ministros do Planeamento e da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º É aprovado o Regulamento de Aplicação da Acção n.º 1, «Diversificação na Pequena Agricultura», da medida «Agricultura e desenvolvimento rural» dos programas operacionais regionais, abreviadamente designada medida AGRIS, em anexo ao presente diploma e do qual faz parte integrante.
+###### 1.º
 
-2.º É revogada a Portaria n.º 533-H/2000, de 1 de Agosto.
+É aprovado o Regulamento de Aplicação da Acção n.º 1, «Diversificação na Pequena Agricultura», da medida «Agricultura e desenvolvimento rural» dos programas operacionais regionais, abreviadamente designada medida AGRIS, em anexo ao presente diploma e do qual faz parte integrante.
+
+###### 2.º
+
+É revogada a Portaria n.º 533-H/2000, de 1 de Agosto.
 
 Em 23 de Novembro de 2000.
 
 A Ministra do Planeamento, Elisa Maria da Costa Guimarães Ferreira. - O Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, Luís Manuel Capoulas Santos.
 
-## ANEXO
+## Anexo — Regulamento de Aplicação da Acção n.º 1, «Diversificação na Pequena Agricultura»
 
-Regulamento de Aplicação da Acção n.º 1, «Diversificação na Pequena Agricultura»
-
-### CAPÍTULO I — Disposições gerais
+### Capítulo I — Disposições gerais
 
 ###### Artigo 1.º — Objecto
 
@@ -222,7 +212,7 @@ b) UDE - unidade de dimensão europeia, correspondente a 1200 euros de margem br
 
 c) Dimensão económica de uma exploração - resultado da divisão da margem bruta padrão total da exploração por 1200 euros;
 
-d) 'Agricultor' o titular de uma exploração e responsável pela respectiva gestão, com residência no concelho ou concelhos limítrofes daquele ou daqueles em que estão localizados os prédios rústicos que integram a exploração;
+d) Agricultor - titular de uma exploração e responsável pela respectiva gestão, com residência na freguesia ou nas freguesias limítrofes daquela ou daquelas em que estão localizados os prédios rústicos que integram a exploração;
 
 e) Exploração - unidade técnico-económica na qual se desenvolve a actividade agrícola, silvícola e ou pecuária, caracterizada pela utilização em comum dos meios de produção, submetida a uma gestão única, independentemente do título de posse, do regime jurídico e da área ou localização, e que inclui o assento de lavoura;
 
@@ -236,15 +226,13 @@ ii) Ter frequentado, com aproveitamento, um curso de formação profissional par
 
 iii) Ter trabalhado por um período não inferior a três anos na agricultura, silvicultura ou pecuária como empresário agrícola, assalariado ou em regime de mão-de-obra familiar, nos cinco anos anteriores à candidatura;
 
-h) Zonas desfavorecidas - regiões definidas na acepção do Regulamento (CE) n.º [1257/1999](http://data.europa.eu/eli/reg/1999/1257/oj?locale=pt), do Conselho, de 17 de Maio;
+h) Zonas desfavorecidas - regiões definidas na acepção do Regulamento (CE) n.º 1257/1999, do Conselho, de 17 de Maio;
 
 i) Actividade artesanal - actividade económica de reconhecido valor cultural e social que assenta na produção, restauro ou reparação de bens de valor artístico ou utilitário de raiz tradicional ou contemporânea, bem como na produção e confecção tradicionais de bens alimentares e em que a intervenção do agregado familiar influencia ou determina a natureza e qualidade do produto;
 
 j) Turismo no espaço rural - actividade turística definida nos termos do Decreto-Lei n.º 169/97, de 4 de Julho, prestada nas modalidades de turismo de habitação, turismo rural, agro-turismo, casas de campo e parques de campismo rural.
 
 2 - Para efeitos das alíneas b) e c) do número anterior, são utilizadas as margens brutas padrão divulgadas pelo Gabinete de Planeamento e Política Agro-Alimentar.
-
-> Alterado pelo/a [Portaria n.º 1196/2003](https://diariodarepublica.pt/dr/detalhe/portaria/1196-2003-481480), publicado em 2003-10-13.
 
 ###### Artigo 4.º — Condições de acesso
 
@@ -260,13 +248,11 @@ d) Cumpra as normas comunitárias relativas ao ambiente, higiene e bem-estar ani
 
 e) Não tenha beneficiado de ajudas no âmbito da medida n.º 1 do Programa AGRO.
 
-2 - (Revogado.)
+2 - Para candidaturas apresentadas até 31 de Dezembro de 2002, as condições referidas nas alíneas c) e d) do número anterior podem ser satisfeitas no prazo máximo de três anos a contar da data da celebração do contrato de atribuição de ajudas.
 
 3 - As condições previstas nas alíneas c), d) e e) do n.º 1 não se aplicam às candidaturas que recorram exclusivamente às ajudas previstas no capítulo III.
 
 4 - Ficam excluídas as explorações exclusivamente florestais.
-
-> Alterado pelo/a [Portaria n.º 1196/2003](https://diariodarepublica.pt/dr/detalhe/portaria/1196-2003-481480), publicado em 2003-10-13.
 
 ###### Artigo 5.º — Beneficiários
 
@@ -284,7 +270,7 @@ d) Indiquem um substituto que assuma o compromisso de assegurar a continuidade d
 
 ###### Artigo 6.º — Limites à apresentação de projectos
 
-1 - Sem prejuízo do disposto no número seguinte, as ajudas previstas neste Regulamento incidem sobre um montante máximo de investimento elegível de (euro) 45000 por beneficiário.
+1 - Sem prejuízo do disposto no número seguinte, as ajudas previstas neste Regulamento incidem sobre um montante máximo de investimento elegível de 45000 euros por beneficiário e de 25000 euros por projecto.
 
 2 - Quando se trate de candidaturas conjuntas, as ajudas incidem sobre um montante máximo de investimento de 45000 euros para o conjunto dos candidatos.
 
@@ -292,9 +278,7 @@ d) Indiquem um substituto que assuma o compromisso de assegurar a continuidade d
 
 4 - A apresentação do segundo e terceiro projectos só poderão ocorrer após a execução integral do anterior.
 
-> Alterado pelo/a [Portaria n.º 1196/2003](https://diariodarepublica.pt/dr/detalhe/portaria/1196-2003-481480), publicado em 2003-10-13.
-
-### CAPÍTULO II — Apoio à pequena agricultura
+### Capítulo II — Apoio à pequena agricultura
 
 ###### Artigo 7.º — Natureza dos investimentos
 
@@ -320,7 +304,7 @@ b) Construções, reparações e equipamentos adaptados à dimensão e caracter�
 
 c) Melhoramentos funcionais destinados à melhoria das condições económicas da exploração e à obtenção de condições mínimas regulamentares;
 
-d) Aquisição de animais reprodutores, sem prejuízo do disposto no artigo seguinte, quando em início de actividade ou aumento do efectivo.
+d) Aquisição de animais reprodutores, sem prejuízo do disposto no artigo seguinte, quando em início de actividade ou aumento do efectivo;
 
 e) Elaboração do projecto de investimento.
 
@@ -332,7 +316,7 @@ e) Elaboração do projecto de investimento.
 
 5 - No caso de investimentos que impliquem um aumento de produção, deve estar assegurado o escoamento desse acréscimo nomeadamente nos mercados locais.
 
-> Alterado pelo/a [Portaria n.º 1103-B/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1103-b-2001-650304), publicado em 2001-09-15.
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1103-B/2001 - Diário da República n.º 215/2001, 2º Suplemento, Série I-B de 2001-09-15](https://diariodarepublica.pt/dr/detalhe/portaria/1103-b-2001-650304), em vigor a partir de 2001-09-20.
 
 ###### Artigo 9.º — Despesas não elegíveis
 
@@ -354,7 +338,7 @@ f) As despesas relativas a investimentos considerados no âmbito de uma Organiza
 
 As ajudas serão concedidas sob a forma de incentivo não reembolsável no valor de 50% e 40% do investimento elegível, consoante a exploração se situe em zona desfavorecida ou não desfavorecida.
 
-### CAPÍTULO III — Diversificação de actividades na exploração
+### Capítulo III — Diversificação de actividades na exploração
 
 ###### Artigo 11.º — Natureza dos investimentos
 
@@ -378,7 +362,7 @@ São elegíveis as despesas enquadráveis e necessárias à prossecução dos ob
 
 As ajudas serão concedidas sob a forma de incentivo não reembolsável no valor de 50% das despesas elegíveis.
 
-### CAPÍTULO IV — Processo de candidatura
+### Capítulo IV — Processo de candidatura
 
 ###### Artigo 15.º — Apresentação de candidaturas
 
@@ -428,9 +412,7 @@ O gestor formula as propostas de decisão sobre as candidaturas e submete-as a p
 
 1 - A atribuição das ajudas previstas neste Regulamento faz-se ao abrigo de contratos celebrados entre o Instituto de Financiamento e Apoio ao Desenvolvimento da Agricultura e Pescas (IFADAP) e o beneficiário, no prazo máximo de 30 dias a contar da data de comunicação ao interessado e ao IFADAP da aprovação da candidatura.
 
-2 - (Revogado.)
-
-> Alterado pelo/a [Portaria n.º 1196/2003](https://diariodarepublica.pt/dr/detalhe/portaria/1196-2003-481480), publicado em 2003-10-13.
+2 - Poderá ser exigida a prestação de garantias a favor do IFADAP para segurança do reembolso das ajudas atribuídas.
 
 ###### Artigo 21.º — Execução do investimento
 
@@ -450,12 +432,8 @@ O gestor formula as propostas de decisão sobre as candidaturas e submete-as a p
 
 ###### Artigo 23.º — Despesas já realizadas
 
-(Revogado.)
-
-> Revogado pelo/a [Portaria n.º 1196/2003](https://diariodarepublica.pt/dr/detalhe/portaria/1196-2003-481480), publicado em 2003-10-13.
+As despesas efectuadas a partir de 19 de Novembro de 1999 serão consideradas elegíveis, desde que os proponentes apresentem a respectiva candidatura no prazo de 60 dias contados a partir da data de entrada em vigor deste Regulamento.
 
 ###### Artigo 24.º — Candidaturas já apresentadas
 
-(Revogado.)
-
-> Revogado pelo/a [Portaria n.º 1196/2003](https://diariodarepublica.pt/dr/detalhe/portaria/1196-2003-481480), publicado em 2003-10-13.
+O disposto no presente Regulamento aplica-se às candidaturas apresentadas ao abrigo da Portaria n.º 533-H/2000, de 1 de Agosto, e ainda não contratadas, relativamente às quais o limite previsto na alínea b) do n.º 1 do artigo 4.º é de 8 UDE.

@@ -569,7 +569,8 @@
     "51328675",
     "51328775",
     "51328875"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -578,8 +579,13 @@
    "type": 15,
    "heading": "Diploma — Crimes de responsabilidade dos titulares de cargos políticos",
    "in_force_from": "2011-03-02",
-   "changed_by": [],
-   "markdown": "A Assembleia da República decreta, nos termos dos artigos 120.º, 164.º, alínea d), e 169.º, n.º 2, da Constituição, o seguinte:"
+   "changed_by": [
+    "Alterado pelo/a Artigo 3.º do/a [Lei n.º 4/2011 - Diário da República n.º 33/2011, Série I de 2011-02-16](https://diariodarepublica.pt/dr/detalhe/lei/4-2011-279858), em vigor a partir de 2011-03-02",
+    "Alterado pelo/a Artigo 3.º do/a [Lei n.º 41/2010 - Diário da República n.º 172/2010, Série I de 2010-09-03](https://diariodarepublica.pt/dr/detalhe/lei/41-2010-344384), em vigor a partir de 2011-03-02",
+    "Alterado pelo/a Artigo 25.º do/a [Lei n.º 30/2008 - Diário da República n.º 132/2008, Série I de 2008-07-10](https://diariodarepublica.pt/dr/detalhe/lei/30-2008-456541), em vigor a partir de 2008-08-01",
+    "Alterado pelo/a Artigo 4.º do/a [Lei n.º 108/2001 - Diário da República n.º 276/2001, Série I-A de 2001-11-28](https://diariodarepublica.pt/dr/detalhe/lei/108-2001-568551), em vigor a partir de 2002-01-01"
+   ],
+   "markdown": "A Assembleia da República decreta, nos termos dos artigos 120.º, 164.º, alínea d), e 169.º, n.º 2, da Constituição, o seguinte:\n\n> Alterado pelo/a Artigo 3.º do/a [Lei n.º 4/2011 - Diário da República n.º 33/2011, Série I de 2011-02-16](https://diariodarepublica.pt/dr/detalhe/lei/4-2011-279858), em vigor a partir de 2011-03-02\n\n> Alterado pelo/a Artigo 3.º do/a [Lei n.º 41/2010 - Diário da República n.º 172/2010, Série I de 2010-09-03](https://diariodarepublica.pt/dr/detalhe/lei/41-2010-344384), em vigor a partir de 2011-03-02\n\n> Alterado pelo/a Artigo 25.º do/a [Lei n.º 30/2008 - Diário da República n.º 132/2008, Série I de 2008-07-10](https://diariodarepublica.pt/dr/detalhe/lei/30-2008-456541), em vigor a partir de 2008-08-01\n\n> Alterado pelo/a Artigo 4.º do/a [Lei n.º 108/2001 - Diário da República n.º 276/2001, Série I-A de 2001-11-28](https://diariodarepublica.pt/dr/detalhe/lei/108-2001-568551), em vigor a partir de 2002-01-01"
   },
   "51323375": {
    "fragment_id": "36164375",
@@ -1095,10 +1101,10 @@
    "heading": "Diploma — Crimes de responsabilidade dos titulares de cargos políticos",
    "in_force_from": "2008-08-01",
    "changed_by": [
-    "Alterado pelo/a Artigo 4.º do/a [Lei n.º 108/2001 - Diário da República n.º 276/2001, Série I-A de 2001-11-28](https://diariodarepublica.pt/dr/detalhe/lei/108-2001-568551), em vigor a partir de 2002-01-01",
-    "Alterado pelo/a Artigo 25.º do/a [Lei n.º 30/2008 - Diário da República n.º 132/2008, Série I de 2008-07-10](https://diariodarepublica.pt/dr/detalhe/lei/30-2008-456541), em vigor a partir de 2008-08-01"
+    "Alterado pelo/a Artigo 25.º do/a [Lei n.º 30/2008 - Diário da República n.º 132/2008, Série I de 2008-07-10](https://diariodarepublica.pt/dr/detalhe/lei/30-2008-456541), em vigor a partir de 2008-08-01",
+    "Alterado pelo/a Artigo 4.º do/a [Lei n.º 108/2001 - Diário da República n.º 276/2001, Série I-A de 2001-11-28](https://diariodarepublica.pt/dr/detalhe/lei/108-2001-568551), em vigor a partir de 2002-01-01"
    ],
-   "markdown": "A Assembleia da República decreta, nos termos dos artigos 120.º, 164.º, alínea d), e 169.º, n.º 2, da Constituição, o seguinte:\n\n> Alterado pelo/a Artigo 4.º do/a [Lei n.º 108/2001 - Diário da República n.º 276/2001, Série I-A de 2001-11-28](https://diariodarepublica.pt/dr/detalhe/lei/108-2001-568551), em vigor a partir de 2002-01-01\n\n> Alterado pelo/a Artigo 25.º do/a [Lei n.º 30/2008 - Diário da República n.º 132/2008, Série I de 2008-07-10](https://diariodarepublica.pt/dr/detalhe/lei/30-2008-456541), em vigor a partir de 2008-08-01"
+   "markdown": "A Assembleia da República decreta, nos termos dos artigos 120.º, 164.º, alínea d), e 169.º, n.º 2, da Constituição, o seguinte:\n\n> Alterado pelo/a Artigo 25.º do/a [Lei n.º 30/2008 - Diário da República n.º 132/2008, Série I de 2008-07-10](https://diariodarepublica.pt/dr/detalhe/lei/30-2008-456541), em vigor a partir de 2008-08-01\n\n> Alterado pelo/a Artigo 4.º do/a [Lei n.º 108/2001 - Diário da República n.º 276/2001, Série I-A de 2001-11-28](https://diariodarepublica.pt/dr/detalhe/lei/108-2001-568551), em vigor a partir de 2002-01-01"
   },
   "52560675": {
    "fragment_id": "37663775",

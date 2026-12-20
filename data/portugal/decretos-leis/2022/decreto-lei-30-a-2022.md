@@ -42,11 +42,11 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2024-12-31'
+  consolidation_date: '2026-12-13'
 version_history:
   file: decreto-lei-30-a-2022.versoes.json
-  count: 5
-  source_lastmod: '2024-06-25'
+  count: 6
+  source_lastmod: '2026-12-04'
   versions:
   - date: '2022-04-18'
     amending: null
@@ -74,6 +74,11 @@ version_history:
     amending_title: Decreto-Lei n.º 116/2024
     changes:
     - Altera Artigo 11.º
+  - date: '2026-12-13'
+    amending: pt:dre:1202480792:por
+    amending_title: Decreto-Lei n.º 219-A/2026
+    changes:
+    - Revoga Artigo 9.º
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/30-a/2022/p/cons/20241230/pt/html
@@ -88,19 +93,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/30-a/2022/p/cons/20241230/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2022-182491268
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2022-182491268
-  retrieved_at: '2026-10-22T12:50:23Z'
+  retrieved_at: '2026-12-20T10:07:13Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
-  source_modified_at: '2024-06-25T00:00:00Z'
+  source_modified_at: '2026-12-04T00:00:00Z'
 integrity:
-  source_sha256: 046cd8ca916576838f8f146505b9c7aaa55e84103cee6756ea1f29f640c68916
+  source_sha256: 713b3f256f9a5f2d9f8259e79ee9a6ad0acb26946f3775386d0563c7175491eb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:50:23Z'
-  notes: 5 versão(ões); histórico completo em decreto-lei-30-a-2022.versoes.json.
+  generated_at: '2026-12-20T10:07:13Z'
+  notes: 6 versão(ões); histórico completo em decreto-lei-30-a-2022.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -161,6 +166,11 @@ relationships:
   label: Altera Artigo 11.º
   source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2024-901535571
   date: '2024-12-30'
+- type: amended_by
+  target: pt:dre:1202480792:por
+  label: Revoga Artigo 9.º
+  source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792
+  date: '2026-12-03'
 - type: cites
   target: pt:dre:177634016:por
   label: null
@@ -186,18 +196,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:50:23Z'
+  checked_at: '2026-12-20T10:07:13Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 30-A/2022
-
-Decreto-Lei n.º 30-A/2022
-
-de 18 de abril
-
-Sumário: Aprova medidas excecionais que visam assegurar a simplificação dos procedimentos de produção de energia a partir de fontes renováveis.
 
 Na comunicação da Comissão Europeia ao Parlamento Europeu, ao Conselho Europeu, ao Comité Económico e Social Europeu e ao Comité das Regiões REPowerEU: ação conjunta europeia para uma energia mais segura e mais sustentável a preços mais acessíveis, estabelecem-se novas ações destinadas a intensificar a produção de energia verde, diversificar o aprovisionamento e reduzir a procura.
 
@@ -400,6 +404,8 @@ A produção de hidrogénio por eletrólise a partir da água, com recurso a ele
 1 - Durante a vigência do presente decreto-lei os comercializadores de gás, cujo fornecimento seja superior a 2000 GWh por ano, estão obrigados a incorporar no seu aprovisionamento uma percentagem não inferior a 1 % de biometano ou hidrogénio por eletrólise a partir da água em volume de gás natural fornecido, nos termos do calendário de incorporação a definir por despacho do diretor-geral de energia e geologia.
 
 2 - O cumprimento da obrigação prevista no número anterior é aferido mediante o cancelamento da respetiva garantia de origem, nos termos do Decreto-Lei n.º 141/2010, de 31 de dezembro, na sua redação atual.
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-13.
 
 ###### Artigo 10.º — Acompanhamento
 

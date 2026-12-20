@@ -683,7 +683,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/47344/1966/p/cons/20260623/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1966-34509075
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1966-34509075
-  retrieved_at: '2026-11-20T15:49:15Z'
+  retrieved_at: '2026-12-20T10:16:38Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -694,7 +694,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-11-20T15:49:15Z'
+  generated_at: '2026-12-20T10:16:38Z'
   notes: 55 versão(ões); histórico completo em decreto-lei-47344.versoes.json.
 reuse:
   status: permitted
@@ -1183,7 +1183,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-11-20T15:49:15Z'
+  checked_at: '2026-12-20T10:16:38Z'
   warnings: []
   errors: []
 ---
@@ -1321,6 +1321,8 @@ Para ser presente à Assembleia Nacional.
 ###### Artigo 2.º — (Assentos)
 
 Nos casos declarados na lei, podem os tribunais fixar, por meio de assentos, doutrina com força obrigatória geral.
+
+> Nota: [Acórdão n.º 743/96 - Diário da República n.º 165/1996, Série I-A de 1996-07-18](https://diariodarepublica.pt/dr/detalhe/acordao/743-1996-413777) Declarada a inconstitucionalidade, com força obrigatória geral, da norma do constante no presente artigo, na parte em que atribui aos tribunais competência para fixar doutrina com força obrigatória geral, por violação do disposto do n.º 5 do artigo 115.º, da Constituição da República Portuguesa.
 
 > Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 329-A/95 (1.ª Parte) - Diário da República n.º 285/1995, 1º Suplemento, Série I-A de 1995-12-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/329-a-1995-226051), em vigor a partir de 1996-03-01
 
@@ -4885,6 +4887,8 @@ Sem prejuízo do disposto no artigo 570.º, a responsabilidade fixada pelo n.º 
 2 - Se o acidente for causado por veículo utilizado em transporte colectivo, a indemnização tem como limite máximo o capital mínimo do seguro obrigatório de responsabilidade civil automóvel estabelecido para os transportes colectivos.
 
 3 - Se o acidente for causado por veículo utilizado em transporte ferroviário, a indemnização tem como limite máximo o capital mínimo do seguro obrigatório de responsabilidade civil estabelecido para essa situação em legislação especial.
+
+> Nota: [Lei n.º 13/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/13-2019-119397715) O artigo 508.º do Código Civil passa a ter a redacção resultante do Decreto-Lei n.º 59/2004, de 19 de Março. Este artigo contém ainda as alterações resultantes do Decreto-Lei n.º 190/85, de 24 de junho e do Decreto-lei n.º 423/91, de 30 de outubro, sendo que este último foi republicado pela Lei n.º 31/2006, de 21 de julho.
 
 > Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 59/2004 - Diário da República n.º 67/2004, Série I-A de 2004-03-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2004-537843), em vigor a partir de 2004-03-24
 
@@ -9057,6 +9061,8 @@ b) A comunicação prevista no n.º 1 do artigo 416.º deve indicar os valores r
 c) A aquisição pelo preferente é efetuada com afetação do uso exclusivo da quota-parte do prédio a que corresponde o locado.
 
 9 - Caso o obrigado à preferência pretenda vender um imóvel não sujeito ao regime da propriedade horizontal, podem os arrendatários do mesmo, que assim o pretendam, exercer os seus direitos de preferência em conjunto, adquirindo, na proporção, a totalidade do imóvel em compropriedade.
+
+> Nota: [III, Acórdão do Tribunal Constitucional n.º 299/2020 - Diário da República n.º 183/2020, Série I de 2020-09-18](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/299-2020-143189682) O Tribunal Constitucional declara, com força obrigatória geral, com efeitos a partir de 30 de outubro de 2018, a inconstitucionalidade da norma constante do n.º 8 do presente artigo, na redação dada pela Lei n.º 64/2018, de 29 de outubro, por violação do n.º 1 do artigo 62.º, em conjugação com o n.º 2 do artigo 18.º, da Constituição da República Portuguesa.
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 64/2018 - Diário da República n.º 208/2018, Série I de 2018-10-29](https://diariodarepublica.pt/dr/detalhe/lei/64-2018-116809381), em vigor a partir de 2018-10-30
 

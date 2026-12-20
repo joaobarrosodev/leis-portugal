@@ -41,16 +41,21 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2001-06-04'
+  consolidation_date: '2026-12-20'
 version_history:
   file: decreto-lei-177-2001.versoes.json
-  count: 1
+  count: 2
   source_lastmod: '2024-06-25'
   versions:
   - date: '2001-06-04'
     amending: null
     amending_title: null
     changes: []
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/177/2001/p/cons/20010630/pt/html
@@ -65,19 +70,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/177/2001/p/cons/20010630/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2001-34476175
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2001-34476175
-  retrieved_at: '2026-10-22T11:43:53Z'
+  retrieved_at: '2026-12-20T10:24:54Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 91fcf1d32e4a5ebbed64b52ad4f0075140d67bf3d956396c6cf81f88bf4d4049
+  source_sha256: 2fd6d9614b4af5b9a22f7edecf88e1880d97b31b588e2279aed67120d3f76a19
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:43:53Z'
-  notes: 1 versão(ões); histórico completo em decreto-lei-177-2001.versoes.json.
+  generated_at: '2026-12-20T10:24:54Z'
+  notes: 2 versão(ões); histórico completo em decreto-lei-177-2001.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -152,7 +157,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:43:53Z'
+  checked_at: '2026-12-20T10:24:54Z'
   warnings: []
   errors: []
 ---
@@ -1165,6 +1170,18 @@ O presente diploma entra em vigor 120 dias após a data da sua publicação.
 
 O Decreto-Lei n.º 555/99, de 16 de Dezembro, com as alterações introduzidas pelo presente diploma, é republicado em anexo, com as necessárias correcções materiais.
 
+Visto e aprovado em Conselho de Ministros de 30 de Março de 2001. - António Manuel de Oliveira Guterres - Henrique Nuno Pires Severiano Teixeira - Joaquim Augusto Nunes Pina Moura - Eduardo Luís Barreto Ferro Rodrigues - António Luís Santos Costa - Mário Cristina de Sousa - António Ricardo Rocha de Magalhães - Luís Manuel Capoulas Santos - José Sócrates Carvalho Pinto de Sousa - José Estêvão Cangarato Sasportes.
+
+Promulgado em 23 de Maio de 2001.
+
+Publique-se.
+
+O Presidente da República, JORGE SAMPAIO.
+
+Referendado em 25 de Maio de 2001.
+
+O Primeiro-Ministro, António Manuel de Oliveira Guterres.
+
 ## Anexo — Regime jurídico da urbanização e da edificação
 
 ### Capítulo I — Disposições preliminares
@@ -1221,9 +1238,9 @@ l) Trabalhos de remodelação dos terrenos: as operações urbanísticas não co
 
 a) As operações de loteamento em área não abrangida por plano de pormenor ou abrangida por plano de pormenor que não contenha as menções constantes das alíneas a), c), d), e) e f) do n.º 1 do artigo 91.º do Decreto-Lei n.º 380/99, de 22 de Setembro;
 
-b) As obras de urbanização e os trabalhos de remodelação de terrenos em área não abrangida por operação de loteamento, bem como a criação ou remodelação de infra-estruturas que, não obstante se inserirem em área abrangida por operação de loteamento, estejam sujeitas a legislação específica que exija a intervenção de entidades exteriores ao município no procedimento de aprovação dos respectivos projectos das especialidades;
+b) As obras de urbanização e os trabalhos de remodelação de terrenos em área não abrangida por operação de loteamento, bem como a criação ou remodelação de infra-estruturas que, não obstante se inserirem em área abrangida por operação de loteamento, estejam sujeitas a legislação específica que exija a intervenção de entidades exteriores ao município no procedimento de aprovação dos respectivos projectos de especialidades;
 
-c) As obras de construção, de ampliação ou de alteração em área não abrangida por operação de loteamento ou plano de pormenor que contenha as menções referidas na alínea a), sem prejuízo do disposto na alínea b) do n.º 1 do artigo 6.º;
+c) As obras de construção, de ampliação ou de alteração em área não abrangida por operação de loteamento nem por plano de pormenor que contenha as menções referidas na alínea a), sem prejuízo do disposto na alínea b) do n.º 1 do artigo 6.º;
 
 d) As obras de reconstrução, ampliação, alteração ou demolição de edifícios classificados ou em vias de classificação e as obras de construção, reconstrução, ampliação, alteração ou demolição de edifícios situados em zona de protecção de imóvel classificado ou em vias de classificação ou em áreas sujeitas a servidão administrativa ou restrição de utilidade pública;
 
@@ -1244,6 +1261,8 @@ e) As obras de demolição de edificações existentes que não se encontrem pre
 f) A utilização de edifícios ou suas fracções, bem como as alterações à mesma que não se encontrem previstas na alínea e) do número anterior;
 
 g) As demais operações urbanísticas que não estejam isentas ou dispensadas de licença ou autorização, nos termos do presente diploma.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 13-T/2001 - Diário da República n.º 150/2001, 2º Suplemento, Série I-A de 2001-06-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/13-t-2001-572075), produz efeitos a partir de 2001-10-02
 
 ###### Artigo 5.º — Competência
 
@@ -1305,15 +1324,17 @@ e) As obras de edificação ou de demolição e os trabalhos promovidos por enti
 
 2 - A execução das operações urbanísticas previstas no número anterior, com excepção das promovidas pelos municípios, fica sujeita a parecer prévio não vinculativo da câmara municipal, que deve ser emitido no prazo de 20 dias a contar da data da recepção do respectivo pedido.
 
-3 - As operações de loteamento e as obras de urbanização promovidas pelas autarquias locais e suas associações em área não abrangida por plano director municipal devem ser previamente autorizadas pela assembleia municipal, depois de submetidas a parecer prévio vinculativo da direcção regional do ambiente e do ordenamento do território, que deve pronunciar-se no prazo de 20 dias após a recepção do respectivo pedido.
+3 - As operações de loteamento e as obras de urbanização promovidas pelas autarquias locais e suas associações em área não abrangida por plano director municipal devem ser previamente autorizadas pela assembleia municipal, depois de submetidas a parecer prévio vinculativo da direcção regional do ambiente e do ordenamento do território, que deve pronunciar-se no prazo de 20 dias a contar da recepção do respectivo pedido.
 
-4 - As operações de loteamento e as obras de urbanização promovidas pelo Estado devem ser previamente autorizadas pelo ministro da tutela e pelo Ministro do Ambiente e do Ordenamento do Território, depois de ouvida a câmara municipal e a direcção regional do ambiente e do ordenamento do território, que devem pronunciar-se no prazo de 20 dias a contar da data da recepção do respectivo pedido.
+4 - As operações de loteamento e as obras de urbanização promovidas pelo Estado devem ser previamente autorizadas pelo ministro da tutela e pelo Ministro do Ambiente e do Ordenamento do Território, depois de ouvida a câmara municipal e a direcção regional do ambiente e do ordenamento do território, que devem pronunciar-se no prazo de 20 dias após a recepção do respectivo pedido.
 
 5 - As operações de loteamento e as obras de urbanização promovidas pelas autarquias locais e suas associações ou pelo Estado, em área não abrangida por plano de urbanização ou plano de pormenor, são submetidas a discussão pública, nos termos estabelecidos no artigo 77.º do Decreto-Lei n.º 380/99, de 22 de Setembro, com as necessárias adaptações, excepto no que se refere aos períodos de anúncio e duração da discussão pública que são, respectivamente, de 8 e de 15 dias.
 
 6 - A realização das operações urbanísticas previstas neste artigo deve observar as normas legais e regulamentares que lhes forem aplicáveis, designadamente as constantes de instrumento de gestão territorial e as normas técnicas de construção.
 
 7 - À realização das operações urbanísticas previstas neste artigo aplica-se ainda, com as devidas adaptações, o disposto nos artigos 10.º, 12.º e 78.º
+
+> Alterado pelo/a [Declaração de Rectificação n.º 13-T/2001 - Diário da República n.º 150/2001, 2º Suplemento, Série I-A de 2001-06-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/13-t-2001-572075), produz efeitos a partir de 2001-10-02
 
 #### Secção II — Formas de procedimento
 
@@ -1379,7 +1400,9 @@ e) As obras de edificação ou de demolição e os trabalhos promovidos por enti
 
 ###### Artigo 12.º — Publicidade do pedido
 
-O pedido de licenciamento ou autorização de operação urbanística deve ser publicitado pelo requerente sob a forma de aviso, segundo modelo aprovado por portaria do Ministro do Ambiente e do Ordenamento do Território, a colocar no local de execução daquela de forma visível da via pública, no prazo de 15 dias a contar da apresentação do requerimento inicial.
+O pedido de licenciamento ou autorização de operação urbanística deve ser publicitado pelo requerente sob forma de aviso, segundo modelo aprovado por portaria do Ministro do Ambiente e do Ordenamento do Território, a colocar no local de execução daquela de forma visível da via pública, no prazo de 15 dias a contar da apresentação do requerimento inicial.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 13-T/2001 - Diário da República n.º 150/2001, 2º Suplemento, Série I-A de 2001-06-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/13-t-2001-572075), produz efeitos a partir de 2001-10-02
 
 ###### Artigo 13.º — Suspensão do procedimento
 
@@ -1413,7 +1436,7 @@ No âmbito do procedimento de informação prévia há lugar a consulta, nos ter
 
 ###### Artigo 16.º — Deliberação
 
-1 - A câmara municipal delibera sobre o pedido de informação prévia no prazo de 20 dias ou, no caso previsto no n.º 2 do artigo 14.º, no prazo de 30 dias, contados a partir:
+1 - A câmara municipal delibera sobre o pedido de informação prévia no prazo de 20 dias ou, no caso previsto no n.º 2 do artigo 14.º, no prazo de 30 dias contados a partir:
 
 a) Da data da recepção do pedido ou dos elementos solicitados nos termos do n.º 4 do artigo 11.º; ou
 
@@ -1427,15 +1450,19 @@ c) Do termo do prazo para a recepção dos pareceres, autorizações ou aprovaç
 
 4 - No caso de a informação ser desfavorável, dela deve constar a indicação dos termos em que a mesma, sempre que possível, pode ser revista por forma a serem cumpridas as prescrições urbanísticas aplicáveis, designadamente as constantes de plano municipal de ordenamento do território ou de operação de loteamento.
 
+> Alterado pelo/a [Declaração de Rectificação n.º 13-T/2001 - Diário da República n.º 150/2001, 2º Suplemento, Série I-A de 2001-06-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/13-t-2001-572075), produz efeitos a partir de 2001-10-02
+
 ###### Artigo 17.º — Efeitos
 
 1 - O conteúdo da informação prévia aprovada vincula as entidades competentes na decisão sobre um eventual pedido de licenciamento ou autorização da operação urbanística a que respeita, desde que tal pedido seja apresentado no prazo de um ano a contar da data da notificação da mesma ao requerente.
 
 2 - Nos casos abrangidos pelo número anterior, é dispensada no procedimento de licenciamento a consulta às entidades exteriores ao município em matéria sobre a qual se tenham pronunciado no âmbito do pedido de informação prévia, desde que esta tenha sido favorável e o pedido de licenciamento com ela se conforme.
 
-3 - Quando a informação prévia favorável respeite a pedido formulado nos termos do n.º 2 do artigo 14.º e tenha carácter vinculativo nos termos do n.º 1 do presente artigo, é reduzido para metade o prazo para a decisão sobre o pedido de licenciamento ou autorização.
+3 - Quando a informação prévia favorável respeite a pedido formulado nos termos do n.º 2 do artigo 14.º e tenha carácter vinculativo nos termos do n.º 1 do presente artigo, é reduzido para metade o prazo para decisão sobre o pedido de licenciamento ou autorização.
 
 4 - Não se suspende o procedimento de licenciamento ou autorização nos termos do artigo 13.º sempre que o pedido tenha sido instruído com informação prévia favorável de carácter vinculativo, nos termos do n.º 1 do presente artigo.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 13-T/2001 - Diário da República n.º 150/2001, 2º Suplemento, Série I-A de 2001-06-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/13-t-2001-572075), produz efeitos a partir de 2001-10-02
 
 ##### Subsecção III — Licença
 
@@ -1467,9 +1494,11 @@ c) Do termo do prazo para a recepção dos pareceres, autorizações ou aprovaç
 
 10 - As entidades exteriores ao município devem pronunciar-se exclusivamente no âmbito das suas atribuições e competências.
 
-11 - Os pareceres das entidades exteriores ao município só têm carácter vinculativo quando tal resulte da lei, desde que se fundamentem em condicionamentos legais ou regulamentares e sejam recebidos dentro do prazo fixado no n.º 8, sem prejuízo do disposto em legislação específica.
+11 - Os pareceres das entidades exteriores ao município só têm carácter vinculativo quando tal resulte da lei, desde que se fundamentem em condicionalismos legais ou regulamentares e sejam recebidos dentro do prazo fixado no n.º 8, sem prejuízo do disposto em legislação específica.
 
-12 - O presidente da câmara municipal pode delegar nos vereadores ou nos dirigentes dos serviços municipais as competências referidas nos n.os 1 e 4.
+12 - O presidente da câmara municipal pode delegar nos vereadores ou nos dirigentes dos serviços municipais as competências previstas nos n.os 1 e 4.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 13-T/2001 - Diário da República n.º 150/2001, 2º Suplemento, Série I-A de 2001-06-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/13-t-2001-572075), produz efeitos a partir de 2001-10-02
 
 ###### Artigo 20.º — Apreciação dos projectos de obras de edificação
 
@@ -1495,9 +1524,11 @@ c) Do termo do prazo para a recepção dos pareceres, autorizações ou aprovaç
 
 8 - As declarações de responsabilidade dos autores dos projectos das especialidades que estejam inscritos em associação pública constituem garantia bastante do cumprimento das normas legais e regulamentares aplicáveis aos projectos, excluindo a sua apreciação prévia pelos serviços municipais, salvo quando as declarações sejam formuladas nos termos do n.º 5 do artigo 10.º
 
-###### Artigo 21.º — Apreciação dos projectos de loteamento, de obras de urbanização e trabalhos de remodelação de terrenos
+###### Artigo 21.º — Apreciação dos projectos de loteamento, obras de urbanização e trabalhos de remodelação de terrenos
 
-A apreciação dos projectos de loteamento, de obras de urbanização e dos trabalhos de remodelação de terrenos pela câmara municipal incide sobre a sua conformidade com planos municipais de ordenamento do território, planos especiais de ordenamento do território, medidas preventivas, área de desenvolvimento urbano prioritário, área de construção prioritária, servidões administrativas, restrições de utilidade pública e quaisquer outras normas legais e regulamentares aplicáveis, bem como sobre o uso e a integração urbana e paisagística.
+A apreciação dos projectos de loteamento, de obras de urbanização e dos trabalhos de remodelação de terrenos pela câmara municipal incide sobre a sua conformidade com planos municipais de ordenamento do território, planos especiais de ordenamento do território, medidas preventivas, área de desenvolvimento urbano prioritário, área de construção prioritária, servidões administrativas, restrições de utilidade pública e quaisquer outras obras legais ou regulamentares aplicáveis, bem como sobre o uso e a integração urbana e paisagística.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 13-T/2001 - Diário da República n.º 150/2001, 2º Suplemento, Série I-A de 2001-06-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/13-t-2001-572075), produz efeitos a partir de 2001-10-02
 
 ###### Artigo 22.º — Discussão pública
 
@@ -1529,7 +1560,7 @@ c) No prazo de 45 dias, no caso de obras previstas nas alíneas c) e d) do n.º 
 
 d) No prazo de 30 dias, no caso de alteração da utilização de edifício ou de sua fracção.
 
-2 - O prazo previsto na alínea a) do número anterior conta-se, a partir do termo do período de discussão pública ou, quando não haja lugar à sua realização, nos termos previstos no n.º 3.
+2 - O prazo previsto na alínea a) do número anterior conta-se, consoante os casos, a partir do termo do período de discussão pública ou, quando não haja lugar à sua realização, nos termos previstos no n.º 3.
 
 3 - Os prazos previstos nas alíneas b) e d) do n.º 1 contam-se a partir:
 
@@ -1553,6 +1584,8 @@ c) Do termo do prazo para a recepção dos pareceres, autorizações ou aprovaç
 
 7 - Nos casos referidos no número anterior, o deferimento do pedido de licença parcial dá lugar à emissão de alvará.
 
+> Alterado pelo/a [Declaração de Rectificação n.º 13-T/2001 - Diário da República n.º 150/2001, 2º Suplemento, Série I-A de 2001-06-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/13-t-2001-572075), produz efeitos a partir de 2001-10-02
+
 ###### Artigo 24.º — Indeferimento do pedido de licenciamento
 
 1 - O pedido de licenciamento é indeferido quando:
@@ -1563,17 +1596,21 @@ b) Existir declaração de utilidade pública para efeitos de expropriação que
 
 c) Tiver sido objecto de parecer negativo, ou recusa de aprovação ou autorização de qualquer entidade consultada nos termos do presente diploma cuja decisão seja vinculativa para os órgãos municipais.
 
-2 - Quando o pedido de licenciamento tiver por objecto a realização das operações urbanísticas referidas nas alíneas a) e b) do n.º 2 do artigo 4.º, o indeferimento pode ainda ter lugar com fundamento em:
+2 - Quando o pedido de licenciamento tiver por objecto a realização das operações urbanísticas referidas nas nas alíneas a), b), c) e d) do n.º 2 do artigo 4.º, o indeferimento pode ainda ter lugar com fundamento em:
 
 a) A operação urbanística afectar negativamente o património arqueológico, histórico, cultural ou paisagístico, natural ou edificado;
 
 b) A operação urbanística constituir, comprovadamente, uma sobrecarga incomportável para as infra-estruturas ou serviços gerais existentes ou implicar, para o município, a construção ou manutenção de equipamentos, a realização de trabalhos ou a prestação de serviços por este não previstos, designadamente quanto a arruamentos e redes de abastecimento de água, de energia eléctrica ou de saneamento.
 
-3 - Quando o pedido de licenciamento tiver por objecto a realização das obras referidas nas alíneas c) e d) do n.º 2 do artigo 4.º, pode ainda ser indeferido quando a obra seja susceptível de manifestamente afectar a estética das povoações, a sua adequada inserção no ambiente urbano ou a beleza das paisagens, designadamente em resultado da desconformidade com as cérceas dominantes, a volumetria das edificações e outras prescrições expressamente previstas em regulamento.
+3 - Quando o pedido de licenciamento tiver por objecto a realização das operações urbanísticas referidas na alínea b) do n.º 2 do artigo 4.º, o indeferimento pode ainda ter lugar com fundamento na desconformidade com as condições impostas no licenciamento ou autorização da operação de loteamento nos casos em que esta tenha precedido ou acompanhado o pedido.
 
-4 - O pedido de licenciamento das obras referidas na alínea c) do n.º 2 do artigo 4.º deve ser indeferido na ausência de arruamentos ou de infra-estruturas de abastecimento de água e saneamento ou se a obra projectada constituir, comprovadamente, uma sobrecarga incomportável para as infra-estruturas existentes.
+4 - Quando o pedido de licenciamento tiver por objecto a realização das obras referidas nas alíneas c) e d) do n.º 2 do artigo 4.º, pode ainda ser indeferido quando a obra seja susceptível de manifestamente afectar a estética das povoações, a sua adequada inserção no ambiente urbano ou a beleza das paisagens, designadamente em resultado da desconformidade com as cérceas dominantes, a volumetria das edificações e outras prescrições expressamente previstas em regulamento.
 
-5 - O pedido de licenciamento das operações referidas na alínea e) do n.º 2 do artigo 4.º pode ainda ser indeferido quando se conclua pela não verificação das condições referidas no n.º 1 do artigo 62.º, ou que suscitam sobrecarga incomportável para as infra-estruturas existentes.
+5 - O pedido de licenciamento das obras referidas nas alíneas c) e d) do n.º 2 do artigo 4.º deve ser indeferido na ausência de arruamentos ou de infra-estruturas de abastecimento de água e saneamento.
+
+6 - O pedido de licenciamento das operações referidas na alínea e) do n.º 2 do artigo 4.º pode ainda ser indeferido quando se conclua pela não verificação das condições referidas no n.º 1 do artigo 62.º, ou que suscitam sobrecarga incomportável para as infra-estruturas existentes.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 13-T/2001 - Diário da República n.º 150/2001, 2º Suplemento, Série I-A de 2001-06-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/13-t-2001-572075), produz efeitos a partir de 2001-10-02
 
 ###### Artigo 25.º — Reapreciação do pedido
 
@@ -1641,13 +1678,15 @@ b) No prazo de 20 dias, no caso das demais operações urbanísticas previstas n
 
 2 - Sem prejuízo do disposto no n.º 3 do artigo 37.º, os prazos previstos no número anterior contam-se a partir da recepção do pedido ou dos elementos solicitados nos termos do n.º 4 do artigo 11.º, com excepção do disposto nos números seguintes.
 
-3 - No caso de pedido de autorização para utilização de edifício ou de sua fracção, bem como para a alteração à utilização nos termos previstos na alínea f) do n.º 3 do artigo 4.º, o prazo para a decisão do presidente da câmara municipal conta-se a partir:
+3 - No caso de pedido de autorizaçãopara a utilização de edifício ou de sua fracção, bem como para alteração à utilização nos termos previstos na alínea f) do n.º 3 do artigo 4.º, o prazo para a decisão do presidente da câmara municipal conta-se a partir:
 
 a) Da data da recepção do pedido ou da recepção dos elementos solicitados, nos termos do n.º 4 do artigo 11.º; ou
 
 b) Da data da realização da vistoria, quando a ela houver lugar, nos termos do disposto no artigo 64.º
 
-4 - Quando o pedido de autorização de obras de urbanização seja apresentado em simultâneo com o pedido de autorização de operação de loteamento o prazo previsto na alínea b) do n.º 1 conta-se a partir da deliberação que aprove o pedido de loteamento.
+4 - Quando o pedido de autorização de obras de urbanização seja apresentado em simultâneo com o pedido de autorização de operação de loteamento, o prazo previsto na alínea b) do n.º 1 conta-se a partir da deliberação que aprove o pedido de loteamento.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 13-T/2001 - Diário da República n.º 150/2001, 2º Suplemento, Série I-A de 2001-06-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/13-t-2001-572075), produz efeitos a partir de 2001-10-02
 
 ###### Artigo 31.º — Indeferimento do pedido de autorização
 
@@ -1663,7 +1702,7 @@ b) Quando se verifique a ausência de arruamentos ou de infra-estruturas de abas
 
 4 - O disposto nos números anteriores é aplicável às operações previstas na alínea g) do n.º 3 do artigo 4.º, com as necessárias adaptações.
 
-5 - Quando o pedido de autorização se referir às operações urbanísticas referidas na alínea b) do n.º 3 do artigo 4.º, o indeferimento pode ainda ter lugar com fundamento na desconformidade com as condições impostas no licenciamento ou autorização da operação de loteamento nos casos em que esta tenha precedido ou acompanhado o pedido de autorização de obras de urbanização.
+5 - Quando o pedido de autorização se referir às operações urbanísticas referidas na alínea b) do n.º 3 do artigo 4.º, o indeferimento pode ainda ter lugar com fundamento na desconformidade com as condições impostas no licenciamento ou autorização da operação de loteamento nos casos em que esta tenha precedido ou acompanhado o pedido de autorização das obras de urbanização.
 
 6 - O pedido de autorização das operações referidas na alínea f) do n.º 3 do artigo 4.º pode ainda ser objecto de indeferimento quando:
 
@@ -1671,7 +1710,9 @@ a) Não respeite as condições constantes dos n.os 2 e 3 do artigo 62.º, conso
 
 b) Constitua, comprovadamente, uma sobrecarga incomportável para as infra-estruturas existentes.
 
-7 - Quando exista projecto de indeferimento com os fundamentos constantes do n.º 2 e da alínea b) do n.º 6 do presente artigo é aplicável o disposto no artigo 25.º com as necessárias adaptações.
+7 - Quando exista projecto de indeferimento com os fundamentos constantes do n.º 2 e da alínea b) do n.º 6 do presente artigo, é aplicável o disposto no artigo 25.º com as necessárias adaptações.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 13-T/2001 - Diário da República n.º 150/2001, 2º Suplemento, Série I-A de 2001-06-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/13-t-2001-572075), produz efeitos a partir de 2001-10-02
 
 ###### Artigo 32.º — Autorização
 
@@ -1741,7 +1782,7 @@ Sempre que as obras se situem em área que nos termos de plano de urbanização,
 
 As operações de loteamento só podem realizar-se nas áreas situadas dentro do perímetro urbano e em terrenos já urbanizados ou cuja urbanização se encontre programada em plano municipal de ordenamento do território.
 
-###### Artigo 42.º — Parecer da comissão de coordenação regional
+###### Artigo 42.º — Parecer da direcção regional do ambiente e do ordenamento do território
 
 1 - O licenciamento de operação de loteamento que se realize em área não abrangida por qualquer plano municipal de ordenamento do território está sujeito a parecer prévio favorável da direcção regional do ambiente e do ordenamento do território.
 
@@ -1750,6 +1791,8 @@ As operações de loteamento só podem realizar-se nas áreas situadas dentro do
 3 - O parecer da direcção regional do ambiente e do ordenamento do território caduca no prazo de dois anos, salvo se, dentro desse prazo, for licenciada a operação de loteamento.
 
 4 - A apresentação de requerimento nos termos referidos no artigo 112.º suspende a contagem do prazo referido no número anterior.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 13-T/2001 - Diário da República n.º 150/2001, 2º Suplemento, Série I-A de 2001-06-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/13-t-2001-572075), produz efeitos a partir de 2001-10-02
 
 ###### Artigo 43.º — Áreas para espaços verdes e de utilização colectiva, infra-estruturas e equipamentos
 
@@ -1845,9 +1888,11 @@ d) Vigilância da área, por forma a evitar a sua degradação.
 
 ###### Artigo 51.º — Estatísticas dos alvarás
 
-1 - O conservador do registo predial remete mensalmente à direcção regional do ambiente e do ordenamento do território, até ao dia 15 de cada mês, cópia, entregue pelo respectivo titular, dos alvarás de loteamento e respectivos anexos cujos registos tenham sido requeridos no mês anterior.
+1 - O conservador do registo predial remete mensalmente à direcção regional do ambiente e do ordenamento do território, até ao 15.º dia de cada mês, cópia, entregue pelo respectivo titular, dos alvarás de loteamento e respectivos anexos cujos registos tenham sido requeridos no mês anterior.
 
 2 - A falta de entrega dos documentos referidos no número anterior determina a realização do registo como provisório.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 13-T/2001 - Diário da República n.º 150/2001, 2º Suplemento, Série I-A de 2001-06-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/13-t-2001-572075), produz efeitos a partir de 2001-10-02
 
 ###### Artigo 52.º — Publicidade à alienação
 
@@ -1929,11 +1974,13 @@ b) Reduzido, nos mesmos termos, em conformidade com o andamento dos trabalhos a 
 
 4 - O alvará de autorização de obras de construção situadas em área abrangida por operação de loteamento não pode ser emitido antes da recepção provisória das respectivas obras de urbanização ou da prestação de caução a que se refere o artigo 49.º, n.º 2.
 
-5 - O disposto no artigo 43.º é aplicável aos pedidos de licenciamento ou autorização das obras referidas nas alíneas c) e d) do n.º 2 e d) do n.º 3 do artigo 4.º, bem como das referidas na alínea c) do n.º 3 do artigo 4.º em área não abrangida por operação de loteamento, quando respeitem a edifícios contíguos e funcionalmente ligados entre si que determinem, em termos urbanísticos, impactes semelhantes a uma operação de loteamento, nos termos a definir por regulamento municipal.
+5 - O disposto no artigo 43.º é aplicável aos pedidos de licenciamento ou autorização das obras referidas nas alíneas c) e d) do n.º 2 e d) do n.º 3 do artigo 4.º, bem como as referidas na alínea c) do n.º 3 do artigo 4.º em área não abrangida por operação de loteamento, quando respeitem a edifícios contíguos e funcionalmente ligados entre si que determinem, em termos urbanísticos, impactes semelhantes a uma operação de loteamento, nos termos a definir por regulamento municipal.
 
 6 - O disposto no n.º 4 do artigo 44.º é aplicável aos pedidos de licenciamento ou autorização das obras referidas nas alíneas c) e d) do n.º 2 e d) do n.º 3 do artigo 4.º quando a operação contemple a criação de áreas de circulação viária e pedonal, espaços verdes e equipamentos de uso privativo.
 
 7 - O disposto no número anterior é igualmente aplicável aos pedidos de licenciamento de autorização das obras referidas na alínea c) do n.º 3 do artigo 4.º desde que esteja prevista a sua realização em área não abrangida por operação de loteamento.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 13-T/2001 - Diário da República n.º 150/2001, 2º Suplemento, Série I-A de 2001-06-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/13-t-2001-572075), produz efeitos a partir de 2001-10-02
 
 ###### Artigo 58.º — Prazo de execução
 
@@ -1945,13 +1992,15 @@ b) Reduzido, nos mesmos termos, em conformidade com o andamento dos trabalhos a 
 
 4 - Quando não seja possível concluir as obras no prazo previsto na licença ou autorização, o prazo estabelecido nos termos dos números anteriores pode ser prorrogado, a requerimento fundamentado do interessado, por uma única vez e por período não superior a metade do prazo inicial, salvo o disposto nos números seguintes.
 
-5 - Quando a obra se encontre em fase de acabamentos, pode ainda o presidente da câmara municipal, a requerimento fundamentado do interessado, conceder nova prorrogação, mediante o pagamento de um adicional à taxa referida no n.º 1 do artigo 116.º, de montante a fixar em regulamento municipal.
+5 - Quando a obra se encontre em fase de acabamentos, pode o presidente da câmara municipal, a requerimento fundamentado do interessado, conceder nova prorrogação, mediante o pagamento de um adicional à taxa referida no n.º 1 do artigo 116.º, de montante a fixar em regulamento municipal.
 
 6 - O prazo estabelecido nos termos dos números anteriores pode ainda ser prorrogado em consequência da alteração da licença ou autorização.
 
 7 - A prorrogação do prazo nos termos referidos nos números anteriores não dá lugar à emissão de novo alvará, devendo ser averbada no alvará em vigor.
 
 8 - No caso previsto no artigo 113.º, o prazo para a conclusão da obra é aquele que for proposto pelo requerente.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 13-T/2001 - Diário da República n.º 150/2001, 2º Suplemento, Série I-A de 2001-06-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/13-t-2001-572075), produz efeitos a partir de 2001-10-02
 
 ###### Artigo 59.º — Execução por fases
 
@@ -2145,7 +2194,7 @@ b) Identificação do prédio objecto da operação de loteamento ou das obras d
 
 c) Identificação dos actos dos órgãos municipais relativos ao licenciamento ou autorização da operação de loteamento e das obras de urbanização;
 
-d) Enquadramento da operação urbanística em plano municipal de ordenamento do território em vigor bem como na respectiva unidade de execução, se a houver;
+d) Enquadramento da operação urbanística em plano municipal de ordenamento do território em vigor, bem como na respectiva unidade de execução, se a houver;
 
 e) Número de lotes e indicação da área, localização, finalidade, área de implantação, área de construção, número de pisos e número de fogos de cada um dos lotes, com especificação dos fogos destinados a habitações a custos controlados, quando previstos;
 
@@ -2190,6 +2239,8 @@ c) O uso a que se destina o edifício ou fracção autónoma.
 6 - O alvará de licença ou autorização a que se refere o número anterior deve ainda mencionar, quando for caso disso, que o edifício a que respeita preenche os requisitos legais para a constituição da propriedade horizontal.
 
 7 - No caso de substituição do titular de alvará de licença ou autorização, o substituto deve disso fazer prova junto do presidente da câmara para que este proceda ao respectivo averbamento no prazo de 15 dias a contar da data da substituição.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 13-T/2001 - Diário da República n.º 150/2001, 2º Suplemento, Série I-A de 2001-06-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/13-t-2001-572075), produz efeitos a partir de 2001-10-02
 
 ###### Artigo 78.º — Publicidade
 
@@ -2315,7 +2366,9 @@ b) Seja integralmente reembolsada das despesas efectuadas, caso se verifique a s
 
 1 - Concluída a obra, o dono da mesma é obrigado a proceder ao levantamento do estaleiro e à limpeza da área, removendo os materiais, entulhos e demais detritos que se hajam acumulado no decorrer da execução dos trabalhos, bem como à reparação de quaisquer estragos ou deteriorações que tenha causado em infra-estruturas públicas.
 
-2 - O cumprimento do disposto no número anterior é condição de emissão do alvará de licença ou autorização de utilização ou da recepção provisória das obras de urbanização, salvo quando seja prestada, em prazo a fixar pela câmara municipal, caução para garantia da execução das reparações referidas no mesmo número.
+2 - O cumprimento do disposto no número anterior é condição da emissão do alvará de licença ou autorização de utilização ou da recepção provisória das obras de urbanização, salvo quando tenha sido prestada, em prazo a fixar pela câmara municipal, caução para garantia da execução das operações referidas no mesmo número.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 13-T/2001 - Diário da República n.º 150/2001, 2º Suplemento, Série I-A de 2001-06-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/13-t-2001-572075), produz efeitos a partir de 2001-10-02
 
 ###### Artigo 87.º — Recepção provisória e definitiva das obras de urbanização
 
@@ -2427,7 +2480,9 @@ b) Seja integralmente reembolsada das despesas efectuadas, caso se verifique a s
 
 2 - São obrigatoriamente registados no livro de obra, para além das respectivas datas de início e conclusão, todos os factos que impliquem a sua paragem ou suspensão, bem como todas as alterações feitas ao projecto licenciado ou autorizado.
 
-3 - O modelo e demais registos a inscrever no livro de obra é o definido por portaria conjunta dos Ministros do Equipamento Social e do Ambiente e do Ordenamento do Território.
+3 - O modelo, e demais registos a inscrever no livro de obra é o definido por portaria conjunta dos Ministros do Equipamento Social e do Ambiente e do Ordenamento do Território.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 13-T/2001 - Diário da República n.º 150/2001, 2º Suplemento, Série I-A de 2001-06-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/13-t-2001-572075), produz efeitos a partir de 2001-10-02
 
 ##### Subsecção II — Sanções
 
@@ -2475,7 +2530,7 @@ s) A não conclusão das operações urbanísticas referidas nos n.os 2 e 3 do a
 
 3 - A contra-ordenação prevista na alínea b) do n.º 1 é punível com coima graduada de 50000$00 até ao máximo de 40000000$00, no caso de pessoa singular, ou até 90000000$00, no caso de pessoa colectiva.
 
-4 - A contra-ordenação prevista nas alíneas c) d) e s) do n.º 1 é punível com coima graduada de 100000$00 até ao máximo de 20000000$00, no caso de pessoa singular, ou até 50000000$00, no caso de pessoa colectiva.
+4 - A contra-ordenação prevista nas alíneas c), d) e s) do n.º 1 é punível com coima graduada de 100000$00 até ao máximo de 20000000$00, no caso de pessoa singular, ou até 50000000$00, no caso de pessoa colectiva.
 
 5 - As contra-ordenações previstas nas alíneas e) a h) do n.º 1 são puníveis com coima graduada de 100000$00 até ao máximo de 40000000$00.
 
@@ -2491,6 +2546,8 @@ s) A não conclusão das operações urbanísticas referidas nos n.os 2 e 3 do a
 
 11 - O produto da aplicação das coimas referidas no presente artigo reverte para o município, inclusive quando as mesmas sejam cobradas em juízo.
 
+> Alterado pelo/a [Declaração de Rectificação n.º 13-T/2001 - Diário da República n.º 150/2001, 2º Suplemento, Série I-A de 2001-06-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/13-t-2001-572075), produz efeitos a partir de 2001-10-02
+
 ###### Artigo 99.º — Sanções acessórias
 
 1 - As contra-ordenações previstas no n.º 1 do artigo anterior podem ainda determinar, quando a gravidade da infracção o justifique, a aplicação das seguintes sanções acessórias:
@@ -2503,7 +2560,9 @@ c) A privação do direito a subsídios outorgados por entidades ou serviços p�
 
 2 - As sanções previstas no n.º 1, bem como as previstas no artigo anterior, quando aplicadas a industriais de construção civil, são comunicadas ao Instituto de Mercados de Obras Públicas e Particulares e do Imobiliário.
 
-3 - As sanções aplicadas ao abrigo do disposto nas alíneas e), f) e g) do n.º 1 do artigo anterior aos autores, responsáveis pela direcção técnica da obra ou a quem subscreva o termo de responsabilidade previsto no artigo 63.º, são comunicadas à respectiva ordem ou associação profissional, quando exista.
+3 - As sanções aplicadas ao abrigo do disposto nas alíneas e), f) e g) do n.º 1 do artigo anterior aos autores dos projectos, responsáveis pela direcção técnica da obra ou a quem subscreva o termo de responsabilidade previsto no artigo 63.º, são comunicadas à respectiva ordem ou associação profissional, quando exista.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 13-T/2001 - Diário da República n.º 150/2001, 2º Suplemento, Série I-A de 2001-06-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/13-t-2001-572075), produz efeitos a partir de 2001-10-02
 
 ###### Artigo 100.º — Responsabilidade criminal
 
@@ -2749,7 +2808,7 @@ b) Diferenciação das taxas aplicáveis em função dos usos e tipologias das e
 
 ###### Artigo 119.º — Relação dos instrumentos de gestão territorial e das servidões administrativas e restrições de utilidade pública
 
-1 - As câmaras municipais devem manter actualizada a relação de instrumentos de gestão territorial e as servidões administrativas e restrições de utilidade pública especialmente aplicáveis na área do município, nomeadamente:
+1 - As câmaras municipais devem manter actualizada a relação dos instrumentos de gestão territorial e as servidões administrativas e restrições de utilidade pública especialmente aplicáveis na área do município, nomeadamente:
 
 a) Os referentes a plano regional de ordenamento do território, planos especiais de ordenamento do território, planos municipais e intermunicipais de ordenamento do território, medidas preventivas, áreas de desenvolvimento urbano prioritário, áreas de construção prioritária, áreas críticas de recuperação e reconversão urbanística e alvarás de loteamento em vigor;
 
@@ -2772,6 +2831,8 @@ i) Áreas integradas na Reserva Agrícola Nacional, a que se refere o Decreto-Le
 j) Áreas integradas na Reserva Ecológica Nacional, a que se refere o Decreto-Lei n.º 93/90, de 19 de Março.
 
 2 - As câmaras municipais mantêm igualmente actualizada a relação dos regulamentos municipais referidos no artigo 3.º, dos programas de acção territorial em execução, bem como das unidades de execução delimitadas.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 13-T/2001 - Diário da República n.º 150/2001, 2º Suplemento, Série I-A de 2001-06-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/13-t-2001-572075), produz efeitos a partir de 2001-10-02
 
 ###### Artigo 120.º — Dever de informação
 
@@ -2811,7 +2872,7 @@ O regime previsto neste diploma é aplicável às Regiões Autónomas, sem preju
 
 ###### Artigo 128.º — Regime transitório
 
-1 - Às obras de edificação e às operações de loteamento, obras de urbanização e trabalhos de remodelação de terrenos cujo processo de licenciamento decorra na respectiva câmara municipal à data da entrada em vigor do presente diploma é aplicável o regime dos Decretos-Leis n.os 445/91, de 20 de Novembro, e 448/91, de 29 de Novembro, respectivamente, sem prejuízo do disposto no número seguinte.
+1 - Às obras de edificação e às operações de loteamento, obras de urbanização e trabalhos de remodelação de terrenos cujo processo de licenciamento decorra na respectiva câmara municipal à data da entrada em vigor do presente diploma é aplicável o regime dos Decretos-Leis n.os 445/91, de 20 de Novembro, e do 448/91, de 29 de Novembro, respectivamente, sem prejuízo do disposto no número seguinte.
 
 2 - A requerimento do interessado, o presidente da câmara municipal pode autorizar que aos procedimentos em curso se aplique o regime constante do presente diploma, determinando qual o procedimento de controlo prévio a que o procedimento fica sujeito, tendo em conta o disposto no artigo 4.º
 
@@ -2824,6 +2885,8 @@ a) Telas finais do projecto de arquitectura;
 b) Telas finais dos projectos de especialidades quando exigidos por regulamento municipal.
 
 5 - Para os efeitos do número anterior, consideram-se telas finais as peças escritas e desenhadas que correspondam, exactamente, à obra executada.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 13-T/2001 - Diário da República n.º 150/2001, 2º Suplemento, Série I-A de 2001-06-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/13-t-2001-572075), produz efeitos a partir de 2001-10-02
 
 ###### Artigo 129.º — Revogações
 

@@ -1,0 +1,50 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:281177:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2004-1142125275",
+ "dre_path": "/dr/detalhe/portaria/614-2004-281177",
+ "source_lastmod": "2026-07-23",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1142125475",
+    "1142125675",
+    "1148855975"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1142125475": {
+   "fragment_id": "1142125375",
+   "type": 15,
+   "heading": "Diploma",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "O Decreto-Lei n.º 208/2002, de 17 de Outubro, aprovou a orgânica do Ministério da Educação, tendo o Decreto Regulamentar n.º 10/2004, de 28 de Abril, aprovado a estrutura orgânica da Direcção Regional de Educação do Centro.\n\nA presente portaria aprova o quadro de pessoal não dirigente da Direcção Regional de Educação do Centro, incluindo, nos termos do n.º 3 do artigo 27.º do Decreto-Lei n.º 208/2002, de 17 de Outubro, a dotação de pessoal docente para desempenho de funções ao abrigo do n.º 1 do artigo 67.º do Estatuto da Carreira dos Educadores de Infância e dos Professores dos Ensinos Básico e Secundário, aprovado pelo Decreto-Lei n.º 139-A/90, de 28 de Abril.\n\nA presente portaria regula ainda a intercomunicabilidade de carreiras prevista no artigo 58.º do citado Estatuto, nos termos do n.º 5 do artigo 27.º do Decreto-Lei n.º 208/2002, de 17 de Outubro.\n\nAssim:\n\nAo abrigo do n.º 2 do artigo 24.º da Lei n.º 4/2004, de 15 de Janeiro, dos artigos 25.º e 27.º do Decreto-Lei n.º 208/2002, de 17 de Outubro, do artigo 58.º do Estatuto da Carreira dos Educadores de Infância e dos Professores dos Ensinos Básico e Secundário, aprovado pelo Decreto-Lei n.º 139-A/90, de 28 de Abril, bem como do n.º 2 do artigo 11.º do Decreto Regulamentar n.º 10/2004, de 28 de Abril:\n\nManda o Governo, pelos Ministros de Estado e das Finanças e da Educação, o seguinte:\n\n1.º É aprovado o quadro de pessoal não dirigente da Direcção Regional de Educação do Centro do Ministério da Educação, adiante designado «quadro de pessoal», constante do anexo ao presente diploma, que dele faz parte integrante.\n\n2.º O número de lugares das carreiras técnica superior, especialista de informática e técnica previsto no quadro de pessoal inclui a dotação a que se refere o n.º 3 do artigo 27.º do Decreto-Lei n.º 208/2002, de 17 de Outubro.\n\n3.º É prevista no quadro de pessoal a carreira de jurista, para a qual podem transitar técnicos superiores licenciados em Direito, que o declarem por escrito, nos termos do n.º 2 do artigo 27.º do Decreto-Lei n.º 208/2002, de 17 de Outubro.\n\n4.º No quadro de pessoal são ainda previstos, no grupo de pessoal de informática, nos termos do artigo 17.º do Decreto-Lei n.º 97/2001, de 26 de Março, um coordenador técnico ou um coordenador de projecto.\n\n5.º A intercomunicabilidade de carreiras prevista no artigo 58.º do Estatuto da Carreira dos Educadores de Infância e dos Professores dos Ensinos Básico e Secundário, aprovado pelo Decreto-Lei n.º 139-A/90, de 28 de Abril, aplica-se aos lugares do quadro de pessoal e concretiza-se por concurso, para as áreas funcionais constantes do referido quadro, a identificar em cada caso, observando-se as seguintes regras:\n\na) Para a carreira técnica superior, os docentes habilitados com licenciatura ou com habilitação legalmente equiparada;\n\nb) Para a carreira técnica, os docentes habilitados com bacharelato ou com habilitação legalmente equiparada.\n\n6.º O concurso a que se refere o n.º 5.º efectua-se para a categoria menos elevada que integre o escalão a que corresponda remuneração base igual ou, na falta de coincidência, remuneração superior mais aproximada da que o docente detém.\n\n7.º Para efeitos do disposto no n.º 5.º, o dirigente máximo do serviço deve fixar, no aviso de abertura do concurso, o número de lugares a preencher por pessoal docente.\n\n8.º A presente portaria entra em vigor no dia 1 de Julho de 2004."
+  },
+  "1142125675": {
+   "fragment_id": "1142125575",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "Em 20 de Maio de 2004.\n\nA Ministra de Estado e das Finanças, Maria Manuela Dias Ferreira Leite. - O Ministro da Educação, José David Gomes Justino."
+  },
+  "1148855975": {
+   "fragment_id": "1142125775",
+   "type": 14,
+   "heading": "Anexo — Quadro de pessoal não dirigente da Direcção Regional de Educação do Centro",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "## Anexo — Quadro de pessoal não dirigente da Direcção Regional de Educação do Centro\n\n(ver quadro no documento original)\n\n> Nota: [Diploma, Declaração de Rectificação n.º 67/2004 - Diário da República n.º 182/2004, Série I-B de 2004-08-04](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/67-2004-515189) Retifica o presente anexo, nos seguintes termos: Onde se lê «f) Um lugar criado a extinguir quando vagarem» deve ler-se «f) Um lugar criado a extinguir quando vagar», onde se lê «g) Três lugares a extinguir quando vagarem» deve ler-se «g) Três lugares criados a extinguir quando vagarem» e onde se lê «h) Um lugar criado a extinguir quando vagar (Lei n.º 89-F/98, de 13 de Abril)» deve ler-se «h) Um lugar criado a extinguir quando vagar (Decreto-Lei n.º 89-F/98, de 13 de Abril)»."
+  }
+ },
+ "unavailable_dates": [
+  "2004-06-03"
+ ]
+}

@@ -41,10 +41,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: lei-organica-3-2026.versoes.json
+  count: 1
+  source_lastmod: '2026-10-20'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/leiorg/3/2026/09/10/p/dre/pt/html
@@ -57,20 +67,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/lei-organica/3-2026-1168979169
   metadata_url: https://data.dre.pt/eli/leiorg/3/2026/09/10/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/lei-organica/3-2026-1168979169
-  consolidated_url: null
-  retrieved_at: '2026-10-22T18:52:55Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1170215675
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1170215675
+  retrieved_at: '2026-12-20T09:54:55Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-10-20T00:00:00Z'
 integrity:
-  source_sha256: 05870a8bcf2e937ce1729e5452a22a3968a420c6be74a26707788d3e3dc12284
+  source_sha256: bd91828c4e81bbcd003c8e06202b6a19f9fdf2bc95f88b22dca553f3b6146861
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-22T18:52:55Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:54:55Z'
+  notes: 1 versão(ões); histórico completo em lei-organica-3-2026.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -167,29 +178,27 @@ relationships:
   date: '2026-10-16'
 article_structure:
   article_count: 178
-  section_count: 33
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 36
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T18:52:55Z'
+  checked_at: '2026-12-20T09:54:55Z'
   warnings: []
   errors: []
 ---
 
 # Lei Orgânica n.º 3/2026
 
-de 10 de setembro
-
-Décima alteração à Lei Eleitoral para a Assembleia Legislativa da Região Autónoma dos Açores, aprovada pelo [Decreto-Lei n.º 267/80](https://diariodarepublica.pt/dr/detalhe/decreto-lei/267-1980-470458), de 8 de agosto
+Décima alteração à Lei Eleitoral para a Assembleia Legislativa da Região Autónoma dos Açores, aprovada pelo Decreto-Lei n.º 267/80, de 8 de agosto
 
 A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, a seguinte lei orgânica:
 
 ###### Artigo 1.º — Objeto
 
-A presente lei procede à décima alteração à Lei Eleitoral para a Assembleia Legislativa da Região Autónoma dos Açores, aprovada pelo [Decreto-Lei n.º 267/80](https://diariodarepublica.pt/dr/detalhe/decreto-lei/267-1980-470458), de 8 de agosto, e alterada pelas Leis n.os[28/82](https://diariodarepublica.pt/dr/detalhe/lei/28-1982-377508), de 15 de novembro, e [72/93](https://diariodarepublica.pt/dr/detalhe/lei/72-1993-428825), de 30 de novembro, e pelas Leis Orgânicas n.os[2/2000](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2000-319955), de 14 de julho, [2/2001](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2001-515638), de 25 de agosto, [5/2006](https://diariodarepublica.pt/dr/detalhe/lei-organica/5-2006-540392), de 31 de agosto, [2/2012](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2012-178786), de 14 de junho, [3/2015](https://diariodarepublica.pt/dr/detalhe/lei-organica/3-2015-66487455), de 12 de fevereiro, [4/2015](https://diariodarepublica.pt/dr/detalhe/lei-organica/4-2015-66761447), de 16 de março, e [1-B/2020](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-b-2020-140950556), de 21 de agosto, no sentido de reforçar a paridade entre homens e mulheres nas listas de candidatos e de facilitar o exercício do voto às pessoas com deficiência visual, estabelecendo regras claras de distribuição, verificação e devolução das matrizes em braille, bem como formação dos membros de mesa e informação aos eleitores sobre a disponibilidade desse recurso.
+A presente lei procede à décima alteração à Lei Eleitoral para a Assembleia Legislativa da Região Autónoma dos Açores, aprovada pelo Decreto-Lei n.º 267/80, de 8 de agosto, e alterada pelas Leis n.<sup>os </sup>28/82, de 15 de novembro, e 72/93, de 30 de novembro, e pelas Leis Orgânicas n.<sup>os </sup>2/2000, de 14 de julho, 2/2001, de 25 de agosto, 5/2006, de 31 de agosto, 2/2012, de 14 de junho, 3/2015, de 12 de fevereiro, 4/2015, de 16 de março, e 1-B/2020, de 21 de agosto, no sentido de reforçar a paridade entre homens e mulheres nas listas de candidatos e de facilitar o exercício do voto às pessoas com deficiência visual, estabelecendo regras claras de distribuição, verificação e devolução das matrizes em braille, bem como formação dos membros de mesa e informação aos eleitores sobre a disponibilidade desse recurso.
 
 ###### Artigo 2.º — Alteração à Lei Eleitoral para a Assembleia Legislativa da Região Autónoma dos Açores
 
@@ -337,13 +346,13 @@ Referendada em 12 de agosto de 2026.
 
 O Primeiro-Ministro, Luís Montenegro.
 
-## ANEXO — (a que se refere o artigo 4.º)
+## Anexo — Republicação da Lei Eleitoral para a Assembleia Legislativa da Região Autónoma dos Açores
 
-Republicação da Lei Eleitoral para a Assembleia Legislativa da Região Autónoma dos Açores
+(a que se refere o artigo 4.º)
 
-## TÍTULO I — CAPACIDADE ELEITORAL
+## Título I — CAPACIDADE ELEITORAL
 
-### CAPÍTULO I — CAPACIDADE ELEITORAL ATIVA
+### Capítulo I — CAPACIDADE ELEITORAL ATIVA
 
 ###### Artigo 1.º — Capacidade eleitoral ativa
 
@@ -365,7 +374,7 @@ c) Os que estejam privados de direitos políticos, por decisão transitada em ju
 
 São eleitores da Assembleia Legislativa da Região Autónoma dos Açores os cidadãos inscritos no recenseamento eleitoral no território regional.
 
-### CAPÍTULO II — CAPACIDADE ELEITORAL PASSIVA
+### Capítulo II — CAPACIDADE ELEITORAL PASSIVA
 
 ###### Artigo 4.º — Capacidade eleitoral passiva
 
@@ -403,7 +412,7 @@ i) Os membros da Comissão Nacional de Eleições.
 
 Os funcionários civis do Estado ou de outras pessoas coletivas públicas não carecem de autorização para se candidatarem a deputados à Assembleia Legislativa da Região Autónoma dos Açores.
 
-### CAPÍTULO III — ESTATUTO DOS CANDIDATOS
+### Capítulo III — ESTATUTO DOS CANDIDATOS
 
 ###### Artigo 8.º — Direito a dispensa de funções
 
@@ -427,9 +436,9 @@ Os deputados da Assembleia Legislativa da Região Autónoma dos Açores represen
 
 A Assembleia Legislativa da Região Autónoma dos Açores é composta por um máximo de 57 deputados.
 
-## TÍTULO II — SISTEMA ELEITORAL
+## Título II — SISTEMA ELEITORAL
 
-### CAPÍTULO I — ORGANIZAÇÃO DOS CÍRCULOS ELEITORAIS
+### Capítulo I — ORGANIZAÇÃO DOS CÍRCULOS ELEITORAIS
 
 ###### Artigo 12.º — Círculos eleitorais
 
@@ -451,7 +460,7 @@ A Assembleia Legislativa da Região Autónoma dos Açores é composta por um má
 
 6 - O mapa referido nos números anteriores é elaborado com base no número de eleitores segundo a última atualização do recenseamento.
 
-### CAPÍTULO II — REGIME DA ELEIÇÃO
+### Capítulo II — REGIME DA ELEIÇÃO
 
 ###### Artigo 14.º — Modo de eleição
 
@@ -523,9 +532,9 @@ e) No caso de restar um só mandato para distribuir e de os termos seguintes da 
 
 4 - Os deputados que forem nomeados membros do Governo não podem exercer o mandato até à cessação daquelas funções e são substituídos nos termos do n.º 1.
 
-## TÍTULO III — ORGANIZAÇÃO DO PROCESSO ELEITORAL
+## Título III — ORGANIZAÇÃO DO PROCESSO ELEITORAL
 
-### CAPÍTULO I — MARCAÇÃO DA DATA DAS ELEIÇÕES
+### Capítulo I — MARCAÇÃO DA DATA DAS ELEIÇÕES
 
 ###### Artigo 19.º — Marcação das eleições
 
@@ -537,9 +546,9 @@ e) No caso de restar um só mandato para distribuir e de os termos seguintes da 
 
 O dia das eleições é o mesmo em todos os círculos eleitorais, devendo recair em domingo ou feriado nacional.
 
-### CAPÍTULO II — APRESENTAÇÃO DE CANDIDATURAS
+### Capítulo II — APRESENTAÇÃO DE CANDIDATURAS
 
-#### SECÇÃO I — PROPOSITURA
+#### Secção I — PROPOSITURA
 
 ###### Artigo 21.º — Poder de apresentação
 
@@ -553,9 +562,9 @@ O dia das eleições é o mesmo em todos os círculos eleitorais, devendo recair
 
 1 - As coligações de partidos para fins eleitorais devem ser anotadas pelo Tribunal Constitucional e comunicadas, até à apresentação efetiva das candidaturas, em documento assinado conjuntamente pelos órgãos competentes dos respetivos partidos, a esse mesmo Tribunal, com indicação das suas denominações, siglas e símbolos, bem como anunciadas dentro do mesmo prazo em dois dos jornais diários mais lidos na Região.
 
-2 - As coligações deixam de existir logo que for tornado público o resultado definitivo das eleições, mas podem transformar-se em coligações de partidos políticos, nos termos e para os efeitos do disposto no artigo 11.º da [Lei Orgânica n.º 2/2003](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2003-656129), de 22 de agosto.
+2 - As coligações deixam de existir logo que for tornado público o resultado definitivo das eleições, mas podem transformar-se em coligações de partidos políticos, nos termos e para os efeitos do disposto no artigo 11.º da Lei Orgânica n.º 2/2003, de 22 de agosto.
 
-3 - É aplicável às coligações de partidos para fins eleitorais o disposto no n.º 3 do artigo 11.º da [Lei Orgânica n.º 2/2003](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2003-656129), de 22 de agosto.
+3 - É aplicável às coligações de partidos para fins eleitorais o disposto no n.º 3 do artigo 11.º da Lei Orgânica n.º 2/2003, de 22 de agosto.
 
 ###### Artigo 23.º — Decisão
 
@@ -629,7 +638,7 @@ Verificando-se irregularidade processual, o juiz manda notificar imediatamente o
 
 3 - No caso de a lista não conter o número total de candidatos, o mandatário deve completá-la no prazo de dois dias, sob pena de rejeição de toda a lista.
 
-4 - Findos os prazos dos n.os2 e 3, o juiz, em 48 horas, faz operar nas listas as retificações ou aditamentos requeridos pelos respetivos mandatários.
+4 - Findos os prazos dos n.<sup>os </sup>2 e 3, o juiz, em 48 horas, faz operar nas listas as retificações ou aditamentos requeridos pelos respetivos mandatários.
 
 ###### Artigo 30.º — Publicação das decisões
 
@@ -657,7 +666,7 @@ Findo o prazo do n.º 4 do artigo anterior ou do n.º 2 do artigo 27.º, se não
 
 3 - O resultado do sorteio é afixado à porta do tribunal, sendo enviadas cópias do auto à Comissão Nacional de Eleições e ao membro do Governo Regional com competência em matéria eleitoral.
 
-#### SECÇÃO II — CONTENCIOSO DA APRESENTAÇÃO DAS CANDIDATURAS
+#### Secção II — CONTENCIOSO DA APRESENTAÇÃO DAS CANDIDATURAS
 
 ###### Artigo 33.º — Recurso para o Tribunal Constitucional
 
@@ -693,7 +702,7 @@ Têm legitimidade para interpor recurso os candidatos, os respetivos mandatário
 
 2 - No dia das eleições, as listas sujeitas a sufrágio são novamente publicadas por editais afixados à porta e no interior das assembleias de voto, a cujo presidente são enviadas pelo membro do Governo Regional com competência em matéria eleitoral, juntamente com os boletins de voto.
 
-#### SECÇÃO III — SUBSTITUIÇÃO E DESISTÊNCIA DE CANDIDATURAS
+#### Secção III — SUBSTITUIÇÃO E DESISTÊNCIA DE CANDIDATURAS
 
 ###### Artigo 38.º — Substituição de candidaturas
 
@@ -719,7 +728,7 @@ Em caso de substituição de candidatos ou de anulação de decisão de rejeiç�
 
 3 - É igualmente lícita a desistência de qualquer candidato, mediante declaração por ele subscrita com a assinatura reconhecida perante o notário, mantendo-se, porém, a validade da lista apresentada.
 
-### CAPÍTULO III — CONSTITUIÇÃO DAS ASSEMBLEIAS DE VOTO
+### Capítulo III — CONSTITUIÇÃO DAS ASSEMBLEIAS DE VOTO
 
 ###### Artigo 41.º — Assembleia de voto
 
@@ -895,9 +904,9 @@ f) Obter certidões das operações de votação e apuramento.
 
 3 - Os presidentes de assembleia ou secção de voto verificam, no ato da receção, a integridade e quantidade dos materiais, assinando um auto de verificação e conservação.
 
-## TÍTULO IV — CAMPANHA ELEITORAL
+## Título IV — CAMPANHA ELEITORAL
 
-### CAPÍTULO I — PRINCÍPIOS GERAIS
+### Capítulo I — PRINCÍPIOS GERAIS
 
 ###### Artigo 55.º — Início e termo da campanha eleitoral
 
@@ -939,23 +948,23 @@ Os candidatos e os partidos políticos ou coligações que os propõem têm dire
 
 A liberdade de reunião para fins eleitorais no período de campanha eleitoral rege-se pelo disposto na lei geral sobre direito de reunião, com as seguintes especialidades:
 
-a) O aviso a que se refere o n.º 2 do artigo 2.º do [Decreto-Lei n.º 406/74](https://diariodarepublica.pt/dr/detalhe/decreto-lei/406-1974-424767), de 29 de agosto, deve ser feito pelo órgão competente do partido político, quando se trate de reuniões, comícios, manifestações ou desfiles em lugares públicos ou abertos ao público e a realizar por esse partido;
+a) O aviso a que se refere o n.º 2 do artigo 2.º do Decreto-Lei n.º 406/74, de 29 de agosto, deve ser feito pelo órgão competente do partido político, quando se trate de reuniões, comícios, manifestações ou desfiles em lugares públicos ou abertos ao público e a realizar por esse partido;
 
 b) Os cortejos, os desfiles e a propaganda sonora podem ter lugar em qualquer dia e hora, respeitando-se apenas os limites impostos pela manutenção da ordem pública, da liberdade de trânsito e de trabalho e ainda os decorrentes do período de descanso dos cidadãos;
 
-c) O auto a que alude o n.º 2 do artigo 5.º do [Decreto-Lei n.º 406/74](https://diariodarepublica.pt/dr/detalhe/decreto-lei/406-1974-424767), de 29 de agosto, deve ser enviado por cópia ao presidente da Comissão Nacional de Eleições e ao órgão competente do partido político interessado;
+c) O auto a que alude o n.º 2 do artigo 5.º do Decreto-Lei n.º 406/74, de 29 de agosto, deve ser enviado por cópia ao presidente da Comissão Nacional de Eleições e ao órgão competente do partido político interessado;
 
 d) A ordem de alteração dos trajetos ou desfiles é dada pela autoridade competente e por escrito ao órgão competente do partido político interessado e comunicada à Comissão Nacional de Eleições;
 
-e) A utilização dos lugares públicos a que se refere o artigo 9.º do [Decreto-Lei n.º 406/74](https://diariodarepublica.pt/dr/detalhe/decreto-lei/406-1974-424767), de 29 de agosto, deve ser repartida igualmente pelos concorrentes no círculo em que se situarem;
+e) A utilização dos lugares públicos a que se refere o artigo 9.º do Decreto-Lei n.º 406/74, de 29 de agosto, deve ser repartida igualmente pelos concorrentes no círculo em que se situarem;
 
 f) A presença de agentes de autoridade em reuniões organizadas por qualquer partido político apenas pode ser solicitada pelo órgão competente do partido que as organizar, ficando esse órgão responsável pela manutenção da ordem quando não faça tal solicitação;
 
-g) O limite a que alude o artigo 11.º do [Decreto-Lei n.º 406/74](https://diariodarepublica.pt/dr/detalhe/decreto-lei/406-1974-424767), de 29 de agosto, é alargado até às 2 horas da madrugada durante a campanha eleitoral;
+g) O limite a que alude o artigo 11.º do Decreto-Lei n.º 406/74, de 29 de agosto, é alargado até às 2 horas da madrugada durante a campanha eleitoral;
 
-h) O recurso previsto no n.º 1 do artigo 14.º do [Decreto-Lei n.º 406/74](https://diariodarepublica.pt/dr/detalhe/decreto-lei/406-1974-424767), de 29 de agosto, é interposto no prazo de 48 horas para o Tribunal Constitucional.
+h) O recurso previsto no n.º 1 do artigo 14.º do Decreto-Lei n.º 406/74, de 29 de agosto, é interposto no prazo de 48 horas para o Tribunal Constitucional.
 
-### CAPÍTULO II — PROPAGANDA ELEITORAL
+### Capítulo II — PROPAGANDA ELEITORAL
 
 ###### Artigo 62.º — Propaganda eleitoral
 
@@ -969,19 +978,21 @@ Entende-se por propaganda eleitoral toda a atividade que vise direta ou indireta
 
 a) O Centro Regional dos Açores da Radiotelevisão Portuguesa, S. A.:
 
-b) De segunda-feira a sexta-feira - quinze minutos, entre as 19 e as 22 horas;
+De segunda-feira a sexta-feira - quinze minutos, entre as 19 e as 22 horas;
 
-c) Aos sábados e domingos - trinta minutos, entre as 19 e as 22 horas;
+Aos sábados e domingos - trinta minutos, entre as 19 e as 22 horas;
 
-d) O Centro Regional dos Açores da Radiodifusão Portuguesa, S. A., em onda média e frequência modulada - sessenta minutos diários, dos quais vinte minutos entre as 7 e as 12 horas, vinte minutos entre as 12 e as 19 horas e vinte minutos entre as 19 e as 24 horas;
+b) O Centro Regional dos Açores da Radiodifusão Portuguesa, S. A., em onda média e frequência modulada - sessenta minutos diários, dos quais vinte minutos entre as 7 e as 12 horas, vinte minutos entre as 12 e as 19 horas e vinte minutos entre as 19 e as 24 horas;
 
-e) As estações privadas (onda média e frequência modulada), ligadas a todos os seus emissores, quando os tiverem - trinta minutos diários.
+c) As estações privadas (onda média e frequência modulada), ligadas a todos os seus emissores, quando os tiverem - trinta minutos diários.
 
 3 - Até 10 dias antes da abertura da campanha, as estações devem indicar à Comissão Nacional de Eleições o horário previsto para as emissões.
 
 4 - As estações de rádio e de televisão registam e arquivam, pelo prazo de um ano, as emissões correspondentes ao exercício do direito de antena.
 
 5 - Em caso de coincidência entre o período da campanha eleitoral para a eleição de deputados à Assembleia Legislativa da Região Autónoma dos Açores e o correspondente período para a eleição do Presidente da República ou para a eleição dos deputados à Assembleia da República, o disposto no presente artigo e nas disposições correspondentes da respetiva lei eleitoral serão objeto de conciliação, sem perda de tempo de antena, por iniciativa da Comissão Nacional de Eleições, com a colaboração dos partidos concorrentes e da administração das estações de rádio e televisão.
+
+> Retificado pelo/a [Declaração de Retificação n.º 38/2026/1 - Diário da República n.º 201/2026, Série I de 2026-10-16](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/38-2026-1182082412), com efeitos a partir de 2026-09-11.
 
 ###### Artigo 64.º — Distribuição dos tempos reservados
 
@@ -995,7 +1006,7 @@ e) As estações privadas (onda média e frequência modulada), ligadas a todos 
 
 1 - As publicações noticiosas diárias ou não diárias de periodicidade inferior a oito dias que pretendam inserir matéria respeitante à campanha eleitoral devem comunicá-lo à Comissão Nacional de Eleições até três dias antes da abertura da campanha eleitoral.
 
-2 - Essas publicações devem dar tratamento jornalístico não discriminatório às diversas candidaturas, nos termos do [Decreto-Lei n.º 85-D/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-d-1975-168804), de 26 de fevereiro, e demais legislação aplicada.
+2 - Essas publicações devem dar tratamento jornalístico não discriminatório às diversas candidaturas, nos termos do Decreto-Lei n.º 85-D/75, de 26 de fevereiro, e demais legislação aplicada.
 
 3 - O disposto no n.º 1 não se aplica à imprensa estatizada, que deve inserir sempre matéria respeitante à campanha eleitoral e cumprir, para efeito de igualdade de tratamento, o preceituado na legislação referida no número anterior.
 
@@ -1063,11 +1074,11 @@ A partir da publicação do decreto que marque a data das eleições é proibida
 
 2 - Os arrendatários, candidatos e partidos políticos são solidariamente responsáveis por todos os prejuízos causados pela utilização prevista no número anterior.
 
-## TÍTULO V — ELEIÇÃO
+## Título V — ELEIÇÃO
 
-### CAPÍTULO I — SUFRÁGIO
+### Capítulo I — SUFRÁGIO
 
-#### SECÇÃO I — EXERCÍCIO DO DIREITO DE SUFRÁGIO
+#### Secção I — EXERCÍCIO DO DIREITO DE SUFRÁGIO
 
 ###### Artigo 76.º — Pessoalidade e presencialidade do voto
 
@@ -1163,9 +1174,7 @@ f) Endereço de correio eletrónico ou contacto telefónico.
 
 18 - A junta de freguesia destinatária dos votos recebidos remete-os ao presidente da mesa da assembleia de voto até ao dia e hora previstos no artigo 42.º
 
-###### Artigo 78.º
-
-Modo de exercício do direito de voto antecipado por militares, agentes de forças e serviços de segurança e trabalhadores dos transportes e membros que representem oficialmente seleções nacionais, organizadas por federações desportivas dotadas de estatuto de utilidade pública desportiva
+###### Artigo 78.º — Modo de exercício do direito de voto antecipado por militares, agentes de forças e serviços de segurança e trabalhadores dos transportes e membros que representem oficialmente seleções nacionais, organizadas por federações desportivas dotadas de estatuto de utilidade pública desportiva
 
 [Revogado.]
 
@@ -1187,7 +1196,7 @@ b) Ao presidente da câmara do município onde se encontrem eleitores nas condi�
 
 4 - A nomeação de delegados das listas deve ser transmitida ao presidente da câmara até ao décimo quarto dia anterior ao da eleição.
 
-5 - Entre o décimo terceiro e o décimo dias anteriores ao da eleição, o presidente da câmara municipal em cuja área se encontre situado o estabelecimento hospitalar ou prisional com eleitores nas condições do n.º 1, em dia e hora previamente anunciados ao respetivo diretor e aos delegados das listas, desloca-se ao mesmo estabelecimento a fim de ser dado cumprimento, com as necessárias adaptações ditadas pelos constrangimentos dos regimes hospitalares ou prisionais, ao disposto nos n.os10 a 18 do artigo 77.º-A.
+5 - Entre o décimo terceiro e o décimo dias anteriores ao da eleição, o presidente da câmara municipal em cuja área se encontre situado o estabelecimento hospitalar ou prisional com eleitores nas condições do n.º 1, em dia e hora previamente anunciados ao respetivo diretor e aos delegados das listas, desloca-se ao mesmo estabelecimento a fim de ser dado cumprimento, com as necessárias adaptações ditadas pelos constrangimentos dos regimes hospitalares ou prisionais, ao disposto nos n.<sup>os </sup>10 a 18 do artigo 77.º-A.
 
 6 - O presidente da câmara pode excecionalmente fazer-se substituir, para o efeito da diligência prevista no número anterior, por qualquer vereador do município, devidamente credenciado.
 
@@ -1231,7 +1240,7 @@ O direito de voto é exercido, em regra, junto da mesa de voto correspondente ao
 
 Os eleitores podem obter informação sobre o local onde exercer o seu direito de voto na sua junta de freguesia, aberta para esse efeito no dia da eleição, para além de outras formas de acesso à referida informação disponibilizadas pela administração eleitoral.
 
-#### SECÇÃO II — VOTAÇÃO
+#### Secção II — VOTAÇÃO
 
 ###### Artigo 88.º — Abertura da votação
 
@@ -1319,7 +1328,7 @@ d) De um modo geral, não perturbar o ato eleitoral.
 
 4 - Quando o entenda necessário, o comandante da força armada, ou um seu delegado credenciado, pode visitar, desarmado e por um período máximo de dez minutos, a assembleia ou secção de voto, a fim de estabelecer contacto com o presidente da mesa ou com quem o substitua.
 
-5 - Nos casos previstos nos n.os2 e 3, as operações eleitorais na assembleia ou secção de voto são suspensas, sob pena de nulidade da eleição, até que o presidente da mesa considere verificadas as condições para que possam prosseguir.
+5 - Nos casos previstos nos n.<sup>os </sup>2 e 3, as operações eleitorais na assembleia ou secção de voto são suspensas, sob pena de nulidade da eleição, até que o presidente da mesa considere verificadas as condições para que possam prosseguir.
 
 ###### Artigo 97.º — Boletins de voto
 
@@ -1409,9 +1418,9 @@ c) No qual tenha sido feito qualquer corte, desenho ou rasura ou quando tenha si
 
 4 - Todas as deliberações da mesa são tomadas por maioria absoluta dos membros presentes e fundamentadas, tendo o presidente voto de desempate.
 
-### CAPÍTULO II — APURAMENTO
+### Capítulo II — APURAMENTO
 
-#### SECÇÃO I — APURAMENTO PARCIAL
+#### Secção I — APURAMENTO PARCIAL
 
 ###### Artigo 102.º — Operação preliminar
 
@@ -1485,7 +1494,7 @@ j) Quaisquer outras ocorrências que a mesa julgar dever mencionar.
 
 Nas 24 horas seguintes à votação, os presidentes das assembleias ou secções de voto entregam ao presidente da assembleia de apuramento geral ou remetem pelo seguro do correio, ou por próprio, que cobra recibo de entrega, as atas, os cadernos e demais documentos respeitantes à eleição.
 
-#### SECÇÃO II — APURAMENTO GERAL
+#### Secção II — APURAMENTO GERAL
 
 ###### Artigo 109.º — Apuramento geral dos círculos
 
@@ -1583,7 +1592,7 @@ g) Nome dos deputados eleitos, por círculos e por partidos ou coligações.
 
 Aos candidatos e aos mandatários de cada lista proposta à eleição, bem como, se o requerer, a qualquer partido, ainda que não tenha apresentado candidatos, são passadas pelos serviços do membro do Governo Regional com competência em matéria eleitoral certidões ou fotocópias da ata do apuramento geral.
 
-### CAPÍTULO III — CONTENCIOSO ELEITORAL
+### Capítulo III — CONTENCIOSO ELEITORAL
 
 ###### Artigo 120.º — Recurso contencioso
 
@@ -1613,9 +1622,9 @@ Aos candidatos e aos mandatários de cada lista proposta à eleição, bem como,
 
 2 - Para efeitos do número anterior, o membro do Governo Regional com competência em matéria eleitoral envia à Assembleia Legislativa da Região Autónoma dos Açores um exemplar da ata de apuramento geral.
 
-## TÍTULO VI — ILÍCITO ELEITORAL
+## Título VI — ILÍCITO ELEITORAL
 
-### CAPÍTULO I — PRINCÍPIOS GERAIS
+### Capítulo I — PRINCÍPIOS GERAIS
 
 ###### Artigo 124.º — Concorrência com crimes mais graves e responsabilidade disciplinar
 
@@ -1649,15 +1658,15 @@ O procedimento por infrações eleitorais prescreve no prazo de um ano a contar 
 
 Qualquer partido político pode constituir-se assistente nos processos por infrações criminais eleitorais cometidas na área dos círculos em que haja apresentado candidatos.
 
-### CAPÍTULO II — INFRAÇÕES ELEITORAIS
+### Capítulo II — INFRAÇÕES ELEITORAIS
 
-#### SECÇÃO I — INFRAÇÕES RELATIVAS À APRESENTAÇÃO DE CANDIDATURAS
+#### Secção I — INFRAÇÕES RELATIVAS À APRESENTAÇÃO DE CANDIDATURAS
 
 ###### Artigo 130.º — Candidatura de cidadão inelegível
 
 Aquele que, não tendo capacidade eleitoral passiva, dolosamente aceitar a sua candidatura é punido com prisão de 6 meses a 2 anos e multa de 1000 € a 10 000 €.
 
-#### SECÇÃO II — INFRAÇÕES RELATIVAS À CAMPANHA ELEITORAL
+#### Secção II — INFRAÇÕES RELATIVAS À CAMPANHA ELEITORAL
 
 ###### Artigo 131.º — Violação de deveres de neutralidade e imparcialidade
 
@@ -1735,7 +1744,7 @@ O empregado dos correios que desencaminhar, retiver ou não entregar ao destinat
 
 2 - Aquele que no dia da eleição fizer propaganda nas assembleias de voto ou nas suas imediações até 500 m é punido com prisão até 6 meses e multa de 100 € a 1000 €.
 
-#### SECÇÃO III — INFRAÇÕES RELATIVAS À ELEIÇÃO
+#### Secção III — INFRAÇÕES RELATIVAS À ELEIÇÃO
 
 ###### Artigo 144.º — Violação do direito de voto
 
@@ -1811,7 +1820,7 @@ Aquele que, com má-fé, apresentar reclamação, recurso, protesto ou contrapro
 
 Aquele que não cumprir quaisquer obrigações que lhe sejam impostas pela presente lei ou não praticar os atos administrativos necessários para a sua pronta execução ou ainda retardar injustificadamente o seu cumprimento é, na falta de incriminação prevista nos artigos anteriores, punido com multa de 100 € a 1000 €.
 
-## TÍTULO VII — VIOLAÇÃO DO PRINCÍPIO DA PARIDADE
+## Título VII — VIOLAÇÃO DO PRINCÍPIO DA PARIDADE
 
 ###### Artigo 159.º-A — Efeitos da não correção das listas não paritárias
 
@@ -1829,15 +1838,15 @@ As listas que, não respeitando a paridade tal como definida no artigo 15.º-A, 
 
 ###### Artigo 159.º-D — Redução da subvenção para as campanhas eleitorais
 
-1 - Os partidos ou coligações, conforme o caso, que violem o disposto no n.º 2 do artigo 15.º-A, sofrem uma redução na participação nos 80 % da subvenção pública para as campanhas eleitorais previstas no n.º 2 do artigo 18.º da [Lei n.º 19/2003](https://diariodarepublica.pt/dr/detalhe/lei/19-2003-692850), de 20 de junho, alterada pelo [Decreto-Lei n.º 287/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-2003-447325), de 12 de novembro, e pelas Leis n.os[64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de dezembro, [55/2010](https://diariodarepublica.pt/dr/detalhe/lei/55-2010-306575), de 24 de dezembro, e [1/2013](https://diariodarepublica.pt/dr/detalhe/lei/1-2013-588821), de 3 de janeiro, nos seguintes termos:
+1 - Os partidos ou coligações, conforme o caso, que violem o disposto no n.º 2 do artigo 15.º-A, sofrem uma redução na participação nos 80 % da subvenção pública para as campanhas eleitorais previstas no n.º 2 do artigo 18.º da Lei n.º 19/2003, de 20 de junho, alterada pelo Decreto-Lei n.º 287/2003, de 12 de novembro, e pelas Leis n.<sup>os </sup>64-A/2008, de 31 de dezembro, 55/2010, de 24 de dezembro, e 1/2013, de 3 de janeiro, nos seguintes termos:
 
 a) Se um dos sexos estiver representado na lista de candidatura em percentagem inferior a 20 %, é reduzida a participação naquela subvenção pública em 50 %;
 
 b) Se um dos sexos estiver representado na lista de candidatura em percentagem igual ou superior a 20 % e inferior a 40 %, é reduzida a participação naquela subvenção pública em 25 %.
 
-2 - Os partidos ou coligações, conforme o caso, que violem o disposto no n.º 3 do artigo 15.º-A, sofrem uma redução de 50 % na participação nos 80 % da subvenção pública para as campanhas eleitorais a que teriam direito nos termos do disposto no n.º 2 do artigo 18.º da [Lei n.º 19/2003](https://diariodarepublica.pt/dr/detalhe/lei/19-2003-692850), de 20 de junho, alterada pelo [Decreto-Lei n.º 287/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-2003-447325), de 12 de novembro, e pelas Leis n.os[64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de dezembro, [55/2010](https://diariodarepublica.pt/dr/detalhe/lei/55-2010-306575), de 24 de dezembro, e [1/2013](https://diariodarepublica.pt/dr/detalhe/lei/1-2013-588821), de 3 de janeiro.
+2 - Os partidos ou coligações, conforme o caso, que violem o disposto no n.º 3 do artigo 15.º-A, sofrem uma redução de 50 % na participação nos 80 % da subvenção pública para as campanhas eleitorais a que teriam direito nos termos do disposto no n.º 2 do artigo 18.º da Lei n.º 19/2003, de 20 de junho, alterada pelo Decreto-Lei n.º 287/2003, de 12 de novembro, e pelas Leis n.<sup>os </sup>64-A/2008, de 31 de dezembro, 55/2010, de 24 de dezembro, e 1/2013, de 3 de janeiro.
 
-## TÍTULO VIII — DISPOSIÇÕES FINAIS E TRANSITÓRIAS
+## Título VIII — DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
 ###### Artigo 160.º — Certidões
 
@@ -1873,21 +1882,19 @@ Das 13 horas e 30 minutos às 16 horas.
 
 ###### Artigo 163.º — Direito subsidiário
 
-Em tudo o que não estiver regulado no presente diploma aplica-se aos atos que impliquem intervenção de qualquer tribunal o disposto no Código de Processo Civil quanto ao processo declarativo, com exceção dos n.os 4 e 5 do artigo 145.º
+Em tudo o que não estiver regulado no presente diploma aplica-se aos atos que impliquem intervenção de qualquer tribunal o disposto no Código de Processo Civil quanto ao processo declarativo, com exceção dos n.<sup>os</sup> 4 e 5 do artigo 145.º
 
 ###### Artigo 164.º — Entrada em vigor
 
 Este diploma entra em vigor na data imediata à da sua publicação.
 
-## ANEXO I — Recibo comprovativo de voto antecipado
+## Anexo I — Recibo comprovativo de voto antecipado
 
 [Revogado.]
 
-## ANEXO II — Modelo
+## Anexo II — Modelo
 
 (a que se refere o n.º 3 do artigo 97.º)
 
-| ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1168979169/1169201883.png) |
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/1169201883) |
 | --- |
-
-119949420

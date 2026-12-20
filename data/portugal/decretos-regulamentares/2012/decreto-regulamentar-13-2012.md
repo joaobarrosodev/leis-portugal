@@ -41,11 +41,11 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2025-10-01'
+  consolidation_date: '2026-12-01'
 version_history:
   file: decreto-regulamentar-13-2012.versoes.json
-  count: 3
-  source_lastmod: '2024-06-25'
+  count: 4
+  source_lastmod: '2026-11-27'
   versions:
   - date: '2012-01-20'
     amending: null
@@ -65,6 +65,11 @@ version_history:
     amending_title: Decreto-Lei n.º 101/2025
     changes:
     - Altera Artigo 2.º
+  - date: '2026-12-01'
+    amending: pt:dre:1200665673:por
+    amending_title: Decreto-Lei n.º 218/2026
+    changes:
+    - Revoga Diploma
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/decregul/13/2012/p/cons/20250908/pt/html
@@ -79,19 +84,19 @@ source:
   metadata_url: https://data.dre.pt/eli/decregul/13/2012/p/cons/20250908/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar/2012-184187357
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar/2012-184187357
-  retrieved_at: '2026-10-22T12:50:48Z'
+  retrieved_at: '2026-12-20T10:05:19Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
-  source_modified_at: '2024-06-25T00:00:00Z'
+  source_modified_at: '2026-11-27T00:00:00Z'
 integrity:
-  source_sha256: fcd98e55c16758c04d7c295fa95eed1fe5657a40204880d375ccb6889656c6fa
+  source_sha256: 247311de2baf240b9753817cc121ad7b78d2fdc8a9a26ed7e22204d97bb88740
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:50:48Z'
-  notes: 3 versão(ões); histórico completo em decreto-regulamentar-13-2012.versoes.json.
+  generated_at: '2026-12-20T10:05:19Z'
+  notes: 4 versão(ões); histórico completo em decreto-regulamentar-13-2012.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -121,6 +126,11 @@ relationships:
   label: Altera Artigo 2.º
   source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-2025-934454752
   date: '2025-09-08'
+- type: amended_by
+  target: pt:dre:1200665673:por
+  label: Revoga Diploma
+  source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673
+  date: '2026-11-26'
 - type: cites
   target: pt:dre:145195:por
   label: null
@@ -146,16 +156,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:50:48Z'
+  checked_at: '2026-12-20T10:05:19Z'
   warnings: []
   errors: []
 ---
 
 # Decreto Regulamentar n.º 13/2012
-
-Decreto Regulamentar n.º 13/2012
-
-de 20 de janeiro
 
 No âmbito do Compromisso Eficiência, o XIX Governo Constitucional determinou as linhas gerais do Plano de Redução e Melhoria da Administração Central (PREMAC), afirmando que o primeiro e mais importante impulso do Plano deveria, desde logo, ser dado no processo de preparação das leis orgânicas dos ministérios e dos respectivos serviços.
 
@@ -173,9 +179,15 @@ Assim:
 
 Ao abrigo do disposto no n.º 1 do artigo 24.º da Lei n.º 4/2004, de 15 de Janeiro, e nos termos da alínea c) do artigo 199.º da Constituição, o Governo decreta o seguinte:
 
+> Nota: [Artigo 39.º, Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673) A revogação do presente diploma produz efeitos na data de produção de efeitos do despacho que declare concluído o processo de fusão da DGEEC.
+
+> Revogado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673), em vigor a partir de 2026-12-01.
+
 ###### Artigo 1.º — Natureza
 
 A Direcção-Geral de Estatísticas da Educação e Ciência do Ministério de Educação e Ciência (MEC), abreviadamente designada por DGEEC, é um serviço central da administração directa do Estado, dotado de autonomia administrativa.
+
+> Revogado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673), em vigor a partir de 2026-12-01.
 
 ###### Artigo 2.º — Missão e atribuições
 
@@ -219,6 +231,8 @@ r) Desenvolver análises descritivas de indicadores estatísticos no âmbito dos
 
 científico e tecnológico.
 
+> Revogado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673), em vigor a partir de 2026-12-01.
+
 > Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 101/2025 - Diário da República n.º 172/2025, Série I de 2025-09-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-2025-934454752), em vigor a partir de 2025-10-01
 
 > Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 38/2022 - Diário da República n.º 104/2022, Série I de 2022-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2022-184108564), em vigor a partir de 2022-06-01
@@ -227,6 +241,8 @@ científico e tecnológico.
 
 A DGEEC é dirigida por um diretor-geral, coadjuvado por um subdiretor-geral, cargos de direção de 1.º e 2.º graus, respetivamente.
 
+> Revogado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673), em vigor a partir de 2026-12-01.
+
 > Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 38/2022 - Diário da República n.º 104/2022, Série I de 2022-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2022-184108564), em vigor a partir de 2022-06-01
 
 ###### Artigo 4.º — Director-geral
@@ -234,6 +250,8 @@ A DGEEC é dirigida por um diretor-geral, coadjuvado por um subdiretor-geral, ca
 1 - Sem prejuízo das competências que lhe forem conferidas por lei ou que nele sejam delegadas ou subdelegadas, compete ao director-geral propor ao membro do Governo responsável pelas áreas da educação e ciência a nomeação dos delegados e subdelegados nacionais às diferentes comissões e instâncias nacionais, europeias e internacionais de que Portugal faz parte, no domínio da estatística dos sistemas educativo e científico e tecnológico, nomeadamente, o Conselho Superior de Estatística, a OCDE e o EUROSTAT, neste caso em articulação prévia com o Instituto Nacional de Estatística, I. P.
 
 2 - O subdiretor-geral exerce as competências que lhe sejam delegadas ou subdelegadas pelo diretor-geral, e substitui o diretor-geral nas suas faltas e impedimentos.
+
+> Revogado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673), em vigor a partir de 2026-12-01.
 
 > Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 38/2022 - Diário da República n.º 104/2022, Série I de 2022-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2022-184108564), em vigor a partir de 2022-06-01
 
@@ -244,6 +262,8 @@ A organização interna da DGEEC obedece ao seguinte modelo estrutural misto:
 a) Nas áreas de atividade relativas à prossecução de atribuições nos domínios da estatística e dos estudos sobre os sistemas educativo e científico e tecnológico é adotado o modelo de estrutura hierarquizada;
 
 b) Nas áreas de actividade relativas ao desenvolvimento de projectos transversais relacionados com a inovação e o desenvolvimento de processos, o acompanhamento e monitorização das políticas da educação e ciência do MEC é adoptado o modelo de estrutura matricial.
+
+> Revogado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673), em vigor a partir de 2026-12-01.
 
 > Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 38/2022 - Diário da República n.º 104/2022, Série I de 2022-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2022-184108564), em vigor a partir de 2022-06-01
 
@@ -263,17 +283,25 @@ d) Quaisquer receitas que por lei, contrato ou outro título lhe sejam atribuíd
 
 3 - As quantias cobradas pela DGEEC são fixadas e periodicamente actualizadas por despacho dos membros do Governo responsáveis pelas áreas das finanças e da educação e ciência, tendo em atenção os meios humanos e materiais mobilizados em cada caso, podendo ainda ser tidos em conta os custos indirectos de funcionamento.
 
+> Revogado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673), em vigor a partir de 2026-12-01.
+
 ###### Artigo 7.º — Despesas
 
 Constituem despesas da DGEEC as que resultem de encargos decorrentes da prossecução das atribuições que lhe estão cometidas.
+
+> Revogado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673), em vigor a partir de 2026-12-01.
 
 ###### Artigo 8.º — Mapa de cargos de direcção
 
 Os lugares de direcção superior de 1.º e 2.º graus e de direcção intermédia de 1.º grau constam do mapa anexo ao presente decreto regulamentar, do qual faz parte integrante.
 
+> Revogado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673), em vigor a partir de 2026-12-01.
+
 ###### Artigo 9.º — Estatuto remuneratório dos chefes de equipas multidisciplinares
 
 Aos chefes de equipas multidisciplinares é atribuído o estatuto remuneratório equiparado a chefe de divisão.
+
+> Revogado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673), em vigor a partir de 2026-12-01.
 
 ###### Artigo 10.º — Sucessão
 
@@ -287,6 +315,8 @@ c) Do Gabinete de Planeamento, Estratégia, Avaliação e Relações Internacion
 
 d) Da UMIC - Agência para a Sociedade do Conhecimento, I. P., no domínio da realização de estudos, análises estatísticas e prospectivas no âmbito da sociedade da informação e do conhecimento.
 
+> Revogado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673), em vigor a partir de 2026-12-01.
+
 ###### Artigo 11.º — Critérios de selecção de pessoal
 
 São fixados os seguintes critérios gerais e abstractos de selecção do pessoal necessário à prossecução das atribuições da DGEEC:
@@ -299,6 +329,8 @@ c) O desempenho de funções no Gabinete de Planeamento, Estratégia, Avaliaçã
 
 d) O desempenho de funções na UMIC - Agência para a Sociedade do Conhecimento, I. P., directamente relacionadas com as atribuições transferidas.
 
+> Revogado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673), em vigor a partir de 2026-12-01.
+
 ###### Artigo 12.º — Efeitos revogatórios
 
 São revogados:
@@ -307,9 +339,13 @@ a) Nos termos do artigo 36.º do Decreto-Lei n.º 125/2011, de 29 de Dezembro, c
 
 b) O Decreto Regulamentar n.º 60/2007, de 27 de Abril.
 
+> Revogado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673), em vigor a partir de 2026-12-01.
+
 ###### Artigo 13.º — Entrada em vigor
 
 O presente decreto regulamentar entra em vigor no 1.º dia do mês seguinte ao da sua publicação.
+
+> Revogado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673), em vigor a partir de 2026-12-01.
 
 Visto e aprovado em Conselho de Ministros de 22 de Dezembro de 2011. - Pedro Passos Coelho - Vítor Louçã Rabaça Gaspar - Nuno Paulo de Sousa Arrobas Crato.
 
@@ -323,10 +359,14 @@ Referendado em 16 de Janeiro de 2012.
 
 O Primeiro-Ministro, Pedro Passos Coelho.
 
+> Revogado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673), em vigor a partir de 2026-12-01.
+
 ## Anexo — Mapa de pessoal dirigente
 
 (mapa a que se refere o artigo 8.º)
 
 (ver documento original)
+
+> Revogado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673), em vigor a partir de 2026-12-01.
 
 > Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 38/2022 - Diário da República n.º 104/2022, Série I de 2022-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2022-184108564), em vigor a partir de 2022-06-01

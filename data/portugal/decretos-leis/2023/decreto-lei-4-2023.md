@@ -42,11 +42,11 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2024-11-19'
+  consolidation_date: '2026-12-11'
 version_history:
   file: decreto-lei-4-2023.versoes.json
-  count: 2
-  source_lastmod: '2024-11-14'
+  count: 3
+  source_lastmod: '2026-12-15'
   versions:
   - date: '2023-01-11'
     amending: null
@@ -64,6 +64,11 @@ version_history:
     - Altera Artigo 10.º
     - Altera Artigo 12.º
     - Altera Artigo 14.º
+  - date: '2026-12-11'
+    amending: pt:dre:1203683810:por
+    amending_title: Decreto-Lei n.º 226-A/2026
+    changes:
+    - Altera Artigo 12.º
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/4/2023/p/cons/20241114/pt/html
@@ -78,19 +83,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/4/2023/p/cons/20241114/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2023-896613472
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2023-896613472
-  retrieved_at: '2026-10-22T13:19:24Z'
+  retrieved_at: '2026-12-20T10:09:42Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
-  source_modified_at: '2024-11-14T00:00:00Z'
+  source_modified_at: '2026-12-15T00:00:00Z'
 integrity:
-  source_sha256: 93416e48a7a8de4b21551697d6c6bf43d3d0338c597ab49cc3d305ae6f1afcc6
+  source_sha256: 51f62eacc631d68033c6acc7097805d8ce19f0f6ec5377d605ab0eca42be9d73
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:19:24Z'
-  notes: 2 versão(ões); histórico completo em decreto-lei-4-2023.versoes.json.
+  generated_at: '2026-12-20T10:09:42Z'
+  notes: 3 versão(ões); histórico completo em decreto-lei-4-2023.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -119,6 +124,11 @@ relationships:
     Altera Artigo 12.º; Altera Artigo 14.º
   source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2024-896613427
   date: '2024-11-14'
+- type: amended_by
+  target: pt:dre:1203683810:por
+  label: Altera Artigo 12.º
+  source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2026-1203683810
+  date: '2026-12-10'
 - type: cites
   target: celex:32013R1407
   label: null
@@ -148,18 +158,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:19:24Z'
+  checked_at: '2026-12-20T10:09:42Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 4/2023
-
-Decreto-Lei n.º 4/2023
-
-de 11 de janeiro
-
-Sumário: Aprova o Sistema de Apoio à Reposição das Capacidades Produtivas e da Competitividade.
 
 O Regulamento (UE) n.º 651/2014, da Comissão, de 16 de junho de 2014, na sua redação atual, e o Regulamento (UE) n.º 1407/2013, da Comissão, de 18 de dezembro de 2013, na sua redação atual, definem certas categorias de auxílio compatíveis com o mercado interno, em aplicação dos artigos 107.º e 108.º do Tratado sobre o Funcionamento da União Europeia, entre as quais, o regime de auxílios destinados a remediar os danos causados por certas calamidades naturais e o regime de auxílios de minimis, respetivamente.
 
@@ -346,6 +350,12 @@ j) Apresentar o pedido a título de reembolso final no prazo máximo de 90 dias 
 7 - O termo de aceitação devidamente assinado pelo beneficiário tem a natureza jurídica de um contrato escrito.
 
 8 - A decisão de aprovação caduca caso o termo de aceitação não seja assinado no prazo máximo de 30 dias úteis a contar da data da notificação da decisão, salvo motivo justificado não imputável ao candidato e aceite pela respetiva CCDR.
+
+9 - Os instrumentos de financiamento adotados ao abrigo do presente decreto-lei podem ser cofinanciados através dos fundos europeus abrangidos pelo Decreto-Lei n.º 20-A/2023, de 22 de março.
+
+10 - Para os efeitos previstos no número anterior, cabe às CCDR apresentar as candidaturas aos avisos lançados pelas autoridades de gestão dos programas financiadores no âmbito do período de programação 2021-2027, assumindo a qualidade de beneficiárias de políticas públicas nacionais, nos termos do n.º 2 do artigo 13.º do Decreto-Lei n.º 20-A/2023, de 22 de março, não ficando as respetivas operações sujeitas à exceção constante daquele n.º 2, atento o carácter urgente e prioritário destes apoios por força dos impactos sociais e económicos dos danos advenientes das situações adversas a remediar.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 226-A/2026 - Diário da República n.º 238/2026, Suplemento, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2026-1203683810), em vigor a partir de 2026-12-11, com efeitos a partir de 2023-03-23.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 88/2024 - Diário da República n.º 221/2024, Série I de 2024-11-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2024-896613427), em vigor a partir de 2024-11-19
 

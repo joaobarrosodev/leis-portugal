@@ -38,10 +38,22 @@ legal_status: not_in_force
 notes: []
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2001-12-15'
+version_history:
+  file: decreto-lei-225-99.versoes.json
+  count: 1
+  source_lastmod: '2026-11-27'
+  versions:
+  - date: '2001-12-15'
+    amending: pt:dre:576276:por
+    amending_title: Decreto-Lei n.º 315/2001
+    changes:
+    - Altera Artigo 2.º
+    - Altera Artigo 8.º
+    - Revoga Artigo 15.º
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/225/1999/06/22/p/dre/pt/html
@@ -54,20 +66,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/225-1999-391582
   metadata_url: https://data.dre.pt/eli/dec-lei/225/1999/06/22/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/225-1999-391582
-  consolidated_url: null
-  retrieved_at: '2026-10-23T02:08:16Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-1012968500
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-1012968500
+  retrieved_at: '2026-12-20T10:05:24Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-11-27T00:00:00Z'
 integrity:
-  source_sha256: 14905d78d8ae38fc23681b016ef44f56829d5b4af97b145fcaebd2cb80a17e7d
+  source_sha256: eb9d087549962fccf484eef0480e0643ab900726f10f3d1f70eab04c42d5b196
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T02:08:16Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:05:24Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-225-99.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -90,6 +103,11 @@ relationships:
   target: pt:dre:570303:por
   label: Última alteração registada na importação inicial
   source: null
+- type: amended_by
+  target: pt:dre:576276:por
+  label: Altera Artigo 2.º; Altera Artigo 8.º; Revoga Artigo 15.º
+  source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2001-576276
+  date: '2001-12-10'
 - type: cites
   target: pt:dre:138777:por
   label: null
@@ -137,37 +155,35 @@ relationships:
   date: '2004-02-19'
 article_structure:
   article_count: 27
-  section_count: 6
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 7
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:08:16Z'
+  checked_at: '2026-12-20T10:05:24Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 225/99
 
-de 22 de Junho
+A Direcção-Geral das Relações Económicas Internacionais (adiante DGREI) é o serviço que, no âmbito do Ministério da Economia, tem a responsabilidade das relações económicas internacionais, competindo-lhe a formulação de políticas e a dinamização de acções nessa área numa lógica integrada, conforme previsto no Decreto-Lei n.º 222/96, de 25 de Novembro, com a redacção que lhe foi dada pelo Decreto-Lei n.º 107/99, de 31 de Março.
 
-A Direcção-Geral das Relações Económicas Internacionais (adiante DGREI) é o serviço que, no âmbito do Ministério da Economia, tem a responsabilidade das relações económicas internacionais, competindo-lhe a formulação de políticas e a dinamização de acções nessa área numa lógica integrada, conforme previsto no [Decreto-Lei n.º 222/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-1996-199846), de 25 de Novembro, com a redacção que lhe foi dada pelo [Decreto-Lei n.º 107/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-1999-138781), de 31 de Março.
-
-Nesses termos, cabe à DGREI contribuir para a definição e execução das políticas que enquadram o relacionamento económico externo, em articulação com o Ministério dos Negócios Estrangeiros e com observância das suas competências próprias, consignadas no [Decreto-Lei n.º 48/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-1994-515471), de 24 de Fevereiro, apoiando o Governo no acompanhamento da actividade das organizações internacionais de carácter económico, designadamente as respeitantes à Organização Mundial do Comércio, e na formulação e execução da política comercial da União Europeia.
+Nesses termos, cabe à DGREI contribuir para a definição e execução das políticas que enquadram o relacionamento económico externo, em articulação com o Ministério dos Negócios Estrangeiros e com observância das suas competências próprias, consignadas no Decreto-Lei n.º 48/94, de 24 de Fevereiro, apoiando o Governo no acompanhamento da actividade das organizações internacionais de carácter económico, designadamente as respeitantes à Organização Mundial do Comércio, e na formulação e execução da política comercial da União Europeia.
 
 À DGREI é também atribuída a responsabilidade, em colaboração com outros organismos do Ministério da Economia, da concepção e execução da política de competitividade e internacionalização e da promoção dos factores estratégicos de construção de vantagens competitivas, numa perspectiva de inserção nos movimentos de globalização dos mercados.
 
 Assim, a DGREI, que sucedeu à extinta Direcção-Geral do Comércio, na sua vertente externa e a que se vem juntar a vertente comunitária e internacional do Gabinete de Estudos e Prospectiva Económica do Ministério da Economia, carece, atendendo às suas novas áreas de intervenção e à correspondente assunção de responsabilidades na gestão de medidas integrantes de programas de incentivos, de ajustamentos estruturais que lhe possibilitem um adequado e eficaz desenvolvimento das funções que lhe estão cometidas.
 
-Nessa perspectiva, há que dotar a DGREI de diploma orgânico, dando cumprimento ao estabelecido no n.º 1 do artigo 49.º do [Decreto-Lei n.º 222/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-1996-199846), de 25 de Novembro, com a redacção que lhe foi dada pelo [Decreto-Lei n.º 107/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-1999-138781), de 31 de Março.
+Nessa perspectiva, há que dotar a DGREI de diploma orgânico, dando cumprimento ao estabelecido no n.º 1 do artigo 49.º do Decreto-Lei n.º 222/96, de 25 de Novembro, com a redacção que lhe foi dada pelo Decreto-Lei n.º 107/99, de 31 de Março.
 
 Assim:
 
-Ao abrigo do disposto no n.º 1 do artigo 49.º do [Decreto-Lei n.º 222/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-1996-199846), de 25 de Novembro, e nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+Ao abrigo do disposto no n.º 1 do artigo 49.º do Decreto-Lei n.º 222/96, de 25 de Novembro, e nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
-### CAPÍTULO I — Natureza e atribuições
+### Capítulo I — Natureza e atribuições
 
 ###### Artigo 1.º — Natureza
 
@@ -177,13 +193,13 @@ A Direcção-Geral das Relações Económicas Internacionais (adiante designada 
 
 1 - São atribuições da DGREI:
 
-a) Contribuir para a definição e execução das políticas que enquadram o relacionamento económico externo, em articulação com o Ministério dos Negócios Estrangeiros e com observância das suas competências próprias consignadas no [Decreto-Lei n.º 48/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-1994-515471), de 24 de Fevereiro, apoiando o Ministério da Economia no acompanhamento da actividade das organizações internacionais de carácter económico, designadamente as respeitantes à Organização Mundial do Comércio, e na formulação e execução da política comercial da União Europeia;
+a) Contribuir para a definição e execução das políticas que enquadram o relacionamento económico externo, em articulação com o Ministério dos Negócios Estrangeiros e com observância das suas competências próprias consignadas no Decreto-Lei n.º 48/94, de 24 de Fevereiro, apoiando o Ministério da Economia no acompanhamento da actividade das organizações internacionais de carácter económico, designadamente as respeitantes à Organização Mundial do Comércio, e na formulação e execução da política comercial da União Europeia;
 
 b) Contribuir para a internacionalização das empresas industriais, comerciais e de serviços, numa perspectiva de inserção dos movimentos de globalização dos mercados, articulando a respectiva projecção externa com os movimentos de investimento directo estrangeiro;
 
 c) Colaborar com outras entidades nas negociações de acordos de cooperação económica e apoiar o desenvolvimento da cooperação económica externa, bilateral e multilateral;
 
-d) Assegurar o licenciamento do comércio externo de produtos agrícolas e de produtos industriais e estratégicos e gerir os regimes restritivos do comércio externo desses produtos;
+d) [Revogada.]
 
 e) Desenvolver acções que promovam a articulação entre as políticas sectoriais coordenadas pelo Ministério da Economia e outras políticas relevantes do Governo com reflexos na competitividade e internacionalização da economia;
 
@@ -199,11 +215,13 @@ b) Promover a divulgação pelos agentes económicos de informação útil para 
 
 c) Participar na actividade desenvolvida pelas instituições comunitárias e pelas organizações internacionais de carácter económico, sem prejuízo das competências atribuídas a outras entidades;
 
-d) Assegurar a representação no Conselho de Garantias Financeiras, criado pelo [Decreto-Lei n.º 126/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-1991-471963), de 22 de Março.
+d) Assegurar a representação no Conselho de Garantias Financeiras, criado pelo Decreto-Lei n.º 126/91, de 22 de Março.
 
-### CAPÍTULO II — Órgãos e serviços
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 315/2001 - Diário da República n.º 284/2001, Série I-A de 2001-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2001-576276), em vigor a partir de 2001-12-15.
 
-#### SECÇÃO I — Dos órgãos
+### Capítulo II — Órgãos e serviços
+
+#### Secção I — Dos órgãos
 
 ###### Artigo 3.º — Órgãos
 
@@ -275,7 +293,7 @@ h) Pronunciar-se sobre quaisquer assuntos de gestão financeira e patrimonial qu
 
 3 - O conselho administrativo é secretariado por um funcionário da DGREI, sem direito a voto, a designar pelo director-geral, que elabora as respectivas actas.
 
-#### SECÇÃO II — Dos serviços
+#### Secção II — Dos serviços
 
 ###### Artigo 8.º — Serviços
 
@@ -289,7 +307,7 @@ c) A Direcção de Serviços de Informação e Documentação;
 
 d) A Direcção de Serviços de Informática;
 
-e) A Direcção de Serviços de Licenciamento do Comércio Externo;
+e) [Revogada.]
 
 f) A Direcção de Serviços das Relações Bilaterais e dos Instrumentos da Política Comercial Comum;
 
@@ -302,6 +320,8 @@ i) A Direcção de Serviços da Coordenação Comunitária nas áreas da indúst
 j) A Direcção de Serviços da Coordenação Comunitária, nas áreas do turismo e do mercado interno.
 
 2 - A DGREI dispõe ainda de um Gabinete Jurídico e de um Núcleo para a Cooperação.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 315/2001 - Diário da República n.º 284/2001, Série I-A de 2001-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2001-576276), em vigor a partir de 2001-12-15.
 
 ###### Artigo 9.º — Gabinete jurídico
 
@@ -615,6 +635,8 @@ b) Apreciar os pedidos relativos ao exercício da actividade de importação, ex
 
 c) Alimentar a base de dados relativa ao licenciamento do comércio externo de produtos industriais e estratégicos.
 
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 315/2001 - Diário da República n.º 284/2001, Série I-A de 2001-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2001-576276), em vigor a partir de 2001-12-15.
+
 ###### Artigo 16.º — Direcção de Serviços das Relações Bilaterais e dos Instrumentos da Política Comercial Comum
 
 1 - Compete à Direcção de Serviços das Relações Bilaterais e dos Instrumentos da Política Comercial Comum:
@@ -781,7 +803,7 @@ b) Estudar e acompanhar a adopção e a implementação do normativo comunitári
 
 c) Prestar apoio técnico aos serviços e organismos do Ministério da Economia em matéria de transposição de directivas e da aplicação de outros actos normativos comunitários.
 
-### CAPÍTULO III — Pessoal
+### Capítulo III — Pessoal
 
 ###### Artigo 21.º — Quadro de pessoal
 
@@ -789,13 +811,13 @@ c) Prestar apoio técnico aos serviços e organismos do Ministério da Economia 
 
 2 - O quadro respeitante ao restante pessoal da DGREI necessário ao desempenho das suas funções será aprovado por portaria conjunta do Ministro das Finanças, do Ministro da Economia e do membro do Governo que tutela a Administração Pública.
 
-### CAPÍTULO IV — Disposições transitórias e finais
+### Capítulo IV — Disposições transitórias e finais
 
 ###### Artigo 22.º — Transição de pessoal
 
 1 - Transita para o quadro da DGREI o pessoal provido no quadro da ex-Direcção-Geral do Comércio, bem como nos quadros do ex-Gabinete de Estudos e Planeamento e do ex-Gabinete de Assuntos Comunitários do ex-Ministério da Indústria e Energia, constante da lista nominativa a publicar no Diário da República.
 
-2 - A transição do pessoal para o quadro da DGREI é feita, nos termos definidos pelo artigo 45.º do [Decreto-Lei n.º 222/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-1996-199846), de 25 de Novembro, de acordo com as seguintes regras:
+2 - A transição do pessoal para o quadro da DGREI é feita, nos termos definidos pelo artigo 45.º do Decreto-Lei n.º 222/96, de 25 de Novembro, de acordo com as seguintes regras:
 
 a) Para a mesma carreira, categoria e escalão que o funcionário possui;
 
@@ -809,15 +831,15 @@ b) Com a observância das habilitações legais, para a carreira e categoria que
 
 1 - Mantêm-se válidas até ao respectivo termo, salvo despacho em contrário, a proferir pela entidade competente, no prazo de 30 dias após a transição para o novo quadro de pessoal, as requisições, destacamentos e comissões de serviço de pessoal da DGREI noutros serviços.
 
-2 - O pessoal que se encontra na situação de licença sem vencimento mantém os direitos que detinha à data do início da referida licença, com aplicação do regime previsto no [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março.
+2 - O pessoal que se encontra na situação de licença sem vencimento mantém os direitos que detinha à data do início da referida licença, com aplicação do regime previsto no Decreto-Lei n.º 100/99, de 31 de Março.
 
 3 - O pessoal que actualmente, nos termos da lei, se encontre em regime de estágio na ex-Direcção-Geral do Comércio e nos ex-Gabinete de Estudos e Planeamento e ex-Gabinete de Assuntos Comunitários do ex-Ministério da Indústria e Energia, em áreas integradas na DGREI, prossegue o estágio neste organismo, devendo, se necessário, ser nomeado novo júri, ou elementos do júri, o qual fará a respectiva avaliação e classificação final.
 
-4 - Os candidatos aprovados em concursos abertos ao abrigo do disposto no n.º 4 do artigo 46.º do [Decreto-Lei n.º 222/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-1996-199846), de 25 de Novembro, para o quadro da ex-Direcção-Geral do Comércio e para os quadros dos ex-Gabinete de Estudos e Planeamento e ex-Gabinete de Assuntos Comunitários do ex-Ministério da Indústria e Energia serão providos no quadro da DGREI sempre que estejam em causa áreas funcionais integradas nas atribuições deste serviço.
+4 - Os candidatos aprovados em concursos abertos ao abrigo do disposto no n.º 4 do artigo 46.º do Decreto-Lei n.º 222/96, de 25 de Novembro, para o quadro da ex-Direcção-Geral do Comércio e para os quadros dos ex-Gabinete de Estudos e Planeamento e ex-Gabinete de Assuntos Comunitários do ex-Ministério da Indústria e Energia serão providos no quadro da DGREI sempre que estejam em causa áreas funcionais integradas nas atribuições deste serviço.
 
 ###### Artigo 24.º — Comissões de serviço
 
-Os dirigentes da ex-Direcção-Geral do Comércio e dos ex-Gabinete de Estudos e Planeamento e ex-Gabinete de Assuntos Comunitários do ex-Ministério da Indústria e Energia cujas comissões de serviço cessaram com a publicação do [Decreto-Lei n.º 222/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-1996-199846), de 25 de Novembro, e que se mantiveram no exercício de funções de gestão corrente desde a sua entrada em vigor, nos termos do disposto no n.º 3 do artigo 48.º desse diploma, continuarão no exercício de funções de gestão corrente até à tomada de posse dos novos dirigentes.
+Os dirigentes da ex-Direcção-Geral do Comércio e dos ex-Gabinete de Estudos e Planeamento e ex-Gabinete de Assuntos Comunitários do ex-Ministério da Indústria e Energia cujas comissões de serviço cessaram com a publicação do Decreto-Lei n.º 222/96, de 25 de Novembro, e que se mantiveram no exercício de funções de gestão corrente desde a sua entrada em vigor, nos termos do disposto no n.º 3 do artigo 48.º desse diploma, continuarão no exercício de funções de gestão corrente até à tomada de posse dos novos dirigentes.
 
 ###### Artigo 25.º — Sucessão nos direitos e obrigações
 
@@ -827,9 +849,9 @@ Os dirigentes da ex-Direcção-Geral do Comércio e dos ex-Gabinete de Estudos e
 
 3 - A DGREI sucede em todos os direitos e obrigações decorrentes de contratos anteriormente na titularidade da ex-Direcção-Geral do Comércio e do ex-Gabinete de Assuntos Comunitários do ex-Ministério da Indústria e Energia, nomeadamente de contratos de arrendamento urbano, de contratos de locação financeira de bens móveis e de outros contratos de manutenção e assistência. Esta sucessão efectua-se sem necessidade de quaisquer formalidades, exceptuados os registos, para os quais constitui título bastante o presente diploma.
 
-4 - Ficam consignadas à DGREI as verbas orçamentais afectas pelo Orçamento do Estado de 1999 e pelo PIDDAC de 1999 à ex-Direcção-Geral do Comércio, cuja gestão foi cometida à comissão de gestão financeira e patrimonial criada pelo despacho n.º 162/96, de 30 de Novembro, do Ministro da Economia, ao abrigo do disposto no n.º 2 do artigo 45.º do [Decreto-Lei n.º 222/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-1996-199846), de 25 de Novembro, bem como aquelas que tenham sido afectas à vertente comunitária do Gabinete de Estudos e Prospectica Económica do Ministério da Economia.
+4 - Ficam consignadas à DGREI as verbas orçamentais afectas pelo Orçamento do Estado de 1999 e pelo PIDDAC de 1999 à ex-Direcção-Geral do Comércio, cuja gestão foi cometida à comissão de gestão financeira e patrimonial criada pelo despacho n.º 162/96, de 30 de Novembro, do Ministro da Economia, ao abrigo do disposto no n.º 2 do artigo 45.º do Decreto-Lei n.º 222/96, de 25 de Novembro, bem como aquelas que tenham sido afectas à vertente comunitária do Gabinete de Estudos e Prospectica Económica do Ministério da Economia.
 
-5 - O património da ex-Direcção-Geral do Comércio, bem como o património do Gabinete de Estudos e Prospectiva Económica identificado no despacho ministerial relativo à transferência de meios físicos entre os serviços extintos e os novos serviços do Ministério da Economia, nos termos do disposto no n.º 2 do artigo 45.º do [Decreto-Lei n.º 222/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-1996-199846), de 25 de Novembro, transita para a DGREI.
+5 - O património da ex-Direcção-Geral do Comércio, bem como o património do Gabinete de Estudos e Prospectiva Económica identificado no despacho ministerial relativo à transferência de meios físicos entre os serviços extintos e os novos serviços do Ministério da Economia, nos termos do disposto no n.º 2 do artigo 45.º do Decreto-Lei n.º 222/96, de 25 de Novembro, transita para a DGREI.
 
 6 - As referências à ex-Direcção-Geral do Comércio, constantes dos diplomas legais relativos às matérias mencionadas nos n.os 1 e 2 deste artigo, consideram-se feitas à DGREI.
 
@@ -859,6 +881,8 @@ Referendado em 9 de Junho de 1999.
 
 O Primeiro-Ministro, António Manuel de Oliveira Guterres.
 
-## ANEXO — Mapa a que se refere o n.º 1 do artigo 18.º
+## Anexo — Mapa a que se refere o n.º 1 do artigo 21.º
 
-[(ver mapa no documento original)](https://files.diariodarepublica.pt/1s/1999/06/143a00/35713581.pdf)
+(ver mapa no documento original)
+
+> Retificado pelo/a [Declaração de Rectificação n.º 10-BF/99 - Diário da República n.º 177/1999, 2º Suplemento, Série I-A de 1999-07-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/10-bf-1999-402709), com efeitos a partir de 2000-02-03.

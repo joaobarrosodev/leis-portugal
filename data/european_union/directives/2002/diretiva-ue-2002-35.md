@@ -93,7 +93,7 @@ relationships:
   target: pt:dre:544378:por
   label: null
   source: null
-- type: cited_by
+- type: transposed_by
   target: pt:dre:671024:por
   label: null
   source: null

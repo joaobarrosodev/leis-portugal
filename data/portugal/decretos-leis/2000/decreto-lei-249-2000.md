@@ -39,23 +39,19 @@ notes: []
 language: por
 version:
   kind: consolidated
-  label: 'Versão consolidada pelo leis-portugal, sem valor oficial: alterações aplicadas por regra e verificadas às cegas'
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2001-11-13'
+  consolidation_date: '2026-12-20'
 version_history:
   file: decreto-lei-249-2000.versoes.json
-  count: 2
-  source_lastmod: null
+  count: 1
+  source_lastmod: '2026-11-25'
   versions:
-  - date: '2000-10-13'
+  - date: '2026-12-20'
     amending: null
     amending_title: null
     changes: []
-  - date: '2001-11-13'
-    amending: pt:dre:595557:por
-    amending_title: Decreto-Lei n.º 286/2001
-    changes:
-    - Altera Artigo 17.º
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/249/2000/10/13/p/dre/pt/html
@@ -68,21 +64,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-2000-540864
   metadata_url: https://data.dre.pt/eli/dec-lei/249/2000/10/13/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-2000-540864
-  consolidated_url: null
-  retrieved_at: '2026-10-23T02:19:47Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2000-1006948967
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2000-1006948967
+  retrieved_at: '2026-12-20T10:03:38Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-11-25T00:00:00Z'
 integrity:
-  source_sha256: 05262ca6b40099963df49e5652fe01e28a608d278e1477b149f3ea07978ab0db
+  source_sha256: bd61d2e9e5cb53538f067c9ef69653d45d62ab1b2250bee27c86516a58103d98
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T02:19:47Z'
-  notes: 'Texto em vigor consolidado pelo leis-portugal com as alterações publicadas em: Decreto-Lei n.º 286/2001. Método
-    e verificação: consolidacao/README.md e consolidacao/piloto/portugal/decretos-leis/2000/decreto-lei-249-2000.alteracoes.json'
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:03:38Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-249-2000.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -120,20 +116,18 @@ relationships:
 article_structure:
   article_count: 22
   section_count: 5
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:19:47Z'
+  checked_at: '2026-12-20T10:03:38Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 249/2000
-
-de 13 de Outubro
 
 A circulação de comboios turísticos, compostos por um veículo tractor e um ou mais reboques destinados ao transporte de passageiros, em pequenos percursos com fins culturais ou de lazer, constituindo uma realidade no nosso país, mostra-se adequada a determinados locais, designadamente onde não existe transporte para pequenos percursos.
 
@@ -157,7 +151,7 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:
 
-### CAPÍTULO I — Disposições gerais
+### Capítulo I — Disposições gerais
 
 ###### Artigo 1.º — Âmbito
 
@@ -167,7 +161,7 @@ O presente diploma define o regime jurídico de aprovação e de circulação na
 
 Considera-se comboio turístico o conjunto de veículos composto por um tractor e um ou mais reboques destinados ao transporte de passageiros em pequenos percursos, com fins turísticos ou de diversão.
 
-### CAPÍTULO II — Características técnicas
+### Capítulo II — Características técnicas
 
 ###### Artigo 3.º — Composição
 
@@ -239,7 +233,7 @@ b) Catálogos ou fotografias que permitam a identificação completa do conjunto
 
 3 - Sem prejuízo do disposto nos números anteriores, os comboios turísticos podem ser sujeitos a inspecção nos termos do n.º 2 do artigo 116.º do Código da Estrada.
 
-### CAPÍTULO III — Circulação de comboios turísticos
+### Capítulo III — Circulação de comboios turísticos
 
 ###### Artigo 12.º — Velocidade
 
@@ -281,11 +275,11 @@ c) Certificado de seguro.
 
 3 - A Direcção-Geral de Viação deve dar conhecimento à Direcção-Geral do Turismo e à Direcção-Geral de Transportes Terrestres de todas as autorizações especiais de circulação emitidas nos termos do n.º 1.
 
-### CAPÍTULO IV — Fiscalização e regime sancionatório
+### Capítulo IV — Fiscalização e regime sancionatório
 
 ###### Artigo 16.º — Fiscalização
 
-A fiscalização do cumprimento das disposições do presente diploma é efectuada nos termos e pelas entidades referidas no artigo 7.º do [Decreto-Lei n.º 2/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-1998-223835), de 3 de Janeiro.
+A fiscalização do cumprimento das disposições do presente diploma é efectuada nos termos e pelas entidades referidas no artigo 7.º do Decreto-Lei n.º 2/98, de 3 de Janeiro.
 
 ###### Artigo 17.º — Contra-ordenações
 
@@ -303,7 +297,7 @@ d) De (euro) 500 a (euro) 2500, a infracção ao disposto nas alíneas c) e d) d
 
 3 - Nas contra-ordenações previstas no presente diploma a negligência é sempre sancionada.
 
-> Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 286/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/286-2001-595557), publicado em 2001-11-08.
+> Alterado pelo/a Artigo ÚNICO do/a [Decreto-Lei n.º 286/2001 - Diário da República n.º 259/2001, Série I-A de 2001-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/286-2001-595557), com efeitos a partir de 2001-11-13.
 
 ###### Artigo 18.º — Processamento das contra-ordenações
 
@@ -311,9 +305,9 @@ d) De (euro) 500 a (euro) 2500, a infracção ao disposto nas alíneas c) e d) d
 
 2 - A instrução dos processos de contra-ordenação compete à Direcção-Geral de Viação, sendo as sanções aplicadas pelo respectivo director-geral.
 
-3 - A distribuição das receitas provenientes da aplicação das coimas previstas no presente diploma rege-se pelo disposto no artigo 1.º do [Decreto-Lei n.º 369/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/369-1999-569892), de 18 de Setembro.
+3 - A distribuição das receitas provenientes da aplicação das coimas previstas no presente diploma rege-se pelo disposto no artigo 1.º do Decreto-Lei n.º 369/99, de 18 de Setembro.
 
-### CAPÍTULO VI — Disposições finais
+### Capítulo VI — Disposições finais
 
 ###### Artigo 19.º — Acesso à actividade
 

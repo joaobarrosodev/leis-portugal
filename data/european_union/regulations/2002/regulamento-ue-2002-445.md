@@ -201,11 +201,19 @@ relationships:
   label: null
   source: null
 - type: cited_by
+  target: pt:dre:554464:por
+  label: null
+  source: null
+- type: cited_by
   target: pt:dre:554465:por
   label: null
   source: null
 - type: cited_by
   target: pt:dre:554630:por
+  label: null
+  source: null
+- type: cited_by
+  target: pt:dre:554631:por
   label: null
   source: null
 - type: cited_by

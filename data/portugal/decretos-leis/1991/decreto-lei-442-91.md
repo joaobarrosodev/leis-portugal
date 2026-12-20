@@ -141,7 +141,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/442/1991/p/cons/20150107/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1991-34472875
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1991-34472875
-  retrieved_at: '2026-10-22T11:43:44Z'
+  retrieved_at: '2026-12-20T10:24:45Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -152,7 +152,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:43:44Z'
+  generated_at: '2026-12-20T10:24:45Z'
   notes: 6 versão(ões); histórico completo em decreto-lei-442-91.versoes.json.
 reuse:
   status: permitted
@@ -220,7 +220,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:43:44Z'
+  checked_at: '2026-12-20T10:24:45Z'
   warnings: []
   errors: []
 ---
@@ -362,6 +362,10 @@ Assim:
 No uso da autorização legislativa concedida pela Lei n.º 32/91, de 20 de Julho, e nos termos da alínea b) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
 
 > Nota: [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468) Encontra-se em vigor o n.º 2 do artigo n.º149 º (o chamado privilégio de execução prévia), estando suspensa a aplicação do nº 1 do artigo 176.º até ser aprovada a regulamentação prevista no nº 2 do artigo 8.º.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 4/2015 - Diário da República n.º 4/2015, Série I de 2015-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), em vigor a partir de 2015-04-07
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 22-A/92 - Diário da República n.º 51/1992, 3º Suplemento, Série I-A de 1992-02-29](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/22-a-1992-302359), em vigor a partir de 1992-02-29
 
 ###### Artigo 1.º — Aprovação
 

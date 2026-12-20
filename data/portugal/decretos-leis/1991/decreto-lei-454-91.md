@@ -115,7 +115,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/454/1991/p/cons/20150706/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1991-34484975
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1991-34484975
-  retrieved_at: '2026-10-22T11:45:02Z'
+  retrieved_at: '2026-12-20T10:26:30Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -126,7 +126,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:45:02Z'
+  generated_at: '2026-12-20T10:26:30Z'
   notes: 6 versão(ões); histórico completo em decreto-lei-454-91.versoes.json.
 reuse:
   status: permitted
@@ -193,7 +193,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:45:02Z'
+  checked_at: '2026-12-20T10:26:30Z'
   warnings: []
   errors: []
 ---
@@ -257,6 +257,14 @@ Enfim, as infracções às normas relativas às restrições ao uso de cheques, 
 Assim, ouvido o Banco de Portugal:
 
 No uso da autorização legislativa conferida pela Lei n.º 30/91, de 20 de Julho, e nos termos das alíneas a) e b) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 48/2005 - Diário da República n.º 165/2005, Série I-A de 2005-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2005-245299), em vigor a partir de 2005-09-28
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 83/2003 - Diário da República n.º 96/2003, Série I-A de 2003-04-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2003-240666), em vigor a partir de 2003-04-25
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 323/2001 - Diário da República n.º 290/2001, Série I-A de 2001-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/323-2001-540216), em vigor a partir de 2002-01-01
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 316/97 - Diário da República n.º 268/1997, Série I-A de 1997-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-1997-694244), em vigor a partir de 1998-01-01
 
 ### Capítulo I — Das restrições ao uso de cheque
 

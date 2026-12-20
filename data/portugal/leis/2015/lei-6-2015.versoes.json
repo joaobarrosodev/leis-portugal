@@ -3,7 +3,7 @@
  "id": "pt:dre:66229855:por",
  "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2015-204554004",
  "dre_path": "/dr/detalhe/lei/6-2015-66229855",
- "source_lastmod": "2024-06-25",
+ "source_lastmod": "2026-12-09",
  "versions": [
   {
    "date": "2015-01-16",
@@ -54,6 +54,37 @@
     "204583775",
     "204583776"
    ]
+  },
+  {
+   "date": "2026-12-13",
+   "future": false,
+   "acts": [
+    {
+     "id": "pt:dre:1202480792:por",
+     "title": "Decreto-Lei n.º 219-A/2026",
+     "published": "2026-12-03",
+     "dre_path": "/dr/detalhe/decreto-lei/219-a-2026-1202480792"
+    }
+   ],
+   "changes": [
+    "Altera Artigo 3.º"
+   ],
+   "fragments": [
+    "204553764",
+    "204553765",
+    "204553766",
+    "1203639475",
+    "204553768",
+    "204553769",
+    "204553770",
+    "204553771",
+    "204553772",
+    "204553773",
+    "204553774",
+    "204583775",
+    "204583776"
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -63,7 +94,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Lei n.º 6/2015\n\nde 16 de janeiro\n\nEstabelece os termos da inclusão de combustíveis simples nos postos de abastecimento para consumo público localizados no território continental, em função da respetiva localização geográfica, bem como obrigações específicas de informação aos consumidores acerca da gasolina e gasóleo rodoviários disponibilizados nos postos de abastecimento\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:"
+   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:"
   },
   "204553765": {
    "fragment_id": "204554006",
@@ -159,9 +190,9 @@
    "heading": "Artigo 3.º — Comercialização de combustível simples",
    "in_force_from": "2022-12-10",
    "changed_by": [
-    "Alterado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 84/2022 - Diário da República n.º 236/2022, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2022-204502328), em vigor a partir de 2022-12-10"
+    "Alterado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 84/2022 - Diário da República n.º 236/2022, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2022-204502328), em vigor a partir de 2022-12-10."
    ],
-   "markdown": "###### Artigo 3.º — Comercialização de combustível simples\n\n1 - Sem prejuízo da livre comercialização de gasolina e gasóleo rodoviários submetidos a processos de aditivação suplementar para além do mínimo necessário ao cumprimento das respetivas especificações, os postos de abastecimento devem também comercializar combustível simples.\n\n2 - Os comercializadores grossistas e os comercializadores retalhistas no âmbito das suas relações contra-tuais, existentes e a constituir, observam as orientações que permitam a comercialização dos combustíveis simples nos postos de abastecimento.\n\n3 - O disposto nos números anteriores não obsta à comercialização exclusiva de combustível simples.\n\n4 - A comercialização de misturas de biocombustíveis com gasolina e gasóleo rodoviário, com concentrações de biocombustíveis superiores às previstas no n.º 1 do artigo 10.º do Decreto-Lei n.º 89/2008, de 30 de maio, na sua redação atual, fica isenta do cumprimento do n.º 1, desde que devidamente identificados e que os biocombustíveis presentes nessas misturas cumpram os critérios de sustentabilidade e redução de gases com efeito de estufa legalmente previstos.\n\n> Alterado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 84/2022 - Diário da República n.º 236/2022, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2022-204502328), em vigor a partir de 2022-12-10"
+   "markdown": "###### Artigo 3.º — Comercialização de combustível simples\n\n1 - Sem prejuízo da livre comercialização de gasolina e gasóleo rodoviários submetidos a processos de aditivação suplementar para além do mínimo necessário ao cumprimento das respetivas especificações, os postos de abastecimento devem também comercializar combustível simples.\n\n2 - Os comercializadores grossistas e os comercializadores retalhistas no âmbito das suas relações contratuais, existentes e a constituir, observam as orientações que permitam a comercialização dos combustíveis simples nos postos de abastecimento.\n\n3 - O disposto nos números anteriores não obsta à comercialização exclusiva de combustível simples.\n\n4 - A comercialização de misturas de biocombustíveis com gasolina e gasóleo rodoviário, com concentrações de biocombustíveis superiores às previstas no n.º 1 do artigo 10.º do Decreto-Lei n.º 89/2008, de 30 de maio, na sua redação atual, fica isenta do cumprimento do n.º 1, desde que devidamente identificados e que os biocombustíveis presentes nessas misturas cumpram os critérios de sustentabilidade e redução de gases com efeito de estufa legalmente previstos.\n\n> Alterado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 84/2022 - Diário da República n.º 236/2022, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2022-204502328), em vigor a partir de 2022-12-10."
   },
   "204583776": {
    "fragment_id": "204554017",
@@ -170,6 +201,17 @@
    "in_force_from": null,
    "changed_by": [],
    "markdown": "Aprovada em 5 de dezembro de 2014.\n\nA Presidente da Assembleia da República, Maria da Assunção A. Esteves.\n\nPromulgada em 8 de janeiro de 2015.\n\nPublique-se.\n\nO Presidente da República, Aníbal Cavaco Silva.\n\nReferendada em 12 de janeiro de 2015.\n\nO Primeiro-Ministro, Pedro Passos Coelho."
+  },
+  "1203639475": {
+   "fragment_id": "204554008",
+   "type": 11,
+   "heading": "Artigo 3.º — Comercialização de combustível simples",
+   "in_force_from": "2026-12-13",
+   "changed_by": [
+    "Alterado pelo/a Artigo 63.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-13.",
+    "Alterado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 84/2022 - Diário da República n.º 236/2022, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2022-204502328), em vigor a partir de 2022-12-10."
+   ],
+   "markdown": "###### Artigo 3.º — Comercialização de combustível simples\n\n1 - Sem prejuízo da livre comercialização de gasolina e gasóleo rodoviários submetidos a processos de aditivação suplementar para além do mínimo necessário ao cumprimento das respetivas especificações, os postos de abastecimento devem também comercializar combustível simples.\n\n2 - Os comercializadores grossistas e os comercializadores retalhistas no âmbito das suas relações contratuais, existentes e a constituir, observam as orientações que permitam a comercialização dos combustíveis simples nos postos de abastecimento.\n\n3 - O disposto nos números anteriores não obsta à comercialização exclusiva de combustível simples.\n\n4 - A comercialização de combustíveis renováveis no estado puro fica isenta do cumprimento do n.º 1, desde que esses combustíveis se encontrem devidamente identificados e cumpram os critérios de sustentabilidade e redução de gases com efeito de estufa legalmente previstos.\n\n> Alterado pelo/a Artigo 63.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-13.\n\n> Alterado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 84/2022 - Diário da República n.º 236/2022, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2022-204502328), em vigor a partir de 2022-12-10."
   }
  }
 }

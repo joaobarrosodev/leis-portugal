@@ -1317,7 +1317,7 @@
     "45338675",
     "45338775",
     "119476602",
-    "119476603",
+    "119476620",
     "45339075",
     "119476604",
     "45339275",
@@ -1328,7 +1328,7 @@
     "119476616",
     "115016189",
     "115016253",
-    "115016254",
+    "119476621",
     "115016192",
     "175123875",
     "115018774",
@@ -1350,6 +1350,9 @@
     "115018890",
     "115018891",
     "115018892",
+    "119476625",
+    "119476626",
+    "119476627",
     "119476617",
     "45339875",
     "119476618",
@@ -1369,7 +1372,7 @@
     "45341375",
     "45341475",
     "45341575",
-    "175123880",
+    "167904994",
     "175123881",
     "115018770",
     "175123882",
@@ -1377,8 +1380,8 @@
     "115016264",
     "115016268",
     "115016272",
-    "119476605",
-    "119476606",
+    "119476622",
+    "119476623",
     "115018684",
     "115018688",
     "115018692",
@@ -1401,7 +1404,7 @@
     "115018756",
     "115018760",
     "115018763",
-    "175123889",
+    "119476624",
     "119476600",
     "119476601",
     "45345175",
@@ -1439,7 +1442,7 @@
     "45348275",
     "45348375",
     "45348475",
-    "45348575",
+    "127647075",
     "45348675",
     "45348775",
     "45348875",
@@ -1476,14 +1479,14 @@
     "45351975",
     "45352075",
     "45352175",
-    "127479109",
+    "127647076",
     "45352375",
     "45352475",
     "45352575",
     "45352675",
     "127479110",
     "45352875",
-    "45352975",
+    "127647077",
     "45353075",
     "45353175",
     "45353275",
@@ -1497,7 +1500,7 @@
     "45354075",
     "45354175",
     "45354275",
-    "127479112",
+    "127647078",
     "127479113",
     "127479114",
     "45354675",
@@ -1515,17 +1518,17 @@
     "45355875",
     "127479116",
     "45355975",
-    "127479117",
-    "127479118",
-    "127479119",
-    "127479120",
+    "127647079",
+    "127479126",
+    "127479127",
+    "160993956",
     "45356475",
     "45356575",
     "127479121",
-    "127479122",
+    "127479128",
     "127479123",
-    "127479124",
-    "45357075",
+    "127479129",
+    "127479130",
     "45357175",
     "45357275",
     "127479125",
@@ -1533,7 +1536,7 @@
     "45357575",
     "45357675",
     "45357775",
-    "45357875",
+    "127479131",
     "45357975",
     "45358075",
     "45358175"
@@ -2243,7 +2246,7 @@
    "heading": "Artigo 15.º — Título executivo",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 15.º — Título executivo\n\n1 - Não sendo o locado desocupado na data devida por lei ou convenção das partes, podem servir de base à execução para entrega de coisa certa:\n\na) Em caso de cessação por revogação, o contrato de arrendamento, acompanhado do acordo previsto no n.º 2 do artigo 1082.º do Código Civil;\n\nb) Em caso de caducidade pelo decurso do prazo, não sendo o contrato renovável por ter sido celebrado para habitação não permanente ou para fim especial transitório, o contrato escrito donde conste a fixação desse prazo;\n\nc) Em caso de cessação por oposição à renovação, o contrato de arrendamento, acompanhado do comprovativo da comunicação prevista no artigo 1097.º do Código Civil;\n\nd) Em caso de denúncia por comunicação, o contrato de arrendamento, acompanhado dos comprovativos das comunicações previstas na alínea c) do artigo 1101.º do Código Civil e no artigo 1104.º do mesmo diploma;\n\ne) Em caso de resolução por comunicação, o contrato de arrendamento, acompanhado do comprovativo da comunicação prevista no n.º 1 do artigo 1084.º do Código Civil, bem como, quando aplicável, do comprovativo, emitido pela autoridade competente, da oposição à realização da obra;\n\nf) Em caso de denúncia pelo arrendatário, nos termos do n.º 5 do artigo 37.º ou do n.º 5 do artigo 43.º, o comprovativo da comunicação da iniciativa do senhorio e o documento de resposta do arrendatário.\n\n2 - O contrato de arrendamento é título executivo para a acção de pagamento de renda quando acompanhado do comprovativo de comunicação ao arrendatário do montante em dívida.\n\n> Nota: [Artigo 54.º, Lei n.º 56/2023 - Diário da República n.º 194/2023, Série I de 2023-10-06](https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692) As alterações produzidas no n.º 7 do presente artigo, produzem efeitos no dia 3.2.2024."
+   "markdown": "###### Artigo 15.º — Título executivo\n\n1 - Não sendo o locado desocupado na data devida por lei ou convenção das partes, podem servir de base à execução para entrega de coisa certa:\n\na) Em caso de cessação por revogação, o contrato de arrendamento, acompanhado do acordo previsto no n.º 2 do artigo 1082.º do Código Civil;\n\nb) Em caso de caducidade pelo decurso do prazo, não sendo o contrato renovável por ter sido celebrado para habitação não permanente ou para fim especial transitório, o contrato escrito donde conste a fixação desse prazo;\n\nc) Em caso de cessação por oposição à renovação, o contrato de arrendamento, acompanhado do comprovativo da comunicação prevista no artigo 1097.º do Código Civil;\n\nd) Em caso de denúncia por comunicação, o contrato de arrendamento, acompanhado dos comprovativos das comunicações previstas na alínea c) do artigo 1101.º do Código Civil e no artigo 1104.º do mesmo diploma;\n\ne) Em caso de resolução por comunicação, o contrato de arrendamento, acompanhado do comprovativo da comunicação prevista no n.º 1 do artigo 1084.º do Código Civil, bem como, quando aplicável, do comprovativo, emitido pela autoridade competente, da oposição à realização da obra;\n\nf) Em caso de denúncia pelo arrendatário, nos termos do n.º 5 do artigo 37.º ou do n.º 5 do artigo 43.º, o comprovativo da comunicação da iniciativa do senhorio e o documento de resposta do arrendatário.\n\n2 - O contrato de arrendamento é título executivo para a acção de pagamento de renda quando acompanhado do comprovativo de comunicação ao arrendatário do montante em dívida."
   },
   "45339775": {
    "fragment_id": "38329875",
@@ -2467,7 +2470,7 @@
    "heading": "Artigo 35.º — Pressupostos da iniciativa do senhorio",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 35.º — Pressupostos da iniciativa do senhorio\n\nO senhorio apenas pode promover a actualização da renda quando, cumulativamente:\n\na) Exista avaliação do locado, nos termos do CIMI;\n\nb) O nível de conservação do prédio não seja inferior a 3.\n\n> Nota: [Artigo 228.º, Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662) O prazo previsto no n.º 1 do presente artigo é suspenso no ano de 2022 ou, se posterior, após publicação, no Diário da República, do relatório previsto no art.º 228.º n.º 2 da Lei n.º 12/2022, de 27 de junho."
+   "markdown": "###### Artigo 35.º — Pressupostos da iniciativa do senhorio\n\nO senhorio apenas pode promover a actualização da renda quando, cumulativamente:\n\na) Exista avaliação do locado, nos termos do CIMI;\n\nb) O nível de conservação do prédio não seja inferior a 3."
   },
   "45342675": {
    "fragment_id": "41274875",
@@ -2475,7 +2478,7 @@
    "heading": "Artigo 36.º — Colaboração do arrendatário",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 36.º — Colaboração do arrendatário\n\n1 - O arrendatário tem o dever de prestar a sua colaboração na realização dos actos necessários à avaliação fiscal e à determinação do coeficiente de conservação.\n\n2 - Quando, para os efeitos previstos no número anterior, se revele necessário o acesso ao locado e o arrendatário não o possa facultar na data prevista, este indica uma data alternativa, a qual não pode distar mais de 30 dias da data inicial.\n\n3 - A oposição pelo arrendatário à realização dos actos necessários à avaliação fiscal ou à determinação do coeficiente de conservação é fundamento de resolução do contrato pelo senhorio.\n\n> Nota: [Artigo 228.º, Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662) O prazo previsto no n.º 7 do presente artigo é suspenso no ano de 2022 ou, se posterior, após publicação, no Diário da República, do relatório previsto no art.º 228.º n.º 2 da Lei n.º 12/2022, de 27 de junho."
+   "markdown": "###### Artigo 36.º — Colaboração do arrendatário\n\n1 - O arrendatário tem o dever de prestar a sua colaboração na realização dos actos necessários à avaliação fiscal e à determinação do coeficiente de conservação.\n\n2 - Quando, para os efeitos previstos no número anterior, se revele necessário o acesso ao locado e o arrendatário não o possa facultar na data prevista, este indica uma data alternativa, a qual não pode distar mais de 30 dias da data inicial.\n\n3 - A oposição pelo arrendatário à realização dos actos necessários à avaliação fiscal ou à determinação do coeficiente de conservação é fundamento de resolução do contrato pelo senhorio."
   },
   "45342775": {
    "fragment_id": "41274975",
@@ -4898,6 +4901,18 @@
    ],
    "markdown": "###### Artigo 58.º — Transmissão por morte no arrendamento para fins não habitacionais\n\n1 - O arrendamento para fins não habitacionais termina com a morte do primitivo arrendatário, salvo existindo sucessor que, há mais de três anos, explore, em comum com o arrendatário primitivo, estabelecimento a funcionar no local.\n\n2 - O sucessor com direito à transmissão comunica ao senhorio, nos três meses posteriores ao decesso, a vontade de continuar a exploração.\n\n> Alterado pelo/a Artigo 3.º do/a [Lei n.º 79/2014 - Diário da República n.º 245/2014, Série I de 2014-12-19](https://diariodarepublica.pt/dr/detalhe/lei/79-2014-65949851), em vigor a partir de 2015-01-18\n\n> Alterado pelo/a Artigo 4.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-12"
   },
+  "119476620": {
+   "fragment_id": "39868475",
+   "type": 11,
+   "heading": "Artigo 10.º — Vicissitudes",
+   "in_force_from": "2019-02-13",
+   "changed_by": [
+    "Alterado pelo/a Artigo 4.º do/a [Lei n.º 13/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/13-2019-119397715), em vigor a partir de 2019-02-13",
+    "Alterado pelo/a Artigo 1.º do/a [Lei n.º 43/2017 - Diário da República n.º 114/2017, Série I de 2017-06-14](https://diariodarepublica.pt/dr/detalhe/lei/43-2017-107514240), em vigor a partir de 2017-06-15",
+    "Alterado pelo/a Artigo 4.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-12"
+   ],
+   "markdown": "###### Artigo 10.º — Vicissitudes\n\n1 - A comunicação prevista no n.º 1 do artigo anterior considera-se realizada ainda que:\n\na) A carta seja devolvida por o destinatário se ter recusado a recebê-la;\n\nb) O aviso de recepção tenha sido assinado por pessoa diferente do destinatário.\n\n2 - O disposto no número anterior não se aplica às cartas que:\n\na) Constituam iniciativa do senhorio para a transição para o NRAU e atualização da renda, nos termos dos artigos 30.º e 50.º; ou\n\nb) Integrem título para pagamento de rendas, encargos ou despesas ou que possam servir de base ao procedimento especial de despejo, nos termos dos artigos 14.º-A e 15.º, respetivamente, salvo nos casos de domicílio convencionado nos termos da alínea c) do n.º 7 do artigo anterior.\n\nc) Sejam devolvidas por não terem sido levantadas no prazo previsto no regulamento dos serviços postais.\n\n3 - Nas situações previstas no número anterior, o remetente deve enviar nova carta registada com aviso de receção, decorridos que sejam 30 a 60 dias sobre a data do envio da primeira carta.\n\n4 - Se a nova carta voltar a ser devolvida, nos termos da alínea a) do n.º 1 e da alínea c) do n.º 2, considera-se a comunicação recebida no 10.º dia posterior ao do seu envio.\n\n5 - Nos casos previstos nas alíneas a) e b) do n.º 7 do artigo anterior, se:\n\na) O destinatário da comunicação recusar a assinatura do original ou a receção do duplicado da comunicação e cópia dos documentos que a acompanhem, o advogado, solicitador ou agente de execução lavra nota do incidente e a comunicação considera-se efetuada no próprio dia face à certificação da ocorrência;\n\nb) Não for possível localizar o destinatário da comunicação, o senhorio remete carta registada com aviso de receção para o local arrendado, decorridos 30 a 60 dias sobre a data em que o destinatário não foi localizado, e considera-se a comunicação recebida no 10.º dia posterior ao do seu envio.\n\n> Alterado pelo/a Artigo 4.º do/a [Lei n.º 13/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/13-2019-119397715), em vigor a partir de 2019-02-13\n\n> Alterado pelo/a Artigo 1.º do/a [Lei n.º 43/2017 - Diário da República n.º 114/2017, Série I de 2017-06-14](https://diariodarepublica.pt/dr/detalhe/lei/43-2017-107514240), em vigor a partir de 2017-06-15\n\n> Alterado pelo/a Artigo 4.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-12"
+  },
   "119476614": {
    "fragment_id": "119476391",
    "type": 8,
@@ -4938,6 +4953,47 @@
    ],
    "markdown": "#### Secção IV — Resolução de litígios\n\n> Alterado pelo/a Artigo 3.º do/a [Lei n.º 12/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/12-2019-119397714)"
   },
+  "119476621": {
+   "fragment_id": "115012790",
+   "type": 11,
+   "heading": "Artigo 14.º-A — Título para pagamento de rendas, encargos ou despesas",
+   "in_force_from": "2019-02-13",
+   "changed_by": [
+    "Alterado pelo/a Artigo 4.º do/a [Lei n.º 13/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/13-2019-119397715), em vigor a partir de 2019-02-13",
+    "Aditado pelo/a Artigo 5.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-12"
+   ],
+   "markdown": "###### Artigo 14.º-A — Título para pagamento de rendas, encargos ou despesas\n\n1 - O contrato de arrendamento, quando acompanhado do comprovativo de comunicação ao arrendatário do montante em dívida, é título executivo para a execução para pagamento de quantia certa correspondente às rendas, aos encargos ou às despesas que corram por conta do arrendatário.\n\n2 - O contrato de arrendamento, quando acompanhado da comunicação ao senhorio do valor em dívida, prevista no n.º 3 do artigo 22.º-C do regime jurídico das obras em prédios arrendados, aprovado pelo Decreto-Lei n.º 157/2006, de 8 de agosto, é título executivo para a execução para pagamento de quantia certa correspondente à compensação pela execução de obras pelo arrendatário em substituição do senhorio.\n\n> Alterado pelo/a Artigo 4.º do/a [Lei n.º 13/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/13-2019-119397715), em vigor a partir de 2019-02-13\n\n> Aditado pelo/a Artigo 5.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-12"
+  },
+  "119476625": {
+   "fragment_id": "119476397",
+   "type": 3,
+   "heading": "Subsecção III — Injunção",
+   "in_force_from": "2019-02-13",
+   "changed_by": [
+    "Aditado pelo/a Artigo 6.º do/a [Lei n.º 13/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/13-2019-119397715), em vigor a partir de 2019-02-13"
+   ],
+   "markdown": "##### Subsecção III — Injunção\n\n> Aditado pelo/a Artigo 6.º do/a [Lei n.º 13/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/13-2019-119397715), em vigor a partir de 2019-02-13"
+  },
+  "119476626": {
+   "fragment_id": "119476398",
+   "type": 11,
+   "heading": "Artigo 15.º-T — Injunção em matéria de arrendamento",
+   "in_force_from": "2019-02-13",
+   "changed_by": [
+    "Aditado pelo/a Artigo 5.º do/a [Lei n.º 13/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/13-2019-119397715), em vigor a partir de 2019-02-13"
+   ],
+   "markdown": "###### Artigo 15.º-T — Injunção em matéria de arrendamento\n\n1 - A injunção em matéria de arrendamento (IMA) é um meio processual que se destina a efetivar os seguintes direitos do arrendatário:\n\na) Pagamento de quantia certa do valor da compensação em dívida por execução de obras em substituição do senhorio, em caso de execução de intimação emitida ao abrigo do n.º 2 do artigo 89.º do regime jurídico da urbanização e da edificação, aprovado pelo Decreto-Lei n.º 555/99, de 16 de dezembro, ou do n.º 1 do artigo 55.º do regime jurídico da reabilitação urbana, aprovado pelo Decreto-Lei n.º 307/2009, de 23 de outubro, quando a injunção seja titulada pelo contrato de arrendamento, acompanhado da comunicação prevista no n.º 3 do artigo 22.º-C do regime jurídico das obras em prédios arrendados, aprovado pelo Decreto-Lei n.º 157/2006, de 8 de agosto, e de cópia da intimação a que se reporta;\n\nb) Pagamento de quantia certa do valor da compensação em dívida por execução de obras em substituição do senhorio, nos casos de reparações previstas nos n.os 1 ou 2 do artigo 1036.º do Código Civil, quando a injunção seja titulada pelo contrato de arrendamento, acompanhado da comunicação prevista no n.º 3 do artigo 22.º-C do regime jurídico das obras em prédios arrendados, aprovado pelo Decreto-Lei n.º 157/2006, de 8 de agosto;\n\nc) Cessação de atividades causadoras de risco para a saúde do arrendatário, quando a injunção seja titulada pela intimação dirigida pelo arrendatário nos termos da alínea a) do n.º 2 do artigo 13.º-B da Lei n.º 12/2019, de 12 de fevereiro, acompanhada por auto emitido pela autoridade policial ou equiparada ou pela câmara municipal competente;\n\nd) Correção de deficiências do locado causadoras de risco grave para a saúde ou para a segurança de pessoas ou bens, quando a injunção seja titulada pela intimação dirigida pelo arrendatário nos termos da alínea b) do n.º 2 do artigo 13.º-B da Lei n.º 12/2019, de 12 de fevereiro, acompanhada por auto emitido pela câmara municipal competente;\n\ne) Correção de impedimento da fruição do locado, quando a injunção seja titulada pela intimação dirigida pelo arrendatário nos termos da alínea c) do n.º 2 do artigo 13.º-B da Lei n.º 12/2019, de 12 de fevereiro, acompanhada por auto emitido pela autoridade policial ou equiparada ou pela câmara municipal competente;\n\n2 - Caso seja demonstrada a apresentação de requerimento da vistoria prevista no n.º 3 do artigo 13.º-B da Lei n.º 12/2019, de 12 de fevereiro, dentro do prazo estabelecido no n.º 7 do mesmo artigo, a câmara municipal é notificada para envio do referido auto no prazo de 20 dias, suspendendo-se o processo até receção do referido auto, sem prejuízo do disposto no número seguinte.\n\n3 - Com o decretamento das injunções previstas nas alíneas c) a e) do n.º 1, a sanção pecuniária prevista no n.º 5 do artigo 13.º-B da Lei n.º 12/2019, de 12 de fevereiro, passa a ser, por cada dia de incumprimento a partir dessa data, no valor de 50 euros, podendo ser deduzida pelo arrendatário do pagamento das rendas mensais vincendas a partir dessa data, até que o cumprimento da injunção seja demonstrado pelo senhorio ao arrendatário nos termos do artigo 9.º\n\n4 - À sanção pecuniária prevista no número anterior aplica-se o disposto no n.º 6 do artigo 13.º-B da Lei n.º 12/2019, de 12 de fevereiro.\n\n5 - O processo de injunção em matéria de arrendamento é objeto de diploma próprio.\n\n> Aditado pelo/a Artigo 5.º do/a [Lei n.º 13/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/13-2019-119397715), em vigor a partir de 2019-02-13"
+  },
+  "119476627": {
+   "fragment_id": "119476399",
+   "type": 11,
+   "heading": "Artigo 15.º-U — Serviço de Injunção em Matéria de Arrendamento",
+   "in_force_from": "2019-02-13",
+   "changed_by": [
+    "Aditado pelo/a Artigo 5.º do/a [Lei n.º 13/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/13-2019-119397715), em vigor a partir de 2019-02-13"
+   ],
+   "markdown": "###### Artigo 15.º-U — Serviço de Injunção em Matéria de Arrendamento\n\n1 - É criado, junto da Direção-Geral da Administração da Justiça, o Serviço de Injunção em Matéria de Arrendamento (SIMA), destinado a assegurar a tramitação da injunção em matéria de arrendamento prevista no artigo anterior.\n\n2 - O SIMA tem competência em todo o território nacional.\n\n> Aditado pelo/a Artigo 5.º do/a [Lei n.º 13/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/13-2019-119397715), em vigor a partir de 2019-02-13"
+  },
   "119476617": {
    "fragment_id": "38329875",
    "type": 8,
@@ -4968,71 +5024,6 @@
    ],
    "markdown": "#### Secção VII — Determinação da renda\n\n> Alterado pelo/a Artigo 3.º do/a [Lei n.º 12/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/12-2019-119397714)"
   },
-  "119476620": {
-   "fragment_id": "39868475",
-   "type": 11,
-   "heading": "Artigo 10.º — Vicissitudes",
-   "in_force_from": "2019-02-13",
-   "changed_by": [
-    "Alterado pelo/a Artigo 4.º do/a [Lei n.º 13/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/13-2019-119397715), em vigor a partir de 2019-02-13",
-    "Alterado pelo/a Artigo 1.º do/a [Lei n.º 43/2017 - Diário da República n.º 114/2017, Série I de 2017-06-14](https://diariodarepublica.pt/dr/detalhe/lei/43-2017-107514240), em vigor a partir de 2017-06-15",
-    "Alterado pelo/a Artigo 4.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-12"
-   ],
-   "markdown": "###### Artigo 10.º — Vicissitudes\n\n1 - A comunicação prevista no n.º 1 do artigo anterior considera-se realizada ainda que:\n\na) A carta seja devolvida por o destinatário se ter recusado a recebê-la;\n\nb) O aviso de recepção tenha sido assinado por pessoa diferente do destinatário.\n\n2 - O disposto no número anterior não se aplica às cartas que:\n\na) Constituam iniciativa do senhorio para a transição para o NRAU e atualização da renda, nos termos dos artigos 30.º e 50.º; ou\n\nb) Integrem título para pagamento de rendas, encargos ou despesas ou que possam servir de base ao procedimento especial de despejo, nos termos dos artigos 14.º-A e 15.º, respetivamente, salvo nos casos de domicílio convencionado nos termos da alínea c) do n.º 7 do artigo anterior.\n\nc) Sejam devolvidas por não terem sido levantadas no prazo previsto no regulamento dos serviços postais.\n\n3 - Nas situações previstas no número anterior, o remetente deve enviar nova carta registada com aviso de receção, decorridos que sejam 30 a 60 dias sobre a data do envio da primeira carta.\n\n4 - Se a nova carta voltar a ser devolvida, nos termos da alínea a) do n.º 1 e da alínea c) do n.º 2, considera-se a comunicação recebida no 10.º dia posterior ao do seu envio.\n\n5 - Nos casos previstos nas alíneas a) e b) do n.º 7 do artigo anterior, se:\n\na) O destinatário da comunicação recusar a assinatura do original ou a receção do duplicado da comunicação e cópia dos documentos que a acompanhem, o advogado, solicitador ou agente de execução lavra nota do incidente e a comunicação considera-se efetuada no próprio dia face à certificação da ocorrência;\n\nb) Não for possível localizar o destinatário da comunicação, o senhorio remete carta registada com aviso de receção para o local arrendado, decorridos 30 a 60 dias sobre a data em que o destinatário não foi localizado, e considera-se a comunicação recebida no 10.º dia posterior ao do seu envio.\n\n> Alterado pelo/a Artigo 4.º do/a [Lei n.º 13/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/13-2019-119397715), em vigor a partir de 2019-02-13\n\n> Alterado pelo/a Artigo 1.º do/a [Lei n.º 43/2017 - Diário da República n.º 114/2017, Série I de 2017-06-14](https://diariodarepublica.pt/dr/detalhe/lei/43-2017-107514240), em vigor a partir de 2017-06-15\n\n> Alterado pelo/a Artigo 4.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-12"
-  },
-  "120612438": {
-   "fragment_id": "119476393",
-   "type": 11,
-   "heading": "Artigo 13.º-B — Intimação para tomar providências",
-   "in_force_from": "2019-02-13",
-   "changed_by": [
-    "Retificado pelo/a [Declaração de Retificação n.º 7/2019 - Diário da República n.º 47/2019, Série I de 2019-03-07](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/7-2019-120672707), em vigor a partir de 2019-02-13",
-    "Aditado pelo/a Artigo 2.º do/a [Lei n.º 12/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/12-2019-119397714), em vigor a partir de 2019-02-13"
-   ],
-   "markdown": "###### Artigo 13.º-B — Intimação para tomar providências\n\n1 - Sem prejuízo da responsabilidade civil, criminal ou contraordenacional decorrente dos atos e omissões em que se consubstancie o comportamento previsto no artigo anterior, o arrendatário pode intimar o senhorio a tomar providências ao seu alcance no sentido de:\n\na) Cessar a produção de ruído fora dos limites legalmente estabelecidos ou de outros atos, praticados por si ou por interposta pessoa, suscetíveis de causar prejuízo para a sua saúde e a das pessoas que com ele residam legitimamente no locado;\n\nb) Corrigir deficiências do locado ou das partes comuns do respetivo edifício que constituam risco grave para a saúde ou segurança de pessoas e bens;\n\nc) Corrigir outras situações que impeçam a fruição do locado, o acesso ao mesmo ou a serviços essenciais como as ligações às redes de água, eletricidade, gás ou esgotos.\n\n2 - A intimação prevista no número anterior é feita nos termos do artigo 9.º e deve conter a exposição dos factos em que se fundamenta.\n\n3 - Independentemente da apresentação da intimação prevista no n.º 1, o arrendatário pode requerer à câmara municipal competente a realização de uma vistoria ao locado para verificação das situações previstas no n.º 1, a qual possui natureza urgente e deve ser realizada no prazo máximo de 20 dias, devendo o respetivo auto ser emitido até 10 dias após a sua realização.\n\n4 - No prazo de 30 dias a contar da receção da intimação prevista nos n.os 1 e 2, o senhorio deve, mediante comunicação a enviar ao arrendatário nos mesmos termos, demonstrar a adoção das medidas necessárias para corrigir a situação visada ou expor as razões que justifiquem a não adoção do comportamento pretendido pelo arrendatário.\n\n5 - Em caso de falta de resposta nos termos previstos no número anterior, ou caso a situação se mantenha injustificadamente por corrigir, sem prejuízo da responsabilidade civil ou criminal que possa resultar dos mesmos factos e da possibilidade de recurso aos demais meios judiciais ou extrajudiciais ao seu dispor, o arrendatário pode:\n\na) Requerer uma injunção contra o senhorio, destinada a corrigir a situação exposta na intimação; e\n\nb) Exigir ao senhorio o pagamento de sanção pecuniária no valor de 20 (euro) por cada dia a partir do final do prazo previsto no número anterior, até que o senhorio lhe demonstre o cumprimento da intimação nos termos do artigo 9.º ou, em caso de incumprimento, até que seja decretada a injunção prevista na alínea anterior.\n\n6 - A sanção pecuniária prevista na alínea b) do número anterior é elevada em 50 % quando o arrendatário tenha idade igual ou superior a 65 anos ou grau comprovado de deficiência igual ou superior a 60 %.\n\n7 - A intimação prevista nos n.os 2 e 3 caduca, extinguindo-se a respetiva sanção pecuniária, se a injunção prevista na alínea a) do n.º 5 não for requerida no prazo de 30 dias a contar do termo do prazo previsto no n.º 4, ou se for indeferida.\n\n> Retificado pelo/a [Declaração de Retificação n.º 7/2019 - Diário da República n.º 47/2019, Série I de 2019-03-07](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/7-2019-120672707), em vigor a partir de 2019-02-13\n\n> Aditado pelo/a Artigo 2.º do/a [Lei n.º 12/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/12-2019-119397714), em vigor a partir de 2019-02-13"
-  },
-  "119476621": {
-   "fragment_id": "115012790",
-   "type": 11,
-   "heading": "Artigo 14.º-A — Título para pagamento de rendas, encargos ou despesas",
-   "in_force_from": "2019-02-13",
-   "changed_by": [
-    "Alterado pelo/a Artigo 4.º do/a [Lei n.º 13/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/13-2019-119397715), em vigor a partir de 2019-02-13",
-    "Aditado pelo/a Artigo 5.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-12"
-   ],
-   "markdown": "###### Artigo 14.º-A — Título para pagamento de rendas, encargos ou despesas\n\n1 - O contrato de arrendamento, quando acompanhado do comprovativo de comunicação ao arrendatário do montante em dívida, é título executivo para a execução para pagamento de quantia certa correspondente às rendas, aos encargos ou às despesas que corram por conta do arrendatário.\n\n2 - O contrato de arrendamento, quando acompanhado da comunicação ao senhorio do valor em dívida, prevista no n.º 3 do artigo 22.º-C do regime jurídico das obras em prédios arrendados, aprovado pelo Decreto-Lei n.º 157/2006, de 8 de agosto, é título executivo para a execução para pagamento de quantia certa correspondente à compensação pela execução de obras pelo arrendatário em substituição do senhorio.\n\n> Alterado pelo/a Artigo 4.º do/a [Lei n.º 13/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/13-2019-119397715), em vigor a partir de 2019-02-13\n\n> Aditado pelo/a Artigo 5.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-12"
-  },
-  "119476625": {
-   "fragment_id": "119476397",
-   "type": 3,
-   "heading": "Subsecção III — Injunção",
-   "in_force_from": "2019-02-13",
-   "changed_by": [
-    "Aditado pelo/a Artigo 6.º do/a [Lei n.º 13/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/13-2019-119397715), em vigor a partir de 2019-02-13"
-   ],
-   "markdown": "##### Subsecção III — Injunção\n\n> Aditado pelo/a Artigo 6.º do/a [Lei n.º 13/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/13-2019-119397715), em vigor a partir de 2019-02-13"
-  },
-  "121924691": {
-   "fragment_id": "119476398",
-   "type": 11,
-   "heading": "Artigo 15.º-T — Injunção em matéria de arrendamento",
-   "in_force_from": "2019-02-13",
-   "changed_by": [
-    "Retificado pelo/a [Declaração de Retificação n.º 11/2019 - Diário da República n.º 67/2019, Série I de 2019-04-04](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/11-2019-121987030), em vigor a partir de 2019-02-13",
-    "Aditado pelo/a Artigo 5.º do/a [Lei n.º 13/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/13-2019-119397715), em vigor a partir de 2019-02-13"
-   ],
-   "markdown": "###### Artigo 15.º-T — Injunção em matéria de arrendamento\n\n1 - A injunção em matéria de arrendamento (IMA) é um meio processual que se destina a efetivar os seguintes direitos do arrendatário:\n\na) Pagamento de quantia certa do valor da compensação em dívida por execução de obras em substituição do senhorio, em caso de execução de intimação emitida ao abrigo do n.º 2 do artigo 89.º do regime jurídico da urbanização e da edificação, aprovado pelo Decreto-Lei n.º 555/99, de 16 de dezembro, ou do n.º 1 do artigo 55.º do regime jurídico da reabilitação urbana, aprovado pelo Decreto-Lei n.º 307/2009, de 23 de outubro, quando a injunção seja titulada pelo contrato de arrendamento, acompanhado da comunicação prevista no n.º 3 do artigo 22.º-C do regime jurídico das obras em prédios arrendados, aprovado pelo Decreto-Lei n.º 157/2006, de 8 de agosto, e de cópia da intimação a que se reporta;\n\nb) Pagamento de quantia certa do valor da compensação em dívida por execução de obras em substituição do senhorio, nos casos de reparações previstas nos n.os 1 ou 2 do artigo 1036.º do Código Civil, quando a injunção seja titulada pelo contrato de arrendamento, acompanhado da comunicação prevista no n.º 3 do artigo 22.º-C do regime jurídico das obras em prédios arrendados, aprovado pelo Decreto-Lei n.º 157/2006, de 8 de agosto;\n\nc) Cessação de atividades causadoras de risco para a saúde do arrendatário, quando a injunção seja titulada pela intimação dirigida pelo arrendatário nos termos da alínea a) do n.º 1 do artigo 13.º-B acompanhada por auto emitido pela autoridade policial ou equiparada ou pela câmara municipal competente;\n\nd) Correção de deficiências do locado causadoras de risco grave para a saúde ou para a segurança de pessoas ou bens, quando a injunção seja titulada pela intimação dirigida pelo arrendatário nos termos da alínea b) do n.º 1 do artigo 13.º-B acompanhada por auto emitido pela câmara municipal competente;\n\ne) Correção de impedimento da fruição do locado, quando a injunção seja titulada pela intimação dirigida pelo arrendatário nos termos da alínea c) do n.º 1 do artigo 13.º-B acompanhada por auto emitido pela autoridade policial ou equiparada ou pela câmara municipal competente;\n\n2 - Caso seja demonstrada a apresentação de requerimento da vistoria prevista no n.º 3 do artigo 13.º-B, dentro do prazo estabelecido no n.º 7 do mesmo artigo, a câmara municipal é notificada para envio do referido auto no prazo de 20 dias, suspendendo-se o processo até receção do referido auto, sem prejuízo do disposto no número seguinte.\n\n3 - Com o decretamento das injunções previstas nas alíneas c) a e) do n.º 1, a sanção pecuniária prevista na alínea b) no n.º 5 do artigo 13.º-B, passa a ser, por cada dia de incumprimento a partir dessa data, no valor de 50 euros, podendo ser deduzida pelo arrendatário do pagamento das rendas mensais vincendas a partir dessa data, até que o cumprimento da injunção seja demonstrado pelo senhorio ao arrendatário nos termos do artigo 9.º\n\n4 - À sanção pecuniária prevista no número anterior aplica-se o disposto no n.º 6 do artigo 13.º-B.\n\n5 - O processo de injunção em matéria de arrendamento é objeto de diploma próprio.\n\n> Retificado pelo/a [Declaração de Retificação n.º 11/2019 - Diário da República n.º 67/2019, Série I de 2019-04-04](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/11-2019-121987030), em vigor a partir de 2019-02-13\n\n> Aditado pelo/a Artigo 5.º do/a [Lei n.º 13/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/13-2019-119397715), em vigor a partir de 2019-02-13"
-  },
-  "119476627": {
-   "fragment_id": "119476399",
-   "type": 11,
-   "heading": "Artigo 15.º-U — Serviço de Injunção em Matéria de Arrendamento",
-   "in_force_from": "2019-02-13",
-   "changed_by": [
-    "Aditado pelo/a Artigo 5.º do/a [Lei n.º 13/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/13-2019-119397715), em vigor a partir de 2019-02-13"
-   ],
-   "markdown": "###### Artigo 15.º-U — Serviço de Injunção em Matéria de Arrendamento\n\n1 - É criado, junto da Direção-Geral da Administração da Justiça, o Serviço de Injunção em Matéria de Arrendamento (SIMA), destinado a assegurar a tramitação da injunção em matéria de arrendamento prevista no artigo anterior.\n\n2 - O SIMA tem competência em todo o território nacional.\n\n> Aditado pelo/a Artigo 5.º do/a [Lei n.º 13/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/13-2019-119397715), em vigor a partir de 2019-02-13"
-  },
   "167904994": {
    "fragment_id": "39870175",
    "type": 11,
@@ -5045,19 +5036,18 @@
    ],
    "markdown": "###### Artigo 28.º — Regime\n\n1 - Aos contratos a que se refere o artigo anterior aplica-se, com as necessárias adaptações, o disposto no artigo 26.º, com as especificidades constantes dos números seguintes e dos artigos 30.º a 37.º e 50.º a 54.º\n\n2 - Aos contratos referidos no número anterior não se aplica o disposto na alínea c) do artigo 1101.º do Código Civil.\n\n3 - (Revogado).\n\n4- (Revogado).\n\n5- (Revogado)\n\n> Alterado pelo/a Artigo 12.º do/a [Lei n.º 13/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/13-2019-119397715), em vigor a partir de 2019-02-13\n\n> Alterado pelo/a Artigo 3.º do/a [Lei n.º 79/2014 - Diário da República n.º 245/2014, Série I de 2014-12-19](https://diariodarepublica.pt/dr/detalhe/lei/79-2014-65949851), em vigor a partir de 2015-01-18\n\n> Alterado pelo/a Artigo 4.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-12"
   },
-  "131182563": {
+  "119476622": {
    "fragment_id": "41274775",
    "type": 11,
    "heading": "Artigo 35.º — Arrendatário com RABC inferior a cinco RMNA",
-   "in_force_from": "2020-04-01",
+   "in_force_from": "2019-02-13",
    "changed_by": [
-    "Alterado pelo/a Artigo 401.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01",
     "Alterado pelo/a Artigo 4.º do/a [Lei n.º 13/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/13-2019-119397715), em vigor a partir de 2019-02-13",
     "Alterado pelo/a Artigo 1.º do/a [Lei n.º 43/2017 - Diário da República n.º 114/2017, Série I de 2017-06-14](https://diariodarepublica.pt/dr/detalhe/lei/43-2017-107514240), em vigor a partir de 2017-06-15",
     "Alterado pelo/a Artigo 3.º do/a [Lei n.º 79/2014 - Diário da República n.º 245/2014, Série I de 2014-12-19](https://diariodarepublica.pt/dr/detalhe/lei/79-2014-65949851), em vigor a partir de 2015-01-18",
     "Alterado pelo/a Artigo 4.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-12"
    ],
-   "markdown": "###### Artigo 35.º — Arrendatário com RABC inferior a cinco RMNA\n\n1 - Caso o arrendatário invoque e comprove que o RABC do seu agregado familiar é inferior a cinco RMNA, o contrato só fica submetido ao NRAU mediante acordo entre as partes ou, na falta deste, no prazo de 10 anos a contar da receção, pelo senhorio, da resposta do arrendatário nos termos da alínea a) do n.º 4 do artigo 31.º\n\n2 - No período de 10 anos referido no número anterior, a renda pode ser atualizada nos seguintes termos:\n\na) O valor atualizado da renda tem como limite máximo o valor anual correspondente a 1/15 do valor do locado;\n\nb) O valor do locado corresponde ao valor da avaliação realizada nos termos dos artigos 38.º e seguintes do CIMI;\n\nc) O valor atualizado da renda corresponde, até à aprovação dos mecanismos de proteção e compensação social:\n\ni) A um máximo de 25 % do RABC do agregado familiar do arrendatário, com o limite previsto na alínea a);\n\nii) A um máximo de 17 % do RABC do agregado familiar do arrendatário, com o limite previsto na alínea a), no caso de o rendimento do agregado familiar ser inferior a (euro) 1500 mensais;\n\niii) A um máximo de 15 % do RABC do agregado familiar do arrendatário, com o limite previsto na alínea a), no caso de o rendimento do agregado familiar ser inferior a (euro) 1000 mensais;\n\niv) A um máximo de 13 % do RABC do agregado familiar do arrendatário, com o limite previsto na alínea a), no caso de o rendimento do agregado familiar ser inferior a (euro) 750 mensais;\n\nv) A um máximo de 10 % do RABC do agregado familiar do arrendatário, com o limite previsto na alínea a), no caso de o rendimento do agregado familiar ser inferior a (euro) 500 mensais.\n\nd) O arrendatário pode requerer a reavaliação do locado, nos termos do Código do IMI.\n\n3 - Quando for atualizada, a renda é devida no 1.º dia do 2.º mês seguinte ao da receção, pelo arrendatário, da comunicação com o respetivo valor.\n\n4 - Sem prejuízo do disposto no número seguinte, o valor atualizado da renda, no período de 10 anos referido no n.º 1, corresponde ao valor da primeira renda devida.\n\n5 - No mês correspondente àquele em que foi feita a invocação da circunstância regulada no presente artigo e pela mesma forma, o arrendatário faz prova anual do rendimento perante o senhorio, sob pena de não poder prevalecer-se da mesma.\n\n6 - Findo o prazo de 10 anos referido no n.º 1, o senhorio pode promover a transição do contrato para o NRAU, aplicando-se, com as necessárias adaptações, o disposto nos artigos 30.º e seguintes, com as seguintes especificidades:\n\na) O arrendatário não pode invocar as circunstâncias previstas nas alíneas do n.º 4 do artigo 31.º;\n\nb) No silêncio ou na falta de acordo das partes acerca do tipo ou da duração do contrato, este considera-se celebrado com prazo certo, pelo período de cinco anos.\n\n> Alterado pelo/a Artigo 401.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01\n\n> Alterado pelo/a Artigo 4.º do/a [Lei n.º 13/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/13-2019-119397715), em vigor a partir de 2019-02-13\n\n> Alterado pelo/a Artigo 1.º do/a [Lei n.º 43/2017 - Diário da República n.º 114/2017, Série I de 2017-06-14](https://diariodarepublica.pt/dr/detalhe/lei/43-2017-107514240), em vigor a partir de 2017-06-15\n\n> Alterado pelo/a Artigo 3.º do/a [Lei n.º 79/2014 - Diário da República n.º 245/2014, Série I de 2014-12-19](https://diariodarepublica.pt/dr/detalhe/lei/79-2014-65949851), em vigor a partir de 2015-01-18\n\n> Alterado pelo/a Artigo 4.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-12"
+   "markdown": "###### Artigo 35.º — Arrendatário com RABC inferior a cinco RMNA\n\n1 - Caso o arrendatário invoque e comprove que o RABC do seu agregado familiar é inferior a cinco RMNA, o contrato só fica submetido ao NRAU mediante acordo entre as partes ou, na falta deste, no prazo de oito anos a contar da receção, pelo senhorio, da resposta do arrendatário nos termos da alínea a) do n.º 4 do artigo 31.º\n\n2 - No período de oito anos referido no número anterior, a renda pode ser atualizada nos seguintes termos:\n\na) O valor atualizado da renda tem como limite máximo o valor anual correspondente a 1/15 do valor do locado;\n\nb) O valor do locado corresponde ao valor da avaliação realizada nos termos dos artigos 38.º e seguintes do CIMI;\n\nc) O valor atualizado da renda corresponde, até à aprovação dos mecanismos de proteção e compensação social:\n\ni) A um máximo de 25 % do RABC do agregado familiar do arrendatário, com o limite previsto na alínea a);\n\nii) A um máximo de 17 % do RABC do agregado familiar do arrendatário, com o limite previsto na alínea a), no caso de o rendimento do agregado familiar ser inferior a (euro) 1500 mensais;\n\niii) A um máximo de 15 % do RABC do agregado familiar do arrendatário, com o limite previsto na alínea a), no caso de o rendimento do agregado familiar ser inferior a (euro) 1000 mensais;\n\niv) A um máximo de 13 % do RABC do agregado familiar do arrendatário, com o limite previsto na alínea a), no caso de o rendimento do agregado familiar ser inferior a (euro) 750 mensais;\n\nv) A um máximo de 10 % do RABC do agregado familiar do arrendatário, com o limite previsto na alínea a), no caso de o rendimento do agregado familiar ser inferior a (euro) 500 mensais.\n\nd) O arrendatário pode requerer a reavaliação do locado, nos termos do Código do IMI.\n\n3 - Quando for atualizada, a renda é devida no 1.º dia do 2.º mês seguinte ao da receção, pelo arrendatário, da comunicação com o respetivo valor.\n\n4 - Sem prejuízo do disposto no número seguinte, o valor atualizado da renda, no período de oito anos referido no n.º 1, corresponde ao valor da primeira renda devida.\n\n5 - No mês correspondente àquele em que foi feita a invocação da circunstância regulada no presente artigo e pela mesma forma, o arrendatário faz prova anual do rendimento perante o senhorio, sob pena de não poder prevalecer-se da mesma.\n\n6 - Findo o prazo de oito anos referido no n.º 1, o senhorio pode promover a transição do contrato para o NRAU, aplicando-se, com as necessárias adaptações, o disposto nos artigos 30.º e seguintes, com as seguintes especificidades\n\na) O arrendatário não pode invocar as circunstâncias previstas nas alíneas do n.º 4 do artigo 31.º;\n\nb) No silêncio ou na falta de acordo das partes acerca do tipo ou da duração do contrato, este considera-se celebrado com prazo certo, pelo período de cinco anos.\n\n> Alterado pelo/a Artigo 4.º do/a [Lei n.º 13/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/13-2019-119397715), em vigor a partir de 2019-02-13\n\n> Alterado pelo/a Artigo 1.º do/a [Lei n.º 43/2017 - Diário da República n.º 114/2017, Série I de 2017-06-14](https://diariodarepublica.pt/dr/detalhe/lei/43-2017-107514240), em vigor a partir de 2017-06-15\n\n> Alterado pelo/a Artigo 3.º do/a [Lei n.º 79/2014 - Diário da República n.º 245/2014, Série I de 2014-12-19](https://diariodarepublica.pt/dr/detalhe/lei/79-2014-65949851), em vigor a partir de 2015-01-18\n\n> Alterado pelo/a Artigo 4.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-12"
   },
   "119476623": {
    "fragment_id": "41274875",
@@ -5212,6 +5202,42 @@
     "Alterado pelo/a Artigo 2.º do/a [Lei n.º 13/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/13-2019-119397715), em vigor a partir de 2019-02-13"
    ],
    "markdown": "###### Artigo 1110.º — Duração, denúncia ou oposição à renovação\n\n1 - As regras relativas à duração, denúncia e oposição à renovação dos contratos de arrendamento para fins não habitacionais são livremente estabelecidas pelas partes, aplicando-se, na falta de estipulação, o disposto quanto ao arrendamento para habitação, sem prejuízo do disposto no presente artigo e no seguinte.\n\n2 - Na falta de estipulação, o contrato considera-se celebrado com prazo certo, pelo período de 10 anos, não podendo o arrendatário denunciá-lo com antecedência inferior a um ano.\n\n3 - Salvo estipulação em contrário, o contrato celebrado por prazo certo renova-se automaticamente no seu termo e por períodos sucessivos de igual duração ou de cinco anos se esta for inferior, sem prejuízo do disposto no n.º 2 do artigo 1096.º\n\n4 - Nos cinco primeiros anos após o início do contrato, independentemente do prazo estipulado, o senhorio não pode opor-se à renovação.\n\n> Alterado pelo/a Artigo 2.º do/a [Lei n.º 13/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/13-2019-119397715), em vigor a partir de 2019-02-13"
+  },
+  "120612438": {
+   "fragment_id": "119476393",
+   "type": 11,
+   "heading": "Artigo 13.º-B — Intimação para tomar providências",
+   "in_force_from": "2019-02-13",
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 7/2019 - Diário da República n.º 47/2019, Série I de 2019-03-07](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/7-2019-120672707), em vigor a partir de 2019-02-13",
+    "Aditado pelo/a Artigo 2.º do/a [Lei n.º 12/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/12-2019-119397714), em vigor a partir de 2019-02-13"
+   ],
+   "markdown": "###### Artigo 13.º-B — Intimação para tomar providências\n\n1 - Sem prejuízo da responsabilidade civil, criminal ou contraordenacional decorrente dos atos e omissões em que se consubstancie o comportamento previsto no artigo anterior, o arrendatário pode intimar o senhorio a tomar providências ao seu alcance no sentido de:\n\na) Cessar a produção de ruído fora dos limites legalmente estabelecidos ou de outros atos, praticados por si ou por interposta pessoa, suscetíveis de causar prejuízo para a sua saúde e a das pessoas que com ele residam legitimamente no locado;\n\nb) Corrigir deficiências do locado ou das partes comuns do respetivo edifício que constituam risco grave para a saúde ou segurança de pessoas e bens;\n\nc) Corrigir outras situações que impeçam a fruição do locado, o acesso ao mesmo ou a serviços essenciais como as ligações às redes de água, eletricidade, gás ou esgotos.\n\n2 - A intimação prevista no número anterior é feita nos termos do artigo 9.º e deve conter a exposição dos factos em que se fundamenta.\n\n3 - Independentemente da apresentação da intimação prevista no n.º 1, o arrendatário pode requerer à câmara municipal competente a realização de uma vistoria ao locado para verificação das situações previstas no n.º 1, a qual possui natureza urgente e deve ser realizada no prazo máximo de 20 dias, devendo o respetivo auto ser emitido até 10 dias após a sua realização.\n\n4 - No prazo de 30 dias a contar da receção da intimação prevista nos n.os 1 e 2, o senhorio deve, mediante comunicação a enviar ao arrendatário nos mesmos termos, demonstrar a adoção das medidas necessárias para corrigir a situação visada ou expor as razões que justifiquem a não adoção do comportamento pretendido pelo arrendatário.\n\n5 - Em caso de falta de resposta nos termos previstos no número anterior, ou caso a situação se mantenha injustificadamente por corrigir, sem prejuízo da responsabilidade civil ou criminal que possa resultar dos mesmos factos e da possibilidade de recurso aos demais meios judiciais ou extrajudiciais ao seu dispor, o arrendatário pode:\n\na) Requerer uma injunção contra o senhorio, destinada a corrigir a situação exposta na intimação; e\n\nb) Exigir ao senhorio o pagamento de sanção pecuniária no valor de 20 (euro) por cada dia a partir do final do prazo previsto no número anterior, até que o senhorio lhe demonstre o cumprimento da intimação nos termos do artigo 9.º ou, em caso de incumprimento, até que seja decretada a injunção prevista na alínea anterior.\n\n6 - A sanção pecuniária prevista na alínea b) do número anterior é elevada em 50 % quando o arrendatário tenha idade igual ou superior a 65 anos ou grau comprovado de deficiência igual ou superior a 60 %.\n\n7 - A intimação prevista nos n.os 2 e 3 caduca, extinguindo-se a respetiva sanção pecuniária, se a injunção prevista na alínea a) do n.º 5 não for requerida no prazo de 30 dias a contar do termo do prazo previsto no n.º 4, ou se for indeferida.\n\n> Retificado pelo/a [Declaração de Retificação n.º 7/2019 - Diário da República n.º 47/2019, Série I de 2019-03-07](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/7-2019-120672707), em vigor a partir de 2019-02-13\n\n> Aditado pelo/a Artigo 2.º do/a [Lei n.º 12/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/12-2019-119397714), em vigor a partir de 2019-02-13"
+  },
+  "121924691": {
+   "fragment_id": "119476398",
+   "type": 11,
+   "heading": "Artigo 15.º-T — Injunção em matéria de arrendamento",
+   "in_force_from": "2019-02-13",
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 11/2019 - Diário da República n.º 67/2019, Série I de 2019-04-04](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/11-2019-121987030), em vigor a partir de 2019-02-13",
+    "Aditado pelo/a Artigo 5.º do/a [Lei n.º 13/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/13-2019-119397715), em vigor a partir de 2019-02-13"
+   ],
+   "markdown": "###### Artigo 15.º-T — Injunção em matéria de arrendamento\n\n1 - A injunção em matéria de arrendamento (IMA) é um meio processual que se destina a efetivar os seguintes direitos do arrendatário:\n\na) Pagamento de quantia certa do valor da compensação em dívida por execução de obras em substituição do senhorio, em caso de execução de intimação emitida ao abrigo do n.º 2 do artigo 89.º do regime jurídico da urbanização e da edificação, aprovado pelo Decreto-Lei n.º 555/99, de 16 de dezembro, ou do n.º 1 do artigo 55.º do regime jurídico da reabilitação urbana, aprovado pelo Decreto-Lei n.º 307/2009, de 23 de outubro, quando a injunção seja titulada pelo contrato de arrendamento, acompanhado da comunicação prevista no n.º 3 do artigo 22.º-C do regime jurídico das obras em prédios arrendados, aprovado pelo Decreto-Lei n.º 157/2006, de 8 de agosto, e de cópia da intimação a que se reporta;\n\nb) Pagamento de quantia certa do valor da compensação em dívida por execução de obras em substituição do senhorio, nos casos de reparações previstas nos n.os 1 ou 2 do artigo 1036.º do Código Civil, quando a injunção seja titulada pelo contrato de arrendamento, acompanhado da comunicação prevista no n.º 3 do artigo 22.º-C do regime jurídico das obras em prédios arrendados, aprovado pelo Decreto-Lei n.º 157/2006, de 8 de agosto;\n\nc) Cessação de atividades causadoras de risco para a saúde do arrendatário, quando a injunção seja titulada pela intimação dirigida pelo arrendatário nos termos da alínea a) do n.º 1 do artigo 13.º-B acompanhada por auto emitido pela autoridade policial ou equiparada ou pela câmara municipal competente;\n\nd) Correção de deficiências do locado causadoras de risco grave para a saúde ou para a segurança de pessoas ou bens, quando a injunção seja titulada pela intimação dirigida pelo arrendatário nos termos da alínea b) do n.º 1 do artigo 13.º-B acompanhada por auto emitido pela câmara municipal competente;\n\ne) Correção de impedimento da fruição do locado, quando a injunção seja titulada pela intimação dirigida pelo arrendatário nos termos da alínea c) do n.º 1 do artigo 13.º-B acompanhada por auto emitido pela autoridade policial ou equiparada ou pela câmara municipal competente;\n\n2 - Caso seja demonstrada a apresentação de requerimento da vistoria prevista no n.º 3 do artigo 13.º-B, dentro do prazo estabelecido no n.º 7 do mesmo artigo, a câmara municipal é notificada para envio do referido auto no prazo de 20 dias, suspendendo-se o processo até receção do referido auto, sem prejuízo do disposto no número seguinte.\n\n3 - Com o decretamento das injunções previstas nas alíneas c) a e) do n.º 1, a sanção pecuniária prevista na alínea b) no n.º 5 do artigo 13.º-B, passa a ser, por cada dia de incumprimento a partir dessa data, no valor de 50 euros, podendo ser deduzida pelo arrendatário do pagamento das rendas mensais vincendas a partir dessa data, até que o cumprimento da injunção seja demonstrado pelo senhorio ao arrendatário nos termos do artigo 9.º\n\n4 - À sanção pecuniária prevista no número anterior aplica-se o disposto no n.º 6 do artigo 13.º-B.\n\n5 - O processo de injunção em matéria de arrendamento é objeto de diploma próprio.\n\n> Retificado pelo/a [Declaração de Retificação n.º 11/2019 - Diário da República n.º 67/2019, Série I de 2019-04-04](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/11-2019-121987030), em vigor a partir de 2019-02-13\n\n> Aditado pelo/a Artigo 5.º do/a [Lei n.º 13/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/13-2019-119397715), em vigor a partir de 2019-02-13"
+  },
+  "131182563": {
+   "fragment_id": "41274775",
+   "type": 11,
+   "heading": "Artigo 35.º — Arrendatário com RABC inferior a cinco RMNA",
+   "in_force_from": "2020-04-01",
+   "changed_by": [
+    "Alterado pelo/a Artigo 401.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01",
+    "Alterado pelo/a Artigo 4.º do/a [Lei n.º 13/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/13-2019-119397715), em vigor a partir de 2019-02-13",
+    "Alterado pelo/a Artigo 1.º do/a [Lei n.º 43/2017 - Diário da República n.º 114/2017, Série I de 2017-06-14](https://diariodarepublica.pt/dr/detalhe/lei/43-2017-107514240), em vigor a partir de 2017-06-15",
+    "Alterado pelo/a Artigo 3.º do/a [Lei n.º 79/2014 - Diário da República n.º 245/2014, Série I de 2014-12-19](https://diariodarepublica.pt/dr/detalhe/lei/79-2014-65949851), em vigor a partir de 2015-01-18",
+    "Alterado pelo/a Artigo 4.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-12"
+   ],
+   "markdown": "###### Artigo 35.º — Arrendatário com RABC inferior a cinco RMNA\n\n1 - Caso o arrendatário invoque e comprove que o RABC do seu agregado familiar é inferior a cinco RMNA, o contrato só fica submetido ao NRAU mediante acordo entre as partes ou, na falta deste, no prazo de 10 anos a contar da receção, pelo senhorio, da resposta do arrendatário nos termos da alínea a) do n.º 4 do artigo 31.º\n\n2 - No período de 10 anos referido no número anterior, a renda pode ser atualizada nos seguintes termos:\n\na) O valor atualizado da renda tem como limite máximo o valor anual correspondente a 1/15 do valor do locado;\n\nb) O valor do locado corresponde ao valor da avaliação realizada nos termos dos artigos 38.º e seguintes do CIMI;\n\nc) O valor atualizado da renda corresponde, até à aprovação dos mecanismos de proteção e compensação social:\n\ni) A um máximo de 25 % do RABC do agregado familiar do arrendatário, com o limite previsto na alínea a);\n\nii) A um máximo de 17 % do RABC do agregado familiar do arrendatário, com o limite previsto na alínea a), no caso de o rendimento do agregado familiar ser inferior a (euro) 1500 mensais;\n\niii) A um máximo de 15 % do RABC do agregado familiar do arrendatário, com o limite previsto na alínea a), no caso de o rendimento do agregado familiar ser inferior a (euro) 1000 mensais;\n\niv) A um máximo de 13 % do RABC do agregado familiar do arrendatário, com o limite previsto na alínea a), no caso de o rendimento do agregado familiar ser inferior a (euro) 750 mensais;\n\nv) A um máximo de 10 % do RABC do agregado familiar do arrendatário, com o limite previsto na alínea a), no caso de o rendimento do agregado familiar ser inferior a (euro) 500 mensais.\n\nd) O arrendatário pode requerer a reavaliação do locado, nos termos do Código do IMI.\n\n3 - Quando for atualizada, a renda é devida no 1.º dia do 2.º mês seguinte ao da receção, pelo arrendatário, da comunicação com o respetivo valor.\n\n4 - Sem prejuízo do disposto no número seguinte, o valor atualizado da renda, no período de 10 anos referido no n.º 1, corresponde ao valor da primeira renda devida.\n\n5 - No mês correspondente àquele em que foi feita a invocação da circunstância regulada no presente artigo e pela mesma forma, o arrendatário faz prova anual do rendimento perante o senhorio, sob pena de não poder prevalecer-se da mesma.\n\n6 - Findo o prazo de 10 anos referido no n.º 1, o senhorio pode promover a transição do contrato para o NRAU, aplicando-se, com as necessárias adaptações, o disposto nos artigos 30.º e seguintes, com as seguintes especificidades:\n\na) O arrendatário não pode invocar as circunstâncias previstas nas alíneas do n.º 4 do artigo 31.º;\n\nb) No silêncio ou na falta de acordo das partes acerca do tipo ou da duração do contrato, este considera-se celebrado com prazo certo, pelo período de cinco anos.\n\n> Alterado pelo/a Artigo 401.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01\n\n> Alterado pelo/a Artigo 4.º do/a [Lei n.º 13/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/13-2019-119397715), em vigor a partir de 2019-02-13\n\n> Alterado pelo/a Artigo 1.º do/a [Lei n.º 43/2017 - Diário da República n.º 114/2017, Série I de 2017-06-14](https://diariodarepublica.pt/dr/detalhe/lei/43-2017-107514240), em vigor a partir de 2017-06-15\n\n> Alterado pelo/a Artigo 3.º do/a [Lei n.º 79/2014 - Diário da República n.º 245/2014, Série I de 2014-12-19](https://diariodarepublica.pt/dr/detalhe/lei/79-2014-65949851), em vigor a partir de 2015-01-18\n\n> Alterado pelo/a Artigo 4.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-12"
   },
   "222587887": {
    "fragment_id": "39868875",
@@ -5527,5 +5553,17 @@
    ],
    "markdown": "###### Artigo 37.º — Valor da renda\n\nSe o valor da renda apurado nos termos da alínea b) do n.º 5 do artigo 33.º, do n.º 2 do artigo 35.º ou do n.º 6 do artigo 36.º for inferior ao valor que resultaria da atualização anual prevista no n.º 1 do artigo 24.º, é este o aplicável.\n\n> Alterado pelo/a Artigo 36.º do/a [Lei n.º 56/2023 - Diário da República n.º 194/2023, Série I de 2023-10-06](https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692), em vigor a partir de 2023-10-07\n\n> Alterado pelo/a Artigo 4.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-12"
   }
- }
+ },
+ "suspect_dates": [
+  {
+   "act": "Declaração de Retificação n.º 11/2019",
+   "date": "2019-02-13",
+   "published": "2019-04-04"
+  },
+  {
+   "act": "Declaração de Retificação n.º 7/2019",
+   "date": "2019-02-13",
+   "published": "2019-03-07"
+  }
+ ]
 }

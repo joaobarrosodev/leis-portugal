@@ -42,24 +42,19 @@ notes:
 language: por
 version:
   kind: consolidated
-  label: 'Versão consolidada pelo leis-portugal, sem valor oficial: alterações aplicadas com um LLM e verificadas às cegas'
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2012-08-11'
+  consolidation_date: '2026-12-20'
 version_history:
   file: resolucao-conselho-ministros-50-2012.versoes.json
-  count: 2
-  source_lastmod: null
+  count: 1
+  source_lastmod: '2026-09-15'
   versions:
-  - date: '2012-05-22'
+  - date: '2026-12-20'
     amending: null
     amending_title: null
     changes: []
-  - date: '2012-08-11'
-    amending: pt:dre:178997:por
-    amending_title: Resolução do Conselho de Ministros n.º 66/2012
-    changes:
-    - Altera Artigo unidades 28-33
-    - Altera Artigo unidades 35-40
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/resolconsmin/50/2012/05/22/p/dre/pt/html
@@ -72,21 +67,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/50-2012-551990
   metadata_url: https://data.dre.pt/eli/resolconsmin/50/2012/05/22/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/50-2012-551990
-  consolidated_url: null
-  retrieved_at: '2026-10-27T00:28:23Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/resolucao-conselho-ministros/2012-960671099
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/resolucao-conselho-ministros/2012-960671099
+  retrieved_at: '2026-12-20T09:52:08Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-09-15T00:00:00Z'
 integrity:
-  source_sha256: 79c4378db64c81e0abd324edf9c9c06008f8433d4c5fffddacfb6e65037769b1
+  source_sha256: a6c0096d264226b9d46efa134b775836cf731be7526a2e001d21b6df03b3f5d5
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-27T00:28:23Z'
-  notes: 'Texto em vigor consolidado pelo leis-portugal com as alterações publicadas em: Resolução do Conselho de Ministros
-    n.º 66/2012. Método e verificação: consolidacao/README.md e consolidacao/piloto/portugal/resolucoes-conselho-ministros/2012/resolucao-conselho-ministros-50-2012.alteracoes.json'
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:52:08Z'
+  notes: 1 versão(ões); histórico completo em resolucao-conselho-ministros-50-2012.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -143,13 +138,13 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-27T00:28:23Z'
+  checked_at: '2026-12-20T09:52:08Z'
   warnings: []
   errors: []
 ---
@@ -162,9 +157,9 @@ Este serviço inclui a ligação a uma rede de comunicações pública num local
 
 O serviço universal constitui, assim, um importante fator de desenvolvimento social, garantindo que, num mercado aberto e concorrencial, é assegurado a todos os cidadãos um meio de satisfazer as suas necessidades de comunicação mais essenciais.
 
-Até à data, o serviço universal tem sido assegurado pela PT Comunicações, S. A., ao abrigo de um contrato de concessão celebrado com o Estado Português, cujas bases foram aprovadas pelo [Decreto-Lei n.º 31/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2003-189487), de 17 de fevereiro.
+Até à data, o serviço universal tem sido assegurado pela PT Comunicações, S. A., ao abrigo de um contrato de concessão celebrado com o Estado Português, cujas bases foram aprovadas pelo Decreto-Lei n.º 31/2003, de 17 de fevereiro.
 
-Nos termos do n.º 2 do artigo 99.º da [Lei n.º 5/2004](https://diariodarepublica.pt/dr/detalhe/lei/5-2004-581061), de 10 de fevereiro, alterada e republicada pela [Lei n.º 51/2011](https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004), de 13 de setembro (Lei das Comunicações Electrónicas, doravante designada por LCE), a seleção da empresa ou empresas responsáveis pela prestação do serviço universal deve ser realizada através de um processo eficaz, objetivo, transparente e não discriminatório, assegurando que à partida todas as empresas possam ser designadas.
+Nos termos do n.º 2 do artigo 99.º da Lei n.º 5/2004, de 10 de fevereiro, alterada e republicada pela Lei n.º 51/2011, de 13 de setembro (Lei das Comunicações Electrónicas, doravante designada por LCE), a seleção da empresa ou empresas responsáveis pela prestação do serviço universal deve ser realizada através de um processo eficaz, objetivo, transparente e não discriminatório, assegurando que à partida todas as empresas possam ser designadas.
 
 Mais prevê o n.º 3 do artigo 99.º da LCE que o processo de seleção da empresa ou empresas responsáveis pela prestação do serviço universal deve seguir a forma de concurso, cabendo aos membros do Governo com competência nas áreas das finanças e das comunicações eletrónicas aprovar, por portaria, o regulamento do concurso.
 
@@ -172,7 +167,7 @@ O Estado Português pretende, assim, revogar o contrato de concessão celebrado 
 
 Com o objetivo de incentivar a participação no processo de seleção do maior número possível de entidades, autonomizou-se a seleção do prestador ou prestadores de serviço universal em três procedimentos concursais distintos, correspondentes às diferentes prestações do serviço universal referidas no artigo 87.º da LCE, a saber, a ligação a uma rede de comunicações pública num local fixo e a prestação de serviços telefónicos acessíveis ao público através dessa ligação, a oferta de postos públicos e a disponibilização de uma lista telefónica completa e de um serviço completo de informações de listas.
 
-Considerando o valor dos encargos associados aos concursos relativos à ligação a uma rede de comunicações pública num local fixo e prestação de serviços telefónicos através dessa ligação, bem como à oferta de postos públicos, o órgão competente para a decisão de contratar nestes procedimentos é o Conselho de Ministros, atento do disposto no n.º 1 do artigo 36.º do Código dos Contratos Públicos e na alínea e) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho.
+Considerando o valor dos encargos associados aos concursos relativos à ligação a uma rede de comunicações pública num local fixo e prestação de serviços telefónicos através dessa ligação, bem como à oferta de postos públicos, o órgão competente para a decisão de contratar nestes procedimentos é o Conselho de Ministros, atento do disposto no n.º 1 do artigo 36.º do Código dos Contratos Públicos e na alínea e) do n.º 1 do artigo 17.º do Decreto-Lei n.º 197/99, de 8 de junho.
 
 Os encargos associados a estes concursos serão suportados nos termos previstos no artigo 97.º da LCE.
 
@@ -182,19 +177,19 @@ O Governo resolve, assim, lançar três procedimentos concursais, na modalidade 
 
 Autoriza-se, para o efeito, o início dos procedimentos tendentes à seleção da empresa ou empresas adjudicatárias das prestações do serviço universal de ligação a uma rede de comunicações pública num local fixo e de serviços telefónicos acessíveis ao público, de oferta de postos públicos e de disponibilização de uma lista telefónica completa e de um serviço completo de informações de listas.
 
-Autoriza-se, ainda, a repartição de encargos associados aos dois primeiros procedimentos em anos económicos diferentes, atento o disposto no artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho.
+Autoriza-se, ainda, a repartição de encargos associados aos dois primeiros procedimentos em anos económicos diferentes, atento o disposto no artigo 22.º do Decreto-Lei n.º 197/99, de 8 de junho.
 
 Assim:
 
-Nos termos do artigo 99.º da [Lei n.º 5/2004](https://diariodarepublica.pt/dr/detalhe/lei/5-2004-581061), de 10 de fevereiro, alterada e republicada pela [Lei n.º 51/2011](https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004), de 13 de setembro (Lei das Comunicações Electrónicas ou LCE), do n.º 1 do artigo 36.º e do artigo 109.º do Código dos Contratos Públicos (CCP), da alínea e) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, e da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
+Nos termos do artigo 99.º da Lei n.º 5/2004, de 10 de fevereiro, alterada e republicada pela Lei n.º 51/2011, de 13 de setembro (Lei das Comunicações Electrónicas ou LCE), do n.º 1 do artigo 36.º e do artigo 109.º do Código dos Contratos Públicos (CCP), da alínea e) do n.º 1 do artigo 17.º do Decreto-Lei n.º 197/99, de 8 de junho, e da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
 1 - Contratar a prestação do serviço universal de comunicações eletrónicas, considerando como tal o conjunto mínimo de prestações definido na lei, com uma qualidade especificada e um preço acessível, que deve ser prestado de forma não discriminatória e independentemente da localização geográfica dos utilizadores.
 
 2 - Autonomizar a seleção do prestador ou prestadores de serviço universal em três procedimentos concursais distintos, correspondentes às diferentes prestações do serviço universal referidas no artigo 87.º da LCE, ou seja, a ligação a uma rede de comunicações pública num local fixo e a prestação de serviços telefónicos acessíveis ao público através dessa ligação, a oferta de postos públicos e a disponibilização de uma lista telefónica completa e de um serviço completo de informações de listas.
 
-3 - Autorizar, nos termos da alínea e) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, a realização da despesa com a adjudicação da prestação do serviço universal de ligação a uma rede de comunicações pública num local fixo e de serviços telefónicos acessíveis ao público, até ao montante máximo de (euro) 74 829 762,80, a que acresce IVA à taxa legal em vigor.
+3 - Autorizar, nos termos da alínea e) do n.º 1 do artigo 17.º do Decreto-Lei n.º 197/99, de 8 de junho, a realização da despesa com a adjudicação da prestação do serviço universal de ligação a uma rede de comunicações pública num local fixo e de serviços telefónicos acessíveis ao público, até ao montante máximo de (euro) 74 829 762,80, a que acresce IVA à taxa legal em vigor.
 
-4 - Autorizar, nos termos da alínea e) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, a realização da despesa com a adjudicação da prestação do serviço universal de oferta de postos públicos, até ao montante máximo de (euro) 12 333 000, a que acresce IVA à taxa legal em vigor.
+4 - Autorizar, nos termos da alínea e) do n.º 1 do artigo 17.º do Decreto-Lei n.º 197/99, de 8 de junho, a realização da despesa com a adjudicação da prestação do serviço universal de oferta de postos públicos, até ao montante máximo de (euro) 12 333 000, a que acresce IVA à taxa legal em vigor.
 
 5 - Determinar, para a seleção da empresa ou empresas adjudicatárias da prestação do serviço universal de ligação a uma rede de comunicações pública num local fixo e de serviços telefónicos acessíveis ao público, nos termos da alínea b) do n.º 1 do artigo 20.º do CCP, o recurso ao procedimento pré-contratual de concurso limitado por prévia qualificação, com publicação no Jornal Oficial da União Europeia.
 
@@ -220,8 +215,6 @@ Ano económico de 2019 - (euro) 14 465 952,56;
 
 Ano económico de 2020 - (euro) 500 000,00.
 
-> Alterado pelo/a [Resolução do Conselho de Ministros n.º 66/2012](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/66-2012-178997), publicado em 2012-08-06.
-
 11 - Autorizar a repartição dos encargos com os contratos decorrentes do procedimento previsto nos n.os 4 e 6 da presente resolução, da seguinte forma:
 
 Ano económico de 2015 - (euro) 2 466 600,00;
@@ -236,14 +229,14 @@ Ano económico de 2019 - (euro) 2 000000,00;
 
 Ano económico de 2020 - (euro) 416 600,00;
 
-Ano económico de 2021 - (euro) 50 000,00.
-
-> Alterado pelo/a [Resolução do Conselho de Ministros n.º 66/2012](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/66-2012-178997), publicado em 2012-08-06.
+Ano económico de 2021 - (...) 50 000,00.
 
 12 - Determinar que o montante fixado para cada ano pode ser acrescido do saldo apurado no ano que antecede.
 
 13 - Estabelecer que os encargos decorrentes da presente resolução são suportados nos termos do artigo 97.º da LCE.
 
 14 - A presente resolução produz efeitos desde a data da sua aprovação.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 66/2012 - Diário da República n.º 151/2012, Série I de 2012-08-06](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/66-2012-178997), com efeitos a partir de 2012-08-02.
 
 Presidência do Conselho de Ministros, 17 de maio de 2012. - O Primeiro-Ministro, Pedro Passos Coelho.

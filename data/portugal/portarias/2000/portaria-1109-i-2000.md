@@ -42,11 +42,11 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2001-09-20'
+  consolidation_date: '2003-10-18'
 version_history:
   file: portaria-1109-i-2000.versoes.json
-  count: 1
-  source_lastmod: '2026-11-19'
+  count: 2
+  source_lastmod: '2026-11-25'
   versions:
   - date: '2001-09-20'
     amending: pt:dre:650304:por
@@ -54,6 +54,17 @@ version_history:
     changes:
     - Altera Artigo 5.º
     - Altera Artigo 6.º
+  - date: '2003-10-18'
+    amending: pt:dre:481481:por
+    amending_title: Portaria n.º 1197/2003
+    changes:
+    - Altera Artigo 6.º
+    - Altera Artigo 10.º
+    - Altera Artigo 11.º
+    - Altera Artigo 13.º
+    - Altera Artigo 15.º
+    - Revoga Artigo 16.º
+    - Revoga Artigo 17.º
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/port/1109-i/2000/11/27/p/dre/pt/html
@@ -68,19 +79,19 @@ source:
   metadata_url: https://data.dre.pt/eli/port/1109-i/2000/11/27/p/dre/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2000-1005970517
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2000-1005970517
-  retrieved_at: '2026-11-23T16:13:13Z'
+  retrieved_at: '2026-12-20T10:03:50Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
-  source_modified_at: '2026-11-19T00:00:00Z'
+  source_modified_at: '2026-11-25T00:00:00Z'
 integrity:
-  source_sha256: a5a5ff3f2d44b84e8bb5a6d49d98b8c4c77a71d8c49703c6b91933c56ebb7157
+  source_sha256: d9b80d0ca14d8fce9388e9de4b5bdc13b5036f089a1c267168e033fc19592764
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-11-23T16:13:13Z'
-  notes: 1 versão(ões); histórico completo em portaria-1109-i-2000.versoes.json.
+  generated_at: '2026-12-20T10:03:50Z'
+  notes: 2 versão(ões); histórico completo em portaria-1109-i-2000.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -126,6 +137,12 @@ relationships:
   label: "Alterados os arts. 5º e 6º, pela PORT.1103-B/2001.2001.09.15.MPLA, DR.IS-B [215]2ºSupl\0l\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/portaria/1103-b-2001-650304
   date: '2001-09-15'
+- type: amended_by
+  target: pt:dre:481481:por
+  label: Altera Artigo 6.º; Altera Artigo 10.º; Altera Artigo 11.º; Altera Artigo 13.º; Altera Artigo 15.º; Revoga Artigo
+    16.º; Revoga Artigo 17.º
+  source: https://diariodarepublica.pt/dr/detalhe/portaria/1197-2003-481481
+  date: '2003-10-13'
 - type: cites
   target: celex:31999R1257
   label: null
@@ -143,7 +160,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-11-23T16:13:13Z'
+  checked_at: '2026-12-20T10:03:50Z'
   warnings: []
   errors: []
 ---
@@ -200,7 +217,7 @@ b) Caminhos rurais: autarquias locais.
 
 ###### Artigo 6.º — Despesas elegíveis
 
-São elegíveis as despesas com:
+1 - São elegíveis as despesas com:
 
 a) Elaboração de estudos e projectos até ao limite de 5% do custo da obra;
 
@@ -209,6 +226,12 @@ b) Construção ou beneficiação de caminhos, incluindo obras de arte, sinaliza
 c) Acompanhamento e fiscalização das obras;
 
 d) Controlo de qualidade em ensaios.
+
+2 - Para efeitos da elegibilidade das despesas mencionadas no número anterior, é considerada a data de apresentação da candidatura.
+
+3 - O disposto no número anterior é aplicável a todas as candidaturas aprovadas no âmbito da presente subacção.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1197/2003 - Diário da República n.º 237/2003, Série I-B de 2003-10-13](https://diariodarepublica.pt/dr/detalhe/portaria/1197-2003-481481), em vigor a partir de 2003-10-18.
 
 > Alterado pelo/a Assinatura 11.º do/a [Portaria n.º 1103-B/2001 - Diário da República n.º 215/2001, 2º Suplemento, Série I-B de 2001-09-15](https://diariodarepublica.pt/dr/detalhe/portaria/1103-b-2001-650304), em vigor a partir de 2001-09-20.
 
@@ -254,11 +277,15 @@ g) Zonas abrangidas por acções integradas de desenvolvimento de base territori
 
 h) Localização em zonas desfavorecidas.
 
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 1197/2003 - Diário da República n.º 237/2003, Série I-B de 2003-10-13](https://diariodarepublica.pt/dr/detalhe/portaria/1197-2003-481481), em vigor a partir de 2003-10-18.
+
 ###### Artigo 11.º — Contrato de atribuição das ajudas
 
 1 - A atribuição das ajudas previstas neste Regulamento faz-se ao abrigo de contratos celebrados entre o Instituto de Financiamento e Apoio ao Desenvolvimento da Agricultura e Pescas (IFADAP) e o beneficiário no prazo máximo de 30 dias a contar da data da notificação ao interessado e àquele Instituto da aprovação da candidatura.
 
 2 -  (Revogado.)
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 1197/2003 - Diário da República n.º 237/2003, Série I-B de 2003-10-13](https://diariodarepublica.pt/dr/detalhe/portaria/1197-2003-481481), em vigor a partir de 2003-10-18.
 
 ###### Artigo 12.º — Obrigações dos beneficiários
 
@@ -276,6 +303,8 @@ b) Assegurar a conservação e manutenção dos caminhos após a conclusão da o
 
 3 - Os prazos de início e conclusão das obras são estabelecidos no contrato.
 
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1197/2003 - Diário da República n.º 237/2003, Série I-B de 2003-10-13](https://diariodarepublica.pt/dr/detalhe/portaria/1197-2003-481481), em vigor a partir de 2003-10-18.
+
 ###### Artigo 14.º — Alterações aos investimentos
 
 As alterações aos projectos serão apreciadas e decididas de acordo com o processo de decisão.
@@ -288,12 +317,18 @@ As alterações aos projectos serão apreciadas e decididas de acordo com o proc
 
 3 - Poderão ser estabelecidos contratualmente mecanismos de adiantamento das ajudas, nos termos e condições previstos no artigo 52.º do Regulamento (CE) n.º 445/2002, da Comissão, de 26 de Fevereiro.
 
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1197/2003 - Diário da República n.º 237/2003, Série I-B de 2003-10-13](https://diariodarepublica.pt/dr/detalhe/portaria/1197-2003-481481), em vigor a partir de 2003-10-18.
+
 ###### Artigo 16.º — Candidaturas apresentadas no âmbito do QCA II
 
 As candidaturas apresentadas no âmbito do anterior Quadro Comunitário de Apoio e que não foram objecto de decisão, podem beneficiar das presentes ajudas, desde que reúnam as condições estabelecidas neste Regulamento e sejam reformuladas no prazo de 60 dias após a entrada em vigor deste Regulamento.
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 1197/2003 - Diário da República n.º 237/2003, Série I-B de 2003-10-13](https://diariodarepublica.pt/dr/detalhe/portaria/1197-2003-481481), em vigor a partir de 2003-10-18.
 
 ###### Artigo 17.º — Despesas já realizadas
 
 1 - Nas situações referidas no artigo anterior, são elegíveis as despesas realizadas a partir da data da apresentação da candidatura.
 
 2 - As despesas efectuadas a partir de 19 de Novembro de 1999 relativamente à elaboração de estudos e projectos e à realização de projectos de investimento ainda não apresentados, poderão ser consideradas elegíveis desde que os proponentes apresentem a respectiva candidatura no prazo de 60 dias contados a partir da data de entrada em vigor deste Regulamento.
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 1197/2003 - Diário da República n.º 237/2003, Série I-B de 2003-10-13](https://diariodarepublica.pt/dr/detalhe/portaria/1197-2003-481481), em vigor a partir de 2003-10-18.

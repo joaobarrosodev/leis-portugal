@@ -127,7 +127,8 @@
     "52098075",
     "52098175",
     "52098275"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -136,8 +137,11 @@
    "type": 15,
    "heading": "Diploma — Decreto-Lei n.º 78-A/98 de 31 de Março",
    "in_force_from": "2007-05-01",
-   "changed_by": [],
-   "markdown": "Com a criação, a título experimental, dos Centros de Formalidades das Empresas (CFE) de Lisboa e do Porto pelo Decreto-Lei n.º 55/97, de 8 de Março, pretendeu o Governo, através de uma forma simples, eficaz, barata e compatível com a realidade económica, lançar as bases de uma nova atitude da Administração Pública, que visa facilitar a vida empresarial, contribuindo para o aumento da eficácia, dos postos de trabalho e da competitividade dos agentes económicos.\n\nO modelo escolhido, implementado em Outubro de 1997, tem revelado um significativo êxito junto da sociedade civil, comprovado pela elevada procura registada naqueles serviços de atendimento público, consubstanciada na existência de mais de 2000 processos iniciados nos CFE de Lisboa e do Porto até ao final do ano transacto.\n\nDecorrido o período de consolidação desta iniciativa, torna-se agora necessário introduzir alterações de fundo, que visam alargar a rede de CFE, de uma forma racional, a todo o território nacional, resolvendo, simultaneamente, alguns constrangimentos pontuais decorrentes da natureza inovadora deste projecto.\n\nAssim:\n\nNos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:"
+   "changed_by": [
+    "Alterado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 116/2007 - Diário da República n.º 82/2007, Série I de 2007-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2007-521024), em vigor a partir de 2007-05-01",
+    "Alterado pelo/a [Decreto-Lei n.º 87/2000 - Diário da República n.º 110/2000, Série I-A de 2000-05-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2000-275243), em vigor a partir de 2000-05-17"
+   ],
+   "markdown": "Com a criação, a título experimental, dos Centros de Formalidades das Empresas (CFE) de Lisboa e do Porto pelo Decreto-Lei n.º 55/97, de 8 de Março, pretendeu o Governo, através de uma forma simples, eficaz, barata e compatível com a realidade económica, lançar as bases de uma nova atitude da Administração Pública, que visa facilitar a vida empresarial, contribuindo para o aumento da eficácia, dos postos de trabalho e da competitividade dos agentes económicos.\n\nO modelo escolhido, implementado em Outubro de 1997, tem revelado um significativo êxito junto da sociedade civil, comprovado pela elevada procura registada naqueles serviços de atendimento público, consubstanciada na existência de mais de 2000 processos iniciados nos CFE de Lisboa e do Porto até ao final do ano transacto.\n\nDecorrido o período de consolidação desta iniciativa, torna-se agora necessário introduzir alterações de fundo, que visam alargar a rede de CFE, de uma forma racional, a todo o território nacional, resolvendo, simultaneamente, alguns constrangimentos pontuais decorrentes da natureza inovadora deste projecto.\n\nAssim:\n\nNos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:\n\n> Alterado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 116/2007 - Diário da República n.º 82/2007, Série I de 2007-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2007-521024), em vigor a partir de 2007-05-01\n\n> Alterado pelo/a [Decreto-Lei n.º 87/2000 - Diário da República n.º 110/2000, Série I-A de 2000-05-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2000-275243), em vigor a partir de 2000-05-17"
   },
   "52095975": {
    "fragment_id": "36214275",

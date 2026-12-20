@@ -42,23 +42,19 @@ notes:
 language: por
 version:
   kind: consolidated
-  label: 'Versão consolidada pelo leis-portugal, sem valor oficial: alterações aplicadas por regra e verificadas às cegas'
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2026-09-01'
+  consolidation_date: '2026-12-20'
 version_history:
   file: decreto-lei-80-a-2023.versoes.json
-  count: 2
-  source_lastmod: null
+  count: 1
+  source_lastmod: '2026-09-15'
   versions:
-  - date: '2023-09-06'
+  - date: '2026-12-20'
     amending: null
     amending_title: null
     changes: []
-  - date: '2026-09-01'
-    amending: pt:dre:1166155908:por
-    amending_title: Decreto-Lei n.º 175/2026
-    changes:
-    - Altera Artigo 2.º
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/80-a/2023/09/06/p/dre/pt/html
@@ -71,21 +67,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-a-2023-221331371
   metadata_url: https://data.dre.pt/eli/dec-lei/80-a/2023/09/06/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-a-2023-221331371
-  consolidated_url: null
-  retrieved_at: '2026-10-23T03:47:54Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2023-941993603
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2023-941993603
+  retrieved_at: '2026-12-20T09:51:57Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-09-15T00:00:00Z'
 integrity:
-  source_sha256: e81e903b2adfd312fbccb11272d44336efd89892986516407a2c6b2023aab33f
+  source_sha256: e39db4f94face52d7c64851ca34868c6469d619717837565fe2fe28c25b2e2a4
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T03:47:54Z'
-  notes: 'Texto em vigor consolidado pelo leis-portugal com as alterações publicadas em: Decreto-Lei n.º 175/2026. Método
-    e verificação: consolidacao/README.md e consolidacao/piloto/portugal/decretos-leis/2023/decreto-lei-80-a-2023.alteracoes.json'
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:51:57Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-80-a-2023.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -143,29 +139,27 @@ relationships:
   source: http://data.dre.pt/eli/dec-lei/27/2006/02/10/p/dre
 article_structure:
   article_count: 4
-  section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 1
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:47:54Z'
+  checked_at: '2026-12-20T09:51:57Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 80-A/2023
 
-de 6 de setembro
+O Decreto-Lei n.º 79/2014, de 14 de maio, na sua redação atual, que aprova o regime jurídico de habilitação profissional para a docência na educação pré-escolar e nos ensinos básico e secundário, veio estabelecer as condições específicas de ingresso nos ciclos de estudos conducentes ao grau de mestre nos grupos de recrutamento identificados no Decreto-Lei n.º 27/2006, de 10 de fevereiro, na sua redação atual.
 
-O [Decreto-Lei n.º 79/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2014-25344769), de 14 de maio, na sua redação atual, que aprova o regime jurídico de habilitação profissional para a docência na educação pré-escolar e nos ensinos básico e secundário, veio estabelecer as condições específicas de ingresso nos ciclos de estudos conducentes ao grau de mestre nos grupos de recrutamento identificados no [Decreto-Lei n.º 27/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2006-684601), de 10 de fevereiro, na sua redação atual.
+O Decreto-Lei n.º 132/2012, de 27 de junho, na sua redação atual, e o Decreto-Lei n.º 32-A/2023, de 8 de maio, preveem a contratação pelos agrupamentos de escolas ou escolas não agrupadas (AE/EnA) de detentores de habilitação própria, sempre que se verifique a falta de candidatos com habilitação profissional para a docência no grupo de recrutamento relativo ao horário a concurso.
 
-O [Decreto-Lei n.º 132/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2012-178492), de 27 de junho, na sua redação atual, e o [Decreto-Lei n.º 32-A/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-a-2023-212770101), de 8 de maio, preveem a contratação pelos agrupamentos de escolas ou escolas não agrupadas (AE/EnA) de detentores de habilitação própria, sempre que se verifique a falta de candidatos com habilitação profissional para a docência no grupo de recrutamento relativo ao horário a concurso.
+Desse modo, os AE/EnA, através do mecanismo da contratação de escola, têm vindo a satisfazer necessidades temporárias, com o objetivo de garantir que o sistema educativo dispõe do número suficiente de professores que reúnam requisitos habilitacionais considerados adequados, em conformidade com o estabelecido no artigo 18.º do Decreto-Lei n.º 79/2014, de 14 de maio, na sua redação atual, e no n.º 11 do artigo 39.º do Decreto-Lei n.º 132/2012, de 27 de junho, na sua redação atual, por forma a que nenhum aluno veja cerceado o seu direito ao ensino.
 
-Desse modo, os AE/EnA, através do mecanismo da contratação de escola, têm vindo a satisfazer necessidades temporárias, com o objetivo de garantir que o sistema educativo dispõe do número suficiente de professores que reúnam requisitos habilitacionais considerados adequados, em conformidade com o estabelecido no artigo 18.º do [Decreto-Lei n.º 79/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2014-25344769), de 14 de maio, na sua redação atual, e no n.º 11 do artigo 39.º do [Decreto-Lei n.º 132/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2012-178492), de 27 de junho, na sua redação atual, por forma a que nenhum aluno veja cerceado o seu direito ao ensino.
-
-No ano escolar de 2022-2023, ao abrigo do disposto no artigo 161.º do [Decreto-Lei n.º 53/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2022-187413389), de 12 de agosto, pelo [Despacho n.º 10914-A/2022](https://diariodarepublica.pt/dr/detalhe/despacho/10914-a-2022-200860982), publicado no Diário da República, 2.ª série, n.º 174, de 8 de setembro de 2022, procedeu-se ao alargamento do elenco das habilitações próprias para a docência, passando estas a abranger os cursos pós-Bolonha, o que permitiu dar resposta a necessidades de docentes que, por outra via, não seriam satisfeitas.
+No ano escolar de 2022-2023, ao abrigo do disposto no artigo 161.º do Decreto-Lei n.º 53/2022, de 12 de agosto, pelo Despacho n.º 10914-A/2022, publicado no Diário da República, 2.ª série, n.º 174, de 8 de setembro de 2022, procedeu-se ao alargamento do elenco das habilitações próprias para a docência, passando estas a abranger os cursos pós-Bolonha, o que permitiu dar resposta a necessidades de docentes que, por outra via, não seriam satisfeitas.
 
 Neste sentido, considerando que o recrutamento de docentes com habilitação própria, nos quais se incluem os titulares de licenciaturas pós-Bolonha, através de procedimentos concursais de contratação de escola, tem permitido dar resposta a necessidades do sistema educativo e existindo evidências que permitem antever que tais necessidades se irão manter nos próximos anos, mostra-se necessário adotar medidas legislativas que permitam trazer previsibilidade e segurança aos estabelecimentos de ensino e às respetivas comunidades educativas, enquanto inexistirem docentes com qualificação profissional em número suficiente para suprir as necessidades temporárias do sistema de ensino público.
 
@@ -173,7 +167,7 @@ O presente decreto-lei prevê ainda mecanismos de acompanhamento e de acesso a f
 
 Foi ouvido o Conselho das Escolas.
 
-Foram observados os procedimentos de negociação coletiva decorrentes da Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual.
+Foram observados os procedimentos de negociação coletiva decorrentes da Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à Lei n.º 35/2014, de 20 de junho, na sua redação atual.
 
 Assim:
 
@@ -189,7 +183,7 @@ O presente decreto-lei estabelece os requisitos mínimos de formação científi
 
 a) Licenciatura em Educação Básica, para os grupos de recrutamento identificados no anexo ao presente decreto-lei e do qual faz parte integrante;
 
-b) Qualificação de nível vi, ou equivalente, que constitua requisito de acesso ao 2.º ciclo de estudos, nos termos previstos no n.º 1 do artigo 17.º do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na sua redação atual, desde que o candidato tenha obtido, quer no quadro dessa qualificação, quer em outros ciclos de estudos do ensino superior, os requisitos de formação fixados para os respetivos grupos de recrutamento constantes do anexo ao presente decreto-lei.
+b) Qualificação de nível vi, ou equivalente, que constitua requisito de acesso ao 2.º ciclo de estudos, nos termos previstos no n.º 1 do artigo 17.º do Decreto-Lei n.º 74/2006, de 24 de março, na sua redação atual, desde que o candidato tenha obtido, quer no quadro dessa qualificação, quer em outros ciclos de estudos do ensino superior, os requisitos de formação fixados para os respetivos grupos de recrutamento constantes do anexo ao presente decreto-lei.
 
 2 - Quando nenhum dos candidatos reúna os requisitos previstos no número anterior, os agrupamentos de escolas ou escolas não agrupadas podem proceder à contratação de candidatos titulares do grau de licenciado que preencham uma das seguintes condições:
 
@@ -197,7 +191,7 @@ a) A licenciatura seja em área científica correspondente à disciplina a lecio
 
 b) Comprovem a obtenção de, pelo menos, 120 créditos ECTS na área científica correspondente à disciplina a lecionar.
 
-> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 175/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/175-2026-1166155908), publicado em 2026-09-03.
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 175/2026 - Diário da República n.º 171/2026, Série I de 2026-09-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/175-2026-1166155908).
 
 ###### Artigo 3.º — Acompanhamento e formação
 
@@ -221,7 +215,7 @@ Referendado em 6 de setembro de 2023.
 
 Pelo Primeiro-Ministro, Mariana Guimarães Vieira da Silva, Ministra da Presidência.
 
-## ANEXO — [a que se referem as alíneas a) e b) do n.º 1 do artigo 2.º]
+## Anexo — [a que se referem as alíneas a) e b) do n.º 1 do artigo 2.º]
 
 | Grupo de recrutamento | Requisitos de formação |
 | --- | --- |
@@ -255,4 +249,34 @@ Pelo Primeiro-Ministro, Mariana Guimarães Vieira da Silva, Ministra da Presidê
 | 600 - Artes Visuais... | 90 créditos em Artes Visuais. |
 | 620 - Educação Física... | 120 créditos em Educação Física e Desporto. |
 
-116832419
+| Grupo de recrutamento | Requisitos de formação |
+| --- | --- |
+|  |  |
+| 120 - Inglês... | 80 créditos em Inglês. |
+| 200 - Português e Estudos Sociais/História... | Licenciatura em Educação Básica ou 80 créditos em Português ou 80 créditos em História. |
+| 210 - Português e Francês ... | 120 créditos (60 créditos em Português e 60 créditos em Francês). |
+| 220 - Português e Inglês... | 120 créditos (60 créditos em Português e 60 créditos em Inglês). |
+| 230 - Matemática e Ciências da Natureza... | Licenciatura em Educação Básica ou 80 créditos em Matemática ou 80 créditos em Ciências Naturais. |
+| 240 - Educação Visual e Tecnológica... | 120 créditos (50 a 70 em Educação Visual e 50 a 70 em Educação Tecnológica). |
+| 250 - Educação Musical... | 120 créditos (25 a 70 em Prática Instrumental e Vocal e 25 a 70 em Formação Musical e 25 a 70 em Ciências Musicais). |
+| 260 - Educação Física... | 120 créditos em Educação Física e Desporto. |
+| 290 - Educação Moral e Religiosa Católica... | 120 créditos em Ciências Religiosas ou Teologia. |
+| 300 - Português... | 80 créditos em Português. |
+| 310 - Latim e Grego... | 40 créditos em Latim e Estudos Clássicos. |
+| 320 - Francês... | 60 créditos em Francês. |
+| 330 - Inglês... | 60 créditos em Inglês. |
+| 340 - Alemão... | 60 créditos em Alemão. |
+| 350 - Espanhol... | 60 créditos em Espanhol. |
+| 360 - Língua Gestual Portuguesa... | 120 créditos em Língua Gestual Portuguesa. |
+| 400 - História... | 90 créditos em História. |
+| 410 - Filosofia... | 90 créditos em Filosofia. |
+| 420 - Geografia... | 90 créditos em Geografia. |
+| 430 - Economia e Contabilidade... | 120 créditos (50 a 70 em Economia e 50 a 70 em Contabilidade). |
+| 500 - Matemática... | 90 créditos em Matemática. |
+| 510 - Física e Química... | 120 créditos (50 a 70 em Física e 50 a 70 em Química). |
+| 520 - Biologia e Geologia... | 120 créditos (50 a 70 em Biologia e 50 a 70 em Geologia). |
+| 540 - Eletrotecnia... | 120 créditos (25 a 70 em Energias e 25 a 70 em Eletrónica e 25 a 70 em Automação). |
+| 550 - Informática... | 90 créditos em Informática. |
+| 560 - Ciências Agropecuárias... | 90 créditos em Ciências Agropecuárias. |
+| 600 - Artes Visuais... | 90 créditos em Artes Visuais. |
+| 620 - Educação Física... | 120 créditos em Educação Física e Desporto. |

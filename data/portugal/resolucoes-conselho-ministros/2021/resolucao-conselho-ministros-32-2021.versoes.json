@@ -3,7 +3,7 @@
  "id": "pt:dre:160076721:por",
  "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/resolucao-conselho-ministros/2021-898053195",
  "dre_path": "/dr/detalhe/resolucao-conselho-ministros/32-2021-160076721",
- "source_lastmod": "2024-11-27",
+ "source_lastmod": "2026-12-09",
  "versions": [
   {
    "date": "2021-03-24",
@@ -40,6 +40,23 @@
     "898157480",
     "898157479"
    ]
+  },
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "898157478",
+    "1203451975",
+    "1203452175",
+    "898157483",
+    "1203452375",
+    "898157492",
+    "898157480",
+    "898157479"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
   }
  ],
  "fragments": {
@@ -49,7 +66,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Resolução do Conselho de Ministros n.º 32/2021\n\nSumário: Autoriza a Universidade de Coimbra a realizar a despesa com a celebração do contrato de empreitada da construção do edifício MIA Portugal - Centro de Excelência em Investigação do Envelhecimento.\n\nO projeto MIA-Portugal (Multidisciplinary Institute of Ageing), que mereceu a aprovação da União Europeia, constitui-se como o primeiro centro de investigação de excelência nesta área no sul da Europa e, sendo um projeto estratégico para a Universidade de Coimbra, vai juntar várias disciplinas em torno do mesmo objetivo: o envelhecimento ativo e saudável.\n\nA concretização deste projeto implica a construção de um edifício contíguo às Faculdades de Farmácia e Medicina do Polo das Ciências da Saúde da Universidade de Coimbra, que albergará o Instituto.\n\nA Universidade de Coimbra pretende, assim, dar início a uma empreitada de obras públicas de construção do edifício que albergará o MIA Portugal - Centro de Excelência em Investigação do Envelhecimento no seu Polo das Ciências da Saúde.\n\nAssim:\n\nNos termos da alínea e) do n.º 1 do artigo 17.º e do n.º 1 do artigo 22.º do Decreto-Lei n.º 197/99, de 8 de junho, na sua redação atual, da alínea a) do n.º 1 do artigo 6.º da Lei n.º 8/2012, de 21 de fevereiro, na sua redação atual, do artigo 11.º do Decreto-Lei n.º 127/2012, de 21 de junho, na sua redação atual, dos artigos 36.º e 109.º do Código dos Contratos Públicos, aprovado em anexo ao Decreto-Lei n.º 18/2008, de 29 de janeiro, na sua redação atual, e da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:"
+   "markdown": "O projeto MIA-Portugal (Multidisciplinary Institute of Ageing), que mereceu a aprovação da União Europeia, constitui-se como o primeiro centro de investigação de excelência nesta área no sul da Europa e, sendo um projeto estratégico para a Universidade de Coimbra, vai juntar várias disciplinas em torno do mesmo objetivo: o envelhecimento ativo e saudável.\n\nA concretização deste projeto implica a construção de um edifício contíguo às Faculdades de Farmácia e Medicina do Polo das Ciências da Saúde da Universidade de Coimbra, que albergará o Instituto.\n\nA Universidade de Coimbra pretende, assim, dar início a uma empreitada de obras públicas de construção do edifício que albergará o MIA Portugal - Centro de Excelência em Investigação do Envelhecimento no seu Polo das Ciências da Saúde.\n\nAssim:\n\nNos termos da alínea e) do n.º 1 do artigo 17.º e do n.º 1 do artigo 22.º do Decreto-Lei n.º 197/99, de 8 de junho, na sua redação atual, da alínea a) do n.º 1 do artigo 6.º da Lei n.º 8/2012, de 21 de fevereiro, na sua redação atual, do artigo 11.º do Decreto-Lei n.º 127/2012, de 21 de junho, na sua redação atual, dos artigos 36.º e 109.º do Código dos Contratos Públicos, aprovado em anexo ao Decreto-Lei n.º 18/2008, de 29 de janeiro, na sua redação atual, e da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:"
   },
   "898157490": {
    "fragment_id": "898053203",
@@ -112,6 +129,38 @@
    "in_force_from": null,
    "changed_by": [],
    "markdown": "Presidência do Conselho de Ministros, 11 de março de 2021. - O Primeiro-Ministro, António Luís Santos da Costa.\n\n114081529"
+  },
+  "1203451975": {
+   "fragment_id": "898053203",
+   "type": 11,
+   "heading": "1.º",
+   "in_force_from": null,
+   "changed_by": [
+    "Alterado pelo/a [Resolução do Conselho de Ministros n.º 238/2026 - Diário da República n.º 237/2026, Série I de 2026-12-09](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/238-2026-1202922853), com efeitos a partir de 2026-01-01.",
+    "Alterado pelo/a 1.º do/a [Resolução do Conselho de Ministros n.º 168/2024 - Diário da República n.º 230/2024, Série I de 2024-11-27](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/168-2024-897994593), em vigor a partir de 2024-11-28"
+   ],
+   "markdown": "###### 1.º\n\nAutorizar a Universidade de Coimbra a realizar a despesa decorrente da celebração do contrato de empreitada da obra pública de construção das instalações do MIA Portugal - Centro de Excelência em Investigação do Envelhecimento, até ao montante global máximo de 25 307 353,63 €, ao qual acresce o imposto sobre o valor acrescentado (IVA) à taxa legal em vigor.\n\n> Alterado pelo/a [Resolução do Conselho de Ministros n.º 238/2026 - Diário da República n.º 237/2026, Série I de 2026-12-09](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/238-2026-1202922853), com efeitos a partir de 2026-01-01.\n\n> Alterado pelo/a 1.º do/a [Resolução do Conselho de Ministros n.º 168/2024 - Diário da República n.º 230/2024, Série I de 2024-11-27](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/168-2024-897994593), em vigor a partir de 2024-11-28"
+  },
+  "1203452175": {
+   "fragment_id": "898053202",
+   "type": 11,
+   "heading": "2.º",
+   "in_force_from": null,
+   "changed_by": [
+    "Alterado pelo/a [Resolução do Conselho de Ministros n.º 238/2026 - Diário da República n.º 237/2026, Série I de 2026-12-09](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/238-2026-1202922853), com efeitos a partir de 2026-01-01.",
+    "Alterado pelo/a 1.º do/a [Resolução do Conselho de Ministros n.º 168/2024 - Diário da República n.º 230/2024, Série I de 2024-11-27](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/168-2024-897994593), em vigor a partir de 2024-11-28"
+   ],
+   "markdown": "###### 2.º\n\nDeterminar que os encargos orçamentais com a despesa referida no número anterior não podem exceder, em cada ano económico, os seguintes montantes, aos quais acresce o IVA à taxa legal em vigor:\n\na) 2021 - 51 833,85 €;\n\nb) 2022 - 4 197 092,34 €;\n\nc) 2023 - 10 139 629,72 €;\n\nd) 2024 - 8 829 106,94 €;\n\ne) 2025 - 1 633 713,76 €;\n\nf) 2026 - 455 977,02 €.\n\n> Alterado pelo/a [Resolução do Conselho de Ministros n.º 238/2026 - Diário da República n.º 237/2026, Série I de 2026-12-09](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/238-2026-1202922853), com efeitos a partir de 2026-01-01.\n\n> Alterado pelo/a 1.º do/a [Resolução do Conselho de Ministros n.º 168/2024 - Diário da República n.º 230/2024, Série I de 2024-11-27](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/168-2024-897994593), em vigor a partir de 2024-11-28"
+  },
+  "1203452375": {
+   "fragment_id": "898053200",
+   "type": 11,
+   "heading": "4.º",
+   "in_force_from": null,
+   "changed_by": [
+    "Alterado pelo/a [Resolução do Conselho de Ministros n.º 238/2026 - Diário da República n.º 237/2026, Série I de 2026-12-09](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/238-2026-1202922853), com efeitos a partir de 2026-01-01."
+   ],
+   "markdown": "###### 4.º\n\nDeterminar que os encargos financeiros decorrentes da presente resolução são suportados através de fundos da União Europeia, por receitas provenientes do Fundo Europeu de Desenvolvimento Regional, no âmbito do Programa Operacional Regional do Centro, e a correspondente contrapartida pública nacional por receitas próprias do orçamento da Universidade de Coimbra.\n\n> Alterado pelo/a [Resolução do Conselho de Ministros n.º 238/2026 - Diário da República n.º 237/2026, Série I de 2026-12-09](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/238-2026-1202922853), com efeitos a partir de 2026-01-01."
   }
  }
 }

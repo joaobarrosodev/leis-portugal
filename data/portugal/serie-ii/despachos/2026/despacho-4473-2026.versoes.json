@@ -1,0 +1,43 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:1082345431:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/despacho/2026-1178566575",
+ "dre_path": "/dr/detalhe/despacho/4473-2026-1082345431",
+ "source_lastmod": "2026-10-09",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1178568075",
+    "1178568975"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1178568075": {
+   "fragment_id": "1178566675",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 359/2026/2 - Diário da República n.º 83/2026, Série II de 2026-04-29](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/359-2026-1095232829), com efeitos a partir de 2026-04-07."
+   ],
+   "markdown": "Nos termos dos artigos 3.º, n.º 2, e 16.º, n.º 1, do Decreto-Lei n.º 28-A/96, de 4 de abril, nomeio Ricardo André de Oliveira Gregório para integrar a equipa técnica de imagem da Presidência da República, com a função de operador de imagem, com efeitos a 9 de março de 2026, fixando-lhe os abonos previstos nos n.os 1 e 2 do artigo 20.º do referido diploma em 50 % dos abonos de idêntica natureza estabelecidos para o cargo de assessor.\n\n> Retificado pelo/a [Declaração de Retificação n.º 359/2026/2 - Diário da República n.º 83/2026, Série II de 2026-04-29](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/359-2026-1095232829), com efeitos a partir de 2026-04-07."
+  },
+  "1178568975": {
+   "fragment_id": "1178568875",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "9 de março de 2026. - O Presidente da República, António José Martins Seguro.\n\n319982838"
+  }
+ },
+ "unavailable_dates": [
+  "2026-04-07"
+ ]
+}

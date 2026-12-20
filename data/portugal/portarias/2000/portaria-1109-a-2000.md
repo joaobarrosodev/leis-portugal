@@ -42,11 +42,11 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2004-08-08'
+  consolidation_date: '2006-05-27'
 version_history:
   file: portaria-1109-a-2000.versoes.json
-  count: 2
-  source_lastmod: '2026-11-19'
+  count: 4
+  source_lastmod: '2026-11-27'
   versions:
   - date: '2001-02-07'
     amending: pt:dre:315519:por
@@ -62,6 +62,20 @@ version_history:
     - Altera Artigo 3.º
     - Altera Artigo 8.º
     - Revoga Artigo 4.º
+  - date: '2006-04-25'
+    amending: pt:dre:661557:por
+    amending_title: Portaria n.º 391/2006
+    changes:
+    - Altera Artigo 3.º
+    - Altera Artigo 5.º
+    - Altera Anexo I
+    - Altera Anexo II
+    - Revoga Artigo 12.º
+  - date: '2006-05-27'
+    amending: pt:dre:632903:por
+    amending_title: Portaria n.º 467/2006
+    changes:
+    - Adita Artigo Artigo 4.º-A
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/port/1109-a/2000/11/27/p/dre/pt/html
@@ -76,19 +90,19 @@ source:
   metadata_url: https://data.dre.pt/eli/port/1109-a/2000/11/27/p/dre/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2000-1005970365
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2000-1005970365
-  retrieved_at: '2026-11-23T16:13:04Z'
+  retrieved_at: '2026-12-20T10:04:52Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
-  source_modified_at: '2026-11-19T00:00:00Z'
+  source_modified_at: '2026-11-27T00:00:00Z'
 integrity:
-  source_sha256: 308fe4e098c65a3e40b5445170fb1591b6589af508e35b4ac864d8d94bee1134
+  source_sha256: 91b42e698ba61f423c9c3d37eb7923c9985fc81894398c08e3932e4e413cfb64
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-11-23T16:13:04Z'
-  notes: 2 versão(ões); histórico completo em portaria-1109-a-2000.versoes.json.
+  generated_at: '2026-12-20T10:04:52Z'
+  notes: 4 versão(ões); histórico completo em portaria-1109-a-2000.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -158,7 +172,7 @@ relationships:
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/declaracao-rectificacao/16-ad-2000-188551
   date: '2000-12-29'
 article_structure:
-  article_count: 15
+  article_count: 16
   section_count: 3
   extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
@@ -166,7 +180,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-11-23T16:13:04Z'
+  checked_at: '2026-12-20T10:04:52Z'
   warnings: []
   errors: []
 ---
@@ -229,9 +243,15 @@ e) Tenham capacidade para apresentar relatórios detalhados de execução, trime
 
 ###### Artigo 3.º — Condições de acesso das candidaturas
 
-1 - Só poderão ser aceites as candidaturas das quais constem programas anuais de execução, sob a forma de prestação de serviços, das acções elegíveis constantes do anexo I ao presente Regulamento, nos casos das raças autóctones e das raças exóticas, e do anexo II ao mesmo Regulamento, no caso da raça bovina Frísia, devendo tais programas ser previamente homologados pela DGV.
+1 - Só podem ser aceites as candidaturas das quais constem programas anuais de execução, sob a forma de prestação de serviços.
 
-2 - Os requisitos dos programas anuais são os constantes do presente Regulamento e do despacho a que se refere o artigo 11.º
+2 - Os programas referidos no número anterior devem ser previamente homologados pela DGV e devem cumprir os requisitos constantes do presente Regulamento, bem como o disposto no despacho a que se refere o artigo 11.º
+
+3 - No caso das candidaturas relativas às raças autóctones e das raças exóticas, as acções elegíveis e respectivos níveis de ajuda são apenas os constantes do anexo I ao presente Regulamento e que dele faz parte integrante.
+
+4 - No caso das candidaturas relativas à raça bovina Frísia, as acções elegíveis e respectivos níveis de ajuda são apenas os constantes do anexo II ao presente Regulamento e que dele faz parte integrante.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 391/2006 - Diário da República n.º 80/2006, Série I-B de 2006-04-24](https://diariodarepublica.pt/dr/detalhe/portaria/391-2006-661557), em vigor a partir de 2006-04-25.
 
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 978/2004 - Diário da República n.º 181/2004, Série I-B de 2004-08-03](https://diariodarepublica.pt/dr/detalhe/portaria/978-2004-514999), em vigor a partir de 2004-08-08.
 
@@ -243,9 +263,21 @@ e) Tenham capacidade para apresentar relatórios detalhados de execução, trime
 
 > Revogado pelo/a Artigo 5.º do/a [Portaria n.º 978/2004 - Diário da República n.º 181/2004, Série I-B de 2004-08-03](https://diariodarepublica.pt/dr/detalhe/portaria/978-2004-514999), em vigor a partir de 2004-08-08.
 
+###### Artigo Artigo 4.º-A
+
+A título transitório, os processos de candidatura relativos aos programas anuais de execução de 2006 às ajudas à preservação e melhoramento genético das raças autóctones, raças exóticas e raça bovina frísia podem ser entregues até 30 dias após a entrada em vigor do presente diploma.
+
+> Aditado pelo/a [Portaria n.º 467/2006 - Diário da República n.º 98/2006, Série I-B de 2006-05-22](https://diariodarepublica.pt/dr/detalhe/portaria/467-2006-632903), em vigor a partir de 2006-05-27.
+
 ###### Artigo 5.º — Entrega das candidaturas
 
-Os processos de candidatura às ajudas são entregues nas direcções regionais de agricultura, adiante designadas por DRA, da área da localização da sede das entidades candidatas, até 30 de Novembro de cada ano, e instruídos com os seguintes documentos em duplicado:
+1 - Os processos de candidatura às ajudas são entregues até 30 de Novembro de cada ano nas direcções regionais de agricultura, adiante designadas por DRA, da área de localização das explorações onde se encontrem os efectivos sobre os quais vão incidir as acções elegíveis.
+
+2 - No caso da raça bovina Frísia e das raças exóticas, em que os animais se encontram em explorações localizadas em zonas abrangidas por diferentes programas operacionais regionais (POR), devem ser elaborados processos de candidatura para cada um dos POR envolvidos.
+
+3 - No caso das raças autóctones pode ser apresentada uma única candidatura ao POR em cuja região se encontrem mais de 50% dos animais ou, caso tal não se verifique, devem ser elaborados processos de candidatura para cada um dos POR envolvidos.
+
+4 - Os processos de candidatura são instruídos com os seguintes documentos:
 
 a) Ficha de projecto de acordo com modelo do Instituto Financeiro de Apoio ao Desenvolvimento da Agricultura e Pescas, adiante designado por IFADAP;
 
@@ -266,6 +298,8 @@ h) Documento oficial que comprove a situação da entidade perante o IVA;
 i) Cópia dos documentos necessários à avaliação da situação económica e financeira da entidade com balanço dos últimos três anos, em modelo n.º 22, quando aplicável;
 
 j) Plano plurianual de melhoramento da raça ou raças visadas na candidatura, para o período de 2000 a 2006, aprovado pela DGV.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 391/2006 - Diário da República n.º 80/2006, Série I-B de 2006-04-24](https://diariodarepublica.pt/dr/detalhe/portaria/391-2006-661557), em vigor a partir de 2006-04-25.
 
 ###### Artigo 6.º — Análise das candidaturas
 
@@ -333,24 +367,38 @@ c) As candidaturas deverão ser entregues na respectiva DRA, relativamente ao an
 
 d) Consideram-se elegíveis para efeitos de contratação e pagamento pelo IFADAP, após a aprovação das candidaturas, todas as acções a que se referem os n.os 1 e 2 do artigo 3.º, constantes dos programas anuais já homologados pela DGV e que tenham sido realizadas desde 1 de Janeiro de 2000 e 1 de Janeiro de 2001.
 
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 391/2006 - Diário da República n.º 80/2006, Série I-B de 2006-04-24](https://diariodarepublica.pt/dr/detalhe/portaria/391-2006-661557), em vigor a partir de 2006-04-25.
+
 > Alterado pelo/a [Portaria n.º 69/2001 - Diário da República n.º 28/2001, Série I-B de 2001-02-02](https://diariodarepublica.pt/dr/detalhe/portaria/69-2001-315519), em vigor a partir de 2001-02-07.
 
 > Retificado pelo/a [Declaração de Rectificação n.º 16-AD/2000 - Diário da República n.º 300/2000, 6º Suplemento, Série I-B de 2000-12-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/16-ad-2000-188551), em vigor a partir de 2000-12-02.
 
-## Anexo I — Raças autóctones e raças exóticas elegíveis (ver nota a)
+## Anexo I — Raças autóctones e raças exóticas elegíveis
 
-Acções elegíveis - Nível de ajuda
+(a que se refere o n.º 3 do artigo 3.º)
 
-(ver quadro no documento original)
+(ver documento original)
 
-(nota a) Raças exóticas elegíveis:
+(nota a) Raças autóctones elegíveis:
 
-Ovinos: Merina Precoce e Ile de France.
+Bovinos: Alentejana, Arouquesa, Barrosã, Cachena, Garvonesa, Marinhoa, Maronesa, Mertolenga, Minhota, Mirandesa, Preta e Raça Brava de Lide;
 
-Bovinos: Charolesa, Sallers e Limousine.
+Galinhas: Amarela, Pedrês Portuguesa e Preta Lusitânica.
+
+(nota b) Raças exóticas elegíveis:
+
+Ovinos: Merina Precoce e Ile-de-France;
+
+Bovinos: Charolesa, Sallers e Limousine;
 
 Suínos: as admissíveis no Livro Genealógico Português de Suínos ou Registo Zootécnico Português de Suínos.
 
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 391/2006 - Diário da República n.º 80/2006, Série I-B de 2006-04-24](https://diariodarepublica.pt/dr/detalhe/portaria/391-2006-661557), em vigor a partir de 2006-04-25.
+
 ## Anexo II — Raça bovina Frísia
 
+(a que se refere o n.º 4 do artigo 3.º)
+
 (ver quadro no documento original)
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 391/2006 - Diário da República n.º 80/2006, Série I-B de 2006-04-24](https://diariodarepublica.pt/dr/detalhe/portaria/391-2006-661557), em vigor a partir de 2006-04-25.

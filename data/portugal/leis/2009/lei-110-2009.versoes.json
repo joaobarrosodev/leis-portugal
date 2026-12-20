@@ -7345,8 +7345,16 @@
    "type": 15,
    "heading": "Diploma — Código dos Regimes Contributivos do Sistema Previdencial de Segurança Social",
    "in_force_from": "2014-01-01",
-   "changed_by": [],
-   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:"
+   "changed_by": [
+    "Alterado pelo/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01",
+    "Alterado pelo/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01",
+    "Alterado pelo/a [Lei n.º 20/2012 - Diário da República n.º 93/2012, Série I de 2012-05-14](https://diariodarepublica.pt/dr/detalhe/lei/20-2012-552023), em vigor a partir de 2012-05-15",
+    "Alterado pelo/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01",
+    "Alterado pelo/a Artigo 187.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, Suplemento n.º 1, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01",
+    "Alterado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 140-B/2010 - Diário da República n.º 252/2010, Suplemento n.º 2, Série I de 2010-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-b-2010-617130), em vigor a partir de 2010-12-31",
+    "Alterado pelo/a [Lei n.º 119/2009 - Diário da República n.º 251/2009, Série I de 2009-12-30](https://diariodarepublica.pt/dr/detalhe/lei/119-2009-482143), em vigor a partir de 2010-01-04"
+   ],
+   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:\n\n> Alterado pelo/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01\n\n> Alterado pelo/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01\n\n> Alterado pelo/a [Lei n.º 20/2012 - Diário da República n.º 93/2012, Série I de 2012-05-14](https://diariodarepublica.pt/dr/detalhe/lei/20-2012-552023), em vigor a partir de 2012-05-15\n\n> Alterado pelo/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01\n\n> Alterado pelo/a Artigo 187.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, Suplemento n.º 1, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01\n\n> Alterado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 140-B/2010 - Diário da República n.º 252/2010, Suplemento n.º 2, Série I de 2010-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-b-2010-617130), em vigor a partir de 2010-12-31\n\n> Alterado pelo/a [Lei n.º 119/2009 - Diário da República n.º 251/2009, Série I de 2009-12-30](https://diariodarepublica.pt/dr/detalhe/lei/119-2009-482143), em vigor a partir de 2010-01-04"
   },
   "43537775": {
    "fragment_id": "35220975",
@@ -12510,5 +12518,17 @@
    ],
    "markdown": "###### Artigo 43.º — Pagamento das contribuições e das quotizações\n\nO pagamento das contribuições e das quotizações é mensal e é efetuado com base nos dados disponibilizados pela segurança social entre o dia 1 e o dia 25 do mês seguinte àquele a que as contribuições e as quotizações dizem respeito.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 127/2025 - Diário da República n.º 236/2025, Série I de 2025-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2025-967317021), em vigor a partir de 2026-01-01"
   }
- }
+ },
+ "suspect_dates": [
+  {
+   "act": "Declaração de Retificação n.º 9/2018",
+   "date": "2018-01-10",
+   "published": "2018-03-09"
+  },
+  {
+   "act": "Decreto-Lei n.º 93/2017",
+   "date": "2017-07-01",
+   "published": "2017-08-01"
+  }
+ ]
 }

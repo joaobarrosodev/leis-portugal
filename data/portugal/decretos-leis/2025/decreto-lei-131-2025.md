@@ -42,10 +42,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: decreto-lei-131-2025.versoes.json
+  count: 1
+  source_lastmod: '2026-01-13'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/131/2025/12/24/p/dre/pt/html
@@ -58,20 +68,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2025-992627243
   metadata_url: https://data.dre.pt/eli/dec-lei/131/2025/12/24/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2025-992627243
-  consolidated_url: null
-  retrieved_at: '2026-10-23T03:51:29Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2025-992662024
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2025-992662024
+  retrieved_at: '2026-12-20T09:49:23Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-01-13T00:00:00Z'
 integrity:
-  source_sha256: 1bbc61cf4e5ce0d603230f239e716c1e476aa182c4118dab4d52d0a5926e71e6
+  source_sha256: a6dfc363a5febea1ff3a347d723770f46b85368baec4a7975e2d35bcd695810f
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T03:51:29Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:49:23Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-131-2025.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -133,24 +144,22 @@ relationships:
 article_structure:
   article_count: 4
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:51:29Z'
+  checked_at: '2026-12-20T09:49:23Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 131/2025
 
-de 24 de dezembro
+Através do Decreto-Lei n.º 103/2024, de 6 de dezembro, o XXIV Governo Constitucional, reconhecendo a importância central da área da agricultura e pescas nas políticas de desenvolvimento regional, conferiu ao Ministro da Agricultura e Pescas os poderes de superintendência e tutela na sua área de atuação relativamente a cada CCDR, I. P.
 
-Através do [Decreto-Lei n.º 103/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2024-899204480), de 6 de dezembro, o XXIV Governo Constitucional, reconhecendo a importância central da área da agricultura e pescas nas políticas de desenvolvimento regional, conferiu ao Ministro da Agricultura e Pescas os poderes de superintendência e tutela na sua área de atuação relativamente a cada CCDR, I. P.
-
-Mais recentemente, o XXV Governo Constitucional, através do [Decreto-Lei n.º 117/2025](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-2025-944410938), de 5 de novembro, assegurou a atuação direta do Ministério da Educação, Ciência e Inovação no território, no âmbito de cada CCDR, I. P., à semelhança do anteriormente decidido na área da agricultura e pescas. Ficou assim reconhecida a importância central da educação nas políticas de desenvolvimento regional.
+Mais recentemente, o XXV Governo Constitucional, através do Decreto-Lei n.º 117/2025, de 5 de novembro, assegurou a atuação direta do Ministério da Educação, Ciência e Inovação no território, no âmbito de cada CCDR, I. P., à semelhança do anteriormente decidido na área da agricultura e pescas. Ficou assim reconhecida a importância central da educação nas políticas de desenvolvimento regional.
 
 Através do presente decreto-lei, dá-se mais um passo em frente, reconhecendo uma coordenação direta e articulada das áreas da saúde, ambiente e cultura, na atuação de cada CCDR, I. P., adotando-se a solução experimentada para as áreas da agricultura e pescas e educação.
 
@@ -158,7 +167,7 @@ Assim, além do presidente e dos vice-presidentes eleitos, o conselho diretivo d
 
 Por outro lado, o presente decreto-lei visa reforçar a articulação territorial e intersectorial das políticas públicas no domínio da saúde, atribuindo às CCDR um papel ativo no planeamento regional de saúde pública, no planeamento de infraestruturas e equipamentos de saúde e na articulação entre políticas regionais e o Serviço Nacional de Saúde (SNS).
 
-Esta alteração justifica-se na sequência da extinção das Administrações Regionais de Saúde, I. P. (ARS), prevista no [Decreto-Lei n.º 54/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2024-887091776), de 6 de setembro, na sua redação atual, cujo desenvolvimento das respetivas competências tinha um forte pendor regional e, da reorganização institucional do SNS com a criação das Unidades Locais de Saúde (ULS), assim como com a centralização de funções de coordenação na Direção Executiva do Serviço Nacional de Saúde (DE-SNS, I. P.).
+Esta alteração justifica-se na sequência da extinção das Administrações Regionais de Saúde, I. P. (ARS), prevista no Decreto-Lei n.º 54/2024, de 6 de setembro, na sua redação atual, cujo desenvolvimento das respetivas competências tinha um forte pendor regional e, da reorganização institucional do SNS com a criação das Unidades Locais de Saúde (ULS), assim como com a centralização de funções de coordenação na Direção Executiva do Serviço Nacional de Saúde (DE-SNS, I. P.).
 
 A governação da saúde será mais eficaz e ajustada às necessidades das populações se fossem atribuídas às CCDR as funções de planeamento e coordenação que exigem uma perspetiva mais ampla que da realidade local das Unidades Locais de Saúde, mas que apresentam diferenças regionais significativas, que não são adequadamente refletidas no planeamento de nível centralizado, com destaque para as funções de planeamento regional de programas e planos de saúde pública, o planeamento de grandes investimentos em infraestruturas e equipamentos médicos pesados, a que acrescem as iniciativas transfronteiriças na área da saúde, plasmadas em múltiplos acordo e tratados bilaterais com Espanha e que urge implementar.
 
@@ -168,7 +177,7 @@ A sua experiência no ordenamento do território e na articulação intersectori
 
 A nova configuração institucional concorreu para uma forte mitigação no âmbito da coordenação regional das políticas de saúde, justificando que na orgânica das CCDR seja considerado um vice-presidente, designado sob proposta do membro do Governo responsável pela saúde, que assegurará a articulação com os instrumentos de desenvolvimento regional e com os objetivos de coesão territorial, sustentabilidade e modernização da saúde.
 
-Em simultâneo, e à semelhança do modelo estabelecido pelo [Decreto-Lei n.º 103/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2024-899204480), de 6 de dezembro, para a área da agricultura e pescas, é conferido aos membros do Governo responsáveis pelas áreas da educação, saúde, ambiente e cultura, o exercício dos poderes de superintendência e tutela nas matérias da sua competência sobre as CCDR, I. P., reforçando a coordenação intersectorial e garantindo uma governação mais integrada das políticas públicas regionais.
+Em simultâneo, e à semelhança do modelo estabelecido pelo Decreto-Lei n.º 103/2024, de 6 de dezembro, para a área da agricultura e pescas, é conferido aos membros do Governo responsáveis pelas áreas da educação, saúde, ambiente e cultura, o exercício dos poderes de superintendência e tutela nas matérias da sua competência sobre as CCDR, I. P., reforçando a coordenação intersectorial e garantindo uma governação mais integrada das políticas públicas regionais.
 
 Por fim, aproveita-se o ensejo para corrigir uma diferenciação consagrada na lei quanto à composição do conselho diretivo da CCDR Algarve, I. P., passando os conselhos diretivos das cinco comissões de coordenação do país a ter o mesmo número de membros.
 
@@ -178,13 +187,13 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objeto
 
-1 - O presente decreto-lei procede à primeira alteração ao [Decreto-Lei n.º 87-A/2025](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-a-2025-926483751), de 25 de julho, que aprova o regime de organização e funcionamento do XXV Governo Constitucional.
+1 - O presente decreto-lei procede à primeira alteração ao Decreto-Lei n.º 87-A/2025, de 25 de julho, que aprova o regime de organização e funcionamento do XXV Governo Constitucional.
 
-2 - O presente decreto-lei procede ainda à quinta alteração ao anexo do [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633), de 26 de maio, na sua redação atual, que estabelece a orgânica das Comissões de Coordenação e Desenvolvimento Regional.
+2 - O presente decreto-lei procede ainda à quinta alteração ao anexo do Decreto-Lei n.º 36/2023, de 26 de maio, na sua redação atual, que estabelece a orgânica das Comissões de Coordenação e Desenvolvimento Regional.
 
-###### Artigo 2.º — Alteração ao [Decreto-Lei n.º 87-A/2025](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-a-2025-926483751), de 25 de julho
+###### Artigo 2.º — Alteração ao Decreto-Lei n.º 87-A/2025, de 25 de julho
 
-O artigo 15.º do [Decreto-Lei n.º 87-A/2025](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-a-2025-926483751), de 25 de julho, passa a ter a seguinte redação:
+O artigo 15.º do Decreto-Lei n.º 87-A/2025, de 25 de julho, passa a ter a seguinte redação:
 
 «Artigo 15.º
 
@@ -242,9 +251,9 @@ e) [...]
 
 21 - [...]»
 
-###### Artigo 3.º — Alteração ao anexo do [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633), de 26 de maio
+###### Artigo 3.º — Alteração ao anexo do Decreto-Lei n.º 36/2023, de 26 de maio
 
-Os artigos 3.º, 4.º, 6.º, 8.º, 13.º e 18.º do anexo ao [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633), de 26 de maio, na sua redação atual, passam a ter a seguinte redação:
+Os artigos 3.º, 4.º, 6.º, 8.º, 13.º e 18.º do anexo ao Decreto-Lei n.º 36/2023, de 26 de maio, na sua redação atual, passam a ter a seguinte redação:
 
 «Artigo 3.º
 
@@ -386,7 +395,7 @@ Designação dos membros do conselho diretivo
 
 5 - Além do presidente e dos vice-presidentes eleitos nos termos dos números anteriores, o conselho diretivo integra ainda cinco vice-presidentes designados, ouvido o presidente do conselho diretivo da CCDR, I. P., sob proposta dos membros do Governo responsáveis pelas áreas da educação, saúde, ambiente, cultura e agricultura e pescas, e de cuja superintendência e tutela dependem.
 
-6 - Os vice-presidentes designados nos termos do número anterior articulam a sua ação com os demais membros do conselho diretivo, sob coordenação do presidente do concelho diretivo da CCDR, I. P.
+6 - Os vice-presidentes designados nos termos do número anterior articulam a sua ação com os demais membros do conselho diretivo, sob coordenação do presidente do conselho diretivo da CCDR, I. P.
 
 7 - Além de coordenarem os departamentos da CCDR, I. P., da respetiva área setorial, os vice-presidentes exercem as competências que lhes sejam delegadas ou subdelegadas pelo presidente ou pelo conselho diretivo da CCDR, I. P.
 
@@ -412,7 +421,7 @@ d) [...]
 
 e) [...]
 
-f) Por resolução do Conselho de Ministros, sob proposta do membro do Governo responsável pela coesão territorial ou, no caso do vice-presidentes a que se refere o n.º 5 do artigo 13.º, ouvido o presidente do conselho diretivo da CCDR, I. P., sob proposta dos membros do Governo de cuja superintendência e tutela dependem;
+f) Por resolução do Conselho de Ministros, sob proposta do membro do Governo responsável pela coesão territorial ou, no caso dos vice-presidentes a que se refere o n.º 5 do artigo 13.º, ouvido o presidente do conselho diretivo da CCDR, I. P., sob proposta dos membros do Governo de cuja superintendência e tutela dependem;
 
 g) [...]
 
@@ -434,9 +443,11 @@ e) A prática de comportamentos pessoais ou funcionais ofensivos da honra e da d
 
 6 - [...]»
 
+> Retificado pelo/a [Declaração de Retificação n.º 1/2026/1 - Diário da República n.º 8/2026, Série I de 2026-01-13](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/1-2026-1005948604), produz efeitos a partir de 2025-12-29
+
 ###### Artigo 4.º — Norma revogatória
 
-É revogado o n.º 3 do artigo 8.º do anexo ao [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633), de 26 de maio, na sua redação atual.
+É revogado o n.º 3 do artigo 8.º do anexo ao Decreto-Lei n.º 36/2023, de 26 de maio, na sua redação atual.
 
 Visto e aprovado em Conselho de Ministros de 28 de novembro de 2025. - Luís Montenegro - Hélder Manuel Gomes dos Reis - Fernando Alexandre - Ana Paula Martins - Maria da Graça Carvalho - Margarida Balseiro Lopes - Rui Miguel Ladeira Pereira.
 
@@ -449,5 +460,3 @@ O Presidente da República, Marcelo Rebelo de Sousa.
 Referendado em 15 de dezembro de 2025.
 
 O Primeiro-Ministro, Luís Montenegro.
-
-119919792

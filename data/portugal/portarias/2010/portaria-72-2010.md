@@ -42,10 +42,10 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2011-06-03'
+  consolidation_date: '2026-12-20'
 version_history:
   file: portaria-72-2010.versoes.json
-  count: 2
+  count: 3
   source_lastmod: '2024-06-25'
   versions:
   - date: '2010-02-04'
@@ -57,6 +57,11 @@ version_history:
     amending_title: Portaria n.º 222/2011
     changes:
     - Altera Artigo 12.º
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/port/72/2010/p/cons/20150911/pt/html
@@ -71,19 +76,19 @@ source:
   metadata_url: https://data.dre.pt/eli/port/72/2010/p/cons/20150911/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2010-862763361
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2010-862763361
-  retrieved_at: '2026-10-22T11:40:55Z'
+  retrieved_at: '2026-12-20T10:20:43Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: f0b177eb95260fbb1fad7fcce398d4126150fde33f4bcb848919d45f4c9f7927
+  source_sha256: cb944042b690600bd8a7b7a7d98d6734e327bd65589d2f4289a17caa2da5c074
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:40:55Z'
-  notes: 2 versão(ões); histórico completo em portaria-72-2010.versoes.json.
+  generated_at: '2026-12-20T10:20:43Z'
+  notes: 3 versão(ões); histórico completo em portaria-72-2010.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -128,14 +133,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:40:55Z'
+  checked_at: '2026-12-20T10:20:43Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 72/2010
-
-Portaria n.º 72/2010
 
 de 4 de Fevereiro
 
@@ -149,49 +152,73 @@ Assim:
 
 Ao abrigo do disposto no n.º 6 do artigo 58.º do Decreto-Lei n.º 178/2006, de 5 de Setembro, com a redacção dada pelo artigo 121.º da Lei n.º 64-A/2008, de 31 de Dezembro, manda o Governo, pelo Secretário de Estado do Ambiente, o seguinte:
 
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 278/2015 - Diário da República n.º 178/2015, Série I de 2015-09-11](https://diariodarepublica.pt/dr/detalhe/portaria/278-2015-70262479), produz efeitos a partir de 2015-09-12
+
 ###### Artigo 1.º
 
 A taxa de gestão de resíduos prevista no artigo 58.º do Decreto-Lei n.º 178/2006, de 5 de Setembro, com a redacção dada pelo artigo 121.º da Lei n.º 64-A/2008, de 31 de Dezembro, é liquidada pela Agência Portuguesa do Ambiente (APA), na qualidade de autoridade nacional dos resíduos, com base na informação prestada pelos sujeitos passivos no âmbito do Sistema Integrado de Registo da Agência Portuguesa do Ambiente (SIRAPA).
+
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 278/2015 - Diário da República n.º 178/2015, Série I de 2015-09-11](https://diariodarepublica.pt/dr/detalhe/portaria/278-2015-70262479), produz efeitos a partir de 2015-09-12
 
 ###### Artigo 2.º
 
 O registo da quantidade de resíduos geridos pelos sujeitos passivos em cada ano encerra no termo do mês de Março do ano seguinte, salvo autorização concedida pela APA que não prejudique os prazos para pagamento da taxa de gestão de resíduos.
 
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 278/2015 - Diário da República n.º 178/2015, Série I de 2015-09-11](https://diariodarepublica.pt/dr/detalhe/portaria/278-2015-70262479), produz efeitos a partir de 2015-09-12
+
 ###### Artigo 3.º
 
 Sem prejuízo do disposto nos números seguintes, a APA procede à liquidação definitiva da taxa de gestão de resíduos e notificação dos sujeitos passivos, por via electrónica, até ao dia 15 de Maio do ano seguinte, depois de verificada a informação anual por eles prestada e feitos os acertos de contas que se revelem necessários.
+
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 278/2015 - Diário da República n.º 178/2015, Série I de 2015-09-11](https://diariodarepublica.pt/dr/detalhe/portaria/278-2015-70262479), produz efeitos a partir de 2015-09-12
 
 ###### Artigo 4.º
 
 As entidades gestoras de centros integrados de recuperação, valorização e eliminação de resíduos perigosos (CIRVER), de instalações de incineração e co-incineração de resíduos e de aterros estão sujeitos a liquidação por conta da taxa de gestão de resíduos, a realizar pela APA até ao termo do mês de Julho do ano a que a taxa respeita, com base na informação prestada pelos sujeitos passivos no âmbito do SIRAPA durante o 1.º semestre.
 
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 278/2015 - Diário da República n.º 178/2015, Série I de 2015-09-11](https://diariodarepublica.pt/dr/detalhe/portaria/278-2015-70262479), produz efeitos a partir de 2015-09-12
+
 ###### Artigo 5.º
 
 O pagamento da taxa de gestão de resíduos liquidada por conta ou a título definitivo é efectuado pelo sujeito passivo no prazo de 15 dias contados a partir da data de notificação para o pagamento.
+
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 278/2015 - Diário da República n.º 178/2015, Série I de 2015-09-11](https://diariodarepublica.pt/dr/detalhe/portaria/278-2015-70262479), produz efeitos a partir de 2015-09-12
 
 ###### Artigo 6.º
 
 O pagamento da taxa de gestão de resíduos efectua-se por qualquer meio electrónico, fazendo o atraso no pagamento incorrer os sujeitos passivos em juros de mora nos termos da lei tributária.
 
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 278/2015 - Diário da República n.º 178/2015, Série I de 2015-09-11](https://diariodarepublica.pt/dr/detalhe/portaria/278-2015-70262479), produz efeitos a partir de 2015-09-12
+
 ###### Artigo 7.º
 
 A taxa de gestão de resíduos é objecto de repercussão pelos sujeitos passivos, somando-se às tarifas e prestações financeiras que cobrem aos seus clientes, devendo a factura que lhes seja apresentada desagregar de forma rigorosa estes valores.
+
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 278/2015 - Diário da República n.º 178/2015, Série I de 2015-09-11](https://diariodarepublica.pt/dr/detalhe/portaria/278-2015-70262479), produz efeitos a partir de 2015-09-12
 
 ###### Artigo 8.º
 
 Os sujeitos passivos não podem aceitar dos seus clientes o pagamento de tarifas e prestações financeiras sem que lhes seja pago em simultâneo o valor da taxa de gestão de resíduos.
 
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 278/2015 - Diário da República n.º 178/2015, Série I de 2015-09-11](https://diariodarepublica.pt/dr/detalhe/portaria/278-2015-70262479), produz efeitos a partir de 2015-09-12
+
 ###### Artigo 9.º
 
 Em caso de impossibilidade de determinação directa da quantidade de resíduos geridos pelos sujeitos passivos em resultado resultante da violação dos respectivos deveres de informação, a liquidação da taxa de gestão de resíduos é feita oficiosamente por métodos indirectos, procedendo-se à estimativa fundamentada daquela quantidade de resíduos com recurso aos elementos de facto e de direito que a APA tem ao seu dispor.
+
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 278/2015 - Diário da República n.º 178/2015, Série I de 2015-09-11](https://diariodarepublica.pt/dr/detalhe/portaria/278-2015-70262479), produz efeitos a partir de 2015-09-12
 
 ###### Artigo 10.º
 
 A prestação de informações falsas pelos sujeitos passivos no âmbito do SIRAPA com o propósito de se subtraírem ao pagamento da taxa de gestão de resíduos é punível nos termos da lei penal e do Regime Geral das Infracções Tributárias.
 
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 278/2015 - Diário da República n.º 178/2015, Série I de 2015-09-11](https://diariodarepublica.pt/dr/detalhe/portaria/278-2015-70262479), produz efeitos a partir de 2015-09-12
+
 ###### Artigo 11.º
 
 A APA e as comissões de coordenação e desenvolvimento regional, em articulação com a Inspecção-Geral do Ambiente e do Ordenamento do Território e outras entidades com competência na matéria, promovem a fiscalização da actividade dos sujeitos passivos com vista a assegurar o regular pagamento da taxa de gestão de resíduos que por eles seja devida.
+
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 278/2015 - Diário da República n.º 178/2015, Série I de 2015-09-11](https://diariodarepublica.pt/dr/detalhe/portaria/278-2015-70262479), produz efeitos a partir de 2015-09-12
 
 ###### Artigo 12.º
 
@@ -201,14 +228,22 @@ A APA e as comissões de coordenação e desenvolvimento regional, em articulaç
 
 3 - No caso previsto no número anterior, a titularidade da receita em causa pertence às entidades licenciadoras, cabendo no entanto à APA assegurar a sua disponibilização para os procedimentos para atribuição de financiamento de candidaturas de âmbito regional.
 
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 278/2015 - Diário da República n.º 178/2015, Série I de 2015-09-11](https://diariodarepublica.pt/dr/detalhe/portaria/278-2015-70262479), produz efeitos a partir de 2015-09-12
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 222/2011 - Diário da República n.º 107/2011, Série I de 2011-06-02](https://diariodarepublica.pt/dr/detalhe/portaria/222-2011-673396), em vigor a partir de 2011-06-03
 
 ###### Artigo 13.º
 
 É revogada a Portaria n.º 1407/2006, de 18 de Dezembro.
 
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 278/2015 - Diário da República n.º 178/2015, Série I de 2015-09-11](https://diariodarepublica.pt/dr/detalhe/portaria/278-2015-70262479), produz efeitos a partir de 2015-09-12
+
 ###### Artigo 14.º
 
 A presente portaria entra em vigor no dia seguinte ao da sua publicação.
 
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 278/2015 - Diário da República n.º 178/2015, Série I de 2015-09-11](https://diariodarepublica.pt/dr/detalhe/portaria/278-2015-70262479), produz efeitos a partir de 2015-09-12
+
 O Secretário de Estado do Ambiente, Humberto Delgado Ubach Chaves Rosa, em 26 de Janeiro de 2010.
+
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 278/2015 - Diário da República n.º 178/2015, Série I de 2015-09-11](https://diariodarepublica.pt/dr/detalhe/portaria/278-2015-70262479), produz efeitos a partir de 2015-09-12

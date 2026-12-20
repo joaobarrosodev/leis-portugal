@@ -1,0 +1,43 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:928659781:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/despacho/2025-1189837475",
+ "dre_path": "/dr/detalhe/despacho/9590-2025-928659781",
+ "source_lastmod": "2026-11-02",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1189838375",
+    "1189837875"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1189838375": {
+   "fragment_id": "1189837575",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 785/2025/2 - Diário da República n.º 159/2025, Série II de 2025-08-20](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/785-2025-932716781), com efeitos a partir de 2025-08-12."
+   ],
+   "markdown": "Ao abrigo do disposto na alínea b) do n.º 1 e do n.º 2 do artigo 4.º da Lei n.º 35/2014, de 20 de junho, que aprovou a Lei Geral do Trabalho em Funções Públicas (LTFP), e do artigo 99.º da LTFP, torna-se público que, na sequência do acordo do órgão de origem e do trabalhador, foi consolidada, a 15 de junho de 2025, no mapa de pessoal do Tribunal Constitucional, a mobilidade na carreira/categoria do Técnico Superior António Miguel Martin Lopes, tendo-se procedido à celebração do respetivo contrato de trabalho em funções públicas por tempo indeterminado, fficando colocado entre a 3.ª e a 4.ª posição remuneratória, nível remuneratório 28, do Sistema Remuneratório da Administração Pública de 2025, da carreira e categoria de Técnico Superior.\n\n> Retificado pelo/a [Declaração de Retificação n.º 785/2025/2 - Diário da República n.º 159/2025, Série II de 2025-08-20](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/785-2025-932716781), com efeitos a partir de 2025-08-12."
+  },
+  "1189837875": {
+   "fragment_id": "1189837775",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "7 de agosto de 2025. - O Secretário-Geral, André Sebastião Lucas.\n\n319411686"
+  }
+ },
+ "unavailable_dates": [
+  "2025-08-12"
+ ]
+}

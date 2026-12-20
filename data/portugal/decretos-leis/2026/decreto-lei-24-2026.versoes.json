@@ -1,0 +1,223 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:1027770660:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2026-1029684041",
+ "dre_path": "/dr/detalhe/decreto-lei/24-2026-1027770660",
+ "source_lastmod": "2026-12-16",
+ "versions": [
+  {
+   "date": "2026-12-12",
+   "future": false,
+   "acts": [
+    {
+     "id": "pt:dre:1203684954:por",
+     "title": "Decreto-Lei n.º 229/2026",
+     "published": "2026-12-11",
+     "dre_path": "/dr/detalhe/decreto-lei/229-2026-1203684954"
+    }
+   ],
+   "changes": [
+    "Altera Artigo 5.º"
+   ],
+   "fragments": [
+    "1029697075",
+    "1029697275",
+    "1029697475",
+    "1029697675",
+    "1029697875",
+    "1029698075",
+    "1029698275",
+    "1204366275",
+    "1029698675",
+    "1029698875",
+    "1029699075",
+    "1029699275",
+    "1029699475",
+    "1029699675",
+    "1029699875",
+    "1029700075",
+    "1029700275",
+    "1029700475",
+    "1029700675",
+    "1029700875",
+    "1029701075"
+   ],
+   "acts_without_text_change": []
+  }
+ ],
+ "fragments": {
+  "1029697075": {
+   "fragment_id": "1029696975",
+   "type": 15,
+   "heading": "Diploma",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "O Decreto-Lei n.º 140/99, de 24 de abril, alterado pelos Decretos-Leis n.<sup>os </sup>49/2005, de 24 de fevereiro, e 156-A/2013, de 8 de novembro, procedeu à revisão da transposição para a ordem jurídica interna, por um lado, da Diretiva 79/409/CEE, do Conselho, de 2 de abril de 1979, relativa à conservação das aves selvagens (Diretiva Aves), entretanto codificada e revogada pela Diretiva 2009/147/CE, do Parlamento Europeu e do Conselho, de 30 de novembro de 2009, com as alterações introduzidas pela Diretiva 2013/17/UE, do Conselho, de 13 de maio de 2013, e pelo Regulamento (UE) 2019/1010, do Parlamento Europeu e do Conselho, de 5 de junho de 2019, e, por outro, da Diretiva 92/43/CEE, do Conselho, de 21 de maio de 1992, relativa à preservação dos habitats naturais e da fauna e da flora selvagens (Diretiva Habitats), alterada pela Diretiva 97/62/CE, do Conselho, de 27 de outubro de 1997, pelo Regulamento (CE) n.º 1882/2003, do Parlamento Europeu e do Conselho, de 29 de setembro de 2003, e pela Diretiva 2006/105/CE, do Conselho, de 20 de novembro de 2006.\n\nA Rede Natura 2000 é uma rede ecológica de âmbito europeu, constituindo o instrumento fundamental da política da União Europeia em matéria de conservação da natureza e da biodiversidade, sendo constituída por zonas de proteção especial (ZPE) criadas ao abrigo da Diretiva Aves - que se destinam a garantir a conservação das espécies de aves e seus habitats - e por zonas especiais de conservação (ZEC), criadas ao abrigo da Diretiva Habitats - que têm por objetivo assegurar a conservação dos tipos de habitat e das espécies da flora e da fauna incluídos nos anexos que fazem parte integrante das referidas diretivas.\n\nPara assegurar o cumprimento da Diretiva Habitats relativamente ao reconhecimento das ZEC, os Estados-Membros devem cumprir duas obrigações fundamentais: por um lado, a obrigação de classificação como ZEC dos sítios de importância comunitária (SIC) designados pela Comissão Europeia, através de um ato normativo que proceda à designação e classificação das áreas de ocorrência significativa dos tipos de habitat e das espécies identificados nos anexos i e ii, respetivamente, daquela diretiva; e, por outro, a obrigação de adoção de medidas de conservação que satisfaçam as exigências ecológicas dos tipos de habitats naturais e das espécies previstas nos anexos i e ii, respetivamente, da mesma diretiva, ou seja, de definição dos objetivos e das medidas de conservação e de gestão destas áreas, visando a manutenção ou o restabelecimento dos tipos de habitat naturais ou seminaturais e das populações de espécies da flora e da fauna selvagens num estado de conservação favorável.\n\nEm Portugal continental, a obrigação de proceder à designação das ZEC foi iniciada com a identificação dos 62 sítios da lista nacional, criados ao abrigo das Resoluções do Conselho de Ministros n.<sup>os </sup>142/97, de 28 de agosto, 76/2000, de 5 de julho, 45/2014, de 8 de julho, e 59/2015, de 31 de julho, os quais foram reconhecidos como SIC nos termos das Decisões da Comissão n.<sup>os </sup>2004/813/CE, de 7 de dezembro, e 2006/613/CE, de 19 de julho, e das Decisões de Execução n.<sup>os </sup>2328/2016, de 9 de dezembro, 2335/2016, de 9 de dezembro, e 2021/163, de 21 de janeiro de 2021.\n\nPosteriormente, procedeu-se à designação dos SIC como ZEC, através do Decreto Regulamentar n.º 1/2020, de 16 de março, conforme previsto no n.º 6 do artigo 5.º do Decreto-Lei n.º 140/99, de 24 de abril, na sua redação atual. O anexo i do referido diploma identifica os SIC classificados como ZEC, bem como as respetivas áreas e coordenadas geográficas e o anexo ii procede à concretização da localização e limites geográficos genéricos (Cartografia - Localização e limites) de cada ZEC.\n\nImporta agora dar cumprimento, por um lado, à conclusão da primeira obrigação - classificando com a precisão exigida pela Diretiva Habitats as ZEC objeto do Decreto Regulamentar n.º 1/2020, isto é, especificando os tipos de habitats e as espécies protegidas com presença significativa em cada um dos SIC, a efetuar por portaria - e, por outro, à segunda obrigação, definindo para cada ZEC os objetivos específicos e as medidas de conservação e de gestão mais adequados para as suas áreas, tendo em consideração as suas realidades territoriais e as exigências ecológicas específicas dos valores naturais com presença significativa no seu território, tendo em vista a manutenção ou restabelecimento do seu estado de conservação favorável, e que justificam a sua classificação como ZEC.\n\nNesse sentido, torna-se necessário atuar em três níveis:\n\na) Identificar as espécies e os tipos de habitat para cuja conservação a ZEC foi criada ou que ocorram com presença significativa, a definir por portaria;\n\nb) Definir os objetivos específicos de conservação da ZEC;\n\nc) Identificar as medidas de conservação necessárias para atingir esses objetivos.\n\nDetermina o n.º 2 do artigo 7.º do Decreto-Lei n.º 140/99, de 24 de abril, na sua redação atual, que, para evitar a deterioração dos tipos de habitat e dos habitats de espécies, bem como as perturbações que atinjam espécies para as quais as ZEC foram designadas, devem ser aprovadas medidas adequadas, nomeadamente em matéria de ordenamento do território, gestão, avaliação de impacte ambiental e análise de incidências ambientais, vigilância, fiscalização e respetivo regime sancionatório.\n\nPodem ainda ser adotadas medidas e ações complementares de conservação dos tipos de habitat e das espécies selvagens presentes em cada ZEC, através de planos de gestão a aprovar por portaria, nos termos da alínea a) do n.º 3 do artigo 7.º do Decreto-Lei n.º 140/99, de 24 de abril, na sua redação atual, assim como outras medidas regulamentares, administrativas ou contratuais que cumpram os objetivos de conservação visados, nos termos da alínea b) do n.º 3 do artigo 7.º do referido decreto-lei, na sua redação atual.\n\nO presente decreto-lei vem, em concreto, dar cumprimento à mencionada segunda obrigação de Portugal no que diz respeito à designação da ZEC Ria Formosa/Castro Marim (PTCON0013), concluindo-se, deste modo, o seu processo de classificação.\n\nTrata-se de um exercício de especificação do regime jurídico de conservação de habitats e espécies de interesse europeu previsto no diploma que institui a Rede Natura 2000, aplicável genericamente às ZEC, ao dirigir as medidas de conservação à proteção dos habitats naturais e das espécies que efetivamente existem em cada uma das ZEC. Esta alteração tem um impacto positivo na simplificação da atuação da administração, sem que tal represente qualquer perda de garantia de condições de conservação dos valores naturais.\n\nParalelamente, ao abrigo da Diretiva Aves e conforme previsto no artigo 6.º do Decreto-Lei n.º 140/99, de 24 de abril, na sua redação original, então vigente, o Decreto-Lei n.º 384-B/99, de 23 de setembro, procedeu à classificação da ZPE Ria Formosa (PTZPE0017) e da ZPE Sapais de Castro Marim (PTZPE0018), cujas áreas, delimitadas nos termos do artigo 2.º e dos anexos xvi e xvii, respetivamente, do referido decreto-lei, na sua redação atual, se sobrepõem parcialmente à da ZEC Ria Formosa/Castro Marim.\n\nAssim, o presente decreto-lei também especifica as medidas de conservação aplicáveis às espécies de aves com presença significativa na ZPE Ria Formosa e na ZPE Sapais de Castro Marim, visando assegurar os objetivos de conservação específicos destas espécies.\n\nNeste sentido, a ZEC Ria Formosa/Castro Marim, a ZPE Ria Formosa e a ZPE Sapais de Castro Marim passam, a partir da data de entrada em vigor do presente decreto-lei, e em conjugação com o disposto no Decreto-Lei n.º 384-B/99, de 23 de setembro, na sua redação atual, a beneficiar de um regime jurídico de conservação de habitats conferindo-lhes uma proteção especial, especificamente direcionado à manutenção ou restabelecimento do estado de conservação favorável dos tipos de habitat naturais ou seminaturais e das populações das espécies selvagens com presença significativa nessas zonas, incluindo a boa condição ecológica dos biótopos utilizados por estas espécies.\n\nAcresce que, estando em curso o processo C-613/24, decorrente da falta de execução do acórdão do Tribunal de Justiça da União Europeia que, em 5 de setembro de 2019, no âmbito do processo C-290/18, declarou o incumprimento da República Portuguesa pela falta de designação das 61 zonas especiais de conservação e respetivas medidas de conservação necessárias, deve Portugal adotar este decreto-lei, que integra o cumprimento do acórdão referido, uma vez que a Comissão Europeia exige provas concretas de que os planos de gestão, bem como as medidas de conservação necessárias para proteger as ZEC, estão publicados e aplicados.\n\nFoi ouvida a Associação Nacional de Municípios Portugueses.\n\nFoi promovida a audição dos seguintes municípios: Castro Marim, Faro, Loulé, Olhão, Tavira e Vila Real de Santo António.\n\nAssim:\n\nNos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:"
+  },
+  "1029697275": {
+   "fragment_id": "1029697175",
+   "type": 1,
+   "heading": "Capítulo I — DISPOSIÇÕES GERAIS",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo I — DISPOSIÇÕES GERAIS"
+  },
+  "1029697475": {
+   "fragment_id": "1029697375",
+   "type": 11,
+   "heading": "Artigo 1.º — Âmbito",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 1.º — Âmbito\n\n1 - O presente decreto-lei aplica-se no território abrangido pela Zona Especial de Conservação (ZEC) Ria Formosa/Castro Marim (PTCON0013), pela Zona de Proteção Especial (ZPE) Ria Formosa (PTZPE0017) e pela Zona de Proteção Especial (ZPE) Sapais de Castro Marim (PTZPE0018), doravante designadas por ZEC Ria Formosa/Castro Marim e ZPE Ria Formosa e Sapais de Castro Marim, quando referidas em conjunto.\n\n2 - A área da ZEC Ria Formosa/Castro Marim é a delimitada nos termos do artigo 2.º e dos anexos i e ii do Decreto Regulamentar n.º 1/2020, de 16 de março.\n\n3 - A área da ZPE Ria Formosa e a área da ZPE Sapais de Castro Marim são as delimitadas nos termos do artigo 2.º e do anexos xvi e xvii, respetivamente, do Decreto-Lei n.º 384-B/99, de 23 de setembro, na sua redação atual."
+  },
+  "1029697675": {
+   "fragment_id": "1029697575",
+   "type": 11,
+   "heading": "Artigo 2.º — Objeto",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 2.º — Objeto\n\n1 - O presente decreto-lei conclui o processo de classificação da ZEC Ria Formosa/Castro Marim (PTCON0013), iniciado pelo Decreto Regulamentar n.º 1/2020, de 16 de março, e define para a ZEC Ria Formosa/Castro Marim e ZPE Ria Formosa e Sapais de Castro Marim os objetivos e as medidas de conservação e de gestão que visam a manutenção ou o restabelecimento dos tipos de habitat naturais ou seminaturais e das populações de espécies da flora e da fauna selvagens num estado de conservação favorável.\n\n2 - Os tipos de habitat e as espécies para cuja proteção é designada a ZEC Ria Formosa/Castro Marim são definidos no plano de gestão referido no artigo 13.º do presente decreto-lei, que também especifica, em conjugação com o disposto no artigo 3.º do Decreto-Lei n.º 384-B/99, de 23 de setembro, na sua redação atual, as espécies de aves protegidas com presença significativa na ZPE Ria Formosa e na ZPE Sapais de Castro Marim.\n\n3 - O disposto no presente decreto-lei não se aplica aos atos, atividades, acessibilidades, obras ou trabalhos em instalações militares, infraestruturas e equipamentos da defesa nacional e das Forças Armadas, e não prejudica as áreas sujeitas a servidão militar, reguladas pela Lei n.º 2078, de 11 de julho de 1955, e pelo Decreto-Lei n.º 45986, de 22 de outubro de 1964."
+  },
+  "1029697875": {
+   "fragment_id": "1029697775",
+   "type": 11,
+   "heading": "Artigo 3.º — Objetivos de conservação",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 3.º — Objetivos de conservação\n\n1 - A ZEC Ria Formosa/Castro Marim tem como missão contribuir para a manutenção ou o restabelecimento do estado de conservação favorável, na região biogeográfica mediterrânica, dos tipos de habitat e das espécies definidos no plano de gestão a que se refere o artigo 13.º do presente decreto-lei, que também define, em conjugação com o disposto no artigo 3.º do Decreto-Lei n.º 384-B/99, de 23 de setembro, na sua redação atual, as espécies de aves protegidas com presença significativa na ZPE Ria Formosa e na ZPE Sapais de Castro Marim.\n\n2 - Na ZEC Ria Formosa/Castro Marim e ZPE Ria Formosa e Sapais de Castro Marim constituem objetivos de conservação:\n\na) Para os tipos de habitat e espécies de ambientes estuarinos:\n\ni) Manter o grau de conservação e travar o decréscimo de área do habitat 1110 - Bancos de areia permanentemente cobertos por água do mar pouco profunda;\n\nii) Manter o grau de conservação do habitat 1130 - Estuários;\n\niii) Manter o grau de conservação e travar o decréscimo de área do habitat 1140 - Lodaçais e areias a descoberto na maré baixa;\n\niv) Manter o grau de conservação e travar o decréscimo de área do habitat 1150 - Lagunas costeiras;\n\nv) Manter o grau de conservação do habitat 1160 - Enseadas ou baías pouco profundas;\n\nvi) Manter o grau de conservação do habitat 1310 - Vegetação pioneira de Salicornia e outras espécies anuais das zonas lodosas e arenosas;\n\nvii) Manter o grau de conservação do habitat 1320 - Prados de Spartina (Spartinion maritimae);\n\nviii) Manter o grau de conservação do habitat 1410 - Prados salgados mediterrânicos (Juncetalia maritimi);\n\nix) Manter o grau de conservação e travar o decréscimo de área do habitat 1420 - Matos halófilos mediterrânicos e termoatlânticos (Sarcocornetea fruticosi);\n\nx) Manter o grau de conservação do habitat 1430 - Matos halonitrófilos (Pegano-Salsoletea);\n\nxi) Manter o grau de conservação e travar o decréscimo de áreas do habitat 1510 - Estepes salgadas mediterrânicas (Limonietalia);\n\nxii) Melhorar o grau de conservação do habitat de Limonium lanceolatum;\n\nxiii) Melhorar o grau de conservação do habitat de passagem de Alosa alosa, Alosa fallax e Petromyzon marinus;\n\nxiv) Manter o grau de conservação dos habitats de alimentação e repouso das aves invernantes associadas a ambientes estuarinos: Arenaria interpres, Calidris alpina, Ciconia ciconia, Charadrius hiaticula, Mareca penelope, Tringa totanus, Limosa limosa, Limosa lapponica, Phoenicopterus roseus, Platalea leucorodia e Pluvialis squatarola;\n\nxv) Manter o grau de conservação dos habitats de nidificação de aves associadas a ambientes estuarinos: Ciconia ciconia, Charadrius alexandrinus, Himantopus himantopus, Phoenicopterus roseus, Platalea leucorodia e Recurvirostra avosetta;\n\nb) Para as espécies de mosaicos agrícolas:\n\ni) Manter o grau de conservação dos habitats de Glareola pratincola e Galerida theklae;\n\nii) Recuperar o grau de conservação dos habitats de Burhinus oedicnemus;\n\nc) Para os tipos de habitat e espécies de ambientes dunares:\n\ni) Manter o grau de conservação e a área ocupada pelo Thymus carnosus;\n\nii) Manter o grau de conservação dos habitats das espécies Larus audouinii e Sternula albifrons;\n\niii) Manter o grau de conservação e travar o decréscimo de área do habitat 1210 - Vegetação anual das zonas de acumulação de detritos pela maré;\n\niv) Manter o grau de conservação e travar o decréscimo de área do habitat 2110 - Dunas móveis embrionárias;\n\nv) Manter o grau de conservação e travar o decréscimo da área do habitat 2120 - Dunas móveis do cordão litoral com Ammophila arenaria («dunas brancas»);\n\nvi) Manter o grau de conservação 2130 - Dunas fixas com vegetação herbácea («dunas cinzentas»);\n\nvii) Manter o grau de conservação do habitat 2230 - Dunas com prados da Malcolmietalia;\n\nviii) Manter o grau de conservação do habitat 2330 - Dunas interiores com prados abertos de Corynephorus e Agrostis;\n\nd) Para os tipos de habitat e espécies de matos e pinhais:\n\ni) Melhorar o grau de conservação do habitat de Armeria velutina e inverter o decréscimo populacional;\n\nii) Melhorar o grau de conservação do habitat de Thymus lotocephalus e inverter o decréscimo populacional;\n\niii) Melhorar o grau de conservação do habitat de Tuberaria major e inverter o decréscimo populacional;\n\niv) Manter o grau de conservação do habitat 2250 - Dunas litorais com Juniperus spp.;\n\nv) Manter o grau de conservação e inverter o decréscimo da área do habitat 2260 - Dunas com vegetação esclerófila da Cisto-Lavenduletalia;\n\nvi) Manter o grau de conservação do habitat 2270 - Dunas com florestas de Pinus pinea e ou Pinus pinaster;\n\nvii) Manter o grau de conservação do habitat 4030 - Charnecas secas europeias;\n\nviii) Manter o grau de conservação do habitat 5330 - Matos termomediterrânicos pré-desérticos;\n\nix) Manter o grau de conservação do habitat 6220 - Subestepes de gramíneas e anuais da Thero-Brachypodietea;\n\nx) Manter o grau de conservação do habitat de Apteromantis aptera;\n\nxi) Manter o grau de conservação do habitat de Euphydryas aurinia;\n\nxii) Manter o grau de conservação dos habitats utilizados por Passeriformes migradores de matos e bosques;\n\ne) Para os tipos de habitat e espécies de zonas húmidas e ribeirinhas de água doce:\n\ni) Manter o grau de conservação e travar o decréscimo da área do habitat 2190 - Depressões húmidas intradunares;\n\nii) Manter o grau de conservação do habitat 6420 - Pradarias húmidas mediterrânicas de ervas altas da Molinio-Holoschoenion;\n\niii) Manter o grau de conservação do habitat 92D0 - Galerias e matos ribeirinhos meridionais (Nerio-Tamaricetea e Securinegion tinctoriae);\n\niv) Manter o grau de conservação do habitat de Mauremys leprosa;\n\nv) Manter o grau de conservação do habitat de Lutra lutra;\n\nvi) Manter o grau de conservação dos habitats de aves associadas a zonas húmidas e ribeirinhas de água doce Egretta garzetta, Ixobrychus minutus e Porphyrio porphyrio;\n\nvii) Melhorar o grau de conservação e inverter o decréscimo da área dos habitats de Passeriformes migradores paludícolas."
+  },
+  "1029698075": {
+   "fragment_id": "1029697975",
+   "type": 1,
+   "heading": "Capítulo II — MEDIDAS DE CONSERVAÇÃO",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo II — MEDIDAS DE CONSERVAÇÃO"
+  },
+  "1029698275": {
+   "fragment_id": "1029698175",
+   "type": 11,
+   "heading": "Artigo 4.º — Medidas de ordenamento do território",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 4.º — Medidas de ordenamento do território\n\n1 - Na elaboração, alteração ou revisão dos planos territoriais cuja área de intervenção incida sobre a ZEC Ria Formosa/Castro Marim e ZPE Ria Formosa e Sapais de Castro Marim, é obrigatória a sua identificação bem como o estabelecimento de um regime de uso do solo que garanta os objetivos previstos no presente decreto-lei.\n\n2 - Para o cumprimento do disposto no número anterior, os planos territoriais cuja área de intervenção incida sobre a ZEC Ria Formosa/Castro Marim e ZPE Ria Formosa e Sapais de Castro Marim devem incluir normas que interditem os seguintes atos e atividades:\n\na) A edificação em solo rústico, incluindo estruturas amovíveis, com exceção:\n\ni) De infraestruturas e equipamentos de apoio à conservação da natureza, visitação, recreio e lazer, desporto, atividades de animação turística e atividades agrícolas ou florestais;\n\nii) De equipamentos de utilização coletiva de natureza pública e infraestruturas territoriais, nos termos do Decreto Regulamentar n.º 5/2019, de 27 de setembro;\n\niii) De operações urbanísticas que incidam sobre outras categorias de solo rústico, tal como definidas na alínea f) do n.º 1 do artigo 17.º do Decreto Regulamentar n.º 15/2015, de 19 de agosto, previstas em plano municipal de ordenamento do território;\n\niv) De obras de reconstrução, demolição, alteração ou conservação;\n\nv) De obras de ampliação para fins habitacionais de construções com uso habitacional, comprovado mediante a apresentação de licença ou de certidão emitida por entidade competente, desde que a área de ampliação das preexistências não resulte numa área total de implantação e impermeabilização superior a 300 m<sup>2</sup>;\n\nvi) De obras de ampliação para fins turísticos de construções com uso habitacional, comprovado mediante a apresentação de licença ou de certidão emitida por entidade competente, ou com uso turístico, desde que a ampliação das preexistências, com uma área mínima de 300 m<sup>2</sup>, isoladas ou resultantes de processo de emparcelamento ou fusão de artigos, não resulte numa área de implantação superior a 1000 m<sup>2</sup>, em piso único e nucleada com uma das preexistências;\n\nb) A instalação de novas explorações de depósitos e massas minerais e a ampliação das existentes por aumento da área licenciada.\n\n3 - Para o cumprimento do disposto no n.º 1, os planos territoriais cuja área de intervenção incida sobre a ZEC Ria Formosa/Castro Marim e ZPE Ria Formosa e Sapais de Castro Marim devem incluir normas que condicionem a parecer favorável do Instituto da Conservação da Natureza e das Florestas, I. P. (ICNF, I. P.), os seguintes atos e atividades:\n\na) A edificação em solo rústico não interdita prevista nas subalíneas i) a iii) da alínea a) do número anterior, com exceção da que incida nos aglomerados rurais e nas áreas de edificação dispersa inscritos em plano municipal de ordenamento do território e das obras de reconstrução, demolição, alteração ou conservação previstas na subalínea iv) da alínea a) do número anterior;\n\nb) As obras de ampliação em solo rústico não interditas previstas nas subalíneas v) e vi) da alínea a) do número anterior, com exceção das ampliações que não excedam 50 % da área de implantação existente ou das quais não resulte uma área total de ampliação superior a 100 m²;\n\nc) As obras de conservação em portos, cais, ancoradouros e similares que envolvam alteração de fundo ou mobilizações na envolvente dos portos em ambiente aquático ou intertidal;\n\nd) A alteração do uso atual do solo rústico nas áreas ocupadas por tipos de habitat ou espécies com presença significativa na ZEC ou nas ZPE;\n\ne) A abertura de novas estradas ou caminhos, o alargamento dos existentes e a beneficiação que envolva estes atos ou a repavimentação em solo rústico, exceto na área do Aproveitamento Hidroagrícola do Sotavento Algarvio, bem como a abertura de novas áreas de estacionamento, em solo rústico;\n\nf) A instalação de infraestruturas de aproveitamento de energias renováveis, em solo rústico, com exceção:\n\ni) Das localizadas em aglomerados rurais e áreas de edificação dispersa delimitados em plano municipal de ordenamento do território;\n\nii) Das instaladas sobre infraestruturas ou edificações licenciadas;\n\niii) Das unidades de produção para autoconsumo (UPAC) que configurem obras de escassa relevância urbanística nos termos da alínea g) do n.º 1 do artigo 6.º-A do Decreto-Lei n.º 555/99, de 16 de dezembro, na sua redação atual.\n\n4 - Até à revisão ou alteração dos planos territoriais referidos no n.º 1 e no sentido da sua conformidade com o disposto nos números anteriores, a edificação em solo rústico fica sujeita a parecer favorável do ICNF, I. P.\n\n5 - Os pareceres do ICNF, I. P., previstos nos n.<sup>os</sup><sup> </sup>3 e 4 devem ser emitidos no prazo de 30 dias úteis a contar da data do respetivo pedido.\n\n6 - O prazo referido no número anterior suspende-se nos casos em que, nos termos da lei, haja lugar a avaliação de incidências ambientais e em que esta avaliação seja feita sob a forma de procedimento de avaliação de impacte ambiental, desde a data da proposta do referido procedimento até à emissão da decisão que venha a ser proferida no âmbito do mesmo nos termos previstos no Decreto-Lei n.º 151-B/2013, de 31 de outubro, na sua redação atual.\n\n7 - A ausência de parecer do ICNF, I. P., no prazo previsto no n.º 5 equivale à emissão de parecer favorável.\n\n8 - Cabe recurso dos pareceres desfavoráveis para o membro do Governo responsável pela área do ambiente, com faculdade de delegação, no prazo de 30 dias a contar da sua notificação.\n\n9 - O disposto no n.º 4 não se aplica à edificação em solo rústico cujos planos territoriais à data da entrada em vigor do presente decreto-lei já cumpram os requisitos previstos nos n.<sup>os </sup>1 e 3."
+  },
+  "1204366275": {
+   "fragment_id": "1029698375",
+   "type": 11,
+   "heading": "Artigo 5.º — Medidas de gestão",
+   "in_force_from": "2026-12-12",
+   "changed_by": [
+    "Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 229/2026 - Diário da República n.º 239/2026, Série I de 2026-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/229-2026-1203684954), em vigor a partir de 2026-12-12."
+   ],
+   "markdown": "###### Artigo 5.º — Medidas de gestão\n\n1 - Na ZEC Ria Formosa/Castro Marim e ZPE Ria Formosa e Sapais de Castro Marim são interditos os seguintes atos ou atividades:\n\na) A introdução na natureza e o repovoamento de espécies exóticas da flora e da fauna incluídas na Lista Nacional de Espécies Invasoras;\n\nb) O depósito ou lançamento de águas residuais industriais ou domésticas na água, no solo ou no subsolo, sem tratamento adequado ou de forma suscetível de causar efeitos negativos no ambiente;\n\nc) A instalação de culturas agrícolas, arbóreas ou arbustivas permanentes, incluindo estufas e estruturas similares, como sejam os túneis e estufins, e os trabalhos de preparação de terrenos, em áreas ocupadas por tipos de habitat protegidos com presença significativa na ZEC ou nas ZPE, fora da área do Aproveitamento Hidroagrícola do Sotavento Algarvio;\n\nd) A utilização ou a circulação nas zonas identificadas e publicitadas pelo ICNF, I. P., como santuário de nidificação de Sternula albifrons, Charadrius alexandrinus e Larus audouinii, durante a época de nidificação;\n\ne) A pesca e a apanha lúdicas nos bancos naturais de bivalves e nas pradarias de ervas marinhas;\n\nf) As atividades motorizadas e de BTT, desportivas ou recreativas, fora das vias, caminhos ou outros espaços destinados para o efeito, em solo rústico;\n\ng) As atividades aquáticas motorizadas, desportivas ou recreativas, fora dos canais de navegação;\n\nh) A prática de campismo, de caravanismo ou de outras formas de pernoita quando realizada fora dos locais destinados para o efeito, em solo rústico;\n\ni) As atividades pirotécnicas nas áreas de biótopos preferenciais para a avifauna-alvo, bem como nas áreas e períodos identificados e publicitados pelo ICNF, I. P., para o efeito;\n\nj) (Revogado);\n\nk) (Revogado).\n\n2 - Na ZEC Ria Formosa/Castro Marim e ZPE Ria Formosa e Sapais de Castro Marim são condicionados a parecer favorável do ICNF, I. P., os seguintes atos ou atividades:\n\na) Em domínio público hídrico e faixas de servidão de uso público das parcelas privadas de leitos e margens de águas públicas, a instalação de novas culturas agrícolas ou alterações entre tipos de uso agrícola que envolvam a alteração da morfologia do solo, o corte da vegetação ribeirinha que não decorra de intervenções devidamente autorizadas, a regularização das linhas de água e outras utilizações que modifiquem o regime hidrológico, as caraterísticas morfológicas das linhas de água ou os serviços prestados por este ecossistema, salvo nas áreas dos aproveitamentos hidroagrícolas já instalados;\n\nb) A introdução na natureza e o repovoamento de espécies exóticas da flora e da fauna não classificadas como invasoras, nos termos dos requisitos previstos no artigo 14.º do Decreto-Lei n.º 92/2019, de 10 de julho;\n\nc) A reintrodução de espécies indígenas da flora e da fauna;\n\nd) As ações de arborização e rearborização;\n\ne) A instalação, fora da Área do Aproveitamento Hidroagrícola do Sotavento Algarvio, de culturas agrícolas em áreas contínuas superiores a 0,50 ha não ocupadas por tipos de habitat protegidos com presença significativa na ZEC ou nas ZPE, entendendo-se por continuidade, para este efeito, as ocupações similares que distem entre si menos de 50 m entre qualquer ponto do limite das áreas;\n\nf) As alterações da configuração, da topografia e do uso atual do solo de zonas húmidas, estuarinas ou marinhas e respetivas faixas tampão, ou onde ocorram charcos ou lagoas temporárias de água doce, bem como as modificações das condições naturais de escoamento;\n\ng) A prospeção e pesquisa de depósitos e massas minerais;\n\nh) Os planos de dragagem, no espaço estuarino, costeiro e lagunar;\n\ni) As atividades motorizadas e de BTT organizadas e as competições desportivas, em solo rústico;\n\nj) (Revogado).\n\n3 - O parecer previsto no número anterior deve ser emitido no prazo de 30 dias úteis a contar da data do respetivo pedido.\n\n4 - O prazo referido no número anterior suspende-se nos casos em que, nos termos da lei, haja lugar a avaliação de incidências ambientais e em que esta avaliação seja feita sob a forma de procedimento de avaliação de impacte ambiental, desde a data da proposta do referido procedimento até à emissão da decisão que venha a ser proferida no âmbito do mesmo nos termos previstos no Decreto-Lei n.º 151-B/2013, de 31 de outubro, na sua redação atual.\n\n5 - A ausência de parecer no prazo previsto no n.º 3 equivale à emissão de parecer favorável.\n\n6 - Cabe recurso dos pareceres desfavoráveis para o membro do Governo responsável pela área do ambiente, com faculdade de delegação, no prazo de 30 dias a contar da sua notificação.\n\n7 - Na elaboração, alteração ou revisão dos programas especiais do Parque Natural da Ria Formosa e da Reserva Natural do Sapal de Castro Marim e Vila Real de Santo António cujas áreas de intervenção incidem sobre a ZEC Ria Formosa/Castro Marim e as ZPE Ria Formosa e Sapais de Castro Marim, deve ser estabelecido um regime de proteção que garanta os objetivos previstos no presente diploma e demais instrumentos que definam as regras para a respetiva conservação, pelo que os programas especiais e os regulamentos de gestão das áreas protegidas devem incluir as normas relativas aos atos e atividades referidos nos n.os 1 e 2.\n\n> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 229/2026 - Diário da República n.º 239/2026, Série I de 2026-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/229-2026-1203684954), em vigor a partir de 2026-12-12."
+  },
+  "1029698675": {
+   "fragment_id": "1029698575",
+   "type": 11,
+   "heading": "Artigo 6.º — Avaliação de incidências ambientais",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 6.º — Avaliação de incidências ambientais\n\n1 - Sem prejuízo da necessidade, nos termos da lei, de sujeição a procedimento de avaliação de impacte ambiental ou de avaliação dos efeitos de determinados planos e programas no ambiente, as ações, projetos e planos não diretamente relacionados com a gestão da ZEC Ria Formosa/Castro Marim e ZPE Ria Formosa e Sapais de Castro Marim e não necessários para essa gestão, mas suscetíveis de afetar esta zona de forma significativa, individualmente ou em conjugação com outras ações, projetos ou planos, devem ser objeto de avaliação de incidências ambientais dos seus efeitos sobre os objetivos de conservação da ZEC Ria Formosa/Castro Marim e ZPE Ria Formosa e Sapais de Castro Marim, nos termos definidos no artigo 10.º do Decreto-Lei n.º 140/99, de 24 de abril, na sua redação atual.\n\n2 - A avaliação de incidências ambientais prevista no artigo 10.º do Decreto-Lei n.º 140/99, de 24 de abril, na sua redação atual, é assegurada pelo procedimento de avaliação de impacte ambiental ou de avaliação dos efeitos de determinados planos e programas no ambiente sempre que um destes procedimentos seja aplicável, nos termos dos respetivos regimes jurídicos."
+  },
+  "1029698875": {
+   "fragment_id": "1029698775",
+   "type": 11,
+   "heading": "Artigo 7.º — Vigilância",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 7.º — Vigilância\n\nA monitorização e a vigilância sistemática do estado de conservação e tendência populacional dos valores naturais protegidos na ZEC Ria Formosa/Castro Marim e ZPE Ria Formosa e Sapais de Castro Marim são asseguradas nos termos do artigo 20.º-A do Decreto-Lei n.º 140/99, de 24 de abril, na sua redação atual."
+  },
+  "1029699075": {
+   "fragment_id": "1029698975",
+   "type": 1,
+   "heading": "Capítulo III — REGIME SANCIONATÓRIO",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo III — REGIME SANCIONATÓRIO"
+  },
+  "1029699275": {
+   "fragment_id": "1029699175",
+   "type": 11,
+   "heading": "Artigo 8.º — Contraordenações",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 8.º — Contraordenações\n\n1 - A violação do disposto no artigo 4.º constitui contraordenação do ordenamento do território, sendo-lhe aplicável o regime previsto nos artigos 40.º-A a 40.º-D da lei-quadro das contraordenações ambientais, aprovada pela Lei n.º 50/2006, de 29 de agosto, na sua redação atual.\n\n2 - Para efeitos de aplicação do presente decreto-lei, constitui contraordenação ambiental, punível ao abrigo da lei-quadro das contraordenações ambientais, a violação do disposto nos n.<sup>os </sup>1 e 2 do artigo 5.º nos seguintes termos:\n\na) Contraordenação ambiental leve, a prática dos atos e atividades previstos nas alíneas h), i), j) e k) do n.º 1 do artigo 5.º, bem como a prática não autorizada dos atos e atividades previstos nas alíneas i) e j) do n.º 2 do artigo 5.º;\n\nb) Contraordenação ambiental grave, a prática dos atos e atividades previstos nas alíneas e), f) e g) do n.º 1 do artigo 5.º, bem como a prática não autorizada dos atos e atividades previstos nas alíneas a), b), c), d), e), f), g) e h) do n.º 2 do artigo 5.º;\n\nc) Contraordenação ambiental muito grave, a prática dos atos e atividades previstos nas alíneas a), b), c) e d) do n.º 1 do artigo 5.º"
+  },
+  "1029699475": {
+   "fragment_id": "1029699375",
+   "type": 11,
+   "heading": "Artigo 9.º — Apreensão cautelar e sanções acessórias",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 9.º — Apreensão cautelar e sanções acessórias\n\nA entidade competente para o processamento das contraordenações e aplicação das coimas pode proceder a apreensões cautelares e aplicar as sanções acessórias que se mostrem adequadas, nos termos do disposto na lei-quadro das contraordenações ambientais, aprovada pela Lei n.º 50/2006, de 29 de agosto, na sua redação atual."
+  },
+  "1029699675": {
+   "fragment_id": "1029699575",
+   "type": 11,
+   "heading": "Artigo 10.º — Fiscalização",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 10.º — Fiscalização\n\nA fiscalização do cumprimento do disposto no artigo 5.º compete ao ICNF, I. P., às comissões de coordenação e desenvolvimento regional, à Guarda Nacional Republicana, à Polícia de Segurança Pública e à Polícia Marítima."
+  },
+  "1029699875": {
+   "fragment_id": "1029699775",
+   "type": 11,
+   "heading": "Artigo 11.º — Instrução de processos e aplicação de sanções",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 11.º — Instrução de processos e aplicação de sanções\n\nO ICNF, I. P., é a autoridade competente para o processamento das contraordenações previstas no n.º 2 do artigo 8.º e aplicação das coimas e sanções acessórias."
+  },
+  "1029700075": {
+   "fragment_id": "1029699975",
+   "type": 11,
+   "heading": "Artigo 12.º — Regime supletivo",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 12.º — Regime supletivo\n\nEm tudo quanto não se encontre expressamente regulado no presente capítulo, são subsidiariamente aplicáveis as disposições da lei-quadro das contraordenações ambientais aprovada pela Lei n.º 50/2006, de 29 de agosto, na sua redação atual."
+  },
+  "1029700275": {
+   "fragment_id": "1029700175",
+   "type": 1,
+   "heading": "Capítulo IV — DISPOSIÇÕES FINAIS",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo IV — DISPOSIÇÕES FINAIS"
+  },
+  "1029700475": {
+   "fragment_id": "1029700375",
+   "type": 11,
+   "heading": "Artigo 13.º — Plano de gestão",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 13.º — Plano de gestão\n\n1 - A ZEC Ria Formosa/Castro Marim é objeto de um plano de gestão a aprovar por portaria dos membros do Governo responsáveis pelas áreas do ambiente, do ordenamento do território, da agricultura, florestas, mar e pescas, o qual também se aplica à ZPE Ria Formosa e à ZPE Sapais de Castro Marim.\n\n2 - O plano de gestão para a ZEC Ria Formosa/Castro Marim e ZPE Ria Formosa e Sapais de Castro Marim apresenta um conjunto de medidas e ações de conservação complementares às previstas no presente decreto-lei e no artigo 3.º do Decreto-Lei n.º 384-B/99, de 23 de setembro, na sua redação atual, designadamente medidas de gestão ativa e de suporte, que assentam numa abordagem integrada para dar resposta às suas exigências ecológicas e visam contribuir para assegurar o estado de conservação favorável dos tipos de habitat e das espécies de fauna e flora, incluindo as tendências populacionais favoráveis das espécies de aves com ocorrência regular nas ZPE, a identificar na portaria referida no número anterior na região biogeográfica mediterrânica.\n\n3 - O plano de gestão estabelece, ainda, as prioridades de conservação, determinando as espécies e os tipos de habitat em relação aos quais se impõem medidas mais urgentes."
+  },
+  "1029700675": {
+   "fragment_id": "1029700575",
+   "type": 11,
+   "heading": "Artigo 14.º — Regime aplicável",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 14.º — Regime aplicável\n\nCom a entrada em vigor do presente decreto-lei, o regime transitório previsto no artigo 7.º-A do Decreto-Lei n.º 140/99, de 24 de abril, na sua redação atual, não se aplica à ZEC Ria Formosa/Castro Marim, passando a ser aplicado o regime especial previsto no presente decreto-lei para a ZEC Ria Formosa/Castro Marim e ZPE Ria Formosa e Sapais de Castro Marim, sem prejuízo do disposto no n.º 6 do artigo 4.º, no n.º 4 do artigo 5.º e nos artigos 6.º e 7.º"
+  },
+  "1029700875": {
+   "fragment_id": "1029700775",
+   "type": 11,
+   "heading": "Artigo 15.º — Entrada em vigor",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 15.º — Entrada em vigor\n\nO presente decreto-lei entra em vigor no dia seguinte ao da sua publicação.\n\nVisto e aprovado em Conselho de Ministros de 4 de dezembro de 2025. - Luís Montenegro - Paulo Artur dos Santos de Castro de Campos Rangel - Hélder Manuel Gomes dos Reis - Maria da Graça Carvalho - Rui Miguel Ladeira Pereira.\n\nPromulgado em 16 de janeiro de 2026.\n\nPublique-se.\n\nO Presidente da República, Marcelo Rebelo de Sousa.\n\nReferendado em 19 de janeiro de 2026."
+  },
+  "1029701075": {
+   "fragment_id": "1029700975",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "O Primeiro-Ministro, Luís Montenegro."
+  }
+ },
+ "unavailable_dates": [
+  "2026-01-28"
+ ]
+}

@@ -42,10 +42,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: decreto-19-2012.versoes.json
+  count: 1
+  source_lastmod: '2026-05-12'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec/19/2012/08/07/p/dre/pt/html
@@ -58,20 +68,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/19-2012-178999
   metadata_url: https://data.dre.pt/eli/dec/19/2012/08/07/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/19-2012-178999
-  consolidated_url: null
-  retrieved_at: '2026-10-22T21:21:09Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto/2012-960669946
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto/2012-960669946
+  retrieved_at: '2026-12-20T09:49:54Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-05-12T00:00:00Z'
 integrity:
-  source_sha256: eecaa02ff99f0f7db353d235aa9956e9a4e178dc755fead950498012aec711ab
+  source_sha256: f4dfdde4c91c4f17da664d222484da36fb0fe642a50e83e2886e75409366f801
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-22T21:21:09Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:49:54Z'
+  notes: 1 versão(ões); histórico completo em decreto-19-2012.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -105,25 +116,23 @@ relationships:
   date: '2012-08-21'
 article_structure:
   article_count: 2
-  section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 1
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T21:21:09Z'
+  checked_at: '2026-12-20T09:49:54Z'
   warnings: []
   errors: []
 ---
 
 # Decreto n.º 19/2012
 
-de 7 de agosto
+A Câmara Municipal de Cabeceiras de Basto solicitou a exclusão do regime florestal parcial de uma parcela de terreno baldio, com a área de 77 000 m2, integrada no perímetro florestal denominado serra da Cabreira (Cabeceiras de Basto), o qual, nos termos prescritos na Lei n.º 1971, de 15 de junho de 1938, foi submetido àquele regime pelo decreto de 22 de junho de 1950, publicado no Diário do Governo, 2.ª série, n.º 143, de 22 de junho de 1950.
 
-A Câmara Municipal de Cabeceiras de Basto solicitou a exclusão do regime florestal parcial de uma parcela de terreno baldio, com a área de 77 000 m2, integrada no perímetro florestal denominado serra da Cabreira (Cabeceiras de Basto), o qual, nos termos prescritos na [Lei n.º 1971](https://diariodarepublica.pt/dr/detalhe/lei/1971-1938-365973), de 15 de junho de 1938, foi submetido àquele regime pelo decreto de 22 de junho de 1950, publicado no Diário do Governo, 2.ª série, n.º 143, de 22 de junho de 1950.
-
-A referida parcela de terreno, situada na freguesia de Refojos de Baixo, no concelho de Cabeceiras de Baixo, destina-se à instalação de equipamentos desportivos, de lazer e de recreio sem fins lucrativos, tendo sido alienada, para este fim e a título gratuito, a favor da Câmara Municipal de Cabeceiras de Baixo, pela assembleia de compartes dos baldios daquela freguesia, conforme deliberação de 31 de outubro de 2010 e tomada ao abrigo do n.º 4 do artigo 31.º da [Lei n.º 68/93](https://diariodarepublica.pt/dr/detalhe/lei/68-1993-630414), de 4 de setembro, alterada pela [Lei n.º 89/97](https://diariodarepublica.pt/dr/detalhe/lei/89-1997-144794), de 30 de julho.
+A referida parcela de terreno, situada na freguesia de Refojos de Basto, no concelho de Cabeceiras de Basto, destina-se à instalação de equipamentos desportivos, de lazer e de recreio sem fins lucrativos, tendo sido alienada, para este fim e a título gratuito, a favor da Câmara Municipal de Cabeceiras de Basto, pela assembleia de compartes dos baldios daquela freguesia, conforme deliberação de 31 de outubro de 2010 e tomada ao abrigo do n.º 4 do artigo 31.º da Lei n.º 68/93, de 4 de setembro, alterada pela Lei n.º 89/97, de 30 de julho.
 
 A alteração em questão implica que a parcela de terreno deixe de ter uso florestal, para efeitos do disposto no artigo 25.º do Decreto de 24 de dezembro de 1901, publicado no Diário do Governo, n.º 296, de 31 de dezembro de 1901.
 
@@ -133,11 +142,15 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Governo decreta o seguinte:
 
+> Retificado pelo/a [Declaração de Retificação n.º 42/2012 - Diário da República n.º 161/2012, Série I de 2012-08-21](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/42-2012-175349), com efeitos a partir de 2012-08-12.
+
 ###### Artigo 1.º — Exclusão do regime florestal parcial
 
-1 - É excluída do regime florestal parcial, a que se encontra submetida pelo Decreto de 22 de junho de 1950, a parcela de terreno, com a área de 77 000 m2, integrada no perímetro florestal denominado serra da Cabreira (Cabeceiras de Basto), situada na freguesia de Refojos de Baixo, no concelho de Cabeceiras de Basto, conforme planta em anexo ao presente diploma, do qual faz parte integrante.
+1 - É excluída do regime florestal parcial, a que se encontra submetida pelo Decreto de 22 de junho de 1950, a parcela de terreno, com a área de 77 000 m2, integrada no perímetro florestal denominado serra da Cabreira (Cabeceiras de Basto), situada na freguesia de Refojos de Basto, no concelho de Cabeceiras de Basto, conforme planta em anexo ao presente diploma, do qual faz parte integrante.
 
 2 - A parcela de terreno a que se refere o número anterior destina-se à instalação de equipamentos desportivos, de lazer e de recreio sem fins lucrativos.
+
+> Retificado pelo/a [Declaração de Retificação n.º 42/2012 - Diário da República n.º 161/2012, Série I de 2012-08-21](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/42-2012-175349), com efeitos a partir de 2012-08-12.
 
 ###### Artigo 2.º — Medidas a adotar
 
@@ -161,6 +174,6 @@ Referendado em 27 de julho de 2012.
 
 O Primeiro-Ministro, Pedro Passos Coelho.
 
-## ANEXO — (a que se refere o n.º 1 do artigo 1.º)
+## Anexo — (a que se refere o n.º 1 do artigo 1.º)
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2012/08/15200/0415304154.pdf)
+(ver documento original)

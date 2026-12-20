@@ -30,10 +30,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: despacho-extrato-10753-2026.versoes.json
+  count: 1
+  source_lastmod: '2026-10-14'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: null
@@ -46,20 +56,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-extrato/10753-2026-1164123784
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-extrato/10753-2026-1164123784
-  consolidated_url: null
-  retrieved_at: '2026-10-26T12:06:47Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/despacho-extrato/2026-1179255375
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/despacho-extrato/2026-1179255375
+  retrieved_at: '2026-12-20T09:54:43Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-10-14T00:00:00Z'
 integrity:
-  source_sha256: bce63d3b486021554c49e586820e23a1c2c4c91e05badc4ba7baea5575599576
+  source_sha256: 1ca38beb87b54ee281351922898d22891b4c41f11a671453c1c49f0839389c82
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-26T12:06:47Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:54:43Z'
+  notes: 1 versão(ões); histórico completo em despacho-extrato-10753-2026.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -75,20 +86,22 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-26T12:06:47Z'
+  checked_at: '2026-12-20T09:54:43Z'
   warnings: []
   errors: []
 ---
 
 # Despacho (extrato) n.º 10753/2026
 
-Por meu despacho, datado de 21 de julho de 2027, e para efeitos do disposto nos artigos 45.º e 46.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual (doravante designada por LTFP), declara-se que os trabalhadores Carolina Borges Ferreira, Carlos Dinis Afonso de Almeida G. Penedo, Daniela Sofia Custódio Simões Filipe, Frederico Maria Morais Branco de Moura e Preza, João Paixão dos Santos Neto, João Pedro Ferreira Limão da Silva, Leidy Constanza Mora Rusinque, Maria Catarina Gomes Pedro Bicho, Renata Isabel Lino dos Santos e Sara Tedesco concluíram, com sucesso, o período experimental na carreira e categoria de técnico superior, de acordo com o processo de avaliação elaborado nos termos do disposto no n.º 3 do artigo 46.º da LTFP, o qual se encontra arquivado nos respetivos processos individuais.
+Por meu despacho, datado de 21 de julho de 2026, e para efeitos do disposto nos artigos 45.º e 46.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela Lei n.º 35/2014, de 20 de junho, na sua redação atual (doravante designada por LTFP), declara-se que os trabalhadores Carolina Borges Ferreira, Carlos Dinis Afonso de Almeida G. Penedo, Daniela Sofia Custódio Simões Filipe, Frederico Maria Morais Branco de Moura e Preza, João Paixão dos Santos Neto, João Pedro Ferreira Limão da Silva, Leidy Constanza Mora Rusinque, Maria Catarina Gomes Pedro Bicho, Renata Isabel Lino dos Santos e Sara Tedesco concluíram, com sucesso, o período experimental na carreira e categoria de técnico superior, de acordo com o processo de avaliação elaborado nos termos do disposto no n.º 3 do artigo 46.º da LTFP, o qual se encontra arquivado nos respetivos processos individuais.
+
+> Retificado pelo/a [Declaração de Retificação n.º 856/2026/2 - Diário da República n.º 195/2026, Série II de 2026-10-08](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/856-2026-1178262467), com efeitos a partir de 2026-08-31.
 
 12 de agosto de 2026. - O Vogal do Conselho Diretivo, Rui Vilar.
 

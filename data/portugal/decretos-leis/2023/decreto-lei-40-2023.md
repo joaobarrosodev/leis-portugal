@@ -47,19 +47,15 @@ notes: []
 language: por
 version:
   kind: consolidated
-  label: 'Versão consolidada pelo leis-portugal, sem valor oficial: alterações aplicadas por regra e verificadas às cegas'
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2025-10-28'
+  consolidation_date: '2025-10-29'
 version_history:
   file: decreto-lei-40-2023.versoes.json
-  count: 2
-  source_lastmod: null
+  count: 1
+  source_lastmod: '2026-12-04'
   versions:
-  - date: '2023-06-02'
-    amending: null
-    amending_title: null
-    changes: []
-  - date: '2025-10-28'
+  - date: '2025-10-29'
     amending: pt:dre:942970465:por
     amending_title: Decreto-Lei n.º 116-B/2025
     changes:
@@ -76,21 +72,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2023-213881447
   metadata_url: https://data.dre.pt/eli/dec-lei/40/2023/06/02/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2023-213881447
-  consolidated_url: null
-  retrieved_at: '2026-10-23T03:47:02Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2023-213915576
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2023-213915576
+  retrieved_at: '2026-12-20T10:07:22Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-12-04T00:00:00Z'
 integrity:
-  source_sha256: 583c23c772989b9b4e4f93544499daf3c61e4d1f41ff5a7a69f3db7e0e8e804b
+  source_sha256: 2041865e66f3502a84802d9cfb124c32c2339d38130d722c2f4821d8412d7c86
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T03:47:02Z'
-  notes: 'Texto em vigor consolidado pelo leis-portugal com as alterações publicadas em: Decreto-Lei n.º 116-B/2025. Método
-    e verificação: consolidacao/README.md e consolidacao/piloto/portugal/decretos-leis/2023/decreto-lei-40-2023.alteracoes.json'
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:07:22Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-40-2023.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -185,23 +181,21 @@ relationships:
   source: null
 article_structure:
   article_count: 32
-  section_count: 8
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 10
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:47:02Z'
+  checked_at: '2026-12-20T10:07:22Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 40/2023
 
-de 2 de junho
-
-A [Lei n.º 73/2021](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808), de 12 de novembro, aprovou a reestruturação do sistema português de controlo de fronteiras, procedendo à reformulação do regime das forças e serviços que exercem a atividade de segurança interna e fixando outras regras de reafetação de competências e recursos do Serviço de Estrangeiros e Fronteiras (SEF).
+A Lei n.º 73/2021, de 12 de novembro, aprovou a reestruturação do sistema português de controlo de fronteiras, procedendo à reformulação do regime das forças e serviços que exercem a atividade de segurança interna e fixando outras regras de reafetação de competências e recursos do Serviço de Estrangeiros e Fronteiras (SEF).
 
 Neste contexto, importa estabelecer os diversos procedimentos relativos a pessoal no âmbito do processo de fusão do SEF.
 
@@ -209,17 +203,17 @@ Assim, procede-se à extinção das carreiras de investigação e fiscalização
 
 Procede-se igualmente à regulação do procedimento de reafetação prevendo-se a integração dos trabalhadores do SEF ou em exercício de funções no SEF, em regra, num dos serviços integradores, a título transitório ou por tempo indeterminado, sendo fixados os critérios de seleção de pessoal para esse efeito.
 
-Em paralelo, estabelece-se um regime de afetação funcional transitória com a duração de um ano, renovável por igual período, e que consiste no exercício (i) das funções policiais do SEF na Guarda Nacional Republicana (GNR) e na Polícia de Segurança Pública (PSP); e (ii) das funções de natureza administrativa do SEF, na Agência para a Integração, Migrações e Asilo, I. P. (AIMA, I. P.), no âmbito, respetivamente, das atribuições em matéria de segurança interna transferidas, nos termos do artigo 2.º da [Lei n.º 73/2021](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808), de 12 de novembro, na sua redação atual, para as referidas forças de segurança e das atribuições em matéria administrativa transferidas, nos termos do artigo 3.º da mesma lei, para a AIMA, I. P.
+Em paralelo, estabelece-se um regime de afetação funcional transitória com a duração de um ano, renovável por igual período, e que consiste no exercício (i) das funções policiais do SEF na Guarda Nacional Republicana (GNR) e na Polícia de Segurança Pública (PSP); e (ii) das funções de natureza administrativa do SEF, na Agência para a Integração, Migrações e Asilo, I. P. (AIMA, I. P.), no âmbito, respetivamente, das atribuições em matéria de segurança interna transferidas, nos termos do artigo 2.º da Lei n.º 73/2021, de 12 de novembro, na sua redação atual, para as referidas forças de segurança e das atribuições em matéria administrativa transferidas, nos termos do artigo 3.º da mesma lei, para a AIMA, I. P.
 
 Este regime é aplicável aos trabalhadores da carreira de investigação e fiscalização do SEF que transitam para a carreira especial de investigação criminal da PJ, restringindo-se às categorias de inspetor coordenador e inspetor coordenador superior da carreira de investigação e fiscalização do SEF no caso da AIMA, I. P.
 
-Estabelece-se ainda um regime de afetação funcional transitória na Autoridade Tributária e Aduaneira (AT), com a duração de cinco anos, e que consiste no exercício de funções de investigação e fiscalização, no âmbito das atribuições da AT em matéria de controlo da fronteira nacional e da fronteira externa da União Europeia, para fins de proteção e da segurança da sociedade, da saúde pública, da propriedade industrial e intelectual, do meio ambiente e das espécies de fauna e flora ameaçadas de extinção e de combate aos tráficos ilícitos, bem como da cadeia logística do comércio internacional, nos termos do anexo iv do [Decreto-Lei n.º 132/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2019-124324704), de 30 de agosto, na sua redação atual.
+Estabelece-se ainda um regime de afetação funcional transitória na Autoridade Tributária e Aduaneira (AT), com a duração de cinco anos, e que consiste no exercício de funções de investigação e fiscalização, no âmbito das atribuições da AT em matéria de controlo da fronteira nacional e da fronteira externa da União Europeia, para fins de proteção e da segurança da sociedade, da saúde pública, da propriedade industrial e intelectual, do meio ambiente e das espécies de fauna e flora ameaçadas de extinção e de combate aos tráficos ilícitos, bem como da cadeia logística do comércio internacional, nos termos do anexo iv do Decreto-Lei n.º 132/2019, de 30 de agosto, na sua redação atual.
 
 Este regime é aplicável aos trabalhadores das categorias de inspetor coordenador e inspetor coordenador superior da carreira de investigação e fiscalização do SEF que transitam para a carreira especial de investigação criminal da PJ, sendo alargado aos trabalhadores das demais categorias da carreira de investigação e fiscalização do SEF, a seu pedido, quando não for possível fixar, na sequência da reafetação, o local de trabalho destes trabalhadores na localidade em que se encontravam colocados originariamente.
 
 Por último, procede-se à criação de um regime de pré-reforma na modalidade de suspensão da prestação de trabalho e estabelece-se um regime de rescisão por mútuo acordo para os trabalhadores das categorias de inspetor coordenador e inspetor coordenador superior da carreira de investigação e fiscalização do SEF.
 
-Foram observados os procedimentos de negociação coletiva decorrentes da Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual.
+Foram observados os procedimentos de negociação coletiva decorrentes da Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à Lei n.º 35/2014, de 20 de junho, na sua redação atual.
 
 O projeto do presente decreto-lei foi publicado na separata do Boletim do Trabalho e Emprego, n.º 5, de 15 de março de 2023.
 
@@ -227,7 +221,7 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
-### CAPÍTULO I — Disposições gerais
+### Capítulo I — Disposições gerais
 
 ###### Artigo 1.º — Objeto
 
@@ -245,7 +239,7 @@ e) Estabelece um regime de rescisão por mútuo acordo para os trabalhadores da 
 
 ###### Artigo 2.º — Princípio geral
 
-Os procedimentos relativos a pessoal previstos no presente decreto-lei são efetuados no respeito pela salvaguarda dos direitos dos trabalhadores do SEF, nos termos do artigo 11.º da [Lei n.º 73/2021](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808), de 12 de novembro, na sua redação atual, sem prejuízo do disposto no presente decreto-lei.
+Os procedimentos relativos a pessoal previstos no presente decreto-lei são efetuados no respeito pela salvaguarda dos direitos dos trabalhadores do SEF, nos termos do artigo 11.º da Lei n.º 73/2021, de 12 de novembro, na sua redação atual, sem prejuízo do disposto no presente decreto-lei.
 
 ###### Artigo 3.º — Serviços integradores
 
@@ -257,7 +251,7 @@ b) O Instituto dos Registos e do Notariado, I. P. (IRN, I. P.);
 
 c) A Agência para a Integração, Migrações e Asilo, I. P. (AIMA, I. P.).
 
-### CAPÍTULO II — Extinção de carreiras do corpo especial do Serviço de Estrangeiros e Fronteiras e procedimento de transição de trabalhadores
+### Capítulo II — Extinção de carreiras do corpo especial do Serviço de Estrangeiros e Fronteiras e procedimento de transição de trabalhadores
 
 ###### Artigo 4.º — Extinção de carreiras
 
@@ -299,7 +293,7 @@ i) Se o acréscimo remuneratório for superior a metade do previsto para a próx
 
 ii) Se o acréscimo remuneratório for igual ou inferior a metade do previsto para a próxima progressão na correspondente categoria da carreira especial de investigação criminal da PJ, contabiliza-se a totalidade dos pontos correspondentes às avaliações de desempenho e menções de mérito obtidas na carreira de investigação de fiscalização do SEF.
 
-3 - Para efeitos de aplicação do disposto na alínea b) do número anterior deve considerar-se que a avaliação de desempenho consubstanciada quantitativamente na ficha de avaliação individual do trabalhador, a que se refere o n.º 3 do artigo 10.º da [Portaria n.º 634/2015](https://diariodarepublica.pt/dr/detalhe/portaria/634-2015-70041182), de 18 de agosto, que estabelece o sistema de avaliação do desempenho do pessoal da carreira de investigação e fiscalização do SEF, equivale à pontuação final a que correspondem as classificações estabelecidas na alínea a) do artigo 9.º do regulamento de classificações e louvores da PJ, aprovado pelo despacho conjunto dos Ministros da Justiça e da Reforma Administrativa publicado no Diário da República, 2.ª série, n.º 22, de 27 de janeiro de 1983.
+3 - Para efeitos de aplicação do disposto na alínea b) do número anterior deve considerar-se que a avaliação de desempenho consubstanciada quantitativamente na ficha de avaliação individual do trabalhador, a que se refere o n.º 3 do artigo 10.º da Portaria n.º 634/2015, de 18 de agosto, que estabelece o sistema de avaliação do desempenho do pessoal da carreira de investigação e fiscalização do SEF, equivale à pontuação final a que correspondem as classificações estabelecidas na alínea a) do artigo 9.º do regulamento de classificações e louvores da PJ, aprovado pelo despacho conjunto dos Ministros da Justiça e da Reforma Administrativa publicado no Diário da República, 2.ª série, n.º 22, de 27 de janeiro de 1983.
 
 4 - O reposicionamento remuneratório dos trabalhadores integrados na carreira de vigilância e segurança do corpo especial do SEF que transitam para a carreira especial de segurança da PJ é feito nos seguintes termos:
 
@@ -309,19 +303,19 @@ b) Em caso de falta de identidade, os trabalhadores são reposicionados na posi�
 
 5 - A transição para a carreira especial de investigação criminal e para a carreira especial de segurança da PJ prevista no artigo anterior é executada através de lista nominativa submetida pelo responsável do processo de fusão do SEF a aprovação por despacho dos membros do Governo responsáveis pelas áreas da administração interna e da justiça.
 
-6 - Sem prejuízo do disposto no artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual, a lista nominativa referida no número anterior é notificada a cada um dos trabalhadores e tornada pública no sítio na Internet do SEF, no prazo de 20 dias, contados da data da entrada em vigor do decreto-lei que aprova a orgânica da AIMA, I. P., aplicando-se o disposto no artigo 109.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, com as necessárias adaptações.
+6 - Sem prejuízo do disposto no artigo 4.º da Lei n.º 35/2014, de 20 de junho, na sua redação atual, a lista nominativa referida no número anterior é notificada a cada um dos trabalhadores e tornada pública no sítio na Internet do SEF, no prazo de 20 dias, contados da data da entrada em vigor do decreto-lei que aprova a orgânica da AIMA, I. P., aplicando-se o disposto no artigo 109.º da Lei n.º 12-A/2008, de 27 de fevereiro, com as necessárias adaptações.
 
 7 - Para os efeitos da elaboração das listas nominativas previstas nos artigos 16.º e 17.º, a lista nominativa referida nos n.os 5 e 6 deve ainda especificar, relativamente aos trabalhadores que transitam para a carreira especial de investigação criminal da PJ, os conteúdos funcionais e a natureza das funções exercidas na carreira de investigação e fiscalização do corpo especial do SEF nos três anos anteriores à publicação do decreto-lei que aprova a orgânica da AIMA, I. P.
 
 8 - A transição para as novas carreira e categoria a que se refere o artigo anterior produz efeitos à data do despacho do dirigente máximo do serviço integrador e do responsável pela condução do processo de fusão a que se refere o n.º 3 do artigo seguinte.
 
-### CAPÍTULO III — Procedimento de reafetação dos trabalhadores
+### Capítulo III — Procedimento de reafetação dos trabalhadores
 
 ###### Artigo 7.º — Reafetação
 
 1 - O procedimento de reafetação consiste na integração dos trabalhadores do SEF ou em exercício de funções no SEF, em regra num dos serviços integradores, a título transitório ou por tempo indeterminado, nos termos previstos no presente capítulo e inicia-se na data da entrada em vigor do decreto-lei que aprova a orgânica da AIMA, I. P.
 
-2 - Ao procedimento de reafetação de trabalhadores do SEF é aplicável o disposto no [Decreto-Lei n.º 200/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2006-545779), de 25 de outubro, e no Regime da Valorização Profissional dos Trabalhadores com Vínculo de Emprego Público, aprovado em anexo à [Lei n.º 25/2017](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720), de 30 de maio (RVP), sem prejuízo do disposto no presente decreto-lei e na [Lei n.º 73/2021](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808), de 12 de novembro, na sua redação atual.
+2 - Ao procedimento de reafetação de trabalhadores do SEF é aplicável o disposto no Decreto-Lei n.º 200/2006, de 25 de outubro, e no Regime da Valorização Profissional dos Trabalhadores com Vínculo de Emprego Público, aprovado em anexo à Lei n.º 25/2017, de 30 de maio (RVP), sem prejuízo do disposto no presente decreto-lei e na Lei n.º 73/2021, de 12 de novembro, na sua redação atual.
 
 3 - Os trabalhadores são reafetos ao serviço integrador com efeitos à data do despacho do dirigente máximo do serviço integrador e do responsável pela condução do processo de fusão.
 
@@ -375,7 +369,7 @@ d) Licença para o exercício de funções em organismos internacionais.
 
 a) O procedimento relativo à reafetação de trabalhadores previsto no presente capítulo, sem que tal importe a alteração da situação de mobilidade ao abrigo da qual o trabalhador exerça transitoriamente funções, operando-se a mobilidade para a mesma categoria, posição e nível remuneratórios;
 
-b) Quando estejam em causa trabalhadores que se encontrem em mobilidade no SEF na carreira de investigação e fiscalização ou na carreira de vigilância e segurança extintas nos termos do artigo 4.º, o procedimento relativo à transição de trabalhadores previsto no capítulo ii, operando-se a mobilidade para a mesma carreira e categoria para a qual transitem os atuais titulares da carreira e categoria em que aqueles trabalhadores se encontrem em mobilidade e para a posição e nível remuneratórios a determinar, nos termos do disposto no artigo 153.º da Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual (LTFP).
+b) Quando estejam em causa trabalhadores que se encontrem em mobilidade no SEF na carreira de investigação e fiscalização ou na carreira de vigilância e segurança extintas nos termos do artigo 4.º, o procedimento relativo à transição de trabalhadores previsto no capítulo ii, operando-se a mobilidade para a mesma carreira e categoria para a qual transitem os atuais titulares da carreira e categoria em que aqueles trabalhadores se encontrem em mobilidade e para a posição e nível remuneratórios a determinar, nos termos do disposto no artigo 153.º da Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à Lei n.º 35/2014, de 20 de junho, na sua redação atual (LTFP).
 
 6 - O exercício de outras funções de caráter transitório no SEF não previstas nos números anteriores, designadamente em regime de comissão especial, cessa na data da conclusão do processo de fusão do SEF.
 
@@ -429,15 +423,15 @@ c) Em balcão de atendimento sito na Região Autónoma da Madeira.
 
 1 - Na sequência da aplicação dos critérios de seleção de pessoal estabelecidos nos artigos 12.º a 14.º, é elaborada lista nominativa submetida pelo responsável do processo de fusão do SEF a aprovação por despacho dos membros do Governo responsáveis pelas áreas da administração interna, da justiça e das migrações.
 
-2 - Sem prejuízo do disposto no artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual, a lista nominativa referida no número anterior é notificada a cada um dos trabalhadores e tornada pública no sítio na Internet do SEF, no prazo de 20 dias, contados da data da entrada em vigor do decreto-lei que aprova a orgânica da AIMA, I. P., aplicando-se o disposto no artigo 109.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, com as necessárias adaptações.
+2 - Sem prejuízo do disposto no artigo 4.º da Lei n.º 35/2014, de 20 de junho, na sua redação atual, a lista nominativa referida no número anterior é notificada a cada um dos trabalhadores e tornada pública no sítio na Internet do SEF, no prazo de 20 dias, contados da data da entrada em vigor do decreto-lei que aprova a orgânica da AIMA, I. P., aplicando-se o disposto no artigo 109.º da Lei n.º 12-A/2008, de 27 de fevereiro, com as necessárias adaptações.
 
-### CAPÍTULO IV — Regime de afetação funcional transitória
+### Capítulo IV — Regime de afetação funcional transitória
 
 ###### Artigo 16.º — Afetação funcional transitória na Guarda Nacional Republicana e na Polícia de Segurança Pública
 
 1 - Aos trabalhadores da carreira de investigação e fiscalização do SEF que transitam para a carreira especial de investigação criminal da PJ é aplicável o regime de afetação funcional transitória previsto no presente artigo.
 
-2 - Para efeitos do disposto no presente artigo entende-se por «afetação funcional transitória» o exercício das funções de investigação e fiscalização do SEF, no âmbito das atribuições em matéria de segurança interna transferidas, nos termos do artigo 2.º da [Lei n.º 73/2021](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808), de 12 de novembro, na sua redação atual, para a GNR e para a PSP.
+2 - Para efeitos do disposto no presente artigo entende-se por «afetação funcional transitória» o exercício das funções de investigação e fiscalização do SEF, no âmbito das atribuições em matéria de segurança interna transferidas, nos termos do artigo 2.º da Lei n.º 73/2021, de 12 de novembro, na sua redação atual, para a GNR e para a PSP.
 
 3 - A afetação funcional transitória tem lugar durante o período de um ano, renovável por igual período, e produz efeitos à data do despacho do dirigente máximo do serviço integrador e do responsável pela condução do processo de fusão a que se refere o n.º 3 do artigo 7.º, e é excecionalmente prorrogada até 9 de abril de 2026, coincidente com o período de implementação do Sistema de Entradas e Saídas no Espaço Schengen.
 
@@ -447,7 +441,7 @@ c) Em balcão de atendimento sito na Região Autónoma da Madeira.
 
 6 - A renovação do regime de afetação funcional transitória prevista no n.º 3 não pode exceder a quota de 50 % do número máximo de efetivos previstos no primeiro ano, sendo a lista nominativa dos trabalhadores a afetar a cada força de segurança elaborada pelo dirigente máximo da PJ.
 
-7 - Sem prejuízo do disposto no artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual, as listas nominativas referidas nos n.os 5 e 6 são notificadas a cada um dos trabalhadores e tornadas públicas no sítio na Internet, respetivamente, do SEF e da PJ, aplicando-se o disposto no artigo 109.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, na sua redação atual, com as necessárias adaptações.
+7 - Sem prejuízo do disposto no artigo 4.º da Lei n.º 35/2014, de 20 de junho, na sua redação atual, as listas nominativas referidas nos n.os 5 e 6 são notificadas a cada um dos trabalhadores e tornadas públicas no sítio na Internet, respetivamente, do SEF e da PJ, aplicando-se o disposto no artigo 109.º da Lei n.º 12-A/2008, de 27 de fevereiro, na sua redação atual, com as necessárias adaptações.
 
 8 - Os membros do Governo responsáveis pelas áreas da administração interna e da justiça podem, a qualquer momento, determinar, conjuntamente, mediante despacho, a redução do número de trabalhadores em regime de afetação funcional, sob proposta dos dirigentes máximos da GNR, da PSP ou da PJ.
 
@@ -471,13 +465,13 @@ a) À disciplina das entidades competentes da PJ;
 
 b) Ao poder de direção dos dirigentes máximos das forças de segurança a que sejam afetos.
 
-> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 116-B/2025](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-b-2025-942970465), publicado em 2025-10-28.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 116-B/2025 - Diário da República n.º 208/2025, Suplemento, Série I de 2025-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-b-2025-942970465), em vigor a partir de 2025-10-29.
 
 ###### Artigo 17.º — Afetação funcional transitória na Agência para a Integração, Migrações e Asilo, I. P.
 
 1 - Aos trabalhadores das categorias de inspetor coordenador e inspetor coordenador superior da carreira de investigação e fiscalização do SEF que transitam para a carreira especial de investigação criminal da PJ é ainda aplicável regime de afetação funcional transitória previsto no presente artigo.
 
-2 - Para efeitos do disposto no presente artigo entende-se por «afetação funcional transitória» o exercício das funções de natureza administrativa do SEF, no âmbito das atribuições em matéria administrativa transferidas, nos termos do artigo 3.º da [Lei n.º 73/2021](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808), de 12 de novembro, na sua redação atual, para a AIMA, I. P.
+2 - Para efeitos do disposto no presente artigo entende-se por «afetação funcional transitória» o exercício das funções de natureza administrativa do SEF, no âmbito das atribuições em matéria administrativa transferidas, nos termos do artigo 3.º da Lei n.º 73/2021, de 12 de novembro, na sua redação atual, para a AIMA, I. P.
 
 3 - A afetação funcional transitória tem lugar durante o período de um ano, renovável por igual período, e produz efeitos à data do despacho do dirigente máximo do serviço integrador e do responsável pela condução do processo de fusão a que se refere o n.º 3 do artigo 7.º
 
@@ -487,7 +481,7 @@ b) Ao poder de direção dos dirigentes máximos das forças de segurança a que
 
 6 - A renovação do regime de afetação funcional transitória prevista no n.º 3 não pode exceder a quota de 50 % do número máximo de efetivos previstos no primeiro ano, sendo a lista nominativa dos trabalhadores a afetar à AIMA, I. P., elaborada pelo dirigente máximo da PJ.
 
-7 - Sem prejuízo do disposto no artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual, as listas nominativas referidas nos n.os 5 e 6 são notificadas a cada um dos trabalhadores e tornadas públicas no sítio na Internet, respetivamente, do SEF e da PJ, aplicando-se o disposto no artigo 109.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, na sua redação atual, com as necessárias adaptações.
+7 - Sem prejuízo do disposto no artigo 4.º da Lei n.º 35/2014, de 20 de junho, na sua redação atual, as listas nominativas referidas nos n.os 5 e 6 são notificadas a cada um dos trabalhadores e tornadas públicas no sítio na Internet, respetivamente, do SEF e da PJ, aplicando-se o disposto no artigo 109.º da Lei n.º 12-A/2008, de 27 de fevereiro, na sua redação atual, com as necessárias adaptações.
 
 8 - Os membros do Governo responsáveis pelas áreas da justiça e das migrações podem, a qualquer momento, determinar, conjuntamente, mediante despacho, a redução do número de trabalhadores em regime de afetação funcional, sob proposta dos dirigentes máximos da AIMA, I. P., ou da PJ.
 
@@ -515,7 +509,7 @@ b) Ao poder de direção dos dirigentes máximos da AIMA, I. P.
 
 1 - Aos trabalhadores das categorias de inspetor coordenador e inspetor coordenador superior da carreira de investigação e fiscalização do SEF que transitam para a carreira especial de investigação criminal da PJ é ainda aplicável o regime de afetação funcional transitória na AT previsto no presente artigo.
 
-2 - Para efeitos do disposto no presente artigo entende-se por «afetação funcional transitória» o exercício de funções de investigação e fiscalização, no âmbito das atribuições da AT em matéria de controlo da fronteira nacional e da fronteira externa da União Europeia, para fins de proteção e da segurança da sociedade, da saúde pública, da propriedade industrial e intelectual, do meio ambiente e das espécies de fauna e flora ameaçadas de extinção e de combate aos tráficos ilícitos, bem como da cadeia logística do comércio internacional, nos termos do anexo iv do [Decreto-Lei n.º 132/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2019-124324704), de 30 de agosto, na sua redação atual.
+2 - Para efeitos do disposto no presente artigo entende-se por «afetação funcional transitória» o exercício de funções de investigação e fiscalização, no âmbito das atribuições da AT em matéria de controlo da fronteira nacional e da fronteira externa da União Europeia, para fins de proteção e da segurança da sociedade, da saúde pública, da propriedade industrial e intelectual, do meio ambiente e das espécies de fauna e flora ameaçadas de extinção e de combate aos tráficos ilícitos, bem como da cadeia logística do comércio internacional, nos termos do anexo iv do Decreto-Lei n.º 132/2019, de 30 de agosto, na sua redação atual.
 
 3 - A afetação funcional transitória tem lugar durante o período de cinco anos e produz efeitos à data do despacho do dirigente máximo do serviço integrador e do responsável pela condução do processo de fusão a que se refere o n.º 3 do artigo 7.º
 
@@ -523,7 +517,7 @@ b) Ao poder de direção dos dirigentes máximos da AIMA, I. P.
 
 5 - Em execução do despacho previsto no número anterior, o responsável pelo processo de fusão elabora, no prazo máximo de 10 dias contados da publicação da lista nominativa a que se refere o n.º 5 do artigo 6.º, a lista nominativa dos trabalhadores a afetar à AT.
 
-6 - Sem prejuízo do disposto no artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual, a lista nominativa referida no número anterior é notificada a cada um dos trabalhadores e tornada pública no sítio na Internet do SEF, aplicando-se o disposto no artigo 109.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, na sua redação atual, com as necessárias adaptações.
+6 - Sem prejuízo do disposto no artigo 4.º da Lei n.º 35/2014, de 20 de junho, na sua redação atual, a lista nominativa referida no número anterior é notificada a cada um dos trabalhadores e tornada pública no sítio na Internet do SEF, aplicando-se o disposto no artigo 109.º da Lei n.º 12-A/2008, de 27 de fevereiro, na sua redação atual, com as necessárias adaptações.
 
 7 - O pessoal afeto ao exercício de funções na AT tem direito:
 
@@ -545,7 +539,7 @@ a) À disciplina das entidades competentes da PJ;
 
 b) Ao poder de direção dos respetivos dirigentes e chefias da AT.
 
-9 - Aos trabalhadores afetos ao regime previsto no presente artigo é ministrado pela AT um curso de formação específico ajustado às funções a desempenhar correspondentes às da carreira especial de inspeção e auditoria tributária e aduaneira, sendo aplicável com as necessárias adaptações o disposto nos artigos 6.º e 7.º do [Decreto-Lei n.º 132/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2019-124324704), de 30 de agosto.
+9 - Aos trabalhadores afetos ao regime previsto no presente artigo é ministrado pela AT um curso de formação específico ajustado às funções a desempenhar correspondentes às da carreira especial de inspeção e auditoria tributária e aduaneira, sendo aplicável com as necessárias adaptações o disposto nos artigos 6.º e 7.º do Decreto-Lei n.º 132/2019, de 30 de agosto.
 
 10 - Quando nos termos da alínea b) do n.º 7 seja exercida a opção pelos suplementos previstos para a carreira especial de inspeção e auditoria tributária e aduaneira da AT, as funções exercidas no período anterior são equiparadas, para esse efeito, a exercidas na AT, incluindo para efeitos de avaliação, registo disciplinar e de atribuição e pagamento daqueles suplementos.
 
@@ -553,7 +547,7 @@ b) Ao poder de direção dos respetivos dirigentes e chefias da AT.
 
 12 - Os trabalhadores em mobilidade intercarreiras nos termos do número anterior têm direito, apenas durante esse período, aos suplementos previstos para a carreira especial de inspeção e auditoria tributária e aduaneira da AT.
 
-### CAPÍTULO V — Regimes de pré-reforma e rescisão por mútuo acordo
+### Capítulo V — Regimes de pré-reforma e rescisão por mútuo acordo
 
 ###### Artigo 19.º — Regime de pré-reforma na modalidade de suspensão da prestação de trabalho
 
@@ -595,11 +589,11 @@ T - é a expressão em anos do número de meses de serviço para a Caixa Geral d
 
 7 - A aceitação impede o trabalhador de constituir nova relação de vinculação, a título de emprego público ou outro, incluindo prestações de serviços com os órgãos e serviços das administrações direta e indireta do Estado, regionais e autárquicas, incluindo as respetivas empresas públicas e entidades públicas empresariais e com quaisquer outros órgãos do Estado ou pessoas coletivas públicas.
 
-### CAPÍTULO VI — Unidade de Coordenação de Fronteiras e Estrangeiros
+### Capítulo VI — Unidade de Coordenação de Fronteiras e Estrangeiros
 
 ###### Artigo 21.º — Unidade de Coordenação de Fronteiras e Estrangeiros
 
-1 - Sem prejuízo da aplicação dos procedimentos relativos à transição e reafetação de trabalhadores previstos nos capítulos ii e iii, na sequência da entrada em vigor do decreto-lei que aprova a orgânica da AIMA, I. P., e no âmbito da criação da Unidade de Coordenação de Fronteiras e Estrangeiros (UCFE) prevista no artigo 23.º-B da [Lei n.º 53/2008](https://diariodarepublica.pt/dr/detalhe/lei/53-2008-453479), de 29 de agosto, na sua redação atual, passam a desempenhar funções naquela unidade, nos termos e condições previstos naquele artigo, os seguintes trabalhadores:
+1 - Sem prejuízo da aplicação dos procedimentos relativos à transição e reafetação de trabalhadores previstos nos capítulos ii e iii, na sequência da entrada em vigor do decreto-lei que aprova a orgânica da AIMA, I. P., e no âmbito da criação da Unidade de Coordenação de Fronteiras e Estrangeiros (UCFE) prevista no artigo 23.º-B da Lei n.º 53/2008, de 29 de agosto, na sua redação atual, passam a desempenhar funções naquela unidade, nos termos e condições previstos naquele artigo, os seguintes trabalhadores:
 
 a) Trabalhadores das categorias de inspetor coordenador, inspetor-chefe e inspetor, da extinta carreira de investigação e fiscalização do SEF, e trabalhadores das carreiras gerais de técnico superior e de assistente técnico que se encontrem a exercer funções no Gabinete Técnico de Fronteiras e funções de registo e difusão de informação de medidas cautelares na Direção Central de Imigração e Documentação do SEF;
 
@@ -609,19 +603,19 @@ c) 8 trabalhadores das carreiras de pessoal de especialista de informática e de
 
 d) Até 10 trabalhadores das carreiras gerais de técnico superior e de assistente técnico que se encontrem a desempenhar funções noutras unidades orgânicas do SEF.
 
-2 - Excecionalmente, podem ainda integrar a UCFE, nos termos e para os efeitos previstos no artigo 23.º-B da [Lei n.º 53/2008](https://diariodarepublica.pt/dr/detalhe/lei/53-2008-453479), de 29 de agosto, na sua redação atual, outros trabalhadores da carreira especial de investigação criminal da PJ que tenham transitado da extinta carreira de investigação e fiscalização do SEF.
+2 - Excecionalmente, podem ainda integrar a UCFE, nos termos e para os efeitos previstos no artigo 23.º-B da Lei n.º 53/2008, de 29 de agosto, na sua redação atual, outros trabalhadores da carreira especial de investigação criminal da PJ que tenham transitado da extinta carreira de investigação e fiscalização do SEF.
 
-### CAPÍTULO VII — Carreira especial de investigação criminal da Polícia Judiciária
+### Capítulo VII — Carreira especial de investigação criminal da Polícia Judiciária
 
 ###### Artigo 22.º — Reposicionamento remuneratório dos trabalhadores da carreira especial de investigação criminal da Polícia Judiciária
 
-1 - Os trabalhadores da carreira especial de investigação criminal da PJ aos quais se aplicou o disposto no n.º 2 do artigo 96.º do [Decreto-Lei n.º 138/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), de 13 de setembro, na sua redação atual, são reposicionados na posição remuneratória imediatamente seguinte à da remuneração base que detinham a 31 de dezembro de 2021.
+1 - Os trabalhadores da carreira especial de investigação criminal da PJ aos quais se aplicou o disposto no n.º 2 do artigo 96.º do Decreto-Lei n.º 138/2019, de 13 de setembro, na sua redação atual, são reposicionados na posição remuneratória imediatamente seguinte à da remuneração base que detinham a 31 de dezembro de 2021.
 
 2 - Quando o reposicionamento remuneratório previsto no número anterior determine um acréscimo remuneratório inferior a (euro) 28,00, aquela alteração tem lugar para a posição que se siga a esta, quando exista.
 
 3 - Os trabalhadores mantêm as avaliações de desempenho e menções de mérito obtidas em momento anterior ao reposicionamento remuneratório determinado pelo presente artigo.
 
-### CAPÍTULO VIII — Disposições complementares e finais
+### Capítulo VIII — Disposições complementares e finais
 
 ###### Artigo 23.º — Situação de disponibilidade
 
@@ -633,7 +627,7 @@ d) Até 10 trabalhadores das carreiras gerais de técnico superior e de assisten
 
 ###### Artigo 24.º — Avaliação de desempenho
 
-1 - A avaliação de desempenho dos trabalhadores do SEF nas carreiras gerais e de informática relativa ao biénio 2023-2024 é assegurada em conformidade com o disposto nos n.os 6 e 7 do artigo 42.º da [Lei n.º 66-B/2007](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2007-227271), de 28 de dezembro, na sua redação atual.
+1 - A avaliação de desempenho dos trabalhadores do SEF nas carreiras gerais e de informática relativa ao biénio 2023-2024 é assegurada em conformidade com o disposto nos n.os 6 e 7 do artigo 42.º da Lei n.º 66-B/2007, de 28 de dezembro, na sua redação atual.
 
 2 - A avaliação de desempenho dos trabalhadores da carreira de investigação e fiscalização do SEF relativa aos anos de 2022 e 2023 é assegurada por relevação da avaliação atribuída em 2021, sem prejuízo do disposto nos n.os 2 e 3 do artigo 6.º
 
@@ -661,11 +655,11 @@ Os processos individuais dos trabalhadores transitam para os órgãos e serviço
 
 ###### Artigo 29.º — Norma subsidiária
 
-Aos procedimentos relativos a pessoal previstos no presente decreto-lei aplica-se, em tudo o que não se encontrar expressamente previsto no presente decreto-lei, o disposto na LTFP e na [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, na sua redação atual, que estabelece os regimes de vinculação, de carreiras e de remunerações dos trabalhadores que exercem funções públicas.
+Aos procedimentos relativos a pessoal previstos no presente decreto-lei aplica-se, em tudo o que não se encontrar expressamente previsto no presente decreto-lei, o disposto na LTFP e na Lei n.º 12-A/2008, de 27 de fevereiro, na sua redação atual, que estabelece os regimes de vinculação, de carreiras e de remunerações dos trabalhadores que exercem funções públicas.
 
 ###### Artigo 30.º — Norma revogatória
 
-Sem prejuízo do disposto no n.º 2 do artigo 23.º do presente decreto-lei, é revogado o [Decreto-Lei n.º 290-A/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/290-a-2001-649343), de 17 de novembro, na sua redação atual, com exceção dos artigos 70.º e 73.º
+Sem prejuízo do disposto no n.º 2 do artigo 23.º do presente decreto-lei, é revogado o Decreto-Lei n.º 290-A/2001, de 17 de novembro, na sua redação atual, com exceção dos artigos 70.º e 73.º
 
 ###### Artigo 31.º — Produção de efeitos
 
@@ -687,11 +681,11 @@ Referendado em 26 de maio de 2023.
 
 O Primeiro-Ministro, António Luís Santos da Costa.
 
-## ANEXO I — [a que se refere a alínea b) do n.º 1 do artigo 13.º]
+## Anexo I — [a que se refere a alínea b) do n.º 1 do artigo 13.º]
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2023/06/10700/0000200019.pdf)
+(ver documento original)
 
-## ANEXO II — (a que se referem o n.º 10 do artigo 16.º e o n.º 10 do artigo 17.º)
+## Anexo II — (a que se referem o n.º 10 do artigo 16.º e o n.º 10 do artigo 17.º)
 
 Carreira de investigação e fiscalização do corpo especial do Serviço de Estrangeiros e Fronteiras
 
@@ -715,6 +709,6 @@ h) Escoltar, nos termos de regulamento a aprovar, os cidadãos estrangeiros suje
 
 i) Desempenhar outras tarefas indispensáveis à realização das funções da carreira de investigação e fiscalização que por lei, regulamento ou determinação superior lhe sejam cometidas.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2023/06/10700/0000200019.pdf)
+(ver documento original)
 
 116519224

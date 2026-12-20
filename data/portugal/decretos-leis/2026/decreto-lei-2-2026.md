@@ -41,10 +41,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: decreto-lei-2-2026.versoes.json
+  count: 1
+  source_lastmod: '2026-01-29'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/2/2026/01/14/p/dre/pt/html
@@ -57,20 +67,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2026-1006464116
   metadata_url: https://data.dre.pt/eli/dec-lei/2/2026/01/14/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2026-1006464116
-  consolidated_url: null
-  retrieved_at: '2026-10-22T18:28:47Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2026-1006613709
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2026-1006613709
+  retrieved_at: '2026-12-20T09:49:30Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-01-29T00:00:00Z'
 integrity:
-  source_sha256: 98b476e20b7f38b27d88af10c8459f9bbce17bac7907bd855ab89229b3f0341a
+  source_sha256: c3eadf72b855b4c6a72710fd1b9552c1bc9881a131454e8bf1419289b5264975
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-22T18:28:47Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:49:30Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-2-2026.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -106,20 +117,18 @@ relationships:
 article_structure:
   article_count: 7
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T18:28:47Z'
+  checked_at: '2026-12-20T09:49:30Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 2/2026
-
-de 14 de janeiro
 
 A garantia de resposta contínua e de qualidade nos serviços de urgência externa do Serviço Nacional de Saúde constitui um imperativo de interesse público fundamental, sendo corolário do direito à proteção da saúde, consagrado na Constituição da República Portuguesa.
 
@@ -133,15 +142,17 @@ Neste contexto, é criado um regime de centralização de urgências, de âmbito
 
 A organização dos serviços de urgências externa centralizada, de âmbito regional, salvaguarda o local de trabalho e os interesses dos trabalhadores, bem como respeita os princípios gerais de constituição de equipa de urgências. As eventuais deslocações em serviço, nunca superiores a 60 quilómetros, para garantir os serviços externos de urgências centralizadas, por parte dos profissionais de saúde, têm natureza temporária, são devidamente planeadas e é assegurado o pagamento de despesas decorrentes do acréscimo dos custos de deslocação, de acordo com o previsto no Código do Trabalho e na Lei Geral do Trabalho em Funções Públicas.
 
-O modelo criado pelo presente decreto-lei e a regulamentar por despacho dos membros do Governo responsáveis pelas áreas das finanças e da saúde é objeto de avaliação semestral pela Direção Executiva do SNS, I. P., permitindo avaliar a operacionalidade da solução, sem prejuízo das políticas de atração, retenção e valorização de profissionais de saúde.
+O modelo criado pelo presente decreto-lei é objeto de avaliação semestral pela Direção Executiva do SNS, I. P., permitindo avaliar a operacionalidade da solução, sem prejuízo das políticas de atração, retenção e valorização de profissionais de saúde.
 
 Este regime destina-se a colmatar as necessidades imediatas, mas não substitui as reformas estruturais em curso para a atração, retenção e motivação de profissionais de saúde no SNS, refletindo o compromisso do XXV Governo Constitucional em proteger a saúde da população, assegurar a eficácia do SNS e desenvolver soluções inovadoras que possam servir de modelo para futuras reformas em todo o País.
 
-Foram observados os procedimentos de negociação coletiva, decorrentes da Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual.
+Foram observados os procedimentos de negociação coletiva, decorrentes da Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à Lei n.º 35/2014, de 20 de junho, na sua redação atual.
 
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Retificado pelo/a [Declaração de Retificação n.º 5/2026/1 - Diário da República n.º 18/2026, Série I de 2026-01-27](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/5-2026-1025550892), produz efeitos a partir de 2026-01-19
 
 ###### Artigo 1.º — Objeto
 
@@ -191,7 +202,7 @@ O serviço de urgência externa centralizada é assegurado por equipas multidisc
 
 4 - Aos trabalhadores que se desloquem, no âmbito das urgências externas centralizadas, aplica-se o regime de abono de ajudas de custo e transporte nos termos da lei, tendo por base a distância entre a ULS que confere o local de trabalho dos profissionais em causa e a ULS onde ocorre o serviço de urgência centralizada.
 
-5 - Ao disposto no número anterior não são aplicáveis os limites previsto no artigo 6.º do [Decreto-Lei n.º 106/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-1998-176328), de 24 de abril, na sua redação atual.
+5 - Ao disposto no número anterior não são aplicáveis os limites previsto no artigo 6.º do Decreto-Lei n.º 106/98, de 24 de abril, na sua redação atual.
 
 6 - Caso a ULS disponibilize transporte para a deslocação em serviço, não é devido o abono de despesas de transporte.
 
@@ -212,5 +223,3 @@ O Presidente da República, Marcelo Rebelo de Sousa.
 Referendado em 9 de janeiro de 2026.
 
 O Primeiro-Ministro, Luís Montenegro.
-
-119947209

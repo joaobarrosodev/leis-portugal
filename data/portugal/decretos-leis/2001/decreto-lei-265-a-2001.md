@@ -40,26 +40,19 @@ notes: []
 language: por
 version:
   kind: consolidated
-  label: 'Versão consolidada pelo leis-portugal, sem valor oficial: alterações aplicadas por regra e verificadas às cegas'
+  label: Versão consolidada pelo DRE
   language: por
   consolidation_date: '2002-01-07'
 version_history:
   file: decreto-lei-265-a-2001.versoes.json
-  count: 2
-  source_lastmod: null
+  count: 1
+  source_lastmod: '2026-12-14'
   versions:
-  - date: '2001-09-28'
-    amending: null
-    amending_title: null
-    changes: []
   - date: '2002-01-07'
     amending: pt:dre:584795:por
-    amending_title: Lei n.º 1/2002; Declaração de Rectificação n.º 19-B/2001
+    amending_title: Lei n.º 1/2002
     changes:
     - Adita Artigo 5.º-A
-    - Adita Artigo 5.º-B
-    - Retifica Artigo 61
-    - Retifica Artigo 88
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/265-a/2001/09/28/p/dre/pt/html
@@ -72,22 +65,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-a-2001-245683
   metadata_url: https://data.dre.pt/eli/dec-lei/265-a/2001/09/28/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-a-2001-245683
-  consolidated_url: null
-  retrieved_at: '2026-10-23T02:27:36Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2001-34453875
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2001-34453875
+  retrieved_at: '2026-12-20T10:09:36Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-12-14T00:00:00Z'
 integrity:
-  source_sha256: 38163285e8fc97bc9f5c924025d8676f2a91d1d97731ea5e83b0d45cbce86609
+  source_sha256: 42e46c0b170102a9b0d7835e9343c161048cd481ff94bf7041b3535b6414f33f
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T02:27:36Z'
-  notes: 'Texto em vigor consolidado pelo leis-portugal com as alterações publicadas em: Lei n.º 1/2002. Método e verificação:
-    consolidacao/README.md e consolidacao/piloto/portugal/decretos-leis/2001/decreto-lei-265-a-2001.alteracoes.json. Retificações
-    aplicadas por regra (consolidacao/retificacoes.py): Declaração de Rectificação n.º 19-B/2001.'
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:09:36Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-265-a-2001.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -196,28 +188,26 @@ relationships:
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/declaracao-rectificacao/19-b-2001-683980
   date: '2001-09-28'
 article_structure:
-  article_count: 181
-  section_count: 59
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  article_count: 182
+  section_count: 60
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:27:36Z'
+  checked_at: '2026-12-20T10:09:36Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 265-A/2001
 
-de 28 de Setembro
-
 A prevenção da sinistralidade constitui uma das prioridades do XIV Governo Constitucional no domínio da segurança rodoviária. Para dar cumprimento a essa prioridade, o Governo pretende aumentar a segurança rodoviária, garantindo a incolumidade de pessoas e bens que circulam nas estradas portuguesas.
 
-Assim, o Governo apresentou à Assembleia da República, através da proposta de lei n.º 69/VIII, uma proposta de alteração ao Código Penal, que abrange a agravação da pena acessória de proibição de conduzir, a descrição típica do crime de condução perigosa, a incriminação da condução sob influência de estupefacientes, substâncias psicotrópicas ou produtos com efeito análogo e a agravação das penas aplicáveis aos condutores de determinadas categorias de veículos (veículos de socorro e de emergência, de transporte escolar, ligeiros de aluguer para transporte público, pesados de passageiros ou de mercadorias, ou de transporte de mercadorias perigosas). A Assembleia da República aprovou tal proposta de alteração ao Código Penal através da [Lei n.º 77/2001](https://diariodarepublica.pt/dr/detalhe/lei/77-2001-388221), de 13 de Julho.
+Assim, o Governo apresentou à Assembleia da República, através da proposta de lei n.º 69/VIII, uma proposta de alteração ao Código Penal, que abrange a agravação da pena acessória de proibição de conduzir, a descrição típica do crime de condução perigosa, a incriminação da condução sob influência de estupefacientes, substâncias psicotrópicas ou produtos com efeito análogo e a agravação das penas aplicáveis aos condutores de determinadas categorias de veículos (veículos de socorro e de emergência, de transporte escolar, ligeiros de aluguer para transporte público, pesados de passageiros ou de mercadorias, ou de transporte de mercadorias perigosas). A Assembleia da República aprovou tal proposta de alteração ao Código Penal através da Lei n.º 77/2001, de 13 de Julho.
 
-Por outro lado, ao aprovar o [Decreto-Lei n.º 162/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-2001-342616), de 22 de Maio, o Governo introduziu alterações ao Código da Estrada tendentes a reforçar a prevenção e a repressão das condutas ilícitas que originam a maioria dos acidentes de trânsito e a assegurar a efectiva aplicação das correspondentes sanções.
+Por outro lado, ao aprovar o Decreto-Lei n.º 162/2001, de 22 de Maio, o Governo introduziu alterações ao Código da Estrada tendentes a reforçar a prevenção e a repressão das condutas ilícitas que originam a maioria dos acidentes de trânsito e a assegurar a efectiva aplicação das correspondentes sanções.
 
 Deste modo, no sentido de prevenir o excesso de velocidade, associado a um significativo número de acidentes graves, contemplou-se a possibilidade de controlo da velocidade através do cálculo da velocidade média.
 
@@ -233,13 +223,13 @@ Reconheceu-se ainda, à semelhança do que sucedeu no âmbito penal, que certas 
 
 No âmbito da suspensão da aplicação da sanção de inibição de conduzir, cominada para contra-ordenações graves e muito graves, consagrou-se a possibilidade de imposição de outros deveres não pecuniários (frequência de acções de formação e cooperação em campanhas de prevenção rodoviária), que são cumuláveis com a caução de boa conduta, anteriormente prevista.
 
-O [Decreto-Lei n.º 178-A/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-a-2001-379879), de 12 de Junho, veio determinar que as alterações ao Código da Estrada entrariam em vigor no dia 1 de Outubro de 2001. Entretanto, torna-se necessário proceder à republicação do Código da Estrada, tendo em conta a entrada em circulação da moeda única europeia e a conveniência de uma harmonização sistemática do conjunto de normas que integram aquele diploma com aquelas que foram objecto de alteração.
+O Decreto-Lei n.º 178-A/2001, de 12 de Junho, veio determinar que as alterações ao Código da Estrada entrariam em vigor no dia 1 de Outubro de 2001. Entretanto, torna-se necessário proceder à republicação do Código da Estrada, tendo em conta a entrada em circulação da moeda única europeia e a conveniência de uma harmonização sistemática do conjunto de normas que integram aquele diploma com aquelas que foram objecto de alteração.
 
-Por conseguinte, o decreto-lei ora aprovado absorve as alterações ao Código da Estrada introduzidas pelo [Decreto-Lei n.º 162/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-2001-342616), de 22 de Maio, acrescentando-lhes, precisamente, uma genérica revisão das coimas (cujo montante passa a ser previsto em euros) e procede à sua republicação.
+Por conseguinte, o decreto-lei ora aprovado absorve as alterações ao Código da Estrada introduzidas pelo Decreto-Lei n.º 162/2001, de 22 de Maio, acrescentando-lhes, precisamente, uma genérica revisão das coimas (cujo montante passa a ser previsto em euros) e procede à sua republicação.
 
 Em substância, a única inovação agora introduzida respeita à obrigatoriedade de pagamento imediato pelos condutores com coimas em dívida, aquando do cometimento de uma nova infracção. Nesta circunstância, o infractor deve proceder ao pagamento imediato das coimas em que anteriormente tiver sido condenado e ainda ao pagamento, pelo mínimo, da coima correspondente à nova infracção ou, em alternativa, ao depósito de quantia igual ao valor máximo da coima cominada para essa contra-ordenação. Através da aprovação desta medida, o Governo honra o compromisso de assegurar uma maior eficácia na aplicação e no cumprimento das sanções.
 
-Em consonância com o que se estatuiu no [Decreto-Lei n.º 178-A/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-a-2001-379879), de 12 de Junho, o presente decreto-lei entra em vigor no dia 1 de Outubro de 2001.
+Em consonância com o que se estatuiu no Decreto-Lei n.º 178-A/2001, de 12 de Junho, o presente decreto-lei entra em vigor no dia 1 de Outubro de 2001.
 
 Assim:
 
@@ -249,15 +239,15 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 São revogados:
 
-a) Os Decretos-Leis n.os [162/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-2001-342616), de 22 de Maio, e [178-A/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-a-2001-379879), de 12 de Junho;
+a) Os Decretos-Leis n.os 162/2001, de 22 de Maio, e 178-A/2001, de 12 de Junho;
 
-b) O n.º 2 do artigo 5.º do [Decreto-Lei n.º 114/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-1994-250659), de 3 de Maio;
+b) O n.º 2 do artigo 5.º do Decreto-Lei n.º 114/94, de 3 de Maio;
 
-c) Os artigos 176.º e 177.º do Código da Estrada, aprovado pelo [Decreto-Lei n.º 114/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-1994-250659), de 3 de Maio, e revisto e republicado pelo [Decreto-Lei n.º 2/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-1998-223835), de 3 de Janeiro.
+c) Os artigos 176.º e 177.º do Código da Estrada, aprovado pelo Decreto-Lei n.º 114/94, de 3 de Maio, e revisto e republicado pelo Decreto-Lei n.º 2/98, de 3 de Janeiro.
 
-###### Artigo 2.º — Alteração ao [Decreto-Lei n.º 114/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-1994-250659), de 3 de Maio
+###### Artigo 2.º — Alteração ao Decreto-Lei n.º 114/94, de 3 de Maio
 
-O artigo 6.º do [Decreto-Lei n.º 114/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-1994-250659), de 3 de Maio, na redacção dada pelo [Decreto-Lei n.º 2/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-1998-223835), de 3 de Janeiro, passa a ter a seguinte redacção:
+O artigo 6.º do Decreto-Lei n.º 114/94, de 3 de Maio, na redacção dada pelo Decreto-Lei n.º 2/98, de 3 de Janeiro, passa a ter a seguinte redacção:
 
 «Artigo 6.º
 
@@ -275,9 +265,9 @@ d) O regulamento previsto no n.º 1 do artigo 164.º, que é aprovado por portar
 
 3 - ...»
 
-###### Artigo 3.º — Alterações ao [Decreto-Lei n.º 2/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-1998-223835), de 3 de Janeiro
+###### Artigo 3.º — Alterações ao Decreto-Lei n.º 2/98, de 3 de Janeiro
 
-Os artigos 5.º, 11.º, 12.º, 15.º, 16.º e 17.º do [Decreto-Lei n.º 2/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-1998-223835), de 3 de Janeiro, passam a ter a seguinte redacção:
+Os artigos 5.º, 11.º, 12.º, 15.º, 16.º e 17.º do Decreto-Lei n.º 2/98, de 3 de Janeiro, passam a ter a seguinte redacção:
 
 «Artigo 5.º
 
@@ -371,7 +361,7 @@ b) ...
 
 ###### Artigo 4.º — Alteração ao Código da Estrada
 
-Os artigos 1.º, 2.º, 3.º, 4.º, 5.º, 8.º, 9.º, 10.º, 11.º, 12.º, 13.º, 14.º, 15.º, 16.º, 17.º, 18.º, 19.º, 20.º, 21.º, 22.º, 24.º, 25.º, 26.º, 27.º, 28.º, 29.º, 30.º, 31.º, 32.º, 33.º, 34.º, 35.º, 36.º, 37.º, 38.º, 39.º, 40.º, 41.º, 43.º, 44.º, 45.º, 46.º, 47.º, 48.º, 49.º, 50.º, 52.º, 53.º, 54.º, 55.º, 56.º, 57.º, 58.º, 59.º, 60.º, 61.º, 62.º, 63.º, 64.º, 65.º, 67.º, 68.º, 69.º, 70.º, 71.º, 72.º, 73.º, 74.º, 76.º, 77.º, 78.º, 79.º, 80.º, 81.º, 82.º, 84.º, 85.º, 86.º, 87.º, 88.º, 89.º, 90.º, 91.º, 92.º, 94.º, 97.º, 99.º, 100.º, 101.º, 102.º, 103.º, 104.º, 105.º, 106.º, 107.º, 110.º, 114.º, 115.º, 116.º, 117.º, 118.º, 119.º, 122.º, 123.º, 124.º, 125.º, 126.º, 127.º, 128.º, 129.º, 130.º, 131.º, 134.º, 140.º, 142.º, 143.º, 144.º, 146.º, 147.º, 148.º, 149.º, 151.º, 152.º, 153.º, 154.º, 155.º, 156.º, 157.º, 158.º, 159.º, 160.º, 161.º, 162.º, 163.º, 164.º, 165.º, 166.º, 167.º, 168.º, 169.º, 170.º, 171.º, 172.º, 173.º, 174.º e 175.º, a epígrafe da secção III do capítulo II e as epígrafes das secções II, III, IV e V do capítulo III, todas do título VI, do Código da Estrada, aprovado pelo [Decreto-Lei n.º 114/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-1994-250659), de 3 de Maio, e revisto e republicado pelo [Decreto-Lei n.º 2/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-1998-223835), de 3 de Janeiro, passam a ter a seguinte redacção:
+Os artigos 1.º, 2.º, 3.º, 4.º, 5.º, 8.º, 9.º, 10.º, 11.º, 12.º, 13.º, 14.º, 15.º, 16.º, 17.º, 18.º, 19.º, 20.º, 21.º, 22.º, 24.º, 25.º, 26.º, 27.º, 28.º, 29.º, 30.º, 31.º, 32.º, 33.º, 34.º, 35.º, 36.º, 37.º, 38.º, 39.º, 40.º, 41.º, 43.º, 44.º, 45.º, 46.º, 47.º, 48.º, 49.º, 50.º, 52.º, 53.º, 54.º, 55.º, 56.º, 57.º, 58.º, 59.º, 60.º, 61.º, 62.º, 63.º, 64.º, 65.º, 67.º, 68.º, 69.º, 70.º, 71.º, 72.º, 73.º, 74.º, 76.º, 77.º, 78.º, 79.º, 80.º, 81.º, 82.º, 84.º, 85.º, 86.º, 87.º, 88.º, 89.º, 90.º, 91.º, 92.º, 94.º, 97.º, 99.º, 100.º, 101.º, 102.º, 103.º, 104.º, 105.º, 106.º, 107.º, 110.º, 114.º, 115.º, 116.º, 117.º, 118.º, 119.º, 122.º, 123.º, 124.º, 125.º, 126.º, 127.º, 128.º, 129.º, 130.º, 131.º, 134.º, 140.º, 142.º, 143.º, 144.º, 146.º, 147.º, 148.º, 149.º, 151.º, 152.º, 153.º, 154.º, 155.º, 156.º, 157.º, 158.º, 159.º, 160.º, 161.º, 162.º, 163.º, 164.º, 165.º, 166.º, 167.º, 168.º, 169.º, 170.º, 171.º, 172.º, 173.º, 174.º e 175.º, a epígrafe da secção III do capítulo II e as epígrafes das secções II, III, IV e V do capítulo III, todas do título VI, do Código da Estrada, aprovado pelo Decreto-Lei n.º 114/94, de 3 de Maio, e revisto e republicado pelo Decreto-Lei n.º 2/98, de 3 de Janeiro, passam a ter a seguinte redacção:
 
 «Artigo 1.º
 
@@ -695,7 +685,7 @@ Limites gerais de velocidade
 
 1 - Sem prejuízo do disposto nos artigos 24.º e 25.º e de limites inferiores que lhes sejam impostos, os condutores não podem exceder as seguintes velocidades instantâneas (em quilómetros/hora):
 
-[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2001/09/226a01/00020059.pdf)](https://files.diariodarepublica.pt/1s/2001/09/226a01/00020059.pdf)
+(ver quadro no documento original)
 
 2 - Quem exceder os limites máximos de velocidade é sancionado:
 
@@ -2831,7 +2821,7 @@ Pessoas a notificar
 
 ###### Artigo 5.º — Republicação
 
-O Código da Estrada, aprovado pelo [Decreto-Lei n.º 114/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-1994-250659), de 3 de Maio, e revisto e republicado pelo [Decreto-Lei n.º 2/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-1998-223835), de 3 de Janeiro, é revisto e republicado em anexo.
+O Código da Estrada, aprovado pelo Decreto-Lei n.º 114/94, de 3 de Maio, e revisto e republicado pelo Decreto-Lei n.º 2/98, de 3 de Janeiro, é revisto e republicado em anexo.
 
 ###### Artigo 6.º — Entrada em vigor
 
@@ -2849,11 +2839,11 @@ Referendado em 20 de Setembro de 2001.
 
 O Primeiro-Ministro, António Manuel de Oliveira Guterres.
 
-CÓDIGO DA ESTRADA
+## ANEXO — CÓDIGO DA ESTRADA
 
-## TÍTULO I — Disposições gerais
+## Título I — Disposições gerais
 
-### CAPÍTULO I — Princípios gerais
+### Capítulo I — Princípios gerais
 
 ###### Artigo 1.º — Definições legais
 
@@ -2951,13 +2941,13 @@ b) Eficácia das medidas preventivas.
 
 4 - A comissão é constituída por cinco personalidades dos meios científicos especializados, das associações promotoras da segurança rodoviária e do sector vitivinícola, sendo três designados pela Assembleia da República, um dos quais presidente, e dois designados pelo Governo.
 
-> Aditado pelo/a Artigo único do/a [Lei n.º 1/2002](https://diariodarepublica.pt/dr/detalhe/lei/1-2002-584795), publicado em 2002-01-02.
+Artigo 5.º-B
 
-###### Artigo 5.º-B — Suspensão de normas
+Suspensão de normas
 
 É suspensa por um período de 10 meses a aplicação do disposto no n.º 2 e na alínea a) do n.º 5 do artigo 81.º do Código da Estrada, considerando-se durante esse período sob influência do álcool o condutor que apresente uma taxa de álcool no sangue igual ou superior a 0,5 g/l ou que, após exame realizado nos termos previstos no Código da Estrada e legislação complementar, seja como tal considerado em relatório médico.
 
-> Aditado pelo/a Artigo único do/a [Lei n.º 1/2002](https://diariodarepublica.pt/dr/detalhe/lei/1-2002-584795), publicado em 2002-01-02.
+> Aditado pelo/a Artigo ÚNICO do/a [Lei n.º 1/2002 - Diário da República n.º 1/2002, Série I-A de 2002-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-2002-584795), em vigor a partir de 2002-01-07.
 
 ###### Artigo 6.º — Sinais
 
@@ -2981,7 +2971,7 @@ Os sinais de trânsito são fixados em regulamento onde, de harmonia com as conv
 
 3 - As ordens dos agentes reguladores do trânsito prevalecem sobre as prescrições resultantes dos sinais e sobre as regras de trânsito.
 
-### CAPÍTULO II — Restrições à circulação
+### Capítulo II — Restrições à circulação
 
 ###### Artigo 8.º — Realização de obras e utilização das vias públicas para fins especiais
 
@@ -3015,11 +3005,11 @@ Os sinais de trânsito são fixados em regulamento onde, de harmonia com as conv
 
 4 - Quem infringir a proibição prevista no n.º 1 ou o condicionamento previsto no n.º 2 é sancionado com coima de (euro) 150 a (euro) 750, sendo os veículos impedidos de prosseguir a sua marcha até findar o período em que vigora a proibição.
 
-## TÍTULO II — Do trânsito de veículos e animais
+## Título II — Do trânsito de veículos e animais
 
-### CAPÍTULO I — Disposições comuns
+### Capítulo I — Disposições comuns
 
-#### SECÇÃO I — Regras gerais
+#### Secção I — Regras gerais
 
 ###### Artigo 11.º — Condução de veículos e animais
 
@@ -3091,7 +3081,7 @@ b) Os casos em que as placas situadas no eixo da via tenham forma triangular.
 
 3 - Quem infringir o disposto nos números anteriores é sancionado com coima de (euro) 60 a (euro) 300.
 
-#### SECÇÃO II — Sinais dos condutores
+#### Secção II — Sinais dos condutores
 
 ###### Artigo 20.º — Sinalização de manobras
 
@@ -3145,7 +3135,7 @@ b) Nos restantes casos, alternando os máximos com os médios, mas sempre sem pr
 
 Para os efeitos deste Código e legislação complementar, considera-se que a visibilidade é reduzida ou insuficiente sempre que o condutor não possa avistar a faixa de rodagem em toda a sua largura numa extensão de, pelo menos, 50 m.
 
-#### SECÇÃO III — Velocidade
+#### Secção III — Velocidade
 
 ###### Artigo 24.º — Princípios gerais
 
@@ -3189,7 +3179,7 @@ i) Nos locais assinalados com sinais de perigo.
 
 1 - Sem prejuízo do disposto nos artigos 24.º e 25.º e de limites inferiores que lhes sejam impostos, os condutores não podem exceder as seguintes velocidades instantâneas (em quilómetros/hora):
 
-[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2001/09/226a01/00020059.pdf)](https://files.diariodarepublica.pt/1s/2001/09/226a01/00020059.pdf)
+(ver quadro no documento original)
 
 2 - Quem exceder os limites máximos de velocidade é sancionado:
 
@@ -3233,9 +3223,9 @@ b) Limites máximos de velocidade instantânea inferiores ou superiores aos esta
 
 5 - Quem infringir os limites mínimos de velocidade instantânea estabelecidos nos termos deste artigo é sancionado com coima de (euro) 30 a (euro) 150.
 
-#### SECÇÃO IV — Cedência de passagem
+#### Secção IV — Cedência de passagem
 
-##### SUBSECÇÃO I — Princípio geral
+##### Subsecção I — Princípio geral
 
 ###### Artigo 29.º — Princípio geral
 
@@ -3245,7 +3235,7 @@ b) Limites máximos de velocidade instantânea inferiores ou superiores aos esta
 
 3 - Quem infringir o disposto nos números anteriores é sancionado com coima de (euro) 120 a (euro) 600.
 
-##### SUBSECÇÃO II — Cruzamentos, entroncamentos e rotundas
+##### Subsecção II — Cruzamentos, entroncamentos e rotundas
 
 ###### Artigo 30.º — Regra geral
 
@@ -3279,7 +3269,7 @@ c) Que entre numa rotunda.
 
 5 - Quem infringir o disposto nos números anteriores é sancionado com coima de (euro) 120 a (euro) 600.
 
-##### SUBSECÇÃO III — Cruzamento de veículos
+##### Subsecção III — Cruzamento de veículos
 
 ###### Artigo 33.º — Impossibilidade de cruzamento
 
@@ -3307,9 +3297,9 @@ d) Perante veículos da mesma categoria, aquele que for a subir, salvo se for ma
 
 2 - Quem infringir o disposto no número anterior é sancionado com coima de (euro) 30 a (euro) 150.
 
-#### SECÇÃO V — Algumas manobras em especial
+#### Secção V — Algumas manobras em especial
 
-##### SUBSECÇÃO I — Princípio geral
+##### Subsecção I — Princípio geral
 
 ###### Artigo 35.º — Princípio geral
 
@@ -3317,7 +3307,7 @@ d) Perante veículos da mesma categoria, aquele que for a subir, salvo se for ma
 
 2 - Quem infringir o disposto no número anterior é sancionado com coima de (euro) 120 a (euro) 600.
 
-##### SUBSECÇÃO II — Ultrapassagem
+##### Subsecção II — Ultrapassagem
 
 ###### Artigo 36.º — Regra geral
 
@@ -3403,7 +3393,7 @@ b) A ultrapassagem se faça pela direita nos termos do n.º 1 do artigo 37.º
 
 Nos casos previstos no n.º 2 do artigo 14.º e no artigo 15.º, o facto de os veículos de uma fila circularem mais rapidamente que os de outra não é considerado ultrapassagem para os efeitos previstos neste Código.
 
-##### SUBSECÇÃO III — Mudança de direcção
+##### Subsecção III — Mudança de direcção
 
 ###### Artigo 43.º — Mudança de direcção para a direita
 
@@ -3419,7 +3409,7 @@ Nos casos previstos no n.º 2 do artigo 14.º e no artigo 15.º, o facto de os v
 
 3 - Quem infringir o disposto nos números anteriores é sancionado com coima de (euro) 60 a (euro) 300.
 
-##### SUBSECÇÃO IV — Inversão do sentido de marcha
+##### Subsecção IV — Inversão do sentido de marcha
 
 ###### Artigo 45.º — Lugares em que é proibida
 
@@ -3437,7 +3427,7 @@ e) Sempre que se verifique grande intensidade de trânsito.
 
 2 - Quem infringir o disposto no número anterior é sancionado com coima de (euro) 120 a (euro) 600.
 
-##### SUBSECÇÃO V — Marcha atrás
+##### Subsecção V — Marcha atrás
 
 ###### Artigo 46.º — Realização da manobra
 
@@ -3461,7 +3451,7 @@ e) Sempre que se verifique grande intensidade de trânsito.
 
 2 - Quem infringir o disposto no número anterior é sancionado com coima de (euro) 120 a (euro) 600.
 
-##### SUBSECÇÃO VI — Paragem e estacionamento
+##### Subsecção VI — Paragem e estacionamento
 
 ###### Artigo 48.º — Como devem efectuar-se
 
@@ -3549,7 +3539,7 @@ b) Do prolongamento do limite mais próximo da faixa de rodagem transversal, nos
 
 3 - Quem infringir o disposto nos números anteriores é sancionado com coima de (euro) 30 a (euro) 150.
 
-#### SECÇÃO VI — Transporte de pessoas e de carga
+#### Secção VI — Transporte de pessoas e de carga
 
 ###### Artigo 53.º — Regras gerais
 
@@ -3617,7 +3607,7 @@ i) Tratando-se de transporte de mercadorias a granel, aquela não exceda a altur
 
 5 - Quem infringir o disposto nos n.os 1 a 3 é sancionado com coima de (euro) 60 a (euro) 300.
 
-#### SECÇÃO VII — Limites de peso e dimensão dos veículos
+#### Secção VII — Limites de peso e dimensão dos veículos
 
 ###### Artigo 57.º — Proibição de trânsito
 
@@ -3637,7 +3627,7 @@ i) Tratando-se de transporte de mercadorias a granel, aquela não exceda a altur
 
 5 - Quem, no acto da fiscalização, não exibir documento da autorização a que se refere o n.º 1 é sancionado com coima de (euro) 60 a (euro) 300 se proceder à sua apresentação no prazo de oito dias e com coima de (euro) 600 a (euro) 3000 se não o fizer ou não possuir autorização.
 
-#### SECÇÃO VIII — Iluminação
+#### Secção VIII — Iluminação
 
 ###### Artigo 59.º — Regras gerais
 
@@ -3689,7 +3679,7 @@ i) Luz de nevoeiro, destinada a tornar mais visível o veículo em caso de nevoe
 
 a) De presença, durante o estacionamento fora das localidades ou enquanto aguardam a abertura de passagem de nível;
 
-b) De cruzamento, em locais cuja iluminação permita ao condutor uma visibilidade não inferior a 100 m, no cruzamento com outros veículos, pessoas ou animais, quando o veículo transite a menos de 100 m daquele que o precede, na aproximação de passagem de nível fechada ou durante a paragem ou detenção da marcha do veículo;
+b) De cruzamento, em locais cuja iluminação permita ao condutor uma visibilidade não inferior a 10 m, no cruzamento com outros veículos, pessoas ou animais, quando o veículo transite a menos de 100 m daquele que o precede, na aproximação de passagem de nível fechada ou durante a paragem ou detenção da marcha do veículo;
 
 c) De estrada, nos restantes casos;
 
@@ -3702,8 +3692,6 @@ d) De nevoeiro à retaguarda, sempre que as condições meteorológicas ou ambie
 4 - Quem infringir o disposto nos números anteriores é sancionado com coima de (euro) 30 a (euro) 150, salvo o disposto no número seguinte.
 
 5 - Quem utilizar os máximos no cruzamento com outros veículos, pessoas ou animais ou quando o veículo transite a menos de 100 m daquele que o precede ou ainda durante a paragem ou detenção da marcha do veículo é sancionado com coima de (euro) 60 a (euro) 300.
-
-> Retificado pelo/a [Declaração de Rectificação n.º 19-B/2001](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/19-b-2001-683980), publicado em 2001-09-29.
 
 ###### Artigo 62.º — Avaria
 
@@ -3731,7 +3719,7 @@ b) Quando o veículo esteja a ser rebocado.
 
 5 - Quem infringir o disposto nos n.os 2, 3 e 4 é sancionado com coima de (euro) 60 a (euro) 300.
 
-#### SECÇÃO IX — Trânsito de veículos em serviço de urgência ou que efectuem transportes especiais
+#### Secção IX — Trânsito de veículos em serviço de urgência ou que efectuem transportes especiais
 
 ###### Artigo 64.º — Trânsito de veículos em serviço de urgência
 
@@ -3765,9 +3753,9 @@ b) As auto-estradas, nas quais os condutores devem deixar livre a berma.
 
 O trânsito, paragem e estacionamento nas vias públicas de veículos que transportem cargas que pela sua natureza, dimensão ou outras características o justifiquem pode ser condicionado por regulamento.
 
-#### SECÇÃO X — Trânsito em certas vias ou troços
+#### Secção X — Trânsito em certas vias ou troços
 
-##### SUBSECÇÃO I — Trânsito nas passagens de nível
+##### Subsecção I — Trânsito nas passagens de nível
 
 ###### Artigo 67.º — Atravessamento
 
@@ -3789,7 +3777,7 @@ b) Quando as instruções dos agentes ferroviários ou a sinalização existente
 
 2 - Quem infringir o disposto no número anterior é sancionado com coima de (euro) 120 a (euro) 600.
 
-##### SUBSECÇÃO II — Trânsito nos cruzamentos e entroncamentos
+##### Subsecção II — Trânsito nos cruzamentos e entroncamentos
 
 ###### Artigo 69.º — Atravessamento
 
@@ -3799,7 +3787,7 @@ b) Quando as instruções dos agentes ferroviários ou a sinalização existente
 
 3 - Quem infringir o disposto no n.º 1 é sancionado com coima de (euro) 30 a (euro) 150.
 
-##### SUBSECÇÃO III — Parques e zonas de estacionamento
+##### Subsecção III — Parques e zonas de estacionamento
 
 ###### Artigo 70.º — Regras gerais
 
@@ -3823,7 +3811,7 @@ d) Por tempo superior ao estabelecido ou sem o pagamento da taxa fixada nos term
 
 2 - Quem infringir o disposto no número anterior é sancionado com coima de (euro) 30 a (euro) 150.
 
-##### SUBSECÇÃO IV — Trânsito nas auto-estradas e vias equiparadas
+##### Subsecção IV — Trânsito nas auto-estradas e vias equiparadas
 
 ###### Artigo 72.º — Auto-estradas
 
@@ -3867,7 +3855,7 @@ f) O ensino da condução, fora dos casos legalmente previstos.
 
 É aplicável o disposto na presente subsecção ao trânsito em vias reservadas a automóveis e motociclos.
 
-##### SUBSECÇÃO V — Vias reservadas, corredores de circulação e pistas especiais
+##### Subsecção V — Vias reservadas, corredores de circulação e pistas especiais
 
 ###### Artigo 76.º — Vias reservadas
 
@@ -3897,7 +3885,7 @@ f) O ensino da condução, fora dos casos legalmente previstos.
 
 6 - Quem infringir o disposto no n.º 4 é sancionado com coima de (euro) 6 a (euro) 30.
 
-#### SECÇÃO XI — Poluição
+#### Secção XI — Poluição
 
 ###### Artigo 79.º — Poluição do solo e do ar
 
@@ -3919,7 +3907,7 @@ f) O ensino da condução, fora dos casos legalmente previstos.
 
 6 - Quem infringir o disposto nos n.os 2 e 3 é sancionado com coima de (euro) 60 a (euro) 300, se sanção mais grave não for aplicável por força de outro diploma legal.
 
-#### SECÇÃO XII — Regras especiais de segurança
+#### Secção XII — Regras especiais de segurança
 
 ###### Artigo 81.º — Condução sob influência de álcool ou de substâncias legalmente consideradas como estupefacientes ou psicotrópicas
 
@@ -3971,7 +3959,7 @@ b) Os aparelhos utilizados durante o ensino da condução e respectivo exame, no
 
 5 - Quem infringir o disposto no n.º 3 é sancionado com coima de (euro) 240 a (euro) 1200 e com perda dos objectos, devendo o agente de fiscalização proceder à sua imediata remoção e apreensão ou, não sendo ela possível, apreender o documento de identificação do veículo até à efectiva remoção e apreensão daqueles objectos, sendo, neste caso, aplicável o disposto no n.º 4 do artigo 168.º
 
-#### SECÇÃO XIII — Documentos
+#### Secção XIII — Documentos
 
 ###### Artigo 85.º — Documentos de que o condutor deve ser portador
 
@@ -4003,7 +3991,7 @@ c) Ficha de inspecção periódica do veículo, quando obrigatória nos termos l
 
 2 - Quem infringir o disposto no número anterior é sancionado com coima de (euro) 60 a (euro) 300.
 
-#### SECÇÃO XIV — Comportamento em caso de avaria ou acidente
+#### Secção XIV — Comportamento em caso de avaria ou acidente
 
 ###### Artigo 87.º — Imobilização forçada por avaria ou acidente
 
@@ -4021,11 +4009,11 @@ c) Ficha de inspecção periódica do veículo, quando obrigatória nos termos l
 
 2 - É obrigatório o uso do sinal de pré-sinalização de perigo:
 
-a) De dia, quando o veículo imobilizado, total ou parcialmente, na faixa de rodagem ou a carga que tenha caído sobre o pavimento não for visível a uma distância de, pelo menos, 100 m;
+a) De dia, quando o veículo imobilizado, total ou parcialmente, na faixa de rodagem ou a carga que tenha caído sobre o pavimento não for visível a uma distância de, pelo menos, 10 m;
 
-b) Do anoitecer ao amanhecer, em quaisquer circunstâncias de imobilização do veículo ou de carga caída na faixa de rodagem ou na berma, salvo nos locais onde as condições de iluminação permitam um fácil reconhecimento a uma distância de 100 m, sem prejuízo do disposto no presente Código quanto à iluminação dos veículos.
+b) Do anoitecer ao amanhecer, em quaisquer circunstâncias de imobilização do veículo ou de carga caída na faixa de rodagem ou na berma, salvo nos locais onde as condições de iluminação permitam um fácil reconhecimento a uma distância de 10 m, sem prejuízo do disposto no presente Código quanto à iluminação dos veículos.
 
-3 - O sinal deve ser colocado verticalmente em relação ao pavimento e ao eixo da faixa de rodagem, a uma distância nunca inferior a 30 m da retaguarda do veículo ou da carga a sinalizar e por forma a ficar bem visível a uma distância de, pelo menos, 100 m.
+3 - O sinal deve ser colocado verticalmente em relação ao pavimento e ao eixo da faixa de rodagem, a uma distância nunca inferior a 3 m da retaguarda do veículo ou da carga a sinalizar e por forma a ficar bem visível a uma distância de, pelo menos, 100 m.
 
 4 - Em regulamento são fixadas as características do sinal de pré-sinalização de perigo.
 
@@ -4043,9 +4031,9 @@ b) Do anoitecer ao amanhecer, em quaisquer circunstâncias de imobilização do 
 
 4 - Quem infringir o disposto no n.º 2 é sancionado com coima de (euro) 360 a (euro) 1800, se sanção mais grave não for aplicável por força de outra disposição legal.
 
-### CAPÍTULO II — Disposições especiais para motociclos, ciclomotores e velocípedes
+### Capítulo II — Disposições especiais para motociclos, ciclomotores e velocípedes
 
-#### SECÇÃO I — Regras especiais
+#### Secção I — Regras especiais
 
 ###### Artigo 90.º — Regras de condução
 
@@ -4065,7 +4053,7 @@ e) Seguir a par, salvo se transitarem em pista especial e não causarem perigo o
 
 3 - Quem infringir o disposto nos números anteriores é sancionado com coima de (euro) 30 a (euro) 150.
 
-#### SECÇÃO II — Transporte de passageiros e de carga
+#### Secção II — Transporte de passageiros e de carga
 
 ###### Artigo 91.º — Transporte de passageiros
 
@@ -4083,7 +4071,7 @@ e) Seguir a par, salvo se transitarem em pista especial e não causarem perigo o
 
 3 - Quem infringir o disposto nos números anteriores é sancionado com coima de (euro) 60 a (euro) 300.
 
-#### SECÇÃO III — Iluminação
+#### Secção III — Iluminação
 
 ###### Artigo 93.º — Utilização das luzes
 
@@ -4107,13 +4095,13 @@ e) Seguir a par, salvo se transitarem em pista especial e não causarem perigo o
 
 É aplicável aos motociclos e ciclomotores, quando estejam munidos de luzes de mudança de direcção, o disposto no artigo 63.º, com as necessárias adaptações.
 
-#### SECÇÃO IV — Sanções aplicáveis a condutores de velocípedes
+#### Secção IV — Sanções aplicáveis a condutores de velocípedes
 
 ###### Artigo 96.º — Remissão
 
 As coimas previstas no presente Código são reduzidas para metade nos seus limites mínimo e máximo quando aplicáveis aos condutores de velocípedes.
 
-### CAPÍTULO III — Disposições especiais para veículos de tracção animal e animais
+### Capítulo III — Disposições especiais para veículos de tracção animal e animais
 
 ###### Artigo 97.º — Regras especiais
 
@@ -4133,7 +4121,7 @@ As coimas previstas no presente Código são reduzidas para metade nos seus limi
 
 Em tudo o que não estiver previsto no presente Código, o trânsito de veículos de tracção animal e de animais é objecto de regulamento local.
 
-## TÍTULO III — Do trânsito de peões
+## Título III — Do trânsito de peões
 
 ###### Artigo 99.º — Lugares em que podem transitar
 
@@ -4207,9 +4195,9 @@ c) O trânsito de pessoas utilizando patins, trotinetas ou outros meios de circu
 
 d) O trânsito de cadeiras de rodas equipadas com motor eléctrico.
 
-## TÍTULO IV — Dos veículos
+## Título IV — Dos veículos
 
-### CAPÍTULO I — Classificação dos veículos
+### Capítulo I — Classificação dos veículos
 
 ###### Artigo 105.º — Automóveis
 
@@ -4303,7 +4291,7 @@ Os motociclos, ciclomotores e velocípedes podem atrelar, à retaguarda, um rebo
 
 2 - Os motociclos de cilindrada superior a 125 cm3 podem acoplar carro lateral destinado ao transporte de um passageiro.
 
-### CAPÍTULO II — Características dos veículos
+### Capítulo II — Características dos veículos
 
 ###### Artigo 114.º — Características dos veículos
 
@@ -4319,7 +4307,7 @@ Os motociclos, ciclomotores e velocípedes podem atrelar, à retaguarda, um rebo
 
 A transformação de veículos a motor e seus reboques é autorizada nos termos fixados em regulamento.
 
-### CAPÍTULO III — Inspecções
+### Capítulo III — Inspecções
 
 ###### Artigo 116.º — Inspecções
 
@@ -4337,7 +4325,7 @@ d) Verificação periódica das suas características e condições de seguranç
 
 3 - Ressalvadas as situações de utilização abusiva, a realização das inspecções depende do prévio cumprimento das sanções pecuniárias aplicadas por infracções praticadas com utilização desse veículo.
 
-### CAPÍTULO IV — Matrícula
+### Capítulo IV — Matrícula
 
 ###### Artigo 117.º — Obrigatoriedade de matrícula
 
@@ -4397,13 +4385,13 @@ d) Verificação periódica das suas características e condições de seguranç
 
 9 - Quem infringir o disposto nos n.os 1, 5 e 6 é sancionado com coima de (euro) 60 a (euro) 300, se sanção mais grave não for aplicável por força de outra disposição legal.
 
-### CAPÍTULO V — Regime especial
+### Capítulo V — Regime especial
 
 ###### Artigo 120.º — Regime especial
 
 O disposto no presente título não é aplicável aos veículos pertencentes ao equipamento das forças militares ou de segurança.
 
-## TÍTULO V — Da habilitação legal para conduzir
+## Título V — Da habilitação legal para conduzir
 
 ###### Artigo 121.º — Princípios gerais
 
@@ -4661,9 +4649,9 @@ c) Nos termos da alínea c) do n.º 1, por motivo de reprovação ou falta ao ex
 
 6 - Quem conduzir veículo com título caducado nos termos da alínea b) do n.º 1, antes do decurso dos dois anos previstos na alínea b) do n.º 3, é sancionado com coima de (euro) 120 a (euro) 600.
 
-## TÍTULO VI — Da responsabilidade
+## Título VI — Da responsabilidade
 
-### CAPÍTULO I — Garantia da responsabilidade civil
+### Capítulo I — Garantia da responsabilidade civil
 
 ###### Artigo 131.º — Obrigação de seguro
 
@@ -4675,9 +4663,9 @@ c) Nos termos da alínea c) do n.º 1, por motivo de reprovação ou falta ao ex
 
 A autorização para realização, na via pública, de provas desportivas de veículos a motor e dos respectivos treinos oficiais depende da efectivação, pelo organizador, de um seguro que cubra a sua responsabilidade civil, bem como a dos proprietários ou detentores dos veículos e dos participantes, decorrente dos danos resultantes de acidentes provocados por esses veículos.
 
-### CAPÍTULO II — Responsabilidade por violação das prescrições do Código
+### Capítulo II — Responsabilidade por violação das prescrições do Código
 
-#### SECÇÃO I — Disposições gerais
+#### Secção I — Disposições gerais
 
 ###### Artigo 133.º — Legislação aplicável
 
@@ -4793,7 +4781,7 @@ b) As contra-ordenações graves e muito graves praticadas no exercício da cond
 
 3 - O condutor tem acesso ao seu registo, sempre que o solicite nos termos legais.
 
-#### SECÇÃO II — Contra-ordenações graves e muito graves em especial
+#### Secção II — Contra-ordenações graves e muito graves em especial
 
 ###### Artigo 146.º — Contra-ordenações graves
 
@@ -4849,7 +4837,7 @@ i) A infracção prevista na alínea m) do artigo anterior, quando a taxa de ál
 
 j) A condução sob influência de substâncias legalmente consideradas como estupefacientes ou psicotrópicas.
 
-#### SECÇÃO III — Cassação do título de condução de veículo a motor
+#### Secção III — Cassação do título de condução de veículo a motor
 
 ###### Artigo 148.º — Cassação do título de condução
 
@@ -4881,9 +4869,9 @@ b) Cinco contra-ordenações graves ou muito graves.
 
 3 - O condutor a quem tiver sido cassado título de condução só pode obter novo título após aprovação em exame especial, nos termos fixados em regulamento.
 
-### CAPÍTULO III — Disposições processuais
+### Capítulo III — Disposições processuais
 
-#### SECÇÃO I — Regras do processo
+#### Secção I — Regras do processo
 
 ###### Artigo 150.º — Legislação aplicável
 
@@ -5005,9 +4993,7 @@ b) O do proprietário, do adquirente com reserva de propriedade, do usufrutuári
 
 3 - O disposto no número anterior é aplicável, com igual cominação, à apreensão de veículo prevista no n.º 4 do artigo 152.º, devendo proceder-se à entrega do veículo, do documento que o identifica e do título de registo de propriedade, no local que for indicado.
 
-#### SECÇÃO II
-
-Procedimento para a fiscalização da condução sob influência de álcool ou de substâncias legalmente consideradas como estupefacientes ou psicotrópicas.
+#### Secção II — Procedimento para a fiscalização da condução sob influência de álcool ou de substâncias legalmente consideradas como estupefacientes ou psicotrópicas.
 
 ###### Artigo 158.º — Princípios gerais
 
@@ -5113,7 +5099,7 @@ e) As tabelas dos preços dos exames realizados e das taxas de transporte dos ex
 
 3 - Quando os exames referidos tiverem resultado positivo, as despesas são da responsabilidade do examinando, devendo ser levadas à conta de custas nos processos crime ou de contra-ordenação a que houver lugar, as quais revertem a favor da entidade referida no número anterior.
 
-#### SECÇÃO III — Apreensão de documentos
+#### Secção III — Apreensão de documentos
 
 ###### Artigo 165.º — Apreensão preventiva de títulos de condução
 
@@ -5173,7 +5159,7 @@ h) Seja determinada a apreensão do veículo nos termos do n.º 4 do artigo 152.
 
 6 - Sem prejuízo do disposto nos n.os 3 a 5, quem conduzir veículo cujo documento de identificação tenha sido apreendido é sancionado com coima de (euro) 300 a (euro) 1500, quando se trate de automóvel, motociclo ou reboque, e de (euro) 180 a (euro) 900, quando se trate de outro veículo a motor.
 
-#### SECÇÃO IV — Apreensão de veículos
+#### Secção IV — Apreensão de veículos
 
 ###### Artigo 168.º — Apreensão de veículos
 
@@ -5203,7 +5189,7 @@ f) Não tenha sido efectuado seguro de responsabilidade civil nos termos da lei.
 
 7 - Quem for proprietário, adquirente com reserva de propriedade, usufrutuário, locatário em regime de locação financeira, locatário por prazo superior a um ano ou quem, em virtude de facto sujeito a registo, tiver a posse do veículo, responde pelo pagamento das despesas causadas pela apreensão do veículo.
 
-#### SECÇÃO V — Abandono, bloqueamento e remoção de veículos
+#### Secção V — Abandono, bloqueamento e remoção de veículos
 
 ###### Artigo 169.º — Estacionamento indevido ou abusivo
 

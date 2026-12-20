@@ -43,11 +43,11 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2018-06-21'
+  consolidation_date: '2026-12-11'
 version_history:
   file: decreto-lei-225-2015.versoes.json
-  count: 2
-  source_lastmod: '2024-06-25'
+  count: 3
+  source_lastmod: '2026-12-11'
   versions:
   - date: '2015-10-09'
     amending: null
@@ -59,6 +59,17 @@ version_history:
     changes:
     - Altera Artigo 9.º
     - Altera Artigo 18.º
+  - date: '2026-12-11'
+    amending: pt:dre:1203683810:por
+    amending_title: Decreto-Lei n.º 226-A/2026
+    changes:
+    - Altera Artigo 4.º
+    - Altera Artigo 6.º
+    - Altera Artigo 8.º
+    - Altera Artigo 10.º
+    - Altera Artigo 15.º
+    - Altera Artigo 19.º
+    - Altera Artigo 20.º
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/225/2015/p/cons/20180620/pt/html
@@ -73,19 +84,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/225/2015/p/cons/20180620/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2015-115553040
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2015-115553040
-  retrieved_at: '2026-10-22T12:19:48Z'
+  retrieved_at: '2026-12-20T10:09:03Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
-  source_modified_at: '2024-06-25T00:00:00Z'
+  source_modified_at: '2026-12-11T00:00:00Z'
 integrity:
-  source_sha256: 7aa0be55722318c2563a9e616fe4de76d2100d177f3b9c6ba69b9f8cbe5403fb
+  source_sha256: 6f55acc64d940726248469258ea2a6b230edf540d9dd68955f897d8afac3f43f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:19:48Z'
-  notes: 2 versão(ões); histórico completo em decreto-lei-225-2015.versoes.json.
+  generated_at: '2026-12-20T10:09:03Z'
+  notes: 3 versão(ões); histórico completo em decreto-lei-225-2015.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -124,6 +135,12 @@ relationships:
   label: Altera Artigo 9.º; Altera Artigo 18.º
   source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2018-115552672
   date: '2018-06-20'
+- type: amended_by
+  target: pt:dre:1203683810:por
+  label: Altera Artigo 4.º; Altera Artigo 6.º; Altera Artigo 8.º; Altera Artigo 10.º; Altera Artigo 15.º; Altera Artigo 19.º;
+    Altera Artigo 20.º
+  source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2026-1203683810
+  date: '2026-12-10'
 - type: cites
   target: celex:32013R1303
   label: null
@@ -149,16 +166,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:19:48Z'
+  checked_at: '2026-12-20T10:09:03Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 225/2015
-
-Decreto-Lei n.º 225/2015
-
-de 9 de outubro
 
 A capitalização das pequenas e médias empresas (PME) e da economia constitui um objetivo tanto estratégico como operacional do XIX Governo Constitucional. Neste contexto, foi constituída a IFD - Instituição Financeira de Desenvolvimento, S. A. (IFD), que tem por objeto a realização de operações que visem colmatar as insuficiências de mercado no financiamento de PME.
 
@@ -234,6 +247,10 @@ f) Apoio ao alargamento da oferta e disseminação de outros instrumentos financ
 
 5 - O património do FC&QC é autónomo, não respondendo pelas dívidas da entidade gestora, de outros fundos por esta geridos, dos seus participantes, ou de quaisquer outras entidades.
 
+6 - O capital inicial e os aumentos de capital do FC&QC, quando provenientes de Fundos Europeus sob coordenação da Agência para o Desenvolvimento e Coesão, I. P., são por esta subscritos, enquanto entidade participante, em representação dos programas financiadores e em cumprimento das decisões e das orientações das respetivas autoridades de gestão.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 226-A/2026 - Diário da República n.º 238/2026, Suplemento, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2026-1203683810), em vigor a partir de 2026-12-11, com efeitos a partir de 2025-11-25.
+
 ###### Artigo 5.º — Composição da carteira
 
 1 - Podem integrar a carteira do FC&QC os seguintes ativos:
@@ -258,7 +275,7 @@ g) Liquidez, a título acessório.
 
 O FC&QC é financiado pelos seguintes meios financeiros:
 
-a) Contribuições do Estado Português e da União Europeia, sujeitando-se as operações, neste último caso, às orientações fixadas pelas autoridades de gestão dos respetivos programas financiadores, aos regulamentos nacionais e às diretivas e regulamentos europeus, nomeadamente os relativos a auxílios de Estado e aos fundos europeus estruturais e de investimento (FEEI), incluindo os requisitos previstos nos avisos e nos contratos de financiamento, que subordinam os capitais colocados no FC&QC;
+a) Contribuições do Estado Português e da União Europeia, sujeitando-se as operações, neste último caso, às orientações fixadas pelas autoridades de gestão dos respetivos programas financiadores do Portugal 2020 e do Portugal 2030, aos regulamentos nacionais e às diretivas e regulamentos europeus, nomeadamente os relativos a auxílios de Estado e aos fundos europeus, incluindo os requisitos previstos nos avisos e nos contratos de financiamento, que subordinam os capitais colocados no FC&QC;
 
 b) Contribuições de outras entidades cuja participação no FC&QC seja aceite pelo conselho geral;
 
@@ -269,6 +286,8 @@ d) Reembolsos decorrentes das participações realizadas pelo FC&QC nos diversos
 e) Empréstimos contraídos junto de instituições nacionais ou internacionais;
 
 f) Quaisquer outros bens, rendimentos ou receitas que lhe sejam atribuídos.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 226-A/2026 - Diário da República n.º 238/2026, Suplemento, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2026-1203683810), em vigor a partir de 2026-12-11, com efeitos a partir de 2025-11-25.
 
 ###### Artigo 7.º — Órgãos
 
@@ -294,7 +313,7 @@ c) O presidente do conselho de administração e o presidente da comissão execu
 
 4 - Os membros do conselho geral não recebem qualquer remuneração ou abono pelo exercício das suas funções.
 
-5 - Após o fim da vigência dos programas financiadores do «Portugal 2020», o presidente é designado por deliberação do conselho geral.
+5 - Após o fim da vigência dos programas financiadores, o presidente é designado por deliberação do conselho geral.
 
 6 - O conselho geral reúne, ordinariamente, até 15 de julho de cada ano, para aprovação das contas finais e relatório de atividades, e até 31 de dezembro de cada ano, para aprovação dos planos de atividade e orçamentos anuais, sem prejuízo de reunir, extraordinariamente, através de convocação do seu presidente, por sua própria iniciativa ou a pedido de qualquer membro.
 
@@ -321,6 +340,8 @@ i) Designar o presidente do conselho geral, nos termos previstos na alínea a) d
 j) Designar o revisor oficial de contas (ROC), sob proposta da sociedade gestora;
 
 k) Designar, sob proposta da sociedade gestora, os auditores externos.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 226-A/2026 - Diário da República n.º 238/2026, Suplemento, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2026-1203683810), em vigor a partir de 2026-12-11, com efeitos a partir de 2025-11-25.
 
 ###### Artigo 9.º — Competências da sociedade gestora
 
@@ -374,7 +395,9 @@ u) Garantir, para efeitos de acompanhamento, monitorização, controle e avalia�
 
 ###### Artigo 10.º — Designação da sociedade gestora
 
-É designada como sociedade gestora do FC&QC a IFD - Instituição Financeira de Desenvolvimento, S. A., na qualidade de instituição financeira detida exclusivamente por capitais públicos com capacidade legal para gerir fundos, que não investe diretamente no mercado de capital de risco ou de crédito.
+É designada como sociedade gestora do FC&QC o Banco Português de Fomento, S. A., na qualidade de instituição financeira detida exclusivamente por capitais públicos com capacidade legal para gerir fundos, que não investe diretamente no mercado de capital de risco ou de crédito.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 226-A/2026 - Diário da República n.º 238/2026, Suplemento, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2026-1203683810), em vigor a partir de 2026-12-11, com efeitos a partir de 2025-11-25.
 
 ###### Artigo 11.º — Remuneração da sociedade gestora
 
@@ -410,7 +433,9 @@ A sociedade gestora do FC&QC deve assegurar a existência de um sistema de infor
 
 ###### Artigo 15.º — Publicidade
 
-A sociedade gestora do FC&QC deve assegurar a divulgação e promoção dos instrumentos financeiros e dos apoios financiados pelos FEEI, que permitam que as empresas apoiadas, direta ou indiretamente, e o público em geral conheçam a origem do respetivo apoio.
+A sociedade gestora do FC&QC deve assegurar a divulgação e promoção dos instrumentos financeiros e dos apoios financiados pelos Fundos Europeus, que permitam que as empresas apoiadas, direta ou indiretamente, e o público em geral conheçam a origem do respetivo apoio.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 226-A/2026 - Diário da República n.º 238/2026, Suplemento, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2026-1203683810), em vigor a partir de 2026-12-11, com efeitos a partir de 2025-11-25.
 
 ###### Artigo 16.º — Fiscalização
 
@@ -436,7 +461,9 @@ Os lucros líquidos apurados pelo FC&QC são nele totalmente reinvestidos e dest
 
 a) Até ao encerramento dos programas financiadores, após aprovação das contas do FC&QC e proposta de aplicação dos resultados pelo conselho geral, a serem utilizados para o mesmo fim, em conformidade com os objetivos e segundo as regras dos programas financiadores;
 
-b) Após o encerramento dos programas financiadores, a serem utilizados para o que vier a ser deliberado pela Comissão Interministerial de Coordenação do Acordo de Parceria (CIC Portugal 2020) quanto à aplicação e gestão desses fundos.
+b) Após o encerramento dos programas financiadores, a serem utilizados para o que vier a ser deliberado pela Comissão Interministerial de Coordenação quanto à aplicação e gestão desses fundos.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 226-A/2026 - Diário da República n.º 238/2026, Suplemento, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2026-1203683810), em vigor a partir de 2026-12-11, com efeitos a partir de 2025-11-25.
 
 ###### Artigo 20.º — Extinção
 
@@ -444,9 +471,11 @@ Sem prejuízo do disposto nos normativos europeus aplicáveis, em caso de extin�
 
 a) Até ao encerramento dos programas financiadores, para o orçamento destes ou, através de deliberações das autoridades de gestão, para reutilizações para o mesmo fim, em conformidade com os objetivos e segundo as regras dos programas financiadores;
 
-b) Após o encerramento dos programas financiadores, para o fim que for deliberado pela CIC Portugal 2020 quanto à aplicação e gestão desses fundos;
+b) Após o encerramento dos programas financiadores, para o fim que for deliberado pela Comissão Interministerial de Coordenação quanto à aplicação e gestão desses fundos;
 
 c) Em último caso, para as instituições participantes para prosseguimento de políticas de apoio à capitalização de empresas, na proporção das respetivas participações, qualquer que seja a natureza destas.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 226-A/2026 - Diário da República n.º 238/2026, Suplemento, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2026-1203683810), em vigor a partir de 2026-12-11, com efeitos a partir de 2025-11-25.
 
 ###### Artigo 21.º — Disposição transitória
 

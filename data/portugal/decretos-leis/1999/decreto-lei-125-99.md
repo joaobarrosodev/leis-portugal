@@ -78,7 +78,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/125/1999/p/cons/20190516/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-34528375
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-34528375
-  retrieved_at: '2026-10-22T11:49:36Z'
+  retrieved_at: '2026-12-20T10:31:21Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -89,7 +89,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:49:36Z'
+  generated_at: '2026-12-20T10:31:21Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-125-99.versoes.json.
 reuse:
   status: permitted
@@ -154,7 +154,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:49:36Z'
+  checked_at: '2026-12-20T10:31:21Z'
   warnings: []
   errors: []
 ---
@@ -210,6 +210,12 @@ Em suma, o presente diploma é mais uma etapa do processo de reforma do sistema 
 Foram ouvidos os órgãos de governo próprio das Regiões Autónomas e as associações representativas do sector.
 
 Assim, no uso da autorização legislativa contida no artigo 9.º da Lei n.º 127-B/97, de 20 de Dezembro, e ao abrigo das alíneas a) e b) do n.º 1 do artigo 198.º da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:
+
+> Revogado pelo/a Artigo 48.º do/a [Decreto-Lei n.º 63/2019 - Diário da República n.º 94/2019, Série I de 2019-05-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2019-122317422), em vigor a partir de 2019-05-17
+
+> Alterado pelo/a [Decreto-Lei n.º 91/2005 - Diário da República n.º 107/2005, Série I-A de 2005-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2005-220171), em vigor a partir de 2005-06-08
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 10-AI/99 - Diário da República n.º 126/1999, Suplemento n.º 2, Série I-A de 1999-05-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/10-ai-1999-692260), em vigor a partir de 1999-04-25
 
 ### Capítulo I — Âmbito e espécies
 

@@ -90,7 +90,8 @@
     "108335205",
     "108335206",
     "108335207"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -99,8 +100,12 @@
    "type": 15,
    "heading": "Diploma",
    "in_force_from": "2017-05-26",
-   "changed_by": [],
-   "markdown": "Portaria n.º 335/97\n\nde 16 de Maio\n\nConsiderando que é importante organizar e tornar mais eficaz a fiscalização e controlo das transferências de resíduos dentro do território nacional por forma a corresponder à necessidade de proteger e melhorar a qualidade do ambiente e a saúde pública;\n\nConsiderando também a necessidade de fixar as regras a que fica sujeito o transporte de resíduos;\n\nAo abrigo do artigo 13.º do Decreto-Lei n.º 310/95, de 20 de Novembro:\n\nManda o Governo, pelos Ministros da Administração Interna, do Equipamento, do Planeamento e da Administração do Território, da Saúde e do Ambiente, o seguinte:"
+   "changed_by": [
+    "Revogado pelo/a Artigo 19.º do/a [Portaria n.º 145/2017 - Diário da República n.º 81/2017, Série I de 2017-04-26](https://diariodarepublica.pt/dr/detalhe/portaria/145-2017-106926975), em vigor a partir de 2017-05-26",
+    "Alterado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 73/2011 - Diário da República n.º 116/2011, Série I de 2011-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2011-670034), em vigor a partir de 2011-06-18",
+    "Alterado pelo/a [Decreto-Lei n.º 178/2006 - Diário da República n.º 171/2006, Série I de 2006-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-2006-540016), em vigor a partir de 2006-09-10"
+   ],
+   "markdown": "Considerando que é importante organizar e tornar mais eficaz a fiscalização e controlo das transferências de resíduos dentro do território nacional por forma a corresponder à necessidade de proteger e melhorar a qualidade do ambiente e a saúde pública;\n\nConsiderando também a necessidade de fixar as regras a que fica sujeito o transporte de resíduos;\n\nAo abrigo do artigo 13.º do Decreto-Lei n.º 310/95, de 20 de Novembro:\n\nManda o Governo, pelos Ministros da Administração Interna, do Equipamento, do Planeamento e da Administração do Território, da Saúde e do Ambiente, o seguinte:\n\n> Revogado pelo/a Artigo 19.º do/a [Portaria n.º 145/2017 - Diário da República n.º 81/2017, Série I de 2017-04-26](https://diariodarepublica.pt/dr/detalhe/portaria/145-2017-106926975), em vigor a partir de 2017-05-26\n\n> Alterado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 73/2011 - Diário da República n.º 116/2011, Série I de 2011-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2011-670034), em vigor a partir de 2011-06-18\n\n> Alterado pelo/a [Decreto-Lei n.º 178/2006 - Diário da República n.º 171/2006, Série I de 2006-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-2006-540016), em vigor a partir de 2006-09-10"
   },
   "52115175": {
    "fragment_id": "35108775",
@@ -110,7 +115,7 @@
    "changed_by": [
     "Alterado pelo/a [Decreto-Lei n.º 178/2006 - Diário da República n.º 171/2006, Série I de 2006-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-2006-540016), em vigor a partir de 2006-09-10"
    ],
-   "markdown": "Portaria n.º 335/97\n\nde 16 de Maio\n\nConsiderando que é importante organizar e tornar mais eficaz a fiscalização e controlo das transferências de resíduos dentro do território nacional por forma a corresponder à necessidade de proteger e melhorar a qualidade do ambiente e a saúde pública;\n\nConsiderando também a necessidade de fixar as regras a que fica sujeito o transporte de resíduos;\n\nAo abrigo do artigo 13.º do Decreto-Lei n.º 310/95, de 20 de Novembro:\n\nManda o Governo, pelos Ministros da Administração Interna, do Equipamento, do Planeamento e da Administração do Território, da Saúde e do Ambiente, o seguinte:\n\n> Alterado pelo/a [Decreto-Lei n.º 178/2006 - Diário da República n.º 171/2006, Série I de 2006-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-2006-540016), em vigor a partir de 2006-09-10"
+   "markdown": "Considerando que é importante organizar e tornar mais eficaz a fiscalização e controlo das transferências de resíduos dentro do território nacional por forma a corresponder à necessidade de proteger e melhorar a qualidade do ambiente e a saúde pública;\n\nConsiderando também a necessidade de fixar as regras a que fica sujeito o transporte de resíduos;\n\nAo abrigo do artigo 13.º do Decreto-Lei n.º 310/95, de 20 de Novembro:\n\nManda o Governo, pelos Ministros da Administração Interna, do Equipamento, do Planeamento e da Administração do Território, da Saúde e do Ambiente, o seguinte:\n\n> Alterado pelo/a [Decreto-Lei n.º 178/2006 - Diário da República n.º 171/2006, Série I de 2006-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-2006-540016), em vigor a partir de 2006-09-10"
   },
   "52106575": {
    "fragment_id": "36218675",
@@ -182,10 +187,10 @@
    "heading": "Diploma",
    "in_force_from": "2011-06-18",
    "changed_by": [
-    "Alterado pelo/a [Decreto-Lei n.º 178/2006 - Diário da República n.º 171/2006, Série I de 2006-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-2006-540016), em vigor a partir de 2006-09-10",
-    "Alterado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 73/2011 - Diário da República n.º 116/2011, Série I de 2011-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2011-670034), em vigor a partir de 2011-06-18"
+    "Alterado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 73/2011 - Diário da República n.º 116/2011, Série I de 2011-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2011-670034), em vigor a partir de 2011-06-18",
+    "Alterado pelo/a [Decreto-Lei n.º 178/2006 - Diário da República n.º 171/2006, Série I de 2006-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-2006-540016), em vigor a partir de 2006-09-10"
    ],
-   "markdown": "Portaria n.º 335/97\n\nde 16 de Maio\n\nConsiderando que é importante organizar e tornar mais eficaz a fiscalização e controlo das transferências de resíduos dentro do território nacional por forma a corresponder à necessidade de proteger e melhorar a qualidade do ambiente e a saúde pública;\n\nConsiderando também a necessidade de fixar as regras a que fica sujeito o transporte de resíduos;\n\nAo abrigo do artigo 13.º do Decreto-Lei n.º 310/95, de 20 de Novembro:\n\nManda o Governo, pelos Ministros da Administração Interna, do Equipamento, do Planeamento e da Administração do Território, da Saúde e do Ambiente, o seguinte:\n\n> Alterado pelo/a [Decreto-Lei n.º 178/2006 - Diário da República n.º 171/2006, Série I de 2006-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-2006-540016), em vigor a partir de 2006-09-10\n\n> Alterado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 73/2011 - Diário da República n.º 116/2011, Série I de 2011-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2011-670034), em vigor a partir de 2011-06-18"
+   "markdown": "Considerando que é importante organizar e tornar mais eficaz a fiscalização e controlo das transferências de resíduos dentro do território nacional por forma a corresponder à necessidade de proteger e melhorar a qualidade do ambiente e a saúde pública;\n\nConsiderando também a necessidade de fixar as regras a que fica sujeito o transporte de resíduos;\n\nAo abrigo do artigo 13.º do Decreto-Lei n.º 310/95, de 20 de Novembro:\n\nManda o Governo, pelos Ministros da Administração Interna, do Equipamento, do Planeamento e da Administração do Território, da Saúde e do Ambiente, o seguinte:\n\n> Alterado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 73/2011 - Diário da República n.º 116/2011, Série I de 2011-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2011-670034), em vigor a partir de 2011-06-18\n\n> Alterado pelo/a [Decreto-Lei n.º 178/2006 - Diário da República n.º 171/2006, Série I de 2006-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-2006-540016), em vigor a partir de 2006-09-10"
   },
   "108335200": {
    "fragment_id": "36218675",

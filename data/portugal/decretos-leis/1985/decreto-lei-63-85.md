@@ -324,7 +324,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/63/1985/p/cons/20230619/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475
-  retrieved_at: '2026-10-22T11:44:07Z'
+  retrieved_at: '2026-12-20T10:11:44Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -335,7 +335,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:44:07Z'
+  generated_at: '2026-12-20T10:11:44Z'
   notes: 17 versão(ões); histórico completo em decreto-lei-63-85.versoes.json.
 reuse:
   status: permitted
@@ -477,7 +477,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:44:07Z'
+  checked_at: '2026-12-20T10:11:44Z'
   warnings: []
   errors: []
 ---
@@ -513,6 +513,8 @@ No uso da autorização conferida pela Lei n.º 25/84, de 13 de Julho, o Governo
 > Nota: [Artigo 11.º, Decreto-Lei n.º 332/97 - Diário da República n.º 275/1997, Série I-A de 1997-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/332-1997-406493) Produz efeitos desde 1 de Julho de 1994, sem prejuízo dos actos de exploração e dos contratos anteriores a esta data.
 
 > Nota: [Resolução da Assembleia da República n.º 16/85 - Diário da República n.º 137/1985, Série I de 1985-06-18](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/16-1985-181420) Suspensa a vigência dos artigos 201.º a 215.º pela resolução n.º 16/85, de 18 de junho de 1985.
+
+> Alterado pelo/a [Resolução da Assembleia da República n.º 16/85 - Diário da República n.º 137/1985, Série I de 1985-06-18](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/16-1985-181420), em vigor a partir de 1985-06-23
 
 ###### Artigo 1.º
 
@@ -1781,6 +1783,8 @@ d) No caso da alínea p) do n.º 2 do artigo anterior, de uma remuneração equi
 ###### Artigo 80.º — (Processo Braille)
 
 Será sempre permitida a reprodução ou qualquer espécie de utilização, pelo processo Braille ou outro destinado a invisuais, de obras licitamente publicadas, contanto que essa reprodução ou utilização não obedeça a intuito lucrativo.
+
+> Alterado pelo/a [Decreto-Lei n.º 47/2023 - Diário da República n.º 117/2023, Série I de 2023-06-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2023-214524782)
 
 > Revogado pelo/a Artigo 10.º do/a [Lei n.º 92/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/92-2019-124417105), em vigor a partir de 2019-10-04
 

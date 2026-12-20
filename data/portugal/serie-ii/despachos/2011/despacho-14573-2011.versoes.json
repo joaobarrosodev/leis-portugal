@@ -1,0 +1,43 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:795498:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/despacho/2011-1194533475",
+ "dre_path": "/dr/detalhe/despacho/14573-2011-795498",
+ "source_lastmod": "2026-11-11",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1194534475",
+    "1194533875"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1194534475": {
+   "fragment_id": "1194533575",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 128/2012 - Diário da República n.º 24/2012, Série II de 2012-02-02](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/128-2012-3590439), com efeitos a partir de 2011-10-27."
+   ],
+   "markdown": "A 8.ª edição do Eurogym 2012 vai realizar-se de 15 a 19 de Julho de 2012, em Coimbra. O Eurogym 2012 é um festival da União Europeia de Ginástica, destinado a jovens a partir dos 12 de idade, onde se prevê a participação 5000 ginastas. É um acontecimento de extrema importância para a divulgação e consequente desenvolvimento das modalidades gímnicas. Portugal organiza, mais uma vez esta competição através da Federação de Ginástica de Portugal. Exigindo especial empenho e disponibilidade dos agentes desportivos envolvidos no evento, torna-se necessário garantir a aplicação de medidas de apoio previstas nos artigos 23.º, 24.º e 25.º do Decreto-Lei n.º 272/2009, de 1 de Outubro, aos praticantes, treinadores e árbitros. Deste modo, nos termos e para os efeitos da legislação acima mencionada, reconhece-se o interesse público do Eurogym 2012. A lista dos agentes desportivos que vão participar do presente evento deve ser comunicada dois meses antes do mesmo, ao Instituto do Desporto de Portugal, pela Federação de Ginástica de Portugal, podendo, entretanto, os interessados solicitar das respectivas entidades, designadamente, estabelecimentos de ensino e entidades empregadoras, o que tiverem por conveniente.\n\n> Retificado pelo/a [Declaração de Retificação n.º 128/2012 - Diário da República n.º 24/2012, Série II de 2012-02-02](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/128-2012-3590439), com efeitos a partir de 2011-10-27."
+  },
+  "1194533875": {
+   "fragment_id": "1194533775",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "18 de Outubro de 2011. - O Secretário de Estado do Desporto e Juventude, Alexandre Miguel Cavaco Picanço Mestre.\n\n17702011"
+  }
+ },
+ "unavailable_dates": [
+  "2011-10-27"
+ ]
+}

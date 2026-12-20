@@ -91,7 +91,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/184/2004/p/cons/20080711/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2004-34520375
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2004-34520375
-  retrieved_at: '2026-10-22T11:48:26Z'
+  retrieved_at: '2026-12-20T10:30:13Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -102,7 +102,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:48:26Z'
+  generated_at: '2026-12-20T10:30:13Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-184-2004.versoes.json.
 reuse:
   status: permitted
@@ -202,7 +202,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:48:26Z'
+  checked_at: '2026-12-20T10:30:13Z'
   warnings: []
   errors: []
 ---
@@ -826,6 +826,8 @@ a) Tenham tido classificação de Bom nos últimos três anos;
 b) Possuam mais de 10 anos de tempo de serviço prestado cumulativamente nas categorias de assistente administrativo principal e especialista e se encontrem em exercício de funções em estabelecimentos de educação ou de ensino ou possuam mais de 8 anos de serviço prestado cumulativamente nas categorias de assistente administrativo principal e especialista e se encontrem nomeados, em regime de substituição, como chefe de serviços de administração escolar;
 
 c) Tenham obtido aprovação no curso de formação previsto no anexo IV ao presente diploma.
+
+> Nota: [MAPA VIII, Decreto-Lei n.º 121/2008 - Diário da República n.º 133/2008, Série I de 2008-07-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2008-456561) O presente artigo é revogado, à exceção das disposições relativas às categorias de capataz agrícola de chefe de serviço de administração escolar.
 
 > Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 262/2007 - Diário da República n.º 138/2007, Série I de 2007-07-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-2007-636047), em vigor a partir de 2007-07-20
 

@@ -42,16 +42,21 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2016-07-12'
+  consolidation_date: '2026-12-19'
 version_history:
   file: decreto-lei-37-2016.versoes.json
-  count: 1
-  source_lastmod: '2024-06-25'
+  count: 2
+  source_lastmod: '2026-12-18'
   versions:
   - date: '2016-07-12'
     amending: null
     amending_title: null
     changes: []
+  - date: '2026-12-19'
+    amending: pt:dre:1206154010:por
+    amending_title: Decreto-Lei n.º 232/2026
+    changes:
+    - Revoga Diploma
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/37/2016/p/cons/20221216/pt/html
@@ -66,19 +71,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/37/2016/p/cons/20221216/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2016-205103262
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2016-205103262
-  retrieved_at: '2026-10-22T12:54:06Z'
+  retrieved_at: '2026-12-20T10:10:30Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
-  source_modified_at: '2024-06-25T00:00:00Z'
+  source_modified_at: '2026-12-18T00:00:00Z'
 integrity:
-  source_sha256: d85e629dc7c4c2d9f7b7d42c1202cb6ea7cac1680d8ca6151190099149a2f0fd
+  source_sha256: 4337159ff8b68f0ab9136f18917752db495f9aa6f297fabc440fd28f3fdb616c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:54:06Z'
-  notes: 1 versão(ões); histórico completo em decreto-lei-37-2016.versoes.json.
+  generated_at: '2026-12-20T10:10:30Z'
+  notes: 2 versão(ões); histórico completo em decreto-lei-37-2016.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -100,6 +105,11 @@ subjects:
 - Salvaguarda da VIDA Humana no MAR
 - Estatuto Remuneratório
 relationships:
+- type: amended_by
+  target: pt:dre:1206154010:por
+  label: Revoga Diploma
+  source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2026-1206154010
+  date: '2026-12-18'
 - type: cites
   target: pt:dre:25676932:por
   label: null
@@ -141,16 +151,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:54:06Z'
+  checked_at: '2026-12-20T10:10:30Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 37/2016
-
-Decreto-Lei n.º 37/2016
-
-de 12 de julho
 
 As carreiras do pessoal das embarcações salva-vidas do Instituto de Socorros a Náufragos (ISN) foram estruturadas em 1991, com a publicação do Decreto-Lei n.º 4/91, de 8 de janeiro, alterado pelo Decreto-Lei n.º 267/2000, de 20 de outubro. A Portaria n.º 625/91, de 12 de julho, aprovou o quadro do pessoal civil do ISN e concretizou o conteúdo funcional destas carreiras, que qualificou como de salvaguarda da vida humana no mar - funções que se afastam das normalmente estabelecidas na função pública. Não obstante o relevo dado na qualificação funcional, estes trabalhadores foram designados como pessoal auxiliar, com consequências diretas ao nível da sua dignidade funcional e respetivo posicionamento remuneratório.
 
@@ -184,11 +190,17 @@ Assim:
 
 Ao abrigo do disposto no artigo 41.º e na alínea c) do n.º 1 do artigo 42.º da Lei n.º 35/2014, de 20 de junho, no artigo 84.º da Lei Geral do Trabalho em Funções Públicas, aprovada em anexo àquela lei, no artigo 101.º da Lei n.º 12-A/2008, de 27 de fevereiro, e nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 232/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2026-1206154010), em vigor a partir de 2026-12-19.
+
 ### Capítulo I — Disposições gerais
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 232/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2026-1206154010), em vigor a partir de 2026-12-19.
 
 ###### Artigo 1.º — Objeto
 
 O presente decreto-lei procede à revisão das carreiras do pessoal de embarcações salva-vidas do Instituto de Socorros a Náufragos (ISN) e cria e define o regime da carreira especial de tripulante de embarcações salva-vidas.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 232/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2026-1206154010), em vigor a partir de 2026-12-19.
 
 ###### Artigo 2.º — Definições
 
@@ -198,21 +210,31 @@ a) «Tripulante de embarcações salva-vidas» (TESV), a pessoa singular habilit
 
 b) «Estação salva-vidas» (ESV), a infraestrutura composta por uma casa-abrigo e respetiva rampa de acesso à área molhada, com dimensões suficientes para albergar embarcações semirrígidas de boca aberta, capacidade de armazenamento para os equipamentos de salvamento da respetiva tripulação e residências para o pessoal que ali exerça funções, devendo ter, na área adjacente da ESV, um cais acostável ou fundeadouro para embarcações salva-vidas de grande capacidade.
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 232/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2026-1206154010), em vigor a partir de 2026-12-19.
+
 ###### Artigo 3.º — Dependência administrativa e operacional
 
 1 - O pessoal TESV, para efeitos administrativos, depende do diretor do ISN.
 
 2 - O pessoal TESV depende, para efeitos disciplinares, operacionais e correspondente avaliação de desempenho, do capitão do porto com jurisdição sobre a ESV onde exerce funções.
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 232/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2026-1206154010), em vigor a partir de 2026-12-19.
+
 ###### Artigo 4.º — Conteúdo funcional
 
 O conteúdo funcional do pessoal TESV consta do anexo I ao presente decreto-lei, do qual faz parte integrante.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 232/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2026-1206154010), em vigor a partir de 2026-12-19.
 
 ###### Artigo 5.º — Grau de Complexidade funcional
 
 A carreira do pessoal TESV é classificada como de grau 2 de nível de complexidade funcional.
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 232/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2026-1206154010), em vigor a partir de 2026-12-19.
+
 ### Capítulo II — Vínculo, provimento e carreiras do pessoal tripulante de embarcações salva-vidas
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 232/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2026-1206154010), em vigor a partir de 2026-12-19.
 
 ###### Artigo 6.º — Modalidade de vínculo e estrutura de carreira
 
@@ -227,6 +249,8 @@ a) Patrão de salva-vidas;
 b) Sota-patrão de salva-vidas;
 
 c) Marinheiro de salva-vidas.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 232/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2026-1206154010), em vigor a partir de 2026-12-19.
 
 ###### Artigo 7.º — Recrutamento
 
@@ -262,6 +286,8 @@ e) Ter menor idade.
 
 5 - O conteúdo material dos métodos de seleção para recrutamento, as matérias que integram a prova de conhecimentos e os elementos de aferição da robustez física e psíquica são definidos por despacho dos membros do Governo responsáveis pelas áreas da defesa nacional e do mar.
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 232/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2026-1206154010), em vigor a partir de 2026-12-19.
+
 ###### Artigo 8.º — Ingresso na carreira
 
 1 - O ingresso na carreira de TESV faz-se na categoria de marinheiro de salva-vidas com a frequência de curso de formação específico o qual tem lugar no decurso do período experimental.
@@ -272,6 +298,8 @@ e) Ter menor idade.
 
 4 - Após o ingresso, os TESV são obrigados a permanecer na carreira por um período mínimo de três anos, podendo, a pedido do interessado, este período ser reduzido mediante a fixação da correspondente indemnização ao Estado, a estabelecer por despacho do Almirante Autoridade Marítima Nacional em função do curso, das despesas que lhes estiveram associadas e da expetativa de afetação funcional.
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 232/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2026-1206154010), em vigor a partir de 2026-12-19.
+
 ###### Artigo 9.º — Provimento nas diversas categorias
 
 1 - O provimento das categorias da carreira do pessoal TESV faz-se, mediante procedimento concursal, de acordo com as seguintes regras:
@@ -281,6 +309,8 @@ a) Patrão de salva-vidas: de entre os sota-patrões de salva-vidas com dez anos
 b) Sota-patrão de salva-vidas: de entre os marinheiros de salva-vidas com dez anos na categoria, avaliação de desempenho com notação de adequado e aproveitamento em curso de promoção.
 
 2 - A tramitação do procedimento concursal segue o regime estabelecido no n.º 4 do artigo 7.º
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 232/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2026-1206154010), em vigor a partir de 2026-12-19.
 
 ###### Artigo 10.º — Cursos de promoção
 
@@ -294,13 +324,19 @@ b) Sota-patrão de salva-vidas: de entre os marinheiros de salva-vidas com dez a
 
 5 - A duração, o conteúdo programático e o sistema de funcionamento e avaliação dos cursos de promoção são aprovados por despacho dos membros do Governo responsáveis pelas áreas da Administração Pública, da defesa nacional e do mar.
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 232/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2026-1206154010), em vigor a partir de 2026-12-19.
+
 ### Capítulo III — Direitos e deveres do pessoal tripulante de embarcações salva-vidas do Instituto de Socorros a Náufragos
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 232/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2026-1206154010), em vigor a partir de 2026-12-19.
 
 ###### Artigo 11.º — Direitos e deveres
 
 1 - Os TESV gozam dos direitos e estão sujeitos aos deveres previstos na lei geral para os demais trabalhadores da Administração Pública.
 
 2 - Os TESV asseguram obrigatoriamente os serviços mínimos indispensáveis para satisfazer as necessidades sociais impreteríveis no âmbito das suas funções de trabalhadores especializados em salvamento marítimo, socorro a náufragos e assistência a banhistas, nos termos da lei geral.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 232/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2026-1206154010), em vigor a partir de 2026-12-19.
 
 ###### Artigo 12.º — Equipamento de Proteção individual
 
@@ -310,6 +346,8 @@ b) Sota-patrão de salva-vidas: de entre os marinheiros de salva-vidas com dez a
 
 3 - O EPI é fornecido inicialmente pelo ISN sem custos para o trabalhador, e substituído após o respetivo prazo de validade ou deterioração acentuada por motivos de utilização operacional.
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 232/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2026-1206154010), em vigor a partir de 2026-12-19.
+
 ###### Artigo 13.º — Formação profissional
 
 1 - É assegurada aos TESV a adequada formação profissional contínua, com vista à eficácia do desempenho da sua ação, bem como ao seu desenvolvimento e promoção na carreira.
@@ -318,9 +356,13 @@ b) Sota-patrão de salva-vidas: de entre os marinheiros de salva-vidas com dez a
 
 3 - Para efeitos do disposto nos números anteriores, o ISN elabora anualmente um plano de formação profissional com base nas necessidades das ESV e nas expectativas profissionais dos seus efetivos.
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 232/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2026-1206154010), em vigor a partir de 2026-12-19.
+
 ###### Artigo 14.º — Acumulação de funções
 
 Sem prejuízo do regime jurídico aplicável à acumulação de funções dos trabalhadores em funções públicas, o exercício de outras tarefas ou funções carece de autorização prévia do diretor do ISN, ouvido o capitão do porto local, e não pode prejudicar a disponibilidade permanente dos TESV.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 232/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2026-1206154010), em vigor a partir de 2026-12-19.
 
 ###### Artigo 15.º — Disponibilidade permanente
 
@@ -332,11 +374,15 @@ Sem prejuízo do regime jurídico aplicável à acumulação de funções dos tr
 
 4 - A organização dos tempos de trabalho e dos correspondentes períodos de descanso consta de Regulamento de Horário de Trabalho dos TESV, aprovado pelo diretor do ISN, ouvidos os representantes dos trabalhadores.
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 232/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2026-1206154010), em vigor a partir de 2026-12-19.
+
 ###### Artigo 16.º — Disponibilidade para o exercício de funções
 
 1 - Os TESV são anualmente sujeitos a testes médicos e testes físicos para aferição da robustez física para o desempenho das funções.
 
 2 - A definição dos testes físicos é aprovada por despacho do diretor do ISN, ouvidos os representantes dos trabalhadores.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 232/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2026-1206154010), em vigor a partir de 2026-12-19.
 
 ###### Artigo 17.º — Aptidão para a atividade operacional
 
@@ -344,23 +390,35 @@ Sem prejuízo do regime jurídico aplicável à acumulação de funções dos tr
 
 2 - O TESV declarado permanentemente inapto nos termos do número anterior, é colocado na capitania ou na delegação marítima do porto da ESV onde presta serviço, no exercício de funções técnicas e técnico-administrativas e em tarefas de manutenção e de apoio técnico às embarcações, nomeadamente em tarefas da Patronia e de apoio aos peritos da Autoridade Marítima que realizam vistorias às embarcações.
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 232/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2026-1206154010), em vigor a partir de 2026-12-19.
+
 ###### Artigo 18.º — Férias, faltas e licenças
 
 Os TESV estão sujeitos ao regime geral de férias, faltas e licenças previsto na Lei Geral do Trabalho em Funções Públicas (LTFP), aprovada pela Lei n.º 35/2014, de 20 de junho, alterada pelas Leis n.os 82-B/2014, de 31 de dezembro, e 84/2015, de 7 de agosto.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 232/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2026-1206154010), em vigor a partir de 2026-12-19.
 
 ###### Artigo 19.º — Regime disciplinar
 
 Ao pessoal TESV aplica-se o regime disciplinar em vigor para os demais trabalhadores da Administração Pública.
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 232/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2026-1206154010), em vigor a partir de 2026-12-19.
+
 ###### Artigo 20.º — Avaliação do Desempenho
 
 A avaliação do desempenho dos TESV rege-se pelo disposto no Sistema Integrado de Avaliação de Desempenho na Administração Pública - SIADAP.
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 232/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2026-1206154010), em vigor a partir de 2026-12-19.
+
 ### Capítulo IV — Estatuto remuneratório
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 232/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2026-1206154010), em vigor a partir de 2026-12-19.
 
 ###### Artigo 21.º — Remuneração
 
 Os níveis remuneratórios da tabela remuneratória única correspondentes às posições remuneratórias da carreira de TESV constam do anexo II ao presente decreto-lei, do qual faz parte integrante.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 232/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2026-1206154010), em vigor a partir de 2026-12-19.
 
 ###### Artigo 22.º — Promoção e progressão
 
@@ -368,7 +426,11 @@ Os níveis remuneratórios da tabela remuneratória única correspondentes às p
 
 2 - A progressão na categoria dos TESV faz-se por mudança de posições remuneratórias, aplicando-se o regime consagrado na LTFP.
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 232/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2026-1206154010), em vigor a partir de 2026-12-19.
+
 ### Capítulo V — Disposições transitórias e finais
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 232/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2026-1206154010), em vigor a partir de 2026-12-19.
 
 ###### Artigo 23.º — Regime de transição para as novas categorias
 
@@ -384,6 +446,8 @@ c) Os marinheiros e os motoristas transitam para a categoria de marinheiro de sa
 
 3 - No caso de possuírem a mesma data de ingresso na categoria de origem, os TESV são ordenados de acordo com a nota do curso de ingresso na categoria.
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 232/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2026-1206154010), em vigor a partir de 2026-12-19.
+
 ###### Artigo 24.º — Reposicionamento remuneratório
 
 1 - Na transição para as novas carreiras e categorias é aplicável o disposto no artigo 104.º da Lei n.º 12-A/2008, de 27 de fevereiro, e nos artigos 41.º e 42.º da LTFP, sendo os trabalhadores reposicionados na posição remuneratória a que corresponda nível remuneratório idêntico ao montante pecuniário correspondente à remuneração mensal efetiva a que atualmente têm direito.
@@ -394,17 +458,25 @@ c) Os marinheiros e os motoristas transitam para a categoria de marinheiro de sa
 
 4 - Para efeitos do presente artigo, a remuneração mensal efetiva compreende a retribuição base e o suplemento correspondente a 14,5 % do valor da remuneração base mensal auferido pelos trabalhadores, acrescido de 31,04 (euro), sendo este suplemento extinto com a sua integração na remuneração, nos termos do artigo 112.º da Lei n.º 12-A/2008, de 27 de fevereiro.
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 232/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2026-1206154010), em vigor a partir de 2026-12-19.
+
 ###### Artigo 25.º — Regulamentação
 
 O presente decreto-lei é regulamentado no prazo de 90 dias a contar da sua entrada em vigor.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 232/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2026-1206154010), em vigor a partir de 2026-12-19.
 
 ###### Artigo 26.º — Regime subsidiário
 
 Em tudo o que não se encontre regulado no presente decreto-lei aplica-se, subsidiariamente, o regime consagrado na LTFP.
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 232/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2026-1206154010), em vigor a partir de 2026-12-19.
+
 ###### Artigo 27.º — Norma transitória
 
 O disposto no n.º 3 do artigo 15.º é aplicável a partir da data em que é atingida a lotação mínima operacional da ESV onde o TESV presta serviço.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 232/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2026-1206154010), em vigor a partir de 2026-12-19.
 
 ###### Artigo 28.º — Norma revogatória
 
@@ -416,9 +488,27 @@ b) Portaria n.º 625/91, de 12 de julho;
 
 c) Decreto-Lei n.º 267/2000, de 20 de outubro.
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 232/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2026-1206154010), em vigor a partir de 2026-12-19.
+
 ###### Artigo 29.º — Entrada em vigor
 
 O presente decreto-lei entra em vigor no dia seguinte ao da sua publicação.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 232/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2026-1206154010), em vigor a partir de 2026-12-19.
+
+Visto e aprovado em Conselho de Ministros de 2 de junho de 2016. - António Luís Santos da Costa - Mário José Gomes de Freitas Centeno - José Alberto de Azeredo Ferreira Lopes - Ana Paula Mendes Vitorino.
+
+Promulgado em 30 de junho de 2016.
+
+Publique-se.
+
+O Presidente da República, Marcelo Rebelo de Sousa.
+
+Referendado em 7 de julho de 2016.
+
+O Primeiro-Ministro, António Luís Santos da Costa.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 232/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2026-1206154010), em vigor a partir de 2026-12-19.
 
 ## Anexo I — (a que se refere o artigo 4.º)
 
@@ -560,8 +650,14 @@ p) Coadjuvar o patrão ou o sota-patrão de salva-vidas na preparação e realiz
 
 q) Exercer atividades de formação cívica, com especial incidência no domínio dos socorros a náufragos.
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 232/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2026-1206154010), em vigor a partir de 2026-12-19.
+
 ## Anexo II — (a que se refere o artigo 21.º)
 
 Tabela remuneratória
 
 (ver documento original)
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 232/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2026-1206154010), em vigor a partir de 2026-12-19.
+
+> Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 84-F/2022 - Diário da República n.º 241/2022, 1º Suplemento, Série I de 2022-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-f-2022-204916688), produz efeitos a partir de 2023-01-01

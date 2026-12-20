@@ -40,10 +40,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: regulamento-350-2026.versoes.json
+  count: 1
+  source_lastmod: '2026-09-17'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: null
@@ -56,20 +66,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/regulamento/350-2026-1080928212
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/regulamento/350-2026-1080928212
-  consolidated_url: null
-  retrieved_at: '2026-10-26T11:19:14Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/regulamento/2026-1132702175
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/regulamento/2026-1132702175
+  retrieved_at: '2026-12-20T09:52:41Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-09-17T00:00:00Z'
 integrity:
-  source_sha256: 20a838b89a921eb0f2667b02994c7cfd70efb0cd2faa791dd7cc1f3fa3b87242
+  source_sha256: c485051c20c8ca19deb6237aaec7b957facf4ac84f6d209ffe27da7779958470
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-26T11:19:14Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:52:41Z'
+  notes: 1 versão(ões); histórico completo em regulamento-350-2026.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -88,14 +99,14 @@ relationships:
   source: null
 article_structure:
   article_count: 30
-  section_count: 5
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 6
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-26T11:19:14Z'
+  checked_at: '2026-12-20T09:52:41Z'
   warnings: []
   errors: []
 ---
@@ -104,19 +115,21 @@ validation:
 
 Considerando que:
 
-A Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual, determina que compete ao empregador público a responsabilidade de elaborar um regulamento que defina as normas de organização e disciplina do trabalho, garantindo o cumprimento das disposições normativas aplicáveis.
+A Lei Geral do Trabalho em Funções Públicas, aprovada pela Lei n.º 35/2014, de 20 de junho, na sua redação atual, determina que compete ao empregador público a responsabilidade de elaborar um regulamento que defina as normas de organização e disciplina do trabalho, garantindo o cumprimento das disposições normativas aplicáveis.
 
 O Regulamento de Horário de Trabalho do Instituto Nacional de Administração, I. P., aprovado em 2007, se encontra desatualizado em virtude das alterações legislativas significativas ocorridas desde então, revelou-se imperativo proceder à elaboração e aprovação de um novo regulamento.
 
 Não estando constituídas comissão de trabalhadores ou comissões sindicais ou intersindicais e inexistindo, igualmente, delegados sindicais, foram auscultadas as associações sindicais dos/as trabalhadores/as sindicalizados nos sindicatos em causa.
 
-O Conselho Diretivo deliberou no dia 24 de março de 2026, aprovar o seguinte Regulamento Interno de Funcionamento, Atendimento e Horário de Trabalho do Instituto Nacional de Administração, I. P.
+O Conselho Diretivo deliberou no dia 24 de março de 2026, aprovar o seguinte
 
-30 de março de 2026. - O Presidente do Conselho Diretivo, Luísa Neto.
+30 de março de 2026. - A Presidente do Conselho Diretivo, Luísa Neto.
 
-Regulamento Interno de Funcionamento, Atendimento e Horário de Trabalho do Instituto Nacional de Administração, I. P.
+> Retificado pelo/a [Declaração de Retificação n.º 344/2026/2 - Diário da República n.º 80/2026, Série II de 2026-04-24](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/344-2026-1090467330), com efeitos a partir de 2026-04-06.
 
-### CAPÍTULO I — DISPOSIÇÕES GERAIS
+## Anexo — Regulamento Interno de Funcionamento, Atendimento e Horário de Trabalhodo Instituto Nacional de Administração, I. P.
+
+### Capítulo I — DISPOSIÇÕES GERAIS
 
 ###### Artigo 1.º — Objeto
 
@@ -126,7 +139,7 @@ O presente Regulamento estabelece os princípios e as regras em matéria de dura
 
 Este regulamento aplica-se aos/as trabalhadores/as do INA, I. P., independentemente do local onde exercem a sua atividade profissional e visa regular os períodos de funcionamento, atendimento e horários de trabalho praticados.
 
-### CAPÍTULO II — PERÍODOS DE FUNCIONAMENTO E ATENDIMENTO
+### Capítulo II — PERÍODOS DE FUNCIONAMENTO E ATENDIMENTO
 
 ###### Artigo 3.º — Período de funcionamento
 
@@ -140,7 +153,7 @@ O período de funcionamento do INA, I. P., decorre de segunda-feira a sexta-feir
 
 3 - Sempre que as circunstâncias especiais o justifiquem, designadamente em situação de tolerância de ponto, podem os períodos de atendimento referidos no número anterior ser alterados, mediante despacho do Conselho Diretivo do INA, I. P., afixado nos locais de acesso ao público e publicitados na página eletrónica do INA, I. P.
 
-### CAPÍTULO III — DURAÇÃO E ORGANIZAÇÃO DO TEMPO DE TRABALHO
+### Capítulo III — DURAÇÃO E ORGANIZAÇÃO DO TEMPO DE TRABALHO
 
 ###### Artigo 5.º — Tempo e período normal de trabalho
 
@@ -162,7 +175,7 @@ Os/as trabalhadores/as do INA, I. P., ficam sujeitos à prestação de trabalho 
 
 2 - Mediante requerimento do interessado e despacho do dirigente máximo pode ser fixado para os/as trabalhadores/as com deficiência, mais do que um intervalo de descanso e com duração diferente, sem, todavia, exceder no total os limites legais.
 
-### CAPÍTULO IV — HORÁRIOS DE TRABALHO
+### Capítulo IV — HORÁRIOS DE TRABALHO
 
 ###### Artigo 8.º — Modalidades de horário de trabalho
 
@@ -462,7 +475,7 @@ c) Por revogação, a todo o tempo, pelo dirigente máximo, em despacho fundamen
 
 O direito à pausa digital determina que, com exceção de situações de necessidade especial e devidamente identificadas, no período que compreende o horário de saída do trabalho de um dia e o de entrada do dia seguinte não exista troca de emails ou contactos telefónicos relacionados com questões respeitantes a assuntos profissionais.
 
-### CAPÍTULO IV — DISPOSIÇÕES FINAIS
+### Capítulo IV — DISPOSIÇÕES FINAIS
 
 ###### Artigo 25.º — Infrações
 
@@ -470,7 +483,7 @@ O uso fraudulento do sistema de controlo de assiduidade e de pontualidade, bem c
 
 ###### Artigo 26.º — Regime subsidiário
 
-1 - Em tudo o que não se encontre expressamente previsto no presente Regulamento aplicam-se as disposições legais vigentes na Administração Pública em matéria de organização e tempo de trabalho, designadamente na Lei Geral do Trabalho em Funções Públicas, aprovada e em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual, no Código do Trabalho aprovado pela [Lei n.º 7/2009](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), de 12 de fevereiro, na sua redação atual, e nos instrumentos de regulamentação coletiva de trabalho aplicáveis em vigor.
+1 - Em tudo o que não se encontre expressamente previsto no presente Regulamento aplicam-se as disposições legais vigentes na Administração Pública em matéria de organização e tempo de trabalho, designadamente na Lei Geral do Trabalho em Funções Públicas, aprovada e em anexo à Lei n.º 35/2014, de 20 de junho, na sua redação atual, no Código do Trabalho aprovado pela Lei n.º 7/2009, de 12 de fevereiro, na sua redação atual, e nos instrumentos de regulamentação coletiva de trabalho aplicáveis em vigor.
 
 2 - As dúvidas ou casos omissos decorrentes da aplicação do presente Regulamento são resolvidos mediante despacho do dirigente máximo.
 
@@ -491,5 +504,3 @@ O presente Regulamento é divulgado na página eletrónica institucional, na int
 ###### Artigo 30.º — Entrada em vigor
 
 O presente Regulamento entra em vigor no primeiro dia útil do mês seguinte ao da sua aprovação em Deliberação pelo Conselho Diretivo.
-
-319982701

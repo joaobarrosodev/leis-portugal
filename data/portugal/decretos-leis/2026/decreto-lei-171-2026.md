@@ -40,10 +40,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: decreto-lei-171-2026.versoes.json
+  count: 1
+  source_lastmod: '2026-09-18'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/171/2026/08/26/p/dre/pt/html
@@ -56,20 +66,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-2026-1161839915
   metadata_url: https://data.dre.pt/eli/dec-lei/171/2026/08/26/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-2026-1161839915
-  consolidated_url: null
-  retrieved_at: '2026-10-22T18:51:50Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2026-1162658775
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2026-1162658775
+  retrieved_at: '2026-12-20T09:52:49Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-09-18T00:00:00Z'
 integrity:
-  source_sha256: ac324275e95031d7ec5e5726a7bb7468dea6572a72865c2e1f5826ca926116d7
+  source_sha256: f1193c2dbf65e72eb24f019bd0f59fdf70e62796e30caa4dd7c1fd17bcc2e041
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-22T18:51:50Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:52:49Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-171-2026.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -288,96 +299,60 @@ relationships:
 article_structure:
   article_count: 17
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T18:51:50Z'
+  checked_at: '2026-12-20T09:52:49Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 171/2026
 
-de 26 de agosto
-
-O presente decreto-lei procede à transposição para a ordem jurídica interna da [Diretiva (UE) 2024/790](https://data.europa.eu/eli/dir/2024/790/oj?locale=pt) do Parlamento Europeu e do Conselho, de 28 de fevereiro de 2024, que altera a [Diretiva 2014/65/UE](https://data.europa.eu/eli/dir/2014/65/oj?locale=pt), relativa aos mercados de instrumentos financeiros (DMIF II), bem como à execução do [Regulamento (UE) 2024/791](https://data.europa.eu/eli/reg/2024/791/oj?locale=pt) do Parlamento Europeu e do Conselho, da mesma data, que altera o [Regulamento (UE) n.º 600/2014](https://data.europa.eu/eli/reg/2014/600/oj?locale=pt) (RMIF), no que respeita ao reforço da transparência dos dados, à remoção de obstáculos à emergência de sistemas de informação consolidada, à otimização das obrigações de negociação e à proibição de receção de pagamentos por fluxos de ordens.
-
-Com vista à salvaguarda da estabilidade regulatória e à coerência do ordenamento jurídico, o presente diploma procede igualmente à transposição e execução parcial, na ordem jurídica interna, do pacote legislativo denominado «Listing Act», o qual integra a [Diretiva (UE) 2024/2810](https://data.europa.eu/eli/dir/2024/2810/oj?locale=pt) do Parlamento Europeu e do Conselho, de 23 de outubro de 2024, relativa às estruturas de ações com voto plural em sociedades que requerem a admissão à negociação das respetivas ações em sistema de negociação multilateral, a [Diretiva (UE) 2024/2811](https://data.europa.eu/eli/dir/2024/2811/oj?locale=pt) do Parlamento Europeu e do Conselho, da mesma data, que altera a [Diretiva 2014/65/UE](https://data.europa.eu/eli/dir/2014/65/oj?locale=pt) (DMIF II), para tornar os mercados de capitais na União mais atrativos para as empresas e facilitar o acesso das pequenas e médias empresas ao capital e que revoga a [Diretiva 2001/34/CE](https://data.europa.eu/eli/dir/2001/34/oj?locale=pt), bem como o [Regulamento (UE) 2024/2809](https://data.europa.eu/eli/reg/2024/2809/oj?locale=pt) do Parlamento Europeu e do Conselho, de 23 de outubro de 2024, que altera os Regulamentos (UE) [2017/1129](https://data.europa.eu/eli/reg/2017/1129/oj?locale=pt) (Regulamento do Prospeto), (UE) n.º [596/2014](https://data.europa.eu/eli/reg/2014/596/oj?locale=pt) (MAR) e (UE) n.º 600/2014 (RMIF), a fim de tornar os mercados de capitais na União mais atrativos para as empresas e facilitar o acesso das pequenas e médias empresas ao capital.
-
-No plano das alterações introduzidas ao Código dos Valores Mobiliários pelo Listing Act, destaca-se a consagração da possibilidade de registo de segmentos de sistemas de negociação multilateral como mercados de pequenas e médias empresas em crescimento, com o objetivo de promover o seu desenvolvimento mediante a redução dos encargos inerentes à respetiva organização.
-
-Procede-se igualmente ao ajustamento do regime aplicável à produção de recomendações de investimento, com vista à revitalização deste mercado e à garantia de uma cobertura adequada dos emitentes, em especial das sociedades de pequena e média capitalização. Para o efeito, elimina-se o limiar de capitalização bolsista de 1000 milhões de euros que condicionava a agregação de pagamentos entre serviços de execução e recomendações de investimento, permitindo-se maior flexibilidade na respetiva conjugação, em condições de transparência. Neste contexto, é igualmente introduzida a figura dos estudos patrocinados por emitentes, cuja elaboração deve observar um código de conduta da União Europeia.
-
-Paralelamente, com o objetivo de reforçar a competitividade dos mercados, procede-se à redução do requisito mínimo de dispersão de ações em mercado para efeitos de admissão à negociação, de 25 % para 10 %, passando a aferição do nível de free float necessário ao regular funcionamento do mercado, em alternativa, a poder resultar de apreciação casuística pela entidade gestora, nos termos legalmente definidos, incorporando-se maior flexibilidade e proporcionalidade no regime aplicável.
-
-Noutro âmbito, o presente decreto-lei trata ainda de transpor parcialmente a [Diretiva (UE) 2023/2864](https://data.europa.eu/eli/dir/2023/2864/oj?locale=pt) do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023, que estabelece a criação e o funcionamento do ponto de acesso único europeu (European Single Access Point - ESAP), assegurando o cumprimento das obrigações decorrentes do direito da União Europeia e reforçando a coerência e eficácia do quadro normativo nacional nas matérias por ela abrangidas.
-
-O sistema proporcionará ao público um acesso centralizado e simplificado a informações sobre entidades e respetivos produtos com relevância para os serviços financeiros, os mercados de capitais e a sustentabilidade. A disponibilização dessas informações assenta num princípio de transmissão única, sem impor requisitos adicionais de divulgação para além dos já previstos na legislação aplicável. Paralelamente, outras entidades poderão transmitir voluntariamente informações relevantes ao organismo de recolha competente, com vista à respetiva disponibilização no ESAP.
-
-Este instrumento contribui para o reforço da transparência, da integração dos mercados de capitais da União Europeia e da eficiência na afetação de recursos no mercado interno, promovendo um acesso mais simples, comparável e eficiente à informação financeira e não financeira relevante.
-
-O conjunto dos referidos atos legislativos da União Europeia, cuja integração no ordenamento jurídico nacional ora se concretiza, consubstancia um quadro normativo orientado para o aprofundamento da União dos Mercados de Capitais, visando, nomeadamente, a diversificação das fontes de financiamento das empresas, com particular incidência nas pequenas e médias empresas, a promoção do investimento transfronteiriço, o reforço da atratividade dos mercados financeiros para investidores e aforradores, bem como o incremento da competitividade, da resiliência e da autonomia estratégica da economia da União, incluindo o financiamento das transições ecológica e digital.
-
-Aproveita-se ainda a presente alteração legislativa para proceder a uma revisão de caráter transversal do Código dos Valores Mobiliários, orientada por objetivos de simplificação normativa e reforço da certeza jurídica, com vista a assegurar uma mais eficaz prossecução das suas funções de regulação, promoção do mercado e proteção dos investidores.
-
-Nesse âmbito, procede-se, designadamente, à eliminação da obrigação de envio de extrato periódico relativo a valores mobiliários escriturais emitidos por entidades em liquidação ou insolvência. Tal obrigação passa a circunscrever-se às situações em que se verifique alteração da posição patrimonial do titular, em termos suscetíveis de limitar os custos imputáveis ao património ou à massa insolvente do emitente.
-
-Prevê-se igualmente o aditamento do requisito de detenção de 90 % do capital social para efeitos de aquisição potestativa, em conformidade com o disposto na [Diretiva 2004/25/CE](https://data.europa.eu/eli/dir/2004/25/oj?locale=pt) do Parlamento Europeu e do Conselho, de 21 de abril de 2004, relativa às ofertas públicas de aquisição.
-
-Por outro lado, elimina-se o procedimento de renovação, de 10 em 10 dias, da suspensão da negociação de instrumentos financeiros, determinando-se, apenas, que esta se mantém pelo período estritamente necessário à regularização das circunstâncias que lhe deram origem, sendo a comunicação à Comissão do Mercado de Valores Mobiliários e ao público devida apenas no momento do início e do levantamento da suspensão.
-
-Por último, no âmbito da preparação da presente lei, foi ponderada a consagração expressa da representação de valores mobiliários através de tecnologias de registo distribuído enquanto modalidade autónoma de representação. Todavia, concluiu-se pela sua desnecessidade, porquanto tais valores mobiliários assumem, na sua essência, natureza escritural, distinguindo-se apenas pela tecnologia subjacente ao respetivo registo. Acresce não se mostrarem evidenciadas incompatibilidades entre as especificidades dessas tecnologias e o regime legal vigente, o qual assenta num princípio de neutralidade tecnológica. Em consequência, reafirma-se que o registo em conta de valores mobiliários pode ser efetuado mediante recurso a tecnologias de registo distribuído que assegurem a integridade e a imutabilidade da emissão.
-
-Foram ouvidos a Comissão do Mercado de Valores Mobiliários e o Conselho Nacional de Supervisores Financeiros.
-
-Assim:
-
-Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
-
 ###### Artigo 1.º — Objeto
 
 1 - O presente decreto-lei procede à alteração:
 
-a) Do Código das Sociedades Comerciais, aprovado pelo [Decreto-Lei n.º 262/86](https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-1986-220107), de 2 de setembro, na sua redação atual (Código das Sociedades Comerciais);
+a) Do Código das Sociedades Comerciais, aprovado pelo Decreto-Lei n.º 262/86, de 2 de setembro, na sua redação atual (Código das Sociedades Comerciais);
 
-b) Do Código dos Valores Mobiliários, aprovado pelo [Decreto-Lei n.º 486/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/486-1999-682983), de 13 de novembro, na sua redação atual (Código dos Valores Mobiliários);
+b) Do Código dos Valores Mobiliários, aprovado pelo Decreto-Lei n.º 486/99, de 13 de novembro, na sua redação atual (Código dos Valores Mobiliários);
 
-c) Do [Decreto-Lei n.º 145/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2006-539387), de 31 de julho, na sua redação atual;
+c) Do Decreto-Lei n.º 145/2006, de 31 de julho, na sua redação atual;
 
-d) Do regime jurídico de acesso e exercício da atividade seguradora e resseguradora, aprovado no anexo i da [Lei n.º 147/2015](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), de 9 de setembro, na sua redação atual;
+d) Do regime jurídico de acesso e exercício da atividade seguradora e resseguradora, aprovado no anexo i da Lei n.º 147/2015, de 9 de setembro, na sua redação atual;
 
-e) Do Regime Jurídico da Supervisão de Auditoria, aprovado em anexo à [Lei n.º 148/2015](https://diariodarepublica.pt/dr/detalhe/lei/148-2015-70237676), de 9 de setembro, na sua redação atual;
+e) Do Regime Jurídico da Supervisão de Auditoria, aprovado em anexo à Lei n.º 148/2015, de 9 de setembro, na sua redação atual;
 
-f) Do regime jurídico da distribuição de seguros e de resseguros, aprovado em anexo à [Lei n.º 7/2019](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), de 16 de janeiro;
+f) Do regime jurídico da distribuição de seguros e de resseguros, aprovado em anexo à Lei n.º 7/2019, de 16 de janeiro;
 
-g) Do regime jurídico da constituição e do funcionamento dos fundos de pensões e das entidades gestoras de fundos de pensões, aprovado em anexo à [Lei n.º 27/2020](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), de 23 de julho, na sua redação atual;
+g) Do regime jurídico da constituição e do funcionamento dos fundos de pensões e das entidades gestoras de fundos de pensões, aprovado em anexo à Lei n.º 27/2020, de 23 de julho, na sua redação atual;
 
-h) Do Regime das Empresas de Investimento, aprovado no anexo i do [Decreto-Lei n.º 109-H/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), de 10 de dezembro, na sua redação atual;
+h) Do Regime das Empresas de Investimento, aprovado no anexo i do Decreto-Lei n.º 109-H/2021, de 10 de dezembro, na sua redação atual;
 
-i) Do Regime Jurídico das Obrigações Cobertas, aprovado em anexo ao [Decreto-Lei n.º 31/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2022-183079162), de 6 de maio, na sua redação atual;
+i) Do Regime Jurídico das Obrigações Cobertas, aprovado em anexo ao Decreto-Lei n.º 31/2022, de 6 de maio, na sua redação atual;
 
-j) Do regime da gestão de ativos, aprovado pelo [Decreto-Lei n.º 27/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), de 28 de abril, na sua redação atual.
+j) Do regime da gestão de ativos, aprovado pelo Decreto-Lei n.º 27/2023, de 28 de abril, na sua redação atual.
 
 2 - As alterações referidas no número anterior visam:
 
 a) A transposição para a ordem jurídica interna:
 
-i) Da [Diretiva (UE) 2024/790](https://data.europa.eu/eli/dir/2024/790/oj?locale=pt) do Parlamento Europeu e do Conselho, de 28 de fevereiro de 2024, que altera a [Diretiva 2014/65/UE](https://data.europa.eu/eli/dir/2014/65/oj?locale=pt), relativa aos mercados de instrumentos financeiros;
+i) Da Diretiva (UE) 2024/790 do Parlamento Europeu e do Conselho, de 28 de fevereiro de 2024, que altera a Diretiva 2014/65/UE, relativa aos mercados de instrumentos financeiros;
 
-ii) Da [Diretiva (UE) 2024/2810](https://data.europa.eu/eli/dir/2024/2810/oj?locale=pt) do Parlamento Europeu e do Conselho, de 23 de outubro de 2024, relativa às estruturas de ações com voto plural em empresas que solicitam a admissão à negociação das suas ações num sistema de negociação multilateral;
+ii) Da Diretiva (UE) 2024/2810 do Parlamento Europeu e do Conselho, de 23 de outubro de 2024, relativa às estruturas de ações com voto plural em empresas que solicitam a admissão à negociação das suas ações num sistema de negociação multilateral;
 
-iii) Da [Diretiva (UE) 2024/2811](https://data.europa.eu/eli/dir/2024/2811/oj?locale=pt) do Parlamento Europeu e do Conselho, de 23 de outubro de 2024, que altera a [Diretiva 2014/65/UE](https://data.europa.eu/eli/dir/2014/65/oj?locale=pt) para tornar os mercados de capitais na União mais atrativos para as empresas e facilitar o acesso das pequenas e médias empresas ao capital e que revoga a [Diretiva 2001/34/CE](https://data.europa.eu/eli/dir/2001/34/oj?locale=pt);
+iii) Da Diretiva (UE) 2024/2811 do Parlamento Europeu e do Conselho, de 23 de outubro de 2024, que altera a Diretiva 2014/65/UE para tornar os mercados de capitais na União mais atrativos para as empresas e facilitar o acesso das pequenas e médias empresas ao capital e que revoga a Diretiva 2001/34/CE;
 
-iv) Parcial da [Diretiva (UE) 2023/2864](https://data.europa.eu/eli/dir/2023/2864/oj?locale=pt) do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023, que altera determinadas diretivas no que respeita à criação e ao funcionamento do ponto de acesso único europeu (ESAP), incluindo as alterações introduzidas na [Diretiva 2004/109/CE](https://data.europa.eu/eli/dir/2004/109/oj?locale=pt);
+iv) Parcial da Diretiva (UE) 2023/2864 do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023, que altera determinadas diretivas no que respeita à criação e ao funcionamento do ponto de acesso único europeu (ESAP), incluindo as alterações introduzidas na Diretiva 2004/109/CE;
 
 b) A execução:
 
-i) Do [Regulamento (UE) 2024/791](https://data.europa.eu/eli/reg/2024/791/oj?locale=pt) do Parlamento Europeu e do Conselho, de 28 de fevereiro de 2024, que altera o [Regulamento (UE) n.º 600/2014](https://data.europa.eu/eli/reg/2014/600/oj?locale=pt) no que respeita ao reforço da transparência dos dados, à eliminação dos obstáculos à emergência de sistemas de informação consolidada, à otimização das obrigações de negociação e à proibição de receber pagamentos por fluxos de ordens;
+i) Do Regulamento (UE) 2024/791 do Parlamento Europeu e do Conselho, de 28 de fevereiro de 2024, que altera o Regulamento (UE) n.º 600/2014 no que respeita ao reforço da transparência dos dados, à eliminação dos obstáculos à emergência de sistemas de informação consolidada, à otimização das obrigações de negociação e à proibição de receber pagamentos por fluxos de ordens;
 
-ii) Parcial do [Regulamento (UE) 2024/2809](https://data.europa.eu/eli/reg/2024/2809/oj?locale=pt) do Parlamento Europeu e do Conselho, de 23 de outubro de 2024, que altera os Regulamentos (UE) [2017/1129](https://data.europa.eu/eli/reg/2017/1129/oj?locale=pt), (UE) n.º [596/2014](https://data.europa.eu/eli/reg/2014/596/oj?locale=pt) e (UE) n.º 600/2014, a fim de tornar os mercados de capitais na União mais atrativos para as empresas e facilitar o acesso das pequenas e médias empresas ao capital.
+ii) Parcial do Regulamento (UE) 2024/2809 do Parlamento Europeu e do Conselho, de 23 de outubro de 2024, que altera os Regulamentos (UE) 2017/1129, (UE) n.º 596/2014 e (UE) n.º 600/2014, a fim de tornar os mercados de capitais na União mais atrativos para as empresas e facilitar o acesso das pequenas e médias empresas ao capital.
 
 ###### Artigo 2.º — Alteração ao Código dos Valores Mobiliários
 
@@ -1161,7 +1136,7 @@ c) Para efeitos de auditoria, esses controlos incluem uma informação clara dos
 
 a) [Anterior alínea a) do n.º 13.]
 
-b) [Anterior alínea a) do n.º 13.]
+b) [Anterior alínea b) do n.º 13.]
 
 15 - [Anterior n.º 14.]
 
@@ -1209,7 +1184,7 @@ Artigo 330.º
 
 12 - [...]
 
-13 - O intermediário financeiro, em matéria de remunerações, comissões ou benefícios não pecuniários recebidos de terceiro, cumpre o disposto no n.º 1 do artigo 39.º-A do [Regulamento (UE) n.º 600/2014](https://data.europa.eu/eli/reg/2014/600/oj?locale=pt) do Parlamento Europeu e do Conselho, de 15 de maio de 2014.
+13 - O intermediário financeiro, em matéria de remunerações, comissões ou benefícios não pecuniários recebidos de terceiro, cumpre o disposto no n.º 1 do artigo 39.º-A do Regulamento (UE) n.º 600/2014 do Parlamento Europeu e do Conselho, de 15 de maio de 2014.
 
 14 - [Revogado.]
 
@@ -1319,7 +1294,7 @@ Artigo 367.º
 
 2 - [Revogado.]
 
-3 - A CMVM disponibiliza, através do sistema previsto no n.º 1, o ponto de acesso único europeu (ESAP), criado ao abrigo do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt) do Parlamento Europeu e do Conselho, e destinado a permitir um acesso centralizado a informações publicamente disponíveis com relevância para os serviços financeiros, os mercados de capitais e a sustentabilidade.
+3 - A CMVM disponibiliza, através do sistema previsto no n.º 1, o ponto de acesso único europeu (ESAP), criado ao abrigo do Regulamento (UE) 2023/2859 do Parlamento Europeu e do Conselho, e destinado a permitir um acesso centralizado a informações publicamente disponíveis com relevância para os serviços financeiros, os mercados de capitais e a sustentabilidade.
 
 Artigo 370.º
 
@@ -1563,9 +1538,11 @@ j) Contraordenação muito grave, quando se trate da violação de deveres relat
 
 k) Contraordenação muito grave, quando se trate da violação de deveres dos prestadores de serviços de redução de riscos pós-transação.»
 
+> Retificado pelo/a [Declaração de Retificação n.º 35/2026/1 - Diário da República n.º 179/2026, Série I de 2026-09-15](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/35-2026-1171008707), com efeitos a partir de 2026-09-01.
+
 ###### Artigo 3.º — Alteração ao regime da gestão de ativos
 
-Os artigos 129.º e 262.º do regime da gestão de ativos, aprovado em anexo ao [Decreto-Lei n.º 27/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), de 28 de abril, passam a ter a seguinte redação:
+Os artigos 129.º e 262.º do regime da gestão de ativos, aprovado em anexo ao Decreto-Lei n.º 27/2023, de 28 de abril, passam a ter a seguinte redação:
 
 «Artigo 129.º
 
@@ -1589,15 +1566,15 @@ Artigo 262.º
 
 3 - A informação prevista na alínea b) do n.º 1 é enviada pela CMVM à Autoridade Europeia dos Valores Mobiliários e dos Mercados, para efeitos de a tornar acessível no ponto de acesso único europeu (ESAP):
 
-a) Num formato que permita a extração de dados, na aceção do ponto 3 do artigo 2.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
+a) Num formato que permita a extração de dados, na aceção do ponto 3 do artigo 2.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
 
 b) Acompanhada dos seguintes metadados:
 
 i) A denominação social da sociedade gestora de OIA autorizados nos termos do presente diploma e a lista dos OIA geridos ou comercializados por essa sociedade gestora aos quais as informações dizem respeito;
 
-ii) Se disponível, o identificador designado por Legal Entity Identifier, conforme definido no [Decreto-Lei n.º 202/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2015-70300349), de 17 de setembro, da sociedade gestora de OIA e a lista dos OIA geridos ou comercializados por essa sociedade gestora;
+ii) Se disponível, o identificador designado por Legal Entity Identifier, conforme definido no Decreto-Lei n.º 202/2015, de 17 de setembro, da sociedade gestora de OIA e a lista dos OIA geridos ou comercializados por essa sociedade gestora;
 
-iii) O tipo de informação, classificado nos termos da alínea c) do n.º 4 do artigo 7.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
+iii) O tipo de informação, classificado nos termos da alínea c) do n.º 4 do artigo 7.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
 
 iv) A indicação sobre se as informações contêm dados pessoais.»
 
@@ -1629,21 +1606,21 @@ Acessibilidade da informação no ponto de acesso único europeu
 
 1 - Os emitentes a que se refere o n.º 1 do artigo 13.º-A, quando publicam o relatório de gestão e o relatório consolidado de gestão, transmitem-nos simultaneamente à CMVM, para efeitos de os tornar acessíveis no ponto de acesso único europeu (ESAP).
 
-2 - Para efeitos do disposto no número anterior, os emitentes obtêm o identificador designado por Legal Entity Identifier, conforme definido no [Decreto-Lei n.º 202/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2015-70300349), de 17 de setembro.
+2 - Para efeitos do disposto no número anterior, os emitentes obtêm o identificador designado por Legal Entity Identifier, conforme definido no Decreto-Lei n.º 202/2015, de 17 de setembro.
 
 3 - A informação transmitida à CMVM nos termos do n.º 2 do artigo 13.º-B, pelo emitente ou pela pessoa que solicitou a admissão à negociação num mercado regulamentado sem o consentimento do emitente, é tornada acessível no ESAP.
 
-4 - A CMVM recolhe a informação publicada ao abrigo das disposições dos artigos 16.º-B e 422.º que asseguram a transposição do n.º 1 do artigo 29.º da [Diretiva 2004/109/CE](https://data.europa.eu/eli/dir/2004/109/oj?locale=pt), com vista a tornar tal informação acessível no ponto de acesso único europeu referido no número anterior.
+4 - A CMVM recolhe a informação publicada ao abrigo das disposições dos artigos 16.º-B e 422.º que asseguram a transposição do n.º 1 do artigo 29.º da Diretiva 2004/109/CE, com vista a tornar tal informação acessível no ponto de acesso único europeu referido no número anterior.
 
 5 - As informações previstas no n.º 1 são:
 
-a) Transmitidas num formato que permita a extração de dados, na aceção do ponto 3 do artigo 2.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), ou, quando tal for exigido pelo direito da União ou nacional, num formato legível por máquina, na aceção do ponto 4 do artigo 2.º desse regulamento;
+a) Transmitidas num formato que permita a extração de dados, na aceção do ponto 3 do artigo 2.º do Regulamento (UE) 2023/2859, ou, quando tal for exigido pelo direito da União ou nacional, num formato legível por máquina, na aceção do ponto 4 do artigo 2.º desse regulamento;
 
 b) Acompanhadas dos seguintes metadados:
 
 i) Todos os nomes do emitente ao qual as informações dizem respeito;
 
-ii) O identificador de entidade jurídica do emitente, especificado nos termos da alínea b) do n.º 4 do artigo 7.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt);
+ii) O identificador de entidade jurídica do emitente, especificado nos termos da alínea b) do n.º 4 do artigo 7.º do Regulamento (UE) 2023/2859;
 
 iii) A dimensão do emitente por categoria, especificada nos termos da alínea d) do n.º 4 do artigo 7.º desse regulamento;
 
@@ -1655,13 +1632,13 @@ vi) A indicação sobre se as informações contêm dados pessoais;
 
 6 - Para efeitos do disposto no número anterior são:
 
-a) Transmitidas num formato que permita a extração de dados, na aceção do ponto 3 do artigo 2.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt);
+a) Transmitidas num formato que permita a extração de dados, na aceção do ponto 3 do artigo 2.º do Regulamento (UE) 2023/2859;
 
 b) Acompanhadas dos seguintes metadados:
 
 i) Todos os nomes da pessoa singular ou coletiva a que se referem as informações;
 
-ii) Se disponível, o identificador de entidade jurídica da pessoa coletiva, especificado nos termos da alínea b) do n.º 4 do artigo 7.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt);
+ii) Se disponível, o identificador de entidade jurídica da pessoa coletiva, especificado nos termos da alínea b) do n.º 4 do artigo 7.º do Regulamento (UE) 2023/2859;
 
 iii) O tipo de informação, classificado nos termos da alínea c) do n.º 4 do artigo 7.º desse regulamento;
 
@@ -1669,25 +1646,25 @@ iv) A indicação sobre se as informações contêm dados pessoais.
 
 7 - Para efeitos da subalínea ii) da alínea b) do n.º 5, o emitente obtém um identificador de entidade jurídica.
 
-8 - Para efeitos do disposto neste artigo, a CMVM é o organismo de recolha, na aceção do ponto 2 do artigo 2.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt).
+8 - Para efeitos do disposto neste artigo, a CMVM é o organismo de recolha, na aceção do ponto 2 do artigo 2.º do Regulamento (UE) 2023/2859.
 
 Artigo 26.º-M
 
 Acessibilidade da informação no ponto de acesso único europeu
 
-1 - Os investidores institucionais, os gestores de ativos, os consultores em matéria de votação e os emitentes, quando publicam as informações previstas no n.º 2 do artigo 23.º-D, no artigo 26.º-E, no n.º 5 do artigo 26.º-G, nos artigos 26.º-I a 26.º-L e nos n.os1 e 3 do artigo 29.º-T, transmitem-nas simultaneamente à CMVM, para efeitos de as tornar acessíveis no ESAP.
+1 - Os investidores institucionais, os gestores de ativos, os consultores em matéria de votação e os emitentes, quando publicam as informações previstas no n.º 2 do artigo 23.º-D, no artigo 26.º-E, no n.º 5 do artigo 26.º-G, nos artigos 26.º-I a 26.º-L e nos n.<sup>os </sup>1 e 3 do artigo 29.º-T, transmitem-nas simultaneamente à CMVM, para efeitos de as tornar acessíveis no ESAP.
 
 2 - As informações previstas no número anterior são:
 
-a) Transmitidas num formato que permita a extração de dados, na aceção do ponto 3 do artigo 2.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023, ou, quando tal for exigido pelo direito da União Europeia, num formato legível por máquina, na aceção do ponto 4 do artigo 2.º desse regulamento;
+a) Transmitidas num formato que permita a extração de dados, na aceção do ponto 3 do artigo 2.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023, ou, quando tal for exigido pelo direito da União Europeia, num formato legível por máquina, na aceção do ponto 4 do artigo 2.º desse regulamento;
 
 b) Acompanhadas dos seguintes metadados:
 
 i) O nome ou a denominação social, consoante aplicável, do investidor institucional, do gestor de ativos, do consultor em matéria de votação ou do emitente, ao qual as informações dizem respeito;
 
-ii) O identificador designado por Legal Entity Identifier, conforme definido no [Decreto-Lei n.º 202/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2015-70300349), de 17 de setembro, do investidor institucional, do gestor de ativos, do consultor em matéria de votação ou do emitente, consoante aplicável;
+ii) O identificador designado por Legal Entity Identifier, conforme definido no Decreto-Lei n.º 202/2015, de 17 de setembro, do investidor institucional, do gestor de ativos, do consultor em matéria de votação ou do emitente, consoante aplicável;
 
-iii) A dimensão, por categoria, do investidor institucional, gestor de ativos, consultor em matéria de votação ou emitente, especificada nos termos da alínea d) do n.º 4 do artigo 7.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
+iii) A dimensão, por categoria, do investidor institucional, gestor de ativos, consultor em matéria de votação ou emitente, especificada nos termos da alínea d) do n.º 4 do artigo 7.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
 
 iv) Os setores das atividades económicas do emitente, especificados nos termos da alínea e) do n.º 4 do mesmo artigo;
 
@@ -1695,29 +1672,29 @@ v) O tipo de informação, classificado nos termos da alínea c) do n.º 4 do me
 
 vi) A indicação sobre se as informações contêm dados pessoais.
 
-3 - Para efeitos do disposto na subalínea ii) da alínea b) do número anterior, os investidores institucionais, os gestores de ativos, os consultores em matéria de votação e os emitentes, consoante aplicável, obtêm o identificador designado por Legal Entity Identifier, conforme definido no [Decreto-Lei n.º 202/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2015-70300349), de 17 de setembro.
+3 - Para efeitos do disposto na subalínea ii) da alínea b) do número anterior, os investidores institucionais, os gestores de ativos, os consultores em matéria de votação e os emitentes, consoante aplicável, obtêm o identificador designado por Legal Entity Identifier, conforme definido no Decreto-Lei n.º 202/2015, de 17 de setembro.
 
-4 - Para efeitos do disposto neste artigo, a CMVM é o organismo de recolha de informação, na aceção do ponto 2 do artigo 2.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023.
+4 - Para efeitos do disposto neste artigo, a CMVM é o organismo de recolha de informação, na aceção do ponto 2 do artigo 2.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023.
 
 Artigo 109.º-A
 
 Acessibilidade da informação no ponto de acesso único europeu
 
-1 - As informações transmitidas à CMVM nos termos do disposto no n.º 12 do artigo 118.º, no n.º 1 do artigo 175.º, no n.º 2 do artigo 176.º-B, no n.º 3 do artigo 176.º-C e nos n.os1 e 4 do artigo 181.º são tornadas acessíveis no ESAP.
+1 - As informações transmitidas à CMVM nos termos do disposto no n.º 12 do artigo 118.º, no n.º 1 do artigo 175.º, no n.º 2 do artigo 176.º-B, no n.º 3 do artigo 176.º-C e nos n.<sup>os </sup>1 e 4 do artigo 181.º são tornadas acessíveis no ESAP.
 
 2 - A CMVM, quando publica informações ao abrigo do n.º 5 do artigo 188.º, assegura que as mesmas são tornadas acessíveis no ESAP.
 
 3 - As informações previstas no n.º 1 são:
 
-a) Transmitidas num formato que permita a extração de dados, na aceção do ponto 3 do artigo 2.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023, ou, quando tal for exigido pelo direito da União Europeia, num formato legível por máquina, na aceção do ponto 4 do artigo 2.º desse regulamento;
+a) Transmitidas num formato que permita a extração de dados, na aceção do ponto 3 do artigo 2.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023, ou, quando tal for exigido pelo direito da União Europeia, num formato legível por máquina, na aceção do ponto 4 do artigo 2.º desse regulamento;
 
 b) Acompanhadas dos seguintes metadados:
 
 i) A denominação social da sociedade à qual as informações dizem respeito;
 
-ii) O identificador designado por Legal Entity Identifier, conforme definido no [Decreto-Lei n.º 202/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2015-70300349), de 17 de setembro, da sociedade;
+ii) O identificador designado por Legal Entity Identifier, conforme definido no Decreto-Lei n.º 202/2015, de 17 de setembro, da sociedade;
 
-iii) A dimensão da sociedade por categoria, especificada nos termos da alínea d) do n.º 4 do artigo 7.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
+iii) A dimensão da sociedade por categoria, especificada nos termos da alínea d) do n.º 4 do artigo 7.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
 
 iv) Os setores das atividades económicas da sociedade, especificados nos termos da alínea e) do n.º 4 do mesmo artigo;
 
@@ -1727,79 +1704,79 @@ vi) A indicação sobre se as informações contêm dados pessoais.
 
 4 - As informações previstas no n.º 2 são:
 
-a) Transmitidas num formato que permita a extração de dados, na aceção do ponto 3 do artigo 2.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
+a) Transmitidas num formato que permita a extração de dados, na aceção do ponto 3 do artigo 2.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
 
 b) Acompanhadas dos seguintes metadados:
 
 i) A denominação social da sociedade à qual as informações dizem respeito;
 
-ii) Se disponível, o identificador designado por Legal Entity Identifier, conforme definido no [Decreto-Lei n.º 202/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2015-70300349), de 17 de setembro, da sociedade;
+ii) Se disponível, o identificador designado por Legal Entity Identifier, conforme definido no Decreto-Lei n.º 202/2015, de 17 de setembro, da sociedade;
 
-iii) O tipo de informação, classificado nos termos da alínea c) do n.º 4 do artigo 7.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
+iii) O tipo de informação, classificado nos termos da alínea c) do n.º 4 do artigo 7.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
 
 iv) A indicação sobre se as informações contêm dados pessoais.
 
-5 - Para efeitos do disposto na subalínea ii) da alínea b) do n.º 3, as sociedades obtêm o identificador designado por Legal Entity Identifier, conforme definido no [Decreto-Lei n.º 202/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2015-70300349), de 17 de setembro.
+5 - Para efeitos do disposto na subalínea ii) da alínea b) do n.º 3, as sociedades obtêm o identificador designado por Legal Entity Identifier, conforme definido no Decreto-Lei n.º 202/2015, de 17 de setembro.
 
-6 - Para efeitos do disposto neste artigo, a CMVM é o organismo de recolha, na aceção do ponto 2 do artigo 2.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023.
+6 - Para efeitos do disposto neste artigo, a CMVM é o organismo de recolha, na aceção do ponto 2 do artigo 2.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023.
 
 Artigo 377.º-D
 
 Acessibilidade da informação no ponto de acesso único europeu
 
-1 - Os intermediários financeiros, as entidades gestoras de plataformas de negociação e os emitentes, quando publicam as informações previstas, consoante aplicável, no n.º 15 do artigo 330.º e nas alíneas c), d) e f) do n.º 2 do artigo 201.º-A do presente Código e nos artigos 12.º e 15.º e na alínea f) do n.º 1 do artigo 20.º do [Decreto-Lei n.º 357-C/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-c-2007-241224), de 31 de outubro, transmitem-nas simultaneamente à CMVM, para efeitos de as tornar acessíveis no ESAP.
+1 - Os intermediários financeiros, as entidades gestoras de plataformas de negociação e os emitentes, quando publicam as informações previstas, consoante aplicável, no n.º 15 do artigo 330.º e nas alíneas c), d) e f) do n.º 2 do artigo 201.º-A do presente Código e nos artigos 12.º e 15.º e na alínea f) do n.º 1 do artigo 20.º do Decreto-Lei n.º 357-C/2007, de 31 de outubro, transmitem-nas simultaneamente à CMVM, para efeitos de as tornar acessíveis no ESAP.
 
-2 - As informações previstas nos n.os4 a 8 do artigo 213.º, no n.º 2 do artigo 214.º e no n.º 5 do artigo 215.º, no que se refere a mercados regulamentados, nos n.os5 e 6 do artigo 213.º por remissão do n.º 2 dos artigos 200.º e 200.º-A, no que se refere a sistemas de negociação multilateral ou organizado, e nos n.os1 a 4 do artigo 422.º são tornadas acessíveis no ESAP.
+2 - As informações previstas nos n.<sup>os </sup>4 a 8 do artigo 213.º, no n.º 2 do artigo 214.º e no n.º 5 do artigo 215.º, no que se refere a mercados regulamentados, nos n.<sup>os </sup>5 e 6 do artigo 213.º por remissão do n.º 2 dos artigos 200.º e 200.º-A, no que se refere a sistemas de negociação multilateral ou organizado, e nos n.<sup>os </sup>1 a 4 do artigo 422.º são tornadas acessíveis no ESAP.
 
-3 - As informações previstas nos n.os3 a 7 do artigo 294.º-B são tornadas acessíveis no ESAP.
+3 - As informações previstas nos n.<sup>os </sup>3 a 7 do artigo 294.º-B são tornadas acessíveis no ESAP.
 
 4 - As informações previstas no n.º 1 são:
 
-a) Transmitidas num formato que permita a extração de dados, na aceção do ponto 3 do artigo 2.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023, ou, quando tal for exigido pelo direito da União Europeia, num formato legível por máquina, na aceção do ponto 4 do artigo 2.º desse regulamento;
+a) Transmitidas num formato que permita a extração de dados, na aceção do ponto 3 do artigo 2.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023, ou, quando tal for exigido pelo direito da União Europeia, num formato legível por máquina, na aceção do ponto 4 do artigo 2.º desse regulamento;
 
 b) Acompanhadas dos seguintes metadados:
 
 i) A denominação social do intermediário financeiro, da plataforma de negociação ou do emitente, consoante aplicável, ao qual as informações dizem respeito;
 
-ii) O identificador designado por Legal Entity Identifier, conforme definido no [Decreto-Lei n.º 202/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2015-70300349), de 17 de setembro, do intermediário financeiro, da plataforma de negociação ou do emitente, consoante aplicável;
+ii) O identificador designado por Legal Entity Identifier, conforme definido no Decreto-Lei n.º 202/2015, de 17 de setembro, do intermediário financeiro, da plataforma de negociação ou do emitente, consoante aplicável;
 
-iii) A dimensão do intermediário financeiro, da plataforma de negociação ou do emitente, por categoria, especificada nos termos da alínea d) do n.º 4 do artigo 7.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
+iii) A dimensão do intermediário financeiro, da plataforma de negociação ou do emitente, por categoria, especificada nos termos da alínea d) do n.º 4 do artigo 7.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
 
 iv) O tipo de informação, classificado nos termos da alínea c) do n.º 4 do mesmo artigo;
 
 v) A indicação sobre se as informações contêm dados pessoais.
 
-5 - As informações previstas nos n.os2 e 3 são:
+5 - As informações previstas nos n.<sup>os </sup>2 e 3 são:
 
-a) Transmitidas num formato que permita a extração de dados, na aceção do ponto 3 do artigo 2.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
+a) Transmitidas num formato que permita a extração de dados, na aceção do ponto 3 do artigo 2.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
 
 b) Acompanhadas dos seguintes metadados:
 
 i) A denominação social do intermediário financeiro, da plataforma de negociação ou do agente vinculado, consoante aplicável, ao qual as informações dizem respeito;
 
-ii) Se disponível, o identificador designado por Legal Entity Identifier, conforme definido no [Decreto-Lei n.º 202/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2015-70300349), de 17 de setembro, do intermediário financeiro, da plataforma de negociação ou do agente vinculado, consoante aplicável;
+ii) Se disponível, o identificador designado por Legal Entity Identifier, conforme definido no Decreto-Lei n.º 202/2015, de 17 de setembro, do intermediário financeiro, da plataforma de negociação ou do agente vinculado, consoante aplicável;
 
-iii) O tipo de informação, classificado nos termos da alínea c) do n.º 4 do artigo 7.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
+iii) O tipo de informação, classificado nos termos da alínea c) do n.º 4 do artigo 7.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
 
 iv) A indicação sobre se as informações contêm dados pessoais.
 
 6 - As informações relativas a serviços e atividades autorizadas e a posições detidas que sejam enviadas pela CMVM à Autoridade Europeia dos Valores Mobiliários e dos Mercados, para efeitos de as tornar acessíveis no ESAP, são:
 
-a) Transmitidas num formato que permita a extração de dados, na aceção do ponto 3 do artigo 2.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
+a) Transmitidas num formato que permita a extração de dados, na aceção do ponto 3 do artigo 2.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
 
 b) Acompanhadas dos seguintes metadados:
 
 i) A denominação social do intermediário financeiro ou da plataforma de negociação, consoante aplicável, ao qual as informações dizem respeito;
 
-ii) Se disponível, o identificador designado por Legal Entity Identifier, conforme definido no [Decreto-Lei n.º 202/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2015-70300349), de 17 de setembro, do intermediário financeiro ou plataforma de negociação, consoante aplicável;
+ii) Se disponível, o identificador designado por Legal Entity Identifier, conforme definido no Decreto-Lei n.º 202/2015, de 17 de setembro, do intermediário financeiro ou plataforma de negociação, consoante aplicável;
 
-iii) O tipo de informação, classificado nos termos da alínea c) do n.º 4 do artigo 7.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
+iii) O tipo de informação, classificado nos termos da alínea c) do n.º 4 do artigo 7.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
 
 iv) A indicação sobre se as informações contêm dados pessoais.
 
-7 - Para efeitos do disposto na subalínea ii) da alínea b) do n.º 4, os intermediários financeiros, as plataformas de negociação e os emitentes, consoante aplicável, obtêm o identificador designado por Legal Entity Identifier, conforme definido no [Decreto-Lei n.º 202/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2015-70300349), de 17 de setembro.
+7 - Para efeitos do disposto na subalínea ii) da alínea b) do n.º 4, os intermediários financeiros, as plataformas de negociação e os emitentes, consoante aplicável, obtêm o identificador designado por Legal Entity Identifier, conforme definido no Decreto-Lei n.º 202/2015, de 17 de setembro.
 
-8 - Para efeitos do disposto nos n.os1 a 5 e 7, a CMVM é o organismo de recolha, na aceção do ponto 2 do artigo 2.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023.»
+8 - Para efeitos do disposto nos n.<sup>os </sup>1 a 5 e 7, a CMVM é o organismo de recolha, na aceção do ponto 2 do artigo 2.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023.»
 
 ###### Artigo 5.º — Aditamento ao Código das Sociedades Comerciais
 
@@ -1813,7 +1790,7 @@ Acessibilidade da informação no ponto de acesso único europeu
 
 2 - O relatório de gestão e o relatório consolidado de gestão incluem, sempre que aplicável:
 
-a) As informações exigidas pelo artigo 8.º do [Regulamento (UE) 2020/852](https://data.europa.eu/eli/reg/2020/852/oj?locale=pt), do Parlamento Europeu e do Conselho, de 18 de junho de 2020;
+a) As informações exigidas pelo artigo 8.º do Regulamento (UE) 2020/852, do Parlamento Europeu e do Conselho, de 18 de junho de 2020;
 
 b) As demonstrações financeiras anuais e as demonstrações financeiras consolidadas;
 
@@ -1829,15 +1806,15 @@ g) O relatório sobre os pagamentos a administrações públicas e o relatório 
 
 3 - As informações previstas no número anterior são:
 
-a) Transmitidas num formato que permita a extração de dados, na aceção do ponto 3 do artigo 2.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023, ou, quando tal for exigido pelo direito da União Europeia ou nacional, num formato legível por máquina, na aceção do ponto 4 do artigo 2.º desse regulamento;
+a) Transmitidas num formato que permita a extração de dados, na aceção do ponto 3 do artigo 2.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023, ou, quando tal for exigido pelo direito da União Europeia ou nacional, num formato legível por máquina, na aceção do ponto 4 do artigo 2.º desse regulamento;
 
 b) Acompanhadas dos seguintes metadados:
 
 i) A denominação social da sociedade à qual as informações dizem respeito e, quando a sociedade que comunica as informações for uma filial isenta da obrigação de relato de sustentabilidade, o nome da sociedade-mãe que comunica informações a nível do grupo;
 
-ii) O identificador designado por Legal Entity Identifier, conforme definido no [Decreto-Lei n.º 202/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2015-70300349), de 17 de setembro, da sociedade e, quando a sociedade que comunica as informações for uma filial isenta, o identificador da sociedade-mãe que comunica informações a nível do grupo;
+ii) O identificador designado por Legal Entity Identifier, conforme definido no Decreto-Lei n.º 202/2015, de 17 de setembro, da sociedade e, quando a sociedade que comunica as informações for uma filial isenta, o identificador da sociedade-mãe que comunica informações a nível do grupo;
 
-iii) A dimensão da sociedade, por categoria, especificada nos termos da alínea d) do n.º 4 do artigo 7.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
+iii) A dimensão da sociedade, por categoria, especificada nos termos da alínea d) do n.º 4 do artigo 7.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
 
 iv) Os setores das atividades económicas da sociedade, especificados nos termos da alínea e) do n.º 4 do mesmo artigo;
 
@@ -1845,15 +1822,15 @@ v) O tipo de informação, classificado nos termos da alínea c) do n.º 4 do me
 
 vi) A indicação sobre se as informações contêm dados pessoais.
 
-4 - Para efeitos do disposto na subalínea ii) da alínea b) do número anterior, as sociedades obtêm o identificador designado por Legal Entity Identifier, conforme definido no [Decreto-Lei n.º 202/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2015-70300349), de 17 de setembro.
+4 - Para efeitos do disposto na subalínea ii) da alínea b) do número anterior, as sociedades obtêm o identificador designado por Legal Entity Identifier, conforme definido no Decreto-Lei n.º 202/2015, de 17 de setembro.
 
-5 - Para efeitos do disposto neste artigo, o organismo de recolha, na aceção do ponto 2 do artigo 2.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023, é a CMVM.
+5 - Para efeitos do disposto neste artigo, o organismo de recolha, na aceção do ponto 2 do artigo 2.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023, é a CMVM.
 
 6 - Caso uma sociedade tenha transmitido as informações referidas no n.º 1, cumprindo todos os requisitos sobre metadados previstos no n.º 2, ao sistema de difusão de informação da CMVM, a fim de tornar essas informações acessíveis ao ESAP, consideram-se cumpridos os deveres previstos no n.º 1.»
 
-###### Artigo 6.º — Aditamento ao [Decreto-Lei n.º 145/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2006-539387), de 31 de julho
+###### Artigo 6.º — Aditamento ao Decreto-Lei n.º 145/2006, de 31 de julho
 
-É aditado ao [Decreto-Lei n.º 145/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2006-539387), de 31 de julho, o artigo 16.º-A, com a seguinte redação:
+É aditado ao Decreto-Lei n.º 145/2006, de 31 de julho, o artigo 16.º-A, com a seguinte redação:
 
 «Artigo 16.º-A
 
@@ -1863,21 +1840,21 @@ Acessibilidade da informação no ponto de acesso único europeu
 
 2 - As informações previstas no número anterior são:
 
-a) Transmitidas num formato que permita a extração de dados, na aceção do ponto 3 do artigo 2.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023, ou, quando tal for exigido pelo direito da União Europeia, num formato legível por máquina, na aceção do ponto 4 do artigo 2.º desse regulamento;
+a) Transmitidas num formato que permita a extração de dados, na aceção do ponto 3 do artigo 2.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023, ou, quando tal for exigido pelo direito da União Europeia, num formato legível por máquina, na aceção do ponto 4 do artigo 2.º desse regulamento;
 
 b) Acompanhadas dos seguintes metadados:
 
 i) A denominação social da entidade regulamentada à qual as informações dizem respeito;
 
-ii) O identificador designado por Legal Entity Identifier, conforme definido no [Decreto-Lei n.º 202/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2015-70300349), de 17 de setembro, da entidade regulamentada;
+ii) O identificador designado por Legal Entity Identifier, conforme definido no Decreto-Lei n.º 202/2015, de 17 de setembro, da entidade regulamentada;
 
-iii) A dimensão da entidade regulamentada por categoria, especificada nos termos da alínea d) do n.º 4 do artigo 7.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
+iii) A dimensão da entidade regulamentada por categoria, especificada nos termos da alínea d) do n.º 4 do artigo 7.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
 
 iv) O tipo de informação, classificado nos termos da alínea c) do n.º 4 do mesmo artigo;
 
 v) A indicação sobre se as informações contêm dados pessoais.
 
-3 - Para efeitos do disposto na subalínea ii) da alínea b) do número anterior, as entidades regulamentadas obtêm o identificador designado por Legal Entity Identifier, conforme definido no [Decreto-Lei n.º 202/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2015-70300349), de 17 de setembro.
+3 - Para efeitos do disposto na subalínea ii) da alínea b) do número anterior, as entidades regulamentadas obtêm o identificador designado por Legal Entity Identifier, conforme definido no Decreto-Lei n.º 202/2015, de 17 de setembro.
 
 4 - Para efeitos do disposto neste artigo, o organismo de recolha competente é, consoante aplicável:
 
@@ -1889,7 +1866,7 @@ c) A Comissão do Mercado de Valores Mobiliários, para as entidades regulamenta
 
 ###### Artigo 7.º — Aditamento ao regime jurídico de acesso e exercício da atividade seguradora e resseguradora
 
-É aditado ao regime jurídico de acesso e exercício da atividade seguradora e resseguradora, aprovado no anexo i da [Lei n.º 147/2015](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), de 9 de setembro, o artigo 85.º-A, com a seguinte redação:
+É aditado ao regime jurídico de acesso e exercício da atividade seguradora e resseguradora, aprovado no anexo i da Lei n.º 147/2015, de 9 de setembro, o artigo 85.º-A, com a seguinte redação:
 
 «Artigo 85.º-A
 
@@ -1899,43 +1876,43 @@ Acessibilidade da informação no ponto de acesso único europeu
 
 2 - As informações referidas no número anterior são:
 
-a) Transmitidas num formato que permita a extração de dados, na aceção do ponto 3 do artigo 2.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023, ou, quando tal for exigido pelo direito da União Europeia, num formato legível por máquina, na aceção do ponto 4 do artigo 2.º desse regulamento;
+a) Transmitidas num formato que permita a extração de dados, na aceção do ponto 3 do artigo 2.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023, ou, quando tal for exigido pelo direito da União Europeia, num formato legível por máquina, na aceção do ponto 4 do artigo 2.º desse regulamento;
 
 b) Acompanhadas dos seguintes metadados:
 
 i) A denominação social da empresa de seguros ou de resseguros à qual as informações dizem respeito;
 
-ii) O identificador designado por Legal Entity Identifier, conforme definido no [Decreto-Lei n.º 202/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2015-70300349), de 17 de setembro, da empresa de seguros ou de resseguros;
+ii) O identificador designado por Legal Entity Identifier, conforme definido no Decreto-Lei n.º 202/2015, de 17 de setembro, da empresa de seguros ou de resseguros;
 
-iii) A dimensão da empresa de seguros ou de resseguros, por categoria, especificada nos termos da alínea d) do n.º 4 do artigo 7.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
+iii) A dimensão da empresa de seguros ou de resseguros, por categoria, especificada nos termos da alínea d) do n.º 4 do artigo 7.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
 
 iv) O tipo de informação, classificado nos termos da alínea c) do n.º 4 do mesmo artigo;
 
 v) A indicação sobre se as informações contêm dados pessoais.
 
-3 - Para efeitos do previsto na subalínea ii) da alínea b) do número anterior, as empresas de seguros e de resseguros obtêm o identificador designado por Legal Entity Identifier, conforme definido no [Decreto-Lei n.º 202/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2015-70300349), de 17 de setembro.
+3 - Para efeitos do previsto na subalínea ii) da alínea b) do número anterior, as empresas de seguros e de resseguros obtêm o identificador designado por Legal Entity Identifier, conforme definido no Decreto-Lei n.º 202/2015, de 17 de setembro.
 
 4 - A ASF, quando divulga as informações previstas no n.º 1 do artigo 317.º e no n.º 1 do artigo 336.º, assegura que as mesmas são tornadas acessíveis no ESAP.
 
 5 - As informações referidas no número anterior são:
 
-a) Transmitidas num formato que permita a extração de dados, na aceção do ponto 3 do artigo 2.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
+a) Transmitidas num formato que permita a extração de dados, na aceção do ponto 3 do artigo 2.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
 
 b) Acompanhadas dos seguintes metadados:
 
 i) A denominação social da empresa de seguros ou de resseguros à qual as informações dizem respeito;
 
-ii) Se disponível, o identificador designado por Legal Entity Identifier, conforme definido no [Decreto-Lei n.º 202/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2015-70300349), de 17 de setembro, da empresa de seguros ou de resseguros;
+ii) Se disponível, o identificador designado por Legal Entity Identifier, conforme definido no Decreto-Lei n.º 202/2015, de 17 de setembro, da empresa de seguros ou de resseguros;
 
-iii) O tipo de informação, classificado nos termos da alínea c) do n.º 4 do artigo 7.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
+iii) O tipo de informação, classificado nos termos da alínea c) do n.º 4 do artigo 7.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
 
 iv) A indicação sobre se as informações contêm dados pessoais.
 
-6 - Para efeitos do disposto neste artigo, a ASF é o organismo de recolha de informação, na aceção do ponto 2 do artigo 2.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023.»
+6 - Para efeitos do disposto neste artigo, a ASF é o organismo de recolha de informação, na aceção do ponto 2 do artigo 2.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023.»
 
 ###### Artigo 8.º — Aditamento ao Regime Jurídico da Supervisão de Auditoria
 
-É aditado ao Regime Jurídico da Supervisão de Auditoria, aprovado em anexo à [Lei n.º 148/2015](https://diariodarepublica.pt/dr/detalhe/lei/148-2015-70237676), de 9 de setembro, o artigo 50.º-A, com a seguinte redação:
+É aditado ao Regime Jurídico da Supervisão de Auditoria, aprovado em anexo à Lei n.º 148/2015, de 9 de setembro, o artigo 50.º-A, com a seguinte redação:
 
 «Artigo 50.º-A
 
@@ -1947,49 +1924,49 @@ Acessibilidade da informação no ponto de acesso único europeu
 
 3 - As informações previstas nos números anteriores são:
 
-a) Transmitidas num formato que permita a extração de dados, na aceção do ponto 3 do artigo 2.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
+a) Transmitidas num formato que permita a extração de dados, na aceção do ponto 3 do artigo 2.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
 
 b) Acompanhadas dos seguintes metadados:
 
 i) O nome ou a denominação social, consoante aplicável, do revisor oficial de contas ou da sociedade de revisores oficiais de contas aos quais as informações dizem respeito;
 
-ii) Se disponível, o identificador designado por Legal Entity Identifier, conforme definido no [Decreto-Lei n.º 202/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2015-70300349), de 17 de setembro, da sociedade de revisores oficiais de contas;
+ii) Se disponível, o identificador designado por Legal Entity Identifier, conforme definido no Decreto-Lei n.º 202/2015, de 17 de setembro, da sociedade de revisores oficiais de contas;
 
-iii) O tipo de informação, classificado nos termos da alínea c) do n.º 4 do artigo 7.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
+iii) O tipo de informação, classificado nos termos da alínea c) do n.º 4 do artigo 7.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
 
 iv) A indicação sobre se as informações contêm dados pessoais.
 
-4 - Para efeitos do disposto neste artigo, a CMVM é o organismo de recolha, na aceção do ponto 2 do artigo 2.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023.»
+4 - Para efeitos do disposto neste artigo, a CMVM é o organismo de recolha, na aceção do ponto 2 do artigo 2.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023.»
 
 ###### Artigo 9.º — Aditamento ao regime jurídico da distribuição de seguros e de resseguros
 
-É aditado ao regime jurídico da distribuição de seguros e de resseguros, aprovado em anexo à [Lei n.º 7/2019](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), de 16 de janeiro, o artigo 119.º, com a seguinte redação:
+É aditado ao regime jurídico da distribuição de seguros e de resseguros, aprovado em anexo à Lei n.º 7/2019, de 16 de janeiro, o artigo 119.º, com a seguinte redação:
 
 «Artigo 119.º
 
 Acessibilidade da informação no ponto de acesso único europeu
 
-1 - A ASF, quando divulga as decisões condenatórias previstas no n.º 1 do artigo 26.º do regime processual aplicável aos crimes especiais do setor segurador e dos fundos de pensões e às contraordenações cujo processamento compete à ASF, constante do anexo ii da [Lei n.º 147/2015](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), de 9 de setembro, na sua redação atual, assegura que as mesmas são tornadas acessíveis no ponto de acesso único europeu (ESAP).
+1 - A ASF, quando divulga as decisões condenatórias previstas no n.º 1 do artigo 26.º do regime processual aplicável aos crimes especiais do setor segurador e dos fundos de pensões e às contraordenações cujo processamento compete à ASF, constante do anexo ii da Lei n.º 147/2015, de 9 de setembro, na sua redação atual, assegura que as mesmas são tornadas acessíveis no ponto de acesso único europeu (ESAP).
 
 2 - As informações referidas no número anterior são:
 
-a) Transmitidas num formato que permita a extração de dados, na aceção do ponto 3 do artigo 2.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
+a) Transmitidas num formato que permita a extração de dados, na aceção do ponto 3 do artigo 2.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
 
 b) Acompanhadas dos seguintes metadados:
 
 i) A identidade dos arguidos aos quais as decisões condenatórias dizem respeito;
 
-ii) Se disponível, o respetivo identificador designado por Legal Entity Identifier, conforme definido no [Decreto-Lei n.º 202/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2015-70300349), de 17 de setembro;
+ii) Se disponível, o respetivo identificador designado por Legal Entity Identifier, conforme definido no Decreto-Lei n.º 202/2015, de 17 de setembro;
 
-iii) O tipo de informação, classificado nos termos da alínea c) do n.º 4 do artigo 7.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
+iii) O tipo de informação, classificado nos termos da alínea c) do n.º 4 do artigo 7.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
 
 iv) A indicação sobre se as informações contêm dados pessoais.
 
-3 - Para efeitos do disposto neste artigo, a ASF é o organismo de recolha de informação, na aceção do ponto 2 do artigo 2.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023.»
+3 - Para efeitos do disposto neste artigo, a ASF é o organismo de recolha de informação, na aceção do ponto 2 do artigo 2.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023.»
 
 ###### Artigo 10.º — Aditamento ao regime jurídico da constituição e do funcionamento dos fundos de pensões e das entidades gestoras de fundos de pensões
 
-É aditado ao regime jurídico da constituição e do funcionamento dos fundos de pensões e das entidades gestoras de fundos de pensões, aprovado em anexo à [Lei n.º 27/2020](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), de 23 de julho, o artigo 231.º, com a seguinte redação:
+É aditado ao regime jurídico da constituição e do funcionamento dos fundos de pensões e das entidades gestoras de fundos de pensões, aprovado em anexo à Lei n.º 27/2020, de 23 de julho, o artigo 231.º, com a seguinte redação:
 
 «Artigo 231.º
 
@@ -1999,63 +1976,63 @@ Acessibilidade da informação no ponto de acesso único europeu
 
 2 - As informações referidas no número anterior são:
 
-a) Transmitidas num formato que permita a extração de dados, na aceção do ponto 3 do artigo 2.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023, ou, quando tal for exigido pelo direito da União Europeia, num formato legível por máquina, na aceção do ponto 4 do artigo 2.º desse regulamento;
+a) Transmitidas num formato que permita a extração de dados, na aceção do ponto 3 do artigo 2.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023, ou, quando tal for exigido pelo direito da União Europeia, num formato legível por máquina, na aceção do ponto 4 do artigo 2.º desse regulamento;
 
 b) Acompanhadas dos seguintes metadados:
 
 i) A denominação da entidade gestora ou do fundo de pensões a que as informações dizem respeito;
 
-ii) O identificador designado por Legal Entity Identifier, conforme definido no [Decreto-Lei n.º 202/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2015-70300349), de 17 de setembro, da entidade gestora ou do fundo de pensões, consoante aplicável;
+ii) O identificador designado por Legal Entity Identifier, conforme definido no Decreto-Lei n.º 202/2015, de 17 de setembro, da entidade gestora ou do fundo de pensões, consoante aplicável;
 
-iii) A dimensão da entidade gestora ou do fundo de pensões, consoante aplicável, por categoria, especificada nos termos da alínea d) do n.º 4 do artigo 7.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
+iii) A dimensão da entidade gestora ou do fundo de pensões, consoante aplicável, por categoria, especificada nos termos da alínea d) do n.º 4 do artigo 7.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
 
 iv) O tipo de informação, classificado nos termos da alínea c) do n.º 4 do mesmo artigo;
 
 v) A indicação sobre se as informações contêm dados pessoais.
 
-3 - Para efeitos do previsto na subalínea ii) da alínea b) do número anterior, as entidades gestoras ou os fundos de pensões, consoante aplicável, obtêm o identificador designado por Legal Entity Identifier, conforme definido no [Decreto-Lei n.º 202/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2015-70300349), de 17 de setembro.
+3 - Para efeitos do previsto na subalínea ii) da alínea b) do número anterior, as entidades gestoras ou os fundos de pensões, consoante aplicável, obtêm o identificador designado por Legal Entity Identifier, conforme definido no Decreto-Lei n.º 202/2015, de 17 de setembro.
 
-4 - A ASF, quando divulga as decisões condenatórias previstas no n.º 1 do artigo 26.º do regime processual aplicável aos crimes especiais do setor segurador e dos fundos de pensões e às contraordenações cujo processamento compete à ASF, constante do anexo ii da [Lei n.º 147/2015](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), de 9 de setembro, na sua redação atual, assegura que as mesmas são tornadas acessíveis no ESAP.
+4 - A ASF, quando divulga as decisões condenatórias previstas no n.º 1 do artigo 26.º do regime processual aplicável aos crimes especiais do setor segurador e dos fundos de pensões e às contraordenações cujo processamento compete à ASF, constante do anexo ii da Lei n.º 147/2015, de 9 de setembro, na sua redação atual, assegura que as mesmas são tornadas acessíveis no ESAP.
 
 5 - As informações referidas no número anterior são:
 
-a) Transmitidas num formato que permita a extração de dados, na aceção do ponto 3 do artigo 2.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
+a) Transmitidas num formato que permita a extração de dados, na aceção do ponto 3 do artigo 2.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
 
 b) Acompanhadas dos seguintes metadados:
 
 i) A identidade dos arguidos aos quais as decisões condenatórias dizem respeito;
 
-ii) Se disponível, o respetivo identificador designado por Legal Entity Identifier, conforme definido no [Decreto-Lei n.º 202/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2015-70300349), de 17 de setembro;
+ii) Se disponível, o respetivo identificador designado por Legal Entity Identifier, conforme definido no Decreto-Lei n.º 202/2015, de 17 de setembro;
 
-iii) O tipo de informação, classificado nos termos da alínea c) do n.º 4 do artigo 7.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
+iii) O tipo de informação, classificado nos termos da alínea c) do n.º 4 do artigo 7.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
 
 iv) A indicação sobre se as informações contêm dados pessoais.
 
-6 - Para efeitos do disposto neste artigo, a ASF é o organismo de recolha de informação, na aceção do ponto 2 do artigo 2.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023.»
+6 - Para efeitos do disposto neste artigo, a ASF é o organismo de recolha de informação, na aceção do ponto 2 do artigo 2.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023.»
 
 ###### Artigo 11.º — Aditamento ao Regime das Empresas de Investimento
 
-É aditado ao Regime das Empresas de Investimento, aprovado no anexo i do [Decreto-Lei n.º 109-H/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), de 10 de dezembro, o artigo 133.º-A, com a seguinte redação:
+É aditado ao Regime das Empresas de Investimento, aprovado no anexo i do Decreto-Lei n.º 109-H/2021, de 10 de dezembro, o artigo 133.º-A, com a seguinte redação:
 
 «Artigo 133.º-A
 
 Acessibilidade da informação no ponto de acesso único europeu
 
-1 - As empresas de investimento e as empresas-mãe, consoante aplicável, quando publicam as informações previstas nos n.os5 e 6 do artigo 118.º, transmitem-nas simultaneamente ao organismo de recolha competente, para efeitos de as tornar acessíveis no ponto de acesso único europeu (ESAP).
+1 - As empresas de investimento e as empresas-mãe, consoante aplicável, quando publicam as informações previstas nos n.<sup>os </sup>5 e 6 do artigo 118.º, transmitem-nas simultaneamente ao organismo de recolha competente, para efeitos de as tornar acessíveis no ponto de acesso único europeu (ESAP).
 
 2 - A CMVM, quando publica as informações previstas no artigo 138.º, assegura que as mesmas são tornadas acessíveis no ESAP.
 
 3 - As informações previstas no n.º 1 são:
 
-a) Transmitidas num formato que permita a extração de dados, na aceção do ponto 3 do artigo 2.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023, ou, quando tal for exigido pelo direito da União Europeia, num formato legível por máquina, na aceção do ponto 4 do artigo 2.º desse regulamento;
+a) Transmitidas num formato que permita a extração de dados, na aceção do ponto 3 do artigo 2.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023, ou, quando tal for exigido pelo direito da União Europeia, num formato legível por máquina, na aceção do ponto 4 do artigo 2.º desse regulamento;
 
 b) Acompanhadas dos seguintes metadados:
 
 i) A denominação social da empresa de investimento ou da empresa-mãe à qual as informações dizem respeito;
 
-ii) O identificador designado por Legal Entity Identifier, conforme definido no [Decreto-Lei n.º 202/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2015-70300349), de 17 de setembro, da empresa de investimento ou da empresa-mãe, consoante aplicável;
+ii) O identificador designado por Legal Entity Identifier, conforme definido no Decreto-Lei n.º 202/2015, de 17 de setembro, da empresa de investimento ou da empresa-mãe, consoante aplicável;
 
-iii) A dimensão da empresa de investimento ou da empresa-mãe, por categoria, especificada nos termos da alínea d) do n.º 4 do artigo 7.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
+iii) A dimensão da empresa de investimento ou da empresa-mãe, por categoria, especificada nos termos da alínea d) do n.º 4 do artigo 7.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
 
 iv) O tipo de informação, classificado nos termos da alínea c) do n.º 4 do mesmo artigo;
 
@@ -2063,21 +2040,21 @@ v) A indicação sobre se as informações contêm dados pessoais.
 
 4 - As informações previstas no n.º 2 são:
 
-a) Transmitidas num formato que permita a extração de dados, na aceção do ponto 3 do artigo 2.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
+a) Transmitidas num formato que permita a extração de dados, na aceção do ponto 3 do artigo 2.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
 
 b) Acompanhadas dos seguintes metadados:
 
 i) A denominação social da empresa de investimento à qual as informações dizem respeito;
 
-ii) Se disponível, o identificador designado por Legal Entity Identifier, conforme definido no [Decreto-Lei n.º 202/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2015-70300349), de 17 de setembro, da empresa de investimento;
+ii) Se disponível, o identificador designado por Legal Entity Identifier, conforme definido no Decreto-Lei n.º 202/2015, de 17 de setembro, da empresa de investimento;
 
-iii) O tipo de informação, classificado nos termos da alínea c) do n.º 4 do artigo 7.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
+iii) O tipo de informação, classificado nos termos da alínea c) do n.º 4 do artigo 7.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
 
 iv) A indicação sobre se as informações contêm dados pessoais.
 
-5 - Para efeitos do disposto na subalínea ii) da alínea b) do n.º 3, as empresas de investimento ou as empresas-mãe, consoante aplicável, obtêm o identificador designado por Legal Entity Identifier, conforme definido no [Decreto-Lei n.º 202/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2015-70300349), de 17 de setembro.
+5 - Para efeitos do disposto na subalínea ii) da alínea b) do n.º 3, as empresas de investimento ou as empresas-mãe, consoante aplicável, obtêm o identificador designado por Legal Entity Identifier, conforme definido no Decreto-Lei n.º 202/2015, de 17 de setembro.
 
-6 - Para efeitos do disposto neste artigo, o organismo de recolha, na aceção do ponto 2 do artigo 2.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023, é, consoante aplicável:
+6 - Para efeitos do disposto neste artigo, o organismo de recolha, na aceção do ponto 2 do artigo 2.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023, é, consoante aplicável:
 
 a) O Banco de Portugal, quando as entidades identificadas no presente artigo sejam sujeitas à sua supervisão prudencial;
 
@@ -2085,7 +2062,7 @@ b) A CMVM, quanto às demais empresas de investimento.»
 
 ###### Artigo 12.º — Aditamento ao Regime Jurídico das Obrigações Cobertas
 
-É aditado ao Regime Jurídico das Obrigações Cobertas, aprovado em anexo ao [Decreto-Lei n.º 31/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2022-183079162), de 6 de maio, o artigo 30.º-A, com a seguinte redação:
+É aditado ao Regime Jurídico das Obrigações Cobertas, aprovado em anexo ao Decreto-Lei n.º 31/2022, de 6 de maio, o artigo 30.º-A, com a seguinte redação:
 
 «Artigo 30.º-A
 
@@ -2093,19 +2070,19 @@ Acessibilidade da informação no ponto de acesso único europeu
 
 1 - As instituições de crédito emitentes, quando divulgam as informações previstas no artigo 30.º no seu sítio na Internet, transmitem-nas simultaneamente à CMVM, para efeitos de as tornar acessíveis no ponto de acesso único europeu (ESAP).
 
-2 - O Banco de Portugal, quando publica as informações previstas no n.º 2 do artigo 46.º, e a CMVM, quando publica as informações previstas no n.º 1 do artigo 46.º e nos n.os11 e 12 do artigo 47.º, asseguram que as mesmas são tornadas acessíveis no ESAP.
+2 - O Banco de Portugal, quando publica as informações previstas no n.º 2 do artigo 46.º, e a CMVM, quando publica as informações previstas no n.º 1 do artigo 46.º e nos n.<sup>os </sup>11 e 12 do artigo 47.º, asseguram que as mesmas são tornadas acessíveis no ESAP.
 
 3 - As informações previstas no n.º 1 são:
 
-a) Transmitidas num formato que permita a extração de dados, na aceção do ponto 3 do artigo 2.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023, ou, quando tal for exigido pelo direito da União Europeia, num formato legível por máquina, na aceção do ponto 4 do artigo 2.º desse regulamento;
+a) Transmitidas num formato que permita a extração de dados, na aceção do ponto 3 do artigo 2.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023, ou, quando tal for exigido pelo direito da União Europeia, num formato legível por máquina, na aceção do ponto 4 do artigo 2.º desse regulamento;
 
 b) Acompanhadas dos seguintes metadados:
 
 i) A denominação social da instituição de crédito à qual as informações dizem respeito;
 
-ii) O identificador designado por Legal Entity Identifier, conforme definido no [Decreto-Lei n.º 202/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2015-70300349), de 17 de setembro, da instituição de crédito emitente;
+ii) O identificador designado por Legal Entity Identifier, conforme definido no Decreto-Lei n.º 202/2015, de 17 de setembro, da instituição de crédito emitente;
 
-iii) A dimensão da instituição de crédito emitente por categoria, especificada nos termos da alínea d) do n.º 4 do artigo 7.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
+iii) A dimensão da instituição de crédito emitente por categoria, especificada nos termos da alínea d) do n.º 4 do artigo 7.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
 
 iv) O tipo de informação, classificado nos termos da alínea c) do n.º 4 do mesmo artigo;
 
@@ -2113,25 +2090,25 @@ v) A indicação sobre se as informações contêm dados pessoais.
 
 4 - As informações previstas no n.º 2 são:
 
-a) Transmitidas num formato que permita a extração de dados, na aceção do ponto 3 do artigo 2.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
+a) Transmitidas num formato que permita a extração de dados, na aceção do ponto 3 do artigo 2.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
 
 b) Acompanhadas dos seguintes metadados:
 
 i) A denominação social da instituição de crédito à qual as informações dizem respeito;
 
-ii) Se disponível, o identificador designado por Legal Entity Identifier, conforme definido no [Decreto-Lei n.º 202/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2015-70300349), de 17 de setembro, da instituição de crédito;
+ii) Se disponível, o identificador designado por Legal Entity Identifier, conforme definido no Decreto-Lei n.º 202/2015, de 17 de setembro, da instituição de crédito;
 
-iii) O tipo de informação, classificado nos termos da alínea c) do n.º 4 do artigo 7.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
+iii) O tipo de informação, classificado nos termos da alínea c) do n.º 4 do artigo 7.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
 
 iv) A indicação sobre se as informações contêm dados pessoais.
 
-5 - Para efeitos do disposto na subalínea ii) da alínea b) do n.º 3, as instituições de crédito emitentes obtêm o identificador designado por Legal Entity Identifier, conforme definido no [Decreto-Lei n.º 202/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2015-70300349), de 17 de setembro.
+5 - Para efeitos do disposto na subalínea ii) da alínea b) do n.º 3, as instituições de crédito emitentes obtêm o identificador designado por Legal Entity Identifier, conforme definido no Decreto-Lei n.º 202/2015, de 17 de setembro.
 
-6 - Para efeitos do disposto neste artigo, o organismo de recolha, na aceção do ponto 2 do artigo 2.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023, é a CMVM, exceto quanto às informações previstas no n.º 2 do artigo 46.º, caso em que o organismo de recolha é o Banco de Portugal.»
+6 - Para efeitos do disposto neste artigo, o organismo de recolha, na aceção do ponto 2 do artigo 2.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023, é a CMVM, exceto quanto às informações previstas no n.º 2 do artigo 46.º, caso em que o organismo de recolha é o Banco de Portugal.»
 
 ###### Artigo 13.º — Aditamento ao regime da gestão de ativos
 
-É aditado ao regime da gestão de ativos, aprovado em anexo ao [Decreto-Lei n.º 27/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), de 28 de abril, o artigo 103.º-A, com a seguinte redação:
+É aditado ao regime da gestão de ativos, aprovado em anexo ao Decreto-Lei n.º 27/2023, de 28 de abril, o artigo 103.º-A, com a seguinte redação:
 
 «Artigo 103.º-A
 
@@ -2143,15 +2120,15 @@ Acessibilidade da informação no ponto de acesso único europeu
 
 3 - As informações previstas no n.º 1 são:
 
-a) Transmitidas num formato que permita a extração de dados, na aceção do ponto 3 do artigo 2.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023, ou, quando tal for exigido pelo direito da União Europeia, num formato legível por máquina, na aceção do ponto 4 do artigo 2.º desse regulamento;
+a) Transmitidas num formato que permita a extração de dados, na aceção do ponto 3 do artigo 2.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023, ou, quando tal for exigido pelo direito da União Europeia, num formato legível por máquina, na aceção do ponto 4 do artigo 2.º desse regulamento;
 
 b) Acompanhadas dos seguintes metadados:
 
 i) O nome ou a denominação social, consoante aplicável, do OICVM ao qual as informações dizem respeito;
 
-ii) O identificador designado por Legal Entity Identifier, conforme definido no [Decreto-Lei n.º 202/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2015-70300349), de 17 de setembro, do OICVM;
+ii) O identificador designado por Legal Entity Identifier, conforme definido no Decreto-Lei n.º 202/2015, de 17 de setembro, do OICVM;
 
-iii) A dimensão do OICVM, por categoria, especificada nos termos da alínea d) do n.º 4 do artigo 7.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
+iii) A dimensão do OICVM, por categoria, especificada nos termos da alínea d) do n.º 4 do artigo 7.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
 
 iv) O tipo de informação, classificado nos termos da alínea c) do n.º 4 do mesmo artigo;
 
@@ -2159,21 +2136,21 @@ v) A indicação sobre se as informações contêm dados pessoais.
 
 4 - As informações previstas no n.º 2 são:
 
-a) Transmitidas num formato que permita a extração de dados, na aceção do ponto 3 do artigo 2.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
+a) Transmitidas num formato que permita a extração de dados, na aceção do ponto 3 do artigo 2.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
 
 b) Acompanhadas dos seguintes metadados:
 
 i) O nome ou a denominação social, consoante aplicável, do OICVM ou da sociedade gestora ao qual as informações dizem respeito;
 
-ii) Se disponível, o identificador designado por Legal Entity Identifier, conforme definido no [Decreto-Lei n.º 202/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2015-70300349), de 17 de setembro, do OICVM ou da sociedade gestora, consoante aplicável;
+ii) Se disponível, o identificador designado por Legal Entity Identifier, conforme definido no Decreto-Lei n.º 202/2015, de 17 de setembro, do OICVM ou da sociedade gestora, consoante aplicável;
 
-iii) O tipo de informação, classificado nos termos da alínea c) do n.º 4 do artigo 7.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
+iii) O tipo de informação, classificado nos termos da alínea c) do n.º 4 do artigo 7.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023;
 
 iv) A indicação sobre se as informações contêm dados pessoais.
 
-5 - Para efeitos do disposto na subalínea ii) da alínea b) do n.º 3, os OICVM obtêm o identificador designado por Legal Entity Identifier, conforme definido no [Decreto-Lei n.º 202/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2015-70300349), de 17 de setembro.
+5 - Para efeitos do disposto na subalínea ii) da alínea b) do n.º 3, os OICVM obtêm o identificador designado por Legal Entity Identifier, conforme definido no Decreto-Lei n.º 202/2015, de 17 de setembro.
 
-6 - Para efeitos do disposto neste artigo, a CMVM é o organismo de recolha, na aceção do ponto 2 do artigo 2.º do [Regulamento (UE) 2023/2859](https://data.europa.eu/eli/reg/2023/2859/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023.»
+6 - Para efeitos do disposto neste artigo, a CMVM é o organismo de recolha, na aceção do ponto 2 do artigo 2.º do Regulamento (UE) 2023/2859, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023.»
 
 ###### Artigo 14.º — Alteração sistemática ao Código dos Valores Mobiliários
 
@@ -2181,7 +2158,7 @@ A epígrafe do capítulo v do título iv do Código dos Valores Mobiliários pas
 
 ###### Artigo 15.º — Norma revogatória
 
-São revogados os n.os3 a 5 do artigo 198.º, o artigo 228.º, o n.º 5 do artigo 229.º, o artigo 230.º, o n.º 6 do artigo 257.º-G, o artigo 313.º-D, os n.os14, 16 e 17 do artigo 330.º e o artigo 342.º do Código dos Valores Mobiliários.
+São revogados os n.<sup>os </sup>3 a 5 do artigo 198.º, o artigo 228.º, o n.º 5 do artigo 229.º, o artigo 230.º, o n.º 6 do artigo 257.º-G, o artigo 313.º-D, os n.<sup>os </sup>14, 16 e 17 do artigo 330.º e o artigo 342.º do Código dos Valores Mobiliários.
 
 ###### Artigo 16.º — Disposições finais
 
@@ -2201,13 +2178,15 @@ c) As garantias de proteção conferidas aos investidores pelas sociedades refer
 
 2 - O disposto:
 
-a) Nos n.os1 e 2 do artigo 13.º-C do Código dos Valores Mobiliários produz efeitos no dia 10 de julho de 2026;
+a) Nos n.ºs 1 e 2 do artigo 13.º-C do Código dos Valores Mobiliários produz efeitos no dia 10 de julho de 2026;
 
 b) No artigo 70.º-B do Código das Sociedades Comerciais, no artigo 13.º-C do Código dos Valores Mobiliários e no artigo 103.º-A do regime da gestão de ativos produz efeitos a partir do dia 10 de janeiro de 2028;
 
-c) Nos artigos 26.º-J, 26.º-M, 109.º-A e 377.º-D do Código dos Valores Mobiliários, no artigo 375.º do regime jurídico de acesso e exercício da atividade seguradora e resseguradora, no artigo 50.º-A do Regime Jurídico da Supervisão de Auditoria, no artigo 119.º do regime jurídico da distribuição de seguros e de resseguros, no artigo 231.º do regime jurídico da constituição e do funcionamento dos fundos de pensões e das entidades gestoras de fundos de pensões, no artigo 133.º-A do regime das empresas de investimento, no artigo 30.º-A do regime jurídico das obrigações cobertas e nos artigos 129.º e 262.º do regime da gestão de ativos produz efeitos a partir do dia 10 de janeiro de 2030;
+c) Nos artigos 26.º-J, 26.º-M, 109.º-A e 377.º-D do Código dos Valores Mobiliários, no artigo 85.º-A do regime jurídico de acesso e exercício da atividade seguradora e resseguradora, no artigo 50.º-A do Regime Jurídico da Supervisão de Auditoria, no artigo 119.º do regime jurídico da distribuição de seguros e de resseguros, no artigo 231.º do regime jurídico da constituição e do funcionamento dos fundos de pensões e das entidades gestoras de fundos de pensões, no artigo 133.º-A do regime das empresas de investimento, no artigo 30.º-A do regime jurídico das obrigações cobertas e nos artigos 129.º e 262.º do regime da gestão de ativos produz efeitos a partir do dia 10 de janeiro de 2030;
 
-d) No artigo 16.º-A do [Decreto-Lei n.º 145/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2006-539387), de 31 de julho, na sua redação atual, produz efeitos a partir do dia 10 de janeiro de 2030, sendo a primeira informação disponibilizada pelas entidades regulamentadas à autoridade de recolha competente até 31 de março de 2030, por referência a 31 de dezembro do ano anterior.
+d) No artigo 16.º-A do Decreto-Lei n.º 145/2006, de 31 de julho, na sua redação atual, produz efeitos a partir do dia 10 de janeiro de 2030, sendo a primeira informação disponibilizada pelas entidades regulamentadas à autoridade de recolha competente até 31 de março de 2030, por referência a 31 de dezembro do ano anterior.
+
+> Retificado pelo/a [Declaração de Retificação n.º 35/2026/1 - Diário da República n.º 179/2026, Série I de 2026-09-15](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/35-2026-1171008707), com efeitos a partir de 2026-09-01.
 
 Visto e aprovado em Conselho de Ministros de 11 de junho de 2026. - Luís Montenegro - Paulo Artur dos Santos de Castro de Campos Rangel - Cláudia Maria dos Reis Duarte Melo de Carvalho.
 
@@ -2220,5 +2199,3 @@ O Presidente da República, António José Martins Seguro.
 Referendado em 4 de agosto de 2026.
 
 O Primeiro-Ministro, Luís Montenegro.
-
-119949458

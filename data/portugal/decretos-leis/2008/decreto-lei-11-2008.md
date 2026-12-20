@@ -114,18 +114,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/11/2008/p/cons/20230403/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34455775
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34455775
-  retrieved_at: '2026-10-22T11:43:00Z'
+  retrieved_at: '2026-12-20T10:23:33Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: dc04fd776312835c9dba85d311f483d66775cf8f2fba19b350c39bd0ebabdb77
+  source_sha256: 6302c56f533cc928cfabd79fbd1aa46cb7e9d236a596ce914d67300af7c435dd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:43:00Z'
+  generated_at: '2026-12-20T10:23:33Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-11-2008.versoes.json.
 reuse:
   status: permitted
@@ -169,16 +169,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:43:00Z'
+  checked_at: '2026-12-20T10:23:33Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 11/2008
-
-Decreto-Lei n.º 11/2008
-
-de 17 de Janeiro
 
 A Lei n.º 147/99, de 1 de Setembro, que aprovou a lei de protecção de crianças e jovens em perigo, foi presidida por preocupações de prevenção e protecção das crianças e dos jovens, no sentido de evitar situações de perigo e de criar medidas de promoção e de protecção, numa abordagem integrada dos direitos da criança por forma a garantir o seu bem-estar e desenvolvimento integral.
 

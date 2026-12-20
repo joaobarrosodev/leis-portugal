@@ -1,0 +1,475 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:190872:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-75452741",
+ "dre_path": "/dr/detalhe/decreto-lei/248-2012-190872",
+ "source_lastmod": "2026-12-10",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "75449663",
+    "75449664",
+    "1202904075",
+    "75449666",
+    "75449667",
+    "75449668",
+    "75449669",
+    "75449670",
+    "75449671",
+    "75449672",
+    "75449673",
+    "75449674",
+    "75451875",
+    "75451876",
+    "75451877",
+    "75451878",
+    "75451879",
+    "75451880",
+    "75451881",
+    "75451882",
+    "75451883",
+    "75451884",
+    "75451885",
+    "75451886",
+    "75451887",
+    "75451888",
+    "75451889",
+    "75451890",
+    "75451891",
+    "75451892",
+    "75451893",
+    "75451894",
+    "75451895",
+    "75451896",
+    "75451897",
+    "75451898",
+    "75451899",
+    "75451900",
+    "75451901",
+    "75451902",
+    "75451903",
+    "75451904",
+    "75451905",
+    "75451906",
+    "75451907",
+    "75451908",
+    "75451909",
+    "75451910",
+    "75451911",
+    "75451912"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "75449663": {
+   "fragment_id": "75452742",
+   "type": 15,
+   "heading": "Diploma",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "de 21 de novembro\n\nO papel dos corpos de bombeiros profissionais, mistos ou voluntários, no socorro às populações em Portugal é, como é publicamente reconhecido, absolutamente fundamental, sem prejuízo da existência de outros agentes ou forças de intervenção de proteção e socorro.\n\nO Decreto-Lei n.º 247/2007, de 27 de junho, veio estabelecer o regime jurídico aplicável à constituição, organização, funcionamento e extinção dos corpos de bombeiros, no território continental, operando uma profunda mudança ao nível da estruturação dos corpos de bombeiros e da sua articulação operacional, promovendo uma redução do número de quadros e definindo as bases da atividade operacional.\n\nDecorridos mais de cinco anos sobre a vigência do referido diploma, constata-se a necessidade de se proceder a alguns reajustamentos, fundamentalmente, no âmbito da organização e funcionamento dos bombeiros, essenciais ao eficaz cumprimento da sua missão, com vista a garantir a melhoria da qualidade da prestação do socorro às populações e das ações de proteção civil.\n\nDe entre as alterações introduzidas destaca-se o aumento da liberdade de organização dos corpos de bombeiros, esperando com isso obter resultados positivos no sentido de maior eficiência operacional e de gestão dos corpos de bombeiros. Assim, no que concerne à definição das áreas de atuação dos corpos de bombeiros, permite-se que, existindo diferentes corpos de bombeiros no mesmo município, a respetiva área de atuação não coincida necessariamente com as fronteiras das freguesias, ao mesmo tempo que se prevê, na falta de acordo entre os corpos de bombeiros, a possibilidade de a Autoridade Nacional de Proteção Civil fixar áreas de atuação não coincidentes com os limites das freguesias.\n\nNo que diz respeito às forças conjuntas e aos agrupamentos, do ponto de vista geográfico, o concelho deixa de constituir o limite à respetiva criação. A única limitação geográfica passa a ser a da contiguidade das áreas de atuação dos corpos de bombeiros em causa.\n\nAdicionalmente, prevê-se a possibilidade de agrupamentos não só entre associações humanitárias de bombeiros, mas também entre quaisquer entidades detentoras de corpos de bombeiros.\n\nProcurou-se ainda reunir num mesmo diploma a regulamentação dos quadros de pessoal dos corpos de bombeiros pertencentes a municípios, prevendo-se quadros distintos para bombeiros voluntários e profissionais e a carreira de bombeiro especialista. A regulamentação dos quadros dos corpos de bombeiros pertencentes a municípios far-se-á em diploma próprio.\n\nFinalmente, cria-se uma obrigação de as entidades detentoras de corpos de bombeiros atualizarem permanentemente a informação necessária dos beneficiários do seguro de acidentes pessoais, via Recenseamento Nacional dos Bombeiros Portugueses.\n\nFoi ouvida a Associação Nacional de Municípios Portugueses.\n\nFoi promovida a audição da Associação Nacional de Freguesias.\n\nO presente diploma foi objeto de apreciação pública, tendo sido publicado na separata n.º 4 do Boletim do Trabalho e Emprego, de 9 de julho de 2012.\n\nAssim:\n\nNos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:"
+  },
+  "75449664": {
+   "fragment_id": "75452743",
+   "type": 11,
+   "heading": "Artigo 1.º — Objeto",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 1.º — Objeto\n\nO presente diploma procede à primeira alteração ao Decreto-Lei n.º 247/2007, de 27 de junho, que define o regime jurídico aplicável à constituição, organização, funcionamento e extinção dos corpos de bombeiros, no território continental."
+  },
+  "1202904075": {
+   "fragment_id": "75452744",
+   "type": 11,
+   "heading": "Artigo 2.º — Alteração ao Decreto-Lei n.º 247/2007, de 27 de junho",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 4/2013 - Diário da República n.º 13/2013, Série I de 2013-01-18](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/4-2013-257041), com efeitos a partir de 2012-11-21."
+   ],
+   "markdown": "###### Artigo 2.º — Alteração ao Decreto-Lei n.º 247/2007, de 27 de junho\n\nOs artigos 4.º, 5.º, 6.º, 9.º, 10.º, 11.º, 12.º, 13.º, 14.º, 15.º, 18.º, 20.º, 21.º, 24.º e 29.º do Decreto-Lei n.º 247/2007, de 27 de junho, passam a ter a seguinte redação:\n\n«Artigo 4.º\n\n[...]\n\n1 - ...\n\n2 - ...\n\n3 - ...\n\n4 - A criação de corpos de bombeiros depende de autorização da ANPC.\n\n5 - A extinção de um corpo de bombeiros pela ANPC tem em conta os fatores previstos no n.º 3 e pode ter lugar quando esse corpo de bombeiros, de forma continuada e prolongada no tempo, tenha deixado de assegurar o pleno cumprimento das suas missões, careça dos recursos materiais e dos recursos humanos aptos, qualificados e habilitados, necessários ao cumprimento dessas missões ou desenvolva a sua atividade de forma que viole gravemente as normas que lhe são aplicáveis.\n\n6 - (Anterior proémio do n.º 5.)\n\na) [Anterior alínea a) do n.º 5.]\n\nb) [Anterior alínea b) do n.º 5.]\n\nc) [Anterior alínea c) do n.º 5.]\n\nd) Associação Nacional de Bombeiros Profissionais.\n\n7 - (Anterior n.º 6.)\n\n8 - (Anterior n.º 7.)\n\n9 - A ANPC pode suspender total ou parcialmente a atividade de um corpo de bombeiros detido por uma associação humanitária de bombeiros, em caso de manifesta carência de recursos materiais ou de recursos humanos qualificados necessários para o cumprimento das suas missões, bem como em caso de grave e reiterado incumprimento dessas missões ou das normas aplicáveis à atividade dos corpos de bombeiros.\n\n10 - Os bombeiros pertencentes a um corpo de bombeiros detido por uma associação humanitária de bombeiros, que seja extinto, podem ser afetos a outros corpos de bombeiros, nos termos a definir por despacho do presidente da ANPC.\n\nArtigo 5.º\n\n[...]\n\n1 - ...\n\na) ...\n\nb) Se existirem vários corpos de bombeiros voluntários no mesmo município, as diferentes áreas de atuação correspondem a uma parcela que coincide, em regra, com uma ou mais freguesias contíguas.\n\n2 - No caso previsto na alínea b) do número anterior, quando exista acordo entre os corpos de bombeiros e parecer favorável da câmara municipal e do comandante operacional distrital, pode a ANPC fixar áreas de atuação não coincidentes com os limites da freguesia ou, mesmo na falta de acordo, quando seja considerado necessário para assegurar a rapidez e prontidão do socorro.\n\n3 - Havendo no mesmo município um corpo de bombeiros profissional ou misto detido por município e um ou mais corpos de bombeiros voluntários ou mistos detidos por associações humanitárias, a responsabilidade de atuação prioritária cabe ao corpo de bombeiros profissional ou, quando este não exista, ao corpo de bombeiros misto detido por município, sem prejuízo de eventual primeira intervenção de algum dos outros em benefício da rapidez e prontidão do socorro.\n\n4 - Fora dos casos previstos no número anterior, havendo no mesmo município vários corpos de bombeiros voluntários ou mistos detidos pelas associações humanitárias, a responsabilidade de atuação prioritária cabe ao corpo de bombeiros da respetiva área de atuação, ainda que exista intervenção conjunta de outros corpos de bombeiros, sem prejuízo de eventual primeira intervenção de algum dos outros em benefício da rapidez e prontidão do socorro.\n\nArtigo 6.º\n\n[...]\n\n1 - ...\n\na) ...\n\nb) Coordenação, inspeção técnica e comando operacional integrado, no âmbito e de acordo com o sistema integrado de operações de proteção e socorro (SIOPS);\n\nc) ...\n\nd) ...\n\n2 - ...\n\n3 - As câmaras municipais dão conhecimento à ANPC dos regulamentos internos e dos quadros de pessoal dos respetivos corpos de bombeiros.\n\nArtigo 9.º\n\n[...]\n\n1 - Os quadros dos corpos de bombeiros profissionais e mistos detidos pelos municípios, bem como dos corpos privativos de bombeiros, estruturam-se de acordo com o regime a definir em diploma próprio.\n\n2 - Os bombeiros que compõem os corpos de bombeiros voluntários ou mistos detidos por associações humanitárias de bombeiros, integram os seguintes quadros de pessoal:\n\na) ...\n\nb) ...\n\nc) ...\n\nd) ...\n\n3 - ...\n\n4 - O quadro ativo é constituído pelos elementos pertencentes às respetivas carreiras e aptos para a execução das missões a que se refere o artigo 3.º, normalmente integrados em equipas, em cumprimento das ordens que lhes são determinadas pela hierarquia, bem como das normas e procedimentos estabelecidos.\n\n5 - O quadro de reserva é constituído pelos elementos que atinjam o limite de idade para permanecer na sua categoria ou que, não podendo permanecer no quadro ativo por motivos profissionais ou pessoais, o requeiram e obtenham aprovação do comandante do corpo de bombeiros, e ainda pelos elementos, que nos últimos 12 meses, não tenham cumprido o serviço operacional previsto no artigo 17.º\n\n6 - O quadro de honra é constituído pelos elementos com 40 ou mais anos de idade que, com zelo, dedicação, disponibilidade e abnegação, exerceram funções ou prestaram serviço efetivo durante 15 ou mais anos, sem qualquer punição disciplinar nos últimos três anos, nos quadros de comando ou ativo de um corpo de bombeiros, e ainda aqueles que, independentemente da idade e do tempo de serviço prestado, adquiriram incapacidade por doença ou acidente ocorrido em serviço ou tenham prestado serviços de caráter relevante à causa dos bombeiros.\n\nArtigo 10.º\n\n[...]\n\n1 - ...\n\n2 - A estrutura do quadro de comando dos corpos de bombeiros voluntários ou mistos detidos pelas associações humanitárias de bombeiros tem a dotação máxima de cinco elementos.\n\n3 - ...\n\n4 - ...\n\n5 - ...\n\nArtigo 11.º\n\n[...]\n\n1 - Os bombeiros voluntários dos quadros de comando e ativo dos corpos de bombeiros voluntários e mistos podem encontrar-se nas situações de atividade ou inatividade.\n\n2 - ...\n\na) Os que estão no gozo autorizado de férias ou de licença por doença, por acidente em serviço, maternidade ou paternidade, nos termos da lei;\n\nb) ...\n\nc) ...\n\n3 - ...\n\n4 - Aos elementos que integram o quadro de comando não é aplicável o disposto na alínea a) do número anterior.\n\n5 - (Anterior n.º 4.)\n\n6 - (Anterior n.º 5.)\n\nArtigo 12.º\n\n[...]\n\n1 - A estrutura do quadro de comando nos corpos mistos e voluntários detidos pelas associações humanitárias de bombeiros é composta por:\n\na) ...\n\nb) ...\n\nc) ...\n\n2 - O comando do corpo de bombeiros tem por atribuições organizar, comandar e coordenar as atividades exercidas pelo respetivo corpo, incluindo, a nível operacional, a definição estratégica dos objetivos e das missões a desempenhar no âmbito da competente área de atuação.\n\n3 - Ao comandante compete o comando, direção, administração e organização da atividade do corpo de bombeiros, sendo o primeiro responsável pelo desempenho do corpo de bombeiros e dos seus elementos, no cumprimento das missões que lhes são cometidas, sem prejuízo dos poderes da entidade detentora do corpo de bombeiros e da ANPC.\n\n4 - Ao 2.º comandante compete coadjuvar o comandante, substituí-lo nas suas ausências e impedimentos e superintender a atividade do Núcleo de Apoio e Estado-Maior.\n\n5 - Aos adjuntos de comando compete apoiar o comandante e o 2.º comandante, bem como superintender a atividade da estrutura operacional, nas áreas atribuídas pelo comandante.\n\n6 - A estrutura do comando dos corpos de bombeiros é composta:\n\na) Nos corpos de bombeiros voluntários ou mistos de tipo 4 e tipo 3, por um comandante, um 2.º comandante e um adjunto;\n\nb) Nos corpos de bombeiros voluntários ou mistos de tipo 2, por um comandante, um 2.º comandante e dois adjuntos;\n\nc) Nos corpos de bombeiros voluntários ou mistos de tipo 1, por um comandante, um 2.º comandante e três adjuntos.\n\nArtigo 13.º\n\n[...]\n\n1 - O quadro ativo compreende as seguintes carreiras:\n\na) ...\n\nb) ...\n\nc) Carreira de bombeiro especialista.\n\n2 - ...\n\n3 - ...\n\n4 - À carreira de bombeiro especialista correspondem funções especializadas de apoio e socorro.\n\nArtigo 14.º\n\n[...]\n\n1 - ...\n\n2 - Os elementos do quadro de reserva podem solicitar o seu regresso ao quadro ativo, desde que exista vaga no respetivo quadro e para tal reúnam condições físicas e técnicas, nomeadamente quanto à instrução e formação consideradas necessárias para o desempenho do exercício da função.\n\n3 - No caso previsto na alínea d) do n.º 1, os elementos só podem solicitar o seu regresso ao quadro ativo decorridos 90 dias a contar da data da sua transição para o quadro de reserva e verificados os pressupostos referidos no número anterior.\n\n4 - Compete ao comandante do corpo de bombeiros verificar se os elementos do quadro de reserva que requeiram o regresso ao quadro ativo reúnem ou não as condições necessárias referidas no n.º 2.\n\n5 - O regresso ao quadro ativo não pode ser autorizado mais que cinco vezes a cada bombeiro, no decurso da sua carreira.\n\n6 - Nas situações previstas nas alíneas b) e d) do n.º 1, o limite de tempo de permanência no quadro de reserva é de 10 anos, findo o qual o bombeiro é excluído dos quadros, sem prejuízo de poder requerer a sua passagem para o quadro de honra.\n\n7 - Na situação prevista no número anterior, o bombeiro perde o vínculo ao corpo de bombeiros, salvo se transitar para o quadro de honra.\n\n8 - Os elementos do quadro de reserva devem ser dotados de fardamento e equipamento adequado e incluídos em apólice especial de seguros de acidentes pessoais, desde que lhes sejam atribuídas as funções ou missões referidas no número seguinte.\n\n9 - O comandante do corpo de bombeiros pode acordar com os elementos que integram o quadro de reserva a execução das seguintes funções ou missões:\n\na) [Anterior alínea a) do n.º 4.]\n\nb) [Anterior alínea b) do n.º 4.]\n\nc) Colaborar nas diversas atividades desenvolvidas pelo corpo de bombeiros, compatíveis com as respetivas capacidades físicas e aptidões técnicas.\n\n10 - Aos elementos que integram o quadro de reserva está vedado o exercício de qualquer atividade operacional.\n\n11 - O tempo decorrido na situação de reserva não é considerado para efeitos de contagem de tempo de serviço.\n\nArtigo 15.º\n\n[...]\n\n1 - Podem ingressar no quadro de honra, no cargo que detinham, os elementos do quadro de comando que:\n\na) Tenham 40 ou mais anos de idade e exercido funções de comando durante mais de 15 anos;\n\nb) Tenham 40 ou mais anos de idade e prestado serviço efetivo, no corpo de bombeiros, com zelo, dedicação, disponibilidade e abnegação, durante mais de 20 anos, com pelo menos 10 anos de funções no quadro de comando;\n\nc) Independentemente da idade e do tempo de serviço, tenham adquirido incapacidade física em resultado de doença ou acidente ocorridos no exercício das funções de comando;\n\nd) Independentemente da idade e do tempo de serviço, tenham prestado serviços à causa dos bombeiros nas funções de comando, classificados, justificadamente, como de caráter excecional.\n\n2 - Podem ingressar no quadro de honra os elementos do quadro ativo que:\n\na) Tenham 40 ou mais anos de idade e prestado serviço efetivo, com zelo, dedicação, disponibilidade e abnegação, durante mais de 15 anos;\n\nb) Independentemente da idade e do tempo de serviço, tenham adquirido incapacidade física em resultado de doença ou acidente ocorridos em serviço;\n\nc) Independentemente da idade e do tempo de serviço, tenham prestado serviços à causa dos bombeiros, classificados, justificadamente, como de caráter excecional.\n\n3 - Podem ingressar no quadro de honra os elementos do quadro de reserva que venham a reunir os requisitos previstos no número anterior.\n\n4 - Para efeitos do disposto na alínea d) do n.º 1 e da alínea c) do n.º 2, o elemento deverá ser titular de medalha de mérito de proteção e socorro com o distintivo azul, estabelecida na portaria n.º 980-A/2006 (2.ª série), de 14 de junho, conferida pelo Ministro da Administração Interna ou pelo presidente da ANPC, ou distinção honorífica atribuída pela Liga dos Bombeiros Portugueses, designadamente, a fénix de honra, o crachá de ouro ou a medalha de coragem e abnegação.\n\n5 - (Anterior n.º 2.)\n\n6 - O ingresso no quadro de honra de elementos do quadro ativo permite a promoção, a título honorífico, à categoria seguinte da que era exercida na respetiva carreira do quadro ativo, desde que requerida pelo interessado, obtido o parecer favorável das entidades referidas no número anterior.\n\n7 - O comandante do corpo de bombeiros pode acordar com os elementos que integram o quadro de honra a execução das seguintes funções ou missão:\n\na) [Anterior alínea a) do n.º 4.]\n\nb) [Anterior alínea b) do n.º 4.]\n\nc) [Anterior alínea c) do n.º 4.]\n\n8 - (Anterior n.º 5.)\n\n9 - Aos elementos que integram o quadro de honra está vedado o exercício de qualquer atividade operacional.\n\n10 - Os elementos do quadro de honra não podem solicitar o seu regresso ao quadro ativo, podendo, no entanto, ser nomeados para a estrutura de comando.\n\nArtigo 18.º\n\n[...]\n\n1 - Podem ser criadas forças conjuntas, constituídas por elementos pertencentes a diferentes corpos de bombeiros, cujas áreas de atuação sejam contíguas, com o objetivo de desenvolverem a sua atividade de forma partilhada.\n\n2 - A criação de forças conjuntas depende de autorização da ANPC.\n\n3 - O regime da criação, funcionamento e comando das forças conjuntas é aprovado por portaria do membro do Governo responsável pela área da proteção civil.\n\nArtigo 20.º\n\n[...]\n\n1 - A instrução do pessoal dos corpos de bombeiros é ministrada sob a direção e orientação do comandante, de acordo com programa previamente estabelecido e aprovado pela ANPC, ouvidos a Escola Nacional de Bombeiros, enquanto autoridade pedagógica da formação, e o Conselho Nacional de Bombeiros.\n\n2 - A instrução visa o treino e o saber-fazer, através do aperfeiçoamento permanente dos conhecimentos adquiridos pelo pessoal dos corpos de bombeiros nas ações de formação.\n\n3 - (Anterior n.º 2.)\n\nArtigo 21.º\n\n[...]\n\n1 - Os elementos do quadro de comando e do quadro ativo, que se encontrem na situação de atividade, têm direito à formação adequada para o exercício da missão de socorro e ainda à frequência de cursos, colóquios, seminários e outras ações destinadas ao aperfeiçoamento técnico.\n\n2 - A formação compreende as seguintes modalidades:\n\na) Formação inicial, destinada a habilitar os cadetes e estagiários para o ingresso na carreira de bombeiro;\n\nb) Formação inicial, destinada a habilitar os estagiários para o ingresso nas carreiras de oficial bombeiro e de bombeiro especialista;\n\nc) Formação de acesso, destinada a todos os elementos das carreiras de oficial bombeiro e bombeiro, necessária à progressão na carreira;\n\nd) Formação de quadro de comando, destinada a habilitar os elementos nomeados para o exercício dos cargos.\n\n3 - O comandante elabora, até 31 de outubro de cada ano, um plano de necessidades de formação inicial e acesso para o pessoal do seu corpo de bombeiros para o ano seguinte, do qual dá conhecimento à entidade detentora e remete à ANPC para efeitos de planeamento.\n\n4 - (Anterior n.º 2.)\n\n5 - Compete à ANPC assegurar as ações de formação necessárias ao ingresso nas estruturas de comando, ao ingresso e acesso na carreira de oficial bombeiro, ao acesso na carreira de bombeiro e ao ingresso na carreira de bombeiro especialista.\n\nArtigo 24.º\n\n[...]\n\n1 - ...\n\n2 - Os corpos de bombeiros, através da sua entidade detentora, devem manter permanentemente atualizada no Recenseamento Nacional dos Bombeiros Portugueses, por via informática, a informação sobre os seus quadros ativo, de reserva e de honra, com base nos elementos fornecidos pelo comandante.\n\nArtigo 29.º\n\n[...]\n\n1 - ...\n\n2 - ...\n\n3 - O universo de recrutamento das escolas de infantes é feito de entre indivíduos com idades entre os seis e os 13 anos.\n\n4 - O universo de recrutamento das escolas de cadetes é feito de entre indivíduos com idades entre os 14 e os 16 anos.\n\n5 - A matéria objeto da formação a que se refere o n.º 2 articula-se com a área de formação cívica ministrada no ensino básico, nos termos a regulamentar por despacho dos membros do Governo responsáveis pelas áreas da proteção civil e da educação.\n\n6 - ...\n\n7 - ...»\n\n> Retificado pelo/a [Declaração de Retificação n.º 4/2013 - Diário da República n.º 13/2013, Série I de 2013-01-18](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/4-2013-257041), com efeitos a partir de 2012-11-21."
+  },
+  "75449666": {
+   "fragment_id": "75452745",
+   "type": 11,
+   "heading": "Artigo 3.º — Aditamento ao Decreto-Lei n.º 247/2007, de 27 de junho",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 3.º — Aditamento ao Decreto-Lei n.º 247/2007, de 27 de junho\n\nSão aditados ao Decreto-Lei n.º 247/2007, de 27 de junho, os artigos 18.º-A e 19.º-A, com a seguinte redação:\n\n«Artigo 18.º-A\n\nAgrupamentos\n\n1 - Podem ser criados agrupamentos de corpos de bombeiros que integrem uma parte ou a totalidade dos elementos pertencentes a diferentes corpos de bombeiros cujas áreas de atuação sejam contíguas.\n\n2 - A constituição de agrupamentos de corpos de bombeiros depende da criação prévia de agrupamentos de associações humanitárias ou de outras entidades detentoras de corpos de bombeiros.\n\n3 - A criação de agrupamentos de corpos de bombeiros depende de autorização da ANPC.\n\n4 - O regime da criação, funcionamento, comando e financiamento dos agrupamentos de corpos de bombeiros é aprovado por portaria do membro do Governo responsável pela área da proteção civil.\n\nArtigo 19.º-A\n\nDispositivo operacional dos corpos de bombeiros\n\nÉ definido por portaria do membro do Governo responsável pela área da proteção civil o dispositivo operacional dos corpos de bombeiros, para efeitos de coordenação, comando e controlo, em articulação com a ANPC e as câmaras municipais das áreas de atuação envolvidas.»"
+  },
+  "75449667": {
+   "fragment_id": "75452746",
+   "type": 11,
+   "heading": "Artigo 4.º — Norma revogatória",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 4.º — Norma revogatória\n\nÉ revogado o artigo 22.º do Decreto-Lei n.º 247/2007, de 27 de junho."
+  },
+  "75449668": {
+   "fragment_id": "75452747",
+   "type": 11,
+   "heading": "Artigo 5.º — Republicação",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 5.º — Republicação\n\n1 - É republicado em anexo ao presente diploma, do qual faz parte integrante, o Decreto-Lei n.º 247/2007, de 27 de junho, com a redação atual.\n\n2 - Para efeitos de republicação, onde se lê «membro do Governo responsável pela área da administração interna» deve ler-se «membro do Governo responsável pela área da proteção civil»."
+  },
+  "75449669": {
+   "fragment_id": "75452748",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "Visto e aprovado em Conselho de Ministros de 27 de setembro de 2012. - Pedro Passos Coelho - Vítor Louçã Rabaça Gaspar - Miguel Bento Martins Costa Macedo e Silva - Nuno Paulo de Sousa Arrobas Crato.\n\nPromulgado em 12 de novembro de 2012.\n\nPublique-se.\n\nO Presidente da República, Aníbal Cavaco Silva.\n\nReferendado em 15 de novembro de 2012.\n\nO Primeiro-Ministro, Pedro Passos Coelho."
+  },
+  "75449670": {
+   "fragment_id": "75452749",
+   "type": 14,
+   "heading": "Anexo — (a que se refere o n.º 1 do artigo 5.º)",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "## Anexo — (a que se refere o n.º 1 do artigo 5.º)\n\nRepublicação do Decreto-Lei n.º 247/2007, de 27 de junho"
+  },
+  "75449671": {
+   "fragment_id": "75452750",
+   "type": 1,
+   "heading": "Capítulo I — Disposições gerais",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo I — Disposições gerais"
+  },
+  "75449672": {
+   "fragment_id": "75452751",
+   "type": 11,
+   "heading": "Artigo 1.º — Objeto",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 1.º — Objeto\n\nO presente decreto-lei define o regime jurídico aplicável à constituição, organização, funcionamento e extinção dos corpos de bombeiros, no território continental."
+  },
+  "75449673": {
+   "fragment_id": "75452752",
+   "type": 11,
+   "heading": "Artigo 2.º — Definições",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 2.º — Definições\n\nPara efeitos do presente decreto-lei entende-se por:\n\na) «Área de atuação» a área geográfica predefinida, na qual um corpo de bombeiros opera regularmente e ou é responsável pela primeira intervenção;\n\nb) «Bombeiro» o indivíduo que, integrado de forma profissional ou voluntária num corpo de bombeiros, tem por atividade cumprir as missões do corpo de bombeiros, nomeadamente a proteção de vidas humanas e bens em perigo, mediante a prevenção e extinção de incêndios, o socorro de feridos, doentes ou náufragos e a prestação de outros serviços previstos nos regulamentos internos e demais legislação aplicável;\n\nc) «Corpo de bombeiros» a unidade operacional, oficialmente homologada e tecnicamente organizada, preparada e equipada para o cabal exercício das missões atribuídas pelo presente decreto-lei e demais legislação aplicável;\n\nd) «Entidade detentora de corpo de bombeiros» a entidade pública ou privada que cria, detém e mantém em atividade um corpo de bombeiros com observância do disposto no presente decreto-lei e demais legislação aplicável;\n\ne) «Unidade de comando» o princípio de organização dos corpos de bombeiros que determina que todos os seus elementos atuam sob um comando hierarquizado único."
+  },
+  "75449674": {
+   "fragment_id": "75452753",
+   "type": 11,
+   "heading": "Artigo 3.º — Missão dos corpos de bombeiros",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 3.º — Missão dos corpos de bombeiros\n\n1 - Constitui missão dos corpos de bombeiros:\n\na) A prevenção e o combate a incêndios;\n\nb) O socorro às populações, em caso de incêndios, inundações, desabamentos e, de um modo geral, em todos os acidentes;\n\nc) O socorro a náufragos e buscas subaquáticas;\n\nd) O socorro e transporte de acidentados e doentes, incluindo a urgência pré-hospitalar, no âmbito do sistema integrado de emergência médica;\n\ne) A emissão, nos termos da lei, de pareceres técnicos em matéria de prevenção e segurança contra riscos de incêndio e outros sinistros;\n\nf) A participação em outras atividades de proteção civil, no âmbito do exercício das funções específicas que lhes forem cometidas;\n\ng) O exercício de atividades de formação e sensibilização, com especial incidência para a prevenção do risco de incêndio e acidentes junto das populações;\n\nh) A participação em outras ações e o exercício de outras atividades, para as quais estejam tecnicamente preparados e se enquadrem nos seus fins específicos e nos fins das respetivas entidades detentoras;\n\ni) A prestação de outros serviços previstos nos regulamentos internos e demais legislação aplicável.\n\n2 - O exercício da atividade definida nas alíneas a), b), c) e e) do número anterior é exclusivo dos corpos de bombeiros e demais agentes de proteção civil."
+  },
+  "75451875": {
+   "fragment_id": "75452754",
+   "type": 1,
+   "heading": "Capítulo II — Criação e extinção, área de atuação e tutela",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo II — Criação e extinção, área de atuação e tutela"
+  },
+  "75451876": {
+   "fragment_id": "75452755",
+   "type": 8,
+   "heading": "Secção I — Criação e extinção, área de atuação e tutela",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "#### Secção I — Criação e extinção, área de atuação e tutela"
+  },
+  "75451877": {
+   "fragment_id": "75452756",
+   "type": 11,
+   "heading": "Artigo 4.º — Criação e extinção de corpos de bombeiros",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 4.º — Criação e extinção de corpos de bombeiros\n\n1 - A criação de corpos de bombeiros pode ser promovida pelas seguintes entidades:\n\na) Municípios;\n\nb) Associações humanitárias de bombeiros;\n\nc) Outras pessoas coletivas privadas que pretendam criar corpos privativos de bombeiros.\n\n2 - O processo de extinção de corpos de bombeiros deve ser promovido pelas entidades suas detentoras ou pela Autoridade Nacional de Proteção Civil (ANPC), ouvida a entidade detentora.\n\n3 - A criação e extinção dos corpos de bombeiros devem resultar de uma ponderação técnica dos riscos, dos tempos de atuação na área a proteger e das condições humanas, técnicas e operacionais disponíveis nos corpos de bombeiros existentes e sua articulação na correspondente área municipal.\n\n4 - A criação de corpos de bombeiros depende de autorização da ANPC.\n\n5 - A extinção de um corpo de bombeiros pela ANPC tem em conta os fatores previstos no n.º 3 e pode ter lugar quando esse corpo de bombeiros, de forma continuada e prolongada no tempo, tenha deixado de assegurar o pleno cumprimento das suas missões, careça dos recursos materiais e dos recursos humanos aptos, qualificados e habilitados, necessários ao cumprimento dessas missões ou desenvolva a sua atividade de forma que viole gravemente as normas que lhe são aplicáveis.\n\n6 - A criação e extinção de corpos de bombeiros voluntários ou mistos, da iniciativa de associações humanitárias de bombeiros, são precedidas de parecer das seguintes entidades:\n\na) Câmara municipal da área de atuação do corpo de bombeiros;\n\nb) Juntas de freguesia da área a proteger;\n\nc) Liga dos Bombeiros Portugueses;\n\nd) Associação Nacional de Bombeiros Profissionais.\n\n7 - O parecer do órgão referido na alínea a) do número anterior relativo à criação dos corpos de bombeiros, quando negativo, é vinculativo.\n\n8 - As condições de criação de corpos privativos de bombeiros são definidas por diploma próprio.\n\n9 - A ANPC pode suspender total ou parcialmente a atividade de um corpo de bombeiros detido por uma associação humanitária de bombeiros, em caso de manifesta carência de recursos materiais ou de recursos humanos qualificados necessários para o cumprimento das suas missões, bem como em caso de grave e reiterado incumprimento dessas missões ou das normas aplicáveis à atividade dos corpos de bombeiros.\n\n10 - Os bombeiros pertencentes a um corpo de bombeiros detido por uma associação humanitária de bombeiros, que seja extinto, podem ser afetos a outros corpos de bombeiros, nos termos a definir por despacho do presidente da ANPC."
+  },
+  "75451878": {
+   "fragment_id": "75452757",
+   "type": 11,
+   "heading": "Artigo 5.º — Áreas de atuação",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 5.º — Áreas de atuação\n\n1 - Cada corpo de bombeiros tem a sua área de atuação definida pela ANPC, ouvido o Conselho Nacional de Bombeiros, de acordo com os seguintes princípios:\n\na) A área de atuação de cada corpo de bombeiros é correspondente à do município onde se insere, se for o único existente;\n\nb) Se existirem vários corpos de bombeiros voluntários no mesmo município, as diferentes áreas de atuação correspondem a uma parcela que coincide, em regra, com uma ou mais freguesias contíguas.\n\n2 - No caso previsto na alínea b) do número anterior, quando exista acordo entre os corpos de bombeiros e parecer favorável da câmara municipal e do comandante operacional distrital, pode a ANPC fixar áreas de atuação não coincidentes com os limites da freguesia ou, mesmo na falta de acordo, quando seja considerado necessário para assegurar a rapidez e prontidão do socorro.\n\n3 - Havendo no mesmo município um corpo de bombeiros profissional ou misto detido por município e um ou mais corpos de bombeiros voluntários ou misto detidos por associações humanitárias, a responsabilidade de atuação prioritária cabe ao corpo de bombeiros profissional ou, quando este não exista, ao corpo de bombeiros misto detido por município, sem prejuízo de eventual primeira intervenção de algum dos outros em benefício da rapidez e prontidão do socorro.\n\n4 - Fora dos casos previstos no número anterior, havendo no mesmo município vários corpos de bombeiros voluntários ou mistos detidos pelas associações humanitárias, a responsabilidade de atuação prioritária cabe ao corpo de bombeiros da respetiva área de atuação, ainda que exista intervenção conjunta de outros corpos de bombeiros, sem prejuízo de eventual primeira intervenção de algum dos outros em benefício da rapidez e prontidão do socorro."
+  },
+  "75451879": {
+   "fragment_id": "75452758",
+   "type": 11,
+   "heading": "Artigo 6.º — Tutela",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 6.º — Tutela\n\n1 - Ressalvando a autonomia das entidades detentoras de corpos de bombeiros e sem prejuízo do disposto no presente decreto-lei, a ANPC exerce a tutela sobre os corpos de bombeiros nos seguintes termos:\n\na) Definição das áreas de atuação;\n\nb) Coordenação, inspeção técnica e comando operacional integrado, no âmbito e de acordo com o sistema integrado de operações de proteção e socorro (SIOPS);\n\nc) Homologação da adequação técnico-operacional de veículos e definição das características técnicas de veículos e equipamentos;\n\nd) Definição dos programas de formação e de instrução.\n\n2 - A tutela da ANPC sobre os corpos de bombeiros mistos ou voluntários criados e detidos pelas associações humanitárias de bombeiros é exercida, ainda, nas seguintes áreas:\n\na) Aprovação dos regulamentos internos;\n\nb) Homologação dos quadros de pessoal.\n\n3 - As câmaras municipais dão conhecimento à ANPC dos regulamentos internos e dos quadros de pessoal dos respetivos corpos de bombeiros."
+  },
+  "75451880": {
+   "fragment_id": "75452759",
+   "type": 8,
+   "heading": "Secção II — Organização dos corpos de bombeiros",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "#### Secção II — Organização dos corpos de bombeiros"
+  },
+  "75451881": {
+   "fragment_id": "75452760",
+   "type": 11,
+   "heading": "Artigo 7.º — Espécies de corpos de bombeiros",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 7.º — Espécies de corpos de bombeiros\n\n1 - Nos municípios podem existir os seguintes corpos de bombeiros:\n\na) Corpos de bombeiros profissionais;\n\nb) Corpos de bombeiros mistos;\n\nc) Corpos de bombeiros voluntários;\n\nd) Corpos privativos de bombeiros.\n\n2 - Os corpos de bombeiros profissionais têm as características seguintes:\n\na) São criados, detidos e mantidos na dependência direta de uma câmara municipal;\n\nb) São exclusivamente integrados por elementos profissionais;\n\nc) Detêm uma estrutura que pode compreender a existência de regimentos, batalhões, companhias ou secções, ou pelo menos, de uma destas unidades estruturais;\n\nd) Designam-se bombeiros sapadores.\n\n3 - Os corpos de bombeiros mistos têm as características seguintes:\n\na) São dependentes de uma câmara municipal ou de uma associação humanitária de bombeiros;\n\nb) São constituídos por bombeiros profissionais e por bombeiros voluntários, sujeitos aos respetivos regimes jurídicos;\n\nc) Estão organizados, de acordo com o modelo próprio, definido pela respetiva câmara municipal ou pela associação humanitária de bombeiros, nos termos de regulamento aprovado pela ANPC, ouvido o Conselho Nacional de Bombeiros.\n\n4 - Os corpos de bombeiros voluntários têm as características seguintes:\n\na) Pertencem a uma associação humanitária de bombeiros;\n\nb) São constituídos por bombeiros em regime de voluntariado;\n\nc) Podem dispor de uma unidade profissional mínima a definir por regulamento da ANPC, ouvido o Conselho Nacional de Bombeiros.\n\n5 - Os corpos privativos de bombeiros têm as características seguintes:\n\na) Pertencem a uma pessoa coletiva privada que tem necessidade, por razões da sua atividade ou do seu património, de criar e manter um corpo profissional de bombeiros para autoproteção;\n\nb) São integrados por bombeiros com a formação adequada;\n\nc) Organizam-se segundo um modelo adequado às suas missões e objetivos, nos termos de regulamento aprovado pela ANPC;\n\nd) Têm uma área de atuação definida dentro dos limites da propriedade da entidade ou entidades à qual pertencem, podendo atuar fora dessa área por requisição do presidente de câmara no respetivo município, ou da ANPC, quando fora do município, que suporta os encargos inerentes;\n\ne) A sua criação e manutenção constituem encargo das entidades a que pertencem, não sendo abrangidas por apoios da ANPC."
+  },
+  "75451882": {
+   "fragment_id": "75452761",
+   "type": 11,
+   "heading": "Artigo 8.º — Veículos e equipamentos",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 8.º — Veículos e equipamentos\n\nOs tipos, características, classificações, normalização técnica e dotações mínimas de veículos e demais equipamentos operacionais que podem ser detidos pelos corpos de bombeiros, dos diversos tipos e espécies, são definidos por regulamento da ANPC, depois de ouvido o Conselho Nacional de Bombeiros, e homologados por despacho do Ministro da Administração Interna."
+  },
+  "75451883": {
+   "fragment_id": "75452762",
+   "type": 8,
+   "heading": "Secção III — Quadros dos corpos de bombeiros",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "#### Secção III — Quadros dos corpos de bombeiros"
+  },
+  "75451884": {
+   "fragment_id": "75452763",
+   "type": 11,
+   "heading": "Artigo 9.º — Quadros de pessoal",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 9.º — Quadros de pessoal\n\n1 - Os quadros dos corpos de bombeiros profissionais e mistos detidos pelos municípios, bem como dos corpos privativos de bombeiros, estruturam-se de acordo com o regime a definir em diploma próprio.\n\n2 - Os bombeiros que compõem os corpos de bombeiros voluntários ou mistos detidos por associações humanitárias de bombeiros, integram os seguintes quadros de pessoal:\n\na) Quadro de comando;\n\nb) Quadro ativo;\n\nc) Quadro de reserva;\n\nd) Quadro de honra.\n\n3 - O quadro de comando é constituído pelos elementos do corpo de bombeiros a quem é conferida a autoridade para organizar, comandar e coordenar as atividades exercidas pelo respetivo corpo, incluindo, a nível operacional, a definição estratégica dos objetivos e das missões a desempenhar.\n\n4 - O quadro ativo é constituído pelos elementos pertencentes às respetivas carreiras e aptos para a execução das missões a que se refere o artigo 3.º, normalmente integrados em equipas, em cumprimento das ordens que lhes são determinadas pela hierarquia, bem como das normas e procedimentos estabelecidos.\n\n5 - O quadro de reserva é constituído pelos elementos que atinjam o limite de idade para permanecer na sua categoria ou que, não podendo permanecer no quadro ativo por motivos profissionais ou pessoais, o requeiram e obtenham aprovação do comandante do corpo de bombeiros, e ainda pelos elementos, que nos últimos 12 meses, não tenham cumprido o serviço operacional previsto no artigo 17.º\n\n6 - O quadro de honra é constituído pelos elementos com 40 ou mais anos de idade que, com zelo, dedicação, disponibilidade e abnegação, exerceram funções ou prestaram serviço efetivo durante 15 ou mais anos, sem qualquer punição disciplinar, nos últimos três anos, nos quadros de comando ou ativo de um corpo de bombeiros, e ainda aqueles que, independentemente da idade e do tempo de serviço prestado, adquiriram incapacidade por doença ou acidente ocorrido em serviço ou tenham prestado serviços de caráter relevante à causa dos bombeiros."
+  },
+  "75451885": {
+   "fragment_id": "75452764",
+   "type": 11,
+   "heading": "Artigo 10.º — Dotação de pessoal nos quadros",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 10.º — Dotação de pessoal nos quadros\n\n1 - A dotação em recursos humanos dos quadros de comando e ativo dos corpos de bombeiros profissionais e mistos detidos e mantidos na dependência de um município é fixada em decreto-lei.\n\n2 - A estrutura do quadro de comando dos corpos de bombeiros voluntários ou mistos detidos pelas associações humanitárias de bombeiros têm a dotação máxima de cinco elementos.\n\n3 - A dotação em recursos humanos dos corpos de bombeiros mistos e voluntários detidos e mantidos na dependência de uma associação humanitária de bombeiros tem a seguinte tipologia:\n\na) Tipo 4 - até 60 elementos;\n\nb) Tipo 3 - até 90 elementos;\n\nc) Tipo 2 - até 120 elementos;\n\nd) Tipo 1 - superior a 120 elementos.\n\n4 - A dotação de oficiais bombeiros no quadro ativo não pode ser superior a 25 % da dotação efetiva dos elementos de carreira de bombeiro.\n\n5 - O número de elementos dos corpos de bombeiros não pertencentes aos quadros de comando e ativo não releva para efeitos de tipificação."
+  },
+  "75451886": {
+   "fragment_id": "75452765",
+   "type": 11,
+   "heading": "Artigo 11.º — Situação no quadro",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 11.º — Situação no quadro\n\n1 - Os bombeiros voluntários dos quadros de comando e ativo dos corpos de bombeiros voluntários e mistos podem encontrar-se nas situações de atividade ou inatividade.\n\n2 - Encontram-se na situação de atividade no quadro os elementos que estão no desempenho ativo das missões confiadas ao corpo de bombeiros, de acordo com as escalas de serviço e ainda:\n\na) Os que estão no gozo autorizado de férias ou de licença por doença, por acidente em serviço, maternidade ou paternidade, nos termos da lei;\n\nb) Os bombeiros do sexo feminino que se encontram indisponíveis para o desempenho assíduo e ativo de funções por motivos de gravidez, parto e pós-parto, num período máximo de um ano;\n\nc) Os que estão ausentes por tempo não superior a um ano em missão considerada, nos termos da lei, de relevante serviço público.\n\n3 - Consideram-se na situação de inatividade:\n\na) Os que se encontram fora do exercício de funções por tempo não superior a um ano e por motivo diverso dos referidos no número anterior;\n\nb) Aqueles a quem foi aplicada a pena de suspensão.\n\n4 - Aos elementos que integram o quadro de comando não é aplicável o disposto na alínea a) do número anterior.\n\n5 - O tempo decorrido na situação de inatividade não é considerado para efeitos de contagem de tempo de serviço e suspende os direitos previstos no regime jurídico dos bombeiros portugueses.\n\n6 - O comandante do corpo de bombeiros remete anualmente à ANPC e à respetiva câmara municipal, em modelo próprio e por via informática, a relação do pessoal que se encontra na situação de atividade no quadro."
+  },
+  "75451887": {
+   "fragment_id": "75452766",
+   "type": 11,
+   "heading": "Artigo 12.º — Quadro de comando nos corpos de bombeiros voluntários ou mistos",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 12.º — Quadro de comando nos corpos de bombeiros voluntários ou mistos\n\n1 - A estrutura do quadro de comando nos corpos mistos e voluntários detidos pelas associações humanitárias de bombeiros é composta por:\n\na) Comandante;\n\nb) 2.º comandante;\n\nc) Adjuntos de comando.\n\n2 - O comando do corpo de bombeiros tem por atribuições organizar, comandar e coordenar as atividades exercidas pelo respetivo corpo, incluindo, a nível operacional, a definição estratégica dos objetivos e das missões a desempenhar no âmbito da competente área de atuação.\n\n3 - Ao comandante compete o comando, direção, administração e organização da atividade do corpo de bombeiros, sendo o primeiro responsável pelo desempenho do corpo de bombeiros e dos seus elementos, no cumprimento das missões que lhes são cometidas, sem prejuízo dos poderes da entidade detentora do corpo de bombeiros e da ANPC.\n\n4 - Ao 2.º comandante compete coadjuvar o comandante, substituí-lo nas suas ausências e impedimentos e superintender a atividade do Núcleo de Apoio e Estado-Maior.\n\n5 - Aos adjuntos de comando compete apoiar o comandante e o 2.º comandante, bem como superintender a atividade da estrutura operacional, nas áreas atribuídas pelo comandante.\n\n6 - A estrutura do comando dos corpos de bombeiros é composta:\n\na) Nos corpos de bombeiros voluntários ou mistos de tipo 4 e tipo 3, por um comandante, um 2.º comandante e um adjunto;\n\nb) Nos corpos de bombeiros voluntários ou mistos de tipo 2, por um comandante, um 2.º comandante e dois adjuntos;\n\nc) Nos corpos de bombeiros voluntários ou mistos de tipo 1, por um comandante, um 2.º comandante e três adjuntos."
+  },
+  "75451888": {
+   "fragment_id": "75452767",
+   "type": 11,
+   "heading": "Artigo 13.º — Quadro ativo nos corpos de bombeiros voluntários ou mistos",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 13.º — Quadro ativo nos corpos de bombeiros voluntários ou mistos\n\n1 - O quadro ativo compreende as seguintes carreiras:\n\na) Carreira de oficial bombeiro;\n\nb) Carreira de bombeiro;\n\nc) Carreira de bombeiro especialista.\n\n2 - À carreira de oficial bombeiro correspondem funções técnicas superiores de chefia.\n\n3 - À carreira de bombeiro correspondem funções de execução e chefia intermédia.\n\n4 - À carreira de bombeiro especialista correspondem funções especializadas de apoio e socorro."
+  },
+  "75451889": {
+   "fragment_id": "75452768",
+   "type": 11,
+   "heading": "Artigo 14.º — Quadro de reserva nos corpos de bombeiros voluntários ou mistos",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 14.º — Quadro de reserva nos corpos de bombeiros voluntários ou mistos\n\n1 - Integram o quadro de reserva:\n\na) Os elementos dos corpos de bombeiros que atinjam o limite de idade para permanência na respetiva carreira e não reúnam os requisitos para ingressar no quadro de honra;\n\nb) Os que estejam impedidos de prestar serviço regular por período superior a um ano;\n\nc) Os que, por razões de saúde, revelem incapacidade ou dificuldade no exercício das suas funções;\n\nd) Os elementos do quadro ativo que não tenham cumprido, durante o ano anterior, o serviço operacional previsto no artigo 17.º do presente decreto-lei.\n\n2 - Os elementos do quadro de reserva podem solicitar o seu regresso ao quadro ativo, desde que exista vaga no respetivo quadro e para tal reúnam condições físicas e técnicas, nomeadamente quanto à instrução e formação consideradas necessárias para o desempenho do exercício da função.\n\n3 - No caso previsto na alínea d) do n.º 1, os elementos só podem solicitar o seu regresso ao quadro ativo decorridos 90 dias a contar da data da sua transição para o quadro de reserva e verificados os pressupostos referidos no número anterior.\n\n4 - Compete ao comandante do corpo de bombeiros verificar se os elementos do quadro de reserva que requeiram o regresso ao quadro ativo reúnem ou não as condições necessárias referidas no n.º 2.\n\n5 - O regresso ao quadro ativo não pode ser autorizado mais que cinco vezes a cada bombeiro, no decurso da sua carreira.\n\n6 - Nas situações previstas nas alíneas b) e d) do n.º 1, o limite de tempo de permanência no quadro de reserva é de 10 anos, findo o qual o bombeiro é excluído dos quadros, sem prejuízo de poder requerer a sua passagem para o quadro de honra.\n\n7 - Na situação prevista no número anterior o bombeiro perde o vínculo ao corpo de bombeiros, salvo se transitar para o quadro de honra.\n\n8 - Os elementos do quadro de reserva devem ser dotados de fardamento e equipamento adequado e incluídos em apólice especial de seguros de acidentes pessoais, desde que lhes sejam atribuídas as funções ou missões referidas no número seguinte.\n\n9 - O comandante do corpo de bombeiros pode acordar com os elementos que integram o quadro de reserva a execução das seguintes funções ou missões:\n\na) Integrar a representação do corpo de bombeiros em cerimónias, festividades e outros atos similares;\n\nb) Colaborar, partilhando a experiência e os conhecimentos adquiridos, em ações de formação, no seio do corpo de bombeiros;\n\nc) Colaborar nas diversas atividades desenvolvidas pelo corpo de bombeiros, compatíveis com as respetivas capacidades físicas e aptidões técnicas.\n\n10 - Aos elementos que integram o quadro de reserva está vedado o exercício de qualquer atividade operacional.\n\n11 - O tempo decorrido na situação de reserva não é considerado para efeitos de contagem de tempo de serviço."
+  },
+  "75451890": {
+   "fragment_id": "75452769",
+   "type": 11,
+   "heading": "Artigo 15.º — Quadro de honra nos corpos de bombeiros voluntários ou mistos",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 15.º — Quadro de honra nos corpos de bombeiros voluntários ou mistos\n\n1 - Podem ingressar no quadro de honra, no cargo que detinham, os elementos do quadro de comando que:\n\na) Tenham 40 ou mais anos de idade e exercido funções de comando durante mais de 15 anos;\n\nb) Tenham 40 ou mais anos de idade e prestado serviço efetivo, no corpo de bombeiros, com zelo, dedicação, disponibilidade e abnegação, durante mais de 20 anos, com pelo menos 10 anos de funções no quadro de comando;\n\nc) Independentemente da idade e do tempo de serviço, tenham adquirido incapacidade física em resultado de doença ou acidente ocorridos no exercício das funções de comando;\n\nd) Independentemente da idade e do tempo de serviço, tenham prestado serviços à causa dos bombeiros nas funções de comando, classificados, justificadamente, como de caráter excecional.\n\n2 - Podem ingressar no quadro de honra os elementos do quadro ativo que:\n\na) Tenham 40 ou mais anos de idade e prestado serviço efetivo, com zelo, dedicação, disponibilidade e abnegação, durante mais de 15 anos;\n\nb) Independentemente da idade e do tempo de serviço, tenham adquirido incapacidade física em resultado de doença ou acidente, ocorridos em serviço;\n\nc) Independentemente da idade e do tempo de serviço tenham prestado serviços à causa dos bombeiros, classificados, justificadamente, como de caráter excecional.\n\n3 - Podem ingressar no quadro de honra os elementos do quadro de reserva que venham a reunir os requisitos previstos no número anterior.\n\n4 - Para efeitos do disposto na alínea d) do n.º 1 e da alínea c) do n.º 2, o elemento deverá ser titular de medalha de mérito de proteção e socorro com o distintivo azul, estabelecida na portaria n.º 980-A/2006 (2.ª série), de 14 de junho, conferida pelo Ministro da Administração Interna ou pelo presidente da ANPC, ou distinção honorífica atribuída pela Liga dos Bombeiros Portugueses, designadamente, a fénix de honra, o crachá de ouro ou a medalha de coragem e abnegação.\n\n5 - O ingresso no quadro de honra é feito a requerimento do interessado, dirigido à ANPC, e depende de parecer favorável da entidade detentora do corpo de bombeiros, caso se trate do comandante, ou do comandante e da entidade detentora do corpo de bombeiros, tratando-se dos restantes elementos.\n\n6 - O ingresso no quadro de honra de elementos do quadro ativo permite a promoção, a título honorífico, à categoria seguinte da que era exercida na respetiva carreira do quadro ativo, desde que requerida pelo interessado, obtido o parecer favorável das entidades referidas no número anterior.\n\n7 - O comandante do corpo de bombeiros pode acordar com os elementos que integram o quadro de honra a execução das seguintes funções ou missão:\n\na) Integrar a representação do corpo de bombeiros em cerimónias, festividades e outros atos similares;\n\nb) Colaborar, partilhando a experiência e os conhecimentos adquiridos, em ações de formação, no seio do corpo de bombeiros;\n\nc) Colaborar nas diversas atividades desenvolvidas pelo corpo de bombeiros, compatíveis com as respetivas capacidades físicas e intelectuais.\n\n8 - Para os fins do número anterior, os elementos do quadro de honra devem ser dotados de fardamento adequado e, bem assim, incluídos em apólice especial de seguros de acidentes pessoais.\n\n9 - Aos elementos que integram o quadro de honra está vedado o exercício de qualquer atividade operacional.\n\n10 - Os elementos do quadro de honra não podem solicitar o seu regresso ao quadro ativo, podendo, no entanto, ser nomeados para a estrutura de comando."
+  },
+  "75451891": {
+   "fragment_id": "75452770",
+   "type": 8,
+   "heading": "Secção IV — Atividade operacional",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "#### Secção IV — Atividade operacional"
+  },
+  "75451892": {
+   "fragment_id": "75452771",
+   "type": 11,
+   "heading": "Artigo 16.º — Unidade de comando",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 16.º — Unidade de comando\n\nOs corpos de bombeiros organizam-se de acordo com o princípio da unidade de comando."
+  },
+  "75451893": {
+   "fragment_id": "75452772",
+   "type": 11,
+   "heading": "Artigo 17.º — Serviço operacional",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 17.º — Serviço operacional\n\n1 - A atividade operacional desenvolvida pelo pessoal dos corpos de bombeiros tem natureza interna ou externa.\n\n2 - A atividade interna é prestada no perímetro interior das instalações do corpo de bombeiros, de acordo com os regulamentos.\n\n3 - A atividade externa é prestada fora das instalações, no cumprimento das missões previstas no artigo 3.º do presente decreto-lei.\n\n4 - Na sua área de atuação, cada corpo de bombeiros assegura a atividade operacional em todos os serviços para os quais for solicitado e seja considerado apto ou, fora dela, em todos aqueles que, nos termos legais, lhe forem requisitados.\n\n5 - Nos municípios em que se justifique, os corpos de bombeiros voluntários ou mistos detidos pelas associações humanitárias de bombeiros podem dispor de equipas de intervenção permanente, cuja composição e funcionamento é definida por portaria do membro do Governo responsável pela área da proteção civil.\n\n6 - O serviço operacional dos bombeiros voluntários, designadamente no que concerne ao número de horas de atividade, tipologia de serviço a prestar e obrigações no âmbito da formação que devem ser cumpridas para obtenção dos direitos, benefícios e regalias previstos no regime jurídico dos bombeiros portugueses, é aprovado por portaria do membro do Governo responsável pela área da proteção civil, ouvido o Conselho Nacional de Bombeiros."
+  },
+  "75451894": {
+   "fragment_id": "75452773",
+   "type": 11,
+   "heading": "Artigo 18.º — Forças conjuntas",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 18.º — Forças conjuntas\n\n1 - Podem ser criadas forças conjuntas, constituídas por elementos pertencentes a diferentes corpos de bombeiros, cujas áreas de atuação sejam contíguas, com o objetivo de desenvolverem a sua atividade de forma partilhada.\n\n2 - A criação de forças conjuntas depende de autorização da ANPC.\n\n3 - O regime da criação, funcionamento e comando das forças conjuntas é aprovado por portaria do membro do Governo responsável pela área da proteção civil."
+  },
+  "75451895": {
+   "fragment_id": "75452774",
+   "type": 11,
+   "heading": "Artigo 18.º-A — Agrupamentos",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 18.º-A — Agrupamentos\n\n1 - Podem ser criados agrupamentos de corpos de bombeiros que integrem uma parte ou a totalidade dos elementos pertencentes a diferentes corpos de bombeiros cujas áreas de atuação sejam contíguas.\n\n2 - A constituição de agrupamentos de corpos de bombeiros depende da criação prévia de agrupamentos de associações humanitárias ou de outras entidades detentoras de corpos de bombeiros.\n\n3 - A criação de agrupamentos de corpos de bombeiros depende de autorização da ANPC.\n\n4 - O regime da criação, funcionamento, comando e financiamento dos agrupamentos de corpos de bombeiros é aprovado por portaria do membro do Governo responsável pela área da proteção civil."
+  },
+  "75451896": {
+   "fragment_id": "75453975",
+   "type": 11,
+   "heading": "Artigo 19.º — Forças especiais",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 19.º — Forças especiais\n\n1 - No âmbito do cumprimento das missões previstas no artigo 3.º, a ANPC pode organizar forças especiais com base no recrutamento de oficiais bombeiros e bombeiros do quadro ativo dos corpos mistos ou voluntários.\n\n2 - As forças especiais podem cumprir missões de cooperação internacional ou de auxílio a operações nas Regiões Autónomas.\n\n3 - As forças especiais devem ter uma estrutura e comando próprio.\n\n4 - A estrutura de comando é constituída por recrutamento no âmbito dos quadros de comando dos corpos de bombeiros mistos ou voluntários."
+  },
+  "75451897": {
+   "fragment_id": "75453976",
+   "type": 11,
+   "heading": "Artigo 19.º-A — Dispositivo operacional dos corpos de bombeiros",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 19.º-A — Dispositivo operacional dos corpos de bombeiros\n\nÉ definido por portaria do membro do Governo responsável pela área da proteção civil o dispositivo operacional dos corpos de bombeiros, para efeitos de coordenação, comando e controlo, em articulação com a ANPC e as câmaras municipais das áreas de atuação envolvidas."
+  },
+  "75451898": {
+   "fragment_id": "75453977",
+   "type": 1,
+   "heading": "Capítulo III — Instrução e formação",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo III — Instrução e formação"
+  },
+  "75451899": {
+   "fragment_id": "75453978",
+   "type": 11,
+   "heading": "Artigo 20.º — Instrução",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 20.º — Instrução\n\n1 - A instrução do pessoal dos corpos de bombeiros é ministrada sob a direção e orientação do comandante, de acordo com programa previamente estabelecido e aprovado pela ANPC, ouvidos a Escola Nacional de Bombeiros, enquanto autoridade pedagógica da formação, e o Conselho Nacional de Bombeiros.\n\n2 - A instrução visa o treino e o saber-fazer, através do aperfeiçoamento permanente dos conhecimentos adquiridos pelo pessoal dos corpos de bombeiros nas ações de formação.\n\n3 - O comandante elabora, até ao final de cada ano, um plano de instrução que estabelece as atividades mínimas a desenvolver no ano seguinte, pelo seu corpo de bombeiros, do qual dá conhecimento à entidade detentora e submete a aprovação da ANPC."
+  },
+  "75451900": {
+   "fragment_id": "75453979",
+   "type": 11,
+   "heading": "Artigo 21.º — Formação",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 21.º — Formação\n\n1 - Os elementos do quadro de comando e do quadro ativo, que se encontrem na situação de atividade, têm direito à formação adequada para o exercício da missão de socorro e ainda à frequência de cursos, colóquios, seminários e outras ações destinadas ao aperfeiçoamento técnico.\n\n2 - A formação compreende as seguintes modalidades:\n\na) Formação inicial, destinada a habilitar os cadetes e estagiários para o ingresso na carreira de bombeiro;\n\nb) Formação inicial, destinada a habilitar os estagiários para o ingresso nas carreiras de oficial bombeiro e de bombeiro especialista;\n\nc) Formação de acesso, destinada a todos os elementos das carreiras de oficial bombeiro e bombeiro, necessária à progressão na carreira;\n\nd) Formação de quadro de comando, destinada a habilitar os elementos nomeados para o exercício dos cargos.\n\n3 - O comandante elabora, até 31 de outubro de cada ano, um plano de necessidades de formação inicial e acesso para o pessoal do seu corpo de bombeiros para o ano seguinte, do qual dá conhecimento à entidade detentora e remete à ANPC para efeitos de planeamento.\n\n4 - Quando se trate de ações formativas cuja realização ou simples frequência esteja prevista no plano de atividades da ANPC, a participação dos bombeiros pode envolver, em condições a definir pela mesma entidade, o pagamento de comparticipações por salários perdidos, despesas de transportes, alojamento e alimentação, ocasionados por ausências ao serviço, autorizadas pelas respetivas entidades empregadoras e por deslocações para fora da área do corpo de bombeiros.\n\n5 - Compete à ANPC assegurar as ações de formação necessárias ao ingresso nas estruturas de comando, ao ingresso e acesso na carreira de oficial bombeiro, ao acesso na carreira de bombeiro e ao ingresso na carreira de bombeiro especialista."
+  },
+  "75451901": {
+   "fragment_id": "75453980",
+   "type": 11,
+   "heading": "Artigo 22.º — Formação específica",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 22.º — Formação específica\n\n(Revogado.)"
+  },
+  "75451902": {
+   "fragment_id": "75453981",
+   "type": 1,
+   "heading": "Capítulo IV — Registo e recenseamento",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo IV — Registo e recenseamento"
+  },
+  "75451903": {
+   "fragment_id": "75453982",
+   "type": 11,
+   "heading": "Artigo 23.º — Processos individuais",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 23.º — Processos individuais\n\n1 - Os corpos de bombeiros dispõem de um processo individual de cada bombeiro, independentemente do quadro a que pertença, do qual constam os factos relacionados com o tempo e a qualidade do serviço prestado, incluindo o seu registo disciplinar.\n\n2 - O modelo de processo individual é aprovado pela ANPC, ouvido o Conselho Nacional de Bombeiros."
+  },
+  "75451904": {
+   "fragment_id": "75453983",
+   "type": 11,
+   "heading": "Artigo 24.º — Recenseamento nacional",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 24.º — Recenseamento nacional\n\n1 - Compete à ANPC criar e manter o Recenseamento Nacional dos Bombeiros Portugueses.\n\n2 - Os corpos de bombeiros, através da sua entidade detentora, devem manter permanentemente atualizada no Recenseamento Nacional dos Bombeiros Portugueses, por via informática, a informação sobre os seus quadros ativo, de reserva e de honra, com base nos elementos fornecidos pelo comandante."
+  },
+  "75451905": {
+   "fragment_id": "75453984",
+   "type": 1,
+   "heading": "Capítulo V — Disposições transitórias e finais",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo V — Disposições transitórias e finais"
+  },
+  "75451906": {
+   "fragment_id": "75453985",
+   "type": 11,
+   "heading": "Artigo 25.º — Regulamentos internos",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 25.º — Regulamentos internos\n\nCom base em modelo a elaborar pela ANPC, os corpos de bombeiros devem adaptar os seus regulamentos internos ao presente decreto-lei, no prazo máximo de 90 dias contados a partir da sua entrada em vigor."
+  },
+  "75451907": {
+   "fragment_id": "75453986",
+   "type": 11,
+   "heading": "Artigo 26.º — Regulamento de ordem unida, honra e continências",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 26.º — Regulamento de ordem unida, honra e continências\n\nA matéria respeitante à ordem unida, honra e continências consta de regulamento aprovado por portaria do membro do Governo responsável pela área da proteção civil, ouvido o Conselho Nacional de Bombeiros."
+  },
+  "75451908": {
+   "fragment_id": "75453987",
+   "type": 11,
+   "heading": "Artigo 27.º — Transição de quadros",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 27.º — Transição de quadros\n\nOs bombeiros voluntários do atual quadro de especialistas e auxiliares são integrados nas carreiras de bombeiros previstas no presente decreto-lei, nos termos a fixar por despacho do membro do Governo responsável pela área da proteção civil, ouvido o Conselho Nacional de Bombeiros."
+  },
+  "75451909": {
+   "fragment_id": "75453988",
+   "type": 11,
+   "heading": "Artigo 28.º — Regulamentação",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 28.º — Regulamentação\n\nA regulamentação prevista no presente decreto-lei deve ser aprovada dentro de 180 dias após a publicação do decreto-lei."
+  },
+  "75451910": {
+   "fragment_id": "75453989",
+   "type": 11,
+   "heading": "Artigo 29.º — Escolas de infantes e cadetes",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 29.º — Escolas de infantes e cadetes\n\n1 - Os corpos de bombeiros podem criar e deter escolas de infantes e cadetes.\n\n2 - As escolas de infantes e cadetes destinam-se à formação no âmbito do voluntariado e da proteção e socorro.\n\n3 - O universo de recrutamento das escolas de infantes é feito de entre indivíduos com idades entre os 6 e os 13 anos.\n\n4 - O universo de recrutamento das escolas de cadetes é feito de entre indivíduos com idades entre os 14 e os 16 anos.\n\n5 - A matéria objeto da formação a que se refere o n.º 2 articula-se com a área de formação cívica ministrada no ensino básico, nos termos a regulamentar por despacho dos membros do Governo responsáveis pelas áreas da proteção civil e da educação.\n\n6 - É vedado aos infantes e cadetes o exercício de atividade operacional.\n\n7 - Os infantes e cadetes integram a apólice de seguros do quadro de reserva do respetivo corpo de bombeiros."
+  },
+  "75451911": {
+   "fragment_id": "75453990",
+   "type": 11,
+   "heading": "Artigo 30.º — Norma revogatória",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 30.º — Norma revogatória\n\nSão revogados:\n\na) O Decreto-Lei n.º 295/2000, de 17 de novembro;\n\nb) O Decreto Regulamentar n.º 41/97, de 7 de outubro."
+  },
+  "75451912": {
+   "fragment_id": "75453991",
+   "type": 11,
+   "heading": "Artigo 31.º — Entrada em vigor",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 31.º — Entrada em vigor\n\nO presente decreto-lei entra em vigor no 1.º dia do 3.º mês após a sua publicação, sem prejuízo do disposto no artigo 28.º"
+  }
+ },
+ "unavailable_dates": [
+  "2012-11-21"
+ ]
+}

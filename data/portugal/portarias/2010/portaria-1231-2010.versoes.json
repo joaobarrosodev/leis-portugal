@@ -1,0 +1,133 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:306901:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2010-965606326",
+ "dre_path": "/dr/detalhe/portaria/1231-2010-306901",
+ "source_lastmod": "2026-09-16",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "965706475",
+    "965706675",
+    "965706875",
+    "965707075",
+    "1169849975",
+    "965707475",
+    "965707675",
+    "965707875",
+    "965708075",
+    "965708275",
+    "965708475",
+    "965708675"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "965706475": {
+   "fragment_id": "965706375",
+   "type": 15,
+   "heading": "Diploma",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "O Decreto-Lei n.º 87/2005, de 23 de Maio, que define o regime aplicável por força da caducidade de alvarás e licenças dos estabelecimentos de fabrico e armazenagem de produtos explosivos, estipula o pagamento de taxas por actos relativos à organização e andamento do processo, bem como pelos procedimentos previstos no Decreto-Lei n.º 139/2002, de 17 de Maio.\n\nDe acordo com o mesmo diploma, são estabelecidas por portaria as taxas previstas na tabela anexa a que se refere o artigo 2.º do Decreto-Lei n.º 35/94, de 8 de Fevereiro, e fixadas as regras para o seu cálculo e actualização.\n\nA Portaria n.º 637/2005, de 4 de Agosto, rectificada pela Declaração de Rectificação n.º 66/2005 e alterada pela Portaria n.º 1148/2005, de 9 de Novembro, veio fixar um conjunto de taxas devidas à administração pela prática de actos relacionados com a organização e andamento dos processos de licenciamento dos estabelecimentos de fabrico e armazenagem de produtos explosivos, tendo procedido, ainda, à adopção de novos critérios de cálculo aplicáveis à fixação de taxas derivadas do comércio de produtos explosivos, promovendo, ainda, a respectiva actualização.\n\nA presente portaria visa agora repor o valor das referidas taxas, assente numa lógica de equilíbrio entre as despesas realizadas pela Polícia de Segurança Pública, para a prática dos referidos actos, e entre a prossecução do interesse público.\n\nAssim:\n\nAo abrigo do disposto no artigo 9.º do Decreto-Lei n.º 87/2005, manda o Governo, através do Ministro da Administração Interna, o seguinte:"
+  },
+  "965706675": {
+   "fragment_id": "965706575",
+   "type": 11,
+   "heading": "Artigo 1.º — Factores multiplicativos",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 1.º — Factores multiplicativos\n\nPelos actos previstos no artigo 9.º do Decreto-Lei n.º 87/2005, de 23 de Maio, são cobradas taxas, consoante os casos, pela Polícia de Segurança Pública e pelo Serviço Nacional de Bombeiros e Protecção Civil, sendo os seus montantes calculados pela aplicação de factores multiplicativos sobre a taxa base, nos termos dos quadros constantes dos anexos I e II à presente portaria e que dela fazem parte integrante."
+  },
+  "965706875": {
+   "fragment_id": "965706775",
+   "type": 11,
+   "heading": "Artigo 2.º — Taxa base",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 2.º — Taxa base\n\nO valor da taxa base é de (euro) 100."
+  },
+  "965707075": {
+   "fragment_id": "965706975",
+   "type": 11,
+   "heading": "Artigo 3.º — Taxa final",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 3.º — Taxa final\n\na) A taxa final (TF) a aplicar é calculada pela multiplicação da taxa base (TB) pelo factor de dimensão (FD) e pelo factor de serviço (FS), de acordo com a seguinte fórmula:\n\nTF = TB x FD x FS\n\nb) Os factores de dimensão (FD) e de serviço (FS) são definidos, respectivamente, nos quadros constantes dos anexos I e II da presente portaria."
+  },
+  "1169849975": {
+   "fragment_id": "965707175",
+   "type": 11,
+   "heading": "Artigo 4.º — Fundo de Fiscalização de Explosivos e Armamento",
+   "in_force_from": null,
+   "changed_by": [
+    "Revogado pelo/a Artigo 3.º do/a [Portaria n.º 1307/2010 - Diário da República n.º 247/2010, Série I de 2010-12-23](https://diariodarepublica.pt/dr/detalhe/portaria/1307-2010-306471), com efeitos a partir de 2011-01-01."
+   ],
+   "markdown": "###### Artigo 4.º — Fundo de Fiscalização de Explosivos e Armamento\n\nNos termos do n.º 7 do artigo 9.º do Decreto-Lei n.º 87/2005, de 23 de Maio, a tabela anexa a que se refere o artigo 2.º do Decreto-Lei n.º 35/94, de 8 de Fevereiro, consta do anexo III à presente portaria, que dela faz parte integrante.\n\n> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 1307/2010 - Diário da República n.º 247/2010, Série I de 2010-12-23](https://diariodarepublica.pt/dr/detalhe/portaria/1307-2010-306471), com efeitos a partir de 2011-01-01."
+  },
+  "965707475": {
+   "fragment_id": "965707375",
+   "type": 11,
+   "heading": "Artigo 5.º — Actualizações",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 5.º — Actualizações\n\nOs valores das taxas previstos na presente portaria são automaticamente actualizados, com arredondamento à décima imediatamente seguinte, a partir de 1 de Março de cada ano, com base na variação do índice médio de preços no consumidor no continente relativo ao ano anterior, excluindo a habitação, e publicado pelo Instituto Nacional de Estatística, quando esta for positiva."
+  },
+  "965707675": {
+   "fragment_id": "965707575",
+   "type": 11,
+   "heading": "Artigo 6.º — Norma revogatória",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 6.º — Norma revogatória\n\nSão revogados:\n\na) A Portaria n.º 637/2005, de 4 de Agosto;\n\nb) A Declaração de Rectificação n.º 66/2005, de 7 de Setembro;\n\nc) A Portaria n.º 1148/2005, de 9 de Novembro."
+  },
+  "965707875": {
+   "fragment_id": "965707775",
+   "type": 11,
+   "heading": "Artigo 7.º — Entrada em vigor",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 7.º — Entrada em vigor\n\nA presente portaria produz efeitos a partir do 1.º dia do mês seguinte ao da sua publicação."
+  },
+  "965708075": {
+   "fragment_id": "965707975",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "O Secretário de Estado Adjunto e da Administração Interna, José Manuel Vieira Conde Rodrigues, em 23 de Novembro de 2010."
+  },
+  "965708275": {
+   "fragment_id": "965708175",
+   "type": 14,
+   "heading": "Anexo I — Quadro dos factores de dimensão (FD) dos estabelecimentos fabris e de armazenagem",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "## Anexo I — Quadro dos factores de dimensão (FD) dos estabelecimentos fabris e de armazenagem\n\n[a que se refere a alínea b) do artigo 3.º]\n\nEstabelecimentos fabris\n\n(ver documento original)\n\nEstabelecimentos de armazenagem\n\n(ver documento original)"
+  },
+  "965708475": {
+   "fragment_id": "965708375",
+   "type": 14,
+   "heading": "Anexo II — Quadro de factores de serviço (FS) dos actos e procedimentos a aplicar para efeitos de cálculo das taxas",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "## Anexo II — Quadro de factores de serviço (FS) dos actos e procedimentos a aplicar para efeitos de cálculo das taxas\n\n[a que se refere a alínea b) do artigo 3.º]\n\n(ver documento original)"
+  },
+  "965708675": {
+   "fragment_id": "965708575",
+   "type": 14,
+   "heading": "Anexo III — Tabela relativa às taxas para o Fundo de Fiscalização de Explosivos e Armamento",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "## Anexo III — Tabela relativa às taxas para o Fundo de Fiscalização de Explosivos e Armamento\n\n(a que se refere o n.º 4.º)\n\n(ver documento original)"
+  }
+ },
+ "unavailable_dates": [
+  "2010-12-09"
+ ]
+}

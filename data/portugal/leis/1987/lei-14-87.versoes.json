@@ -242,7 +242,8 @@
     "56307540",
     "56307541",
     "56307542"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -251,8 +252,13 @@
    "type": 15,
    "heading": "Diploma — LEI ELEITORAL PARA O PARLAMENTO EUROPEU",
    "in_force_from": "2014-02-08",
-   "changed_by": [],
-   "markdown": "A Assembleia da República decreta, nos termos dos artigos 164.º, alínea d), e 169.º, n.º 2, da Constituição, o seguinte:\n\n> Nota: [Artigo 4.º, Lei Orgânica n.º 1/2014 - Diário da República n.º 6/2014, Série I de 2014-01-09](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2014-606109) Para efeitos de republicação, onde se lê «Alta Autoridade para a Comunicação Social», «Comissão Nacional de Proteção de Dados Pessoais Informatizados», «Secretariado Técnico dos Assuntos para o Processo Eleitoral», «Ministério da Educação e Cultura» e «Ministro da República», deve ler-se, respetivamente, «Entidade Reguladora para a Comunicação Social», «Comissão Nacional de Proteção de Dados», «Secretaria-Geral do Ministério da Administração Interna», «membro do Governo responsável pela área da educação» e «Representante da República»."
+   "changed_by": [
+    "Alterado pelo/a [Lei Orgânica n.º 1/2014 - Diário da República n.º 6/2014, Série I de 2014-01-09](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2014-606109), em vigor a partir de 2014-02-08",
+    "Alterado pelo/a [Lei Orgânica n.º 1/2011 - Diário da República n.º 230/2011, Série I de 2011-11-30](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2011-146220), em vigor a partir de 2011-12-01",
+    "Alterado pelo/a Artigo 4.º do/a [Lei n.º 4/94 - Diário da República n.º 57/1994, Série I-A de 1994-03-09](https://diariodarepublica.pt/dr/detalhe/lei/4-1994-275395), em vigor a partir de 1994-03-10",
+    "Alterado pelo/a [Declaração - Diário da República n.º 104/1987, Suplemento n.º 1, Série I de 1987-05-07](https://diariodarepublica.pt/dr/detalhe/declaracao/1987-257615), em vigor a partir de 1987-05-07"
+   ],
+   "markdown": "A Assembleia da República decreta, nos termos dos artigos 164.º, alínea d), e 169.º, n.º 2, da Constituição, o seguinte:\n\n> Nota: [Artigo 4.º, Lei Orgânica n.º 1/2014 - Diário da República n.º 6/2014, Série I de 2014-01-09](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2014-606109) Para efeitos de republicação, onde se lê «Alta Autoridade para a Comunicação Social», «Comissão Nacional de Proteção de Dados Pessoais Informatizados», «Secretariado Técnico dos Assuntos para o Processo Eleitoral», «Ministério da Educação e Cultura» e «Ministro da República», deve ler-se, respetivamente, «Entidade Reguladora para a Comunicação Social», «Comissão Nacional de Proteção de Dados», «Secretaria-Geral do Ministério da Administração Interna», «membro do Governo responsável pela área da educação» e «Representante da República».\n\n> Alterado pelo/a [Lei Orgânica n.º 1/2014 - Diário da República n.º 6/2014, Série I de 2014-01-09](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2014-606109), em vigor a partir de 2014-02-08\n\n> Alterado pelo/a [Lei Orgânica n.º 1/2011 - Diário da República n.º 230/2011, Série I de 2011-11-30](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2011-146220), em vigor a partir de 2011-12-01\n\n> Alterado pelo/a Artigo 4.º do/a [Lei n.º 4/94 - Diário da República n.º 57/1994, Série I-A de 1994-03-09](https://diariodarepublica.pt/dr/detalhe/lei/4-1994-275395), em vigor a partir de 1994-03-10\n\n> Alterado pelo/a [Declaração - Diário da República n.º 104/1987, Suplemento n.º 1, Série I de 1987-05-07](https://diariodarepublica.pt/dr/detalhe/declaracao/1987-257615), em vigor a partir de 1987-05-07"
   },
   "43489975": {
    "fragment_id": "35211775",
@@ -300,7 +306,7 @@
    "heading": "Artigo 6.º — Incompatibilidades",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 6.º — Incompatibilidades\n\nO exercício do mandato de deputado ao Parlamento Europeu é incompatível:\n\na) Com as qualidades referidas no n.º 1 do artigo 6.º do Acto Comunitário de 20 de Setembro de 1976;\n\nb) Com o desempenho efectivo dos cargos a que se referem as inelegibilidades previstas no artigo anterior.\n\n> Nota: [Artigo 5.º, Lei Orgânica n.º 1/2022 - Diário da República n.º 2/2022, Série I de 2022-01-04](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2022-177088811) A presente lei produz efeitos no primeiro dia da legislatura do Parlamento Europeu subsequente à sua entrada em vigor."
+   "markdown": "###### Artigo 6.º — Incompatibilidades\n\nO exercício do mandato de deputado ao Parlamento Europeu é incompatível:\n\na) Com as qualidades referidas no n.º 1 do artigo 6.º do Acto Comunitário de 20 de Setembro de 1976;\n\nb) Com o desempenho efectivo dos cargos a que se referem as inelegibilidades previstas no artigo anterior."
   },
   "43490575": {
    "fragment_id": "35212375",
@@ -452,10 +458,10 @@
    "heading": "Diploma — LEI ELEITORAL PARA O PARLAMENTO EUROPEU",
    "in_force_from": "1994-03-10",
    "changed_by": [
-    "Alterado pelo/a [Declaração - Diário da República n.º 104/1987, Suplemento n.º 1, Série I de 1987-05-07](https://diariodarepublica.pt/dr/detalhe/declaracao/1987-257615), em vigor a partir de 1987-05-07",
-    "Alterado pelo/a Artigo 4.º do/a [Lei n.º 4/94 - Diário da República n.º 57/1994, Série I-A de 1994-03-09](https://diariodarepublica.pt/dr/detalhe/lei/4-1994-275395), em vigor a partir de 1994-03-10"
+    "Alterado pelo/a Artigo 4.º do/a [Lei n.º 4/94 - Diário da República n.º 57/1994, Série I-A de 1994-03-09](https://diariodarepublica.pt/dr/detalhe/lei/4-1994-275395), em vigor a partir de 1994-03-10",
+    "Alterado pelo/a [Declaração - Diário da República n.º 104/1987, Suplemento n.º 1, Série I de 1987-05-07](https://diariodarepublica.pt/dr/detalhe/declaracao/1987-257615), em vigor a partir de 1987-05-07"
    ],
-   "markdown": "A Assembleia da República decreta, nos termos dos artigos 164.º, alínea d), e 169.º, n.º 2, da Constituição, o seguinte:\n\n> Alterado pelo/a [Declaração - Diário da República n.º 104/1987, Suplemento n.º 1, Série I de 1987-05-07](https://diariodarepublica.pt/dr/detalhe/declaracao/1987-257615), em vigor a partir de 1987-05-07\n\n> Alterado pelo/a Artigo 4.º do/a [Lei n.º 4/94 - Diário da República n.º 57/1994, Série I-A de 1994-03-09](https://diariodarepublica.pt/dr/detalhe/lei/4-1994-275395), em vigor a partir de 1994-03-10"
+   "markdown": "A Assembleia da República decreta, nos termos dos artigos 164.º, alínea d), e 169.º, n.º 2, da Constituição, o seguinte:\n\n> Alterado pelo/a Artigo 4.º do/a [Lei n.º 4/94 - Diário da República n.º 57/1994, Série I-A de 1994-03-09](https://diariodarepublica.pt/dr/detalhe/lei/4-1994-275395), em vigor a partir de 1994-03-10\n\n> Alterado pelo/a [Declaração - Diário da República n.º 104/1987, Suplemento n.º 1, Série I de 1987-05-07](https://diariodarepublica.pt/dr/detalhe/declaracao/1987-257615), em vigor a partir de 1987-05-07"
   },
   "44384875": {
    "fragment_id": "35211775",
@@ -639,11 +645,11 @@
    "heading": "Diploma — LEI ELEITORAL PARA O PARLAMENTO EUROPEU",
    "in_force_from": "2011-12-01",
    "changed_by": [
-    "Alterado pelo/a [Declaração - Diário da República n.º 104/1987, Suplemento n.º 1, Série I de 1987-05-07](https://diariodarepublica.pt/dr/detalhe/declaracao/1987-257615), em vigor a partir de 1987-05-07",
+    "Alterado pelo/a [Lei Orgânica n.º 1/2011 - Diário da República n.º 230/2011, Série I de 2011-11-30](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2011-146220), em vigor a partir de 2011-12-01",
     "Alterado pelo/a Artigo 4.º do/a [Lei n.º 4/94 - Diário da República n.º 57/1994, Série I-A de 1994-03-09](https://diariodarepublica.pt/dr/detalhe/lei/4-1994-275395), em vigor a partir de 1994-03-10",
-    "Alterado pelo/a [Lei Orgânica n.º 1/2011 - Diário da República n.º 230/2011, Série I de 2011-11-30](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2011-146220), em vigor a partir de 2011-12-01"
+    "Alterado pelo/a [Declaração - Diário da República n.º 104/1987, Suplemento n.º 1, Série I de 1987-05-07](https://diariodarepublica.pt/dr/detalhe/declaracao/1987-257615), em vigor a partir de 1987-05-07"
    ],
-   "markdown": "A Assembleia da República decreta, nos termos dos artigos 164.º, alínea d), e 169.º, n.º 2, da Constituição, o seguinte:\n\n> Alterado pelo/a [Declaração - Diário da República n.º 104/1987, Suplemento n.º 1, Série I de 1987-05-07](https://diariodarepublica.pt/dr/detalhe/declaracao/1987-257615), em vigor a partir de 1987-05-07\n\n> Alterado pelo/a Artigo 4.º do/a [Lei n.º 4/94 - Diário da República n.º 57/1994, Série I-A de 1994-03-09](https://diariodarepublica.pt/dr/detalhe/lei/4-1994-275395), em vigor a partir de 1994-03-10\n\n> Alterado pelo/a [Lei Orgânica n.º 1/2011 - Diário da República n.º 230/2011, Série I de 2011-11-30](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2011-146220), em vigor a partir de 2011-12-01"
+   "markdown": "A Assembleia da República decreta, nos termos dos artigos 164.º, alínea d), e 169.º, n.º 2, da Constituição, o seguinte:\n\n> Alterado pelo/a [Lei Orgânica n.º 1/2011 - Diário da República n.º 230/2011, Série I de 2011-11-30](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2011-146220), em vigor a partir de 2011-12-01\n\n> Alterado pelo/a Artigo 4.º do/a [Lei n.º 4/94 - Diário da República n.º 57/1994, Série I-A de 1994-03-09](https://diariodarepublica.pt/dr/detalhe/lei/4-1994-275395), em vigor a partir de 1994-03-10\n\n> Alterado pelo/a [Declaração - Diário da República n.º 104/1987, Suplemento n.º 1, Série I de 1987-05-07](https://diariodarepublica.pt/dr/detalhe/declaracao/1987-257615), em vigor a partir de 1987-05-07"
   },
   "44663075": {
    "fragment_id": "35211975",

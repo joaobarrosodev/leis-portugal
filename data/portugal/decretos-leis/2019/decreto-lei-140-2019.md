@@ -38,10 +38,23 @@ legal_status: unknown
 notes: []
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2027-01-04'
+version_history:
+  file: decreto-lei-140-2019.versoes.json
+  count: 1
+  source_lastmod: '2026-12-10'
+  versions:
+  - date: '2027-01-04'
+    amending: pt:dre:1203684886:por
+    amending_title: Decreto-Lei n.º 225/2026
+    changes:
+    - Altera Artigo 1.º
+    - Altera Artigo 7.º
+    - Altera Artigo 12.º
+    - Altera Artigo 17.º
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/140/2019/09/18/p/dre/pt/html
@@ -54,20 +67,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-2019-124793102
   metadata_url: https://data.dre.pt/eli/dec-lei/140/2019/09/18/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-2019-124793102
-  consolidated_url: null
-  retrieved_at: '2026-10-23T03:37:14Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2019-124793130
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2019-124793130
+  retrieved_at: '2026-12-20T10:08:13Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-12-10T00:00:00Z'
 integrity:
-  source_sha256: 73a7a23eadfec601aa60c236f4fb55793e6660de13e791b85bb2dff8b2349fc6
+  source_sha256: 1b752ba67157e4c5da7426a53f5af31a8fd9a5366e2f8c9f9695cfe16397171c
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T03:37:14Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:08:13Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-140-2019.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -110,6 +124,11 @@ relationships:
   target: pt:dre:904258898:por
   label: Última alteração registada na importação inicial
   source: null
+- type: amended_by
+  target: pt:dre:1203684886:por
+  label: Altera Artigo 1.º; Altera Artigo 7.º; Altera Artigo 12.º; Altera Artigo 17.º
+  source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/225-2026-1203684886
+  date: '2026-12-10'
 - type: cites
   target: celex:32007R1370
   label: null
@@ -181,54 +200,34 @@ relationships:
 article_structure:
   article_count: 25
   section_count: 5
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:37:14Z'
+  checked_at: '2026-12-20T10:08:13Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 140/2019
 
-de 18 de setembro
-
-O Programa do XXI Governo Constitucional preconiza a necessidade de proporcionar aos cidadãos serviços de transporte público de qualidade, cómodos, rápidos, integrados, de acesso fácil e inteligível para o utilizador, designadamente em matéria de percursos, horários e custo.
-
-Para atingir estes objetivos, o Governo promove o funcionamento, em todo o país, de serviços de transporte público de qualidade (coletivo e individual, com ou sem condutor), com horários e frequências ajustados às necessidades dos utilizadores, estimula a criação de estações-hub intermodais que facilitem a ligação de diferentes modos de transporte e serviços de mobilidade, que sejam em si centralidades que contribuam para o desenvolvimento local e incentivem a integração modal em termos de bilhética, tarifário, percursos e horários e gestão de custos pelo utilizador, aumentando a comodidade das deslocações com recurso a diversos modos de transporte.
-
-A [Lei n.º 52/2015](https://diariodarepublica.pt/dr/detalhe/lei/52-2015-67442930), de 9 de junho, na sua redação atual, que aprovou Regime Jurídico do Serviço Público do Transporte de Passageiros, atribui competências à Administração Local na área dos transportes, num esforço de descentralização e de promoção da coesão territorial e social. No entanto, ficaram por regulamentar os serviços públicos de transporte de passageiros expresso, que se destinam a satisfazer uma necessidade genérica de transporte interurbano rápido sentida em todo o País.
-
-O presente decreto-lei estabelece os requisitos de exploração do serviço público de transporte de passageiros expresso, e da correspondente autorização, nos termos da alínea c) do n.º 1 do artigo 16.º e do n.º 1 do artigo 33.º do Regime Jurídico do Serviço Público do Transporte de Passageiros.
-
-Pretende-se que o «serviço público de transporte de passageiros expresso», seja um serviço de ligações diretas e semidiretas interurbanas entre aglomerados ou centros urbanos, complementares ao serviço público de transporte de passageiros intermunicipal e inter-regional, promovendo a inovação e a entrada de novos agentes económicos, cumprindo exigentes regras de acesso à atividade e ao mercado, assegurando um serviço de qualidade, fiável e em segurança para situações que não estejam cobertas por obrigações e contratos de serviço público e com exigentes obrigações de informação e reporte.
-
-Pretende-se igualmente assegurar que as interfaces e os terminais de transporte público permitam o acesso não discriminatório e a igualdade de oportunidades a todos os operadores de serviços públicos de transporte de passageiros, bem como promovam a intermodalidade e a clara e transparente informação aos passageiros.
-
-Cabe ao Estado e às autoridades de transportes competentes procurar assegurar a complementaridade dos serviços de transporte existentes, numa ótica de melhor serviço à população, e cabe ao regulador promover o respeito pelas regras da concorrência e dos direitos dos consumidores.
-
-Foram ouvidas a Autoridade da Mobilidade e dos Transportes, a Associação Nacional de Municípios Portugueses, a Associação Nacional de Transportadores Rodoviários de Pesados de Passageiros e a Associação Rodoviária de Transportadores Pesados de Passageiros.
-
-Assim:
-
-Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
-
-### CAPÍTULO I — Disposições iniciais
+### Capítulo I — Disposições iniciais
 
 ###### Artigo 1.º — Objeto e âmbito
 
 1 - O presente decreto-lei regula as condições de acesso e de exploração do serviço público de transporte de passageiros expresso.
 
-2 - O presente decreto-lei regula ainda o acesso transparente, equitativo e não discriminatório a interfaces e terminais rodoviários de passageiros.
+2 - (Revogado.)
 
 3 - O presente decreto-lei não se aplica aos serviços públicos de transporte de passageiros abrangidos por contratos de serviço público, ainda que de extensão superior ao limite referido no n.º 3 do artigo seguinte, designadamente serviços de transporte de passageiros intermunicipais e inter-regionais.
 
+> Alterado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 225/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/225-2026-1203684886), em vigor a partir de 2027-01-04.
+
 ###### Artigo 2.º — Serviço público de transporte de passageiros expresso
 
-1 - Para os efeitos do presente decreto-lei, e nos termos da [Lei n.º 52/2015](https://diariodarepublica.pt/dr/detalhe/lei/52-2015-67442930), de 9 de junho, na sua redação atual, que aprova o Regime Jurídico do Serviço Público de Transporte de Passageiros (RJSPTP), constitui «serviço público de transporte de passageiros expresso» o serviço público de transporte de passageiros realizado para ligações diretas e semidiretas interurbanas entre aglomerados ou centros urbanos, complementares ao serviço público de transporte de passageiros intermunicipal e inter-regional.
+1 - Para os efeitos do presente decreto-lei, e nos termos da Lei n.º 52/2015, de 9 de junho, na sua redação atual, que aprova o Regime Jurídico do Serviço Público de Transporte de Passageiros (RJSPTP), constitui «serviço público de transporte de passageiros expresso» o serviço público de transporte de passageiros realizado para ligações diretas e semidiretas interurbanas entre aglomerados ou centros urbanos, complementares ao serviço público de transporte de passageiros intermunicipal e inter-regional.
 
 2 - O serviço público de transporte de passageiros expresso deve ser, preferencialmente, um serviço regular, admitindo-se a exploração em regime flexível ou misto, nas modalidades de determinação das paragens e percursos, desde que:
 
@@ -236,7 +235,7 @@ a) Devidamente explicitado no pedido de autorização do serviço ao Instituto d
 
 b) Não afete os pressupostos avaliados na análise económica simplificada prevista no artigo 7.º
 
-3 - Os serviços públicos de transporte de passageiros expresso incluem serviços com percursos não inferiores a 50 quilómetros (km), quando não sujeitos a contrato de serviço público, celebrados nos termos do [Regulamento (CE) n.º 1370/2007](https://data.europa.eu/eli/reg/2007/1370/oj?locale=pt), do Parlamento Europeu e do Conselho, de 23 de outubro de 2017, e da [Lei n.º 52/2015](https://diariodarepublica.pt/dr/detalhe/lei/52-2015-67442930), de 9 de junho, na sua redação atual, sem prejuízo do disposto no número seguinte
+3 - Os serviços públicos de transporte de passageiros expresso incluem serviços com percursos não inferiores a 50 quilómetros (km), quando não sujeitos a contrato de serviço público, celebrados nos termos do Regulamento (CE) n.º 1370/2007, do Parlamento Europeu e do Conselho, de 23 de outubro de 2017, e da Lei n.º 52/2015, de 9 de junho, na sua redação atual, sem prejuízo do disposto no número seguinte
 
 4 - No âmbito das suas competências, as Comunidades Intermunicipais e áreas metropolitanas, podem promover serviços de transporte público que assegurem ligações diretas e semidiretas entre aglomerados ou centros urbanos das suas regiões, independentemente da distância destas ligações.
 
@@ -246,11 +245,11 @@ São autoridades competentes para a execução do presente decreto-lei:
 
 a) O Estado, representando pelo IMT, I. P.;
 
-b) A Autoridade da Mobilidade e dos Transportes (AMT), nos termos do [Decreto-Lei n.º 78/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2014-25344768), de 14 de maio, na sua redação atual, e do artigo 7.º do presente decreto-lei;
+b) A Autoridade da Mobilidade e dos Transportes (AMT), nos termos do Decreto-Lei n.º 78/2014, de 14 de maio, na sua redação atual, e do artigo 7.º do presente decreto-lei;
 
 c) As autoridades de transportes previstas no RJSPTP, que devem assegurar a articulação dos serviços da sua competência com os serviços da competência de outras autoridades de transporte, nos termos do presente decreto-lei.
 
-### CAPÍTULO II — Acesso à atividade de exploração de serviço público de transporte de passageiros expresso
+### Capítulo II — Acesso à atividade de exploração de serviço público de transporte de passageiros expresso
 
 ###### Artigo 4.º — Acesso à atividade
 
@@ -342,15 +341,15 @@ d) Disponibilizar antecipadamente aos utilizadores na plataforma eletrónica ou 
 
 ###### Artigo 7.º — Competências da entidade reguladora
 
-1 - Sem prejuízo das atribuições da Autoridade da Concorrência (AdC), e de acordo com o previsto no [Decreto-Lei n.º 78/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2014-25344768), de 14 de maio, na sua redação atual, compete à AMT:
+1 - Sem prejuízo das atribuições da Autoridade da Concorrência (AdC), e de acordo com o previsto no Decreto-Lei n.º 78/2014, de 14 de maio, na sua redação atual, compete à AMT:
 
 a) Emitir parecer prévio vinculativo, quando requerido por qualquer das entidades referidas no presente decreto-lei, o qual deve conter uma análise económica simplificada, destinada a determinar se um novo serviço de transporte público de passageiros expresso, ou um serviço de cabotagem complementar a um serviço internacional, compromete o equilíbrio económico de um contrato de serviço público existente ou em processo de adjudicação;
 
 b) Analisar e decidir queixas de agentes económicos quanto a preços, tarifas e outras matérias que possam induzir distorções concorrenciais, designadamente no que respeita à prática de preços predatórios, na aceção do regime jurídico da concorrência;
 
-c) Recolher e prestar informação sobre o acesso equitativo, transparente e não discriminatório a interfaces de transportes e terminais rodoviários;
+c) (Revogada);
 
-d) Decidir os recursos interpostos contra as decisões dos operadores de interfaces ou terminais e dos municípios;
+d) (Revogada);
 
 e) Promover e defender os interesses dos consumidores; e
 
@@ -376,7 +375,9 @@ d) A existência de acordos de exploração conjunta ou articulada de operador d
 
 7 - As decisões da AMT são publicitadas no seu sítio na Internet.
 
-### CAPÍTULO III — Exploração da atividade de serviço expresso
+> Alterado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 225/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/225-2026-1203684886), em vigor a partir de 2027-01-04.
+
+### Capítulo III — Exploração da atividade de serviço expresso
 
 ###### Artigo 8.º — Veículos
 
@@ -414,13 +415,13 @@ f) O acesso ao bilhete eletrónico;
 
 g) O contacto permanente de apoio ao cliente que, em caso de contacto telefónico, deve ser um número nacional sem valor acrescentado;
 
-h) O livro de reclamações eletrónico, tal como previsto no [Decreto-Lei n.º 156/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/156-2005-143320), de 15 de setembro, na sua redação atual.
+h) O livro de reclamações eletrónico, tal como previsto no Decreto-Lei n.º 156/2005, de 15 de setembro, na sua redação atual.
 
 3 - O operador e o gestor da plataforma ou sítio na Internet, ficam sujeitos a sigilo profissional e devem respeitar as normas relativas à recolha e à proteção de dados pessoais, nos termos da legislação aplicável.
 
 ###### Artigo 10.º — Direitos dos passageiros
 
-1 - À exploração de serviço público de transporte de passageiros expresso aplica-se o disposto no [Decreto-Lei n.º 9/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2015-66195399), de 15 de janeiro, na sua redação atual, que estabelece as condições que devem ser observadas no contrato de transporte rodoviário de passageiros e bagagens, em serviços regulares, bem como o regime sancionatório pelo incumprimento das normas do [Regulamento (UE) n.º 181/2011](https://data.europa.eu/eli/reg/2011/181/oj?locale=pt), do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, com as especificidades previstas no presente decreto-lei.
+1 - À exploração de serviço público de transporte de passageiros expresso aplica-se o disposto no Decreto-Lei n.º 9/2015, de 15 de janeiro, na sua redação atual, que estabelece as condições que devem ser observadas no contrato de transporte rodoviário de passageiros e bagagens, em serviços regulares, bem como o regime sancionatório pelo incumprimento das normas do Regulamento (UE) n.º 181/2011, do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, com as especificidades previstas no presente decreto-lei.
 
 2 - O serviço público de transporte de passageiros expresso está sujeito aos deveres de informação ao público, previstos no ponto VI do anexo ao RJSPTP.
 
@@ -428,11 +429,11 @@ h) O livro de reclamações eletrónico, tal como previsto no [Decreto-Lei n.º 
 
 4 - A AMT pode, no prazo de 30 dias, notificar o operador para corrigir cláusulas que considere desconformes, considerando-se como pronúncia favorável a ausência de notificação, sem prejuízo de verificação da legalidade daquelas a todo o tempo.
 
-5 - No caso de o operador manter no contrato cláusulas que tenham sido objeto de pronúncia desfavorável, deve a AMT proceder nos termos do regime previsto nos artigos 25.º e seguintes do [Decreto-Lei n.º 446/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/446-1985-177869), de 25 de outubro, na sua redação atual.
+5 - No caso de o operador manter no contrato cláusulas que tenham sido objeto de pronúncia desfavorável, deve a AMT proceder nos termos do regime previsto nos artigos 25.º e seguintes do Decreto-Lei n.º 446/85, de 25 de outubro, na sua redação atual.
 
 6 - O presente artigo aplica-se aos contratos celebrados por operadores estabelecidos em território nacional, independentemente da lei escolhida pelas partes para regular o contrato.
 
-7 - A AMT é ainda a entidade competente para os efeitos do [Decreto-Lei n.º 156/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/156-2005-143320), de 15 de setembro, na sua redação atual.
+7 - A AMT é ainda a entidade competente para os efeitos do Decreto-Lei n.º 156/2005, de 15 de setembro, na sua redação atual.
 
 ###### Artigo 11.º — Tarifários
 
@@ -442,41 +443,19 @@ h) O livro de reclamações eletrónico, tal como previsto no [Decreto-Lei n.º 
 
 3 - A autorização a que se refere o número anterior deve ser acompanhada por um documento justificativo das regras de formação de preços e tarifas aplicáveis, sendo admissíveis modulações, designadamente que tenham em conta fatores como o dimensionamento do binómio oferta/procura, a sazonalidade e os dias da semana/mês, procurando sinergias de rede que possam aportar benefícios aos consumidores/passageiros.
 
-4 - A informação sobre as tarifas aplicáveis aos serviços públicos de transporte de passageiros expresso e os critérios de formação das mesmas, incluindo quaisquer alterações, deve ser disponibilizada ao público, nos locais de venda ao público e nos respetivos sítios na Internet ou através de plataformas eletrónicas, e nos termos das regras aplicáveis sobre o contrato de transporte rodoviário, não se aplicando o prazo previsto no artigo 21.º ou os critérios de formação de preços constantes do artigo 20.º, ambos do [Decreto-Lei n.º 9/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2015-66195399), de 5 de janeiro, na sua redação atual.
+4 - A informação sobre as tarifas aplicáveis aos serviços públicos de transporte de passageiros expresso e os critérios de formação das mesmas, incluindo quaisquer alterações, deve ser disponibilizada ao público, nos locais de venda ao público e nos respetivos sítios na Internet ou através de plataformas eletrónicas, e nos termos das regras aplicáveis sobre o contrato de transporte rodoviário, não se aplicando o prazo previsto no artigo 21.º ou os critérios de formação de preços constantes do artigo 20.º, ambos do Decreto-Lei n.º 9/2015, de 5 de janeiro, na sua redação atual.
 
-###### Artigo 12.º — Acesso a interfaces e terminais
+###### Artigo 12.º — Acesso a terminais
 
-1 - Para efeitos do presente decreto-lei entende-se por:
+O regime de acesso e utilização dos terminais rodoviários é regulado em diploma próprio.
 
-a) «Interface ou terminal de transporte público de passageiros», uma infraestrutura, equipada com instalações tais como balcões de registo, salas de espera ou bilheteira, dotada de pessoal, gerida ou detida por uma entidade pública ou privada, podendo a respetiva gestão e operação ser incluída em contrato de serviço público, onde ocorrem estacionamento ou paragens de veículos afetos aos serviços públicos de transporte de passageiros, embarque e desembarque de passageiros, bem como conexões entre esses serviços;
+> Nota: [Artigo 36.º, Decreto-Lei n.º 225/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/225-2026-1203684886) Os direitos de acesso a terminal conferidos ao abrigo do presente artigo até 4 de janeiro de 2027, mantêm-se válidos até ao termo do prazo pelo qual foram concedidos.
 
-b) «Operador de interface ou de terminal», a entidade, pública ou privada, que gere as referidas infraestruturas, que aprova as condições de acesso e os tarifários, aloca a capacidade e estabelece os horários e escalas;
-
-c) «Alternativa viável», a existência de outro terminal economicamente aceitável para o transportador, que proporcione uma infraestrutura comparável e ligação ao terminal inicialmente solicitado, que possibilite o acesso dos passageiros a outros meios de transporte público e que permita ao transportador realizar o serviço de transporte de passageiros em causa de uma forma semelhante à do terminal inicialmente solicitado.
-
-2 - Independentemente do regime de gestão ou de propriedade, os operadores de interface ou de terminal de transporte público de passageiros devem permitir o acesso em condições equitativas, não discriminatórias e transparentes aos mesmos, a todos os operadores de serviços públicos de transporte de passageiros, incluindo os operadores de serviços expresso, designadamente quanto às instalações, oficinas, estacionamento, bilheteiras, sistemas de atendimento, venda e informação ao público, obedecendo às regras e procedimentos previstos pelo presente decreto-lei.
-
-3 - O IMT, I. P., deve manter atualizado e disponível ao público, através do seu sítio da Internet, um registo contendo as informações respeitantes a interfaces de transporte público de passageiros e terminais rodoviários, nomeadamente o mapeamento e listagem dessas infraestruturas, incluindo a respetiva localização geográfica, e indicação clara e atualizada da entidade que assume o papel de operador de interfaces ou de terminais.
-
-4 - Os pedidos de acesso apresentados pelos operadores de serviços de transporte público de passageiros apenas podem ser recusados pelos operadores de interfaces ou de terminais por motivos de falta de capacidade, devendo ser indicadas, em caso de recusa fundamentada, alternativas viáveis.
-
-5 - Os operadores de interfaces ou de terminais rodoviários tomam uma decisão relativamente a um pedido de acesso no prazo máximo de 30 dias a contar da data da sua apresentação.
-
-6 - Os operadores de interfaces ou de terminais rodoviários devem publicitar no respetivo sítio na Internet o regulamento de acesso e utilização dos mesmos, contendo pelo menos as seguintes informações:
-
-a) A listagem de todos os serviços prestados e respetivos preços;
-
-b) As regras de programação da repartição de capacidade;
-
-c) As regras de admissão ao terminal e respetivos serviços.
-
-7 - Os requerentes podem interpor recurso contra as decisões dos operadores de interfaces ou de terminais, junto da AMT, que profere a sua decisão no prazo de 15 dias após a receção de todas as informações pertinentes.
-
-8 - Caso não exista alternativa viável, o município ou a autoridade de transportes, deve assegurar a existência de locais de paragem que garantam as condições de segurança dos passageiros.
+> Alterado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 225/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/225-2026-1203684886), em vigor a partir de 2027-01-04.
 
 ###### Artigo 13.º — Paragens
 
-1 - Nos termos da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, as autarquias locais são competentes para o licenciamento de ocupação e estacionamento em vias públicas.
+1 - Nos termos da Lei n.º 75/2013, de 12 de setembro, na sua redação atual, as autarquias locais são competentes para o licenciamento de ocupação e estacionamento em vias públicas.
 
 2 - Previamente à instrução do pedido de autorização previsto no artigo 5.º, os operadores de serviços de transportes públicos de passageiros submetem à autorização das autarquias competentes as paragens que pretendam efetuar em futuro serviço público de transporte de passageiros expresso, quando não coincidam com as instalações referidas no artigo anterior.
 
@@ -502,7 +481,7 @@ sendo «N» = número de paragens e «PT» percurso total do serviço entre os l
 
 ###### Artigo 14.º — Operações de cabotagem no transporte internacional de passageiros
 
-1 - É permitida a realização de operações de cabotagem nos termos do [Regulamento (CE) n.º 1073/2009](https://data.europa.eu/eli/reg/2009/1073/oj?locale=pt), do Parlamento Europeu e do Conselho, de 21 de outubro de 2009.
+1 - É permitida a realização de operações de cabotagem nos termos do Regulamento (CE) n.º 1073/2009, do Parlamento Europeu e do Conselho, de 21 de outubro de 2009.
 
 2 - As operações de cabotagem são realizadas no âmbito de um serviço internacional de transporte rodoviário de passageiros, não podendo ser executadas independentemente desse serviço, nem ser o objetivo principal do mesmo.
 
@@ -514,7 +493,7 @@ sendo «N» = número de paragens e «PT» percurso total do serviço entre os l
 
 6 - A autorização de operações de cabotagem está sujeita aos procedimentos previstos no n.º 4 e seguintes do artigo 4.º, quando a prestação desses serviços possa pôr em causa a viabilidade económica de um serviço abrangido por contratos de serviços público.
 
-### CAPÍTULO IV — Fiscalização e regime sancionatório
+### Capítulo IV — Fiscalização e regime sancionatório
 
 ###### Artigo 15.º — Fiscalização
 
@@ -532,7 +511,7 @@ e) AMT.
 
 ###### Artigo 16.º — Contraordenações
 
-As infrações ao disposto do presente decreto-lei constituem contraordenações, nos termos do artigo seguinte, sendo aplicável, em tudo quanto nele não se encontra especialmente regulado, o [Decreto-Lei n.º 433/82](https://diariodarepublica.pt/dr/detalhe/decreto-lei/433-1982-376273), de 27 de outubro, na sua redação atual.
+As infrações ao disposto do presente decreto-lei constituem contraordenações, nos termos do artigo seguinte, sendo aplicável, em tudo quanto nele não se encontra especialmente regulado, o Decreto-Lei n.º 433/82, de 27 de outubro, na sua redação atual.
 
 ###### Artigo 17.º — Contraordenações
 
@@ -552,9 +531,9 @@ f) Não comunicação dos tarifários e critérios de formação dos mesmos, con
 
 g) Não apresentação de documento justificativo das regras de formação de preços e tarifas aplicáveis, nos termos do n.º 3 do artigo 11.º;
 
-h) O não cumprimento do regime de acesso a interfaces ou de terminais de transporte público de passageiros, nos termos do n.º 2 do artigo 12.º;
+h) (Revogada);
 
-i) A recusa de acesso a interfaces ou a terminais de transporte público de passageiros e a não autorização de paragem sem fundamentação, nos termos do n.º 4 do artigo 12.º e do n.º 3 do artigo 13.º, respetivamente;
+i) (Revogada);
 
 j) A realização de operações de cabotagem em violação do artigo 14.º;
 
@@ -570,13 +549,15 @@ c) O incumprimento dos serviços mínimos de uma plataforma eletrónica, nos ter
 
 d) Não disponibilização de informação sobre tarifas e critérios de formação das mesmas, aplicáveis aos serviços públicos de transporte de passageiros expresso, nos termos do n.º 4 do artigo 11.º;
 
-e) O incumprimento da obrigação de publicitação de informações relativas a interfaces ou a terminais, nos termos do n.º 6 do artigo 12.º
+e) (Revogada);
 
 3 - A tentativa e a negligência são puníveis, sendo os limites máximos e mínimos das coimas reduzidos para metade.
 
+> Alterado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 225/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/225-2026-1203684886), em vigor a partir de 2027-01-04.
+
 ###### Artigo 18.º — Sanções acessórias
 
-Pela prática das contraordenações previstas no n.º 1 do artigo anterior pode ser aplicada, em função da gravidade das infrações praticadas e nos termos do [Decreto-Lei n.º 433/82](https://diariodarepublica.pt/dr/detalhe/decreto-lei/433-1982-376273), de 27 de outubro, na sua redação atual, a sanção acessória de suspensão ou interdição do exercício da atividade pelo período máximo de dois anos, renovável por igual período em caso de manutenção das condições iniciais.
+Pela prática das contraordenações previstas no n.º 1 do artigo anterior pode ser aplicada, em função da gravidade das infrações praticadas e nos termos do Decreto-Lei n.º 433/82, de 27 de outubro, na sua redação atual, a sanção acessória de suspensão ou interdição do exercício da atividade pelo período máximo de dois anos, renovável por igual período em caso de manutenção das condições iniciais.
 
 ###### Artigo 19.º — Processamento das contraordenações
 
@@ -598,11 +579,11 @@ b) 20 % para a entidade responsável pelo processamento da contraordenação;
 
 c) 20 % para a entidade fiscalizadora.
 
-### CAPÍTULO V — Disposições complementares, transitórias e finais
+### Capítulo V — Disposições complementares, transitórias e finais
 
 ###### Artigo 21.º — Procedimentos, formalidades e publicitação
 
-1 - Os procedimentos e as formalidades exigidas para o acesso e exercício da atividade podem ser cumpridos através do balcão único eletrónico a que se referem os artigos 5.º e 6.º do [Decreto-Lei n.º 92/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2010-334094), de 26 de julho, na sua redação atual, acessível através do Portal ePortugal e da plataforma eletrónica do IMT, I. P.
+1 - Os procedimentos e as formalidades exigidas para o acesso e exercício da atividade podem ser cumpridos através do balcão único eletrónico a que se referem os artigos 5.º e 6.º do Decreto-Lei n.º 92/2010, de 26 de julho, na sua redação atual, acessível através do Portal ePortugal e da plataforma eletrónica do IMT, I. P.
 
 2 - Quando não for possível o cumprimento do disposto no número anterior, por motivo de indisponibilidade da plataforma eletrónica, o pedido pode ser efetuado por qualquer outro meio previsto na lei, nomeadamente através de formulário disponibilizado no sítio na Internet do IMT, I. P.
 
@@ -610,7 +591,7 @@ c) 20 % para a entidade fiscalizadora.
 
 4 - Os procedimentos administrativos necessários para a execução do presente decreto-lei são aprovados por deliberação do conselho diretivo do IMT, I. P., ou da AMT e disponibilizados no respetivo sítio na Internet.
 
-5 - A todos os procedimentos administrativos previstos no presente decreto-lei, para cuja instrução ou decisão final seja legal ou regulamentarmente exigida a apresentação de certidões ou declarações de entidades administrativas, aplica-se o disposto no artigo 28.º-A do [Decreto-Lei n.º 135/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1999-534640), de 22 de abril, na sua redação atual.
+5 - A todos os procedimentos administrativos previstos no presente decreto-lei, para cuja instrução ou decisão final seja legal ou regulamentarmente exigida a apresentação de certidões ou declarações de entidades administrativas, aplica-se o disposto no artigo 28.º-A do Decreto-Lei n.º 135/99, de 22 de abril, na sua redação atual.
 
 ###### Artigo 22.º — Regime transitório
 
@@ -626,17 +607,17 @@ A implementação do serviço público de transporte de passageiros expresso no 
 
 1 - São revogados:
 
-a) O [Decreto-Lei n.º 375/82](https://diariodarepublica.pt/dr/detalhe/decreto-lei/375-1982-375639), de 11 de setembro;
+a) O Decreto-Lei n.º 375/82, de 11 de setembro;
 
-b) O [Decreto-Lei n.º 326/83](https://diariodarepublica.pt/dr/detalhe/decreto-lei/326-1983-453219), de 6 julho;
+b) O Decreto-Lei n.º 326/83, de 6 julho;
 
-c) O [Decreto-Lei n.º 190/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/190-1990-575141), de 8 de junho;
+c) O Decreto-Lei n.º 190/90, de 8 de junho;
 
-d) A [Portaria n.º 22/91](https://diariodarepublica.pt/dr/detalhe/portaria/22-1991-694066) de 10 de janeiro; e
+d) A Portaria n.º 22/91 de 10 de janeiro; e
 
-e) A [Portaria n.º 23/91](https://diariodarepublica.pt/dr/detalhe/portaria/23-1991-694067), de 10 de janeiro.
+e) A Portaria n.º 23/91, de 10 de janeiro.
 
-2 - Com a entrada em vigor do presente decreto-lei, opera a revogação determinada pelo n.º 1 do artigo 6.º e pelas alíneas b) e c) do artigo 16.º da [Lei n.º 52/2015](https://diariodarepublica.pt/dr/detalhe/lei/52-2015-67442930), de 9 de junho.
+2 - Com a entrada em vigor do presente decreto-lei, opera a revogação determinada pelo n.º 1 do artigo 6.º e pelas alíneas b) e c) do artigo 16.º da Lei n.º 52/2015, de 9 de junho.
 
 ###### Artigo 25.º — Entrada em vigor
 

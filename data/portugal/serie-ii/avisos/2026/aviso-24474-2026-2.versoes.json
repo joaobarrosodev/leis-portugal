@@ -1,0 +1,43 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:1177471171:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/aviso/2026-1196991475",
+ "dre_path": "/dr/detalhe/aviso/24474-2026-1177471171",
+ "source_lastmod": "2026-11-20",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1196991675",
+    "1196990875"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1196991675": {
+   "fragment_id": "1196991575",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "Renovação da comissão de serviço - Chefe da Divisão de Obras Municipais e Ambiente\n\nPara os devidos efeitos se torna público que por meu despacho datado de 11 de setembro de 2026 e no uso da competência conferida pela alínea a) do n.º 2 do artigo 35.º, do Anexo I, da Lei n.º 75/2013, de 12 de setembro, foi renovada, pelo período de 3 anos a comissão de serviço, da Técnica Superior, Leonida Gomes Rodrigues Valente, como Chefe da Divisão de Obras e Ambiente, ao abrigo dos artigos 23.º e 24.º da Lei n.º 2/2004, de 15 de janeiro, na redação atual, aplicável à Administração Local por força da Lei n.º 49/2012, de 29 de agosto, com efeitos a 13 de setembro de 2026."
+  },
+  "1196990875": {
+   "fragment_id": "1196991775",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 979/2026/2 - Diário da República n.º 219/2026, Série II de 2026-11-11](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/979-2026-1194527341), com efeitos a partir de 2026-10-06."
+   ],
+   "markdown": "18 de setembro de 2026. - O Presidente da Câmara, Manuel José de Jesus Marreiros.\n\n> Retificado pelo/a [Declaração de Retificação n.º 979/2026/2 - Diário da República n.º 219/2026, Série II de 2026-11-11](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/979-2026-1194527341), com efeitos a partir de 2026-10-06."
+  }
+ },
+ "unavailable_dates": [
+  "2026-10-06"
+ ]
+}

@@ -29,10 +29,24 @@ legal_status: unknown
 notes: []
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: aviso-extrato-31219-2025-2.versoes.json
+  count: 2
+  source_lastmod: '2026-11-25'
+  versions:
+  - date: '2025-12-23'
+    amending: null
+    amending_title: null
+    changes: []
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: null
@@ -45,20 +59,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/aviso-extrato/31219-2025-992394014
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/aviso-extrato/31219-2025-992394014
-  consolidated_url: null
-  retrieved_at: '2026-10-26T11:16:10Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/aviso-extrato/2025-1197332775
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/aviso-extrato/2025-1197332775
+  retrieved_at: '2026-12-20T10:04:01Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-11-25T00:00:00Z'
 integrity:
-  source_sha256: c8e10918eca0138c4f5c0d91b61be039aa2b7a91d086ad7b5790488bd4909651
+  source_sha256: 37ecad3b7a2c452835a374d32527ec9e79ec57bd670c1188f3d0e64ca11c0803
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-26T11:16:10Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:04:01Z'
+  notes: 2 versão(ões); histórico completo em aviso-extrato-31219-2025-2.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -78,28 +93,28 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-26T11:16:10Z'
+  checked_at: '2026-12-20T10:04:01Z'
   warnings: []
   errors: []
 ---
 
 # Aviso (extrato) n.º 31219/2025/2
 
-Na sequência da entrada em vigor do [Decreto-Lei n.º 99/2025](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2025-933527232), de 28 de agosto, que aprova, em anexo, a orgânica da Agência para a Gestão do Sistema Educativo, I. P. (AGSE, I. P.), definindo a sua natureza, missão e atribuições, a [Portaria n.º 296-A/2025/1](https://diariodarepublica.pt/dr/detalhe/portaria/296-a-2025-934422119), de 5 de setembro, aprova os respetivos estatutos.
+Na sequência da entrada em vigor do Decreto-Lei n.º 99/2025, de 28 de agosto, que aprova, em anexo, a orgânica da Agência para a Gestão do Sistema Educativo, I. P. (AGSE, I. P.), definindo a sua natureza, missão e atribuições, a Portaria n.º 296-A/2025/1, de 5 de setembro, aprova os respetivos estatutos.
 
-Os n.os4 e 5 do artigo 1.º dos referidos Estatutos preveem que, por deliberação do conselho diretivo da AGSE, I. P., podem ser criadas, extintas ou modificadas unidades orgânicas flexíveis, designadas por unidades, dependentes do conselho diretivo ou integradas em departamentos, sendo as suas competências definidas na mesma deliberação.
+Os n.os 4 e 5 do artigo 1.º dos referidos Estatutos preveem que, por deliberação do conselho diretivo da AGSE, I. P., podem ser criadas, extintas ou modificadas unidades orgânicas flexíveis, designadas por unidades, dependentes do conselho diretivo ou integradas em departamentos, sendo as suas competências definidas na mesma deliberação.
 
-Assim, ao abrigo do disposto nos n.os4 e 5 do artigo 1.º dos Estatutos da AGSE, I. P., aprovados em anexo à [Portaria n.º 296-A/2025/1](https://diariodarepublica.pt/dr/detalhe/portaria/296-a-2025-934422119), de 5 de setembro, torna-se público o teor da deliberação do conselho diretivo de 9 de setembro de 2025, que procede à criação das seguintes unidades orgânicas flexíveis e definição das respetivas competências:
+Assim, ao abrigo do disposto nos n.os 4 e 5 do artigo 1.º dos Estatutos da AGSE, I. P., aprovados em anexo à Portaria n.º 296-A/2025/1, de 5 de setembro, torna-se público o teor da deliberação do conselho diretivo de 9 de setembro de 2025, que procede à criação das seguintes unidades orgânicas flexíveis e definição das respetivas competências:
 
 1 - Na dependência do conselho diretivo:
 
-1.1 - A Unidade de Apoio aos Conselhos, abreviadamente designada por UAC, à qual compete:
+1.1 - A Unidade de Apoio ao Conselho Diretivo, abreviadamente designada por UAC, à qual compete:
 
 a) Prestar apoio técnico aos membros dos conselhos, na apreciação da conformidade legal dos procedimentos e das propostas dos diferentes departamentos submetidos a decisão;
 
@@ -113,57 +128,9 @@ e) Solicitar às demais unidades da AGSE, I. P., a prática de atos necessários
 
 f) Assegurar outras atividades que lhe sejam cometidas por determinação superior.
 
-1.2 - A Unidade de Gestão do Programa Erasmus+ - Ensino Escolar, abreviadamente designada por UGPE-EE, à qual compete:
+1.2 - [Revogado.]
 
-a) Apoiar a divulgação e visibilidade do Programa Erasmus+, e dos respetivos Convites à Apresentação de Candidaturas, no Ensino Escolar, incluindo ações centralizadas (Teachers Academies; Forward-Looking Projects), assegurando a sua ampla disseminação junto de potenciais candidatos e beneficiários;
-
-b) Apoiar as entidades elegíveis no âmbito do Programa Erasmus+ na preparação de candidaturas às diferentes ações dirigidas ao setor;
-
-c) Representar o setor do ensino escolar em reuniões e/ou grupos de trabalho, internos e externos, nacionais e internacionais, nomeadamente na Comissão Europeia no âmbito do Programa Erasmus+ deste setor;
-
-d) Acompanhar a execução física dos projetos de mobilidade e projetos de cooperação aprovados para as Ações Erasmus+ no setor do Ensino Escolar;
-
-e) Dinamizar ações de formação internas e externas, de âmbito técnico, relacionadas com a gestão de projetos Erasmus+ no âmbito do ensino escolar;
-
-f) Promover a participação inclusiva no Programa Erasmus+, especialmente de grupos com menos oportunidades;
-
-g) Articular com a Comissão Europeia e acompanhar, a nível nacional, em termos de execução física, a nível nacional, a implementação da ação European School Aliances;
-
-h) Desenvolver formação específica, orientada para estudantes do ensino secundário, para a realização de mobilidades de longa duração;
-
-i) Produzir documentação e relatórios associados à implementação das atividades financiadas pelo Programa Erasmus+, no setor, e à dinamização dos seus objetivos e prioridades transversais, para apresentação à Comissão Europeia e Autoridades Nacionais;
-
-j) Assegurar os contactos e a articulação, no âmbito do Ensino Escolar, com os serviços e organismos da área da educação;
-
-k) Assegurar a participação na iniciativa eTwinning;
-
-l) Assegurar outras atividades que lhe sejam cometidas por determinação superior.
-
-1.3 - A Unidade de Gestão do Programa Erasmus+ - Ensino e Formação Profissional e Educação de Adultos, abreviadamente designada por UGPE-EFPEA, à qual compete:
-
-a) Apoiar a divulgação e visibilidade do Programa Erasmus+, e dos respetivos Convites à Apresentação de Candidaturas, no ensino e formação profissional e educação de adultos, incluindo ações centralizadas (Centres of Vocational Excellence; Forward-Looking Projects), assegurando a sua ampla disseminação junto de potenciais candidatos e beneficiários;
-
-b) Apoiar as entidades elegíveis no âmbito do Programa Erasmus+ na preparação de candidaturas às diferentes ações dirigidas a estes setores;
-
-c) Representar o setor do ensino e formação profissional e educação de adultos em reuniões e/ou grupos de trabalho, internos e externos, nacionais e internacionais, nomeadamente na Comissão Europeia, no âmbito do Programa Erasmus+ destes setores;
-
-d) Acompanhar a execução física dos projetos de mobilidade e projetos de cooperação aprovados para as Ações Erasmus+ no setor do ensino e formação profissional e educação de adultos;
-
-e) Dinamizar ações de formação internas e externas, de âmbito técnico, relacionadas com a gestão de projetos Erasmus+ no âmbito dos setores do ensino e formação profissional e educação de adultos;
-
-f) Promover a participação inclusiva no Programa Erasmus+, especialmente de grupos com menos oportunidades;
-
-g) Organizar redes de embaixadores que promovam e divulguem o Programa Erasmus+;
-
-h) Implementar a iniciativa VET Teams, a nível nacional, através da criação e participação em redes de trabalho locais, nacionais e internacionais;
-
-i) Produzir documentação e relatórios associados à implementação das atividades financiadas pelo Programa Erasmus+, no setor, e à dinamização dos seus objetivos e prioridades transversais, para apresentação à Comissão Europeia e Autoridades Nacionais;
-
-j) Assegurar os contactos e a articulação, no âmbito do Ensino e Formação Profissional e Educação de Adultos, com os serviços e organismos da área da educação;
-
-k) Assegurar a participação na iniciativa EPALE - Plataforma eletrónica para a educação de adultos na Europa;
-
-l) Assegurar outras atividades que lhe sejam cometidas por determinação superior.
+1.3 - [Revogado.]
 
 1.4 - A Unidade de Desporto Escolar, abreviadamente designada UDE, à qual compete:
 
@@ -179,7 +146,7 @@ e) Assegurar outras atividades que lhe sejam cometidas por determinação superi
 
 2 - Na dependência do Departamento de Desempenho e Conformidade Organizacional:
 
-2.1 - A Unidade de Planeamento Organizacional, abreviadamente designada por UPO, à qual compete:
+2.1 - A Unidade de Planeamento Organizacional, abreviadamente designada por UPOrg, à qual compete:
 
 a) Assegurar o processo de avaliação do desempenho ao nível do SIADAP 1 da AGSE, I. P., através da definição de objetivos, indicadores e metas, da elaboração dos QUAR e dos planos de atividades, bem como dos relatórios de atividades, de autoavaliação e do balanço social da AGSE, I. P.;
 
@@ -441,7 +408,7 @@ c) Promover a monitorização e avaliação sistemática dos dados relativos às
 
 d) Assegurar o apoio técnico no âmbito dos contratos de cooperação celebrados, designadamente com cooperativas e associações de educação especial, instituições particulares de solidariedade social, escolas de educação especial e centros de recursos de apoio à inclusão, em articulação com o DAC;
 
-e) Elaboração de notas informativas, avisos e manuais de procedimentos;
+e) Elaboração de FAQS e artigos de conhecimento;
 
 f) Assegurar outras atividades que lhe sejam cometidas por determinação superior.
 
@@ -461,7 +428,7 @@ e) Desenvolver todos os procedimentos inerentes à seleção e avaliação das c
 
 f) Assegurar outras atividades que lhe sejam cometidas por determinação superior.
 
-7.2 - A Unidade de Gestão Financeira, abreviadamente designada por UGF, à qual compete:
+7.2 - A Unidade de Gestão Financeira, abreviadamente designada por UGF-AE/EñA, à qual compete:
 
 a) Gerir e monitorizar a execução financeira dos agrupamentos de escolas e das escolas não agrupadas da rede pública;
 
@@ -571,19 +538,21 @@ g) Assegurar outras atividades que lhe sejam cometidas por determinação superi
 
 10.2 - Unidade de Vicissitudes Contratuais e Avaliação do Desempenho, abreviadamente designada por UVCAD, à qual compete:
 
-a) Reconhecer o tempo de serviço docente prestado, nos Estados membros da União Europeia e nos Estados membros do Acordo sobre o Espaço Económico Europeu, bem como o tempo de serviço prestado em regime de voluntariado, por professores/formadores recrutados por organizações não-governamentais ou outras entidades privadas de utilidade pública apoiadas pelo Estado Português;
+a) Acompanhar a gestão da carreira docente e assegurar o apoio técnico no âmbito das competências do DRE;
 
-b) Assegurar a certificação do tempo de serviço prestado em estabelecimentos do ensino particular e cooperativo (EEPC), em escolas profissionais privadas e instituições particulares de solidariedade social (IPSS);
+b) Reconhecer o tempo de serviço docente prestado, nos Estados membros da União Europeia e nos Estados membros do Acordo sobre o Espaço Económico Europeu, bem como o tempo de serviço prestado em regime de voluntariado, por professores/formadores recrutados por organizações não-governamentais ou outras entidades privadas de utilidade pública apoiadas pelo Estado Português;
 
-c) Emitir parecer, designadamente, sobre acordo de cedência de interesse público, mobilidade intercarreiras, licença sabática e equiparação a bolseiro, estatuto de trabalhador-estudante, dispensa de serviço para a atividade sindical, meia jornada, jornada continua, trabalho a tempo parcial do pessoal docente;
+c) Assegurar a certificação do tempo de serviço prestado em estabelecimentos do ensino particular e cooperativo (EEPC), em escolas profissionais privadas e instituições particulares de solidariedade social (IPSS);
 
-d) Conceber os perfis de desempenho profissional e funcionais do pessoal docente e técnico, as condições habilitacionais e as qualificações profissionais;
+d) Emitir parecer, designadamente, sobre acordo de cedência de interesse público, mobilidade intercarreiras, licença sabática e equiparação a bolseiro, estatuto de trabalhador-estudante;
 
-e) Emitir parecer sobre a continuidade de funções docentes para além do limite de idade;
+e) Conceber os perfis de desempenho profissional e funcionais do pessoal docente e técnico, as condições habilitacionais e as qualificações profissionais;
 
-f) Prestar apoio técnico à implementação do modelo e respetivo referencial de avaliação de desempenho docente;
+f) Emitir parecer sobre a continuidade de funções docentes para além do limite de idade;
 
-g) Assegurar outras atividades que lhe sejam cometidas por determinação superior.
+g) Prestar apoio técnico à implementação do modelo e respetivo referencial de avaliação de desempenho docente;
+
+h) Assegurar outras atividades que lhe sejam cometidas por determinação superior.
 
 11 - Na dependência do Departamento de Gestão Financeira e de Projetos:
 
@@ -635,7 +604,7 @@ k) Disponibilizar informação para a elaboração dos instrumentos de gestão, 
 
 l) Assegurar outras atividades que lhe sejam cometidas por determinação superior.
 
-11.3 - A Unidade de Gestão de Projetos, abreviadamente designada por UGP, à qual compete:
+11.3 - A Unidade de Gestão de Projetos, abreviadamente designada por UGProj, à qual compete:
 
 a) Aplicar a metodologia e os critérios de seleção das operações aprovados pelo Comité de Acompanhamento dos Programas financiados;
 
@@ -667,6 +636,8 @@ n) Apoiar tecnicamente o Conselho Diretivo da AGSE, I. P no âmbito de projetos 
 
 o) Assegurar outras atividades que lhe sejam cometidas por determinação superior.
 
-17 de dezembro de 2025. - O Presidente do Conselho Diretivo, António Raúl da Costa Torres.
+> Retificado pelo/a [Declaração de Retificação n.º 683/2026/2 - Diário da República n.º 154/2026, Série II de 2026-08-11](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/683-2026-1155718919), com efeitos a partir de 2025-12-23.
 
-319908387
+> Retificado pelo/a [Declaração de Retificação n.º 40/2026/2 - Diário da República n.º 13/2026, Série II de 2026-01-20](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/40-2026-1016512758), com efeitos a partir de 2025-12-23.
+
+17 de dezembro de 2025. - O Presidente do Conselho Diretivo, António Raúl da Costa Torres.

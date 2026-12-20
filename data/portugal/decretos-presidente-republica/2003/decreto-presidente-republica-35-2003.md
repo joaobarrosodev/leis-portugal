@@ -32,23 +32,19 @@ notes:
 language: por
 version:
   kind: consolidated
-  label: 'Versão consolidada pelo leis-portugal, sem valor oficial: alterações aplicadas com um LLM e verificadas às cegas'
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2003-06-05'
+  consolidation_date: '2026-12-20'
 version_history:
   file: decreto-presidente-republica-35-2003.versoes.json
-  count: 2
-  source_lastmod: null
+  count: 1
+  source_lastmod: '2026-10-07'
   versions:
-  - date: '2003-05-23'
+  - date: '2026-12-20'
     amending: null
     amending_title: null
     changes: []
-  - date: '2003-06-05'
-    amending: pt:dre:683195:por
-    amending_title: Declaração de Rectificação n.º 9/2003
-    changes:
-    - Altera Artigo unidades 4-4
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/decpresrep/35/2003/05/23/p/dre/pt/html
@@ -61,21 +57,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-presidente-republica/35-2003-540846
   metadata_url: https://data.dre.pt/eli/decpresrep/35/2003/05/23/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-presidente-republica/35-2003-540846
-  consolidated_url: null
-  retrieved_at: '2026-10-23T04:44:15Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-presidente-republica/2003-996275743
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-presidente-republica/2003-996275743
+  retrieved_at: '2026-12-20T09:53:44Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-10-07T00:00:00Z'
 integrity:
-  source_sha256: a4eda9e6348c3bb3fd0da92a41e837ad712b7b11570a14ea3d93b6726b515bf4
+  source_sha256: 2f7fad77b2c79e834da571b6be2e531f03f7980ecc3fcd57fe327bbebf825e21
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T04:44:15Z'
-  notes: 'Texto em vigor consolidado pelo leis-portugal com as alterações publicadas em: Declaração de Rectificação n.º 9/2003.
-    Método e verificação: consolidacao/README.md e consolidacao/piloto/portugal/decretos-presidente-republica/2003/decreto-presidente-republica-35-2003.alteracoes.json'
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:53:44Z'
+  notes: 1 versão(ões); histórico completo em decreto-presidente-republica-35-2003.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -101,26 +97,24 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:44:15Z'
+  checked_at: '2026-12-20T09:53:44Z'
   warnings: []
   errors: []
 ---
 
 # Decreto do Presidente da República n.º 35/2003
 
-de 23 de Maio
-
 O Presidente da República decreta, nos termos do artigo 135.º, alínea b), da Constituição, o seguinte:
 
-É ratificado o Acordo entre a República Portuguesa e a República da Estónia sobre Readmissão de Pessoas em Situação Irregular, assinado em Lisboa em 12 de Novembro de 2001, aprovado pela Resolução da Assembleia da República, n.º 46/2003, em 20 de Março.
+É ratificado o Acordo entre a República Portuguesa e a República da Estónia sobre Readmissão de Pessoas em Situação Irregular, assinado em Lisboa em 12 de Novembro de 2001, aprovado pela Resolução da Assembleia da República n.º 46/2003, em 20 de Março.
 
-> Alterado pelo/a [Declaração de Rectificação n.º 9/2003](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/9-2003-683195), publicado em 2003-06-05.
+> Retificado pelo/a [Declaração de Rectificação n.º 9/2003 - Diário da República n.º 130/2003, Série I-A de 2003-06-05](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/9-2003-683195), com efeitos a partir de 2003-05-23.
 
 Assinado em 8 de Maio de 2003.
 

@@ -3,7 +3,7 @@
  "id": "pt:dre:74843538:por",
  "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2016-122417403",
  "dre_path": "/dr/detalhe/decreto-lei/35-b-2016-74843538",
- "source_lastmod": "2024-06-25",
+ "source_lastmod": "2026-12-10",
  "versions": [
   {
    "date": "2016-06-30",
@@ -45,6 +45,32 @@
     "122428282",
     "122428283"
    ]
+  },
+  {
+   "date": "2026-12-11",
+   "future": false,
+   "acts": [
+    {
+     "id": "pt:dre:1203684887:por",
+     "title": "Decreto-Lei n.º 226/2026",
+     "published": "2026-12-10",
+     "dre_path": "/dr/detalhe/decreto-lei/226-2026-1203684887"
+    }
+   ],
+   "changes": [
+    "Altera Artigo 1.º"
+   ],
+   "fragments": [
+    "122428276",
+    "1203901675",
+    "212452555",
+    "122428279",
+    "122428280",
+    "122428281",
+    "122428282",
+    "122428283"
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -54,7 +80,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Decreto-Lei n.º 35-B/2016\n\nde 30 de junho\n\nAs remunerações e abonos dos trabalhadores das diferentes carreiras do Ministério dos Negócios Estrangeiros em funções nos serviços periféricos externos portugueses, o pessoal dos centros culturais portugueses e os demais trabalhadores que exerçam funções na dependência funcional dos chefes de missão diplomática são, na generalidade dos casos, fixados em euros. Estas remunerações e abonos, por não serem fixados na moeda local, podem sofrer impactos relevantes por força das variações cambiais entre o euro e as diversas moedas locais onde existe rede diplomática e consular do Estado Português, o que cria instabilidade aos trabalhadores e afeta fortemente a capacidade de representação externa de Portugal. Torna-se necessária a criação de um mecanismo permanente e flexível que compense estas variações cambiais de acordo com uma avaliação periódica.\n\nO presente decreto-lei procede, assim, à criação de um mecanismo que acomoda o impacto das variações cambiais sobre as remunerações auferidas pelos referidos trabalhadores, compensando-as através da aplicação de um fator de correção, calculado semestralmente, cessando efeitos o mecanismo extraordinário, criado através do Decreto-Lei n.º 101-A/2015, de 4 de junho, alterado pelo Decreto-Lei n.º 252/2015, de 30 de dezembro, na sequência de um cenário de desvalorização do euro.\n\nForam observados os procedimentos decorrentes da Lei n.º 35/2014, de 20 de junho, alterada pelas Leis n.os 82-B/2014, de 31 de dezembro, e 84/2015, de 7 de agosto.\n\nAssim:\n\nNos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:\n\n> Nota: [Artigo 2.º, Portaria n.º 276/2024/1 - Diário da República n.º 205/2024, Série I de 2024-10-22](https://diariodarepublica.pt/dr/detalhe/portaria/276-2024-892125867) As percentagens do mecanismo de correção cambial são as fixadas na tabela anexa à Portaria n.º 276/2024/1, de 22 de outubro</`�. A Portaria n.º 276/2024/1, de 22 de outubro, produz efeitos a 1 de julho de 2024.\n\n> Nota: [Artigo 3.º, Portaria n.º 260/2021 - Diário da República n.º 226/2021, Série I de 2021-11-22](https://diariodarepublica.pt/dr/detalhe/portaria/260-2021-174696544) Até à publicação da portaria onde constem as percentagens do mecanismo de correção cambial a aplicar no próximo semestre, utilizam-se transitoriamente e sem prejuízos dos acertos que se revelarem necessários as atuais percentagens.\n\n> Nota: [Artigo 3.º, Portaria n.º 131/2020 - Diário da República n.º 104/2020, Série I de 2020-05-28](https://diariodarepublica.pt/dr/detalhe/portaria/131-2020-134676789) Até à publicação da portaria onde constem as percentagens do mecanismo de correção cambial a aplicar no próximo semestre, utilizam-se transitoriamente e sem prejuízos dos acertos que se revelarem necessários as atuais percentagens."
+   "markdown": "As remunerações e abonos dos trabalhadores das diferentes carreiras do Ministério dos Negócios Estrangeiros em funções nos serviços periféricos externos portugueses, o pessoal dos centros culturais portugueses e os demais trabalhadores que exerçam funções na dependência funcional dos chefes de missão diplomática são, na generalidade dos casos, fixados em euros. Estas remunerações e abonos, por não serem fixados na moeda local, podem sofrer impactos relevantes por força das variações cambiais entre o euro e as diversas moedas locais onde existe rede diplomática e consular do Estado Português, o que cria instabilidade aos trabalhadores e afeta fortemente a capacidade de representação externa de Portugal. Torna-se necessária a criação de um mecanismo permanente e flexível que compense estas variações cambiais de acordo com uma avaliação periódica.\n\nO presente decreto-lei procede, assim, à criação de um mecanismo que acomoda o impacto das variações cambiais sobre as remunerações auferidas pelos referidos trabalhadores, compensando-as através da aplicação de um fator de correção, calculado semestralmente, cessando efeitos o mecanismo extraordinário, criado através do Decreto-Lei n.º 101-A/2015, de 4 de junho, alterado pelo Decreto-Lei n.º 252/2015, de 30 de dezembro, na sequência de um cenário de desvalorização do euro.\n\nForam observados os procedimentos decorrentes da Lei n.º 35/2014, de 20 de junho, alterada pelas Leis n.os 82-B/2014, de 31 de dezembro, e 84/2015, de 7 de agosto.\n\nAssim:\n\nNos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:\n\n> Nota: [Anexo, Portaria n.º 243/2026/1 - Diário da República n.º 105/2026, Série I de 2026-06-01](https://diariodarepublica.pt/dr/detalhe/portaria/243-2026-1128264730) As percentagens do mecanismo de correção cambial são as fixadas na tabela anexa à Portaria n.º 243/2026/1, de 1 de junho.\n\n> Nota: [Artigo 2.º, Portaria n.º 276/2024/1 - Diário da República n.º 205/2024, Série I de 2024-10-22](https://diariodarepublica.pt/dr/detalhe/portaria/276-2024-892125867) As percentagens do mecanismo de correção cambial são as fixadas na tabela anexa à Portaria n.º 276/2024/1, de 22 de outubro</`�. A Portaria n.º 276/2024/1, de 22 de outubro, produz efeitos a 1 de julho de 2024.\n\n> Nota: [Artigo 3.º, Portaria n.º 260/2021 - Diário da República n.º 226/2021, Série I de 2021-11-22](https://diariodarepublica.pt/dr/detalhe/portaria/260-2021-174696544) Até à publicação da portaria onde constem as percentagens do mecanismo de correção cambial a aplicar no próximo semestre, utilizam-se transitoriamente e sem prejuízos dos acertos que se revelarem necessários as atuais percentagens.\n\n> Nota: [Artigo 3.º, Portaria n.º 131/2020 - Diário da República n.º 104/2020, Série I de 2020-05-28](https://diariodarepublica.pt/dr/detalhe/portaria/131-2020-134676789) Até à publicação da portaria onde constem as percentagens do mecanismo de correção cambial a aplicar no próximo semestre, utilizam-se transitoriamente e sem prejuízos dos acertos que se revelarem necessários as atuais percentagens."
   },
   "122428277": {
    "fragment_id": "122417405",
@@ -131,6 +157,17 @@
    "in_force_from": null,
    "changed_by": [],
    "markdown": "Visto e aprovado em Conselho de Ministros de 23 de junho de 2016. - António Luís Santos da Costa - José Luís Pereira Carneiro - Mário José Gomes de Freitas Centeno - Tiago Brandão Rodrigues - Jorge Filipe Teixeira Seguro Sanches.\n\nPromulgado em 28 de junho de 2016.\n\nPublique-se.\n\nO Presidente da República, Marcelo Rebelo de Sousa.\n\nReferendado em 30 de junho de 2016.\n\nO Primeiro-Ministro, António Luís Santos da Costa."
+  },
+  "1203901675": {
+   "fragment_id": "122417405",
+   "type": 11,
+   "heading": "Artigo 1.º — Objeto e âmbito",
+   "in_force_from": "2026-12-11",
+   "changed_by": [
+    "Alterado pelo/a Artigo 58.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.",
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 32/2023 - Diário da República n.º 87/2023, Série I de 2023-05-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2023-212665075), em vigor a partir de 2023-05-06, produz efeitos a partir de 2023-01-01"
+   ],
+   "markdown": "###### Artigo 1.º — Objeto e âmbito\n\n1 - O presente decreto-lei aprova um mecanismo de correção cambial das remunerações e abonos fixados em euros dos trabalhadores das diferentes carreiras do Ministério dos Negócios Estrangeiros em funções nos serviços periféricos externos, incluindo os coordenadores, os adjuntos de coordenação, os docentes integrados na rede de ensino de português no estrangeiro, e o pessoal dos centros culturais portugueses do Camões - Instituto da Cooperação e da Língua, I. P., aplicável:\n\na) Às remunerações previstas nos anexos ii, iii, iv, v e vii do Decreto Regulamentar n.º 3/2013, de 8 de maio;\n\nb) Aos abonos previstos no n.º 1 do artigo 61.º do Decreto-Lei n.º 40-A/98, de 27 de fevereiro, alterado pelos Decretos-Leis n.os 153/2005, de 2 de setembro, e 10/2008, de 17 de janeiro, pela Lei n.º 55-A/2010, de 31 de dezembro, e pelos Decretos-Leis n.os 140/2014, de 16 de setembro, e 79/2015, de 14 de maio;\n\nc) Aos abonos previstos no n.º 1 do artigo 14.º-B do Decreto-Lei n.º 127/2010, de 30 de novembro, alterado pelos Decretos-Leis n.os 91/2011, de 26 de julho, e 118/2012, de 15 de junho;\n\nd) Ao abono previsto no artigo único do Decreto n.º 214/75, de 24 de abril;\n\ne) Às remunerações e abonos previstos no regime jurídico do ensino português no estrangeiro;\n\nf) Às remunerações previstas nos artigos 7.º e 14.º do Decreto-Lei n.º 165-B/2009, de 28 de julho, alterado pelo Decreto-Lei n.º 118/2012, de 15 de junho.\n\ng) Aos abonos previstos no Decreto-Lei n.º 55/81, de 31 de março, na sua redação atual, no Decreto-Lei n.º 56/81, de 31 de março, na sua redação atual, e no Decreto-Lei n.º 233/81, de 1 de agosto, na sua redação atual;\n\nh) Às remunerações previstas no artigo 9.º do Decreto-Lei n.º 49/2018, de 21 de junho.\n\n2 - O disposto no presente decreto-lei é também aplicável às remunerações e aos abonos auferidos pelos trabalhadores da Agência para o Investimento e Comércio Externo de Portugal, E. P. E., e do Turismo de Portugal, I. P., que exerçam funções na dependência funcional dos chefes de missão diplomática.\n\n3 - O disposto no presente decreto-lei aplica-se ainda às remunerações e aos abonos auferidos pelo pessoal militar e civil das Forças Armadas em comissão de serviço em cargos internacionais no estrangeiro, em missões militares junto das representações diplomáticas ou em missões militares portuguesas na Organização do Tratado do Atlântico Norte ou na União Europeia.\n\n> Alterado pelo/a Artigo 58.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 32/2023 - Diário da República n.º 87/2023, Série I de 2023-05-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2023-212665075), em vigor a partir de 2023-05-06, produz efeitos a partir de 2023-01-01"
   }
  }
 }

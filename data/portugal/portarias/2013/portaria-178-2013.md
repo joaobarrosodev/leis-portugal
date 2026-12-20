@@ -41,10 +41,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: portaria-178-2013.versoes.json
+  count: 1
+  source_lastmod: '2026-06-23'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/port/178/2013/05/13/p/dre/pt/html
@@ -57,20 +67,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/178-2013-261144
   metadata_url: https://data.dre.pt/eli/port/178/2013/05/13/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/178-2013-261144
-  consolidated_url: null
-  retrieved_at: '2026-10-23T15:54:58Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2013-956739239
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2013-956739239
+  retrieved_at: '2026-12-20T09:51:25Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-06-23T00:00:00Z'
 integrity:
-  source_sha256: 7740405837d8e47916e114a130ffb8bb2f2681b2c4724d8334edcb3bb35e2780
+  source_sha256: da947f3d710208389611a9c0c4a4c92fe31201ef6b08e861b885875b6908a174
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T15:54:58Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:51:25Z'
+  notes: 1 versão(ões); histórico completo em portaria-178-2013.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -94,25 +105,27 @@ relationships:
   label: "Retificado o anexo pela DECL-RECT.29/2013.12.07.2013.PCM, DR.IS [133] de 12.07.2013\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/declaracao-retificacao/29-2013-498080
   date: '2013-07-12'
+- type: transposes
+  target: celex:32006L0007
+  label: null
+  source: null
 article_structure:
   article_count: 7
-  section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 4
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T15:54:58Z'
+  checked_at: '2026-12-20T09:51:25Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 178/2013
 
-de 13 de maio
-
-O Decreto-Lei n.º 135/2009, de 3 de junho, aprovou o regime de identificação, gestão, monitorização e classificação da qualidade das águas balneares e de prestação de informação ao público sobre as mesmas, transpondo para a ordem jurídica interna a Diretiva n.º [2006/7/CE](http://data.europa.eu/eli/dir/2006/7/oj?locale=pt), do Parlamento e do Conselho, de 15 de fevereiro, relativa à gestão das águas balneares, complementando ainda a Lei da Água, aprovada pela Lei n.º 58/2005, de 29 de dezembro.
+O Decreto-Lei n.º 135/2009, de 3 de junho, aprovou o regime de identificação, gestão, monitorização e classificação da qualidade das águas balneares e de prestação de informação ao público sobre as mesmas, transpondo para a ordem jurídica interna a Diretiva n.º 2006/7/CE, do Parlamento e do Conselho, de 15 de fevereiro, relativa à gestão das águas balneares, complementando ainda a Lei da Água, aprovada pela Lei n.º 58/2005, de 29 de dezembro.
 
 Com a publicação do Decreto-Lei n.º 113/2012, de 23 de maio, que procede à primeira alteração ao Decreto-Lei n.º 135/2009, de 3 de junho, a identificação das águas balneares, com a fixação da respetiva época balnear, e a qualificação das praias de banhos a que se refere o artigo 2.º da Lei n.º 44/2004, de 19 de agosto, passam a estar englobadas numa única portaria, permitindo uma melhor articulação entre matérias indissociáveis como sejam a gestão de praias, a qualidade das águas balneares, a definição da duração da época balnear e a assistência a banhistas, tornando também mais clara e sistematizada a informação disponibilizada ao cidadão sobre estas matérias.
 
@@ -162,26 +175,28 @@ A presente portaria entra em vigor no dia seguinte ao da sua publicação.
 
 O Ministro da Defesa Nacional, José Pedro Correia de Aguiar-Branco, em 3 de maio de 2013. - A Ministra da Agricultura, do Mar, do Ambiente e do Ordenamento do Território, Maria de Assunção Oliveira Cristas Machado da Graça, em 29 de abril de 2013.
 
-## ANEXO I — (a que se refere o artigo 2.º)
+## Anexo I — Identificação de águas balneares costeiras e de transição, qualificação das praias de banhos marítimas e identificação das praias de uso limitado para o ano de 2013, no território continental
 
-Identificação de águas balneares costeiras e de transição, qualificação das praias de banhos marítimas e identificação das praias de uso limitado para o ano de 2013, no território continental
+(a que se refere o artigo 2.º)
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2013/05/09100/0282102843.pdf)
+(ver documento original)
 
-## ANEXO II — (a que se refere o artigo 3.º)
+> Retificado pelo/a [Declaração de Retificação n.º 29/2013 - Diário da República n.º 133/2013, Série I de 2013-07-12](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/29-2013-498080), com efeitos a partir de 2013-05-14.
 
-Identificação de águas balneares interiores e qualificação de praias de banhos de águas fluviais e lacustres para o ano de 2013, no território continental
+## Anexo II — Identificação de águas balneares interiores e qualificação de praias de banhos de águas fluviais e lacustres para o ano de 2013, no território continental
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2013/05/09100/0282102843.pdf)
+(a que se refere o artigo 3.º)
 
-## ANEXO III — (a que se refere o artigo 4.º)
+(ver documento original)
 
-Identificação de águas balneares costeiras e qualificação das praias de banhos marítimas, para o ano de 2013, nos Açores
+> Retificado pelo/a [Declaração de Retificação n.º 29/2013 - Diário da República n.º 133/2013, Série I de 2013-07-12](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/29-2013-498080), com efeitos a partir de 2013-05-14.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2013/05/09100/0282102843.pdf)
+## Anexo III — Identificação de águas balneares costeiras e qualificação das praias de banhos marítimas, para o ano de 2013, nos Açores
 
-## ANEXO IV — (a que se refere o artigo 5.º)
+(a que se refere o artigo 4.º)
 
-Identificação de águas balneares costeiras e qualificação das praias de banhos marítimas, para o ano de 2013, na Madeira
+(ver documento original)
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2013/05/09100/0282102843.pdf)
+## Anexo IV — Identificação de águas balneares costeiras e qualificação das praias de banhos marítimas, para o ano de 2013, na Madeira
+
+(a que se refere o artigo 5.º)

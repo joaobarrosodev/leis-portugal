@@ -40,24 +40,37 @@ notes: []
 language: por
 version:
   kind: consolidated
-  label: 'Versão consolidada pelo leis-portugal, sem valor oficial: alterações aplicadas com um LLM e verificadas às cegas'
+  label: Versão consolidada pelo DRE
   language: por
   consolidation_date: '2015-08-14'
 version_history:
   file: decreto-legislativo-regional-11-83-m.versoes.json
-  count: 2
-  source_lastmod: null
+  count: 4
+  source_lastmod: '2026-12-11'
   versions:
-  - date: '1983-08-01'
-    amending: null
-    amending_title: null
-    changes: []
-  - date: '2015-08-14'
-    amending: pt:dre:164412:por
-    amending_title: Decreto Legislativo Regional n.º 31-A/2013/M; Decreto Legislativo Regional n.º 6/2015/M
+  - date: '2010-01-01'
+    amending: pt:dre:482388:por
+    amending_title: Decreto Legislativo Regional n.º 34/2009/M
     changes:
     - Altera Artigo 1.º
     - Altera Artigo 3.º
+  - date: '2013-01-01'
+    amending: pt:dre:189511:por
+    amending_title: Decreto Legislativo Regional n.º 42/2012/M
+    changes:
+    - Altera Artigo 1.º
+    - Altera Artigo 3.º
+  - date: '2014-01-01'
+    amending: pt:dre:164412:por
+    amending_title: Decreto Legislativo Regional n.º 31-A/2013/M
+    changes:
+    - Altera Artigo 1.º
+    - Altera Artigo 3.º
+  - date: '2015-08-14'
+    amending: pt:dre:70007184:por
+    amending_title: Decreto Legislativo Regional n.º 6/2015/M
+    changes:
+    - Altera Artigo 1.º
 identifiers:
   celex: null
   eli: null
@@ -70,21 +83,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-1983-454064
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-1983-454064
-  consolidated_url: null
-  retrieved_at: '2026-10-23T15:37:47Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/1983-1073314875
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/1983-1073314875
+  retrieved_at: '2026-12-20T10:09:20Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-12-11T00:00:00Z'
 integrity:
-  source_sha256: f1de29522126bdffe12db418f8b8c83d501965fb31420966282cee51867827c7
+  source_sha256: c6e4c16b19aa0098ac0e0296fcdba1e417320f2bc33182d4631ee92e3ef99492
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T15:37:47Z'
-  notes: 'Texto em vigor consolidado pelo leis-portugal com as alterações publicadas em: Decreto Legislativo Regional n.º
-    31-A/2013/M; Decreto Legislativo Regional n.º 6/2015/M. Método e verificação: consolidacao/README.md e consolidacao/piloto/regional/madeira/decretos-legislativos-regionais/1983/decreto-legislativo-regional-11-83-m.alteracoes.json'
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:09:20Z'
+  notes: 4 versão(ões); histórico completo em decreto-legislativo-regional-11-83-m.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -152,15 +165,15 @@ relationships:
   label: null
   source: null
 article_structure:
-  article_count: 0
+  article_count: 5
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T15:37:47Z'
+  checked_at: '2026-12-20T10:09:20Z'
   warnings: []
   errors: []
 ---
@@ -173,13 +186,23 @@ Têm vindo os órgãos de governo próprio da Região Autónoma da Madeira, coer
 
 Nesta linha de orientação, é chegada a oportunidade de fazer clara aplicação à Região Autónoma do regime tributário que vigora no continente no que concerne às taxas cobradas pelas empresas seguradoras, juntamente com os prémios de certas modalidades de seguro.
 
-São os casos previstos no [Decreto-Lei n.º 388/78](https://diariodarepublica.pt/dr/detalhe/decreto-lei/388-1978-324536), de 9 de Dezembro, ratificado pela [Lei n.º 10/79](https://diariodarepublica.pt/dr/detalhe/lei/10-1979-383426), de 20 de Março, no [Decreto-Lei n.º 234/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-1981-576950), de 3 de Agosto, no [Decreto-Lei n.º 179/82](https://diariodarepublica.pt/dr/detalhe/decreto-lei/179-1982-392443), de 15 de Maio, e no [Decreto-Lei n.º 418/80](https://diariodarepublica.pt/dr/detalhe/decreto-lei/418-1980-461642), de 29 de Setembro.
+São os casos previstos no Decreto-Lei n.º 388/78, de 9 de Dezembro, ratificado pela Lei n.º 10/79, de 20 de Março, no Decreto-Lei n.º 234/81, de 3 de Agosto, no Decreto-Lei n.º 179/82, de 15 de Maio, e no Decreto-Lei n.º 418/80, de 29 de Setembro.
 
-Porém, no mesmo passo, a Assembleia Regional, fazendo eco da política do Governo da Região nesta matéria, entende por bem - num desvio do procedimento adoptado pela administração central - afectar o produto das taxas arrecadadas pelas seguradoras ao Serviço Regional de Protecção Civil da Madeira, órgão coordenador de todas as actividades de protecção civil, criado pelo [Decreto Regional n.º 1/82/M](https://diariodarepublica.pt/dr/detalhe/decreto-regional/1-1982-600106), de 17 de Fevereiro, não só por este lhe merecer especial relevância e significado na louvável e inestimável função de permanente apoio, vigilância e defesa das pessoas e dos bens e demais património regional, mas também por haver sido recentemente conferido ao organismo em referência acrescidas atribuições (a tutela das corporações de bombeiros, conforme a Resolução n.º 399/83, de 28 de Abril, do Governo Regional).
+Porém, no mesmo passo, a Assembleia Regional, fazendo eco da política do Governo da Região nesta matéria, entende por bem - num desvio do procedimento adoptado pela administração central - afectar o produto das taxas arrecadadas pelas seguradoras ao Serviço Regional de Protecção Civil da Madeira, órgão coordenador de todas as actividades de protecção civil, criado pelo Decreto Regional n.º 1/82/M, de 17 de Fevereiro, não só por este lhe merecer especial relevância e significado na louvável e inestimável função de permanente apoio, vigilância e defesa das pessoas e dos bens e demais património regional, mas também por haver sido recentemente conferido ao organismo em referência acrescidas atribuições (a tutela das corporações de bombeiros, conforme a Resolução n.º 399/83, de 28 de Abril, do Governo Regional).
 
 Nesta conformidade, a natureza, a extensão, responsabilidade e operacionalidade do Serviço Regional de Protecção Civil da Madeira reclamam a disponibilidade de avultados meios materiais e recursos financeiros, pelo que se justifica, outrossim, a total consignação das taxas cobradas num sector onde acaba por existir uma conexão lógica e natural afinidade com o aludido Serviço Regional.
 
-Assim, a Assembleia Regional decreta, nos termos do artigo 229.º, alínea a), da Constituição e do artigo 22.º, alínea b), do [Decreto-Lei n.º 318-D/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/318-d-1976-345536), de 30 de Abril, o seguinte:
+Assim, a Assembleia Regional decreta, nos termos do artigo 229.º, alínea a), da Constituição e do artigo 22.º, alínea b), do Decreto-Lei n.º 318-D/76, de 30 de Abril, o seguinte:
+
+Aprovado em sessão plenária em 22 de Junho de 1983.
+
+O Presidente da Assembleia Regional, Emanuel do Nascimento dos Santos Rodrigues.
+
+Assinado em 8 de Julho de 1983.
+
+Publique-se.
+
+O Ministro da República para a Região Autónoma da Madeira, Lino Dias Miguel.
 
 ###### Artigo 1.º
 
@@ -195,7 +218,13 @@ c) 2,5 % dos prémios ou contribuições relativos a seguros dos ramos de vida, 
 
 2) A incidência das taxas mencionadas no n.º 1) deste artigo recai sobre os prémios e encargos e ainda sobre o custo da apólice ou acta adicional, quando existam.
 
-> Alterado pelo/a [Decreto Legislativo Regional n.º 6/2015/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2015-70007184), publicado em 2015-08-13.
+> Alterado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 6/2015/M - Diário da República n.º 157/2015, Série I de 2015-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2015-70007184), em vigor a partir de 2015-08-14, com efeitos a partir de 2015-01-01.
+
+> Alterado pelo/a Artigo 57.º do/a [Decreto Legislativo Regional n.º 31-A/2013/M - Diário da República n.º 253/2013, 2º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/31-a-2013-164412), em vigor a partir de 2014-01-01.
+
+> Alterado pelo/a Artigo 54.º do/a [Decreto Legislativo Regional n.º 42/2012/M - Diário da República n.º 252/2012, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/42-2012-189511), em vigor a partir de 2013-01-01, com efeitos a partir de 2013-01-01.
+
+> Alterado pelo/a Artigo 18.º do/a [Decreto Legislativo Regional n.º 34/2009/M - Diário da República n.º 252/2009, Série I de 2009-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/34-2009-482388), em vigor a partir de 2010-01-01.
 
 ###### Artigo 2.º
 
@@ -215,7 +244,11 @@ c) 2,5 % dos prémios ou contribuições relativos a seguros dos ramos de vida, 
 
 2 - Os valores previstos no número anterior serão utilizados pelo Serviço Regional de Proteção Civil, IP-RAM, para o financiamento de despesas no âmbito da sua atividade.
 
-> Alterado pelo/a [Decreto Legislativo Regional n.º 31-A/2013/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/31-a-2013-164412), publicado em 2013-12-31.
+> Alterado pelo/a Artigo 57.º do/a [Decreto Legislativo Regional n.º 31-A/2013/M - Diário da República n.º 253/2013, 2º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/31-a-2013-164412), em vigor a partir de 2014-01-01.
+
+> Alterado pelo/a Artigo 54.º do/a [Decreto Legislativo Regional n.º 42/2012/M - Diário da República n.º 252/2012, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/42-2012-189511), em vigor a partir de 2013-01-01, com efeitos a partir de 2013-01-01.
+
+> Alterado pelo/a Artigo 18.º do/a [Decreto Legislativo Regional n.º 34/2009/M - Diário da República n.º 252/2009, Série I de 2009-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/34-2009-482388), em vigor a partir de 2010-01-01.
 
 ###### Artigo 4.º
 
@@ -224,13 +257,3 @@ As dúvidas suscitadas pela aplicação deste diploma serão resolvidas nos term
 ###### Artigo 5.º
 
 O presente diploma entra em vigor no dia seguinte ao da sua publicação.
-
-Aprovado em sessão plenária em 22 de Junho de 1983.
-
-O Presidente da Assembleia Regional, Emanuel do Nascimento dos Santos Rodrigues.
-
-Assinado em 8 de Julho de 1983.
-
-Publique-se.
-
-O Ministro da República para a Região Autónoma da Madeira, Lino Dias Miguel.

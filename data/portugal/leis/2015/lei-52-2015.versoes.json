@@ -3,7 +3,7 @@
  "id": "pt:dre:67442930:por",
  "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2015-125276212",
  "dre_path": "/dr/detalhe/lei/52-2015-67442930",
- "source_lastmod": "2024-06-25",
+ "source_lastmod": "2026-12-18",
  "versions": [
   {
    "date": "2015-06-09",
@@ -96,7 +96,13 @@
     "125276608",
     "125276609",
     "125276610",
-    "125276611"
+    "125276611",
+    "1203667075",
+    "1203641275",
+    "1203670575",
+    "1203670775",
+    "1203670975",
+    "1203671375"
    ]
   },
   {
@@ -200,7 +206,14 @@
     "125276608",
     "125276609",
     "125276610",
-    "125276611"
+    "125276611",
+    "1203664075",
+    "1203667075",
+    "1203641275",
+    "1203670575",
+    "1203670775",
+    "1203670975",
+    "1203671375"
    ]
   },
   {
@@ -219,7 +232,7 @@
    ],
    "fragments": [
     "125230725",
-    "125230726",
+    "1203673175",
     "125230727",
     "125230728",
     "125276612",
@@ -304,7 +317,14 @@
     "125276608",
     "125276609",
     "125276610",
-    "125276611"
+    "125276611",
+    "1203664075",
+    "1203667075",
+    "1203641275",
+    "1203670575",
+    "1203670775",
+    "1203670975",
+    "1203671375"
    ]
   },
   {
@@ -323,7 +343,7 @@
    ],
    "fragments": [
     "125230725",
-    "125230726",
+    "1203673175",
     "125230727",
     "125230728",
     "125276612",
@@ -408,7 +428,14 @@
     "125276608",
     "125276609",
     "125276610",
-    "125276611"
+    "125276611",
+    "1203664075",
+    "1203667075",
+    "1203641275",
+    "1203670575",
+    "1203670775",
+    "1203670975",
+    "1203671375"
    ]
   },
   {
@@ -427,7 +454,7 @@
    ],
    "fragments": [
     "125230725",
-    "125230726",
+    "1203674375",
     "125230727",
     "125230728",
     "125276612",
@@ -512,7 +539,14 @@
     "125276608",
     "125276609",
     "125276610",
-    "125276611"
+    "125276611",
+    "1203664075",
+    "1203667075",
+    "1203641275",
+    "1203670575",
+    "1203670775",
+    "1203670975",
+    "1203671375"
    ],
    "acts_without_text_change": [
     {
@@ -540,7 +574,7 @@
    ],
    "fragments": [
     "125230725",
-    "125230726",
+    "1203674375",
     "125230727",
     "125230728",
     "125276612",
@@ -625,8 +659,127 @@
     "125276608",
     "125276609",
     "125276610",
-    "125276611"
+    "125276611",
+    "1203664075",
+    "1203667075",
+    "1203641275",
+    "1203670575",
+    "1203670775",
+    "1203670975",
+    "1203671375"
    ]
+  },
+  {
+   "date": "2026-12-08",
+   "future": false,
+   "acts": [
+    {
+     "id": "pt:dre:1202480842:por",
+     "title": "Decreto-Lei n.º 220/2026",
+     "published": "2026-12-07",
+     "dre_path": "/dr/detalhe/decreto-lei/220-2026-1202480842"
+    }
+   ],
+   "changes": [
+    "Altera Artigo 12.º"
+   ],
+   "fragments": [
+    "125230725",
+    "1203674375",
+    "125230727",
+    "125230728",
+    "125276612",
+    "125230730",
+    "125230731",
+    "125230732",
+    "125230733",
+    "125230734",
+    "126811488",
+    "125230736",
+    "125230737",
+    "125230738",
+    "125230739",
+    "125230740",
+    "125230741",
+    "125230742",
+    "125230743",
+    "125230744",
+    "125230745",
+    "125230746",
+    "125276628",
+    "125230748",
+    "125230749",
+    "125230750",
+    "125276629",
+    "125230752",
+    "125230753",
+    "125230754",
+    "125230755",
+    "125230756",
+    "125230757",
+    "1206593175",
+    "125230759",
+    "125230760",
+    "125230761",
+    "125230762",
+    "125230763",
+    "125230764",
+    "125230765",
+    "125230766",
+    "125230767",
+    "125230768",
+    "125230769",
+    "125230770",
+    "125230771",
+    "125230772",
+    "125230773",
+    "125230774",
+    "125276575",
+    "125276576",
+    "125276577",
+    "125276578",
+    "125276579",
+    "125276580",
+    "125276581",
+    "125276582",
+    "125276583",
+    "125276584",
+    "125276585",
+    "125276586",
+    "125276587",
+    "125276588",
+    "125276589",
+    "125276590",
+    "125276591",
+    "125276592",
+    "125276593",
+    "125276594",
+    "125276595",
+    "125276596",
+    "125276597",
+    "125276598",
+    "125276599",
+    "125276600",
+    "125276601",
+    "125276602",
+    "125276603",
+    "125276604",
+    "125276605",
+    "125276606",
+    "125276607",
+    "125276608",
+    "125276609",
+    "125276610",
+    "125276611",
+    "1203664075",
+    "1203667075",
+    "1203641275",
+    "1203670575",
+    "1203670775",
+    "1203670975",
+    "1203671375"
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -636,7 +789,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Lei n.º 52/2015\n\nde 9 de junho\n\nAprova o Regime Jurídico do Serviço Público de Transporte de Passageiros e revoga a Lei n.º 1/2009, de 5 de janeiro, e o Regulamento de Transportes em Automóveis (Decreto n.º 37272, de 31 de dezembro de 1948).\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:\n\n> Nota: [Artigo 4.º, Decreto-Lei n.º 82/2026 - Diário da República n.º 67/2026, Série I de 2026-04-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2026-1082345416) Todas as referências legais e regulamentares feitas ao Fundo para o Serviço Público de Transporte consideram-se feitas ao Fundo para a Mobilidade e Transportes."
+   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:\n\n> Nota: [Artigo 4.º, Decreto-Lei n.º 82/2026 - Diário da República n.º 67/2026, Série I de 2026-04-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2026-1082345416) Todas as referências legais e regulamentares feitas ao Fundo para o Serviço Público de Transporte consideram-se feitas ao Fundo para a Mobilidade e Transportes."
   },
   "125230726": {
    "fragment_id": "125276214",
@@ -1316,7 +1469,55 @@
    "heading": "Artigo 53.º — Legislação subsidiária",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 53.º — Legislação subsidiária\n\nEm matéria de contratação pública, em tudo o que não esteja estabelecido no presente RJSPTP, aplica-se o previsto no Código dos Contratos Públicos e no Regulamento.\n\nAnexo ao Regime Jurídico do Serviço Público de Transporte de Passageiros\n\n(a que se refere o artigo 14.º do RJSPTP)\n\nNíveis mínimos do serviço público de transporte de passageiros\n\nI. Critérios\n\n1 - Para efeitos de especificação e monitorização, os níveis mínimos de serviço público de transporte de passageiros são definidos através dos seguintes critérios:\n\na) Cobertura territorial;\n\nb) Cobertura temporal;\n\nc) Comodidade;\n\nd) Dimensionamento do serviço;\n\ne) Informação ao público.\n\n2 - A operacionalização dos níveis mínimos de serviço público de transporte de passageiros, referida no número anterior, deve considerar as seguintes referências:\n\na) A área geográfica em que o serviço público se desenvolve, bem como as estruturas territoriais e sistemas urbanos estabelecidos em sede de instrumentos de planeamento territorial, nomeadamente no Programa Nacional da Política de Ordenamento do Território e nos programas regionais de ordenamento do território e nos planos diretores municipais;\n\nb) Os instrumentos de planeamento de transportes e mobilidade existentes, os padrões de mobilidade associados tanto às necessidades de acesso a pólos geradores/atratores de deslocações e a equipamentos e serviços públicos de referência, designadamente nas áreas da saúde e educação, bem como os movimentos pendulares decorrentes dos resultados do recenseamento geral da população (Censo) mais recente ou noutras fontes de recolha de informação.\n\n3 - Em casos devidamente fundamentados, em que a plena operacionalização dos níveis mínimos de serviço público de transporte de passageiros seja desproporcionadamente difícil ou requeira a aplicação de meios económico-financeiros desproporcionados ou não disponíveis, as autoridades de transportes são pontualmente dispensadas da aplicação dos níveis mínimos de serviço público de transporte de passageiros previstos no presente anexo.\n\nII. Cobertura territorial\n\n1 - Os critérios de cobertura territorial estão relacionados com a amplitude geográfica e com a conetividade interna oferecida pelos serviços públicos de transporte de passageiros.\n\n2 - Estes critérios visam especificar em que medida a rede permite estabelecer ligações entre as diversas zonas da área geográfica servida em condições adequadas, designadamente em termos de tempo total de deslocação.\n\n3 - Para efeitos de configuração do nível mínimo de serviço público de transporte de passageiros, devem ser cumpridos os seguintes critérios de cobertura territorial:\n\na) Todos os locais com população residente superior a 40 habitantes, de acordo com os dados do mais recente Censo disponível, devem ter acesso a serviço público de transporte de passageiros flexível ou, quando a procura o justifique, a serviço público de transporte de passageiros regular, que assegure a sua conexão, direta ou através de transbordos, à sede de município respetivo e aos principais equipamentos e serviços públicos de referência de nível municipal;\n\nb) Todas as sedes de concelho devem dispor de um serviço público de transporte de passageiros flexível ou, quando a procura o justifique, serviço público de transporte de passageiros regular, que assegure a sua conexão com as restantes sedes de concelho da comunidade intermunicipal ou área metropolitana em que se insiram, sem prejuízo do disposto no critério IV.\n\nIII. Cobertura temporal\n\n1 - Os critérios de cobertura temporal estão relacionados com a amplitude horária e ritmo de funcionamento dos serviços públicos de transporte de passageiros.\n\n2 - Estes critérios visam especificar em que medida:\n\na) O período horário de funcionamento cobre satisfatoriamente as necessidades de deslocação das populações;\n\nb) A distribuição horária do serviço ao longo do dia cobre satisfatoriamente as necessidades de deslocação das populações.\n\n3 - Para efeitos de configuração do nível mínimo de serviço público de transporte de passageiros, devem ser cumpridos, através de serviço público de transporte de passageiros flexível ou, quando a procura o justifique, serviço público de transporte de passageiros regular, os seguintes critérios de cobertura temporal:\n\na) Os horários praticados devem ser ajustados às necessidades da população e ao período de funcionamento dos equipamentos e serviços públicos, comércio e emprego;\n\nb) Ligações entre um local e a respetiva sede de concelho, no mínimo em três dias da semana, que assegurem:\n\ni) Uma circulação no sentido local - sede de concelho, no período da manhã;\n\nii) Uma circulação no sentido sede de concelho - local, no período da tarde;\n\nc) Ligações entre sedes de concelho, que assegurem:\n\ni) Uma circulação em cada sentido durante o período da manhã;\n\nii) Uma circulação em cada sentido durante o período de tarde.\n\n4 - Nas deslocações dentro de um perímetro urbano com mais de 50 000 habitantes, que assegurem:\n\na) Duas circulações por hora nos períodos de ponta da manhã e da tarde durante os períodos letivos e de férias escolares;\n\nb) Uma circulação por hora no corpo de dia, durante todo o ano.\n\n5 - Nos perímetros urbanos com menos de 50 000 habitantes, as necessidades de deslocações devem ser analisadas caso a caso, de forma a estruturar uma cobertura temporal de serviços que assegure uma adequada satisfação das necessidades das populações.\n\n6 - Os critérios de cobertura temporal estabelecidos no presente critério são válidos para todos os dias úteis do ano.\n\nIV. Comodidade\n\n1 - Os critérios de comodidade estão relacionados com o grau de conforto oferecido pelo serviço público de transporte de passageiros.\n\n2 - Estes critérios visam especificar em que medida:\n\na) A rede permite estabelecer ligações diretas entre as diversas zonas da área geográfica, minimizando a necessidade de efetuar transbordos entre diferentes meios e modos de transporte;\n\nb) A rede articula convenientemente os diferentes serviços prestados, designadamente em termos de coordenação de horários.\n\n3 - Para efeitos de configuração do nível mínimo de serviço público de transporte de passageiros, devem ser assegurados os seguintes números e durações máximas de transbordos:\n\na) Deslocações entre um local e uma sede de concelho:\n\ni) Número de transbordos não superior a um transbordo;\n\nii) Tempo médio de espera em transbordo não superior a 15 minutos;\n\nb) Deslocações entre sedes de concelho:\n\ni) Número de transbordos não superior a um transbordo;\n\nii) Tempo médio de espera em transbordo não superior a 30 minutos;\n\nc) Deslocações dentro de um perímetro urbano:\n\ni) Dentro dos perímetros urbanos, em função da diversidade e complexidade da rede e modos presentes, o critério de número máximo de transbordos não é aplicável, devendo ser adotado unicamente os critérios de tempo médio de espera;\n\nii) Tempo médio de espera em transbordo não superior a 15 minutos.\n\nV. Dimensionamento do serviço\n\n1 - Os critérios de dimensionamento do serviço estão relacionados com a adequação da capacidade oferecida pelo serviço público de transporte de passageiros à respetiva procura.\n\n2 - Estes critérios visam especificar a medida em que a oferta de transporte público fornece uma resposta adequada às necessidades de deslocação da procura, através de serviços públicos de transporte de passageiros flexíveis ou regulares.\n\n3 - Para efeitos de configuração do nível mínimo de serviço público de transporte de passageiros, deve ser assegurado que as taxas de ocupação são iguais ou inferiores ao número homologado de lugares sentados e em pé disponibilizados pelo veículos.\n\n4 - É permitido o transporte de passageiros através de lugares em pé em veículos homologados para o efeito, quando nas seguintes situações:\n\na) Serviços urbanos, municipais, suburbanos ou intermunicipais, nos modos ferroviário pesado ou ligeiro, e ainda em modo rodoviário em sítio próprio sujeito a uma limitação de velocidade de 70 km/h quando transporte passageiros em pé;\n\nb) Serviços em modo rodoviário realizados exclusivamente dentro de um perímetro urbano ou entre perímetros urbanos contíguos;\n\nc) Serviços em modo rodoviário de ligação entre perímetros urbanos próximos, cujo trajeto se realize maioritariamente no interior desses perímetros urbanos, sujeitos a uma limitação de velocidade de 70 km/h no trajeto entre perímetros urbanos quando transportem passageiros em pé.\n\nVI. Informação ao público\n\n1 - Os critérios de informação ao público estão relacionados com o nível de informação prestada sobre o serviço público de transporte de passageiros disponível.\n\n2 - Para efeitos de divulgação e configuração do nível mínimo de serviço público de transporte de passageiros e do próprio serviço de transportes existente, devem ser disponibilizados diagramas em todos os pontos de acesso à rede, incluindo:\n\na) Informação clara e adequada sobre o serviço público de transporte de passageiros, percurso, paragens com identificação dos interfaces e horários, com identificação do ponto de acesso em que se encontra;\n\nb) Informação clara e adequada que permita, quando aplicável, uma fácil leitura da rota e horários para acesso à sede de concelho e à cidade de referência, incluindo transbordos e modos de transporte a utilizar para o efeito;\n\nc) Informação clara e adequada sobre as tarifas e títulos de transportes disponibilizados no percurso em causa e ou na área geográfica em que se insere, incluindo de outros modos de transporte com o qual seja efetuado interface, bem como as condições de acesso a bonificações e descontos;\n\nd) Informação clara e adequada sobre os direitos dos passageiros nos vários modos de transporte, bem como dos deveres a observar e as cláusulas contratuais gerais aplicáveis ao contrato de transporte entre o operador de transportes e o passageiro.\n\n3 - Os operadores de serviço público devem divulgar ao público, na Internet, informação detalhada sobre as caraterísticas do serviço público de transporte prestado, nos termos a definir por deliberação a aprovar pelo conselho diretivo do Instituto da Mobilidade e dos Transportes, I. P.."
+   "markdown": "###### Artigo 53.º — Legislação subsidiária\n\nEm matéria de contratação pública, em tudo o que não esteja estabelecido no presente RJSPTP, aplica-se o previsto no Código dos Contratos Públicos e no Regulamento."
+  },
+  "1203667075": {
+   "fragment_id": "1203666975",
+   "type": 4,
+   "heading": "I. Critérios",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "## I. Critérios\n\n1 - Para efeitos de especificação e monitorização, os níveis mínimos de serviço público de transporte de passageiros são definidos através dos seguintes critérios:\n\na) Cobertura territorial;\n\nb) Cobertura temporal;\n\nc) Comodidade;\n\nd) Dimensionamento do serviço;\n\ne) Informação ao público.\n\n2 - A operacionalização dos níveis mínimos de serviço público de transporte de passageiros, referida no número anterior, deve considerar as seguintes referências:\n\na) A área geográfica em que o serviço público se desenvolve, bem como as estruturas territoriais e sistemas urbanos estabelecidos em sede de instrumentos de planeamento territorial, nomeadamente no Programa Nacional da Política de Ordenamento do Território e nos programas regionais de ordenamento do território e nos planos diretores municipais;\n\nb) Os instrumentos de planeamento de transportes e mobilidade existentes, os padrões de mobilidade associados tanto às necessidades de acesso a pólos geradores/atratores de deslocações e a equipamentos e serviços públicos de referência, designadamente nas áreas da saúde e educação, bem como os movimentos pendulares decorrentes dos resultados do recenseamento geral da população (Censo) mais recente ou noutras fontes de recolha de informação.\n\n3 - Em casos devidamente fundamentados, em que a plena operacionalização dos níveis mínimos de serviço público de transporte de passageiros seja desproporcionadamente difícil ou requeira a aplicação de meios económico-financeiros desproporcionados ou não disponíveis, as autoridades de transportes são pontualmente dispensadas da aplicação dos níveis mínimos de serviço público de transporte de passageiros previstos no presente anexo."
+  },
+  "1203641275": {
+   "fragment_id": "1203641175",
+   "type": 4,
+   "heading": "II. Cobertura territorial",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "## II. Cobertura territorial\n\n1 - Os critérios de cobertura territorial estão relacionados com a amplitude geográfica e com a conetividade interna oferecida pelos serviços públicos de transporte de passageiros.\n\n2 - Estes critérios visam especificar em que medida a rede permite estabelecer ligações entre as diversas zonas da área geográfica servida em condições adequadas, designadamente em termos de tempo total de deslocação.\n\n3 - Para efeitos de configuração do nível mínimo de serviço público de transporte de passageiros, devem ser cumpridos os seguintes critérios de cobertura territorial:\n\na) Todos os locais com população residente superior a 40 habitantes, de acordo com os dados do mais recente Censo disponível, devem ter acesso a serviço público de transporte de passageiros flexível ou, quando a procura o justifique, a serviço público de transporte de passageiros regular, que assegure a sua conexão, direta ou através de transbordos, à sede de município respetivo e aos principais equipamentos e serviços públicos de referência de nível municipal;\n\nb) Todas as sedes de concelho devem dispor de um serviço público de transporte de passageiros flexível ou, quando a procura o justifique, serviço público de transporte de passageiros regular, que assegure a sua conexão com as restantes sedes de concelho da comunidade intermunicipal ou área metropolitana em que se insiram, sem prejuízo do disposto no critério IV."
+  },
+  "1203670575": {
+   "fragment_id": "1203670475",
+   "type": 4,
+   "heading": "III. Cobertura temporal",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "## III. Cobertura temporal\n\n1 - Os critérios de cobertura temporal estão relacionados com a amplitude horária e ritmo de funcionamento dos serviços públicos de transporte de passageiros.\n\n2 - Estes critérios visam especificar em que medida:\n\na) O período horário de funcionamento cobre satisfatoriamente as necessidades de deslocação das populações;\n\nb) A distribuição horária do serviço ao longo do dia cobre satisfatoriamente as necessidades de deslocação das populações.\n\n3 - Para efeitos de configuração do nível mínimo de serviço público de transporte de passageiros, devem ser cumpridos, através de serviço público de transporte de passageiros flexível ou, quando a procura o justifique, serviço público de transporte de passageiros regular, os seguintes critérios de cobertura temporal:\n\na) Os horários praticados devem ser ajustados às necessidades da população e ao período de funcionamento dos equipamentos e serviços públicos, comércio e emprego;\n\nb) Ligações entre um local e a respetiva sede de concelho, no mínimo em três dias da semana, que assegurem:\n\ni) Uma circulação no sentido local - sede de concelho, no período da manhã;\n\nii) Uma circulação no sentido sede de concelho - local, no período da tarde;\n\nc) Ligações entre sedes de concelho, que assegurem:\n\ni) Uma circulação em cada sentido durante o período da manhã;\n\nii) Uma circulação em cada sentido durante o período de tarde.\n\n4 - Nas deslocações dentro de um perímetro urbano com mais de 50 000 habitantes, que assegurem:\n\na) Duas circulações por hora nos períodos de ponta da manhã e da tarde durante os períodos letivos e de férias escolares;\n\nb) Uma circulação por hora no corpo de dia, durante todo o ano.\n\n5 - Nos perímetros urbanos com menos de 50 000 habitantes, as necessidades de deslocações devem ser analisadas caso a caso, de forma a estruturar uma cobertura temporal de serviços que assegure uma adequada satisfação das necessidades das populações.\n\n6 - Os critérios de cobertura temporal estabelecidos no presente critério são válidos para todos os dias úteis do ano."
+  },
+  "1203670775": {
+   "fragment_id": "1203670675",
+   "type": 4,
+   "heading": "IV. Comodidade",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "## IV. Comodidade\n\n1 - Os critérios de comodidade estão relacionados com o grau de conforto oferecido pelo serviço público de transporte de passageiros.\n\n2 - Estes critérios visam especificar em que medida:\n\na) A rede permite estabelecer ligações diretas entre as diversas zonas da área geográfica, minimizando a necessidade de efetuar transbordos entre diferentes meios e modos de transporte;\n\nb) A rede articula convenientemente os diferentes serviços prestados, designadamente em termos de coordenação de horários.\n\n3 - Para efeitos de configuração do nível mínimo de serviço público de transporte de passageiros, devem ser assegurados os seguintes números e durações máximas de transbordos:\n\na) Deslocações entre um local e uma sede de concelho:\n\ni) Número de transbordos não superior a um transbordo;\n\nii) Tempo médio de espera em transbordo não superior a 15 minutos;\n\nb) Deslocações entre sedes de concelho:\n\ni) Número de transbordos não superior a um transbordo;\n\nii) Tempo médio de espera em transbordo não superior a 30 minutos;\n\nc) Deslocações dentro de um perímetro urbano:\n\ni) Dentro dos perímetros urbanos, em função da diversidade e complexidade da rede e modos presentes, o critério de número máximo de transbordos não é aplicável, devendo ser adotado unicamente os critérios de tempo médio de espera;\n\nii) Tempo médio de espera em transbordo não superior a 15 minutos."
+  },
+  "1203670975": {
+   "fragment_id": "1203670875",
+   "type": 4,
+   "heading": "V. Dimensionamento do serviço",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "## V. Dimensionamento do serviço\n\n1 - Os critérios de dimensionamento do serviço estão relacionados com a adequação da capacidade oferecida pelo serviço público de transporte de passageiros à respetiva procura.\n\n2 - Estes critérios visam especificar a medida em que a oferta de transporte público fornece uma resposta adequada às necessidades de deslocação da procura, através de serviços públicos de transporte de passageiros flexíveis ou regulares.\n\n3 - Para efeitos de configuração do nível mínimo de serviço público de transporte de passageiros, deve ser assegurado que as taxas de ocupação são iguais ou inferiores ao número homologado de lugares sentados e em pé disponibilizados pelo veículos.\n\n4 - É permitido o transporte de passageiros através de lugares em pé em veículos homologados para o efeito, quando nas seguintes situações:\n\na) Serviços urbanos, municipais, suburbanos ou intermunicipais, nos modos ferroviário pesado ou ligeiro, e ainda em modo rodoviário em sítio próprio sujeito a uma limitação de velocidade de 70 km/h quando transporte passageiros em pé;\n\nb) Serviços em modo rodoviário realizados exclusivamente dentro de um perímetro urbano ou entre perímetros urbanos contíguos;\n\nc) Serviços em modo rodoviário de ligação entre perímetros urbanos próximos, cujo trajeto se realize maioritariamente no interior desses perímetros urbanos, sujeitos a uma limitação de velocidade de 70 km/h no trajeto entre perímetros urbanos quando transportem passageiros em pé."
+  },
+  "1203671375": {
+   "fragment_id": "1203671275",
+   "type": 4,
+   "heading": "VI. Informação ao público",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "## VI. Informação ao público\n\n1 - Os critérios de informação ao público estão relacionados com o nível de informação prestada sobre o serviço público de transporte de passageiros disponível.\n\n2 - Para efeitos de divulgação e configuração do nível mínimo de serviço público de transporte de passageiros e do próprio serviço de transportes existente, devem ser disponibilizados diagramas em todos os pontos de acesso à rede, incluindo:\n\na) Informação clara e adequada sobre o serviço público de transporte de passageiros, percurso, paragens com identificação dos interfaces e horários, com identificação do ponto de acesso em que se encontra;\n\nb) Informação clara e adequada que permita, quando aplicável, uma fácil leitura da rota e horários para acesso à sede de concelho e à cidade de referência, incluindo transbordos e modos de transporte a utilizar para o efeito;\n\nc) Informação clara e adequada sobre as tarifas e títulos de transportes disponibilizados no percurso em causa e ou na área geográfica em que se insere, incluindo de outros modos de transporte com o qual seja efetuado interface, bem como as condições de acesso a bonificações e descontos;\n\nd) Informação clara e adequada sobre os direitos dos passageiros nos vários modos de transporte, bem como dos deveres a observar e as cláusulas contratuais gerais aplicáveis ao contrato de transporte entre o operador de transportes e o passageiro.\n\n3 - Os operadores de serviço público devem divulgar ao público, na Internet, informação detalhada sobre as caraterísticas do serviço público de transporte prestado, nos termos a definir por deliberação a aprovar pelo conselho diretivo do Instituto da Mobilidade e dos Transportes, I. P.."
   },
   "125276612": {
    "fragment_id": "125276217",
@@ -1335,6 +1536,24 @@
    "in_force_from": null,
    "changed_by": [],
    "markdown": "Aprovada em 17 de abril de 2015.\n\nA Presidente da Assembleia da República, Maria da Assunção A. Esteves.\n\nPromulgada em 2 de junho de 2015.\n\nPublique-se.\n\nO Presidente da República, Aníbal Cavaco Silva.\n\nReferendada em 4 de junho de 2015.\n\nO Primeiro-Ministro, Pedro Passos Coelho."
+  },
+  "1203664075": {
+   "fragment_id": "1203663975",
+   "type": 14,
+   "heading": "Anexo — Níveis mínimos do serviço público de transporte de passageiros",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "## Anexo — Níveis mínimos do serviço público de transporte de passageiros\n\nAnexo ao Regime Jurídico do Serviço Público de Transporte de Passageiro\n\n(a que se refere o artigo 14.º do RJSPTP)"
+  },
+  "1203673175": {
+   "fragment_id": "125276214",
+   "type": 11,
+   "heading": "Artigo 1.º — Objeto",
+   "in_force_from": null,
+   "changed_by": [
+    "Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 86-D/2016 - Diário da República n.º 250/2016, 3º Suplemento, Série I de 2016-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-d-2016-105673279)."
+   ],
+   "markdown": "###### Artigo 1.º — Objeto\n\nA presente lei aprova o Regime Jurídico do Serviço Público de Transporte de Passageiros.\n\n> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 86-D/2016 - Diário da República n.º 250/2016, 3º Suplemento, Série I de 2016-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-d-2016-105673279)."
   },
   "125276613": {
    "fragment_id": "125276239",
@@ -1355,6 +1574,17 @@
     "Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 58/2019 - Diário da República n.º 83/2019, Série I de 2019-04-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2019-122195231), em vigor a partir de 2019-05-01"
    ],
    "markdown": "###### Artigo 2.º — Âmbito\n\n1 - O presente RJSPTP aplica-se às autoridades de transportes e aos operadores de serviço público que se dedicam à exploração do serviço público de transporte de passageiros nos modos de transporte referidos no artigo anterior.\n\n2 - Ficam excluídos do âmbito de aplicação do presente RJSPTP:\n\na) O serviço público de transporte de passageiros com caráter histórico e de âmbito turístico;\n\nb) O serviço público de transporte de passageiros abrangido por legislação específica, entre os quais:\n\ni) O transporte em táxi, de acordo com o Decreto-Lei n.º 251/98, de 11 de agosto, alterado pelas Leis n.os 156/99, de 14 de setembro, e 106/2001, de 31 de agosto, pelos Decretos-Leis n.os 41/2003, de 11 de março, e 4/2004, de 6 de janeiro, e pela Lei n.º 5/2013, de 22 de janeiro;\n\nii) O transporte coletivo de crianças, de acordo com a Lei n.º 13/2006, de 17 de abril, alterado pela Lei n.º 17-A/2006, 26 de maio, pelo Decreto-Lei n.º 255/2007, de 13 de julho, e pela Lei n.º 5/2013, de 22 de janeiro;\n\niii) Os serviços de transporte ocasionais e regulares especializados, de acordo com o Decreto-Lei n.º 3/2001, de 10 de janeiro, alterado pelo Decreto-Lei n.º 90/2002, de 11 de abril;\n\niv) Revogada.\n\n> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 58/2019 - Diário da República n.º 83/2019, Série I de 2019-04-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2019-122195231), em vigor a partir de 2019-05-01"
+  },
+  "1203674375": {
+   "fragment_id": "125276214",
+   "type": 11,
+   "heading": "Artigo 1.º — Objeto",
+   "in_force_from": null,
+   "changed_by": [
+    "Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 151/2019 - Diário da República n.º 196/2019, Série I de 2019-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-2019-125234992).",
+    "Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 86-D/2016 - Diário da República n.º 250/2016, 3º Suplemento, Série I de 2016-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-d-2016-105673279)."
+   ],
+   "markdown": "###### Artigo 1.º — Objeto\n\nA presente lei aprova o Regime Jurídico do Serviço Público de Transporte de Passageiros.\n\n> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 151/2019 - Diário da República n.º 196/2019, Série I de 2019-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-2019-125234992).\n\n> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 86-D/2016 - Diário da República n.º 250/2016, 3º Suplemento, Série I de 2016-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-d-2016-105673279)."
   },
   "126811488": {
    "fragment_id": "125276223",
@@ -1386,6 +1616,17 @@
     "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 82/2026 - Diário da República n.º 67/2026, Série I de 2026-04-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2026-1082345416), em vigor a partir de 2026-04-08 00:00:00."
    ],
    "markdown": "###### Artigo 12.º — Fundo para a Mobilidade e Transportes\n\nO Fundo para a Mobilidade e Transportes destina-se a auxiliar o financiamento das autoridades de transporte, bem como a promover a mobilidade e funciona sob tutela do membro do Governo responsável pela área da mobilidade, nos termos previstos no Decreto-Lei n.º 82/2026, de 7 de abril.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 82/2026 - Diário da República n.º 67/2026, Série I de 2026-04-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2026-1082345416), em vigor a partir de 2026-04-08 00:00:00."
+  },
+  "1206593175": {
+   "fragment_id": "125276246",
+   "type": 11,
+   "heading": "Artigo 12.º — Fundo para a Mobilidade e Transportes",
+   "in_force_from": "2026-12-08",
+   "changed_by": [
+    "Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 220/2026 - Diário da República n.º 236/2026, Série I de 2026-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2026-1202480842), em vigor a partir de 2026-12-08.",
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 82/2026 - Diário da República n.º 67/2026, Série I de 2026-04-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2026-1082345416), em vigor a partir de 2026-04-08 00:00:00."
+   ],
+   "markdown": "###### Artigo 12.º — Fundo para a Mobilidade e Transportes\n\nO Fundo para a Mobilidade e Transportes destina-se a auxiliar o financiamento das autoridades de transporte, bem como a promover a mobilidade, a descarbonização e a inovação no domínio dos transportes e funciona sob tutela, em razão da matéria, dos membros do Governo responsáveis pelas áreas das infraestruturas e da mobilidade, nos termos previstos no [Decreto-Lei n.º 82/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2026-1082345416), de 7 de abril.\n\n> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 220/2026 - Diário da República n.º 236/2026, Série I de 2026-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2026-1202480842), em vigor a partir de 2026-12-08.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 82/2026 - Diário da República n.º 67/2026, Série I de 2026-04-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2026-1082345416), em vigor a partir de 2026-04-08 00:00:00."
   }
  }
 }

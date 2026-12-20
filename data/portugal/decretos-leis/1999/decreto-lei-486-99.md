@@ -817,7 +817,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/486/1999/p/cons/20251223/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-34575175
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-34575175
-  retrieved_at: '2026-12-01T11:58:08Z'
+  retrieved_at: '2026-12-20T10:18:39Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2026-08-28T00:00:00Z'
@@ -828,7 +828,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-12-01T11:58:08Z'
+  generated_at: '2026-12-20T10:18:39Z'
   notes: 46 versão(ões); histórico completo em decreto-lei-486-99.versoes.json.
 reuse:
   status: permitted
@@ -1367,7 +1367,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-12-01T11:58:08Z'
+  checked_at: '2026-12-20T10:18:39Z'
   warnings: []
   errors: []
 ---
@@ -1529,6 +1529,50 @@ Sublinhe-se por último, quanto ao direito transitório, que na sua plena compre
 Foi ouvido o Conselho Nacional do Mercado de Valores Mobiliários e, individualmente, cada uma das entidades aí representadas, designadamente: Banco de Portugal, Comissão do Mercado de Valores Mobiliários, Instituto de Gestão do Crédito Público, Associação Portuguesa de Bancos, Associação Portuguesa das Sociedades de Corretagem e Financeiras de Corretagem, Associação da Bolsa de Valores de Lisboa, Associação da Bolsa de Derivados do Porto, Associação Portuguesa de Seguradoras e Associação Portuguesa de Fundos de Investimento Mobiliário.
 
 Assim, no uso da autorização legislativa concedida pela Lei n.º 106/99, de 26 de Julho, e nos termos das alíneas a) e b) do n.º 1 do artigo 198.º da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:
+
+> Alterado pelo/a [Decreto-Lei n.º 85/2011 - Diário da República n.º 123/2011, Série I de 2011-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2011-670530), em vigor a partir de 2011-07-04
+
+> Alterado pelo/a [Lei n.º 46/2011 - Diário da República n.º 120/2011, Série I de 2011-06-24](https://diariodarepublica.pt/dr/detalhe/lei/46-2011-670368), em vigor a partir de 2011-06-29
+
+> Alterado pelo/a [Decreto-Lei n.º 71/2010 - Diário da República n.º 117/2010, Série I de 2010-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2010-335466), em vigor a partir de 2010-06-23
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 52/2010 - Diário da República n.º 102/2010, Série I de 2010-05-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2010-332702), em vigor a partir de 2010-05-27
+
+> Alterado pelo/a [Decreto-Lei n.º 49/2010 - Diário da República n.º 97/2010, Série I de 2010-05-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2010-614975), em vigor a partir de 2010-05-24
+
+> Alterado pelo/a [Decreto-Lei n.º 185/2009 - Diário da República n.º 155/2009, Série I de 2009-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-2009-493506), em vigor a partir de 2009-08-17
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 28/2009 - Diário da República n.º 117/2009, Série I de 2009-06-19](https://diariodarepublica.pt/dr/detalhe/lei/28-2009-494791), em vigor a partir de 2009-06-20
+
+> Alterado pelo/a [Decreto-Lei n.º 211-A/2008 - Diário da República n.º 213/2008, Suplemento n.º 1, Série I de 2008-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/211-a-2008-626446), em vigor a partir de 2008-10-12
+
+> Alterado pelo/a [Declaração de Rectificação n.º 117-A/2007 - Diário da República n.º 250/2007, Suplemento n.º 3, Série I de 2007-12-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/117-a-2007-227273), em vigor a partir de 2007-11-01
+
+> Alterado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
+
+> Alterado pelo/a [Decreto-Lei n.º 219/2006 - Diário da República n.º 211/2006, Série I de 2006-11-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-2006-546195), em vigor a partir de 2006-11-07
+
+> Alterado pelo/a [Declaração de Rectificação n.º 21/2006 - Diário da República n.º 64/2006, Série I-A de 2006-03-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/21-2006-672141), em vigor a partir de 2006-03-30
+
+> Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-30
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 66/2004 - Diário da República n.º 71/2004, Série I-A de 2004-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2004-209605), em vigor a partir de 2004-03-25
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 183/2003 - Diário da República n.º 190/2003, Série I-A de 2003-08-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2003-655076), em vigor a partir de 2003-08-30
+
+> Alterado pelo/a [Decreto-Lei n.º 107/2003 - Diário da República n.º 129/2003, Série I-A de 2003-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2003-553421), em vigor a partir de 2003-06-09
+
+> Alterado pelo/a [Declaração de Rectificação n.º 5-C/2003 - Diário da República n.º 100/2003, Suplemento n.º 3, Série I-A de 2003-04-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/5-c-2003-235918), em vigor a partir de 2003-09-15
+
+> Alterado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 38/2003 - Diário da República n.º 57/2003, Série I-A de 2003-03-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2003-220944), em vigor a partir de 2003-09-15
+
+> Alterado pelo/a [Decreto-Lei n.º 61/2002 - Diário da República n.º 67/2002, Série I-A de 2002-03-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/61-2002-263685), em vigor a partir de 2002-03-25
+
+> Alterado pelo/a Artigo 103.º do/a [Lei n.º 3-B/2000 - Diário da República n.º 80/2000, Suplemento n.º 2, Série I-A de 2000-04-04](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2000-679669), em vigor a partir de 2000-01-01
+
+> Alterado pelo/a [Declaração de Rectificação n.º 1-A/2000 - Diário da República n.º 7/2000, Suplemento n.º 1, Série I-A de 2000-01-10](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/1-a-2000-431253), em vigor a partir de 2000-03-01
+
+> Alterado pelo/a [Declaração de Rectificação n.º 23-F/99 - Diário da República n.º 303/1999, Suplemento n.º 2, Série I-A de 1999-12-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/23-f-1999-249989), em vigor a partir de 2000-03-01
 
 ###### Artigo 1.º — Aprovação do Código dos Valores Mobiliários
 
@@ -1936,7 +1980,7 @@ b) As sociedades de revisores oficiais de contas e outras sociedades de auditori
 
 2 - A CMVM deve estabelecer com o Banco de Portugal e com a Autoridade de Supervisão de Seguros e Fundos de Pensões regras destinadas a assegurar a compatibilização da informação a prestar, nos termos do número anterior, por intermediários financeiros sujeitos também à supervisão de alguma daquelas autoridades.
 
-> Nota: [Artigo 30.º, Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/tipo/0) Na republicação do Código dos Valores Mobiliários, aprovada em anexo à Lei n.º 35/2018, de 20 de julho, são substituídas algumas expressões que constam do presente artigo, conforme previsto no artigo 30.º da referida lei.
+> Nota: [Artigo 11.º, Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680) Na republicação do Código dos Valores Mobiliários, aprovada em anexo à Lei n.º 35/2018, de 20 de julho, são substituídas algumas expressões que constam do presente artigo, conforme previsto no artigo 30.º da referida lei.
 
 ###### Artigo 12.º — Notação de risco
 
@@ -3874,7 +3918,9 @@ a) O fundo de garantia relacionado com a atividade em que se insere o facto gera
 
 b) Não existindo o fundo de garantia referido na alínea anterior, o sistema de indemnização dos investidores.
 
-> Nota: [Artigo 30.º, Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/tipo/0) Na republicação do Código dos Valores Mobiliários, aprovada em anexo à Lei n.º 35/2018, de 20 de julho, são substituídas algumas expressões que constam do presente artigo, conforme previsto no artigo 30.º da referida lei.
+> Nota: [Artigo 11.º, Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680) Na republicação do Código dos Valores Mobiliários, aprovada em anexo à Lei n.º 35/2018, de 20 de julho, são substituídas algumas expressões que constam do presente artigo, conforme previsto no artigo 30.º da referida lei.
+
+> Nota: [Artigo 11.º, Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680) Na republicação do Código dos Valores Mobiliários, aprovada em anexo à Lei n.º 35/2018, de 20 de julho, são substituídas algumas expressões que constam do presente artigo, conforme previsto no artigo 30.º da referida lei.
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 
@@ -3892,7 +3938,7 @@ b) Contem entre os seus associados pelo menos 100 pessoas singulares que não se
 
 c) Exerçam atividade efetiva há mais de um ano.
 
-> Nota: [Artigo 30.º, Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/tipo/0) Na republicação do Código dos Valores Mobiliários, aprovada em anexo à Lei n.º 35/2018, de 20 de julho, são substituídas algumas expressões que constam do presente artigo, conforme previsto no artigo 30.º da referida lei.
+> Nota: [Artigo 11.º, Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680) Na republicação do Código dos Valores Mobiliários, aprovada em anexo à Lei n.º 35/2018, de 20 de julho, são substituídas algumas expressões que constam do presente artigo, conforme previsto no artigo 30.º da referida lei.
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 
@@ -4766,6 +4812,8 @@ b) Em intermediário financeiro ou em sistema centralizado, quando toda a emiss�
 
 3 - Em caso de transmissão por morte, o registo referido no número anterior é feito com base nos documentos comprovativos do direito à sucessão.
 
+> Nota: [Artigo 9.º, Decreto-Lei n.º 123/2017 - Diário da República n.º 185/2017, Série I de 2017-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2017-108205178) O artigo 101.º vigora no período transitório de 6 meses (a partir de 04.05.2017 até 04.11.2017).
+
 > Revogado pelo/a Artigo 6.º do/a [Lei n.º 15/2017 - Diário da República n.º 85/2017, Série I de 2017-05-03](https://diariodarepublica.pt/dr/detalhe/lei/15-2017-106960758), em vigor a partir de 2017-05-04
 
 ###### Artigo 102.º — Transmissão de valores mobiliários titulados nominativos
@@ -4807,6 +4855,8 @@ A constituição, modificação ou extinção de usufruto, de penhor ou de quais
 2 - Os direitos inerentes aos valores mobiliários titulados nominativos não integrados em sistema centralizado são exercidos de acordo com o que constar no registo do emitente.
 
 3 - Os títulos podem ter cupões destinados ao exercício de direitos inerentes aos valores mobiliários.
+
+> Nota: [Artigo 9.º, Decreto-Lei n.º 123/2017 - Diário da República n.º 185/2017, Série I de 2017-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2017-108205178) O artigo 104.º vigora no período transitório de 6 meses (a partir de 04.05.2017 até 04.11.2017).
 
 > Alterado pelo/a Artigo 6.º do/a [Lei n.º 15/2017 - Diário da República n.º 85/2017, Série I de 2017-05-03](https://diariodarepublica.pt/dr/detalhe/lei/15-2017-106960758), em vigor a partir de 2017-05-04
 
@@ -10892,7 +10942,7 @@ b) Os instrumentos financeiros devam ser registados ou depositados por conta de 
 
 4 - O disposto nos n.ºs 2 e 3 é igualmente aplicável quando o terceiro delegue alguma das suas funções relativas à detenção e custódia dos instrumentos financeiros noutro terceiro.
 
-> Nota: [Artigo 30.º, Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/tipo/0) Na republicação do Código dos Valores Mobiliários, aprovada em anexo à Lei n.º 35/2018, de 20 de julho, são substituídas algumas expressões que constam do presente artigo, conforme previsto no artigo 30.º da referida lei.
+> Nota: [Artigo 11.º, Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680) Na republicação do Código dos Valores Mobiliários, aprovada em anexo à Lei n.º 35/2018, de 20 de julho, são substituídas algumas expressões que constam do presente artigo, conforme previsto no artigo 30.º da referida lei.
 
 > Rectificado pelo/a [Declaração de Rectificação n.º 117-A/2007 - Diário da República n.º 250/2007, Suplemento n.º 3, Série I de 2007-12-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/117-a-2007-227273), em vigor a partir de 2007-11-01
 
@@ -12516,7 +12566,7 @@ b) Uma contraparte elegível, assim qualificada nos termos do n.º 1 do artigo 3
 
 3 - (Revogado.)
 
-> Nota: [Artigo 30.º, Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/tipo/0) Na republicação do Código dos Valores Mobiliários, aprovada em anexo à Lei n.º 35/2018, de 20 de julho, são substituídas algumas expressões que constam do presente artigo, conforme previsto no artigo 30.º da referida lei.
+> Nota: [Artigo 11.º, Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680) Na republicação do Código dos Valores Mobiliários, aprovada em anexo à Lei n.º 35/2018, de 20 de julho, são substituídas algumas expressões que constam do presente artigo, conforme previsto no artigo 30.º da referida lei.
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 
@@ -12532,7 +12582,7 @@ b) Uma contraparte elegível, assim qualificada nos termos do n.º 1 do artigo 3
 
 3 - Mediante declaração escrita, o cliente pode denunciar o acordo referido no n.º 1, a todo o tempo.
 
-> Nota: [Artigo 30.º, Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/tipo/0) Na republicação do Código dos Valores Mobiliários, aprovada em anexo à Lei n.º 35/2018, de 20 de julho, são substituídas algumas expressões que constam do presente artigo, conforme previsto no artigo 30.º da referida lei.
+> Nota: [Artigo 11.º, Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680) Na republicação do Código dos Valores Mobiliários, aprovada em anexo à Lei n.º 35/2018, de 20 de julho, são substituídas algumas expressões que constam do presente artigo, conforme previsto no artigo 30.º da referida lei.
 
 > Aditado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 
@@ -12560,7 +12610,7 @@ b) Após realizada a avaliação prevista no artigo anterior, o intermediário f
 
 c) Recebida tal informação, o cliente deve declarar, por escrito, em documento autónomo, que está ciente das consequências da sua opção.
 
-> Nota: [Artigo 30.º, Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/tipo/0) Na republicação do Código dos Valores Mobiliários, aprovada em anexo à Lei n.º 35/2018, de 20 de julho, são substituídas algumas expressões que constam do presente artigo, conforme previsto no artigo 30.º da referida lei.
+> Nota: [Artigo 11.º, Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680) Na republicação do Código dos Valores Mobiliários, aprovada em anexo à Lei n.º 35/2018, de 20 de julho, são substituídas algumas expressões que constam do presente artigo, conforme previsto no artigo 30.º da referida lei.
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 
@@ -12572,7 +12622,7 @@ c) Recebida tal informação, o cliente deve declarar, por escrito, em documento
 
 2 - O intermediário financeiro que tome conhecimento que um cliente deixou de satisfazer os requisitos previstos no artigo anterior deve informar o cliente que, se não comprovar a manutenção dos requisitos, dentro do prazo por aquele determinado, é tratado como investidor não profissional.
 
-> Nota: [Artigo 30.º, Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/tipo/0) Na republicação do Código dos Valores Mobiliários, aprovada em anexo à Lei n.º 35/2018, de 20 de julho, são substituídas algumas expressões que constam do presente artigo, conforme previsto no artigo 30.º da referida lei.
+> Nota: [Artigo 11.º, Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680) Na republicação do Código dos Valores Mobiliários, aprovada em anexo à Lei n.º 35/2018, de 20 de julho, são substituídas algumas expressões que constam do presente artigo, conforme previsto no artigo 30.º da referida lei.
 
 > Aditado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 
@@ -12836,7 +12886,7 @@ c) Periodicidade e conteúdo da informação a prestar pelos consultores para in
 
 5 - Nos contratos de intermediação celebrados com investidores não profissionais residentes em Portugal, para a execução de operações em Portugal, a aplicação do direito competente não pode ter como consequência privar o investidor da proteção assegurada pelas disposições do presente capítulo e da secção III do capítulo I sobre informação, conflito de interesses e segregação patrimonial.
 
-> Nota: [Artigo 30.º, Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/tipo/0) Na republicação do Código dos Valores Mobiliários, aprovada em anexo à Lei n.º 35/2018, de 20 de julho, são substituídas algumas expressões que constam do presente artigo, conforme previsto no artigo 30.º da referida lei.
+> Nota: [Artigo 11.º, Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680) Na republicação do Código dos Valores Mobiliários, aprovada em anexo à Lei n.º 35/2018, de 20 de julho, são substituídas algumas expressões que constam do presente artigo, conforme previsto no artigo 30.º da referida lei.
 
 > Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 
@@ -12886,7 +12936,7 @@ c) O intermediário financeiro tenha a seu cargo o registo ou o depósito de ins
 
 5 - O consultor para investimento não pode efetuar contactos com investidores não profissionais que por estes não tenham sido solicitados.
 
-> Nota: [Artigo 30.º, Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/tipo/0) Na republicação do Código dos Valores Mobiliários, aprovada em anexo à Lei n.º 35/2018, de 20 de julho, são substituídas algumas expressões que constam do presente artigo, conforme previsto no artigo 30.º da referida lei.
+> Nota: [Artigo 11.º, Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680) Na republicação do Código dos Valores Mobiliários, aprovada em anexo à Lei n.º 35/2018, de 20 de julho, são substituídas algumas expressões que constam do presente artigo, conforme previsto no artigo 30.º da referida lei.
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 
@@ -13430,8 +13480,6 @@ d) Emitir uma nota de honorários escrita por cada consulta, com indicação sum
 
 2 - A autorização ou a confirmação referida no número anterior não é exigida quando a outra parte seja um investidor profissional ou as operações devam ser executadas em mercado regulamentado, através de sistemas centralizados de negociação.
 
-> Nota: [Artigo 30.º, Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/tipo/0) Na republicação do Código dos Valores Mobiliários, aprovada em anexo à Lei n.º 35/2018, de 20 de julho, são substituídas algumas expressões que constam do presente artigo, conforme previsto no artigo 30.º da referida lei.
-
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-30
 
 ###### Artigo 347.º — Conflito de interesses
@@ -13606,8 +13654,6 @@ d) As autoridades de supervisão dos Estados-Membros da União Europeia ou as en
 
 3 - A CMVM pode ainda trocar informações com as autoridades de supervisão de Estados que não sejam membros da União Europeia e com as entidades que aí exerçam funções equivalentes às referidas no n.º 1, se, e na medida em que, for necessário para a supervisão dos mercados de instrumentos financeiros e para a supervisão, em base individual ou consolidada, de intermediários financeiros, bem como dos mercados de licenças de emissão.
 
-> Nota: [Artigo 30.º, Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/tipo/0) Na republicação do Código dos Valores Mobiliários, aprovada em anexo à Lei n.º 35/2018, de 20 de julho, são substituídas algumas expressões que constam do presente artigo, conforme previsto no artigo 30.º da referida lei.
-
 > Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
@@ -13639,8 +13685,6 @@ f) No âmbito do procedimento de mediação de conflitos previsto nos artigos 33
 3 - As entidades que nos termos do número anterior recebam informações da CMVM ficam sujeitas a dever de segredo com o conteúdo previsto no artigo 354.º
 
 4 - É lícita a divulgação de informações em forma sumária ou agregada que não permita identificação individual.
-
-> Nota: [Artigo 30.º, Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/tipo/0) Na republicação do Código dos Valores Mobiliários, aprovada em anexo à Lei n.º 35/2018, de 20 de julho, são substituídas algumas expressões que constam do presente artigo, conforme previsto no artigo 30.º da referida lei.
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 
@@ -13781,6 +13825,8 @@ t) Membros de órgãos, trabalhadores ou agentes das entidades previstas nas al�
 4 - O número anterior aplica-se, nomeadamente, em relação aos poderes de supervisão e aos deveres de informação à CMVM, salvo norma em contrário.
 
 5 - As entidades sujeitas à supervisão da CMVM devem prestar-lhe toda a colaboração solicitada.
+
+> Alterado pelo/a Artigo 27.º do/a [Lei n.º 69/2025 - Diário da República n.º 245/2025, Série I de 2025-12-22](https://diariodarepublica.pt/dr/detalhe/lei/69-2025-992098939), em vigor a partir de 2025-12-27
 
 > Alterado pelo/a Artigo 17.º do/a [Lei n.º 1/2025 - Diário da República n.º 3/2025, Série I de 2025-01-06](https://diariodarepublica.pt/dr/detalhe/lei/1-2025-902120308), em vigor a partir de 2025-01-11
 
@@ -14331,8 +14377,6 @@ c) Na troca de informações, mesmo quando sujeitas a segredo profissional;
 d) Na realização de atos de fiscalização conjunta;
 
 e) No estabelecimento de acordos e de procedimentos comuns.
-
-> Nota: [Artigo 30.º, Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/tipo/0) Na republicação do Código dos Valores Mobiliários, aprovada em anexo à Lei n.º 35/2018, de 20 de julho, são substituídas algumas expressões que constam do presente artigo, conforme previsto no artigo 30.º da referida lei.
 
 ###### Artigo 375.º — Cooperação com outras instituições nacionais
 

@@ -42,11 +42,11 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2023-07-20'
+  consolidation_date: '2026-12-18'
 version_history:
   file: decreto-lei-8-2017.versoes.json
-  count: 3
-  source_lastmod: '2024-06-25'
+  count: 4
+  source_lastmod: '2026-12-17'
   versions:
   - date: '2017-01-09'
     amending: null
@@ -90,6 +90,13 @@ version_history:
     - Altera Artigo 17.º
     - Altera Artigo 18.º
     - Altera Artigo 19.º
+  - date: '2026-12-18'
+    amending: pt:dre:1205281662:por
+    amending_title: Decreto-Lei n.º 231/2026
+    changes:
+    - Altera Artigo 8.º
+    - Altera Artigo 9.º
+    - Altera Artigo 19.º
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/8/2017/p/cons/20250219/pt/html
@@ -104,19 +111,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/8/2017/p/cons/20250219/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2017-138571589
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2017-138571589
-  retrieved_at: '2026-10-22T12:33:50Z'
+  retrieved_at: '2026-12-20T10:10:30Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
-  source_modified_at: '2024-06-25T00:00:00Z'
+  source_modified_at: '2026-12-17T00:00:00Z'
 integrity:
-  source_sha256: 9cff027f424a04c62495c743e1a2d9a591910ed0b9fdc6d69cbe4f6ce84c2cb2
+  source_sha256: 1ae99dc2590ed390742598c6e64ba46446860b7969fc6f55a7f8f09843c3a4e4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:33:50Z'
-  notes: 3 versão(ões); histórico completo em decreto-lei-8-2017.versoes.json.
+  generated_at: '2026-12-20T10:10:30Z'
+  notes: 4 versão(ões); histórico completo em decreto-lei-8-2017.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -153,6 +160,11 @@ relationships:
     Altera Artigo 17.º; Altera Artigo 18.º; Altera Artigo 19.º
   source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2023-215874580
   date: '2023-07-19'
+- type: amended_by
+  target: pt:dre:1205281662:por
+  label: Altera Artigo 8.º; Altera Artigo 9.º; Altera Artigo 19.º
+  source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2026-1205281662
+  date: '2026-12-17'
 - type: cites
   target: pt:dre:178537:por
   label: null
@@ -202,16 +214,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:33:50Z'
+  checked_at: '2026-12-20T10:10:30Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 8/2017
-
-Decreto-Lei n.º 8/2017
-
-de 9 de janeiro
 
 O Decreto-Lei n.º 109/2009, de 15 de maio, que estabelece o regime jurídico aplicável à criação e funcionamento das equipas de sapadores florestais no território continental português e que regulamenta os apoios à sua atividade, tendo entrado em vigor há mais de seis anos atrás, torna-se hoje imperativo introduzirem-se ajustamentos a este regime no sentido de o tornar mais ágil, eficaz e transparente.
 
@@ -333,13 +341,15 @@ g) Ações de estabilização de emergência que minimizem os danos resultantes 
 
 1 - A unidade de base de operação dos sapadores florestais é a equipa, constituída por cinco sapadores florestais e chefiada por um deles, a quem cabe a coordenação dos demais na realização das ações decorrentes da atividade da equipa.
 
-2 - Quando se verifique a cessação de funções de um dos elementos da equipa de sapadores florestais, a contratação de novo elemento deve ocorrer no prazo máximo de 60 dias úteis a contar da data da cessação da prestação de trabalho do anterior sapador.
+2 - Quando se verifique a cessação de funções de um dos elementos da equipa de sapadores florestais, a contratação de novo elemento deve ocorrer no prazo máximo de 120 dias úteis a contar da data da cessação da prestação de trabalho do anterior sapador.
 
 3 - As entidades referidas nas alíneas d) a f) do artigo 9.º, que não possam cumprir o disposto no número anterior, devem apresentar comprovativo de abertura do procedimento de recrutamento, o qual deve estar concluído no prazo de seis meses a contar da data de cessação de funções do sapador florestal.
 
-4 - Sem prejuízo da formação transmitida em contexto real de trabalho, a equipa de sapadores florestais pode ter na sua constituição até dois elementos sem a formação profissional a que se refere o n.º 2 do artigo anterior, a qual deve ser obtida no prazo de um ano a contar da data da contratação ou colocação do respetivo elemento, sob pena de este ficar impedido de continuar a exercer essas funções.
+4 - (Revogado.)
 
 5 - A atividade de uma equipa de sapadores florestais é suspensa, pelo ICNF, I. P., sempre que o número de sapadores a operar seja inferior a três.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 10/2025 - Diário da República n.º 35/2025, Série I de 2025-02-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2025-907934880), produz efeitos a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 44/2020 - Diário da República n.º 141/2020, Série I de 2020-07-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2020-138571583), em vigor a partir de 2020-07-23
 
@@ -407,13 +417,17 @@ g) Ações de estabilização de emergência que minimizem os danos resultantes 
 
 2 - A área de intervenção por equipa de sapadores florestais deve abranger uma superfície de floresta contígua igual ou superior a 2500 hectares, não podendo sobrepor-se à área de intervenção de outras equipas e não deve ser superior a uma área total de 10 000 hectares.
 
-3 - O ICNF, I. P., pode autorizar a alteração da área de intervenção de uma equipa de sapadores florestais, mediante pedido da entidade titular da equipa devidamente fundamentado, ou promover, conjuntamente com as entidades titulares, a alteração das áreas de intervenção adjacentes de equipas de sapadores florestais com o objetivo de permitir a criação de novas equipas onde seja tecnicamente adequado melhorar a sua cobertura territorial.
+3 - O membro do Governo responsável pela área das florestas pode, por despacho e mediante proposta fundamentada do ICNF, I. P., autorizar a criação de uma área de intervenção das equipas de sapadores florestais que não preencha os requisitos enunciados no número anterior.
 
-4 - As áreas de intervenção dos agrupamentos de equipas de sapadores florestais correspondem ao total das respetivas áreas geográficas das equipas que constituem o agrupamento.
+4 - O ICNF, I. P., pode autorizar a alteração da área de intervenção de uma equipa de sapadores florestais, mediante pedido da entidade titular da equipa devidamente fundamentado, ou promover, conjuntamente com as entidades titulares, a alteração das áreas de intervenção adjacentes de equipas de sapadores florestais com o objetivo de permitir a criação de novas equipas onde seja tecnicamente adequado melhorar a sua cobertura territorial.
 
-5 - As áreas de intervenção das brigadas de sapadores florestais abrangem as áreas das respetivas comunidades intermunicipais ou áreas metropolitanas, podendo sobrepor-se às áreas de intervenção das equipas de sapadores florestais.
+5 - As áreas de intervenção dos agrupamentos de equipas de sapadores florestais correspondem ao total das respetivas áreas geográficas das equipas que constituem o agrupamento.
 
-6 - Por razões de interesse público, as equipas e as brigadas de sapadores florestais podem atuar em locais situados fora da sua área de intervenção.
+6 - As áreas de intervenção das brigadas de sapadores florestais abrangem as áreas das respetivas comunidades intermunicipais ou áreas metropolitanas, podendo sobrepor-se às áreas de intervenção das equipas de sapadores florestais.
+
+7 - Por razões de interesse público, as equipas e as brigadas de sapadores florestais podem atuar em locais situados fora da sua área de intervenção.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 231/2026 - Diário da República n.º 243/2026, Série I de 2026-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2026-1205281662), em vigor a partir de 2026-12-18.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 58/2023 - Diário da República n.º 139/2023, Série I de 2023-07-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2023-215874580), em vigor a partir de 2023-07-20
 
@@ -429,11 +443,13 @@ b) Associações e cooperativas reconhecidas como organizações de produtores f
 
 c) Órgãos de gestão dos baldios e suas associações;
 
-d) Cooperativas de interesse público;
+d) Cooperativas de interesse público e fundações públicas de direito privado;
 
 e) Autarquias locais e entidades intermunicipais;
 
 f) Órgãos e serviços da administração direta e indireta do Estado.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 231/2026 - Diário da República n.º 243/2026, Série I de 2026-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2026-1205281662), em vigor a partir de 2026-12-18.
 
 ###### Artigo 10.º — Regime jurídico de emprego
 
@@ -521,9 +537,9 @@ c) Até ao dia 31 de janeiro do ano seguinte ao que diz respeito, o relatório a
 
 6 - A formação profissional básica relativa à certificação de grau um é contabilizada a 100 % como serviço público.
 
-7 - A formação profissional referente às restantes UC e ou UFCD do Referencial de Competências e/ou de Formação de Sapador Florestal, de caráter obrigatório, é contabilizada a 50 % como serviço público.
+7 - A formação profissional referente às restantes UC e ou UFCD da qualificação de sapador florestal, de caráter obrigatório, é contabilizada a 100 % como serviço público.
 
-8 - Após cinco anos de existência da equipa são integrados em serviço público 50 % dos dias utilizados na formação profissional, relativa ao RFSF, até ao máximo de 15 % da totalidade dos dias de prestação efetiva de serviço público do ano em curso.
+8 - Após cinco anos de existência da equipa são integrados em serviço público 100 % dos dias utilizados na formação profissional, relativa à qualificação de sapador florestal, até ao máximo de 15 % da totalidade dos dias de prestação efetiva de serviço público do ano em curso.
 
 9 - O serviço público relativo às funções constantes nas alíneas a) a e) do artigo 3.º, deve preferencialmente ser executado na área de intervenção da equipa de sapadores florestais ou nos municípios limítrofes.
 
@@ -532,6 +548,8 @@ c) Até ao dia 31 de janeiro do ano seguinte ao que diz respeito, o relatório a
 11 - O resultado do serviço previsto no número anterior deve ser objeto de relatório de atividades a divulgar no sítio na Internet do ICNF, I. P.
 
 12 - Os valores de referência da rentabilidade das diferentes atividades de silvicultura preventiva, que servem de base para o plano de atividades, são estabelecidos em norma técnica do ICNF, I. P., a publicitar no seu sítio na Internet no prazo de 60 dias após a entrada em vigor do presente decreto-lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 10/2025 - Diário da República n.º 35/2025, Série I de 2025-02-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2025-907934880), produz efeitos a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 58/2023 - Diário da República n.º 139/2023, Série I de 2023-07-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2023-215874580), em vigor a partir de 2023-07-20
 
@@ -548,6 +566,8 @@ c) Até ao dia 31 de janeiro do ano seguinte ao que diz respeito, o relatório a
 4 - As equipas de sapadores florestais devem ainda prestar apoio a operações de rescaldo e de vigilância ativa pós-rescaldo, sempre que os serviços de proteção civil o solicitem.
 
 5 - A ativação e forma de intervenção das equipas de sapadores florestais nas ações referidas no presente artigo está sujeita ao cumprimento das regras estabelecidas no manual de procedimentos para vigilância armada, primeira intervenção, apoio ao rescaldo e vigilância ativa pós-rescaldo, aprovado pelo ICNF, I. P., e divulgado no seu sítio na Internet.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 10/2025 - Diário da República n.º 35/2025, Série I de 2025-02-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2025-907934880), produz efeitos a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 58/2023 - Diário da República n.º 139/2023, Série I de 2023-07-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2023-215874580), em vigor a partir de 2023-07-20
 
@@ -593,15 +613,27 @@ k) Assegurar a utilização obrigatória do equipamento de proteção individual
 
 4 - A concessão de apoio ao funcionamento das equipas de sapadores florestais reveste a forma de subsídio a fundo perdido e tem como contrapartida a prestação de serviço público.
 
-5 - O montante do apoio anual ao funcionamento das equipas de sapadores florestais atribuído pelo Estado é definido por despacho do membro do Governo responsável pela área das florestas, que detém a gestão do Fundo Ambiental, tendo como valor máximo anual (euro) 55 000,00.
+5 - O montante máximo do apoio anual ao funcionamento das equipas de sapadores florestais atribuído pelo Estado é definido por despacho do membro do Governo responsável pela área das florestas e, quando esse montante for assegurado pelo Fundo Ambiental, também do membro do Governo responsável pela área do ambiente, tendo como valor máximo anual € 61 600.
 
-6 - O montante máximo do apoio anual referido no número anterior pode ser majorado até um valor máximo de (euro) 10 000 por equipa, quando a entidade titular seja uma entidade intermunicipal detentora de brigada ou brigadas de sapadores florestais que prestem exclusivamente serviço público.
+6 - O montante máximo do apoio anual referido no número anterior pode ser majorado até um valor máximo de € 11 200 por equipa, quando a entidade titular seja uma entidade intermunicipal detentora de brigada ou brigadas de sapadores florestais que prestem exclusivamente serviço público.
 
-7 - Os montantes referidos nos números anteriores são atribuídos da seguinte forma:
+7 - O montante do apoio anual referido no n.º 5 pode ser majorado até um valor máximo de 6600 € por equipa, quando seja solicitada pelo ICNF, I. P., uma prestação adicional de serviço público.
 
-a) 50 % sob a forma de adiantamento, entregue com a apresentação do relatório de atividades do ano anterior e o plano de atividades do ano a que diz respeito;
+8 - O montante máximo do apoio anual ao funcionamento das equipas de sapadores atribuído pelo Estado e a que se refere o presente artigo, acrescido das majorações previstas nos números anteriores, é revisto anualmente em função da variação da retribuição mínima mensal garantida.
 
-b) Os restantes pagamentos são efetuados em função da taxa de execução apresentada nos relatórios de atividades.
+9 - Sempre que, em resultado de circunstâncias extraordinárias, se torne necessário um acréscimo de dias de serviço público que as equipas de sapadores florestais estão obrigadas a cumprir, nos termos do n.º 5, os membros do Governo responsáveis pelas áreas das finanças e das florestas podem, conjuntamente, mediante proposta apresentada pelo ICNF, I. P., autorizar, até ao máximo de 55 dias de serviço público, fixando o respetivo montante e fundamento.
+
+10 - Para efeitos do número anterior, consideram-se circunstâncias extraordinárias as situações de gravidade excecional, resultantes de acontecimentos imprevistos, bióticos ou abióticos.
+
+11 - O apoio previsto no n.º 9 tem natureza excecional e subsidiária, apenas podendo ser atribuído quando a majoração prevista no n.º 7 se revele insuficiente para compensar os encargos diretamente decorrentes da prestação de dias adicionais de serviço público, não podendo incidir sobre dias ou encargos já financiados ao abrigo daquele número.
+
+12 - A forma de atribuição dos apoios previstos nos n.os 5, 6 e 7 é definida por despacho do membro do Governo responsável pela área das florestas e, quando essa atribuição for assegurada pelo Fundo Ambiental, também do membro do Governo responsável pela área do ambiente.
+
+> Nota: [Artigo 4.º, Decreto-Lei n.º 10/2025 - Diário da República n.º 35/2025, Série I de 2025-02-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2025-907934880) 1. A alteração introduzida aos n.ºs 5, 6, 7 e 9 do presente artigo produz efeitos desde 1 de janeiro de 2024; 2. A alteração introduzida ao n.º 8 do presente artigo produz efeitos desde 1 de janeiro de 2026.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 231/2026 - Diário da República n.º 243/2026, Série I de 2026-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2026-1205281662), em vigor a partir de 2026-12-18.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 10/2025 - Diário da República n.º 35/2025, Série I de 2025-02-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2025-907934880)
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 58/2023 - Diário da República n.º 139/2023, Série I de 2023-07-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2023-215874580), em vigor a partir de 2023-07-20
 
@@ -627,7 +659,7 @@ c) A não realização dos trabalhos previstos no âmbito do serviço público, 
 
 2 - A entidade titular poderá solicitar ao ICNF, I. P., a realização integral dos trabalhos de silvicultura em falta, desde que os mesmos sejam executados atempadamente e relatório de atividades seja apresentado até 31 de janeiro.
 
-3 - O incumprimento pela entidade titular relativo ao número dos elementos da equipa nos termos definidos nos n.os 2 e 3 do artigo 5.º, constitui causa imediata de perda de apoios na devida proporção, a partir de 60 dias úteis a contar da data de cessação do contrato de trabalho do anterior sapador, sem que se verifique a apresentação de contrato com o novo sapador.
+3 - O incumprimento pela entidade titular relativo ao número dos elementos da equipa nos termos definidos nos n.os 2 e 3 do artigo 5.º constitui causa imediata de perda de apoios na devida proporção, a partir de 120 dias úteis a contar da data de cessação do contrato de trabalho do anterior sapador, sem que se verifique a apresentação de contrato com o novo sapador.
 
 4 - O incumprimento pela entidade titular relativo ao n.º 5 do artigo 5.º, constitui causa imediata de perda dos apoios, à data, e durante o tempo em que o número de sapadores florestais seja inferior a três efetivos.
 
@@ -635,17 +667,19 @@ c) A não realização dos trabalhos previstos no âmbito do serviço público, 
 
 6 - O incumprimento da atualização permanente do SISF, nos termos da alínea i) do artigo 18.º, constitui causa de suspensão dos apoios até à sua regularização.
 
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 10/2025 - Diário da República n.º 35/2025, Série I de 2025-02-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2025-907934880), produz efeitos a partir de 2025-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 44/2020 - Diário da República n.º 141/2020, Série I de 2020-07-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2020-138571583), em vigor a partir de 2020-07-23
 
 ###### Artigo 22.º — Extinção de equipas de sapadores florestais
 
 1 - As equipas de sapadores florestais podem ser extintas:
 
-a) Por iniciativa das entidades titulares das equipas de sapadores florestais, devendo neste caso formalizar o pedido de extinção ao ICNF, I. P.;
+a) Por iniciativa das entidades titulares das equipas de sapadores florestais, devendo, neste caso, formalizar a comunicação de extinção ao ICNF, I. P., com a antecedência mínima de 30 dias;
 
-b) Quando, durante três anos, seguidos ou interruptos, as respetivas entidades titulares não apresentem ao ICNF, I. P., os planos e relatórios de atividades a que se encontram obrigadas e a falta não for suprida no prazo que lhes for indicado pelo ICNF, I. P.;
+b) Quando, durante dois anos, seguidos ou interruptos, as respetivas entidades titulares não apresentem ao ICNF, I. P., os planos e relatórios de atividades a que se encontram obrigadas e a falta não for suprida no prazo que lhes for indicado pelo ICNF, I. P.;
 
-c) Quando, durante três anos, seguidos ou interruptos as respetivas entidades titulares não realizem os trabalhos de silvicultura preventiva, de serviço público a que as equipas se encontram obrigadas e a falta não for suprida no prazo que lhes for determinado pelo ICNF, I. P.;
+c) Quando, durante um ano, as respetivas entidades titulares não realizem os trabalhos de silvicultura preventiva, de serviço público a que as equipas se encontram obrigadas e a falta não for suprida no prazo que lhes for determinado pelo ICNF, I. P.;
 
 d) Quando as respetivas entidades titulares, não regularizando a situação a que se refere o n.º 2 ou o n.º 3 do artigo 5.º, contratando os sapadores em falta para a respetiva equipa;
 
@@ -662,6 +696,8 @@ i) Quando as entidades titulares não operacionalizem a equipa um ano após a as
 2 - A extinção de equipas de sapadores florestais é da competência do conselho diretivo do ICNF, I. P.
 
 3 - A extinção de equipas de sapadores florestais obriga a respetiva entidade titular a devolver o valor comparticipado pelo Estado na aquisição de bens ou equipamentos, deduzido da percentagem equivalente à sua depreciação decorrente da normal e prudente utilização, ou os bens ou equipamentos a ela cedidos em regime de comodato e ainda dos apoios ao funcionamento por ela recebidos durante o período em falta e que serviu de fundamento à extinção.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 10/2025 - Diário da República n.º 35/2025, Série I de 2025-02-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2025-907934880), produz efeitos a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 44/2020 - Diário da República n.º 141/2020, Série I de 2020-07-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2020-138571583), em vigor a partir de 2020-07-23
 

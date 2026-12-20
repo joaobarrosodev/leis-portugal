@@ -40,10 +40,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: decreto-regulamentar-17-2001.versoes.json
+  count: 1
+  source_lastmod: '2026-07-23'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/decregul/17/2001/12/05/p/dre/pt/html
@@ -56,20 +66,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/17-2001-582436
   metadata_url: https://data.dre.pt/eli/decregul/17/2001/12/05/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/17-2001-582436
-  consolidated_url: null
-  retrieved_at: '2026-10-23T06:26:58Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar/2001-1001269012
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar/2001-1001269012
+  retrieved_at: '2026-12-20T09:51:41Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-07-23T00:00:00Z'
 integrity:
-  source_sha256: 7aa6ab34322173d574a1d28cddcc0397f453ff91ed5700406f81ec730b9dd1f6
+  source_sha256: 4c67aac32a50e6ea52a920e9b5aaa7223f712eda1a54f85aba67c8cac5524dc0
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T06:26:58Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:51:41Z'
+  notes: 1 versão(ões); histórico completo em decreto-regulamentar-17-2001.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -126,6 +137,14 @@ relationships:
   label: null
   source: http://data.europa.eu/eli/dir/1991/692/oj
 - type: cites
+  target: celex:31996L0061
+  label: null
+  source: null
+- type: cites
+  target: celex:31998L0015
+  label: null
+  source: null
+- type: cites
   target: celex:31998L0083
   label: null
   source: http://data.europa.eu/eli/dir/1998/83/oj
@@ -144,21 +163,19 @@ relationships:
   date: '2001-12-28'
 article_structure:
   article_count: 2
-  section_count: 30
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 36
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:26:58Z'
+  checked_at: '2026-12-20T09:51:41Z'
   warnings: []
   errors: []
 ---
 
 # Decreto Regulamentar n.º 17/2001
-
-de 5 de Dezembro
 
 Uma gestão correcta e moderna dos recursos hídricos passa necessariamente pela definição de uma adequada política de planeamento e, consequentemente, pela aprovação de planos de recursos hídricos, tendo em vista a valorização, a protecção e a gestão equilibrada dos recursos hídricos nacionais, bem como a sua harmonização com o desenvolvimento regional e sectorial através da racionalização dos seus usos.
 
@@ -204,6 +221,24 @@ Assim, ao abrigo do n.º 3 do artigo 5.º do Decreto-Lei n.º 45/94, de 22 de Fe
 
 O Plano de Bacia Hidrográfica do Minho tem a duração máxima de oito anos e deverá ser revisto no prazo máximo de seis anos.
 
+## TABELA A — Eficiências globais de rega
+
+(ver tabela no documento original)
+
+Capitações para os abastecimentos urbanos
+
+I - A estimativa dos valores de capitação de consumo doméstico serão estimados atendendo à dimensão e características dos aglomerados, ao nível de vida da população e seus habitos higiénicos e às condições climáticas locais, de acordo com quatro perfis de utilizador, A, B, C e D, que se definem do seguinte modo:
+
+O perfil de utilizador A corresponde a um habitante de uma zona rural, com hábitos de vida no exterior;
+
+O perfil de utilizador B corresponde a um utilizador rural, com hábitos de poupança de água e pouco equipado em termos de máquinas de lavar roupa ou louça;
+
+O perfil de utilizador C a um utilizador urbano, com hábitos de poupança de água mas bem equipado em termos de máquinas de lavar roupa ou louça;
+
+O perfil de utilizador D corresponde a um utulizador urbano, sem hábitos de poupança de água e bem equipado em termos de máquinas de lavar roupa e louça.
+
+II - De acordo com o número anterior, as capitações do consumo doméstico na distribuição exclusivamente domiciliária deverão ser as apresentadas.
+
 Visto e aprovado em Conselho de Ministros de 9 de Agosto de 2001. - António Manuel de Oliveira Guterres - Jaime José Matos da Gama - Rui Eduardo Ferreira Rodrigues Pena - Eduardo Luís Barreto Ferro Rodrigues - Luís Garcia Braga da Cruz - Elisa Maria da Costa Guimarães Ferreira - Luís Manuel Capoulas Santos - António Fernando Correia de Campos - Rui Nobre Gonçalves.
 
 Promulgado em 16 de Outubro de 2001.
@@ -216,11 +251,11 @@ Referendado em 18 de Outubro de 2001.
 
 O Primeiro-Ministro, António Manuel de Oliveira Guterres.
 
-PLANO DE BACIA HIDROGRÁFICA DO MINHO
+## Anexo — PLANO DE BACIA HIDROGRÁFICA DO MINHO
 
-## PARTE I — Introdução e enquadramento
+## Parte I — Introdução e enquadramento
 
-### CAPÍTULO 1 — Introdução
+### Capítulo 1 — Introdução
 
 O presente documento, a par dos restantes planos de bacia hidrográfica dos rios internacionais, inaugura um novo instrumento de planeamento sectorial, o dos recursos hídricos, constituindo um relevante passo na concretização de um modelo mais moderno, dinâmico e adequado à gestão das bacias hidrográficas.
 
@@ -238,7 +273,7 @@ A sua importância, associada a um conjunto de circunstâncias como a entrada em
 
 Neste contexto, considera-se razoável julgar que, quaisquer que venham a ser as circunstâncias futuras, o PBH do Minho constituirá um importante marco no processo de planeamento e gestão dos recursos hídricos nacionais para o início do século XXI.
 
-### CAPÍTULO 2 — Antecedentes do planeamento de recursos hídricos na bacia
+### Capítulo 2 — Antecedentes do planeamento de recursos hídricos na bacia
 
 Considerações preliminares
 
@@ -262,7 +297,7 @@ Um marco importante na actividade de gestão dos recursos hídricos nacionais te
 
 A bacia hidrográfica do rio Minho, pelas suas características especiais, nunca foi alvo de grandes estudos de planeamento. Foram desenvolvidos ao longo dos últimos 20 anos alguns estudos sectoriais no domínio da gestão dos recursos hídricos, nomeadamente:
 
-«Regiões de saneamento básico do Minho», HIDURBE - 1977 a 1979;
+«Regiões de saneamento básico do Minho», HIDURBE  - 1977 a 1979;
 
 «Abastecimento de água integrado do Alto Minho», CCRN/PROAM - Junho de 1992.
 
@@ -294,7 +329,7 @@ Mais recentemente, e já no âmbito do abastecimento de água e saneamento das �
 
 Embora com perspectivas fundamentalmente sectoriais e, em alguns casos, de forma nem sempre exaustiva ou relevante para a preparação de um PBH, não deixam os trabalhos anteriormente referidos de constituir um valioso contributo para a compreensão da dimensão estratégica nacional e regional desta extensa e complexa bacia hidrográfica.
 
-### CAPÍTULO 3 — Âmbito
+### Capítulo 3 — Âmbito
 
 a) Âmbito territorial
 
@@ -320,7 +355,7 @@ Vila Nova de Cerveira.
 
 Destes seis concelhos apenas Caminha e Melgaço não estão totalmente abrangidos pelo Plano: excluem-se as freguesias de Âncora, Gondar, Orbacém, Riba de Âncora, Vila Praia de Âncora e Vile, do concelho de Caminha, e a freguesia de Castro Laboreiro, do concelho de Melgaço.
 
-[[(ver planta no documento original)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)
+(ver planta no documento original)
 
 Figura 1 - Bacia hidrográfica da parte portuguesa do rio Minho
 
@@ -328,7 +363,7 @@ b) Âmbito temporal
 
 Nos termos do artigo 8.º, n.º 2, do Decreto-Lei n.º 45/94, de 22 de Fevereiro, o presente Plano tem a duração máxima de oito anos, devendo ser obrigatoriamente revisto no prazo máximo de seis anos. Assim, verifica-se que a lei permite alguma flexibilidade na fixação do horizonte temporal deste Plano, com respeito pelos limites máximos.
 
-Por outro lado, enquanto decorria a preparação deste documento, foi aprovada a Directiva n.º [2000/60/CE](http://data.europa.eu/eli/dir/2000/60/oj?locale=pt), do Parlamento Europeu e do Conselho, «que estabelece um quadro de acção comunitária no domínio da política da água». Esta directiva, vulgarmente designada por Directiva Quadro da Água, determina a realização de planos de gestão de bacia hidrográfica, os quais «serão publicados o mais tardar nove anos a contar da data de entrada em vigor da presente directiva», o que corresponde ao ano 2009.
+Por outro lado, enquanto decorria a preparação deste documento, foi aprovada a Directiva n.º 2000/60/CE, do Parlamento Europeu e do Conselho, «que estabelece um quadro de acção comunitária no domínio da política da água». Esta directiva, vulgarmente designada por Directiva Quadro da Água, determina a realização de planos de gestão de bacia hidrográfica, os quais «serão publicados o mais tardar nove anos a contar da data de entrada em vigor da presente directiva», o que corresponde ao ano 2009.
 
 Por outro lado ainda, verificando-se que o ano 2006 corresponde ao fim do III Quadro Comunitário de Apoio, entendeu-se que esta deveria ser uma data de referência para a revisão do presente Plano.
 
@@ -342,7 +377,7 @@ Ainda em 2009, deverá ser adoptado um novo plano de gestão de bacia hidrográf
 
 Tomando os anos de 2006 e 2009 para revisão e termo do presente Plano, as projecções referentes aos anos 2012 e 2020, pelas razões invocadas, são instrumentos referenciais de trabalho, tendo em conta a necessidade de se projectarem medidas e acções estratégicas a médio e longo prazos.
 
-### CAPÍTULO 4 — Metodologia
+### Capítulo 4 — Metodologia
 
 a) Estrutura do documento
 
@@ -456,7 +491,7 @@ O Plano incluiu igualmente a análise das interfaces entre estas áreas temátic
 
 6) Subsistema institucional (órgãos da administração central, regional e local com competências para a intervenção nos vários subsistemas referidos);
 
-7) Subsistema financeiro e fiscal (instrumentos de financiamento das infra-estruturas hidráulicas e as taxas e coimas pelas utilizações da água e do domínio hídrico).
+7)  Subsistema financeiro e fiscal (instrumentos de financiamento das infra-estruturas hidráulicas e as taxas e coimas pelas utilizações da água e do domínio hídrico).
 
 Para efeito de diagnóstico das grandes problemáticas, destaca-se o tratamento do seguinte conjunto de temas:
 
@@ -512,7 +547,7 @@ Programação física e financeira.
 
 A documentação supra-referida foi toda ela tida em consideração e esteve na base da elaboração do Plano, constituindo a respectiva componente descritiva, para a qual se remete e que se encontra depositada nas instalações do INAG.
 
-### CAPÍTULO 5 — Articulação com o ordenamento do território
+### Capítulo 5 — Articulação com o ordenamento do território
 
 Considerações preliminares
 
@@ -548,19 +583,19 @@ c) Planos regionais de ordenamento de território
 
 No que respeita a planos regionais de ordenamento do território (PROT), encontra-se em fase de elaboração o PROT do Alto Minho, que abrange os concelhos de Caminha, Melgaço, Monção, Paredes de Coura, Vila Nova de Cerveira e Valença.
 
-d) REN
+d) Planos regionais de ordenamento florestal.
 
-A REN constitui uma estrutura biofísica básica e diversificada que, através do condicionamento à utilização de áreas com características ecológicas específicas, garante a protecção de ecossistemas e a permanência e intensificação dos processos indispensáveis ao enquadramento equilibrado das actividades humanas.
+Os planos regionais de ordenamento florestal (PROF) visam objectivos de conservação dos valores fundamentais solo e água e regularização do regime hidrológico, nomeadamente através da identificação das zonas mais susceptíveis à erosão, do desenvolvimento de modelos de organização territorial, dos modelos de silvicultura e de silvo-pastorícia adaptados às regiões com risco de erosão, às formações dunares e às formações ripícolas existentes ou a instalar.
 
-Por essa razão, a REN, conjuntamente com a Reserva Agrícola Nacional (RAN), é um instrumento fundamental do ordenamento do território, condição indispensável ao desenvolvimento económico, social e cultural, conforme é realçado na Carta Europeia do Ordenamento do Território.
+Por outro lado, os PROF pretendem proteger a diversidade biológica e a paisagem, nomeadamente através da implementação de regras especiais de gestão para zonas que integrem habitats com interesse para a conservação, do desenvolvimento de modelos de organização territorial e de silvicultura específicos para cada tipo de habitats ou de espécies protegidas, do desenvolvimento de modelos de organização territorial e de silvicultura específicos para as florestas com função produtiva predominante inseridas em áreas classificadas.
 
-A REN abrange zonas costeiras e ribeirinhas, águas interiores, áreas de infiltração máxima e zonas declivosas.
+A elaboração dos PROF para esta bacia hidrográfica foi determinada pela Resolução de Conselho de Ministros n.º 118/2000, publicada a 13 de Setembro, encontrando-se os trabalhos de planeamento actualmente em fase de constituição da base de ordenamento.
 
-Nas áreas incluídas na REN são proibidas, com excepção das instalações de interesse para a defesa nacional e de interesse público, as acções de iniciativa pública ou privada que se traduzam em operações de loteamento, obras de urbanização, construção de edifícios, obras hidráulicas, vias de comunicação, aterros, escavações e destruição do coberto vegetal.
+e) Reserva Ecológia Nacional
 
-Tal como já foi referido, há vários aspectos do PBH do Minho que deverão contribuir, directa ou indirectamente para a delimitação da REN. São, designadamente os casos da definição das zonas de maior infiltração e das zonas mais sujeitas a riscos de inundação, cujas cartas deverão ser tidas em conta em sede de revisão da delimitação da REN dos concelhos abrangidos pelo PBH do Minho.
+> Retificado pelo/a [Declaração de Rectificação n.º 21-D/2001 - Diário da República n.º 301/2001, 7º Suplemento, Série I-B de 2001-12-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/21-d-2001-319123), com efeitos a partir de 2001-12-10.
 
-### CAPÍTULO 6 — Enquadramento normativo
+### Capítulo 6 — Enquadramento normativo
 
 O problema de fundo de que padece o quadro normativo nacional em matéria de recursos hídricos é a enorme dispersão legislativa. Com efeito, desde finais do século XIX que o Estado se dedicou à produção legislativa no domínio dos recursos hídricos, tarefa que veio a ser potenciada com a adesão de Portugal à Comunidade Europeia e à consequente transposição de múltiplas directivas comunitárias, sem que, todavia, tenha existido uma preocupação de unificação e de sistematização. A miríade de diplomas legais sobre esta matéria e as constantes revogações, muitas das vezes tácitas, de normas, conduzem a que actualmente seja praticamente impossível abarcar convenientemente todo este quadro normativo.
 
@@ -660,31 +695,31 @@ b) Direito comunitário
 
 A água é a área do ambiente com maior quantidade de legislação comunitária. As questões da água começaram a ser objecto de atenção das instituições comunitárias a partir dos anos 70, com a adopção de programas políticos e de legislação vinculativa. O 1.º Programa de Acção da Comunidade em Matéria de Ambiente (1973-1976) estabelece as bases que norteiam a acção comunitária nos aspectos pertinentes à água: a protecção das águas de acordo com os usos e o controlo de descargas de poluentes nas águas. Em todos os programas de acção subsequentes, até ao 6.º Programa (2001-2010), é atribuída às questões da água uma importância relevante.
 
-Entre 1975 e 1980 foram adoptadas várias directivas relativas à água. Numa primeira vaga surgiram as Directivas n.os [75/440/CEE](http://data.europa.eu/eli/dir/1975/440/oj?locale=pt) (qualidade das águas superficiais destinadas à produção de água para consumo humano), alterada pelas Directivas n.os [79/869/CEE](http://data.europa.eu/eli/dir/1979/869/oj?locale=pt) e [91/692/CEE](http://data.europa.eu/eli/dir/1991/692/oj?locale=pt), [76/160/CEE](http://data.europa.eu/eli/dir/1976/160/oj?locale=pt) (qualidade das águas balneares), [76/464/CEE](http://data.europa.eu/eli/dir/1976/464/oj?locale=pt) (descargas de substâncias perigosas no meio hídrico) e respectivas directivas-filhas, [78/659/CEE](http://data.europa.eu/eli/dir/1978/659/oj?locale=pt) (qualidade das águas piscícolas), alterada pela Directiva n.º [91/692/CEE](http://data.europa.eu/eli/dir/1991/692/oj?locale=pt), [79/869/CEE](http://data.europa.eu/eli/dir/1979/869/oj?locale=pt) (qualidade das águas conquícolas), [80/68/CEE](http://data.europa.eu/eli/dir/1980/68/oj?locale=pt) (protecção das águas subterrâneas) e [80/778/CEE](http://data.europa.eu/eli/dir/1980/778/oj?locale=pt) (águas para consumo humano), alterada pela Directiva n.º [98/83/CE](http://data.europa.eu/eli/dir/1998/83/oj?locale=pt), e ainda a Decisão n.º [77/795/CEE](http://data.europa.eu/eli/dec/1977/795/oj?locale=pt) (procedimento comum de troca de informação), alterada pelas Decisões n.os [84/442/CEE](http://data.europa.eu/eli/dec/1984/442/oj?locale=pt), [86/574/CEE](http://data.europa.eu/eli/dec/1986/574/oj?locale=pt) e [90/2/CEE](http://data.europa.eu/eli/dec/1990/2/oj?locale=pt)).
+Entre 1975 e 1980 foram adoptadas várias directivas relativas à água. Numa primeira vaga surgiram as Directivas n.os 75/440/CEE (qualidade das águas superficiais destinadas à produção de água para consumo humano), alterada pelas Directivas n.os 79/869/CEE e 91/692/CEE, 76/160/CEE (qualidade das águas balneares), 76/464/CEE (descargas de substâncias perigosas no meio hídrico) e respectivas directivas-filhas, 78/659/CEE (qualidade das águas piscícolas), alterada pela Directiva n.º 91/692/CEE, 79/869/CEE (qualidade das águas conquícolas), 80/68/CEE (protecção das águas subterrâneas) e 80/778/CEE (águas para consumo humano), alterada pela Directiva n.º 98/83/CE, e ainda a Decisão n.º 77/795/CEE (procedimento comum de troca de informação), alterada pelas Decisões n.os 84/442/CEE, 86/574/CEE e 90/2/CEE).
 
-Após a avaliação da aplicação da legislação anterior, identificação de lacunas e melhoramentos necessários, foram adoptadas duas novas directivas: [91/271/CEE](http://data.europa.eu/eli/dir/1991/271/oj?locale=pt) (águas residuais urbanas), alterada pela Directiva n.º [98/15/CE](http://data.europa.eu/eli/dir/1998/15/oj?locale=pt)) e [91/676/CEE](http://data.europa.eu/eli/dir/1991/676/oj?locale=pt) (protecção das águas contra os nitratos de origem agrícola).
+Após a avaliação da aplicação da legislação anterior, identificação de lacunas e melhoramentos necessários, foram adoptadas duas novas directivas: 91/271/CEE (águas residuais urbanas), alterada pela Directiva n.º 98/15/CE) e 91/676/CEE (protecção das águas contra os nitratos de origem agrícola).
 
-Outros desenvolvimentos relevantes são a revisão da Directiva n.º [76/160/CEE](http://data.europa.eu/eli/dir/1976/160/oj?locale=pt) (qualidade das águas balneares), em curso, o Programa de Acção para as Águas Subterrâneas, adoptado em 1995, a Directiva n.º [96/61/CEE](http://data.europa.eu/eli/dir/1996/61/oj?locale=pt) (prevenção e controlo integrados da poluição) e a proposta de directiva relativa à qualidade ecológica das águas, que veio a ser integrada na Directiva n.º [2000/60/CE](http://data.europa.eu/eli/dir/2000/60/oj?locale=pt), a Directiva Quadro da Água, que culmina todo o processo legislativo relativo à água.
+Outros desenvolvimentos relevantes são a revisão da Directiva n.º 76/160/CEE (qualidade das águas balneares), em curso, o Programa de Acção para as Águas Subterrâneas, adoptado em 1995, a Directiva n.º 96/61/CEE (prevenção e controlo integrados da poluição) e a proposta de directiva relativa à qualidade ecológica das águas, que veio a ser integrada na Directiva n.º 2000/60/CE, a Directiva Quadro da Água, que culmina todo o processo legislativo relativo à água.
 
 A protecção das águas e o controlo da poluição são abordados, na legislação comunitária, segundo duas perspectivas:
 
-A abordagem por objectivos de qualidade, que se verificava nas directivas da 1.ª geração referidas, com a excepção das Directivas n.os [76/464/CEE](http://data.europa.eu/eli/dir/1976/464/oj?locale=pt) e [80/68/CEE](http://data.europa.eu/eli/dir/1980/68/oj?locale=pt), que têm abordagens especiais;
+A abordagem por objectivos de qualidade, que se verificava nas directivas da 1.ª geração referidas, com a excepção das Directivas n.os 76/464/CEE e 80/68/CEE, que têm abordagens especiais;
 
-A abordagem por valores limite de emissão, que se verificava nas Directivas de 2.ª geração, designadamente as directivas n.os [91/271/CEE](http://data.europa.eu/eli/dir/1991/271/oj?locale=pt) (águas residuais urbanas), alterada pela Directiva n.º [98/15/CE](http://data.europa.eu/eli/dir/1998/15/oj?locale=pt), e [91/676/CEE](http://data.europa.eu/eli/dir/1991/676/oj?locale=pt) (protecção das águas contra os nitratos de origem agrícola).
+A abordagem por valores limite de emissão, que se verificava nas Directivas de 2.ª geração, designadamente as directivas n.os 91/271/CEE (águas residuais urbanas), alterada pela Directiva n.º 98/15/CE, e 91/676/CEE (protecção das águas contra os nitratos de origem agrícola).
 
-A Directiva n.º [76/464/CEE](http://data.europa.eu/eli/dir/1976/464/oj?locale=pt) (descargas de substâncias perigosas no meio hídrico) utiliza as duas abordagens, conferindo aos Estados-Membros a faculdade de optarem pelo observância de normas de qualidade da água uniformes para todos os meios hídricos ou, em alternativa, de fixarem valores limite de emissão uniformes para todas as descargas, independentemente da qualidade resultante para os meios hídricos.
+A Directiva n.º 76/464/CEE (descargas de substâncias perigosas no meio hídrico) utiliza as duas abordagens, conferindo aos Estados-Membros a faculdade de optarem pelo observância de normas de qualidade da água uniformes para todos os meios hídricos ou, em alternativa, de fixarem valores limite de emissão uniformes para todas as descargas, independentemente da qualidade resultante para os meios hídricos.
 
-A Directiva n.º [80/68/CEE](http://data.europa.eu/eli/dir/1980/68/oj?locale=pt) (protecção das águas subterrâneas) não fixa normas de qualidade para as águas subterrâneas, mas estabelece um conjunto de medidas para a protecção das águas subterrâneas.
+A Directiva n.º 80/68/CEE (protecção das águas subterrâneas) não fixa normas de qualidade para as águas subterrâneas, mas estabelece um conjunto de medidas para a protecção das águas subterrâneas.
 
-A Directiva n.º [96/61/CE](http://data.europa.eu/eli/dir/1996/61/oj?locale=pt) (prevenção e controlo integrados da poluição) introduziu a abordagem combinada, ou seja, a consideração simultânea das duas abordagens alternativas referidas.
+A Directiva n.º 96/61/CE (prevenção e controlo integrados da poluição) introduziu a abordagem combinada, ou seja, a consideração simultânea das duas abordagens alternativas referidas.
 
-Recentemente com a Directiva n.º [2000/60/CE](http://data.europa.eu/eli/dir/2000/60/oj?locale=pt), do Parlamento Europeu e do Conselho, que estabelece um quadro de acção comunitária no domínio da política da água, aprovada em 29 de Junho de 2000 pelo Comité de Conciliação no decorrer da presidência portuguesa e pelo Parlamento Europeu em 23 de Outubro de 2000, a União Europeia passou a dispor de um normativo, visando o desenvolvimento de políticas integradas de protecção e melhoria do estado das águas de uma forma inovadora, e onde a questão do planeamento dos recursos hídricos surge especialmente enquadrada.
+Recentemente com a Directiva n.º 2000/60/CE, do Parlamento Europeu e do Conselho, que estabelece um quadro de acção comunitária no domínio da política da água, aprovada em 29 de Junho de 2000 pelo Comité de Conciliação no decorrer da presidência portuguesa e pelo Parlamento Europeu em 23 de Outubro de 2000, a União Europeia passou a dispor de um normativo, visando o desenvolvimento de políticas integradas de protecção e melhoria do estado das águas de uma forma inovadora, e onde a questão do planeamento dos recursos hídricos surge especialmente enquadrada.
 
 Neste âmbito, importa destacar:
 
 i) A revisão global da legislação comunitária relativa às águas visando o reforço da recuperação e protecção da qualidade das águas, de superfície e subterrâneas, por forma a evitar a sua degradação;
 
-ii) Uma nova definição unificadora dos objectivos de qualidade das águas de superfície, baseada na protecção dos ecossistemas aquáticos como elementos pertinentes do ambiente aquático;
+ii)  Uma nova definição unificadora dos objectivos de qualidade das águas de superfície, baseada na protecção dos ecossistemas aquáticos como elementos pertinentes do ambiente aquático;
 
 iii) A integração das normas de recuperação e protecção da qualidade das águas subterrâneas com a salvaguarda da utilização sustentável dessas águas, através do equilíbrio entre a recarga dos aquíferos e as captações de água e as descargas;
 
@@ -702,7 +737,7 @@ ix) A implementação dos programas de medidas necessários para atingir os obje
 
 x) A sistematização da recolha e análise da informação necessária para fundamentar e controlar a aplicação dos programas de medidas.
 
-Realça-se que a Directiva Quadro da Água visa, essencialmente, a protecção das águas, numa perspectiva de protecção do ambiente. Este aspecto decorre da própria base jurídica da directiva, o artigo 175(1) do [Tratado CE](https://diariodarepublica.pt/application/external/tratado), que se refere à adopção de medidas que visam a realização dos objectivos de protecção do ambiente a que se refere o artigo 174 do mesmo Tratado, nomeadamente:
+Realça-se que a Directiva Quadro da Água visa, essencialmente, a protecção das águas, numa perspectiva de protecção do ambiente. Este aspecto decorre da própria base jurídica da directiva, o artigo 175(1) do Tratado CE, que se refere à adopção de medidas que visam a realização dos objectivos de protecção do ambiente a que se refere o artigo 174 do mesmo Tratado, nomeadamente:
 
 A preservação, a protecção e a melhoria da qualidade do ambiente;
 
@@ -724,7 +759,7 @@ Esta Convenção, acolhendo regras já previstas em outras convenções internac
 
 No que tange no conceito de bacia hidrográfica, a Convenção assume um especial significado de protecção ambiental, na medida em que não se limita ao leito de um rio internacional, mas antes a toda a sua área de influência. Assim, o planeamento da gestão de recursos hídricos não será destacável de uma perspectiva tentacular dos vários domínios da vida por si influenciados - níveis socioeconómicos, de planeamento territorial stricto sensu, etc. A realidade protegida e gerida identifica-se com uma região e não com um mero curso fluvial, por força do manuseamento do conceito de impacte transfronteiriço.
 
-### CAPÍTULO 7 — Enquadramento institucional
+### Capítulo 7 — Enquadramento institucional
 
 Nas múltiplas instituições que detêm atribuições na área dos recursos hídricos, identificam-se dois grupos:
 
@@ -766,7 +801,7 @@ Câmaras municipais.
 
 No segundo caso, de entre outras entidades ligadas aos principais sectores utilizadores, destacam-se as associações de regantes e o sector eléctrico.
 
-## PARTE II — Diagnóstico
+## Parte II — Diagnóstico
 
 Considerações preliminares
 
@@ -798,13 +833,13 @@ Neste capítulo apresentar-se-á um breve diagnóstico da situação de referên
 
 Quanto aos aspectos biofísicos, socioeconómicos, à descrição dos recursos hídricos e aos aspectos relacionados com a ocupação do solo e ordenamento do território, remete para os documentos que instruem o presente plano e que se encontram depositados no INAG (anexos n.os 1 e 2).
 
-### CAPÍTULO 1 — Necessidades/disponibilidades de água
+### Capítulo 1 — Necessidades/disponibilidades de água
 
 Na região abrangida pelo PBH do Minho, situada no extremo norte de Portugal, onde os recursos hídricos são, em valores médios, muito abundantes, não existem limitações ao desenvolvimento socioeconómico por via de carências em termos de recursos hídricos.
 
 As necessidades totais de água (abastecimento público, indústria, rega e pecuária) são actualmente da ordem de 59,5 hm3/ano. Estes valores repartem-se pelos vários concelhos de acordo com o gráfico seguinte (gráfico 1). Deverá ainda ser tido em consideração que dois dos concelhos, Caminha e Melgaço, não se encontram totalmente integrados neste PBH, pelo que as necessidades de água estimadas apenas contemplam as áreas abrangidas pelo PBH.
 
-[[[[[[[(ver gráfico no documento original)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)
+(ver gráfico no documento original)
 
 Gráfico 1 - Repartição das necessidades anuais de água, por concelho e por tipo de utilizador.
 
@@ -824,7 +859,7 @@ TABELA N.º 1
 
 Balanço necessidades/disponibilidades para o PBH do Minho
 
-[[[[[[[[[[[[[[[[[[[(ver tabela no documento original)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)
+(ver tabela no documento original)
 
 Comparando estes valores com as afluências mensais geradas na área portuguesa da bacia, não contabilizando portanto os escoamentos do próprio rio Minho gerados na parte espanhola, podemos concluir o seguinte:
 
@@ -838,7 +873,7 @@ Para satisfazer as necessidades dos meses de Julho e Agosto, terá de se recorre
 
 Deverá ainda ser equacionada uma gestão integrada das águas subterrâneas e superficiais, no sentido de aproveitar a capacidade de regularização característica das primeiras.
 
-### CAPÍTULO 2 — Níveis de atendimento das populações
+### Capítulo 2 — Níveis de atendimento das populações
 
 a) Sistemas de abastecimento de água
 
@@ -924,7 +959,7 @@ Paredes de Coura e Melgaço apresentam valores de 20% e 13%.
 
 Na contabilização efectuada consideraram-se as fossas sépticas como tratamento, ainda que incipiente. Esta situação reflecte-se principalmente nos concelhos de Monção, em que os 11% contabilizados são correspondentes a uma fossa séptica, e de Vila Nova de Cerveira, em que 26% dos efluentes considerados «tratados» o são por fossas sépticas.
 
-### CAPÍTULO 3 — Eficiência da utilização da água
+### Capítulo 3 — Eficiência da utilização da água
 
 A eficiência na utilização da água relaciona-se por um lado com o sistema de abastecimento e por outro com a utilização que lhe é dada pelos respectivos utilizadores.
 
@@ -976,7 +1011,7 @@ As perdas nos sistemas de abastecimento a regadios colectivos são, na generalid
 
 Qualquer aumento de eficiência nos sistemas de rega terá grandes repercussões sobre a economia da água na área do PBH.
 
-### CAPÍTULO 4 — Qualidade da água
+### Capítulo 4 — Qualidade da água
 
 Fontes de poluição tópica
 
@@ -1058,7 +1093,7 @@ Nenhum dos locais avaliados cumpre na totalidade os requisitos legais fixados pa
 
 Os problemas principalmente encontrados derivam de contaminação bacteriológica, oxigénio dissolvido e pH baixo.
 
-### CAPÍTULO 5 — Ecossistemas aquáticos e terrestres associados
+### Capítulo 5 — Ecossistemas aquáticos e terrestres associados
 
 Ictiofauna
 
@@ -1124,7 +1159,7 @@ A análise do estado de conservação da vegetação ripícola realizada com bas
 
 Da mesma forma, verifica-se que cerca de um terço da extensão total, aproximadamente 133 km, se apresenta reduzido ou em mau estado, o que, tendo em conta a importância funcional da vegetação ripícola, aponta para a necessidade de uma intervenção de recuperação total ou parcial, incluindo acções de reflorestação.
 
-### CAPÍTULO 6 — Ordenamento do domínio hídrico
+### Capítulo 6 — Ordenamento do domínio hídrico
 
 Com base na análise efectuada no âmbito da ocupação do solo versus utilizações do domínio hídrico, apresenta-se o diagnóstico geral da situação actual.
 
@@ -1142,7 +1177,7 @@ Outra situação que foi identificada consiste na sobreposição de espaços urb
 
 De um modo geral, constatou-se que as situações identificadas derivam da falta de integração entre a gestão do domínio hídrico e o ordenamento do território, assumindo o PBH um papel fundamental na identificação e informação aos planos de ordenamento do território sobre as dimensões de protecção e valorização dos recursos hídricos.
 
-### CAPÍTULO 7 — Situações hidrológicas extremas e de risco
+### Capítulo 7 — Situações hidrológicas extremas e de risco
 
 a) Análise de secas
 
@@ -1164,7 +1199,7 @@ Nos concelhos nos quais se verificam as situações de cheia, estas são ocasion
 
 Relativamente aos caudais de ponta, para os períodos de retorno de 50 e 100 anos, são os seguintes caudais de ponta de cheia:
 
-[[[[[[[[[[[[[[[[[[[(ver tabela no documento original)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)
+(ver tabela no documento original)
 
 c) Riscos de erosão
 
@@ -1202,7 +1237,7 @@ Foi ainda analisada a vulnerabilidade dos aquíferos à poluição de onde se co
 
 A área abrangida pelo PBH do Minho considera-se essencialmente de vulnerabilidade intermédia, sendo que o sistema dos aluviões do Minho apresenta vulnerabilidade elevada.
 
-### CAPÍTULO 8 — Informação e conhecimento dos recursos hídricos
+### Capítulo 8 — Informação e conhecimento dos recursos hídricos
 
 Tendo em conta as lacunas detectadas ao nível de informação, podem-se distinguir dois grandes temas.
 
@@ -1212,7 +1247,7 @@ Uma outra vertente é o do conhecimento real das necessidades de água para os d
 
 No que se refere à monitorização, torna-se necessário proceder de uma forma integrada à melhoria, ampliação ou criação das redes de monitorização necessárias à caracterização e acompanhamentos da evolução das características dos recursos hídricos, nomeadamente no que diz respeito à qualidade e quantidade das águas superficiais e subterrâneas, ao caudal sólido e ainda dos ecossistemas aquáticos e terrestres associados.
 
-### CAPÍTULO 9 — Necessidades de intervenção
+### Capítulo 9 — Necessidades de intervenção
 
 A um nível global, na área abrangida pelo PBH do Minho foram identificados cinco eixos fundamentais de actuação:
 
@@ -1254,9 +1289,9 @@ Sendo o rio Minho um rio internacional em toda a sua extensão, está em curso a
 
 Articular com as autoridades espanholas. Importa referir a necessidade de uma ampla articulação e cooperação entre as partes portuguesa e espanhola, uma vez que a dependência da parte portuguesa é marcante, sendo apontado como urgente, pela parte espanhola, o saneamento integral da bacia do ramo internacional do rio Minho, fundamentalmente os afluentes industriais do rio Louro e as respectivas águas residuais urbanas.
 
-## PARTE III — Definição de objectivos
+## Parte III — Definição de objectivos
 
-### CAPÍTULO 1 — Estrutura dos objectivos - Áreas temáticas
+### Capítulo 1 — Estrutura dos objectivos - Áreas temáticas
 
 Como principais linhas orientadoras para o desenvolvimento dos objectivos foram estabelecidas as seguintes nove áreas temáticas:
 
@@ -1278,7 +1313,7 @@ EF - Regime económico-financeiro ... Objectivos estratégicos
 
 CR - Conhecimento dos recursos hídricos ... Objectivos estratégicos
 
-### CAPÍTULO 2 — Objectivos estratégicos para a bacia
+### Capítulo 2 — Objectivos estratégicos para a bacia
 
 De acordo com a estrutura anteriormente apresentada, foram estabelecidos os seguintes objectivos estratégicos por área temática:
 
@@ -1372,7 +1407,7 @@ Promover o estudo e investigação aplicada, visando o planeamento e a gestão s
 
 Promover a participação das populações através da informação e sensibilização para a necessidades de proteger os recursos e o meio hídrico.
 
-### CAPÍTULO 3 — Objectivos operacionais para a bacia
+### Capítulo 3 — Objectivos operacionais para a bacia
 
 a) Definição dos objectivos operacionais
 
@@ -1408,15 +1443,17 @@ Definição e avaliação dos objectivos operacionais
 
 Objectivos de curto prazo
 
-[[[[[[[[[[[[[[[[[[[(ver tabela no documento original)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)
+(ver tabela no documento original)
 
 Objectivos de médio/longo prazo
 
-[[[[[[[[[[[[[[[[[[[(ver tabela no documento original)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)
+(ver tabela no documento original)
 
-## PARTE IV — Estratégias, medidas e programação
+> Nota: [Diploma, Declaração de Rectificação n.º 21-D/2001 - Diário da República n.º 301/2001, 7º Suplemento, Série I-B de 2001-12-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/21-d-2001-319123) Retifica o presente capítulo, nos seguintes termos: No quadro «Objectivos de médio/longo prazo», na coluna «Ordenamento do território e domínio hídrico», onde se lê «OT-DH5 - Protecção dos solos contra a erosão e riscos de incêndio: Incentivar práticas agrícolas que promovam a conservação dos solos; regulamentar ao nível dos PDM esta actividade baseada no Código das Boas Práticas Agrícolas.» deve ler-se «OT-DH5 - Protecção dos solos contra a erosão: Incentivar práticas agrícolas que promovam a conservação dos solos, nomeadamente ao nível dos PDM.»
 
-### CAPÍTULO 1 — Estratégias
+## Parte IV — Estratégias, medidas e programação
+
+### Capítulo 1 — Estratégias
 
 Considerações preliminares
 
@@ -1444,11 +1481,11 @@ VIII) Desenvolvimento de recursos humanos, sensibilização do cidadão e um qua
 
 Destes princípios salienta-se o VI), por constituir uma evolução conceptual nas estratégias clássicas de gestão de recursos hídricos cujo objectivo principal era a satisfação total da procura, muitas vezes com custos ambientais elevados, tal como esquematizado a seguir:
 
-[[[[[[[(ver gráfico no documento original)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)
+(ver gráfico no documento original)
 
 Na nova abordagem o esquema anterior é complementado de uma forma que pode ser traduzida graficamente por:
 
-[[[[[[[(ver gráfico no documento original)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)
+(ver gráfico no documento original)
 
 Dos princípios enumerados deverá ainda ser salientado o conceito de gestão integrada de recursos hídricos segundo cinco componentes:
 
@@ -1470,7 +1507,7 @@ b) Estratégias para a implementação do PBH
 
 As estratégias para a implementação do PBH devem recorrer à totalidade dos instrumentos de gestão actualmente disponíveis e que são os seguintes:
 
-[[[[[[[(ver gráfico no documento original)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)
+(ver gráfico no documento original)
 
 Nesta matéria recordam-se alguns princípios internacionalmente aceites:
 
@@ -1624,11 +1661,11 @@ Ainda que a área geográfica deste Plano seja relativamente reduzida, apresenta
 
 Essa espacialização da estratégia foi efectuada ao nível de quatro UHP, sendo as seguintes orientações sub-regionais adoptadas (figura 2):
 
-[[(ver planta no documento original)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)
+(ver planta no documento original)
 
 Figura 2 - Unidades Homogéneas de Planeamento
 
-### CAPÍTULO 2 — Programas de medidas
+### Capítulo 2 — Programas de medidas
 
 Considerações preliminares
 
@@ -1662,7 +1699,7 @@ P11 - Avaliação Sistemática do Plano.
 
 Por sua vez os subprogramas dividem-se em base (B), complementares (C) e específicos (E):
 
-Base ... projectos e acções.
+Base  ... projectos e acções.
 
 Complementares ... projectos e acções.
 
@@ -1958,7 +1995,7 @@ C1 - Avaliação da implementação do plano
 
 O subprograma integra a realização de auditorias de acompanhamento da implementação do PBH e da elaboração dos respectivos relatórios, prevendo-se que esses relatórios sejam submetidos ao parecer do Conselho de Bacia, que, por sua vez, recomendará as medidas a implementar.
 
-### CAPÍTULO 3 — Programação física
+### Capítulo 3 — Programação física
 
 Na sequência dos programas de medidas consideradas, apresentam-se os cronogramas físicos dos programas desagregados pelas acções que constituem os projectos dos 11 programas (tabela n.º 1).
 
@@ -1966,9 +2003,9 @@ TABELA N.º 1
 
 Cronograma físico dos programas
 
-[[[[[[[[[[[[[[[[[[[(ver tabela no documento original)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)
+(ver tabela no documento original)
 
-### CAPÍTULO 4 — Programação, investimentos e financiamento
+### Capítulo 4 — Programação, investimentos e financiamento
 
 a) Investimento total
 
@@ -1978,7 +2015,7 @@ TABELA N.º 2
 
 Investimento total previsto
 
-[[[[[[[[[[[[[[[[[[[(ver tabela no documento original)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)
+(ver tabela no documento original)
 
 A globalidade dos investimentos estimados para a implementação do Plano é cerca de 36,6 milhões de contos.
 
@@ -2060,7 +2097,7 @@ TABELA N.º 3
 
 Cronograma dos investimentos totais, com acumulados
 
-[[[[[[[[[[[[[[[[[[[(ver tabela no documento original)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)
+(ver tabela no documento original)
 
 A distribuição dos investimentos necessários apresenta uma distribuição irregular ao longo do tempo, apresentando um patamar de 2002 a 2004 com cerca de 5,5 milhões de investimento por ano, valor que desce para cerca de metade nos anos seguintes, ou seja, de 2005 a 2008.
 
@@ -2068,13 +2105,13 @@ Em termos dos vários horizontes temporais adoptados, é de referir que até 200
 
 Em 2012, correspondente ao horizonte de médio prazo, deverão estar investidos cerca de 33 milhões de contos, ou seja, 90% da totalidade dos investimentos previstos.
 
-[[[[[[[(ver gráfico no documento original)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)
+(ver gráfico no documento original)
 
 Gráfico 1 - Repartição dos custos totais por Programa
 
 Em termos de repartição dos investimentos totais por programa (gráfico 1), é de salientar o facto de que aos Programas Prog01 - Recuperação e Prevenção da Qualidade da Água e Prog02 - Abastecimento de Água às Populações e Actividades Económicas irão absorver, no seu conjunto, cerca de 83% dos investimentos totais, correspondendo ao primeiro 34% e ao segundo 49% dos valores totais (gráfico 2).
 
-[[[[[[[(ver gráfico no documento original)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)
+(ver gráfico no documento original)
 
 Gráfico 2 - Repartição dos Custos totais por Programa
 
@@ -2086,7 +2123,7 @@ d) Investimentos sectoriais e fontes de financiamento
 
 Relativamente às tipologias de investimento, verifica-se que o saneamento básico assume a parcela mais significativa dos investimentos, cerca de 70%, o que se justifica pelas carências encontradas no PBH do Minho nesta matéria (gráfico 3).
 
-[[[[[[[(ver gráfico no documento original)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)
+(ver gráfico no documento original)
 
 Gráfico 3 - Tipologias de investimento
 
@@ -2098,7 +2135,7 @@ Quanto às entidades promotoras, destacam-se claramente o MAOT, por ser entidade
 
 Relativamente às fontes de financiamento, verifica-se, em virtude da tipologia de cada financiamento, que podem coexistir várias fontes, sendo no entanto de salientar como principais os fundos comunitários, o Orçamento do Estado e o autofinanciamento, compreendendo este o regime económico-financeiro e o tarifário.
 
-## PARTE V — Avaliação e acompanhamento do Plano
+## Parte V — Avaliação e acompanhamento do Plano
 
 Considerações preliminares
 
@@ -2130,7 +2167,7 @@ TABELA N.º 1
 
 Programas e indicadores de acompanhamento
 
-[[[[[[[[[[[[[[[[[[[(ver tabela no documento original)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)
+(ver tabela no documento original)
 
 c) Resultados esperados
 
@@ -2176,25 +2213,25 @@ TABELA N.º 2
 
 Qualidade da água em captações superficiais. Resultados esperados
 
-[[[[[[[[[[[[[[[[[[[(ver tabela no documento original)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)
+(ver tabela no documento original)
 
 TABELA N.º 3
 
 Qualidade da água para uso balnear. Resultados esperados
 
-[[[[[[[[[[[[[[[[[[[(ver tabela no documento original)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)
+(ver tabela no documento original)
 
 TABELA N.º 4
 
 Avaliação da qualidade da água para salmonídeos. Resultados esperados
 
-[[[[[[[[[[[[[[[[[[[(ver tabela no documento original)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)
+(ver tabela no documento original)
 
 TABELA N.º 5
 
 Avaliação da qualidade da água para rega. Resultados esperados
 
-[[[[[[[[[[[[[[[[[[[(ver tabela no documento original)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)
+(ver tabela no documento original)
 
 Relativamente à qualidade da água para usos múltiplos, os resultados da implementação das medidas e acções previstas são os que se apresentam na tabela seguinte (tabela n.º 6):
 
@@ -2202,7 +2239,7 @@ TABELA N.º 6
 
 Avaliação da qualidade da água para usos múltiplos. Resultados esperados
 
-[[[[[[[[[[[[[[[[[[[(ver tabela no documento original)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)
+(ver tabela no documento original)
 
 Estado de conservação da vegetação ripícola
 
@@ -2214,7 +2251,7 @@ TABELA N.º 7
 
 Estado de conservação da vegetação ripícola. Resultados esperados
 
-[[[[[[[[[[[[[[[[[[[(ver tabela no documento original)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)
+(ver tabela no documento original)
 
 Preservação e recuperação dos cursos de água
 
@@ -2232,9 +2269,9 @@ TABELA N.º 8
 
 Preservação e recuperação dos cursos de água. Resultados esperados
 
-[[[[[[[[[[[[[[[[[[[(ver tabela no documento original)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)
+(ver tabela no documento original)
 
-## PARTE VI — Normas orientadoras
+## Parte VI — Normas orientadoras
 
 A aplicação do Plano integra um conjunto de orientações que constitui um instrumento da gestão dos recursos hídricos na área da bacia hidrográfica do rio Minho.
 
@@ -2462,11 +2499,13 @@ Na renovação ou emissão de novos títulos de utilização do domínio hídric
 
 Eficiências de rega
 
+Sistemas de medida - para controlo do cumprimento dos objectivos, no conteúdo dos títulos de captação de água, deverá constar a obrigatoriedade de instalação de um sistema de medidas que permita conhecer com rigor os volumes totais de água extraídos mensalmente quando se trate de volumes de água superiores a 10000 m3 mensais ou quando os meios de extracção sejam susceptíveis de proporcionar caudais instantâneos superiores a 5 l/s.
+
 TABELA A
 
 Eficiências globais de rega
 
-[[[[[[[[[[[[[[[[[[[(ver tabela no documento original)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)
+(ver tabela no documento original)
 
 Capitações para os abastecimentos urbanos
 
@@ -2486,7 +2525,7 @@ TABELA B
 
 Capitações do consumo doméstico
 
-[[[[[[[[[[[[[[[[[[[(ver tabela no documento original)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)
+(ver tabela no documento original)
 
 III - Quando não houver informação fiável acerca dos consumos comerciais e de serviços, poderá admitir-se que as capitações correspondentes estão incorporadas nos valores médios de capitação global. Os valores a adoptar deverão ter em conta não só a repartição de utilizações encontrada, como a própria estrutura socioeconómica da região e ainda o valor de referência apresentado no Decreto Regulamentar n.º 23/95, de 23 de Agosto. Assim deverão considerar-se os seguintes valores em percentagem da capitação indicada no n.º 2:
 
@@ -2508,21 +2547,43 @@ Perfil de utilizador C - 5%;
 
 Perfil de utilizador D - 3%.
 
-TABELA C
+> Retificado pelo/a [Declaração de Rectificação n.º 21-D/2001 - Diário da República n.º 301/2001, 7º Suplemento, Série I-B de 2001-12-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/21-d-2001-319123), com efeitos a partir de 2001-12-10.
 
-Dotações úteis de rega - Ano médio
+## TABELA B — Capitações do consumo doméstico
 
-[[[[[[[[[[[[[[[[[[[(ver tabela no documento original)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)
+(ver tabela no documento original)
+
+III - Quando não houver informação fiável acerca dos consumos comerciais e de serviços, poderá admitir-se que as capitações correspondentes estão incorporadas nos valores médios de capitação global. Os valores a adoptar deverão ter em conta não só a repartição de utilizações encontrada, como a própria estrutura socioeconómica da região e ainda o valor de referência apresentado no Decreto Regulamentar n.º 23/95, de 23 de Agosto. Assim deverão considerar-se os seguintes valores em percentagem da capitação indicada no n.º 2:
+
+Perfil de utilizador A - 5%;
+
+Perfil de utilizador B - 9%;
+
+Perfil de utilizador C - 9%;
+
+Perfil de utilizador D - 15%.
+
+IV - Os consumos públicos, tais como de edifícios públicos, fontanários, bebedouros, lavagem de arruamentos, rega de zonas verdes e limpeza de colectores, se não puderem ser estimados com precisão, serão determinados de acordo com os seguintes valores, em percentagem da capitação indicada no n.º 2:
+
+Perfil de utilizador A - 4%;
+
+Perfil de utilizador B - 5%;
+
+Perfil de utilizador C - 5%;
+
+Perfil de utilizador D - 3%.
+
+## TABELA C — Dotações úteis de rega - Ano médio
+
+(ver tabela no documento original)
 
 Critérios de dimensionamento contra cheias e inundações
 
-TABELA D
+## TABELA D — Critérios de dimensionamento contra cheias e inundações
 
-Critérios de dimensionamento contra cheias e inundações
+(ver tabela no documento original)
 
-[[[[[[[[[[[[[[[[[[[(ver tabela no documento original)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)](https://files.diariodarepublica.pt/1s/2001/12/281b00/78167867.pdf)
-
-## ANEXO N.º 1
+## Anexo N.º 1
 
 Além do presente relatório, o PBH do Minho compreende os seguintes estudos de base, relatórios técnicos e anexos temáticos:
 
@@ -2556,7 +2617,7 @@ Volume IV - Diagnóstico.
 
 Anexos temáticos:
 
-## Anexo 1 - Análise biofísica.
+Anexo 1 - Análise biofísica.
 
 Anexo 2 - Análise socioeconómica.
 
@@ -2588,15 +2649,15 @@ Parte 1 - Análise das secas.
 
 Parte 2 - Análise das cheias.
 
-## Anexo 12 - Situações de risco.
+Anexo 12 - Situações de risco.
 
-## Parte A - Riscos de erosão
+Parte A - Riscos de erosão
 
 Partes B/C/D/E - Riscos geológicos, riscos de inundação e rotura de barragens, riscos de poluição acidental diversos.
 
 Anexo 13 - Análise económica das utilizações da água.
 
-## Anexo 14 - Quadro normativo.
+Anexo 14 - Quadro normativo.
 
 Anexo 15 - Enquadramento institucional.
 
@@ -2620,7 +2681,9 @@ e) Programação física e financeira
 
 Volume - Programação física e financeira.
 
-## Anexo - Fichas de projectos. — f) Normas e regulamento
+Anexo - Fichas de projectos.
+
+f) Normas e regulamento
 
 Volume - Normas e regulamento de aplicação ao plano.
 
@@ -2628,7 +2691,7 @@ g) Relatório final
 
 Volume - Relatório técnico.
 
-## ANEXO N.º 2
+## Anexo N.º 2
 
 O relatório tem por suporte um anexo cartográfico, cujo original está depositado no INAG, e que compreende as figuras referidas no índice seguinte:
 

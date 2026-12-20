@@ -1,0 +1,43 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:122201939:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/despacho/2019-1194882875",
+ "dre_path": "/dr/detalhe/despacho/4469-2019-122201939",
+ "source_lastmod": "2026-11-11",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1194895775",
+    "1194883275"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1194895775": {
+   "fragment_id": "1194882975",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 424/2019 - Diário da República n.º 91/2019, Série II de 2019-05-13](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/424-2019-122285119), com efeitos a partir de 2019-05-02."
+   ],
+   "markdown": "Nos termos conjugados do disposto nos n.º 1 e n.º 2 do artigo 63.º no Decreto-Lei n.º 30/2017, de 22 de março que aprovou o Estatuto dos Militares da Guarda Nacional Republicana (EMGNR), e por proposta do Comandante Geral da GNR, nomeio por um período de 3 anos, prorrogável uma única vez, o Capitão Bruno Miguel Chaves Antunes, para desempenhar funções como Chefe de Núcleo Sub-Regional do Alto Tâmega e Terras de Trás-os-Montes - AGIF, I. P.\n\nEstando reunidos os requisitos previstos na alínea b) do n.º 1 do artigo 71.º do EMGNR, o militar prestará serviço em comissão normal.\n\nA remuneração do nomeado ficará a cargo da AGIF, nos termos do disposto do n.º 6 do artigo 19.º do Decreto-Lei n.º 12/2018, de 16 de fevereiro.\n\nO presente despacho produz efeitos a 30 de abril de 2019.\n\n> Retificado pelo/a [Declaração de Retificação n.º 424/2019 - Diário da República n.º 91/2019, Série II de 2019-05-13](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/424-2019-122285119), com efeitos a partir de 2019-05-02."
+  },
+  "1194883275": {
+   "fragment_id": "1194883175",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "12 de abril de 2019. - O Ministro da Administração Interna, Eduardo Arménio do Nascimento Cabrita.\n\n312232185"
+  }
+ },
+ "unavailable_dates": [
+  "2019-05-02"
+ ]
+}

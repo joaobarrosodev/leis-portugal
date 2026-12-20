@@ -41,11 +41,11 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2025-11-01'
+  consolidation_date: '2026-12-11'
 version_history:
   file: decreto-lei-37-2018.versoes.json
-  count: 9
-  source_lastmod: '2024-06-25'
+  count: 10
+  source_lastmod: '2026-12-11'
   versions:
   - date: '2018-06-04'
     amending: null
@@ -163,6 +163,11 @@ version_history:
     - Altera Artigo 22.º
     - Altera Artigo 83.º
     - Altera Artigo 83.º-A
+  - date: '2026-12-11'
+    amending: pt:dre:1203683810:por
+    amending_title: Decreto-Lei n.º 226-A/2026
+    changes:
+    - Altera Artigo 83.º
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/37/2018/p/cons/20251027/pt/html
@@ -177,19 +182,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/37/2018/p/cons/20251027/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2018-115868810
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2018-115868810
-  retrieved_at: '2026-10-22T12:20:38Z'
+  retrieved_at: '2026-12-20T10:08:57Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
-  source_modified_at: '2024-06-25T00:00:00Z'
+  source_modified_at: '2026-12-11T00:00:00Z'
 integrity:
-  source_sha256: 1cbedaa1f1b2c22e66118288c7c22ce031b2ea6f51d0854b1d6e52250d99da6c
+  source_sha256: 3ccd6f1ddde6c2cb97643868d0ae9a347db4d4b4b9db08a1242ec064329680e8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:20:38Z'
-  notes: 9 versão(ões); histórico completo em decreto-lei-37-2018.versoes.json.
+  generated_at: '2026-12-20T10:08:57Z'
+  notes: 10 versão(ões); histórico completo em decreto-lei-37-2018.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -282,6 +287,11 @@ relationships:
   label: Altera Artigo 7.º; Altera Artigo 22.º; Altera Artigo 83.º; Altera Artigo 83.º-A
   source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2025-942401304
   date: '2025-10-27'
+- type: amended_by
+  target: pt:dre:1203683810:por
+  label: Altera Artigo 83.º
+  source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2026-1203683810
+  date: '2026-12-10'
 - type: cites
   target: pt:dre:115211109:por
   label: null
@@ -327,16 +337,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:20:38Z'
+  checked_at: '2026-12-20T10:08:57Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 37/2018
-
-Decreto-Lei n.º 37/2018
-
-de 4 de junho
 
 O XXI Governo Constitucional reconheceu, no âmbito das suas prioridades políticas, o papel central da habitação e da reabilitação para a melhoria da qualidade de vida das populações, para a revitalização e competitividade das cidades e para a coesão social e territorial.
 
@@ -1480,11 +1486,15 @@ d) 60 % das despesas elegíveis até aos respetivos valores de referência, quan
 
 7 - Em qualquer caso, as soluções habitacionais cujo prazo de conclusão, incluindo a celebração do contrato de arrendamento se aplicável, seja posterior a 31 de dezembro de 2030, podem ser convertidas para o regime geral de financiamento previsto no presente decreto-lei.
 
-8 - A disponibilização das comparticipações relativas a candidaturas previstas nos n.os 3, 4 e 5 obedece ao disposto no artigo 22.º
+8 - A disponibilização das comparticipações relativas a candidaturas previstas nos n.os 3, 4, 5 e 10 obedece ao disposto no artigo 22.º
 
 9 - Nos investimentos financiados pelo Plano de Recuperação e Resiliência, ao programa regulado no presente decreto-lei é aplicado com as condições especiais constantes da Portaria n.º 138-C/2021, de 30 de junho, o Aviso de Publicitação n.º 01/CO2-i01/2021, de 27 de dezembro.
 
+10 - Às soluções habitacionais destinadas a arrendamento de renda de cariz social, designadamente o arrendamento apoiado, a renda apoiada ou a renda social, objeto de candidatura e de aprovação no âmbito do Portugal 2030, podem ser determinadas majorações às percentagens de comparticipação a que se referem os n.os 4 e 5, bem como ser determinada a aplicação do presente regime especial de financiamento quando as mesmas não tenham sido submetidas a candidatura ao abrigo do Aviso n.º 01/CO2-i01/2021, nos termos definidos por resolução do Conselho de Ministros.
+
 > Nota: [Artigo 3.º, Decreto-Lei n.º 116/2025 - Diário da República n.º 207/2025, Série I de 2025-10-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2025-942401304) As alterações introduzidas ao presente Decreto-Lei são aplicáveis aos atos e contratos a realizar após a data da sua entrada em vigor, bem como às relações jurídicas já constituídas e às candidaturas que tenham sido tempestivamente submetidas ao abrigo do Aviso n.º 01/CO2-i01/2021.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 226-A/2026 - Diário da República n.º 238/2026, Suplemento, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2026-1203683810), em vigor a partir de 2026-12-11, com efeitos a partir de 2026-09-04.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 116/2025 - Diário da República n.º 207/2025, Série I de 2025-10-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2025-942401304), em vigor a partir de 2025-11-01
 

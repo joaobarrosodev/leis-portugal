@@ -3,7 +3,7 @@
  "id": "pt:dre:70497203:por",
  "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2015-115553040",
  "dre_path": "/dr/detalhe/decreto-lei/225-2015-70497203",
- "source_lastmod": "2024-06-25",
+ "source_lastmod": "2026-12-11",
  "versions": [
   {
    "date": "2015-10-09",
@@ -77,6 +77,54 @@
     "115556308",
     "115556309"
    ]
+  },
+  {
+   "date": "2026-12-11",
+   "future": false,
+   "acts": [
+    {
+     "id": "pt:dre:1203683810:por",
+     "title": "Decreto-Lei n.º 226-A/2026",
+     "published": "2026-12-10",
+     "dre_path": "/dr/detalhe/decreto-lei/226-a-2026-1203683810"
+    }
+   ],
+   "changes": [
+    "Altera Artigo 4.º",
+    "Altera Artigo 6.º",
+    "Altera Artigo 8.º",
+    "Altera Artigo 10.º",
+    "Altera Artigo 15.º",
+    "Altera Artigo 19.º",
+    "Altera Artigo 20.º"
+   ],
+   "fragments": [
+    "115556286",
+    "115556287",
+    "115556288",
+    "115556289",
+    "1204084275",
+    "115556291",
+    "1204084475",
+    "115556293",
+    "1204086675",
+    "115556335",
+    "1204086875",
+    "115556297",
+    "115556298",
+    "115556299",
+    "115556300",
+    "1204087075",
+    "115556302",
+    "115556303",
+    "115556336",
+    "1204087275",
+    "1204087475",
+    "115556307",
+    "115556308",
+    "115556309"
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -86,7 +134,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Decreto-Lei n.º 225/2015\n\nde 9 de outubro\n\nA capitalização das pequenas e médias empresas (PME) e da economia constitui um objetivo tanto estratégico como operacional do XIX Governo Constitucional. Neste contexto, foi constituída a IFD - Instituição Financeira de Desenvolvimento, S. A. (IFD), que tem por objeto a realização de operações que visem colmatar as insuficiências de mercado no financiamento de PME.\n\nA atividade da IFD prevê, entre outras, a gestão de fundos europeus estruturais e de investimento (FEEI), no âmbito do «Portugal 2020», mas também de reembolsos de programas europeus, que as respetivas autoridades de gestão considerem alocar à gestão da referida entidade, respeitando o previsto no Acordo de Parceria entre Portugal e a Comissão Europeia.\n\nEntre os FEEI a gerir pela IFD inclui-se, enquadrado no disposto no Regulamento n.º 1303/2013, do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, o fundo grossista a constituir pelo presente decreto-lei que está destinado a ser aplicado em instrumentos financeiros de capital e quase capital, a distribuir pelos intermediários financeiros que venham a ser selecionados nos concursos a abrir por aquela instituição, que obterão o cofinanciamento através de veículos especiais a constituir para o efeito, pese embora, pela sua natureza grossista, não esteja habilitado a colocar instrumentos financeiros junto dos investidores não qualificados ou beneficiários finais.\n\nTendo sido identificadas, no estudo levado a cabo pelas autoridades nacionais, falhas de mercado relativas a instrumentos de capital e quase capital, importa constituir um fundo de fundos, a gerir pela IFD, que tem como função principal cofinanciar as soluções de capitalização das empresas, na vertente dos capitais permanentes, com o objetivo de reforçar as suas capacidades competitivas, nomeadamente através da intervenção de capital de risco e ou business angels. Estes instrumentos atuam na capitalização das empresas através do reforço dos seus capitais permanentes, procurando, assim, colmatar as falhas de mercado identificadas.\n\nSendo um fundo de fundos, o Fundo de Capital e Quase Capital não capta recursos junto do público, contando apenas com contribuições do Estado Português e da União Europeia ou de outras entidades cuja participação nesse fundo venha a ser aceite pelo seu conselho geral, atentos os objetivos estabelecidos.\n\nForam ouvidos o Banco de Portugal e a Comissão do Mercado de Valores Mobiliários.\n\nAssim:\n\nNos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:"
+   "markdown": "A capitalização das pequenas e médias empresas (PME) e da economia constitui um objetivo tanto estratégico como operacional do XIX Governo Constitucional. Neste contexto, foi constituída a IFD - Instituição Financeira de Desenvolvimento, S. A. (IFD), que tem por objeto a realização de operações que visem colmatar as insuficiências de mercado no financiamento de PME.\n\nA atividade da IFD prevê, entre outras, a gestão de fundos europeus estruturais e de investimento (FEEI), no âmbito do «Portugal 2020», mas também de reembolsos de programas europeus, que as respetivas autoridades de gestão considerem alocar à gestão da referida entidade, respeitando o previsto no Acordo de Parceria entre Portugal e a Comissão Europeia.\n\nEntre os FEEI a gerir pela IFD inclui-se, enquadrado no disposto no Regulamento n.º 1303/2013, do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, o fundo grossista a constituir pelo presente decreto-lei que está destinado a ser aplicado em instrumentos financeiros de capital e quase capital, a distribuir pelos intermediários financeiros que venham a ser selecionados nos concursos a abrir por aquela instituição, que obterão o cofinanciamento através de veículos especiais a constituir para o efeito, pese embora, pela sua natureza grossista, não esteja habilitado a colocar instrumentos financeiros junto dos investidores não qualificados ou beneficiários finais.\n\nTendo sido identificadas, no estudo levado a cabo pelas autoridades nacionais, falhas de mercado relativas a instrumentos de capital e quase capital, importa constituir um fundo de fundos, a gerir pela IFD, que tem como função principal cofinanciar as soluções de capitalização das empresas, na vertente dos capitais permanentes, com o objetivo de reforçar as suas capacidades competitivas, nomeadamente através da intervenção de capital de risco e ou business angels. Estes instrumentos atuam na capitalização das empresas através do reforço dos seus capitais permanentes, procurando, assim, colmatar as falhas de mercado identificadas.\n\nSendo um fundo de fundos, o Fundo de Capital e Quase Capital não capta recursos junto do público, contando apenas com contribuições do Estado Português e da União Europeia ou de outras entidades cuja participação nesse fundo venha a ser aceite pelo seu conselho geral, atentos os objetivos estabelecidos.\n\nForam ouvidos o Banco de Portugal e a Comissão do Mercado de Valores Mobiliários.\n\nAssim:\n\nNos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:"
   },
   "115556287": {
    "fragment_id": "115553042",
@@ -291,6 +339,76 @@
    "in_force_from": null,
    "changed_by": [],
    "markdown": "Visto e aprovado em Conselho de Ministros de 24 de setembro de 2015. - Maria Luís Casanova Morgado Dias de Albuquerque - Maria Luís Casanova Morgado Dias de Albuquerque - Manuel Castro Almeida - António de Magalhães Pires de Lima.\n\nPromulgado em 1 de outubro de 2015.\n\nPublique-se.\n\nO Presidente da República, Aníbal Cavaco Silva.\n\nReferendado em 5 de outubro de 2015.\n\nO Primeiro-Ministro, Pedro Passos Coelho."
+  },
+  "1204084275": {
+   "fragment_id": "115553045",
+   "type": 11,
+   "heading": "Artigo 4.º — Capital do Fundo de Capital e Quase Capital, subscrição, realização e autonomia do seu património",
+   "in_force_from": "2026-12-11",
+   "changed_by": [
+    "Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 226-A/2026 - Diário da República n.º 238/2026, Suplemento, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2026-1203683810), em vigor a partir de 2026-12-11, com efeitos a partir de 2025-11-25."
+   ],
+   "markdown": "###### Artigo 4.º — Capital do Fundo de Capital e Quase Capital, subscrição, realização e autonomia do seu património\n\n1 - O capital inicial do FC&QC é de (euro) 146 900 000,00 (cento e quarenta e seis milhões e novecentos mil euros), correspondente unicamente à componente Fundo Europeu de Desenvolvimento Regional, a realizar em numerário.\n\n2 - O capital do FC&QC é aumentado, por uma ou mais vezes, por deliberação dos seus participantes.\n\n3 - As subscrições dos aumentos de capital são efetuadas, preferencialmente, por entidades públicas nacionais, podendo ser aceites subscrições de outras entidades ou de outros fundos europeus, designadamente do Fundo Europeu Agrícola de Desenvolvimento Rural, sempre que tal se justifique face aos objetivos do FC&QC, desde que tais subscrições mereçam a anuência prévia do conselho geral.\n\n4 - O capital do FC&QC pode ser reduzido em função das perdas verificadas, designadamente em organismos de investimento em capital de risco ou de sindicação, linhas de financiamento a investidores ou outros produtos promovidos com intervenção daquele fundo, ou resultantes de reduções ou anulações dos montantes dos projetos apoiados pelos programas financiadores, sendo essas reduções aprovadas pelo conselho geral, sob proposta da sociedade gestora.\n\n5 - O património do FC&QC é autónomo, não respondendo pelas dívidas da entidade gestora, de outros fundos por esta geridos, dos seus participantes, ou de quaisquer outras entidades.\n\n6 - O capital inicial e os aumentos de capital do FC&QC, quando provenientes de Fundos Europeus sob coordenação da Agência para o Desenvolvimento e Coesão, I. P., são por esta subscritos, enquanto entidade participante, em representação dos programas financiadores e em cumprimento das decisões e das orientações das respetivas autoridades de gestão.\n\n> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 226-A/2026 - Diário da República n.º 238/2026, Suplemento, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2026-1203683810), em vigor a partir de 2026-12-11, com efeitos a partir de 2025-11-25."
+  },
+  "1204084475": {
+   "fragment_id": "115553047",
+   "type": 11,
+   "heading": "Artigo 6.º — Financiamento",
+   "in_force_from": "2026-12-11",
+   "changed_by": [
+    "Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 226-A/2026 - Diário da República n.º 238/2026, Suplemento, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2026-1203683810), em vigor a partir de 2026-12-11, com efeitos a partir de 2025-11-25."
+   ],
+   "markdown": "###### Artigo 6.º — Financiamento\n\nO FC&QC é financiado pelos seguintes meios financeiros:\n\na) Contribuições do Estado Português e da União Europeia, sujeitando-se as operações, neste último caso, às orientações fixadas pelas autoridades de gestão dos respetivos programas financiadores do Portugal 2020 e do Portugal 2030, aos regulamentos nacionais e às diretivas e regulamentos europeus, nomeadamente os relativos a auxílios de Estado e aos fundos europeus, incluindo os requisitos previstos nos avisos e nos contratos de financiamento, que subordinam os capitais colocados no FC&QC;\n\nb) Contribuições de outras entidades cuja participação no FC&QC seja aceite pelo conselho geral;\n\nc) Rendimentos provenientes da aplicação dos recursos do FC&QC;\n\nd) Reembolsos decorrentes das participações realizadas pelo FC&QC nos diversos instrumentos financeiros;\n\ne) Empréstimos contraídos junto de instituições nacionais ou internacionais;\n\nf) Quaisquer outros bens, rendimentos ou receitas que lhe sejam atribuídos.\n\n> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 226-A/2026 - Diário da República n.º 238/2026, Suplemento, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2026-1203683810), em vigor a partir de 2026-12-11, com efeitos a partir de 2025-11-25."
+  },
+  "1204086675": {
+   "fragment_id": "115553049",
+   "type": 11,
+   "heading": "Artigo 8.º — Conselho geral",
+   "in_force_from": "2026-12-11",
+   "changed_by": [
+    "Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 226-A/2026 - Diário da República n.º 238/2026, Suplemento, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2026-1203683810), em vigor a partir de 2026-12-11, com efeitos a partir de 2025-11-25."
+   ],
+   "markdown": "###### Artigo 8.º — Conselho geral\n\n1 - A estrutura de gestão do FC&QC integra um conselho geral com a seguinte composição:\n\na) Os presidentes das comissões diretivas das autoridades de gestão representantes dos programas financiadores, salvo se outra pessoa singular vier a ser indicada por estas entidades para a sua representação, sendo que um deles preside, em regime de rotação, tendo o presidente designado voto de qualidade;\n\nb) Um representante de cada uma das outras entidades participantes no FC&QC;\n\nc) O presidente do conselho de administração e o presidente da comissão executiva da sociedade gestora.\n\n2 - Podem, ainda, integrar o conselho geral representantes dos membros do Governo responsáveis pelas áreas das finanças, da economia e do desenvolvimento regional ou outros que venham, direta ou indiretamente, a participar no FC&QC, bem como representantes de organismos e agências públicas responsáveis pela implementação de políticas públicas que venham a ser indicados pelos referidos membros do Governo.\n\n3 - O mandato dos membros do conselho geral tem a duração de três anos e é renovável por iguais períodos.\n\n4 - Os membros do conselho geral não recebem qualquer remuneração ou abono pelo exercício das suas funções.\n\n5 - Após o fim da vigência dos programas financiadores, o presidente é designado por deliberação do conselho geral.\n\n6 - O conselho geral reúne, ordinariamente, até 15 de julho de cada ano, para aprovação das contas finais e relatório de atividades, e até 31 de dezembro de cada ano, para aprovação dos planos de atividade e orçamentos anuais, sem prejuízo de reunir, extraordinariamente, através de convocação do seu presidente, por sua própria iniciativa ou a pedido de qualquer membro.\n\n7 - Compete ao conselho geral:\n\na) Aprovar, sob proposta da sociedade gestora, as linhas estratégicas do FC&QC, a sua política de investimento e a distribuição de recursos entre as diversas políticas e instrumentos de financiamento;\n\nb) Aprovar, sob proposta da sociedade gestora, os planos de atividades, os planos financeiros e os orçamentos anuais, bem como as contas e os relatórios de execução;\n\nc) Aprovar os relatórios e contas da atividade do FC&QC;\n\nd) Deliberar sobre aumentos e reduções do capital do FC&QC, sob proposta da sociedade gestora;\n\ne) Deliberar sobre a proposta de remuneração da sociedade gestora, abstendo-se os representantes desta de votar as propostas, a apresentar aos membros do Governo responsáveis pelas áreas das finanças, da economia e do desenvolvimento regional, nos termos previstos no artigo 11.º;\n\nf) Deliberar sobre propostas de regulamentos relativos à atividade do FC&QC, sob proposta da sociedade gestora;\n\ng) Aprovar operações em que a sociedade gestora intervenha como beneficiária;\n\nh) Decidir sobre as participações do FC&QC superiores a (euro) 25 000 000,00 (vinte e cinco milhões de euros);\n\ni) Designar o presidente do conselho geral, nos termos previstos na alínea a) do n.º 1;\n\nj) Designar o revisor oficial de contas (ROC), sob proposta da sociedade gestora;\n\nk) Designar, sob proposta da sociedade gestora, os auditores externos.\n\n> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 226-A/2026 - Diário da República n.º 238/2026, Suplemento, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2026-1203683810), em vigor a partir de 2026-12-11, com efeitos a partir de 2025-11-25."
+  },
+  "1204086875": {
+   "fragment_id": "115553051",
+   "type": 11,
+   "heading": "Artigo 10.º — Designação da sociedade gestora",
+   "in_force_from": "2026-12-11",
+   "changed_by": [
+    "Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 226-A/2026 - Diário da República n.º 238/2026, Suplemento, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2026-1203683810), em vigor a partir de 2026-12-11, com efeitos a partir de 2025-11-25."
+   ],
+   "markdown": "###### Artigo 10.º — Designação da sociedade gestora\n\nÉ designada como sociedade gestora do FC&QC o Banco Português de Fomento, S. A., na qualidade de instituição financeira detida exclusivamente por capitais públicos com capacidade legal para gerir fundos, que não investe diretamente no mercado de capital de risco ou de crédito.\n\n> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 226-A/2026 - Diário da República n.º 238/2026, Suplemento, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2026-1203683810), em vigor a partir de 2026-12-11, com efeitos a partir de 2025-11-25."
+  },
+  "1204087075": {
+   "fragment_id": "115553056",
+   "type": 11,
+   "heading": "Artigo 15.º — Publicidade",
+   "in_force_from": "2026-12-11",
+   "changed_by": [
+    "Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 226-A/2026 - Diário da República n.º 238/2026, Suplemento, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2026-1203683810), em vigor a partir de 2026-12-11, com efeitos a partir de 2025-11-25."
+   ],
+   "markdown": "###### Artigo 15.º — Publicidade\n\nA sociedade gestora do FC&QC deve assegurar a divulgação e promoção dos instrumentos financeiros e dos apoios financiados pelos Fundos Europeus, que permitam que as empresas apoiadas, direta ou indiretamente, e o público em geral conheçam a origem do respetivo apoio.\n\n> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 226-A/2026 - Diário da República n.º 238/2026, Suplemento, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2026-1203683810), em vigor a partir de 2026-12-11, com efeitos a partir de 2025-11-25."
+  },
+  "1204087275": {
+   "fragment_id": "115553060",
+   "type": 11,
+   "heading": "Artigo 19.º — Aplicação de resultados",
+   "in_force_from": "2026-12-11",
+   "changed_by": [
+    "Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 226-A/2026 - Diário da República n.º 238/2026, Suplemento, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2026-1203683810), em vigor a partir de 2026-12-11, com efeitos a partir de 2025-11-25."
+   ],
+   "markdown": "###### Artigo 19.º — Aplicação de resultados\n\nOs lucros líquidos apurados pelo FC&QC são nele totalmente reinvestidos e destinam-se:\n\na) Até ao encerramento dos programas financiadores, após aprovação das contas do FC&QC e proposta de aplicação dos resultados pelo conselho geral, a serem utilizados para o mesmo fim, em conformidade com os objetivos e segundo as regras dos programas financiadores;\n\nb) Após o encerramento dos programas financiadores, a serem utilizados para o que vier a ser deliberado pela Comissão Interministerial de Coordenação quanto à aplicação e gestão desses fundos.\n\n> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 226-A/2026 - Diário da República n.º 238/2026, Suplemento, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2026-1203683810), em vigor a partir de 2026-12-11, com efeitos a partir de 2025-11-25."
+  },
+  "1204087475": {
+   "fragment_id": "115553061",
+   "type": 11,
+   "heading": "Artigo 20.º — Extinção",
+   "in_force_from": "2026-12-11",
+   "changed_by": [
+    "Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 226-A/2026 - Diário da República n.º 238/2026, Suplemento, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2026-1203683810), em vigor a partir de 2026-12-11, com efeitos a partir de 2025-11-25."
+   ],
+   "markdown": "###### Artigo 20.º — Extinção\n\nSem prejuízo do disposto nos normativos europeus aplicáveis, em caso de extinção do FC&QC, o produto da sua liquidação reverte:\n\na) Até ao encerramento dos programas financiadores, para o orçamento destes ou, através de deliberações das autoridades de gestão, para reutilizações para o mesmo fim, em conformidade com os objetivos e segundo as regras dos programas financiadores;\n\nb) Após o encerramento dos programas financiadores, para o fim que for deliberado pela Comissão Interministerial de Coordenação quanto à aplicação e gestão desses fundos;\n\nc) Em último caso, para as instituições participantes para prosseguimento de políticas de apoio à capitalização de empresas, na proporção das respetivas participações, qualquer que seja a natureza destas.\n\n> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 226-A/2026 - Diário da República n.º 238/2026, Suplemento, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2026-1203683810), em vigor a partir de 2026-12-11, com efeitos a partir de 2025-11-25."
   }
  }
 }

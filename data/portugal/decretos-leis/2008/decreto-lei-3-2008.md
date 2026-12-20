@@ -86,7 +86,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/3/2008/p/cons/20180706/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34487075
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34487075
-  retrieved_at: '2026-10-22T11:45:05Z'
+  retrieved_at: '2026-12-20T10:26:35Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -97,7 +97,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:45:05Z'
+  generated_at: '2026-12-20T10:26:35Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-3-2008.versoes.json.
 reuse:
   status: permitted
@@ -169,7 +169,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:45:05Z'
+  checked_at: '2026-12-20T10:26:35Z'
   warnings: []
   errors: []
 ---
@@ -197,6 +197,8 @@ Assim:
 No desenvolvimento do regime jurídico estabelecido pela Lei n.º 46/86, de 14 de Outubro, e nos termos da alínea c) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
 > Nota: [Artigo 41.º, Decreto-Lei n.º 54/2018 - Diário da República n.º 129/2018, Série I de 2018-07-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2018-115652961) O presente decreto-lei produz efeitos a partir do ano escolar 2018-2019
+
+> Revogado pelo/a Artigo 40.º do/a [Decreto-Lei n.º 54/2018 - Diário da República n.º 129/2018, Série I de 2018-07-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2018-115652961), em vigor a partir de 2018-07-11
 
 ### Capítulo I — Objectivos, enquadramento e princípios orientadores
 

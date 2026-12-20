@@ -62,7 +62,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/303/1981/p/cons/19811210/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1981-34538175
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1981-34538175
-  retrieved_at: '2026-10-22T11:50:34Z'
+  retrieved_at: '2026-12-20T10:32:10Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -73,7 +73,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:50:34Z'
+  generated_at: '2026-12-20T10:32:10Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-303-81.versoes.json.
 reuse:
   status: permitted
@@ -100,7 +100,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:50:34Z'
+  checked_at: '2026-12-20T10:32:10Z'
   warnings: []
   errors: []
 ---
@@ -120,6 +120,8 @@ Considerando a natureza específica do ramo das cooperativas de artesanato, prev
 Considerando a necessidade de completar o normativo legal do Código Cooperativo através de preceitos específicos para o ramo:
 
 O Governo decreta, nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o seguinte:
+
+> Alterado pelo/a [Declaração - Diário da República n.º 283/1981, Série I de 1981-12-10](https://diariodarepublica.pt/dr/detalhe/declaracao/1981-567413), em vigor a partir de 1981-12-10
 
 ###### Artigo 1.º — (Âmbito)
 

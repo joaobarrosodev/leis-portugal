@@ -1,0 +1,97 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:651733:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2003-991172769",
+ "dre_path": "/dr/detalhe/portaria/654-2003-651733",
+ "source_lastmod": "2026-06-05",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "991837375",
+    "1123280475",
+    "1123281075",
+    "1123281775",
+    "1123276675",
+    "1123276275",
+    "1123276475",
+    "991837575"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "991837375": {
+   "fragment_id": "991837275",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "Manda o Governo, pela Ministra da Justiça, ao abrigo do disposto nos artigos 36.º, 37.º e 44.º do Decreto-Lei n.º 87/2001, de 17 de Março, e 2.º do Decreto-Lei n.º 50/95, de 16 de Março, o seguinte:"
+  },
+  "1123280475": {
+   "fragment_id": "1123280375",
+   "type": 11,
+   "heading": "1.º",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### 1.º\n\nÉ criada a 2.ª Conservatória do Registo Predial, de 1.ª classe, no concelho de Coimbra."
+  },
+  "1123281075": {
+   "fragment_id": "1123280975",
+   "type": 11,
+   "heading": "2.º",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### 2.º\n\nO quadro de pessoal é o seguinte:\n\n(ver quadro no documento original)"
+  },
+  "1123281775": {
+   "fragment_id": "1123281675",
+   "type": 11,
+   "heading": "3.º",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### 3.º\n\nA área de competência territorial passa a ser:\n\n1.ª Conservatória do Registo Predial de Coimbra - freguesias de Sé Velha-Almedina, Antuzede, Botão, Brasfemes, Lamarosa, Santo António dos Olivais, São Bartolomeu, São João do Campo, São Martinho de Árvore, São Paulo de Frades, São Silvestre, Sé Nova, Souselas, Torre de Vilela, Torres do Mondego, Trouxemil e Vil de Matos;\n\n2.ª Conservatória do Registo Predial de Coimbra - freguesias de Almalaguês, Ameal, Antanhol, Arzila, Assafarge, Castelo Viegas, Ceira, Cernache, Eiras, Ribeira de Frades, Santa Clara, Santa Cruz, São Martinho do Bispo e Taveiro."
+  },
+  "1123276675": {
+   "fragment_id": "1123275975",
+   "type": 11,
+   "heading": "Artigo 4.º",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Rectificação n.º 11-D/2003 - Diário da República n.º 200/2003, 6º Suplemento, Série I-B de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/11-d-2003-179481), com efeitos a partir de 2003-08-04."
+   ],
+   "markdown": "###### Artigo 4.º\n\nCom a entrada em funcionamento da 2.ª Conservatória do Registo Predial de Coimbra a 1.ª Conservatória do Registo Predial do mesmo concelho passa a ter o seguinte quadro de pessoal:\n\n(ver quadro no documento original)\n\n> Nota: [Diploma, Declaração de Rectificação n.º 11-D/2003 - Diário da República n.º 200/2003, 6º Suplemento, Série I-B de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/11-d-2003-179481) No quadro de pessoal, onde se lê «Primeiro-ajudante - 1» deve ler-se «Primeiro-ajudante - 2».\n\n> Retificado pelo/a [Declaração de Rectificação n.º 11-D/2003 - Diário da República n.º 200/2003, 6º Suplemento, Série I-B de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/11-d-2003-179481), com efeitos a partir de 2003-08-04."
+  },
+  "1123276275": {
+   "fragment_id": "1123276175",
+   "type": 11,
+   "heading": "5.º",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### 5.º\n\nA data da entrada em funcionamento da nova conservatória é fixada por despacho do director-geral dos Registos e do Notariado."
+  },
+  "1123276475": {
+   "fragment_id": "1123276375",
+   "type": 11,
+   "heading": "6.º",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### 6.º\n\nÉ revogada a Portaria n.º 634/88, de 15 de Setembro, no que se refere aos serviços do registo predial de Coimbra."
+  },
+  "991837575": {
+   "fragment_id": "991837475",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "Pela Ministra da Justiça, Miguel Bento Martins da Costa Macedo e Silva, Secretário de Estado da Justiça, em 11 de Julho de 2003."
+  }
+ },
+ "unavailable_dates": [
+  "2003-07-30"
+ ]
+}

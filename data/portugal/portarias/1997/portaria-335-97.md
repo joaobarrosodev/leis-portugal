@@ -80,18 +80,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/335/1997/p/cons/20170426/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/1997-34488975
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/1997-34488975
-  retrieved_at: '2026-10-22T11:45:12Z'
+  retrieved_at: '2026-12-20T10:26:47Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 79487f838f1e3a165ba3f71470b04865d9d7ec2fec07e38228e6eab2ee1c06ba
+  source_sha256: 81d089550d9a7e9d9a6d6138af346b1f8aa4d0851fc74284ea436389bdc41287
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:45:12Z'
+  generated_at: '2026-12-20T10:26:47Z'
   notes: 4 versão(ões); histórico completo em portaria-335-97.versoes.json.
 reuse:
   status: permitted
@@ -136,16 +136,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:45:12Z'
+  checked_at: '2026-12-20T10:26:47Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 335/97
-
-Portaria n.º 335/97
-
-de 16 de Maio
 
 Considerando que é importante organizar e tornar mais eficaz a fiscalização e controlo das transferências de resíduos dentro do território nacional por forma a corresponder à necessidade de proteger e melhorar a qualidade do ambiente e a saúde pública;
 
@@ -154,6 +150,12 @@ Considerando também a necessidade de fixar as regras a que fica sujeito o trans
 Ao abrigo do artigo 13.º do Decreto-Lei n.º 310/95, de 20 de Novembro:
 
 Manda o Governo, pelos Ministros da Administração Interna, do Equipamento, do Planeamento e da Administração do Território, da Saúde e do Ambiente, o seguinte:
+
+> Revogado pelo/a Artigo 19.º do/a [Portaria n.º 145/2017 - Diário da República n.º 81/2017, Série I de 2017-04-26](https://diariodarepublica.pt/dr/detalhe/portaria/145-2017-106926975), em vigor a partir de 2017-05-26
+
+> Alterado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 73/2011 - Diário da República n.º 116/2011, Série I de 2011-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2011-670034), em vigor a partir de 2011-06-18
+
+> Alterado pelo/a [Decreto-Lei n.º 178/2006 - Diário da República n.º 171/2006, Série I de 2006-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-2006-540016), em vigor a partir de 2006-09-10
 
 ###### Artigo 1.º
 

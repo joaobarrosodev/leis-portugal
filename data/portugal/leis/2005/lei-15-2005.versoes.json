@@ -1078,7 +1078,8 @@
     "105334343",
     "105334344",
     "105334345"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -1087,8 +1088,12 @@
    "type": 15,
    "heading": "Diploma — Aprova o Estatuto da Ordem dos Advogados e revoga o Decreto-Lei n.º 84/84, de 16 de Março, com as alterações subsequentes",
    "in_force_from": "2015-10-09",
-   "changed_by": [],
-   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, a lei seguinte:"
+   "changed_by": [
+    "Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09",
+    "Alterado pelo/a [Lei n.º 12/2010 - Diário da República n.º 122/2010, Série I de 2010-06-25](https://diariodarepublica.pt/dr/detalhe/lei/12-2010-334880), em vigor a partir de 2010-06-30",
+    "Alterado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 226/2008 - Diário da República n.º 226/2008, Série I de 2008-11-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2008-439815), em vigor a partir de 2009-03-31"
+   ],
+   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, a lei seguinte:\n\n> Revogado pelo/a Artigo 4.º do/a [Lei n.º 145/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), em vigor a partir de 2015-10-09\n\n> Alterado pelo/a [Lei n.º 12/2010 - Diário da República n.º 122/2010, Série I de 2010-06-25](https://diariodarepublica.pt/dr/detalhe/lei/12-2010-334880), em vigor a partir de 2010-06-30\n\n> Alterado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 226/2008 - Diário da República n.º 226/2008, Série I de 2008-11-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2008-439815), em vigor a partir de 2009-03-31"
   },
   "50267275": {
    "fragment_id": "37523875",
@@ -3140,10 +3145,10 @@
    "heading": "Diploma — Aprova o Estatuto da Ordem dos Advogados e revoga o Decreto-Lei n.º 84/84, de 16 de Março, com as alterações subsequentes",
    "in_force_from": "2010-06-30",
    "changed_by": [
-    "Alterado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 226/2008 - Diário da República n.º 226/2008, Série I de 2008-11-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2008-439815), em vigor a partir de 2009-03-31",
-    "Alterado pelo/a [Lei n.º 12/2010 - Diário da República n.º 122/2010, Série I de 2010-06-25](https://diariodarepublica.pt/dr/detalhe/lei/12-2010-334880), em vigor a partir de 2010-06-30"
+    "Alterado pelo/a [Lei n.º 12/2010 - Diário da República n.º 122/2010, Série I de 2010-06-25](https://diariodarepublica.pt/dr/detalhe/lei/12-2010-334880), em vigor a partir de 2010-06-30",
+    "Alterado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 226/2008 - Diário da República n.º 226/2008, Série I de 2008-11-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2008-439815), em vigor a partir de 2009-03-31"
    ],
-   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, a lei seguinte:\n\n> Alterado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 226/2008 - Diário da República n.º 226/2008, Série I de 2008-11-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2008-439815), em vigor a partir de 2009-03-31\n\n> Alterado pelo/a [Lei n.º 12/2010 - Diário da República n.º 122/2010, Série I de 2010-06-25](https://diariodarepublica.pt/dr/detalhe/lei/12-2010-334880), em vigor a partir de 2010-06-30"
+   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, a lei seguinte:\n\n> Alterado pelo/a [Lei n.º 12/2010 - Diário da República n.º 122/2010, Série I de 2010-06-25](https://diariodarepublica.pt/dr/detalhe/lei/12-2010-334880), em vigor a partir de 2010-06-30\n\n> Alterado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 226/2008 - Diário da República n.º 226/2008, Série I de 2008-11-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2008-439815), em vigor a partir de 2009-03-31"
   },
   "51186775": {
    "fragment_id": "40760875",

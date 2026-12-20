@@ -41,10 +41,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: decreto-lei-8-2012.versoes.json
+  count: 1
+  source_lastmod: '2026-11-18'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/8/2012/01/18/p/dre/pt/html
@@ -57,20 +67,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2012-544415
   metadata_url: https://data.dre.pt/eli/dec-lei/8/2012/01/18/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2012-544415
-  consolidated_url: null
-  retrieved_at: '2026-10-23T03:19:57Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-75049350
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-75049350
+  retrieved_at: '2026-12-20T10:01:16Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-11-18T00:00:00Z'
 integrity:
-  source_sha256: 1c31e798d3d797a58a1ec25790038be9a3f80f08f84ac9e0d7498f8953557d3b
+  source_sha256: b8fbe5c7c3ace049c994247f359e7b340a81ab154ca2381316b068f2a3e00cb4
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T03:19:57Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:01:16Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-8-2012.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -163,45 +174,27 @@ relationships:
   date: '2012-01-25'
 article_structure:
   article_count: 51
-  section_count: 8
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 9
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:19:57Z'
+  checked_at: '2026-12-20T10:01:16Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 8/2012
 
-de 18 de janeiro
-
-No contexto da vigência do Programa de Assistência Económica e Financeira, assume primordial importância a racionalização do chamado Sector Empresarial do Estado e, no quadro do esforço de racionalização que deve ser implementado e prosseguido, são aspectos essenciais os aspectos relativos ao recrutamento e selecção dos gestores públicos e às respectivas remunerações e benefícios, actualmente consagradas no Estatuto do Gestor Público, aprovado pelo [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de Março, e alterado pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro.
-
-Em matéria de recrutamento e selecção dos gestores públicos, pretende-se assegurar a observância de critérios de transparência, isenção e mérito. Nesse sentido, comete-se a uma entidade independente, a Comissão de Recrutamento e Selecção para a Administração Pública, a avaliação curricular e o parecer sobre a adequação de perfil da personalidade a propor para exercer o cargo de gestor público, os quais devem acompanhar a proposta de designação apresentada ao Conselho de Ministros pelos membros do Governo responsáveis pela área das finanças e pelo sector de actividade onde se insere a empresa pública.
-
-As alterações agora introduzidas no âmbito do recrutamento e selecção dos gestores públicos vão ainda ao encontro da exigência definida no Memorando de Entendimento Sobre as Condicionalidades de Política Económica, celebrado entre o nosso país, a Comissão Europeia, o Banco Central Europeu e o Fundo Monetário Internacional, no sentido de melhorar os critérios de selecção e adoptar medidas para assegurar uma selecção mais transparente dos presidentes e dos membros das administrações hospitalares. Nestes termos, prevê-se que a referida Comissão defina os tipos de perfis aplicáveis na avaliação de candidatos a cargos de gestor público, portanto, também aos membros das administrações hospitalares, os quais integram, entre outras, competências de liderança, motivação, orientação para resultados, serviço de interesse público, experiência profissional, formação académica e formação profissional.
-
-Prosseguindo objectivos de contenção da despesa pública, alteram-se ainda as remunerações, os prémios de gestão e outros benefícios dos gestores públicos, promovendo-se uma gestão por objectivos e a melhoria dos resultados apresentados, com o objectivo de reforçar o rigor, a transparência, a eficiência e a ética, sendo fixados valores máximos e cometida ao Governo a definição por resolução do Conselho de Ministros de critérios de diferenciação dos cargos em função de critérios de complexidade, exigência e responsabilidade, restringindo-se ainda o regime de indemnizações de gestores públicos e as situações de acumulação de remunerações em casos de inerência ou exercício de cargos em sociedades participadas.
-
-No âmbito da política de remuneração, a previsão da faculdade de opção, por parte dos gestores públicos, pela remuneração média dos últimos três anos do lugar de origem, aplicado o coeficiente de actualização resultante das correspondentes taxas de variação média anual do índice de preços no consumidor apurado pelo Instituto Nacional de Estatística, apresenta-se como um factor essencial para a competitividade no recrutamento para cargos de gestão em empresas públicas cuja principal função seja a produção de bens e serviços mercantis, incluindo serviços financeiros, e relativamente à qual se encontrem sujeitas à concorrência de mercado, impedindo que uma redução de remuneração desincentive a aceitação do exercício de funções em empresas públicas pelos mais competentes e experientes gestores.
-
-Aproveita-se, por último, para levar a cabo uma actualização e uniformização de terminologia e um aperfeiçoamento de redacção de alguns preceitos, em benefício da técnica legislativa e do texto dos diplomas a alterar.
-
-Assim:
-
-Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
-
 ###### Artigo 1.º — Objecto
 
-O presente diploma modifica as regras de recrutamento e selecção dos gestores públicos, bem como regime aplicável aos contratos de gestão e à sua remuneração e benefícios, procedendo à segunda alteração ao [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de Março, alterado pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro, que aprova o novo estatuto do gestor público.
+O presente diploma modifica as regras de recrutamento e selecção dos gestores públicos, bem como regime aplicável aos contratos de gestão e à sua remuneração e benefícios, procedendo à segunda alteração ao Decreto-Lei n.º 71/2007, de 27 de Março, alterado pela Lei n.º 64-A/2008, de 31 de Dezembro, que aprova o novo estatuto do gestor público.
 
-###### Artigo 2.º — Alteração ao [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de Março
+###### Artigo 2.º — Alteração ao Decreto-Lei n.º 71/2007, de 27 de Março
 
-Os artigos 2.º, 6.º, 12.º, 13.º, 18.º, 20.º, 22.º, 25.º, 26.º, 28.º, 29.º, 30.º, 31.º, 32.º, 33.º, 34.º, 35.º e 38.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de Março, alterado pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro, passam a ter a seguinte redacção:
+Os artigos 2.º, 6.º, 12.º, 13.º, 18.º, 20.º, 22.º, 25.º, 26.º, 28.º, 29.º, 30.º, 31.º, 32.º, 33.º, 34.º, 35.º e 38.º do Decreto-Lei n.º 71/2007, de 27 de Março, alterado pela Lei n.º 64-A/2008, de 31 de Dezembro, passam a ter a seguinte redacção:
 
 «Artigo 2.º
 
@@ -255,7 +248,7 @@ Artigo 18.º
 
 1 - Nas empresas públicas é obrigatória a celebração de um contrato de gestão, em que se definem:
 
-a) As formas de concretização das orientações impostas nos termos do artigo 11.º do [Decreto-Lei n.º 558/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/558-1999-655312), de 17 de Dezembro, envolvendo sempre metas objectivas, quantificadas e mensuráveis anualmente durante a vigência do contrato de gestão, que representem uma melhoria operacional e financeira nos principais indicadores de gestão da empresa;
+a) As formas de concretização das orientações impostas nos termos do artigo 11.º do Decreto-Lei n.º 558/99, de 17 de Dezembro, envolvendo sempre metas objectivas, quantificadas e mensuráveis anualmente durante a vigência do contrato de gestão, que representem uma melhoria operacional e financeira nos principais indicadores de gestão da empresa;
 
 b) ...
 
@@ -269,7 +262,7 @@ d) ...
 
 4 - Os contratos de gestão não podem estabelecer regimes específicos de indemnização ou qualquer outro tipo de compensação por cessação de funções, nem contrariar o que se encontra fixado no artigo 26.º
 
-5 - O contrato de gestão deve prever expressamente a demissão quando a avaliação de desempenho seja negativa, designadamente, por incumprimento devido a motivos individualmente imputáveis dos objectivos referidos nas orientações fixadas nos termos do artigo 11.º do [Decreto-Lei n.º 558/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/558-1999-655312), de 17 de Dezembro, ou no contrato de gestão.
+5 - O contrato de gestão deve prever expressamente a demissão quando a avaliação de desempenho seja negativa, designadamente, por incumprimento devido a motivos individualmente imputáveis dos objectivos referidos nas orientações fixadas nos termos do artigo 11.º do Decreto-Lei n.º 558/99, de 17 de Dezembro, ou no contrato de gestão.
 
 Artigo 20.º
 
@@ -323,7 +316,7 @@ Artigo 25.º
 
 1 - ...
 
-a) A avaliação de desempenho seja negativa, designadamente por incumprimento dos objectivos referidos nas orientações fixadas ao abrigo do artigo 11.º do [Decreto-Lei n.º 558/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/558-1999-655312), de 17 de Dezembro, ou no contrato de gestão;
+a) A avaliação de desempenho seja negativa, designadamente por incumprimento dos objectivos referidos nas orientações fixadas ao abrigo do artigo 11.º do Decreto-Lei n.º 558/99, de 17 de Dezembro, ou no contrato de gestão;
 
 b) ...
 
@@ -355,7 +348,7 @@ Remuneração
 
 2 - A remuneração dos gestores públicos integra ainda um abono mensal, pago 12 vezes ao ano, para despesas de representação no valor de 40 % do respectivo vencimento.
 
-3 - O vencimento mensal dos gestores públicos é determinado em função de critérios decorrentes da complexidade, exigência e responsabilidade inerentes às respectivas funções e atendendo às práticas normais de mercado no respectivo sector de actividade e de eventuais orientações decorrentes da aplicação do artigo 11.º do [Decreto-Lei n.º 558/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/558-1999-655312), de 17 de Dezembro.
+3 - O vencimento mensal dos gestores públicos é determinado em função de critérios decorrentes da complexidade, exigência e responsabilidade inerentes às respectivas funções e atendendo às práticas normais de mercado no respectivo sector de actividade e de eventuais orientações decorrentes da aplicação do artigo 11.º do Decreto-Lei n.º 558/99, de 17 de Dezembro.
 
 4 - Os critérios referidos no número anterior são fixados por resolução do Conselho de Ministros, que define também as remunerações dos gestores públicos a praticar em cada uma das categorias aí definidas.
 
@@ -453,21 +446,21 @@ Os gestores públicos relativamente aos quais se verifiquem situações de incom
 
 ###### Artigo 4.º — Norma transitória
 
-Durante a vigência do Programa de Assistência Económica e Financeira não há lugar à atribuição de prémios de gestão prevista no artigo 30.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de Março, na redacção dada pelo presente diploma.
+Durante a vigência do Programa de Assistência Económica e Financeira não há lugar à atribuição de prémios de gestão prevista no artigo 30.º do Decreto-Lei n.º 71/2007, de 27 de Março, na redacção dada pelo presente diploma.
 
 ###### Artigo 5.º — Norma revogatória
 
-São revogados o n.º 3 do artigo 18.º e a alínea f) do n.º 3 do artigo 20.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de Março, alterado pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro.
+São revogados o n.º 3 do artigo 18.º e a alínea f) do n.º 3 do artigo 20.º do Decreto-Lei n.º 71/2007, de 27 de Março, alterado pela Lei n.º 64-A/2008, de 31 de Dezembro.
 
 ###### Artigo 6.º — Republicação
 
-É republicado no anexo ao presente diploma, da qual faz parte integrante, o [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de Março, com a redacção actual.
+É republicado no anexo ao presente diploma, da qual faz parte integrante, o Decreto-Lei n.º 71/2007, de 27 de Março, com a redacção actual.
 
 ###### Artigo 7.º — Produção de efeitos
 
-1 - As alterações introduzidas pelo presente diploma ao [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de Março, produzem efeitos com a entrada em vigor do Orçamento do Estado para 2012 e aplicam-se aos gestores públicos designados ou a designar para órgãos de gestão ou administração de empresas públicas abrangidas pelo [Decreto-Lei n.º 558/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/558-1999-655312), de 17 de Dezembro, alterado pelo [Decreto-Lei n.º 300/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/300-2007-640899), de 23 de Agosto, e pelas Leis n.os [64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro, e [55-A/2010](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), de 31 de Dezembro, com excepção do disposto nos n.os 2 e 3 do artigo 12.º, nos n.os 3 e 4 do artigo 13.º e no n.º 5 do artigo 28.º, cuja produção de efeitos fica dependente da tomada de posse dos membros da Comissão de Recrutamento e Selecção para a Administração Pública, e sem prejuízo do disposto no número seguinte.
+1 - As alterações introduzidas pelo presente diploma ao Decreto-Lei n.º 71/2007, de 27 de Março, produzem efeitos com a entrada em vigor do Orçamento do Estado para 2012 e aplicam-se aos gestores públicos designados ou a designar para órgãos de gestão ou administração de empresas públicas abrangidas pelo Decreto-Lei n.º 558/99, de 17 de Dezembro, alterado pelo Decreto-Lei n.º 300/2007, de 23 de Agosto, e pelas Leis n.os 64-A/2008, de 31 de Dezembro, e 55-A/2010, de 31 de Dezembro, com excepção do disposto nos n.os 2 e 3 do artigo 12.º, nos n.os 3 e 4 do artigo 13.º e no n.º 5 do artigo 28.º, cuja produção de efeitos fica dependente da tomada de posse dos membros da Comissão de Recrutamento e Selecção para a Administração Pública, e sem prejuízo do disposto no número seguinte.
 
-2 - Em relação aos gestores públicos actualmente no exercício de funções, o direito de opção pela remuneração média dos últimos três anos, referida no n.º 8 do artigo 28.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de Março, na redacção dada pelo presente diploma, reporta-se ao período imediatamente anterior ao de início de funções na sua actual empresa, sem prejuízo de, até à conclusão dos respectivos mandatos, da aplicação do disposto no número anterior não poder resultar um aumento da remuneração efectivamente auferida à data da entrada em vigor do presente diploma.
+2 - Em relação aos gestores públicos actualmente no exercício de funções, o direito de opção pela remuneração média dos últimos três anos, referida no n.º 8 do artigo 28.º do Decreto-Lei n.º 71/2007, de 27 de Março, na redacção dada pelo presente diploma, reporta-se ao período imediatamente anterior ao de início de funções na sua actual empresa, sem prejuízo de, até à conclusão dos respectivos mandatos, da aplicação do disposto no número anterior não poder resultar um aumento da remuneração efectivamente auferida à data da entrada em vigor do presente diploma.
 
 ###### Artigo 8.º — Entrada em vigor
 
@@ -485,15 +478,15 @@ Referendado em 9 de Janeiro de 2012.
 
 O Primeiro-Ministro, Pedro Passos Coelho.
 
-## ANEXO — (a que se refere o artigo 6.º)
+## Anexo — (a que se refere o artigo 6.º)
 
-Republicação do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de Março
+Republicação do Decreto-Lei n.º 71/2007, de 27 de Março
 
-### CAPÍTULO I — Âmbito
+### Capítulo I — Âmbito
 
 ###### Artigo 1.º — Gestor público
 
-Para os efeitos do presente decreto-lei, considera-se gestor público quem seja designado para órgão de gestão ou administração das empresas públicas abrangidas pelo [Decreto-Lei n.º 558/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/558-1999-655312), de 17 de Dezembro.
+Para os efeitos do presente decreto-lei, considera-se gestor público quem seja designado para órgão de gestão ou administração das empresas públicas abrangidas pelo Decreto-Lei n.º 558/99, de 17 de Dezembro.
 
 ###### Artigo 2.º — Extensão
 
@@ -507,11 +500,11 @@ Para os efeitos do presente decreto-lei, considera-se gestor público quem seja 
 
 Não é considerado gestor público quem seja eleito para a mesa da assembleia geral, comissão de fiscalização ou outro órgão a que não caibam funções de gestão ou administração.
 
-### CAPÍTULO II — Exercício da gestão
+### Capítulo II — Exercício da gestão
 
 ###### Artigo 4.º — Orientações
 
-Na gestão das empresas públicas são observadas as orientações fixadas nos termos do artigo 11.º do [Decreto-Lei n.º 558/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/558-1999-655312), de 17 de Dezembro, e as recomendações para a sua prossecução previstas no mesmo preceito, bem como outras orientações que sejam fixadas ao abrigo de lei especial.
+Na gestão das empresas públicas são observadas as orientações fixadas nos termos do artigo 11.º do Decreto-Lei n.º 558/99, de 17 de Dezembro, e as recomendações para a sua prossecução previstas no mesmo preceito, bem como outras orientações que sejam fixadas ao abrigo de lei especial.
 
 ###### Artigo 5.º — Deveres dos gestores
 
@@ -519,7 +512,7 @@ Sem prejuízo do disposto no artigo anterior, são deveres dos gestores público
 
 a) Cumprir os objectivos da empresa definidos em assembleia geral ou, quando existam, em contratos de gestão;
 
-b) Assegurar a concretização das orientações definidas nos termos da lei, designadamente as previstas no artigo 11.º do [Decreto-Lei n.º 558/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/558-1999-655312), de 17 de Dezembro, e no contrato de gestão, e a realização da estratégia da empresa;
+b) Assegurar a concretização das orientações definidas nos termos da lei, designadamente as previstas no artigo 11.º do Decreto-Lei n.º 558/99, de 17 de Dezembro, e no contrato de gestão, e a realização da estratégia da empresa;
 
 c) Acompanhar, verificar e controlar a evolução das actividades e dos negócios da empresa em todas as suas componentes;
 
@@ -533,7 +526,7 @@ g) Assegurar o tratamento equitativo dos accionistas.
 
 ###### Artigo 6.º — Avaliação do desempenho
 
-1 - O desempenho das funções de gestão deve ser objecto de avaliação sistemática, tendo por parâmetros os objectivos fixados nas orientações previstas no artigo 11.º do [Decreto-Lei n.º 558/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/558-1999-655312), de 17 de Dezembro, ou decorrentes do contrato de gestão, bem como os critérios definidos em assembleia geral.
+1 - O desempenho das funções de gestão deve ser objecto de avaliação sistemática, tendo por parâmetros os objectivos fixados nas orientações previstas no artigo 11.º do Decreto-Lei n.º 558/99, de 17 de Dezembro, ou decorrentes do contrato de gestão, bem como os critérios definidos em assembleia geral.
 
 2 - Nas entidades públicas empresariais, a avaliação do desempenho compete aos membros do Governo responsáveis pela área das finanças e pelo respectivo sector de actividade.
 
@@ -541,13 +534,13 @@ g) Assegurar o tratamento equitativo dos accionistas.
 
 ###### Artigo 7.º — Avaliação no âmbito da empresa
 
-1 - Nos casos em que o modelo de gestão da empresa pública em causa compreenda gestores com funções executivas e não executivas, compete à comissão de avaliação, caso exista, apresentar anualmente um relatório circunstanciado de avaliação do grau e das condições de cumprimento, em cada exercício, das orientações previstas no artigo 11.º do [Decreto-Lei n.º 558/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/558-1999-655312), de 17 de Dezembro.
+1 - Nos casos em que o modelo de gestão da empresa pública em causa compreenda gestores com funções executivas e não executivas, compete à comissão de avaliação, caso exista, apresentar anualmente um relatório circunstanciado de avaliação do grau e das condições de cumprimento, em cada exercício, das orientações previstas no artigo 11.º do Decreto-Lei n.º 558/99, de 17 de Dezembro.
 
 2 - Em caso de existência de um conselho geral e de supervisão, os respectivos membros podem designar entre si uma comissão de avaliação, à qual se aplica, com as devidas adaptações, o regime previsto no número anterior.
 
 ###### Artigo 8.º — Sociedades participadas
 
-Nas sociedades participadas pelo Estado, o administrador eleito sob proposta deste deve exercer as suas funções tendo em conta as orientações fixadas nos termos do artigo 11.º do [Decreto-Lei n.º 558/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/558-1999-655312), de 17 de Dezembro.
+Nas sociedades participadas pelo Estado, o administrador eleito sob proposta deste deve exercer as suas funções tendo em conta as orientações fixadas nos termos do artigo 11.º do Decreto-Lei n.º 558/99, de 17 de Dezembro.
 
 ###### Artigo 9.º — Poderes próprios da função administrativa
 
@@ -555,13 +548,13 @@ O exercício de poderes próprios da função administrativa, nos casos legalmen
 
 ###### Artigo 10.º — Autonomia de gestão
 
-Observado o disposto nas orientações fixadas ao abrigo da lei, designadamente as previstas no artigo 11.º do [Decreto-Lei n.º 558/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/558-1999-655312), de 17 de Dezembro, e no contrato de gestão, o conselho de administração goza de autonomia de gestão.
+Observado o disposto nas orientações fixadas ao abrigo da lei, designadamente as previstas no artigo 11.º do Decreto-Lei n.º 558/99, de 17 de Dezembro, e no contrato de gestão, o conselho de administração goza de autonomia de gestão.
 
 ###### Artigo 11.º — Despesas confidenciais
 
 Aos gestores públicos é vedada a realização de quaisquer despesas confidenciais ou não documentadas.
 
-### CAPÍTULO III — Designação
+### Capítulo III — Designação
 
 ###### Artigo 12.º — Requisitos
 
@@ -599,11 +592,11 @@ Nas empresas do sector empresarial do Estado sob forma societária é admitida a
 
 ###### Artigo 16.º — Comissão de serviço
 
-Para o exercício das funções de gestor podem ser designados, em regime de comissão de serviço, trabalhadores da própria empresa, da empresa mãe, ou de outras relativamente às quais aquela ou a sua empresa mãe exerçam directa ou indirectamente influência dominante nos termos do n.º 1 do artigo 3.º do [Decreto-Lei n.º 558/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/558-1999-655312), de 17 de Dezembro.
+Para o exercício das funções de gestor podem ser designados, em regime de comissão de serviço, trabalhadores da própria empresa, da empresa mãe, ou de outras relativamente às quais aquela ou a sua empresa mãe exerçam directa ou indirectamente influência dominante nos termos do n.º 1 do artigo 3.º do Decreto-Lei n.º 558/99, de 17 de Dezembro.
 
 ###### Artigo 17.º — Mobilidade
 
-1 - Os trabalhadores com relação jurídica de emprego público podem exercer funções de gestor por acordo de cedência de interesse público, nos termos da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro.
+1 - Os trabalhadores com relação jurídica de emprego público podem exercer funções de gestor por acordo de cedência de interesse público, nos termos da Lei n.º 12-A/2008, de 27 de Fevereiro.
 
 2 - Os trabalhadores de empresas públicas ou privadas podem exercer funções de gestor por acordo de cedência ocasional, nos termos da lei.
 
@@ -611,7 +604,7 @@ Para o exercício das funções de gestor podem ser designados, em regime de com
 
 1 - Nas empresas públicas é obrigatória a celebração de um contrato de gestão, em que se definem:
 
-a) As formas de concretização das orientações impostas nos termos do artigo 11.º do [Decreto-Lei n.º 558/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/558-1999-655312), de 17 de Dezembro, envolvendo sempre metas objectivas, quantificadas e mensuráveis anualmente durante a vigência do contrato de gestão, que representem uma melhoria operacional e financeira nos principais indicadores de gestão da empresa;
+a) As formas de concretização das orientações impostas nos termos do artigo 11.º do Decreto-Lei n.º 558/99, de 17 de Dezembro, envolvendo sempre metas objectivas, quantificadas e mensuráveis anualmente durante a vigência do contrato de gestão, que representem uma melhoria operacional e financeira nos principais indicadores de gestão da empresa;
 
 b) Os parâmetros de eficiência da gestão;
 
@@ -625,9 +618,9 @@ d) Os elementos referidos no n.º 1 do artigo 30.º
 
 4 - Os contratos de gestão não podem estabelecer regimes específicos de indemnização ou qualquer outro tipo de compensação por cessação de funções, nem contrariar o que se encontra fixado no artigo 26.º
 
-5 - O contrato de gestão deve prever expressamente a demissão quando a avaliação de desempenho seja negativa, designadamente, por incumprimento devido a motivos individualmente imputáveis dos objectivos referidos nas orientações fixadas nos termos do artigo 11.º do [Decreto-Lei n.º 558/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/558-1999-655312), de 17 de Dezembro, ou no contrato de gestão.
+5 - O contrato de gestão deve prever expressamente a demissão quando a avaliação de desempenho seja negativa, designadamente, por incumprimento devido a motivos individualmente imputáveis dos objectivos referidos nas orientações fixadas nos termos do artigo 11.º do Decreto-Lei n.º 558/99, de 17 de Dezembro, ou no contrato de gestão.
 
-### CAPÍTULO IV — Exercício de funções
+### Capítulo IV — Exercício de funções
 
 ###### Artigo 19.º — Natureza das funções
 
@@ -653,7 +646,7 @@ e) A realização de conferências, palestras, acções de formação de curta d
 
 f) (Revogada.)
 
-4 - Sem prejuízo do disposto no n.º 6 do artigo 22.º, é ainda cumulável com o exercício de funções executivas, o exercício de funções não remuneradas na empresa mãe ou em outras relativamente às quais a própria empresa ou a sua empresa mãe exerçam directa ou indirectamente influência dominante nos termos do n.º 1 do artigo 3.º do [Decreto-Lei n.º 558/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/558-1999-655312), de 17 de Dezembro.
+4 - Sem prejuízo do disposto no n.º 6 do artigo 22.º, é ainda cumulável com o exercício de funções executivas, o exercício de funções não remuneradas na empresa mãe ou em outras relativamente às quais a própria empresa ou a sua empresa mãe exerçam directa ou indirectamente influência dominante nos termos do n.º 1 do artigo 3.º do Decreto-Lei n.º 558/99, de 17 de Dezembro.
 
 ###### Artigo 21.º — Gestores com funções não executivas
 
@@ -681,11 +674,11 @@ f) (Revogada.)
 
 7 - O gestor deve declarar-se impedido de tomar parte em deliberações quando nelas tenha interesse, por si, como representante ou como gestor de negócios de outra pessoa ou ainda quando tal suceda em relação ao seu cônjuge, parente ou afim em linha recta ou até ao 2.º grau em linha colateral ou em relação com pessoa com quem viva em economia comum.
 
-8 - Aos gestores públicos é ainda aplicável, com as necessárias adaptações, o disposto nos artigos 8.º, 9.º, 9.º-A, 11.º, 12.º e 14.º e no n.º 4 do artigo 13.º da [Lei n.º 64/93](https://diariodarepublica.pt/dr/detalhe/lei/64-1993-632407), de 26 de Agosto.
+8 - Aos gestores públicos é ainda aplicável, com as necessárias adaptações, o disposto nos artigos 8.º, 9.º, 9.º-A, 11.º, 12.º e 14.º e no n.º 4 do artigo 13.º da Lei n.º 64/93, de 26 de Agosto.
 
-9 - Sem prejuízo do disposto no artigo 11.º da [Lei n.º 64/93](https://diariodarepublica.pt/dr/detalhe/lei/64-1993-632407), de 26 de Agosto, antes do início de funções, o gestor público indica, por escrito, à Inspecção-Geral de Finanças todas as participações e interesses patrimoniais que detenha, directa ou indirectamente, na empresa na qual irá exercer funções ou em qualquer outra.
+9 - Sem prejuízo do disposto no artigo 11.º da Lei n.º 64/93, de 26 de Agosto, antes do início de funções, o gestor público indica, por escrito, à Inspecção-Geral de Finanças todas as participações e interesses patrimoniais que detenha, directa ou indirectamente, na empresa na qual irá exercer funções ou em qualquer outra.
 
-### CAPÍTULO V — Responsabilidade e cessação de funções
+### Capítulo V — Responsabilidade e cessação de funções
 
 ###### Artigo 23.º — Responsabilidade
 
@@ -711,7 +704,7 @@ d) Grave deterioração dos resultados do exercício ou da situação patrimonia
 
 1 - O gestor público pode ser demitido quando lhe seja individualmente imputável uma das seguintes situações:
 
-a) A avaliação de desempenho seja negativa, designadamente por incumprimento dos objectivos referidos nas orientações fixadas ao abrigo do artigo 11.º do [Decreto-Lei n.º 558/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/558-1999-655312), de 17 de Dezembro, ou no contrato de gestão;
+a) A avaliação de desempenho seja negativa, designadamente por incumprimento dos objectivos referidos nas orientações fixadas ao abrigo do artigo 11.º do Decreto-Lei n.º 558/99, de 17 de Dezembro, ou no contrato de gestão;
 
 b) A violação grave, por acção ou por omissão, da lei ou dos estatutos da empresa;
 
@@ -739,7 +732,7 @@ d) A violação do dever de sigilo profissional.
 
 2 - A renúncia não carece de aceitação, mas deve ser comunicada aos órgãos de eleição ou de designação.
 
-### CAPÍTULO VI — Remunerações e pensões
+### Capítulo VI — Remunerações e pensões
 
 ###### Artigo 28.º — Remuneração
 
@@ -747,7 +740,7 @@ d) A violação do dever de sigilo profissional.
 
 2 - A remuneração dos gestores públicos integra ainda um abono mensal, pago 12 vezes ao ano, para despesas de representação no valor de 40 % do respectivo vencimento.
 
-3 - O vencimento mensal dos gestores públicos é determinado em função de critérios decorrentes da complexidade, exigência e responsabilidade inerentes às respectivas funções e atendendo às práticas normais de mercado no respectivo sector de actividade e de eventuais orientações decorrentes da aplicação do artigo 11.º do [Decreto-Lei n.º 558/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/558-1999-655312), de 17 de Dezembro.
+3 - O vencimento mensal dos gestores públicos é determinado em função de critérios decorrentes da complexidade, exigência e responsabilidade inerentes às respectivas funções e atendendo às práticas normais de mercado no respectivo sector de actividade e de eventuais orientações decorrentes da aplicação do artigo 11.º do Decreto-Lei n.º 558/99, de 17 de Dezembro.
 
 4 - Os critérios referidos no número anterior são fixados por resolução do Conselho de Ministros, que define também as remunerações dos gestores públicos a praticar em cada uma das categorias aí definidas.
 
@@ -757,9 +750,13 @@ d) A violação do dever de sigilo profissional.
 
 7 - A comissão referida no número anterior pode coincidir com a comissão de avaliação da empresa, quando exista.
 
-8 - Nos casos previstos nos artigos 16.º e 17.º, quando se trate de empresas cuja principal função seja a produção de bens e serviços mercantis, incluindo serviços financeiros, e relativamente à qual se encontrem em regime de concorrência no mercado, mediante autorização expressa do membro do Governo responsável pela área das finanças, os gestores podem optar por valor com o limite da remuneração média dos últimos três anos do lugar de origem, aplicado o coeficiente de actualização resultante das correspondentes taxas de variação média anual do índice de preços no consumidor apurado pelo Instituto Nacional de Estatística, devendo ser objecto de despacho fundamentado e publicado no Diário da República.
+8 - Mediante autorização expressa no ato de designação ou eleição, os gestores podem optar pelo vencimento do lugar de origem, não podendo, todavia, exceder, salvo no caso do número seguinte, o vencimento mensal do Primeiro-Ministro.
 
-9 - Nos casos em que seja exercido o direito de opção referido no número anterior, os gestores não auferem o abono mensal para despesas de representação a que se refere o n.º 2 nas situações em que o respectivo vencimento mensal ultrapasse o limite fixado pelo n.º 1.
+9 - Nos casos previstos nos artigos 16.º e 17.º, quando se trate de empresas cuja principal função seja a produção de bens e serviços mercantis, incluindo serviços financeiros, e relativamente à qual se encontrem em regime de concorrência no mercado, mediante autorização expressa do membro do Governo responsável pela área das finanças, os gestores podem optar por valor com o limite da remuneração média dos últimos três anos do lugar de origem, aplicado o coeficiente de atualização resultante das correspondentes taxas de variação média anual do índice de preços no consumidor apurado pelo Instituto Nacional de Estatística, devendo ser objeto de despacho fundamentado e publicado no Diário da República.
+
+10 - Nos casos em que seja exercido o direito de opção referido no número anterior, os gestores não auferem o abono mensal para despesas de representação a que se refere o n.º 2 nas situações em que o respetivo vencimento mensal ultrapasse o limite fixado pelo n.º 1.
+
+> Retificado pelo/a [Declaração de Retificação n.º 2/2012 - Diário da República n.º 18/2012, Série I de 2012-01-25](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/2-2012-544418), com efeitos a partir de 2012-01-19.
 
 ###### Artigo 29.º — Remuneração dos administradores não executivos
 
@@ -781,7 +778,7 @@ c) Outras regalias ou benefícios aplicáveis aos demais colaboradores da empres
 
 2 - A graduação dos prémios de gestão tem por base indicadores de gestão, que resultem do desenvolvimento estratégico preconizado para cada empresa, no âmbito do sector em que se insere.
 
-3 - Os indicadores referidos no número anterior são definidos em cada contrato de gestão com base nas orientações estabelecidas ao abrigo do artigo 11.º do [Decreto-Lei n.º 558/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/558-1999-655312), de 17 de Dezembro, e tendo em consideração as situações específicas em causa, designadamente as resultantes da prestação de serviços de interesse geral.
+3 - Os indicadores referidos no número anterior são definidos em cada contrato de gestão com base nas orientações estabelecidas ao abrigo do artigo 11.º do Decreto-Lei n.º 558/99, de 17 de Dezembro, e tendo em consideração as situações específicas em causa, designadamente as resultantes da prestação de serviços de interesse geral.
 
 4 - Nos casos em que se estipularem objectivos de gestão de exigência acrescida, o contrato de gestão pode ainda, excepcionalmente, mediante despacho, fundamentado e publicado no Diário da República, do membro do Governo responsável pela área das finanças, estabelecer um regime específico de prémios de gestão a atribuir quando se verifique o cumprimento total dos objectivos estipulados, o qual não pode exceder metade do total da remuneração anual auferida.
 
@@ -819,7 +816,7 @@ Os gestores públicos gozam dos benefícios sociais conferidos aos trabalhadores
 
 Os gestores públicos beneficiam do regime geral de segurança social, se não optarem por outro que os abranja.
 
-### CAPÍTULO VII — Governo empresarial e transparência
+### Capítulo VII — Governo empresarial e transparência
 
 ###### Artigo 36.º — Ética
 
@@ -831,7 +828,7 @@ Os gestores públicos estão sujeitos às normas de ética aceites no sector de 
 
 2 - O Conselho de Ministros pode fixar, mediante resolução, os princípios e regras a que se refere o artigo anterior que devem ser especialmente observados pelos gestores públicos no exercício das suas funções.
 
-### CAPÍTULO VIII — Disposições finais e transitórias
+### Capítulo VIII — Disposições finais e transitórias
 
 ###### Artigo 38.º — Exercício de funções por beneficiário de complementos de reforma
 
@@ -865,11 +862,11 @@ Em tudo quanto não esteja disposto no presente decreto-lei, aplica-se o Código
 
 a) O Decreto-Lei n.º 464/82, de 9 de Dezembro;
 
-b) As alíneas a) e b) do artigo 3.º e os n.os 3 e 4 do artigo 7.º da [Lei n.º 64/93](https://diariodarepublica.pt/dr/detalhe/lei/64-1993-632407), de 26 de Agosto;
+b) As alíneas a) e b) do artigo 3.º e os n.os 3 e 4 do artigo 7.º da Lei n.º 64/93, de 26 de Agosto;
 
-c) A [Resolução do Conselho de Ministros n.º 29/89](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/29-1989-618336), de 26 de Agosto.
+c) A Resolução do Conselho de Ministros n.º 29/89, de 26 de Agosto.
 
-2 - Até à entrada em vigor do novo regime remuneratório dos dirigentes dos institutos públicos, mantém-se transitoriamente em vigor a [Resolução do Conselho de Ministros n.º 29/89](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/29-1989-618336), de 26 de Agosto, em relação àqueles dirigentes aos quais seja subsidiariamente aplicável o estatuto do gestor público.
+2 - Até à entrada em vigor do novo regime remuneratório dos dirigentes dos institutos públicos, mantém-se transitoriamente em vigor a Resolução do Conselho de Ministros n.º 29/89, de 26 de Agosto, em relação àqueles dirigentes aos quais seja subsidiariamente aplicável o estatuto do gestor público.
 
 ###### Artigo 43.º — Entrada em vigor
 

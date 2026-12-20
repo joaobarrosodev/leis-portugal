@@ -1,0 +1,43 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:1087907740:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/despacho/2026-1192112275",
+ "dre_path": "/dr/detalhe/despacho/5246-2026-1087907740",
+ "source_lastmod": "2026-11-10",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1192117375",
+    "1192112675"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1192117375": {
+   "fragment_id": "1192112375",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 887/2026/2 - Diário da República n.º 201/2026, Série II de 2026-10-16](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/887-2026-1182081779), com efeitos a partir de 2026-01-22."
+   ],
+   "markdown": "Ao abrigo do disposto no n.º 4 do artigo 18.º do Decreto-Lei n.º 44/2002, de 2 de março, na sua redação atual, manda o Almirante Autoridade Marítima Nacional nomear o 23904 Capitão-tenente João Miguel Rosado Gaspar para o cargo de Capitão do Porto de Cascais, com efeitos a 23 de outubro de 2026, em substituição do 22598 Capitão-de-fragata José Manuel Marques Coelho, que fica exonerado do referido cargo naquela data.\n\n> Retificado pelo/a [Declaração de Retificação n.º 887/2026/2 - Diário da República n.º 201/2026, Série II de 2026-10-16](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/887-2026-1182081779), com efeitos a partir de 2026-01-22."
+  },
+  "1192112675": {
+   "fragment_id": "1192112575",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "16-04-2026. - O Almirante Autoridade Marítima Nacional, Jorge Nobre de Sousa, Almirante.\n\n319988725"
+  }
+ },
+ "unavailable_dates": [
+  "2026-04-22"
+ ]
+}

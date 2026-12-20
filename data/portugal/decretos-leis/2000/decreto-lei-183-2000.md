@@ -41,27 +41,19 @@ notes: []
 language: por
 version:
   kind: consolidated
-  label: 'Versão consolidada pelo leis-portugal, sem valor oficial: alterações aplicadas com um LLM e verificadas às cegas'
+  label: Versão consolidada pelo DRE
   language: por
   consolidation_date: '2004-01-01'
 version_history:
   file: decreto-lei-183-2000.versoes.json
-  count: 2
-  source_lastmod: null
+  count: 1
+  source_lastmod: '2026-12-11'
   versions:
-  - date: '2000-08-10'
-    amending: null
-    amending_title: null
-    changes: []
   - date: '2004-01-01'
-    amending: pt:dre:315337:por
-    amending_title: Lei n.º 30-D/2000; Decreto-Lei n.º 324/2003; Declaração de Rectificação n.º 7-S/2000; Declaração de Rectificação
-      n.º 11-A/2000
+    amending: pt:dre:424101:por
+    amending_title: Decreto-Lei n.º 324/2003
     changes:
-    - Altera Artigo 1.º
     - Altera Artigo 7.º
-    - Retifica Artigo 1
-    - Retifica Artigo 8
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/183/2000/08/10/p/dre/pt/html
@@ -74,23 +66,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2000-339847
   metadata_url: https://data.dre.pt/eli/dec-lei/183/2000/08/10/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2000-339847
-  consolidated_url: null
-  retrieved_at: '2026-10-23T02:18:20Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2000-215459674
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2000-215459674
+  retrieved_at: '2026-12-20T10:09:26Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-12-11T00:00:00Z'
 integrity:
-  source_sha256: 3bb0e64dd05947e8fad386922609b69575f4f68f16437f7ddb1e0936a5857bc3
+  source_sha256: 7aee6dab8119c0444c3e2ddcc0e572b8ba18c88c571fa7cf212e0debd8e2b96d
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T02:18:20Z'
-  notes: 'Texto em vigor consolidado pelo leis-portugal com as alterações publicadas em: Lei n.º 30-D/2000; Decreto-Lei n.º
-    324/2003. Método e verificação: consolidacao/README.md e consolidacao/piloto/portugal/decretos-leis/2000/decreto-lei-183-2000.alteracoes.json.
-    Retificações aplicadas com um LLM e verificadas às cegas (consolidacao/retificacoes_llm.py): Declaração de Rectificação
-    n.º 7-S/2000; Declaração de Rectificação n.º 11-A/2000.'
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:09:26Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-183-2000.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -228,20 +218,18 @@ relationships:
 article_structure:
   article_count: 8
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:18:20Z'
+  checked_at: '2026-12-20T10:09:26Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 183/2000
-
-de 10 de Agosto
 
 A morosidade processual é um dos factores que mais afecta a administração da justiça, originando atrasos na resolução dos litígios, perda de eficácia das decisões judiciais e falta de confiança no funcionamento dos tribunais.
 
@@ -273,7 +261,7 @@ No caso de frustração da citação por via postal, deve a secretaria obter inf
 
 Para se assegurar a correcta expedição e entrega da citação por via postal simples exige-se que o oficial de justiça lavre uma cota no processo com a indicação expressa da data e do endereço postal morada para o qual expediu a carta e que o distribuidor postal lavre uma declaração da qual conste a data e o local do depósito da mesma ou das razões que impossibilitaram esse depósito, ficando assim consagrado um sistema de duplo controlo da realização desta modalidade de citação.
 
-É consequentemente alterado o [Decreto-Lei n.º 269/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/269-1998-566629), de 1 de Setembro, com a redacção que lhe foi dada pelo [Decreto-Lei n.º 383/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1999-556239), de 23 de Setembro, diploma relativo à acção especial para cumprimento de obrigação pecuniária emergente de contratos de valor não superior à alçada do tribunal de 1.ª instância e injunção, aplicando-se-lhe igualmente esta nova modalidade de citação.
+É consequentemente alterado o Decreto-Lei n.º 269/98, de 1 de Setembro, com a redacção que lhe foi dada pelo Decreto-Lei n.º 383/99, de 23 de Setembro, diploma relativo à acção especial para cumprimento de obrigação pecuniária emergente de contratos de valor não superior à alçada do tribunal de 1.ª instância e injunção, aplicando-se-lhe igualmente esta nova modalidade de citação.
 
 Na citação por via postal simples, introduz-se uma dilação de 30 dias a contar da data em que aquela se considera efectuada.
 
@@ -369,8 +357,6 @@ c) Enviados através de telecópia ou por correio electrónico, sendo neste últ
 
 5 - Sem prejuízo das disposições legais relativas à petição inicial, a falta de junção do documento referido no número anterior não implica a recusa da peça processual, devendo a parte proceder à sua junção nos 10 dias subsequentes à prática do acto processual, sob pena de aplicação das cominações previstas nas disposições relativas a custas judiciais.
 
-6 - O disposto na primeira parte do n.º 1 não é exigível aos casos em que as partes não tenham constituído mandatário, por o patrocínio judiciário não ser obrigatório.
-
 Artigo 152.º
 
 [...]
@@ -445,11 +431,11 @@ Artigo 238.º
 
 Frustração da citação por via postal
 
-1 - No caso de se frustrar a citação por via postal, a secretaria obterá, oficiosamente, informação sobre a residência, local de trabalho ou, tratando-se de pessoa colectiva ou sociedade, sobre a sede ou local onde funciona normalmente a administração do citando, nas bases de dados dos serviços de identificação civil, da segurança social, da Direcção-Geral dos Impostos e da Direcção-Geral de Viação.
+1 - No caso de se frustrar a citação por via postal, a secretaria obterá informação sobre a residência, local de trabalho ou, tratando-se de pessoa colectiva ou sociedade, sobre a sede ou local onde funciona normalmente a administração do citando, nas bases de dados dos serviços de identificação civil, da segurança social, da Direcção-Geral dos Impostos e da Direcção-Geral de Viação.
 
-2 - Se a residência, local de trabalho, sede ou local onde funciona normalmente a administração do citando, para o qual se endereçou a carta registada com aviso de recepção, coincidir com o local obtido junto de todos os serviços enumerados no número anterior, procede-se à citação por via postal simples, dirigida ao citando e endereçada para esse local, aplicando-se o disposto nos n.os 5 a 7 do artigo 236.º-A.
+2 - Se a residência, local de trabalho, sede ou local onde funciona normalmente a administração do citando, para o qual se endereçou a carta registada com aviso de recepção, coincidir com o local obtido junto de todos os serviços enumerados no número anterior, procede-se à citação por via postal por meio de carta simples, dirigida ao citando e endereçada para esse local, aplicando-se o disposto nos n.os 5 a 7 do artigo 236.º-A.
 
-3 - Se a residência, local de trabalho, sede ou local onde funciona normalmente a administração do citando, para o qual se endereçou a citação, não coincidir com o local obtido nas bases de dados de todos os serviços enumerados no n.º 1, ou se nestas constarem várias residências, locais de trabalho ou sedes, procede-se à citação por via postal simples para cada um desses locais.
+3 - Se a residência, local de trabalho, sede ou local onde funciona normalmente a administração do citando, para o qual se endereçou a carta registada com aviso de recepção ou a carta simples, não coincidir com o local obtido nas bases de dados de todos os serviços enumerados no n.º 1, ou se nestas constarem várias residências, locais de trabalho ou sedes, será expedida uma carta simples para cada um desses locais.
 
 Artigo 239.º
 
@@ -507,7 +493,7 @@ b) ...
 
 2 - ...
 
-3 - Quando o réu haja sido citado para a causa no estrangeiro, ou a citação haja sido edital ou por via postal simples, a dilação é de 30 dias.
+3 - Quando o réu haja sido citado para a causa no estrangeiro, ou a citação haja sido edital ou por via postal simples ao abrigo do disposto no artigo 236.º-A, a dilação é de 30 dias.
 
 4 - ...
 
@@ -515,7 +501,7 @@ Artigo 257.º
 
 [...]
 
-1 - As notificações que tenham por fim chamar ao tribunal testemunhas, peritos e outras pessoas com intervenção acidental na causa são feitas mediante expedição de carta simples, indicando-se a data, o local e o fim da comparência, com cumprimento do disposto nos n.os 5 e 6 do artigo 236.º-A.
+1 - As notificações que tenham por fim chamar ao tribunal testemunhas, peritos e outras pessoas com intervenção acidental na causa são feitas mediante expedição de carta simples, indicando-se a data, o local e o fim da comparência.
 
 2 - ...
 
@@ -553,7 +539,7 @@ Artigo 474.º
 
 [...]
 
-A secretaria recusa o recebimento da petição inicial indicando por escrito o fundamento da rejeição quando ocorrer algum dos seguintes factos:
+1 - A secretaria recusa o recebimento da petição inicial indicando por escrito o fundamento da rejeição, quando ocorrer algum dos seguintes factos:
 
 a) ...
 
@@ -561,17 +547,17 @@ b) ...
 
 c) Não indique o domicílio profissional do mandatário judicial;
 
-d) [Anterior alínea c).];
+d) [Anterior alínea c).]
 
-e) [Anterior alínea d).];
+e) [Anterior alínea d).]
 
 f) Não tenha sido junto o documento comprovativo do prévio pagamento da taxa de justiça inicial ou o documento que ateste a concessão de apoio judiciário, excepto no caso previsto no n.º 4 do artigo 467.º;
 
-g) [Anterior alínea e)];
+g) [Anterior alínea e).]
 
-h) [Anterior alínea f)];
+h) [Anterior alínea f).]
 
-i) [Anterior alínea g)].
+i) [Anterior alínea g).]
 
 Artigo 476.º
 
@@ -661,19 +647,21 @@ f) Depoimento reduzido a escrito, nos termos do artigo 639.º;
 
 g) Inquirição por telefone, ao abrigo do disposto no artigo 639.º-B.
 
+h) ...
+
 Artigo 623.º
 
 Inquirição por teleconferência
 
 1 - As testemunhas residentes fora do círculo judicial, ou da respectiva ilha, no caso das Regiões Autónomas, são apresentadas pelas partes, nos termos do n.º 2 do artigo 628.º, quando estas assim o tenham declarado aquando do seu oferecimento, ou são ouvidas por teleconferência na própria audiência e a partir do tribunal da comarca da área da sua residência ou, caso nesta não existam ainda os meios necessários para tanto, a partir do tribunal da sede do círculo judicial da sua residência.
 
-2 - O tribunal onde corre a causa comunicará e indagará junto do tribunal onde a testemunha prestará depoimento do dia e da hora para a sua inquirição e, quando for agendada a data da sua realização, notificará a referida testemunha da data, hora e local da mesma mediante via postal simples, com cumprimento do disposto nos n.os 5 e 6 do artigo 236.º-A.
+2 - O tribunal onde corre a causa comunicará e indagará junto do tribunal onde a testemunha prestará depoimento, do dia e da hora para a sua inquirição e, quando for agendada a data da sua realização, notificará a referida testemunha da data, hora e local da mesma mediante via postal simples.
 
 3 - No dia da inquirição, a testemunha identifica-se perante o funcionário judicial do tribunal onde o depoimento é prestado, mas a partir desse momento a inquirição é efectuada perante o tribunal da causa e os mandatários das partes, via teleconferência, sem necessidade de intervenção do juiz do tribunal onde o depoimento é prestado.
 
 4 - As testemunhas residentes no estrangeiro são inquiridas por teleconferência sempre que no local da sua residência existam os meios técnicos necessários.
 
-5 - Nas causas pendentes em tribunais sediados nas áreas metropolitanas de Lisboa e do Porto não existirá inquirição por teleconferência quando a testemunha a inquirir resida na respectiva circunscrição, ressalvando-se os casos previstos no artigo 639.º-B.
+5 - Nas causas pendentes em tribunais sediados nas áreas metropolitanas de Lisboa e do Porto não se expedirá carta precatória nem existirá inquirição por teleconferência quando a testemunha a inquirir resida na respectiva circunscrição, ressalvando-se os casos previstos no artigo 639.º-B.
 
 Artigo 629.º
 
@@ -681,19 +669,19 @@ Artigo 629.º
 
 1 - ...
 
-2 - A falta de alguma testemunha não é motivo de adiamento, sendo as testemunhas presentes ouvidas, sem prejuízo do disposto na primeira parte do artigo 634.º, mesmo que tal implique a alteração da ordem em que estiverem mencionadas no rol, podendo, nesse caso, qualquer das partes requerer a gravação da audiência logo após a abertura da mesma.
+2 - A falta de alguma testemunha não é motivo de adiamento, sendo as testemunhas presentes ouvidas, mesmo que tal implique a alteração da ordem em que estiverem mencionadas no rol ou a enunciada na primeira parte do n.º 1 do artigo 634.º, podendo nesse caso qualquer das partes requerer a gravação da audiência logo após a abertura da mesma.
 
 3 - No caso da parte não prescindir de alguma testemunha faltosa, observar-se-á o seguinte:
 
-a) Se ocorrer impossibilidade definitiva para depor, posterior à sua indicação, a parte tem a faculdade de a substituir;
+a) ...
 
 b) Se a impossibilidade for meramente temporária, a parte pode substituí-la ou, se não for possível depor ao abrigo do disposto nos artigos 639.º e 639.º-B e o tribunal reconhecer que existe grave inconveniente para a descoberta da verdade na sua não audição, a inquirição é adiada`, marcando-se de imediato a continuação num prazo que se afigurar razoável, nunca excedente a 30 dias;
 
-c) Se tiver mudado de residência depois de oferecida, pode a parte substituí-la ou requerer ao juiz que determine a sua inquirição nos termos do artigo 623.º;
+c) Se tiver mudado de residência depois de oferecida, pode a parte substituí-la ou requerer ao juiz que determine a sua inquirição nos termos do n.º 3 do artigo 623.º;
 
 d) Se não tiver sido notificada, devendo tê-lo sido, ou se deixar de comparecer por outro impedimento legítimo, poderá aplicar-se o regime previsto nos artigos 639.º e 639.º-B ou adiar-se a inquirição, marcando-se de imediato a sua realização para um dos 30 dias seguintes;
 
-e) Se faltar sem motivo justiticado e não for encontrada para vir depor nos termos do número seguinte, pode ser substituída.
+e) ...
 
 4 - (Anterior n.º 3.)
 
@@ -753,7 +741,7 @@ d) Se faltar algum dos advogados que tenha comunicado a impossibilidade da sua c
 
 2 - No caso previsto na alínea a) do número anterior, se for impossível constituir o tribunal colectivo e alguma das partes tiver prescindido da sua intervenção, qualquer das partes pode requerer a gravação da audiência logo após a abertura da mesma.
 
-3 - Não é admissível o acordo das partes, nem pode adiar-se a audiência por mais do que uma vez, excepto no caso previsto na alínea a) do n.º 1.
+3 - Não é admissível o adiamento por acordo das partes, nem pode adiar-se a audiência por mais do que uma vez, excepto no caso previsto na alínea a) do número anterior.
 
 4 - Não se verificando o circunstancialismo previsto na parte final da alínea b) do n.º 1, a audiência deve iniciar-se com a produção das provas que puderem de imediato produzir-se, sendo interrompida antes de iniciados os debates, designando-se logo dia para continuar decorrido o tempo necessário para exame do documento, interrupção essa que não pode ir além dos 10 dias.
 
@@ -798,12 +786,6 @@ Artigo 796.º
 6 - ...
 
 7 - A sentença, julgando a matéria de facto e de direito, é sucintamente fundamentada e logo ditada para a acta.»
-
-> Alterado pelo/a [Lei n.º 30-D/2000](https://diariodarepublica.pt/dr/detalhe/lei/30-d-2000-315337), publicado em 2000-12-20.
-
-> Retificado pelo/a [Declaração de Rectificação n.º 11-A/2000](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/11-a-2000-235761), publicado em 2000-09-30.
-
-> Retificado pelo/a [Declaração de Rectificação n.º 7-S/2000](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/7-s-2000-336713), publicado em 2000-08-31.
 
 ###### Artigo 2.º — Aditamentos ao Código de Processo Civil
 
@@ -873,9 +855,9 @@ Inquirição por acordo das partes
 
 O livro II, título I, capítulo I, divisão III, do Código de Processo Civil passa a integrar a subdivisão I («Notificações da secretaria»), que abrangerá os artigos 253.º a 260.º, e a subdivisão II («Notificações entre os mandatários das partes»), que compreenderá o artigo 260.º-A.
 
-###### Artigo 4.º — Alterações ao [Decreto-Lei n.º 269/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/269-1998-566629), de 1 de Setembro
+###### Artigo 4.º — Alterações ao Decreto-Lei n.º 269/98, de 1 de Setembro
 
-Os artigos 1.º-A e 12.º-A do [Decreto-Lei n.º 269/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/269-1998-566629), de 1 de Setembro, na redacção que lhe foi dada pelo [Decreto-Lei n.º 383/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1999-556239), de 23 de Setembro, passam a ter a seguinte redacção:
+Os artigos 1.º-A e 12.º-A do Decreto-Lei n.º 269/98, de 1 de Setembro, na redacção que lhe foi dada pelo Decreto-Lei n.º 383/99, de 23 de Setembro, passam a ter a seguinte redacção:
 
 «Artigo 1.º-A
 
@@ -899,9 +881,9 @@ Até ao dia 30 de Novembro de 2000, as entidades prestadoras de serviços vincul
 
 ###### Artigo 7.º — Disposições finais e transitórias
 
-1 - (Revogado.)
+1 - (Revogado).
 
-2 - (Revogado.)
+2 - (Revogado).
 
 3 - O regime estabelecido no presente diploma é imediatamente aplicado aos processos pendentes em que a citação do réu ou de terceiros ainda não tenha sido efectuada ou ordenada.
 
@@ -917,11 +899,11 @@ Até ao dia 30 de Novembro de 2000, as entidades prestadoras de serviços vincul
 
 9 - A lei nova é imediatamente aplicável às causas de adiamentos das audiências.
 
-> Alterado pelo/a [Decreto-Lei n.º 324/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2003-424101), publicado em 2003-12-27.
+> Alterado pelo/a [Decreto-Lei n.º 324/2003 - Diário da República n.º 298/2003, Série I-A de 2003-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2003-424101), em vigor a partir de 2004-01-01.
 
 ###### Artigo 8.º — Entrada em vigor
 
-O presente diploma entra em vigor no dia 1 de Janeiro de 2001, com excepção do artigo 6.º, cuja vigência se inicia no dia subsequente ao da sua publicação.
+O presente diploma entra em vigor no dia 1 de Janeiro de 2001.
 
 Visto e aprovado em Conselho de Ministros de 7 de Julho de 2000. - António Manuel de Oliveira Guterres - Jorge Paulo Sacadura Almeida Coelho - António Luís Santos Costa.
 

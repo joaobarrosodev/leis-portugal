@@ -39,10 +39,20 @@ legal_status: in_force
 notes: []
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2003-08-09'
+version_history:
+  file: portaria-81-2001.versoes.json
+  count: 1
+  source_lastmod: '2026-12-14'
+  versions:
+  - date: '2003-08-09'
+    amending: pt:dre:652968:por
+    amending_title: Portaria n.º 709/2003
+    changes:
+    - Altera 1.º
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/port/81/2001/02/08/p/dre/pt/html
@@ -55,20 +65,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/81-2001-319908
   metadata_url: https://data.dre.pt/eli/port/81/2001/02/08/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/81-2001-319908
-  consolidated_url: null
-  retrieved_at: '2026-10-23T14:34:39Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2001-1003479142
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2001-1003479142
+  retrieved_at: '2026-12-20T10:09:31Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-12-14T00:00:00Z'
 integrity:
-  source_sha256: 1165f35e90384dc96821f0c1185e63fb30a87cd888a4ef63222711740786fc95
+  source_sha256: 4cdccdcf52e85a67a5ec99fc89be95e3838c64860712248cf6f4ed1323d44a18
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T14:34:39Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:09:31Z'
+  notes: 1 versão(ões); histórico completo em portaria-81-2001.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -123,24 +134,22 @@ relationships:
   label: null
   source: http://data.dre.pt/eli/port/1206/1997/11/29/p/dre
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T14:34:39Z'
+  checked_at: '2026-12-20T10:09:31Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 81/2001
 
-de 8 de Fevereiro
-
-O [Decreto-Lei n.º 425/86](https://diariodarepublica.pt/dr/detalhe/decreto-lei/425-1986-210810), de 27 de Dezembro, veio, no desenvolvimento da previsão do artigo 38.º da [Lei n.º 31/86](https://diariodarepublica.pt/dr/detalhe/lei/31-1986-218957), de 29 de Agosto, estabelecer os requisitos de criação de centros de arbitragem com natureza institucionalizada.
+O Decreto-Lei n.º 425/86, de 27 de Dezembro, veio, no desenvolvimento da previsão do artigo 38.º da Lei n.º 31/86, de 29 de Agosto, estabelecer os requisitos de criação de centros de arbitragem com natureza institucionalizada.
 
 O artigo 4.º do citado decreto-lei impõe ao Ministro da Justiça a publicação, anualmente actualizada, da lista das entidades autorizadas a realizarem arbitragens voluntárias institucionalizadas.
 
@@ -148,13 +157,15 @@ Havendo que proceder à referida actualização, aproveita-se para, de forma sis
 
 Nestes termos:
 
-Manda o Governo, pelo Ministro da Justiça, ao abrigo do disposto no n.º 1 do artigo 4.º do [Decreto-Lei n.º 425/86](https://diariodarepublica.pt/dr/detalhe/decreto-lei/425-1986-210810), de 27 de Dezembro, o seguinte:
+Manda o Governo, pelo Ministro da Justiça, ao abrigo do disposto no n.º 1 do artigo 4.º do Decreto-Lei n.º 425/86, de 27 de Dezembro, o seguinte:
 
-1.º São as seguintes as entidades autorizadas para a realização de arbitragens voluntárias institucionalizadas:
+###### 1.º
+
+São as seguintes as entidades autorizadas para a realização de arbitragens voluntárias institucionalizadas:
 
 1) Associação Comercial de Lisboa - Câmara de Comércio e Indústria Portuguesa e Associação Comercial do Porto - Câmara de Comércio e Indústria do Porto, autorizadas, pelo despacho ministerial n.º 26/87, de 9 de Março, a criar um centro com âmbito nacional tendo como objecto quaisquer litígios em matéria comercial, sediado na Associação Comercial de Lisboa - Câmara de Comércio e Indústria Portuguesa, Rua das Portas de Santo Antão, 89, 1169-022 Lisboa;
 
-2) Faculdade de Ciências Humanas da Universidade Católica Portuguesa, autorizada, pelo despacho ministerial n.º 30/87, de 9 de Março, a criar, no seu Centro de Estudos Aplicados (CEA), um centro com âmbito nacional e com carácter geral, sediado na Universidade Católica Portuguesa - CEA, Palma de Cima, 1600 Lisboa;
+2) Faculdade de Ciências Humanas da UUniversidade Católica Portuguesa, autorizada, pelo despacho ministerial n.º 5285/2003, de 7 de Março, a criar um centro de âmbito nacional e com carácter geral, substituindo na sua titularidade o Centro de Estudos Aplicados, da Faculdade de Ciências Humanas, na sequência do despacho ministerial n.º 30/87, de 9 de Março, ficando sediado na Universidade Católica, Palma de Cima, 1649-023 Lisboa;
 
 3) Drs. Manuel Mendes Gonçalves, Artur Manuel Fernandes Gonçalves e Carlos Maria Romba Teixeira Martins, advogados, com escritório em Loulé, sendo o primeiro o responsável pelo centro, o qual contará com o apoio administrativo e de funcionamento da Câmara Municipal de Loulé, autorizados, pelo despacho ministerial n.º 84/87, de 11 de Maio, a criar um centro de âmbito circunscrito ao distrito de Faro e sediado em Loulé;
 
@@ -164,7 +175,7 @@ Manda o Governo, pelo Ministro da Justiça, ao abrigo do disposto no n.º 1 do a
 
 6) ICA - Instituto de Conciliação e Arbitragem, associação constituída por escritura pública de 17 de Junho de 1988, autorizada, por despacho ministerial de 26 de Setembro de 1988, a criar um centro de arbitragem, sediado na Rua de Ceuta, 118, 2.º, na cidade do Porto;
 
-7) Serviço Regional de Conciliação e Arbitragem do Trabalho, criado pelo [Decreto Legislativo Regional n.º 24/88/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/24-1988-374669), de 19 de Maio, autorizado, por despacho ministerial de 3 de Fevereiro de 1989, a criar um centro de arbitragem no âmbito dos litígios laborais e com cobertura em todo o território da Região Autónoma dos Açores, sediado na cidade de Ponta Delgada;
+7) Serviço Regional de Conciliação e Arbitragem do Trabalho, criado pelo Decreto Legislativo Regional n.º 24/88/A, de 19 de Maio, autorizado, por despacho ministerial de 3 de Fevereiro de 1989, a criar um centro de arbitragem no âmbito dos litígios laborais e com cobertura em todo o território da Região Autónoma dos Açores, sediado na cidade de Ponta Delgada;
 
 8) Associação Centro de Arbitragem de Conflitos de Consumo da Cidade de Lisboa, autorizada, pelo despacho ministerial n.º 20/93, de 4 de Maio, a criar um centro de arbitragem de carácter especializado tendo como objectivo a resolução de pequenos conflitos de consumo originados pela aquisição de bens ou serviços e com cobertura na área do município de Lisboa e sede no Mercado do Chão do Loureiro, Largo do Chão do Loureiro, 1100-145 Lisboa;
 
@@ -202,6 +213,10 @@ Manda o Governo, pelo Ministro da Justiça, ao abrigo do disposto no n.º 1 do a
 
 25) Associação Portuguesa de Seguradores (APS), Associação Portuguesa para a Defesa do Consumidor (DECO) e o Automóvel Clube de Portugal (ACP), autorizados, pelo despacho do Secretário de Estado da Justiça n.º 25380/2000, de 24 de Novembro, a criarem um centro de arbitragens voluntárias institucionalizado, denominado Centro de Informação, Mediação e Arbitragem de Seguros Automóveis (CIMASA), de âmbito nacional e com competência para dirimir litígios emergentes de acidentes de viação dos quais resultem unicamente danos materiais, compreendendo ainda a respectiva informação, mediação e conciliação.
 
-2.º A presente portaria revoga a [Portaria n.º 1206/97](https://diariodarepublica.pt/dr/detalhe/portaria/1206-1997-406352), de 6 de Novembro, publicada no Diário da República, 1.ª série-B, n.º 277, de 29 de Novembro de 1997.
+> Alterado pelo/a [Portaria n.º 709/2003 - Diário da República n.º 178/2003, Série I-B de 2003-08-04](https://diariodarepublica.pt/dr/detalhe/portaria/709-2003-652968), em vigor a partir de 2003-08-09.
+
+###### 2.º
+
+A presente portaria revoga a Portaria n.º 1206/97, de 6 de Novembro, publicada no Diário da República, 1.ª série-B, n.º 277, de 29 de Novembro de 1997.
 
 Pelo Ministro da Justiça, Diogo Campos Barradas de Lacerda Machado, Secretário de Estado da Justiça, em 23 de Janeiro de 2001.

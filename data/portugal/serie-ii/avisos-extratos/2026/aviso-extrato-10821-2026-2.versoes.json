@@ -1,0 +1,49 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:1118713738:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/aviso-extrato/2026-1200633875",
+ "dre_path": "/dr/detalhe/aviso-extrato/10821-2026-1118713738",
+ "source_lastmod": "2026-11-26",
+ "versions": [
+  {
+   "date": "2026-05-12",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1200634375"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1200634375",
+    "1200634275"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1200634375": {
+   "fragment_id": "1200633975",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 532/2026/2 - Diário da República n.º 118/2026, Série II de 2026-06-22](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/532-2026-1134399064), com efeitos a partir de 2026-05-12."
+   ],
+   "markdown": "Em cumprimento do disposto na alínea c) do n.º 1 do artigo 4.º da Lei n.º 35/2014, de 20 de junho, torna-se público que, por despacho da Senhora Diretora-geral da Autoridade Tributária e Aduaneira, foi renovada a comissão de serviço da inspetora tributária e aduaneira Maria Helena de Jesus Vaz, no cargo de diretora de serviços, da Direção de Serviços do Imposto sobre o Rendimento das Pessoas Singulares (DSIRS), ao abrigo do disposto no artigo 23.º da Lei n.º 2/2004, de 15 de janeiro, alterada e republicada pela Lei n.º 64/2011, de 22 de dezembro, com a última redação introduzida pela Lei n.º 128/2015, de 3 de setembro, com início de efeitos a 01.07.2026.\n\n> Retificado pelo/a [Declaração de Retificação n.º 532/2026/2 - Diário da República n.º 118/2026, Série II de 2026-06-22](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/532-2026-1134399064), com efeitos a partir de 2026-05-12."
+  },
+  "1200634275": {
+   "fragment_id": "1200634175",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "4 de maio de 2026. - A Diretora de Serviços, Maria João Rocha.\n\n319994848"
+  }
+ }
+}

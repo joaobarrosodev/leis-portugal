@@ -157,7 +157,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/237-a/2006/p/cons/20250723/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175
-  retrieved_at: '2026-10-22T11:41:41Z'
+  retrieved_at: '2026-12-20T10:22:10Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -168,7 +168,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:41:41Z'
+  generated_at: '2026-12-20T10:22:10Z'
   notes: 6 versão(ões); histórico completo em decreto-lei-237-a-2006.versoes.json.
 reuse:
   status: permitted
@@ -269,7 +269,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:41:41Z'
+  checked_at: '2026-12-20T10:22:10Z'
   warnings: []
   errors: []
 ---
@@ -1705,6 +1705,8 @@ c) Resida legalmente em território português nos três anos imediatamente ante
 d) Resida legalmente em território português nos cinco anos imediatamente anteriores ao pedido.
 
 6 - A residência legal no território português e o conhecimento da língua portuguesa são comprovados nos termos do artigo 25.º
+
+> Nota: [Acórdão do Tribunal Constitucional n.º 522/2025 - Diário da República n.º 140/2025, Série I de 2025-07-23](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/522-2025-925934039) Declara a ilegalidade, com força obrigatória geral, da norma constante do n.º 1, do presente artigo, na parte em que dispõe sobre o momento inicial da contagem do prazo da propositura da ação judicial para efeito de oposição à aquisição da nacionalidade por efeito da vontade, por violação do disposto no artigo 10.º da Lei n.º 37/81, de 3 de outubro (Lei da Nacionalidade), na redação dada pela Lei Orgânica n.º 2/2006, de 17 abril, com efeitos a partir de 15 de dezembro de 2006.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 26/2022 - Diário da República n.º 55/2022, Série I de 2022-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2022-180657814), em vigor a partir de 2022-04-15
 

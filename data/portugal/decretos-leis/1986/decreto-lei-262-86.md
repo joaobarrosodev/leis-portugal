@@ -708,7 +708,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/262/1986/p/cons/20231205/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1986-34443975
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1986-34443975
-  retrieved_at: '2026-10-22T13:59:25Z'
+  retrieved_at: '2026-12-20T10:15:28Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2026-10-06T00:00:00Z'
@@ -719,7 +719,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:59:25Z'
+  generated_at: '2026-12-20T10:15:28Z'
   notes: 44 versão(ões); histórico completo em decreto-lei-262-86.versoes.json.
 reuse:
   status: permitted
@@ -1102,7 +1102,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:59:25Z'
+  checked_at: '2026-12-20T10:15:28Z'
   warnings: []
   errors: []
 ---
@@ -1254,6 +1254,12 @@ Salienta-se, neste capítulo, a possibilidade oferecida a uma sociedade com sede
 Assim:
 
 O Governo decreta nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o seguinte:
+
+> Alterado pelo/a [Acórdão do Tribunal Constitucional n.º 774/2019 - Diário da República n.º 18/2020, Série I de 2020-01-27](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/774-2019-128515584).
+
+> Rectificado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 280/87 - Diário da República n.º 154/1987, Série I de 1987-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-1987-420068), em vigor a partir de 1987-07-13
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 276/1986, Suplemento n.º 1, Série I de 1986-11-29](https://diariodarepublica.pt/dr/detalhe/declaracao/1986-578311), em vigor a partir de 1986-11-29
 
 ###### Artigo 1.º — (Aprovação do Código das Sociedades Comerciais)
 
@@ -8370,6 +8376,8 @@ b) Nos restantes casos, se o contrato de sociedade o estabelecer.
 4 - A autorização a que se refere o número anterior deve definir o regime de acesso a informação sensível por parte do administrador.
 
 5 - Aplica-se o disposto nos n.os 2, 5 e 6 do artigo 254.º
+
+> Nota: [III - Decisão, Acórdão do Tribunal Constitucional n.º 774/2019 - Diário da República n.º 18/2020, Série I de 2020-01-27](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/774-2019-128515584) Declara a inconstitucionalidade, com força obrigatória geral, da norma constante do n.º 2 do artigo 398.º do Código das Sociedades Comerciais, aprovado pelo Decreto-Lei n.º 262/86, de 2 de setembro, na parte em que determina a extinção do contrato de trabalho, celebrado há menos de um ano, de titular que seja designado administrador da sociedade empregadora, por violação do disposto na alínea d) do artigo 55.º e na alínea a) do n.º 2 do artigo 57.º da Constituição, na redação vigente à data em que a norma foi editada (Lei Constitucional n.º 1/82, de 30 de setembro). Esta Declaração de inconstitucionalidade produz efeitos a partir de 27 de janeiro de 2020.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
 

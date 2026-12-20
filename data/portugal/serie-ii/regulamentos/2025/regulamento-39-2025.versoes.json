@@ -1,0 +1,43 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:902793265:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/regulamento/2025-1170421375",
+ "dre_path": "/dr/detalhe/regulamento/39-2025-902793265",
+ "source_lastmod": "2026-09-15",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1170421575",
+    "1170423775"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1170421575": {
+   "fragment_id": "1170421475",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "| ![A imagem não se encontra disponível.](https://dre.pt/application/file/902793342) |\n| --- |\n\n| ![A imagem não se encontra disponível.](https://dre.pt/application/file/902793343) |\n| --- |\n\n| ![A imagem não se encontra disponível.](https://dre.pt/application/file/902793344) |\n| --- |\n\n| ![A imagem não se encontra disponível.](https://dre.pt/application/file/902793345) |\n| --- |\n\n| ![A imagem não se encontra disponível.](https://dre.pt/application/file/902793346) |\n| --- |\n\n| ![A imagem não se encontra disponível.](https://dre.pt/application/file/902793347) |\n| --- |\n\n| ![A imagem não se encontra disponível.](https://dre.pt/application/file/902793348) |\n| --- |\n\n| ![A imagem não se encontra disponível.](https://dre.pt/application/file/902793349) |\n| --- |"
+  },
+  "1170423775": {
+   "fragment_id": "1170421675",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 159/2025/2 - Diário da República n.º 30/2025, Série II de 2025-02-12](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/159-2025-907095400), com efeitos a partir de 2025-01-10."
+   ],
+   "markdown": "16 de dezembro de 2024. - O Conselho de Administração: Pedro Verdelho, presidente - Ricardo Loureiro, vogal - Isabel Apolinário, vogal.\n\n318501586\n\n> Retificado pelo/a [Declaração de Retificação n.º 159/2025/2 - Diário da República n.º 30/2025, Série II de 2025-02-12](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/159-2025-907095400), com efeitos a partir de 2025-01-10."
+  }
+ },
+ "unavailable_dates": [
+  "2025-01-09"
+ ]
+}

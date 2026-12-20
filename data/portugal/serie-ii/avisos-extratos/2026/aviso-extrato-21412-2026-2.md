@@ -31,10 +31,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: aviso-extrato-21412-2026-2.versoes.json
+  count: 1
+  source_lastmod: '2026-09-17'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: null
@@ -47,20 +57,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/aviso-extrato/21412-2026-1164055351
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/aviso-extrato/21412-2026-1164055351
-  consolidated_url: null
-  retrieved_at: '2026-10-26T13:40:32Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/aviso-extrato/2026-1171034975
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/aviso-extrato/2026-1171034975
+  retrieved_at: '2026-12-20T09:52:37Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-09-17T00:00:00Z'
 integrity:
-  source_sha256: 27436a718b18f8f5d7f7700a4df455a8e70d683d4cf991186fb6941c113173f6
+  source_sha256: 03b396e7e9f3c0869c04e80db6850e22566426e647b4775c42b85f47d8854ecf
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-26T13:40:32Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:52:37Z'
+  notes: 1 versão(ões); histórico completo em aviso-extrato-21412-2026-2.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -76,24 +87,26 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-26T13:40:32Z'
+  checked_at: '2026-12-20T09:52:37Z'
   warnings: []
   errors: []
 ---
 
 # Aviso (extrato) n.º 21412/2026/2
 
-Nos termos do disposto nos números 3 e 4 do artigo 25.º da portaria 233/2022, de 9 de setembro, torna-se público que foi homologada, por despacho datado de 25 de agosto de 2026, da Senhora Diretora do Agrupamento de Escolas Dr. Alberto Iria, a Lista Unitária de Ordenação Final dos candidatos ao procedimento concursal comum para o preenchimento de um posto de trabalho na carreira e categoria de Técnico Superior - Educador Social, na modalidade de contrato de trabalho em funções públicas por tempo indeterminado, aberto pelo [Aviso (extrato) n.º 14365/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/14365-2026-1130701993), publicado na 2.ª série do Diário da República, n.º 111, de 11 de junho de 2026 e pelo respetivo Aviso Integral divulgado na Bolsa de Emprego Público (BEP), com o código OE202606/0664.
+Nos termos do disposto nos números 3 e 4 do artigo 25.º da portaria 233/2022, de 9 de setembro, torna-se público que foi homologada, por despacho datado de 26 de agosto de 2026, da Senhora Diretora do Agrupamento de Escolas Dr. Alberto Iria, a Lista Unitária de Ordenação Final dos candidatos ao procedimento concursal comum para o preenchimento de um posto de trabalho na carreira e categoria de Técnico Superior - Educador Social, na modalidade de contrato de trabalho em funções públicas por tempo indeterminado, aberto pelo Aviso (extrato) n.º 14365/2026/2, publicado na 2.ª série do Diário da República, n.º 111, de 11 de junho de 2026 e pelo respetivo Aviso Integral divulgado na Bolsa de Emprego Público (BEP), com o código OE202606/0664.
 
 A Lista Unitária de Ordenação Final homologada encontra-se afixada em local visível e público nas instalações da Escola Básica Dr. Alberto Iria, escola sede do Agrupamento de Escolas Dr. Alberto Iria, e disponibilizada na página eletrónica do Agrupamento, em www.agrupalbertoiria.edu.pt.
 
 Nos termos do n.º 3 do artigo 25.º da portaria n.º 233/2022, de 9 de setembro, todos os candidatos foram notificados do ato de homologação da Lista Unitária de Ordenação Final.
+
+> Retificado pelo/a [Declaração de Retificação n.º 767/2026/2 - Diário da República n.º 172/2026, Série II de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/767-2026-1166829598), com efeitos a partir de 2026-08-31.
 
 26 de agosto de 2026. - A Diretora do Agrupamento de Escolas Dr. Alberto Iria, Ema Carla Mendes da Conceição Salero.
 

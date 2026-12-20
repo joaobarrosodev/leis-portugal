@@ -41,11 +41,11 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2001-12-15'
+  consolidation_date: '2003-08-21'
 version_history:
   file: decreto-lei-222-96.versoes.json
-  count: 2
-  source_lastmod: '2026-11-19'
+  count: 5
+  source_lastmod: '2026-12-11'
   versions:
   - date: '1999-04-05'
     amending: pt:dre:138781:por
@@ -58,6 +58,24 @@ version_history:
     amending_title: Decreto-Lei n.º 315/2001
     changes:
     - Altera Artigo 16.º
+  - date: '2002-10-31'
+    amending: pt:dre:425885:por
+    amending_title: Decreto-Lei n.º 224/2002
+    changes:
+    - Altera Artigo 9.º
+    - Altera Artigo 36.º
+    - Revoga Artigo 40.º
+  - date: '2003-01-23'
+    amending: pt:dre:176336:por
+    amending_title: Decreto-Lei n.º 10/2003
+    changes:
+    - Altera Artigo 9.º
+    - Revoga Artigo 33.º
+  - date: '2003-08-21'
+    amending: pt:dre:654681:por
+    amending_title: Decreto-Lei n.º 186/2003
+    changes:
+    - Revoga Diploma
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/222/1996/11/25/p/dre/pt/html
@@ -72,19 +90,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/222/1996/11/25/p/dre/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1996-1024687766
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1996-1024687766
-  retrieved_at: '2026-11-23T16:13:22Z'
+  retrieved_at: '2026-12-20T10:09:21Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
-  source_modified_at: '2026-11-19T00:00:00Z'
+  source_modified_at: '2026-12-11T00:00:00Z'
 integrity:
-  source_sha256: 1806316328b3a72eba5dc721cd05a0005165966e6304c9417e7ccf2ad3b30756
+  source_sha256: d3e835db677fff924f2da701a89f07fdd127a33bb0daa1baf59bc9c815c5e668
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-11-23T16:13:22Z'
-  notes: 2 versão(ões); histórico completo em decreto-lei-222-96.versoes.json.
+  generated_at: '2026-12-20T10:09:21Z'
+  notes: 5 versão(ões); histórico completo em decreto-lei-222-96.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -176,6 +194,21 @@ relationships:
     \0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/decreto-lei/224-2002-425885
   date: '2002-10-20'
+- type: amended_by
+  target: pt:dre:425885:por
+  label: Altera Artigo 9.º; Altera Artigo 36.º; Revoga Artigo 40.º
+  source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/224-2002-425885
+  date: '2002-10-30'
+- type: amended_by
+  target: pt:dre:176336:por
+  label: Altera Artigo 9.º; Revoga Artigo 33.º
+  source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2003-176336
+  date: '2003-01-18'
+- type: amended_by
+  target: pt:dre:654681:por
+  label: Revoga Diploma
+  source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681
+  date: '2003-08-20'
 - type: cites
   target: pt:dre:401756:por
   label: null
@@ -211,7 +244,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-11-23T16:13:22Z'
+  checked_at: '2026-12-20T10:09:21Z'
   warnings: []
   errors: []
 ---
@@ -266,11 +299,17 @@ h) À articulação das actividades do âmbito do Ministério da Economia, sendo
 
 Assim, nos termos do n.º 2 do artigo 201.º da Constituição, o Governo decreta o seguinte:
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 ### Capítulo I — Natureza e atribuições
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
 
 ###### Artigo 1.º — Natureza
 
 O Ministério da Economia é o departamento governamental responsável pela concepção, execução e avaliação das políticas específicas definidas pelo Governo para as actividades económicas de produção de bens e serviços, incluindo as indústrias extractiva, transformadora e da construção, as actividades de serviços às empresas, a energia, o comércio e o turismo, bem como das políticas genéricas de promoção e apoio ao investimento e desenvolvimento empresarial, visando a sua competitividade e internacionalização, em estreita coordenação com os outros domínios relevantes da acção do Governo.
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
 
 ###### Artigo 2.º — Atribuições
 
@@ -298,9 +337,15 @@ j) Desenvolver uma acção concertada e sustentada que consolide a política de 
 
 l) Desenvolver as acções de inspecção das actividades económicas, com vista à defesa da qualidade e segurança dos produtos e serviços e disciplinando a concorrência.
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 ### Capítulo II — Estrutura
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 #### Secção I — Da estrutura geral
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
 
 ###### Artigo 3.º — Organismos e serviços
 
@@ -309,6 +354,8 @@ l) Desenvolver as acções de inspecção das actividades económicas, com vista
 2 - Sob tutela do Ministro da Economia ou no âmbito do Ministério da Economia funcionam outros organismos.
 
 3 - Junto do Ministério da Economia funciona um auditor jurídico.
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
 
 ###### Artigo 4.º — Dos serviços centrais de coordenação, de apoio e operacionais
 
@@ -328,6 +375,8 @@ f) A Direcção-Geral das Relações Económicas Internacionais;
 
 g) O Gabinete de Estudos e Prospectiva Económica.
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 ###### Artigo 5.º — Serviços de inspecção
 
 São serviços de inspecção:
@@ -335,6 +384,8 @@ São serviços de inspecção:
 a) A Inspecção-Geral das Actividades Económicas;
 
 b) A Inspecção-Geral de Jogos.
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
 
 ###### Artigo 6.º — Órgãos de consulta
 
@@ -344,9 +395,13 @@ a) O Conselho para o Desenvolvimento Económico;
 
 b) Os Conselhos Sectoriais da Indústria, da Construção, da Energia, do Comércio e do Turismo.
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 ###### Artigo 7.º — Serviços regionais do Ministério da Economia
 
 São serviços regionais as delegações regionais do Ministério da Economia.
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
 
 ###### Artigo 8.º — Organismos sob tutela
 
@@ -372,11 +427,13 @@ i) O Gabinete para a Pesquisa e Exploração de Petróleo;
 
 j) As regiões de turismo.
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 ###### Artigo 9.º — Outras entidades no âmbito do Ministério da Economia
 
 Funcionam ainda no âmbito do Ministério da Economia:
 
-a) O Conselho da Concorrência;
+a) [Revogada].
 
 b) O Conselho Nacional da Qualidade;
 
@@ -390,13 +447,23 @@ f) A Comissão de Aplicação de Coimas em Matéria de Publicidade;
 
 g) O Conselho das Garantias Financeiras;
 
-h) A Organização para a Emergência Energética.
+h) [Revogada].
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 10/2003 - Diário da República n.º 15/2003, Série I-A de 2003-01-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2003-176336), em vigor a partir de 2003-01-23.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 224/2002 - Diário da República n.º 251/2002, Série I-A de 2002-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/224-2002-425885), em vigor a partir de 2002-10-31.
 
 ###### Artigo 10.º — Auditor jurídico
 
 Junto do Ministério da Economia existe um magistrado do Ministério Público, a designar nos termos da Lei Orgânica do Ministério Público, com a categoria de auditor jurídico, a quem cabe prestar apoio, quando solicitado, aos membros do Governo nos domínios da consultadoria jurídica, elaboração de legislação, contencioso e instrução de processos disciplinares ou similares.
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 #### Secção II — Dos serviços de coordenação e apoio
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
 
 ###### Artigo 11.º — Secretaria-Geral
 
@@ -428,7 +495,11 @@ i) Assegurar o apoio técnico e administrativo necessário ao auditor jurídico.
 
 5 - O secretário-geral, no exercício das suas funções, é coadjuvado por dois secretários-gerais-adjuntos, equiparados a subdirector-geral.
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 #### Secção III — Dos serviços operacionais
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
 
 ###### Artigo 12.º — Direcção-Geral da Indústria
 
@@ -446,6 +517,8 @@ e) Contribuir para a elaboração das propostas legislativas e regulamentares ne
 
 f) Apoiar o Governo nas negociações e decisões, nas instâncias internacionais, envolvendo a política industrial, em particular no quadro da União Europeia, com vista à sua adequação aos interesses fundamentais da política económica nacional.
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 ###### Artigo 13.º — Direcção-Geral da Energia
 
 A Direcção-Geral da Energia é um serviço, dotado de autonomia administrativa, responsável pela concepção, execução e avaliação da política para o sector energético, competindo-lhe:
@@ -457,6 +530,8 @@ b) Contribuir, em colaboração com os diversos ministérios, para a articulaç�
 c) Contribuir para a elaboração das propostas legislativas e regulamentares necessárias à prossecução dos objectivos da política energética, preparando, nomeadamente, instrumentos de normalização, regulamentação e especificação técnica de instalações e produtos energéticos, bem como proceder à fiscalização do cumprimento da legislação aplicável nas suas áreas de intervenção, nos termos definidos pela lei;
 
 d) Apoiar o Governo nas negociações e decisões, nas instâncias internacionais, envolvendo a política energética, em particular no quadro da União Europeia, com vista à sua adequação aos interesses fundamentais da política económica nacional.
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
 
 ###### Artigo 14.º — Direcção-Geral do Comércio e da Concorrência
 
@@ -482,6 +557,8 @@ h) Apoiar o Governo nas negociações e decisões, nas instâncias internacionai
 
 3 - A Direcção-Geral é dirigida por um director-geral, coadjuvado por três subdirectores-gerais.
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 ###### Artigo 15.º — Direcção-Geral do Turismo
 
 A Direcção-Geral do Turismo é um serviço, dotado de autonomia administrativa e financeira, responsável pela concepção, avaliação e execução da política de turismo, competindo-lhe:
@@ -495,6 +572,8 @@ c) Contribuir para a elaboração e fundamentação das propostas legislativas e
 d) Observar e propor medidas de articulação do desenvolvimento da actividade turística com outras actividades económicas, bem como com políticas públicas relevantes para aquela actividade;
 
 e) Apoiar o Governo nas negociações e decisões, nas instâncias internacionais, envolvendo a política de turismo, em particular no quadro da União Europeia, com vista à sua adequação aos interesses da política económica nacional.
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
 
 ###### Artigo 16.º — Direcção-Geral das Relações Económicas Internacionais
 
@@ -517,6 +596,8 @@ f) Coordenar a representação do Ministério da Economia nas organizações int
 3 - A Direcção-Geral é dirigida por um director-geral, coadjuvado, no exercício das suas funções, por três subdirectores-gerais.
 
 > Nota: [Artigo 10.º, Decreto-Lei n.º 315/2001 - Diário da República n.º 284/2001, Série I-A de 2001-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2001-576276) A alteração ao presente artigo produz efeitos na data da entrada em vigor das alterações a introduzir à estrutura orgânica da DGAIEC e às respectivas competências que são definidas por portaria do Ministro das Finanças.
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 315/2001 - Diário da República n.º 284/2001, Série I-A de 2001-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2001-576276), em vigor a partir de 2001-12-15, com efeitos a partir de 2002-07-07.
 
@@ -544,9 +625,13 @@ f) Participar na elaboração das Grandes Opções do Plano e de planos nacionai
 
 4 - O director é coadjuvado, no exercício das suas funções, por três subdirectores, equiparados, para todos os efeitos legais, a subdirector-geral.
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 > Alterado pelo/a Artigo Artigo Único do/a [Decreto-Lei n.º 107/99 - Diário da República n.º 76/1999, Série I-A de 1999-03-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-1999-138781), em vigor a partir de 1999-04-05.
 
 #### Secção IV — Dos serviços de inspecção
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
 
 ###### Artigo 18.º — Inspecção-Geral das Actividades Económicas
 
@@ -560,6 +645,8 @@ c) Assegurar o cumprimento das disposições legais relativas à aquisição de 
 
 d) Coadjuvar as entidades judiciárias nos termos do disposto no Código de Processo Penal.
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 ###### Artigo 19.º — Inspecção-Geral de Jogos
 
 A Inspecção-Geral de Jogos é um organismo de inspecção integrado no Ministério da Economia, ao qual cabe velar pelo respeito pelas disposições legais em vigor em matéria de jogo, competindo-lhe:
@@ -572,7 +659,11 @@ c) Contribuir para a elaboração de regulamentação em matéria de jogos de fo
 
 d) Apoiar tecnicamente e colaborar com as autoridades e agentes policiais na prevenção e punição de práticas ilícitas em matéria de jogos de fortuna e azar.
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 #### Secção V — Dos órgãos de consulta
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
 
 ###### Artigo 20.º — Conselho para o Desenvolvimento Económico
 
@@ -590,6 +681,8 @@ d) Elaborar estudos e dar pareceres relativos à coordenação das políticas di
 
 e) Acompanhar a evolução da economia portuguesa, com especial relevância para os aspectos da competitividade e da internacionalização, propondo iniciativas com vista à modernização e desenvolvimento das empresas e das infra-estruturas.
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 ###### Artigo 21.º — Conselhos sectoriais
 
 Os Conselhos Sectoriais da Indústria, da Construção, da Energia, do Comércio e do Turismo são órgãos consultivos para as respectivas áreas de intervenção e no âmbito das atribuições do Ministério da Economia, competindo-lhes:
@@ -602,7 +695,11 @@ c) Promover estudos e dar pareceres sobre as políticas do Ministério da Econom
 
 d) Acompanhar a evolução do sector de actividade correspondente, propondo iniciativas com vista à modernização e desenvolvimento das empresas.
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 #### Secção VI — Dos serviços regionais
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
 
 ###### Artigo 22.º — Serviços regionais do Ministério da Economia
 
@@ -624,9 +721,13 @@ c) O estabelecimento de relações interactivas de acompanhamento e informação
 
 6 - (Revogado).
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 > Alterado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 78/99 - Diário da República n.º 63/1999, Série I-A de 1999-03-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-1999-144995), em vigor a partir de 1996-11-26.
 
 #### Secção VII — Dos organismos sob tutela
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
 
 ###### Artigo 23.º — Instituto de Apoio às Pequenas e Médias Empresas e ao Investimento
 
@@ -645,6 +746,8 @@ e) Contribuir para a definição e execução das medidas de política económic
 f) Assegurar o funcionamento eficiente e eficaz de sistemas de incentivos ao investimento e outros estímulos ao desenvolvimento das PME, de carácter temporário ou permanente, e promover acções que favoreçam o acesso das PME aos mercados de capitais e reforcem o quadro de apoio financeiro ao seu desenvolvimento competitivo.
 
 2 - O IAPMEI tem personalidade jurídica, autonomia administrativa e financeira e património próprio, regendo-se pelos seus estatutos e, subsidiariamente, pela legislação aplicável às empresas públicas.
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
 
 ###### Artigo 24.º — Investimentos, Comércio e Turismo de Portugal (ICEP)
 
@@ -666,6 +769,8 @@ g) Colaborar, através das entidades competentes do Ministério da Economia, nas
 
 2 - O ICEP tem personalidade jurídica e autonomia administrativa e financeira, regendo-se pelos seus estatutos e, subsidiariamente, pela legislação aplicável às empresas públicas.
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 ###### Artigo 25.º — Instituto Nacional de Engenharia e Tecnologia Industrial
 
 1 - O Instituto Nacional de Engenharia e Tecnologia Industrial (INETI) é um organismo público de natureza empresarial, vocacionado para impulsionar acções de investigação, desenvolvimento, demonstração e assistência técnica, tecnológica e laboratorial, tendo em vista a modernização das empresas industriais e de serviços, competindo-lhe:
@@ -679,6 +784,8 @@ c) Fomentar o desenvolvimento da inovação nos domínios industriais e energét
 d) Difundir informação científica e tecnológica junto das empresas e associações empresariais e promover a realização de acções de formação técnica e tecnológica.
 
 2 - O INETI tem personalidade jurídica, autonomia administrativa e financeira e património próprio, regendo-se pelos seus estatutos e, subsidiariamente, pela legislação aplicável às empresas públicas.
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
 
 ###### Artigo 26.º — Instituto Nacional da Propriedade Industrial
 
@@ -698,6 +805,8 @@ f) Zelar pelo cumprimento do Código da Propriedade Industrial, promovendo as ac
 
 2 - O INPI é um instituto público dotado de personalidade jurídica, de autonomia administrativa e financeira e património próprio, regendo-se pelos seus estatutos e, subsidiariamente, pela legislação aplicável às empresas públicas.
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 ###### Artigo 27.º — Instituto Português da Qualidade
 
 1 - O Instituto Português da Qualidade (IPQ) é responsável, a nível nacional, pela política de qualidade e acção do sistema português da qualidade e pelas actividades de normalização, certificação, acreditação e metrologia, competindo-lhe:
@@ -713,6 +822,8 @@ d) Assegurar a implementação, articulação e inventariação de cadeias hiera
 e) Assegurar o suporte à representação de Portugal nos organismos internacionais de normalização, certificação, acreditação e metrologia.
 
 2 - O IPQ é um instituto público dotado de personalidade jurídica, autonomia administrativa e património próprio.
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
 
 ###### Artigo 28.º — Fundo de Turismo
 
@@ -730,6 +841,8 @@ e) Fiscalizar a aplicação dos empréstimos, subsídios e comparticipações qu
 
 2 - O FT é uma pessoa colectiva de direito público dotada de património próprio e de autonomia administrativa e financeira.
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 ###### Artigo 29.º — Instituto Nacional de Formação Turística
 
 1 - O Instituto Nacional de Formação Turística (INFT) visa promover, coordenar e aperfeiçoar a formação profissional dos trabalhadores dos vários sectores do turismo, no sentido de melhorar a qualidade dos serviços e produtos turísticos nacionais, competindo-lhe:
@@ -746,6 +859,8 @@ e) Reconhecer cursos ou acções de formação profissional para os vários sect
 
 2 - O INFT é um instituto público dotado de personalidade jurídica, de autonomia administrativa e financeira e de património próprio.
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 ###### Artigo 30.º — Instituto Geológico e Mineiro
 
 1 - O Instituto Geológico e Mineiro (IGM) é responsável pelo estudo e concepção de políticas no domínio dos recursos geológicos nacionais, competindo-lhe:
@@ -759,6 +874,8 @@ c) Propor orientações no domínio da utilização dos recursos geológicos;
 d) Empreender as medidas de natureza executiva de que for incumbido, no âmbito da gestão dos recursos geológicos nacionais e no apoio às actividades empresariais do sector extractivo, visando a melhoria da sua capacidade competitiva.
 
 2 - O IGM é uma pessoa colectiva de direito público dotada de autonomia administrativa e financeira e de património próprio.
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
 
 ###### Artigo 31.º — Gabinete para a Pesquisa e Exploração de Petróleo
 
@@ -776,11 +893,17 @@ e) Propor legislação e colaborar na elaboração de regulamentação técnica 
 
 2 - O GPEP é um organismo dotado de personalidade jurídica e autonomia administrativa.
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 ###### Artigo 32.º — Regiões de turismo
 
 As regiões de turismo são pessoas colectivas de direito público dotadas de autonomia administrativa e financeira e de património próprio, competindo-lhes a valorização turística das respectivas áreas de intervenção no quadro da política de turismo.
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 #### Secção VIII — Outras entidades no âmbito do Ministério da Economia
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
 
 ###### Artigo 33.º — Conselho da Concorrência
 
@@ -794,13 +917,19 @@ c) Formular pareceres, a solicitação do Ministro da Economia, em procedimentos
 
 d) Pronunciar-se sobre as questões de concorrência que o Ministro da Economia entenda submeter-lhe.
 
+> Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 10/2003 - Diário da República n.º 15/2003, Série I-A de 2003-01-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2003-176336), em vigor a partir de 2003-01-23.
+
 ###### Artigo 34.º — Conselho Nacional da Qualidade
 
 O Conselho Nacional da Qualidade é um órgão de consulta do Governo no âmbito da política da qualidade e de desenvolvimento do Sistema Português da Qualidade, competindo-lhe diagnosticar regularmente a situação da qualidade, assegurar o intercâmbio de experiências e acções e propor medidas e iniciativas que contribuam para a dinamização de uma orientação global do tecido económico nacional, tendo em vista a melhoria permanente e sustentada neste domínio.
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 ###### Artigo 35.º — Comissão de Planeamento Industrial de Emergência
 
 A Comissão de Planeamento Industrial de Emergência é o órgão sectorial de planeamento civil de emergência, directamente dependente do Ministro da Economia e funcionalmente dependente do presidente do Conselho Nacional de Planeamento Civil de Emergência, competindo-lhe, designadamente, organizar planos de actuação no sentido de dotar o País de meios de resposta expeditos na área industrial em situações de anormalidade grave de crise internacional ou em tempo de guerra.
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
 
 ###### Artigo 36.º — Comissão de Planeamento Energético de Emergência
 
@@ -810,17 +939,29 @@ a) Organizar planos de actuação no sentido de dotar o País de meios de respos
 
 b) Dar continuidade ao abastecimento energético, adaptando àquelas circunstâncias a produção e utilização dos recursos energéticos.
 
+c) Integrar as delegações nacionais ou designar representantes, consoante os casos, no âmbito das estruturas para emergência energética estabelecidas pela União Europeia (UE), Agência Internacional da Energia (AIE) e Organização do Tratado do Atlântico Norte (OTAN).
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 224/2002 - Diário da República n.º 251/2002, Série I-A de 2002-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/224-2002-425885), em vigor a partir de 2002-10-31.
+
 ###### Artigo 37.º — Comissão de Aplicação de Coimas em Matéria Económica
 
 A Comissão de Aplicação de Coimas em Matéria Económica é a autoridade administrativa com competência para a aplicação de coimas e sanções acessórias às contra-ordenações previstas pela legislação aplicável neste âmbito, bem como as demais funções conferidas por lei.
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
 
 ###### Artigo 38.º — Comissão de Aplicação de Coimas em Matéria de Publicidade
 
 A Comissão de Aplicação de Coimas em Matéria de Publicidade é a autoridade administrativa com competência para a aplicação de coimas e sanções acessórias às contra-ordenações previstas pela legislação aplicável neste âmbito, bem como as demais funções conferidas por lei.
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 ###### Artigo 39.º — Conselho das Garantias Financeiras
 
 O Conselho das Garantias Financeiras é um órgão especializado a quem compete sugerir ao Governo os princípios orientadores da política de concessão da garantia do Estado às operações que venham a ser propostas pela COSEC (Companhia de Seguros de Crédito, S. A.) e decidir, por conta e ordem do Estado, sobre os pedidos de garantia e promessa de garantia prévia do Estado.
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
 
 ###### Artigo 40.º — Organização para a Emergência Energética
 
@@ -830,7 +971,11 @@ a) Em situação normal, assegurar a coordenação do planeamento e preparação
 
 b) Em situação de crise, assegurar a execução dos procedimentos e medidas adoptados.
 
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 224/2002 - Diário da República n.º 251/2002, Série I-A de 2002-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/224-2002-425885), em vigor a partir de 2002-10-31.
+
 ### Capítulo III — Funcionamento
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
 
 ###### Artigo 41.º — Planeamento e articulação de actividades
 
@@ -840,6 +985,8 @@ b) Em situação de crise, assegurar a execução dos procedimentos e medidas ad
 
 3 - Para a prossecução de actividades que devam ser desenvolvidas conjuntamente por vários serviços ou unidades orgânicas do mesmo serviço podem ser constituídas equipas de projecto, nos termos do artigo seguinte.
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 ###### Artigo 42.º — Equipas de projecto
 
 1 - Por despacho do Ministro da Economia podem criar-se equipas de projecto de duração limitada, que actuam sob a responsabilidade de coordenadores de diversas especialidades.
@@ -848,17 +995,25 @@ b) Em situação de crise, assegurar a execução dos procedimentos e medidas ad
 
 3 - Os despachos referidos nos n.os 1 e 2 deverão prever a constituição das equipas, a nomeação dos respectivos coordenadores e o período de duração, bem como os objectivos a prosseguir.
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 ###### Artigo 43.º — Participação em outras entidades
 
 Os serviços e organismos do Ministério da Economia podem ser autorizados, mediante despacho do Ministro, a participar em associações ou outras entidades nacionais ou internacionais, neste caso em articulação com o Ministério dos Negócios Estrangeiros, cujo objectivo tenha interesse relevante para a prossecução das suas atribuições.
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 ### Capítulo IV — Pessoal
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
 
 ###### Artigo 44.º — Quadros e regime de pessoal
 
 1 - Os serviços e organismos do Ministério da Economia dispõem de quadros próprios de pessoal.
 
 2 - O pessoal e o preenchimento dos quadros regem-se pelo disposto no presente diploma, na legislação vigente no âmbito do Ministério da Economia e nas leis gerais da função pública.
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
 
 ###### Artigo 45.º — Transição de pessoal
 
@@ -876,6 +1031,8 @@ b) Com a observância das habilitações legais, para a carreira e categoria que
 
 5 - Ao pessoal dos serviços do Ministério da Economia que, nos termos do disposto na alínea b) do n.º 3, transite para categoria diversa será contado nesta última, para todos os efeitos legais, o tempo de serviço prestado na anterior, desde que haja comprovadamente exercido idênticas funções.
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 ###### Artigo 46.º — Situações especiais
 
 1 - O pessoal que se encontre na situação de licença sem vencimento mantém os direitos de que era titular à data do início da respectiva licença, sendo-lhe aplicado o regime correspondente previsto no Decreto-Lei n.º 497/88, de 30 de Dezembro.
@@ -886,9 +1043,13 @@ b) Com a observância das habilitações legais, para a carreira e categoria que
 
 4 - Mantêm-se os concursos a decorrer à data da entrada em vigor do presente diploma, bem como os abertos até à entrada em vigor das portarias referidas no n.º 2 do artigo 49.º
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 ###### Artigo 47.º — Orçamentos
 
 Até à efectivação das devidas alterações orçamentais, são utilizadas pelos serviços criados ou reestruturados as verbas dos orçamentos dos serviços extintos, de acordo com despacho a exarar nos termos do n.º 2 do artigo 45.º
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
 
 ###### Artigo 48.º — Comissões de serviço
 
@@ -898,7 +1059,11 @@ Até à efectivação das devidas alterações orçamentais, são utilizadas pel
 
 3 - As comissões de serviço dos restantes dirigentes dos organismos extintos cessam com a publicação do presente diploma, mantendo-se os mesmos no exercício de funções de gestão corrente até à publicação dos diplomas referidos no n.º 4 do artigo 49.º
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 ### Capítulo V — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
 
 ###### Artigo 49.º — Regulamentação
 
@@ -910,21 +1075,31 @@ Até à efectivação das devidas alterações orçamentais, são utilizadas pel
 
 4 - A publicação dos diplomas orgânicos dos serviços e organismos constantes dos artigos 4.º, 5.º, 6.º e 7.º deve ser efectuada no prazo de 120 dias contados a partir da data de entrada em vigor do presente diploma.
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 ###### Artigo 50.º — Concessão de apoios
 
 O Ministro da Economia pode, no âmbito das atribuições do Ministério, autorizar a prestação de apoio material e financeiro a entidades públicas, privadas e cooperativas.
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
 
 ###### Artigo 51.º — Extinção de serviços
 
 São extintos a Direcção-Geral do Comércio, a Direcção-Geral de Concorrência e Preços, a Auditoria Jurídica do ex-Ministério da Indústria e Energia, a Auditoria Jurídica do ex-Ministério do Comércio e Turismo, o Gabinete de Estudos e Planeamento do ex-Ministério da Indústria e Energia, o Gabinete para os Assuntos Comunitários do ex-Ministério da Indústria e Energia, o Gabinete para os Assuntos Comunitários do ex-Ministério do Comércio e Turismo, a Secretaria-Geral do ex-Ministério da Industria e Energia, a Secretaria-Geral do ex-Ministério do Comércio e Turismo e as delegações regionais do ex-Ministério da Indústria e Energia.
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 ###### Artigo 52.º — Referências legais
 
 As referências legais feitas aos ex-Ministérios da Indústria e Energia e do Comércio e Turismo consideram-se efectuadas ao Ministério da Economia.
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 ###### Artigo 53.º — Norma revogatória
 
 É revogado o Decreto-Lei n.º 206/89, de 27 de Junho, bem como as demais disposições legais e regulamentares que contrariem o disposto no presente diploma.
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
 
 Visto e aprovado em Conselho de Ministros de 26 de Setembro de 1996. - António Manuel de Oliveira Guterres - José Alberto Rebelo dos Reis Lamego - António Luciano Pacheco de Sousa Franco - Alberto Bernardes Costa - Augusto Carlos Serra Ventura Mateus - Maria de Belém Roseira Martins Coelho Henriques de Pina - Elisa Maria da Costa Guimarães Ferreira - Jorge Paulo Sacadura Almeida Coelho.
 
@@ -938,6 +1113,10 @@ Referendado em 11 de Novembro de 1996.
 
 O Primeiro-Ministro, em exercício, António Manuel de Carvalho Ferreira Vitorino.
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 ## Anexo I — Mapa a que se refere o n.º 2 do artigo 48.º
 
 (ver documento original)
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.

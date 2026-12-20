@@ -144,7 +144,8 @@
     "165200873",
     "165200874",
     "165261775"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -154,7 +155,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Lei n.º 45/2004\n\nde 19 de Agosto\n\nEstabelece o regime jurídico das perícias médico-legais e forenses\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, para valer como lei geral da República, o seguinte:"
+   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, para valer como lei geral da República, o seguinte:"
   },
   "165200831": {
    "fragment_id": "165226689",

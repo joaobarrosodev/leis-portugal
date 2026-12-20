@@ -81,7 +81,7 @@ source:
   metadata_url: https://data.dre.pt/eli/port/127/2009/p/cons/20150520/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2009-34546175
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2009-34546175
-  retrieved_at: '2026-10-22T11:51:21Z'
+  retrieved_at: '2026-12-20T10:33:21Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -92,7 +92,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:51:21Z'
+  generated_at: '2026-12-20T10:33:21Z'
   notes: 3 versão(ões); histórico completo em portaria-127-2009.versoes.json.
 reuse:
   status: permitted
@@ -150,7 +150,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:51:21Z'
+  checked_at: '2026-12-20T10:33:21Z'
   warnings: []
   errors: []
 ---
@@ -170,6 +170,10 @@ Com a criação dos GIP, o Governo cumpre, igualmente, um compromisso que assumi
 Assim:
 
 Ao abrigo do disposto no Decreto-Lei n.º 132/99, de 21 de Abril, manda o Governo, pelo Secretário de Estado do Emprego e da Formação Profissional, o seguinte:
+
+> Revogado pelo/a Artigo 19.º do/a [Portaria n.º 140/2015 - Diário da República n.º 97/2015, Série I de 2015-05-20](https://diariodarepublica.pt/dr/detalhe/portaria/140-2015-67250220), em vigor a partir de 2015-05-21
+
+> Alterado pelo/a Artigo 4.º do/a [Portaria n.º 298/2010 - Diário da República n.º 106/2010, Série I de 2010-06-01](https://diariodarepublica.pt/dr/detalhe/portaria/298-2010-332681), em vigor a partir de 2010-06-02
 
 ###### Artigo 1.º — Objecto
 

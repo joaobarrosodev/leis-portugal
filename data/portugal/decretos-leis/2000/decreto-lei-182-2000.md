@@ -40,18 +40,14 @@ notes: []
 language: por
 version:
   kind: consolidated
-  label: 'Versão consolidada pelo leis-portugal, sem valor oficial: alterações aplicadas por regra e verificadas às cegas'
+  label: Versão consolidada pelo DRE
   language: por
   consolidation_date: '2003-11-13'
 version_history:
   file: decreto-lei-182-2000.versoes.json
-  count: 2
-  source_lastmod: null
+  count: 1
+  source_lastmod: '2026-11-25'
   versions:
-  - date: '2000-08-10'
-    amending: null
-    amending_title: null
-    changes: []
   - date: '2003-11-13'
     amending: pt:dre:468985:por
     amending_title: Decreto-Lei n.º 282/2003
@@ -72,21 +68,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/182-2000-339842
   metadata_url: https://data.dre.pt/eli/dec-lei/182/2000/08/10/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/182-2000-339842
-  consolidated_url: null
-  retrieved_at: '2026-10-23T02:18:15Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2000-1007264451
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2000-1007264451
+  retrieved_at: '2026-12-20T10:03:45Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-11-25T00:00:00Z'
 integrity:
-  source_sha256: dedeaee05e17c5e6322e95963999edbc0b9fbb0bc0cdac9c24140eff29458b26
+  source_sha256: a37ee67b3a5655f1747dd38e835ddb2436095c43baa7a6fb1cd66124eacbc347
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T02:18:15Z'
-  notes: 'Texto em vigor consolidado pelo leis-portugal com as alterações publicadas em: Decreto-Lei n.º 282/2003. Método
-    e verificação: consolidacao/README.md e consolidacao/piloto/portugal/decretos-leis/2000/decreto-lei-182-2000.alteracoes.json'
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:03:45Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-182-2000.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -105,6 +101,11 @@ relationships:
   target: pt:dre:468985:por
   label: Última alteração registada na importação inicial
   source: null
+- type: amended_by
+  target: pt:dre:468985:por
+  label: Revoga Artigo 4.º; Revoga Artigo 5.º; Revoga Artigo 6.º; Revoga Artigo 7.º
+  source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/282-2003-468985
+  date: '2003-11-08'
 - type: repealed_by
   target: pt:dre:468985:por
   label: "Revogados os arts. 4.º, 5.º, 6.º e 7.º, pelo DEC LEI.282/2003.08.11.2003.MSST, DR.IS-A [259] de 08.11.2003\0\0"
@@ -113,20 +114,18 @@ relationships:
 article_structure:
   article_count: 8
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:18:15Z'
+  checked_at: '2026-12-20T10:03:45Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 182/2000
-
-de 10 de Agosto
 
 A evolução tecnológica verificada nos últimos anos introduziu profundas alterações não só nos sistemas bancários e financeiros como nos sistemas de compra e venda de todos os produtos e nos hábitos quotidianos dos cidadãos consumidores.
 
@@ -174,27 +173,33 @@ Sem prejuízo da comercialização de bilhetes da lotaria nacional em suporte f�
 
 ###### Artigo 4.º — Pagamento das operações de compra
 
-(Revogado.)
+1 - Cada operação de compra origina uma única transferência automática de fundos entre a conta do apostador-comprador e a conta do Departamento de Jogos da SCML, independentemente do número de ordens de compra emitidas durante a operação.
 
-> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 282/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/282-2003-468985), publicado em 2003-11-08.
+2 - Em caso de insuficiência de saldo disponível na conta do comprador-apostador, o sistema informático não aceitará a aposta/ordem de compra, que se considera como não efectuada.
+
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 282/2003 - Diário da República n.º 259/2003, Série I-A de 2003-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/282-2003-468985), em vigor a partir de 2003-11-13.
 
 ###### Artigo 5.º — Pagamento de prémios
 
-(Revogado.)
+O pagamento dos prémios correspondentes às apostas efectuadas através dos terminais da rede MB é automaticamente creditado na conta dos apostadores através da qual foi feita a aposta, sem necessidade de qualquer outro procedimento por parte do apostador.
 
-> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 282/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/282-2003-468985), publicado em 2003-11-08.
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 282/2003 - Diário da República n.º 259/2003, Série I-A de 2003-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/282-2003-468985), em vigor a partir de 2003-11-13.
 
 ###### Artigo 6.º — Suporte material das operações de compra
 
-(Revogado.)
+1 - Em cada operação de compra será emitido pelo terminal automático de pagamento um recibo, com valor meramente informativo, no qual constarão a data, hora e terminal da transacção, todas as fracções adquiridas, números dos bilhetes a que correspondem, código de segurança de cada uma das fracções e o preço pago.
 
-> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 282/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/282-2003-468985), publicado em 2003-11-08.
+2 - No caso de o terminal automático de pagamento não emitir recibo, ou este ser ilegível, o comprador-apostador pode solicitar a respectiva emissão à entidade gestora do sistema da rede MB, mediante requerimento entregue numa instituição de crédito ou por via postal.
+
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 282/2003 - Diário da República n.º 259/2003, Série I-A de 2003-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/282-2003-468985), em vigor a partir de 2003-11-13.
 
 ###### Artigo 7.º — Prova das operações de compra
 
-(Revogado.)
+1 - Em caso de litígio, a prova da compra-aposta de um número será feita através dos registos informáticos existentes no terminal propriamente dito, na entidade gestora do sistema da rede MB, na instituição de crédito onde se encontra sediada a conta do apostador e na instituição de crédito onde se encontra sediada a conta do Departamento de Jogos da SCML.
 
-> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 282/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/282-2003-468985), publicado em 2003-11-08.
+2 - Os registos informáticos relativos à compra de bilhetes da lotaria via multibanco serão mantidos em arquivo, no Departamento de Jogos da SCML, pelo período de três anos.
+
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 282/2003 - Diário da República n.º 259/2003, Série I-A de 2003-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/282-2003-468985), em vigor a partir de 2003-11-13.
 
 ###### Artigo 8.º — Disposições finais
 

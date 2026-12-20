@@ -42,10 +42,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: portaria-482-b-2025-1.versoes.json
+  count: 1
+  source_lastmod: '2026-03-04'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/port/482-b/2025/12/31/p/dre/pt/html
@@ -58,20 +68,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/482-b-2025-993315591
   metadata_url: https://data.dre.pt/eli/port/482-b/2025/12/31/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/482-b-2025-993315591
-  consolidated_url: null
-  retrieved_at: '2026-10-23T16:05:04Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2025-993809110
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2025-993809110
+  retrieved_at: '2026-12-20T09:49:38Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-03-04T00:00:00Z'
 integrity:
-  source_sha256: cc3028325f64e9f5ac380c87d0f4bb960e3d370dfd06a2ddb9d8b74eb1865880
+  source_sha256: f6e431bef3c9164f251194e21169f36888728f27eee02bd00f3cd795d979afd3
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T16:05:04Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:49:38Z'
+  notes: 1 versão(ões); histórico completo em portaria-482-b-2025-1.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -175,33 +186,35 @@ relationships:
   date: '2026-03-02'
 article_structure:
   article_count: 10
-  section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 2
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T16:05:04Z'
+  checked_at: '2026-12-20T09:49:38Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 482-B/2025/1
 
+Portaria n.º 482-B/2025/1
+
 de 31 de dezembro
 
-A [Portaria n.º 54-A/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-a-2023-207942895), de 27 de fevereiro, veio estabelecer o regime de aplicação dos apoios aos programas de ação em áreas sensíveis, no que se refere à aplicação do domínio «D.2 - Programas de ação em áreas sensíveis» do eixo «D - Abordagem territorial integrada - Continente» do Plano Estratégico da Política Agrícola Comum para Portugal (PEPAC Portugal).
+A Portaria n.º 54-A/2023, de 27 de fevereiro, veio estabelecer o regime de aplicação dos apoios aos programas de ação em áreas sensíveis, no que se refere à aplicação do domínio «D.2 - Programas de ação em áreas sensíveis» do eixo «D - Abordagem territorial integrada - Continente» do Plano Estratégico da Política Agrícola Comum para Portugal (PEPAC Portugal).
 
-A [Portaria n.º 54-C/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-c-2023-207942897), de 27 de fevereiro, veio estabelecer o regime de aplicação dos apoios previstos nas intervenções a conceder ao abrigo do artigo 70.º do [Regulamento (UE) 2021/2115](https://data.europa.eu/eli/reg/2021/2115/oj?locale=pt), do Parlamento Europeu e do Conselho, no que se refere à aplicação do domínio «C.1 - Gestão ambiental e climática» do eixo «C - Desenvolvimento rural - Continente» do PEPAC Portugal.
+A Portaria n.º 54-C/2023, de 27 de fevereiro, veio estabelecer o regime de aplicação dos apoios previstos nas intervenções a conceder ao abrigo do artigo 70.º do Regulamento (UE) 2021/2115, do Parlamento Europeu e do Conselho, no que se refere à aplicação do domínio «C.1 - Gestão ambiental e climática» do eixo «C - Desenvolvimento rural - Continente» do PEPAC Portugal.
 
-A [Portaria n.º 360/2024/1](https://diariodarepublica.pt/dr/detalhe/portaria/360-2024-901536092), de 30 de dezembro, veio estabelecer o regime de aplicação dos apoios a conceder ao abrigo do artigo 70.º do [Regulamento (UE) 2021/2115](https://data.europa.eu/eli/reg/2021/2115/oj?locale=pt), do Parlamento Europeu e do Conselho, nas tipologias C.1.1.7, «Produção Integrada (PRODI) - culturas agrícolas», e C1.1.8, «Agricultura biológica (conversão e manutenção)», integradas na intervenção C.1.1, «Compromissos agroambientais e clima», do domínio C.1 «Gestão ambiental e climática» do eixo C «Desenvolvimento rural» do PEPAC Portugal.
+A Portaria n.º 360/2024/1, de 30 de dezembro, veio estabelecer o regime de aplicação dos apoios a conceder ao abrigo do artigo 70.º do Regulamento (UE) 2021/2115, do Parlamento Europeu e do Conselho, nas tipologias C.1.1.7, «Produção Integrada (PRODI) - culturas agrícolas», e C1.1.8, «Agricultura biológica (conversão e manutenção)», integradas na intervenção C.1.1, «Compromissos agroambientais e clima», do domínio C.1 «Gestão ambiental e climática» do eixo C «Desenvolvimento rural» do PEPAC Portugal.
 
-A [Portaria n.º 362/2024/1](https://diariodarepublica.pt/dr/detalhe/portaria/362-2024-901536094), de 30 de dezembro, veio estabelecer o regime dos apoios a conceder ao abrigo dos artigos 71.º e 72.º do [Regulamento (UE) 2021/2115](https://data.europa.eu/eli/reg/2021/2115/oj?locale=pt), do Parlamento Europeu e do Conselho, nas tipologias C.1.2.1, «Apoio às zonas com condicionantes naturais», e C.1.2.2, «Pagamento Rede Natura», integradas na intervenção C.1.2, «Manutenção da atividade agrícola em zonas com condicionantes naturais», do domínio C.1 «Gestão ambiental e climática», do eixo C «Desenvolvimento rural» do PEPAC Portugal. No seguimento da quarta reprogramação do PEPAC Portugal, torna-se necessário introduzir alguns ajustamentos nas referidas portarias.
+A Portaria n.º 362/2024/1, de 30 de dezembro, veio estabelecer o regime dos apoios a conceder ao abrigo dos artigos 71.º e 72.º do Regulamento (UE) 2021/2115, do Parlamento Europeu e do Conselho, nas tipologias C.1.2.1, «Apoio às zonas com condicionantes naturais», e C.1.2.2, «Pagamento Rede Natura», integradas na intervenção C.1.2, «Manutenção da atividade agrícola em zonas com condicionantes naturais», do domínio C.1 «Gestão ambiental e climática», do eixo C «Desenvolvimento rural» do PEPAC Portugal. No seguimento da quarta reprogramação do PEPAC Portugal, torna-se necessário introduzir alguns ajustamentos nas referidas portarias.
 
-Na [Portaria n.º 54-C/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-c-2023-207942897), de 27 de fevereiro, no que se refere aos «Montados e Lameiros» da «Manutenção de sistemas extensivos com valor ambiental ou paisagístico», nos compromissos opcionais relativos à regeneração do montado e à utilização do corta-mato, procede-se à alteração dos apoios a atribuir, por eliminação dos limites de área máxima que podem beneficiar da majoração, e ao reforço da majoração do montante apoio total aos porcos em regime de montanheira para 50 %. No âmbito desta portaria procede-se, ainda, ao alargamento da majoração existente para as fêmeas primíparas às fêmeas reprodutoras dos suínos, ovinos e caprinos autóctones classificados com o grau de ameaça «Rara».
+Na Portaria n.º 54-C/2023, de 27 de fevereiro, no que se refere aos «Montados e Lameiros» da «Manutenção de sistemas extensivos com valor ambiental ou paisagístico», nos compromissos opcionais relativos à regeneração do montado e à utilização do corta-mato, procede-se à alteração dos apoios a atribuir, por eliminação dos limites de área máxima que podem beneficiar da majoração, e ao reforço da majoração do montante apoio total aos porcos em regime de montanheira para 50 %. No âmbito desta portaria procede-se, ainda, ao alargamento da majoração existente para as fêmeas primíparas às fêmeas reprodutoras dos suínos, ovinos e caprinos autóctones classificados com o grau de ameaça «Rara».
 
-No âmbito da [Portaria n.º 360/2024/1](https://diariodarepublica.pt/dr/detalhe/portaria/360-2024-901536092), de 30 de dezembro, importa alterar os critérios de elegibilidade e os compromissos dos beneficiários, bem como prever a possibilidade de adoção de um compromisso opcional relativo à prática de regeneração produtiva dos arrozais. É ainda prevista a possibilidade de, durante o período do compromisso, existir a transição da tipologia C.1.1.7, «Produção Integrada (PRODI) - culturas agrícolas», para a tipologia C1.1.8, «Agricultura biológica (conversão e manutenção)».
+No âmbito da Portaria n.º 360/2024/1, de 30 de dezembro, importa alterar os critérios de elegibilidade e os compromissos dos beneficiários, bem como prever a possibilidade de adoção de um compromisso opcional relativo à prática de regeneração produtiva dos arrozais. É ainda prevista a possibilidade de, durante o período do compromisso, existir a transição da tipologia C.1.1.7, «Produção Integrada (PRODI) - culturas agrícolas», para a tipologia C1.1.8, «Agricultura biológica (conversão e manutenção)».
 
 Por fim, verificou-se, ainda, necessário proceder à alteração das disposições referentes às reduções e exclusões do apoio no âmbito das referidas portarias, assegurando uma maior proporcionalidade das sanções, sem prejuízo do seu efeito dissuasor.
 
@@ -209,23 +222,23 @@ Nestes termos, cumpre adaptar em conformidade as normas nacionais de aplicação
 
 Assim:
 
-Manda o Governo, pelo Ministro da Agricultura e Mar, ao abrigo da alínea b) do n.º 3 do artigo 3.º do [Decreto-Lei n.º 12/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2023-207760041), de 24 de fevereiro, o seguinte:
+Manda o Governo, pelo Ministro da Agricultura e Mar, ao abrigo da alínea b) do n.º 3 do artigo 3.º do Decreto-Lei n.º 12/2023, de 24 de fevereiro, o seguinte:
 
 ###### Artigo 1.º — Objeto
 
 A presente portaria procede à:
 
-a) Décima alteração da [Portaria n.º 54-A/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-a-2023-207942895), de 27 de fevereiro, na sua redação atual, que estabelece o regime de aplicação dos apoios aos programas de ação em áreas sensíveis, no que se refere à aplicação do domínio «D.2 - Programas de ação em áreas sensíveis» do eixo «D - Abordagem territorial integrada - Continente» do Plano Estratégico da Política Agrícola Comum para Portugal (PEPAC Portugal);
+a) Décima alteração da Portaria n.º 54-A/2023, de 27 de fevereiro, na sua redação atual, que estabelece o regime de aplicação dos apoios aos programas de ação em áreas sensíveis, no que se refere à aplicação do domínio «D.2 - Programas de ação em áreas sensíveis» do eixo «D - Abordagem territorial integrada - Continente» do Plano Estratégico da Política Agrícola Comum para Portugal (PEPAC Portugal);
 
-b) Décima alteração da [Portaria n.º 54-C/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-c-2023-207942897), de 27 de fevereiro, na sua redação atual, que estabelece o regime de aplicação dos apoios previstos nas intervenções a conceder ao abrigo do artigo 70.º do [Regulamento (UE) 2021/2115](https://data.europa.eu/eli/reg/2021/2115/oj?locale=pt), do Parlamento Europeu e do Conselho, no que se refere à aplicação do domínio «C.1 - Gestão ambiental e climática» do eixo «C - Desenvolvimento rural - Continente» do PEPAC Portugal;
+b) Décima alteração da Portaria n.º 54-C/2023, de 27 de fevereiro, na sua redação atual, que estabelece o regime de aplicação dos apoios previstos nas intervenções a conceder ao abrigo do artigo 70.º do Regulamento (UE) 2021/2115, do Parlamento Europeu e do Conselho, no que se refere à aplicação do domínio «C.1 - Gestão ambiental e climática» do eixo «C - Desenvolvimento rural - Continente» do PEPAC Portugal;
 
-c) Terceira alteração da [Portaria n.º 360/2024/1](https://diariodarepublica.pt/dr/detalhe/portaria/360-2024-901536092), de 30 de dezembro, que estabelece o regime de aplicação dos apoios a conceder ao abrigo do artigo 70.º do [Regulamento (UE) 2021/2115](https://data.europa.eu/eli/reg/2021/2115/oj?locale=pt), do Parlamento Europeu e do Conselho, nas tipologias C.1.1.7, «Produção Integrada (PRODI) - culturas agrícolas», e C1.1.8, «Agricultura biológica (conversão e manutenção)», integradas na intervenção C.1.1, «Compromissos agroambientais e clima», do domínio C.1 «Gestão ambiental e climática» do eixo C «Desenvolvimento rural» do PEPAC Portugal, retificada pela [Declaração de Retificação n.º 10/2025/1](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/10-2025-905458729), de 30 de janeiro, e alterada pelas Portarias n.os[189-A/2025/1](https://diariodarepublica.pt/dr/detalhe/portaria/189-a-2025-915234326), de 15 de abril, e [369/2025/1](https://diariodarepublica.pt/dr/detalhe/portaria/369-2025-942971721), de 29 de outubro;
+c) Terceira alteração da Portaria n.º 360/2024/1, de 30 de dezembro, que estabelece o regime de aplicação dos apoios a conceder ao abrigo do artigo 70.º do Regulamento (UE) 2021/2115, do Parlamento Europeu e do Conselho, nas tipologias C.1.1.7, «Produção Integrada (PRODI) - culturas agrícolas», e C1.1.8, «Agricultura biológica (conversão e manutenção)», integradas na intervenção C.1.1, «Compromissos agroambientais e clima», do domínio C.1 «Gestão ambiental e climática» do eixo C «Desenvolvimento rural» do PEPAC Portugal, retificada pela Declaração de Retificação n.º 10/2025/1, de 30 de janeiro, e alterada pelas Portarias n.<sup>os </sup>189-A/2025/1, de 15 de abril, e 369/2025/1, de 29 de outubro;
 
-d) Terceira alteração da [Portaria n.º 362/2024/1](https://diariodarepublica.pt/dr/detalhe/portaria/362-2024-901536094), de 30 de dezembro, que estabelece o regime dos apoios a conceder ao abrigo dos artigos 71.º e 72.º do [Regulamento (UE) 2021/2115](https://data.europa.eu/eli/reg/2021/2115/oj?locale=pt), nas tipologias C.1.2.1, «Apoio às zonas com condicionantes naturais», e C.1.2.2, «Pagamento Rede Natura», integradas na intervenção C.1.2, «Manutenção da atividade agrícola em zonas com condicionantes naturais», do domínio C.1, «Gestão ambiental e climática», do eixo C «Desenvolvimento rural» do PEPAC Portugal, retificada pela [Declaração de Retificação n.º 13/2025/1](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/13-2025-907097148), de 12 de fevereiro, e alterada pelas Portarias n.os[366/2025/1](https://diariodarepublica.pt/dr/detalhe/portaria/366-2025-941845860), de 24 de outubro, e [369/2025/1](https://diariodarepublica.pt/dr/detalhe/portaria/369-2025-942971721), de 29 de outubro.
+d) Terceira alteração da Portaria n.º 362/2024/1, de 30 de dezembro, que estabelece o regime dos apoios a conceder ao abrigo dos artigos 71.º e 72.º do Regulamento (UE) 2021/2115, nas tipologias C.1.2.1, «Apoio às zonas com condicionantes naturais», e C.1.2.2, «Pagamento Rede Natura», integradas na intervenção C.1.2, «Manutenção da atividade agrícola em zonas com condicionantes naturais», do domínio C.1, «Gestão ambiental e climática», do eixo C «Desenvolvimento rural» do PEPAC Portugal, retificada pela Declaração de Retificação n.º 13/2025/1, de 12 de fevereiro, e alterada pelas Portarias n.<sup>os </sup>366/2025/1, de 24 de outubro, e 369/2025/1, de 29 de outubro.
 
-###### Artigo 2.º — Alteração à [Portaria n.º 54-A/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-a-2023-207942895), de 27 de fevereiro
+###### Artigo 2.º — Alteração à Portaria n.º 54-A/2023, de 27 de fevereiro
 
-Os artigos 48.º, 63.º e 65.º da [Portaria n.º 54-A/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-a-2023-207942895), de 27 de fevereiro, passam a ter a seguinte redação:
+Os artigos 48.º, 63.º e 65.º da Portaria n.º 54-A/2023, de 27 de fevereiro, passam a ter a seguinte redação:
 
 «Artigo 48.º
 
@@ -273,7 +286,7 @@ c) Se a diferença entre a superfície candidata e a superfície determinada for
 
 9 - Caso se verifique que a superfície determinada de um grupo de culturas é maior do que a superfície candidata, a superfície a utilizar no cálculo da ajuda ou do apoio será a superfície candidata.
 
-10 - Para efeitos do presente artigo, são aplicáveis as definições constantes do artigo 1.º-A da [Portaria n.º 54-L/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-l-2023-207942906), de 27 de fevereiro.
+10 - Para efeitos do presente artigo, são aplicáveis as definições constantes do artigo 1.º-A da Portaria n.º 54-L/2023, de 27 de fevereiro.
 
 Artigo 65.º
 
@@ -283,9 +296,9 @@ Artigo 65.º
 
 2 - [...]»
 
-###### Artigo 3.º — Alteração à [Portaria n.º 54-C/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-c-2023-207942897), de 27 de fevereiro
+###### Artigo 3.º — Alteração à Portaria n.º 54-C/2023, de 27 de fevereiro
 
-Os artigos 34.º, 57.º, 66.º e 68.º da [Portaria n.º 54-C/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-c-2023-207942897), de 27 de fevereiro, passam a ter a seguinte redação:
+Os artigos 34.º, 57.º, 66.º e 68.º da Portaria n.º 54-C/2023, de 27 de fevereiro, passam a ter a seguinte redação:
 
 «Artigo 34.º
 
@@ -361,7 +374,7 @@ c) Se a diferença entre a superfície candidata e a superfície determinada for
 
 9 - Caso se verifique que a superfície determinada de um grupo de culturas é maior do que a superfície candidata, a superfície a utilizar no cálculo da ajuda ou do apoio será a superfície candidata.
 
-10 - Para efeitos do presente artigo, são aplicáveis as definições constantes do artigo 1.º-A da [Portaria n.º 54-L/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-l-2023-207942906), de 27 de fevereiro.
+10 - Para efeitos do presente artigo, são aplicáveis as definições constantes do artigo 1.º-A da Portaria n.º 54-L/2023, de 27 de fevereiro.
 
 Artigo 68.º
 
@@ -377,9 +390,9 @@ Artigo 68.º
 
 5 - […]»
 
-###### Artigo 4.º — Alteração à [Portaria n.º 360/2024/1](https://diariodarepublica.pt/dr/detalhe/portaria/360-2024-901536092), de 30 de dezembro
+###### Artigo 4.º — Alteração à Portaria n.º 360/2024/1, de 30 de dezembro
 
-Os artigos 3.º, 13.º, 14.º, 15.º, 18.º, 19.º, 20.º, 24.º, 28.º e 30.º da [Portaria n.º 360/2024/1](https://diariodarepublica.pt/dr/detalhe/portaria/360-2024-901536092), de 30 de dezembro, passam a ter a seguinte redação:
+Os artigos 3.º, 13.º, 14.º, 15.º, 18.º, 19.º, 20.º, 24.º, 28.º e 30.º da Portaria n.º 360/2024/1, de 30 de dezembro, passam a ter a seguinte redação:
 
 «Artigo 3.º
 
@@ -563,7 +576,7 @@ c) Se a diferença entre a superfície candidata e a superfície determinada for
 
 6 - Caso se verifique que a superfície determinada de um grupo de culturas é maior do que a superfície candidata, a superfície a utilizar no cálculo da ajuda ou do apoio será a superfície candidata.
 
-7 - Para efeitos do presente artigo, são aplicáveis as definições constantes do artigo 1.º-A da [Portaria n.º 54-L/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-l-2023-207942906), de 27 de fevereiro.
+7 - Para efeitos do presente artigo, são aplicáveis as definições constantes do artigo 1.º-A da Portaria n.º 54-L/2023, de 27 de fevereiro.
 
 Artigo 30.º
 
@@ -585,11 +598,11 @@ Artigo 30.º
 
 8 - No ano de 2026, o contrato de prestação de serviços de assistência técnica, previsto no n.º 7 do artigo 20.º, no caso dos beneficiários que transitem o compromisso nos termos definidos no n.º 2 do artigo 24.º, pode ser efetuado até à data de submissão de candidatura do PU.
 
-9 - No ano de 2026, no âmbito das tipologias C.1.1.7, «Produção Integrada (PRODI) ― culturas agrícolas», e C1.1.8, «Agricultura biológica (conversão e manutenção)», ao abrigo do n.º 7 do artigo 70.º do [Regulamento (UE) 2021/2115](https://data.europa.eu/eli/reg/2021/2115/oj?locale=pt) do Parlamento Europeu e do Conselho, os beneficiários podem manifestar a intenção de cessar o respetivo compromisso, sem devolução dos apoios recebidos nas mesmas.»
+9 - No ano de 2026, no âmbito das tipologias C.1.1.7, «Produção Integrada (PRODI) ― culturas agrícolas», e C1.1.8, «Agricultura biológica (conversão e manutenção)», ao abrigo do n.º 7 do artigo 70.º do Regulamento (UE) 2021/2115 do Parlamento Europeu e do Conselho, os beneficiários podem manifestar a intenção de cessar o respetivo compromisso, sem devolução dos apoios recebidos nas mesmas.»
 
-###### Artigo 5.º — Alteração à [Portaria n.º 362/2024/1](https://diariodarepublica.pt/dr/detalhe/portaria/362-2024-901536094), de 30 de dezembro
+###### Artigo 5.º — Alteração à Portaria n.º 362/2024/1, de 30 de dezembro
 
-O artigo 26.º da [Portaria n.º 362/2024/1](https://diariodarepublica.pt/dr/detalhe/portaria/362-2024-901536094), de 30 de dezembro, passa a ter a seguinte redação:
+O artigo 26.º da Portaria n.º 362/2024/1, de 30 de dezembro, passa a ter a seguinte redação:
 
 «Artigo 26.º
 
@@ -617,11 +630,11 @@ c) Se a diferença entre a superfície candidata e a superfície determinada for
 
 8 - Caso se verifique que a superfície determinada de um grupo de culturas é maior do que a superfície candidata, a superfície a utilizar no cálculo da ajuda ou do apoio será a superfície candidata.
 
-9 - Para efeitos do presente artigo, são aplicáveis as definições constantes do artigo 1.º-A da [Portaria n.º 54-L/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-l-2023-207942906), de 27 de fevereiro.»
+9 - Para efeitos do presente artigo, são aplicáveis as definições constantes do artigo 1.º-A da Portaria n.º 54-L/2023, de 27 de fevereiro.»
 
-###### Artigo 6.º — Aditamento à [Portaria n.º 360/2024/1](https://diariodarepublica.pt/dr/detalhe/portaria/360-2024-901536092), de 30 de dezembro
+###### Artigo 6.º — Aditamento à Portaria n.º 360/2024/1, de 30 de dezembro
 
-São aditados à [Portaria n.º 360/2024/1](https://diariodarepublica.pt/dr/detalhe/portaria/360-2024-901536092), de 30 de dezembro, os artigos 14.º-A e 19.º-A, com a seguinte redação:
+São aditados à Portaria n.º 360/2024/1, de 30 de dezembro, os artigos 14.º-A e 19.º-A, com a seguinte redação:
 
 «Artigo 14.º-A
 
@@ -641,15 +654,15 @@ Regeneração produtiva dos arrozais
 
 ###### Artigo 7.º — Norma revogatória
 
-É revogado o artigo 6.º e o anexo ii da [Portaria n.º 362/2024/1](https://diariodarepublica.pt/dr/detalhe/portaria/362-2024-901536094), de 30 de dezembro.
+É revogado o artigo 6.º e o anexo ii da Portaria n.º 362/2024/1, de 30 de dezembro.
 
-###### Artigo 8.º — Alteração ao anexo viii da [Portaria n.º 54-C/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-c-2023-207942897), de 27 de fevereiro
+###### Artigo 8.º — Alteração ao anexo viii da Portaria n.º 54-C/2023, de 27 de fevereiro
 
-É alterado o anexo viii da [Portaria n.º 54-C/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-c-2023-207942897), de 27 de fevereiro, de acordo com o anexo i da presente portaria, que dela faz parte integrante.
+É alterado o anexo viii da Portaria n.º 54-C/2023, de 27 de fevereiro, de acordo com o anexo i da presente portaria, que dela faz parte integrante.
 
-###### Artigo 9.º — Alteração aos anexos da [Portaria n.º 360/2024/1](https://diariodarepublica.pt/dr/detalhe/portaria/360-2024-901536092), de 30 de dezembro
+###### Artigo 9.º — Alteração aos anexos da Portaria n.º 360/2024/1, de 30 de dezembro
 
-São alterados os anexos iii, iv, v, vi e vii da [Portaria n.º 360/2024/1](https://diariodarepublica.pt/dr/detalhe/portaria/360-2024-901536092), de 30 de dezembro, de acordo com o anexo ii da presente portaria, que dela faz parte integrante.
+São alterados os anexos iii, iv, v, vi e vii da Portaria n.º 360/2024/1, de 30 de dezembro, de acordo com o anexo ii da presente portaria, que dela faz parte integrante.
 
 ###### Artigo 10.º — Entrada em vigor e produção de efeitos
 
@@ -657,19 +670,21 @@ São alterados os anexos iii, iv, v, vi e vii da [Portaria n.º 360/2024/1](http
 
 2 - A presente portaria produz efeitos a 1 de janeiro de 2025 relativamente às disposições seguintes:
 
-a) Artigos 63.º e 65.º, n.º 1, da [Portaria n.º 54-A/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-a-2023-207942895), de 27 de fevereiro;
+a) Artigos 63.º e 65.º, n.º 1, da Portaria n.º 54-A/2023, de 27 de fevereiro;
 
-b) Artigos 66.º e 68.º, n.º 1, da [Portaria n.º 54-C/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-c-2023-207942897), de 27 de fevereiro;
+b) Artigos 66.º e 68.º, n.º 1, da Portaria n.º 54-C/2023, de 27 de fevereiro;
 
-c) Artigos 28.º e 30.º, n.º 5, da [Portaria n.º 360/2024/1](https://diariodarepublica.pt/dr/detalhe/portaria/360-2024-901536092), de 30 de dezembro;
+c) Artigos 28.º e 30.º, n.º 5, da Portaria n.º 360/2024/1, de 30 de dezembro;
 
-d) Artigo 26.º da [Portaria n.º 362/2024/1](https://diariodarepublica.pt/dr/detalhe/portaria/362-2024-901536094), de 30 de dezembro.
+d) Artigo 26.º da Portaria n.º 362/2024/1, de 30 de dezembro.
 
 O Ministro da Agricultura e Mar, José Manuel Fernandes, em 28 de dezembro de 2025.
 
-## ANEXO I — (a que se refere o artigo 8.º)
+## Anexo I — (a que se refere o artigo 8.º)
 
-## ANEXO VIII — [...]
+ANEXO VIII
+
+[...]
 
 [...]
 
@@ -682,7 +697,6 @@ ii) [...]
 [...]
 
 [...]
-
 Compromisso opcional de regeneração do montado (aplica-se apenas às superfícies sob compromisso opcional):
 
 | Escalões de área (ha) | Montante do apoio (€/ha) |
@@ -698,19 +712,16 @@ Compromisso opcional de utilização de corta-mato no montado (aplica-se apenas 
 | > 20 até ≤ 40 | 20 |
 | > 40 | 10 |
 
-## ANEXO II — (a que se refere o artigo 9.º)
+## Anexo II — (a que se refere o artigo 9.º)
 
-## ANEXO III — [a que se refere a alínea f) do artigo 14.º]
-
+ANEXO III
+[a que se refere a alínea f) do artigo 14.º]
+[...]
+[...]
+ANEXO IV
 [...]
 
-[...]
-
-## ANEXO IV — [...]
-
-[...]
-
-| Grupos de pagamentoMontantes de apoio por escalão de área (€/ha)Escalões de área (ha) para efeito de modulação do apoio |  |  |  |  |  |  |  |  |  |
+| Grupos de pagamento | Montantes de apoio por escalão de área (€/ha) | Escalões de área (ha) para efeito de modulação do apoio |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1.º esc. | 2.º esc. | 3.º esc. | 4.º esc. | 1.º esc. | 2.º esc. | 3.º esc. | 4.º esc. |  |  |
 | [...] | [...] | [...] | [...] | [...] | [...] | [...] | [...] | [...] | [...] |
@@ -722,16 +733,12 @@ Compromisso opcional de utilização de corta-mato no montado (aplica-se apenas 
 | [...] | [...] | [...] | [...] | [...] | [...] | [...] | [...] | [...] |  |
 | [...] | [...] | [...] | [...] | [...] | [...] | [...] | [...] | [...] |  |
 | [...] | [...] | [...] | [...] | [...] | [...] | [...] | [...] | [...] |  |
-| Regeneração produtiva dos arrozais | 575 | 460 | 287 | 115 | ≤ 30 | ≤ 60 | ≤ 120 | >120 |  |
+| Regeneração produtiva dos arrozais (4) | 575 | 460 | 287 | 115 | ≤ 30 | ≤ 60 | ≤ 120 | >120 |  |
 
-[…]
-
-## ANEXO V — [a que se refere a alínea f) do n.º 1 do artigo 19.º]
-
+[…]ANEXO V
+[a que se refere a alínea f) do n.º 1 do artigo 19.º]
 [...]
-
-## ANEXO VI — […]
-
+ANEXO VI
 […]
 
 | Grupos de pagamento | Montantes de apoio por escalão de área (€/ha) | Escalões de área (ha) para efeito de modulação do apoio |  |  |  |  |  |  |  |
@@ -747,15 +754,12 @@ Compromisso opcional de utilização de corta-mato no montado (aplica-se apenas 
 | […] | […] | […] | […] | […] | […] | […] | […] | […] |  |
 | […] | […] | […] | […] | […] | […] | […] | […] | […] |  |
 | […] | […] | […] | […] | […] | […] | […] | […] | […] |  |
-| Regeneração produtiva dos arrozais | 684 | 547 | 342 | 137 | ≤ 20 | ≤ 40 | ≤ 100 | > 100 |  |
+| Regeneração produtiva dos arrozais (6) | 684 | 547 | 342 | 137 | ≤ 20 | ≤ 40 | ≤ 100 | > 100 |  |
 
+ANEXO VII[…]
 […]
 
-## ANEXO VII — […]
-
-[…]
-
-| Grupos de pagamentoMontantes de apoio por escalão de área (€/ha)Escalões de área (ha) para efeito de modulação do apoio |  |  |  |  |  |  |  |  |  |
+| Grupos de pagamento | Montantes de apoio por escalão de área (€/ha) | Escalões de área (ha) para efeito de modulação do apoio |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1.º esc. | 2.º esc. | 3.º esc. | 4.º esc. | 1.º esc. | 2.º esc. | 3.º esc. | 4.º esc. |  |  |
 | […] | […] | […] | […] | […] | […] | […] | […] | […] | […] |
@@ -770,6 +774,6 @@ Compromisso opcional de utilização de corta-mato no montado (aplica-se apenas 
 | […] | […] | […] | […] | […] | […] | […] | […] | […] |  |
 | Regeneração produtiva dos arrozais | 649 | 519 | 325 | 130 | ≤ 20 | ≤ 40 | ≤ 100 | > 100 |  |
 
-[...]
+[...]119936275
 
-119936275
+> Retificado pelo/a [Declaração de Retificação n.º 9-A/2026/1 - Diário da República n.º 42/2026, Suplemento, Série I de 2026-03-02](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/9-a-2026-1065236040), com efeitos a partir de 2026-01-01.

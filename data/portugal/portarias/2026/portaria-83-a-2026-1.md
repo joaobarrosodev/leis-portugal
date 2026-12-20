@@ -42,10 +42,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: portaria-83-a-2026-1.versoes.json
+  count: 1
+  source_lastmod: '2026-03-11'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/port/83-a/2026/02/19/p/dre/pt/html
@@ -58,20 +68,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2026-1054966771
   metadata_url: https://data.dre.pt/eli/port/83-a/2026/02/19/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2026-1054966771
-  consolidated_url: null
-  retrieved_at: '2026-10-22T18:32:48Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2026-1055036115
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2026-1055036115
+  retrieved_at: '2026-12-20T09:49:42Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-03-11T00:00:00Z'
 integrity:
-  source_sha256: a327210d9be0cabde5ffbef7d02ef42a940737d8520a60ff9d43ff1d8c704f8c
+  source_sha256: 5f84f1f1228f1fbdb23216469150599bb8ed2627ea43f6c77745f3dfa17b5622
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-22T18:32:48Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:49:42Z'
+  notes: 1 versão(ões); histórico completo em portaria-83-a-2026-1.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -136,18 +147,20 @@ relationships:
 article_structure:
   article_count: 5
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T18:32:48Z'
+  checked_at: '2026-12-20T09:49:42Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 83-A/2026/1
+
+Portaria n.º 83-A/2026/1
 
 de 19 de fevereiro
 
@@ -161,7 +174,7 @@ Neste sentido, em outubro de 2025, o Estado Português apresentou à Comissão E
 
 Reduzir a dependência global dos combustíveis fósseis, acelerando a implantação das energias renováveis, modernizando as redes elétricas e simplificando os licenciamentos, aumentando a interligação elétrica e o armazenamento de energia e reforçando os incentivos à eficiência energética, são objetivos alcançáveis que Portugal está determinado em concretizar, o que originou a revisão em curso.
 
-No âmbito dessa revisão, foi determinada a supressão da medida C21-i08 - «Flexibilidade de rede e armazenamento» e, ao abrigo do disposto no artigo 21.º do [Regulamento (UE) 2021/241](https://data.europa.eu/eli/reg/2021/241/oj?locale=pt), foi aditada a medida C21-i18 - «Regime de apoio à flexibilidade da rede e ao armazenamento», financiada, designadamente, pelos recursos libertados pela referida supressão, visando prosseguir, com os ajustamentos definidos no PRR revisto, objetivos materialmente coincidentes com os da medida suprimida.
+No âmbito dessa revisão, foi determinada a supressão da medida C21-i08 - «Flexibilidade de rede e armazenamento» e, ao abrigo do disposto no artigo 21.º do Regulamento (UE) 2021/241, foi aditada a medida C21-i18 - «Regime de apoio à flexibilidade da rede e ao armazenamento», financiada, designadamente, pelos recursos libertados pela referida supressão, visando prosseguir, com os ajustamentos definidos no PRR revisto, objetivos materialmente coincidentes com os da medida suprimida.
 
 No quadro do PRR em vigor, tal como aprovado e reprogramado pelas instâncias europeias competentes, e nos termos da regulamentação nacional aplicável, os projetos inicialmente aprovados ao abrigo da medida C21-i08 podem ser enquadrados na medida C21-i18, com as devidas adaptações, assegurando-se a continuidade da sua finalidade, natureza e enquadramento geral, sem prejuízo do cumprimento das condições de elegibilidade, execução e financiamento legalmente aplicáveis.
 
@@ -171,19 +184,21 @@ No seu relatório anual de implementação do Mecanismo de Recuperação e Resil
 
 O relatório confirma ainda que o PRR Português, com um forte foco em transição climática, com 37,33 % da dotação afeta à prossecução de reformas nas mais diversas áreas com esta vocação, tem tido um impacto significativo no crescimento económico, na coesão territorial e na transição verde e digital e na eficiência das políticas públicas.
 
-Dando continuidade a esta boa prática de gestão pública, no seguimento da revisão do PRR Português acima referida e de forma a reforçar a eficácia e eficiência da sua execução, torna-se agora necessário atualizar o quadro normativo que suporta os compromissos assumidos no seu âmbito, nomeadamente em matéria de cumprimento com o princípio de «não prejudicar significativamente» ou seja, «do no significant harm» (DNSH), com o cumprimento das metas climáticas, bem como com o compromisso de reinvestimento dos valores PRR reembolsados pela Agência para o Clima (ApC), I. P., para promover a transição energética e a descarbonização da indústria e do transporte em investimentos que futuramente prossigam os mesmos objetivos de políticas públicas.
+Dando continuidade a esta boa prática de gestão pública, no seguimento da revisão do PRR Português acima referida e de forma a reforçar a eficácia e eficiência da sua execução, torna-se agora necessário atualizar o quadro normativo que suporta os compromissos assumidos no seu âmbito, nomeadamente em matéria de cumprimento com o princípio de ‘não prejudicar significativamente’ ou seja, ‘do no significant harm’ (DNSH), com o cumprimento das metas climáticas, bem como com o compromisso de reinvestimento dos valores PRR reembolsados pelo Fundo Ambiental, sob gestão da Agência para o Clima (ApC), I. P., para promover a transição energética e a descarbonização da indústria e do transporte em investimentos que futuramente prossigam os mesmos objetivos de políticas públicas.
 
-Finalmente, aproveita-se o momento para clarificar o procedimento de decisão de financiamento, na sequência da criação da ApC, I. P., pelo [Decreto-Lei n.º 122/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2024-901661921) de 31 de dezembro.
+Finalmente, aproveita-se o momento para clarificar o procedimento de decisão de financiamento, na sequência da criação da ApC, I. P., na qualidade de gestora do Fundo Ambiental, pelo Decreto-Lei n.º 122/2024 de 31 de dezembro.
 
 Assim:
 
-Manda o Governo, pela Ministra do Ambiente e Energia, nos termos do artigo 25.º do [Decreto-Lei n.º 87-A/2025](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-a-2025-926483751), de 25 de julho, o seguinte:
+Manda o Governo, pela Ministra do Ambiente e Energia, nos termos do artigo 25.º do Decreto-Lei n.º 87-A/2025, de 25 de julho, o seguinte:
+
+> Retificado pelo/a [Declaração de Retificação n.º 10/2026/1 - Diário da República n.º 49/2026, Série I de 2026-03-11](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/10-2026-1070724088), com efeitos a partir de 2026-02-20.
 
 ###### Artigo 1.º — Objeto
 
-Procede à primeira alteração à [Portaria n.º 176-B/2024/1](https://diariodarepublica.pt/dr/detalhe/portaria/176-b-2024-874082622), de 30 de julho, que aprova o Regulamento do Sistema de Incentivo às Empresas «Flexibilidade da Rede e Armazenamento», inserido no investimento RP-C21-i08 do Plano de Recuperação e Resiliência (PRR).
+Procede à primeira alteração à Portaria n.º 176-B/2024/1, de 30 de julho, que aprova o Regulamento do Sistema de Incentivo às Empresas «Flexibilidade da Rede e Armazenamento», inserido no investimento RP-C21-i08 do Plano de Recuperação e Resiliência (PRR).
 
-###### Artigo 2.º — Alterações à [Portaria n.º 176-B/2024/1](https://diariodarepublica.pt/dr/detalhe/portaria/176-b-2024-874082622), de 30 de julho
+###### Artigo 2.º — Alterações à Portaria n.º 176-B/2024/1, de 30 de julho
 
 O artigo 1.º, na sua redação atual, passa ter a seguinte redação:
 
@@ -195,9 +210,9 @@ O artigo 1.º, na sua redação atual, passa ter a seguinte redação:
 
 2 - O novo investimento TC-C21-i18 - ‘Regime de apoio à flexibilidade da rede e ao armazenamento’, do PRR, veio substituir o anteriormente denominado investimento RP-C21-i08 - ‘Flexibilidade de rede e armazenamento’, do PRR.
 
-3 - As referências feitas no anexo à [Portaria n.º 176-B/2024/1](https://diariodarepublica.pt/dr/detalhe/portaria/176-b-2024-874082622), de 30 de julho ao Investimento RP-C21-i08 do PRR, bem como de quaisquer outros instrumentos legais resultantes da sua aplicação, designadamente regulamentos, avisos, contratos ou outro tipo de acordo, consideram-se, doravante, feitas ao investimento TC-C21 i18.»
+3 - As referências feitas no anexo à Portaria n.º 176-B/2024/1, de 30 de julho ao Investimento RP-C21-i08 do PRR, bem como de quaisquer outros instrumentos legais resultantes da sua aplicação, designadamente regulamentos, avisos, contratos ou outro tipo de acordo, consideram-se, doravante, feitas ao investimento TC-C21 i18.»
 
-###### Artigo 3.º — Alterações ao anexo à [Portaria n.º 176-B/2024/1](https://diariodarepublica.pt/dr/detalhe/portaria/176-b-2024-874082622), de 30 de julho
+###### Artigo 3.º — Alterações ao anexo à Portaria n.º 176-B/2024/1, de 30 de julho
 
 Os artigos 3.º, 6.º, 7.º, 8.º, 9.º, 11.º, 12.º, 13.º, 15.º, 16.º e 17.º, na sua redação atual, passam a ter a seguinte redação:
 
@@ -237,9 +252,9 @@ d) [...]
 
 e) [...]
 
-f) O sistema de armazenamento fica ainda obrigado a cumprir e a observar os demais requisitos a determinar no aviso para apresentação de candidaturas a lançar pela ApC, I. P.
+f) O sistema de armazenamento fica ainda obrigado a cumprir e a observar os demais requisitos a determinar no aviso para apresentação de candidaturas a lançar pelo Fundo Ambiental, cuja gestão compete à ApC, I. P.
 
-3 - A instalação de sistemas de armazenamento de energia elétrica produzida por fontes de energia renováveis diretamente ligadas à rede elétrica de serviço público têm de declarar a conformidade com os critérios de sustentabilidade e de redução das emissões de gases com efeito de estufa da [Diretiva (UE) 2018/2001](https://data.europa.eu/eli/dir/2018/2001/oj?locale=pt), do Parlamento Europeu e do Conselho, de 11 de dezembro de 2018, relativa à promoção da utilização de energia de fontes renováveis e dos seus atos de execução ou delegados, sendo produzidos a partir das matérias-primas enumeradas na referida diretiva, e em cumprimento com o princípio de ‘não prejudicar significativamente’ ou seja, ‘do no significant harm’ (DNSH).
+3 - A instalação de sistemas de armazenamento de energia elétrica produzida por fontes de energia renováveis diretamente ligadas à rede elétrica de serviço público têm de declarar a conformidade com os critérios de sustentabilidade e de redução das emissões de gases com efeito de estufa da Diretiva (UE) 2018/2001, do Parlamento Europeu e do Conselho, de 11 de dezembro de 2018, relativa à promoção da utilização de energia de fontes renováveis e dos seus atos de execução ou delegados, sendo produzidos a partir das matérias-primas enumeradas na referida diretiva, e em cumprimento com o princípio de ‘não prejudicar significativamente’ ou seja, ‘do no significant harm’ (DNSH).
 
 4 - Para efeitos do cumprimento do DNSH, não são consideradas elegíveis as seguintes atividades e ativos:
 
@@ -249,9 +264,9 @@ i) As atividades em causa estiverem relacionadas com a produção de eletricidad
 
 ii) Os ativos em causa corresponderem a infraestruturas conexas de transporte e distribuição, que utilizam gás natural, e que cumprem as condições estabelecidas no anexo iii das orientações técnicas sobre a aplicação do princípio de ‘não prejudicar significativamente’ (2021/C 58/01);
 
-iii) Estiverem em causa atividades e ativos abrangidos pelo Sistema de Comércio de Licenças de Emissão da UE (CELE) que alcançam emissões de gases com efeito de estufa previstas não inferiores aos parâmetros de referência aplicáveis para a atribuição de licenças de emissão a título gratuito conforme previsto no [Regulamento de Execução (UE) 2021/447](https://data.europa.eu/eli/reg/2021/447/oj?locale=pt), da Comissão, para os quais a utilização de combustíveis fósseis é temporária e tecnicamente inevitável para a transição atempada para uma operação sem combustíveis fósseis;
+iii) Estiverem em causa atividades e ativos abrangidos pelo Sistema de Comércio de Licenças de Emissão da UE (CELE) que alcançam emissões de gases com efeito de estufa previstas não inferiores aos parâmetros de referência aplicáveis para a atribuição de licenças de emissão a título gratuito conforme previsto no Regulamento de Execução (UE) 2021/447, da Comissão, para os quais a utilização de combustíveis fósseis é temporária e tecnicamente inevitável para a transição atempada para uma operação sem combustíveis fósseis;
 
-b) Atividades e ativos abrangidos pelo Sistema de Comércio de Licenças de Emissão da UE (CELE) que alcançam emissões de gases com efeito de estufa previstas não inferiores aos parâmetros de referência aplicáveis para a atribuição de licenças de emissão a título gratuito conforme previsto no [Regulamento de Execução (UE) 2021/447](https://data.europa.eu/eli/reg/2021/447/oj?locale=pt), da Comissão;
+b) Atividades e ativos abrangidos pelo Sistema de Comércio de Licenças de Emissão da UE (CELE) que alcançam emissões de gases com efeito de estufa previstas não inferiores aos parâmetros de referência aplicáveis para a atribuição de licenças de emissão a título gratuito conforme previsto no Regulamento de Execução (UE) 2021/447, da Comissão;
 
 c) Atividades e ativos relacionados com aterros de resíduos e incineradores, salvo se, quanto aos últimos, estiverem em causa ações que ocorrem:
 
@@ -265,7 +280,7 @@ d) Atividades e ativos relacionados com estações de tratamento mecânico e bio
 
 i) As ações ocorrem em instalações pré-existentes e tiverem por finalidade o aumento da eficiência energética ou a reconversão em operações de reciclagem de resíduos separados para a compostagem e a digestão anaeróbia de biorresíduos, e, em qualquer dos casos, não tiverem comprovadamente por efeito o aumento da capacidade de processamento de resíduos das instalações, nem da sua vida útil.
 
-5 - As atividades e ativos não abrangidos pela subalínea b) do número anterior que vierem a ser apoiados e atinjam emissões de gases com efeito de estufa previstas que não sejam significativamente inferiores aos parâmetros de referência aplicáveis para a atribuição de licenças de emissão a título gratuito conforme previsto no [Regulamento de Execução (UE) 2021/447](https://data.europa.eu/eli/reg/2021/447/oj?locale=pt) da Comissão, devem explicar por que motivo não é possível atingir valores superiores.
+5 - As atividades e ativos não abrangidos pela subalínea b) do número anterior que vierem a ser apoiados e atinjam emissões de gases com efeito de estufa previstas que não sejam significativamente inferiores aos parâmetros de referência aplicáveis para a atribuição de licenças de emissão a título gratuito conforme previsto no Regulamento de Execução (UE) 2021/447 da Comissão, devem explicar por que motivo não é possível atingir valores superiores.
 
 Artigo 7.º
 
@@ -275,11 +290,11 @@ Artigo 7.º
 
 2 - [...]
 
-3 - Caso as candidaturas aceites nas condições do número anterior não esgotem a dotação total prevista no artigo 3.º, n.º 2, do presente Regulamento, poderão ser aceites projetos com Título de Reserva de Capacidade, em termos a definir no aviso de abertura de concurso a lançar pela Agência para o Clima (ApC), I. P.
+3 - Caso as candidaturas aceites nas condições do número anterior não esgotem a dotação total prevista no artigo 3.º, n.º 2, do presente Regulamento, poderão ser aceites projetos com Título de Reserva de Capacidade, em termos a definir no aviso de abertura de concurso a lançar pelo Fundo Ambiental, cuja gestão compete à ApC, I. P.
 
-4 - Os beneficiários apenas podem efetuar o «início dos trabalhos» após a submissão da candidatura junto da ApC, I. P., em conformidade com a alínea 23) do artigo 2.º e artigo 6.º, ambos do RGIC.
+4 - Os beneficiários apenas podem efetuar o «início dos trabalhos» após a submissão da candidatura junto do Fundo Ambiental, em conformidade com a alínea 23) do artigo 2.º e artigo 6.º, ambos do RGIC.
 
-5 - Os beneficiários são obrigados a iniciar a execução da operação no prazo máximo de seis meses, após a assinatura do termo de aceitação da operação com a ApC, I. P.
+5 - Os beneficiários são obrigados a iniciar a execução da operação no prazo máximo de seis meses, após a assinatura do termo de aceitação da operação com o Fundo Ambiental.
 
 Artigo 8.º
 
@@ -299,7 +314,7 @@ e) [...]
 
 f) [...]
 
-g) Apresentar declaração em que o proponente se obriga a disponibilizar à ApC, I. P., os dados associados à potência e capacidade instalada;
+g) Apresentar declaração em que o proponente se obriga a disponibilizar ao Fundo Ambiental, cuja gestão compete à ApC, I. P., os dados associados à potência e capacidade instalada;
 
 h) [...]
 
@@ -317,7 +332,7 @@ Artigo 9.º
 
 [...]
 
-1 - As despesas elegíveis são as que vierem a ser aprovadas no aviso de abertura de concurso a lançar pela ApC, I. P., e compreendem os custos de investimento totais que comprovadamente visarem e forem estritamente indispensáveis ao sistema de armazenamento de eletricidade produzida a partir de fontes de energia renováveis, incluindo:
+1 - As despesas elegíveis são as que vierem a ser aprovadas no aviso de abertura de concurso a lançar pelo Fundo Ambiental, cuja gestão compete à ApC, I. P., e compreendem os custos de investimento totais que comprovadamente visarem e forem estritamente indispensáveis ao sistema de armazenamento de eletricidade produzida a partir de fontes de energia renováveis, incluindo:
 
 a) [...]
 
@@ -337,33 +352,33 @@ Artigo 11.º
 
 [...]
 
-As candidaturas são apresentadas no âmbito de aviso de abertura de concurso e são submetidas através de formulário eletrónico, disponível no sítio institucional na internet do Fundo Ambiental, devendo ser instruída com todos os documentos indicados no aviso de abertura de concurso a elaborar pela ApC, I. P.
+As candidaturas são apresentadas no âmbito de aviso de abertura de concurso e são submetidas através de formulário eletrónico, disponível no sítio institucional na Internet do Fundo Ambiental, devendo ser instruída com todos os documentos indicados no aviso de abertura de concurso a elaborar pelo Fundo Ambiental, cuja gestão compete à ApC, I. P.
 
 Artigo 12.º
 
 [...]
 
-O aviso de abertura de concurso da ApC, I. P. deve observar o respeito pelas regras definidas no [Regulamento (UE) 2021/241](https://data.europa.eu/eli/reg/2021/241/oj?locale=pt) do Parlamento Europeu e do Conselho, de 12 de fevereiro de 2021, que cria o MRR e nas Orientações Técnicas aprovadas pela Estrutura de Missão ‘Recuperar Portugal’.
+O aviso de abertura de concurso do Fundo Ambiental, cuja gestão compete à ApC, I. P., deve observar o respeito pelas regras definidas no Regulamento (UE) 2021/241 do Parlamento Europeu e do Conselho, de 12 de fevereiro de 2021, que cria o MRR e nas Orientações Técnicas aprovadas pela Estrutura de Missão ‘Recuperar Portugal’.
 
 Artigo 13.º
 
 [...]
 
-1 - A ApC, I. P., é a entidade competente para decidir sobre o processo de financiamento, com o apoio técnico dos seus serviços, mediante deliberação do conselho diretivo, tomada por maioria dos votos.
+1 - A ApC, I. P., na qualidade de gestora do Fundo Ambiental, é a entidade competente para decidir sobre o processo de financiamento, com o apoio técnico dos seus serviços, mediante deliberação do conselho diretivo, tomada por maioria dos votos.
 
-2 - Para efeitos do disposto no número anterior a ApC, I. P., recorre ao apoio técnico especializado de outras entidades públicas setoriais com competências na política pública, nomeadamente a Direção-Geral de Energia e Geologia (DGEG) a Agência Portuguesa do Ambiente, (APA) I. P., e operadores de rede.
+2 - Para efeitos do disposto no número anterior a ApC, I. P., na qualidade de gestora do Fundo Ambiental, recorre ao apoio técnico especializado de outras entidades públicas setoriais com competências na política pública, nomeadamente a Direção-Geral de Energia e Geologia (DGEG) a Agência Portuguesa do Ambiente, (APA) I. P., e operadores de rede.
 
-3 - Compete à DGEG, APA, I. P., e aos operadores de rede a avaliação de critérios técnicos de elegibilidade e de mérito da operação, a pedido da ApC, I. P., cabendo aos serviços da ApC, I. P., o apoio técnico na apreciação do enquadramento do beneficiário e da operação nos critérios gerais de elegibilidade, bem como, a verificação da ausência de impedimentos.
+3 - Compete à DGEG, APA, I. P., e aos operadores de rede a avaliação de critérios técnicos de elegibilidade e de mérito da operação, a pedido da ApC, I. P., na qualidade de gestora do Fundo Ambiental, cabendo aos serviços da ApC, I. P., o apoio técnico na apreciação do enquadramento do beneficiário e da operação nos critérios gerais de elegibilidade, bem como, a verificação da ausência de impedimentos.
 
 4 - [Anterior n.º 2.]
 
-5 - As candidaturas são classificadas e hierarquizadas, até ao limite orçamental definido no aviso de abertura de concurso da ApC, I. P., de acordo com os critérios de seleção cumulativos e respetiva pontuação constantes do anexo ii do presente Regulamento.
+5 - As candidaturas são classificadas e hierarquizadas, até ao limite orçamental definido no aviso de abertura de concurso do Fundo Ambiental, de acordo com os critérios de seleção cumulativos e respetiva pontuação constantes do anexo ii do presente Regulamento.
 
-6 - Caso se verifique uma situação de empate após aplicação dos critérios referidos no número anterior, e no sentido de resolver o mesmo, será realizado um sorteio nas instalações da ApC, I. P. em data e hora a designar, e para o qual serão convocados os beneficiários das candidaturas empatadas.
+6 - Caso se verifique uma situação de empate após aplicação dos critérios referidos no número anterior, e no sentido de resolver o mesmo, será realizado um sorteio nas instalações do Fundo Ambiental, disponibilizadas pela ApC, I. P., em data e hora a designar, e para o qual serão convocados os beneficiários das candidaturas empatadas.
 
-7 - Após a comunicação favorável da decisão de financiamento da candidatura, é celebrado um termo de aceitação entre a ApC, I. P., e o beneficiário que estabelece as condições específicas do financiamento.
+7 - Após a comunicação favorável da decisão de financiamento da candidatura pelo Fundo Ambiental, através da sua entidade gestora, a ApC, I. P., é assinado um termo de aceitação com o beneficiário, que estabelece as condições específicas do financiamento.
 
-8 - Durante o procedimento de análise, seleção e decisão das candidaturas a ApC, I. P., poderá solicitar esclarecimentos a qualquer dos documentos ou declarações produzidas no âmbito da candidatura, no âmbito do qual será dado um prazo de até 10 dias úteis para resposta.
+8 - Durante o procedimento de análise, seleção e decisão das candidaturas o Fundo Ambiental, através da sua entidade gestora, a ApC, I. P., poderá solicitar esclarecimentos a qualquer dos documentos ou declarações produzidas no âmbito da candidatura, no âmbito do qual será dado um prazo de até 10 dias úteis para resposta.
 
 Artigo 15.º
 
@@ -371,7 +386,7 @@ Artigo 15.º
 
 1 - [...]
 
-2 - A ApC, I. P. realiza verificações administrativas e verificações no local das operações para atestar a realização efetiva da operação e o pagamento da despesa declarada pelo beneficiário, bem como a sua conformidade com a legislação aplicável, com o PRR e o cumprimento das condições de apoio da operação.
+2 - O Fundo Ambiental, através da sua entidade gestora, a ApC, I. P., realiza verificações administrativas e verificações no local das operações para atestar a realização efetiva da operação e o pagamento da despesa declarada pelo beneficiário, bem como a sua conformidade com a legislação aplicável, com o PRR e o cumprimento das condições de apoio da operação.
 
 3 - [...]
 
@@ -383,9 +398,9 @@ Artigo 16.º
 
 a) [...]
 
-b) Dar início à execução das operações obrigatoriamente até seis meses após a data da assinatura do contrato de financiamento entre a ApC, I. P., e o beneficiário, salvo motivos de força maior não imputáveis ao beneficiário e aceites pela ApC, I. P.;
+b) Dar início à execução das operações obrigatoriamente até seis meses após a data da assinatura do contrato de financiamento entre o Fundo Ambiental e o beneficiário, salvo motivos de força maior não imputáveis ao beneficiário e aceites pelo Fundo Ambiental;
 
-c) Executar as operações nos termos e condições aprovadas e contratualizadas com a ApC, I. P.
+c) Executar as operações nos termos e condições aprovadas e contratualizadas com o Fundo Ambiental, cuja gestão compete à ApC, I. P.;
 
 d) [...]
 
@@ -395,7 +410,7 @@ f) [...]
 
 g) [...]
 
-h) Repor os montantes indevidamente recebidos e cumprir as sanções administrativas aplicadas, designadamente no caso de não cumprimento dos indicadores contratados, no prazo máximo de 30 dias após notificação da ApC, I. P.;
+h) Repor os montantes indevidamente recebidos e cumprir as sanções administrativas aplicadas, designadamente no caso de não cumprimento dos indicadores contratados, no prazo máximo de 30 dias após notificação da ApC, I. P., na qualidade de gestora do Fundo Ambiental;
 
 i) [...]
 
@@ -405,11 +420,11 @@ k) [...]
 
 l) [...]
 
-m) Não afetar a outras finalidades, locar, alienar ou por qualquer outro modo onerar, os bens e serviços adquiridos no âmbito das operações apoiadas, sem prévia autorização da ApC, I. P.;
+m) Não afetar a outras finalidades, locar, alienar ou por qualquer outro modo onerar, os bens e serviços adquiridos no âmbito das operações apoiadas, sem prévia autorização da ApC, I. P., enquanto entidade responsável pela gestão do Fundo Ambiental;
 
 n) [...]
 
-o) Nos prazos previstos na alínea anterior e quando aplicável, os beneficiários não devem proceder a nenhuma das seguintes situações, sem prévia autorização da ApC, I. P.:
+o) Nos prazos previstos na alínea anterior e quando aplicável, os beneficiários não devem proceder a nenhuma das seguintes situações, sem prévia autorização da ApC, I. P., enquanto entidade responsável pela gestão do Fundo Ambiental:
 
 i) [...]
 
@@ -419,13 +434,13 @@ iii) [...]
 
 p) Apresentar uma justificação do domínio de intervenção selecionado para cada projeto apoiado, juntamente com a descrição do projeto, quando associados à produção de ‘gases de origem renovável’ na aceção da alínea d) do artigo 2.º, para efeitos do cálculo da contribuição climática de cada projeto para o disposto no n.º 6 do artigo 10.º
 
-2 - O incumprimento de uma ou mais obrigações constantes das alíneas e subalíneas do número anterior constitui fundamento para resolução do termo de aceitação pela ApC, I. P.
+2 - O incumprimento de uma ou mais obrigações constantes das alíneas e subalíneas do número anterior constitui fundamento para resolução do termo de aceitação pelo Fundo Ambiental.
 
 Artigo 17.º
 
 [...]
 
-1 - A ApC, I. P. é globalmente responsável pela execução do investimento, obrigando-se para o efeito a criar e manter as condições necessárias, designadamente:
+1 - A ApC, I. P., enquanto entidade responsável pela gestão do Fundo Ambiental, é globalmente responsável pela execução do investimento, obrigando-se para o efeito a criar e manter as condições necessárias, designadamente:
 
 a) Adotar um sistema de monitorização, auditoria e controlo interno que previna, detete e corrija irregularidades, que internalize procedimentos de prevenção de conflitos de interesses, de fraude, de corrupção e de duplo financiamento, assegurando o princípio da boa gestão e salvaguardando os interesses financeiros da União Europeia, incluindo:
 
@@ -451,9 +466,11 @@ e) Facultar as condições para a realização de ações de controlo, designada
 
 f) Definir no sistema de gestão e controlo o circuito de gestão completo das operações, incluindo a forma de submissão e análise das candidaturas;
 
-g) Assegurar o cumprimento, nas operações dos Beneficiários Finais, do princípio do ‘não prejudicar significativamente’ o ambiente, bem como as condições para o cumprimento pelo investimento do requisito climático e indicadores comuns, nos termos previstos no PRR, no [Regulamento (UE) 2021/241](https://data.europa.eu/eli/reg/2021/241/oj?locale=pt), na sua redação atual, e respetivos atos delegados.»
+g) Assegurar o cumprimento, nas operações dos Beneficiários Finais, do princípio do ‘não prejudicar significativamente’ o ambiente, bem como as condições para o cumprimento pelo investimento do requisito climático e indicadores comuns, nos termos previstos no PRR, no Regulamento (UE) 2021/241, na sua redação atual, e respetivos atos delegados.»
 
-###### Artigo 4.º — Aditamentos ao anexo à [Portaria n.º 176-B/2024/1](https://diariodarepublica.pt/dr/detalhe/portaria/176-b-2024-874082622), de 30 de julho
+> Retificado pelo/a [Declaração de Retificação n.º 10/2026/1 - Diário da República n.º 49/2026, Série I de 2026-03-11](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/10-2026-1070724088), com efeitos a partir de 2026-02-20.
+
+###### Artigo 4.º — Aditamentos ao anexo à Portaria n.º 176-B/2024/1, de 30 de julho
 
 São aditados os artigos 20.º e 21.º, do seguinte teor:
 
@@ -461,7 +478,7 @@ São aditados os artigos 20.º e 21.º, do seguinte teor:
 
 Reporte para efeitos de emissão de obrigações verdes
 
-1 - A ApC, I. P., elabora semestralmente um relatório, a enviar à EMRP, demonstrativo da implementação dos projetos referidos na alínea p) do artigo 16.º, o qual deve incluir informações sobre:
+1 - O Fundo Ambiental, através da sua entidade gestora, a ApC, I. P., elabora semestralmente um relatório, a enviar à Estrutura de Missão Recuperar Portugal (EMRP), demonstrativo da implementação dos projetos referidos na alínea p) do artigo 16.º, o qual deve incluir informações sobre:
 
 a) Resultados alcançados, expressos sempre que possível através de indicadores de resultado pré-definidos selecionados pelos serviços da Comissão;
 
@@ -473,7 +490,9 @@ Artigo 21.º
 
 Acordo de Implementação
 
-A ApC, I. P., enquanto parceiro de execução, assinará um Acordo de Implementação com a Estrutura de Missão Recuperar Portugal (EMRP), ao abrigo do artigo 9.º do [Decreto-Lei n.º 29-B/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-b-2021-162756795), na sua redação atual, dando cumprimento ao estabelecido no descrito do investimento TC-C21-i18 - ‘Regime de apoio à flexibilidade da rede e ao armazenamento’, e na meta 21.47 nos termos da Decisão de Execução do Conselho Europeu n.º 15796/25, adotada em 12 de dezembro de 2025.»
+O Fundo Ambiental, enquanto parceiro de execução sob a gestão da ApC, I. P., assinará um Acordo de Implementação com a EMRP, ao abrigo do artigo 9.º do Decreto-Lei n.º 29-B/2021, na sua redação atual, dando cumprimento ao estabelecido no descrito do investimento TC-C21-i18 - ‘Regime de apoio à flexibilidade da rede e ao armazenamento’, e na meta 21.47 nos termos da Decisão de Execução do Conselho Europeu n.º 15796/25, adotada em 12 de dezembro de 2025.»
+
+> Retificado pelo/a [Declaração de Retificação n.º 10/2026/1 - Diário da República n.º 49/2026, Série I de 2026-03-11](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/10-2026-1070724088), com efeitos a partir de 2026-02-20.
 
 ###### Artigo 5.º — Entrada em vigor
 

@@ -1,0 +1,43 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:896173229:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/despacho/2024-1195535575",
+ "dre_path": "/dr/detalhe/despacho/13405-2024-896173229",
+ "source_lastmod": "2026-11-13",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1195536875",
+    "1195535975"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1195536875": {
+   "fragment_id": "1195535675",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 982/2024/2 - Diário da República n.º 225/2024, Série II de 2024-11-20](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/982-2024-897247314), com efeitos a partir de 2024-11-12."
+   ],
+   "markdown": "Em cumprimento do disposto na alínea b) do n.º 1 e no n.º 2 do artigo 4.º da Lei n.º 35/2014, de 20 de junho, na sua redação atual, torna-se público que, foi consolidada definitivamente, no mapa de pessoal do Tribunal Constitucional, a mobilidade intercarreiras na categoria/carreira, da assistente técnica Maria Manuela de Oliveira Ferreira, tendo-se procedido à celebração do contrato de trabalho em funções públicas por tempo indeterminado, com efeitos a 25 de setembro de 2024, nos termos previstos no artigo 99.º-A, da Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à Lei n.º 35/2014, de 20 de junho, na sua redação atual.\n\nA trabalhadora fica colocada na 4.ª posição, nível remuneratório 10 da tabela remuneratória única, da carreira e categoria de assistente técnica.\n\n> Retificado pelo/a [Declaração de Retificação n.º 982/2024/2 - Diário da República n.º 225/2024, Série II de 2024-11-20](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/982-2024-897247314), com efeitos a partir de 2024-11-12."
+  },
+  "1195535975": {
+   "fragment_id": "1195535875",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "29 de outubro de 2024. - O Secretário-Geral do Tribunal Constitucional, Victor Mendes.\n\n318314151"
+  }
+ },
+ "unavailable_dates": [
+  "2024-11-12"
+ ]
+}

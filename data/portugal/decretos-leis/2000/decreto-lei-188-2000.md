@@ -38,10 +38,21 @@ legal_status: in_force
 notes: []
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2002-03-27'
+version_history:
+  file: decreto-lei-188-2000.versoes.json
+  count: 1
+  source_lastmod: '2026-11-25'
+  versions:
+  - date: '2002-03-27'
+    amending: pt:dre:300608:por
+    amending_title: Decreto-Lei n.º 74/2002
+    changes:
+    - Altera Artigo 1.º
+    - Altera Artigo 6.º
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/188/2000/08/12/p/dre/pt/html
@@ -54,20 +65,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2000-341046
   metadata_url: https://data.dre.pt/eli/dec-lei/188/2000/08/12/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2000-341046
-  consolidated_url: null
-  retrieved_at: '2026-10-23T02:18:25Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2000-1007264435
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2000-1007264435
+  retrieved_at: '2026-12-20T10:03:40Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-11-25T00:00:00Z'
 integrity:
-  source_sha256: 39080b061f110018ffcb759ad2a1efcc730ddba0c6576d84ec95f1bc9d8a8a9a
+  source_sha256: 82ab91c7cb15896bc56736b31e1fffa5a4cb1fffd4d7d61c482f2cd4a2aeaa7f
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T02:18:25Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:03:40Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-188-2000.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -107,22 +119,20 @@ relationships:
 article_structure:
   article_count: 8
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:18:25Z'
+  checked_at: '2026-12-20T10:03:40Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 188/2000
 
-de 12 de Agosto
-
-Instituído pelo [Decreto-Lei n.º 26/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-1992-165061), de 27 de Fevereiro, com as alterações decorrentes do [Decreto-Lei n.º 104/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-1999-138785), de 31 de Março, o Gabinete do Presidente do Supremo Tribunal de Justiça carece hoje de uma mais actualizada regulamentação face às crescentes solicitações a que tem sido chamado a responder.
+Instituído pelo Decreto-Lei n.º 26/92, de 27 de Fevereiro, com as alterações decorrentes do Decreto-Lei n.º 104/99, de 31 de Março, o Gabinete do Presidente do Supremo Tribunal de Justiça carece hoje de uma mais actualizada regulamentação face às crescentes solicitações a que tem sido chamado a responder.
 
 Com efeito, são cada vez mais exigentes e complexas as áreas de intervenção do Presidente do Supremo Tribunal de Justiça, sendo que o mesmo é, simultaneamente, Presidente do Conselho Superior da Magistratura, do conselho de gestão do Centro de Estudos Judiciários, do conselho administrativo dos Cofres do Ministério da Justiça e do conselho consultivo dos Serviços Sociais do Ministério da Justiça.
 
@@ -134,9 +144,11 @@ Assim, nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o 
 
 1 - O Presidente do Supremo Tribunal de Justiça é coadjuvado no exercício das suas funções por um Gabinete.
 
-2 - O Gabinete do Presidente do Supremo Tribunal de Justiça é constituído pelo chefe do Gabinete, por seis assessores e por três secretários pessoais.
+2 - O Gabinete do Presidente do Supremo Tribunal de Justiça é constituído pelo chefe do Gabinete, por seis adjuntos e por três secretários pessoais.
 
-3 - Ao pessoal do Gabinete é aplicável, com as devidas adaptações, o regime de nomeação, exoneração, garantias, deveres e vencimento aplicável aos membros dos gabinetes ministeriais, com ressalva do abono para despesas de representação.
+3 - Ao pessoal do Gabinete é aplicável, com as devidas adaptações, o regime de nomeação, exoneração, garantias, deveres e vencimento aplicável aos membros dos gabinetes ministeriais.
+
+> Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 74/2002 - Diário da República n.º 72/2002, Série I-A de 2002-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2002-300608), em vigor a partir de 2002-03-27.
 
 ###### Artigo 2.º — Chefe do Gabinete
 
@@ -174,15 +186,19 @@ Aos secretários pessoais compete prestar o apoio administrativo que lhes for de
 
 ###### Artigo 6.º — Apoio administrativo aos vice-presidentes
 
-Cada vice-presidente do Supremo Tribunal de Justiça é apoiado administrativamente por um secretário pessoal.
+Cada Vice-Presidente do Supremo Tribunal de Justiça é apoiado administrativamente por um secretário pessoal, ao qual é aplicável o disposto no n.º 3 do artigo 1.º»
+
+4 - Todas as referências feitas no Decreto-Lei n.º 188/2000, de 12 de Agosto, aos assessores passam a considerar-se feitas aos adjuntos.
+
+> Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 74/2002 - Diário da República n.º 72/2002, Série I-A de 2002-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2002-300608), em vigor a partir de 2002-03-27.
 
 ###### Artigo 7.º — Gabinete do Presidente do Supremo Tribunal Administrativo
 
-O presente diploma aplica-se igualmente ao Gabinete do Presidente do Supremo Tribunal Administrativo, criado pelo [Decreto-Lei n.º 354/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/354-1997-403543), de 16 de Dezembro.
+O presente diploma aplica-se igualmente ao Gabinete do Presidente do Supremo Tribunal Administrativo, criado pelo Decreto-Lei n.º 354/97, de 16 de Dezembro.
 
 ###### Artigo 8.º — Revogações
 
-São revogados os Decretos-Leis n.os [26/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-1992-165061), de 27 de Fevereiro, e [104/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-1999-138785), de 31 de Março.
+São revogados os Decretos-Leis n.os 26/92, de 27 de Fevereiro, e 104/99, de 31 de Março.
 
 Visto e aprovado em Conselho de Ministros de 29 de Junho de 2000. - António Manuel de Oliveira Guterres - Joaquim Augusto Nunes Pina Moura - António Luís Santos Costa - Alberto de Sousa Martins.
 

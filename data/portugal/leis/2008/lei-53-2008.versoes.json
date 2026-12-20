@@ -549,8 +549,10 @@
    "type": 15,
    "heading": "Diploma — Aprova a Lei de Segurança Interna",
    "in_force_from": "2008-09-28",
-   "changed_by": [],
-   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:"
+   "changed_by": [
+    "Alterado pelo/a [Declaração de Rectificação n.º 66-A/2008 - Diário da República n.º 209/2008, Suplemento n.º 1, Série I de 2008-10-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/66-a-2008-413210), em vigor a partir de 2008-09-28"
+   ],
+   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:\n\n> Alterado pelo/a [Declaração de Rectificação n.º 66-A/2008 - Diário da República n.º 209/2008, Suplemento n.º 1, Série I de 2008-10-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/66-a-2008-413210), em vigor a partir de 2008-09-28"
   },
   "48578375": {
    "fragment_id": "35770275",
@@ -782,7 +784,7 @@
    "heading": "Artigo 25.º — Forças e serviços de segurança",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 25.º — Forças e serviços de segurança\n\n1 - As forças e os serviços de segurança são organismos públicos, estão exclusivamente ao serviço do povo português, são rigorosamente apartidários e concorrem para garantir a segurança interna.\n\n2 - Exercem funções de segurança interna:\n\na) A Guarda Nacional Republicana;\n\nb) A Polícia de Segurança Pública;\n\nc) A Polícia Judiciária;\n\nd) O Serviço de Estrangeiros e Fronteiras;\n\ne) O Serviço de Informações de Segurança.\n\n3 - Exercem ainda funções de segurança, nos casos e nos termos previstos na respectiva legislação:\n\na) Os órgãos da Autoridade Marítima Nacional;\n\nb) Os órgãos do Sistema da Autoridade Aeronáutica.\n\n4 - A organização, as atribuições e as competências das forças e dos serviços de segurança constam das respectivas leis orgânicas e demais legislação complementar.\n\n> Nota: [Artigo 14.º, Lei n.º 73/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808) A revogação da alínea d) do presente artigo, produz efeitos apenas a partir da entrada em vigor do decreto-lei a que se refere a alínea a) do n.º 1 do art.º 3.º, da Lei n.º 73/2021, nos termos do art.º 14-A do mesmo diploma, aditado pela [Lei n.º 11/2022](https://data.dre.pt/eli/lei/11/2022/05/06/p/dre/pt/html)."
+   "markdown": "###### Artigo 25.º — Forças e serviços de segurança\n\n1 - As forças e os serviços de segurança são organismos públicos, estão exclusivamente ao serviço do povo português, são rigorosamente apartidários e concorrem para garantir a segurança interna.\n\n2 - Exercem funções de segurança interna:\n\na) A Guarda Nacional Republicana;\n\nb) A Polícia de Segurança Pública;\n\nc) A Polícia Judiciária;\n\nd) O Serviço de Estrangeiros e Fronteiras;\n\ne) O Serviço de Informações de Segurança.\n\n3 - Exercem ainda funções de segurança, nos casos e nos termos previstos na respectiva legislação:\n\na) Os órgãos da Autoridade Marítima Nacional;\n\nb) Os órgãos do Sistema da Autoridade Aeronáutica.\n\n4 - A organização, as atribuições e as competências das forças e dos serviços de segurança constam das respectivas leis orgânicas e demais legislação complementar."
   },
   "48581275": {
    "fragment_id": "37271975",
@@ -1257,5 +1259,12 @@
    "changed_by": [],
    "markdown": "###### Artigo 27.º — Controlo das comunicações\n\nA execução do controlo das comunicações mediante autorização judicial é da exclusiva competência da Polícia Judiciária."
   }
- }
+ },
+ "suspect_dates": [
+  {
+   "act": "Declaração de Rectificação n.º 66-A/2008",
+   "date": "2008-09-28",
+   "published": "2008-10-28"
+  }
+ ]
 }

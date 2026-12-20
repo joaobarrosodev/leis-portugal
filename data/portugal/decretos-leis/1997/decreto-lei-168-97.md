@@ -150,7 +150,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/168/1997/p/cons/20070619/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1997-34433575
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1997-34433575
-  retrieved_at: '2026-10-22T11:41:16Z'
+  retrieved_at: '2026-12-20T10:21:20Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -161,7 +161,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:41:16Z'
+  generated_at: '2026-12-20T10:21:20Z'
   notes: 6 versão(ões); histórico completo em decreto-lei-168-97.versoes.json.
 reuse:
   status: permitted
@@ -272,7 +272,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:41:16Z'
+  checked_at: '2026-12-20T10:21:20Z'
   warnings: []
   errors: []
 ---
@@ -314,6 +314,16 @@ Foram ouvidos a Associação Nacional de Municípios, os órgãos de governo pr�
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
+
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 234/2007 - Diário da República n.º 116/2007, Série I de 2007-06-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-2007-639279), em vigor a partir de 2007-07-19
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 57/2002 - Diário da República n.º 59/2002, Série I-A de 2002-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2002-250611), em vigor a partir de 2002-03-12
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 9/2002 - Diário da República n.º 20/2002, Série I-A de 2002-01-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2002-239225), em vigor a partir de 2002-02-01
+
+> Alterado pelo/a [Decreto-Lei n.º 222/2000 - Diário da República n.º 209/2000, Série I-A de 2000-09-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2000-577710), em vigor a partir de 2000-09-14
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 139/99 - Diário da República n.º 96/1999, Série I-A de 1999-04-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-1999-531827), em vigor a partir de 1999-04-25
 
 ### Capítulo I — Âmbito
 

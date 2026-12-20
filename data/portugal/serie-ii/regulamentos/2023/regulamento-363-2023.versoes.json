@@ -1,0 +1,315 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:210531734:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/regulamento/2023-1172170275",
+ "dre_path": "/dr/detalhe/regulamento/363-2023-210531734",
+ "source_lastmod": "2026-09-23",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1172170475",
+    "1172170675",
+    "1172170875",
+    "1172171075",
+    "1172171275",
+    "1172171475",
+    "1172171675",
+    "1172171875",
+    "1172172075",
+    "1172172275",
+    "1172172475",
+    "1172172675",
+    "1172172875",
+    "1172173075",
+    "1172173275",
+    "1172173475",
+    "1172173675",
+    "1172173875",
+    "1172174075",
+    "1172174275",
+    "1172174475",
+    "1172174675",
+    "1172174875",
+    "1172175075",
+    "1172175275",
+    "1172175475",
+    "1172175675",
+    "1172175875",
+    "1172176075",
+    "1172182475",
+    "1172176475",
+    "1172182675"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1172170475": {
+   "fragment_id": "1172170375",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "Regulamento de Deslocações em Serviço e de Ajudas de Custo e Transporte dos Magistrados dos Tribunais Administrativos e Fiscais Magistrados do Ministério Público\n\nO presente regulamento visa concretizar as normas que presidem à atribuição dos montantes de ajudas de custo e transporte, bem como as normas disciplinadoras das deslocações em serviço dos magistrados dos tribunais administrativos e fiscais e dos magistrados do Ministério Público, abonados pela Direção-Geral da Administração da Justiça (DGAJ), ao abrigo do disposto no artigo 30.º-B da Lei n.º 21/85, de 30 de julho, na redação dada pela Lei n.º 67/2019, de 27 de agosto, por aplicação do disposto no artigo 7.º da Lei n.º 13/2002, de 19 de fevereiro, que aprova o Estatuto dos Tribunais Administrativos e Fiscais, na redação dada pela Lei n.º 114/2019, de 12 de setembro, e do disposto no artigo 137.º da Lei n.º 68/2019, de 27 de agosto, que aprova o Estatuto do Ministério Público, e em conformidade com o previsto no Decreto-Lei n.º 106/98, de 24 de abril, com última redação dada pelo Decreto-Lei n.º 33/2018, de 15 de maio. O projeto de Regulamento, foi objeto de consulta dos interessados, para apresentação de sugestões, tendo as mesmas sido devidamente ponderadas, pelo que determino o seguinte:\n\na) A aprovação do Regulamento de Deslocações em Serviço e de Ajudas de Custo e Transporte, dos magistrados dos Tribunais Administrativos e Fiscais e dos magistrados do Ministério Público, o qual se anexa ao presente despacho e dele faz parte integrante;\n\nb) A publicação no Diário da República do presente Regulamento."
+  },
+  "1172170675": {
+   "fragment_id": "1172170575",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "2 de março de 2023. - A Diretora-Geral, Dr.ª Isabel Matos Namora."
+  },
+  "1172170875": {
+   "fragment_id": "1172170775",
+   "type": 14,
+   "heading": "Anexo — Regulamento de Deslocações em Serviço e de Ajudas de Custo e Transporte dos Magistrados dos Tribunais Administrativos e Fiscais Magistrados do Ministério Público",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "## Anexo — Regulamento de Deslocações em Serviço e de Ajudas de Custo e Transporte dos Magistrados dos Tribunais Administrativos e Fiscais Magistrados do Ministério Público"
+  },
+  "1172171075": {
+   "fragment_id": "1172170975",
+   "type": 13,
+   "heading": "Título I — Disposições gerais",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "## Título I — Disposições gerais"
+  },
+  "1172171275": {
+   "fragment_id": "1172171175",
+   "type": 11,
+   "heading": "Artigo 1.º — Objeto",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 1.º — Objeto\n\nO presente regulamento visa consagrar as normas que presidem à atribuição dos montantes de ajudas de custo e transporte, bem como as normas disciplinadoras das deslocações em serviço dos magistrados abonados pela DGAJ, ao abrigo do disposto no artigo 30.º-B da Lei n.º 21/85, de 30 de julho, que aprova o Estatuto dos Magistrados Judiciais, por aplicação do disposto no artigo 7.º da Lei n.º 13/2002, de 19 de fevereiro, que aprova o Estatuto dos Tribunais Administrativos e Fiscais, na redação dada pela Lei n.º 114/2019, de 12 de setembro, e artigo 137.º da Lei n.º 68/2019, de 27 de agosto, que aprova o Estatuto do Ministério Público, e em conformidade com o previsto no Decreto-Lei n.º 106/98, de 24 de abril, com última redação dada pelo Decreto-Lei n.º 33/2018, de 15 de maio."
+  },
+  "1172171475": {
+   "fragment_id": "1172171375",
+   "type": 11,
+   "heading": "Artigo 2.º — Âmbito",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 2.º — Âmbito\n\nOs magistrados, quando deslocados do seu domicílio necessário por motivo de serviço público, e por referência ao mesmo são abonados nos termos das tabelas em vigor e do disposto no artigo 1.º do Decreto-Lei n.º 106/98, de 24 de abril, com última redação dada pelo Decreto-Lei n.º 33/2018, de 15 de maio."
+  },
+  "1172171675": {
+   "fragment_id": "1172171575",
+   "type": 11,
+   "heading": "Artigo 3.º — Contagem de distâncias",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 3.º — Contagem de distâncias\n\nAs distâncias previstas neste regulamento são contadas da periferia da localidade onde o magistrado tem o seu domicílio necessário e a partir do ponto mais próximo do local de destino."
+  },
+  "1172171875": {
+   "fragment_id": "1172171775",
+   "type": 13,
+   "heading": "Título II — Deslocações em serviço",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "## Título II — Deslocações em serviço"
+  },
+  "1172172075": {
+   "fragment_id": "1172171975",
+   "type": 11,
+   "heading": "Artigo 4.º",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 4.º\n\nAs deslocações em serviço são processadas mediante prévia autorização do órgão competente para o efeito."
+  },
+  "1172172275": {
+   "fragment_id": "1172172175",
+   "type": 11,
+   "heading": "Artigo 5.º — Deslocações por via terrestre",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 5.º — Deslocações por via terrestre\n\n1 - As deslocações em serviço devem ser efetuadas, preferencialmente, em transportes coletivos sempre que consigam satisfazer as necessidades do serviço a desempenhar, nos seguintes termos:\n\na) Entre localidades - deve ser emitida requisição oficial de transporte. Em casos justificados, poderá ser autorizado o reembolso do valor despendido, contra a apresentação dos documentos comprovativos de pagamento (fatura/recibo);\n\nb) Deslocações dentro das localidades - os documentos comprovativos do pagamento dos bilhetes devem ser anexados ao pedido, para efeitos de reembolso;\n\nc) A emissão de requisição oficial de transporte também deverá ser adotada para as deslocações em serviço aos Arquipélagos dos Açores e da Madeira ou destes ao continente.\n\n2 - A utilização do cartão da CP - Longo Curso, está limitada às deslocações em serviço autorizadas, obrigando os seus detentores à restituição dos montantes suportados pela DGAJ, em viagens não autorizadas.\n\n3 - O uso de viatura própria pode excecionalmente ser permitida mediante prévia autorização do órgão competente para o efeito, desde que as deslocações em serviço tenham como destino localidades que não estejam comprovadamente servidas por transporte coletivo adequado ou que o seu uso não satisfaça cabalmente as necessidades do serviço.\n\n4 - O uso de veículo próprio em deslocações de serviço para localidades servidas por transporte coletivo, a pedido do próprio e por sua conveniência, implica apenas o abono do montante correspondente ao custo das viagens em transporte coletivo.\n\n5 - O reembolso de despesas de transporte efetivamente realizadas não é cumulável com o pagamento do subsídio de transporte.\n\n6 - O uso de viatura oficial preclude qualquer tipo de abono a título de transporte ao magistrado deslocado."
+  },
+  "1172172475": {
+   "fragment_id": "1172172375",
+   "type": 11,
+   "heading": "Artigo 6.º — Uso de táxi terrestre ou TVDE",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 6.º — Uso de táxi terrestre ou TVDE\n\nO transporte em táxi ou TVDE, só deve verificar-se nos casos em que a sua utilização seja considerada absolutamente indispensável ao interesse dos serviços e mediante prévia autorização do órgão competente para o efeito."
+  },
+  "1172172675": {
+   "fragment_id": "1172172575",
+   "type": 11,
+   "heading": "Artigo 7.º — Deslocações por via aérea",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 7.º — Deslocações por via aérea\n\n1 - As viagens por meio aéreo são obrigatoriamente requisitadas à DGAJ, nos termos legalmente estabelecidos, não sendo objeto de reembolso quaisquer aquisições de bilhetes efetuadas sem prévia autorização, nos termos previstos neste artigo.\n\n2 - A requisição de viagens por meio aéreo no Continente tem caráter excecional e deverá ser sempre efetuada mediante prévia autorização do diretor-geral da DGAJ.\n\n3 - Qualquer alteração aos termos da deslocação autorizada deve ser imediatamente comunicada à DGAJ."
+  },
+  "1172172875": {
+   "fragment_id": "1172172775",
+   "type": 11,
+   "heading": "Artigo 8.º — Deslocações específicas para frequência de cursos de formação",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 8.º — Deslocações específicas para frequência de cursos de formação\n\nPara a frequência de ações e cursos de formação, com o limite previsto no artigo 30.º-B, n.º 3 do EMJ e no artigo 115.º, n.os 6 e 7 do EMP, privilegia-se o transporte coletivo, sem prejuízo da faculdade prevista no n.º 3 e 4 do artigo 5.º."
+  },
+  "1172173075": {
+   "fragment_id": "1172172975",
+   "type": 13,
+   "heading": "Título III — Ajudas de custo",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "## Título III — Ajudas de custo"
+  },
+  "1172173275": {
+   "fragment_id": "1172173175",
+   "type": 11,
+   "heading": "Artigo 9.º — Condições de atribuição",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 9.º — Condições de atribuição\n\n1 - São devidas ajudas de custo sempre que um magistrado se desloque em serviço para fora da área do concelho onde se encontra instalada a sede do tribunal, do juízo, departamento ou procuradoria onde exerce funções, conforme o caso, mediante prévia validação pelo órgão competente.\n\n2 - As deslocações só relevam para efeitos de pagamento de ajudas de custo na estrita medida da efetiva prestação de serviço, não sendo objeto de abono todo e qualquer período de tempo que, apesar de eventualmente relacionado com a deslocação, não se mostre indispensável para efeitos da atividade determinadora das mesmas."
+  },
+  "1172173475": {
+   "fragment_id": "1172173375",
+   "type": 11,
+   "heading": "Artigo 10.º — Ajudas de custo para frequência de cursos de formação",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 10.º — Ajudas de custo para frequência de cursos de formação\n\nOs magistrados recebem ajudas de custo, nos termos gerais, para a frequência das ações de formação referidas no artigo 8.º do presente regulamento, com o limite aí previsto."
+  },
+  "1172173675": {
+   "fragment_id": "1172173575",
+   "type": 11,
+   "heading": "Artigo 11.º — Limite de tempo de deslocação",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 11.º — Limite de tempo de deslocação\n\nO abono de ajudas de custo não pode ter lugar para além de 90 dias seguidos de deslocação, salvo o disposto no artigo 12.º, n.º 2 do Decreto-Lei n.º 106/98, de 24 de abril, na redação atual."
+  },
+  "1172173875": {
+   "fragment_id": "1172173775",
+   "type": 11,
+   "heading": "Artigo 12.º — Montantes da ajuda de custo",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 12.º — Montantes da ajuda de custo\n\n1 - Nas deslocações diárias que se realizem para além de 20 km do domicílio necessário, abonam-se as seguintes percentagens da ajuda de custo diária:\n\na) Se a deslocação abranger, ainda que parcialmente, o período compreendido entre as 13 e as 14 horas - 25 %;\n\nb) Se a deslocação abranger, ainda que parcialmente, o período compreendido entre as 20 e as 21 horas - 25 %;\n\nc) Se a deslocação implicar alojamento - 50 %.\n\n2 - Nas deslocações por dias sucessivos que se realizem para além de 50 km do domicílio necessário, a ajuda de custo será abonada pela forma seguinte:\n\n(ver documento original)\n\n3 - O reembolso de despesas com o alojamento e alimentação, sem prejuízo do artigo 15.º do presente regulamento, só é admitido em casos excecionais de representação, mediante a apresentação dos documentos comprovativos das mesmas, e prévia autorização do órgão competente.\n\n4 - Não haverá lugar aos respetivos abonos quando a correspondente prestação seja dada em espécie ou reembolsadas as despesas através de apresentação de faturas.\n\n5 - As despesas de alojamento só são consideradas nas deslocações diárias que não se prolonguem para o dia seguinte, quando o magistrado não dispuser de transportes coletivos regulares que lhe permitam regressar à sua residência até às 22 horas.\n\n6 - Há lugar ao abono de ajudas de custo em dias sucessivos desde que a deslocação se efetive num período de tempo superior a 24 horas."
+  },
+  "1172174075": {
+   "fragment_id": "1172173975",
+   "type": 11,
+   "heading": "Artigo 13.º — Deslocações diárias transfronteiriças",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 13.º — Deslocações diárias transfronteiriças\n\n1 - Nas deslocações diárias transfronteiriças (Espanha), em que haja lugar a quaisquer refeições ou alojamento, são pagas as seguintes percentagens de ajudas de custo, constantes do Ofício Circular n.º 1/2003 da Direção-Geral do Orçamento e da Direção-Geral da Administração Pública:\n\n(ver documento original)\n\n*valor sujeito a desconto do subsídio de refeição nos dias úteis.\n\n2 - Se a deslocação não abranger nenhum dos períodos atrás mencionados (entre as 13 e as 14 horas ou entre as 20 e as 21 horas), ou se as refeições (almoço e jantar) forem fornecidas em espécie, nos termos da parte final do artigo 2.º, n.º 5, do Decreto-Lei n.º 192/95, ao magistrado será abonado 20 % do montante das ajudas de custo previsto na tabela em vigor."
+  },
+  "1172174275": {
+   "fragment_id": "1172174175",
+   "type": 11,
+   "heading": "Artigo 14.º — Magistrados colocados no quadro complementar",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 14.º — Magistrados colocados no quadro complementar\n\n1 - Os magistrados colocados no quadro complementar recebem ajudas de custo, quando deslocalizados do município da sede da respetiva zona geográfica ou da procuradoria ou departamento da sede da respetiva Procuradoria-Geral Regional, conforme os casos, relativas aos dias em que prestam serviço efetivo, nos termos da lei geral.\n\n2 - Não há lugar ao pagamento de ajudas de custo no período de afetação do magistrado a tribunal, departamento ou procuradoria com sede na área do município em que se situe a sua residência habitual.\n\n3 - Não se considera residência habitual, para efeitos do número anterior, aquela em que o magistrado se vier a fixar.\n\n4 - Não há lugar ao pagamento de ajudas de custo aos magistrados colocados no quadro complementar no período das respetivas férias pessoais."
+  },
+  "1172174475": {
+   "fragment_id": "1172174375",
+   "type": 11,
+   "heading": "Artigo 15.º — Boletim itinerário",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 15.º — Boletim itinerário\n\n1 - O Boletim Itinerário em modelo oficial ou em formato digital constante no Portal das Ajudas de Custo é o documento justificativo de deslocação.\n\n2 - O preenchimento e processamento do Boletim Itinerário respeita os seguintes requisitos e observa as seguintes regras:\n\na) O nome do beneficiário, o local onde se deslocou, objetivo de permanência, o dia e a hora de ida e de regresso de cada deslocação;\n\nb) Preenchimento mensal com todas as deslocações realizadas nesse mês;\n\nc) O preenchimento de dois boletins quando uma deslocação coincidir com o fim do mês e o início de outro;\n\nd) O preenchimento de dois boletins quando no mesmo mês ocorrerem deslocações em território nacional e no estrangeiro;\n\ne) No processamento de ajudas de custo que incluam o período correspondente ao almoço, em dias úteis, será deduzida a importância que estiver em vigor para o subsídio de refeição;\n\nf) A indicação da residência oficial (a sede do tribunal, procuradoria ou departamento) onde o magistrado presta serviço, conforme o caso;\n\ng) A apresentação, em regra, no mês seguinte ao das deslocações em causa;\n\nh) Os documentos originais comprovativos de eventuais despesas de deslocação a reembolsar, nos termos do presente regulamento, acompanham os boletins.\n\n3 - A DGAJ não garante o reembolso no respetivo ano de exercício, dos Boletins de Itinerário que sejam apresentados para além de 120 (cento e vinte dias) dias após a realização das respetivas deslocações."
+  },
+  "1172174675": {
+   "fragment_id": "1172174575",
+   "type": 13,
+   "heading": "Título IV — Deslocações ao estrangeiro e no estrangeiro",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "## Título IV — Deslocações ao estrangeiro e no estrangeiro"
+  },
+  "1172174875": {
+   "fragment_id": "1172174775",
+   "type": 11,
+   "heading": "Artigo 16.º — Procedimento",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 16.º — Procedimento\n\n1 - As deslocações ao estrangeiro são previamente autorizadas pelo órgão competente.\n\n2 - A ausência de autorização de deslocação implica o não processamento de abono de ajudas de custo, transporte e outras despesas."
+  },
+  "1172175075": {
+   "fragment_id": "1172174975",
+   "type": 11,
+   "heading": "Artigo 17.º — Despesas resultantes da deslocação",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 17.º — Despesas resultantes da deslocação\n\nNas deslocações para o estrangeiro, para além do abono de ajudas de custo, são consideradas as seguintes despesas para efeitos de reembolso, desde que autorizadas pelo órgão competente: alojamento, transportes e outras despesas, tais como, inscrição em congresso, em cursos, representações, etc."
+  },
+  "1172175275": {
+   "fragment_id": "1172175175",
+   "type": 11,
+   "heading": "Artigo 18.º — Montantes das ajudas de custo",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 18.º — Montantes das ajudas de custo\n\nNas deslocações ao estrangeiro e no estrangeiro abonam-se as seguintes percentagens da ajuda de custo diária, em alternativa e de acordo com a vontade do próprio:\n\na) Opção A:\n\n(ver documento original)\n\nb) Opção B:\n\n(ver documento original)"
+  },
+  "1172175475": {
+   "fragment_id": "1172175375",
+   "type": 11,
+   "heading": "Artigo 19.º — Adiantamento de ajudas de custo",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 19.º — Adiantamento de ajudas de custo\n\n1 - Em caso de ser requerido o adiantamento das ajudas de custo, este deve ser feito em impresso próprio, a disponibilizar pela DGAJ.\n\n2 - Só há lugar a concretização do adiantamento correspondente a partir de 5 dias úteis antes da viagem.\n\n3 - Após a deslocação e no prazo máximo de 10 dias é obrigatório regularizar contas, preenchendo o Boletim itinerário.\n\n4 - O não cumprimento integral do disposto no número anterior inibe novos adiantamentos, nos termos do n.º 2 do artigo 36.º do decreto-lei no 106/98, de 24 de abril."
+  },
+  "1172175675": {
+   "fragment_id": "1172175575",
+   "type": 11,
+   "heading": "Artigo 20.º — Apresentação de Despesas",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 20.º — Apresentação de Despesas\n\n1 - A justificação de despesas de deslocação e estadia processa-se à semelhança do definido para as deslocações em território nacional.\n\n2 - Nos documentos de despesa deverão constar a respetiva autorização emitida pelo órgão competente.\n\n3 - Quando a viagem se efetuar de comboio, cujo bilhete seja comprado diretamente, esse facto terá de ser mencionado aquando da apresentação da despesa e anexado o respetivo título de transporte ou recibo."
+  },
+  "1172175875": {
+   "fragment_id": "1172175775",
+   "type": 13,
+   "heading": "Título V — Disposições finais",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "## Título V — Disposições finais"
+  },
+  "1172176075": {
+   "fragment_id": "1172175975",
+   "type": 11,
+   "heading": "Artigo 21.º — Prova das despesas",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 21.º — Prova das despesas\n\n1 - Sempre que o magistrado pretenda que a DGAJ lhe reembolse quaisquer despesas nos termos deste regulamento, deverá apresentar documento idóneo comprovativo das mesmas.\n\n2 - Os recibos apresentados para efeitos de reembolso devem ser emitidos em nome da Direção-Geral de Administração da Justiça e com o respetivo Número de Identificação de Pessoa Coletiva (NIPC 600 072 525)."
+  },
+  "1172182475": {
+   "fragment_id": "1172176175",
+   "type": 11,
+   "heading": "Artigo 22.º — Fixação do montante de ajudas de custo e do subsídio de transporte",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 283/2023 - Diário da República n.º 68/2023, Série II de 2023-04-05](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/283-2023-211439421), com efeitos a partir de 2023-03-22."
+   ],
+   "markdown": "###### Artigo 22.º — Fixação do montante de ajudas de custo e do subsídio de transporte\n\nOs montantes das ajudas de custo e do subsídio de transporte, previstos neste regulamento, constam do diploma legal que fixar anualmente as remunerações dos funcionários e agentes da Administração Pública.\n\n> Retificado pelo/a [Declaração de Retificação n.º 283/2023 - Diário da República n.º 68/2023, Série II de 2023-04-05](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/283-2023-211439421), com efeitos a partir de 2023-03-22."
+  },
+  "1172176475": {
+   "fragment_id": "1172176375",
+   "type": 11,
+   "heading": "Artigo 23.º — Responsabilidade",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 23.º — Responsabilidade\n\nOs beneficiários que recebam indevidamente quaisquer abonos de ajudas de custo e transporte ficam obrigados a sua reposição, independentemente das demais responsabilidades que ao caso couberem."
+  },
+  "1172182675": {
+   "fragment_id": "1172176575",
+   "type": 11,
+   "heading": "Artigo 24.º — Casos omissos",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 283/2023 - Diário da República n.º 68/2023, Série II de 2023-04-05](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/283-2023-211439421), com efeitos a partir de 2023-03-22."
+   ],
+   "markdown": "###### Artigo 24.º — Casos omissos\n\nOs casos omissos no presente regulamento são resolvidos por decisão do diretor-geral da DGAJ nos termos da lei.\n\n> Retificado pelo/a [Declaração de Retificação n.º 283/2023 - Diário da República n.º 68/2023, Série II de 2023-04-05](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/283-2023-211439421), com efeitos a partir de 2023-03-22."
+  }
+ },
+ "unavailable_dates": [
+  "2023-03-22"
+ ]
+}

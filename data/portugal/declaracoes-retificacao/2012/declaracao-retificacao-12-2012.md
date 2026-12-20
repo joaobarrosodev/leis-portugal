@@ -31,10 +31,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: declaracao-retificacao-12-2012.versoes.json
+  count: 1
+  source_lastmod: '2026-11-18'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/declretif/12/2012/02/27/p/dre/pt/html
@@ -47,20 +57,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/12-2012-542430
   metadata_url: https://data.dre.pt/eli/declretif/12/2012/02/27/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/12-2012-542430
-  consolidated_url: null
-  retrieved_at: '2026-10-27T00:27:33Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/declaracao-retificacao/2012-115202000
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/declaracao-retificacao/2012-115202000
+  retrieved_at: '2026-12-20T10:01:34Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-11-18T00:00:00Z'
 integrity:
-  source_sha256: 51215812698ace10b2d9a97fb878cb83681ba4ead0361ca3a6560f9bc4430200
+  source_sha256: a655d5705adc22df7517c87a569cd27cac09f2b3ab0ace78602aa207bb3a326a
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-27T00:27:33Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:01:34Z'
+  notes: 1 versão(ões); histórico completo em declaracao-retificacao-12-2012.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -124,20 +135,20 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-27T00:27:33Z'
+  checked_at: '2026-12-20T10:01:34Z'
   warnings: []
   errors: []
 ---
 
 # Declaração de Retificação n.º 12/2012
 
-Nos termos das disposições conjugadas da alínea e) do n.º 2 do artigo 2.º e do artigo 11.º do [Decreto-Lei n.º 4/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2012-544577), de 16 de janeiro, declara-se que o [Decreto-Lei n.º 124/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2011-145186), de 29 de dezembro, publicado no Diário da República, 1.ª série, n.º 249, de 29 de dezembro de 2011, saiu com as seguintes inexatidões que, mediante declaração da entidade emitente, assim se retificam:
+Nos termos das disposições conjugadas da alínea e) do n.º 2 do artigo 2.º e do artigo 11.º do Decreto-Lei n.º 4/2012, de 16 de janeiro, declara-se que o Decreto-Lei n.º 124/2011, de 29 de dezembro, publicado no Diário da República, 1.ª série, n.º 249, de 29 de dezembro de 2011, saiu com as seguintes inexatidões que, mediante declaração da entidade emitente, assim se retificam:
 
 1 - No n.º 1 do artigo 12.º, onde se lê:
 
@@ -155,4 +166,6 @@ deve ler-se:
 
 «b) A Autoridade para os Serviços de Sangue e da Transplantação, sendo as suas atribuições integradas no Instituto Português do Sangue e da Transplantação, I. P., com excepção das atribuições que são integradas na Direcção-Geral da Saúde nos seguintes domínios:»
 
-Centro Jurídico, 24 de fevereiro de 2012. - O Secretário-Geral, José Maria Belo de Sousa Rego.
+Secretaria-Geral, 24 de fevereiro de 2012. - O Secretário-Geral, José Maria Belo de Sousa Rego.
+
+> Retificado pelo/a [Declaração de Retificação n.º 15/2012 - Diário da República n.º 55/2012, Série I de 2012-03-16](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/15-2012-553575), com efeitos a partir de 2012-02-27.

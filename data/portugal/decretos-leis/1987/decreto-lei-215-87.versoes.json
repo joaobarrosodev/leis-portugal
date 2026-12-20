@@ -32,6 +32,36 @@
     "45312475",
     "45312575"
    ]
+  },
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "45310675",
+    "45310775",
+    "862749557",
+    "45310975",
+    "45311075",
+    "45311175",
+    "45311275",
+    "45311375",
+    "45311475",
+    "45311575",
+    "45311675",
+    "45311775",
+    "45311875",
+    "45311975",
+    "45312075",
+    "45312175",
+    "45312275",
+    "862749566",
+    "45312475",
+    "45312575",
+    "45312675"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
   }
  ],
  "fragments": {
@@ -194,6 +224,34 @@
    "in_force_from": null,
    "changed_by": [],
    "markdown": "###### Artigo 19.º\n\nO regime de transferência de verbas para as autarquias locais constantes do Decreto-Lei n.º 410-B/79, de 27 de Setembro, é aplicável a todas as eleições gerais, sendo os valores determinantes dos montantes das parcelas X, Y e Z a que se refere o seu artigo 1.º fixados por despacho conjunto dos Ministros das Finanças e da Administração Interna na 1.ª série do Diário da República, respeitando-se os critérios ali fixados."
+  },
+  "862749557": {
+   "fragment_id": "35382175",
+   "type": 11,
+   "heading": "Artigo 2.º",
+   "in_force_from": null,
+   "changed_by": [
+    "Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 189/2003 - Diário da República n.º 193/2003, Série I-A de 2003-08-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/189-2003-656088), produz efeitos a partir de 2003-08-23"
+   ],
+   "markdown": "###### Artigo 2.º\n\nA concessão de pensões prevista no Decreto-Lei n.º 171/77, de 30 de Abril, é efectuada por despacho conjunto do Primeiro-Ministro e do Ministro das Finanças.\n\n> Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 189/2003 - Diário da República n.º 193/2003, Série I-A de 2003-08-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/189-2003-656088), produz efeitos a partir de 2003-08-23"
+  },
+  "862749566": {
+   "fragment_id": "35383675",
+   "type": 11,
+   "heading": "Artigo 17.º",
+   "in_force_from": null,
+   "changed_by": [
+    "Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 284/2007 - Diário da República n.º 158/2007, Série I de 2007-08-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/284-2007-636972), produz efeitos a partir de 2007-08-18"
+   ],
+   "markdown": "###### Artigo 17.º\n\nIndependentemente dos fins que prossigam, compete ao Ministro da Administração Interna, cuja competência pode ser delegada, o reconhecimento das fundações nos termos e para os efeitos dos artigos 158.º, n.º 2, e 188.º do Código Civil.\n\n> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 284/2007 - Diário da República n.º 158/2007, Série I de 2007-08-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/284-2007-636972), produz efeitos a partir de 2007-08-18"
+  },
+  "45312675": {
+   "fragment_id": "35383975",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "Visto e aprovado em Conselho de Ministros de 31 de Março de 1987. - Eurico Silva Teixeira de Melo - José António da Silveira Godinho - Miguel José Ribeiro Cadilhe - Eurico Silva Teixeira de Melo - Luís Francisco Valente de Oliveira - Mário Ferreira Bastos Raposo - Jorge Manuel Águas da Ponte Silva Marques - João de Deus Rogado Salvador Pinheiro - João Maria Leitão de Oliveira Martins.\n\nPromulgado em 13 de Maio de 1987.\n\nPublique-se.\n\nO Presidente da República, MÁRIO SOARES.\n\nReferendado em 18 de Maio de 1987.\n\nO Primeiro-Ministro, Aníbal António Cavaco Silva."
   }
  }
 }

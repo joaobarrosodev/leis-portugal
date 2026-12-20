@@ -41,11 +41,11 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2012-11-05'
+  consolidation_date: '2026-12-01'
 version_history:
   file: decreto-lei-49-a-2012.versoes.json
-  count: 2
-  source_lastmod: '2024-06-25'
+  count: 3
+  source_lastmod: '2026-11-27'
   versions:
   - date: '2012-02-29'
     amending: null
@@ -56,6 +56,12 @@ version_history:
     amending_title: Decreto-Lei n.º 237/2012
     changes:
     - Altera Artigo 6.º
+  - date: '2026-12-01'
+    amending: pt:dre:1200665673:por
+    amending_title: Decreto-Lei n.º 218/2026
+    changes:
+    - Altera Artigo 2.º
+    - Altera Artigo 4.º
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/49-a/2012/p/cons/20121031/pt/html
@@ -70,19 +76,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/49-a/2012/p/cons/20121031/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-116843281
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-116843281
-  retrieved_at: '2026-10-22T12:21:54Z'
+  retrieved_at: '2026-12-20T10:05:03Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
-  source_modified_at: '2024-06-25T00:00:00Z'
+  source_modified_at: '2026-11-27T00:00:00Z'
 integrity:
-  source_sha256: 26e9b1c74f7f9d6c77c456110db8d77c2d850e1a47d06057cd43ccdda993d839
+  source_sha256: 2ae75568c5f59e8f8dadb74975eb746629a1cb115c7825bc5a69d96765a166bb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:21:54Z'
-  notes: 2 versão(ões); histórico completo em decreto-lei-49-a-2012.versoes.json.
+  generated_at: '2026-12-20T10:05:03Z'
+  notes: 3 versão(ões); histórico completo em decreto-lei-49-a-2012.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -105,6 +111,11 @@ relationships:
   label: Altera Artigo 6.º
   source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/237-2012-191570
   date: '2012-10-31'
+- type: amended_by
+  target: pt:dre:1200665673:por
+  label: Altera Artigo 2.º; Altera Artigo 4.º
+  source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673
+  date: '2026-11-26'
 - type: cites
   target: pt:dre:251873:por
   label: null
@@ -134,14 +145,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:21:54Z'
+  checked_at: '2026-12-20T10:05:03Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 49-A/2012
-
-Decreto-Lei n.º 49-A/2012
 
 de 29 de fevereiro
 
@@ -185,7 +194,7 @@ e) Programar, coordenar e executar a fiscalização, a vigilância e o controlo 
 
 f) Autorizar, licenciar e aprovar as estruturas e actividades produtivas nos domínios da pesca marítima, aquicultura, apanhas marítimas e pesca lúdica, em articulação com os demais serviços competentes;
 
-g) Gerir o sistema de informação das pescas, incluindo a aquicultura e a indústria transformadora, e ainda da salicultura, nas suas diversas componentes de cobertura, nacional e regional, e na ligação aos órgãos nacionais e internacionais competentes no domínio da pesca, assim como o sistema estatístico pesqueiro, no quadro do sistema estatístico nacional, assegurando a expansão e desenvolvimento do Banco Nacional de Dados das Pescas (BNDP);
+g) Gerir o sistema de informação das pescas, incluindo a aquicultura e a indústria transformadora, e ainda da salicultura, nas suas diversas componentes de cobertura, nacional e regional, e na ligação aos órgãos nacionais e internacionais competentes no domínio da pesca, assim como a recolha, utilização, tratamento e análise da informação estatística para uso administrativo e para uso pelo INE, I. P., para efeitos do sistema estatístico pesqueiro, no quadro do Sistema Estatístico Nacional, assegurando a expansão e desenvolvimento do Banco Nacional de Dados das Pescas
 
 h) Assegurar a certificação da formação profissional no sector das pescas e do transporte marítimo;
 
@@ -235,7 +244,17 @@ gg) Exercer os poderes sancionatórios que lhe são atribuídos pela lei;
 
 hh) Exercer as demais atribuições que lhe forem cometidas por lei.
 
+ii) Assegurar a recolha e o processamento de dados provenientes de fontes e processos administrativos relativos às áreas das pescas, incluindo a aquicultura e a indústria transformadora, e ainda da salicultura, ou com estas relacionados, tendo em vista a sua transmissão ao INE, I. P., para efeitos da produção e divulgação de estatísticas oficiais, bem como a análise, a produção e a difusão de informação estatística, de indicadores e de outros instrumentos de monitorização destinados a apoiar a gestão, o planeamento, o acompanhamento e a avaliação das políticas públicas;
+
+jj) Garantir a transmissão regular e atempada ao INE, I. P., de todos os dados resultantes de fontes e processos administrativos, assim como os conjuntos de dados e bases de dados imprescindíveis para a produção de estatísticas oficiais da responsabilidade do INE, I. P., relevantes para os Sistemas Estatístico Nacional e Europeu, nos domínios das respetivas competências;
+
+kk) Assegurar a articulação com o INE, I. P., no desenvolvimento, alteração ou eliminação de fontes de dados, bases de dados ou sistemas de interoperabilidade administrativa por si desenvolvidos e mantidos, de modo a assegurar a sua adequada utilização para efeitos de produção de estatísticas nacionais e europeias;
+
+ll) Cooperar com o INE, I. P., em matérias de natureza técnica e metodológica, com vista à melhoria e aperfeiçoamento da produção e difusão de estatísticas de interesse nos domínios das respetivas competências, assim como de apoio à participação e discussão técnica em fóruns nacionais e internacionais.
+
 3 - O Fundo de Compensação Salarial dos Profissionais da Pesca funciona junto da DGRM, regendo-se por legislação própria.
+
+> Alterado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673), em vigor a partir de 2026-12-01.
 
 ###### Artigo 3.º — Órgãos
 
@@ -246,6 +265,10 @@ A DGRM é dirigida por um director-geral, coadjuvado por dois subdirectores-gera
 1 - O director-geral exerce as competências que lhe sejam conferidas por lei ou que nele sejam delegadas ou subdelegadas.
 
 2 - Os subdirectores-gerais exercem as competências que lhe sejam delegadas ou subdelegadas pelo director-geral, devendo este identificar a quem compete substituí-lo nas suas faltas e impedimentos.
+
+3 - As atribuições previstas nas alíneas ii) a ll) do n.º 2 do artigo 2.º são da responsabilidade do dirigente superior de 1.º grau com possibilidade de delegação noutro cargo de direção ou chefia.
+
+> Alterado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673), em vigor a partir de 2026-12-01.
 
 ###### Artigo 5.º — Tipo de organização interna
 

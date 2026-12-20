@@ -1,0 +1,43 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:895376587:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/despacho/2024-1196621175",
+ "dre_path": "/dr/detalhe/despacho/13054-2024-895376587",
+ "source_lastmod": "2026-11-23",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1196625375",
+    "1196621575"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1196625375": {
+   "fragment_id": "1196621275",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 952/2024/2 - Diário da República n.º 220/2024, Série II de 2024-11-13](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/952-2024-896447341), com efeitos a partir de 2024-11-13."
+   ],
+   "markdown": "1 - Ao abrigo do disposto no n.º 1 do artigo 11.º e na alínea a) do artigo 16.º do Decreto-Lei n.º 11/2012, de 20 de janeiro, exonero Susana Margarida Rodrigues Póvoa Quintans das funções de secretária pessoal do meu Gabinete, cargo para o qual havia sido designada pelo meu Despacho n.º 6324/2024, publicado no Diário da República, 2.ª série, n.º 108, de 5 de junho de 2024.\n\n2 - O presente despacho produz efeitos a 4 de novembro de 2024.\n\n3 - Publique-se no Diário da República, 2.ª série, e promova-se a respetiva atualização na página eletrónica do Governo.\n\n> Retificado pelo/a [Declaração de Retificação n.º 952/2024/2 - Diário da República n.º 220/2024, Série II de 2024-11-13](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/952-2024-896447341), com efeitos a partir de 2024-11-13."
+  },
+  "1196621575": {
+   "fragment_id": "1196621475",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "25 de outubro de 2024. - A Ministra do Ambiente e Energia, Maria da Graça Carvalho.\n\n318285551"
+  }
+ },
+ "unavailable_dates": [
+  "2024-11-05"
+ ]
+}

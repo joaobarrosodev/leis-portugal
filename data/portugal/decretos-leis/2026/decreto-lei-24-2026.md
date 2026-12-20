@@ -38,10 +38,20 @@ legal_status: in_force
 notes: []
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-12'
+version_history:
+  file: decreto-lei-24-2026.versoes.json
+  count: 1
+  source_lastmod: '2026-12-16'
+  versions:
+  - date: '2026-12-12'
+    amending: pt:dre:1203684954:por
+    amending_title: Decreto-Lei n.º 229/2026
+    changes:
+    - Altera Artigo 5.º
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/24/2026/01/28/p/dre/pt/html
@@ -54,20 +64,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2026-1027770660
   metadata_url: https://data.dre.pt/eli/dec-lei/24/2026/01/28/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2026-1027770660
-  consolidated_url: null
-  retrieved_at: '2026-10-22T18:30:27Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2026-1029684041
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2026-1029684041
+  retrieved_at: '2026-12-20T10:10:11Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-12-16T00:00:00Z'
 integrity:
-  source_sha256: 6e2c632f647305ff7f005099fe5305c8b9a695c11e1dd98ff2d49a3fdbba40ea
+  source_sha256: fd8e93aebd801f7dec072a96b9fe11e3039d84774e3fcd8a13d255660d0142a6
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-22T18:30:27Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:10:11Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-24-2026.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -87,6 +98,11 @@ subjects:
 - ZONA de Protecção Especial dos Sapais de Castro Marim
 - Zona Especial de Conservação
 relationships:
+- type: amended_by
+  target: pt:dre:1203684954:por
+  label: Altera Artigo 5.º
+  source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/229-2026-1203684954
+  date: '2026-12-11'
 - type: cites
   target: celex:31979L0409
   label: null
@@ -211,35 +227,37 @@ relationships:
   target: celex:32009L0147
   label: null
   source: null
+- type: transposes
+  target: celex:32013L0017
+  label: null
+  source: null
 article_structure:
   article_count: 15
   section_count: 4
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T18:30:27Z'
+  checked_at: '2026-12-20T10:10:11Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 24/2026
 
-de 28 de janeiro
-
-O [Decreto-Lei n.º 140/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-1999-531828), de 24 de abril, alterado pelos Decretos-Leis n.os[49/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2005-608175), de 24 de fevereiro, e [156-A/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/156-a-2013-536213), de 8 de novembro, procedeu à revisão da transposição para a ordem jurídica interna, por um lado, da [Diretiva 79/409/CEE](https://data.europa.eu/eli/dir/1979/409/oj?locale=pt), do Conselho, de 2 de abril de 1979, relativa à conservação das aves selvagens (Diretiva Aves), entretanto codificada e revogada pela [Diretiva 2009/147/CE](https://data.europa.eu/eli/dir/2009/147/oj?locale=pt), do Parlamento Europeu e do Conselho, de 30 de novembro de 2009, com as alterações introduzidas pela [Diretiva 2013/17/UE](https://data.europa.eu/eli/dir/2013/17/oj?locale=pt), do Conselho, de 13 de maio de 2013, e pelo [Regulamento (UE) 2019/1010](https://data.europa.eu/eli/reg/2019/1010/oj?locale=pt), do Parlamento Europeu e do Conselho, de 5 de junho de 2019, e, por outro, da [Diretiva 92/43/CEE](https://data.europa.eu/eli/dir/1992/43/oj?locale=pt), do Conselho, de 21 de maio de 1992, relativa à preservação dos habitats naturais e da fauna e da flora selvagens (Diretiva Habitats), alterada pela [Diretiva 97/62/CE](https://data.europa.eu/eli/dir/1997/62/oj?locale=pt), do Conselho, de 27 de outubro de 1997, pelo [Regulamento (CE) n.º 1882/2003](https://data.europa.eu/eli/reg/2003/1882/oj?locale=pt), do Parlamento Europeu e do Conselho, de 29 de setembro de 2003, e pela [Diretiva 2006/105/CE](https://data.europa.eu/eli/dir/2006/105/oj?locale=pt), do Conselho, de 20 de novembro de 2006.
+O Decreto-Lei n.º 140/99, de 24 de abril, alterado pelos Decretos-Leis n.<sup>os </sup>49/2005, de 24 de fevereiro, e 156-A/2013, de 8 de novembro, procedeu à revisão da transposição para a ordem jurídica interna, por um lado, da Diretiva 79/409/CEE, do Conselho, de 2 de abril de 1979, relativa à conservação das aves selvagens (Diretiva Aves), entretanto codificada e revogada pela Diretiva 2009/147/CE, do Parlamento Europeu e do Conselho, de 30 de novembro de 2009, com as alterações introduzidas pela Diretiva 2013/17/UE, do Conselho, de 13 de maio de 2013, e pelo Regulamento (UE) 2019/1010, do Parlamento Europeu e do Conselho, de 5 de junho de 2019, e, por outro, da Diretiva 92/43/CEE, do Conselho, de 21 de maio de 1992, relativa à preservação dos habitats naturais e da fauna e da flora selvagens (Diretiva Habitats), alterada pela Diretiva 97/62/CE, do Conselho, de 27 de outubro de 1997, pelo Regulamento (CE) n.º 1882/2003, do Parlamento Europeu e do Conselho, de 29 de setembro de 2003, e pela Diretiva 2006/105/CE, do Conselho, de 20 de novembro de 2006.
 
 A Rede Natura 2000 é uma rede ecológica de âmbito europeu, constituindo o instrumento fundamental da política da União Europeia em matéria de conservação da natureza e da biodiversidade, sendo constituída por zonas de proteção especial (ZPE) criadas ao abrigo da Diretiva Aves - que se destinam a garantir a conservação das espécies de aves e seus habitats - e por zonas especiais de conservação (ZEC), criadas ao abrigo da Diretiva Habitats - que têm por objetivo assegurar a conservação dos tipos de habitat e das espécies da flora e da fauna incluídos nos anexos que fazem parte integrante das referidas diretivas.
 
 Para assegurar o cumprimento da Diretiva Habitats relativamente ao reconhecimento das ZEC, os Estados-Membros devem cumprir duas obrigações fundamentais: por um lado, a obrigação de classificação como ZEC dos sítios de importância comunitária (SIC) designados pela Comissão Europeia, através de um ato normativo que proceda à designação e classificação das áreas de ocorrência significativa dos tipos de habitat e das espécies identificados nos anexos i e ii, respetivamente, daquela diretiva; e, por outro, a obrigação de adoção de medidas de conservação que satisfaçam as exigências ecológicas dos tipos de habitats naturais e das espécies previstas nos anexos i e ii, respetivamente, da mesma diretiva, ou seja, de definição dos objetivos e das medidas de conservação e de gestão destas áreas, visando a manutenção ou o restabelecimento dos tipos de habitat naturais ou seminaturais e das populações de espécies da flora e da fauna selvagens num estado de conservação favorável.
 
-Em Portugal continental, a obrigação de proceder à designação das ZEC foi iniciada com a identificação dos 62 sítios da lista nacional, criados ao abrigo das Resoluções do Conselho de Ministros n.os[142/97](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/142-1997-194626), de 28 de agosto, [76/2000](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/76-2000-301241), de 5 de julho, [45/2014](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/45-2014-25345644), de 8 de julho, e [59/2015](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/59-2015-69920312), de 31 de julho, os quais foram reconhecidos como SIC nos termos das Decisões da Comissão n.os[2004/813/CE](https://data.europa.eu/eli/dec/2004/813/oj?locale=pt), de 7 de dezembro, e [2006/613/CE](https://data.europa.eu/eli/dec/2006/613/oj?locale=pt), de 19 de julho, e das Decisões de Execução n.os[2328/2016](https://data.europa.eu/eli/dec/2016/2328/oj?locale=pt), de 9 de dezembro, [2335/2016](https://data.europa.eu/eli/dec/2016/2335/oj?locale=pt), de 9 de dezembro, e [2021/163](https://data.europa.eu/eli/dec/2021/163/oj?locale=pt), de 21 de janeiro de 2021.
+Em Portugal continental, a obrigação de proceder à designação das ZEC foi iniciada com a identificação dos 62 sítios da lista nacional, criados ao abrigo das Resoluções do Conselho de Ministros n.<sup>os </sup>142/97, de 28 de agosto, 76/2000, de 5 de julho, 45/2014, de 8 de julho, e 59/2015, de 31 de julho, os quais foram reconhecidos como SIC nos termos das Decisões da Comissão n.<sup>os </sup>2004/813/CE, de 7 de dezembro, e 2006/613/CE, de 19 de julho, e das Decisões de Execução n.<sup>os </sup>2328/2016, de 9 de dezembro, 2335/2016, de 9 de dezembro, e 2021/163, de 21 de janeiro de 2021.
 
-Posteriormente, procedeu-se à designação dos SIC como ZEC, através do [Decreto Regulamentar n.º 1/2020](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/1-2020-130273578), de 16 de março, conforme previsto no n.º 6 do artigo 5.º do [Decreto-Lei n.º 140/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-1999-531828), de 24 de abril, na sua redação atual. O anexo i do referido diploma identifica os SIC classificados como ZEC, bem como as respetivas áreas e coordenadas geográficas e o anexo ii procede à concretização da localização e limites geográficos genéricos (Cartografia - Localização e limites) de cada ZEC.
+Posteriormente, procedeu-se à designação dos SIC como ZEC, através do Decreto Regulamentar n.º 1/2020, de 16 de março, conforme previsto no n.º 6 do artigo 5.º do Decreto-Lei n.º 140/99, de 24 de abril, na sua redação atual. O anexo i do referido diploma identifica os SIC classificados como ZEC, bem como as respetivas áreas e coordenadas geográficas e o anexo ii procede à concretização da localização e limites geográficos genéricos (Cartografia - Localização e limites) de cada ZEC.
 
-Importa agora dar cumprimento, por um lado, à conclusão da primeira obrigação - classificando com a precisão exigida pela Diretiva Habitats as ZEC objeto do [Decreto Regulamentar n.º 1/2020](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/1-2020-130273578), isto é, especificando os tipos de habitats e as espécies protegidas com presença significativa em cada um dos SIC, a efetuar por portaria - e, por outro, à segunda obrigação, definindo para cada ZEC os objetivos específicos e as medidas de conservação e de gestão mais adequados para as suas áreas, tendo em consideração as suas realidades territoriais e as exigências ecológicas específicas dos valores naturais com presença significativa no seu território, tendo em vista a manutenção ou restabelecimento do seu estado de conservação favorável, e que justificam a sua classificação como ZEC.
+Importa agora dar cumprimento, por um lado, à conclusão da primeira obrigação - classificando com a precisão exigida pela Diretiva Habitats as ZEC objeto do Decreto Regulamentar n.º 1/2020, isto é, especificando os tipos de habitats e as espécies protegidas com presença significativa em cada um dos SIC, a efetuar por portaria - e, por outro, à segunda obrigação, definindo para cada ZEC os objetivos específicos e as medidas de conservação e de gestão mais adequados para as suas áreas, tendo em consideração as suas realidades territoriais e as exigências ecológicas específicas dos valores naturais com presença significativa no seu território, tendo em vista a manutenção ou restabelecimento do seu estado de conservação favorável, e que justificam a sua classificação como ZEC.
 
 Nesse sentido, torna-se necessário atuar em três níveis:
 
@@ -249,19 +267,19 @@ b) Definir os objetivos específicos de conservação da ZEC;
 
 c) Identificar as medidas de conservação necessárias para atingir esses objetivos.
 
-Determina o n.º 2 do artigo 7.º do [Decreto-Lei n.º 140/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-1999-531828), de 24 de abril, na sua redação atual, que, para evitar a deterioração dos tipos de habitat e dos habitats de espécies, bem como as perturbações que atinjam espécies para as quais as ZEC foram designadas, devem ser aprovadas medidas adequadas, nomeadamente em matéria de ordenamento do território, gestão, avaliação de impacte ambiental e análise de incidências ambientais, vigilância, fiscalização e respetivo regime sancionatório.
+Determina o n.º 2 do artigo 7.º do Decreto-Lei n.º 140/99, de 24 de abril, na sua redação atual, que, para evitar a deterioração dos tipos de habitat e dos habitats de espécies, bem como as perturbações que atinjam espécies para as quais as ZEC foram designadas, devem ser aprovadas medidas adequadas, nomeadamente em matéria de ordenamento do território, gestão, avaliação de impacte ambiental e análise de incidências ambientais, vigilância, fiscalização e respetivo regime sancionatório.
 
-Podem ainda ser adotadas medidas e ações complementares de conservação dos tipos de habitat e das espécies selvagens presentes em cada ZEC, através de planos de gestão a aprovar por portaria, nos termos da alínea a) do n.º 3 do artigo 7.º do [Decreto-Lei n.º 140/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-1999-531828), de 24 de abril, na sua redação atual, assim como outras medidas regulamentares, administrativas ou contratuais que cumpram os objetivos de conservação visados, nos termos da alínea b) do n.º 3 do artigo 7.º do referido decreto-lei, na sua redação atual.
+Podem ainda ser adotadas medidas e ações complementares de conservação dos tipos de habitat e das espécies selvagens presentes em cada ZEC, através de planos de gestão a aprovar por portaria, nos termos da alínea a) do n.º 3 do artigo 7.º do Decreto-Lei n.º 140/99, de 24 de abril, na sua redação atual, assim como outras medidas regulamentares, administrativas ou contratuais que cumpram os objetivos de conservação visados, nos termos da alínea b) do n.º 3 do artigo 7.º do referido decreto-lei, na sua redação atual.
 
 O presente decreto-lei vem, em concreto, dar cumprimento à mencionada segunda obrigação de Portugal no que diz respeito à designação da ZEC Ria Formosa/Castro Marim (PTCON0013), concluindo-se, deste modo, o seu processo de classificação.
 
 Trata-se de um exercício de especificação do regime jurídico de conservação de habitats e espécies de interesse europeu previsto no diploma que institui a Rede Natura 2000, aplicável genericamente às ZEC, ao dirigir as medidas de conservação à proteção dos habitats naturais e das espécies que efetivamente existem em cada uma das ZEC. Esta alteração tem um impacto positivo na simplificação da atuação da administração, sem que tal represente qualquer perda de garantia de condições de conservação dos valores naturais.
 
-Paralelamente, ao abrigo da Diretiva Aves e conforme previsto no artigo 6.º do [Decreto-Lei n.º 140/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-1999-531828), de 24 de abril, na sua redação original, então vigente, o [Decreto-Lei n.º 384-B/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/384-b-1999-154987), de 23 de setembro, procedeu à classificação da ZPE Ria Formosa (PTZPE0017) e da ZPE Sapais de Castro Marim (PTZPE0018), cujas áreas, delimitadas nos termos do artigo 2.º e dos anexos xvi e xvii, respetivamente, do referido decreto-lei, na sua redação atual, se sobrepõem parcialmente à da ZEC Ria Formosa/Castro Marim.
+Paralelamente, ao abrigo da Diretiva Aves e conforme previsto no artigo 6.º do Decreto-Lei n.º 140/99, de 24 de abril, na sua redação original, então vigente, o Decreto-Lei n.º 384-B/99, de 23 de setembro, procedeu à classificação da ZPE Ria Formosa (PTZPE0017) e da ZPE Sapais de Castro Marim (PTZPE0018), cujas áreas, delimitadas nos termos do artigo 2.º e dos anexos xvi e xvii, respetivamente, do referido decreto-lei, na sua redação atual, se sobrepõem parcialmente à da ZEC Ria Formosa/Castro Marim.
 
 Assim, o presente decreto-lei também especifica as medidas de conservação aplicáveis às espécies de aves com presença significativa na ZPE Ria Formosa e na ZPE Sapais de Castro Marim, visando assegurar os objetivos de conservação específicos destas espécies.
 
-Neste sentido, a ZEC Ria Formosa/Castro Marim, a ZPE Ria Formosa e a ZPE Sapais de Castro Marim passam, a partir da data de entrada em vigor do presente decreto-lei, e em conjugação com o disposto no [Decreto-Lei n.º 384-B/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/384-b-1999-154987), de 23 de setembro, na sua redação atual, a beneficiar de um regime jurídico de conservação de habitats conferindo-lhes uma proteção especial, especificamente direcionado à manutenção ou restabelecimento do estado de conservação favorável dos tipos de habitat naturais ou seminaturais e das populações das espécies selvagens com presença significativa nessas zonas, incluindo a boa condição ecológica dos biótopos utilizados por estas espécies.
+Neste sentido, a ZEC Ria Formosa/Castro Marim, a ZPE Ria Formosa e a ZPE Sapais de Castro Marim passam, a partir da data de entrada em vigor do presente decreto-lei, e em conjugação com o disposto no Decreto-Lei n.º 384-B/99, de 23 de setembro, na sua redação atual, a beneficiar de um regime jurídico de conservação de habitats conferindo-lhes uma proteção especial, especificamente direcionado à manutenção ou restabelecimento do estado de conservação favorável dos tipos de habitat naturais ou seminaturais e das populações das espécies selvagens com presença significativa nessas zonas, incluindo a boa condição ecológica dos biótopos utilizados por estas espécies.
 
 Acresce que, estando em curso o processo C-613/24, decorrente da falta de execução do acórdão do Tribunal de Justiça da União Europeia que, em 5 de setembro de 2019, no âmbito do processo C-290/18, declarou o incumprimento da República Portuguesa pela falta de designação das 61 zonas especiais de conservação e respetivas medidas de conservação necessárias, deve Portugal adotar este decreto-lei, que integra o cumprimento do acórdão referido, uma vez que a Comissão Europeia exige provas concretas de que os planos de gestão, bem como as medidas de conservação necessárias para proteger as ZEC, estão publicados e aplicados.
 
@@ -273,27 +291,27 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
-### CAPÍTULO I — DISPOSIÇÕES GERAIS
+### Capítulo I — DISPOSIÇÕES GERAIS
 
 ###### Artigo 1.º — Âmbito
 
 1 - O presente decreto-lei aplica-se no território abrangido pela Zona Especial de Conservação (ZEC) Ria Formosa/Castro Marim (PTCON0013), pela Zona de Proteção Especial (ZPE) Ria Formosa (PTZPE0017) e pela Zona de Proteção Especial (ZPE) Sapais de Castro Marim (PTZPE0018), doravante designadas por ZEC Ria Formosa/Castro Marim e ZPE Ria Formosa e Sapais de Castro Marim, quando referidas em conjunto.
 
-2 - A área da ZEC Ria Formosa/Castro Marim é a delimitada nos termos do artigo 2.º e dos anexos i e ii do [Decreto Regulamentar n.º 1/2020](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/1-2020-130273578), de 16 de março.
+2 - A área da ZEC Ria Formosa/Castro Marim é a delimitada nos termos do artigo 2.º e dos anexos i e ii do Decreto Regulamentar n.º 1/2020, de 16 de março.
 
-3 - A área da ZPE Ria Formosa e a área da ZPE Sapais de Castro Marim são as delimitadas nos termos do artigo 2.º e do anexos xvi e xvii, respetivamente, do [Decreto-Lei n.º 384-B/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/384-b-1999-154987), de 23 de setembro, na sua redação atual.
+3 - A área da ZPE Ria Formosa e a área da ZPE Sapais de Castro Marim são as delimitadas nos termos do artigo 2.º e do anexos xvi e xvii, respetivamente, do Decreto-Lei n.º 384-B/99, de 23 de setembro, na sua redação atual.
 
 ###### Artigo 2.º — Objeto
 
-1 - O presente decreto-lei conclui o processo de classificação da ZEC Ria Formosa/Castro Marim (PTCON0013), iniciado pelo [Decreto Regulamentar n.º 1/2020](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/1-2020-130273578), de 16 de março, e define para a ZEC Ria Formosa/Castro Marim e ZPE Ria Formosa e Sapais de Castro Marim os objetivos e as medidas de conservação e de gestão que visam a manutenção ou o restabelecimento dos tipos de habitat naturais ou seminaturais e das populações de espécies da flora e da fauna selvagens num estado de conservação favorável.
+1 - O presente decreto-lei conclui o processo de classificação da ZEC Ria Formosa/Castro Marim (PTCON0013), iniciado pelo Decreto Regulamentar n.º 1/2020, de 16 de março, e define para a ZEC Ria Formosa/Castro Marim e ZPE Ria Formosa e Sapais de Castro Marim os objetivos e as medidas de conservação e de gestão que visam a manutenção ou o restabelecimento dos tipos de habitat naturais ou seminaturais e das populações de espécies da flora e da fauna selvagens num estado de conservação favorável.
 
-2 - Os tipos de habitat e as espécies para cuja proteção é designada a ZEC Ria Formosa/Castro Marim são definidos no plano de gestão referido no artigo 13.º do presente decreto-lei, que também especifica, em conjugação com o disposto no artigo 3.º do [Decreto-Lei n.º 384-B/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/384-b-1999-154987), de 23 de setembro, na sua redação atual, as espécies de aves protegidas com presença significativa na ZPE Ria Formosa e na ZPE Sapais de Castro Marim.
+2 - Os tipos de habitat e as espécies para cuja proteção é designada a ZEC Ria Formosa/Castro Marim são definidos no plano de gestão referido no artigo 13.º do presente decreto-lei, que também especifica, em conjugação com o disposto no artigo 3.º do Decreto-Lei n.º 384-B/99, de 23 de setembro, na sua redação atual, as espécies de aves protegidas com presença significativa na ZPE Ria Formosa e na ZPE Sapais de Castro Marim.
 
-3 - O disposto no presente decreto-lei não se aplica aos atos, atividades, acessibilidades, obras ou trabalhos em instalações militares, infraestruturas e equipamentos da defesa nacional e das Forças Armadas, e não prejudica as áreas sujeitas a servidão militar, reguladas pela [Lei n.º 2078](https://diariodarepublica.pt/dr/detalhe/lei/2078-1955-238070), de 11 de julho de 1955, e pelo [Decreto-Lei n.º 45986](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45986-1964-537043), de 22 de outubro de 1964.
+3 - O disposto no presente decreto-lei não se aplica aos atos, atividades, acessibilidades, obras ou trabalhos em instalações militares, infraestruturas e equipamentos da defesa nacional e das Forças Armadas, e não prejudica as áreas sujeitas a servidão militar, reguladas pela Lei n.º 2078, de 11 de julho de 1955, e pelo Decreto-Lei n.º 45986, de 22 de outubro de 1964.
 
 ###### Artigo 3.º — Objetivos de conservação
 
-1 - A ZEC Ria Formosa/Castro Marim tem como missão contribuir para a manutenção ou o restabelecimento do estado de conservação favorável, na região biogeográfica mediterrânica, dos tipos de habitat e das espécies definidos no plano de gestão a que se refere o artigo 13.º do presente decreto-lei, que também define, em conjugação com o disposto no artigo 3.º do [Decreto-Lei n.º 384-B/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/384-b-1999-154987), de 23 de setembro, na sua redação atual, as espécies de aves protegidas com presença significativa na ZPE Ria Formosa e na ZPE Sapais de Castro Marim.
+1 - A ZEC Ria Formosa/Castro Marim tem como missão contribuir para a manutenção ou o restabelecimento do estado de conservação favorável, na região biogeográfica mediterrânica, dos tipos de habitat e das espécies definidos no plano de gestão a que se refere o artigo 13.º do presente decreto-lei, que também define, em conjugação com o disposto no artigo 3.º do Decreto-Lei n.º 384-B/99, de 23 de setembro, na sua redação atual, as espécies de aves protegidas com presença significativa na ZPE Ria Formosa e na ZPE Sapais de Castro Marim.
 
 2 - Na ZEC Ria Formosa/Castro Marim e ZPE Ria Formosa e Sapais de Castro Marim constituem objetivos de conservação:
 
@@ -395,7 +413,7 @@ vi) Manter o grau de conservação dos habitats de aves associadas a zonas húmi
 
 vii) Melhorar o grau de conservação e inverter o decréscimo da área dos habitats de Passeriformes migradores paludícolas.
 
-### CAPÍTULO II — MEDIDAS DE CONSERVAÇÃO
+### Capítulo II — MEDIDAS DE CONSERVAÇÃO
 
 ###### Artigo 4.º — Medidas de ordenamento do território
 
@@ -407,15 +425,15 @@ a) A edificação em solo rústico, incluindo estruturas amovíveis, com exceç�
 
 i) De infraestruturas e equipamentos de apoio à conservação da natureza, visitação, recreio e lazer, desporto, atividades de animação turística e atividades agrícolas ou florestais;
 
-ii) De equipamentos de utilização coletiva de natureza pública e infraestruturas territoriais, nos termos do [Decreto Regulamentar n.º 5/2019](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/5-2019-125009062), de 27 de setembro;
+ii) De equipamentos de utilização coletiva de natureza pública e infraestruturas territoriais, nos termos do Decreto Regulamentar n.º 5/2019, de 27 de setembro;
 
-iii) De operações urbanísticas que incidam sobre outras categorias de solo rústico, tal como definidas na alínea f) do n.º 1 do artigo 17.º do [Decreto Regulamentar n.º 15/2015](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/15-2015-70055492), de 19 de agosto, previstas em plano municipal de ordenamento do território;
+iii) De operações urbanísticas que incidam sobre outras categorias de solo rústico, tal como definidas na alínea f) do n.º 1 do artigo 17.º do Decreto Regulamentar n.º 15/2015, de 19 de agosto, previstas em plano municipal de ordenamento do território;
 
 iv) De obras de reconstrução, demolição, alteração ou conservação;
 
-v) De obras de ampliação para fins habitacionais de construções com uso habitacional, comprovado mediante a apresentação de licença ou de certidão emitida por entidade competente, desde que a área de ampliação das preexistências não resulte numa área total de implantação e impermeabilização superior a 300 m2;
+v) De obras de ampliação para fins habitacionais de construções com uso habitacional, comprovado mediante a apresentação de licença ou de certidão emitida por entidade competente, desde que a área de ampliação das preexistências não resulte numa área total de implantação e impermeabilização superior a 300 m<sup>2</sup>;
 
-vi) De obras de ampliação para fins turísticos de construções com uso habitacional, comprovado mediante a apresentação de licença ou de certidão emitida por entidade competente, ou com uso turístico, desde que a ampliação das preexistências, com uma área mínima de 300 m2, isoladas ou resultantes de processo de emparcelamento ou fusão de artigos, não resulte numa área de implantação superior a 1000 m2, em piso único e nucleada com uma das preexistências;
+vi) De obras de ampliação para fins turísticos de construções com uso habitacional, comprovado mediante a apresentação de licença ou de certidão emitida por entidade competente, ou com uso turístico, desde que a ampliação das preexistências, com uma área mínima de 300 m<sup>2</sup>, isoladas ou resultantes de processo de emparcelamento ou fusão de artigos, não resulte numa área de implantação superior a 1000 m<sup>2</sup>, em piso único e nucleada com uma das preexistências;
 
 b) A instalação de novas explorações de depósitos e massas minerais e a ampliação das existentes por aumento da área licenciada.
 
@@ -437,19 +455,19 @@ i) Das localizadas em aglomerados rurais e áreas de edificação dispersa delim
 
 ii) Das instaladas sobre infraestruturas ou edificações licenciadas;
 
-iii) Das unidades de produção para autoconsumo (UPAC) que configurem obras de escassa relevância urbanística nos termos da alínea g) do n.º 1 do artigo 6.º-A do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de dezembro, na sua redação atual.
+iii) Das unidades de produção para autoconsumo (UPAC) que configurem obras de escassa relevância urbanística nos termos da alínea g) do n.º 1 do artigo 6.º-A do Decreto-Lei n.º 555/99, de 16 de dezembro, na sua redação atual.
 
 4 - Até à revisão ou alteração dos planos territoriais referidos no n.º 1 e no sentido da sua conformidade com o disposto nos números anteriores, a edificação em solo rústico fica sujeita a parecer favorável do ICNF, I. P.
 
-5 - Os pareceres do ICNF, I. P., previstos nos n.os3 e 4 devem ser emitidos no prazo de 30 dias úteis a contar da data do respetivo pedido.
+5 - Os pareceres do ICNF, I. P., previstos nos n.<sup>os</sup><sup> </sup>3 e 4 devem ser emitidos no prazo de 30 dias úteis a contar da data do respetivo pedido.
 
-6 - O prazo referido no número anterior suspende-se nos casos em que, nos termos da lei, haja lugar a avaliação de incidências ambientais e em que esta avaliação seja feita sob a forma de procedimento de avaliação de impacte ambiental, desde a data da proposta do referido procedimento até à emissão da decisão que venha a ser proferida no âmbito do mesmo nos termos previstos no [Decreto-Lei n.º 151-B/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-b-2013-513863), de 31 de outubro, na sua redação atual.
+6 - O prazo referido no número anterior suspende-se nos casos em que, nos termos da lei, haja lugar a avaliação de incidências ambientais e em que esta avaliação seja feita sob a forma de procedimento de avaliação de impacte ambiental, desde a data da proposta do referido procedimento até à emissão da decisão que venha a ser proferida no âmbito do mesmo nos termos previstos no Decreto-Lei n.º 151-B/2013, de 31 de outubro, na sua redação atual.
 
 7 - A ausência de parecer do ICNF, I. P., no prazo previsto no n.º 5 equivale à emissão de parecer favorável.
 
 8 - Cabe recurso dos pareceres desfavoráveis para o membro do Governo responsável pela área do ambiente, com faculdade de delegação, no prazo de 30 dias a contar da sua notificação.
 
-9 - O disposto no n.º 4 não se aplica à edificação em solo rústico cujos planos territoriais à data da entrada em vigor do presente decreto-lei já cumpram os requisitos previstos nos n.os1 e 3.
+9 - O disposto no n.º 4 não se aplica à edificação em solo rústico cujos planos territoriais à data da entrada em vigor do presente decreto-lei já cumpram os requisitos previstos nos n.<sup>os </sup>1 e 3.
 
 ###### Artigo 5.º — Medidas de gestão
 
@@ -473,15 +491,15 @@ h) A prática de campismo, de caravanismo ou de outras formas de pernoita quando
 
 i) As atividades pirotécnicas nas áreas de biótopos preferenciais para a avifauna-alvo, bem como nas áreas e períodos identificados e publicitados pelo ICNF, I. P., para o efeito;
 
-j) O sobrevoo abaixo de 1000 pés de aeronaves com motor tripuladas, salvo as ações decorrentes da normal atividade do Aeroporto de Faro e do aeródromo de São Bartolomeu/Fonte, e com exceção dos sobrevoos que tenham por finalidade ações de vigilância e fiscalização, combate a incêndios, operações de salvamento, monitorização dos valores naturais, fins científicos, produção cartográfica e atividades de defesa nacional;
+j) (Revogado);
 
-k) O sobrevoo com aeronaves não tripuladas, incluindo drones e similares, fora de áreas urbanas, com exceção, e desde que autorizados pelo ICNF, I. P., dos voos que tenham por finalidade ações de vigilância e fiscalização, combate a incêndios, operações de salvamento, monitorização dos valores naturais, fins científicos, produção cartográfica e atividades de defesa nacional.
+k) (Revogado).
 
 2 - Na ZEC Ria Formosa/Castro Marim e ZPE Ria Formosa e Sapais de Castro Marim são condicionados a parecer favorável do ICNF, I. P., os seguintes atos ou atividades:
 
 a) Em domínio público hídrico e faixas de servidão de uso público das parcelas privadas de leitos e margens de águas públicas, a instalação de novas culturas agrícolas ou alterações entre tipos de uso agrícola que envolvam a alteração da morfologia do solo, o corte da vegetação ribeirinha que não decorra de intervenções devidamente autorizadas, a regularização das linhas de água e outras utilizações que modifiquem o regime hidrológico, as caraterísticas morfológicas das linhas de água ou os serviços prestados por este ecossistema, salvo nas áreas dos aproveitamentos hidroagrícolas já instalados;
 
-b) A introdução na natureza e o repovoamento de espécies exóticas da flora e da fauna não classificadas como invasoras, nos termos dos requisitos previstos no artigo 14.º do [Decreto-Lei n.º 92/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2019-123025739), de 10 de julho;
+b) A introdução na natureza e o repovoamento de espécies exóticas da flora e da fauna não classificadas como invasoras, nos termos dos requisitos previstos no artigo 14.º do Decreto-Lei n.º 92/2019, de 10 de julho;
 
 c) A reintrodução de espécies indígenas da flora e da fauna;
 
@@ -497,35 +515,37 @@ h) Os planos de dragagem, no espaço estuarino, costeiro e lagunar;
 
 i) As atividades motorizadas e de BTT organizadas e as competições desportivas, em solo rústico;
 
-j) Os sobrevoos com aeronaves previstos nas alíneas i) e j) do número anterior, para fins científicos e de produção cartográfica.
+j) (Revogado).
 
 3 - O parecer previsto no número anterior deve ser emitido no prazo de 30 dias úteis a contar da data do respetivo pedido.
 
-4 - O prazo referido no número anterior suspende-se nos casos em que, nos termos da lei, haja lugar a avaliação de incidências ambientais e em que esta avaliação seja feita sob a forma de procedimento de avaliação de impacte ambiental, desde a data da proposta do referido procedimento até à emissão da decisão que venha a ser proferida no âmbito do mesmo nos termos previstos no [Decreto-Lei n.º 151-B/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-b-2013-513863), de 31 de outubro, na sua redação atual.
+4 - O prazo referido no número anterior suspende-se nos casos em que, nos termos da lei, haja lugar a avaliação de incidências ambientais e em que esta avaliação seja feita sob a forma de procedimento de avaliação de impacte ambiental, desde a data da proposta do referido procedimento até à emissão da decisão que venha a ser proferida no âmbito do mesmo nos termos previstos no Decreto-Lei n.º 151-B/2013, de 31 de outubro, na sua redação atual.
 
 5 - A ausência de parecer no prazo previsto no n.º 3 equivale à emissão de parecer favorável.
 
 6 - Cabe recurso dos pareceres desfavoráveis para o membro do Governo responsável pela área do ambiente, com faculdade de delegação, no prazo de 30 dias a contar da sua notificação.
 
-7 - Na elaboração, alteração ou revisão dos programas especiais do Parque Natural da Ria Formosa e da Reserva Natural do Sapal de Castro Marim e Vila Real de Santo António cujas áreas de intervenção incidem sobre a ZEC Ria Formosa/Castro Marim e as ZPE Ria Formosa e Sapais de Castro Marim, deve ser estabelecido um regime de proteção que garanta os objetivos previstos no presente diploma e demais instrumentos que definam as regras para a respetiva conservação, pelo que os programas especiais e os regulamentos de gestão das áreas protegidas devem incluir as normas relativas aos atos e atividades referidos nos n.os1 e 2.
+7 - Na elaboração, alteração ou revisão dos programas especiais do Parque Natural da Ria Formosa e da Reserva Natural do Sapal de Castro Marim e Vila Real de Santo António cujas áreas de intervenção incidem sobre a ZEC Ria Formosa/Castro Marim e as ZPE Ria Formosa e Sapais de Castro Marim, deve ser estabelecido um regime de proteção que garanta os objetivos previstos no presente diploma e demais instrumentos que definam as regras para a respetiva conservação, pelo que os programas especiais e os regulamentos de gestão das áreas protegidas devem incluir as normas relativas aos atos e atividades referidos nos n.os 1 e 2.
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 229/2026 - Diário da República n.º 239/2026, Série I de 2026-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/229-2026-1203684954), em vigor a partir de 2026-12-12.
 
 ###### Artigo 6.º — Avaliação de incidências ambientais
 
-1 - Sem prejuízo da necessidade, nos termos da lei, de sujeição a procedimento de avaliação de impacte ambiental ou de avaliação dos efeitos de determinados planos e programas no ambiente, as ações, projetos e planos não diretamente relacionados com a gestão da ZEC Ria Formosa/Castro Marim e ZPE Ria Formosa e Sapais de Castro Marim e não necessários para essa gestão, mas suscetíveis de afetar esta zona de forma significativa, individualmente ou em conjugação com outras ações, projetos ou planos, devem ser objeto de avaliação de incidências ambientais dos seus efeitos sobre os objetivos de conservação da ZEC Ria Formosa/Castro Marim e ZPE Ria Formosa e Sapais de Castro Marim, nos termos definidos no artigo 10.º do [Decreto-Lei n.º 140/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-1999-531828), de 24 de abril, na sua redação atual.
+1 - Sem prejuízo da necessidade, nos termos da lei, de sujeição a procedimento de avaliação de impacte ambiental ou de avaliação dos efeitos de determinados planos e programas no ambiente, as ações, projetos e planos não diretamente relacionados com a gestão da ZEC Ria Formosa/Castro Marim e ZPE Ria Formosa e Sapais de Castro Marim e não necessários para essa gestão, mas suscetíveis de afetar esta zona de forma significativa, individualmente ou em conjugação com outras ações, projetos ou planos, devem ser objeto de avaliação de incidências ambientais dos seus efeitos sobre os objetivos de conservação da ZEC Ria Formosa/Castro Marim e ZPE Ria Formosa e Sapais de Castro Marim, nos termos definidos no artigo 10.º do Decreto-Lei n.º 140/99, de 24 de abril, na sua redação atual.
 
-2 - A avaliação de incidências ambientais prevista no artigo 10.º do [Decreto-Lei n.º 140/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-1999-531828), de 24 de abril, na sua redação atual, é assegurada pelo procedimento de avaliação de impacte ambiental ou de avaliação dos efeitos de determinados planos e programas no ambiente sempre que um destes procedimentos seja aplicável, nos termos dos respetivos regimes jurídicos.
+2 - A avaliação de incidências ambientais prevista no artigo 10.º do Decreto-Lei n.º 140/99, de 24 de abril, na sua redação atual, é assegurada pelo procedimento de avaliação de impacte ambiental ou de avaliação dos efeitos de determinados planos e programas no ambiente sempre que um destes procedimentos seja aplicável, nos termos dos respetivos regimes jurídicos.
 
 ###### Artigo 7.º — Vigilância
 
-A monitorização e a vigilância sistemática do estado de conservação e tendência populacional dos valores naturais protegidos na ZEC Ria Formosa/Castro Marim e ZPE Ria Formosa e Sapais de Castro Marim são asseguradas nos termos do artigo 20.º-A do [Decreto-Lei n.º 140/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-1999-531828), de 24 de abril, na sua redação atual.
+A monitorização e a vigilância sistemática do estado de conservação e tendência populacional dos valores naturais protegidos na ZEC Ria Formosa/Castro Marim e ZPE Ria Formosa e Sapais de Castro Marim são asseguradas nos termos do artigo 20.º-A do Decreto-Lei n.º 140/99, de 24 de abril, na sua redação atual.
 
-### CAPÍTULO III — REGIME SANCIONATÓRIO
+### Capítulo III — REGIME SANCIONATÓRIO
 
 ###### Artigo 8.º — Contraordenações
 
-1 - A violação do disposto no artigo 4.º constitui contraordenação do ordenamento do território, sendo-lhe aplicável o regime previsto nos artigos 40.º-A a 40.º-D da lei-quadro das contraordenações ambientais, aprovada pela [Lei n.º 50/2006](https://diariodarepublica.pt/dr/detalhe/lei/50-2006-540820), de 29 de agosto, na sua redação atual.
+1 - A violação do disposto no artigo 4.º constitui contraordenação do ordenamento do território, sendo-lhe aplicável o regime previsto nos artigos 40.º-A a 40.º-D da lei-quadro das contraordenações ambientais, aprovada pela Lei n.º 50/2006, de 29 de agosto, na sua redação atual.
 
-2 - Para efeitos de aplicação do presente decreto-lei, constitui contraordenação ambiental, punível ao abrigo da lei-quadro das contraordenações ambientais, a violação do disposto nos n.os1 e 2 do artigo 5.º nos seguintes termos:
+2 - Para efeitos de aplicação do presente decreto-lei, constitui contraordenação ambiental, punível ao abrigo da lei-quadro das contraordenações ambientais, a violação do disposto nos n.<sup>os </sup>1 e 2 do artigo 5.º nos seguintes termos:
 
 a) Contraordenação ambiental leve, a prática dos atos e atividades previstos nas alíneas h), i), j) e k) do n.º 1 do artigo 5.º, bem como a prática não autorizada dos atos e atividades previstos nas alíneas i) e j) do n.º 2 do artigo 5.º;
 
@@ -535,7 +555,7 @@ c) Contraordenação ambiental muito grave, a prática dos atos e atividades pre
 
 ###### Artigo 9.º — Apreensão cautelar e sanções acessórias
 
-A entidade competente para o processamento das contraordenações e aplicação das coimas pode proceder a apreensões cautelares e aplicar as sanções acessórias que se mostrem adequadas, nos termos do disposto na lei-quadro das contraordenações ambientais, aprovada pela [Lei n.º 50/2006](https://diariodarepublica.pt/dr/detalhe/lei/50-2006-540820), de 29 de agosto, na sua redação atual.
+A entidade competente para o processamento das contraordenações e aplicação das coimas pode proceder a apreensões cautelares e aplicar as sanções acessórias que se mostrem adequadas, nos termos do disposto na lei-quadro das contraordenações ambientais, aprovada pela Lei n.º 50/2006, de 29 de agosto, na sua redação atual.
 
 ###### Artigo 10.º — Fiscalização
 
@@ -547,21 +567,21 @@ O ICNF, I. P., é a autoridade competente para o processamento das contraordena�
 
 ###### Artigo 12.º — Regime supletivo
 
-Em tudo quanto não se encontre expressamente regulado no presente capítulo, são subsidiariamente aplicáveis as disposições da lei-quadro das contraordenações ambientais aprovada pela [Lei n.º 50/2006](https://diariodarepublica.pt/dr/detalhe/lei/50-2006-540820), de 29 de agosto, na sua redação atual.
+Em tudo quanto não se encontre expressamente regulado no presente capítulo, são subsidiariamente aplicáveis as disposições da lei-quadro das contraordenações ambientais aprovada pela Lei n.º 50/2006, de 29 de agosto, na sua redação atual.
 
-### CAPÍTULO IV — DISPOSIÇÕES FINAIS
+### Capítulo IV — DISPOSIÇÕES FINAIS
 
 ###### Artigo 13.º — Plano de gestão
 
 1 - A ZEC Ria Formosa/Castro Marim é objeto de um plano de gestão a aprovar por portaria dos membros do Governo responsáveis pelas áreas do ambiente, do ordenamento do território, da agricultura, florestas, mar e pescas, o qual também se aplica à ZPE Ria Formosa e à ZPE Sapais de Castro Marim.
 
-2 - O plano de gestão para a ZEC Ria Formosa/Castro Marim e ZPE Ria Formosa e Sapais de Castro Marim apresenta um conjunto de medidas e ações de conservação complementares às previstas no presente decreto-lei e no artigo 3.º do [Decreto-Lei n.º 384-B/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/384-b-1999-154987), de 23 de setembro, na sua redação atual, designadamente medidas de gestão ativa e de suporte, que assentam numa abordagem integrada para dar resposta às suas exigências ecológicas e visam contribuir para assegurar o estado de conservação favorável dos tipos de habitat e das espécies de fauna e flora, incluindo as tendências populacionais favoráveis das espécies de aves com ocorrência regular nas ZPE, a identificar na portaria referida no número anterior na região biogeográfica mediterrânica.
+2 - O plano de gestão para a ZEC Ria Formosa/Castro Marim e ZPE Ria Formosa e Sapais de Castro Marim apresenta um conjunto de medidas e ações de conservação complementares às previstas no presente decreto-lei e no artigo 3.º do Decreto-Lei n.º 384-B/99, de 23 de setembro, na sua redação atual, designadamente medidas de gestão ativa e de suporte, que assentam numa abordagem integrada para dar resposta às suas exigências ecológicas e visam contribuir para assegurar o estado de conservação favorável dos tipos de habitat e das espécies de fauna e flora, incluindo as tendências populacionais favoráveis das espécies de aves com ocorrência regular nas ZPE, a identificar na portaria referida no número anterior na região biogeográfica mediterrânica.
 
 3 - O plano de gestão estabelece, ainda, as prioridades de conservação, determinando as espécies e os tipos de habitat em relação aos quais se impõem medidas mais urgentes.
 
 ###### Artigo 14.º — Regime aplicável
 
-Com a entrada em vigor do presente decreto-lei, o regime transitório previsto no artigo 7.º-A do [Decreto-Lei n.º 140/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-1999-531828), de 24 de abril, na sua redação atual, não se aplica à ZEC Ria Formosa/Castro Marim, passando a ser aplicado o regime especial previsto no presente decreto-lei para a ZEC Ria Formosa/Castro Marim e ZPE Ria Formosa e Sapais de Castro Marim, sem prejuízo do disposto no n.º 6 do artigo 4.º, no n.º 4 do artigo 5.º e nos artigos 6.º e 7.º
+Com a entrada em vigor do presente decreto-lei, o regime transitório previsto no artigo 7.º-A do Decreto-Lei n.º 140/99, de 24 de abril, na sua redação atual, não se aplica à ZEC Ria Formosa/Castro Marim, passando a ser aplicado o regime especial previsto no presente decreto-lei para a ZEC Ria Formosa/Castro Marim e ZPE Ria Formosa e Sapais de Castro Marim, sem prejuízo do disposto no n.º 6 do artigo 4.º, no n.º 4 do artigo 5.º e nos artigos 6.º e 7.º
 
 ###### Artigo 15.º — Entrada em vigor
 
@@ -578,5 +598,3 @@ O Presidente da República, Marcelo Rebelo de Sousa.
 Referendado em 19 de janeiro de 2026.
 
 O Primeiro-Ministro, Luís Montenegro.
-
-119947360

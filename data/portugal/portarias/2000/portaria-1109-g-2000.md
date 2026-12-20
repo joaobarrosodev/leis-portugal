@@ -41,30 +41,38 @@ notes: []
 language: por
 version:
   kind: consolidated
-  label: 'Versão consolidada pelo leis-portugal, sem valor oficial: alterações aplicadas por regra e verificadas às cegas'
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2001-09-20'
+  consolidation_date: '2003-10-18'
 version_history:
   file: portaria-1109-g-2000.versoes.json
   count: 2
-  source_lastmod: null
+  source_lastmod: '2026-12-11'
   versions:
-  - date: '2000-11-27'
-    amending: null
-    amending_title: null
-    changes: []
   - date: '2001-09-20'
     amending: pt:dre:650304:por
     amending_title: Portaria n.º 1103-B/2001
     changes:
-    - Altera Artigo ANEXO::1.º
-    - Altera Artigo ANEXO::4.º
-    - Altera Artigo ANEXO::5.º
-    - Altera Artigo ANEXO::6.º
-    - Altera Artigo ANEXO::8.º
-    - Altera Artigo ANEXO::11.º
-    - Altera Artigo ANEXO::16.º
-    - Altera Artigo ANEXO::17.º
+    - Altera Artigo 1.º
+    - Altera Artigo 4.º
+    - Altera Artigo 5.º
+    - Altera Artigo 6.º
+    - Altera Artigo 8.º
+    - Altera Artigo 11.º
+    - Altera Artigo 16.º
+    - Altera Artigo 17.º
+  - date: '2003-10-18'
+    amending: pt:dre:481479:por
+    amending_title: Portaria n.º 1195/2003
+    changes:
+    - Altera Artigo 4.º
+    - Altera Artigo 5.º
+    - Altera Artigo 6.º
+    - Altera Artigo 8.º
+    - Altera Artigo 11.º
+    - Altera Artigo 13.º
+    - Altera Artigo 16.º
+    - Revoga Artigo 17.º
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/port/1109-g/2000/11/27/p/dre/pt/html
@@ -77,21 +85,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1109-g-2000-554631
   metadata_url: https://data.dre.pt/eli/port/1109-g/2000/11/27/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1109-g-2000-554631
-  consolidated_url: null
-  retrieved_at: '2026-10-23T14:19:50Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2000-1005970367
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2000-1005970367
+  retrieved_at: '2026-12-20T10:09:26Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-12-11T00:00:00Z'
 integrity:
-  source_sha256: d7e00989a88187b47d7c819d5b46c63e87f63575531c3a04c4b0d73435acfa7d
+  source_sha256: 0d0ddf7ab7c8eabed68df5bfb81c45712ad91f92f676b4b916f52f6a8eb896ed
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T14:19:50Z'
-  notes: 'Texto em vigor consolidado pelo leis-portugal com as alterações publicadas em: Portaria n.º 1103-B/2001. Método
-    e verificação: consolidacao/README.md e consolidacao/piloto/portugal/portarias/2000/portaria-1109-g-2000.alteracoes.json'
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:09:26Z'
+  notes: 2 versão(ões); histórico completo em portaria-1109-g-2000.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -136,27 +144,35 @@ relationships:
     \0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/portaria/1103-b-2001-650304
   date: '2001-09-15'
+- type: amended_by
+  target: pt:dre:481479:por
+  label: Altera Artigo 4.º; Altera Artigo 5.º; Altera Artigo 6.º; Altera Artigo 8.º; Altera Artigo 11.º; Altera Artigo 13.º;
+    Altera Artigo 16.º; Revoga Artigo 17.º
+  source: https://diariodarepublica.pt/dr/detalhe/portaria/1195-2003-481479
+  date: '2003-10-13'
 - type: cites
   target: celex:31999R1257
   label: null
   source: http://data.europa.eu/eli/reg/1999/1257/oj
+- type: cites
+  target: celex:32002R0445
+  label: null
+  source: null
 article_structure:
   article_count: 17
-  section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 1
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T14:19:50Z'
+  checked_at: '2026-12-20T10:09:26Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 1109-G/2000
-
-de 27 de Novembro
 
 A criação de um quadro mais favorável ao desenvolvimento florestal passa pela resolução de alguns estrangulamentos que a floresta portuguesa apresenta, nomeadamente a reduzida dimensão e fragmentação da propriedade florestal, a dispersão e a inexistência de lógica empresarial por parte da maioria dos produtores e proprietários florestais e a consequente inexistência de gestão em grande parte dos povoamentos.
 
@@ -164,7 +180,7 @@ Assim, o aumento da competitividade da floresta portuguesa passa, indiscutivelme
 
 Nesta perspectiva, o associativismo, na sua dimensão sócio-profissional ou sócio-económica, revela-se como um instrumento poderoso para a superação de alguns dos maiores constrangimentos da evolução e modernização da floresta portuguesa.
 
-Por outro lado, a Lei de Bases da Política Florestal refere, explicitamente, a indispensabilidade de criação de incentivos que estimulem a criação e reforço técnico das organizações de produtores florestais, apoio previsto pelo Regulamento (CE) n.º [1257/1999](http://data.europa.eu/eli/reg/1999/1257/oj?locale=pt), artigo 30.º, n.º 1, travessão 5.
+Por outro lado, a Lei de Bases da Política Florestal refere, explicitamente, a indispensabilidade de criação de incentivos que estimulem a criação e reforço técnico das organizações de produtores florestais, apoio previsto pelo Regulamento (CE) n.º 1257/1999, artigo 30.º, n.º 1, travessão 5.
 
 Assim, ao abrigo do n.º 2 do artigo 22.º do Decreto-Lei n.º 163-A/2000, de 27 de Julho:
 
@@ -174,9 +190,7 @@ Em 31 de Outubro de 2000.
 
 A Ministra do Planeamento, Elisa Maria da Costa Guimarães Ferreira. - O Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, Luís Manuel Capoulas Santos.
 
-## ANEXO
-
-Regulamento de Aplicação da Subacção n.º 3.1, «Instalação de Organizações de Produtores Florestais»
+## Anexo — Regulamento de Aplicação da Subacção n.º 3.1, «Instalação de Organizações de Produtores Florestais»
 
 ###### Artigo 1.º — Objecto
 
@@ -184,7 +198,7 @@ Regulamento de Aplicação da Subacção n.º 3.1, «Instalação de Organizaç�
 
 2 - O disposto neste Regulamento não se aplica na área geográfica abrangida pela Acção Integrada de Base Territorial do Pinhal Interior, do Programa Operacional Regional do Centro.
 
-> Alterado pelo/a [Portaria n.º 1103-B/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1103-b-2001-650304), publicado em 2001-09-15.
+> Alterado pelo/a Assinatura 2.º do/a [Portaria n.º 1103-B/2001 - Diário da República n.º 215/2001, 2º Suplemento, Série I-B de 2001-09-15](https://diariodarepublica.pt/dr/detalhe/portaria/1103-b-2001-650304), em vigor a partir de 2001-09-20.
 
 ###### Artigo 2.º — Objectivos
 
@@ -204,11 +218,15 @@ c) Associações de baldios.
 
 ###### Artigo 4.º — Condições de acesso
 
-1 - Para efeitos de acesso às presentes ajudas, os beneficiários devem reunir as seguintes condições:
+a) Estar legalmente constituídos há menos de dois anos no momento de apresentação da candidatura, excepto quando se trate de:
 
-a) Estar legalmente constituídos há menos de dois anos no momento de apresentação da candidatura, excepto quando se trate de órgãos de administração de baldios ou de constituição de núcleos de organizações de produtores florestais já existentes;
+i) Órgãos de administração de baldios;
 
-b) Não ter beneficiado anteriormente de ajudas para despesas elegíveis equivalentes às previstas neste Regulamento;
+ii) Constituição de núcleos de organizações de produtores florestais já existentes;
+
+iii) Secções florestais de cooperativas cuja entrada em funcionamento tenha ocorrido há menos de dois anos;
+
+b) Não ter beneficiado anteriormente de ajudas para despesas elegíveis equivalentes às previstas neste Regulamento, excepto no caso da instalação de novos núcleos.
 
 c) Dispor de contabilidade e comprometer-se a manter registos e comprovativos das acções realizadas;
 
@@ -240,15 +258,19 @@ h) Número actual e perspectivas futuras de novos associados e área florestal a
 
 4 - Durante o período de execução do projecto, os beneficiários devem apresentar relatórios anuais de actividades com o balanço entre as actividades programadas e as executadas e a justificação de eventuais desvios.
 
-> Alterado pelo/a [Portaria n.º 1103-B/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1103-b-2001-650304), publicado em 2001-09-15.
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1195/2003 - Diário da República n.º 237/2003, Série I-B de 2003-10-13](https://diariodarepublica.pt/dr/detalhe/portaria/1195-2003-481479), em vigor a partir de 2003-10-18.
+
+> Alterado pelo/a Assinatura 2.º do/a [Portaria n.º 1103-B/2001 - Diário da República n.º 215/2001, 2º Suplemento, Série I-B de 2001-09-15](https://diariodarepublica.pt/dr/detalhe/portaria/1103-b-2001-650304), em vigor a partir de 2001-09-20.
 
 ###### Artigo 5.º — Investimentos elegíveis
 
-1 - São considerados elegíveis os investimentos relativos à instalação e funcionamento das entidades beneficiárias, realizados num período máximo de cinco anos a contar da data de assinatura do contrato de atribuição de ajudas.
+1 - São considerados elegíveis os investimentos relativos à instalação e funcionamento das entidades beneficiárias, realizados após a apresentação da respectiva candidatura, num período máximo de cinco anos a contar da data de assinatura do contrato de atribuição de ajudas.
 
 2 - As despesas relativas à constituição das entidades beneficiárias são elegíveis desde que realizadas nos dois anos anteriores à data de apresentação da candidatura.
 
-> Alterado pelo/a [Portaria n.º 1103-B/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1103-b-2001-650304), publicado em 2001-09-15.
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1195/2003 - Diário da República n.º 237/2003, Série I-B de 2003-10-13](https://diariodarepublica.pt/dr/detalhe/portaria/1195-2003-481479), em vigor a partir de 2003-10-18.
+
+> Alterado pelo/a Assinatura 2.º do/a [Portaria n.º 1103-B/2001 - Diário da República n.º 215/2001, 2º Suplemento, Série I-B de 2001-09-15](https://diariodarepublica.pt/dr/detalhe/portaria/1103-b-2001-650304), em vigor a partir de 2001-09-20.
 
 ###### Artigo 6.º — Despesas elegíveis
 
@@ -270,7 +292,7 @@ b) Despesas com instalações, equipamentos e viaturas: 60000 euros;
 
 c) Despesas com recursos humanos: 300000 euros;
 
-d) Outras despesas de funcionamento: 5000 euros/ano;
+d) Outras despesas de funcionamento - (euro) 7500/ano.
 
 e) Despesas com garantias: 7750 euros.
 
@@ -278,7 +300,9 @@ e) Despesas com garantias: 7750 euros.
 
 4 - As despesas com a contratação de recursos humanos para a área administrativa, com excepção da primeira, são elegíveis desde que seja respeitada a relação de, pelo menos, um administrativo para mais dois técnicos com formação florestal.
 
-> Alterado pelo/a [Portaria n.º 1103-B/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1103-b-2001-650304), publicado em 2001-09-15.
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1195/2003 - Diário da República n.º 237/2003, Série I-B de 2003-10-13](https://diariodarepublica.pt/dr/detalhe/portaria/1195-2003-481479), em vigor a partir de 2003-10-18.
+
+> Alterado pelo/a Assinatura 2.º do/a [Portaria n.º 1103-B/2001 - Diário da República n.º 215/2001, 2º Suplemento, Série I-B de 2001-09-15](https://diariodarepublica.pt/dr/detalhe/portaria/1103-b-2001-650304), em vigor a partir de 2001-09-20.
 
 ###### Artigo 7.º — Forma e nível das ajudas
 
@@ -292,11 +316,11 @@ b) Iniciando-se com 100% e decrescendo anualmente em 10%, no caso das despesas c
 
 ###### Artigo 8.º — Apresentação das candidaturas
 
-1 - As candidaturas são entregues nas direcções regionais de agricultura durante os meses de Janeiro e Fevereiro, em formulário próprio e acompanhadas dos elementos indicados nas respectivas instruções.
+As candidaturas são entregues nas direcções regionais de agricultura ao longo de todo o ano, em formulário próprio e acompanhadas dos elementos indicados nas respectivas instruções.
 
-2 - Em 2001 há lugar a um período excepcional de candidatura, que decorre no mês de Outubro.
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1195/2003 - Diário da República n.º 237/2003, Série I-B de 2003-10-13](https://diariodarepublica.pt/dr/detalhe/portaria/1195-2003-481479), em vigor a partir de 2003-10-18.
 
-> Alterado pelo/a [Portaria n.º 1103-B/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1103-b-2001-650304), publicado em 2001-09-15.
+> Alterado pelo/a Assinatura 2.º do/a [Portaria n.º 1103-B/2001 - Diário da República n.º 215/2001, 2º Suplemento, Série I-B de 2001-09-15](https://diariodarepublica.pt/dr/detalhe/portaria/1103-b-2001-650304), em vigor a partir de 2001-09-20.
 
 ###### Artigo 9.º — Análise das candidaturas
 
@@ -310,13 +334,15 @@ O gestor formula as propostas de decisão sobre as candidaturas e submete-as a p
 
 1 - A decisão das candidaturas compete ao Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, sem prejuízo da faculdade de delegação e subdelegação, nos termos do artigo 29.º do Decreto-Lei n.º 54-A/2000, de 7 de Abril.
 
-2 - As candidaturas são objecto de análise e deliberação entre 1 de Abril e 30 de Maio de cada ano, ou entre 1 de Novembro e 31 de Dezembro, no caso referido no n.º 2 do artigo 8.º
+2 - (Revogado.)
 
 3 - As candidaturas são hierarquizadas em função de critérios de prioridade e aprovadas de acordo com a dotação orçamental do presente regime de ajudas.
 
 4 - São recusadas as candidaturas que não sejam aprovadas por insuficiência orçamental em três períodos de decisão consecutivos.
 
-> Alterado pelo/a [Portaria n.º 1103-B/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1103-b-2001-650304), publicado em 2001-09-15.
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 1195/2003 - Diário da República n.º 237/2003, Série I-B de 2003-10-13](https://diariodarepublica.pt/dr/detalhe/portaria/1195-2003-481479), em vigor a partir de 2003-10-18.
+
+> Alterado pelo/a Assinatura 2.º do/a [Portaria n.º 1103-B/2001 - Diário da República n.º 215/2001, 2º Suplemento, Série I-B de 2001-09-15](https://diariodarepublica.pt/dr/detalhe/portaria/1103-b-2001-650304), em vigor a partir de 2001-09-20.
 
 ###### Artigo 12.º — Critérios de prioridade
 
@@ -342,7 +368,9 @@ h) Inserção da área territorial abrangida maioritariamente em região desfavo
 
 1 - A atribuição das ajudas previstas neste Regulamento faz-se ao abrigo de contratos celebrados entre o Instituto de Financiamento e Apoio ao Desenvolvimento da Agricultura e Pescas (IFADAP) e o beneficiário, no prazo máximo de 30 dias a contar da data de aprovação da candidatura.
 
-2 - Pode ser exigida a constituição de garantias a favor do IFADAP para segurança do reembolso das ajudas atribuídas.
+2 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 1195/2003 - Diário da República n.º 237/2003, Série I-B de 2003-10-13](https://diariodarepublica.pt/dr/detalhe/portaria/1195-2003-481479), em vigor a partir de 2003-10-18.
 
 ###### Artigo 14.º — Obrigações dos beneficiários
 
@@ -364,9 +392,11 @@ Os beneficiários ficam obrigados, nomeadamente, a cumprir os planos de acção 
 
 3 - O coordenador da medida AGRIS procede à análise dos pedidos de pagamento e envia ao IFADAP recapitulativo de despesas, com base no qual o Instituto procederá ao pagamento das ajudas.
 
-4 - Podem ser estabelecidos contratualmente mecanismos de adiantamento das ajudas.
+4 - Podem ser estabelecidos contratualmente mecanismos de adiantamento das ajudas, nos termos e condições previstos no artigo 52.º do Regulamento (CE) n.º 445/2002, da Comissão, de 26 de Fevereiro.
 
-> Alterado pelo/a [Portaria n.º 1103-B/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1103-b-2001-650304), publicado em 2001-09-15.
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1195/2003 - Diário da República n.º 237/2003, Série I-B de 2003-10-13](https://diariodarepublica.pt/dr/detalhe/portaria/1195-2003-481479), em vigor a partir de 2003-10-18.
+
+> Alterado pelo/a Assinatura 2.º do/a [Portaria n.º 1103-B/2001 - Diário da República n.º 215/2001, 2º Suplemento, Série I-B de 2001-09-15](https://diariodarepublica.pt/dr/detalhe/portaria/1103-b-2001-650304), em vigor a partir de 2001-09-20.
 
 ###### Artigo 17.º — Normas transitórias
 
@@ -376,4 +406,6 @@ Os beneficiários ficam obrigados, nomeadamente, a cumprir os planos de acção 
 
 3 - As candidaturas respeitantes às situações a que se referem os números anteriores devem ser apresentadas no período excepcional de candidatura previsto no n.º 2 do artigo 8.º
 
-> Alterado pelo/a [Portaria n.º 1103-B/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1103-b-2001-650304), publicado em 2001-09-15.
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 1195/2003 - Diário da República n.º 237/2003, Série I-B de 2003-10-13](https://diariodarepublica.pt/dr/detalhe/portaria/1195-2003-481479), em vigor a partir de 2003-10-18.
+
+> Alterado pelo/a Assinatura 2.º do/a [Portaria n.º 1103-B/2001 - Diário da República n.º 215/2001, 2º Suplemento, Série I-B de 2001-09-15](https://diariodarepublica.pt/dr/detalhe/portaria/1103-b-2001-650304), em vigor a partir de 2001-09-20.

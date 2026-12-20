@@ -38,10 +38,28 @@ legal_status: in_force
 notes: []
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-01'
+version_history:
+  file: decreto-lei-101-2025.versoes.json
+  count: 1
+  source_lastmod: '2026-11-27'
+  versions:
+  - date: '2026-12-01'
+    amending: pt:dre:1200665673:por
+    amending_title: Decreto-Lei n.º 218/2026
+    changes:
+    - Adita Artigo 18.º-A
+    - Altera Artigo 1.º
+    - Altera Artigo 3.º
+    - Altera Artigo 5.º
+    - Altera Artigo 13.º
+    - Altera Artigo 14.º
+    - Altera Artigo 15.º
+    - Altera Anexo
+    - Revoga Artigo 12.º
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/101/2025/09/08/p/dre/pt/html
@@ -54,20 +72,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-2025-934454752
   metadata_url: https://data.dre.pt/eli/dec-lei/101/2025/09/08/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-2025-934454752
-  consolidated_url: null
-  retrieved_at: '2026-10-23T03:50:40Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2025-934466372
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2025-934466372
+  retrieved_at: '2026-12-20T10:05:15Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-11-27T00:00:00Z'
 integrity:
-  source_sha256: 368439bf6d8c1ff7a32caef5acf5fe0aa75103abf79f886e593cf11aa37de8c0
+  source_sha256: e9581b7692c1db8f83bae60fcbab84e0347d81f9060869fba67b11dd6962ea78
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T03:50:40Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:05:15Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-101-2025.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -87,6 +106,12 @@ subjects:
 - Transferência de Competências
 - Transferência de Pessoal
 relationships:
+- type: amended_by
+  target: pt:dre:1200665673:por
+  label: Adita Artigo 18.º-A; Altera Artigo 1.º; Altera Artigo 3.º; Altera Artigo 5.º; Altera Artigo 13.º; Altera Artigo 14.º;
+    Altera Artigo 15.º; Altera Anexo; Revoga Artigo 12.º
+  source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673
+  date: '2026-11-26'
 - type: amends
   target: pt:numero:decreto-regulamentar:13/2012
   label: Altera, a partir de 1 de outubro de 2025, o artigo 2.º e revoga as alíneas f), o) e q) do n.º 2 do mesmo artigo 2.º
@@ -134,24 +159,22 @@ relationships:
   label: null
   source: http://data.dre.pt/eli/dec-lei/43-b/2024/07/02/p/dre
 article_structure:
-  article_count: 21
-  section_count: 3
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  article_count: 22
+  section_count: 4
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:50:40Z'
+  checked_at: '2026-12-20T10:05:15Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 101/2025
 
-de 8 de setembro
-
-A reforma orgânica e funcional da administração central do Estado, aprovada pelo [Decreto-Lei n.º 43-B/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-b-2024-870757938), de 2 de julho, na sua redação atual, prevê a especialização de serviços, definindo, nesse âmbito, um modelo organizativo a adotar pelas entidades existentes ou que venham a ser criadas, com responsabilidade em matéria de estudos e planeamento das áreas governativas, que visa potenciar a geração de conhecimento técnico, suportado por evidências, na prestação de apoio especializado aos decisores políticos e áreas governativas na formulação, monitorização e avaliação das políticas públicas, setoriais e transversais, conforme estabelecido no anexo ii daquele diploma.
+A reforma orgânica e funcional da administração central do Estado, aprovada pelo Decreto-Lei n.º 43-B/2024, de 2 de julho, na sua redação atual, prevê a especialização de serviços, definindo, nesse âmbito, um modelo organizativo a adotar pelas entidades existentes ou que venham a ser criadas, com responsabilidade em matéria de estudos e planeamento das áreas governativas, que visa potenciar a geração de conhecimento técnico, suportado por evidências, na prestação de apoio especializado aos decisores políticos e áreas governativas na formulação, monitorização e avaliação das políticas públicas, setoriais e transversais, conforme estabelecido no anexo ii daquele diploma.
 
 Com o presente decreto-lei procede-se, nesse sentido, à criação da Direção-Geral de Estudos, Planeamento e Avaliação (DGEPA), serviço da administração direta do Estado, dotado de autonomia administrativa, e mune-se o Ministério da Educação, Ciência e Inovação (MECI) de um serviço especializado e transversal às suas áreas de atuação para, no âmbito das respetivas atribuições, apoiar tecnicamente a definição das prioridades estratégicas e das políticas da educação, ciência e inovação, bem como para promover, em coordenação com os demais serviços e organismos do MECI, o acompanhamento e avaliação da sua implementação e dos resultados obtidos, nos domínios do planeamento e avaliação das políticas públicas e da cooperação e relações internacionais.
 
@@ -161,17 +184,21 @@ Tendo em conta o amplo espetro de atribuições do MECI e a multiplicidade de de
 
 Assim:
 
-Nos termos do n.º 5 do artigo 2.º, do n.º 1 do artigo 14.º e do anexo ii ao [Decreto-Lei n.º 43-B/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-b-2024-870757938), de 2 de julho, na sua redação atual, e da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+Nos termos do n.º 5 do artigo 2.º, do n.º 1 do artigo 14.º e do anexo ii ao Decreto-Lei n.º 43-B/2024, de 2 de julho, na sua redação atual, e da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
-### CAPÍTULO I — DISPOSIÇÕES GERAIS
+### Capítulo I — Disposições gerais
 
 ###### Artigo 1.º — Objeto
 
-No âmbito da reforma orgânica e funcional da administração central do Estado, prevista no [Decreto-Lei n.º 43-B/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-b-2024-870757938), de 2 de julho, na sua redação atual, o presente decreto-lei procede:
+No âmbito da reforma orgânica e funcional da administração central do Estado, prevista no Decreto-Lei n.º 43-B/2024, de 2 de julho, na sua redação atual, o presente decreto-lei procede:
 
 a) À criação da Direção-Geral de Estudos, Planeamento e Avaliação, adiante designada por DGEPA, bem como à aprovação da respetiva orgânica;
 
-b) À segunda alteração ao [Decreto Regulamentar n.º 13/2012](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/13-2012-544377), de 20 de janeiro, alterado pelo [Decreto-Lei n.º 38/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2022-184108564), de 30 de maio, que aprova a orgânica da Direção-Geral de Estatísticas da Educação e Ciência (DGEEC).
+b) [Revogada.]
+
+> Nota: [Artigo 39.º, Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673) A revogação da alínea b) do presente artigo produz efeitos na data de produção de efeitos do despacho que declare concluído o processo de fusão da Direção-Geral de Estatísticas da Educação e Ciência (DGEEC).
+
+> Alterado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673), em vigor a partir de 2026-12-01.
 
 ###### Artigo 2.º — Natureza
 
@@ -201,11 +228,11 @@ h) Acompanhar a elaboração, execução e monitorização dos orçamentos de at
 
 i) Prestar apoio técnico e financeiro à definição de políticas, prioridades e objetivos do MECI, bem como acompanhar e avaliar a execução dos respetivos programas e projetos, na vertente económico-financeira;
 
-j) Garantir a observação dos instrumentos dos sistemas educativo, científico e tecnológico definidos no quadro da União Europeia e pela Organização para a Cooperação e o Desenvolvimento Económico (OCDE), com o envolvimento técnico necessário da DGEEC, no que respeita a indicadores estatísticos e aspetos técnicos relacionados;
+j) Assegurar quando estejam em causa atividades de produção e difusão de estatísticas oficiais a observância das competências legalmente atribuídas ao INE, I. P., e às demais autoridades estatísticas no âmbito do Sistema Estatístico Nacional e, nas restantes matérias que não integrem atividades de produção ou difusão de estatísticas oficiais garantir a observância dos instrumentos aplicáveis nos domínios educativo, científico e tecnológico e a coordenação técnica dos reportes internacionais nos respetivos domínios de competência, em articulação com as entidades competentes;
 
-k) Coordenar o desempenho das atividades da Unidade Portuguesa da Rede Eurydice, com o envolvimento técnico necessário da DGEEC, no que respeita a indicadores estatísticos e aspetos técnicos relacionados;
+k) Assegurar a recolha e o processamento de dados provenientes de fontes e processos administrativos, ou outros relevantes, relativos às áreas da educação, formação e aprendizagem, ciência e tecnologia e sociedade da informação, ou com estes relacionados, tendo em vista a sua transmissão ao INE, I. P., para efeitos da produção e divulgação de estatísticas oficiais;
 
-l) Assegurar a análise e tratamento de dados relevantes, com recurso à informação produzida pela DGEEC, para apoio à política pública e ao cumprimento de compromissos nacionais e internacionais, podendo, quando necessário, articular com este a produção de informação adicional necessária para esse efeito;
+l) Assegurar a produção de indicadores e de outros instrumentos de monitorização destinados a apoiar a gestão, o planeamento, o acompanhamento e a avaliação das políticas públicas;
 
 m) Assegurar, no âmbito do MECI, a coordenação técnica das atividades de relações internacionais, bem como promover a cooperação internacional, nomeadamente no contexto da Comunidade dos Países de Língua Portuguesa e da União Europeia, em coordenação com o Ministério dos Negócios Estrangeiros (MNE);
 
@@ -217,13 +244,27 @@ p) Assegurar o apoio técnico e especializado ao membro do Governo da tutela na 
 
 q) Apoiar a coordenação dos órgãos, serviços e organismos do MECI na concretização da respetiva orientação política;
 
-r) Conceder subvenções ou subsídios equiparados, no quadro das suas atribuições e competências, de acordo com as regras e condições estabelecidas por despacho do membro do Governo responsável pela área da educação, ciência e inovação.
+r) Conceder subvenções ou subsídios equiparados, no quadro das suas atribuições e competências, de acordo com as regras e condições estabelecidas por despacho do membro do Governo responsável pela área da educação, ciência e inovação;
+
+s) Assegurar a produção, processamento, análise e divulgação de informação estatística, bem como de indicadores setoriais, de estudos e de outros instrumentos de monitorização necessários ao apoio à formulação, acompanhamento e avaliação das políticas públicas nos domínios da educação, formação e aprendizagem, ciência e tecnologia e sociedade da informação, desde que tais atividades não se insiram no âmbito do Programa da Atividade Estatística do Sistema Estatístico Nacional (SEN) nem dos programas estatísticos das organizações internacionais de que Portugal é membro e sem prejuízo das competências do INE, I. P., em matéria de estatísticas oficiais;
+
+t) Garantir a recolha e processamento de dados necessários para a produção e difusão das estatísticas oficiais nas áreas de educação, formação e aprendizagem, ciência e tecnologia e sociedade da informação;
+
+u) Garantir a transmissão regular e atempada ao INE, I. P., de todos os dados resultantes de fontes e processos administrativos, assim como os conjuntos de dados e bases de dados imprescindíveis para a produção de estatísticas oficiais da responsabilidade do INE, I. P., relevantes para os Sistemas Estatístico Nacional e Europeu, nos domínios das respetivas competências;
+
+v) Assegurar a articulação com o INE, I. P., no desenvolvimento, alteração ou eliminação de fontes de dados, bases de dados ou sistemas de interoperabilidade administrativa por si desenvolvidos e mantidos, de modo a assegurar a sua adequada utilização para efeitos de produção de estatísticas nacionais e europeias;
+
+w) Cooperar com o INE, I. P., em matérias de natureza técnica e metodológica, com vista à melhoria e aperfeiçoamento da produção e difusão de estatísticas de interesse nos domínios das respetivas competências, assim como de apoio à participação e discussão técnica em fóruns nacionais e internacionais.
 
 3 - Sem prejuízo do poder de direção do membro do Governo da tutela, a DGEPA exerce as competências previstas nas alíneas a) a f) do número anterior em articulação com o Centro de Planeamento e Avaliação de Políticas Públicas (PLANAPP), no âmbito da sua missão e atribuições.
 
 4 - Para efeitos da articulação prevista no número anterior, a DGEPA partilha informação, recursos, atividades e projetos no quadro da REPLAN, sob coordenação do PLANAPP.
 
-5 - Sem prejuízo do poder de direção do membro do Governo da tutela, a DGEPA exerce as competências previstas nas alíneas k) a m) do n.º 2 em articulação com a DGEEC.
+5 - [Revogado.]
+
+> Nota: [Artigo 41.º, Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673) As alterações ao n.º 2 e a revogação do n.º 5 do presente artigo são aplicáveis a partir da data de conclusão do processo de extinção, por fusão, da Direção-Geral de Estatísticas da Educação e Ciência (DGEEC) com o Instituto Nacional de Estatística, I. P. (INE, I. P.), e com a Direção-Geral de Estudos, Planeamento e Avaliação (DGEPA), nos termos do artigo 38.º do Decreto-Lei n.º 218/2026, de 26 de novembro.
+
+> Alterado pelo/a Artigo 29.º do/a [Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673), em vigor a partir de 2026-12-01.
 
 ###### Artigo 4.º — Órgãos e cargos
 
@@ -235,6 +276,12 @@ A DGEPA é dirigida por um diretor, coadjuvado por dois subdiretores, que são c
 
 2 - Os subdiretores exercem as competências que lhe sejam delegadas ou subdelegadas pelo diretor.
 
+3 - As atribuições previstas nas alíneas t) a w) do n.º 2 do artigo 3.º são da responsabilidade do dirigente superior de 1.º grau com possibilidade de delegação noutro cargo de direção ou chefia.
+
+> Nota: [Artigo 41.º, Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673) A alteração introduzida ao presente artigo é aplicável a partir da data de conclusão do processo de extinção, por fusão, da Direção-Geral de Estatísticas da Educação e Ciência (DGEEC) com o Instituto Nacional de Estatística, I. P. (INE, I. P.), e com a Direção-Geral de Estudos, Planeamento e Avaliação (DGEPA), nos termos do artigo 38.º do Decreto-Lei n.º 218/2026, de 26 de novembro.
+
+> Alterado pelo/a Artigo 29.º do/a [Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673), em vigor a partir de 2026-12-01.
+
 ###### Artigo 6.º — Modelo de organização
 
 A organização interna da DGEPA obedece ao modelo de estrutura hierarquizada.
@@ -245,7 +292,7 @@ Os cargos de direção superior e de direção intermédia de 1.º grau constam 
 
 ###### Artigo 8.º — Regime aplicável aos dirigentes
 
-É aplicável aos dirigentes da DGEPA o regime previsto no estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, sem prejuízo de outros diplomas legais ou regulamentares aplicáveis.
+É aplicável aos dirigentes da DGEPA o regime previsto no estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado, aprovado pela Lei n.º 2/2004, de 15 de janeiro, na sua redação atual, sem prejuízo de outros diplomas legais ou regulamentares aplicáveis.
 
 ###### Artigo 9.º — Receitas
 
@@ -269,19 +316,19 @@ Constituem despesas da DGEPA as que resultem de encargos decorrentes da prossecu
 
 A DGEPA pode celebrar protocolos de colaboração e parcerias ou estabelecer mecanismos de associação com outras entidades, designadamente instituições de ensino superior e do sistema científico e tecnológico, quando tal se mostre necessário ou conveniente para a boa prossecução das suas atribuições e desde que tenha dotação orçamental disponível, quando destas resultem encargos financeiros.
 
-### CAPÍTULO II — ALTERAÇÃO LEGISLATIVA
+### Capítulo II — Alteração legislativa
 
-###### Artigo 12.º — Alteração ao [Decreto Regulamentar n.º 13/2012](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/13-2012-544377), de 20 de janeiro
+###### Artigo 12.º — Alteração ao Decreto Regulamentar n.º 13/2012, de 20 de janeiro
 
-O artigo 2.º do [Decreto Regulamentar n.º 13/2012](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/13-2012-544377), de 20 de janeiro, na sua redação atual, passa a ter a seguinte redação:
+O artigo 2.º do Decreto Regulamentar n.º 13/2012, de 20 de janeiro, na sua redação atual, passa a ter a seguinte redação:
 
 «Artigo 2.º
 
 [...]
 
-1 - [...]
+1 — [...]
 
-2 - [...]
+2 — [...]
 
 a) [...]
 
@@ -315,9 +362,15 @@ p) [...]
 
 q) (Revogada.)
 
-r) Desenvolver análises descritivas de indicadores estatísticos no âmbito dos sistemas educativo, científico e tecnológico.»
+r) Desenvolver análises descritivas de indicadores estatísticos no âmbito dos sistemas educativo,
 
-### CAPÍTULO III — DISPOSIÇÕES TRANSITÓRIAS E FINAIS
+científico e tecnológico.»
+
+> Nota: [Artigo 39.º, Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673) A revogação do presente artigo produz efeitos na data de produção de efeitos do despacho que declare concluído o processo de fusão da Direção-Geral de Estatísticas da Educação e Ciência (DGEEC).
+
+> Revogado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673), em vigor a partir de 2026-12-01.
+
+### Capítulo III — Disposições transitórias e finais
 
 ###### Artigo 13.º — Sucessão nas atribuições e competências
 
@@ -327,19 +380,33 @@ r) Desenvolver análises descritivas de indicadores estatísticos no âmbito dos
 
 3 - A DGEPA sucede nas atribuições e competências, bem como nos direitos, obrigações e posições contratuais, da Direção-Geral de Estatísticas da Educação e Ciência (DGEEC), em matéria de:
 
-a) Garantia da observação dos instrumentos dos sistemas educativo, científico e tecnológico definidos no quadro da União Europeia e pela OCDE, sem prejuízo do envolvimento técnico da DGEEC no que respeita a indicadores estatísticos e aspetos técnicos relacionados;
+a) Garantia da observação dos instrumentos dos sistemas educativo, científico e tecnológico definidos no quadro da União Europeia e pela OCDE, sem prejuízo do envolvimento técnico do INE, I. P., no que respeita a indicadores estatísticos e aspetos técnicos relacionados;
 
 b) Garantia do desempenho das atividades da Unidade Portuguesa da Rede Eurydice, sem prejuízo do envolvimento técnico da DGEEC no que respeita a indicadores estatísticos e aspetos técnicos relacionados;
 
 c) Apoio técnico em matéria de definição e estruturação das políticas, prioridades e objetivos das áreas da educação, ciência e inovação;
 
-d) Elaboração, difusão e apoio à criação de instrumentos de planeamento e avaliação das políticas e programas das áreas da educação, ciência e inovação, procedendo ao respetivo acompanhamento e avaliação.
+d) Elaboração, difusão e apoio à criação de instrumentos de planeamento e avaliação das políticas e programas das áreas da educação, ciência e inovação, procedendo ao respetivo acompanhamento e avaliação;
+
+e) Produção, processamento, análise e divulgação de informação estatística bem como de indicadores setoriais, de estudos e de outros instrumentos de monitorização necessários ao apoio à formulação, acompanhamento e avaliação das políticas públicas nos domínios da educação, formação e aprendizagem, ciência e tecnologia e sociedade da informação, desde que tais atividades não se insiram no âmbito do Programa da Atividade Estatística do Sistema Estatístico Nacional (SEN) nem dos programas estatísticos das organizações internacionais de que Portugal é membro e sem prejuízo das competências do INE, I. P., em matéria de estatísticas oficiais;
+
+f) Recolha e processamento de dados necessários para a produção e difusão das estatísticas oficiais nas áreas de educação, formação e aprendizagem, ciência e tecnologia e sociedade da informação.
+
+> Nota: [Artigo 41.º, Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673) As alterações introduzidas ao presente artigo são aplicáveis a partir da data de conclusão do processo de extinção, por fusão, da Direção-Geral de Estatísticas da Educação e Ciência (DGEEC) com o Instituto Nacional de Estatística, I. P. (INE, I. P.), e com a Direção-Geral de Estudos, Planeamento e Avaliação (DGEPA), nos termos do artigo 38.º do Decreto-Lei n.º 218/2026, de 26 de novembro.
+
+> Alterado pelo/a Artigo 29.º do/a [Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673), em vigor a partir de 2026-12-01.
 
 ###### Artigo 14.º — Procedimento de reafetação
 
-1 - Ao procedimento de reafetação de trabalhadores é aplicável o disposto no [Decreto-Lei n.º 200/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2006-545779), de 25 de outubro, e no regime da valorização profissional dos trabalhadores com vínculo de emprego público, aprovado em anexo à [Lei n.º 25/2017](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720), de 30 de maio.
+1 - Ao procedimento de reafetação de trabalhadores é aplicável o disposto no Decreto-Lei n.º 200/2006, de 25 de outubro, e no regime da valorização profissional dos trabalhadores com vínculo de emprego público, aprovado em anexo à Lei n.º 25/2017, de 30 de maio.
 
 2 - Os trabalhadores são reafetos à DGEPA com efeitos à data do despacho conjunto do seu dirigente máximo e do dirigente máximo do respetivo serviço de origem.
+
+3 - Sem prejuízo do critério de seleção de pessoal referido no artigo seguinte, à reafetação à DGEPA de trabalhadores que exerçam funções na DGEEC aplica-se o regime previsto no diploma que procede à sua extinção.
+
+> Nota: [Artigo 41.º, Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673) A alteração introduzida ao presente artigo é aplicável a partir da data de conclusão do processo de extinção, por fusão, da Direção-Geral de Estatísticas da Educação e Ciência (DGEEC) com o Instituto Nacional de Estatística, I. P. (INE, I. P.), e com a Direção-Geral de Estudos, Planeamento e Avaliação (DGEPA), nos termos do artigo 38.º do Decreto-Lei n.º 218/2026, de 26 de novembro.
+
+> Alterado pelo/a Artigo 29.º do/a [Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673), em vigor a partir de 2026-12-01.
 
 ###### Artigo 15.º — Critério de seleção do pessoal
 
@@ -363,13 +430,21 @@ ii) Coordenação do desempenho das atividades da Unidade Portuguesa da Rede Eur
 
 iii) Apoio técnico em matéria de definição e estruturação das políticas, prioridades e objetivos das áreas da educação, ciência e inovação;
 
-iv) Elaboração, difusão e apoio à criação de instrumentos de planeamento e avaliação das políticas e programas das áreas da educação, ciência e inovação, procedendo ao respetivo acompanhamento e avaliação.
+iv) Elaboração, difusão e apoio à criação de instrumentos de planeamento e avaliação das políticas e programas das áreas da educação, ciência e inovação, procedendo ao respetivo acompanhamento e avaliação;
+
+v) Produção, processamento, análise e divulgação de informação estatística bem como de indicadores setoriais, de estudos e de outros instrumentos de monitorização necessários ao apoio à formulação, acompanhamento e avaliação das políticas públicas nos domínios da educação, formação e aprendizagem, ciência e tecnologia e sociedade da informação;
+
+vi) Recolha e processamento de dados necessários para a produção e difusão das estatísticas oficiais nas áreas de educação, formação e aprendizagem, ciência e tecnologia e sociedade da informação.
+
+> Nota: [Artigo 41.º, Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673) As alterações introduzidas ao presente artigo são aplicáveis a partir da data de conclusão do processo de extinção, por fusão, da Direção-Geral de Estatísticas da Educação e Ciência (DGEEC) com o Instituto Nacional de Estatística, I. P. (INE, I. P.), e com a Direção-Geral de Estudos, Planeamento e Avaliação (DGEPA), nos termos do artigo 38.º do Decreto-Lei n.º 218/2026, de 26 de novembro.
+
+> Alterado pelo/a Artigo 29.º do/a [Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673), em vigor a partir de 2026-12-01.
 
 ###### Artigo 16.º — Elaboração de lista nominativa
 
 1 - Na sequência da aplicação do critério de seleção de pessoal estabelecido no artigo anterior, é elaborada lista nominativa submetida pelo dirigente máximo da DGEPA, em articulação com os dirigentes máximos dos órgãos, serviços e organismos de origem dos trabalhadores, para aprovação por despacho do membro do Governo da tutela.
 
-2 - Sem prejuízo do disposto no artigo 4.º da Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual, a lista nominativa referida no número anterior é notificada a cada um dos trabalhadores e tornada pública, no prazo máximo de 40 dias, contados da data de entrada em vigor do presente decreto-lei, aplicando-se o disposto no artigo 109.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, na sua redação atual, com as devidas adaptações.
+2 - Sem prejuízo do disposto no artigo 4.º da Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à Lei n.º 35/2014, de 20 de junho, na sua redação atual, a lista nominativa referida no número anterior é notificada a cada um dos trabalhadores e tornada pública, no prazo máximo de 40 dias, contados da data de entrada em vigor do presente decreto-lei, aplicando-se o disposto no artigo 109.º da Lei n.º 12-A/2008, de 27 de fevereiro, na sua redação atual, com as devidas adaptações.
 
 ###### Artigo 17.º — Processos individuais
 
@@ -377,15 +452,25 @@ Os processos individuais dos trabalhadores transitam para os serviços para os q
 
 ###### Artigo 18.º — Norma transitória
 
-A aquisição de bens e serviços nos domínios dos sistemas de informação e infraestrutura tecnológica destinados à DGEPA deve ser articulada com a AGSE, I. P., enquanto entidade responsável pela coordenação e gestão central desses sistemas na área da educação, ciência e inovação, e pode realizar-se, durante o período de 24 meses a contar da data de entrada em vigor do presente decreto-lei, com recurso a procedimentos por negociação, sem prejuízo dos limiares previstos na [Diretiva 2014/24/UE](https://data.europa.eu/eli/dir/2014/24/oj?locale=pt) do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, na sua redação atual, relativa aos contratos públicos e que revoga a [Diretiva 2004/18/CE](https://data.europa.eu/eli/dir/2004/18/oj?locale=pt).
+A aquisição de bens e serviços nos domínios dos sistemas de informação e infraestrutura tecnológica destinados à DGEPA deve ser articulada com a AGSE, I. P., enquanto entidade responsável pela coordenação e gestão central desses sistemas na área da educação, ciência e inovação, e pode realizar-se, durante o período de 24 meses a contar da data de entrada em vigor do presente decreto-lei, com recurso a procedimentos por negociação, sem prejuízo dos limiares previstos na Diretiva 2014/24/UE do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, na sua redação atual, relativa aos contratos públicos e que revoga a Diretiva 2004/18/CE.
+
+###### Artigo 18.º-A — Sistema de incentivos por desempenho
+
+1 - Os trabalhadores integrados na carreira geral de técnico superior que pertencem ao mapa de pessoal da DGEPA beneficiam de um sistema de incentivos por desempenho, atribuído em função da melhoria efetiva do serviço prestado pela entidade.
+
+2 - O sistema de incentivos previsto no número anterior é regulado por diploma próprio a aprovar, após negociação coletiva.
+
+> Nota: [Artigo 41.º, Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673) O presente artigo é aplicável a partir da data de conclusão do processo de extinção, por fusão, da Direção-Geral de Estatísticas da Educação e Ciência (DGEEC) com o Instituto Nacional de Estatística, I. P. (INE, I. P.), e com a Direção-Geral de Estudos, Planeamento e Avaliação (DGEPA), nos termos do artigo 38.º do Decreto-Lei n.º 218/2026, de 26 de novembro.
+
+> Aditado pelo/a Artigo 35.º do/a [Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673), em vigor a partir de 2026-12-01.
 
 ###### Artigo 19.º — Norma subsidiária
 
-Aos procedimentos relativos a pessoal aplica-se, em tudo o que não se encontrar expressamente previsto no presente decreto-lei, o disposto na [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual, e nos artigos 88.º a 115.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, na sua redação atual.
+Aos procedimentos relativos a pessoal aplica-se, em tudo o que não se encontrar expressamente previsto no presente decreto-lei, o disposto na Lei n.º 35/2014, de 20 de junho, na sua redação atual, e nos artigos 88.º a 115.º da Lei n.º 12-A/2008, de 27 de fevereiro, na sua redação atual.
 
 ###### Artigo 20.º — Norma revogatória
 
-São revogadas as alíneas f), o) e q) do n.º 2 do artigo 2.º do [Decreto Regulamentar n.º 13/2012](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/13-2012-544377), de 20 de janeiro, na sua redação atual.
+São revogadas as alíneas f), o) e q) do n.º 2 do artigo 2.º do Decreto Regulamentar n.º 13/2012, de 20 de janeiro, na sua redação atual.
 
 ###### Artigo 21.º — Entrada em vigor
 
@@ -403,14 +488,16 @@ Referendado em 3 de setembro de 2025.
 
 O Primeiro-Ministro, Luís Montenegro.
 
-## ANEXO — (a que se refere o artigo 7.º)
+## Anexo — Mapa de pessoal dirigente
 
-Mapa de pessoal dirigente
+(a que se refere o artigo 7.º)
 
 | Qualificação dos cargos | Grau | Número de lugares |
 | --- | --- | --- |
 | Direção superior | 1.º | 1 |
 | Direção superior | 2.º | 2 |
-| Direção intermédia | 1.º | 5 |
+| Direção intermédia | 1.º | 6 |
 
-119504358
+> Nota: [Artigo 41.º, Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673) A alteração introduzida ao presente anexo é aplicável a partir da data de conclusão do processo de extinção, por fusão, da Direção-Geral de Estatísticas da Educação e Ciência (DGEEC) com o Instituto Nacional de Estatística, I. P. (INE, I. P.), e com a Direção-Geral de Estudos, Planeamento e Avaliação (DGEPA), nos termos do artigo 38.º do Decreto-Lei n.º 218/2026, de 26 de novembro.
+
+> Alterado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673), em vigor a partir de 2026-12-01.

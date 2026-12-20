@@ -41,10 +41,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: decreto-lei-97-2026.versoes.json
+  count: 1
+  source_lastmod: '2026-07-20'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/97/2026/05/20/p/dre/pt/html
@@ -57,20 +67,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2026-1124493227
   metadata_url: https://data.dre.pt/eli/dec-lei/97/2026/05/20/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2026-1124493227
-  consolidated_url: null
-  retrieved_at: '2026-10-22T18:41:20Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2026-1124729375
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2026-1124729375
+  retrieved_at: '2026-12-20T09:51:36Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-07-20T00:00:00Z'
 integrity:
-  source_sha256: a44c0393ba24a90f002bb710ab6a18e819a74e0bed8b5c310c89580cf19a528f
+  source_sha256: 64f8093d19c7eb2ad79215d30ef50f0e1ce1a7f07b5f5039bd1668b886b6b710
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-22T18:41:20Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:51:36Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-97-2026.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -190,47 +201,21 @@ relationships:
   date: '2019-05-22'
 article_structure:
   article_count: 45
-  section_count: 9
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 12
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T18:41:20Z'
+  checked_at: '2026-12-20T09:51:36Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 97/2026
 
-de 20 de maio
-
-O XXV Governo Constitucional assume a habitação como uma prioridade que carece de uma abordagem integrada de modo a dar resposta à realidade nacional no que respeita às adversidades no acesso à primeira habitação própria e permanente (HPP), marcada por elevados custos na construção, reabilitação, aquisição, bem como no acesso ao arrendamento, marcado pela falta de oferta a custos controlados.
-
-O Programa do XXV Governo Constitucional assume, assim, a necessidade de mobilização dos setores público, cooperativo e privado para um efetivo estímulo à oferta de habitação nos mercados de arrendamento e de aquisição, através de um regime de incentivos transversal, simples e robusto para mobilizar os investidores e proprietários para criação de parque habitacional ajustado às necessidades de habitação das populações nas diferentes áreas do território nacional.
-
-Neste contexto, o Governo aprova alterações ao Código do Imposto sobre o Valor Acrescentado, aprovado em anexo ao [Decreto-Lei n.º 394-B/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/394-b-1984-605547), de 26 de dezembro, ao Código do Imposto sobre o Rendimento das Pessoas Singulares, aprovado em anexo ao [Decreto-Lei n.º 442-A/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-a-1988-518992), de 30 de novembro, ao Estatuto dos Benefícios Fiscais, aprovado em anexo ao [Decreto-Lei n.º 215/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-1989-620928), de 1 de julho, e ao Código do Imposto Municipal sobre as Transmissões Onerosas de Imóveis, aprovado em anexo ao [Decreto-Lei n.º 287/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-2003-447325), de 12 de novembro.
-
-Adicionalmente, o Governo aprova o regime dos contratos de investimento para arrendamento (CIA), o regime de restituição parcial do imposto sobre o valor acrescentado (IVA) suportado em empreitadas de construção de imóveis para HPP e o regime simplificado de arrendamento acessível (RSAA).
-
-Do conjunto de alterações, destaca-se a aplicação, com carácter temporário, da taxa reduzida de IVA de 6 % às empreitadas de construção e reabilitação de imóveis para habitação, a redução das taxas de imposto sobre o rendimento das pessoas singulares (IRS) e de imposto sobre o rendimento das pessoas coletivas (IRC) aplicáveis a rendimentos prediais decorrentes de contratos de arrendamento destinados exclusivamente ao arrendamento para habitação, incluindo contratos de arrendamento já em curso, bem como a exclusão de tributação, em sede de IRS, das mais-valias imobiliárias quando haja reinvestimento em imóveis destinados ao arrendamento para habitação, com vista a reforçar o investimento e a disponibilização de oferta habitacional.
-
-No que se refere à aplicação da taxa reduzida de IVA, o presente decreto-lei estabelece os requisitos de aplicação da nova verba 2.42.1 da lista I anexa ao Código do IVA, bem como o regime de regularização associado, dos quais resulta que a afetação do imóvel a HPP pelo adquirente não integra o elenco de condições determinantes da aplicação da referida taxa reduzida. Consequentemente, a não afetação a HPP pelo adquirente não determina a inaplicabilidade da taxa reduzida de IVA, nem dá lugar à obrigação de regularização do imposto pelo sujeito passivo ou à aplicação de penalidades, prevendo-se, nesses casos, a aplicação, ao adquirente, de um agravamento do imposto municipal sobre as transmissões onerosas de imóveis (IMT) correspondente a 10 % sobre o valor tributável.
-
-O presente decreto-lei procede, igualmente, à criação do regime dos CIA, garantindo um conjunto de benefícios fiscais, por um período até 25 anos, ao investimento na construção, reabilitação ou aquisição de imóveis destinados a arrendamento habitacional ou arrendamento para subarrendamento habitacional.
-
-As medidas previstas abrangem a oferta de habitação até ao valor, considerado moderado nos termos definidos no presente decreto-lei, que se pretende que seja suficientemente amplo para abarcar toda a oferta habitacional para as famílias da classe média.
-
-É, ainda, aumentado o limite da dedução anual, em sede de IRS, das rendas pagas pelos arrendatários no âmbito de contratos de arrendamento habitacional, sendo esse aumento progressivo, para 900 € em 2026 e para 1000 € a partir de 2027, inclusive. Por outro lado, são concedidos benefícios fiscais aos adquirentes de habitações de custos controlados, os quais beneficiarão de uma redução de IMT e de imposto do selo.
-
-Por fim, procede-se à aprovação do RSAA, para promover uma oferta com rendas abaixo de um limite, que terá por base 80 % da mediana de valores de renda por m2 em cada concelho. O RSAA representa uma nova visão do arrendamento acessível, dando prevalência à simplificação e eficiência, no sentido de superar os constrangimentos decorrentes da complexidade do Programa de Apoio ao Arrendamento regulado pelo [Decreto-Lei n.º 68/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2019-122373682), de 22 de maio. No âmbito do RSAA, é igualmente clarificado o arrendamento acessível por entidades públicas. Confirma-se, também, que o arrendamento acessível se enquadra no conceito de «renda reduzida» previsto no n.º 2 do artigo 19.º do [Decreto-Lei n.º 37/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2018-115440317), de 4 de junho.
-
-Assim:
-
-No uso da autorização legislativa concedida pelo artigo 1.º da [Lei n.º 9-A/2026](https://diariodarepublica.pt/dr/detalhe/lei/9-a-2026-1068965400), de 6 de março, e nos termos das alíneas a) e b) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
-
-### CAPÍTULO I — DISPOSIÇÕES GERAIS
+### Capítulo I — DISPOSIÇÕES GERAIS
 
 ###### Artigo 1.º — Objeto
 
@@ -248,13 +233,13 @@ d) Aprovação do regime simplificado de arrendamento acessível (RSAA), como an
 
 3 - Para concretizar o disposto na alínea a) do número anterior, o presente decreto-lei procede à:
 
-a) Alteração ao Código do IVA, aprovado em anexo ao [Decreto-Lei n.º 394-B/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/394-b-1984-605547), de 26 de dezembro;
+a) Alteração ao Código do IVA, aprovado em anexo ao Decreto-Lei n.º 394-B/84, de 26 de dezembro;
 
-b) Alteração ao Código do Imposto sobre o Rendimento das Pessoas Singulares (Código do IRS), aprovado em anexo ao [Decreto-Lei n.º 442-A/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-a-1988-518992), de 30 de novembro;
+b) Alteração ao Código do Imposto sobre o Rendimento das Pessoas Singulares (Código do IRS), aprovado em anexo ao Decreto-Lei n.º 442-A/88, de 30 de novembro;
 
-c) Alteração ao Estatuto dos Benefícios Fiscais (EBF), aprovado em anexo ao [Decreto-Lei n.º 215/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-1989-620928), de 1 de julho.
+c) Alteração ao Estatuto dos Benefícios Fiscais (EBF), aprovado em anexo ao Decreto-Lei n.º 215/89, de 1 de julho.
 
-4 - O presente decreto-lei procede, ainda, à alteração das taxas de Imposto Municipal sobre as Transmissões Onerosas de Imóveis (IMT) aplicáveis a não residentes, bem como ao alargamento do prazo para pagamento daquele imposto, alterando o Código do IMT, aprovado em anexo ao [Decreto-Lei n.º 287/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-2003-447325), de 12 de novembro.
+4 - O presente decreto-lei procede, ainda, à alteração das taxas de Imposto Municipal sobre as Transmissões Onerosas de Imóveis (IMT) aplicáveis a não residentes, bem como ao alargamento do prazo para pagamento daquele imposto, alterando o Código do IMT, aprovado em anexo ao Decreto-Lei n.º 287/2003, de 12 de novembro.
 
 ###### Artigo 2.º — Âmbito de aplicação
 
@@ -264,15 +249,15 @@ a) À construção, reabilitação e aquisição de imóveis destinados à habit
 
 b) Ao arrendamento habitacional, arrendamento para subarrendamento habitacional e subarrendamento habitacional;
 
-c) Aos participantes ou acionistas em organismo de investimento alternativo, previstos na alínea b) do n.º 1 do artigo 5.º do Regime da Gestão de Ativos aprovado em anexo ao [Decreto-Lei n.º 27/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), de 28 de abril, que incluam no seu ativo imóveis destinados a arrendamento ou subarrendamento habitacional.
+c) Aos participantes ou acionistas em organismo de investimento alternativo, previstos na alínea b) do n.º 1 do artigo 5.º do Regime da Gestão de Ativos aprovado em anexo ao Decreto-Lei n.º 27/2023, de 28 de abril, que incluam no seu ativo imóveis destinados a arrendamento ou subarrendamento habitacional.
 
 2 - Para efeitos do número anterior apenas se consideram os imóveis cujo valor de aquisição para habitação ou de renda mensal seja considerado moderado, ou seja, não excedendo os seguintes limites:
 
 a) No caso da renda mensal moderada, 2,5 vezes o valor da retribuição mínima mensal prevista para 2026;
 
-b) No caso do preço moderado de venda, o limite superior do 2.º escalão a que se refere a alínea b) do n.º 1 do artigo 17.º do Código do IMT, na redação conferida pela [Lei n.º 73-A/2025](https://diariodarepublica.pt/dr/detalhe/lei/73-a-2025-993270096), de 30 de dezembro, que aprovou o Orçamento do Estado para 2026.
+b) No caso do preço moderado de venda, o limite superior do 2.º escalão a que se refere a alínea b) do n.º 1 do artigo 17.º do Código do IMT, na redação conferida pela Lei n.º 73-A/2025, de 30 de dezembro, que aprovou o Orçamento do Estado para 2026.
 
-3 - Os limites referidos no número anterior podem ser objeto de atualização por portaria dos membros do Governo responsáveis pelas áreas das finanças e da habitação de acordo com o fator de atualização previsto no artigo 24.º do Novo Regime do Arrendamento Urbano (NRAU), aprovado pela [Lei n.º 6/2006](https://diariodarepublica.pt/dr/detalhe/lei/6-2006-693853), de 27 de fevereiro.
+3 - Os limites referidos no número anterior podem ser objeto de atualização por portaria dos membros do Governo responsáveis pelas áreas das finanças e da habitação de acordo com o fator de atualização previsto no artigo 24.º do Novo Regime do Arrendamento Urbano (NRAU), aprovado pela Lei n.º 6/2006, de 27 de fevereiro.
 
 4 - As medidas previstas no presente decreto-lei não prejudicam a opção pela aplicação do regime mais favorável.
 
@@ -280,11 +265,11 @@ b) No caso do preço moderado de venda, o limite superior do 2.º escalão a que
 
 1 - Para efeitos do n.º 2 do artigo anterior, considera-se como valor de aquisição ou de renda mensal, a totalidade do valor pago pelo prédio urbano, prédio misto ou fração autónoma no âmbito da transação ou do contrato de arrendamento, acrescido do valor correspondente aos bens móveis, equipamentos ou partes acessórias que, pela sua natureza, fiquem ligados materialmente ao imóvel com carácter de permanência, bem como dos serviços que contribuam para a sua valorização, ainda que, em qualquer caso, sejam objeto de negócios jurídicos distintos.
 
-2 - No caso de aquisição em regime de compropriedade ou de comunhão ou, no caso de arrendamento, sendo vários os arrendatários, os limites a que se referem os n.os2 e 3 do artigo anterior são aferidos pelo montante correspondente à totalidade do valor a que se refere o n.º 1.
+2 - No caso de aquisição em regime de compropriedade ou de comunhão ou, no caso de arrendamento, sendo vários os arrendatários, os limites a que se referem os n.<sup>os </sup>2 e 3 do artigo anterior são aferidos pelo montante correspondente à totalidade do valor a que se refere o n.º 1.
 
 3 - No caso de arrendamento, para os efeitos previstos no n.º 1, considera-se o valor anual, dividido pelo número de meses decorridos em cada ano.
 
-### CAPÍTULO II — ALTERAÇÕES LEGISLATIVAS
+### Capítulo II — ALTERAÇÕES LEGISLATIVAS
 
 ###### Artigo 4.º — Alteração ao Código do Imposto sobre o Valor Acrescentado
 
@@ -376,7 +361,7 @@ Os artigos 10.º, 43.º, 78.º-E e 101.º do Código do IRS passam a ter a segui
 
 7 - São, igualmente, excluídos de tributação os ganhos previstos no n.º 5, bem como os ganhos provenientes da transmissão de outros imóveis destinados a habitação, desde que verificadas, cumulativamente, as seguintes condições:
 
-a) O valor de realização, deduzido da amortização de eventual empréstimo contraído para a aquisição do imóvel, seja reinvestido na aquisição da propriedade de outros imóveis, situados em território nacional, destinados ao arrendamento para habitação com renda mensal que não exceda os limites máximos definidos nos termos dos n.os2 e 3 do artigo 2.º do [Decreto-Lei n.º 97/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2026-1124493227), de 20 de maio;
+a) O valor de realização, deduzido da amortização de eventual empréstimo contraído para a aquisição do imóvel, seja reinvestido na aquisição da propriedade de outros imóveis, situados em território nacional, destinados ao arrendamento para habitação com renda mensal que não exceda os limites máximos definidos nos termos dos n.<sup>os </sup>2 e 3 do artigo 2.º do Decreto-Lei n.º 97/2026, de 20 de maio;
 
 b) O reinvestimento previsto na alínea anterior seja efetuado entre os 24 meses anteriores e os 36 meses posteriores contados da data da realização;
 
@@ -384,11 +369,11 @@ c) O sujeito passivo manifeste a intenção de proceder ao reinvestimento, ainda
 
 8 - Não há lugar ao benefício referido no número anterior quando:
 
-a) Não seja celebrado contrato de arrendamento habitacional com renda mensal que observe os limites máximos a que se referem os n.os2 e 3 do artigo 2.º do [Decreto-Lei n.º 97/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2026-1124493227), de 20 de maio, nos seis meses contados do reinvestimento ou da data de realização da mais-valia, se esta for posterior, salvo impedimento justificado, designadamente por necessidade de obras urgentes, e pelo período estritamente necessário para o efeito;
+a) Não seja celebrado contrato de arrendamento habitacional com renda mensal que observe os limites máximos a que se referem os n.<sup>os </sup>2 e 3 do artigo 2.º do Decreto-Lei n.º 97/2026, de 20 de maio, nos seis meses contados do reinvestimento ou da data de realização da mais-valia, se esta for posterior, salvo impedimento justificado, designadamente por necessidade de obras urgentes, e pelo período estritamente necessário para o efeito;
 
 b) O imóvel em que seja concretizado o reinvestimento não seja objeto de contrato ou contratos de arrendamento habitacional durante, pelo menos, 36 meses, seguidos ou interpolados, nos primeiros cinco anos contados do reinvestimento ou da data de realização da mais-valia, se esta for posterior;
 
-c) O imóvel em que seja concretizado o reinvestimento seja objeto de contrato de arrendamento cuja renda mensal exceda os limites máximos a que se refere os n.os2 e 3 do artigo 2.º do [Decreto-Lei n.º 97/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2026-1124493227), de 20 de maio, nos primeiros cinco anos contados do reinvestimento ou da data de realização da mais-valia, se esta for posterior;
+c) O imóvel em que seja concretizado o reinvestimento seja objeto de contrato de arrendamento cuja renda mensal exceda os limites máximos a que se refere os n.<sup>os </sup>2 e 3 do artigo 2.º do Decreto-Lei n.º 97/2026, de 20 de maio, nos primeiros cinco anos contados do reinvestimento ou da data de realização da mais-valia, se esta for posterior;
 
 d) O imóvel em que seja concretizado o reinvestimento seja alienado, a título oneroso ou gratuito, no prazo de cinco anos contados do reinvestimento ou da data de realização da mais-valia, se esta for posterior.
 
@@ -404,7 +389,7 @@ c) No caso da alínea d), no ano em que o imóvel em que seja concretizado o rei
 
 11 - [Anterior n.º 8.]
 
-12 - No caso de reinvestimento parcial do valor de realização e verificadas as condições estabelecidas nos n.os6, 8 e 11, os benefícios a que se referem os n.os5, 7 e 10 respeitam apenas à parte proporcional dos ganhos correspondentes ao valor reinvestido.
+12 - No caso de reinvestimento parcial do valor de realização e verificadas as condições estabelecidas nos n.<sup>os </sup>6, 8 e 11, os benefícios a que se referem os n.<sup>os </sup>5, 7 e 10 respeitam apenas à parte proporcional dos ganhos correspondentes ao valor reinvestido.
 
 13 - [Anterior n.º 10.]
 
@@ -580,7 +565,7 @@ a) Tenha sido considerado residente para efeitos fiscais em território nacional
 
 b) Se torne residente para efeitos fiscais em território nacional, nos termos do artigo 16.º do Código do IRS, no prazo de dois anos contados da data de aquisição;
 
-c) O imóvel seja destinado ao arrendamento para habitação com renda mensal que não exceda os limites a que se referem os n.os2 e 3 do artigo 2.º do [Decreto-Lei n.º 97/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2026-1124493227), de 20 de maio, no prazo de seis meses contados da data de aquisição e seja arrendado em, pelo menos, 36 meses, seguidos ou interpolados, durante os primeiros cinco anos após a aquisição.
+c) O imóvel seja destinado ao arrendamento para habitação com renda mensal que não exceda os limites a que se referem os n.<sup>os </sup>2 e 3 do artigo 2.º do Decreto-Lei n.º 97/2026, de 20 de maio, no prazo de seis meses contados da data de aquisição e seja arrendado em, pelo menos, 36 meses, seguidos ou interpolados, durante os primeiros cinco anos após a aquisição.
 
 11 - Quando se verifiquem as situações previstas nas alíneas b) ou c) do número anterior, a Autoridade Tributária e Aduaneira anula, a requerimento do interessado, o montante correspondente à diferença entre o imposto pago e o montante que resultaria da aplicação das taxas previstas no n.º 1.
 
@@ -615,36 +600,28 @@ Artigo 36.º
 ###### Artigo 7.º — Alteração ao Estatuto dos Benefícios Fiscais
 
 O artigo 24.º-A do EBF passa a ter a seguinte redação:
-
 «Artigo 24.º-A
-
 [...]
-
 1 - [...]
-
-a) Os organismos de investimento alternativo, previstos na alínea b) do n.º 1 do artigo 5.º do Regime da Gestão de Ativos, aprovado em anexo ao [Decreto-Lei n.º 27/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), de 28 de abril, sejam constituídos, ou sejam alterados os seus documentos constitutivos, até 31 de dezembro de 2029;
-
+a) Os organismos de investimento alternativo, previstos na alínea b) do n.º 1 do artigo 5.º do Regime da Gestão de Ativos, aprovado em anexo ao Decreto-Lei n.º 27/2023, de 28 de abril, sejam constituídos, ou sejam alterados os seus documentos constitutivos, até 31 de dezembro de 2029;
 b) Os respetivos documentos constitutivos prevejam que o seu ativo deva ser constituído em 5 % ou mais, em conformidade com o previsto no n.º 2, por direitos de propriedade ou outros direitos de conteúdo equivalente sobre imóveis que sejam objeto de contratos celebrados ao abrigo do regime simplificado de arrendamento acessível (RSAA) ou de outros diplomas que promovam o arrendamento ou subarrendamento habitacional a preços acessíveis, desde que legalmente qualificados como similares; e
-
 c) Os ativos do organismo de investimento alternativo, na proporção da percentagem definida nos termos da alínea anterior e atendendo ao valor de balanço relativo ao último dia do período de tributação imediatamente anterior ao dos rendimentos auferidos, e a todo o tempo a partir de um ano após a constituição do organismo de investimento alternativo ou alteração dos respetivos documentos constitutivos, sejam objeto de contratos celebrados ao abrigo do RSAA, ou de outros diplomas que promovam o arrendamento ou subarrendamento habitacional a preços acessíveis, desde que legalmente qualificados como similares.
-
 2 - Verificados os requisitos previstos no número anterior:
-
 a) Os rendimentos auferidos por participantes ou acionistas decorrentes de unidades de participação ou participações sociais, por distribuição, que respeitem a resultados do período de tributação imediatamente anterior, são tributados à taxa de 5 % na proporção correspondente aos rendimentos resultantes de contratos de arrendamento ou subarrendamento habitacional previstos na alínea b) do número anterior;
-
 b) O montante dos restantes rendimentos auferidos por participantes ou acionistas decorrentes de unidades de participação ou participações sociais, por distribuição ou mediante operação de resgate ou liquidação, é, para efeitos de IRS ou de IRC, igual à diferença entre o montante obtido e o montante correspondente à percentagem de exclusão a considerar de acordo com a tabela seguinte:
 
-| Ativo elegível | Exclusão de tributação |
-| --- | --- |
-| Mais de 5 % até 10 % | 2,5 % |
-| Mais de 10 % até 15 % | 5 % |
-| Mais de 15 % até 25 % | 7,5 % |
-| Mais de 25 % a 50 % | 15 % |
-| Mais de 50 % | 30 % |
+| Ativo elegível | Exclusão de tributação |  |
+| --- | --- | --- |
+| De 5 % até 10 % | 2,5 % |  |
+| Mais de 10 % até 15 % | 5 % |  |
+| Mais de 15 % até 25 % | 7,5 % |  |
+| Mais de 25 % a 50 % | 15 % |  |
+| Mais de 50 % | 30 % |  |
 
 3 - [...]
-
 4 - Aos organismos de investimento alternativo que se enquadrem nos dois últimos escalões da tabela prevista na alínea b) do n.º 2 é aplicável uma redução em 25 % da taxa prevista na verba 29.2 da TGIS.»
+
+> Retificado pelo/a [Declaração de Retificação n.º 26/2026/1 - Diário da República n.º 133/2026, Série I de 2026-07-13](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/26-2026-1146287134), com efeitos a partir de 2026-05-25.
 
 ###### Artigo 8.º — Aditamento à lista I anexa ao Código do Imposto sobre o Valor Acrescentado
 
@@ -652,11 +629,11 @@ b) O montante dos restantes rendimentos auferidos por participantes ou acionista
 
 «2.42 - As empreitadas de construção ou reabilitação de:
 
-2.42.1 - Imóveis que se destinem à venda para habitação própria e permanente do adquirente ou imóveis que se destinem exclusivamente ao arrendamento habitacional, cujo preço de venda ou valor de renda mensal não exceda os limites a que se referem os n.os2 e 3 do artigo 2.º do [Decreto-Lei n.º 97/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2026-1124493227), de 20 de maio.
+2.42.1 - Imóveis que se destinem à venda para habitação própria e permanente do adquirente ou imóveis que se destinem exclusivamente ao arrendamento habitacional, cujo preço de venda ou valor de renda mensal não exceda os limites a que se referem os n.<sup>os </sup>2 e 3 do artigo 2.º do Decreto-Lei n.º 97/2026, de 20 de maio.
 
 Os termos e as condições para a aplicação desta verba são estabelecidos em legislação especial.
 
-2.42.2 - Prédios urbanos ou frações autónomas de prédios urbanos para arrendamento habitacional ou arrendamento para subarrendamento habitacional abrangidos pelo regime de contratos de investimento para arrendamento aprovado em anexo ao [Decreto-Lei n.º 97/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2026-1124493227), de 20 de maio.»
+2.42.2 - Prédios urbanos ou frações autónomas de prédios urbanos para arrendamento habitacional ou arrendamento para subarrendamento habitacional abrangidos pelo regime de contratos de investimento para arrendamento aprovado em anexo ao Decreto-Lei n.º 97/2026, de 20 de maio.»
 
 ###### Artigo 9.º — Aditamento ao Estatuto dos Benefícios Fiscais
 
@@ -670,7 +647,7 @@ Aquisição de habitações de custos controlados
 
 a) Isenção de IMT nas aquisições cujo valor que serviria de base à liquidação não exceda o valor máximo do 1.º escalão a que se refere a alínea b) do n.º 1 do artigo 17.º Código do IMT;
 
-b) Aplicação das taxas referidas na alínea b) do n.º 1 do artigo 17.º do Código do IMT, nos termos dos n.os2, 3, 5, 6 e 9 do mesmo artigo, às aquisições cujo valor exceda o valor máximo referido na alínea anterior.
+b) Aplicação das taxas referidas na alínea b) do n.º 1 do artigo 17.º do Código do IMT, nos termos dos n.<sup>os </sup>2, 3, 5, 6 e 9 do mesmo artigo, às aquisições cujo valor exceda o valor máximo referido na alínea anterior.
 
 2 - As aquisições previstas no número anterior beneficiam de uma dedução à coleta da verba 1.1 da TGIS, até à sua concorrência, com o limite resultante da aplicação da referida verba ao limite superior do 1.º escalão da tabela prevista na alínea b) do n.º 1 do artigo 17.º do Código do IMT.
 
@@ -682,17 +659,17 @@ b) Aplicação das taxas referidas na alínea b) do n.º 1 do artigo 17.º do C�
 
 6 - Os benefícios previstos no presente artigo caducam caso se verifique alguma das situações previstas no n.º 8 do artigo 11.º do Código do IMT.
 
-7 - A aplicação dos benefícios previstos no n.º 1 depende de deliberação da assembleia municipal, sob proposta da câmara municipal, nos termos dos n.os2 e 3 do artigo 16.º do Regime Financeiro das Autarquias Locais e das Entidades Intermunicipais, aprovado pela [Lei n.º 73/2013](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), de 3 de setembro.
+7 - A aplicação dos benefícios previstos no n.º 1 depende de deliberação da assembleia municipal, sob proposta da câmara municipal, nos termos dos n.<sup>os </sup>2 e 3 do artigo 16.º do Regime Financeiro das Autarquias Locais e das Entidades Intermunicipais, aprovado pela Lei n.º 73/2013, de 3 de setembro.
 
 Artigo 45.º-C
 
 Rendimentos prediais no âmbito do arrendamento para habitação
 
-1 - A taxa de tributação autónoma aplicável aos rendimentos prediais decorrentes de contratos de arrendamento destinados exclusivamente ao arrendamento para habitação cujo valor de renda mensal não exceda os limites a que se referem os n.os2 e 3 do artigo 2.º do [Decreto-Lei n.º 97/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2026-1124493227), de 20 de maio, auferidos até 31 de dezembro de 2029, é de 10 %, salvo quando seja aplicável uma taxa mais favorável.
+1 - A taxa de tributação autónoma aplicável aos rendimentos prediais decorrentes de contratos de arrendamento destinados exclusivamente ao arrendamento para habitação cujo valor de renda mensal não exceda os limites a que se referem os n.<sup>os </sup>2 e 3 do artigo 2.º do Decreto-Lei n.º 97/2026, de 20 de maio, auferidos até 31 de dezembro de 2029, é de 10 %, salvo quando seja aplicável uma taxa mais favorável.
 
-2 - Os rendimentos prediais decorrentes de contratos de arrendamento destinados exclusivamente ao arrendamento para habitação com renda mensal que não exceda os limites a que se referem os n.os2 e 3 do artigo 2.º do [Decreto-Lei n.º 97/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2026-1124493227), de 20 de maio, auferidos até 31 de dezembro de 2029, são considerados apenas em 50 %, quando obtidos por sujeitos passivos de IRC, ou por sujeitos passivos de IRS, com contabilidade organizada, no âmbito da categoria B.»
+2 - Os rendimentos prediais decorrentes de contratos de arrendamento destinados exclusivamente ao arrendamento para habitação com renda mensal que não exceda os limites a que se referem os n.<sup>os </sup>2 e 3 do artigo 2.º do Decreto-Lei n.º 97/2026, de 20 de maio, auferidos até 31 de dezembro de 2029, são considerados apenas em 50 %, quando obtidos por sujeitos passivos de IRC, ou por sujeitos passivos de IRS, com contabilidade organizada, no âmbito da categoria B.»
 
-### CAPÍTULO III — DISPOSIÇÕES COMPLEMENTARES
+### Capítulo III — DISPOSIÇÕES COMPLEMENTARES
 
 ###### Artigo 10.º — Regime aplicável à verba 2.42.1 da lista I anexa ao Código do Imposto sobre o Valor Acrescentado
 
@@ -702,7 +679,7 @@ a) No caso de venda para habitação própria e permanente do adquirente, se ver
 
 i) O imóvel seja vendido para habitação própria e permanente do adquirente e na aquisição se apliquem as taxas previstas nas alíneas a) ou b) do n.º 1 do artigo 17.º do Código do IMT;
 
-ii) A venda ocorra no prazo máximo de 24 meses a contar da data da emissão da documentação relativa ao início de utilização, nos termos do Regime Jurídico da Urbanização e Edificação (RJUE), aprovado pelo [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de dezembro;
+ii) A venda ocorra no prazo máximo de 24 meses a contar da data da emissão da documentação relativa ao início de utilização, nos termos do Regime Jurídico da Urbanização e Edificação (RJUE), aprovado pelo Decreto-Lei n.º 555/99, de 16 de dezembro;
 
 iii) Seja feita menção expressa, no título aquisitivo, à aplicação da taxa prevista na verba 2.42.1 da lista I anexa ao Código do IVA;
 
@@ -716,9 +693,9 @@ iii) O primeiro contrato de arrendamento habitacional entre em vigor no prazo m�
 
 iv) O imóvel seja objeto de contratos de arrendamento habitacional em vigor, em pelo menos 36 meses, seguidos ou interpolados, durante os primeiros cinco anos após a emissão da documentação relativa ao início de utilização, nos termos do RJUE;
 
-v) Não seja convencionada a possibilidade de subarrendamento por montante superior ao previsto na alínea b) do n.º 2 do artigo 2.º
+v) Não seja convencionada a possibilidade de subarrendamento por montante superior ao previsto na alínea a) do n.º 2 do artigo 2.º
 
-2 - No caso de imóvel adquirido em regime de compropriedade ou de comunhão, a verba 2.42.1 só é aplicável quando, verificadas as demais condições, todos os comproprietários o afetem a habitação permanente.
+2 - No caso de imóvel adquirido em regime de compropriedade ou de comunhão, a verba 2.42.1 só é aplicável quando, verificadas as demais condições, todos os comproprietários e proprietários em comunhão o afetem a habitação permanente.
 
 3 - Tratando-se de imóvel em regime de propriedade horizontal, a verba 2.42.1 só é aplicável à parte da empreitada proporcional à área bruta de construção do edifício ou das frações e à área excedente à de implantação (A), tal como definida nos termos do artigo 40.º do Código do IMI, a afetar a habitação, correspondente às frações relativamente as quais se verifiquem as condições previstas naquela verba e nos números anteriores, consoante se destinem a venda ou arrendamento.
 
@@ -729,6 +706,8 @@ v) Não seja convencionada a possibilidade de subarrendamento por montante super
 6 - O disposto no número anterior não é aplicável quando a não afetação a habitação própria e permanente, ou a inobservância do período referido no n.º 5, resulte de circunstâncias excecionais, nos termos do n.º 26 do artigo 10.º do Código do IRS.
 
 7 - A verba 2.42.1 cessa a sua vigência a 31 de dezembro de 2032.
+
+> Retificado pelo/a [Declaração de Retificação n.º 26/2026/1 - Diário da República n.º 133/2026, Série I de 2026-07-13](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/26-2026-1146287134), com efeitos a partir de 2026-05-25.
 
 ###### Artigo 11.º — Regularização do imposto a favor do Estado
 
@@ -754,23 +733,23 @@ b) Através da substituição da declaração a que se refere a alínea c) do n.
 
 2 - O IHRU, I. P., a Autoridade Tributária e Aduaneira, a Segurança Social e a Agência para a Reforma Tecnológica do Estado, I. P., devem estabelecer protocolos de interoperabilidade destinados a permitir a disponibilização das informações necessárias à aplicação e fiscalização das medidas previstas no presente decreto-lei.
 
-### CAPÍTULO IV — DISPOSIÇÕES FINAIS E TRANSITÓRIAS
+### Capítulo IV — DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
 ###### Artigo 14.º — Referências legais
 
 Para os efeitos previstos em todas as normas legais e regulamentares e em todos os atos e contratos em vigor, considera-se que a partir da data de produção de efeitos estabelecida no n.º 1 do artigo 18.º:
 
-a) As referências ao Programa de Apoio ao Arrendamento e ao [Decreto-Lei n.º 68/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2019-122373682), de 22 de maio, ou a «arrendamento acessível» consideram-se feitas ao RSAA aprovado como anexo iii ao presente decreto-lei ou ao arrendamento no âmbito desse regime;
+a) As referências ao Programa de Apoio ao Arrendamento e ao Decreto-Lei n.º 68/2019, de 22 de maio, ou a «arrendamento acessível» consideram-se feitas ao RSAA aprovado como anexo iii ao presente decreto-lei ou ao arrendamento no âmbito desse regime;
 
-b) As referências aos limites do preço de renda do Programa de Apoio ao Arrendamento, nos termos do artigo 10.º do [Decreto-Lei n.º 68/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2019-122373682), de 22 de maio, ou na [Portaria n.º 176/2019](https://diariodarepublica.pt/dr/detalhe/portaria/176-2019-122520773), de 6 de junho, consideram-se reportadas aos limites máximos de renda mensal previstos no artigo 4.º do anexo iii ao presente decreto-lei.
+b) As referências aos limites do preço de renda do Programa de Apoio ao Arrendamento, nos termos do artigo 10.º do Decreto-Lei n.º 68/2019, de 22 de maio, ou na Portaria n.º 176/2019, de 6 de junho, consideram-se reportadas aos limites máximos de renda mensal previstos no artigo 4.º do anexo iii ao presente decreto-lei.
 
 ###### Artigo 15.º — Norma transitória
 
 1 - O limite previsto no n.º 10 do artigo 78.º-E do Código do IRS, na redação conferida pelo presente decreto-lei, aplica-se a partir do ano de 2027, inclusive, aplicando-se no ano de 2026 o limite de 900,00 €.
 
-2 - Os contratos de arrendamento ou subarrendamento habitacional enquadrados no Programa de Apoio ao Arrendamento que se encontrem em vigor à data de entrada em vigor do RSAA mantêm os efeitos fiscais atribuídos ao abrigo do [Decreto-Lei n.º 68/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2019-122373682), de 22 de maio, aplicando-se, com as devidas adaptações, o disposto nos n.os1, 2, 4 e 5 do artigo 6.º e no artigo 7.º do RSAA.
+2 - Os contratos de arrendamento ou subarrendamento habitacional enquadrados no Programa de Apoio ao Arrendamento que se encontrem em vigor à data de entrada em vigor do RSAA mantêm os efeitos fiscais atribuídos ao abrigo do Decreto-Lei n.º 68/2019, de 22 de maio, aplicando-se, com as devidas adaptações, o disposto nos n.<sup>os </sup>1, 2, 4 e 5 do artigo 6.º e no artigo 7.º do RSAA.
 
-3 - Os programas municipais de arrendamento acessível ao abrigo do artigo 23.º do [Decreto-Lei n.º 68/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2019-122373682), de 22 de maio, são considerados programas municipais de arrendamento acessível para os efeitos previstos no artigo 8.º do RSAA, dispensando-se a aplicação do disposto no n.º 3 desse artigo relativamente àqueles cuja compatibilidade tenha sido reconhecida nos termos do artigo 23.º do [Decreto-Lei n.º 68/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2019-122373682), de 22 de maio.
+3 - Os programas municipais de arrendamento acessível ao abrigo do artigo 23.º do Decreto-Lei n.º 68/2019, de 22 de maio, são considerados programas municipais de arrendamento acessível para os efeitos previstos no artigo 8.º do RSAA, dispensando-se a aplicação do disposto no n.º 3 desse artigo relativamente àqueles cuja compatibilidade tenha sido reconhecida nos termos do artigo 23.º do Decreto-Lei n.º 68/2019, de 22 de maio.
 
 ###### Artigo 16.º — Regulamentação
 
@@ -778,7 +757,7 @@ No prazo de 30 dias a contar da publicação do presente decreto-lei, são aprov
 
 ###### Artigo 17.º — Norma revogatória
 
-Sem prejuízo do disposto no artigo seguinte, são revogados os Decretos-Leis n.os[68/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2019-122373682), de 22 de maio, e [69/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2019-122373683), de 22 de maio.
+Sem prejuízo do disposto no artigo seguinte, são revogados os Decretos-Leis n.<sup>os </sup>68/2019, de 22 de maio, e 69/2019, de 22 de maio.
 
 ###### Artigo 18.º — Produção de efeitos
 
@@ -792,7 +771,7 @@ c) O RSAA, aprovado no anexo iii ao presente decreto-lei.
 
 2 - As alterações ao Código do IRS, introduzidas pelo artigo 5.º, a alteração ao artigo 24.º-A do EBF, introduzida pelo artigo 7.º, e o artigo 45.º-C do EBF, aditado pelo artigo 9.º, produzem efeitos a partir de 1 de janeiro de 2026.
 
-3 - O disposto nos n.os7 a 9 do artigo 10.º do Código do IRS aplica-se às transmissões realizadas entre 1 de janeiro de 2026 e 31 de dezembro de 2029.
+3 - O disposto nos n.<sup>os </sup>7 a 9 do artigo 10.º do Código do IRS aplica-se às transmissões realizadas entre 1 de janeiro de 2026 e 31 de dezembro de 2029.
 
 4 - As alterações ao Código do IVA, introduzidas pelo artigo 4.º, a verba 2.42.1 da lista I anexa ao Código do IVA, aditada pelo artigo 8.º, o regime previsto nos artigos 10.º e 11.º, bem como o regime aprovado como anexo ii ao presente decreto-lei produzem efeitos a partir do trimestre seguinte à entrada em vigor do presente decreto-lei, sem prejuízo do disposto nos números seguintes.
 
@@ -826,9 +805,9 @@ Referendado em 13 de maio de 2026.
 
 O Primeiro-Ministro, Luís Montenegro.
 
-## ANEXO I — [a que se referem a alínea b) do n.º 2 do artigo 1.º, o artigo 16.º e a alínea b) do n.º 1 do artigo 18.º]
+## Anexo I — Contratos de investimento para arrendamento habitacional
 
-Contratos de investimento para arrendamento habitacional
+[a que se referem a alínea b) do n.º 2 do artigo 1.º, o artigo 16.º e a alínea b) do n.º 1 do artigo 18.º]
 
 ###### Artigo 1.º — Forma, conteúdo e procedimento
 
@@ -842,7 +821,7 @@ Contratos de investimento para arrendamento habitacional
 
 5 - Os procedimentos e requisitos para a apresentação e aprovação do CIA são regulamentados por portaria dos membros do Governo responsáveis pelas áreas das finanças e da habitação.
 
-6 - No âmbito de parcerias público-privadas constituídas ao abrigo do [Decreto-Lei n.º 111/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2012-177863), de 23 de maio, o prazo do CIA é idêntico ao prazo do contrato de parceria.
+6 - No âmbito de parcerias público-privadas constituídas ao abrigo do Decreto-Lei n.º 111/2012, de 23 de maio, o prazo do CIA é idêntico ao prazo do contrato de parceria.
 
 ###### Artigo 2.º — Condições de elegibilidade
 
@@ -850,7 +829,7 @@ Contratos de investimento para arrendamento habitacional
 
 a) A área de construção de edifícios a destinar a arrendamento habitacional corresponda, pelo menos, a 700/1000 da totalidade da área de construção de edifícios abrangida, podendo o remanescente ser afeto a usos complementares ou compatíveis com a habitação;
 
-b) O valor mensal da renda dos contratos de arrendamento habitacional ou arrendamento para subarrendamento habitacional por eles abrangidos não exceda os limites máximos definidos nos termos dos n.os2 e 3 do artigo 2.º do presente decreto-lei.
+b) O valor mensal da renda dos contratos de arrendamento habitacional ou arrendamento para subarrendamento habitacional por eles abrangidos não exceda os limites máximos definidos nos termos dos n.os 2 e 3 do artigo 2.º do presente decreto-lei.
 
 2 - Apenas são elegíveis para a celebração de CIA os investidores que reúnam os seguintes requisitos, a definir na portaria a que se refere o n.º 5 do artigo anterior:
 
@@ -866,7 +845,7 @@ d) Apresentar a situação fiscal e contributiva regularizada.
 
 a) Identificar os prédios urbanos ou mistos ou frações autónomas, destinados a arrendamento habitacional ou arrendamento para subarrendamento habitacional nos termos do CIA, para os efeitos previstos na alínea a) do número anterior;
 
-b) Não transmitir os imóveis objeto do CIA, afetos ou a afetar a arrendamento habitacional ou arrendamento para subarrendamento habitacional, salvo se essa transmissão ocorrer em simultâneo com a transmissão da posição contratual nos termos previstos no artigo 7.º
+b) Não transmitir os imóveis objeto do CIA, afetos ou a afetar a arrendamento habitacional ou arrendamento para subarrendamento habitacional, salvo se essa transmissão ocorrer em simultâneo com a transmissão da posição contratual nos termos previstos no artigo 8.º;
 
 c) Disponibilizar todos os elementos que lhe forem solicitados pelas entidades competentes para a fiscalização e acompanhamento da execução do contrato, nos termos do n.º 1 do artigo 10.º nos prazos por estas estabelecidos;
 
@@ -875,6 +854,8 @@ d) Comunicar ao IHRU, I. P., qualquer alteração ou ocorrência que ponha em ca
 e) Cumprir atempadamente as obrigações legais a que estejam vinculados, designadamente as tributárias e contributivas;
 
 f) Cumprir as demais obrigações estabelecidas no CIA e no presente regime.
+
+> Retificado pelo/a [Declaração de Retificação n.º 26/2026/1 - Diário da República n.º 133/2026, Série I de 2026-07-13](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/26-2026-1146287134), com efeitos a partir de 2026-05-25.
 
 ###### Artigo 3.º — Benefícios fiscais
 
@@ -890,7 +871,7 @@ b) Isenção do imposto do selo, relativamente à transmissão dos imóveis refe
 
 c) Isenção do imposto municipal sobre imóveis (IMI), relativamente aos imóveis referidos na alínea a), por um período de até oito anos, a contar do ano da aquisição, inclusive;
 
-d) Redução de 50 % da taxa de IMI relativamente aos imóveis referidos na alínea a) no período remanescente de vigência do CIA, até ao limite previsto no n.º 3 do artigo 16.º do Regime Financeiro das Autarquias Locais e das Entidades Intermunicipais, aprovado pela [Lei n.º 73/2013](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), de 3 de setembro;
+d) Redução de 50 % da taxa de IMI relativamente aos imóveis referidos na alínea a) no período remanescente de vigência do CIA, até ao limite previsto no n.º 3 do artigo 16.º do Regime Financeiro das Autarquias Locais e das Entidades Intermunicipais, aprovado pela Lei n.º 73/2013, de 3 de setembro;
 
 e) Aplicação da taxa reduzida, prevista na verba 2.42.2 da lista I anexa ao Código do Imposto sobre o Valor Acrescentado (IVA), às empreitadas de construção ou reabilitação dos prédios urbanos ou frações autónomas de prédios urbanos para arrendamento habitacional ou arrendamento para subarrendamento habitacional referidos na alínea a);
 
@@ -900,9 +881,9 @@ g) Restituição de 50 % do montante equivalente ao IVA suportado em serviços d
 
 h) Redução de 50 % da taxa prevista na verba 29.2 da TGIS, em função da proporção dos ativos detidos pelo organismo de investimento alternativo objeto de contratos de arrendamento habitacional ou arrendamento para subarrendamento habitacional abrangidos pelo CIA.
 
-2 - A aplicação das isenções previstas nas alíneas a), c) e d) do número anterior depende de deliberação da assembleia municipal, sob proposta da câmara municipal, nos termos dos n.os2 e 3 do artigo 16.º do Regime Financeiro das Autarquias Locais e das Entidades Intermunicipais, aprovado pela [Lei n.º 73/2013](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528) de 3 de setembro.
+2 - A aplicação das isenções previstas nas alíneas a), c) e d) do número anterior depende de deliberação da assembleia municipal, sob proposta da câmara municipal, nos termos dos n.<sup>os </sup>2 e 3 do artigo 16.º do Regime Financeiro das Autarquias Locais e das Entidades Intermunicipais, aprovado pela Lei n.º 73/2013 de 3 de setembro.
 
-3 - Para efeitos da aplicação da taxa reduzida, prevista na verba 2.42.2 da lista I anexa ao Código do IVA a que se refere a alínea e) do n.º 1, aplica-se o regime previsto nos n.os3 e 4 do artigo 10.º do presente decreto-lei, com as necessárias adaptações.
+3 - Para efeitos da aplicação da taxa reduzida, prevista na verba 2.42.2 da lista I anexa ao Código do IVA a que se refere a alínea e) do n.º 1, aplica-se o regime previsto nos n.<sup>os </sup>3 e 4 do artigo 10.º do presente decreto-lei, com as necessárias adaptações.
 
 4 - O pedido de restituição previsto na alínea g) do n.º 1 é apresentado pelo beneficiário por transmissão eletrónica de dados, a partir do segundo mês seguinte à emissão dos documentos de suporte, até ao termo do prazo de um ano da data de emissão daqueles.
 
@@ -966,9 +947,11 @@ c) O contrato de transmissão inclua a assunção expressa, pelo transmissário,
 
 ###### Artigo 9.º — Registo predial
 
-1 - A autorização para a transmissão dos imóveis afetos a arrendamento nos termos do CIA, a que se refere o n.º 2 do artigo anterior, configura um ónus sujeito a registo predial, a promover gratuitamente pelo IHRU, I. P., nos termos estabelecidos por portaria dos membros do Governo responsáveis pelas áreas da habitação e da justiça.
+1 - A autorização para a transmissão dos imóveis afetos a arrendamento nos termos do CIA, a que se refere o n.º 3 do artigo anterior, configura um ónus sujeito a registo predial, a promover gratuitamente pelo IHRU, I. P., nos termos estabelecidos por portaria dos membros do Governo responsáveis pelas áreas da habitação e da justiça.
 
-2 - O registo referido no número anterior caduca com termo do prazo de vigência do CIA a que se refere os n.os1 e 6 do artigo 1.º, sem prejuízo de poder ser cancelado, ou reduzido aos imóveis afetos ou a afetar a arrendamento habitacional, com base em declaração emitida pelo IRHU, I. P., comprovativa dos factos registados.
+2 - O registo referido no número anterior caduca com termo do prazo de vigência do CIA a que se refere os n.os 1 e 6 do artigo 1.º, sem prejuízo de poder ser cancelado, ou reduzido aos imóveis afetos ou a afetar a arrendamento habitacional, com base em declaração emitida pelo IRHU, I. P., comprovativa dos factos registados.
+
+> Retificado pelo/a [Declaração de Retificação n.º 26/2026/1 - Diário da República n.º 133/2026, Série I de 2026-07-13](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/26-2026-1146287134), com efeitos a partir de 2026-05-25.
 
 ###### Artigo 10.º — Fiscalização e acompanhamento
 
@@ -982,11 +965,11 @@ c) O contrato de transmissão inclua a assunção expressa, pelo transmissário,
 
 5 - Para efeitos do cumprimento do previsto no artigo 7.º do Estatuto dos Benefícios Fiscais, o IHRU, I. P., disponibiliza à autoridade Tributária e Aduaneira os CIA celebrados, bem como os elementos previstos no número anterior.
 
-## ANEXO II — [a que se referem a alínea c) do n.º 2 do artigo 1.º e os n.os4, 5 e 8 do artigo 18.º]
+## Anexo II — Regime de restituição parcial do montante equivalente ao imposto sobre o valor acrescentado suportado por pessoas singulares em empreitadas de construção de imóveis para habitação própria e permanente
 
-Regime de restituição parcial do montante equivalente ao imposto sobre o valor acrescentado suportado por pessoas singulares em empreitadas de construção de imóveis para habitação própria e permanente
+[a que se referem a alínea c) do n.º 2 do artigo 1.º e os n.<sup>os </sup>4, 5 e 8 do artigo 18.º]
 
-### CAPÍTULO I — DISPOSIÇÕES GERAIS
+### Capítulo I — DISPOSIÇÕES GERAIS
 
 ###### Artigo 1.º — Objeto
 
@@ -996,7 +979,7 @@ O presente regime regula a restituição parcial do montante equivalente ao impo
 
 1 - Podem beneficiar do presente regime as pessoas singulares que contratem empreitadas de construção, fora do âmbito do exercício de uma atividade empresarial ou profissional, cuja exigibilidade do IVA ocorra até 31 de dezembro de 2032.
 
-2 - Este regime aplica-se às empreitadas de construção de imóveis destinados a habitação própria e permanente do adquirente, cujo valor patrimonial inscrito na matriz ou o valor de aquisição do terreno, acrescido dos custos de construção, excluindo o valor do IVA, se superior àquele, não exceda os limites máximos definidos nos termos dos n.os2 e 3 do artigo 2.º do presente decreto-lei.
+2 - Este regime aplica-se às empreitadas de construção de imóveis destinados a habitação própria e permanente do adquirente, cujo valor patrimonial inscrito na matriz ou o valor de aquisição do terreno, acrescido dos custos de construção, excluindo o valor do IVA, se superior àquele, não exceda os limites máximos definidos nos termos dos n.<sup>os </sup>2 e 3 do artigo 2.º do presente decreto-lei.
 
 3 - Para efeitos do número anterior, consideram-se incluídos nos custos de construção o valor correspondente a bens móveis, equipamentos ou partes acessórias que, pela sua natureza, fiquem ligados materialmente ao imóvel com carácter de permanência, bem como dos serviços que contribuam para a sua valorização.
 
@@ -1006,15 +989,15 @@ O presente regime regula a restituição parcial do montante equivalente ao impo
 
 6 - A este regime aplica-se ainda o disposto no artigo 10.º do presente decreto-lei, com as necessárias adaptações.
 
-### CAPÍTULO II — DESPESAS ELEGÍVEIS
+### Capítulo II — DESPESAS ELEGÍVEIS
 
 ###### Artigo 3.º — Despesas elegíveis para restituição
 
-1 - É elegível, para efeitos de cálculo da restituição, o IVA suportado nas empreitadas de construção de imóveis abrangidos pelo presente regime em que tenha sido aplicada a taxa normal de imposto, que conste em faturas emitidas nos termos legais e cujos elementos tenham sido comunicados nos termos do artigo 3.º do [Decreto-Lei n.º 198/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2012-174543), de 24 de agosto.
+1 - É elegível, para efeitos de cálculo da restituição, o IVA suportado nas empreitadas de construção de imóveis abrangidos pelo presente regime em que tenha sido aplicada a taxa normal de imposto, que conste em faturas emitidas nos termos legais e cujos elementos tenham sido comunicados nos termos do artigo 3.º do Decreto-Lei n.º 198/2012, de 24 de agosto.
 
 2 - Não é elegível a mera aquisição de materiais incorporados na construção do imóvel.
 
-### CAPÍTULO III — PROCEDIMENTO
+### Capítulo III — PROCEDIMENTO
 
 ###### Artigo 4.º — Apresentação do pedido
 
@@ -1042,7 +1025,7 @@ f) Faturas comprovativas da totalidade dos custos de construção.
 
 A Autoridade Tributária e Aduaneira procede à restituição no prazo máximo de 150 dias a contar da receção do pedido devidamente instruído.
 
-### CAPÍTULO IV — PAGAMENTO E SALVAGUARDAS
+### Capítulo IV — PAGAMENTO E SALVAGUARDAS
 
 ###### Artigo 6.º — Montante e forma de restituição
 
@@ -1054,15 +1037,15 @@ A Autoridade Tributária e Aduaneira procede à restituição no prazo máximo d
 
 Sempre que não se verifique, ou deixe de se verificar qualquer das condições para aplicação do presente regime, a Autoridade Tributária e Aduaneira pode proceder à correção do montante restituído no prazo de quatro anos contados do termo do prazo legal para o cumprimento daquelas condições, sendo emitida a liquidação adicional correspondente.
 
-### CAPÍTULO V — DISPOSIÇÕES FINAIS
+### Capítulo V — DISPOSIÇÕES FINAIS
 
 ###### Artigo 8.º — Regime subsidiário
 
 Em tudo o que não estiver expressamente previsto no presente anexo, aplica-se o Código do IVA e respetiva legislação complementar.
 
-## ANEXO III — [a que se refere a alínea d) do n.º 2 do artigo 1.º, as alíneas a) e b) do artigo 14.º e o n.º 4 do artigo 18.º]
+## Anexo III — Regime simplificado de arrendamento acessível
 
-Regime simplificado de arrendamento acessível
+[a que se refere a alínea d) do n.º 2 do artigo 1.º, as alíneas a) e b) do artigo 14.º e o n.º 4 do artigo 18.º]
 
 ###### Artigo 1.º — Objeto
 
@@ -1102,15 +1085,17 @@ i) Acesso autónomo à entrada principal da habitação, a uma casa de banho com
 
 ii) Quarto com janela para o exterior ou varanda ou marquise em contacto direto com o exterior.
 
-3 - Os contratos de arrendamento acessível regem-se pelo regime geral de arrendamento urbano para habitação, nos termos do Código Civil e do Novo Regime do Arrendamento Urbano (NRAU), aprovado pela [Lei n.º 6/2006](https://diariodarepublica.pt/dr/detalhe/lei/6-2006-693853) de 27 de fevereiro.
+3 - Os contratos de arrendamento acessível regem-se pelo regime geral de arrendamento urbano para habitação, nos termos do Código Civil e do Novo Regime do Arrendamento Urbano (NRAU), aprovado pela Lei n.º 6/2006 de 27 de fevereiro.
 
 ###### Artigo 4.º — Limite máximo de renda mensal
 
 1 - Nos contratos de arrendamento acessível, a renda mensal deve ser igual ou inferior ao limite máximo por tipologia a definir em portaria dos membros do Governo responsáveis pelas áreas das finanças e da habitação, tendo por base 80 % da mediana de valores de renda divulgada pelo Instituto Nacional de Estatística, I. P. (INE, I. P.), para o concelho do locado, e podendo tomar em consideração as características dos imóveis, designadamente o nível de eficiência energética e a disponibilidade de estacionamento privativo.
 
-2 - Os limites máximos de renda referidos nos números anteriores são objeto de atualização automática de acordo com o fator de atualização previsto no artigo 24.º do NRAU.
+2 - Os limites máximos de renda referidos no número anterior são objeto de atualização automática de acordo com o fator de atualização previsto no artigo 24.º do NRAU.
 
 3 - Os limites máximos de renda aplicáveis nos termos do presente artigo não incluem as despesas ou encargos que sejam devidos nos termos do artigo 1078.º do Código Civil.
+
+> Retificado pelo/a [Declaração de Retificação n.º 26/2026/1 - Diário da República n.º 133/2026, Série I de 2026-07-13](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/26-2026-1146287134), com efeitos a partir de 2026-05-25.
 
 ###### Artigo 5.º — Prazo contratual
 
@@ -1132,9 +1117,9 @@ a) Cópia do contrato celebrado;
 
 b) Comprovativo da comunicação do contrato no Portal das Finanças.
 
-4 - Cumprido o disposto no número anterior, o contrato é objeto de comunicação a efetuar pelo IHRU, I. P., à Autoridade Tributária e Aduaneira, até ao final do mês de fevereiro desse ano, ficando sujeito ao regime fiscal estabelecido nos n.os1 e 2, com efeitos a partir da data da sua celebração.
+4 - Cumprido o disposto no número anterior, o contrato é objeto de comunicação a efetuar pelo IHRU, I. P., à Autoridade Tributária e Aduaneira, até ao final do mês de fevereiro desse ano, ficando sujeito ao regime fiscal estabelecido nos n.<sup>os </sup>1 e 2, com efeitos a partir da data da sua celebração.
 
-5 - O disposto nos n.os1 e 2 abrange as renovações contratuais e mantêm-se em caso de transmissão do locado, desde que o contrato se mantenha em vigor.
+5 - O disposto nos n.<sup>os </sup>1 e 2 abrange as renovações contratuais e mantêm-se em caso de transmissão do locado, desde que o contrato se mantenha em vigor.
 
 ###### Artigo 7.º — Incumprimento
 
@@ -1160,9 +1145,9 @@ b) Comprovativo da comunicação do contrato no Portal das Finanças.
 
 1 - As entidades públicas podem celebrar contratos de arrendamento ou subarrendamento habitacional nos termos do presente regime, tendo por objeto prédios urbanos, partes de prédios urbanos, partes urbanas de prédios mistos ou frações autónomas que não se encontrem legalmente vinculados ao regime de arrendamento apoiado ou a outro regime especial de arrendamento público.
 
-2 - Os contratos previstos no número anterior consideram-se celebrados em modalidade de renda reduzida, para os efeitos previstos no n.º 2 do artigo 19.º do [Decreto-Lei n.º 37/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2018-115440317), de 4 de junho, sempre que sejam observadas as condições estabelecidas nesse decreto-lei, designadamente as relativas à determinação e limites máximos dos rendimentos dos beneficiários.
+2 - Os contratos previstos no número anterior consideram-se celebrados em modalidade de renda reduzida, para os efeitos previstos no n.º 2 do artigo 19.º do Decreto-Lei n.º 37/2018, de 4 de junho, sempre que sejam observadas as condições estabelecidas nesse decreto-lei, designadamente as relativas à determinação e limites máximos dos rendimentos dos beneficiários.
 
-3 - A celebração dos contratos de arrendamento ou subarrendamento habitacional previstos no n.º 1 pode destinar-se a assegurar a transição de regimes de arrendamento, nos termos previstos no n.º 3 do artigo 42.º da [Lei n.º 83/2019](https://diariodarepublica.pt/dr/detalhe/lei/83-2019-124392055), de 3 de setembro, sem prejuízo das garantias legais dos arrendatários.
+3 - A celebração dos contratos de arrendamento ou subarrendamento habitacional previstos no n.º 1 pode destinar-se a assegurar a transição de regimes de arrendamento, nos termos previstos no n.º 3 do artigo 42.º da Lei n.º 83/2019, de 3 de setembro, sem prejuízo das garantias legais dos arrendatários.
 
 4 - Aos contratos previstos no presente artigo são aplicáveis as disposições do presente regime relativas aos limites máximos de renda, nos termos do artigo 4.º, e aos prazos mínimos de contrato, nos termos do artigo 5.º, podendo a entidade pública locadora estabelecer limites e prazos mais exigentes, bem como outras condições e requisitos.
 

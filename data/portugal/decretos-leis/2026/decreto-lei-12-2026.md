@@ -40,10 +40,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: decreto-lei-12-2026.versoes.json
+  count: 1
+  source_lastmod: '2026-02-11'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/12/2026/01/22/p/dre/pt/html
@@ -56,20 +66,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2026-1019913911
   metadata_url: https://data.dre.pt/eli/dec-lei/12/2026/01/22/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2026-1019913911
-  consolidated_url: null
-  retrieved_at: '2026-10-22T18:29:47Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2026-1022090614
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2026-1022090614
+  retrieved_at: '2026-12-20T09:49:33Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-02-11T00:00:00Z'
 integrity:
-  source_sha256: bf49f07e65de513d4e9cdf4df0e3a693ce42100c841fdff287fa4b7395b7b180
+  source_sha256: a446f4c224df5f676d1d4d57d101185ff926f006eba5470d0aef64d3aa68b18e
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-22T18:29:47Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:49:33Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-12-2026.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -126,28 +137,26 @@ relationships:
 article_structure:
   article_count: 10
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T18:29:47Z'
+  checked_at: '2026-12-20T09:49:33Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 12/2026
 
-de 22 de janeiro
+O acesso equitativo, transparente e eficiente aos cuidados de saúde programados, designadamente consultas de especialidade, cirurgias e procedimentos terapêuticos, constitui um dos pilares fundamentais do Serviço Nacional de Saúde (SNS), consagrado na Lei n.º 15/2014, de 21 de março, na sua redação atual, que consolida a legislação em matéria de direitos e deveres do utente dos serviços de saúde.
 
-O acesso equitativo, transparente e eficiente aos cuidados de saúde programados, designadamente consultas de especialidade, cirurgias e procedimentos terapêuticos, constitui um dos pilares fundamentais do Serviço Nacional de Saúde (SNS), consagrado na [Lei n.º 15/2014](https://diariodarepublica.pt/dr/detalhe/lei/15-2014-571943), de 21 de março, na sua redação atual, que consolida a legislação em matéria de direitos e deveres do utente dos serviços de saúde.
-
-Estes princípios encontram ainda respaldo na Lei de Bases da Saúde, aprovada pela [Lei n.º 95/2019](https://diariodarepublica.pt/dr/detalhe/lei/95-2019-124417108), de 4 de setembro, em especial na Base 2, que consagra os valores da universalidade, generalidade e igualdade no acesso aos cuidados de saúde, reafirmando os fundamentos já estabelecidos na [Lei n.º 48/90](https://diariodarepublica.pt/dr/detalhe/lei/48-1990-574127), de 24 de agosto, revogada pela [Lei n.º 95/2019](https://diariodarepublica.pt/dr/detalhe/lei/95-2019-124417108), de 4 de setembro. Este quadro normativo traduz a opção política fundamental de garantir que o SNS continue a ser o garante do direito constitucional à proteção da saúde, orientando a ação do Estado para a defesa do interesse público, da justiça social e da coesão territorial.
+Estes princípios encontram ainda respaldo na Lei de Bases da Saúde, aprovada pela Lei n.º 95/2019, de 4 de setembro, em especial na Base 2, que consagra os valores da universalidade, generalidade e igualdade no acesso aos cuidados de saúde, reafirmando os fundamentos já estabelecidos na Lei n.º 48/90, de 24 de agosto, revogada pela Lei n.º 95/2019, de 4 de setembro. Este quadro normativo traduz a opção política fundamental de garantir que o SNS continue a ser o garante do direito constitucional à proteção da saúde, orientando a ação do Estado para a defesa do interesse público, da justiça social e da coesão territorial.
 
 Não obstante os avanços alcançados, o modelo atualmente em vigor revela fragilidades que comprometem a resposta do SNS, designadamente a fragmentação dos processos, a insuficiente articulação entre níveis de cuidados, a ausência de uma abordagem integrada na gestão das listas de espera e a debilidade dos mecanismos de monitorização e auditoria. A superação destas limitações constitui uma prioridade política e estratégica, uma vez que a confiança dos cidadãos no SNS depende da sua capacidade de assegurar cuidados atempados e de qualidade.
 
-O artigo 25.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, na sua redação atual, que aprova o Estatuto do Serviço Nacional de Saúde, determina que os sistemas de informação do SNS devem contribuir para a obtenção de ganhos em saúde, facilitando o acesso dos utentes, promovendo a qualidade da prática clínica, apoiando a investigação e reforçando a eficiência e a transparência na gestão dos serviços. Neste enquadramento, e em consonância com o Plano de Emergência e Transformação da Saúde (PETS), aprovado a 29 de maio de 2024, que consagra a melhoria do acesso a cuidados de saúde como uma medida prioritária de política pública, revela-se necessário criar um sistema nacional único que modernize e otimize a gestão do acesso a cuidados de saúde programados.
+O artigo 25.º do Decreto-Lei n.º 52/2022, de 4 de agosto, na sua redação atual, que aprova o Estatuto do Serviço Nacional de Saúde, determina que os sistemas de informação do SNS devem contribuir para a obtenção de ganhos em saúde, facilitando o acesso dos utentes, promovendo a qualidade da prática clínica, apoiando a investigação e reforçando a eficiência e a transparência na gestão dos serviços. Neste enquadramento, e em consonância com o Plano de Emergência e Transformação da Saúde (PETS), aprovado a 29 de maio de 2024, que consagra a melhoria do acesso a cuidados de saúde como uma medida prioritária de política pública, revela-se necessário criar um sistema nacional único que modernize e otimize a gestão do acesso a cuidados de saúde programados.
 
 É neste contexto que se procede à criação do Sistema Nacional de Gestão do Acesso a Consulta e Cirurgia (SINACC), enquanto iniciativa legislativa e estrutural destinada a centralizar, padronizar e monitorizar as listas de espera, promovendo o cumprimento dos tempos máximos de espera, a rastreabilidade dos processos assistenciais e a participação ativa dos utentes no seu percurso. O SINACC constitui, assim, um instrumento político de modernização do SNS, reforçando a capacidade de resposta do sistema público, garantindo maior transparência, equidade e eficiência e promovendo a confiança dos cidadãos na governação da saúde.
 
@@ -271,7 +280,7 @@ a) Referenciam doentes para primeira consulta de especialidades hospitalar;
 
 b) Inscrevem utentes em lista de espera para cirurgia ou procedimentos terapêuticos;
 
-c) Girem as listas de inscritos para consultas, cirurgias ou procedimentos terapêuticos.
+c) Gerem as listas de inscritos para consultas, cirurgias ou procedimentos terapêuticos.
 
 5 - A declaração referida no número anterior deve identificar todos os vínculos laborais, profissionais ou de remuneração, diretos e indiretos, com entidades convencionadas do setor privado e social, bem como participações societárias, cargos de direção ou consultoria.
 
@@ -279,19 +288,23 @@ c) Girem as listas de inscritos para consultas, cirurgias ou procedimentos terap
 
 7 - A falta de entrega ou a falsidade da declaração a que se refere o n.º 4 constitui impedimento para a participação em quaisquer processos de referenciação, inscrição ou realização de atos clínicos no âmbito do SINACC.
 
+> Retificado pelo/a [Declaração de Retificação n.º 6/2026/1 - Diário da República n.º 29/2026, Série I de 2026-02-11](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/6-2026-1045423489), produz efeitos a partir de 2026-01-23
+
 ###### Artigo 8.º — Regulamentação
 
 1 - A operacionalização do SINACC é definida por portaria do membro do Governo responsável pela área da saúde, que estabelece os procedimentos de implementação, monitorização e auditoria do sistema, bem como fixa os TMRG aplicáveis no âmbito do SNS.
 
 2 - São aprovadas, no prazo de 180 dias a contar da data de entrada em vigor do presente decreto-lei, as alterações regulamentares necessárias à sua execução, designadamente quanto a:
 
-a) Organização e funcionamento da DE-SNS, I. P., para proceder à criação e definição de competências da estrutura de gestão central do acesso a consulta e cirurgia, nos termos previstos na alínea b) do n.º 1 do artigo 5.º;
+a) Organização e funcionamento da DE-SNS, I. P., para proceder à criação e deﬁnição de competências da estrutura de gestão central do acesso a consulta e cirurgia, nos termos previstos na alínea b) do n.º 1 do artigo 4.º;
 
-b) Criação de estrutura orgânica de gestão do acesso a consulta e cirurgia, no respetivo regulamento interno, nos estabelecimentos e serviços que integram o SNS, a funcionar na dependência da direção clínica da área hospitalar, sempre que aplicável, nos termos previstos na alínea c) do n.º 1 do artigo 5.º
+b) Criação de estrutura orgânica de gestão do acesso a consulta e cirurgia, no respetivo regulamento interno, nos estabelecimentos e serviços que integram o SNS, a funcionar na dependência da direção clínica da área hospitalar, sempre que aplicável, nos termos previstos na alínea c) do n.º 1 do artigo 4.º
+
+> Retificado pelo/a [Declaração de Retificação n.º 12-A/2026/1 - Diário da República n.º 57/2026, Suplemento, Série I de 2026-03-23](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/12-a-2026-1075294853), com efeitos a partir de 2026-01-23.
 
 ###### Artigo 9.º — Norma revogatória
 
-1 - É revogada a [Resolução do Conselho de Ministros n.º 79/2004](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/79-2004-271255), de 3 de junho.
+1 - É revogada a Resolução do Conselho de Ministros n.º 79/2004, de 3 de junho.
 
 2 - As normas regulamentares emitidas ao abrigo da legislação revogada pelo presente diploma mantêm-se até à entrada em vigor da regulamentação a que se refere o artigo 8.º
 
@@ -310,5 +323,3 @@ O Presidente da República, Marcelo Rebelo de Sousa.
 Referendado em 14 de janeiro de 2026.
 
 O Primeiro-Ministro, Luís Montenegro.
-
-119947337

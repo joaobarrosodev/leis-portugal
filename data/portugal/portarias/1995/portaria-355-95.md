@@ -42,24 +42,19 @@ notes:
 language: por
 version:
   kind: consolidated
-  label: 'Versão consolidada pelo leis-portugal, sem valor oficial: alterações aplicadas com um LLM e verificadas às cegas'
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '1997-07-01'
+  consolidation_date: '2026-12-20'
 version_history:
   file: portaria-355-95.versoes.json
-  count: 2
-  source_lastmod: null
+  count: 1
+  source_lastmod: '2026-07-20'
   versions:
-  - date: '1995-04-24'
+  - date: '2026-12-20'
     amending: null
     amending_title: null
     changes: []
-  - date: '1997-07-01'
-    amending: pt:dre:160519:por
-    amending_title: Portaria n.º 436/97
-    changes:
-    - Altera Artigo unidades 16-21
-    - Altera Artigo unidades 26-26
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/port/355/1995/04/24/p/dre/pt/html
@@ -72,21 +67,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/355-1995-223443
   metadata_url: https://data.dre.pt/eli/port/355/1995/04/24/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/355-1995-223443
-  consolidated_url: null
-  retrieved_at: '2026-10-23T13:00:39Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/1995-1030630176
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/1995-1030630176
+  retrieved_at: '2026-12-20T09:51:34Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-07-20T00:00:00Z'
 integrity:
-  source_sha256: 09eba53c047756c977442ca3c769f6d9d7c2276a5e461a1f30f3e6aebb4a8087
+  source_sha256: 7ef0678566a818f7ebb6778bdd6faa8ef2df1454e8b130a2478878cf6665727f
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T13:00:39Z'
-  notes: 'Texto em vigor consolidado pelo leis-portugal com as alterações publicadas em: Portaria n.º 436/97. Método e verificação:
-    consolidacao/README.md e consolidacao/piloto/portugal/portarias/1995/portaria-355-95.alteracoes.json'
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:51:34Z'
+  notes: 1 versão(ões); histórico completo em portaria-355-95.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -121,48 +116,40 @@ relationships:
   label: null
   source: null
 article_structure:
-  article_count: 0
-  section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  article_count: 3
+  section_count: 1
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T13:00:39Z'
+  checked_at: '2026-12-20T09:51:34Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 355/95
 
-de 24 de Abril
-
 Sob proposta da Escola Superior de Enfermagem de Francisco Gentil;
 
-Ao abrigo do disposto no [Decreto-Lei n.º 480/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/480-1988-361157), de 23 de Dezembro, e no capítulo III do [Decreto-Lei n.º 316/83](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-1983-453184), de 2 de Julho;
+Ao abrigo do disposto no Decreto-Lei n.º 480/88, de 23 de Dezembro, e no capítulo III do Decreto-Lei n.º 316/83, de 2 de Julho;
 
-Tendo em consideração o disposto na [Portaria n.º 239/94](https://diariodarepublica.pt/dr/detalhe/portaria/239-1994-266642), de 16 de Abril:
+Tendo em consideração o disposto na Portaria n.º 239/94, de 16 de Abril:
 
 Manda o Governo, pelos Ministros da Educação e da Saúde, o seguinte:
 
-1.º
-
-Objecto
+###### 1.º — Objecto
 
 A Escola Superior de Enfermagem de Francisco Gentil confere o diploma de estudos superiores especializados em Enfermagem de Saúde do Idoso e Geriátrica, ministrando, em consequência, o respectivo curso.
 
-2.º
-
-Plano de estudos
+###### 2.º — Plano de estudos
 
 O plano de estudos do curso a que se refere o n.º 1.º é o constante do anexo I à presente portaria.
 
-3.º
+###### 3.º — Contingentes
 
-Contingentes
-
-1 - As vagas fixadas nos termos do n.º 6.º da [Portaria n.º 239/94](https://diariodarepublica.pt/dr/detalhe/portaria/239-1994-266642), de 16 de Abril, distribuem-se pelos seguintes contingentes:
+1 - As vagas fixadas nos termos do n.º 6.º da Portaria n.º 239/94, de 16 de Abril, distribuem-se pelos seguintes contingentes:
 
 a) Enfermeiros provenientes de serviços prestadores de cuidados do Ministério da Saúde - 75%;
 
@@ -170,24 +157,22 @@ b) Enfermeiros provenientes de instituições com que a Escola estabeleça proto
 
 c) Outros enfermeiros - 20%.
 
-2 - As vagas eventualmente não utilizadas num dos contingentes revertem, se necessário, para qualquer outro contingente, de acordo com regras a fixar pelo órgão competente da Escola e a divulgar através do edital a que se refere o n.º 9.º da [Portaria n.º 239/94](https://diariodarepublica.pt/dr/detalhe/portaria/239-1994-266642).
+2 - As vagas eventualmente não utilizadas num dos contingentes revertem, se necessário, para qualquer outro contingente, de acordo com regras a fixar pelo órgão competente da Escola e a divulgar através do edital a que se refere o n.º 9.º da Portaria n.º 239/94.
 
-> Alterado pelo/a [Portaria n.º 436/97](https://diariodarepublica.pt/dr/detalhe/portaria/436-1997-160519), publicado em 1997-07-01.
+> Nota: [3.º, Portaria n.º 436/97 - Diário da República n.º 149/1997, Série I-B de 1997-07-01](https://diariodarepublica.pt/dr/detalhe/portaria/436-1997-160519) A alteração ao presente artigo, entra em vigor a partir do ano lectivo de 1997-1998, inclusive.
 
-Ministérios da Educação e da Saúde.
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 436/97 - Diário da República n.º 149/1997, Série I-B de 1997-07-01](https://diariodarepublica.pt/dr/detalhe/portaria/436-1997-160519).
 
 Assinada em 24 de Fevereiro de 1995.
 
 Pela Ministra da Educação, Pedro Lynce de Faria, Secretário de Estado do Ensino Superior. - O Ministro da Saúde, Adalberto Paulo da Fonseca Mendo.
 
-## ANEXO I — Diploma de estudos superiores especializados em Enfermagem de Saúde do Idoso e Geriátrica
-
-Escola Superior de Enfermagem de Francisco Gentil
-
-Curso: Enfermagem de Saúde do Idoso e Geriátrica
+## Anexo I
 
 Diploma de estudos superiores especializados
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/07/149b00/32133213.pdf)
+(ver documento original)
 
-> Alterado pelo/a [Portaria n.º 436/97](https://diariodarepublica.pt/dr/detalhe/portaria/436-1997-160519), publicado em 1997-07-01.
+> Nota: [3.º, Portaria n.º 436/97 - Diário da República n.º 149/1997, Série I-B de 1997-07-01](https://diariodarepublica.pt/dr/detalhe/portaria/436-1997-160519) A alteração ao presente Anexo, entra em vigor a partir do ano lectivo de 1997-1998, inclusive.
+
+> Alterado pelo/a Anexo I do/a [Portaria n.º 436/97 - Diário da República n.º 149/1997, Série I-B de 1997-07-01](https://diariodarepublica.pt/dr/detalhe/portaria/436-1997-160519).

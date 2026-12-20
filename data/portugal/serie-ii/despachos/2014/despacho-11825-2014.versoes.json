@@ -1,0 +1,43 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:57301897:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/despacho/2014-1200624275",
+ "dre_path": "/dr/detalhe/despacho/11825-2014-57301897",
+ "source_lastmod": "2026-11-25",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1200625475",
+    "1200624675"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1200625475": {
+   "fragment_id": "1200624375",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 981/2014 - Diário da República n.º 187/2014, Série II de 2014-09-29](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/981-2014-57547702), com efeitos a partir de 2014-09-23."
+   ],
+   "markdown": "Considerando que o Despacho n.º 11306-A/2014 do Secretário de Estado da Administração Local, de 1 de setembro de 2014, publicado no Diário da República, 2.ª série, n.º 172, de 8 de setembro do mesmo ano, determina a marcação de eleições intercalares para a assembleia de freguesia de Fornelos, município de Fafe.\n\nNos termos do disposto no artigo 223.º da Lei Orgânica n.º 1/2001, de 14 de agosto, alterada pelas Leis Orgânicas n.os 5-A/2001, de 26 de novembro, 3/2005, de 29 de agosto, 3/2010, de 15 de dezembro, e 1/2011, de 30 de novembro, determino o seguinte:\n\n1 - Nomeio para integrar a comissão administrativa da freguesia de Fornelos, município de Fafe:\n\nJoão David Freitas Fernandes, do Partido Socialista, que preside;\n\nJorge Manuel Ferreira Pinheiro, do Grupo de Cidadãos Eleitores;\n\nElisabete Oliveira Novais, do Partido Socialista.\n\n2 - Em caso de impedimento ou renúncia dos aqui nomeados, sucede o candidato eleito no lugar subsequente na lista do respetivo partido.\n\n> Retificado pelo/a [Declaração de Retificação n.º 981/2014 - Diário da República n.º 187/2014, Série II de 2014-09-29](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/981-2014-57547702), com efeitos a partir de 2014-09-23."
+  },
+  "1200624675": {
+   "fragment_id": "1200624575",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "15 de setembro de 2014. - O Secretário de Estado da Administração Interna, João Rodrigo Pinho de Almeida.\n\n208098716"
+  }
+ },
+ "unavailable_dates": [
+  "2014-09-23"
+ ]
+}

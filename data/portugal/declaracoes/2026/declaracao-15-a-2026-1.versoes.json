@@ -1,0 +1,43 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:1180337913:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/declaracao/2026-1181804575",
+ "dre_path": "/dr/detalhe/declaracao/15-a-2026-1180337913",
+ "source_lastmod": "2026-11-27",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1201209175",
+    "1181804975"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1201209175": {
+   "fragment_id": "1181804675",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 42/2026/1 - Diário da República n.º 231/2026, Série I de 2026-11-27](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/42-2026-1200412673), com efeitos a partir de 2026-10-15."
+   ],
+   "markdown": "Constituição da comissão parlamentar de inquérito para avaliação da intervenção de Luís Neves enquanto diretor da Polícia Judiciária durante todos os seus mandatos (2018-2026) e eventual responsabilidade de membros do Governo que o nomearam e tutelaram\n\nA Assembleia da República declara, nos termos do artigo 7.º do Regime Jurídico dos Inquéritos Parlamentares, aprovado pela Lei n.º 5/93, de 1 de março, que foi constituída uma comissão parlamentar de inquérito para avaliação da intervenção de Luís Neves enquanto diretor da Polícia Judiciária durante todos os seus mandatos (2018-2026) e eventual responsabilidade de membros do Governo que o nomearam e tutelaram, com um prazo de funcionamento de 120 dias e o seguinte objeto:\n\n«Apurar os procedimentos e decisões adotados no âmbito da Polícia Judiciária durante os mandatos de Luís Neves como diretor nacional (2018-2026):\n\na) Verificar todos os procedimentos internos adotados relativamente à entrega e destino de bens apreendidos no âmbito da investigação Pacoba, assim como quem autorizou tais procedimentos, com que fundamento jurídico e se foram observadas todas as normas legais e regulamentares aplicáveis;\n\nb) Verificar os procedimentos adotados pela Polícia Judiciária relativamente à apreensão, guarda, custódia e destino de uma carteira de criptoativos, designadamente bitcoins, que acabou por desaparecer quando se encontrava na posse da Polícia Judiciária, assim como quais foram os procedimentos observados e se estes cumpriam todas as normas legais e regulamentares aplicáveis;\n\nc) Verificar todos os procedimentos internos adotados relativamente à apreensão, guarda, custódia e posterior desaparecimento de cerca de 200 armas, nomeadamente pistolas Glock, revólveres e carabinas, que estavam numa sala de acesso restrito do Laboratório de Polícia Científica da Polícia Judiciária, assim como quais foram os procedimentos observados na apreensão e detenção das armas e se estes cumpriam todas as normas legais e regulamentares aplicáveis;\n\nd) Analisar os procedimentos administrativos de registo, guarda, custódia, deslocação, afetação e destino de bens apreendidos pela Polícia Judiciária, nomeadamente a utilização de veículos automóveis afetos à atividade operacional da Polícia Judiciária;\n\ne) Aferir e analisar a fuga de informações sensíveis relativamente à identidade de inspetores da Polícia Judiciária e agentes do Serviço de Informações de Segurança (SIS), durante o mandato de Luís Neves, para a posse do então Primeiro-Ministro António Costa (os elementos públicos conhecidos revelam a apreensão de uma pen drive com aqueles no gabinete de António Costa);\n\nf) Analisar os contratos adjudicados à Construbarcelos, Lda., quanto à conformidade do procedimento escolhido com as normas aplicáveis, à adequação do preço do contrato à obra realizada, à capacitação profissional do adjudicatário e ao seu currículo anterior em obras da mesma natureza, à justificação da classificação das obras como secretas à face da lei aplicável e à subsequente omissão da publicitação de determinadas adjudicações na base de dados de contratos públicos;\n\ng) Verificar da existência ou não de conflitos de interesse na contratação da mesma empresa para a realização de obras particulares do então diretor da Polícia Judiciária, como contrapartida da garantia de adjudicação de mais obras, pela Polícia Judiciária, àquela empresa;\n\nh) Avaliar a definição, por parte da tutela governativa, das orientações gerais de gestão e de fiscalização da atividade de gestão da Polícia Judiciária, no mesmo período temporal (2018-2026);\n\ni) Apurar se, na sequência do afastamento da Polícia Judiciária da investigação da Operação Influencer, a tutela da Polícia Judiciária terá questionado o diretor nacional Luís Neves sobre quais as explicações lhe foram dadas para uma tal decisão, e por quem foram dadas e, bem assim, se as explicações terão dado azo à promoção, pela tutela, de alguma das medidas de fiscalização previstas no artigo 71.º do Decreto-Lei n.º 137/2019, de 13 de setembro.»\n\n> Retificado pelo/a [Declaração de Retificação n.º 42/2026/1 - Diário da República n.º 231/2026, Série I de 2026-11-27](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/42-2026-1200412673), com efeitos a partir de 2026-10-15."
+  },
+  "1181804975": {
+   "fragment_id": "1181804875",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "Assembleia da República, 14 de outubro de 2026. - A Secretária-Geral, Anabela Cabral Ferreira."
+  }
+ },
+ "unavailable_dates": [
+  "2026-10-14"
+ ]
+}

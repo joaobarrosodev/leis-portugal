@@ -1,0 +1,43 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:121942432:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/despacho/2019-1194879875",
+ "dre_path": "/dr/detalhe/despacho/3765-2019-121942432",
+ "source_lastmod": "2026-11-11",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1194881075",
+    "1194880275"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1194881075": {
+   "fragment_id": "1194879975",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 565/2019 - Diário da República n.º 126/2019, Série II de 2019-07-04](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/565-2019-122920104), com efeitos a partir de 2019-04-04."
+   ],
+   "markdown": "> Retificado pelo/a [Declaração de Retificação n.º 565/2019 - Diário da República n.º 126/2019, Série II de 2019-07-04](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/565-2019-122920104), com efeitos a partir de 2019-04-04."
+  },
+  "1194880275": {
+   "fragment_id": "1194880175",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "25 de março de 2019. - O Ministro da Administração Interna, Eduardo Arménio do Nascimento Cabrita.\n\n312175964"
+  }
+ },
+ "unavailable_dates": [
+  "2019-04-04"
+ ]
+}

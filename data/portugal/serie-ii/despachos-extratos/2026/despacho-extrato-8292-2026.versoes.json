@@ -1,0 +1,43 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:1140260355:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/despacho-extrato/2026-1179171275",
+ "dre_path": "/dr/detalhe/despacho-extrato/8292-2026-1140260355",
+ "source_lastmod": "2026-10-12",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1179173075",
+    "1179171675"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1179173075": {
+   "fragment_id": "1179171375",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 864/2026/2 - Diário da República n.º 196/2026, Série II de 2026-10-09](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/864-2026-1178600911), com efeitos a partir de 2026-07-01."
+   ],
+   "markdown": "Delegação da presidência de júri de prova para atribuição do título de especialista da candidata Ana Raquel Gonçalves de Barros\n\nPor despacho do Presidente do Instituto Politécnico de Castelo Branco, de 09 de junho de 2026, nos termos do disposto na alínea a) do n.º 1 do artigo 10.º e, n.º 4 do artigo do Decreto-Lei n.º 206/2009, de 31 de agosto, delego na diretora da Escola Superior de Saúde Dr. Lopes Dias do Instituto Politécnico de Castelo Branco (IPCB), Professora Coordenadora Rute Sofia dos Santos Crisóstomo, a presidência do júri das provas públicas para atribuição do título de especialista na Área de Cardiopneumologia, requeridas pela candidata Ana Raquel Gonçalves de Barros.\n\n> Retificado pelo/a [Declaração de Retificação n.º 864/2026/2 - Diário da República n.º 196/2026, Série II de 2026-10-09](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/864-2026-1178600911), com efeitos a partir de 2026-07-01."
+  },
+  "1179171675": {
+   "fragment_id": "1179171575",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "17 de junho de 2026. - O Presidente, Prof. Doutor António Augusto Cabral Marques Fernandes.\n\n320013225"
+  }
+ },
+ "unavailable_dates": [
+  "2026-07-01"
+ ]
+}

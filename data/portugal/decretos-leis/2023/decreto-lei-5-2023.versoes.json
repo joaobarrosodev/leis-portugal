@@ -3,7 +3,7 @@
  "id": "pt:dre:206478423:por",
  "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2023-868144111",
  "dre_path": "/dr/detalhe/decreto-lei/5-2023-206478423",
- "source_lastmod": "2026-08-18",
+ "source_lastmod": "2026-12-15",
  "versions": [
   {
    "date": "2023-01-25",
@@ -474,6 +474,124 @@
     "868172388",
     "868172389"
    ]
+  },
+  {
+   "date": "2026-12-11",
+   "future": false,
+   "acts": [
+    {
+     "id": "pt:dre:1203683810:por",
+     "title": "Decreto-Lei n.º 226-A/2026",
+     "published": "2026-12-10",
+     "dre_path": "/dr/detalhe/decreto-lei/226-a-2026-1203683810"
+    }
+   ],
+   "changes": [
+    "Altera Artigo 14.º",
+    "Altera Artigo 59.º"
+   ],
+   "fragments": [
+    "868137592",
+    "868137593",
+    "868137594",
+    "868137595",
+    "868137596",
+    "868137597",
+    "868137598",
+    "868137599",
+    "868137600",
+    "868137601",
+    "868137602",
+    "868137603",
+    "868137604",
+    "1157879675",
+    "868137606",
+    "868137607",
+    "1045674346",
+    "868137609",
+    "868137610",
+    "868137611",
+    "868137612",
+    "1205258675",
+    "1045674347",
+    "868137615",
+    "868137616",
+    "868137617",
+    "868137618",
+    "868137619",
+    "868137620",
+    "868137621",
+    "868137622",
+    "868137623",
+    "868137624",
+    "868137625",
+    "868137626",
+    "868137627",
+    "868137628",
+    "868137629",
+    "868137630",
+    "868137631",
+    "868137632",
+    "868137633",
+    "868137634",
+    "868137635",
+    "868137636",
+    "868137637",
+    "868137638",
+    "868137639",
+    "1157878675",
+    "868137641",
+    "1157878875",
+    "868137643",
+    "868137644",
+    "868137645",
+    "868137646",
+    "868137647",
+    "868137648",
+    "1045674348",
+    "868172396",
+    "868137650",
+    "868137651",
+    "868137652",
+    "868137653",
+    "868137654",
+    "868137655",
+    "868137656",
+    "868137657",
+    "868137658",
+    "1045674349",
+    "868137660",
+    "1045674350",
+    "868137662",
+    "868137663",
+    "868137664",
+    "868137665",
+    "868137666",
+    "868137667",
+    "868137668",
+    "868137669",
+    "868137670",
+    "868137671",
+    "1205258875",
+    "868137673",
+    "868137674",
+    "868172375",
+    "868172376",
+    "868172377",
+    "868172378",
+    "868172379",
+    "868172380",
+    "868172381",
+    "868172382",
+    "868172383",
+    "868172384",
+    "868172385",
+    "868172386",
+    "868172387",
+    "868172388",
+    "868172389"
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -483,7 +601,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Decreto-Lei n.º 5/2023\n\nde 25 de janeiro\n\nSumário: Estabelece o modelo de governação dos fundos europeus para o período de programação 2021-2027.\n\nPortugal conheceu, nas últimas décadas, avanços significativos na melhoria da qualidade de vida dos portugueses, para os quais muito contribuíram os fundos europeus e, em particular, os fundos da Política de Coesão. Muitos dos progressos registados, na coesão social, na saúde, na educação, na cultura, e na qualificação dos recursos humanos, na transformação do tecido económico, no acesso, disponibilidade e qualidade das infraestruturas e equipamentos coletivos, na valorização do património e na qualificação do espaço público, e também na sustentabilidade ambiental, resultaram da mobilização destes recursos, num quadro de políticas públicas direcionadas para o crescimento económico inclusivo, para o emprego de qualidade e para a transformação estrutural do País.\n\nEm 2020, na sequência da pandemia da doença COVID-19 e da crise sanitária, social e económica que lhe sucedeu, a União Europeia deu uma resposta concertada, robusta e sem precedentes, consubstanciada no acordo estabelecido no Conselho Europeu de julho de 2020, no qual, à manutenção do volume financeiro associado à Política de Coesão, adicionou o pacote Next Generation EU, onde se inclui o Mecanismo de Recuperação e Resiliência.\n\nNeste contexto, Portugal terá disponível, ao longo desta década, um montante de apoios europeus superior a 40 mil milhões de euros - 23 mil milhões de euros do Portugal 2030 e 18 mil milhões de euros do Plano de Recuperação e Resiliência, a que acrescem outros financiamentos europeus, nomeadamente no âmbito da Política Agrícola Comum e de instrumentos de gestão centralizada a nível europeu, como o Mecanismo Interligar a Europa ou o Horizonte Europa.\n\nEsta década, que se iniciou em plena pandemia a que se somou a agressão da Rússia à Ucrânia, será, portanto, particularmente desafiante para Portugal: dar resposta à conjuntura complexa e tirar o melhor partido da oportunidade única para superar constrangimentos estruturais e para maximizar a trajetória de crescimento e de convergência.\n\nO Portugal 2030 materializa o ciclo de programação de fundos europeus para o período 2021-2027 e decorre do Acordo de Parceria firmado entre Portugal e a Comissão Europeia, em julho de 2022, que estabelece as grandes prioridades para aplicação dos Fundos da Política de Coesão e do Fundo Europeu dos Assuntos Marítimos, das Pescas e da Aquicultura (FEAMPA). Tem como enquadramento estratégico a Estratégia Portugal 2030, aprovada pela Resolução do Conselho de Ministros n.º 98/2020, de 13 de novembro, procurando contribuir para concretizar a visão de «recuperar a economia e proteger o emprego, e fazer da próxima década um período de recuperação e convergência de Portugal com a UE, assegurando maior resiliência e coesão, social e territorial».\n\nO Portugal 2030 está plenamente alinhado com as quatro agendas temáticas centrais da Estratégia Portugal 2030: As Pessoas Primeiro - Um melhor equilíbrio demográfico, maior inclusão, menos desigualdade (Agenda 1); Digitalização, Inovação e Qualificações como Motores do Desenvolvimento (Agenda 2); Transição Climática e Sustentabilidade dos Recursos (Agenda 3) e Um País Competitivo Externamente e Coeso Internamente (Agenda 4), mobilizando instrumentos que atuam sobre todas elas.\n\nO Portugal 2030 está igualmente alinhado com as prioridades da União Europeia, estruturando-se em cinco objetivos estratégicos (OP): Portugal mais competitivo e inteligente (OP1), investindo na inovação, na digitalização, na competitividade das empresas, nas competências para a especialização inteligente e no empreendedorismo; Portugal mais verde (OP2), que aplique o Acordo de Paris e invista na transição energética, nas energias renováveis e na luta contra as alterações climáticas; Portugal mais conectado (OP3), com redes de transportes estratégicas; Portugal mais social e inclusivo (OP4), na senda do Pilar Europeu dos Direitos Sociais, apoiando o emprego de qualidade, a educação, o acesso à cultura, as competências, a inclusão social e a igualdade de acesso aos cuidados de saúde; Portugal Territorialmente mais Coeso e Próximo dos Cidadãos (OP5), através do apoio a estratégias de desenvolvimento a nível local e ao desenvolvimento urbano sustentável.\n\nA boa execução dos recursos disponíveis, em particular do Portugal 2030, exige um modelo de governação claro, eficiente, transparente, ágil e flexível, que promova sinergias e complementaridades com outras fontes de financiamento europeu, no qual esteja assegurada a parceria com a sociedade civil, desde a construção dos instrumentos de política até ao respetivo acompanhamento, e que respeite o modelo de organização administrativa do País, adaptando-se às especificidades e potenciando as características únicas de cada território.\n\nEste modelo de governação fomenta, também, a articulação e coerência entre os programas que constituem o Portugal 2030, mantendo e reforçando as redes de articulação funcional.\n\nO presente decreto-lei aplica-se aos fundos abrangidos pelo Regulamento (UE) 2021/1060, do Parlamento Europeu e do Conselho de 24 de junho de 2021: o Fundo Europeu de Desenvolvimento Regional (FEDER), o Fundo Social Europeu Mais (FSE+), o Fundo de Coesão (FC), o Fundo para uma Transição Justa (FTJ), o Fundo Europeu dos Assuntos Marítimos, das Pescas e da Aquicultura (FEAMPA) e também, atenta a complementaridade dos fundos que concorrem para a integração de pessoas com antecedentes migratórios, o Fundo para o Asilo, a Migração e a Integração (FAMI), bem como, com as devidas adaptações, aos Programas de Cooperação Territorial e a outros fundos europeus.\n\nAtendendo ao início de um novo período de programação e considerando as recomendações e disposições da regulamentação europeia referente aos fundos europeus, concluiu-se pela importância de se garantir uma maior sinergia, coerência, coordenação e complementaridade dos vários fundos pelo que o presente diploma define, ainda, o modelo de governação do plano estratégico da Política Agrícola Comum para Portugal (PEPAC) para o período de 1 de janeiro de 2023 a 31 de dezembro de 2027, concorrendo, assim, para uma abordagem mais transversal e integrada dos fundos europeus.\n\nNa construção do PEPAC para o período de programação 2023 a 2027 sublinha-se significativa focalização e coordenação dos apoios públicos proporcionados pelos fundos agrícolas - Fundo Europeu Agrícola de Garantia (FEAGA) e Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER) -, tendo a mesma assentado num exercício de programação detalhado, uma consulta alargada às partes interessadas e um diálogo ativo com a Comissão Europeia que aprovou, em agosto de 2022, o «PEPAC Portugal», submetido pelas autoridades nacionais.\n\nO presente decreto-lei estabelece, assim, o modelo de governação dos fundos europeus para o período de programação 2021-2027, definindo os seus órgãos de governação, bem como as respetivas funções e competências, enquadrado por um nível de coordenação política, no qual a CIC Portugal 2030 se assume como elemento central, e por um nível de coordenação técnica, e encontrando-se assente nas suas múltiplas dimensões de gestão, de acompanhamento, de certificação, de pagamentos, de auditoria, de monitorização e avaliação, de comunicação, de articulação funcional e de sistemas de informação e dados.\n\nForam ouvidos os órgãos do governo próprio das Regiões Autónomas e a Associação Nacional de Municípios Portugueses.\n\nAssim:\n\nNos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:"
+   "markdown": "Portugal conheceu, nas últimas décadas, avanços significativos na melhoria da qualidade de vida dos portugueses, para os quais muito contribuíram os fundos europeus e, em particular, os fundos da Política de Coesão. Muitos dos progressos registados, na coesão social, na saúde, na educação, na cultura, e na qualificação dos recursos humanos, na transformação do tecido económico, no acesso, disponibilidade e qualidade das infraestruturas e equipamentos coletivos, na valorização do património e na qualificação do espaço público, e também na sustentabilidade ambiental, resultaram da mobilização destes recursos, num quadro de políticas públicas direcionadas para o crescimento económico inclusivo, para o emprego de qualidade e para a transformação estrutural do País.\n\nEm 2020, na sequência da pandemia da doença COVID-19 e da crise sanitária, social e económica que lhe sucedeu, a União Europeia deu uma resposta concertada, robusta e sem precedentes, consubstanciada no acordo estabelecido no Conselho Europeu de julho de 2020, no qual, à manutenção do volume financeiro associado à Política de Coesão, adicionou o pacote Next Generation EU, onde se inclui o Mecanismo de Recuperação e Resiliência.\n\nNeste contexto, Portugal terá disponível, ao longo desta década, um montante de apoios europeus superior a 40 mil milhões de euros - 23 mil milhões de euros do Portugal 2030 e 18 mil milhões de euros do Plano de Recuperação e Resiliência, a que acrescem outros financiamentos europeus, nomeadamente no âmbito da Política Agrícola Comum e de instrumentos de gestão centralizada a nível europeu, como o Mecanismo Interligar a Europa ou o Horizonte Europa.\n\nEsta década, que se iniciou em plena pandemia a que se somou a agressão da Rússia à Ucrânia, será, portanto, particularmente desafiante para Portugal: dar resposta à conjuntura complexa e tirar o melhor partido da oportunidade única para superar constrangimentos estruturais e para maximizar a trajetória de crescimento e de convergência.\n\nO Portugal 2030 materializa o ciclo de programação de fundos europeus para o período 2021-2027 e decorre do Acordo de Parceria firmado entre Portugal e a Comissão Europeia, em julho de 2022, que estabelece as grandes prioridades para aplicação dos Fundos da Política de Coesão e do Fundo Europeu dos Assuntos Marítimos, das Pescas e da Aquicultura (FEAMPA). Tem como enquadramento estratégico a Estratégia Portugal 2030, aprovada pela Resolução do Conselho de Ministros n.º 98/2020, de 13 de novembro, procurando contribuir para concretizar a visão de «recuperar a economia e proteger o emprego, e fazer da próxima década um período de recuperação e convergência de Portugal com a UE, assegurando maior resiliência e coesão, social e territorial».\n\nO Portugal 2030 está plenamente alinhado com as quatro agendas temáticas centrais da Estratégia Portugal 2030: As Pessoas Primeiro - Um melhor equilíbrio demográfico, maior inclusão, menos desigualdade (Agenda 1); Digitalização, Inovação e Qualificações como Motores do Desenvolvimento (Agenda 2); Transição Climática e Sustentabilidade dos Recursos (Agenda 3) e Um País Competitivo Externamente e Coeso Internamente (Agenda 4), mobilizando instrumentos que atuam sobre todas elas.\n\nO Portugal 2030 está igualmente alinhado com as prioridades da União Europeia, estruturando-se em cinco objetivos estratégicos (OP): Portugal mais competitivo e inteligente (OP1), investindo na inovação, na digitalização, na competitividade das empresas, nas competências para a especialização inteligente e no empreendedorismo; Portugal mais verde (OP2), que aplique o Acordo de Paris e invista na transição energética, nas energias renováveis e na luta contra as alterações climáticas; Portugal mais conectado (OP3), com redes de transportes estratégicas; Portugal mais social e inclusivo (OP4), na senda do Pilar Europeu dos Direitos Sociais, apoiando o emprego de qualidade, a educação, o acesso à cultura, as competências, a inclusão social e a igualdade de acesso aos cuidados de saúde; Portugal Territorialmente mais Coeso e Próximo dos Cidadãos (OP5), através do apoio a estratégias de desenvolvimento a nível local e ao desenvolvimento urbano sustentável.\n\nA boa execução dos recursos disponíveis, em particular do Portugal 2030, exige um modelo de governação claro, eficiente, transparente, ágil e flexível, que promova sinergias e complementaridades com outras fontes de financiamento europeu, no qual esteja assegurada a parceria com a sociedade civil, desde a construção dos instrumentos de política até ao respetivo acompanhamento, e que respeite o modelo de organização administrativa do País, adaptando-se às especificidades e potenciando as características únicas de cada território.\n\nEste modelo de governação fomenta, também, a articulação e coerência entre os programas que constituem o Portugal 2030, mantendo e reforçando as redes de articulação funcional.\n\nO presente decreto-lei aplica-se aos fundos abrangidos pelo Regulamento (UE) 2021/1060, do Parlamento Europeu e do Conselho de 24 de junho de 2021: o Fundo Europeu de Desenvolvimento Regional (FEDER), o Fundo Social Europeu Mais (FSE+), o Fundo de Coesão (FC), o Fundo para uma Transição Justa (FTJ), o Fundo Europeu dos Assuntos Marítimos, das Pescas e da Aquicultura (FEAMPA) e também, atenta a complementaridade dos fundos que concorrem para a integração de pessoas com antecedentes migratórios, o Fundo para o Asilo, a Migração e a Integração (FAMI), bem como, com as devidas adaptações, aos Programas de Cooperação Territorial e a outros fundos europeus.\n\nAtendendo ao início de um novo período de programação e considerando as recomendações e disposições da regulamentação europeia referente aos fundos europeus, concluiu-se pela importância de se garantir uma maior sinergia, coerência, coordenação e complementaridade dos vários fundos pelo que o presente diploma define, ainda, o modelo de governação do plano estratégico da Política Agrícola Comum para Portugal (PEPAC) para o período de 1 de janeiro de 2023 a 31 de dezembro de 2027, concorrendo, assim, para uma abordagem mais transversal e integrada dos fundos europeus.\n\nNa construção do PEPAC para o período de programação 2023 a 2027 sublinha-se significativa focalização e coordenação dos apoios públicos proporcionados pelos fundos agrícolas - Fundo Europeu Agrícola de Garantia (FEAGA) e Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER) -, tendo a mesma assentado num exercício de programação detalhado, uma consulta alargada às partes interessadas e um diálogo ativo com a Comissão Europeia que aprovou, em agosto de 2022, o «PEPAC Portugal», submetido pelas autoridades nacionais.\n\nO presente decreto-lei estabelece, assim, o modelo de governação dos fundos europeus para o período de programação 2021-2027, definindo os seus órgãos de governação, bem como as respetivas funções e competências, enquadrado por um nível de coordenação política, no qual a CIC Portugal 2030 se assume como elemento central, e por um nível de coordenação técnica, e encontrando-se assente nas suas múltiplas dimensões de gestão, de acompanhamento, de certificação, de pagamentos, de auditoria, de monitorização e avaliação, de comunicação, de articulação funcional e de sistemas de informação e dados.\n\nForam ouvidos os órgãos do governo próprio das Regiões Autónomas e a Associação Nacional de Municípios Portugueses.\n\nAssim:\n\nNos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:"
   },
   "868137593": {
    "fragment_id": "868144113",
@@ -1390,6 +1508,28 @@
     "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 165/2026 - Diário da República n.º 156/2026, Série I de 2026-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-2026-1156670555), em vigor a partir de 2026-08-14."
    ],
    "markdown": "###### Artigo 35.º — Outros Instrumentos Territoriais\n\n1 - As autoridades de gestão dos programas regionais envolvidos na operacionalização dos instrumentos territoriais previstos nas alíneas b) a f) do n.º 1 do artigo 33.º lançam concurso, ou alternativamente convite nos casos das alíneas d) e e), por tipo de instrumento territorial, para que as entidades regionais, sub-regionais ou locais que os pretendam promover assegurem, de forma atempada, a existência das iniciativas estratégicas e apresentem propostas de planos de ação que as operacionalizem, identificando os objetivos estratégicos e os respetivos objetivos específicos a implementar, as tipologias de ações elegíveis, bem como os critérios de avaliação e seleção das propostas, não havendo lugar a alocações financeiras predefinidas.\n\n2 - No caso do instrumento previsto na alínea b) do n.º 1 do artigo 33.º (Redes Urbanas), a seleção é promovida através de um regime concursal por via de avisos lançados pelas autoridades de gestão articuladas entre si.\n\n3 - As entidades regionais, sub-regionais ou locais propõem às autoridades de gestão do respetivo programa regional o conteúdo dos planos que se propõem implementar, em observação do disposto no artigo 29.º do Regulamento (UE) 2021/1060, do Parlamento Europeu e do Conselho, de 24 de junho de 2021, e que devem incluir:\n\na) A definição e delimitação do território de incidência;\n\nb) Um resumo da análise e diagnóstico da situação territorial em função do desafio específico e o foco a que se pretende dar resposta;\n\nc) A sistematização das ações a desenvolver, considerando as necessidades do território em função do desafio, da dimensão ou função da iniciativa estratégica que lhe está subjacente, demonstrando, nomeadamente, a articulação e não sobreposição com os contratos para o desenvolvimento e coesão territorial;\n\nd) O plano de financiamento, com informação discriminada por fundo financiador e por objetivo estratégico e respetivos objetivos específicos;\n\ne) Os indicadores de realização e de resultado, bem como as respetivas metas, que propiciem a respetiva monitorização;\n\nf) O modelo de governação, incluindo o envolvimento dos atores relevantes;\n\ng) Facultativamente, a lista de operações a apoiar.\n\n4 - Compete à autoridade de gestão financiadora a seleção dos planos, respetivos montantes e condicionantes.\n\n5 - No processo de seleção dos instrumentos territoriais previstos nas alíneas b) e d) do n.º 1 do artigo 33.º são ouvidas, pela autoridade de gestão financiadora, a respetiva CCDR e a Agência, I. P., e, quando pertinente, outros organismos públicos ou peritos externos independentes.\n\n6 - A decisão de aprovação dos planos para cada tipo de instrumento territorial é da responsabilidade das autoridades de gestão dos programas financiadores, devendo incluir:\n\na) Os montantes e o calendário dos financiamentos;\n\nb) Os compromissos assumidos em termos de investimentos, metas e resultados e respetivos calendários;\n\nc) Os instrumentos e mecanismos de governação, participação, prestação de contas, acompanhamento, monitorização, avaliação e auditoria.\n\n7 - No caso dos instrumentos territoriais previstos nas alíneas b) e d) do n.º 1 do artigo 33.º a decisão de aprovação da autoridade de gestão financiadora deve igualmente incluir a identificação das funções ou tarefas de gestão, podendo estas, com exceção da aprovação de operações e validação de despesa, ser exercidas pelos atores regionais, sub-regionais ou locais responsáveis pela implementação do instrumento territorial, mediante acordo escrito a celebrar entre estes e a autoridade de gestão financiadora.\n\n8 - Nos instrumentos territoriais previstos na alínea d) do n.º 1 do artigo 33.º, a celebração do acordo escrito previsto no número anterior não reveste natureza obrigatória.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 165/2026 - Diário da República n.º 156/2026, Série I de 2026-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-2026-1156670555), em vigor a partir de 2026-08-14."
+  },
+  "1205258675": {
+   "fragment_id": "868144133",
+   "type": 11,
+   "heading": "Artigo 14.º — Órgãos das autoridades de gestão",
+   "in_force_from": "2026-12-11",
+   "changed_by": [
+    "Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 226-A/2026 - Diário da República n.º 238/2026, Suplemento, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2026-1203683810), em vigor a partir de 2026-12-11, com efeitos a partir de 2023-02-10.",
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 39/2024 - Diário da República n.º 109/2024, Série I de 2024-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2024-868097436), em vigor a partir de 2024-06-07"
+   ],
+   "markdown": "###### Artigo 14.º — Órgãos das autoridades de gestão\n\n1 - A autoridade de gestão é integrada pelos seguintes órgãos:\n\na) Nos programas temáticos, com exceção do Programa Mar, e nos programas regionais do continente e assistência técnica, comissão diretiva;\n\nb) No Programa Mar, um gestor, um gestor-adjunto e dois coordenadores regionais;\n\nc) Em todos os programas, o secretariado técnico.\n\n2 - A comissão diretiva referida na alínea a) do número anterior é composta:\n\na) Nos programas temáticos e regionais do Norte, do Centro e do Alentejo, por um presidente e por dois vogais executivos, dispondo o presidente de voto de qualidade;\n\nb) No programa de assistência técnica e nos programas regionais de Lisboa e do Algarve por um presidente, por um vogal executivo e por um vogal não executivo, dispondo o presidente de voto de qualidade.\n\n3 - Aos membros executivos das comissões diretivas dos programas temáticos, dos programas regionais do continente, do programa de assistência técnica, bem como ao gestor e ao gestor-adjunto do programa Mar aplica-se o Estatuto do Gestor Público.\n\n4 - Os membros das comissões diretivas das autoridades de gestão dos programas temáticos, o gestor e o gestor-adjunto do Programa Mar são designados através de resolução do Conselho de Ministros, sob proposta dos membros do Governo responsáveis pela coordenação política específica dos programas, referidos nas alíneas a) a c) e e) do n.º 2 do artigo 7.º, sendo os coordenadores regionais do Programa Mar designados pelos órgãos de governo próprio das Regiões Autónomas.\n\n5 - Os presidentes das comissões diretivas das autoridades de gestão dos programas regionais do continente são, por inerência, os presidentes das respetivas CCDR, sendo os vogais designados por resolução do Conselho de Ministros, sob proposta do membro do Governo responsável pela coordenação política específica dos programas regionais do continente referido na alínea d) do n.º 2 do artigo 7.º, e sem prejuízo da competência da Associação Nacional de Municípios Portugueses para propor um dos vogais executivos dos programas do Norte, do Centro e do Alentejo e o vogal não executivo dos programas de Lisboa e do Algarve.\n\n6 - O presidente e o vogal não executivo da comissão diretiva do programa de assistência técnica são por inerência, respetivamente, o presidente e vice-presidente da Agência, I. P., sendo o vogal executivo designado por resolução do Conselho de Ministros, sob proposta do membro do Governo responsável pela gestão global dos programas financiados pelos fundos europeus.\n\n7 - Com exceção dos presidentes das comissões diretivas das autoridades de gestão dos programas regionais do continente e do presidente e do vogal não executivo do programa de assistência técnica e dos coordenadores regionais do Programa Mar, todos os membros das comissões diretivas dos programas, bem como o gestor e o gestor-adjunto do Programa Mar são livremente exonerados por resolução do Conselho de Ministros.\n\n8 - O Conselho de Ministros pode delegar as competências previstas nos n.os 4 a 7 no membro do Governo responsável pela gestão global dos programas financiados pelos fundos europeus e, no caso das autoridades de gestão dos programas temáticos e dos programas regionais do continente, conjuntamente nos membros do Governo responsáveis pela coordenação política específica dos respetivos programas, sendo a designação ou a exoneração efetuadas mediante despacho destes membros do Governo.\n\n9 - O secretariado técnico é criado por resolução do Conselho de Ministros nos termos do n.º 1 do artigo 13.º, que define o número máximo de secretários técnicos e de equipas de projeto por programa, e estabelece a possibilidade de integrar consultores, bem como o respetivo estatuto.\n\n10 - Os secretários técnicos e os coordenadores de equipas de projeto são livremente designados e exonerados pelas comissões diretivas das autoridades de gestão ou, no caso do Programa Mar, pelo gestor deste programa.\n\n11 - Os secretários técnicos, sem prejuízo do disposto no número anterior, são equiparados a cargos de direção intermédia de 1.º grau e, para efeitos remuneratórios, equiparados a cargos de direção superior de 2.º grau.\n\n12 - Os coordenadores de equipas de projeto dos secretariados técnicos podem, dentro dos limites fixados na resolução do Conselho de Ministros referida no n.º 1 do artigo 13.º, e para efeitos remuneratórios e nos termos definidos por deliberação da respetiva comissão diretiva:\n\na) Ser equiparados a cargos de direção intermédia de 1.º grau;\n\nb) Ser definida uma percentagem da remuneração base e das despesas de representação do cargo de direção superior de 2.º grau; ou\n\nc) Ser posicionados em nível remuneratório da tabela de remuneração única.\n\n13 - O secretariado técnico funciona sob a responsabilidade da comissão diretiva dos programas, ou, no caso do Programa Mar, sob responsabilidade do respetivo gestor.\n\n14 - Na organização e no funcionamento das autoridades de gestão deve ser especialmente assegurada a prevenção de eventuais conflitos de interesse, bem como o respeito pelas regras relativas à acumulação de funções, tendo designadamente em conta as disposições do Código do Procedimento Administrativo.\n\n> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 226-A/2026 - Diário da República n.º 238/2026, Suplemento, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2026-1203683810), em vigor a partir de 2026-12-11, com efeitos a partir de 2023-02-10.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 39/2024 - Diário da República n.º 109/2024, Série I de 2024-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2024-868097436), em vigor a partir de 2024-06-07"
+  },
+  "1205258875": {
+   "fragment_id": "868172292",
+   "type": 11,
+   "heading": "Artigo 59.º — Autoridade de gestão no continente",
+   "in_force_from": "2026-12-11",
+   "changed_by": [
+    "Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 226-A/2026 - Diário da República n.º 238/2026, Suplemento, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2026-1203683810), em vigor a partir de 2026-12-11, com efeitos a partir de 2023-02-10.",
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 40/2026 - Diário da República n.º 31/2026, Série I de 2026-02-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2026-1049254412), em vigor a partir de 2026-02-18"
+   ],
+   "markdown": "###### Artigo 59.º — Autoridade de gestão no continente\n\n1 - A autoridade de gestão PEPAC no continente é uma estrutura de missão criada por Resolução do Conselho de Ministros, nos termos do artigo 28.º da Lei n.º 4/2004, de 15 de janeiro, na sua redação atual.\n\n2 - A autoridade de gestão PEPAC no continente tem a seguinte composição:\n\na) Comissão diretiva, composta por um presidente e por três vogais, tendo o presidente voto de qualidade;\n\nb) Comissão de gestão;\n\nc) Secretariado técnico.\n\n3 - Os membros da comissão diretiva são designados por resolução do Conselho de Ministros, sob proposta do membro do Governo responsável pela área da agricultura.\n\n4 - Aos membros da comissão diretiva é aplicável o estatuto do gestor público.\n\n5 - Os membros da comissão diretiva são livremente exonerados por resolução do Conselho de Ministros.\n\n6 - O Conselho de Ministros pode delegar as competências previstas nos n.os 3 e 5 no membro do Governo responsável pela área da agricultura, sendo a designação ou a exoneração efetuadas mediante despacho deste membro do Governo.\n\n7 - São competências do presidente da comissão diretiva as previstas n.º 1 do artigo 16.º com as devidas adaptações, podendo as mesmas ser delegadas nos demais membros da comissão diretiva.\n\n8 - Os membros da comissão de gestão são por inerência os vice-presidentes das CCDR, responsáveis pela área da agricultura e pescas e um membro do conselho diretivo do Instituto da Conservação da Natureza e das Florestas, I. P., sem que tenham direito a qualquer remuneração, abono ou senha de presença.\n\n9 - O secretariado técnico é criado nos termos previstos no n.º 9 do artigo 14.º e funciona sob a responsabilidade da comissão diretiva\n\n10 - Os secretários técnicos e os coordenadores de equipas de projeto são designados nos termos previstos no n.º 10 do artigo 14.º\n\n11 - Aos secretários técnicos aplica-se o previsto no n.º 11 do artigo 14.º\n\n12 - Aplica-se à organização e funcionamento da autoridade de gestão PEPAC o estabelecido no n.º 13 do artigo 14.º\n\n13 - Dos atos praticados pela autoridade de gestão PEPAC no continente não cabe recurso administrativo.\n\n> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 226-A/2026 - Diário da República n.º 238/2026, Suplemento, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2026-1203683810), em vigor a partir de 2026-12-11, com efeitos a partir de 2023-02-10.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 40/2026 - Diário da República n.º 31/2026, Série I de 2026-02-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2026-1049254412), em vigor a partir de 2026-02-18"
   }
  }
 }

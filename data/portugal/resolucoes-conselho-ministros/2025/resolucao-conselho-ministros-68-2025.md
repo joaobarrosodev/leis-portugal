@@ -43,11 +43,11 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2025-09-11'
+  consolidation_date: '2026-12-20'
 version_history:
   file: resolucao-conselho-ministros-68-2025.versoes.json
-  count: 2
-  source_lastmod: '2025-09-10'
+  count: 3
+  source_lastmod: '2026-11-27'
   versions:
   - date: '2025-03-19'
     amending: null
@@ -58,6 +58,11 @@ version_history:
     amending_title: Resolução do Conselho de Ministros n.º 139/2025
     changes:
     - Altera Diploma
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/resolconsmin/68/2025/p/cons/20250910/pt/html
@@ -72,19 +77,19 @@ source:
   metadata_url: https://data.dre.pt/eli/resolconsmin/68/2025/p/cons/20250910/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/resolucao-conselho-ministros/2025-911649978
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/resolucao-conselho-ministros/2025-911649978
-  retrieved_at: '2026-10-22T13:33:21Z'
+  retrieved_at: '2026-12-20T10:04:57Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
-  source_modified_at: '2025-09-10T00:00:00Z'
+  source_modified_at: '2026-11-27T00:00:00Z'
 integrity:
-  source_sha256: bf7778a981b930469212a75c27d2347dfc93172bace083570809205a9aae95cb
+  source_sha256: a1cfed56ec1e2a42635d3c17b01299e9e528e2d3735091c859a22cafbca770b7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:33:21Z'
-  notes: 2 versão(ões); histórico completo em resolucao-conselho-ministros-68-2025.versoes.json.
+  generated_at: '2026-12-20T10:04:57Z'
+  notes: 3 versão(ões); histórico completo em resolucao-conselho-ministros-68-2025.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -153,14 +158,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:33:21Z'
+  checked_at: '2026-12-20T10:04:57Z'
   warnings: []
   errors: []
 ---
 
 # Resolução do Conselho de Ministros n.º 68/2025
-
-Resolução do Conselho de Ministros n.º 68/2025
 
 O Programa do XXIV Governo Constitucional estabeleceu como objetivo a universalidade e a gratuitidade da educação pré-escolar, sendo mobilizáveis os setores público, privado, cooperativo e social, incluindo as instituições particulares de solidariedade social (IPSS). O acesso à educação pré-escolar é uma condição essencial para a promoção da igualdade de oportunidades no percurso escolar dos alunos, conforme resulta do disposto do artigo 74.º da Constituição.
 
@@ -186,7 +189,7 @@ Assim:
 
 Nos termos da alínea e) do n.º 1 do artigo 17.º e do n.º 1 do artigo 22.º do Decreto-Lei n.º 197/99, de 8 de junho, na sua redação atual, da alínea a) do n.º 1 do artigo 6.º da Lei n.º 8/2012, de 21 de fevereiro, na sua redação atual, do n.º 1 do artigo 11.º do Decreto-Lei n.º 127/2012, de 21 de junho, na sua redação atual, dos artigos 44.º e 46.º do Código do Procedimento Administrativo, aprovado em anexo ao Decreto-Lei n.º 4/2015, de 7 de janeiro, na sua redação atual, do artigo 8.º e do n.º 4 do artigo 9.º do Estatuto do Ensino Particular e Cooperativo de nível não superior, aprovado em anexo ao Decreto-Lei n.º 152/2013, na sua redação atual, do n.º 3 do artigo 3.º e das alíneas a) e c) do artigo 20.º do Decreto-Lei n.º 147/97, de 11 de junho, e da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Autorizar a realização da despesa relativa aos apoios decorrentes da celebração de contratos com estabelecimentos particulares, cooperativos e sociais e de acordos de colaboração com municípios para implementação de soluções temporárias conforme previsto no n.º 3, no âmbito da educação pré-escolar, para os anos letivos de 2025-2026, de 2026-2027 e de 2027-2028, até ao montante global máximo de € 42 500 000,00, isento do imposto sobre o valor acrescentado.
+1 - Autorizar a Agência para a Gestão do Sistema Educativo, I. P., a realizar despesa relativa aos apoios decorrentes da celebração de contratos com estabelecimentos particulares, cooperativos e sociais e de acordos de colaboração com municípios para implementação de soluções temporárias conforme previsto no n.º 4, no âmbito da educação pré-escolar, para os anos letivos de 2025/2026, de 2026/2027 e de 2027/2028, até ao montante global máximo de 42 500 000,00 €, isento do imposto sobre o valor acrescentado.
 
 2 - Determinar que os encargos financeiros resultantes dos contratos referidos no número anterior não podem exceder, em cada ano económico, os seguintes montantes:
 
@@ -198,13 +201,21 @@ c) 2027 - € 13 000 000,00;
 
 d) 2028 - € 9 000 000,00.
 
-3 - Estabelecer que, a título excecional, no ano letivo de 2025-2026, o montante referido na alínea a) do número anterior inclui um incentivo à abertura de salas no valor de € 15 000,00, por sala, até ao montante global máximo de € 3 000 000,00, podendo o mesmo ser pago no ano de 2026, no caso de não ser possível o pagamento no ano de 2025, e que os montantes da alínea a) e b) do número anterior incluem despesas na instalação e aluguer de monoblocos ou soluções temporárias semelhantes até ao valor máximo de € 42 000,00 por sala, por parte de municípios.
+3 - Estabelecer que os montantes referidos nas alíneas a), b) e c) do número anterior incluem um incentivo à abertura de salas no valor de 15 000,00 €, por sala, por ano, cujo montante global máximo não pode exceder, em cada ano económico, 3 000 000,00 €.
 
-4 - Determinar que os encargos financeiros resultantes dos contratos referidos no n.º 1 são satisfeitos por conta das verbas adequadas inscritas e a inscrever, na fonte de financiamento 311 - receitas de impostos, no orçamento do Instituto de Gestão Financeira da Educação, I. P.
+4 - Estabelecer que os montantes referidos nos n.ºs 1 e 2 incluem os encargos com as despesas de instalação e aluguer, por parte dos municípios, de monoblocos ou soluções temporárias semelhantes, até ao valor máximo de 42 000,00 €, por sala, por ano.
 
-5 - Delegar, com a faculdade de subdelegação, no membro do Governo responsável pela área da educação a competência para a prática de todos os atos subsequentes a realizar no âmbito previsto na presente resolução.
+5 - Determinar que os encargos financeiros resultantes da presente resolução são satisfeitos por conta das verbas adequadas inscritas e a inscrever na fonte de financiamento 311 - receitas de impostos, no orçamento da Agência para a Gestão do Sistema Educativo, I. P., não havendo lugar, para este efeito, a qualquer reforço orçamental com recurso à dotação provisional ou a outras dotações centralizadas do Ministério das Finanças, nem ao Capítulo 60, gerido pela Entidade do Tesouro e Finanças, durante a execução orçamental.
 
-6 - Determinar que a presente resolução entra em vigor no dia seguinte ao da sua publicação.
+6 - Estabelecer que a assunção dos encargos financeiros plurianuais decorrentes da presente resolução não constitui fundamento para a atribuição de plafond adicional referente aos anos de 2027 e de 2028.
+
+7 - Delegar, com a faculdade de subdelegação, no membro do Governo responsável pela área da educação a competência para a prática de todos os atos subsequentes a realizar no âmbito previsto na presente resolução.
+
+8 - Determinar que a presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 228/2026 - Diário da República n.º 229/2026, Série I de 2026-11-25](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/228-2026-1197651243), com efeitos a partir de 2026-11-11.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 139/2025 - Diário da República n.º 174/2025, Série I de 2025-09-10](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/139-2025-934744201), em vigor a partir de 2025-09-11
 
 Presidência do Conselho de Ministros, 10 de março de 2025. - O Primeiro-Ministro, Luís Montenegro.
 

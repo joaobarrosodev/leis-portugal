@@ -1,0 +1,52 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:890699328:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/despacho/2024-1195643475",
+ "dre_path": "/dr/detalhe/despacho/12005-2024-890699328",
+ "source_lastmod": "2026-11-17",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1195643675",
+    "1195643875",
+    "1195648775"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1195643675": {
+   "fragment_id": "1195643575",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "Declaração de utilidade pública\n\nNo exercício das competências previstas na alínea a) do n.º 1 do artigo 14.º do Código das Expropriações, aprovado pela Lei n.º 168/99, de 18 de setembro, e para os efeitos previstos no n.º 1 do artigo 1.º, no artigo 3.º e no n.º 1 do artigo 13.º, todos do Código das Expropriações, a pedido do Município de Matosinhos, declaro a utilidade pública da expropriação da parcela identificada nas informações n.<sup>os</sup> I-000270-2024 e I000486-2024, respetivamente de 10 de abril de 2024 e 16 de julho de 2024, da Direção-Geral das Autarquias Locais, necessária no âmbito da \"Unidade de Execução da Área Urbana Disponível a Consolidar - AUDAC 150 (Seixo)/Parcela 1\", com os fundamentos de facto e de direito aí expostos e tendo em consideração os documentos constantes do processo n.º 13.003.24/DAJ, daquela Direção-Geral."
+  },
+  "1195643875": {
+   "fragment_id": "1195643775",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "3 de outubro de 2024. - O Ministro Adjunto e da Coesão Territorial, Manuel Castro Almeida.\n\n318195625"
+  },
+  "1195648775": {
+   "fragment_id": "1195643975",
+   "type": 14,
+   "heading": "Anexo",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a Anexo do/a [Declaração de Retificação n.º 882/2024/2 - Diário da República n.º 209/2024, Série II de 2024-10-28](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/882-2024-893675940), com efeitos a partir de 2024-10-11."
+   ],
+   "markdown": "## Anexo\n\n| ![A imagem não se encontra disponível.](https://dre.pt/application/file/893676019) |\n| --- |\n\n> Retificado pelo/a Anexo do/a [Declaração de Retificação n.º 882/2024/2 - Diário da República n.º 209/2024, Série II de 2024-10-28](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/882-2024-893675940), com efeitos a partir de 2024-10-11."
+  }
+ },
+ "unavailable_dates": [
+  "2024-10-11"
+ ]
+}

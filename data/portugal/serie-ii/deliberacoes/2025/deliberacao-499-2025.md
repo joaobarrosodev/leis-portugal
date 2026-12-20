@@ -36,10 +36,24 @@ legal_status_basis:
 notes: []
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: deliberacao-499-2025.versoes.json
+  count: 2
+  source_lastmod: '2026-11-25'
+  versions:
+  - date: '2025-04-04'
+    amending: null
+    amending_title: null
+    changes: []
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: null
@@ -52,20 +66,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/deliberacao/499-2025-913781393
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/deliberacao/499-2025-913781393
-  consolidated_url: null
-  retrieved_at: '2026-10-26T12:20:31Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/deliberacao/2025-1198050275
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/deliberacao/2025-1198050275
+  retrieved_at: '2026-12-20T10:03:22Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-11-25T00:00:00Z'
 integrity:
-  source_sha256: 58db7af5a8b925b611f3583930d42627e6a9a3b8dbdc15428533b2ca501a586f
+  source_sha256: 81080b37d9f15c38c578458a0c016a11f6976e0a723761d008bc96b3ae4d548c
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-26T12:20:31Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:03:22Z'
+  notes: 2 versão(ões); histórico completo em deliberacao-499-2025.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -193,13 +208,13 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-26T12:20:31Z'
+  checked_at: '2026-12-20T10:03:22Z'
   warnings: []
   errors: []
 ---
@@ -208,7 +223,7 @@ validation:
 
 Faz-se pública a seguinte deliberação, de 27 de março de 2025, do Conselho Diretivo do Instituto da Conservação da Natureza e das Florestas, I. P. (ICNF, I. P.):
 
-Ao abrigo das competências próprias do Conselho Diretivo do Instituto da Conservação da Natureza e das Florestas, I. P. (ICNF, I. P.), previstas no artigo 6.º do [Decreto-Lei n.º 43/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2019-121712773), de 29 de março e no artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, ambos na sua atual redação, no uso da faculdade concedida pelo Despacho n.º 3266/2025, de 13 de março, de subdelegação de competências do Secretário de Estado das Florestas, publicado no Diário da República, 2.ª série, n.º 51, de 13 de março de 2024, nos termos dos artigos 44.º a 48.º do Código do Procedimento Administrativo, sem prejuízo das competências reservadas no Conselho Diretivo nos termos da lei ou da presente deliberação, das competências próprias do Presidente, das competências dos diretores regionais de conservação da natureza e florestas estabelecidas nos n.os6 e 7 do artigo 6.º do referido [Decreto-Lei n.º 43/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2019-121712773), de 29 de março, na sua redação atual e das competências próprias dos titulares de cargos de direção intermédia, delega e subdelega nos membros do Conselho Diretivo, constituído pelo presidente, o mestre Nuno Miguel Soares Banza, pelo vice-presidente, o licenciado Paulo Jorge de Melo Chaves e Mendes Salsa e pelos vogais, o licenciado Nuno Miguel Figueiredo e Silva de Sousa Sequeira Gama, a mestre Sandra Albertina da Silva Nogueira Rodrigues Vinhais Sarmento, o licenciado Paulo Jorge Farinha Luís, o licenciado Carlos Alberto Marcelino de Albuquerque, o Prof. Doutor José Manuel Godinho Calado e o mestre Carlos Augusto Caimoto Amaral Ludovico, nos termos seguintes:
+Ao abrigo das competências próprias do Conselho Diretivo do Instituto da Conservação da Natureza e das Florestas, I. P. (ICNF, I. P.), previstas no artigo 6.º do Decreto-Lei n.º 43/2019, de 29 de março e no artigo 21.º da Lei n.º 3/2004, de 15 de janeiro, ambos na sua atual redação, no uso da faculdade concedida pelo Despacho n.º 3266/2025, de 13 de março, de subdelegação de competências do Secretário de Estado das Florestas, publicado no Diário da República, 2.ª série, n.º 51, de 13 de março de 2024, nos termos dos artigos 44.º a 48.º do Código do Procedimento Administrativo, sem prejuízo das competências reservadas no Conselho Diretivo nos termos da lei ou da presente deliberação, das competências próprias do Presidente, das competências dos diretores regionais de conservação da natureza e florestas estabelecidas nos n.os 6 e 7 do artigo 6.º do referido Decreto-Lei n.º 43/2019, de 29 de março, na sua redação atual e das competências próprias dos titulares de cargos de direção intermédia, delega e subdelega nos membros do Conselho Diretivo, constituído pelo presidente, o mestre Nuno Miguel Soares Banza, pelo vice-presidente, o licenciado Paulo Jorge de Melo Chaves e Mendes Salsa e pelos vogais, o licenciado Nuno Miguel Figueiredo e Silva de Sousa Sequeira Gama, a mestre Sandra Albertina da Silva Nogueira Rodrigues Vinhais Sarmento, o licenciado Paulo Jorge Farinha Luís, o licenciado Carlos Alberto Marcelino de Albuquerque, o Prof. Doutor José Manuel Godinho Calado e o mestre Carlos Augusto Caimoto Amaral Ludovico, nos termos seguintes:
 
 1 - Reserva no Conselho Diretivo do ICNF, I. P., as seguintes competências:
 
@@ -246,17 +261,17 @@ p) Aprovar os planos anuais e plurianuais de atividades e assegurar a respetiva 
 
 q) Autorizar a submissão de candidaturas do ICNF, I. P., aos diversos programas nacionais e europeus de apoio;
 
-r) Autorizar, em matéria de deslocações em serviço público, as despesas relativas às situações previstas no n.º 2 do artigo 33.º do [Decreto-Lei n.º 106/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-1998-176328), de 24 de abril, e no n.º 2 do artigo 5.º do [Decreto-Lei n.º 192/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1995-484656), de 28 de julho, conjugado com a [Resolução do Conselho de Ministros n.º 51/2006](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/51-2006-660728), de 5 de maio, todos na sua redação atual;
+r) Autorizar, em matéria de deslocações em serviço público, as despesas relativas às situações previstas no n.º 2 do artigo 33.º do Decreto-Lei n.º 106/98, de 24 de abril, e no n.º 2 do artigo 5.º do Decreto-Lei n.º 192/95, de 28 de julho, conjugado com a Resolução do Conselho de Ministros n.º 51/2006, de 5 de maio, todos na sua redação atual;
 
-s) Conceder a equiparação a bolseiro no País, nos termos do disposto no artigo 1.º do [Decreto-Lei n.º 272/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1988-378095), de 3 de agosto, que disciplina o regime que possibilita aos funcionários e agentes da Administração Pública que requeiram a equiparação a bolseiro para a frequência de curso e estágios;
+s) Conceder a equiparação a bolseiro no País, nos termos do disposto no artigo 1.º do Decreto-Lei n.º 272/88, de 3 de agosto, que disciplina o regime que possibilita aos funcionários e agentes da Administração Pública que requeiram a equiparação a bolseiro para a frequência de curso e estágios;
 
 t) Autorizar nos termos da lei a consolidação da mobilidade na categoria e intercarreiras;
 
-u) Autorizar, para os trabalhadores com vínculo de emprego público, que a prestação de trabalho suplementar ultrapasse os limites legalmente estabelecidos em circunstâncias excecionais e delimitadas no tempo, nos termos da alínea b) do n.º 3 do artigo 120.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual;
+u) Autorizar, para os trabalhadores com vínculo de emprego público, que a prestação de trabalho suplementar ultrapasse os limites legalmente estabelecidos em circunstâncias excecionais e delimitadas no tempo, nos termos da alínea b) do n.º 3 do artigo 120.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela Lei n.º 35/2014, de 20 de junho, na sua redação atual;
 
-v) Autorizar o uso de telemóvel, nos termos do disposto no n.º 6 da [Resolução do Conselho de Ministros n.º 112/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/112-2002-173075), de 24 de agosto;
+v) Autorizar o uso de telemóvel, nos termos do disposto no n.º 6 da Resolução do Conselho de Ministros n.º 112/2002, de 24 de agosto;
 
-w) Em matéria disciplinar, relativamente aos processos determinados ou instaurados pelo Secretário de Estado das Florestas, as competências previstas no n.º 1 do artigo 205.º, no n.º 1 do artigo 211.º, no n.º 2 do artigo 219.º, nos n.os1 e 2 do artigo 220.º e no n.º 2 do artigo 222.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual e, no mesmo âmbito, nomear instrutores quando não sejam designados no despacho que ordenar os respetivos processos;
+w) Em matéria disciplinar, relativamente aos processos determinados ou instaurados pelo Secretário de Estado das Florestas, as competências previstas no n.º 1 do artigo 205.º, no n.º 1 do artigo 211.º, no n.º 2 do artigo 219.º, nos n.os 1 e 2 do artigo 220.º e no n.º 2 do artigo 222.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela Lei n.º 35/2014, de 20 de junho, na sua redação atual e, no mesmo âmbito, nomear instrutores quando não sejam designados no despacho que ordenar os respetivos processos;
 
 x) Decidir os processos disciplinares, de inquérito e sindicância, nos termos da lei;
 
@@ -276,17 +291,17 @@ b) Promover a coerência, uniformização e simplificação de processos e proce
 
 c) Dirigir e coordenar a atividade de natureza operacional e de cumprimento de prazos e formalidades legais, dos serviços sob a sua responsabilidade, que não comportem uma decisão de investimento;
 
-d) Aprovar o parecer vinculativo sobre o plano municipal de defesa da floresta contra incêndios (PMDFCI), previsto no n.º 2 do artigo 10.º do [Decreto-Lei n.º 124/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2006-358491), de 28 de junho, na sua atual redação;
+d) Aprovar o parecer vinculativo sobre o plano municipal de defesa da floresta contra incêndios (PMDFCI), previsto no n.º 2 do artigo 10.º do Decreto-Lei n.º 124/2006, de 28 de junho, na sua atual redação;
 
-e) Autorizar, nos termos do artigo 5.º do [Decreto-Lei n.º 181/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/181-2015-70133815), de 18 de agosto, a dispensa do cumprimento de alguns requisitos previstos no artigo 4.º do mesmo diploma, no caso de resinagem abrangida em projetos de investigação científica, por entidades reconhecidas para o efeito;
+e) Autorizar, nos termos do artigo 5.º do Decreto-Lei n.º 181/2015, de 18 de agosto, a dispensa do cumprimento de alguns requisitos previstos no artigo 4.º do mesmo diploma, no caso de resinagem abrangida em projetos de investigação científica, por entidades reconhecidas para o efeito;
 
-f) Em matéria de produção e comercialização de materiais florestais de reprodução, exercer as competências previstas na alínea a) do n.º 4 do artigo 12.º e no artigo 14.º do [Decreto-Lei n.º 205/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2003-505211), de 12 de setembro, na sua redação atual;
+f) Em matéria de produção e comercialização de materiais florestais de reprodução, exercer as competências previstas na alínea a) do n.º 4 do artigo 12.º e no artigo 14.º do Decreto-Lei n.º 205/2003, de 12 de setembro, na sua redação atual;
 
-g) Aprovar os planos de gestão florestal de explorações florestais privadas, nos termos do artigo 21.º do [Decreto-Lei n.º 16/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-2009-397359), de 14 de janeiro, na sua atual redação;
+g) Aprovar os planos de gestão florestal de explorações florestais privadas, nos termos do artigo 21.º do Decreto-Lei n.º 16/2009, de 14 de janeiro, na sua atual redação;
 
-h) Aprovar os programas de compensação respeitantes à redução dos povoamentos com Eucalyptus spp., nas áreas classificadas, a que se refere o artigo 3.º-B do [Decreto-Lei n.º 96/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2013-498122), de 19 de julho, na sua redação atual;
+h) Aprovar os programas de compensação respeitantes à redução dos povoamentos com Eucalyptus spp., nas áreas classificadas, a que se refere o artigo 3.º-B do Decreto-Lei n.º 96/2013, de 19 de julho, na sua redação atual;
 
-i) Aprovar os planos de controlo previstos no [Decreto-Lei n.º 276/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/276-2001-626241), de 17 de outubro, na sua redação atual, ouvida a autoridade sanitária veterinária nacional;
+i) Aprovar os planos de controlo previstos no Decreto-Lei n.º 276/2001, de 17 de outubro, na sua redação atual, ouvida a autoridade sanitária veterinária nacional;
 
 j) Assegurar o licenciamento de parques zoológicos, nomeadamente jardins zoológicos, delfinários, aquários, oceanários, reptilários, parques ornitológicos e parques safari ou outras instalações similares, assim como dos centros de recolha, reservas e viveiros de fauna cinegética;
 
@@ -302,11 +317,11 @@ i) Suspender ou cancelar as licenças, autorizações e certificações concedid
 
 ii) Ordenar a cessação temporária de atividades, a imobilização de equipamentos ou o encerramento de instalações nos termos da lei, enquanto se mantiver a situação de incumprimento ou infração;
 
-o) No âmbito do regime de proteção e conservação do Lobo-ibérico, licenciar atos e atividades nos termos do n.º 6 do artigo 5.º e do artigo 6.º do [Decreto-Lei n.º 54/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2016-75195061), de 25 de agosto e reconhecer o direito à indemnização dos danos causados em animais, nos termos do n.º 4 do artigo 9.º conjugado com o artigo 8.º do referido diploma e do artigo 9.º da Portaria n.º 335/2017, de 6 de novembro;
+o) No âmbito do regime de proteção e conservação do Lobo-ibérico, licenciar atos e atividades nos termos do n.º 6 do artigo 5.º e do artigo 6.º do Decreto-Lei n.º 54/2016, de 25 de agosto e reconhecer o direito à indemnização dos danos causados em animais, nos termos do n.º 4 do artigo 9.º conjugado com o artigo 8.º do referido diploma e do artigo 9.º da Portaria n.º 335/2017, de 6 de novembro;
 
-p) Exercer as competências da autoridade administrativa principal nacional da CITES, a que se referem os n.os2 e 3 do artigo 4.º, o n.º 2 do artigo 21.º e o n.º 6 do artigo 30.º do [Decreto-Lei n.º 121/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2017-108185253), de 20 de setembro;
+p) Exercer as competências da autoridade administrativa principal nacional da CITES, a que se referem os n.os 2 e 3 do artigo 4.º, o n.º 2 do artigo 21.º e o n.º 6 do artigo 30.º do Decreto-Lei n.º 121/2017, de 20 de setembro;
 
-q) Exercer as competências estabelecidas nos artigos 5.º, 12.º, 13.º, 21.º e 37.º do [Decreto-Lei n.º 92/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2019-123025739), de 10 de julho, que estabelece o regime jurídico aplicável ao controlo, à detenção, à introdução na natureza e ao repovoamento de espécies exóticas;
+q) Exercer as competências estabelecidas nos artigos 5.º, 12.º, 13.º, 21.º e 37.º do Decreto-Lei n.º 92/2019, de 10 de julho, que estabelece o regime jurídico aplicável ao controlo, à detenção, à introdução na natureza e ao repovoamento de espécies exóticas;
 
 r) Coordenar, planear e avaliar a atividade de fiscalização e de vigilância da competência do ICNF, I. P., bem como assegurar a interligação com as restantes entidades com competência fiscalizadora no domínio da conservação da natureza e das florestas e recursos florestais;
 
@@ -336,17 +351,17 @@ ii) Autorizar a adjudicação no âmbito dos procedimentos de alienação de mat
 
 iii) Autorizar, nos termos da lei, através do fundo de maneio e conforme a orientação de serviço em vigor, a realização de despesas com aquisição de bens e serviços de uso corrente, de caráter imprevisível e urgente;
 
-iv) Autorizar a emissão e a movimentação de meios de pagamento nos termos do n.º 1 do artigo 29.º do [Decreto-Lei n.º 155/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1992-275619), de 28 de julho, na sua atual redação;
+iv) Autorizar a emissão e a movimentação de meios de pagamento nos termos do n.º 1 do artigo 29.º do Decreto-Lei n.º 155/92, de 28 de julho, na sua atual redação;
 
 v) Movimentar as contas bancárias tituladas pelo ICNF, I. P., junto da Agência de Gestão da Tesouraria e da Dívida Pública - IGCP, E. P. E., ou, em casos excecionais autorizados, em outras instituições bancárias, bem como sacar e endossar cheques, emitir ordens de transferência e, em geral, assinar e praticar tudo o que necessário for à movimentação dessas contas;
 
 vi) Gerir o património próprio e afeto ao ICNF, I. P.;
 
-vii) Determinar a abertura de processos de inquérito referentes a sinistros ocorridos com máquinas pesadas e viaturas do parque de veículos do Estado (PVE), designar os respetivos inquiridores e determinar a prática dos atos decorrentes dos mesmos nos termos do n.º 1 do artigo 14.º do [Decreto-Lei n.º 170/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-2008-453538), de 26 de agosto, na sua atual redação;
+vii) Determinar a abertura de processos de inquérito referentes a sinistros ocorridos com máquinas pesadas e viaturas do parque de veículos do Estado (PVE), designar os respetivos inquiridores e determinar a prática dos atos decorrentes dos mesmos nos termos do n.º 1 do artigo 14.º do Decreto-Lei n.º 170/2008, de 26 de agosto, na sua atual redação;
 
-v) Autorizar a abertura de processos de inquérito e sindicância e designar os inquiridores e sindicantes nos termos do artigo 229.º da Lei Geral do Trabalho em Funções Públicas (LTFP), aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na redação em vigor;
+v) Autorizar a abertura de processos de inquérito e sindicância e designar os inquiridores e sindicantes nos termos do artigo 229.º da Lei Geral do Trabalho em Funções Públicas (LTFP), aprovada pela Lei n.º 35/2014, de 20 de junho, na redação em vigor;
 
-w) Designar, nos termos dos n.os2 e 4 do artigo 55.º do Código do Procedimento Administrativo, os responsáveis pelo procedimento administrativo nas áreas, matérias e serviços sob a sua responsabilidade;
+w) Designar, nos termos dos n.os 2 e 4 do artigo 55.º do Código do Procedimento Administrativo, os responsáveis pelo procedimento administrativo nas áreas, matérias e serviços sob a sua responsabilidade;
 
 x) Praticar os demais atos de gestão decorrentes da aplicação dos estatutos do ICNF, I. P., bem como os necessários à prossecução das suas atribuições e ao bom funcionamento dos serviços, salvo quando expressamente delegados ou subdelegados noutro membro do Conselho Diretivo ou da sua competência reservada.
 
@@ -370,19 +385,19 @@ vii) Solicitar ao Ministério Público, quando necessário, o apoio e a represen
 
 b) Desenvolver as ações necessárias ao exercício das funções de ponto focal nacional do Protocolo de Nagoia à Convenção sobre a Diversidade Biológica, relativo ao acesso aos recursos genéticos e à partilha justa e equitativa dos benefícios decorrentes da sua utilização e das funções decorrentes da aplicação nacional do Regulamento (UE) n.º 511/2014, do Parlamento Europeu e do Conselho, de 16 de abril de 2014, que assegura a conformidade da utilização dos recursos genéticos na União Europeia com o referido Protocolo;
 
-c) Aprovar o programa de recuperação a que se refere o artigo 14.º do [Decreto-Lei n.º 96/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2013-498122), de 19 de julho, na sua redação atual;
+c) Aprovar o programa de recuperação a que se refere o artigo 14.º do Decreto-Lei n.º 96/2013, de 19 de julho, na sua redação atual;
 
 d) Decidir o reconhecimento entidades de gestão florestal (EGF) e das unidades de gestão florestal (UGF), bem com a sua manutenção e revogação nos termos da lei;
 
-e) Decidir a criação e o reconhecimento e aprovar a transferência da titularidade das equipas de sapadores florestais nos termos dos artigos 11.º, 12.º e 13.º do [Decreto-Lei n.º 8/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2017-105727475), de 9 de janeiro, na sua redação atual, que estabelece o regime jurídico aplicável à criação e funcionamento das equipas de sapadores florestais no território continental português e regulamenta os apoios à sua atividade;
+e) Decidir a criação e o reconhecimento e aprovar a transferência da titularidade das equipas de sapadores florestais nos termos dos artigos 11.º, 12.º e 13.º do Decreto-Lei n.º 8/2017, de 9 de janeiro, na sua redação atual, que estabelece o regime jurídico aplicável à criação e funcionamento das equipas de sapadores florestais no território continental português e regulamenta os apoios à sua atividade;
 
 f) Aprovar a credenciação de técnico em fogo controlado e de operacional de queima, bem como a renovação, a suspensão e a revogação das credenciações, o reconhecimento de cursos de fogo controlado e a gestão e a atualização da bolsa nacional de formadores em fogo controlado, nos termos estabelecidos nos artigos 5.º, 8.º, 9.º, 10.º, 11.º, 25.º, 27.º e 28.º do Regulamento do Fogo Técnico, aprovado em anexo ao Despacho n.º 7511/2014, de 9 de junho;
 
-g) Em matéria de caça, das atividades cinegéticas e das condições do seu exercício, as competências previstas no n.º 1 do artigo 16.º da Lei de Bases Gerais da Caça, aprovada pela [Lei n.º 173/99](https://diariodarepublica.pt/dr/detalhe/lei/173-1999-558207), de 21 de setembro, na sua redação atual, bem como as estabelecidas no artigo 18.º, no n.º 2 do artigo 22.º, nos n.os1 e 3 do artigo 24.º, no n.º 1 do artigo 26.º, no n.º 7 do artigo 29.º, nos n.os1 e 2 do artigo 30.º, no artigo 40.º, no n.º 5 do artigo 45.º, no artigo 46.º, no n.º 8 do artigo 48.º, no n.º 1, alíneas a) e c), e no n.º 2 do artigo 50.º, nas alíneas a) e b) do n.º 1 do artigo 51.º, na alínea e) do n.º 1 e na alínea b) do n.º 2 do artigo 52.º, nos n.os1 e 6 do artigo 54.º, no artigo 60.º, no n.º 4 do artigo 106.º, no n.º 1 do artigo 118.º, no n.º 3 do artigo 120.º e no n.º 3 do artigo 157.º, todos do [Decreto-Lei n.º 202/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2004-480704), de 18 de agosto, na sua redação atual;
+g) Em matéria de caça, das atividades cinegéticas e das condições do seu exercício, as competências previstas no n.º 1 do artigo 16.º da Lei de Bases Gerais da Caça, aprovada pela Lei n.º 173/99, de 21 de setembro, na sua redação atual, bem como as estabelecidas no artigo 18.º, no n.º 2 do artigo 22.º, nos n.os 1 e 3 do artigo 24.º, no n.º 1 do artigo 26.º, no n.º 7 do artigo 29.º, nos n.os 1 e 2 do artigo 30.º, no artigo 40.º, no n.º 5 do artigo 45.º, no artigo 46.º, no n.º 8 do artigo 48.º, no n.º 1, alíneas a) e c), e no n.º 2 do artigo 50.º, nas alíneas a) e b) do n.º 1 do artigo 51.º, na alínea e) do n.º 1 e na alínea b) do n.º 2 do artigo 52.º, nos n.os 1 e 6 do artigo 54.º, no artigo 60.º, no n.º 4 do artigo 106.º, no n.º 1 do artigo 118.º, no n.º 3 do artigo 120.º e no n.º 3 do artigo 157.º, todos do Decreto-Lei n.º 202/2004, de 18 de agosto, na sua redação atual;
 
-h) Em matéria de atividades piscícolas nas águas interiores e das condições do seu exercício, as competências para a criação e a extinção de zonas de proteção (ZP), de zonas de pesca lúdica (ZPL) e de zonas de pesca profissional (ZPP) a que se referem o artigo 18.º, o n.º 1 do artigo 34.º, o n.º 2 do artigo 44.º e o n.º 1 do artigo 45.º do [Decreto-Lei n.º 112/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2017-108107541), de 6 de setembro, na sua redação atual;
+h) Em matéria de atividades piscícolas nas águas interiores e das condições do seu exercício, as competências para a criação e a extinção de zonas de proteção (ZP), de zonas de pesca lúdica (ZPL) e de zonas de pesca profissional (ZPP) a que se referem o artigo 18.º, o n.º 1 do artigo 34.º, o n.º 2 do artigo 44.º e o n.º 1 do artigo 45.º do Decreto-Lei n.º 112/2017, de 6 de setembro, na sua redação atual;
 
-i) Aprovar os planos de controlo previstos no [Decreto-Lei n.º 276/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/276-2001-626241), de 17 de outubro, na sua redação atual, ouvida a autoridade sanitária veterinária nacional;
+i) Aprovar os planos de controlo previstos no Decreto-Lei n.º 276/2001, de 17 de outubro, na sua redação atual, ouvida a autoridade sanitária veterinária nacional;
 
 j) Decidir sobre reprogramações financeiras e temporais de projetos financiados por programas europeus ou nacionais de apoio cuja execução seja da responsabilidade do ICNF, I. P.;
 
@@ -390,11 +405,11 @@ k) No âmbito de projetos de investimento de terceiros em que o ICNF, I. P., int
 
 l) Em matéria de gestão dos recursos humanos:
 
-i) Autorizar as deslocações em serviço público no território nacional, bem como as despesas associadas, designadamente ajudas de custo, antecipadas ou não, despesas de transporte, de alojamento e refeições, quando aplicável, nos termos do [Decreto-Lei n.º 106/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-1998-176328), de 24 de abril e do [Decreto-Lei n.º 192/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1995-484656), de 26 de julho, ambos na sua atual redação;
+i) Autorizar as deslocações em serviço público no território nacional, bem como as despesas associadas, designadamente ajudas de custo, antecipadas ou não, despesas de transporte, de alojamento e refeições, quando aplicável, nos termos do Decreto-Lei n.º 106/98, de 24 de abril e do Decreto-Lei n.º 192/95, de 26 de julho, ambos na sua atual redação;
 
 ii) Autorizar deslocações ao estrangeiro, dentro dos condicionalismos legais;
 
-iii) Autorizar a utilização de avião no continente, ao abrigo do artigo 24.º do [Decreto-Lei n.º 106/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-1998-176328), de 24 de abril, na sua redação atual, que estabelece normas relativas ao abono de ajudas de custo e de transporte pelas deslocações em serviço público;
+iii) Autorizar a utilização de avião no continente, ao abrigo do artigo 24.º do Decreto-Lei n.º 106/98, de 24 de abril, na sua redação atual, que estabelece normas relativas ao abono de ajudas de custo e de transporte pelas deslocações em serviço público;
 
 iv) Autorizar a acumulação e o exercício de funções públicas e privadas, dentro dos condicionalismos legais, dos titulares de cargos de direção intermédia e dos trabalhadores do ICNF, I. P.;
 
@@ -438,7 +453,7 @@ vii) Arrecadar e gerir as receitas e autorizar as despesas até ao limite da com
 
 viii) Propor os preços pelos bens produzidos e pelos serviços técnicos ou administrativos prestados pelo ICNF, I. P.;
 
-ix) Autorizar a assunção de compromissos plurianuais, até ao montante de (euro) 1.500.000,00, nos termos da alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, na sua redação atual, que aprova as regras aplicáveis à assunção de compromissos e aos pagamentos em atraso das entidades públicas;
+ix) Autorizar a assunção de compromissos plurianuais, até ao montante de (euro) 1.500.000,00, nos termos da alínea a) do n.º 1 do artigo 6.º da Lei n.º 8/2012, de 21 de fevereiro, na sua redação atual, que aprova as regras aplicáveis à assunção de compromissos e aos pagamentos em atraso das entidades públicas;
 
 x) Autorizar, nos termos da lei do Orçamento do Estado e do decreto-lei de execução orçamental aplicáveis, a celebração de novo contrato de aquisição de serviços com objeto diferente de contrato vigente no ano económico anterior de referência, desde que devidamente assegurada e demonstrada a compensação necessária para efeitos do cumprimento do limite de encargos globais pagos por contratos de aquisição de serviços no ano económico anterior de referência;
 
@@ -448,7 +463,7 @@ xii) Autorizar o pagamento de remunerações certas e permanentes dos trabalhado
 
 xiii) Autorizar pagamentos no âmbito de procedimentos cuja instrução foi previamente aprovada pelo Conselho Diretivo;
 
-xiv) Autorizar despesas com seguros nos termos do disposto na alínea a) do n.º 2 do artigo 19.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho;
+xiv) Autorizar despesas com seguros nos termos do disposto na alínea a) do n.º 2 do artigo 19.º do Decreto-Lei n.º 197/99, de 8 de junho;
 
 xv) Autorizar os pagamentos decorrentes de quaisquer contratos celebrados pelo ICNF, I. P.;
 
@@ -462,25 +477,25 @@ n) Celebrar, rescindir e denunciar contratos de seguro e de arrendamento e autor
 
 5 - Delega e subdelega no Vice-presidente do Conselho Diretivo, Dr. Paulo Jorge de Melo Chaves e Mendes Salsa, os poderes para a prática dos seguintes atos:
 
-a) Aprovar o programa de recuperação a que se refere o artigo 14.º do [Decreto-Lei n.º 96/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2013-498122), de 19 de julho, na sua redação atual;
+a) Aprovar o programa de recuperação a que se refere o artigo 14.º do Decreto-Lei n.º 96/2013, de 19 de julho, na sua redação atual;
 
 b) Decidir o reconhecimento entidades de gestão florestal (EGF) e das unidades de gestão florestal (UGF), bem com a sua manutenção e revogação nos termos da lei;
 
-c) Decidir a criação e o reconhecimento e aprovar a transferência da titularidade das equipas de sapadores florestais nos termos dos artigos 11.º, 12.º e 13.º do [Decreto-Lei n.º 8/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2017-105727475), de 9 de janeiro, na sua redação atual, que estabelece o regime jurídico aplicável à criação e funcionamento das equipas de sapadores florestais no território continental português e regulamenta os apoios à sua atividade;
+c) Decidir a criação e o reconhecimento e aprovar a transferência da titularidade das equipas de sapadores florestais nos termos dos artigos 11.º, 12.º e 13.º do Decreto-Lei n.º 8/2017, de 9 de janeiro, na sua redação atual, que estabelece o regime jurídico aplicável à criação e funcionamento das equipas de sapadores florestais no território continental português e regulamenta os apoios à sua atividade;
 
 d) Aprovar a credenciação de técnico em fogo controlado e de operacional de queima, bem como a renovação, a suspensão e a revogação das credenciações, o reconhecimento de cursos de fogo controlado e a gestão e a atualização da bolsa nacional de formadores em fogo controlado, nos termos estabelecidos nos artigos 5.º, 8.º, 9.º, 10.º, 11.º, 25.º, 27.º e 28.º do Regulamento do Fogo Técnico, aprovado em anexo ao Despacho n.º 7511/2014, de 9 de junho;
 
-e) Em matéria de caça, das atividades cinegéticas e das condições do seu exercício, as competências previstas no n.º 1 do artigo 16.º da Lei de Bases Gerais da Caça, aprovada pela [Lei n.º 173/99](https://diariodarepublica.pt/dr/detalhe/lei/173-1999-558207), de 21 de setembro, na sua redação atual, bem como as estabelecidas no artigo 18.º, no n.º 2 do artigo 22.º, nos n.os1 e 3 do artigo 24.º, no n.º 1 do artigo 26.º, no n.º 7 do artigo 29.º, nos n.os1 e 2 do artigo 30.º, no artigo 40.º, no n.º 5 do artigo 45.º, no artigo 46.º, no n.º 8 do artigo 48.º, no n.º 1, alíneas a) e c), e no n.º 2 do artigo 50.º, nas alíneas a) e b) do n.º 1 do artigo 51.º, na alínea e) do n.º 1 e na alínea b) do n.º 2 do artigo 52.º, nos n.os1 e 6 do artigo 54.º, no artigo 60.º, no n.º 4 do artigo 106.º, no n.º 1 do artigo 118.º, no n.º 3 do artigo 120.º e no n.º 3 do artigo 157.º, todos do [Decreto-Lei n.º 202/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2004-480704), de 18 de agosto, na sua redação atual;
+e) Em matéria de caça, das atividades cinegéticas e das condições do seu exercício, as competências previstas no n.º 1 do artigo 16.º da Lei de Bases Gerais da Caça, aprovada pela Lei n.º 173/99, de 21 de setembro, na sua redação atual, bem como as estabelecidas no artigo 18.º, no n.º 2 do artigo 22.º, nos n.os 1 e 3 do artigo 24.º, no n.º 1 do artigo 26.º, no n.º 7 do artigo 29.º, nos n.os 1 e 2 do artigo 30.º, no artigo 40.º, no n.º 5 do artigo 45.º, no artigo 46.º, no n.º 8 do artigo 48.º, no n.º 1, alíneas a) e c), e no n.º 2 do artigo 50.º, nas alíneas a) e b) do n.º 1 do artigo 51.º, na alínea e) do n.º 1 e na alínea b) do n.º 2 do artigo 52.º, nos n.os 1 e 6 do artigo 54.º, no artigo 60.º, no n.º 4 do artigo 106.º, no n.º 1 do artigo 118.º, no n.º 3 do artigo 120.º e no n.º 3 do artigo 157.º, todos do Decreto-Lei n.º 202/2004, de 18 de agosto, na sua redação atual;
 
-f) Em matéria de atividades piscícolas nas águas interiores e das condições do seu exercício, as competências para a criação e a extinção de zonas de proteção (ZP), de zonas de pesca lúdica (ZPL) e de zonas de pesca profissional (ZPP) a que se referem o artigo 18.º, o n.º 1 do artigo 34.º, o n.º 2 do artigo 44.º e o n.º 1 do artigo 45.º do [Decreto-Lei n.º 112/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2017-108107541), de 6 de setembro, na sua redação atual;
+f) Em matéria de atividades piscícolas nas águas interiores e das condições do seu exercício, as competências para a criação e a extinção de zonas de proteção (ZP), de zonas de pesca lúdica (ZPL) e de zonas de pesca profissional (ZPP) a que se referem o artigo 18.º, o n.º 1 do artigo 34.º, o n.º 2 do artigo 44.º e o n.º 1 do artigo 45.º do Decreto-Lei n.º 112/2017, de 6 de setembro, na sua redação atual;
 
-g) Aprovar os planos de controlo previstos no [Decreto-Lei n.º 276/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/276-2001-626241), de 17 de outubro, na sua redação atual, ouvida a autoridade sanitária veterinária nacional;
+g) Aprovar os planos de controlo previstos no Decreto-Lei n.º 276/2001, de 17 de outubro, na sua redação atual, ouvida a autoridade sanitária veterinária nacional;
 
 h) Decidir sobre reprogramações financeiras e temporais de projetos financiados por programas europeus ou nacionais de apoio cuja execução seja da responsabilidade do ICNF, I. P.;
 
 i) No âmbito de projetos de investimento de terceiros em que o ICNF, I. P., intervenha como entidade delegada no financiamento através de programas europeus ou nacionais de apoio, decidir sobre a abertura de avisos de financiamento, as condições de acesso e suas alterações, a aprovação de candidaturas, a contratualização e pagamentos aos beneficiários, reprogramações financeiras e temporais solicitadas e sobre as restituições dos montantes indevidamente recebidos, quando a elas haja lugar;
 
-j) Autorizar as deslocações em serviço público no território nacional, bem como as despesas associadas a todas as deslocações dos trabalhadores dos serviços centrais sob a sua responsabilidade, designadamente ajudas de custo, antecipadas ou não, despesas de transporte, de alojamento e refeições, quando aplicável, nos termos do [Decreto-Lei n.º 106/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-1998-176328), de 24 de abril e do [Decreto-Lei n.º 192/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1995-484656), de 26 de julho, ambos na sua atual redação;
+j) Autorizar as deslocações em serviço público no território nacional, bem como as despesas associadas a todas as deslocações dos trabalhadores dos serviços centrais sob a sua responsabilidade, designadamente ajudas de custo, antecipadas ou não, despesas de transporte, de alojamento e refeições, quando aplicável, nos termos do Decreto-Lei n.º 106/98, de 24 de abril e do Decreto-Lei n.º 192/95, de 26 de julho, ambos na sua atual redação;
 
 k) Autorizar a inscrição e participação dos dirigentes intermédios e dos trabalhadores dos serviços centrais sob a sua responsabilidade em congressos, reuniões, seminários, colóquios, cursos de formação ou outras iniciativas semelhantes que decorram em território nacional quando importem custos para o serviço, bem como a inscrição e participação em estágios, até ao montante máximo de (euro) 5.000,00;
 
@@ -498,7 +513,7 @@ iv) Assegurar as condições necessárias ao exercício do controlo financeiro e
 
 v) No âmbito dos atos e contratos sujeitos ao controlo financeiro do Tribunal de Contas, submeter os processos a fiscalização prévia ou concomitante do Tribunal, praticar e assinar todos os demais atos necessários para completa instrução dos processos ou para o seu esclarecimento;
 
-vi) Nos casos de reclamação da proposta indemnizatória apresentada pelo ICNF, I. P., no âmbito do processo de constituição das servidões administrativas necessárias à implementação da rede primária de faixas de gestão combustível, nos termos previstos no [Decreto-Lei n.º 82/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2021-172745163), de 13 de outubro, na sua redação atual, negociar e decidir o montante da indemnização a estabelecer por acordo com os titulares dos prédios, devidamente fundamentado na reavaliação e proposta técnica dos serviços, nos seguintes termos:
+vi) Nos casos de reclamação da proposta indemnizatória apresentada pelo ICNF, I. P., no âmbito do processo de constituição das servidões administrativas necessárias à implementação da rede primária de faixas de gestão combustível, nos termos previstos no Decreto-Lei n.º 82/2021, de 13 de outubro, na sua redação atual, negociar e decidir o montante da indemnização a estabelecer por acordo com os titulares dos prédios, devidamente fundamentado na reavaliação e proposta técnica dos serviços, nos seguintes termos:
 
 a. Até ao montante máximo de 10 unidades de conta processual (UC), quando o montante indemnizatório a atribuir for inferior ou igual a (euro) 5.000,00;
 
@@ -510,7 +525,7 @@ viii) Arrecadar e gerir as receitas e autorizar as despesas até ao limite da co
 
 ix) Propor os preços pelos bens produzidos e pelos serviços técnicos ou administrativos prestados pelo ICNF, I. P.;
 
-x) Autorizar a assunção de compromissos plurianuais, até ao montante de (euro) 1.500.000,00, nos termos da alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, na sua redação atual, que aprova as regras aplicáveis à assunção de compromissos e aos pagamentos em atraso das entidades públicas;
+x) Autorizar a assunção de compromissos plurianuais, até ao montante de (euro) 1.500.000,00, nos termos da alínea a) do n.º 1 do artigo 6.º da Lei n.º 8/2012, de 21 de fevereiro, na sua redação atual, que aprova as regras aplicáveis à assunção de compromissos e aos pagamentos em atraso das entidades públicas;
 
 xi) Autorizar, nos termos da lei do Orçamento do Estado e do decreto-lei de execução orçamental aplicáveis, a celebração de novo contrato de aquisição de serviços com objeto diferente de contrato vigente no ano económico anterior de referência, desde que devidamente assegurada e demonstrada a compensação necessária para efeitos do cumprimento do limite de encargos globais pagos por contratos de aquisição de serviços no ano económico anterior de referência;
 
@@ -520,7 +535,7 @@ xiii) Autorizar o pagamento de remunerações certas e permanentes dos trabalhad
 
 xiv) Autorizar pagamentos no âmbito de procedimentos cuja instrução foi previamente aprovada pelo Conselho Diretivo;
 
-xv) Autorizar despesas com seguros nos termos do disposto na alínea a) do n.º 2 do artigo 19.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho;
+xv) Autorizar despesas com seguros nos termos do disposto na alínea a) do n.º 2 do artigo 19.º do Decreto-Lei n.º 197/99, de 8 de junho;
 
 xvi) Autorizar os pagamentos decorrentes de quaisquer contratos celebrados pelo ICNF, I. P.;
 
@@ -534,31 +549,31 @@ n) Celebrar, rescindir e denunciar contratos de seguro e de arrendamento e autor
 
 6 - Delega e subdelega no Vogal do Conselho Diretivo Eng. Nuno Miguel Figueiredo e Silva de Sousa Sequeira Gama, os poderes para a prática dos seguintes atos no âmbito dos serviços centrais do ICNF, I. P., na sua dependência:
 
-a) Decidir a criação e o reconhecimento e aprovar a transferência da titularidade das equipas de sapadores florestais nos termos dos artigos 11.º, 12.º e 13.º do [Decreto-Lei n.º 8/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2017-105727475), de 9 de janeiro, na sua redação atual, que estabelece o regime jurídico aplicável à criação e funcionamento das equipas de sapadores florestais no território continental português e regulamenta os apoios à sua atividade;
+a) Decidir a criação e o reconhecimento e aprovar a transferência da titularidade das equipas de sapadores florestais nos termos dos artigos 11.º, 12.º e 13.º do Decreto-Lei n.º 8/2017, de 9 de janeiro, na sua redação atual, que estabelece o regime jurídico aplicável à criação e funcionamento das equipas de sapadores florestais no território continental português e regulamenta os apoios à sua atividade;
 
 b) Aprovar a credenciação de técnico em fogo controlado e de operacional de queima, bem como a renovação, a suspensão e a revogação das credenciações, o reconhecimento de cursos de fogo controlado e a gestão e a atualização da bolsa nacional de formadores em fogo controlado, nos termos estabelecidos nos artigos 5.º, 8.º, 9.º, 10.º, 11.º, 25.º, 27.º e 28.º do Regulamento do Fogo Técnico, aprovado em anexo ao Despacho n.º 7511/2014, de 9 de junho;
 
-c) Nos casos de reclamação da proposta indemnizatória apresentada pelo ICNF, I. P., no âmbito do processo de constituição das servidões administrativas necessárias à implementação da rede primária de faixas de gestão combustível, nos termos previstos no [Decreto-Lei n.º 82/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2021-172745163), de 13 de outubro, na sua redação atual, negociar e decidir o montante da indemnização a estabelecer por acordo com os titulares dos prédios, devidamente fundamentado na reavaliação e proposta técnica dos serviços, nos seguintes termos:
+c) Nos casos de reclamação da proposta indemnizatória apresentada pelo ICNF, I. P., no âmbito do processo de constituição das servidões administrativas necessárias à implementação da rede primária de faixas de gestão combustível, nos termos previstos no Decreto-Lei n.º 82/2021, de 13 de outubro, na sua redação atual, negociar e decidir o montante da indemnização a estabelecer por acordo com os titulares dos prédios, devidamente fundamentado na reavaliação e proposta técnica dos serviços, nos seguintes termos:
 
 i) Até ao montante máximo de 10 unidades de conta processual (UC), quando o montante indemnizatório a atribuir for inferior ou igual a (euro) 5.000,00;
 
 ii) Até 10 % acima do montante indemnizatório proposto inicialmente nas demais situações, com o limite máximo indemnizatório de (euro) 25.000,00.
 
-d) Aprovar o programa de recuperação a que se refere o artigo 14.º do [Decreto-Lei n.º 96/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2013-498122), de 19 de julho, na sua redação atual;
+d) Aprovar o programa de recuperação a que se refere o artigo 14.º do Decreto-Lei n.º 96/2013, de 19 de julho, na sua redação atual;
 
 e) Decidir o reconhecimento entidades de gestão florestal (EGF) e das unidades de gestão florestal (UGF), bem com a sua manutenção e revogação nos termos da lei;
 
-f) Aprovar o registo de materiais de base, conceder e revogar licenças de fornecedor de materiais florestais de reprodução (MFR), nos termos do [Decreto-Lei n.º 205/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2003-505211), de 12 de setembro, na sua redação atual;
+f) Aprovar o registo de materiais de base, conceder e revogar licenças de fornecedor de materiais florestais de reprodução (MFR), nos termos do Decreto-Lei n.º 205/2003, de 12 de setembro, na sua redação atual;
 
-g) Em matéria de caça, das atividades cinegéticas e das condições do seu exercício, as competências previstas no n.º 1 do artigo 16.º da Lei de Bases Gerais da Caça, aprovada pela [Lei n.º 173/99](https://diariodarepublica.pt/dr/detalhe/lei/173-1999-558207), de 21 de setembro, na sua redação atual, bem como as estabelecidas no artigo 18.º, no n.º 2 do artigo 22.º, nos n.os1 e 3 do artigo 24.º, no n.º 1 do artigo 26.º, no n.º 7 do artigo 29.º, nos n.os1 e 2 do artigo 30.º, no artigo 40.º, no n.º 5 do artigo 45.º, no artigo 46.º, no n.º 8 do artigo 48.º, no n.º 1, alíneas a) e c), e no n.º 2 do artigo 50.º, nas alíneas a) e b) do n.º 1 do artigo 51.º, na alínea e) do n.º 1 e na alínea b) do n.º 2 do artigo 52.º, nos n.os1 e 6 do artigo 54.º, no artigo 60.º, no n.º 4 do artigo 106.º, no n.º 1 do artigo 118.º, no n.º 3 do artigo 120.º e no n.º 3 do artigo 157.º, todos do [Decreto-Lei n.º 202/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2004-480704), de 18 de agosto, na sua redação atual;
+g) Em matéria de caça, das atividades cinegéticas e das condições do seu exercício, as competências previstas no n.º 1 do artigo 16.º da Lei de Bases Gerais da Caça, aprovada pela Lei n.º 173/99, de 21 de setembro, na sua redação atual, bem como as estabelecidas no artigo 18.º, no n.º 2 do artigo 22.º, nos n.os 1 e 3 do artigo 24.º, no n.º 1 do artigo 26.º, no n.º 7 do artigo 29.º, nos n.os 1 e 2 do artigo 30.º, no artigo 40.º, no n.º 5 do artigo 45.º, no artigo 46.º, no n.º 8 do artigo 48.º, no n.º 1, alíneas a) e c), e no n.º 2 do artigo 50.º, nas alíneas a) e b) do n.º 1 do artigo 51.º, na alínea e) do n.º 1 e na alínea b) do n.º 2 do artigo 52.º, nos n.os 1 e 6 do artigo 54.º, no artigo 60.º, no n.º 4 do artigo 106.º, no n.º 1 do artigo 118.º, no n.º 3 do artigo 120.º e no n.º 3 do artigo 157.º, todos do Decreto-Lei n.º 202/2004, de 18 de agosto, na sua redação atual;
 
-h) Em matéria de atividades piscícolas nas águas interiores e das condições do seu exercício, as competências para a criação e a extinção de zonas de proteção (ZP), de zonas de pesca lúdica (ZPL) e de zonas de pesca profissional (ZPP) a que se referem o artigo 18.º, o n.º 1 do artigo 34.º, o n.º 2 do artigo 44.º e o n.º 1 do artigo 45.º do [Decreto-Lei n.º 112/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2017-108107541), de 6 de setembro, na sua redação atual;
+h) Em matéria de atividades piscícolas nas águas interiores e das condições do seu exercício, as competências para a criação e a extinção de zonas de proteção (ZP), de zonas de pesca lúdica (ZPL) e de zonas de pesca profissional (ZPP) a que se referem o artigo 18.º, o n.º 1 do artigo 34.º, o n.º 2 do artigo 44.º e o n.º 1 do artigo 45.º do Decreto-Lei n.º 112/2017, de 6 de setembro, na sua redação atual;
 
-i) Decidir o procedimento de registo e de reconhecimento das organizações de produtores florestais (OPF), nos termos da [Portaria n.º 118-A/2009](https://diariodarepublica.pt/dr/detalhe/portaria/118-a-2009-287977), de 29 de janeiro;
+i) Decidir o procedimento de registo e de reconhecimento das organizações de produtores florestais (OPF), nos termos da Portaria n.º 118-A/2009, de 29 de janeiro;
 
 j) Designar os representantes do ICNF, I. P., em entidades externas com atividade nas áreas, matérias e serviços sob a sua dependência;
 
-k) Autorizar as deslocações em serviço público no território nacional, bem como as despesas associadas a todas as deslocações dos trabalhadores dos serviços centrais sob a sua responsabilidade, designadamente ajudas de custo, antecipadas ou não, despesas de transporte, de alojamento e refeições, quando aplicável, nos termos do [Decreto-Lei n.º 106/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-1998-176328), de 24 de abril e do [Decreto-Lei n.º 192/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1995-484656), de 26 de julho, ambos na sua atual redação;
+k) Autorizar as deslocações em serviço público no território nacional, bem como as despesas associadas a todas as deslocações dos trabalhadores dos serviços centrais sob a sua responsabilidade, designadamente ajudas de custo, antecipadas ou não, despesas de transporte, de alojamento e refeições, quando aplicável, nos termos do Decreto-Lei n.º 106/98, de 24 de abril e do Decreto-Lei n.º 192/95, de 26 de julho, ambos na sua atual redação;
 
 l) Autorizar a inscrição e participação dos dirigentes intermédios e dos trabalhadores dos serviços centrais sob a sua responsabilidade em congressos, reuniões, seminários, colóquios, cursos de formação ou outras iniciativas semelhantes, que decorram em território nacional quando importem custos para o serviço, bem como a inscrição e participação em estágios, até ao montante máximo de (euro) 5.000,00;
 
@@ -568,7 +583,7 @@ m) Determinar a liberação, reforço ou quebra de eventuais cauções prestadas
 
 a) Designar os representantes do ICNF, I. P., em entidades externas com atividade nas áreas e matérias da competência do DCNB;
 
-b) Autorizar as deslocações em serviço público no território nacional, bem como as despesas associadas a todas as deslocações dos trabalhadores afetos ao DCNB, designadamente ajudas de custo, antecipadas ou não, despesas de transporte, de alojamento e refeições, quando aplicável, nos termos do [Decreto-Lei n.º 106/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-1998-176328), de 24 de abril e do [Decreto-Lei n.º 192/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1995-484656), de 26 de julho, ambos na sua atual redação;
+b) Autorizar as deslocações em serviço público no território nacional, bem como as despesas associadas a todas as deslocações dos trabalhadores afetos ao DCNB, designadamente ajudas de custo, antecipadas ou não, despesas de transporte, de alojamento e refeições, quando aplicável, nos termos do Decreto-Lei n.º 106/98, de 24 de abril e do Decreto-Lei n.º 192/95, de 26 de julho, ambos na sua atual redação;
 
 c) Autorizar a inscrição e participação dos dirigentes intermédios e dos trabalhadores afetos ao DCNB em congressos, reuniões, seminários, colóquios, cursos de formação ou outras iniciativas semelhantes, que decorram em território nacional quando importem custos para o serviço, bem como a inscrição e participação em estágios, até ao montante máximo de (euro) 5.000,00;
 
@@ -590,9 +605,11 @@ f) Instaurar e decidir processos de contraordenação para que o ICNF, I. P., se
 
 9 - Os delegados ficam autorizados a subdelegar, no todo ou em parte, nos titulares de cargos de direção intermédia de 1.º grau dos serviços centrais e desconcentrados e nos titulares dos cargos de direção intermédia de 2.º grau responsáveis pelos Gabinetes de Apoio Jurídico e Contencioso (GAJC), de Auditoria e Desempenho (GAD) e de Assessoria e Comunicação (GAC) e, no âmbito das direções regionais de conservação da natureza e florestas, nos diretores regionais adjuntos responsáveis pelas atribuições na área da gestão dos fogos rurais e nos responsáveis pelas divisões de Vigilância Preventiva e Fiscalização (DVPF), de Apoio ao Investimento (DAI) e de Gestão Administrativa e Logística (DGAL), as competências delegadas e subdelegadas nos termos dos números anteriores.
 
-10 - É revogada a [Deliberação (extrato) n.º 1344/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/1344-2024-890875591), de 15 de outubro.
+10 - É revogada a Deliberação (extrato) n.º 1344/2024, de 15 de outubro.
 
-11 - A presente deliberação produz efeitos imediatos, considerando-se ratificados todos os atos praticados no âmbito dos poderes ora delegados e subdelegados, desde 26 de julho de 2024 pelo vogal do Conselho Diretivo Prof. Doutor José Manuel Godinho Calado e desde 17 de fevereiro de 2025, pelos vogais do Conselho Diretivo Dr. Paulo Jorge Farinha Luís, Dr. Carlos Alberto Marcelino de Albuquerque e Eng. Carlos Augusto Caimoto Amaral Ludovico.
+11 - A presente deliberação produz efeitos imediatos, considerando-se ratificados todos os atos praticados no âmbito dos poderes ora delegados e subdelegados, desde 26 de julho de 2024 pelo vogal do Conselho Diretivo Prof. Doutor José Manuel Godinho Calado e desde 17 de fevereiro de 2025, pelos vogais do Conselho Diretivo Eng. Nuno Miguel Figueiredo e Silva de Sousa Sequeira Gama, Dr. Paulo Jorge Farinha Luís, Dr. Carlos Alberto Marcelino de Albuquerque e Eng. Carlos Augusto Caimoto Amaral Ludovico.
+
+> Retificado pelo/a [Declaração de Retificação n.º 472/2025/2 - Diário da República n.º 92/2025, Série II de 2025-05-14](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/472-2025-918014284), com efeitos a partir de 2025-04-04.
 
 28 de março de 2025. - O Presidente do Conselho Diretivo, Nuno Banza.
 

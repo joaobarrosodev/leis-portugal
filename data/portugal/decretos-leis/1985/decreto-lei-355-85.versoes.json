@@ -1,0 +1,88 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:179344:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34436675",
+ "dre_path": "/dr/detalhe/decreto-lei/355-1985-179344",
+ "source_lastmod": "2026-12-11",
+ "versions": [
+  {
+   "date": "2000-01-11",
+   "future": false,
+   "acts": [
+    {
+     "id": "pt:dre:632723:por",
+     "title": "Decreto-Lei n.º 533/99",
+     "published": "1999-12-11",
+     "dre_path": "/dr/detalhe/decreto-lei/533-1999-632723"
+    }
+   ],
+   "changes": [
+    "Revoga Artigo 3.º"
+   ],
+   "fragments": [
+    "49315475",
+    "49315575",
+    "49315675",
+    "1204124275",
+    "49315875",
+    "49376175"
+   ],
+   "acts_without_text_change": []
+  }
+ ],
+ "fragments": {
+  "49315475": {
+   "fragment_id": "35056475",
+   "type": 15,
+   "heading": "Diploma",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "O Código do Registo Predial, aprovado pelo Decreto-Lei n.º 224/84, de 6 de Julho, carece de certas alterações de pormenor, particularmente no sentido de clarificar alguns preceitos. A experiência aconselha também a que seja permitido, embora transitoriamente, continuar a aceitar, como meio de prova, nos concelhos onde vigorou o regime de registo obrigatório, as cadernetas prediais actualizadas; de facto, os títulos de registo não estão ainda suficientemente implantados e há que evitar o pedido maciço destes documentos, de trabalhosa emissão, ou o de certidões, que acarretam congestionamento dos serviços e desnecessário incómodo para o público.\n\nNestes termos:\n\nO Governo decreta, nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o seguinte:"
+  },
+  "49315575": {
+   "fragment_id": "35894975",
+   "type": 11,
+   "heading": "Artigo 1.º",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 1.º\n\nOs artigos 4.º, n.º 2, 12.º, n.os 4 e 5, 39.º, 87.º, n.º 2, 92.º, n.os 3 e 4, 98.º, n.º 3, 101.º, n.º 3, 113.º, n.º 3, 119.º, n.º 4, e 151.º, n.º 1, do Código do Registo Predial, aprovado pelo Decreto-Lei n.º 224/84, de 6 de Julho, passam a ter a seguinte redacção:\n\nArt. 4.º - 1 - ...\n\n2 - Exceptuam-se os factos constitutivos de hipoteca, cuja eficácia entre as próprias partes depende da realização do registo.\n\nArt. 12.º - 1 - ...\n\n2 - ...\n\n3 - ...\n\n4 - Os registos de servidão, de usufruto, uso e habitação e de hipoteca para garantia de pensões periódicas caducam decorridos 50 anos, contados a partir da data do registo.\n\n5 - Os registos referidos nos números anteriores podem ser renovados por períodos de igual duração, a pedido dos interessados.\n\nArt. 39.º - 1 - O registo pode ser pedido por mandatário com procuração bastante.\n\n2 - Não carecem, porém, de procuração expressa para o registo:\n\na) Aqueles que tenham poderes de representação para intervir no respectivo título, nos quais se haverão como compreendidos os necessários às declarações complementares relativas à identificação do prédio;\n\nb) Os mandatários com poderes forenses gerais;\n\nc) Qualquer outra pessoa que assine a requisição do registo.\n\n3 - O disposto no número anterior não se aplica aos casos em que conste do título a vontade de não registar, bem como aos pedidos de averbamento à descrição, sem prejuízo do disposto na alínea a), e à interposição de recurso ou reclamação hierárquica, salvo se subscrita por mandatário com poderes forenses gerais.\n\n4 - A representação subsiste até à feitura do registo e, no caso da alínea c) do n.º 2, implica a responsabilidade solidária do representante no pagamento dos respectivos encargos.\n\nArt. 87.º - 1 - ...\n\n2 - Devem, no entanto, ser inutilizadas:\n\na) ...\n\nb) ...\n\nc) ...\n\nd) ...\n\ne) As descrições de prédios cuja área seja totalmente dividida em lotes de terreno destinados à construção.\n\nArt. 92.º - 1 - ...\n\n2 - ...\n\n3 - As inscrições referidas nas alíneas a) a e), g), quando baseadas em contrato-promessa de alienação, e j) a o) do n.º 1, bem como na alínea c) do n.º 2, se não forem também provisórias com outro fundamento, mantêm-se em vigor pelo prazo de 3 anos, renovável por períodos de igual duração, a pedido dos interessados, mediante documento que comprove a subsistência da razão da provisoriedade.\n\n4 - As inscrições referidas na alínea a) do n.º 2 mantêm-se em vigor pelo prazo de 1 ano, salvo o disposto no n.º 5 do artigo 119.º, e caducam se a acção declarativa não for proposta e registada dentro de 30 dias a contar da notificação da declaração prevista no n.º 4 do mesmo artigo.\n\nArt. 98.º - 1 - ...\n\n2 - ...\n\n3 - Se a plena propriedade for inscrita com base na aquisição separada da propriedade e do direito de usufruto, ainda que por títulos diferentes, proceder-se-á oficiosamente ao cancelamento do registo daquele direito.\n\nArt. 101.º - 1 - ...\n\n2 - ...\n\n3 - Podem ser feitos provisoriamente por dúvidas os averbamentos referidos no n.º 1 e provisoriamente por natureza os averbamentos de factos constantes do mesmo número que tenham de revestir esse carácter quando registados por inscrição.\n\nArt. 113.º - 1 - ...\n\n2 - ...\n\n3 - Além de outros casos de impossibilidade de passagem da certidão, esta é recusada nos casos seguintes:\n\na) Se a requisição não obedecer ao modelo legal ou não contiver os elementos previstos no artigo 111.º;\n\nb) Se o prédio não estiver sujeito a registo ou não se situar na área da conservatória.\n\nArt. 119.º - 1 - ...\n\n2 - ...\n\n3 - ...\n\n4 - Se o citado declarar que os bens lhe pertencem, o juiz remeterá os interessados para os meios processuais comuns, expedindo-se igualmente certidão de facto, com a data da notificação da declaração, para ser anotada no registo.\n\nArt. 151.º - 1 - No acto da apresentação deve ser cobrada, a título de preparo, a quantia provável do total da conta."
+  },
+  "49315675": {
+   "fragment_id": "35895075",
+   "type": 11,
+   "heading": "Artigo 2.º",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 2.º\n\n1 - Na contagem dos prazos previstos no n.º 4 do artigo 12.º e no n.º 3 do artigo 92.º do Código será levado em conta o tempo decorrido antes da data da entrada em vigor do presente decreto-lei.\n\n2 - A renovação dos registos não sujeitos a caducidade segundo a lei anterior pode, porém, ser pedida nos seis meses posteriores àquela data."
+  },
+  "1204124275": {
+   "fragment_id": "35895175",
+   "type": 11,
+   "heading": "Artigo 3.º",
+   "in_force_from": "2000-01-11",
+   "changed_by": [
+    "Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 533/99 - Diário da República n.º 287/1999, Série I-A de 1999-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/533-1999-632723), em vigor a partir de 2000-01-11."
+   ],
+   "markdown": "###### Artigo 3.º\n\n1 - Enquanto não tiver sido emitido o título de registo, podem os interessados pedir verbalmente que a caderneta predial seja actualizada na conservatória, com a anotação do número da descrição e das inscrições em vigor, tratando-se de prédio situado em área onde tenha vigorado o registo obrigatório.\n\n2 - A caderneta, quando anotada nos termos do número anterior, tem o valor probatório do título de registo.\n\n3 - A prova dos números das descrições e inscrições na conservatória pode ser feita perante o notário pela exibição da caderneta predial actualizada há menos de seis meses, nos termos do n.º 1.\n\n> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 533/99 - Diário da República n.º 287/1999, Série I-A de 1999-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/533-1999-632723), em vigor a partir de 2000-01-11."
+  },
+  "49315875": {
+   "fragment_id": "35895275",
+   "type": 11,
+   "heading": "Artigo 4.º",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 4.º\n\nO presente diploma entra em vigor no dia 1 do mês seguinte ao da sua publicação."
+  },
+  "49376175": {
+   "fragment_id": "35895375",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "Visto e aprovado em Conselho de Ministros de 1 de Agosto de 1985. - Mário Soares - Rui Manuel Parente Chancerelle de Machete - António de Almeida Santos - Mário Ferreira Bastos Raposo.\n\nPromulgado em 20 de Agosto de 1985.\n\nPublique-se.\n\nO Presidente da República, ANTÓNIO RAMALHO EANES.\n\nReferendado em 20 de Agosto de 1985.\n\nO Primeiro-Ministro, Mário Soares."
+  }
+ },
+ "unavailable_dates": [
+  "1985-09-02"
+ ]
+}

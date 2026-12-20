@@ -1,0 +1,90 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:332694:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2010-967512523",
+ "dre_path": "/dr/detalhe/portaria/288-2010-332694",
+ "source_lastmod": "2026-09-16",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "967790175",
+    "967790375",
+    "1169810275",
+    "967790775",
+    "967790975",
+    "967791175",
+    "1169677875"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "967790175": {
+   "fragment_id": "967790075",
+   "type": 15,
+   "heading": "Diploma",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "O n.º 2 do artigo 3.º do Decreto-Lei n.º 202/2004, de 18 de Agosto, com a redacção que lhe foi conferida pelo Decreto-Lei n.º 201/2005, de 24 de Novembro, e com a alteração do Decreto-Lei n.º 9/2009, de 9 de Janeiro, estabelece que em cada época venatória só é permitido o exercício da caça às espécies cinegéticas identificadas em portaria do Ministro da Agricultura, do Desenvolvimento Rural e das Pescas.\n\nO artigo 91.º do mesmo decreto-lei estabelece ainda que nessa mesma portaria são fixados os períodos, os processos e outros condicionamentos venatórios para cada época venatória, bem como os limites diários de abate autorizados para cada espécie cinegética.\n\nConsiderando as regras definidas pela Directiva Aves, e todo o conhecimento científico disponível à Autoridade Florestal Nacional;\n\nConsiderando que face ao panorama europeu actual, e à grande incidência de saturnismo no nosso país, se impõe que se inicie a supressão progressiva da utilização do chumbo na caça;\n\nConsiderando ainda os limites impostos pelos artigos 91.º a 106.º do Decreto-Lei n.º 202/2004, de 18 de Agosto:\n\nImpõe-se agora a definição das espécies cinegéticas às quais é permitido o exercício da caça na época venatória de 2010-2011 e ainda fixar os períodos, os processos e outros condicionamentos para essa mesma época.\n\nAssim:\n\nAo abrigo do disposto nos artigos 3.º e 91.º a 106.º do Decreto-Lei n.º 202/2004, de 18 de Agosto, com a redacção que lhe foi conferida pelo Decreto-Lei n.º 201/2005, de 24 de Novembro, e com a alteração do Decreto-Lei n.º 9/2009, de 9 de Janeiro, manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:"
+  },
+  "967790375": {
+   "fragment_id": "967790275",
+   "type": 11,
+   "heading": "Artigo 1.º — Espécies cinegéticas",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 1.º — Espécies cinegéticas\n\nNa época venatória de 2010-2011 é permitido o exercício da caça às seguintes espécies cinegéticas:\n\na) Coelho-bravo (Oryctolagus cuniculus);\n\nb) Lebre (Lepus granatensis);\n\nc) Raposa (Vulpes vulpes);\n\nd) Saca-rabos (Herpestes ichneumon);\n\ne) Perdiz-vermelha (Alectoris rufa);\n\nf) Faisão (Phasianus colchicus);\n\ng) Pombo-da-rocha (Columba livia);\n\nh) Pega-rabuda (Pica pica);\n\ni) Gralha-preta (Corvus corone);\n\nj) Pato-real (Anas platyrhynchos);\n\nk) Marrequinha (Anas crecca);\n\nl) Pato-trombeteiro (Anas clypeata);\n\nm) Arrabio (Anas acuta);\n\nn) Piadeira (Anas penelope);\n\no) Zarro-comum (Aythya ferina);\n\np) Negrinha (Aythya fuligula);\n\nq) Galinha-d'água (Gallinula chloropus);\n\nr) Galeirão (Fulica atra);\n\ns) Tarambola-dourada (Pluvialis apricaria);\n\nt) Galinhola (Scolopax rusticola);\n\nu) Rola-comum (Streptopelia turtur);\n\nv) Codorniz (Coturnix coturnix);\n\nw) Pombo-bravo (Columba oenas);\n\nx) Pombo-torcaz (Columba palumbus);\n\ny) Tordo-zornal (Turdus pilaris);\n\nz) Tordo-comum (Turdus philomelos);\n\naa) Tordo-ruivo (Turdus iliacus);\n\nbb) Tordeia (Turdus viscivorus);\n\ncc) Estorninho-malhado (Sturnus vulgaris);\n\ndd) Narceja-comum (Gallinago gallinago);\n\nee) Narceja-galega (Lymnocryptes minimus);\n\nff) Javali (Sus scrofa);\n\ngg) Gamo (Dama dama);\n\nhh) Veado (Cervus elaphus);\n\nii) Corço (Capreolus capreolus);\n\njj) Muflão (Ovis ammon)."
+  },
+  "1169810275": {
+   "fragment_id": "967790475",
+   "type": 11,
+   "heading": "Artigo 2.º — Processos",
+   "in_force_from": null,
+   "changed_by": [
+    "Alterado pelo/a Artigo 1.º do/a [Portaria n.º 556/2010 - Diário da República n.º 141/2010, Série I de 2010-07-22](https://diariodarepublica.pt/dr/detalhe/portaria/556-2010-334110), com efeitos a partir de 2010-07-23."
+   ],
+   "markdown": "###### Artigo 2.º — Processos\n\n1 - Na época venatória de 2010-2011 os processos de caça às espécies cinegéticas referidas no artigo anterior são os permitidos nos artigos 92.º a 106.º do Decreto-Lei n.º 202/2004, de 18 de Agosto.\n\n2 - Na época venatória de 2010-2011 não é permitida a utilização de cartuchos carregados com granalha de chumbo na caça às aves aquáticas, quando em zonas húmidas incluídas em áreas classificadas.\n\n3 - As zonas húmidas incluídas em áreas classificadas a que se refere o número anterior são, nomeadamente:\n\na) Açude da Murta;\n\nb) Açude do Monte da Barca;\n\nc) Barrinha de Esmoriz;\n\nd) Dunas de Mira, Gândara e Gafanhas;\n\ne) Estuário do Mondego;\n\nf) Estuário do Sado;\n\ng) Estuário do Tejo;\n\nh) Fernão Ferro/lagoa de Albufeira;\n\ni) Lagoa Pequena;\n\nj) Lagoas de Bertiandos e de São Pedro dos Arcos;\n\nk) Lagoas de Santo André e Sancha;\n\nl) Leixão da Gaivota;\n\nm) Paul da Madriz;\n\nn) Paul da Tornada;\n\no) Paul de Arzila;\n\np) Paul do Boquilobo;\n\nq) Paul do Taipal;\n\nr) Planalto superior da serra da Estrela e troço superior do Zêzere;\n\ns) Polje de Mira-Minde e nascentes associadas;\n\nt) Ria de Alvor;\n\nu) Ria de Aveiro;\n\nv) Ria Formosa;\n\nw) Rio Vouga;\n\nx) Sapal de Castro Marim e Vila Real de Santo António.\n\n> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 556/2010 - Diário da República n.º 141/2010, Série I de 2010-07-22](https://diariodarepublica.pt/dr/detalhe/portaria/556-2010-334110), com efeitos a partir de 2010-07-23."
+  },
+  "967790775": {
+   "fragment_id": "967790675",
+   "type": 11,
+   "heading": "Artigo 3.º — Períodos e limites diários",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 3.º — Períodos e limites diários\n\n1 - Os períodos e os limites de abate para as espécies cinegéticas referidas no artigo 1.º desta portaria, bem como outros condicionalismos venatórios, são os constantes do anexo a esta portaria, e que dela faz parte integrante.\n\n2 - Exceptuam-se do disposto no número anterior, em terrenos cinegéticos ordenados, os limites de abate fixados para as espécies cinegéticas sedentárias que obedecem ao previsto nos planos anuais de exploração no caso de zonas de caça municipais ou nos planos de ordenamento e exploração cinegética no caso das zonas de caça associativas e turísticas, como dispõe o n.º 4 do artigo 91.º do Decreto-Lei n.º 202/2004, de 18 de Agosto."
+  },
+  "967790975": {
+   "fragment_id": "967790875",
+   "type": 11,
+   "heading": "Artigo 4.º — Produção de efeitos",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 4.º — Produção de efeitos\n\nEsta portaria produz efeitos a partir do dia 1 de Junho de 2010."
+  },
+  "967791175": {
+   "fragment_id": "967791075",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "Pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, Rui Pedro de Sousa Barreiro, Secretário de Estado das Florestas e Desenvolvimento Rural, em 21 de Maio de 2010."
+  },
+  "1169677875": {
+   "fragment_id": "967791275",
+   "type": 14,
+   "heading": "Anexo",
+   "in_force_from": null,
+   "changed_by": [
+    "Alterado pelo/a Anexo do/a [Portaria n.º 556/2010 - Diário da República n.º 141/2010, Série I de 2010-07-22](https://diariodarepublica.pt/dr/detalhe/portaria/556-2010-334110), com efeitos a partir de 2010-07-22."
+   ],
+   "markdown": "## Anexo\n\n(ver documento original)\n\n> Alterado pelo/a Anexo do/a [Portaria n.º 556/2010 - Diário da República n.º 141/2010, Série I de 2010-07-22](https://diariodarepublica.pt/dr/detalhe/portaria/556-2010-334110), com efeitos a partir de 2010-07-22."
+  }
+ },
+ "unavailable_dates": [
+  "2010-05-27"
+ ]
+}

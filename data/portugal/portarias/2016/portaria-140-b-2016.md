@@ -38,10 +38,21 @@ legal_status: unknown
 notes: []
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-04'
+version_history:
+  file: portaria-140-b-2016.versoes.json
+  count: 1
+  source_lastmod: '2026-12-10'
+  versions:
+  - date: '2026-12-04'
+    amending: pt:dre:1201630560:por
+    amending_title: Portaria n.º 562/2026/1
+    changes:
+    - Adita Artigo 3.º-A
+    - Revoga Artigo 3.º
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/port/140-b/2016/05/13/p/dre/pt/html
@@ -54,20 +65,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/140-b-2016-74441742
   metadata_url: https://data.dre.pt/eli/port/140-b/2016/05/13/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/140-b-2016-74441742
-  consolidated_url: null
-  retrieved_at: '2026-10-27T00:46:51Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2016-954176200
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2016-954176200
+  retrieved_at: '2026-12-20T10:08:18Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-12-10T00:00:00Z'
 integrity:
-  source_sha256: 9ba577dff51605ed4dfb2e254b1e304ee358045439d67255f833af78bf38e1c4
+  source_sha256: 607d0c2feafd2caaf12dd6187bff48fdffabeba8905c8c3236acb19e094aae3b
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-27T00:46:51Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:08:18Z'
+  notes: 1 versão(ões); histórico completo em portaria-140-b-2016.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -88,6 +100,11 @@ subjects:
 - Página na Internet
 - Taxa
 relationships:
+- type: amended_by
+  target: pt:dre:1201630560:por
+  label: Adita Artigo 3.º-A; Revoga Artigo 3.º
+  source: https://diariodarepublica.pt/dr/detalhe/portaria/562-2026-1201630560
+  date: '2026-12-03'
 - type: cites
   target: pt:dre:175574:por
   label: null
@@ -149,24 +166,22 @@ relationships:
   label: null
   source: null
 article_structure:
-  article_count: 16
-  section_count: 4
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  article_count: 17
+  section_count: 8
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-27T00:46:51Z'
+  checked_at: '2026-12-20T10:08:18Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 140-B/2016
 
-de 13 de maio
-
-As alterações introduzidas pelo [Decreto-Lei n.º 167/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-2015-70064733), de 21 de agosto, ao [Decreto-Lei n.º 202/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2004-480704), de 18 de agosto, relativamente aos procedimentos para a emissão de carta de caçador, vieram possibilitar a apresentação, num mesmo ato, do pedido de emissão e inscrição no exame destinado a apurar os conhecimentos necessários à exploração dos recursos cinegéticos, através do exercício da caça, obviando para o cidadão custos e demoras associados.
+As alterações introduzidas pelo Decreto-Lei n.º 167/2015, de 21 de agosto, ao Decreto-Lei n.º 202/2004, de 18 de agosto, relativamente aos procedimentos para a emissão de carta de caçador, vieram possibilitar a apresentação, num mesmo ato, do pedido de emissão e inscrição no exame destinado a apurar os conhecimentos necessários à exploração dos recursos cinegéticos, através do exercício da caça, obviando para o cidadão custos e demoras associados.
 
 Criaram-se, desta forma, condições para a implementação de um procedimento administrativo simples, célere e desburocratizado, e com um grau acrescido de segurança documental.
 
@@ -182,15 +197,15 @@ As medidas ora apresentadas pretendem contribuir para fomentar o interesse pelas
 
 Assim:
 
-Manda o Governo, pelo Ministro das Finanças e pelo Secretário de Estado das Florestas e do Desenvolvimento Rural, ao abrigo do disposto no Despacho n.º 2243/2016, de 1 de fevereiro, do Ministro da Agricultura, Florestas e Desenvolvimento Rural, no n.º 4 do artigo 67.º, no n.º 8 do artigo 69.º, e nos n.os 2 e 3 do artigo 159.º do [Decreto-Lei n.º 202/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2004-480704), de 18 de agosto, na sua redação atual, o seguinte:
+Manda o Governo, pelo Ministro das Finanças e pelo Secretário de Estado das Florestas e do Desenvolvimento Rural, ao abrigo do disposto no Despacho n.º 2243/2016, de 1 de fevereiro, do Ministro da Agricultura, Florestas e Desenvolvimento Rural, no n.º 4 do artigo 67.º, no n.º 8 do artigo 69.º, e nos n.os 2 e 3 do artigo 159.º do Decreto-Lei n.º 202/2004, de 18 de agosto, na sua redação atual, o seguinte:
 
-### CAPÍTULO I — Disposições Gerais
+### Capítulo I — Disposições Gerais
 
 ###### Artigo 1.º — Objeto
 
 A presente portaria tem por objeto:
 
-a) Estabelecer os termos relativos ao pedido de inscrição para exame e emissão de carta de caçador por parte de interessados que não optem pelo procedimento único de obtenção simultânea de carta de caçador e licença de uso e porte de arma previsto no artigo 3.º do [Decreto-Lei n.º 202/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2004-480704), de 18 de agosto, na sua redação atual;
+a) Estabelecer os termos relativos ao pedido de inscrição para exame e emissão de carta de caçador por parte de interessados que não optem pelo procedimento único de obtenção simultânea de carta de caçador e licença de uso e porte de arma previsto no artigo 3.º do Decreto-Lei n.º 202/2004, de 18 de agosto, na sua redação atual;
 
 b) Estabelecer as matérias abrangidas pelo exame referido na alínea anterior, as regras e periodicidade da sua realização, bem como os critérios para a determinação da representatividade das organizações do sector da caça (OSC) no júri de exame;
 
@@ -198,7 +213,7 @@ c) Estabelecer os modelos de carta de caçador, do recibo de apreensão e entreg
 
 d) Estabelecer as taxas devidas com a inscrição em exame, a emissão inicial de carta de caçador, sua renovação e emissão de segunda via.
 
-### CAPÍTULO II — Exame de carta de caçador
+### Capítulo II — Exame de carta de caçador
 
 ###### Artigo 2.º — Pedido de inscrição para exame e de emissão de carta de caçador
 
@@ -231,6 +246,20 @@ iii) Documentos de identificação civil e fiscal, que podem ser dispensados, no
 2 - As datas, os locais, o número de dias em que ocorrem exames, o número de sessões e o número de vagas por sessão, bem como o período em que podem decorrer as inscrições, são fixados para cada distrito pelo ICNF, I. P., e divulgados no seu sítio da Internet.
 
 3 - O exame a que se refere o n.º 1 realiza-se ainda na Região Autónoma dos Açores, nos termos de delegação de competências do ICNF, I. P., em organismo daquela região.
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 562/2026/1 - Diário da República n.º 234/2026, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/portaria/562-2026-1201630560), em vigor a partir de 2026-12-04.
+
+###### Artigo 3.º-A — Realização dos exames
+
+1 - Os exames para obtenção da carta de caçador realizam-se em locais, datas e horários fixados por deliberação do conselho diretivo do ICNF, I. P.
+
+2 - A deliberação referida no número anterior estabelece igualmente a periodicidade dos exames, o número de dias em que ocorrem exames, o número de sessões, o número de vagas por sessão e o período em que podem decorrer as inscrições, tendo em consideração a procura verificada e a adequada cobertura territorial.
+
+3 - O ICNF, I. P., divulga no seu sítio na Internet a informação referida nos números anteriores.
+
+4 - O exame realiza-se ainda na Região Autónoma dos Açores, nos termos de delegação de competências do ICNF, I. P., em organismo daquela Região.
+
+> Aditado pelo/a Artigo 2.º do/a [Portaria n.º 562/2026/1 - Diário da República n.º 234/2026, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/portaria/562-2026-1201630560), em vigor a partir de 2026-12-04.
 
 ###### Artigo 4.º — Matéria e regras do exame
 
@@ -266,7 +295,7 @@ f) Sanidade e higiene em animais selvagens e segurança alimentar.
 
 ###### Artigo 6.º — Representatividade das organizações de caçadores nos júris de exame
 
-1 - A representação dos caçadores nos júris dos exames em cada distrito é assegurada pelas organizações do sector da caça (OSC) de 1.º nível, registadas no ICNF, I. P., ao abrigo do disposto no artigo 3.º do regulamento anexo à [Portaria n.º 11/2009](https://diariodarepublica.pt/dr/detalhe/portaria/11-2009-396886), de 7 de janeiro, alterada pela [Portaria n.º 312/2012](https://diariodarepublica.pt/dr/detalhe/portaria/312-2012-175574), de 10 de outubro, que acordam entre si quem o integra.
+1 - A representação dos caçadores nos júris dos exames em cada distrito é assegurada pelas organizações do sector da caça (OSC) de 1.º nível, registadas no ICNF, I. P., ao abrigo do disposto no artigo 3.º do regulamento anexo à Portaria n.º 11/2009, de 7 de janeiro, alterada pela Portaria n.º 312/2012, de 10 de outubro, que acordam entre si quem o integra.
 
 2 - Os caçadores presentes em cada dia de exame são indicados pelas OSC ao ICNF, I. P., com 20 dias úteis de antecedência relativamente à data do respetivo exame.
 
@@ -280,7 +309,7 @@ f) Sanidade e higiene em animais selvagens e segurança alimentar.
 
 2 - A declaração acima referida, de modelo do ICNF, I. P., a publicitar no seu sítio da Internet, pode ser apresentada em qualquer momento, produzindo efeitos até à data, mais próxima, de publicação do despacho a que se refere o número anterior.
 
-### CAPÍTULO III — Carta de caçador
+### Capítulo III — Carta de caçador
 
 ###### Artigo 8.º — Procedimentos para a emissão, renovação, segunda via de carta de caçador e reconhecimento de equivalência
 
@@ -322,7 +351,7 @@ b) 10 dias após a receção no ICNF, I. P., da carta de caçador, nas restantes
 
 5 - Nos casos em que o pedido de renovação ou emissão de segunda via de carta de caçador é efetuado por via eletrónica através do sítio na Internet do ICNF, I. P., ou no portal do cidadão, e o título a renovar ou a substituir é remetido por carta registada ao ICNF, I. P., não há lugar à emissão de recibo comprovativo da entrega de carta de caçador, nem de guia de substituição, salvo se, deferido o pedido, for requerida guia de substituição junto de balcão do ICNF, I. P., ou se, por razões excecionais, não for possível a emissão do documento no prazo a que se refere o n.º 1 do artigo 9.º
 
-### CAPÍTULO IV — Normas finais e transitórias
+### Capítulo IV — Normas finais e transitórias
 
 ###### Artigo 11.º — Taxas de inscrição para exame, emissão, renovação e segunda via de carta de caçador
 
@@ -350,11 +379,11 @@ e) Segunda via - 11,00(euro).
 
 ###### Artigo 12.º — Procedimento único para a obtenção de carta de caçador e de licença de uso e porte de arma de fogo
 
-O disposto nos artigos 4.º a 6.º, 8.º, 9.º e 11.º, aplicam-se, com as devidas adaptações, ao exame e à emissão de carta de caçador no âmbito do procedimento único para obtenção de carta de caçador e licença de uso e porte de arma de fogo, a que se refere o artigo 21.º da [Lei n.º 5/2006](https://diariodarepublica.pt/dr/detalhe/lei/5-2006-676608), de 23 de fevereiro, na sua atual redação.
+O disposto nos artigos 4.º a 6.º, 8.º, 9.º e 11.º, aplicam-se, com as devidas adaptações, ao exame e à emissão de carta de caçador no âmbito do procedimento único para obtenção de carta de caçador e licença de uso e porte de arma de fogo, a que se refere o artigo 21.º da Lei n.º 5/2006, de 23 de fevereiro, na sua atual redação.
 
 ###### Artigo 13.º — Remissões
 
-As referências à [Portaria n.º 1239/93](https://diariodarepublica.pt/dr/detalhe/portaria/1239-1993-553587), de 4 de dezembro, constantes no n.º 1 do artigo 128.º do [Decreto-Lei n.º 202/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2004-480704), de 18 de agosto, consideram-se efetuadas nas disposições correspondentes da presente portaria.
+As referências à Portaria n.º 1239/93, de 4 de dezembro, constantes no n.º 1 do artigo 128.º do Decreto-Lei n.º 202/2004, de 18 de agosto, consideram-se efetuadas nas disposições correspondentes da presente portaria.
 
 ###### Artigo 14.º — Disposições transitórias
 
@@ -368,13 +397,13 @@ As referências à [Portaria n.º 1239/93](https://diariodarepublica.pt/dr/detal
 
 São revogadas as seguintes portarias:
 
-a) [Portaria n.º 1229/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1229-2009-491694), de 12 de outubro, alterada pelas [Portarias n.os 241/2010](https://diariodarepublica.pt/dr/detalhe/portaria/241-2010-614287), de 30 de abril, e [134/2011](https://diariodarepublica.pt/dr/detalhe/portaria/134-2011-278051), de 4 de abril;
+a) Portaria n.º 1229/2009, de 12 de outubro, alterada pelas Portarias n.os 241/2010, de 30 de abril, e 134/2011, de 4 de abril;
 
-b) [Portaria n.º 193/2014](https://diariodarepublica.pt/dr/detalhe/portaria/193-2014-57695123), de 30 de setembro;
+b) Portaria n.º 193/2014, de 30 de setembro;
 
-c) [Portaria n.º 123/2001](https://diariodarepublica.pt/dr/detalhe/portaria/123-2001-386223), de 23 de fevereiro, alterada pelas [Portarias n.os 229/2002](https://diariodarepublica.pt/dr/detalhe/portaria/229-2002-265510), de 12 de março, [1405/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1405-2008-440515), de 4 de dezembro, [193/2014](https://diariodarepublica.pt/dr/detalhe/portaria/193-2014-57695123), de 30 de setembro, [66/2015](https://diariodarepublica.pt/dr/detalhe/portaria/66-2015-66674048), de 6 de março e [127/2015](https://diariodarepublica.pt/dr/detalhe/portaria/127-2015-67175409), de 8 de maio;
+c) Portaria n.º 123/2001, de 23 de fevereiro, alterada pelas Portarias n.os 229/2002, de 12 de março, 1405/2008, de 4 de dezembro, 193/2014, de 30 de setembro, 66/2015, de 6 de março e 127/2015, de 8 de maio;
 
-d) [Portaria n.º 1239/93](https://diariodarepublica.pt/dr/detalhe/portaria/1239-1993-553587), de 4 de dezembro, alterada pela [Portaria n.º 1405/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1405-2008-440515), de 4 de dezembro.
+d) Portaria n.º 1239/93, de 4 de dezembro, alterada pela Portaria n.º 1405/2008, de 4 de dezembro.
 
 ###### Artigo 16.º — Entrada em vigor
 
@@ -382,19 +411,19 @@ A presente portaria entra em vigor no prazo de 30 dias após a sua publicação.
 
 O Ministro das Finanças, Mário José Gomes de Freitas Centeno, em 6 de maio de 2016. - O Secretário de Estado das Florestas e do Desenvolvimento Rural, Amândio José de Oliveira Torres, em 9 de maio de 2016.
 
-## ANEXO I — Quadro com os documentos a apresentar com os pedidos de emissão, renovação, equivalência de carta de caçador, e segunda via de modelo de carta
+## Anexo I — Quadro com os documentos a apresentar com os pedidos de emissão, renovação, equivalência de carta de caçador, e segunda via de modelo de carta
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2016/05/09301/0000300007.pdf)
+(ver documento original)
 
-## ANEXO II — Modelo de carta de caçador
+## Anexo II — Modelo de carta de caçador
 
 1 - frente:
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2016/05/09301/0000300007.pdf)
+(ver documento original)
 
 2 - verso:
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2016/05/09301/0000300007.pdf)
+(ver documento original)
 
 3 - Características da carta de caçador:
 
@@ -402,11 +431,11 @@ Suporte: PVC; Formato: ID1 (ISO); Elementos de segurança com microtexto na fren
 
 4 - Informação contida na carta de caçador: Número da carta de caçador; Data de emissão e de validade; Nome do caçador; Data de nascimento; Número de identificação civil; Morada; Assinatura do titular, a efetuar posteriormente.
 
-## ANEXO III — Modelo de recibo comprovativo de apreensão ou de entrega da carta de caçador ou guia de substituição
+## Anexo III — Modelo de recibo comprovativo de apreensão ou de entrega da carta de caçador ou guia de substituição
 
 (logótipo da entidade emissora) N.º ...
 
-RECIBO COMPROVATIVO DA APREENSÃO OU ENTREGA DE CARTA DE CAÇADOR E GUIA DE SUBSTITUIÇÃO
+## Anexo — RECIBO COMPROVATIVO DA APREENSÃO OU ENTREGA DE CARTA DE CAÇADOR E GUIA DE SUBSTITUIÇÃO
 
 1 - Identificação do Titular da carta de caçador:
 
@@ -447,5 +476,3 @@ Assinatura
 (1) Riscar o que não interessar (apreensão/entrega).
 
 (2) Prazo máximo de 90 dias, não podendo ultrapassar a data de validade da carta de caçador.
-
-(3) A preencher sempre que há lugar a emissão de guia de substituição, sem que tenha sido apreendida/entregue a carta de caçador.

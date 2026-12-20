@@ -28,10 +28,24 @@ legal_status: unknown
 notes: []
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: despacho-extrato-12070-2025.versoes.json
+  count: 2
+  source_lastmod: '2026-11-23'
+  versions:
+  - date: '2025-10-14'
+    amending: null
+    amending_title: null
+    changes: []
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: null
@@ -44,20 +58,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-extrato/12070-2025-939532483
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-extrato/12070-2025-939532483
-  consolidated_url: null
-  retrieved_at: '2026-10-26T12:05:57Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/despacho-extrato/2025-1196960375
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/despacho-extrato/2025-1196960375
+  retrieved_at: '2026-12-20T10:02:46Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-11-23T00:00:00Z'
 integrity:
-  source_sha256: efb22661947423caf7e81d2915c7744e1b1fcb7a674b1a01285b3470428235c5
+  source_sha256: 5265cd567a19506331f356949d60e27388ea3d0b596863fb4148c17d086792ae
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-26T12:05:57Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:02:46Z'
+  notes: 2 versão(ões); histórico completo em despacho-extrato-12070-2025.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -81,26 +96,26 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-26T12:05:57Z'
+  checked_at: '2026-12-20T10:02:46Z'
   warnings: []
   errors: []
 ---
 
 # Despacho (extrato) n.º 12070/2025
 
-Por despacho do Secretário de Estado Adjunto da Presidência e Imigração, de 18 de agosto de 2025, no uso das competências delegadas pelo Ministro da Presidência, através do Despacho n.º 10322/2025, publicado no Diário da República, 2.ª série, n.º 167, de 01 de setembro, nos termos e ao abrigo das disposições conjugadas dos artigos 12.º e 15.º do Tratado de Amizade, Cooperação e Consulta entre a República Portuguesa e a República Federativa do Brasil, assinado em Porto Seguro, a 22 de abril de 2000, aprovado para ratificação pela [Resolução da Assembleia da República n.º 83/2000](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/83-2000-583237), de 14 de dezembro, e ratificado pelo [Decreto do Presidente da República n.º 79/2000](https://diariodarepublica.pt/dr/detalhe/decreto-presidente-republica/79-2000-583240), da mesma data, e do artigo 4.º e do n.º 1 do artigo 5.º do [Decreto-Lei n.º 154/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/154-2003-671576), de 15 de julho, foi concedido, sob proposta fundamentada da Agência para a Integração, Migrações e Asilo, I. P., o Estatuto de Igualdade de Direitos e Deveres, aos seguintes cidadãos de nacionalidade brasileira:
+Por despacho do Secretário de Estado Adjunto da Presidência e Imigração, de 18 de agosto de 2025, no uso das competências delegadas pelo Ministro da Presidência, através do Despacho n.º 10322/2025, publicado no Diário da República, 2.ª série, n.º 167, de 01 de setembro, nos termos e ao abrigo das disposições conjugadas dos artigos 12.º e 15.º do Tratado de Amizade, Cooperação e Consulta entre a República Portuguesa e a República Federativa do Brasil, assinado em Porto Seguro, a 22 de abril de 2000, aprovado para ratificação pela Resolução da Assembleia da República n.º 83/2000, de 14 de dezembro, e ratificado pelo Decreto do Presidente da República n.º 79/2000, da mesma data, e do artigo 4.º e do n.º 1 do artigo 5.º do Decreto-Lei n.º 154/2003, de 15 de julho, foi concedido, sob proposta fundamentada da Agência para a Integração, Migrações e Asilo, I. P., o Estatuto de Igualdade de Direitos e Deveres, aos seguintes cidadãos de nacionalidade brasileira:
 
 Lista 253/2025
 
 | Nome | Data de nascimento |
 | --- | --- |
-| Regiany Paula de Jesus | 20/10/1997 |
+| Regiany Paula de Jesus | 29/10/1997 |
 | Everaldo Bezerra da Silva | 12/02/1977 |
 | Thaylon Yuri Soeiro Santana | 03/05/1999 |
 | Leonardo Miranda Teixeira | 21/01/1979 |
@@ -140,6 +155,8 @@ Lista 253/2025
 | Marília Natália da Silva Almeida | 04/05/1989 |
 | Gean Rodrigo Lopes Antunes | 13/02/1995 |
 | Eduardo Patrik Pereira Peres dos Santos | 04/08/1998 |
+
+> Retificado pelo/a [Declaração de Retificação n.º 478/2026/2 - Diário da República n.º 107/2026, Série II de 2026-06-03](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/478-2026-1129302338), com efeitos a partir de 2025-10-14.
 
 4 de setembro de 2025. - O Presidente do Conselho Diretivo, Pedro Portugal Gaspar.
 

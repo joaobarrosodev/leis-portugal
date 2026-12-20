@@ -50,7 +50,7 @@ version:
 version_history:
   file: decreto-lei-102-2008.versoes.json
   count: 50
-  source_lastmod: '2026-11-11'
+  source_lastmod: '2026-11-30'
   versions:
   - date: '2008-06-20'
     amending: null
@@ -510,10 +510,10 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/102/2008/p/cons/20260520/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34500675
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34500675
-  retrieved_at: '2026-11-20T14:29:43Z'
+  retrieved_at: '2026-12-20T10:06:23Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
-  source_modified_at: '2026-11-11T00:00:00Z'
+  source_modified_at: '2026-11-30T00:00:00Z'
 integrity:
   source_sha256: a236266357e3cd50b0efb7b6ce37d5a3aa98b11c8e7d0b6beb190196843b93aa
   source_sha256_scope: official_source_content_bytes
@@ -521,7 +521,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-11-20T14:29:43Z'
+  generated_at: '2026-12-20T10:06:23Z'
   notes: 50 versão(ões); histórico completo em decreto-lei-102-2008.versoes.json.
 reuse:
   status: permitted
@@ -926,7 +926,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-11-20T14:29:43Z'
+  checked_at: '2026-12-20T10:06:23Z'
   warnings: []
   errors: []
 ---
@@ -2729,6 +2729,8 @@ l) Radiodifusão e radiotelevisão.
 
 5 - Para efeitos das alíneas e) e g) do n.º 1, consideram-se sujeitos passivos do imposto, relativamente a todos os serviços que lhes sejam prestados no âmbito da sua actividade, as pessoas singulares ou colectivas referidas na alínea a) do n.º 1, bem como quaisquer outras pessoas colectivas que devam estar registadas para efeitos do artigo 25.º do Regime do IVA nas Transacções Intracomunitárias.
 
+> Nota: [Diploma, Declaração de Retificação n.º 39-B/2026/1 - Diário da República n.º 215/2026, Suplemento, Série I de 2026-11-05](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-b-2026-1192129277) As alterações produzidas pela Lei n.º 65/2026, de 5 de novembro aplicam-se às transmissões de combustíveis e às aquisições de serviços de construção civil, em regime de empreitada ou subempreitada, cuja exigibilidade do imposto ocorra a partir do trimestre seguinte à sua data de entrada em vigor, 6 de novembro de 2026.
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 65/2026 - Diário da República n.º 215/2026, Série I de 2026-11-05](https://diariodarepublica.pt/dr/detalhe/lei/65-2026-1191346238), em vigor a partir de 2026-11-06.
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 97/2026 - Diário da República n.º 97/2026, Série I de 2026-05-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2026-1124493227), em vigor a partir de 2026-05-25, com efeitos a partir de 2026-09-01.
@@ -4415,6 +4417,8 @@ b) Nos casos de sujeitos passivos já registados e abrangidos pelo regime normal
 
 10 - As declarações periódicas, nos termos da alínea a) do n.º 1, relativas ao mês de junho, e nos termos da alínea b) do n.º 1, relativas ao segundo trimestre, devem ser enviadas até 20 de setembro.
 
+> Nota: [Diploma, Declaração de Retificação n.º 39-B/2026/1 - Diário da República n.º 215/2026, Suplemento, Série I de 2026-11-05](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-b-2026-1192129277) As alterações produzidas pela Lei n.º 65/2026, de 5 de novembro aplicam-se às transmissões de combustíveis e às aquisições de serviços de construção civil, em regime de empreitada ou subempreitada, cuja exigibilidade do imposto ocorra a partir do trimestre seguinte à sua data de entrada em vigor, 6 de novembro de 2026.
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 65/2026 - Diário da República n.º 215/2026, Série I de 2026-11-05](https://diariodarepublica.pt/dr/detalhe/lei/65-2026-1191346238), em vigor a partir de 2026-11-06.
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 49/2025 - Diário da República n.º 61/2025, Série I de 2025-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2025-912653926), em vigor a partir de 2025-07-01
@@ -5141,6 +5145,8 @@ Os sujeitos passivos abrangidos pelo presente regime não podem beneficiar do re
 
 > Nota: [Artigo 8.º, Lei n.º 65/2026 - Diário da República n.º 215/2026, Série I de 2026-11-05](https://diariodarepublica.pt/dr/detalhe/lei/65-2026-1191346238) Os sujeitos passivos abrangidos pelo n.º 1 do presente artigo, com a redação introduzida pela Lei n.º 65/2026, de 5 de novembro, que a 6 de novembro de 2026 se encontrem enquadrados no regime de periodicidade trimestral previsto na alínea b) do n.º 1 do artigo 41.º do Código do IVA, devem apresentar a declaração a que se refere o artigo 32.º do Código do IVA durante o mês de janeiro de 2027 e ficam obrigados ao envio da declaração periódica mensal a partir de 1 de janeiro desse ano.
 
+> Nota: [Diploma, Declaração de Retificação n.º 39-B/2026/1 - Diário da República n.º 215/2026, Suplemento, Série I de 2026-11-05](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-b-2026-1192129277) As alterações produzidas pela Lei n.º 65/2026, de 5 de novembro aplicam-se às transmissões de combustíveis e às aquisições de serviços de construção civil, em regime de empreitada ou subempreitada, cuja exigibilidade do imposto ocorra a partir do trimestre seguinte à sua data de entrada em vigor, 6 de novembro de 2026.
+
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 65/2026 - Diário da República n.º 215/2026, Série I de 2026-11-05](https://diariodarepublica.pt/dr/detalhe/lei/65-2026-1191346238), em vigor a partir de 2026-11-06.
 
 ###### Artigo 75.º-B — Obrigações de faturação e de comunicação
@@ -5153,11 +5159,15 @@ b) O número e data da declaração de introdução no consumo eletrónica (e-DI
 
 2 - A Autoridade Tributária e Aduaneira pode, para efeitos de verificação e controlo, solicitar os documentos comprovativos das transações efetuadas, nomeadamente a correspondência entre a e-DIC e as faturas emitidas no âmbito da respetiva cadeia de comercialização.
 
+> Nota: [Diploma, Declaração de Retificação n.º 39-B/2026/1 - Diário da República n.º 215/2026, Suplemento, Série I de 2026-11-05](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-b-2026-1192129277) As alterações produzidas pela Lei n.º 65/2026, de 5 de novembro aplicam-se às transmissões de combustíveis e às aquisições de serviços de construção civil, em regime de empreitada ou subempreitada, cuja exigibilidade do imposto ocorra a partir do trimestre seguinte à sua data de entrada em vigor, 6 de novembro de 2026.
+
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 65/2026 - Diário da República n.º 215/2026, Série I de 2026-11-05](https://diariodarepublica.pt/dr/detalhe/lei/65-2026-1191346238), em vigor a partir de 2026-11-06.
 
 ###### Artigo 75.º-C — Disposições complementares
 
 O disposto nos artigos anteriores aplica-se sem prejuízo das obrigações e procedimentos previstos no Código dos Impostos Especiais sobre o Consumo.
+
+> Nota: [Diploma, Declaração de Retificação n.º 39-B/2026/1 - Diário da República n.º 215/2026, Suplemento, Série I de 2026-11-05](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-b-2026-1192129277) As alterações produzidas pela Lei n.º 65/2026, de 5 de novembro aplicam-se às transmissões de combustíveis e às aquisições de serviços de construção civil, em regime de empreitada ou subempreitada, cuja exigibilidade do imposto ocorra a partir do trimestre seguinte à sua data de entrada em vigor, 6 de novembro de 2026.
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 65/2026 - Diário da República n.º 215/2026, Série I de 2026-11-05](https://diariodarepublica.pt/dr/detalhe/lei/65-2026-1191346238), em vigor a partir de 2026-11-06.
 

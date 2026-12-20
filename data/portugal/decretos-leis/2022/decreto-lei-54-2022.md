@@ -40,10 +40,21 @@ legal_status: unknown
 notes: []
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-11-26'
+version_history:
+  file: decreto-lei-54-2022.versoes.json
+  count: 1
+  source_lastmod: '2026-11-25'
+  versions:
+  - date: '2026-11-26'
+    amending: pt:dre:1197651239:por
+    amending_title: Decreto-Lei n.º 217/2026
+    changes:
+    - Altera Artigo 7.º
+    - Altera Anexo
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/54/2022/08/12/p/dre/pt/html
@@ -56,20 +67,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2022-187413390
   metadata_url: https://data.dre.pt/eli/dec-lei/54/2022/08/12/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2022-187413390
-  consolidated_url: null
-  retrieved_at: '2026-10-23T03:44:30Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2022-944443661
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2022-944443661
+  retrieved_at: '2026-12-20T10:04:15Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-11-25T00:00:00Z'
 integrity:
-  source_sha256: a96f2d0a4f113b40e77c3ba97d0005823bf52b08948e89c0aabe9c626800d29e
+  source_sha256: f35877bc8a0501d094e087d1cf4651b10142a3754df7b5a186431f4fca3e49fe
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T03:44:30Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:04:15Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-54-2022.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -93,6 +105,11 @@ relationships:
   target: pt:dre:1129941151:por
   label: Última alteração registada na importação inicial
   source: null
+- type: amended_by
+  target: pt:dre:1197651239:por
+  label: Altera Artigo 7.º; Altera Anexo
+  source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/217-2026-1197651239
+  date: '2026-11-25'
 - type: cites
   target: pt:dre:106549657:por
   label: null
@@ -123,25 +140,23 @@ relationships:
   source: http://data.dre.pt/eli/dec-lei/291/2007/08/21/p/dre
 article_structure:
   article_count: 14
-  section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 1
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:44:30Z'
+  checked_at: '2026-12-20T10:04:15Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 54/2022
 
-de 12 de agosto
+A lei de programação de infraestruturas e equipamentos das forças e serviços de segurança do Ministério da Administração Interna, aprovada pela Lei n.º 10/2017, de 3 de março, na sua redação atual, estabeleceu para o quinquénio de 2017-2021 um conjunto de investimentos em instalações, sistemas de tecnologias de informação e comunicação, veículos, armamento e outro equipamento necessário à prossecução das competências e atribuições das forças e serviços de segurança sob tutela do membro do Governo responsável pela área da administração interna. Terminada a sua vigência, urge dar continuidade ao conjunto de investimentos planeados que visam reforçar a operacionalidade das forças e serviços de segurança dotando-as de instalações condignas e dos equipamentos necessários para garantir a sua capacidade de resposta e o reforço da segurança interna. Com o presente decreto-lei é aprovado o plano de investimentos para o quinquénio de 2022-2026, em razão da projetada racionalidade e eficiência na realização da despesa pública, assente numa perspetiva plurianual de investimentos, a qual contribui para a definição de prioridades a médio prazo, obviando a decisões fortuitas, desajustadas e mais onerosas.
 
-A lei de programação de infraestruturas e equipamentos das forças e serviços de segurança do Ministério da Administração Interna, aprovada pela [Lei n.º 10/2017](https://diariodarepublica.pt/dr/detalhe/lei/10-2017-106549657), de 3 de março, na sua redação atual, estabeleceu para o quinquénio de 2017-2021 um conjunto de investimentos em instalações, sistemas de tecnologias de informação e comunicação, veículos, armamento e outro equipamento necessário à prossecução das competências e atribuições das forças e serviços de segurança sob tutela do membro do Governo responsável pela área da administração interna. Terminada a sua vigência, urge dar continuidade ao conjunto de investimentos planeados que visam reforçar a operacionalidade das forças e serviços de segurança dotando-as de instalações condignas e dos equipamentos necessários para garantir a sua capacidade de resposta e o reforço da segurança interna. Com o presente decreto-lei é aprovado o plano de investimentos para o quinquénio de 2022-2026, em razão da projetada racionalidade e eficiência na realização da despesa pública, assente numa perspetiva plurianual de investimentos, a qual contribui para a definição de prioridades a médio prazo, obviando a decisões fortuitas, desajustadas e mais onerosas.
-
-O presente decreto-lei pretende, assim, assegurar que este modelo de planeamento se prolongue no tempo, comprometendo-se o Governo a dar continuidade aos investimentos iniciados com a [Lei n.º 10/2017](https://diariodarepublica.pt/dr/detalhe/lei/10-2017-106549657), de 3 de março, na sua redação atual, com uma programação plurianual para um período temporal de cinco anos, de 2022 a 2026.
+O presente decreto-lei pretende, assim, assegurar que este modelo de planeamento se prolongue no tempo, comprometendo-se o Governo a dar continuidade aos investimentos iniciados com a Lei n.º 10/2017, de 3 de março, na sua redação atual, com uma programação plurianual para um período temporal de cinco anos, de 2022 a 2026.
 
 Assim:
 
@@ -171,7 +186,7 @@ g) Equipamentos de apoio à atividade operacional.
 
 1 - A área governativa da administração interna pode, para a execução dos investimentos do presente decreto-lei em infraestruturas, celebrar contratos, acordos, protocolos ou quaisquer outros instrumentos jurídicos com outras entidades da administração pública, incluindo as regiões autónomas e as autarquias locais, nomeadamente para o desenvolvimento de procedimentos aquisitivos e empreitadas de obras públicas, referentes a imóveis da titularidade do Estado Português ou de outras entidades, desde que afetos ou a afetar às forças e serviços de segurança.
 
-2 - É aplicável, com as necessárias adaptações, o disposto no artigo 22.º-A da [Lei n.º 73/2013](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), de 3 de setembro, na sua redação atual, a quaisquer contratos, acordos, protocolos ou outros instrumentos jurídicos que sejam celebrados com as autarquias locais nos termos do número anterior.
+2 - É aplicável, com as necessárias adaptações, o disposto no artigo 22.º-A da Lei n.º 73/2013, de 3 de setembro, na sua redação atual, a quaisquer contratos, acordos, protocolos ou outros instrumentos jurídicos que sejam celebrados com as autarquias locais nos termos do número anterior.
 
 ###### Artigo 3.º — Programação das medidas
 
@@ -191,19 +206,19 @@ Ficam consignadas às finalidades estabelecidas no presente decreto-lei as segui
 
 a) As receitas de impostos provenientes do Orçamento do Estado;
 
-b) Os saldos orçamentais apurados resultantes da execução da [Lei n.º 10/2017](https://diariodarepublica.pt/dr/detalhe/lei/10-2017-106549657), de 3 de março, na sua redação atual, respeitantes às medidas relativas a infraestruturas, armamento e equipamento de proteção individual;
+b) Os saldos orçamentais apurados resultantes da execução da Lei n.º 10/2017, de 3 de março, na sua redação atual, respeitantes às medidas relativas a infraestruturas, armamento e equipamento de proteção individual;
 
-c) 20 % da receita das forças de segurança proveniente das coimas por infrações rodoviárias prevista na alínea b) do n.º 1 do artigo 1.º do [Decreto-Lei n.º 369/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/369-1999-569892), de 18 de setembro, na sua redação atual;
+c) 20 % da receita das forças de segurança proveniente das coimas por infrações rodoviárias prevista na alínea b) do n.º 1 do artigo 1.º do Decreto-Lei n.º 369/99, de 18 de setembro, na sua redação atual;
 
-d) Um terço da receita proveniente das coimas por infrações rodoviárias prevista na alínea c) do n.º 1 do artigo 1.º do [Decreto-Lei n.º 369/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/369-1999-569892), de 18 de setembro, na sua redação atual;
+d) Um terço da receita proveniente das coimas por infrações rodoviárias prevista na alínea c) do n.º 1 do artigo 1.º do Decreto-Lei n.º 369/99, de 18 de setembro, na sua redação atual;
 
-e) 20 % da receita das forças e serviços de segurança na taxa de segurança aeroportuária prevista na alínea a) do artigo 49.º e no n.º 1 do artigo 51.º do [Decreto-Lei n.º 254/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/254-2012-190615), de 28 de novembro, na sua redação atual;
+e) 20 % da receita das forças e serviços de segurança na taxa de segurança aeroportuária prevista na alínea a) do artigo 49.º e no n.º 1 do artigo 51.º do Decreto-Lei n.º 254/2012, de 28 de novembro, na sua redação atual;
 
-f) As verbas provenientes do Fundo de Garantia Automóvel para as forças de segurança, nos termos da alínea d) do artigo 59.º do [Decreto-Lei n.º 291/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/291-2007-640637), de 21 de agosto, na sua redação atual;
+f) As verbas provenientes do Fundo de Garantia Automóvel para as forças de segurança, nos termos da alínea d) do artigo 59.º do Decreto-Lei n.º 291/2007, de 21 de agosto, na sua redação atual;
 
 g) A receita correspondente a 90 % do valor da alienação ou de outras modalidades de rentabilização dos imóveis afetos às forças e serviços de segurança e dos imóveis anteriormente afetos aos extintos governos civis;
 
-h) A receita resultante de processos de restituição do imposto sobre o valor acrescentado relativa a aquisições de equipamentos diretamente relacionados com a atividade operacional das forças e serviços de segurança a que alude o [Decreto-Lei n.º 84/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2017-107725088), de 21 de julho, na sua redação atual;
+h) A receita resultante de processos de restituição do imposto sobre o valor acrescentado relativa a aquisições de equipamentos diretamente relacionados com a atividade operacional das forças e serviços de segurança a que alude o Decreto-Lei n.º 84/2017, de 21 de julho, na sua redação atual;
 
 i) Outras receitas não previstas nas alíneas anteriores, designadamente as provenientes de financiamento autárquico e europeu, nos casos aplicáveis.
 
@@ -233,7 +248,7 @@ b) Proceder, se for o caso, à reversão do saldo remanescente, havendo-o, para 
 
 2 - As forças e serviços de segurança colaboram com a SGMAI no planeamento, execução e monitorização do presente decreto-lei.
 
-3 - Para efeitos do acompanhamento por parte da Assembleia de República, o Governo inclui no relatório previsto no n.º 3 do artigo 7.º da [Lei n.º 53/2008](https://diariodarepublica.pt/dr/detalhe/lei/53-2008-453479), de 29 de agosto, na sua redação atual, um capítulo contendo a informação necessária ao controlo da execução do presente decreto-lei, nomeadamente quanto à execução de cada medida no ano anterior, aos compromissos assumidos e às responsabilidades futuras deles resultantes.
+3 - Para efeitos do acompanhamento por parte da Assembleia de República, o Governo inclui no relatório previsto no n.º 3 do artigo 7.º da Lei n.º 53/2008, de 29 de agosto, na sua redação atual, um capítulo contendo a informação necessária ao controlo da execução do presente decreto-lei, nomeadamente quanto à execução de cada medida no ano anterior, aos compromissos assumidos e às responsabilidades futuras deles resultantes.
 
 ###### Artigo 7.º — Disposições orçamentais
 
@@ -244,6 +259,12 @@ b) Proceder, se for o caso, à reversão do saldo remanescente, havendo-o, para 
 3 - No âmbito de cada uma das medidas podem ser assumidos compromissos dos quais resultem encargos plurianuais, desde que os respetivos montantes não excedam o limite total constante do mapa anexo ao presente decreto-lei.
 
 4 - A assunção plurianual de compromissos prevista no número anterior depende de autorização dos membros do Governo responsáveis pelas áreas da administração interna e das finanças, de acordo com o estabelecido na legislação em vigor.
+
+5 - Até à entrada em vigor do quadro de programação de investimentos para o quinquénio 2027-2031, e com vista a assegurar a continuidade dos investimentos previstos no presente decreto-lei, podem ser iniciados em 2026, os procedimentos pré-contratuais relativos a aquisições cuja execução ocorra em 2027, com a correspondente assunção de encargos plurianuais por conta das verbas a inscrever no Orçamento do Estado para 2027.
+
+6 - Para os encargos referidos no número anterior é fixado, como limite máximo, um valor igual ao orçamentado no ano de 2026, para a respetiva rubrica no mapa anexo ao presente decreto-lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 217/2026 - Diário da República n.º 229/2026, Série I de 2026-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/217-2026-1197651239), em vigor a partir de 2026-11-26.
 
 ###### Artigo 8.º — Procedimento de contratação conjunta
 
@@ -257,7 +278,7 @@ Os contratos celebrados para a execução do presente decreto-lei estão isentos
 
 ###### Artigo 10.º — Regime transitório
 
-1 - Os encargos plurianuais ocorridos no âmbito da [Lei n.º 10/2017](https://diariodarepublica.pt/dr/detalhe/lei/10-2017-106549657), de 3 de março, na sua redação atual, prosseguem a sua execução e transitam para as mesmas medidas do presente decreto-lei à data da sua entrada em vigor, até à sua completa execução.
+1 - Os encargos plurianuais ocorridos no âmbito da Lei n.º 10/2017, de 3 de março, na sua redação atual, prosseguem a sua execução e transitam para as mesmas medidas do presente decreto-lei à data da sua entrada em vigor, até à sua completa execução.
 
 2 - Para efeitos do disposto na alínea b) do artigo 4.º, os saldos orçamentais apurados transitam para o orçamento de 2022, para reforço das dotações das mesmas medidas.
 
@@ -289,10 +310,20 @@ Referendado em 9 de agosto de 2022.
 
 O Primeiro-Ministro, António Luís Santos da Costa.
 
-## ANEXO — (a que se referem o n.º 1 do artigo 3.º e os n.os 2 e 3 do artigo 7.º)
+## Anexo — Mapa de programação de infraestruturas e equipamentos das forças e serviços de segurança
 
-Mapa de programação de infraestruturas e equipamentos das forças e serviços de segurança
+(a que se referem o n.º 1 do artigo 3.º e os n.ºs 2, 3 e 6 do artigo 7.º)
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2022/08/15600/0008500089.pdf)
+| Medidas | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 | Total |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Infraestruturas | 36 669 233 € | 69 070 321 € | 52 575 628 € | 44 085 387 € | 34 474 943 € | 32 245 401 € | 269 120 913 € |  |
+| Veículos | 4 155 000 € | 5 349 875 € | 20 196 091 € | 15 633 561 € | 19 131 010 € | 1 949 120 € | 66 414 657 € |  |
+| Armamento | 1 624 736 € | 2 290 468 € | 3 222 818 € | 2 268 115 € | 2 086 152 € | 2 518 844 € | 14 011 133 € |  |
+| Equipamento de proteção individual | 3 876 015 € | 4 300 739 € | 2 441 765 € | 2 321 077 € | 2 372 737 € | 2 819 864 € | 18 132 197 € |  |
+| Equipamento de apoio à atividade operacional | 1 262 854 € | 1 259 918 € | 906 764 € | 769 539 € | 756 913 € | 1 732 927 € | 6 688 915 € |  |
+| Equipamento para funções especializadas | 3 067 705 € | 4 761 005 € | 5 073 693 € | 5 841 488 € | 3 460 028 € | 1 041 261 € | 23 245 180 € |  |
+| Sistemas de tecnologias de informação e comunicação | 25 498 778 € | 53 532 931 € | 55 201 511 € | 58 936 070 € | 58 726 970 € | 33 787 892 € | 285 684 152 € |  |
+| **Total** | **76 154 321 €** | **140 565 257 €** | **139 618 270 €** | **129 855 237 €** | **121 008 753 €** | **76 095 309 €** | **683 297 147 €** |  |
+| **Total financiado por receita de impostos** | **76 154 321 €** | **90 921 485 €** | **90 921 485 €** | **90 921 485 €** | **90 921 485 €** | **76 095 309 €** | **515 935 570 €** |  |
 
-115602944
+> Alterado pelo/a Anexo do/a [Decreto-Lei n.º 217/2026 - Diário da República n.º 229/2026, Série I de 2026-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/217-2026-1197651239), em vigor a partir de 2026-11-26.

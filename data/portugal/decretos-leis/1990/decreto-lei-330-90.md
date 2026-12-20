@@ -129,7 +129,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/330/1990/p/cons/20190423/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1990-34537375
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1990-34537375
-  retrieved_at: '2026-12-01T11:58:17Z'
+  retrieved_at: '2026-12-20T10:18:17Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -140,7 +140,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-12-01T11:58:17Z'
+  generated_at: '2026-12-20T10:18:17Z'
   notes: 12 versão(ões); histórico completo em decreto-lei-330-90.versoes.json.
 reuse:
   status: permitted
@@ -233,7 +233,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-12-01T11:58:17Z'
+  checked_at: '2026-12-20T10:18:17Z'
   warnings: []
   errors: []
 ---
@@ -257,6 +257,18 @@ Realçando a experiência já adquirida, o caminho já percorrido pela legislaç
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
+
+> Alterado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 57/2008 - Diário da República n.º 60/2008, Série I de 2008-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2008-246504), em vigor a partir de 2008-04-01
+
+> Alterado pelo/a Artigo 31.º do/a [Lei n.º 37/2007 - Diário da República n.º 156/2007, Série I de 2007-08-14](https://diariodarepublica.pt/dr/detalhe/lei/37-2007-636938), em vigor a partir de 2008-01-01
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 81/2002 - Diário da República n.º 79/2002, Série I-A de 2002-04-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2002-301260), em vigor a partir de 2002-04-05
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 332/2001 - Diário da República n.º 296/2001, Série I-A de 2001-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/332-2001-536644), em vigor a partir de 2002-01-01
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 51/2001 - Diário da República n.º 39/2001, Série I-A de 2001-02-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2001-321285), em vigor a partir de 2001-02-16
+
+> Alterado pelo/a Assinatura do/a [Decreto-Lei n.º 61/97 - Diário da República n.º 71/1997, Série I-A de 1997-03-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/61-1997-526180), em vigor a partir de 1997-03-30
 
 ###### Artigo 1.º
 

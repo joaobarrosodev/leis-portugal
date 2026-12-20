@@ -41,10 +41,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: decreto-lei-110-a-2026.versoes.json
+  count: 1
+  source_lastmod: '2026-06-30'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/110-a/2026/06/03/p/dre/pt/html
@@ -57,20 +67,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-a-2026-1129893852
   metadata_url: https://data.dre.pt/eli/dec-lei/110-a/2026/06/03/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-a-2026-1129893852
-  consolidated_url: null
-  retrieved_at: '2026-10-22T18:43:01Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2026-1130152075
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2026-1130152075
+  retrieved_at: '2026-12-20T09:51:30Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-06-30T00:00:00Z'
 integrity:
-  source_sha256: f4e40b395c60518a9e60c63ba3943b04650270bc227bd5f815a326c22b56ae63
+  source_sha256: ee1f51bb27eb99de0ad66057ec4a35d89223060f721a7cfa8a3bb65b930932d3
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-22T18:43:01Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:51:30Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-110-a-2026.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -133,23 +144,25 @@ relationships:
   date: '2026-06-26'
 article_structure:
   article_count: 8
-  section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 1
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T18:43:01Z'
+  checked_at: '2026-12-20T09:51:30Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 110-A/2026
 
+Decreto-Lei n.º 110-A/2026
+
 de 3 de junho
 
-Em face do aumento extraordinário do preço dos combustíveis e do líquido de controlo de emissões poluentes (AdBlue), decorrente do impacto da crise geopolítica e militar no Médio Oriente nos preços do petróleo e dos seus derivados, o XXV Governo Constitucional, através do [Decreto-Lei n.º 80-A/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-a-2026-1080481232), de 31 de março, aprovou um quadro de apoios extraordinários e temporários aos operadores de transporte de passageiros e de mercadorias, aos titulares de cartão para abastecimento de gasóleo colorido e marcado, às empresas de transportes de táxis, às entidades do setor social e às associações humanitárias de bombeiros.
+Em face do aumento extraordinário do preço dos combustíveis e do líquido de controlo de emissões poluentes (AdBlue), decorrente do impacto da crise geopolítica e militar no Médio Oriente nos preços do petróleo e dos seus derivados, o XXV Governo Constitucional, através do Decreto-Lei n.º 80-A/2026, de 31 de março, aprovou um quadro de apoios extraordinários e temporários aos operadores de transporte de passageiros e de mercadorias, aos titulares de cartão para abastecimento de gasóleo colorido e marcado, às empresas de transportes de táxis, às entidades do setor social e às associações humanitárias de bombeiros.
 
 A persistência e magnitude dos impactos exige, porém, que se tomem, desde já, medidas adicionais com o intuito de mitigar os impactos negativos que o aumento extraordinário do preço dos combustíveis e do AdBlue tem, de forma especialmente gravosa, nos operadores de transporte de mercadorias por conta de outrem e, por consequência, no tecido económico nacional.
 
@@ -173,7 +186,7 @@ a) À criação de um apoio extraordinário e temporário aos operadores de tran
 
 b) Ao diferimento do pagamento das contribuições à Segurança Social aos operadores referidos na alínea anterior;
 
-c) À primeira alteração ao regime jurídico do Programa de Incentivo ao Transporte Público Coletivo de Passageiros (Incentiva+TP), aprovado pelo [Decreto-Lei n.º 21/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2024-856211138), de 19 de março;
+c) À primeira alteração ao regime jurídico do Programa de Incentivo ao Transporte Público Coletivo de Passageiros (Incentiva+TP), aprovado pelo Decreto-Lei n.º 21/2024, de 19 de março;
 
 d) À criação de um apoio extraordinário às cooperativas agrícolas e às organizações de produtores e respetivas associações do continente, à indústria de comercialização e transformação do pescado, e às empresas de produção de aquacultura, que efetuem transporte por conta própria, destinado a mitigar o efeito da subida, dos preços, dos combustíveis e do AdBlue verificado durante o mês de abril de 2026, em consequência do conflito do Médio Oriente.
 
@@ -189,7 +202,7 @@ b) A cooperativas agrícolas e a cooperativas multissetoriais agrícolas;
 
 c) A empresas detidas, direta ou indiretamente, em mais de 50 % por cooperativas credenciadas, no âmbito da atividade agrícola;
 
-d) A organizações de produtores e as respetivas associações, reconhecidas nos termos da [Portaria n.º 298/2019](https://diariodarepublica.pt/dr/detalhe/portaria/298-2019-124539914), de 9 setembro;
+d) A organizações de produtores e as respetivas associações, reconhecidas nos termos da Portaria n.º 298/2019, de 9 setembro;
 
 e) À indústria de comercialização e transformação do pescado;
 
@@ -199,9 +212,9 @@ f) A empresas de produção de aquacultura.
 
 1 - É criado um apoio financeiro extraordinário, não reembolsável, com vista à mitigação dos efeitos da escalada do preço do combustível e do AdBlue durante o mês de abril de 2026 no setor dos transportes de mercadorias por conta de outrem, pago de uma só vez pelo IMT, I. P., nos montantes definidos no anexo ao presente decreto-lei e do qual faz parte integrante.
 
-2 - Para os efeitos de atribuição do apoio, os operadores abrangidos preenchem, no prazo de 10 dias a contar da data da entrada em vigor do presente decreto-lei, formulário próprio a disponibilizar pelo IMT, I. P., no seu sítio na Internet.
+2 - Para os efeitos de atribuição do apoio, os operadores abrangidos preenchem, no prazo de 60 dias a contar da data da entrada em vigor do presente decreto-lei, formulário próprio a disponibilizar pelo IMT, I. P., no seu sítio na Internet.
 
-3 - A atribuição do apoio está sujeita a decisão do IMT, I. P., que valida as candidaturas recebidas, por ordem de submissão das candidaturas, até ao limite da dotação orçamental disponível prevista no n.º 3 do artigo seguinte.
+3 - A atribuição do apoio está sujeita a decisão do IMT, I. P., que valida as candidaturas recebidas, por ordem de submissão das candidaturas, até ao limite da dotação orçamental disponível, prevista no n.º 2 do artigo seguinte.
 
 4 - Em caso de pagamento indevido, o IMT, I. P., promove a respetiva recuperação, mediante notificação para reembolso voluntário, ou coercivamente, caso o operador não devolva os apoios indevidamente recebidos no prazo de 30 dias a contar daquela notificação.
 
@@ -211,17 +224,21 @@ f) A empresas de produção de aquacultura.
 
 7 - A regulamentação e a dotação orçamental do apoio previsto no número anterior são definidas por portaria dos membros do Governo responsáveis pelas áreas das finanças, da agricultura e do mar.
 
+> Retificado pelo/a [Declaração de Retificação n.º 23/2026/1 - Diário da República n.º 122/2026, Série I de 2026-06-26](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/23-2026-1139191712), com efeitos a partir de 2026-06-04.
+
 ###### Artigo 4.º — Financiamento
 
-1 - O apoio financeiro extraordinário previsto nos n.os1 a 5 do artigo anterior é financiado por verbas do IMT, I. P.
+1 - O apoio financeiro extraordinário previsto nos n.os 1 a 5 do artigo anterior é financiado por verbas do IMT, I. P.
 
-2 - A dotação orçamental disponível para o apoio referido nos n.os1 a 6 do artigo anterior é fixada em 30 milhões de euros.
+2 - A dotação orçamental disponível para o apoio referido nos n.os 1 a 5 do artigo anterior é fixada em 30 milhões de euros.
 
 3 - O apoio extraordinário previsto no n.º 6 do artigo anterior é assegurado pela dotação centralizada do Ministério das Finanças, através de verbas a inscrever no orçamento do IFAP, I. P., no montante máximo de 500 000,00 €.
 
+> Retificado pelo/a [Declaração de Retificação n.º 23/2026/1 - Diário da República n.º 122/2026, Série I de 2026-06-26](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/23-2026-1139191712), com efeitos a partir de 2026-06-04.
+
 ###### Artigo 5.º — Regulamento de minimis
 
-O apoio financeiro extraordinário previsto no artigo 3.º está sujeito às regras europeias aplicáveis em matéria de auxílios de minimis, nas condições estabelecidas no [Regulamento (UE) 2023/2831](https://data.europa.eu/eli/reg/2023/2831/oj?locale=pt), da Comissão, de 13 de dezembro de 2023, relativo à aplicação dos artigos 107.º e 108.º do Tratado sobre o Funcionamento da União Europeia.
+O apoio financeiro extraordinário previsto no artigo 3.º está sujeito às regras europeias aplicáveis em matéria de auxílios de minimis, nas condições estabelecidas no Regulamento (UE) 2023/2831, da Comissão, de 13 de dezembro de 2023, relativo à aplicação dos artigos 107.º e 108.º do Tratado sobre o Funcionamento da União Europeia.
 
 ###### Artigo 6.º — Diferimento do pagamento das contribuições à Segurança Social
 
@@ -241,7 +258,7 @@ O apoio financeiro extraordinário previsto no artigo 3.º está sujeito às reg
 
 ###### Artigo 7.º — Alteração ao regime jurídico do Programa de Incentivo ao Transporte Público Coletivo de Passageiros
 
-O artigo 4.º do [Decreto-Lei n.º 21/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2024-856211138), de 19 de março, passa a ter a seguinte redação:
+O artigo 4.º do Decreto-Lei n.º 21/2024, de 19 de março, passa a ter a seguinte redação:
 
 «Artigo 4.º
 
@@ -249,23 +266,25 @@ O artigo 4.º do [Decreto-Lei n.º 21/2024](https://diariodarepublica.pt/dr/deta
 
 1 - [...]
 
-2 - O montante das receitas que resultem do adicionamento sobre as emissões de CO2, previsto no artigo 92.º-A do Código dos Impostos Especiais de Consumo, aprovado em anexo ao [Decreto-Lei n.º 73/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2010-335474), de 21 de junho, anualmente consignadas ao Fundo Ambiental para o Incentiva+TP é fixado por portaria dos membros do Governo responsáveis pelas áreas das finanças, da mobilidade e do ambiente.
+2 - O montante das receitas que resultem do adicionamento sobre as emissões de CO2, previsto no artigo 92.º-A do Código dos Impostos Especiais de Consumo, aprovado em anexo ao Decreto-Lei n.º 73/2010, de 21 de junho, anualmente consignadas ao Fundo Ambiental para o Incentiva+TP é fixado por portaria dos membros do Governo responsáveis pelas áreas das finanças, da mobilidade e do ambiente.
 
 3 - [...]
 
-4 - O montante do financiamento Incentiva+TP a transferir mensalmente para as AM e CIM, globalmente consideradas, não pode resultar na transferência de um montante inferior ao do ano anterior, de acordo com o publicado pelo Fundo Ambiental nos termos do n.º 8, atualizado tendo em conta a taxa de atualização tarifária (TAT) prevista para cada ano, nos termos do disposto na [Portaria n.º 298/2018](https://diariodarepublica.pt/dr/detalhe/portaria/298-2018-117008017), de 19 de novembro.
+4 - O montante do financiamento Incentiva+TP a transferir mensalmente para as AM e CIM, globalmente consideradas, não pode resultar na transferência de um montante inferior ao do ano anterior, de acordo com o publicado pelo Fundo Ambiental nos termos do n.º 10, atualizado tendo em conta a taxa de atualização tarifária (TAT) prevista para cada ano, nos termos do disposto na Portaria n.º 298/2018, de 19 de novembro.
 
 5 - Um montante de até 5 % do montante transferido no ano anterior pode ser, extraordinariamente, atribuído para apoios temporários em casos de disrupção do mercado que afetem a prestação dos serviços de transporte ou para financiamento de ações associadas ao restabelecimento da normalidade em casos de disrupção na prestação dos serviços de transporte.
 
-6 - A atribuição do montante referido no número anterior provém das receitas que resultem do adicionamento sobre as emissões de CO2, previsto no artigo 92.º-A do Código dos Impostos Especiais de Consumo, aprovado em anexo ao [Decreto-Lei n.º 73/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2010-335474), de 21 de junho, na sua redação atual, consignadas ao Fundo Ambiental para o Incentiva+TP e depende de portaria dos membros do Governo responsáveis pelas áreas das finanças, da mobilidade e do ambiente, que define o fundamento excecional da medida, os beneficiários, a dotação a atribuir e as regras de atribuição.
+6 - A atribuição do montante referido no número anterior provém das receitas que resultem do adicionamento sobre as emissões de CO2, previsto no artigo 92.º-A do Código dos Impostos Especiais de Consumo, aprovado em anexo ao Decreto-Lei n.º 73/2010, de 21 de junho, na sua redação atual, consignadas ao Fundo Ambiental para o Incentiva+TP e depende de portaria dos membros do Governo responsáveis pelas áreas das finanças, da mobilidade e do ambiente, que define o fundamento excecional da medida, os beneficiários, a dotação a atribuir e as regras de atribuição.
 
 7 - Caso o montante de receitas a consignar nos termos do n.º 2 exceda o valor global a transferir para as AM e CIM de acordo com o disposto no n.º 4, ou o montante a consignar nos termos do n.º 6 exceda o valor dos apoios a atribuir nos termos do n.º 5, o excedente integra os saldos do Fundo Ambiental, ficando a sua utilização condicionada aos objetivos do Incentiva+TP.
 
-8 - O montante das receitas a consignar nos termos dos n.os2 e 6 inclui o excedente que integra os saldos do Fundo Ambiental previsto no número anterior.
+8 - O montante das receitas a consignar nos termos dos n.os 2 e 6 inclui o excedente que integra os saldos do Fundo Ambiental previsto no número anterior.
 
 9 - [Anterior n.º 7.]
 
 10 - [Anterior n.º 8.]»
+
+> Retificado pelo/a [Declaração de Retificação n.º 23/2026/1 - Diário da República n.º 122/2026, Série I de 2026-06-26](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/23-2026-1139191712), com efeitos a partir de 2026-06-04.
 
 ###### Artigo 8.º — Entrada em vigor e produção de efeitos
 
@@ -283,7 +302,7 @@ Referendado em 13 de maio de 2026.
 
 O Primeiro-Ministro, Luís Montenegro.
 
-## ANEXO — (a que se refere o n.º 1 do artigo 3.º)
+## Anexo — (a que se refere o n.º 1 do artigo 3.º)
 
 Combustível
 

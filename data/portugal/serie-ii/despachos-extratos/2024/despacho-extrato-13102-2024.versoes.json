@@ -1,0 +1,49 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:895649939:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/despacho-extrato/2024-1196612875",
+ "dre_path": "/dr/detalhe/despacho-extrato/13102-2024-895649939",
+ "source_lastmod": "2026-11-23",
+ "versions": [
+  {
+   "date": "2024-11-06",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1196614775"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1196614775",
+    "1196613275"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1196614775": {
+   "fragment_id": "1196612975",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 1014/2024/2 - Diário da República n.º 230/2024, Série II de 2024-11-27](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/1014-2024-898014575), com efeitos a partir de 2024-11-06."
+   ],
+   "markdown": "Licenciado José Augusto Rodrigues de Sá, Procurador da República no Juízo de Comércio de Oliveira de Azeméis, Comarca de Aveiro, cessa funções por efeito de aposentação/jubilação.\n\n> Retificado pelo/a [Declaração de Retificação n.º 1014/2024/2 - Diário da República n.º 230/2024, Série II de 2024-11-27](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/1014-2024-898014575), com efeitos a partir de 2024-11-06."
+  },
+  "1196613275": {
+   "fragment_id": "1196613175",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "29 de outubro de 2024. - A Secretária-Geral da Procuradoria-Geral da República, Carla Botelho.\n\n318294218"
+  }
+ }
+}

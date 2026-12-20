@@ -1,0 +1,49 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:1128770903:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/aviso/2026-1200639175",
+ "dre_path": "/dr/detalhe/aviso/13450-2026-1128770903",
+ "source_lastmod": "2026-11-26",
+ "versions": [
+  {
+   "date": "2026-06-02",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1200637775"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1200637775",
+    "1200639575"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1200637775": {
+   "fragment_id": "1200639275",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 507/2026/2 - Diário da República n.º 112/2026, Série II de 2026-06-12](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/507-2026-1131612626), com efeitos a partir de 2026-06-02."
+   ],
+   "markdown": "Por despacho de 27 de abril de 2026 da Subdiretora-Geral para a área de Recursos Humanos e Formação (proferido no uso de competência delegada pela Diretora-Geral da Autoridade Tributária e Aduaneira) e após anuência da Unidade Local de Saúde entre Douro e Vouga, E. P. E., foi autorizada a consolidação definitiva da mobilidade na categoria da assistente técnica Isabel Cristina Guimarães Ferreira Crujo, no mapa de pessoal da Autoridade Tributária e Aduaneira, com colocação na Direção de Finanças de Aveiro, nos termos do disposto no artigo 99.º da Lei Geral do Trabalho em Funções Públicas (LTFP), aprovada pela Lei n.º 35/2014, de 20 de junho.\n\n> Retificado pelo/a [Declaração de Retificação n.º 507/2026/2 - Diário da República n.º 112/2026, Série II de 2026-06-12](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/507-2026-1131612626), com efeitos a partir de 2026-06-02."
+  },
+  "1200639575": {
+   "fragment_id": "1200639475",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "18 de maio de 2026. - A Diretora de Serviços, Maria João Rocha.\n\n320002921"
+  }
+ }
+}

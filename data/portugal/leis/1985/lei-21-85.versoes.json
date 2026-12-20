@@ -3536,6 +3536,7 @@
     "Altera Artigo 14.º",
     "Altera Artigo 15.º",
     "Altera Artigo 16.º",
+    "Altera Artigo 17.º",
     "Altera Artigo 19.º",
     "Altera Artigo 20.º",
     "Altera Artigo 21.º",
@@ -3759,12 +3760,12 @@
     "907096616",
     "907096618",
     "889908982",
-    "907096620",
-    "907096622",
-    "907096624",
-    "907096626",
-    "907096628",
-    "907096630",
+    "1204777975",
+    "1204773775",
+    "1204778075",
+    "1204778175",
+    "1204778275",
+    "1204778375",
     "889908984",
     "907100578",
     "907100580",
@@ -4077,7 +4078,7 @@
     "907096618",
     "889908982",
     "907096620",
-    "907096622",
+    "1204773575",
     "907096624",
     "907096626",
     "907096628",
@@ -4395,7 +4396,7 @@
     "907096618",
     "889908982",
     "907096620",
-    "907096622",
+    "1204773575",
     "907096624",
     "907096626",
     "907096628",
@@ -9139,7 +9140,7 @@
    "changed_by": [],
    "markdown": "#### Secção III — Direitos e prerrogativas"
   },
-  "907096620": {
+  "1204777975": {
    "fragment_id": "37451675",
    "type": 11,
    "heading": "Artigo 16.º — Títulos e relações entre magistrados",
@@ -9151,20 +9152,20 @@
    ],
    "markdown": "###### Artigo 16.º — Títulos e relações entre magistrados\n\n1 - Os magistrados judiciais do Supremo Tribunal de Justiça têm o título de conselheiro, os dos tribunais da Relação o de desembargador e os dos tribunais judiciais de primeira instância o de juiz de direito.\n\n2 - Os magistrados judiciais guardam entre si precedência segundo as respetivas categorias, preferindo a antiguidade em caso de igualdade.\n\n3 - O presidente do Supremo Tribunal de Justiça tem precedência entre todos os juízes.\n\n> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2019 - Diário da República n.º 163/2019, Série I de 2019-08-27](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737), em vigor a partir de 2020-01-01\n\n> Alterado pelo/a Artigo 1.º do/a [Lei n.º 143/99 - Diário da República n.º 203/1999, Série I-A de 1999-08-31](https://diariodarepublica.pt/dr/detalhe/lei/143-1999-581977), em vigor a partir de 1999-09-05\n\n> Alterado pelo/a Artigo 1.º do/a [Lei n.º 10/94 - Diário da República n.º 104/1994, Série I-A de 1994-05-05](https://diariodarepublica.pt/dr/detalhe/lei/10-1994-250378), em vigor a partir de 1994-05-10"
   },
-  "907096622": {
+  "1204773775": {
    "fragment_id": "37451775",
    "type": 11,
    "heading": "Artigo 17.º — (Direitos especiais)",
    "in_force_from": null,
    "changed_by": [
-    "Alterado pelo/a Artigo 5.º do/a [Lei n.º 67/2019 - Diário da República n.º 163/2019, Série I de 2019-08-27](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737)",
+    "Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2019 - Diário da República n.º 163/2019, Série I de 2019-08-27](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737), em vigor a partir de 2020-01-01.",
     "Alterado pelo/a Artigo 1.º do/a [Lei n.º 63/2008 - Diário da República n.º 224/2008, Série I de 2008-11-18](https://diariodarepublica.pt/dr/detalhe/lei/63-2008-439842), em vigor a partir de 2008-11-23",
     "Alterado pelo/a Artigo 1.º do/a [Lei n.º 143/99 - Diário da República n.º 203/1999, Série I-A de 1999-08-31](https://diariodarepublica.pt/dr/detalhe/lei/143-1999-581977), em vigor a partir de 1999-09-05",
     "Alterado pelo/a Artigo 1.º do/a [Lei n.º 10/94 - Diário da República n.º 104/1994, Série I-A de 1994-05-05](https://diariodarepublica.pt/dr/detalhe/lei/10-1994-250378), em vigor a partir de 1994-05-10"
    ],
-   "markdown": "###### Artigo 17.º — (Direitos especiais)\n\n1 - São direitos especiais dos juízes:\n\na) A entrada e livre trânsito em gares, cais de embarque e aeroportos, mediante simples exibição de cartão de identificação;\n\nb) O uso, porte e manifesto gratuito de armas de defesa e a aquisição das respectivas munições, independentemente de licença ou participação, podendo requisitá-las aos serviços do Ministério da Justiça, através do Conselho Superior da Magistratura;\n\nc) A utilização gratuita de transportes colectivos públicos, terrestres e fluviais, de forma a estabelecer por portaria do membro do Governo responsável pela área da justiça, dentro da área da circunscrição em que exerçam funções e, na hipótese do n.º 2 do artigo 8.º, desde esta até à residência;\n\nd) A utilização gratuita de transportes aéreos, entre as Regiões Autónomas e o continente português, de forma a estabelecer na portaria referida na alínea anterior, quando tenham residência autorizada naquelas Regiões e exerçam funções nos tribunais superiores, independentemente da jurisdição em causa;\n\ne) Ter telefone em regime de confidencialidade, se para tanto for colhido o parecer favorável do Conselho Superior da Magistratura;\n\nf) O acesso, nos termos constitucionais e legais, a bibliotecas e bases de dados documentais públicas, designadamente a dos tribunais superiores, do Tribunal Constitucional e da Procuradoria-Geral da República;\n\ng) A vigilância especial da sua pessoa, família e bens, a requisitar pelo Conselho Superior da Magistratura ou, em caso de urgência, pelo magistrado ao comando da força policial da área da sua residência, sempre que ponderosas razões de segurança o exijam;\n\nh) A isenção de custas em qualquer acção em que o juiz seja parte principal ou acessória, por via do exercício das suas funções, incluindo as de membro do Conselho Superior da Magistratura ou de inspector judicial;\n\ni) A dedução, para cálculo do imposto sobre o rendimento de pessoas singulares, de quantias despendidas com a valorização profissional, até montante a fixar anualmente na lei do Orçamento do Estado.\n\n2 - Quando em exercício de funções os juízes têm ainda direito à entrada e livre trânsito nos navios acostados nos portos, nas casas e recintos de espectáculos ou outras diversões, nas associações de recreio e, em geral, em todos os lugares onde se realizem reuniões ou seja permitido o acesso público mediante o pagamento de uma taxa, realização de certa despesa ou apresentação de bilhete que qualquer pessoa possa obter.\n\n3 - O Presidente, os vice-presidentes do Supremo Tribunal de Justiça e o vice-presidente do Conselho Superior da Magistratura têm direito a passaporte diplomático e os juízes dos tribunais superiores a passaporte especial, podendo ainda este documento vir a ser atribuído aos juízes de direito sempre que se desloquem ao estrangeiro em virtude das funções que exercem.\n\n4 - São extensivos a todos os membros do Conselho Superior da Magistratura, na referida qualidade, os direitos previstos nas alíneas c), e) e g) do n.º 1, no n.º 3, na modalidade de passaporte especial, e no número seguinte.\n\n5 - O cartão de identificação é atribuído pelo Conselho Superior da Magistratura e renovado no caso de mudança de categoria, devendo constar dele, nomeadamente, a categoria do magistrado e os direitos e regalias inerentes.\n\n> Alterado pelo/a Artigo 5.º do/a [Lei n.º 67/2019 - Diário da República n.º 163/2019, Série I de 2019-08-27](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737)\n\n> Alterado pelo/a Artigo 1.º do/a [Lei n.º 63/2008 - Diário da República n.º 224/2008, Série I de 2008-11-18](https://diariodarepublica.pt/dr/detalhe/lei/63-2008-439842), em vigor a partir de 2008-11-23\n\n> Alterado pelo/a Artigo 1.º do/a [Lei n.º 143/99 - Diário da República n.º 203/1999, Série I-A de 1999-08-31](https://diariodarepublica.pt/dr/detalhe/lei/143-1999-581977), em vigor a partir de 1999-09-05\n\n> Alterado pelo/a Artigo 1.º do/a [Lei n.º 10/94 - Diário da República n.º 104/1994, Série I-A de 1994-05-05](https://diariodarepublica.pt/dr/detalhe/lei/10-1994-250378), em vigor a partir de 1994-05-10"
+   "markdown": "###### Artigo 17.º — (Direitos especiais)\n\n1 - São direitos especiais dos juízes:\n\na) Quando em exercício de funções, a entrada e livre-trânsito em gares, cais de embarque e aeroportos, mediante simples exibição de cartão de identificação;\n\nb) O uso, porte e manifesto gratuito de armas da classe B, de acordo com a respetiva legislação, e a aquisição das respetivas munições, independentemente de licença ou participação, podendo requisitá-las aos serviços do Ministério da Justiça, através do Conselho Superior da Magistratura, bem como a formação necessária ao seu uso e porte;\n\nc) A vigilância especial da sua pessoa, família e bens, a requisitar pelo Conselho Superior da Magistratura ou, em caso de urgência, pelo magistrado ao comando da força policial da área da sua residência, sempre que ponderosas razões de segurança o exijam;\n\nd) A utilização gratuita de transportes coletivos públicos, terrestres e fluviais, dentro da área da circunscrição em que exerçam funções, e, nas hipóteses dos n.os 2 e 3 do artigo 8.º, desde esta até à residência;\n\ne) A utilização gratuita de transportes aéreos entre as regiões autónomas e o continente português, quando exerçam funções nos tribunais superiores e, para esse efeito, tenham residência autorizada naquelas regiões, bem como, quando exerçam funções nas regiões autónomas, entre as respetivas ilhas, tendo neste caso prioridade;\n\nf) A isenção de custas em qualquer acção em que o juiz seja parte principal ou acessória, por via do exercício das suas funções, incluindo as de membro do Conselho Superior da Magistratura ou de inspector judicial;\n\ng) A dedução ao rendimento, para cálculo do imposto sobre o rendimento de pessoas singulares, de quantias despendidas com a valorização profissional e trajo profissional, até ao montante a fixar anualmente na lei do Orçamento do Estado;\n\nh) A participação em pelo menos duas ações de formação contínua por ano;\n\ni) O gozo dos direitos previstos na legislação sindical e o benefício de redução na distribuição de serviço, mediante deliberação do Conselho Superior da Magistratura, quando exerçam funções em órgão executivo de associação sindical da magistratura judicial ou em organizações internacionais representativas de magistrados.\n\n2 - Quando em exercício de funções os juízes têm ainda direito à entrada e livre trânsito nos navios acostados nos portos, nas casas e recintos de espectáculos ou outras diversões, nas associações de recreio e, em geral, em todos os lugares onde se realizem reuniões ou seja permitido o acesso público mediante o pagamento de uma taxa, realização de certa despesa ou apresentação de bilhete que qualquer pessoa possa obter.\n\n3 - O Presidente, os vice-presidentes do Supremo Tribunal de Justiça e o vice-presidente do Conselho Superior da Magistratura têm direito a passaporte diplomático e os juízes dos tribunais superiores a passaporte especial, podendo ainda este documento vir a ser atribuído aos juízes de direito sempre que se desloquem ao estrangeiro em virtude das funções que exercem.\n\n4 - O cartão de identificação a que se refere a alínea a) do n.º 1 é atribuído pelo Conselho Superior da Magistratura e renovado no caso de mudança de categoria, devendo dele constar, nomeadamente, a categoria do magistrado judicial e os direitos que lhe são inerentes.\n\n5 - O cartão de identificação é atribuído pelo Conselho Superior da Magistratura e renovado no caso de mudança de categoria, devendo constar dele, nomeadamente, a categoria do magistrado e os direitos e regalias inerentes.\n\n> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2019 - Diário da República n.º 163/2019, Série I de 2019-08-27](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737), em vigor a partir de 2020-01-01.\n\n> Alterado pelo/a Artigo 1.º do/a [Lei n.º 63/2008 - Diário da República n.º 224/2008, Série I de 2008-11-18](https://diariodarepublica.pt/dr/detalhe/lei/63-2008-439842), em vigor a partir de 2008-11-23\n\n> Alterado pelo/a Artigo 1.º do/a [Lei n.º 143/99 - Diário da República n.º 203/1999, Série I-A de 1999-08-31](https://diariodarepublica.pt/dr/detalhe/lei/143-1999-581977), em vigor a partir de 1999-09-05\n\n> Alterado pelo/a Artigo 1.º do/a [Lei n.º 10/94 - Diário da República n.º 104/1994, Série I-A de 1994-05-05](https://diariodarepublica.pt/dr/detalhe/lei/10-1994-250378), em vigor a partir de 1994-05-10"
   },
-  "907096624": {
+  "1204778075": {
    "fragment_id": "37451875",
    "type": 11,
    "heading": "Artigo 18.º — (Trajo profissional)",
@@ -9175,7 +9176,7 @@
    ],
    "markdown": "###### Artigo 18.º — (Trajo profissional)\n\n1 - No exercício das suas funções dentro dos tribunais e, quando o entendam, nas solenidades em que devam participar, os magistrados judiciais usam beca.\n\n2 - Os juízes do Supremo Tribunal de Justiça podem usar capa sobre a beca e, em ocasiões solenes, um colar de modelo adequado à dignidade das suas funções, a aprovar por portaria do Ministro da Justiça.\n\n> Alterado pelo/a Artigo 5.º do/a [Lei n.º 67/2019 - Diário da República n.º 163/2019, Série I de 2019-08-27](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737)\n\n> Alterado pelo/a Artigo 1.º do/a [Lei n.º 10/94 - Diário da República n.º 104/1994, Série I-A de 1994-05-05](https://diariodarepublica.pt/dr/detalhe/lei/10-1994-250378), em vigor a partir de 1994-05-10"
   },
-  "907096626": {
+  "1204778175": {
    "fragment_id": "37451975",
    "type": 11,
    "heading": "Artigo 19.º — Foro próprio",
@@ -9185,7 +9186,7 @@
    ],
    "markdown": "###### Artigo 19.º — Foro próprio\n\n1 - Os magistrados judiciais gozam de foro próprio, nos termos do número seguinte.\n\n2 - O foro competente para o inquérito, a instrução e o julgamento dos magistrados judiciais por infração penal, bem como para os recursos em matéria contraordenacional, é o tribunal de categoria imediatamente superior àquela em que se encontra colocado o magistrado, sendo para os juízes do Supremo Tribunal de Justiça este último tribunal.\n\n> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2019 - Diário da República n.º 163/2019, Série I de 2019-08-27](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737), em vigor a partir de 2020-01-01"
   },
-  "907096628": {
+  "1204778275": {
    "fragment_id": "37452075",
    "type": 11,
    "heading": "Artigo 20.º — Garantias de processo penal",
@@ -9195,7 +9196,7 @@
    ],
    "markdown": "###### Artigo 20.º — Garantias de processo penal\n\n1 - Os magistrados judiciais não podem ser detidos senão mediante mandado de juiz para os efeitos previstos no Código de Processo Penal, salvo se em flagrante delito por crime punível com pena de prisão de máximo superior a três anos.\n\n2 - Os magistrados judiciais não podem ser sujeitos a medidas de coação privativas da liberdade antes de ser proferido despacho que designe dia para o julgamento relativamente a acusação contra si deduzida, salvo por crime doloso punível com pena de prisão de máximo superior a cinco anos.\n\n3 - Em caso de detenção, o magistrado judicial é imediatamente apresentado à autoridade judiciária competente, que deve informar, pela forma mais expedita, o Conselho Superior da Magistratura da detenção e da decisão que aplique a medida de coação.\n\n4 - O cumprimento da prisão preventiva e das penas privativas de liberdade pelos magistrados judiciais ocorre em estabelecimento prisional comum, em regime de separação dos restantes detidos ou presos.\n\n5 - A busca no domicílio pessoal ou profissional de qualquer magistrado judicial é, sob pena de nulidade, presidida pelo magistrado judicial competente, o qual avisa previamente o Conselho Superior da Magistratura, para que um membro delegado pelo Conselho possa estar presente.\n\n> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2019 - Diário da República n.º 163/2019, Série I de 2019-08-27](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737), em vigor a partir de 2020-01-01"
   },
-  "907096630": {
+  "1204778375": {
    "fragment_id": "37452175",
    "type": 11,
    "heading": "Artigo 21.º — Exercício da advocacia",
@@ -11927,6 +11928,74 @@
    ],
    "markdown": "## Anexo III — (a que se refere o artigo 68.º)\n\n(ver documento original)\n\n> Aditado pelo/a Artigo 3.º do/a [Lei n.º 9/2011 - Diário da República n.º 72/2011, Série I de 2011-04-12](https://diariodarepublica.pt/dr/detalhe/lei/9-2011-276837), em vigor a partir de 2011-04-17"
   },
+  "907096620": {
+   "fragment_id": "37451675",
+   "type": 11,
+   "heading": "Artigo 16.º — Títulos e relações entre magistrados",
+   "in_force_from": null,
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2019 - Diário da República n.º 163/2019, Série I de 2019-08-27](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737), em vigor a partir de 2020-01-01",
+    "Alterado pelo/a Artigo 1.º do/a [Lei n.º 143/99 - Diário da República n.º 203/1999, Série I-A de 1999-08-31](https://diariodarepublica.pt/dr/detalhe/lei/143-1999-581977), em vigor a partir de 1999-09-05",
+    "Alterado pelo/a Artigo 1.º do/a [Lei n.º 10/94 - Diário da República n.º 104/1994, Série I-A de 1994-05-05](https://diariodarepublica.pt/dr/detalhe/lei/10-1994-250378), em vigor a partir de 1994-05-10"
+   ],
+   "markdown": "###### Artigo 16.º — Títulos e relações entre magistrados\n\n1 - Os magistrados judiciais do Supremo Tribunal de Justiça têm o título de conselheiro, os dos tribunais da Relação o de desembargador e os dos tribunais judiciais de primeira instância o de juiz de direito.\n\n2 - Os magistrados judiciais guardam entre si precedência segundo as respetivas categorias, preferindo a antiguidade em caso de igualdade.\n\n3 - O presidente do Supremo Tribunal de Justiça tem precedência entre todos os juízes.\n\n> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2019 - Diário da República n.º 163/2019, Série I de 2019-08-27](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737), em vigor a partir de 2020-01-01\n\n> Alterado pelo/a Artigo 1.º do/a [Lei n.º 143/99 - Diário da República n.º 203/1999, Série I-A de 1999-08-31](https://diariodarepublica.pt/dr/detalhe/lei/143-1999-581977), em vigor a partir de 1999-09-05\n\n> Alterado pelo/a Artigo 1.º do/a [Lei n.º 10/94 - Diário da República n.º 104/1994, Série I-A de 1994-05-05](https://diariodarepublica.pt/dr/detalhe/lei/10-1994-250378), em vigor a partir de 1994-05-10"
+  },
+  "1204773575": {
+   "fragment_id": "37451775",
+   "type": 11,
+   "heading": "Artigo 17.º — (Direitos especiais)",
+   "in_force_from": "2020-01-01",
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2019 - Diário da República n.º 163/2019, Série I de 2019-08-27](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737), em vigor a partir de 2020-01-01.",
+    "Alterado pelo/a Artigo 1.º do/a [Lei n.º 63/2008 - Diário da República n.º 224/2008, Série I de 2008-11-18](https://diariodarepublica.pt/dr/detalhe/lei/63-2008-439842), em vigor a partir de 2008-11-23",
+    "Alterado pelo/a Artigo 1.º do/a [Lei n.º 143/99 - Diário da República n.º 203/1999, Série I-A de 1999-08-31](https://diariodarepublica.pt/dr/detalhe/lei/143-1999-581977), em vigor a partir de 1999-09-05",
+    "Alterado pelo/a Artigo 1.º do/a [Lei n.º 10/94 - Diário da República n.º 104/1994, Série I-A de 1994-05-05](https://diariodarepublica.pt/dr/detalhe/lei/10-1994-250378), em vigor a partir de 1994-05-10"
+   ],
+   "markdown": "###### Artigo 17.º — (Direitos especiais)\n\n1 - São direitos especiais dos juízes:\n\na) Quando em exercício de funções, a entrada e livre-trânsito em gares, cais de embarque e aeroportos, mediante simples exibição de cartão de identificação;\n\nb) O uso, porte e manifesto gratuito de armas da classe B, de acordo com a respetiva legislação, e a aquisição das respetivas munições, independentemente de licença ou participação, podendo requisitá-las aos serviços do Ministério da Justiça, através do Conselho Superior da Magistratura, bem como a formação necessária ao seu uso e porte;\n\nc) A vigilância especial da sua pessoa, família e bens, a requisitar pelo Conselho Superior da Magistratura ou, em caso de urgência, pelo magistrado ao comando da força policial da área da sua residência, sempre que ponderosas razões de segurança o exijam;\n\nd) A utilização gratuita de transportes coletivos públicos, terrestres e fluviais, dentro da área da circunscrição em que exerçam funções, e, nas hipóteses dos n.os 2 e 3 do artigo 8.º, desde esta até à residência;\n\ne) A utilização gratuita de transportes aéreos entre as regiões autónomas e o continente português, quando exerçam funções nos tribunais superiores e, para esse efeito, tenham residência autorizada naquelas regiões, bem como, quando exerçam funções nas regiões autónomas, entre as respetivas ilhas, tendo neste caso prioridade;\n\nf) A isenção de custas em qualquer acção em que o juiz seja parte principal ou acessória, por via do exercício das suas funções, incluindo as de membro do Conselho Superior da Magistratura ou de inspector judicial;\n\ng) A dedução ao rendimento, para cálculo do imposto sobre o rendimento de pessoas singulares, de quantias despendidas com a valorização profissional e trajo profissional, até ao montante a fixar anualmente na lei do Orçamento do Estado;\n\nh) A participação em pelo menos duas ações de formação contínua por ano;\n\ni) O gozo dos direitos previstos na legislação sindical e o benefício de redução na distribuição de serviço, mediante deliberação do Conselho Superior da Magistratura, quando exerçam funções em órgão executivo de associação sindical da magistratura judicial ou em organizações internacionais representativas de magistrados.\n\n2 - Quando em exercício de funções os juízes têm ainda direito à entrada e livre trânsito nos navios acostados nos portos, nas casas e recintos de espectáculos ou outras diversões, nas associações de recreio e, em geral, em todos os lugares onde se realizem reuniões ou seja permitido o acesso público mediante o pagamento de uma taxa, realização de certa despesa ou apresentação de bilhete que qualquer pessoa possa obter.\n\n3 - O Presidente, os vice-presidentes do Supremo Tribunal de Justiça e o vice-presidente do Conselho Superior da Magistratura têm direito a passaporte diplomático e os juízes dos tribunais superiores a passaporte especial, podendo ainda este documento vir a ser atribuído aos juízes de direito sempre que se desloquem ao estrangeiro em virtude das funções que exercem.\n\n4 - O cartão de identificação a que se refere a alínea a) do n.º 1 é atribuído pelo Conselho Superior da Magistratura e renovado no caso de mudança de categoria, devendo dele constar, nomeadamente, a categoria do magistrado judicial e os direitos que lhe são inerentes.\n\n5 - O cartão de identificação é atribuído pelo Conselho Superior da Magistratura e renovado no caso de mudança de categoria, devendo constar dele, nomeadamente, a categoria do magistrado e os direitos e regalias inerentes.\n\n> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2019 - Diário da República n.º 163/2019, Série I de 2019-08-27](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737), em vigor a partir de 2020-01-01.\n\n> Alterado pelo/a Artigo 1.º do/a [Lei n.º 63/2008 - Diário da República n.º 224/2008, Série I de 2008-11-18](https://diariodarepublica.pt/dr/detalhe/lei/63-2008-439842), em vigor a partir de 2008-11-23\n\n> Alterado pelo/a Artigo 1.º do/a [Lei n.º 143/99 - Diário da República n.º 203/1999, Série I-A de 1999-08-31](https://diariodarepublica.pt/dr/detalhe/lei/143-1999-581977), em vigor a partir de 1999-09-05\n\n> Alterado pelo/a Artigo 1.º do/a [Lei n.º 10/94 - Diário da República n.º 104/1994, Série I-A de 1994-05-05](https://diariodarepublica.pt/dr/detalhe/lei/10-1994-250378), em vigor a partir de 1994-05-10"
+  },
+  "907096624": {
+   "fragment_id": "37451875",
+   "type": 11,
+   "heading": "Artigo 18.º — (Trajo profissional)",
+   "in_force_from": null,
+   "changed_by": [
+    "Alterado pelo/a Artigo 5.º do/a [Lei n.º 67/2019 - Diário da República n.º 163/2019, Série I de 2019-08-27](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737)",
+    "Alterado pelo/a Artigo 1.º do/a [Lei n.º 10/94 - Diário da República n.º 104/1994, Série I-A de 1994-05-05](https://diariodarepublica.pt/dr/detalhe/lei/10-1994-250378), em vigor a partir de 1994-05-10"
+   ],
+   "markdown": "###### Artigo 18.º — (Trajo profissional)\n\n1 - No exercício das suas funções dentro dos tribunais e, quando o entendam, nas solenidades em que devam participar, os magistrados judiciais usam beca.\n\n2 - Os juízes do Supremo Tribunal de Justiça podem usar capa sobre a beca e, em ocasiões solenes, um colar de modelo adequado à dignidade das suas funções, a aprovar por portaria do Ministro da Justiça.\n\n> Alterado pelo/a Artigo 5.º do/a [Lei n.º 67/2019 - Diário da República n.º 163/2019, Série I de 2019-08-27](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737)\n\n> Alterado pelo/a Artigo 1.º do/a [Lei n.º 10/94 - Diário da República n.º 104/1994, Série I-A de 1994-05-05](https://diariodarepublica.pt/dr/detalhe/lei/10-1994-250378), em vigor a partir de 1994-05-10"
+  },
+  "907096626": {
+   "fragment_id": "37451975",
+   "type": 11,
+   "heading": "Artigo 19.º — Foro próprio",
+   "in_force_from": null,
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2019 - Diário da República n.º 163/2019, Série I de 2019-08-27](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737), em vigor a partir de 2020-01-01"
+   ],
+   "markdown": "###### Artigo 19.º — Foro próprio\n\n1 - Os magistrados judiciais gozam de foro próprio, nos termos do número seguinte.\n\n2 - O foro competente para o inquérito, a instrução e o julgamento dos magistrados judiciais por infração penal, bem como para os recursos em matéria contraordenacional, é o tribunal de categoria imediatamente superior àquela em que se encontra colocado o magistrado, sendo para os juízes do Supremo Tribunal de Justiça este último tribunal.\n\n> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2019 - Diário da República n.º 163/2019, Série I de 2019-08-27](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737), em vigor a partir de 2020-01-01"
+  },
+  "907096628": {
+   "fragment_id": "37452075",
+   "type": 11,
+   "heading": "Artigo 20.º — Garantias de processo penal",
+   "in_force_from": null,
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2019 - Diário da República n.º 163/2019, Série I de 2019-08-27](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737), em vigor a partir de 2020-01-01"
+   ],
+   "markdown": "###### Artigo 20.º — Garantias de processo penal\n\n1 - Os magistrados judiciais não podem ser detidos senão mediante mandado de juiz para os efeitos previstos no Código de Processo Penal, salvo se em flagrante delito por crime punível com pena de prisão de máximo superior a três anos.\n\n2 - Os magistrados judiciais não podem ser sujeitos a medidas de coação privativas da liberdade antes de ser proferido despacho que designe dia para o julgamento relativamente a acusação contra si deduzida, salvo por crime doloso punível com pena de prisão de máximo superior a cinco anos.\n\n3 - Em caso de detenção, o magistrado judicial é imediatamente apresentado à autoridade judiciária competente, que deve informar, pela forma mais expedita, o Conselho Superior da Magistratura da detenção e da decisão que aplique a medida de coação.\n\n4 - O cumprimento da prisão preventiva e das penas privativas de liberdade pelos magistrados judiciais ocorre em estabelecimento prisional comum, em regime de separação dos restantes detidos ou presos.\n\n5 - A busca no domicílio pessoal ou profissional de qualquer magistrado judicial é, sob pena de nulidade, presidida pelo magistrado judicial competente, o qual avisa previamente o Conselho Superior da Magistratura, para que um membro delegado pelo Conselho possa estar presente.\n\n> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2019 - Diário da República n.º 163/2019, Série I de 2019-08-27](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737), em vigor a partir de 2020-01-01"
+  },
+  "907096630": {
+   "fragment_id": "37452175",
+   "type": 11,
+   "heading": "Artigo 21.º — Exercício da advocacia",
+   "in_force_from": null,
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2019 - Diário da República n.º 163/2019, Série I de 2019-08-27](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737), em vigor a partir de 2020-01-01",
+    "Alterado pelo/a Artigo 1.º do/a [Lei n.º 143/99 - Diário da República n.º 203/1999, Série I-A de 1999-08-31](https://diariodarepublica.pt/dr/detalhe/lei/143-1999-581977), em vigor a partir de 1999-09-05",
+    "Alterado pelo/a Artigo 1.º do/a [Lei n.º 10/94 - Diário da República n.º 104/1994, Série I-A de 1994-05-05](https://diariodarepublica.pt/dr/detalhe/lei/10-1994-250378), em vigor a partir de 1994-05-10"
+   ],
+   "markdown": "###### Artigo 21.º — Exercício da advocacia\n\n1 - Os magistrados judiciais podem advogar em causa própria, do seu cônjuge ou descendente.\n\n2 - Nos casos previstos no número anterior os magistrados podem praticar os atos processuais por qualquer meio, não estando vinculados à transmissão eletrónica de dados.\n\n> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2019 - Diário da República n.º 163/2019, Série I de 2019-08-27](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737), em vigor a partir de 2020-01-01\n\n> Alterado pelo/a Artigo 1.º do/a [Lei n.º 143/99 - Diário da República n.º 203/1999, Série I-A de 1999-08-31](https://diariodarepublica.pt/dr/detalhe/lei/143-1999-581977), em vigor a partir de 1999-09-05\n\n> Alterado pelo/a Artigo 1.º do/a [Lei n.º 10/94 - Diário da República n.º 104/1994, Série I-A de 1994-05-05](https://diariodarepublica.pt/dr/detalhe/lei/10-1994-250378), em vigor a partir de 1994-05-10"
+  },
   "907407575": {
    "fragment_id": "66507605",
    "type": 14,
@@ -11963,5 +12032,17 @@
    ],
    "markdown": "###### Artigo 52.º — Avaliação curricular, graduação e preenchimento de vagas\n\n1 - A graduação faz-se segundo o mérito relativo dos concorrentes de cada classe, tomando-se globalmente em conta a avaliação curricular, com prévia observância do disposto no número seguinte e, nomeadamente, tendo em consideração os seguintes fatores:\n\na) Anteriores classificações de serviço;\n\nb) Graduação obtida em concursos de habilitação ou cursos de ingresso em cargos judiciais;\n\nc) Atividade desenvolvida no âmbito forense ou no ensino jurídico;\n\nd) Trabalhos doutrinários ou jurisprudenciais realizados;\n\ne) Currículo universitário e pós-universitário;\n\nf) Outros fatores que abonem a idoneidade dos requerentes para o cargo a prover.\n\n2 - Os concorrentes defendem publicamente os seus currículos, de acordo com os termos definidos no aviso de abertura do concurso, perante um júri com a seguinte composição:\n\na) Presidente do júri, o presidente do Conselho Superior da Magistratura;\n\nb) Vogais:\n\ni) O vice-presidente do Conselho Superior da Magistratura;\n\nii) Um membro do Conselho Superior da Magistratura, não pertencente à magistratura, a eleger por aquele órgão;\n\niii) Um membro do Conselho Superior do Ministério Público, a eleger por aquele órgão;\n\niv) Um professor universitário de Direito, com a categoria de professor catedrático, escolhido, nos termos do n.º 6, pelo Conselho Superior da Magistratura;\n\nv) Um advogado com funções no Conselho Superior da Ordem dos Advogados, cabendo ao Conselho Superior da Magistratura solicitar à Ordem dos Advogados a respetiva indicação.\n\n3 - O presidente do Conselho Superior da Magistratura, quando impedido, é substituído pelo vice-presidente, sendo este substituído, no mesmo caso, por um juiz do Supremo Tribunal de Justiça, a indicar pelo Conselho Superior da Magistratura.\n\n4 - As deliberações serão tomadas por maioria simples de votos, tendo o presidente do júri voto de qualidade em caso de empate.\n\n5 - Os concorrentes necessários não podem ser prejudicados em função das opções jurisprudenciais ou doutrinárias tomadas nas decisões judiciais por si proferidas.\n\n6 - O Conselho Superior da Magistratura solicita, a cada uma das universidades, institutos universitários e outras escolas universitárias, públicos e privados, que ministrem o curso de Direito, a indicação, no prazo de 20 dias úteis, do nome de um professor de Direito, com a categoria de professor catedrático, procedendo, subsequentemente, à escolha do vogal a que se refere a subalínea iv) da alínea b) do n.º 2, por votação, por voto secreto, de entre os indicados.\n\n7 - As vagas a preencher nas secções referidas no n.º 1 do artigo 47.º da Lei de Organização do Sistema Judiciário, aprovada pela Lei n.º 62/2013, de 26 de agosto, na sua redação atual, são fixadas pelo Conselho Superior da Magistratura, sob proposta do presidente do Supremo Tribunal de Justiça.\n\n8 - A repartição de vagas faz-se sucessivamente do seguinte modo:\n\na) Três em cada cinco vagas são preenchidas por juízes desembargadores dos tribunais da Relação;\n\nb) Uma em cada cinco vagas é preenchida por procuradores-gerais-adjuntos;\n\nc) Uma em cada cinco vagas é necessariamente preenchida por juristas de reconhecido mérito;\n\nd) As vagas não preenchidas nos termos da alínea b) são atribuídas a juízes desembargadores dos tribunais da Relação;\n\ne) As vagas não preenchidas nos termos da alínea c) não podem ser preenchidas por outros candidatos.\n\n9 - O número de juízes conselheiros providos nos termos da alínea c) do número anterior não pode exceder um quinto do quadro legal.\n\n10 - O preenchimento das vagas é efetuado pela ordem de graduação do concurso, devendo os concorrentes graduados, notificados para o efeito, indicar, entre as vagas disponíveis, em qual das secções referidas no n.º 1 do artigo 47.º da Lei de Organização do Sistema Judiciário, aprovada pela Lei n.º 62/2013, de 26 de agosto, na sua redação atual, pretendem ser nomeados, ou requerer o diferimento da sua nomeação para uma subsequente fixação de vagas a preencher.\n\n> Alterado pelo/a Artigo 2.º do/a [Lei n.º 57/2025 - Diário da República n.º 141/2025, Série I de 2025-07-24](https://diariodarepublica.pt/dr/detalhe/lei/57-2025-926123337), em vigor a partir de 2025-07-25\n\n> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2019 - Diário da República n.º 163/2019, Série I de 2019-08-27](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737), em vigor a partir de 2020-01-01\n\n> Alterado pelo/a Artigo 1.º do/a [Lei n.º 26/2008 - Diário da República n.º 123/2008, Série I de 2008-06-27](https://diariodarepublica.pt/dr/detalhe/lei/26-2008-456254), em vigor a partir de 2008-09-01"
   }
- }
+ },
+ "suspect_dates": [
+  {
+   "act": "Lei n.º 3-B/2000",
+   "date": "2000-01-01",
+   "published": "2000-04-04"
+  },
+  {
+   "act": "Decreto-Lei n.º 342/88",
+   "date": "1986-10-16",
+   "published": "1988-09-28"
+  }
+ ]
 }

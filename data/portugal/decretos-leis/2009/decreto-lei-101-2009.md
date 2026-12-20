@@ -95,7 +95,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/101/2009/p/cons/20241011/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-34550075
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-34550075
-  retrieved_at: '2026-10-22T11:52:02Z'
+  retrieved_at: '2026-12-20T10:34:06Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -106,7 +106,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:52:02Z'
+  generated_at: '2026-12-20T10:34:06Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-101-2009.versoes.json.
 reuse:
   status: permitted
@@ -198,7 +198,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:52:02Z'
+  checked_at: '2026-12-20T10:34:06Z'
   warnings: []
   errors: []
 ---

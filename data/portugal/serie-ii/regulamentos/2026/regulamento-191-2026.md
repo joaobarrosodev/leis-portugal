@@ -40,10 +40,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: regulamento-191-2026.versoes.json
+  count: 1
+  source_lastmod: '2026-09-17'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: null
@@ -56,20 +66,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/regulamento/191-2026-1062753409
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/regulamento/191-2026-1062753409
-  consolidated_url: null
-  retrieved_at: '2026-10-26T11:19:09Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/regulamento/2026-1134162775
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/regulamento/2026-1134162775
+  retrieved_at: '2026-12-20T09:52:38Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-09-17T00:00:00Z'
 integrity:
-  source_sha256: 550d06eb8752d6659695dac7756209d5325b4ad40feecc8d2b9419cd12ae05fc
+  source_sha256: 5dc9a4af48013eb7522090f1308bccbb4bb1c9d51fb663c6029a433ba13887c7
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-26T11:19:09Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:52:38Z'
+  notes: 1 versão(ões); histórico completo em regulamento-191-2026.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -80,14 +91,14 @@ subjects: []
 relationships: []
 article_structure:
   article_count: 31
-  section_count: 5
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 7
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-26T11:19:09Z'
+  checked_at: '2026-12-20T09:52:38Z'
   warnings: []
   errors: []
 ---
@@ -95,8 +106,6 @@ validation:
 # Regulamento n.º 191/2026
 
 Regulamento de Utilização e Funcionamento dos Espaços e Equipamentos Culturais - Município do Entroncamento
-
-Preâmbulo
 
 O Município do Entroncamento dispõe de quatro espaços sendo eles: o Cineteatro São João, o Centro Cultural, a Galeria Municipal e o Arquivo Municipal.
 
@@ -108,7 +117,7 @@ A Galeria Municipal acolhe várias exposições de diversos temas, formas, técn
 
 O Arquivo Municipal tem como função fulcral, recolher, tratar, conservar e difundir os documentos criados e recebidos pela Câmara Municipal do Entroncamento em função da sua atividade.
 
-### CAPÍTULO I — DISPOSIÇÕES GERAIS E ENQUADRAMENTO
+### Capítulo I — DISPOSIÇÕES GERAIS E ENQUADRAMENTO
 
 ###### Artigo 1.º — Âmbito de Aplicação
 
@@ -130,7 +139,7 @@ b) A lotação do auditório é de 350 lugares sentados. Divididos pela plateia 
 
 3 - Galeria Municipal do Entroncamento
 
-a) A Galeria Municipal do Entroncamento tem uma área de 50.88 m2, situa-se ao nível do rés-do-chão do edifício do Centro Cultural do Entroncamento, sito na Rua 5 de outubro.
+a) A Galeria Municipal do Entroncamento tem uma área de 50.88 m<sup>2</sup>, situa-se ao nível do rés-do-chão do edifício do Centro Cultural do Entroncamento, sito na Rua 5 de outubro.
 
 4 - Arquivo Municipal do Entroncamento
 
@@ -138,7 +147,7 @@ a) Depósito
 
 b) Sala de digitalização
 
-### CAPÍTULO II — CINETEATRO S. JOÃO E CENTRO CULTURAL DO ENTRONCAMENTO
+### Capítulo II — CINETEATRO S. JOÃO E CENTRO CULTURAL DO ENTRONCAMENTO
 
 ###### Artigo 3.º — Programação
 
@@ -302,7 +311,7 @@ b) Os bens depositados no bengaleiro apenas serão devolvidos mediante a corresp
 
 5 - No caso de as atividades não serem promovidas pela Câmara Municipal do Entroncamento, a receita da bilheteira reverte a favor da entidade organizadora, podendo esta ser repartida.
 
-### CAPÍTULO III — GALERIA MUNICIPAL DO ENTRONCAMENTO
+### Capítulo III — GALERIA MUNICIPAL DO ENTRONCAMENTO
 
 ###### Artigo 9.º — Gestão Interna
 
@@ -322,7 +331,9 @@ A gestão e programação da Galeria Municipal do Entroncamento é assegurada pe
 
 ###### Artigo 11.º — Período e Periocidade
 
-As utilizações (período de exposição) terão um período mínimo de 2 semanas, salvo acordo contrário entre as partes e volvidas.
+As utilizações (período de exposição) terão um período mínimo de 2 semanas, salvo acordo contrário entre as partes envolvidas.
+
+> Retificado pelo/a [Declaração de Retificação n.º 374/2026/2 - Diário da República n.º 86/2026, Série II de 2026-05-05](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/374-2026-1106848013), com efeitos a partir de 2026-02-28.
 
 ###### Artigo 12.º — Montagem e Desmontagem
 
@@ -370,7 +381,7 @@ A Galeria Municipal do Entroncamento, estando especialmente vocacionada para a r
 
 O não cumprimento das presentes regras, incluídas no Regulamento, implica a suspensão de qualquer tipo de utilização da Galeria Municipal do Entroncamento.
 
-### CAPÍTULO IV — ARQUIVO MUNICIPAL DO ENTRONCAMENTO
+### Capítulo IV — ARQUIVO MUNICIPAL DO ENTRONCAMENTO
 
 ###### Artigo 21.º — Objetivos Gerais
 
@@ -380,17 +391,21 @@ O não cumprimento das presentes regras, incluídas no Regulamento, implica a su
 
 ###### Artigo 22.º — Utilizadores
 
-Podem ser utilizadores do Arquivo, todos os funcionários do Município, ou qualquer interessado em algum processo, de acordo com o artigo 65.º do Código do Procedimento Administrativo.
+Podem ser utilizadores do Arquivo todos os funcionários do Município, ou qualquer interessado em algum processo, de acordo com o artigo 65.º do Código do Procedimento Administrativo.
 
-O leitor deve:
+> Retificado pelo/a [Declaração de Retificação n.º 374/2026/2 - Diário da República n.º 86/2026, Série II de 2026-05-05](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/374-2026-1106848013), com efeitos a partir de 2026-02-28.
 
 ###### Artigo 23.º — Deveres dos Utilizadores
+
+O leitor deve:
 
 1 - Cumprir as normas estabelecidas no presente Regulamento;
 
 2 - Preencher a requisição de consulta no Arquivo;
 
-3 - Entregar em bom estado de conservação, as espécies documentais consultadas.
+3 - Entregar em bom estado de conservação as espécies documentais consultadas.
+
+> Retificado pelo/a [Declaração de Retificação n.º 374/2026/2 - Diário da República n.º 86/2026, Série II de 2026-05-05](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/374-2026-1106848013), com efeitos a partir de 2026-02-28.
 
 ###### Artigo 24.º — Consulta e Reprodução das Espécies
 
@@ -450,7 +465,7 @@ c) No caso de serem detetadas falhas nas espécies documentais, será responsabi
 
 d) Nos casos em que se comprove a impossibilidade da regularização, o serviço requisitante elabora um auto em que reporte todas as irregularidades detetadas. Esse auto será assinado e rubricado pelo responsável do serviço.
 
-### CAPÍTULO V — DISPOSIÇÕES FINAIS
+### Capítulo V — DISPOSIÇÕES FINAIS
 
 ###### Artigo 29.º
 
@@ -468,16 +483,12 @@ O presente Regulamento entra em vigor, após a sua publicação no Diário da Re
 
 28 de janeiro de 2026. - O Presidente da Câmara Municipal, Nelson José Estrela Lopes Cunha.
 
-## ANEXO 1
+## Anexo 1
 
-| ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1062753409/1062753510.png) |
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/1062753510) |
 | --- |
 
-## ANEXO 2 — Ficha de Exposição
+## Anexo 2 — Ficha de Exposição
 
-Com Declaração de Responsabilidade
-
-| ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1062753409/1062753511.png) |
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/1062753511) |
 | --- |
-
-319957663

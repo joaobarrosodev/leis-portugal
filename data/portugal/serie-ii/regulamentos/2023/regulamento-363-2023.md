@@ -31,10 +31,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: regulamento-363-2023.versoes.json
+  count: 1
+  source_lastmod: '2026-09-23'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: null
@@ -47,20 +57,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/regulamento/363-2023-210531734
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/regulamento/363-2023-210531734
-  consolidated_url: null
-  retrieved_at: '2026-10-26T11:17:50Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/regulamento/2023-1172170275
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/regulamento/2023-1172170275
+  retrieved_at: '2026-12-20T09:53:10Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-09-23T00:00:00Z'
 integrity:
-  source_sha256: 0d00ca23a6f6cb2096b1255455183650b4df6b83242821cda8f18fcc6953f3ec
+  source_sha256: 005c618451d9b08d1da8d094a60db144952aa3111ed5c8284a21a3fd9a1e966b
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-26T11:17:50Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:53:10Z'
+  notes: 1 versão(ões); histórico completo em regulamento-363-2023.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -103,14 +114,14 @@ relationships:
   source: null
 article_structure:
   article_count: 24
-  section_count: 5
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 6
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-26T11:17:50Z'
+  checked_at: '2026-12-20T09:53:10Z'
   warnings: []
   errors: []
 ---
@@ -119,7 +130,7 @@ validation:
 
 Regulamento de Deslocações em Serviço e de Ajudas de Custo e Transporte dos Magistrados dos Tribunais Administrativos e Fiscais Magistrados do Ministério Público
 
-O presente regulamento visa concretizar as normas que presidem à atribuição dos montantes de ajudas de custo e transporte, bem como as normas disciplinadoras das deslocações em serviço dos magistrados dos tribunais administrativos e fiscais e dos magistrados do Ministério Público, abonados pela Direção-Geral da Administração da Justiça (DGAJ), ao abrigo do disposto no artigo 30.º-B da [Lei n.º 21/85](https://diariodarepublica.pt/dr/detalhe/lei/21-1985-393601), de 30 de julho, na redação dada pela [Lei n.º 67/2019](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737), de 27 de agosto, por aplicação do disposto no artigo 7.º da [Lei n.º 13/2002](https://diariodarepublica.pt/dr/detalhe/lei/13-2002-278029), de 19 de fevereiro, que aprova o Estatuto dos Tribunais Administrativos e Fiscais, na redação dada pela [Lei n.º 114/2019](https://diariodarepublica.pt/dr/detalhe/lei/114-2019-124642985), de 12 de setembro, e do disposto no artigo 137.º da [Lei n.º 68/2019](https://diariodarepublica.pt/dr/detalhe/lei/68-2019-124220738), de 27 de agosto, que aprova o Estatuto do Ministério Público, e em conformidade com o previsto no [Decreto-Lei n.º 106/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-1998-176328), de 24 de abril, com última redação dada pelo [Decreto-Lei n.º 33/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2018-115312061), de 15 de maio. O projeto de Regulamento, foi objeto de consulta dos interessados, para apresentação de sugestões, tendo as mesmas sido devidamente ponderadas, pelo que determino o seguinte:
+O presente regulamento visa concretizar as normas que presidem à atribuição dos montantes de ajudas de custo e transporte, bem como as normas disciplinadoras das deslocações em serviço dos magistrados dos tribunais administrativos e fiscais e dos magistrados do Ministério Público, abonados pela Direção-Geral da Administração da Justiça (DGAJ), ao abrigo do disposto no artigo 30.º-B da Lei n.º 21/85, de 30 de julho, na redação dada pela Lei n.º 67/2019, de 27 de agosto, por aplicação do disposto no artigo 7.º da Lei n.º 13/2002, de 19 de fevereiro, que aprova o Estatuto dos Tribunais Administrativos e Fiscais, na redação dada pela Lei n.º 114/2019, de 12 de setembro, e do disposto no artigo 137.º da Lei n.º 68/2019, de 27 de agosto, que aprova o Estatuto do Ministério Público, e em conformidade com o previsto no Decreto-Lei n.º 106/98, de 24 de abril, com última redação dada pelo Decreto-Lei n.º 33/2018, de 15 de maio. O projeto de Regulamento, foi objeto de consulta dos interessados, para apresentação de sugestões, tendo as mesmas sido devidamente ponderadas, pelo que determino o seguinte:
 
 a) A aprovação do Regulamento de Deslocações em Serviço e de Ajudas de Custo e Transporte, dos magistrados dos Tribunais Administrativos e Fiscais e dos magistrados do Ministério Público, o qual se anexa ao presente despacho e dele faz parte integrante;
 
@@ -127,23 +138,23 @@ b) A publicação no Diário da República do presente Regulamento.
 
 2 de março de 2023. - A Diretora-Geral, Dr.ª Isabel Matos Namora.
 
-## ANEXO — Regulamento de Deslocações em Serviço e de Ajudas de Custo e Transporte dos Magistrados dos Tribunais Administrativos e Fiscais Magistrados do Ministério Público
+## Anexo — Regulamento de Deslocações em Serviço e de Ajudas de Custo e Transporte dos Magistrados dos Tribunais Administrativos e Fiscais Magistrados do Ministério Público
 
-## TÍTULO I — Disposições gerais
+## Título I — Disposições gerais
 
 ###### Artigo 1.º — Objeto
 
-O presente regulamento visa consagrar as normas que presidem à atribuição dos montantes de ajudas de custo e transporte, bem como as normas disciplinadoras das deslocações em serviço dos magistrados abonados pela DGAJ, ao abrigo do disposto no artigo 30.º-B da [Lei n.º 21/85](https://diariodarepublica.pt/dr/detalhe/lei/21-1985-393601), de 30 de julho, que aprova o Estatuto dos Magistrados Judiciais, por aplicação do disposto no artigo 7.º da [Lei n.º 13/2002](https://diariodarepublica.pt/dr/detalhe/lei/13-2002-278029), de 19 de fevereiro, que aprova o Estatuto dos Tribunais Administrativos e Fiscais, na redação dada pela [Lei n.º 114/2019](https://diariodarepublica.pt/dr/detalhe/lei/114-2019-124642985), de 12 de setembro, e artigo 137.º da [Lei n.º 68/2019](https://diariodarepublica.pt/dr/detalhe/lei/68-2019-124220738), de 27 de agosto, que aprova o Estatuto do Ministério Público, e em conformidade com o previsto no [Decreto-Lei n.º 106/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-1998-176328), de 24 de abril, com última redação dada pelo [Decreto-Lei n.º 33/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2018-115312061), de 15 de maio.
+O presente regulamento visa consagrar as normas que presidem à atribuição dos montantes de ajudas de custo e transporte, bem como as normas disciplinadoras das deslocações em serviço dos magistrados abonados pela DGAJ, ao abrigo do disposto no artigo 30.º-B da Lei n.º 21/85, de 30 de julho, que aprova o Estatuto dos Magistrados Judiciais, por aplicação do disposto no artigo 7.º da Lei n.º 13/2002, de 19 de fevereiro, que aprova o Estatuto dos Tribunais Administrativos e Fiscais, na redação dada pela Lei n.º 114/2019, de 12 de setembro, e artigo 137.º da Lei n.º 68/2019, de 27 de agosto, que aprova o Estatuto do Ministério Público, e em conformidade com o previsto no Decreto-Lei n.º 106/98, de 24 de abril, com última redação dada pelo Decreto-Lei n.º 33/2018, de 15 de maio.
 
 ###### Artigo 2.º — Âmbito
 
-Os magistrados, quando deslocados do seu domicílio necessário por motivo de serviço público, e por referência ao mesmo são abonados nos termos das tabelas em vigor e do disposto no artigo 1.º do [Decreto-Lei n.º 106/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-1998-176328), de 24 de abril, com última redação dada pelo [Decreto-Lei n.º 33/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2018-115312061), de 15 de maio.
+Os magistrados, quando deslocados do seu domicílio necessário por motivo de serviço público, e por referência ao mesmo são abonados nos termos das tabelas em vigor e do disposto no artigo 1.º do Decreto-Lei n.º 106/98, de 24 de abril, com última redação dada pelo Decreto-Lei n.º 33/2018, de 15 de maio.
 
 ###### Artigo 3.º — Contagem de distâncias
 
 As distâncias previstas neste regulamento são contadas da periferia da localidade onde o magistrado tem o seu domicílio necessário e a partir do ponto mais próximo do local de destino.
 
-## TÍTULO II — Deslocações em serviço
+## Título II — Deslocações em serviço
 
 ###### Artigo 4.º
 
@@ -185,7 +196,7 @@ O transporte em táxi ou TVDE, só deve verificar-se nos casos em que a sua util
 
 Para a frequência de ações e cursos de formação, com o limite previsto no artigo 30.º-B, n.º 3 do EMJ e no artigo 115.º, n.os 6 e 7 do EMP, privilegia-se o transporte coletivo, sem prejuízo da faculdade prevista no n.º 3 e 4 do artigo 5.º.
 
-## TÍTULO III — Ajudas de custo
+## Título III — Ajudas de custo
 
 ###### Artigo 9.º — Condições de atribuição
 
@@ -199,7 +210,7 @@ Os magistrados recebem ajudas de custo, nos termos gerais, para a frequência da
 
 ###### Artigo 11.º — Limite de tempo de deslocação
 
-O abono de ajudas de custo não pode ter lugar para além de 90 dias seguidos de deslocação, salvo o disposto no artigo 12.º, n.º 2 do [Decreto-Lei n.º 106/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-1998-176328), de 24 de abril, na redação atual.
+O abono de ajudas de custo não pode ter lugar para além de 90 dias seguidos de deslocação, salvo o disposto no artigo 12.º, n.º 2 do Decreto-Lei n.º 106/98, de 24 de abril, na redação atual.
 
 ###### Artigo 12.º — Montantes da ajuda de custo
 
@@ -213,7 +224,7 @@ c) Se a deslocação implicar alojamento - 50 %.
 
 2 - Nas deslocações por dias sucessivos que se realizem para além de 50 km do domicílio necessário, a ajuda de custo será abonada pela forma seguinte:
 
-[(ver documento original)](https://files.diariodarepublica.pt/2s/2023/03/058000000/0003200038.pdf)
+(ver documento original)
 
 3 - O reembolso de despesas com o alojamento e alimentação, sem prejuízo do artigo 15.º do presente regulamento, só é admitido em casos excecionais de representação, mediante a apresentação dos documentos comprovativos das mesmas, e prévia autorização do órgão competente.
 
@@ -227,11 +238,11 @@ c) Se a deslocação implicar alojamento - 50 %.
 
 1 - Nas deslocações diárias transfronteiriças (Espanha), em que haja lugar a quaisquer refeições ou alojamento, são pagas as seguintes percentagens de ajudas de custo, constantes do Ofício Circular n.º 1/2003 da Direção-Geral do Orçamento e da Direção-Geral da Administração Pública:
 
-[(ver documento original)](https://files.diariodarepublica.pt/2s/2023/03/058000000/0003200038.pdf)
+(ver documento original)
 
 *valor sujeito a desconto do subsídio de refeição nos dias úteis.
 
-2 - Se a deslocação não abranger nenhum dos períodos atrás mencionados (entre as 13 e as 14 horas ou entre as 20 e as 21 horas), ou se as refeições (almoço e jantar) forem fornecidas em espécie, nos termos da parte final do artigo 2.º, n.º 5, do [Decreto-Lei n.º 192/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1995-484656), ao magistrado será abonado 20 % do montante das ajudas de custo previsto na tabela em vigor.
+2 - Se a deslocação não abranger nenhum dos períodos atrás mencionados (entre as 13 e as 14 horas ou entre as 20 e as 21 horas), ou se as refeições (almoço e jantar) forem fornecidas em espécie, nos termos da parte final do artigo 2.º, n.º 5, do Decreto-Lei n.º 192/95, ao magistrado será abonado 20 % do montante das ajudas de custo previsto na tabela em vigor.
 
 ###### Artigo 14.º — Magistrados colocados no quadro complementar
 
@@ -267,7 +278,7 @@ h) Os documentos originais comprovativos de eventuais despesas de deslocação a
 
 3 - A DGAJ não garante o reembolso no respetivo ano de exercício, dos Boletins de Itinerário que sejam apresentados para além de 120 (cento e vinte dias) dias após a realização das respetivas deslocações.
 
-## TÍTULO IV — Deslocações ao estrangeiro e no estrangeiro
+## Título IV — Deslocações ao estrangeiro e no estrangeiro
 
 ###### Artigo 16.º — Procedimento
 
@@ -285,11 +296,11 @@ Nas deslocações ao estrangeiro e no estrangeiro abonam-se as seguintes percent
 
 a) Opção A:
 
-[(ver documento original)](https://files.diariodarepublica.pt/2s/2023/03/058000000/0003200038.pdf)
+(ver documento original)
 
 b) Opção B:
 
-[(ver documento original)](https://files.diariodarepublica.pt/2s/2023/03/058000000/0003200038.pdf)
+(ver documento original)
 
 ###### Artigo 19.º — Adiantamento de ajudas de custo
 
@@ -309,7 +320,7 @@ b) Opção B:
 
 3 - Quando a viagem se efetuar de comboio, cujo bilhete seja comprado diretamente, esse facto terá de ser mencionado aquando da apresentação da despesa e anexado o respetivo título de transporte ou recibo.
 
-## TÍTULO V — Disposições finais
+## Título V — Disposições finais
 
 ###### Artigo 21.º — Prova das despesas
 
@@ -317,9 +328,11 @@ b) Opção B:
 
 2 - Os recibos apresentados para efeitos de reembolso devem ser emitidos em nome da Direção-Geral de Administração da Justiça e com o respetivo Número de Identificação de Pessoa Coletiva (NIPC 600 072 525).
 
-###### Artigo 22.º
+###### Artigo 22.º — Fixação do montante de ajudas de custo e do subsídio de transporte
 
-Fixação do montante de ajudas de custo e do subsídio de transporte Os montantes das ajudas de custo e do subsídio de transporte, previstos neste regulamento, constam do diploma legal que fixar anualmente as remunerações dos funcionários e agentes da Administração Pública.
+Os montantes das ajudas de custo e do subsídio de transporte, previstos neste regulamento, constam do diploma legal que fixar anualmente as remunerações dos funcionários e agentes da Administração Pública.
+
+> Retificado pelo/a [Declaração de Retificação n.º 283/2023 - Diário da República n.º 68/2023, Série II de 2023-04-05](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/283-2023-211439421), com efeitos a partir de 2023-03-22.
 
 ###### Artigo 23.º — Responsabilidade
 
@@ -327,6 +340,6 @@ Os beneficiários que recebam indevidamente quaisquer abonos de ajudas de custo 
 
 ###### Artigo 24.º — Casos omissos
 
-Os casos owmissos no presente regulamento são resolvidos por decisão do diretor-geral da DGAJ nos termos da lei.
+Os casos omissos no presente regulamento são resolvidos por decisão do diretor-geral da DGAJ nos termos da lei.
 
-316270821
+> Retificado pelo/a [Declaração de Retificação n.º 283/2023 - Diário da República n.º 68/2023, Série II de 2023-04-05](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/283-2023-211439421), com efeitos a partir de 2023-03-22.

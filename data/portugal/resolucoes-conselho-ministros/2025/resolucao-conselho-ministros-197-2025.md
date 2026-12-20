@@ -41,10 +41,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: resolucao-conselho-ministros-197-2025.versoes.json
+  count: 1
+  source_lastmod: '2026-11-02'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/resolconsmin/197/2025/12/16/p/dre/pt/html
@@ -57,20 +67,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/197-2025-986558787
   metadata_url: https://data.dre.pt/eli/resolconsmin/197/2025/12/16/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/197-2025-986558787
-  consolidated_url: null
-  retrieved_at: '2026-10-23T13:36:52Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/resolucao-conselho-ministros/2025-988924567
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/resolucao-conselho-ministros/2025-988924567
+  retrieved_at: '2026-12-20T09:55:47Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-11-02T00:00:00Z'
 integrity:
-  source_sha256: db895503b915f9836831481be99f83d0141a43c1542c7fb21153964dba532399
+  source_sha256: ef34d504a3f7e27cbeb145cdc5a985cd03e90439b231c841aab56deab25666cb
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T13:36:52Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:55:47Z'
+  notes: 1 versão(ões); histórico completo em resolucao-conselho-ministros-197-2025.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -108,13 +119,13 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T13:36:52Z'
+  checked_at: '2026-12-20T09:55:47Z'
   warnings: []
   errors: []
 ---
@@ -129,24 +140,26 @@ Para o efeito, a Marinha pretende celebrar, ao abrigo do Acordo-Quadro n.º 03/A
 
 Assim:
 
-Nos termos da alínea e) do n.º 1 do artigo 17.º e do n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, na sua redação atual, da alínea a) do n.º 1 do artigo 20.º aplicável por força do disposto no artigo 258.º, do artigo 36.º e do n.º 1 do artigo 109.º, todos do Código dos Contratos Públicos, aprovado em anexo ao [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, na sua redação atual, da alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, na sua redação atual, do n.º 1 do artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, na sua redação atual, dos artigos 44.º a 47.º do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, e da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
+Nos termos da alínea e) do n.º 1 do artigo 17.º e do n.º 1 do artigo 22.º do Decreto-Lei n.º 197/99, de 8 de junho, na sua redação atual, da alínea a) do n.º 1 do artigo 20.º aplicável por força do disposto no artigo 258.º, do artigo 36.º e do n.º 1 do artigo 109.º, todos do Código dos Contratos Públicos, aprovado em anexo ao Decreto-Lei n.º 18/2008, de 29 de janeiro, na sua redação atual, da alínea a) do n.º 1 do artigo 6.º da Lei n.º 8/2012, de 21 de fevereiro, na sua redação atual, do n.º 1 do artigo 11.º do Decreto-Lei n.º 127/2012, de 21 de junho, na sua redação atual, dos artigos 44.º a 47.º do Código do Procedimento Administrativo, aprovado em anexo ao Decreto-Lei n.º 4/2015, de 7 de janeiro, na sua redação atual, e da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Autorizar a Marinha a assumir o encargo plurianual e a realizar a despesa relativa ao fornecimento contínuo de combustíveis operacionais para o período compreendido entre 1 de janeiro de 2026 e 31 de dezembro de 2028, até ao montante máximo global de € 17 093 803,24, ao qual acresce o imposto sobre o valor acrescentado (IVA) à taxa legal em vigor, ao abrigo do Acordo-Quadro n.º 03/AQ-UMC/2024, celebrado pela Unidade Ministerial de Compras, do Ministério da Defesa Nacional.
+1 - Autorizar a Marinha a assumir o encargo plurianual e a realizar a despesa relativa ao fornecimento contínuo de combustíveis operacionais para o período compreendido entre 1 de janeiro de 2026 e 31 de dezembro de 2028, até ao montante máximo global de 19 499 459,44 €, ao qual acresce o imposto sobre o valor acrescentado (IVA) à taxa legal em vigor, ao abrigo do Acordo-Quadro n.º 03/AQ-UMC/2024, celebrado pela Unidade Ministerial de Compras, do Ministério da Defesa Nacional.
 
 2 - Determinar que os encargos orçamentais, com a despesa referida no número anterior, não podem exceder, em cada ano económico, os seguintes montantes, aos quais acresce o IVA à taxa legal em vigor:
 
-a) 2026 - € 5 513 146,02;
+a) 2026 - 7 918 802,22 €;
 
 b) 2027 - € 5 790 328,61;
 
 c) 2028 - € 5 790 328,61.
 
-3 - Estabelecer que os encargos decorrentes da presente resolução são satisfeitos por verbas a inscrever na Marinha, nos respetivos anos económicos, na fonte de financiamento 311 - Receitas de Impostos não afetas a projetos cofinanciados.
+3 - Estabelecer que os encargos decorrentes da presente resolução são satisfeitos em 2026 por verbas inscritas no orçamento da Marinha e em 2027 e 2028 por verbas a inscrever no orçamento da Marinha, nos respetivos anos económicos, na fonte de financiamento 311 - Receitas de Impostos não afetas a projetos cofinanciados, não havendo lugar, para este efeito, a qualquer reforço orçamental com recurso à dotação provisional ou outras dotações centralizadas do Ministério das Finanças, nem com recurso ao capítulo 60, gerido pela Entidade do Tesouro e Finanças, durante a execução orçamental.
 
-4 - Delegar, com faculdade de subdelegação, no membro do Governo responsável pela área da defesa nacional, os poderes para a prática de todos os atos subsequentes a realizar no âmbito da presente resolução.
+4 - Estabelecer que a assunção dos encargos financeiros plurianuais decorrentes da presente resolução não constitui fundamento para a atribuição de plafond adicional referente aos anos de 2027 e 2028.
 
-5 - Estabelecer que a presente resolução entra em vigor no dia seguinte ao da sua publicação.
+5 - Delegar, com faculdade de subdelegação, no membro do Governo responsável pela área da defesa nacional, os poderes para a prática de todos os atos subsequentes a realizar no âmbito da presente resolução.
+
+6 - Estabelecer que a presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 211/2026 - Diário da República n.º 212/2026, Série I de 2026-11-02](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/211-2026-1190056899), com efeitos a partir de 2026-10-22.
 
 Presidência do Conselho de Ministros, 4 de dezembro de 2025. - O Primeiro-Ministro, Luís Montenegro.
-
-119880766

@@ -41,10 +41,40 @@ legal_status: not_in_force
 notes: []
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2012-08-15'
+version_history:
+  file: portaria-550-e-2004.versoes.json
+  count: 3
+  source_lastmod: '2026-12-17'
+  versions:
+  - date: '2006-08-14'
+    amending: pt:dre:538602:por
+    amending_title: Portaria n.º 781/2006
+    changes:
+    - Altera Artigo 4.º
+    - Altera Artigo 14.º
+    - Altera Artigo 18.º
+    - Altera Artigo 19.º
+    - Altera Artigo 20.º
+    - Altera Artigo 27.º
+    - Altera Artigo 29.º
+    - Altera Artigo 30.º
+    - Altera Artigo 38.º
+    - Altera Anexo N.º 1
+  - date: '2012-04-02'
+    amending: pt:dre:553883:por
+    amending_title: Portaria n.º 91/2012
+    changes:
+    - Adita Artigo 38.º-A
+    - Altera Artigo 32.º
+  - date: '2012-08-15'
+    amending: pt:dre:175165:por
+    amending_title: Portaria n.º 242/2012
+    changes:
+    - Revoga Diploma
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/port/550-e/2004/05/21/p/dre/pt/html
@@ -57,20 +87,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/550-e-2004-238851
   metadata_url: https://data.dre.pt/eli/port/550-e/2004/05/21/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/550-e-2004-238851
-  consolidated_url: null
-  retrieved_at: '2026-10-23T14:59:50Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2004-1142268375
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2004-1142268375
+  retrieved_at: '2026-12-20T10:10:16Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-12-17T00:00:00Z'
 integrity:
-  source_sha256: 39199ad3daef4750a84e3cfaf831f1321ada4e875af0f83c947161ecc299335e
+  source_sha256: 968be9a044057ce5148d7b8b117ea236993bada67f2dd3355e780df1f8773fef
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T14:59:50Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:10:16Z'
+  notes: 3 versão(ões); histórico completo em portaria-550-e-2004.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -111,6 +142,11 @@ relationships:
     \ DR.IS [65] de 30.03.2012\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/portaria/91-2012-553883
   date: '2012-03-30'
+- type: amended_by
+  target: pt:dre:175165:por
+  label: Revoga Diploma
+  source: https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165
+  date: '2012-08-10'
 - type: cites
   target: pt:dre:210801:por
   label: null
@@ -152,22 +188,20 @@ relationships:
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/portaria/242-2012-175165
   date: '2012-08-10'
 article_structure:
-  article_count: 41
-  section_count: 7
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  article_count: 46
+  section_count: 9
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T14:59:50Z'
+  checked_at: '2026-12-20T10:10:16Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 550-E/2004
-
-de 21 de Maio
 
 Numa perspectiva de desenvolvimento integral do ser humano, os indivíduos adultos devem desenvolver as suas competências no sentido de melhorar as suas qualificações culturais, técnicas, profissionais e pessoais, de forma a tornarem-se participantes activos no desenvolvimento social, económico e cultural da comunidade em que estão inseridos.
 
@@ -177,27 +211,53 @@ O presente diploma insere-se na reforma do ensino secundário, cria diversos cur
 
 Assim:
 
-Ao abrigo do disposto nos n.os 2 do artigo 2.º, 4 e 5 do artigo 5.º e 3 do artigo 10.º do [Decreto-Lei n.º 74/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2004-210801), de 26 de Março:
+Ao abrigo do disposto nos n.os 2 do artigo 2.º, 4 e 5 do artigo 5.º e 3 do artigo 10.º do Decreto-Lei n.º 74/2004, de 26 de Março:
 
 Manda o Governo, pelo Ministro da Educação, o seguinte:
 
-1.º São criados o curso de Ciências e Tecnologias, o curso de Ciências Socioeconómicas, o curso de Ciências Sociais e Humanas, o curso de Línguas e Literaturas e o curso de Artes Visuais, do ensino recorrente de nível secundário de educação, e aprovados os respectivos planos de estudo, constantes dos anexos n.os 2 a 6 da presente portaria e que desta fazem parte integrante.
+> Nota: [Artigo 31.º, Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165) A revogação do presente diploma produz efeitos a partir do ano letivo de 2012-2013.
 
-2.º São criados o curso Tecnológico de Construção Civil e Edificações, o curso Tecnológico de Electrotecnia e Electrónica, o curso Tecnológico de Informática, o curso Tecnológico de Design de Equipamento, o curso Tecnológico de Multimédia, o curso Tecnológico de Administração, o curso Tecnológico de Marketing, o curso Tecnológico de Ordenamento do Território e Ambiente, o curso Tecnológico de Acção Social e o curso Tecnológico de Desporto, do ensino recorrente de nível secundário de educação, e aprovados os respectivos planos de estudo, constantes dos anexos n.os 7 a 16 da presente portaria e que desta fazem parte integrante.
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
 
-3.º São criados o curso de Comunicação Audiovisual, o curso de Design de Comunicação, o curso de Design de Produto e o curso de Produção Artística, do ensino recorrente de nível secundário de educação, e aprovados os respectivos planos de estudo, constantes dos anexos n.os 17 a 20 da presente portaria e que desta fazem parte integrante.
+###### 1.º
 
-4.º É aprovado o regime de organização, funcionamento e avaliação dos cursos de ensino recorrente de nível secundário de educação.
+São criados o curso de Ciências e Tecnologias, o curso de Ciências Socioeconómicas, o curso de Ciências Sociais e Humanas, o curso de Línguas e Literaturas e o curso de Artes Visuais, do ensino recorrente de nível secundário de educação, e aprovados os respectivos planos de estudo, constantes dos anexos n.os 2 a 6 da presente portaria e que desta fazem parte integrante.
 
-Regime de organização, funcionamento e avaliação dos cursos de ensino recorrente de nível secundário de educação
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
 
-### CAPÍTULO I — Âmbito
+###### 2.º
+
+São criados o curso Tecnológico de Construção Civil e Edificações, o curso Tecnológico de Electrotecnia e Electrónica, o curso Tecnológico de Informática, o curso Tecnológico de Design de Equipamento, o curso Tecnológico de Multimédia, o curso Tecnológico de Administração, o curso Tecnológico de Marketing, o curso Tecnológico de Ordenamento do Território e Ambiente, o curso Tecnológico de Acção Social e o curso Tecnológico de Desporto, do ensino recorrente de nível secundário de educação, e aprovados os respectivos planos de estudo, constantes dos anexos n.os 7 a 16 da presente portaria e que desta fazem parte integrante.
+
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
+
+###### 3.º
+
+São criados o curso de Comunicação Audiovisual, o curso de Design de Comunicação, o curso de Design de Produto e o curso de Produção Artística, do ensino recorrente de nível secundário de educação, e aprovados os respectivos planos de estudo, constantes dos anexos n.os 17 a 20 da presente portaria e que desta fazem parte integrante.
+
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
+
+###### 4.º
+
+É aprovado o regime de organização, funcionamento e avaliação dos cursos de ensino recorrente de nível secundário de educação.
+
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
+
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
+
+### Capítulo I — Âmbito
+
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
 
 ###### Artigo 1.º — Âmbito
 
 O regime de organização, funcionamento e avaliação aplica-se aos cursos científico-humanísticos, aos cursos tecnológicos e aos cursos artísticos especializados, nos domínios das artes visuais e dos áudio-visuais, do ensino recorrente de nível secundário de educação, ministrados em estabelecimentos de ensino público, particular e cooperativo.
 
-### CAPÍTULO II — Organização curricular e pedagógica
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
+
+### Capítulo II — Organização curricular e pedagógica
+
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
 
 ###### Artigo 2.º — Princípios orientadores
 
@@ -213,15 +273,19 @@ d) Admissão de diferentes modalidades de frequência, de forma a responder aos 
 
 e) Dupla certificação da conclusão do curso, em função do prosseguimento ou do não prosseguimento de estudos de nível superior.
 
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
+
 ###### Artigo 3.º — Organização dos cursos
 
-1 - Os planos de estudo dos cursos científico-humanísticos, construídos sobre a matriz curricular constante no [Decreto-Lei n.º 74/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2004-210801), de 26 de Março, integram as componentes de formação geral e de formação específica, bem como o número de módulos capitalizáveis por disciplina e respectiva carga horária semanal.
+1 - Os planos de estudo dos cursos científico-humanísticos, construídos sobre a matriz curricular constante no Decreto-Lei n.º 74/2004, de 26 de Março, integram as componentes de formação geral e de formação específica, bem como o número de módulos capitalizáveis por disciplina e respectiva carga horária semanal.
 
-2 - Os planos de estudo dos cursos tecnológicos, construídos com base na matriz curricular constante no [Decreto-Lei n.º 74/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2004-210801), de 26 de Março, integram as componentes de formação geral, de formação científica e de formação tecnológica, bem como o número de módulos capitalizáveis por disciplina e área não disciplinar e respectiva carga horária semanal.
+2 - Os planos de estudo dos cursos tecnológicos, construídos com base na matriz curricular constante no Decreto-Lei n.º 74/2004, de 26 de Março, integram as componentes de formação geral, de formação científica e de formação tecnológica, bem como o número de módulos capitalizáveis por disciplina e área não disciplinar e respectiva carga horária semanal.
 
 3 - Os planos de estudo dos cursos artísticos especializados, construídos com base na matriz curricular constante de diploma próprio, integram as componentes de formação geral, de formação científica e de formação técnico-artística, bem como o número de módulos capitalizáveis por disciplina e respectiva carga horária semanal.
 
 4 - Os cursos organizam-se por disciplina, em regime modular, com um referencial de três anos.
+
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
 
 ###### Artigo 4.º — Gestão do currículo
 
@@ -241,17 +305,21 @@ e) Dupla certificação da conclusão do curso, em função do prosseguimento ou
 
 8 - A classificação obtida nas disciplinas referidas no número anterior pode contar, por opção do aluno, para efeitos de cálculo da média final de curso, desde que a frequência seja iniciada no ano seguinte ao da conclusão do curso e as disciplinas integrem o plano de estudo do curso concluído.
 
-9 - Sem prejuízo dos n.os 10 a 13, a disciplina de língua estrangeira é introduzida no currículo de acordo com os planos de estudo constantes dos anexos n.os 2 a 20.
+9 - A disciplina de língua estrangeira é introduzida no currículo de acordo com os planos de estudo constantes dos anexos n.os 2 a 20.
 
-10 - Os alunos que ingressam no ensino recorrente de nível secundário de educação devem dar continuidade a uma das línguas estrangeiras estudadas no ensino básico.
+10 - (Revogado.)
 
 11 - Os alunos que estudaram apenas uma língua estrangeira no ensino básico iniciam obrigatoriamente uma segunda língua estrangeira no ensino recorrente de nível secundário de educação, devendo a inserção desta ocorrer conforme o estabelecido no plano de estudo de cada curso.
 
-12 - Os alunos provenientes de outros percursos de nível secundário que ingressem em curso do ensino recorrente deste nível de ensino, com aprovação na disciplina de língua estrangeira em determinado ano de escolaridade, podem beneficiar de equivalência a essa disciplina, na componente de formação geral, independentemente das línguas estrangeiras frequentadas no ensino básico.
+12 - (Revogado.)
 
-13 - Caso não seja possível comprovar a frequência da disciplina de língua estrangeira nos ciclos de estudos anteriores ou se verifique o abandono da sua aprendizagem há, pelo menos, cinco anos, os alunos podem ser submetidos a uma avaliação diagnóstica para determinar a sua inclusão no nível de iniciação ou de continuação daquela disciplina, na componente de formação geral ou na componente de formação específica.
+13 - (Revogado.)
 
-14 - A avaliação diagnóstica referida no número anterior apenas situa os alunos no nível de iniciação ou continuação da disciplina de língua estrangeira, não permitindo a capitalização de módulos.
+14 - (Revogado.)
+
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
+
+> Alterado pelo/a Artigo único do/a [Portaria n.º 781/2006 - Diário da República n.º 153/2006, Série I de 2006-08-09](https://diariodarepublica.pt/dr/detalhe/portaria/781-2006-538602), em vigor a partir de 2006-08-14.
 
 ###### Artigo 5.º — Coordenação dos cursos de ensino recorrente
 
@@ -270,6 +338,8 @@ c) Assegurar os procedimentos relativos ao percurso escolar dos alunos do regime
 d) Reunir com os coordenadores pedagógicos de turma, pelo menos uma vez por trimestre, a fim de articular estratégias e procedimentos, bem como promover a troca de experiências e a cooperação entre todos os seus membros;
 
 e) Colaborar com os directores de curso relativamente às actividades a desenvolver no âmbito da formação tecnológica.
+
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
 
 ###### Artigo 6.º — Coordenador pedagógico de turma
 
@@ -291,7 +361,9 @@ f) Manter permanentemente actualizado o registo de faltas;
 
 g) Providenciar para que sejam registados os resultados da avaliação.
 
-3 - É correspondentemente aplicável ao coordenador pedagógico de turma o disposto nos artigos 13.º e 14.º do [Decreto Regulamentar n.º 10/99](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/10-1999-353971), de 21 de Julho.
+3 - É correspondentemente aplicável ao coordenador pedagógico de turma o disposto nos artigos 13.º e 14.º do Decreto Regulamentar n.º 10/99, de 21 de Julho.
+
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
 
 ###### Artigo 7.º — Director de curso tecnológico e de curso artístico especializado
 
@@ -309,7 +381,9 @@ d) Articular com os órgãos de gestão da escola no que respeita aos procedimen
 
 e) Sensibilizar autarquias, empresas, serviços e outros organismos regionais e locais para a cooperação com a instituição escolar, em especial no que se refere aos cursos tecnológicos e artísticos especializados, propondo protocolos de parceria.
 
-3 - É correspondentemente aplicável ao director de curso o disposto nos artigos 13.º e 14.º do [Decreto Regulamentar n.º 10/99](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/10-1999-353971), de 21 de Julho.
+3 - É correspondentemente aplicável ao director de curso o disposto nos artigos 13.º e 14.º do Decreto Regulamentar n.º 10/99, de 21 de Julho.
+
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
 
 ###### Artigo 8.º — Apoio escolar
 
@@ -329,7 +403,11 @@ e) Sensibilizar autarquias, empresas, serviços e outros organismos regionais e 
 
 8 - Os alunos com necessidades educativas especiais beneficiam ainda do apoio sócio-educativo previsto na lei.
 
-### CAPÍTULO III — Organização administrativa
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
+
+### Capítulo III — Organização administrativa
+
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
 
 ###### Artigo 9.º — Requisitos de funcionamento dos cursos
 
@@ -347,6 +425,8 @@ e) O funcionamento de um centro de apoio aos alunos e à sua autoformação, nos
 
 f) Uma oferta tendencialmente aproximada dos cursos de ensino recorrente relativamente aos demais cursos científico-humanísticos, tecnológicos e artísticos especializados de nível secundário de educação.
 
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
+
 ###### Artigo 10.º — Matrícula
 
 1 - A matrícula em curso de ensino recorrente depende da verificação dos seguintes requisitos pelo aluno:
@@ -359,15 +439,17 @@ b) Possuir o 9.º ano de escolaridade ou habilitação equivalente, sem prejuíz
 
 3 - É ainda admitida a matrícula de alunos em alguma das condições seguintes:
 
-a) Os alunos titulares de cursos científico-humanísticos e de cursos tecnológicos, criados pelo [Decreto-Lei n.º 74/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2004-210801), de 26 de Março, e de cursos artísticos especializados, criados ao abrigo deste diploma, podem matricular-se em novas disciplinas do curso homónimo ou em novo curso do ensino recorrente de nível secundário de educação;
+a) Os alunos titulares de cursos científico-humanísticos e de cursos tecnológicos, criados pelo Decreto-Lei n.º 74/2004, de 26 de Março, e de cursos artísticos especializados, criados ao abrigo deste diploma, podem matricular-se em novas disciplinas do curso homónimo ou em novo curso do ensino recorrente de nível secundário de educação;
 
-b) Os alunos titulares do 12.º ano de escolaridade ou de habilitação equivalente, cujos cursos não se inscrevam no âmbito do [Decreto-Lei n.º 74/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2004-210801), de 26 de Março, podem matricular-se em novo curso de ensino recorrente de nível secundário de educação, desde que considerado não idêntico ao já concluído.
+b) Os alunos titulares do 12.º ano de escolaridade ou de habilitação equivalente, cujos cursos não se inscrevam no âmbito do Decreto-Lei n.º 74/2004, de 26 de Março, podem matricular-se em novo curso de ensino recorrente de nível secundário de educação, desde que considerado não idêntico ao já concluído.
 
 4 - No acto da matrícula, o aluno deve optar pela modalidade de frequência presencial ou pela modalidade de frequência não presencial, relativamente a cada uma das disciplinas e área não disciplinar em que se inscreve.
 
 5 - A efectivação da matrícula depende da apresentação pelo candidato dos documentos comprovativos do preenchimento dos requisitos fixados nos n.os 1 a 3.
 
 6 - A matrícula efectua-se até ao dia 31 de Dezembro.
+
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
 
 ###### Artigo 11.º — Modalidades de frequência
 
@@ -377,25 +459,33 @@ a) Modalidade de frequência presencial, em que a avaliação é contínua, send
 
 b) Modalidade de frequência não presencial, em que os alunos realizam provas de avaliação em épocas próprias, definidas no n.º 3 do artigo 20.º do presente diploma.
 
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
+
 ###### Artigo 12.º — Alteração da modalidade de frequência
 
 1 - A alteração da modalidade de frequência é solicitada através de requerimento, dirigido ao presidente do órgão de direcção executiva da escola, com fundamento em circunstâncias relevantes, devidamente comprovadas, nomeadamente de natureza profissional.
 
-2 - Os alunos podem solicitar a transição para a modalidade de frequência não presencial, em cada disciplina, desde que não tenham ultrapassado o limite de faltas injustificadas, previsto na [Lei n.º 30/2002](https://diariodarepublica.pt/dr/detalhe/lei/30-2002-405481), de 20 de Dezembro.
+2 - Os alunos podem solicitar a transição para a modalidade de frequência não presencial, em cada disciplina, desde que não tenham ultrapassado o limite de faltas injustificadas, previsto na Lei n.º 30/2002, de 20 de Dezembro.
 
 3 - Em cada ano lectivo, a transição da modalidade de frequência não presencial para a modalidade de frequência presencial só pode ocorrer até ao 5.º dia após o início de cada um dos períodos escolares, dependendo da existência de vaga nas turmas.
 
 4 - Tendo sido autorizado a alterar a modalidade de frequência presencial para não presencial, numa determinada disciplina, o aluno, no ano lectivo seguinte, fica impedido de se matricular, nessa mesma disciplina, na modalidade de frequência presencial, caso se verifique a situação de abandono.
 
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
+
 ###### Artigo 13.º — Assiduidade
 
-1 - Os alunos dos cursos de ensino recorrente de nível secundário que optaram pela modalidade de frequência presencial estão sujeitos ao dever de assiduidade, nos termos previstos na [Lei n.º 30/2002](https://diariodarepublica.pt/dr/detalhe/lei/30-2002-405481), de 20 de Dezembro.
+1 - Os alunos dos cursos de ensino recorrente de nível secundário que optaram pela modalidade de frequência presencial estão sujeitos ao dever de assiduidade, nos termos previstos na Lei n.º 30/2002, de 20 de Dezembro.
 
-2 - Ultrapassado o limite de faltas injustificadas, definido na [Lei n.º 30/2002](https://diariodarepublica.pt/dr/detalhe/lei/30-2002-405481), em qualquer disciplina ou área não disciplinar, o aluno é excluído da frequência dessa disciplina ou área não disciplinar, até final do ano lectivo em curso.
+2 - Ultrapassado o limite de faltas injustificadas, definido na Lei n.º 30/2002, em qualquer disciplina ou área não disciplinar, o aluno é excluído da frequência dessa disciplina ou área não disciplinar, até final do ano lectivo em curso.
 
 3 - No caso dos trabalhadores-estudantes, ocorre transição imediata para a modalidade de frequência não presencial logo que seja atingido o limite de faltas injustificadas.
 
-### CAPÍTULO IV — Avaliação das aprendizagens
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
+
+### Capítulo IV — Avaliação das aprendizagens
+
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
 
 ###### Artigo 14.º — Modalidades de avaliação
 
@@ -407,9 +497,13 @@ b) Avaliação diagnóstica globalizante;
 
 c) Avaliação formativa;
 
-d) Avaliação sumativa interna;
+d) Avaliação sumativa;
 
-e) Avaliação sumativa externa.
+e) (Revogada.)
+
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
+
+> Alterado pelo/a Artigo único do/a [Portaria n.º 781/2006 - Diário da República n.º 153/2006, Série I de 2006-08-09](https://diariodarepublica.pt/dr/detalhe/portaria/781-2006-538602), em vigor a partir de 2006-08-14.
 
 ###### Artigo 15.º — Avaliação diagnóstica
 
@@ -420,6 +514,8 @@ a) Detectar eventuais dificuldades dos alunos;
 b) Fundamentar medidas de recuperação consentâneas com os diagnósticos realizados;
 
 c) Definir estratégias de diferenciação pedagógica.
+
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
 
 ###### Artigo 16.º — Avaliação diagnóstica globalizante
 
@@ -467,6 +563,8 @@ c) O terceiro grupo destina-se à produção escrita de um texto sobre uma temá
 
 19 - A prova de avaliação diagnóstica globalizante realiza-se no mês de Setembro, em data fixada e publicitada pela escola.
 
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
+
 ###### Artigo 17.º — Avaliação formativa
 
 1 - A avaliação formativa é contínua e sistemática, permitindo ao professor e ao aluno obter informação sobre o desenvolvimento das aprendizagens, com vista à definição e ao ajustamento de processos e estratégias.
@@ -477,21 +575,27 @@ c) O terceiro grupo destina-se à produção escrita de um texto sobre uma temá
 
 4 - Compete ao conselho pedagógico apoiar e acompanhar o processo definido no número anterior.
 
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
+
 ###### Artigo 18.º — Avaliação sumativa
 
 1 - A avaliação sumativa consiste na formulação de um juízo globalizante sobre o grau de desenvolvimento das aprendizagens do aluno e tem como objectivos a classificação e a certificação.
 
 2 - A avaliação sumativa é expressa na escala de 0 a 20 valores, em cada módulo, disciplina, área não disciplinar, prova de aptidão tecnológica e prova de aptidão artística.
 
-3 - A avaliação sumativa interna inclui:
+3 - A avaliação sumativa inclui:
 
-a) A avaliação sumativa interna na modalidade de frequência presencial;
+a) A avaliação sumativa na modalidade de frequência presencial;
 
-b) A avaliação sumativa interna na modalidade de frequência não presencial.
+b) A avaliação sumativa na modalidade de frequência não presencial.
+
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
+
+> Alterado pelo/a Artigo único do/a [Portaria n.º 781/2006 - Diário da República n.º 153/2006, Série I de 2006-08-09](https://diariodarepublica.pt/dr/detalhe/portaria/781-2006-538602), em vigor a partir de 2006-08-14.
 
 ###### Artigo 19.º — Avaliação sumativa interna na modalidade de frequência presencial
 
-1 - A avaliação sumativa interna na modalidade de frequência presencial caracteriza-se por:
+1 - A avaliação sumativa na modalidade de frequência presencial caracteriza-se por:
 
 a) Recorrer a uma variedade de instrumentos de avaliação adequados à diversidade de aprendizagens e aos contextos em que ocorrem;
 
@@ -517,13 +621,13 @@ c) Na modalidade de frequência não presencial nessa disciplina.
 
 7 - A avaliação final de módulo de cada disciplina e área não disciplinar ocorre no final de cada um dos três períodos lectivos, de acordo com o calendário escolar definido anualmente.
 
-8 - A avaliação sumativa interna na modalidade de frequência presencial é da responsabilidade do professor da disciplina, que, em conjunto com os professores da turma, formaliza essa avaliação em conselho de turma, sob critérios aprovados em conselho pedagógico.
+8 - A avaliação sumativa na modalidade de frequência presencial é da responsabilidade do professor da disciplina, que, em conjunto com os professores da turma, formaliza essa avaliação em conselho de turma, sob critérios aprovados em conselho pedagógico.
 
 9 - As classificações atribuídas no final de cada módulo são registadas em pauta própria que inclui todos os alunos da turma, todas as disciplinas e área não disciplinar do respectivo curso.
 
 10 - Os instrumentos de avaliação, relativos aos módulos capitalizáveis, são entregues aos alunos depois de classificados.
 
-11 - A avaliação sumativa interna na modalidade de frequência presencial integra:
+11 - A avaliação sumativa na modalidade de frequência presencial integra:
 
 a) No caso dos cursos tecnológicos, uma prova de aptidão tecnológica;
 
@@ -531,13 +635,17 @@ b) No caso dos cursos artísticos especializados, uma prova de aptidão artísti
 
 12 - Os procedimentos específicos a observar nos conselhos de turma de avaliação são os constantes do capítulo V.
 
-###### Artigo 20.º — Avaliação sumativa interna na modalidade de frequência não presencial
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
 
-1 - A avaliação sumativa interna na modalidade de frequência não presencial aplica-se, em cada disciplina, aos alunos inscritos nesta modalidade de frequência, bem como aos alunos na modalidade de frequência presencial, como avaliação de recurso, para efeitos de capitalização dos módulos em atraso.
+> Alterado pelo/a Artigo único do/a [Portaria n.º 781/2006 - Diário da República n.º 153/2006, Série I de 2006-08-09](https://diariodarepublica.pt/dr/detalhe/portaria/781-2006-538602), em vigor a partir de 2006-08-14.
+
+###### Artigo 20.º — Avaliação sumativa na modalidade de frequência não presencial
+
+1 - A avaliação sumativa na modalidade de frequência não presencial aplica-se, em cada disciplina, aos alunos inscritos nesta modalidade de frequência, bem como aos alunos na modalidade de frequência presencial, como avaliação de recurso, para efeitos de capitalização dos módulos em atraso.
 
 2 - Na modalidade de frequência não presencial, a capitalização de módulos é obrigatoriamente sequencial.
 
-3 - A avaliação sumativa interna dos alunos na modalidade de frequência não presencial decorre nos meses de Janeiro, Abril e Junho ou Julho, em data a definir pela escola.
+3 - A avaliação sumativa dos alunos na modalidade de frequência não presencial decorre nos meses de Janeiro, Abril e Junho ou Julho, em data a definir pela escola.
 
 4 - Os alunos na modalidade de frequência não presencial só podem realizar uma prova de avaliação, em cada época e em cada disciplina.
 
@@ -547,7 +655,7 @@ b) No caso dos cursos artísticos especializados, uma prova de aptidão artísti
 
 7 - A falta não justificada a uma prova de avaliação implica a não devolução da quantia depositada, que constitui receita própria da escola.
 
-8 - A avaliação sumativa interna na modalidade de frequência não presencial incide sobre um módulo ou sobre conjuntos de três módulos correspondentes a cada um dos anos de escolaridade em que a disciplina é ministrada.
+8 - A avaliação sumativa na modalidade de frequência não presencial incide sobre um módulo ou sobre conjuntos de três módulos correspondentes a cada um dos anos de escolaridade em que a disciplina é ministrada.
 
 9 - As provas de avaliação referidas no número anterior que abranjam três módulos têm carácter globalizante e incidem sobre os conteúdos essenciais e estruturantes de cada um dos módulos avaliados.
 
@@ -605,7 +713,11 @@ f) De quinze a vinte e cinco minutos para a prova oral.
 
 23 - As classificações das provas de avaliação são registadas em pauta própria, com menção da modalidade de frequência do aluno, no registo biográfico e no livro de termos.
 
-24 - Os instrumentos de avaliação utilizados ficam arquivados na escola, incluindo os dos alunos na modalidade de frequência presencial que se tenham submetido às provas de avaliação sumativa interna na modalidade de frequência não presencial.
+24 - Os instrumentos de avaliação utilizados ficam arquivados na escola, incluindo os dos alunos na modalidade de frequência presencial que se tenham submetido às provas de avaliação sumativa na modalidade de frequência não presencial.
+
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
+
+> Alterado pelo/a Artigo único do/a [Portaria n.º 781/2006 - Diário da República n.º 153/2006, Série I de 2006-08-09](https://diariodarepublica.pt/dr/detalhe/portaria/781-2006-538602), em vigor a partir de 2006-08-14.
 
 ###### Artigo 21.º — Prova de aptidão tecnológica
 
@@ -617,6 +729,8 @@ f) De quinze a vinte e cinco minutos para a prova oral.
 
 4 - Os procedimentos específicos a observar no desenvolvimento da prova de aptidão tecnológica e na sua avaliação são definidos no regulamento constante do anexo n.º 1 ao presente diploma.
 
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
+
 ###### Artigo 22.º — Prova de aptidão artística
 
 1 - A PAA consiste na defesa, perante um júri, de um projecto, consubstanciado num produto, demonstrativo de saberes e competências técnico-artísticas adquiridas pelo aluno ao longo da sua formação, e do respectivo relatório final, com apreciação crítica.
@@ -624,6 +738,8 @@ f) De quinze a vinte e cinco minutos para a prova oral.
 2 - O projecto defendido na PAA centra-se em temas e problemas perspectivados e desenvolvidos pelo aluno e realiza-se sob a orientação e o acompanhamento de um ou mais professores.
 
 3 - Tendo em conta a natureza do projecto, este pode ser desenvolvido em equipa, desde que, em todas as suas fases e momentos de concretização, seja visível e avaliável a contribuição individual específica de cada um dos respectivos membros.
+
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
 
 ###### Artigo 23.º — Concretização do projecto na prova de aptidão artística
 
@@ -645,6 +761,8 @@ c) A análise crítica global da execução do projecto, considerando as princip
 
 d) Os anexos, designadamente os registos de auto-avaliação das diferentes fases do projecto e das avaliações intermédias do professor ou professores orientadores.
 
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
+
 ###### Artigo 24.º — Júri da prova de aptidão artística
 
 1 - O júri de avaliação da PAA é designado pelo órgão de direcção executiva da escola e tem a seguinte composição:
@@ -665,6 +783,8 @@ g) Uma personalidade de reconhecido mérito na área artística do curso ou dos 
 
 2 - O júri de avaliação, para deliberar, necessita da presença de, pelo menos, quatro elementos, estando entre eles, obrigatoriamente, o elemento a que se refere a alínea a), um dos elementos a que se referem as alíneas b) e c) e dois dos elementos a que se referem as alíneas e) a g) do número anterior, tendo o presidente voto de qualidade, em caso de empate nas votações.
 
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
+
 ###### Artigo 25.º — Regulamento da prova de aptidão artística
 
 1 - A PAA rege-se, em todas as matérias não previstas no presente regime ou outra legislação aplicável, por regulamento específico aprovado pelos órgãos de gestão da escola, como parte integrante do respectivo regulamento interno.
@@ -684,6 +804,8 @@ e) A duração da PAA, a qual não poderá ultrapassar o período máximo de qua
 f) Os critérios de classificação a observar pelo júri da PAA;
 
 g) Outras disposições que o órgão de direcção executiva da escola entender por convenientes, designadamente o modo de justificação das faltas dos alunos no dia de apresentação da PAA e a marcação de uma segunda data para o efeito.
+
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
 
 ###### Artigo 26.º — Reapreciação de provas na modalidade de frequência não presencial
 
@@ -719,21 +841,27 @@ g) Outras disposições que o órgão de direcção executiva da escola entender
 
 16 - O resultado da reapreciação é afixado, na escola, em pauta própria e comunicado ao interessado através de carta registada com aviso de recepção.
 
-###### Artigo 27.º — Avaliação sumativa externa
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
 
-1 - A avaliação sumativa externa é da responsabilidade dos serviços centrais do Ministério da Educação e compreende a realização de exames nacionais, regendo-se pelas normas aplicáveis aos cursos científico-humanísticos, tecnológicos e artísticos especializados de nível secundário de educação, com as devidas adaptações.
+###### Artigo 27.º — Provas de exame nacional na qualidade de autopropostos
 
-2 - A avaliação sumativa externa aplica-se aos alunos que pretendam prosseguir estudos no ensino superior, nos termos do disposto no n.º 4 do artigo 11.º do [Decreto-Lei n.º 74/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2004-210801), de 26 de Março.
+1 - (Revogado.)
 
-3 - A avaliação sumativa externa prevista no presente artigo pode ser requerida no ano de conclusão das respectivas disciplinas ou em anos posteriores.
+2 - (Revogado.)
 
-4 - A realização de exames a que se refere o presente artigo é obrigatória, ainda que o acesso ao ensino superior ocorra após a conclusão de um curso de especialização tecnológica de nível 4.
+3 - (Revogado.)
+
+4 - (Revogado.)
 
 5 - Podem candidatar-se a provas de exame nacional, na qualidade de autopropostos, os alunos do ensino recorrente de nível secundário.
 
 6 - As condições de admissão às provas mencionadas no número anterior bem como os procedimentos específicos e os preceitos a observar no desenvolvimento das mesmas são os estabelecidos na lei para alunos do nível secundário de educação.
 
 7 - É admitida a reapreciação das provas de exame nacional, bem como reclamação, nos termos previstos na lei para alunos do nível secundário de educação.
+
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
+
+> Alterado pelo/a Artigo único do/a [Portaria n.º 781/2006 - Diário da República n.º 153/2006, Série I de 2006-08-09](https://diariodarepublica.pt/dr/detalhe/portaria/781-2006-538602), em vigor a partir de 2006-08-14.
 
 ###### Artigo 28.º — Processo de avaliação
 
@@ -763,6 +891,8 @@ i) A administração educativa.
 
 4 - Nos livros de termos devem ser registadas, por disciplina e área não disciplinar, as classificações dos módulos, as classificações finais de disciplinas, bem como a classificação da prova de aptidão tecnológica ou da prova de aptidão artística.
 
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
+
 ###### Artigo 29.º — Critérios de avaliação
 
 1 - Compete ao conselho pedagógico da escola, de acordo com as orientações do currículo nacional para as diferentes disciplinas e área não disciplinar, definir, no início do ano lectivo, sob proposta dos departamentos curriculares e dos directores de curso, os critérios de avaliação, tendo em conta o regime modular desta modalidade de ensino.
@@ -771,15 +901,19 @@ i) A administração educativa.
 
 3 - Os órgãos de gestão da escola asseguram a divulgação dos critérios referidos nos números anteriores aos vários intervenientes, em especial aos alunos.
 
-4 - A aprovação do aluno numa dada disciplina, na área não disciplinar, na prova de aptidão tecnológica e na prova de aptidão artística, depende da obtenção de uma classificação final igual ou superior a 10 valores.
+4 - A aprovação do aluno num módulo de determinada disciplina, na área não disciplinar e na prova de aptidão tecnológica ou na prova de aptidão artística depende da obtenção de uma classificação final igual ou superior a 10 valores.
 
 5 - Os instrumentos de avaliação considerados para o cálculo da classificação final de cada módulo não são sujeitos a arredondamento.
 
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
+
+> Alterado pelo/a Artigo único do/a [Portaria n.º 781/2006 - Diário da República n.º 153/2006, Série I de 2006-08-09](https://diariodarepublica.pt/dr/detalhe/portaria/781-2006-538602), em vigor a partir de 2006-08-14.
+
 ###### Artigo 30.º — Classificação final das disciplinas e área não disciplinar
 
-1 - A classificação final de cada disciplina e da área não disciplinar resulta da média aritmética simples, arredondada às unidades, das classificações obtidas na totalidade dos módulos, sem prejuízo do disposto no n.º 4.
+1 - A classificação final de cada disciplina e da área não disciplinar resulta da média aritmética simples, arredondada às unidades, das classificações obtidas na totalidade dos módulos.
 
-2 - Sempre que haja lugar a equivalência, a classificação final da disciplina resulta da média aritmética simples das classificações obtidas nos módulos que o aluno efectivamente capitalizar e da classificação resultante do processo de equivalência, sem prejuízo do disposto no n.º 4.
+2 - Sempre que haja lugar a equivalência, a classificação final da disciplina resulta da média aritmética simples das classificações obtidas nos módulos que o aluno efectivamente capitalizar e da classificação resultante do processo de equivalência.
 
 3 - A classificação final de cada módulo é sempre arredondada às unidades, quer resulte da aplicação de um único instrumento de avaliação quer resulte da média aritmética simples das classificações obtidas nos vários instrumentos de avaliação utilizados.
 
@@ -795,7 +929,15 @@ CIF - classificação interna final obtida pela média aritmética simples, com 
 
 CE - classificação de exame nacional.
 
-5 - Consideram-se concluídas com aproveitamento as disciplinas sujeitas a exame nacional que apresentem uma classificação igual ou superior a 10 valores, calculada nos termos do número anterior.
+5 - (Revogado.)
+
+a) Na avaliação sumativa na modalidade de frequência presencial;
+
+b) Na avaliação sumativa na modalidade de frequência não presencial;
+
+c) Nas provas de exame nacional;
+
+d) (Revogada.)
 
 6 - A aprovação na disciplina ou área não disciplinar tem em conta, consoante o caso, a classificação final obtida:
 
@@ -807,9 +949,15 @@ c) Na avaliação externa;
 
 d) Na média aritmética ponderada das classificações obtidas na avaliação sumativa interna, na modalidade de frequência presencial e na modalidade de frequência não presencial, e no exame nacional.
 
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
+
+> Alterado pelo/a Artigo único do/a [Portaria n.º 781/2006 - Diário da República n.º 153/2006, Série I de 2006-08-09](https://diariodarepublica.pt/dr/detalhe/portaria/781-2006-538602), em vigor a partir de 2006-08-14.
+
 ###### Artigo 31.º — Trabalhadores-estudantes
 
 Considera-se que os alunos abrangidos pelo Estatuto do Trabalhador-Estudante obtêm aproveitamento sempre que capitalizem um número de módulos igual ou superior ao dobro das disciplinas em que se matriculam, devendo, no entanto, capitalizar obrigatoriamente um módulo de cada uma dessas disciplinas.
+
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
 
 ###### Artigo 32.º — Melhoria de classificação
 
@@ -821,7 +969,15 @@ Considera-se que os alunos abrangidos pelo Estatuto do Trabalhador-Estudante obt
 
 4 - Independentemente da modalidade de frequência e do fim a que se destina o curso, os alunos que, tendo obtido aprovação em disciplinas terminais dos 11.º ou 12.º anos de escolaridade, sujeitas a exame nacional, pretendam melhorar a sua classificação podem requerer exame nacional na 2.ª fase do ano em que concluíram a disciplina e em ambas as fases do ano escolar seguinte, sendo apenas considerada a nova classificação se esta for superior à anteriormente obtida.
 
-### CAPÍTULO V — Conselhos de turma de avaliação
+5 - Não é permitida a melhoria de classificação em disciplinas cuja aprovação tenha sido obtida noutros sistemas de ensino ou concedida mediante atribuição de equivalências.
+
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 91/2012 - Diário da República n.º 65/2012, Série I de 2012-03-30](https://diariodarepublica.pt/dr/detalhe/portaria/91-2012-553883), em vigor a partir de 2012-04-02.
+
+### Capítulo V — Conselhos de turma de avaliação
+
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
 
 ###### Artigo 33.º — Constituição e funcionamento do conselho de turma
 
@@ -849,6 +1005,8 @@ Considera-se que os alunos abrangidos pelo Estatuto do Trabalhador-Estudante obt
 
 12 - Na acta da reunião de conselho de turma devem ficar registadas todas as deliberações e a respectiva fundamentação.
 
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
+
 ###### Artigo 34.º — Registo das classificações e ratificação das deliberações do conselho de turma
 
 1 - As classificações quantitativas atribuídas no final dos 1.º, 2.º e 3.º períodos são registadas em pauta bem como nos restantes documentos previstos para esse efeito, os quais não devem mencionar, caso existam alunos com necessidades educativas especiais, a natureza dos casos.
@@ -864,6 +1022,8 @@ Considera-se que os alunos abrangidos pelo Estatuto do Trabalhador-Estudante obt
 6 - O responsável do órgão de gestão do estabelecimento de ensino, sempre que o considere justificado, pode determinar a repetição da reunião do conselho de turma, informando sobre os motivos que fundamentam tal determinação.
 
 7 - Se, após a repetição da reunião, subsistirem factos que, no entender do responsável do órgão de gestão do estabelecimento de ensino, impeçam a ratificação da deliberação do conselho de turma, deve a situação ser apreciada em reunião do conselho pedagógico.
+
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
 
 ###### Artigo 35.º — Revisão das deliberações do conselho de turma
 
@@ -895,7 +1055,11 @@ d) Relatório do professor do módulo visado no pedido de revisão, justificativ
 
 10 - Da decisão do recurso hierárquico não cabe outra forma de impugnação administrativa.
 
-### CAPÍTULO VI — Classificação, conclusão e certificação dos cursos de ensino recorrente de nível secundário
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
+
+### Capítulo VI — Classificação, conclusão e certificação dos cursos de ensino recorrente de nível secundário
+
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
 
 ###### Artigo 36.º — Classificação final de curso
 
@@ -925,25 +1089,27 @@ MCD - média aritmética simples, com arredondamento às unidades, da classifica
 
 CPAA - classificação obtida na prova de aptidão artística.
 
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
+
 ###### Artigo 37.º — Situações especiais de classificação
 
 1 - Sempre que, em qualquer disciplina ou área não disciplinar, não sejam ministradas pelo menos seis semanas completas de aulas num determinado módulo, o aluno pode ser aprovado sem atribuição de classificação, não sendo esse módulo considerado para o cálculo da classificação final da disciplina ou área não disciplinar.
 
 2 - Na situação referida no número anterior, para obter classificação, o aluno pode repetir a frequência do módulo da disciplina ou da área não disciplinar ou ainda candidatar-se às provas da modalidade de frequência não presencial.
 
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
+
 ###### Artigo 38.º — Conclusão e certificação
 
 1 - A conclusão de um curso de ensino recorrente de nível secundário de educação é certificada através da emissão de:
 
-a) Um diploma que certifique a conclusão do nível secundário de educação e indique o curso concluído;
+a) Um diploma que certifique a conclusão do nível secundário de educação e indique o curso concluído e a respectiva classificação final;
 
-b) Um certificado que discrimine as disciplinas e área não disciplinar do plano de estudo, bem como o trabalho apresentado na prova de aptidão tecnológica, no caso de curso tecnológico, ou na prova de aptidão artística, no caso de curso artístico especializado, e as respectivas classificações finais;
-
-c) Um certificado de qualificação profissional do nível 3, no caso de curso tecnológico e de curso artístico especializado, referindo o curso concluído e a especificação ou especialização frequentada e a respectiva classificação final.
+b) Um certificado que discrimine as disciplinas e área não disciplinar do plano de estudo, bem como o trabalho apresentado na prova de aptidão tecnológica, no caso de curso tecnológico, ou na prova de aptidão artística, no caso de curso artístico especializado, as respectivas classificações finais e a classificação final do curso;
 
 2 - O certificado de qualificação profissional, a que se refere a alínea c) do n.º 1, é equivalente ao certificado emitido no âmbito do sistema de certificação profissional, sempre que se verifique a aquisição das competências constantes dos seus referenciais.
 
-3 - Para efeitos de prosseguimento de estudos de nível superior, o certificado referido na alínea b) do n.º 1 contém a menção expressa deste fim, desde que tenham sido realizados com aprovação os exames nacionais requeridos.
+3 - A certificação dos cursos do ensino recorrente de nível secundário de educação não dispensa o aluno, para efeitos de candidatura ao ensino superior, do cumprimento dos restantes requisitos a que estiver sujeito.
 
 4 - A requerimento dos interessados são emitidas pelo órgão de direcção executiva da escola, em qualquer momento do percurso escolar do aluno, certidões das habilitações adquiridas, as quais devem discriminar, para as diferentes disciplinas e área não disciplinar, os módulos concluídos, as respectivas classificações e os fins a que o documento emitido se destina.
 
@@ -953,17 +1119,55 @@ c) Um certificado de qualificação profissional do nível 3, no caso de curso t
 
 7 - Os modelos do diploma e dos certificados previstos nos números anteriores são aprovados por despacho do Ministro da Educação.
 
-### CAPÍTULO VII — Disposições finais e transitórias
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
+
+> Alterado pelo/a Artigo único do/a [Portaria n.º 781/2006 - Diário da República n.º 153/2006, Série I de 2006-08-09](https://diariodarepublica.pt/dr/detalhe/portaria/781-2006-538602), em vigor a partir de 2006-08-14.
+
+###### Artigo 38.º-A — Classificação final de curso para efeitos de prosseguimento de estudos
+
+1 - Para os alunos abrangidos pelo disposto no n.º 6 do artigo 11.º do Decreto-Lei n.º 74/2004, de 26 de março, com as alterações introduzidas pelo Decreto-Lei n.º 42/2012, de 22 de fevereiro, a classificação final de curso para efeitos de prosseguimento de estudos no ensino superior (CFCEPE) é o valor resultante do cálculo da expressão (7 x C + 3 x M)/IO, arredondado às unidades, em que:
+
+C é o resultado da média aritmética simples da classificação final obtida pelo aluno em todas as disciplinas do respetivo curso, calculada até às décimas, sem arredondamento, subsequentemente convertida para a escala de 0 a 200;
+
+M é a média aritmética simples, arredondada às unidades, das classificações, na escala de 0 a 200 pontos, dos exames a que se refere o n.º 4 do artigo 11.º do Decreto-Lei n.º 74/2004, de 26 de março, com as alterações introduzidas pelo Decreto-Lei n.º 42/2012, de 22 de fevereiro.
+
+2 - Para os alunos abrangidos pelo disposto no n.º 5 do artigo 15.º do Decreto-Lei n.º 74/2004, de 26 de março, com as alterações introduzidas pelo Decreto-Lei n.º 42/2012, de 22 de fevereiro, a classificação final de curso para efeitos de prosseguimento de estudos no ensino superior é a média aritmética simples, arredondada às unidades, das classificações, na escala de 0 a 200 pontos, dos exames finais nacionais mencionados nas alíneas a), b) e c) do mesmo número, sem prejuízo do disposto no n.º 6 do mesmo artigo.
+
+3 - Só podem ser certificados para efeitos de prosseguimento de estudos no ensino superior os alunos em que o valor de CFCEPE seja igual ou superior a 95.
+
+4 - Os alunos escolhem, de entre as disciplinas bienais que integram a componente de formação específica dos planos de estudo dos diferentes cursos científico humanísticos para as quais exista exame nacional, as duas disciplinas (ou uma, quando optem por realizar o exame de Filosofia) em que pretendem realizar os exames finais nacionais a que se referem a alínea c) do n.º 4 do artigo 11.º e a alínea c) do n.º 5 do artigo 15.º do Decreto-Lei n.º 74/2004, de 26 de março, com as alterações introduzidas pelo Decreto-Lei n.º 42/2012, de 22 de fevereiro.
+
+5 - Transitoriamente, no ano letivo de 2011/2012, no caso de o plano de estudos do aluno contemplar disciplinas não sujeitas a exame final nacional, este pode, para efeitos do cálculo de M, optar por utilizar:
+
+a) A classificação interna das disciplinas não sujeitas a exame final nacional, convertida para a escala de 0 a 200; ou
+
+b) A classificação obtida em exames finais nacionais de disciplinas de cursos científico-humanísticos, trienais ou bienais, conforme o caso, escolhidas pelo aluno.
+
+6 - A medida transitória a que se refere o número anterior não se aplica aos alunos abrangidos pelo n.º 5 do artigo 15.º do Decreto-Lei n.º 74/2004, de 26 de março, com as alterações introduzidas pelo Decreto-Lei n.º 42/2012, de 22 de fevereiro.
+
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
+
+> Aditado pelo/a Artigo 2.º do/a [Portaria n.º 91/2012 - Diário da República n.º 65/2012, Série I de 2012-03-30](https://diariodarepublica.pt/dr/detalhe/portaria/91-2012-553883), em vigor a partir de 2012-04-02.
+
+### Capítulo VII — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
 
 ###### Artigo 39.º — Correspondência entre percursos formativos
 
-A correspondência entre percursos de nível secundário e os planos de estudo de ensino recorrente de nível secundário de educação, aprovados ao abrigo do [Decreto-Lei n.º 74/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2004-210801), de 26 de Março, é estabelecida por despacho do Ministro da Educação.
+A correspondência entre percursos de nível secundário e os planos de estudo de ensino recorrente de nível secundário de educação, aprovados ao abrigo do Decreto-Lei n.º 74/2004, de 26 de Março, é estabelecida por despacho do Ministro da Educação.
 
-###### Artigo 40.º — Regras a observar no ano lectivo de 2004-2005
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
 
-1 - A partir do ano lectivo de 2004-2005, inclusive, os alunos titulares de um diploma do 3.º ciclo do ensino básico ou de habilitação equivalente bem como os alunos considerados aptos em avaliação diagnóstica globalizante, em qualquer dos casos sem aprovação em disciplinas do ensino secundário, integram o 10.º ano dos cursos de ensino recorrente de nível secundário de educação, por módulos capitalizáveis, previstos no [Decreto-Lei n.º 74/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2004-210801), de 26 de Março.
+###### Artigo 40.º
 
-2 - No ano lectivo de 2004-2005, os alunos com aprovação em disciplinas de cursos do ensino secundário ou de habilitação equivalente podem optar pela integração em turmas do ensino secundário recorrente por unidades capitalizáveis, beneficiando da aplicação da [Portaria n.º 394/2002](https://diariodarepublica.pt/dr/detalhe/portaria/394-2002-303182), de 12 de Abril, ou prescindir de equivalências e frequentar os módulos capitalizáveis, correspondentes ao 10.º ano dos cursos científico-humanísticos, dos cursos tecnológicos e artísticos especializados de ensino recorrente de nível secundário de educação.
+Regras a observar no ano lectivo de 2004-2005
+
+1 - A partir do ano lectivo de 2004-2005, inclusive, os alunos titulares de um diploma do 3.º ciclo do ensino básico ou de habilitação equivalente bem como os alunos considerados aptos em avaliação diagnóstica globalizante, em qualquer dos casos sem aprovação em disciplinas do ensino secundário, integram o 10.º ano dos cursos de ensino recorrente de nível secundário de educação, por módulos capitalizáveis, previstos no Decreto-Lei n.º 74/2004, de 26 de Março.
+
+2 - No ano lectivo de 2004-2005, os alunos com aprovação em disciplinas de cursos do ensino secundário ou de habilitação equivalente podem optar pela integração em turmas do ensino secundário recorrente por unidades capitalizáveis, beneficiando da aplicação da Portaria n.º 394/2002, de 12 de Abril, ou prescindir de equivalências e frequentar os módulos capitalizáveis, correspondentes ao 10.º ano dos cursos científico-humanísticos, dos cursos tecnológicos e artísticos especializados de ensino recorrente de nível secundário de educação.
+
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
 
 ###### Artigo 41.º — Aplicação progressiva
 
@@ -971,13 +1175,17 @@ A correspondência entre percursos de nível secundário e os planos de estudo d
 
 a) Não aceitação de primeiras matrículas para o ano lectivo de 2004-2005 nos cursos de ensino secundário recorrente regulados pelo despacho n.º 20421/99, de 7 de Outubro, publicado no Diário da República, 2.ª série, n.º 251, de 27 de Outubro de 1999;
 
-b) Não aceitação de quaisquer matrículas na modalidade de frequência presencial para o ano lectivo de 2007-2008 nos cursos do ensino recorrente regulamentados pelo despacho n.º 30/SEEBS/93, de 6 de Julho, publicado no Diário da República, 2.ª série, n.º 180, de 3 de Agosto de 1993, pelo despacho n.º 16/SEEI/96, de 8 de Abril, publicado no Diário da República, 2.ª série, n.º 100, de 29 de Abril de 1996, pela [Portaria n.º 112/96](https://diariodarepublica.pt/dr/detalhe/portaria/112-1996-555415), de 10 de Abril, pelo despacho n.º 512/97, de 31 de Março, publicado no Diário da República, 2.ª série, n.º 113, de 16 de Maio de 1997, pelo despacho n.º 6776/97, de 11 de Agosto, publicado no Diário da República, 2.ª série, n.º 199, de 29 de Agosto de 1997, pelas Portarias n.os [144/98](https://diariodarepublica.pt/dr/detalhe/portaria/144-1998-218345) e [145/98](https://diariodarepublica.pt/dr/detalhe/portaria/145-1998-218341), ambas de 6 de Março, pelo despacho n.º 20421/99, de 7 de Outubro, publicado no Diário da República, 2.ª série, n.º 251, de 27 de Outubro de 1999, e pelo despacho n.º 4955/2001, de 30 de Janeiro, publicado no Diário da República, 2.ª série, n.º 60, de 12 de Março de 2001;
+b) Não aceitação de quaisquer matrículas na modalidade de frequência presencial para o ano lectivo de 2007-2008 nos cursos do ensino recorrente regulamentados pelo despacho n.º 30/SEEBS/93, de 6 de Julho, publicado no Diário da República, 2.ª série, n.º 180, de 3 de Agosto de 1993, pelo despacho n.º 16/SEEI/96, de 8 de Abril, publicado no Diário da República, 2.ª série, n.º 100, de 29 de Abril de 1996, pela Portaria n.º 112/96, de 10 de Abril, pelo despacho n.º 512/97, de 31 de Março, publicado no Diário da República, 2.ª série, n.º 113, de 16 de Maio de 1997, pelo despacho n.º 6776/97, de 11 de Agosto, publicado no Diário da República, 2.ª série, n.º 199, de 29 de Agosto de 1997, pelas Portarias n.os 144/98 e 145/98, ambas de 6 de Março, pelo despacho n.º 20421/99, de 7 de Outubro, publicado no Diário da República, 2.ª série, n.º 251, de 27 de Outubro de 1999, e pelo despacho n.º 4955/2001, de 30 de Janeiro, publicado no Diário da República, 2.ª série, n.º 60, de 12 de Março de 2001;
 
 c) No ano lectivo de 2007-2008 apenas são aceites matrículas na modalidade de frequência não presencial nos cursos de ensino recorrente de nível secundário ministrados em estabelecimentos de ensino público, particular e cooperativo regulados nos diplomas referidos na alínea anterior.
 
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
+
 O Ministro da Educação, José David Gomes Justino, em 17 de Maio de 2004.
 
-## ANEXO N.º 1 — Regulamento da prova de aptidão tecnológica
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
+
+## Anexo N.º 1 — Regulamento da prova de aptidão tecnológica
 
 1 - O produto, objecto ou produção escrita ou de outra natureza, bem como o respectivo relatório de realização, a defender na prova de aptidão tecnológica (PAT) são presentes ao júri até oito dias úteis antes da data de realização da prova.
 
@@ -1053,4 +1261,8 @@ g) Uma personalidade de reconhecido mérito na área de formação profissional 
 
 Do ANEXO N.º 2 ao ANEXO N.º 20
 
-[(ver anexos no documento original)](https://files.diariodarepublica.pt/1s/2004/05/119b01/00490072.pdf)
+(ver anexos no documento original)
+
+> Revogado pelo/a Artigo 32.º do/a [Portaria n.º 242/2012 - Diário da República n.º 155/2012, Série I de 2012-08-10](https://diariodarepublica.pt/dr/detalhe/portaria/242-2012-175165), em vigor a partir de 2012-08-15.
+
+> Alterado pelo/a Anexo do/a [Portaria n.º 781/2006 - Diário da República n.º 153/2006, Série I de 2006-08-09](https://diariodarepublica.pt/dr/detalhe/portaria/781-2006-538602), em vigor a partir de 2006-08-14.

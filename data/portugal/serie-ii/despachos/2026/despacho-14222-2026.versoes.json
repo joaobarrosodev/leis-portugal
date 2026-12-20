@@ -1,0 +1,43 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:1196568849:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/despacho/2026-1201463175",
+ "dre_path": "/dr/detalhe/despacho/14222-2026-1196568849",
+ "source_lastmod": "2026-12-02",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1201463375",
+    "1201464675"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1201463375": {
+   "fragment_id": "1201463275",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "Designação da Técnica Superior Ana Raquel Pires Coelho como Consultora na área dos Recursos Humanos do Gabinete Nacional de Segurança\n\n1 - Nos termos do disposto no n.º 4 do artigo 6.º do Decreto-Lei n.º 3/2012, de 16 de janeiro, na sua redação atual, ao abrigo do despacho de autorização de Sua Excelência o Ministro da Presidência, de 16 de novembro de 2026, designo a Técnica Superior Ana Raquel Pires Coelho como Consultora na área dos Recursos Humanos do Gabinete Nacional de Segurança, pelo período de três anos.\n\n2 - O presente despacho produz efeitos a 16 de novembro de 2026."
+  },
+  "1201464675": {
+   "fragment_id": "1201463475",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 1015/2026/2 - Diário da República n.º 229/2026, Série II de 2026-11-25](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/1015-2026-1197996101), com efeitos a partir de 2026-11-20."
+   ],
+   "markdown": "17 de novembro de 2026. - O Diretor-Geral, Manuel da Costa Honorato, CALM.\n\n> Retificado pelo/a [Declaração de Retificação n.º 1015/2026/2 - Diário da República n.º 229/2026, Série II de 2026-11-25](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/1015-2026-1197996101), com efeitos a partir de 2026-11-20."
+  }
+ },
+ "unavailable_dates": [
+  "2026-11-20"
+ ]
+}

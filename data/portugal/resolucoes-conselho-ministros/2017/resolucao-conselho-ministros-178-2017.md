@@ -42,16 +42,21 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2017-11-28'
+  consolidation_date: '2026-12-20'
 version_history:
   file: resolucao-conselho-ministros-178-2017.versoes.json
-  count: 1
-  source_lastmod: '2024-06-25'
+  count: 2
+  source_lastmod: '2026-11-26'
   versions:
   - date: '2017-11-28'
     amending: null
     amending_title: null
     changes: []
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/resolconsmin/178/2017/p/cons/20251008/pt/html
@@ -66,19 +71,19 @@ source:
   metadata_url: https://data.dre.pt/eli/resolconsmin/178/2017/p/cons/20251008/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/resolucao-conselho-ministros/2017-840258371
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/resolucao-conselho-ministros/2017-840258371
-  retrieved_at: '2026-10-22T13:02:42Z'
+  retrieved_at: '2026-12-20T10:04:43Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
-  source_modified_at: '2024-06-25T00:00:00Z'
+  source_modified_at: '2026-11-26T00:00:00Z'
 integrity:
-  source_sha256: 49d4b613be805bc0e604d04304789639b94618dbc5ef4c98862536f7e58e81c6
+  source_sha256: 49b171fbaf777e6a1d9aeee56813b0118deada6db133c5733dc5e1469c0db5bf
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:02:42Z'
-  notes: 1 versão(ões); histórico completo em resolucao-conselho-ministros-178-2017.versoes.json.
+  generated_at: '2026-12-20T10:04:43Z'
+  notes: 2 versão(ões); histórico completo em resolucao-conselho-ministros-178-2017.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -140,14 +145,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:02:42Z'
+  checked_at: '2026-12-20T10:04:43Z'
   warnings: []
   errors: []
 ---
 
 # Resolução do Conselho de Ministros n.º 178/2017
-
-Resolução do Conselho de Ministros n.º 178/2017
 
 A necessidade de reorganizar a oferta hospitalar na cidade de Lisboa e de, nesse contexto, se construir uma nova infraestrutura hospitalar já se encontra sinalizada como prioritária há mais de uma década. Para o efeito, em abril de 2008 chegou a ser lançado o concurso público internacional designado «Procedimento de contratação com qualificação prévia para a celebração do Contrato de Gestão do Edifício Hospitalar do Hospital de Todos-os-Santos» - entretanto redenominado o hospital de «Hospital de Lisboa Oriental» (HLO) -, que, por vicissitudes várias, nomeadamente os grandes condicionalismos ao lançamento de novos projetos de investimento, resultantes do Memorando de Entendimento sobre as Condicionalidades de Política Económica, celebrado em 17 de maio de 2011, acabou por não culminar com a assinatura de um contrato de gestão, tendo terminado com uma decisão de não adjudicação tomada em conjunto pela Ministra de Estado e das Finanças e pelo Ministro da Saúde, em 13 de novembro de 2013, através do Despacho n.º 15799/2013, publicado no Diário da República, 2.ª série, n.º 235, de 4 de dezembro.
 
@@ -181,92 +184,94 @@ Assim:
 
 Nos termos da alínea e) do n.º 1 do artigo 17.º e do n.º 1 do artigo 22.º do Decreto-Lei n.º 197/99, de 8 de junho, do n.º 2 do artigo 45.º da Lei n.º 91/2001, de 20 de agosto, da alínea a) do n.º 1 do artigo 6.º da Lei n.º 8/2012, de 21 de fevereiro, do n.º 1 do artigo 11.º do Decreto-Lei n.º 127/2012, de 21 de junho, e da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Autorizar a realização da despesa inerente à celebração do contrato de concessão, em regime de parceria público-privada, para a conceção, projeto, construção, financiamento, conservação, manutenção e exploração do Hospital de Lisboa Oriental (HLO), no montante máximo de € 796 386 966,43, a preços correntes, ao qual acresce o imposto sobre o valor acrescentado (IVA) à taxa legal em vigor, com a repartição prevista no número seguinte.
+1 - Autorizar a realização da despesa inerente à celebração do contrato de concessão, em regime de parceria público-privada, para a conceção, projeto, construção, financiamento, conservação, manutenção e exploração do Hospital de Lisboa Oriental (HLO), no montante máximo de 898 898 528,11 €, a preços correntes, ao qual acresce o Imposto sobre o Valor Acrescentado (IVA) à taxa legal em vigor, incluindo este montante os encargos já executados nos anos de 2024 e de 2025, nos valores de 23 000 000,00 € e 1 841 595,13 €, respetivamente.
 
-2 - Determinar que os encargos com a despesa referida no número anterior não podem exceder, em cada ano económico compreendido entre o ano de 2025, e os anos subsequentes de execução do contrato, os seguintes montantes, expressos a preços correntes, aos quais acresce o IVA à taxa legal em vigor, sem prejuízo do disposto no número seguinte:
+2 - Determinar que os encargos com a despesa referida no número anterior não podem exceder, em cada ano económico, entre os anos de 2027 e 2054, os seguintes montantes, expressos a preços correntes, aos quais acresce o IVA à taxa legal em vigor, sem prejuízo do disposto no número seguinte:
 
-a) 2025 - € 6 738 956,45;
+a) 2027 - 43 101 882,77 €;
 
-b) 2026 - € 26 436 474,12;
+b) 2028 - 29 696 354,07 €;
 
-c) 2027 - € 19 162 539,47;
+c) 2029 - 45 154 743,97 €;
 
-d) 2028 - € 48 213 674,95;
+d) 2030 - 47 288 003,28 €;
 
-e) 2029 - € 17 489 567,82;
+e) 2031 - 49 483 648,05 €;
 
-f) 2030 - € 19 896 102,17;
+f) 2032 - 42 747 647,45 €;
 
-g) 2031 - € 20 738 365,40;
+g) 2033 - 24 666 562,57 €;
 
-h) 2032 - € 21 664 745,41;
+h) 2034 - 23 700 532,46 €;
 
-i) 2033 - € 22 699 215,28;
+i) 2035 - 24 790 533,77 €;
 
-j) 2034 - € 23 771 360,35;
+j) 2036 - 25 950 532,80 €;
 
-k) 2035 - € 24 903 399,90;
+k) 2037 - 26 980 776,93 €;
 
-l) 2036 - € 25 996 535,87;
+l) 2038 - 28 188 781,15 €;
 
-m) 2037 - € 27 057 671,38;
+m) 2039 - 29 477 083,96 €;
 
-n) 2038 - € 28 275 477,92;
+n) 2040 - 30 835 610,65 €;
 
-o) 2039 - € 29 612 209,85;
+o) 2041 - 31 625 103,30 €;
 
-p) 2040 - € 30 891 967,65;
+p) 2042 - 32 393 301,60 €;
 
-q) 2041 - € 31 705 445,68;
+q) 2043 - 33 745 473,66 €;
 
-r) 2042 - € 32 477 722,05;
+r) 2044 - 35 727 393,58 €;
 
-s) 2043 - € 33 889 374,31;
+s) 2045 - 37 530 801,42 €;
 
-t) 2044 - € 35 790 576,48;
+t) 2046 - 38 622 976,02 €;
 
-u) 2045 - € 37 638 763,18;
+u) 2047 - 39 432 992,42 €;
 
-v) 2046 - € 38 726 021,54;
+v) 2048 - 41 026 703,33 €;
 
-w) 2047 - € 39 591 686,63;
+w) 2049 - 27 603 012,19 €;
 
-x) 2048 - € 41 086 887,00;
+x) 2050 - 17 508 292,36 €;
 
-y) 2049 - € 27 632 377,16;
+y) 2051 - 19 596 820,94 €;
 
-z) 2050 - € 17 612 675,84;
+z) 2052 - 19 788 680,51 €;
 
-aa) 2051 - € 19 727 574,55;
+aa) 2053 - 16 371 442,25 €;
 
-bb) 2052 - € 19 786 329,01;
+bb) 2054 - 11 021 245,52 €.
 
-cc) 2053 - € 16 417 328,90;
+3 - Determinar que os montantes fixados no número anterior para cada ano económico podem ser acrescidos dos saldos apurados nos anos económicos anteriores e objeto de ajustamento em função da evolução do índice de preços no consumidor aplicável à atualização da remuneração da entidade gestora do edifício.
 
-dd) 2054 - € 10 755 940,11.
+4 - Determinar que os encargos decorrentes do n.º 2 são satisfeitos por verbas a inscrever no orçamento da Administração Central do Sistema de Saúde I. P.
 
-3 - Determinar que os montantes fixados no número anterior podem ser objeto de ajustamento temporal, em função da efetiva data de produção de efeitos do contrato de gestão e da efetiva data de entrada em funcionamento do complexo hospitalar, bem como ajustamento quantitativo, em função da evolução do índice de preços no consumidor relevante para efeitos da atualização da remuneração da entidade gestora do edifício.
+5 - [Revogado.]
 
-4 - Determinar que os encargos decorrentes dos números anteriores sejam satisfeitos por verbas inscritas, no ano de 2025, e a inscrever, nos anos seguintes, no orçamento da Administração Central do Sistema de Saúde I. P. (ACSS, I. P.).
+6 - [Revogado.]
 
-5 - Autorizar a ARSLVT, I. P., no âmbito do contrato referido no n.º 1 e na qualidade de beneficiário final, a realizar despesa com os encargos relativos ao investimento ‘RE-C01-i04 - Construção do Hospital de Lisboa Oriental e equipamento para hospitais em Lisboa e Vale do Tejo’ do Plano de Recuperação e Resiliência (PRR), no que diz respeito à construção das partes do complexo hospitalar do HLO incluídas no PRR, no montante máximo de € 23 000 000,00, ao qual acresce o IVA à taxa legal em vigor e autorizar a ACSS, I. P., no âmbito do contrato ‘C01-i12-m01 ― Construção do Hospital de Lisboa Oriental’ do Plano de Recuperação e Resiliência (PRR), no que diz respeito à construção das partes do complexo hospitalar do HLO incluídas no PRR, no montante máximo de € 77 000 000,00, ao qual acresce o IVA à taxa legal em vigor.
+7 - [Revogado.]
 
-6 - Determinar que os encargos resultantes do número anterior não podem exceder, em cada ano económico, os seguintes montantes, aos quais acresce o IVA à taxa legal em vigor, sem prejuízo do disposto no número seguinte:
+8 - [Revogado.]
 
-a) 2024 - € 23 000 000,00;
-
-b) 2025 - € 9 865 206,18;
-
-c) 2026 - € 67 134 793,82.
-
-7 - Determinar que os montantes fixados no número anterior para cada ano económico podem ser alterados em função do calendário de execução do investimento, desde que a soma dos encargos não exceda o montante máximo previsto no n.º 5.
-
-8 - Determinar que os encargos referidos nos n.os 5 a 7 são assegurados por verbas do PRR inscritas e a inscrever no orçamento da ACSS, I. P., no âmbito da componente C1 - Serviço Nacional de Saúde, sem prejuízo, se aplicável, do disposto no artigo 16.º do Decreto-Lei n.º 53-B/2021, de 23 de junho, na sua redação atual.
-
-9 - Determinar que, para garantir os encargos referidos nos n.os 5 a 7, provenientes das verbas do PRR, deve ser alterado o contrato de gestão do complexo hospitalar do Hospital de Lisboa Oriental, em regime de parceria público-privada, para refletir nas obrigações contratuais com a entidade privada os termos da Decisão de Execução do Conselho Europeu (UE) (ST 8055/25) de 6 de maio de 2025, que aprova o PRR, na qual estão estabelecidas as condições necessárias para receber as verbas, sendo que o prazo máximo para a apresentação das evidências de cumprimento dessas condições é fixado para 31 de agosto de 2026.
+9 - [Revogado.]
 
 10 - Determinar a adoção de medidas com vista ao funcionamento do Hospital de Lisboa Oriental, designadamente, o aproveitamento máximo de todo o equipamento transferível das seis unidades cuja atividade irá ser substituída para o novo hospital, a candidatura prioritária a fundos europeus para a aquisição do novo equipamento necessário e a escolha do modelo mais adequado de financiamento para as restantes necessidades de investimento.
 
 11 - Delegar no Ministro da Saúde, com a faculdade de subdelegação, a competência para a prática de todos os atos a realizar no âmbito da presente resolução.
 
 12 - Determinar que a presente resolução produz efeitos no dia seguinte ao da sua aprovação.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 229/2026 - Diário da República n.º 229/2026, Série I de 2026-11-25](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/229-2026-1197651244), com efeitos a partir de 2026-11-19.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 152/2025 - Diário da República n.º 194/2025, Série I de 2025-10-08](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/152-2025-938630861), com efeitos a partir de 2025-09-30.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 22-A/2024 - Diário da República n.º 23/2024, 2º Suplemento, Série I de 2024-02-01](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/22-a-2024-840060214), com efeitos a partir de 2024-02-01.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 191-A/2017 - Diário da República n.º 239/2017, 2º Suplemento, Série I de 2017-12-14](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/191-a-2017-114360526), com efeitos a partir de 2017-12-14.
+
+Presidência do Conselho de Ministros, 9 de novembro de 2017. - O Primeiro-Ministro, António Luís Santos da Costa.
+
+110957287

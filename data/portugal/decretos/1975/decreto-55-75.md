@@ -31,10 +31,10 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2015-11-01'
+  consolidation_date: '2026-12-20'
 version_history:
   file: decreto-55-75.versoes.json
-  count: 13
+  count: 14
   source_lastmod: '2024-06-25'
   versions:
   - date: '1975-02-12'
@@ -173,6 +173,11 @@ version_history:
     changes:
     - Altera Artigo 42.º-A
     - Revoga Artigo 65.º
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec/55/1975/p/cons/20190816/pt/html
@@ -187,19 +192,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec/55/1975/p/cons/20190816/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto/1975-34433875
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto/1975-34433875
-  retrieved_at: '2026-10-22T11:41:29Z'
+  retrieved_at: '2026-12-20T10:21:48Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 5055554ac9d9dfdaef9d68133c73451f01a48dbb4f8eb904c76f1ccc803a75b6
+  source_sha256: 81e8f57540a5c07104be9286f2ef0b711914a15b5329f7a35ed9b07d114d921f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:41:29Z'
-  notes: 13 versão(ões); histórico completo em decreto-55-75.versoes.json.
+  generated_at: '2026-12-20T10:21:48Z'
+  notes: 14 versão(ões); histórico completo em decreto-55-75.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -278,7 +283,7 @@ relationships:
   source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2015-70300348
   date: '2015-09-17'
 article_structure:
-  article_count: 73
+  article_count: 75
   section_count: 19
   extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
@@ -286,7 +291,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:41:29Z'
+  checked_at: '2026-12-20T10:21:48Z'
   warnings: []
   errors: []
 ---
@@ -296,6 +301,8 @@ validation:
 Usando da faculdade conferida pelo artigo 16.º, n.º 1, 4.º, da Lei Constitucional n.º 3/74, de 14 de Maio, o Governo decreta e eu promulgo o seguinte:
 
 > Nota: [Artigo 13.º, Decreto-Lei n.º 111/2019 - Diário da República n.º 156/2019, Série I de 2019-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2019-123962149) As alterações introduzidas no presente diploma pelo Decreto-Lei n.º 111/2019, de 16 de agosto, produzem efeitos na data em que estejam reunidas as condições de operacionalidade do novo sistema informático para o registo automóvel, com exceção das alterações ao n.º 4 do artigo 29.º do presente diploma, que produz efeitos na data em que estejam reunidas as condições técnicas para a transmissão automática do dado morada entre os sistemas de informação e bases de dados do cartão de cidadão e do registo automóvel.
+
+> Alterado pelo/a [Decreto-Lei n.º 132-B/75 - Diário do Governo n.º 62/1975, Suplemento n.º 2, Série I de 1975-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-b-1975-317338), em vigor a partir de 1975-03-14
 
 ## REGULAMENTO DO REGISTO DE AUTOMÓVEIS
 
@@ -308,6 +315,8 @@ Usando da faculdade conferida pelo artigo 16.º, n.º 1, 4.º, da Lei Constituci
 1 - Especialmente destinado ao serviço de registo existe em cada conservatória um talonário de apresentações.
 
 2 - Por despacho do director-geral dos Registos e do Notariado o talonário de apresentações pode ser substituído pelo correspondente suporte electrónico.
+
+> Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 111/2019 - Diário da República n.º 156/2019, Série I de 2019-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2019-123962149)
 
 > Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 178-A/2005 - Diário da República n.º 208/2005, Suplemento n.º 1, Série I-A de 2005-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-a-2005-404371), em vigor a partir de 2005-10-31
 
@@ -415,9 +424,11 @@ O livro e o talonário a que se refere o artigo 1.º podem ser desdobrados em v�
 
 ###### Artigo 11.º — (Requerimentos)
 
-1 - Os modelos de requerimento para actos de registo, bem como os dados que deles devem constar, são aprovados por despacho do presidente do Instituto dos Registos e do Notariado, I. P. (IRN, I. P.).
+1 - Os modelos de requerimento para atos de registo, bem como os dados que deles devem constar, são aprovados por deliberação do conselho diretivo do Instituto dos Registos e do Notariado, I. P. (IRN, I. P.).
 
 2 - Os requerimentos de registo podem ser apresentados em suporte informático, nos termos a fixar por despacho do presidente do IRN, I. P.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 111/2019 - Diário da República n.º 156/2019, Série I de 2019-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2019-123962149)
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2008 - Diário da República n.º 22/2008, Série I de 2008-01-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2008-248220), em vigor a partir de 2008-02-01
 
@@ -432,6 +443,10 @@ O livro e o talonário a que se refere o artigo 1.º podem ser desdobrados em v�
 2. Exceptuam-se do disposto no número anterior os casos em que o reconhecimento deva conter a menção de alguma circunstância especial, salvo se esta for do conhecimento pessoal do conservador ou do ajudante.
 
 3 - O reconhecimento previsto no número anterior pode igualmente ser dispensado quando o registo seja promovido através da Internet, com recurso a meios electrónicos que permitam determinar a identidade do interessado ou do apresentante, nos termos a definir por portaria do membro do Governo responsável pela área da justiça.
+
+4 - Sem prejuízo do disposto no artigo 9.º, é dispensado o reconhecimento da assinatura do representante de pessoa coletiva feita na presença do funcionário de registo, desde que a qualidade e poderes para o ato possam ser confirmados por acesso à base de dados do registo comercial.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 111/2019 - Diário da República n.º 156/2019, Série I de 2019-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2019-123962149)
 
 > Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 185/2009 - Diário da República n.º 155/2009, Série I de 2009-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-2009-493506), em vigor a partir de 2009-08-17, produz efeitos a partir de 2009-09-15
 
@@ -587,7 +602,7 @@ c) Requerimento subscrito pelo vendedor, nos casos em que este seja entidade com
 
 d) Requerimento subscrito pelo vendedor, nos casos em que este seja entidade que, em virtude da sua actividade, proceda com carácter de regularidade à transmissão da propriedade de veículos, nos termos e com as limitações fixadas na portaria referida na alínea anterior.
 
-e) Requerimento subscrito pelo vendedor, na sequência do exercício do direito de compra no fim do contrato de locação financeira ou de aluguer de longa duração registado, acompanhado da fatura correspondente à venda respetiva ou de documento de quitação.
+e) Requerimento subscrito pelo vendedor, na sequência do exercício do direito de compra no fim do contrato de locação financeira ou de aluguer de longa duração registado, antes da caducidade do registo, acompanhado da fatura correspondente à venda respetiva ou de documento de quitação.
 
 2 - O registo de propriedade fundado em facto diverso do previsto no número anterior tem por base um dos seguintes documentos:
 
@@ -597,13 +612,17 @@ b) Certidão de decisão judicial, passada em julgado, proferida no processo civ
 
 c) Certidão extraída do processo de liquidação do imposto sobre as sucessões e doações da qual conste a inclusão do veículo na respectiva relação de bens, o nome de todos os interessados e do cônjuge meeiro, no caso de aquisição de propriedade por sucessão, bem como a declaração de não haver lugar a inventário obrigatório.
 
-3 - O registo de propriedade adquirida por via de sucessão hereditária é feito com base em documento comprovativo da habilitação de herdeiros ou de certidão que prove ter sido instaurado o processo fiscal relativo à transmissão sucessória, da qual conste a indicação dos herdeiros e a identificação do veículo.
+3 - O registo de propriedade adquirida por via de sucessão hereditária é feito com base em certidão que prove ter sido instaurado o processo fiscal relativo à transmissão sucessória, da qual conste a indicação dos herdeiros e a identificação do veículo, ou em documento comprovativo da habilitação de herdeiros, desde que se mostrem pagos ou assegurados os direitos do fisco.
 
 4 - Se todos os herdeiros o requererem, o registo referido no número anterior pode ser efectuado apenas a favor de algum ou alguns deles.
 
 5 - No caso de dispensa do registo de propriedade adquirida por via de sucessão hereditária, o adquirente do veículo deve instruir o respectivo pedido de registo de propriedade com um dos documentos mencionados no n.º 3.
 
-6 - Para efeitos do disposto na alínea e) do n.º 1, na fatura ou no documento de quitação deve constar, para além da identificação do vendedor, o nome, a morada, o número de identificação fiscal do comprador, a matrícula do veículo e a data da venda.
+6 - O registo de propriedade adquirida por doação pode ser efetuado em face de requerimento subscrito pelo donatário e confirmado pelo doador ou subscrito conjuntamente por ambos.
+
+7 - Para efeitos do disposto na alínea e) do n.º 1, na fatura ou no documento de quitação deve constar, para além da identificação do vendedor, o nome, a morada, o número de identificação fiscal do comprador, a matrícula do veículo e a data da venda.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 111/2019 - Diário da República n.º 156/2019, Série I de 2019-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2019-123962149)
 
 > Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 177/2014 - Diário da República n.º 241/2014, Série I de 2014-12-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2014-64797339), em vigor a partir de 2014-12-20
 
@@ -629,27 +648,47 @@ O registo de afectação do veículo ao regime de aluguer sem condutor é efectu
 
 > Aditado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 178-A/2005 - Diário da República n.º 208/2005, 1º Suplemento, Série I-A de 2005-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-a-2005-404371), em vigor a partir de 2005-10-31
 
-###### Artigo 27.º-B — Registo de ónus de inalienabilidade ou de indisponibilidade
+###### Artigo 27.º-B — Registo de ónus de intransmissibilidade e de tributação residual
 
-1 - O ónus de inalienabilidade ou de indisponibilidade previsto em legislação fiscal é registado mediante apresentação do documento comprovativo do facto tributário que lhe dá origem.
+1 - Os ónus de intransmissibilidade e de tributação residual previstos em legislação fiscal são registados em conformidade com o documento comprovativo do facto tributário que lhe dá origem.
 
-2 - Se a conservatória tiver acesso por via electrónica à informação necessária à verificação do cumprimento das obrigações fiscais, é dispensada a apresentação da prova prevista na parte final do número anterior.
+2 - Se a conservatória tiver acesso por via eletrónica à informação necessária à definição e ao conteúdo dos ónus fiscais, é dispensada a prova exigida no número anterior.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 111/2019 - Diário da República n.º 156/2019, Série I de 2019-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2019-123962149)
 
 > Aditado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 178-A/2005 - Diário da República n.º 208/2005, 1º Suplemento, Série I-A de 2005-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-a-2005-404371), em vigor a partir de 2005-10-31
+
+###### Artigo 27.º-C — Documento para registo de utilizador não proprietário
+
+1 - O registo do utilizador não proprietário do veículo é efetuado em conformidade com a declaração do proprietário, usufrutuário ou locatário.
+
+2 - Os utilizadores devem ser pessoas singulares, exceto se o proprietário, usufrutuário ou locatário for uma entidade da Administração Pública, ou se se tratar de herança indivisa.
+
+3 - O registo de alteração dos dados do utilizador ou de extinção é em conformidade com a declaração do proprietário, do usufrutuário ou do locatário.
+
+4 - O registo do utilizador caduca com a transmissão ou com a extinção do direito de quem o declarou.
+
+> Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 111/2019 - Diário da República n.º 156/2019, Série I de 2019-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2019-123962149)
 
 ###### Artigo 28.º — (Documento para registo de extinção)
 
 1. O registo de extinção de qualquer direito ou acto anteriormente registado efectua-se em face de documento comprovativo do facto a registar.
 
-2. É dispensada a apresentação de documento comprovativo da extinção se, tratando-se de hipoteca ou de reserva de propriedade, o requerente for o credor ou o reservador.
+2 - É dispensada a apresentação de documento comprovativo da extinção se, tratando-se de hipoteca ou de reserva de propriedade, o requerente for o credor ou o reservador e o pedido for formulado presencialmente ou por via eletrónica.
 
-###### Artigo 29.º — (Documento para registo de mudança de residência ou sede)
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 111/2019 - Diário da República n.º 156/2019, Série I de 2019-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2019-123962149)
 
-1 - A alteração da composição do nome ou denominação e a mudança da residência habitual ou sede são registadas mediante requerimento do interessado instruído, no que respeita à alteração do nome ou denominação, com o documento comprovativo.
+###### Artigo 29.º — Documento para registo de alteração de nome, firma, residência ou sede
 
-2 - Se a conservatória tiver acesso por via electrónica à informação necessária à verificação da alteração do nome ou denominação é dispensada a prova referida no número anterior.
+1 - A alteração do nome ou firma, bem como a mudança de residência ou sede, são registadas em conformidade com o pedido do interessado.
 
-3 - A apresentação gera um número de ordem a nível nacional, que determina a prioridade do registo.
+2 - A prova dos factos referidos nos números anteriores é feita por acesso às bases de dados da titularidade do IRN, I. P., por documento apresentado pelos interessados, ou por declaração, nos casos em que aquela prova não seja possível.
+
+3 - (Revogado.)
+
+4 - A alteração de morada pode ser requerida em simultâneo com o pedido de alteração de morada no âmbito do cartão de cidadão.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 111/2019 - Diário da República n.º 156/2019, Série I de 2019-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2019-123962149)
 
 > Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 178-A/2005 - Diário da República n.º 208/2005, 1º Suplemento, Série I-A de 2005-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-a-2005-404371), em vigor a partir de 2005-10-31, produz efeitos a partir de 2005-10-31
 
@@ -669,17 +708,21 @@ O registo de afectação do veículo ao regime de aluguer sem condutor é efectu
 
 ###### Artigo 31.º — (Apresentação prévia)
 
-1 - Nenhum direito ou facto relativo a veículos pode figurar no registo sem que seja lavrada a respectiva nota de apresentação.
+1 - Nenhum direito ou facto relativo a veículos pode figurar no registo sem que seja efetuada a respetiva apresentação no Diário.
 
 2 - A apresentação gera um número de ordem a nível nacional, que determina a prioridade do registo.
 
-3 - Sem prejuízo do disposto no número anterior, cada conservatória pode adoptar um número de ordem dos actos para efeitos de organização interna do serviço.
+3 - A cada facto deve corresponder uma apresentação distinta, ainda que no mesmo requerimento possa ser pedido o registo de vários factos.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 111/2019 - Diário da República n.º 156/2019, Série I de 2019-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2019-123962149)
 
 > Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 178-A/2005 - Diário da República n.º 208/2005, Suplemento n.º 1, Série I-A de 2005-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-a-2005-404371), em vigor a partir de 2005-10-31
 
 ###### Artigo 32.º — Rejeição da apresentação
 
-Sem prejuízo do disposto no n.º 2 do artigo 40.º, para além dos casos de rejeição da apresentação previstos na legislação subsidiariamente aplicável, a apresentação do pedido de registo pode ainda ser rejeitada se for verificada a inviabilidade do registo requerido.
+Para além dos casos de rejeição da apresentação previstos na legislação subsidiariamente aplicável, a apresentação do pedido de registo pode ainda ser rejeitada quando for verificada a inviabilidade do registo requerido, ou, sendo o pedido efetuado presencialmente, não for paga a totalidade das quantias pedidas a título de preparo.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 111/2019 - Diário da República n.º 156/2019, Série I de 2019-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2019-123962149)
 
 > Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 178-A/2005 - Diário da República n.º 208/2005, Suplemento n.º 1, Série I-A de 2005-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-a-2005-404371), em vigor a partir de 2005-10-31
 
@@ -691,11 +734,15 @@ Sem prejuízo do disposto no n.º 2 do artigo 40.º, para além dos casos de rej
 
 3 - O facto de ser lavrada a nota de apresentação não obsta a que o registo requerido seja recusado se a sua inviabilidade só vier a ser reconhecida posteriormente.
 
+> Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 111/2019 - Diário da República n.º 156/2019, Série I de 2019-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2019-123962149)
+
 > Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 178-A/2005 - Diário da República n.º 208/2005, Suplemento n.º 1, Série I-A de 2005-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-a-2005-404371), em vigor a partir de 2005-10-31
 
 ###### Artigo 34.º — (Preparo)
 
 No acto de apresentação devem ser cobrados do portador do requerimento, como preparo, os emolumentos e demais encargos correspondentes ao registo requerido.
+
+> Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 111/2019 - Diário da República n.º 156/2019, Série I de 2019-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2019-123962149)
 
 ###### Artigo 35.º — (Elementos da nota de apresentação)
 
@@ -715,6 +762,8 @@ d) Menção da espécie do direito ou facto que deverá constituir objecto do re
 
 4 - Quando a apresentação respeitar a registo inicial de propriedade, da menção do objecto do registo deverá fazer-se constar esta circunstância mediante a simples indicação das iniciais dos correspondentes vocábulos.
 
+> Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 111/2019 - Diário da República n.º 156/2019, Série I de 2019-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2019-123962149)
+
 > Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 178-A/2005 - Diário da República n.º 208/2005, Suplemento n.º 1, Série I-A de 2005-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-a-2005-404371), em vigor a partir de 2005-10-31
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 36/82 - Diário da República n.º 141/1982, Série I de 1982-06-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/36-1982-395312), em vigor a partir de 1982-06-27
@@ -724,6 +773,8 @@ d) Menção da espécie do direito ou facto que deverá constituir objecto do re
 1. Ao portador do requerimento deve ser entregue uma senha se o acto requerido não puder ser realizado imediatamente, da qual constará o número de ordem e a data da apresentação, bem como a importância cobrada a título de preparo.
 
 2. Realizado o registo, os documentos que não devam ficar arquivados serão devolvidos contra a senha emitida; na falta desta, o conservador pode exigir que lhe seja passado recibo da devolução dos documentos a restituir.
+
+> Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 111/2019 - Diário da República n.º 156/2019, Série I de 2019-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2019-123962149)
 
 ###### Artigo 37.º — (Conservatória intermediária)
 
@@ -765,13 +816,15 @@ d) Menção da espécie do direito ou facto que deverá constituir objecto do re
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 36/82 - Diário da República n.º 141/1982, Série I de 1982-06-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/36-1982-395312), em vigor a partir de 1982-06-27
 
-###### Artigo 40.º — Apresentação de pedidos de registo por via não presencial
+###### Artigo 40.º — Pedido de registo
 
-1 - Aos interessados é permitida a utilização dos serviços de correios para remeterem à conservatória escolhida para o registo os requerimentos e documentos necessários àquele, bem como a importância equivalente aos emolumentos e demais encargos devidos.
+1 - O pedido de registo pode ser efetuado presencialmente, por via eletrónica ou por correio.
 
-2 - Não constitui motivo de rejeição da apresentação o facto de o requerimento não ter sido remetido por carta registada.
+2 - O pedido de registo por via eletrónica é regulado por portaria do membro do Governo responsável pela área da justiça.
 
-3 - Por portaria do Ministro da Justiça podem ser aprovadas outras formas de envio dos requerimentos e documentos necessários ao registo, designadamente por via electrónica ou telecópia.
+3 - O pedido de registo pode ser remetido por correio simples, acompanhado dos documentos e dos emolumentos e demais encargos que se mostrem devidos.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 111/2019 - Diário da República n.º 156/2019, Série I de 2019-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2019-123962149)
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2008 - Diário da República n.º 22/2008, Série I de 2008-01-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2008-248220), em vigor a partir de 2008-02-01
 
@@ -785,7 +838,9 @@ Independentemente da modalidade do pedido, sempre que esteja em causa o bom func
 
 ###### Artigo 41.º — (Domínio de aplicação das disposições desta secção)
 
-O disposto nos artigos anteriores é aplicável, com as necessárias adaptações, aos requerimentos destinados a obter a passagem de certidões ou documentos análogos e de segundas vias de certificados de matrícula extraviados ou destruídos.
+O disposto na presente secção é aplicável, com as necessárias adaptações, aos pedidos de segundas vias de certificados de matrícula.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 111/2019 - Diário da República n.º 156/2019, Série I de 2019-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2019-123962149)
 
 > Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 178-A/2005 - Diário da República n.º 208/2005, Suplemento n.º 1, Série I-A de 2005-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-a-2005-404371), em vigor a partir de 2005-10-31
 
@@ -797,9 +852,11 @@ O disposto nos artigos anteriores é aplicável, com as necessárias adaptaçõe
 
 2 - Tratando-se de registo inicial de propriedade, o prazo referido no número anterior conta-se a partir da data de atribuição da matrícula.
 
-3 - No caso de registo de propriedade adquirida por via de sucessão hereditária, o prazo a que se refere o n.º 1 conta-se a partir da data da partilha ou, no caso de esta não ocorrer, da data da junção da relação de bens.
+3 - No caso de registo de propriedade adquirida por sucessão hereditária, o prazo a que se refere o n.º 1 conta-se a partir da data da partilha ou, no caso de esta não ocorrer, do termo do prazo fiscal para participação da transmissão de bens.
 
-4 - Se para a realização do registo for indispensável algum documento autêntico, o decurso do prazo sustar-se-á desde a data da requisição desse documento até à data da sua passagem, presumindo-se, até prova em contrário, que esse período teve a duração de oito dias.
+4 - (Revogado.)
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 111/2019 - Diário da República n.º 156/2019, Série I de 2019-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2019-123962149)
 
 > Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 178-A/2005 - Diário da República n.º 208/2005, Suplemento n.º 1, Série I-A de 2005-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-a-2005-404371), em vigor a partir de 2005-10-31
 
@@ -831,7 +888,11 @@ O disposto nos artigos anteriores é aplicável, com as necessárias adaptaçõe
 
 3 - No caso de uma conservatória não poder lavrar o acto por estarem pendentes sobre o mesmo veículo pedidos de registo anteriormente apresentados noutras conservatórias, deve comunicar o facto para que tais registos sejam imediata e sucessivamente efectuados.
 
-4 - O conteúdo do registo, designadamente quanto aos titulares e ao direito ou facto registado, determina-se pela nota de apresentação e pelo requerimento e documentos que lhe tenham servido de base.
+4 - O conteúdo do registo, designadamente quanto aos titulares e ao direito ou facto registado, é determinado pelo requerimento, pelos documentos que lhe tenham servido de base e pela informação a que a conservatória tenha acesso por via eletrónica, quando aplicável.
+
+5 - A forma e menções dos registos são regulamentadas por deliberação do conselho diretivo do IRN, I. P..
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 111/2019 - Diário da República n.º 156/2019, Série I de 2019-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2019-123962149)
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2008 - Diário da República n.º 22/2008, Série I de 2008-01-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2008-248220), em vigor a partir de 2008-02-01
 
@@ -839,7 +900,11 @@ O disposto nos artigos anteriores é aplicável, com as necessárias adaptaçõe
 
 ###### Artigo 44.º — Pluralidade do objecto do registo
 
-Cada registo pode incidir sobre mais de um veículo.
+1 - Cada registo pode incidir sobre mais de um veículo.
+
+2 - O disposto no número anterior não se aplica ao registo inicial, nem ao registo de propriedade adquirida por contrato verbal de compra e venda.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 111/2019 - Diário da República n.º 156/2019, Série I de 2019-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2019-123962149)
 
 > Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 178-A/2005 - Diário da República n.º 208/2005, Suplemento n.º 1, Série I-A de 2005-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-a-2005-404371), em vigor a partir de 2006-01-01
 
@@ -863,25 +928,39 @@ Cada registo pode incidir sobre mais de um veículo.
 
 ###### Artigo 46.º — (Registo de reserva de propriedade)
 
-A reserva de propriedade estipulada nos contratos de alienação de veículos constitui menção especial do registo de propriedade.
+A reserva de propriedade estipulada em contrato de alienação de veículo é registada na dependência da inscrição de aquisição.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 111/2019 - Diário da República n.º 156/2019, Série I de 2019-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2019-123962149)
 
 > Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 178-A/2005 - Diário da República n.º 208/2005, Suplemento n.º 1, Série I-A de 2005-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-a-2005-404371), em vigor a partir de 2006-01-01
 
 ###### Artigo 46.º-A — Registo de afectação do veículo ao regime de aluguer sem condutor
 
-1 - A afectação do veículo ao regime de aluguer sem condutor é registada através de menção especial efectuada no registo do direito do locador.
+1 - A afetação do veículo ao regime de aluguer sem condutor é registada autónoma ou oficiosamente na dependência do registo do direito do locador.
 
-2 - Nos casos de constituição ou transmissão de direito sobre o veículo, acompanhadas da desafectação deste ao regime referido no número anterior, a desafectação é registada através de menção especial efectuada no registo da constituição ou transmissão.
+2 - A extinção da afetação do veículo ao regime previsto no número anterior determina o cancelamento do registo do facto.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 111/2019 - Diário da República n.º 156/2019, Série I de 2019-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2019-123962149)
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 85/2006 - Diário da República n.º 99/2006, Série I-A de 2006-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2006-633290), em vigor a partir de 2006-05-24
 
 > Aditado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 178-A/2005 - Diário da República n.º 208/2005, 1º Suplemento, Série I-A de 2005-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-a-2005-404371), em vigor a partir de 2005-10-31
 
-###### Artigo 46.º-B — Registo de ónus de inalienabilidade ou de indisponibilidade
+###### Artigo 46.º-B — Ónus de tributação residual e de intransmissibilidade
 
-O ónus de inalienabilidade ou de indisponibilidade previsto em legislação fiscal é registado oficiosamente, através de menção especial ao diploma legal que prevê o ónus e ao respectivo prazo, efectuada no registo do direito onerado.
+1 - Os ónus de tributação residual e de intransmissibilidade previstos na legislação fiscal são registados oficiosamente na dependência do registo do direito onerado, com menção do diploma e disposição legal que preveem o ónus, bem como a referência aos termos inicial e final do respetivo prazo.
+
+2 - A caducidade dos ónus fiscais deve ser anotada logo que verificada.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 111/2019 - Diário da República n.º 156/2019, Série I de 2019-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2019-123962149)
 
 > Aditado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 178-A/2005 - Diário da República n.º 208/2005, 1º Suplemento, Série I-A de 2005-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-a-2005-404371), em vigor a partir de 2005-10-31
+
+###### Artigo 46.º-C — Utilizador não proprietário
+
+O registo do utilizador é efetuado autónoma ou oficiosamente, na dependência do registo de propriedade, do registo de usufruto, do registo de locação ou de aluguer por prazo superior a um ano.
+
+> Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 111/2019 - Diário da República n.º 156/2019, Série I de 2019-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2019-123962149)
 
 ###### Artigo 47.º — Registos sobre matrículas canceladas
 
@@ -889,9 +968,11 @@ O ónus de inalienabilidade ou de indisponibilidade previsto em legislação fis
 
 2 - A comunicação referida no número anterior é dispensada sempre que a conservatória tiver acesso por via electrónica a toda a informação necessária à verificação do cancelamento de matrícula, nos termos a definir por despacho do presidente do Instituto dos Registos e do Notariado, I. P.
 
-3 - A reposição ou renovação de matrícula anteriormente cancelada, no caso de haver mudança de proprietário do veículo, dá lugar a novo registo de propriedade.
+3 - A reposição ou renovação de matrícula anteriormente cancelada dá lugar a novo registo de propriedade.
 
 4 - O registo de propriedade do veículo nas condições a que se refere o número anterior é equiparado ao registo inicial.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 111/2019 - Diário da República n.º 156/2019, Série I de 2019-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2019-123962149)
 
 > Alterado pelo/a Artigo único do/a [Lei n.º 39/2008 - Diário da República n.º 154/2008, Série I de 2008-08-11](https://diariodarepublica.pt/dr/detalhe/lei/39-2008-455629), em vigor a partir de 2008-08-16
 
@@ -907,6 +988,8 @@ O ónus de inalienabilidade ou de indisponibilidade previsto em legislação fis
 
 3 - Da nota de registo deve constar a discriminação dos emolumentos e demais encargos devidos.
 
+> Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 111/2019 - Diário da República n.º 156/2019, Série I de 2019-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2019-123962149)
+
 > Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 178-A/2005 - Diário da República n.º 208/2005, Suplemento n.º 1, Série I-A de 2005-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-a-2005-404371), em vigor a partir de 2005-10-31
 
 ### Capítulo V — Recusa do registo
@@ -915,15 +998,19 @@ O ónus de inalienabilidade ou de indisponibilidade previsto em legislação fis
 
 Para além dos motivos de recusa previstos na legislação subsidiariamente aplicável, o acto de registo deve ser recusado:
 
-a) Se não for apresentado o certificado de matrícula, nos casos em que tal apresentação seja exigível ao requerente;
+a) [Revogada.]
 
 b) Se o requerimento de registo ou os documentos que o instruam apresentem deficiências insupríveis e que impeçam a feitura do acto.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 111/2019 - Diário da República n.º 156/2019, Série I de 2019-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2019-123962149)
 
 > Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 178-A/2005 - Diário da República n.º 208/2005, Suplemento n.º 1, Série I-A de 2005-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-a-2005-404371), em vigor a partir de 2005-10-31
 
 ###### Artigo 50.º — (Despacho de recusa)
 
 O despacho de recusa é, preferencialmente, exarado pelo funcionário competente no requerimento do acto recusado.
+
+> Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 111/2019 - Diário da República n.º 156/2019, Série I de 2019-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2019-123962149)
 
 > Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 178-A/2005 - Diário da República n.º 208/2005, Suplemento n.º 1, Série I-A de 2005-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-a-2005-404371), em vigor a partir de 2005-10-31
 
@@ -967,7 +1054,11 @@ As certidões dos actos de registo terão por base as anotações lavradas no li
 
 2 - Faz, igualmente, prova para todos os efeitos legais e perante qualquer autoridade pública ou entidade privada a disponibilização da informação constante da certidão em sítio da Internet, em temos a definir por portaria do membro do Governo responsável pela área da justiça.
 
-3 - Para além da informação sobre os actos de registo e dos documentos arquivados, a certidão pode conter a informação relativa ao seguro do veículo, em termos a definir por portaria conjunta dos membros do Governo responsáveis pela área das finanças e da justiça.
+3 - (Revogado.)
+
+4 - Por cada processo de registo é disponibilizado gratuitamente, pelo período de três meses, o serviço referido no n.º 2.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 111/2019 - Diário da República n.º 156/2019, Série I de 2019-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2019-123962149)
 
 > Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 185/2009 - Diário da República n.º 155/2009, Série I de 2009-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-2009-493506), em vigor a partir de 2009-08-17, produz efeitos a partir de 2009-09-15
 
@@ -1054,6 +1145,8 @@ Compete ao director-geral dos Registos e do Notariado aprovar os modelos de requ
 1 - O disposto no artigo 68.º, n.º 1, do Decerto-Lei n.º 519-F/79, de 29 de Dezembro, é aplicável ao preenchimento de impressos indispensáveis à realização do acto de registo.
 
 2 - Para efeitos do número anterior, o preenchimento de cada conjunto de impressos ou o do requerimento para registo submetido a tratamento automático é equiparado a um requerimento destinado a obter certidões.
+
+> Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 111/2019 - Diário da República n.º 156/2019, Série I de 2019-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2019-123962149)
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 36/82 - Diário da República n.º 141/1982, Série I de 1982-06-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/36-1982-395312), em vigor a partir de 1982-06-27
 

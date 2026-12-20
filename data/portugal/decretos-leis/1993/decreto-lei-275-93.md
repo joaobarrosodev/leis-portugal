@@ -196,7 +196,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/275/1993/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1993-34482575
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1993-34482575
-  retrieved_at: '2026-10-22T11:44:44Z'
+  retrieved_at: '2026-12-20T10:25:56Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -207,7 +207,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:44:44Z'
+  generated_at: '2026-12-20T10:25:56Z'
   notes: 8 versão(ões); histórico completo em decreto-lei-275-93.versoes.json.
 reuse:
   status: permitted
@@ -287,7 +287,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:44:44Z'
+  checked_at: '2026-12-20T10:25:56Z'
   warnings: []
   errors: []
 ---
@@ -327,6 +327,14 @@ Assim:
 No uso da autorização legislativa concedida pela Lei n.º 18/93, de 14 de Junho, e nos termos das alíneas a) e b) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
 
 > Nota: [Artigo 182.º, Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595) Aos processos de contraordenação pendentes até ao dia 28 de julho de 2021 (data da entrada em vigor do Decreto-Lei n.º 9/2021) aplica-se o regime que, em concreto, se afigure mais favorável ao arguido. A estes é igualmente aplicável a possibilidade de pagamento voluntário da coima nos termos previstos no artigo 47.º do RJCE, independentemente do montante máximo da coima aplicável.
+
+> Alterado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 116/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492), em vigor a partir de 2009-01-01
+
+> Alterado pelo/a Artigo 64.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, Suplemento n.º 1, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 22/2002 - Diário da República n.º 26/2002, Série I-A de 2002-01-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2002-276449), em vigor a partir de 2002-02-01
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 180/99 - Diário da República n.º 119/1999, Série I-A de 1999-05-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/180-1999-321690), em vigor a partir de 1999-05-23
 
 ### Capítulo I — Do direito real de habitação periódica
 

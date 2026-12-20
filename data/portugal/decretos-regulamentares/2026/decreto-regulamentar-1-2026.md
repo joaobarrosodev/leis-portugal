@@ -39,10 +39,21 @@ legal_status: in_force
 notes: []
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-01'
+version_history:
+  file: decreto-regulamentar-1-2026.versoes.json
+  count: 1
+  source_lastmod: '2026-12-07'
+  versions:
+  - date: '2026-12-01'
+    amending: pt:dre:1200665673:por
+    amending_title: Decreto-Lei n.º 218/2026
+    changes:
+    - Altera Artigo 5.º
+    - Altera Artigo 8.º
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/decregul/1/2026/01/21/p/dre/pt/html
@@ -55,20 +66,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/1-2026-1017369023
   metadata_url: https://data.dre.pt/eli/decregul/1/2026/01/21/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/1-2026-1017369023
-  consolidated_url: null
-  retrieved_at: '2026-10-22T18:29:37Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar/2026-1018765267
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar/2026-1018765267
+  retrieved_at: '2026-12-20T10:07:27Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-12-07T00:00:00Z'
 integrity:
-  source_sha256: 3c2836825c952a0858e8a3b16fc2ce6d23e7f7bc49e7ee2ecbb90ded974db25d
+  source_sha256: af042b726e275158f4aab630c7cc75121e3da17fe00b2ed8180017f84440c70b
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-22T18:29:37Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:07:27Z'
+  notes: 1 versão(ões); histórico completo em decreto-regulamentar-1-2026.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -88,6 +100,11 @@ subjects:
 - Segurança Social
 - Subdirector Geral
 relationships:
+- type: amended_by
+  target: pt:dre:1200665673:por
+  label: Altera Artigo 5.º; Altera Artigo 8.º
+  source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673
+  date: '2026-11-26'
 - type: amends
   target: pt:numero:portaria:66/2021
   label: A partir de 1 de fevereiro de 2026, nos termos do n.º 1 do artigo 14.º do presente diploma, a Direção-Geral da Solidariedade
@@ -127,21 +144,21 @@ relationships:
   date: '2012-02-13'
 article_structure:
   article_count: 19
-  section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 1
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T18:29:37Z'
+  checked_at: '2026-12-20T10:07:27Z'
   warnings: []
   errors: []
 ---
 
 # Decreto Regulamentar n.º 1/2026
 
-A reforma da organização, governação e prestação do setor público, prevista no [Decreto-Lei n.º 43-B/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-b-2024-870757938), de 2 de julho, assenta na agregação de serviços dispersos em unidades, serviços, direções-gerais e inspeções, bem como no desenvolvimento dos centros de competência existentes, com os principais objetivos de melhorar o serviço prestado aos cidadãos e a criação de instituições eficazes e eficientes, transparentes, sustentáveis, inclusivas e mais próximas dos cidadãos e das empresas.
+A reforma da organização, governação e prestação do setor público, prevista no Decreto-Lei n.º 43-B/2024, de 2 de julho, assenta na agregação de serviços dispersos em unidades, serviços, direções-gerais e inspeções, bem como no desenvolvimento dos centros de competência existentes, com os principais objetivos de melhorar o serviço prestado aos cidadãos e a criação de instituições eficazes e eficientes, transparentes, sustentáveis, inclusivas e mais próximas dos cidadãos e das empresas.
 
 Assim sendo, e considerando que o referido diploma aprovou o modelo organizativo a adotar pelas entidades com responsabilidade em matéria de estudos e planeamento, torna-se necessário adaptar esse modelo organizativo à entidade com responsabilidade em matéria de estudos e planeamento da área governativa do trabalho, solidariedade e segurança social, potenciando as suas especialidades, com vista ao reforço da capacidade de apoio à decisão política nas várias fases do ciclo de vida das políticas públicas e contribuindo para o processo de modernização e otimização dos serviços.
 
@@ -151,11 +168,11 @@ Acresce que a reforma da organização da Administração Pública consubstancia
 
 Assim:
 
-Nos termos da alínea c) do artigo 199.º da Constituição e ao abrigo do n.º 1 do artigo 24.º da [Lei n.º 4/2004](https://diariodarepublica.pt/dr/detalhe/lei/4-2004-603475), de 15 de janeiro, na sua redação atual, o Governo decreta o seguinte:
+Nos termos da alínea c) do artigo 199.º da Constituição e ao abrigo do n.º 1 do artigo 24.º da Lei n.º 4/2004, de 15 de janeiro, na sua redação atual, o Governo decreta o seguinte:
 
 ###### Artigo 1.º — Objeto
 
-O presente decreto regulamentar procede à reestruturação do Gabinete de Estratégia e Planeamento (GEP) do Ministério do Trabalho, Solidariedade e Segurança Social (MTSSS), no âmbito da reforma orgânica e funcional da administração do Estado, prevista no [Decreto-Lei n.º 43-B/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-b-2024-870757938), de 2 de julho, na sua redação atual.
+O presente decreto regulamentar procede à reestruturação do Gabinete de Estratégia e Planeamento (GEP) do Ministério do Trabalho, Solidariedade e Segurança Social (MTSSS), no âmbito da reforma orgânica e funcional da administração do Estado, prevista no Decreto-Lei n.º 43-B/2024, de 2 de julho, na sua redação atual.
 
 ###### Artigo 2.º — Alteração de designação
 
@@ -249,6 +266,10 @@ jj) Assegurar o serviço de registo de entradas e de saídas de visitantes, bem 
 
 kk) Assegurar o normal funcionamento do ministério nos domínios que não sejam da competência especifica de outros serviços.
 
+ll) Assegurar a articulação com o INE, I. P., no desenvolvimento, alteração ou eliminação de fontes de dados, bases de dados ou sistemas de interoperabilidade administrativa por si desenvolvidos e mantidos, de modo a assegurar a sua adequada utilização para efeitos de produção de estatísticas nacionais e europeias.
+
+> Alterado pelo/a Artigo 33.º do/a [Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673), em vigor a partir de 2026-12-01.
+
 ###### Artigo 6.º — Órgãos
 
 1 - A DGCP é dirigida por um diretor-geral, coadjuvado por dois subdiretores-gerais, cargos de direção superior de 1.º e 2.º graus, respetivamente.
@@ -293,6 +314,10 @@ e) Aprovar o seu Regulamento Interno.
 
 4 - Não são delegáveis as atribuições previstas nas alíneas a), c) e d) do artigo 5.º
 
+5 - As atribuições previstas nas alíneas e), f), g) e ll) do artigo 5.º são da responsabilidade do dirigente superior de 1.º grau com possibilidade de delegação noutro cargo de direção ou chefia.
+
+> Alterado pelo/a Artigo 33.º do/a [Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673), em vigor a partir de 2026-12-01.
+
 ###### Artigo 9.º — Tipo de organização interna
 
 A organização interna da DGCP obedece ao modelo estrutural misto:
@@ -331,13 +356,13 @@ Aos chefes de equipas multidisciplinares é atribuído um estatuto remuneratóri
 
 ###### Artigo 14.º — Sucessão
 
-1 - A Direção-Geral da Solidariedade e Segurança Social (DGSSS) sucede nas atribuições previstas no artigo 16.º da [Portaria n.º 66/2021](https://diariodarepublica.pt/dr/detalhe/portaria/66-2021-159614843), de 17 de março.
+1 - A Direção-Geral da Solidariedade e Segurança Social (DGSSS) sucede nas atribuições previstas no artigo 16.º da Portaria n.º 66/2021, de 17 de março.
 
 2 - As regras que estabelecem a sucessão de atribuições, competências, direitos, obrigações e posições contratuais do GEP no domínio da produção e difusão de estatísticas oficiais, bem como os respetivos critérios de seleção de pessoal, são definidos em diploma próprio.
 
 ###### Artigo 15.º — Procedimento de reafetação
 
-1 - Ao procedimento de reafetação de trabalhadores do GEP é aplicável o disposto no [Decreto-Lei n.º 200/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2006-545779), de 25 de outubro, e no Regime da Valorização Profissional dos Trabalhadores com Vínculo de Emprego Público, aprovado em anexo à [Lei n.º 25/2017](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720), de 30 de maio, sem prejuízo do disposto no presente decreto regulamentar.
+1 - Ao procedimento de reafetação de trabalhadores do GEP é aplicável o disposto no Decreto-Lei n.º 200/2006, de 25 de outubro, e no Regime da Valorização Profissional dos Trabalhadores com Vínculo de Emprego Público, aprovado em anexo à Lei n.º 25/2017, de 30 de maio, sem prejuízo do disposto no presente decreto regulamentar.
 
 2 - Os trabalhadores são reafetos com efeitos à data do despacho do dirigente máximo desse serviço.
 
@@ -351,7 +376,7 @@ As comissões de serviço dos titulares dos cargos dirigentes do Gabinete de Est
 
 ###### Artigo 18.º — Norma revogatória
 
-É revogado o [Decreto Regulamentar n.º 24/2012](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/24-2012-543046), de 13 de fevereiro.
+É revogado o Decreto Regulamentar n.º 24/2012, de 13 de fevereiro.
 
 ###### Artigo 19.º — Entrada em vigor
 
@@ -369,12 +394,10 @@ Referendado em 5 de janeiro de 2026.
 
 O Primeiro-Ministro, Luís Montenegro.
 
-## ANEXO — (a que se refere o artigo 12.º)
+## Anexo — (a que se refere o artigo 12.º)
 
 | Designação dos cargos dirigentes | Qualificação dos cargos dirigentes | Grau | Número de lugares |
 | --- | --- | --- | --- |
 | Diretor-geral | Direção superior | 1.º | 1 |
 | Subdiretor-geral | Direção superior | 2.º | 2 |
 | Diretor de serviços | Direção intermédia | 1.º | 7 |
-
-119947335

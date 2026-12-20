@@ -1,0 +1,43 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:1099432160:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/despacho/2026-1178552575",
+ "dre_path": "/dr/detalhe/despacho/5646-2026-1099432160",
+ "source_lastmod": "2026-10-08",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1178563975",
+    "1178564975"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1178563975": {
+   "fragment_id": "1178552675",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 383/2026/2 - Diário da República n.º 89/2026, Série II de 2026-05-08](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/383-2026-1113009335), com efeitos a partir de 2026-04-30."
+   ],
+   "markdown": "Nos termos dos artigos 3.º, n.º 1, e 16.º, n.os 1 e 2, do Decreto-Lei n.º 28-A/96, de 4 de abril, nomeio, em regime de comissão de serviço, como assessora da Casa Civil a ministra plenipotenciária de 1.ª classe Manuela Paula Teixeira Pinto, pertencente ao mapa de pessoal diplomático do Ministério dos Negócios Estrangeiros, com efeitos a 15 de maio de 2026.\n\n> Retificado pelo/a [Declaração de Retificação n.º 383/2026/2 - Diário da República n.º 89/2026, Série II de 2026-05-08](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/383-2026-1113009335), com efeitos a partir de 2026-04-30."
+  },
+  "1178564975": {
+   "fragment_id": "1178564875",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "27 de abril de 2026. - O Presidente da República, António José Martins Seguro.\n\n319992869"
+  }
+ },
+ "unavailable_dates": [
+  "2026-04-30"
+ ]
+}

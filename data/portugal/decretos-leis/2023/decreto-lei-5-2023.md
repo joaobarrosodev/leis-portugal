@@ -41,11 +41,11 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2026-08-14'
+  consolidation_date: '2026-12-11'
 version_history:
   file: decreto-lei-5-2023.versoes.json
-  count: 4
-  source_lastmod: '2026-08-18'
+  count: 5
+  source_lastmod: '2026-12-15'
   versions:
   - date: '2023-01-25'
     amending: null
@@ -74,6 +74,12 @@ version_history:
     - Altera Artigo 9.º
     - Altera Artigo 33.º
     - Altera Artigo 35.º
+  - date: '2026-12-11'
+    amending: pt:dre:1203683810:por
+    amending_title: Decreto-Lei n.º 226-A/2026
+    changes:
+    - Altera Artigo 14.º
+    - Altera Artigo 59.º
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/5/2023/p/cons/20260813/pt/html
@@ -88,19 +94,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/5/2023/p/cons/20260813/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2023-868144111
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2023-868144111
-  retrieved_at: '2026-10-22T13:48:54Z'
+  retrieved_at: '2026-12-20T10:10:01Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
-  source_modified_at: '2026-08-18T00:00:00Z'
+  source_modified_at: '2026-12-15T00:00:00Z'
 integrity:
-  source_sha256: 59dabaab410bddc9368f98e348e8c1f7083de802d5ebe18579602320843399aa
+  source_sha256: 6330da00c911221f79dcf19da3bfb1131b63c11d1d097caf7c512c9ee5b2307a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:48:54Z'
-  notes: 4 versão(ões); histórico completo em decreto-lei-5-2023.versoes.json.
+  generated_at: '2026-12-20T10:10:01Z'
+  notes: 5 versão(ões); histórico completo em decreto-lei-5-2023.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -236,6 +242,11 @@ relationships:
   label: Altera Artigo 9.º; Altera Artigo 33.º; Altera Artigo 35.º
   source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-2026-1156670555
   date: '2026-08-13'
+- type: amended_by
+  target: pt:dre:1203683810:por
+  label: Altera Artigo 14.º; Altera Artigo 59.º
+  source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2026-1203683810
+  date: '2026-12-10'
 - type: cites
   target: celex:31995R2988
   label: null
@@ -317,18 +328,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:48:54Z'
+  checked_at: '2026-12-20T10:10:01Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 5/2023
-
-Decreto-Lei n.º 5/2023
-
-de 25 de janeiro
-
-Sumário: Estabelece o modelo de governação dos fundos europeus para o período de programação 2021-2027.
 
 Portugal conheceu, nas últimas décadas, avanços significativos na melhoria da qualidade de vida dos portugueses, para os quais muito contribuíram os fundos europeus e, em particular, os fundos da Política de Coesão. Muitos dos progressos registados, na coesão social, na saúde, na educação, na cultura, e na qualificação dos recursos humanos, na transformação do tecido económico, no acesso, disponibilidade e qualidade das infraestruturas e equipamentos coletivos, na valorização do património e na qualificação do espaço público, e também na sustentabilidade ambiental, resultaram da mobilização destes recursos, num quadro de políticas públicas direcionadas para o crescimento económico inclusivo, para o emprego de qualidade e para a transformação estrutural do País.
 
@@ -704,9 +709,19 @@ b) No programa de assistência técnica e nos programas regionais de Lisboa e do
 
 11 - Os secretários técnicos, sem prejuízo do disposto no número anterior, são equiparados a cargos de direção intermédia de 1.º grau e, para efeitos remuneratórios, equiparados a cargos de direção superior de 2.º grau.
 
-12 - O secretariado técnico funciona sob a responsabilidade da comissão diretiva dos programas, ou, no caso do Programa Mar, sob responsabilidade do respetivo gestor.
+12 - Os coordenadores de equipas de projeto dos secretariados técnicos podem, dentro dos limites fixados na resolução do Conselho de Ministros referida no n.º 1 do artigo 13.º, e para efeitos remuneratórios e nos termos definidos por deliberação da respetiva comissão diretiva:
 
-13 - Na organização e no funcionamento das autoridades de gestão deve ser especialmente assegurada a prevenção de eventuais conflitos de interesse, bem como o respeito pelas regras relativas à acumulação de funções, tendo designadamente em conta as disposições do Código do Procedimento Administrativo.
+a) Ser equiparados a cargos de direção intermédia de 1.º grau;
+
+b) Ser definida uma percentagem da remuneração base e das despesas de representação do cargo de direção superior de 2.º grau; ou
+
+c) Ser posicionados em nível remuneratório da tabela de remuneração única.
+
+13 - O secretariado técnico funciona sob a responsabilidade da comissão diretiva dos programas, ou, no caso do Programa Mar, sob responsabilidade do respetivo gestor.
+
+14 - Na organização e no funcionamento das autoridades de gestão deve ser especialmente assegurada a prevenção de eventuais conflitos de interesse, bem como o respeito pelas regras relativas à acumulação de funções, tendo designadamente em conta as disposições do Código do Procedimento Administrativo.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 226-A/2026 - Diário da República n.º 238/2026, Suplemento, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2026-1203683810), em vigor a partir de 2026-12-11, com efeitos a partir de 2023-02-10.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 39/2024 - Diário da República n.º 109/2024, Série I de 2024-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2024-868097436), em vigor a partir de 2024-06-07
 
@@ -1817,6 +1832,8 @@ c) Secretariado técnico.
 12 - Aplica-se à organização e funcionamento da autoridade de gestão PEPAC o estabelecido no n.º 13 do artigo 14.º
 
 13 - Dos atos praticados pela autoridade de gestão PEPAC no continente não cabe recurso administrativo.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 226-A/2026 - Diário da República n.º 238/2026, Suplemento, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2026-1203683810), em vigor a partir de 2026-12-11, com efeitos a partir de 2023-02-10.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 40/2026 - Diário da República n.º 31/2026, Série I de 2026-02-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2026-1049254412), em vigor a partir de 2026-02-18
 

@@ -1,0 +1,43 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:888363991:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/despacho/2024-1196213175",
+ "dre_path": "/dr/detalhe/despacho/11071-2024-888363991",
+ "source_lastmod": "2026-11-18",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1196214575",
+    "1196213575"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1196214575": {
+   "fragment_id": "1196213275",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 865/2024/2 - Diário da República n.º 202/2024, Série II de 2024-10-17](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/865-2024-891174393), com efeitos a partir de 2024-09-20."
+   ],
+   "markdown": "Por despacho de Sua Excelência a Ministra da Administração Interna, de 07/08/2024, são concedidas as Medalhas de Mérito de Segurança Pública de 3.ª Classe, nos termos dos artigos 13.º, 16.º, 17.º e 18.º do Decreto-Lei n.º 177/82, de 12 de maio aos seguintes elementos, da Polícia de Segurança Pública:\n\nCarlos Manuel da Silva Marques, Chefe Coordenador M/136428\n\nCarlos Vítor Amaro Caetano, Chefe Coordenador M/137110\n\nManuel Joaquim Mata Magrinho, Chefe Coordenador M/136672\n\nPaulo Telmo Fernandes, Chefe Coordenador M/136644\n\nJoão Manuel Pires Alturas, Chefe Principal M/141416\n\nJosé Adriano Sequeira Ameixa, Chefe Principal M/139159\n\nJosé Alberto Ruivo Paulino, Chefe Principal M/139707\n\nManuel Hilário dos Santos Franco, Chefe Principal M/139647\n\nSérgio António Silva Rosa, Chefe Principal M/140587\n\nÁlvaro Manuel Ferreira Gouveia, Chefe M/136883\n\nNuno Mateus Dias Lima, Chefe M/142436\n\nRui Jorge Tomé Fernandes, Chefe M/143038\n\n> Retificado pelo/a [Declaração de Retificação n.º 865/2024/2 - Diário da República n.º 202/2024, Série II de 2024-10-17](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/865-2024-891174393), com efeitos a partir de 2024-09-20."
+  },
+  "1196213575": {
+   "fragment_id": "1196213475",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "16 de setembro de 2024. - O Secretário-Geral, Marcelo Mendonça de Carvalho.\n\n318123323"
+  }
+ },
+ "unavailable_dates": [
+  "2024-09-20"
+ ]
+}

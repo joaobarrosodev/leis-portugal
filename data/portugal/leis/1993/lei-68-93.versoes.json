@@ -316,8 +316,10 @@
    "type": 15,
    "heading": "Diploma — Lei dos Baldios",
    "in_force_from": "2017-08-22",
-   "changed_by": [],
-   "markdown": "A Assembleia da República decreta, nos termos dos artigos 164.º, alínea d), e 169.º, n.º 3, da Constituição, o seguinte:"
+   "changed_by": [
+    "Revogado pelo/a Artigo 58.º do/a [Lei n.º 75/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/75-2017-108010871), em vigor a partir de 2017-08-22"
+   ],
+   "markdown": "A Assembleia da República decreta, nos termos dos artigos 164.º, alínea d), e 169.º, n.º 3, da Constituição, o seguinte:\n\n> Revogado pelo/a Artigo 58.º do/a [Lei n.º 75/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/75-2017-108010871), em vigor a partir de 2017-08-22"
   },
   "48997475": {
    "fragment_id": "35841475",
@@ -1564,5 +1566,12 @@
    ],
    "markdown": "Aprovada em 29 de Junho de 1993.\n\nO Presidente da Assembleia da República, António Moreira Barbosa de Melo.\n\nPromulgada em 28 de Julho de 1993.\n\nPublique-se.\n\nO Presidente da República, MÁRIO SOARES.\n\nReferendada em 3 de Agosto de 1993.\n\nPelo Primeiro-Ministro, Joaquim Fernando Nogueira, Ministro da Presidência.\n\n> Revogado pelo/a Artigo 58.º do/a [Lei n.º 75/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/75-2017-108010871), em vigor a partir de 2017-08-22"
   }
- }
+ },
+ "suspect_dates": [
+  {
+   "act": "Declaração de Retificação n.º 46/2014",
+   "date": "2014-10-02",
+   "published": "2014-10-29"
+  }
+ ]
 }

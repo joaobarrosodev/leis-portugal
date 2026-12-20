@@ -39,10 +39,20 @@ legal_status: in_force
 notes: []
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: resolucao-conselho-ministros-191-2025.versoes.json
+  count: 1
+  source_lastmod: '2026-11-25'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/resolconsmin/191/2025/12/11/p/dre/pt/html
@@ -55,20 +65,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/191-2025-976310894
   metadata_url: https://data.dre.pt/eli/resolconsmin/191/2025/12/11/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/191-2025-976310894
-  consolidated_url: null
-  retrieved_at: '2026-10-23T13:36:45Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/resolucao-conselho-ministros/2025-976407130
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/resolucao-conselho-ministros/2025-976407130
+  retrieved_at: '2026-12-20T10:04:19Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-11-25T00:00:00Z'
 integrity:
-  source_sha256: 97b5b8dd808790347562e79acea1f17a6f1b69c5cb70a34670e5b37349e1c75b
+  source_sha256: 7935480b10355045d8a5bce10382693c4f925ea8d622f53bcda3859acc9cd80e
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T13:36:45Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:04:19Z'
+  notes: 1 versão(ões); histórico completo em resolucao-conselho-ministros-191-2025.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -107,13 +118,13 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T13:36:45Z'
+  checked_at: '2026-12-20T10:04:19Z'
   warnings: []
   errors: []
 ---
@@ -146,35 +157,33 @@ Nestes termos, perante a evidência da necessidade de modernização da totalida
 
 Assim:
 
-Nos termos do n.º 5 do artigo 1.º, do n.º 1 do artigo 2.º, do n.º 2 do artigo 8.º e do n.º 2 do artigo 10.º da [Lei Orgânica n.º 1/2023](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2023-219991254), de 17 de agosto, da alínea c) do n.º 3 do artigo 17.º e do n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, na sua redação atual, da alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, na sua redação atual, dos artigos 44.º a 47.º do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
+Nos termos do n.º 5 do artigo 1.º, do n.º 1 do artigo 2.º, do n.º 2 do artigo 8.º e do n.º 2 do artigo 10.º da Lei Orgânica n.º 1/2023, de 17 de agosto, da alínea c) do n.º 3 do artigo 17.º e do n.º 1 do artigo 22.º do Decreto-Lei n.º 197/99, de 8 de junho, na sua redação atual, da alínea a) do n.º 1 do artigo 6.º da Lei n.º 8/2012, de 21 de fevereiro, na sua redação atual, dos artigos 44.º a 47.º do Código do Procedimento Administrativo, aprovado em anexo ao Decreto-Lei n.º 4/2015, de 7 de janeiro, e da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Autorizar o Exército a assumir os encargos orçamentais plurianuais e a realizar a despesa com a aquisição do serviço de Mid-Life Upgrade do sistema de armas Viaturas Blindadas de Rodas PANDUR II 8 × 8 (MLU SA VBR PANDUR II 8 × 8), até ao montante máximo global de € 283 406 300,00, ao que acresce o imposto sobre o valor acrescentado (IVA) à taxa legal em vigor, com financiamento nas verbas da Lei de Programação Militar, com inscrição orçamental no Exército, na Capacidade «Forças Médias», no Projeto «Plataformas de Combate Médias».
+1 - Autorizar o Exército a assumir o encargo plurianual e a realizar a respetiva despesa com a aquisição do serviço de Mid-Life Upgrade do sistema de armas Viaturas Blindadas de Rodas PANDUR II 8×8 (MLU SA VBR PANDUR II 8×8), abrangendo a modernização de até 65 viaturas, bem como com a participação nacional nos custos de desenvolvimento da variante PANDUR EVO 8×8 Crossbow, até ao montante máximo global de 283 406 300,00 €, ao qual acresce o imposto sobre o valor acrescentado (IVA) à taxa legal em vigor, com financiamento nas verbas da Lei de Programação Militar, com inscrição orçamental no Exército, na Capacidade «Forças Médias», no Projeto «Plataformas de Combate Médias».
 
 2 - Fixar, sem prejuízo do disposto no n.º 3, que os encargos orçamentais resultantes da aquisição referida no número anterior não podem exceder, em cada ano económico, os seguintes montantes, aos quais acresce o IVA à taxa legal em vigor:
 
-a) 2025 - € 92 434 146,00;
+a) 2026 - 92 434 146,00 €;
 
-b) 2026 - € 17 284 434,00;
+b) 2027 - 29 305 100,00 €;
 
-c) 2027 - € 12 020 666,00;
+c) 2028 - € 12 020 666,00;
 
-d) 2028 - € 14 198 986,00;
+d) 2029 - € 14 198 986,00;
 
-e) 2029 - € 17 390 054,00;
+e) 2030 - € 17 390 054,00;
 
-f) 2030 - € 21 903 831,00;
+f) 2031 - € 21 903 831,00;
 
-g) 2031 - € 52 849 497,00;
+g) 2032 - € 52 849 497,00;
 
-h) 2032 - € 46 549 095,00;
-
-i) 2033 - € 8 775 591,00.
+h) 2033 - € 46 549 095,00.
 
 3 - Estabelecer que os montantes fixados no número anterior, para cada ano económico, são acrescidos do saldo apurado no ano que o antecede.
 
-4 - Estabelecer que os encargos financeiros decorrentes da presente resolução são satisfeitos por verbas inscritas, no ano de 2025, nas fontes de financiamento 311 - receitas de impostos e 313 - transição de saldos de receitas de impostos, e a inscrever, nos anos de 2026 e seguintes, nas fontes de financiamento 311 - receitas de impostos e 513 - receitas próprias do Orçamento do Exército.
+4 - Estabelecer que os encargos financeiros decorrentes da presente resolução são satisfeitos por verbas inscritas no orçamento do Exército, no ano de 2026, na fonte de financiamento 313 - Saldos de receitas de Impostos não afetas a projetos cofinanciados, e a inscrever, no orçamento do Exército, nos anos de 2027 e seguintes, nas fontes de financiamento 311 - Receitas de impostos não afetas a projetos cofinanciados e 513 - Receitas próprias do ano - Com outras origens, não havendo, para esse efeito, qualquer reforço orçamental com recurso à dotação provisional ou outras dotações centralizadas do Ministério das Finanças, nem com recurso ao capítulo 60 gerido pela Entidade do Tesouro e Finanças, durante a execução orçamental, nem reforço do plafond.
 
-5 - Autorizar que, no âmbito da contratação a efetuar para a aquisição referida no n.º 1, seja incluída no contrato referência à eventual extensão da execução do programa MLU SA VBR PANDUR II 8 × 8 à totalidade de viaturas da frota, desde que expressamente condicionada a prévia autorização de despesa a conferir pelo Conselho de Ministros.
+5 - Autorizar que, no âmbito da contratação a efetuar para a aquisição referida no n.º 1, sejam incluídas, no contrato, referência à eventual extensão da execução do programa MLU SA VBR PANDUR II 8×8 à totalidade de viaturas da frota, bem como uma opção relativa à futura aquisição de viaturas PANDUR na variante EVO 8×8 Crossbow, desde que expressamente condicionadas a prévia autorização de despesa a conferir pelo Conselho de Ministros.
 
 6 - Delegar, com faculdade de subdelegação, no membro do Governo responsável pela área da Defesa Nacional os poderes para a prática de todos os atos a realizar no âmbito da presente resolução, incluindo os poderes para constituição de uma missão de acompanhamento e fiscalização do Programa MLU do SA VBR PANDUR II 8 × 8.
 
@@ -182,6 +191,6 @@ i) 2033 - € 8 775 591,00.
 
 8 - Estabelecer que a presente resolução entra em vigor no dia seguinte ao da sua publicação.
 
-Presidência do Conselho de Ministros, 28 de novembro de 2025. - O Primeiro-Ministro, Luís Montenegro.
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 230/2026 - Diário da República n.º 229/2026, Série I de 2026-11-25](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/230-2026-1197651245), com efeitos a partir de 2026-11-19.
 
-119858767
+Presidência do Conselho de Ministros, 28 de novembro de 2025. - O Primeiro-Ministro, Luís Montenegro.

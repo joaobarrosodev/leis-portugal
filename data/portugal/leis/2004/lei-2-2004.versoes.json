@@ -675,7 +675,8 @@
     "48832275",
     "51465875",
     "51465975"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -684,8 +685,14 @@
    "type": 15,
    "heading": "Diploma — Aprova o estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado",
    "in_force_from": "2013-08-30",
-   "changed_by": [],
-   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, para valer como lei geral da República, o seguinte:"
+   "changed_by": [
+    "Alterado pelo/a Artigo 12.º do/a [Lei n.º 68/2013 - Diário da República n.º 166/2013, Série I de 2013-08-29](https://diariodarepublica.pt/dr/detalhe/lei/68-2013-499502), em vigor a partir de 2013-08-30",
+    "Alterado pelo/a Artigo 8.º do/a [Lei n.º 64/2011 - Diário da República n.º 244/2011, Série I de 2011-12-22](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), em vigor a partir de 2011-12-23",
+    "Alterado pelo/a Artigo 176.º do/a [Lei n.º 3-B/2010 - Diário da República n.º 82/2010, Suplemento n.º 1, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), em vigor a partir de 2010-04-29",
+    "Alterado pelo/a Artigo 174.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, Suplemento n.º 1, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01",
+    "Alterado pelo/a [Lei n.º 51/2005 - Diário da República n.º 166/2005, Série I-A de 2005-08-30](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), em vigor a partir de 2005-09-04"
+   ],
+   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, para valer como lei geral da República, o seguinte:\n\n> Alterado pelo/a Artigo 12.º do/a [Lei n.º 68/2013 - Diário da República n.º 166/2013, Série I de 2013-08-29](https://diariodarepublica.pt/dr/detalhe/lei/68-2013-499502), em vigor a partir de 2013-08-30\n\n> Alterado pelo/a Artigo 8.º do/a [Lei n.º 64/2011 - Diário da República n.º 244/2011, Série I de 2011-12-22](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), em vigor a partir de 2011-12-23\n\n> Alterado pelo/a Artigo 176.º do/a [Lei n.º 3-B/2010 - Diário da República n.º 82/2010, Suplemento n.º 1, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), em vigor a partir de 2010-04-29\n\n> Alterado pelo/a Artigo 174.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, Suplemento n.º 1, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01\n\n> Alterado pelo/a [Lei n.º 51/2005 - Diário da República n.º 166/2005, Série I-A de 2005-08-30](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), em vigor a partir de 2005-09-04"
   },
   "48826275": {
    "fragment_id": "35809275",
@@ -1549,11 +1556,11 @@
    "heading": "Diploma — Aprova o estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado",
    "in_force_from": "2010-04-29",
    "changed_by": [
-    "Alterado pelo/a [Lei n.º 51/2005 - Diário da República n.º 166/2005, Série I-A de 2005-08-30](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), em vigor a partir de 2005-09-04",
+    "Alterado pelo/a Artigo 176.º do/a [Lei n.º 3-B/2010 - Diário da República n.º 82/2010, Suplemento n.º 1, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), em vigor a partir de 2010-04-29",
     "Alterado pelo/a Artigo 174.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, Suplemento n.º 1, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01",
-    "Alterado pelo/a Artigo 176.º do/a [Lei n.º 3-B/2010 - Diário da República n.º 82/2010, Suplemento n.º 1, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), em vigor a partir de 2010-04-29"
+    "Alterado pelo/a [Lei n.º 51/2005 - Diário da República n.º 166/2005, Série I-A de 2005-08-30](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), em vigor a partir de 2005-09-04"
    ],
-   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, para valer como lei geral da República, o seguinte:\n\n> Alterado pelo/a [Lei n.º 51/2005 - Diário da República n.º 166/2005, Série I-A de 2005-08-30](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), em vigor a partir de 2005-09-04\n\n> Alterado pelo/a Artigo 174.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, Suplemento n.º 1, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01\n\n> Alterado pelo/a Artigo 176.º do/a [Lei n.º 3-B/2010 - Diário da República n.º 82/2010, Suplemento n.º 1, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), em vigor a partir de 2010-04-29"
+   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, para valer como lei geral da República, o seguinte:\n\n> Alterado pelo/a Artigo 176.º do/a [Lei n.º 3-B/2010 - Diário da República n.º 82/2010, Suplemento n.º 1, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), em vigor a partir de 2010-04-29\n\n> Alterado pelo/a Artigo 174.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, Suplemento n.º 1, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01\n\n> Alterado pelo/a [Lei n.º 51/2005 - Diário da República n.º 166/2005, Série I-A de 2005-08-30](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), em vigor a partir de 2005-09-04"
   },
   "51467475": {
    "fragment_id": "38955375",

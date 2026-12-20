@@ -97,18 +97,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/324/2015/p/cons/20250421/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2015-105340342
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2015-105340342
-  retrieved_at: '2026-10-22T11:40:46Z'
+  retrieved_at: '2026-12-20T10:20:20Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: b619b74358846df7c6a32badfc52a042d9b36b0a3915a8b510d059a29b782720
+  source_sha256: ca0edc03a5918ab8d1a9daa3a9ff0424135e233675555bdf9b18ab4f7e5e31aa
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:40:46Z'
+  generated_at: '2026-12-20T10:20:20Z'
   notes: 4 versão(ões); histórico completo em portaria-324-2015.versoes.json.
 reuse:
   status: permitted
@@ -156,16 +156,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:40:46Z'
+  checked_at: '2026-12-20T10:20:20Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 324/2015
-
-Portaria n.º 324/2015
-
-de 1 de outubro
 
 Os objetivos da Parceria Europeia para a Inovação para a Produtividade e Sustentabilidade Agrícolas, adiante designada PEI AGRI estão consignados no artigo 55.º do Regulamento (UE) n.º 1305/2013, do Parlamento Europeu e do Conselho, de 17 de dezembro.
 

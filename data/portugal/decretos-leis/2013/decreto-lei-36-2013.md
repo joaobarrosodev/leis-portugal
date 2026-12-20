@@ -38,10 +38,20 @@ legal_status: in_force
 notes: []
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: decreto-lei-36-2013.versoes.json
+  count: 1
+  source_lastmod: '2026-12-16'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/36/2013/03/11/p/dre/pt/html
@@ -54,20 +64,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2013-258755
   metadata_url: https://data.dre.pt/eli/dec-lei/36/2013/03/11/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2013-258755
-  consolidated_url: null
-  retrieved_at: '2026-10-23T03:22:03Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-34581575
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-34581575
+  retrieved_at: '2026-12-20T10:10:09Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-12-16T00:00:00Z'
 integrity:
-  source_sha256: bbbd6106ac1ecb57aa1b06514a3c3a7c92c8b33406d5469edbd7c792b61e2a02
+  source_sha256: c7b2c3d5257d339e97df8a2a967dd27c299f1dc4c8d281e1728efbab383625d7
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T03:22:03Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:10:09Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-36-2013.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -173,41 +184,21 @@ relationships:
   date: '2014-06-20'
 article_structure:
   article_count: 80
-  section_count: 11
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 12
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:22:03Z'
+  checked_at: '2026-12-20T10:10:09Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 36/2013
 
-de 11 de março
-
-O presente diploma estabelece as disposições necessárias à execução do Orçamento do Estado para 2013, aprovado pela Lei n.º 66-B/2012, de 31 de dezembro.
-
-Trata-se de diploma que reforça a necessidade de garantir um efetivo e rigoroso controlo da execução orçamental, pois dele depende a boa aplicação da política definida no Orçamento do Estado para 2013, a inversão do ciclo orçamental e o cumprimento das metas orçamentais do Programa de Assistência Económica e Financeira.
-
-Importa destacar que, no âmbito do dever de informação, continua a estabelecer-se a obrigatoriedade de disponibilização pelos serviços e organismos de um conjunto substancial de elementos informativos, de modo a permitir a permanente verificação do cumprimento dos objetivos da execução orçamental para 2013.
-
-Deve também destacar-se a importância da utilização intensiva das tecnologias de informação e comunicação nos procedimentos de informação relativos ao controlo da execução orçamental.
-
-Prevê-se ainda, de uma forma expressa, uma plena coordenação de gestão de disponibilidades e aplicações financeiras a efetuar pela segurança social na Agência de Gestão da Tesouraria e da Dívida Pública - IGCP, E.P.E.
-
-Foram ouvidos os órgãos de governo próprio das Regiões Autónomas e a Associação Nacional de Municípios Portugueses.
-
-Foi promovida a audição da Associação Nacional de Freguesias.
-
-Assim:
-
-Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
-
-### CAPÍTULO I — Disposições iniciais
+### Capítulo I — Disposições iniciais
 
 ###### Artigo 1.º — Objeto
 
@@ -229,9 +220,9 @@ b) À retenção de montante igual ao da infração até ao limite de um duodéc
 
 2 - Os montantes a que se refere o número anterior são repostos no mês seguinte ao da correção da infração.
 
-### CAPÍTULO II — Disciplina orçamental
+### Capítulo II — Disciplina orçamental
 
-#### SECÇÃO I — Administração Central do Estado
+#### Secção I — Administração Central do Estado
 
 ###### Artigo 4.º — Cativações
 
@@ -403,9 +394,7 @@ c) A SCML.
 
 7 - Até 30 de junho de 2013, deve a Caixa Geral de Aposentações, I.P. (CGA, I.P.) criar as condições para dar cumprimento ao princípio da unidade de tesouraria.
 
-###### Artigo 15.º
-
-Cartão «Tesouro Português»
+###### Artigo 15.º — Cartão «Tesouro Português»
 
 1 - Os pagamentos que sejam efetuados por meios eletrónicos ou através de cartão de crédito, pelas entidades sujeitas ao princípio da unidade de tesouraria, só podem ser realizados mediante a utilização do cartão «Tesouro Português».
 
@@ -539,9 +528,7 @@ b) Por ocorrência das eventualidades previstas no artigo 13.º da Lei n.º 4/20
 
 Assumem as competências de serviços processadores, durante o ano de 2013, os gabinetes de gestão financeira, as secretarias-gerais e outros departamentos ou serviços que, através do sistema de informação contabilística, procedam a transferências para serviços e fundos autónomos, ou a transferência de verbas, por classificação económica, para serviços integrados.
 
-###### Artigo 23.º
-
-Entregas relativas aos descontos para a Assistência na Doença aos Servidores do Estado e para a Caixa Geral de Aposentações, I.P.
+###### Artigo 23.º — Entregas relativas aos descontos para a Assistência na Doença aos Servidores do Estado e para a Caixa Geral de Aposentações, I.P.
 
 As entregas relativas a retenções destinadas à ADSE e à CGA, I.P., são efetuadas através do Documento Único de Cobrança (DUC).
 
@@ -695,7 +682,7 @@ Mediante autorização dos membros do Governo responsáveis pelas áreas das fin
 
 O regime previsto no artigo 39.º do Decreto-Lei n.º 32/2012, de 13 de fevereiro, alterado pela Lei n.º 64/2012, de 20 de dezembro, mantém-se em vigor pelo prazo máximo de 270 dias a contar da data de entrada em vigor do presente diploma.
 
-#### SECÇÃO II — Disposições específicas
+#### Secção II — Disposições específicas
 
 ###### Artigo 38.º — Gestão financeira do Programa de Representação Externa
 
@@ -781,7 +768,7 @@ No âmbito da execução do orçamento de investimento do Ministério da Saúde,
 
 4 - Até à entrada em vigor do diploma que procede à externalização da gestão dos portos de pesca e marinas de recreio, fica a DGRM autorizada, no âmbito do orçamento de investimento, a executar financeiramente os projetos em curso considerados estratégicos para a política do mar.
 
-### CAPÍTULO III — Execução do orçamento da segurança social
+### Capítulo III — Execução do orçamento da segurança social
 
 ###### Artigo 44.º — Execução do orçamento da segurança social
 
@@ -877,7 +864,7 @@ A assunção de encargos com ações de cooperação externa, com suporte em dot
 
 2 - Às despesas com contratos de seguros relativos a imóveis da carteira do FEFSS não se aplica o disposto no artigo 19.º do Decreto-Lei n.º 197/99, de 8 de junho, alterado pelos Decretos-Leis n.os 245/2003, de 7 de outubro, 1/2005, de 4 de janeiro, 43/2005, de 22 de fevereiro, 18/2008, de 29 de janeiro, 40/2011, de 22 de março, e pela Resolução da Assembleia da República n.º 86/2011, de 11 de abril, sendo a respetiva autorização da competência do membro do Governo responsável pela área da segurança social, ainda que com possibilidade de delegação de competências.
 
-### CAPÍTULO IV — Administração regional e local
+### Capítulo IV — Administração regional e local
 
 ###### Artigo 54.º — Limites de endividamento
 
@@ -903,7 +890,7 @@ Na ausência de deliberação ou de comunicação por parte do município, de ac
 
 3 - Os municípios são a entidade responsável por receber dos serviços municipalizados e das empresas municipais os montantes que lhes competem e entregá-los ao SNS.
 
-### CAPÍTULO V — Prestação de informação
+### Capítulo V — Prestação de informação
 
 ###### Artigo 57.º — Informação sobre fundos disponíveis, compromissos, contas a pagar e pagamentos em atraso
 
@@ -935,7 +922,7 @@ a) Do relatório da execução orçamental, elaborado pelo competente órgão fi
 
 b) Da previsão da execução orçamental para o conjunto do ano, incluindo a previsão de despesas de anos anteriores a suportar, e, no caso das entidades públicas reclassificadas, o balanço e a demonstração de resultados previsionais do ano em curso;
 
-c) Da situação da dívida e dos ativos expressos em títulos da dívida emitidos pelas administrações públicas, avaliados ao valor nominal de acordo com o Regulamento (CE) n.º [3605/93](https://data.europa.eu/eli/reg/1993/3605/oj?locale=pt), do Conselho, de 22 de novembro de 1993.
+c) Da situação da dívida e dos ativos expressos em títulos da dívida emitidos pelas administrações públicas, avaliados ao valor nominal de acordo com o Regulamento (CE) n.º 3605/93, do Conselho, de 22 de novembro de 1993.
 
 4 - Até 15 de março de 2013, as entidades referidas no n.º 1 procedem à prestação de contas do exercício de 2012, acompanhadas de informação detalhada, nos termos definidos pela DGO, relativa ao rácio de autofinanciamento, definido nos termos do artigo 6.º da Lei n.º 8/90, de 20 de fevereiro, e ao cumprimento da regra do equilíbrio, estabelecida no artigo 25.º da Lei de Enquadramento Orçamental, aprovada pela Lei n.º 91/2001, de 20 de agosto, alterada pela Lei Orgânica n.º 2/2002, de 28 de agosto, e pelas Leis n.os 23/2003, de 2 de julho, 48/2004, de 24 de agosto, 48/2010, de 19 de outubro, 22/2011, de 20 de maio, e 52/2011, de 13 de outubro, relativamente aos anos de 2011 e 2012.
 
@@ -979,9 +966,7 @@ f) A informação prevista no n.º 5 do artigo 68.º da Lei n.º 66-B/2012, de 3
 
 2 - As Regiões Autónomas prestam, ainda, a informação de carácter financeiro que seja solicitada pela DGO, necessária à análise do impacto das contas das administrações regionais no saldo das administrações públicas.
 
-###### Artigo 61.º
-
-Informação a prestar pelas autarquias locais, empresas do setor empresarial local e restantes entidades integradas no subsetor da administração local em contas nacionais
+###### Artigo 61.º — Informação a prestar pelas autarquias locais, empresas do setor empresarial local e restantes entidades integradas no subsetor da administração local em contas nacionais
 
 1 - Os municípios prestam a seguinte informação à DGAL, através do SIIAL:
 
@@ -1013,9 +998,9 @@ c) A execução orçamental trimestral especificada pela classificação económ
 
 d) A previsão da execução orçamental anual, até ao final do mês seguinte ao fim do trimestre;
 
-e) Os dados referentes à situação da dívida e dos ativos expressos em títulos de dívida emitidos pelas administrações públicas, de acordo com o Regulamento (CE) n.º [3605/93](https://data.europa.eu/eli/reg/1993/3605/oj?locale=pt), do Conselho, de 22 de novembro de 1993, até 31 de janeiro e 31 de julho;
+e) Os dados referentes à situação da dívida e dos ativos expressos em títulos de dívida emitidos pelas administrações públicas, de acordo com o Regulamento (CE) n.º 3605/93, do Conselho, de 22 de novembro de 1993, até 31 de janeiro e 31 de julho;
 
-f) A dívida contraída e os ativos expressos em títulos de dívida emitidos pelas administrações públicas, em cumprimento do Regulamento (CE) n.º [1222/2004](https://data.europa.eu/eli/reg/2004/1222/oj?locale=pt), do Conselho, de 28 de junho de 2004, até ao final do mês seguinte ao fim do trimestre.
+f) A dívida contraída e os ativos expressos em títulos de dívida emitidos pelas administrações públicas, em cumprimento do Regulamento (CE) n.º 1222/2004, do Conselho, de 28 de junho de 2004, até ao final do mês seguinte ao fim do trimestre.
 
 ###### Artigo 63.º — Dotações orçamentais
 
@@ -1047,7 +1032,7 @@ b) Não tramitação de quaisquer processos que sejam dirigidos à DGO pela enti
 
 3 - Os montantes a que se refere a alínea a) do n.º 1 são repostos no mês seguinte, após a prestação da informação cujo incumprimento determinou a sua retenção.
 
-### CAPÍTULO VI — Consolidação orçamental
+### Capítulo VI — Consolidação orçamental
 
 ###### Artigo 66.º — Combate à fraude e à evasão fiscais
 
@@ -1073,7 +1058,7 @@ O regime previsto no artigo 247.º da Lei n.º 66-B/2012, de 31 de dezembro, é 
 
 2 - As operações a que se refere o número anterior devem ser regularizadas aquando da venda das mercadorias ou do reembolso europeu, sempre que aplicável.
 
-### CAPÍTULO VII — Alterações legislativas
+### Capítulo VII — Alterações legislativas
 
 ###### Artigo 69.º — Alteração ao Decreto-Lei n.º 137/2010, de 28 de dezembro
 
@@ -1091,7 +1076,7 @@ O artigo 6.º do Decreto-Lei n.º 137/2010, de 28 de dezembro, alterado pela Lei
 
 a) Artigo 8.º do Decreto-Lei n.º 117/2009, de 18 de maio, alterado pelo Decreto-Lei n.º 14/2012, de 20 de janeiro, no que respeita às equipas de vigilância às escolas;
 
-b) Decreto-Lei n.º 145/2007, de 27 de abril, no que se refere aos pilotos, controladores de tráfego aéreo, técnicos de manutenção aeronáutica, investigadores de acidentes na aviação civil e outro pessoal aeronáutico especializado, aposentado, reformado ou reservista, contratado ou nomeado;
+b) Decreto-Lei n.º 145/2007, de 27 de abril, e n.º 80/2012, de 27 de março, no que se refere aos pilotos, controladores de tráfego aéreo, técnicos de manutenção aeronáutica, investigadores de acidentes na aviação civil e outro pessoal aeronáutico especializado, aposentado, reformado ou reservista, contratado ou nomeado;
 
 c) Decreto-Lei n.º 89/2010, de 21 de julho, durante o período da sua vigência, que permite aos sujeitos por ele abrangidos cumular a pensão com uma terça parte da remuneração base que competir às funções exercidas ou, quando lhes seja mais favorável, cumular a remuneração base que competir a tais funções com uma terça parte da pensão que lhes seja devida.
 
@@ -1100,6 +1085,8 @@ c) Decreto-Lei n.º 89/2010, de 21 de julho, durante o período da sua vigência
 5 - [...].
 
 6 - [...].»
+
+> Retificado pelo/a [Declaração de Retificação n.º 25/2013 - Diário da República n.º 90/2013, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/25-2013-261162), com efeitos a partir de 2013-03-12.
 
 ###### Artigo 70.º — Aditamento ao Decreto-Lei n.º 100/99, de 31 de março
 
@@ -1131,11 +1118,9 @@ O artigo 6.º do Decreto-Lei n.º 280/2007, de 7 de agosto, alterado pelas Leis 
 
 2 - É consignada à Direção-Geral do Tesouro e Finanças 5% da receita proveniente de operações imobiliárias realizadas sobre imóveis do Estado ou de institutos públicos».
 
-### CAPÍTULO VIII — Modelo experimental da gestão orçamental no Ministério da Administração Interna
+### Capítulo VIII — Modelo experimental da gestão orçamental no Ministério da Administração Interna
 
-###### Artigo 72.º
-
-Programa Orçamental «Segurança Interna»
+###### Artigo 72.º — Programa Orçamental «Segurança Interna»
 
 Durante o ano de 2013, e com caráter experimental, à gestão do Programa Orçamental «Segurança Interna», aplicam-se, sem prejuízo do disposto no presente diploma e demais legislação, as normas previstas no presente capítulo.
 
@@ -1161,7 +1146,7 @@ e) Colaborar com a DGO nos trabalhos de encerramento da Conta Geral do Estado.
 
 3 - Em função da apreciação efetuada nos termos do número anterior, podem as competências previstas no artigo anterior ser cometidas à DGO, mediante despacho a proferir para o efeito pelo membro do Governo responsável pela área das finanças.
 
-### CAPÍTULO IX — Disposições finais
+### Capítulo IX — Disposições finais
 
 ###### Artigo 75.º — Estratégia de financiamento
 
@@ -1207,8 +1192,8 @@ Referendado em 8 de março de 2013.
 
 O Primeiro-Ministro, Pedro Passos Coelho.
 
-## ANEXO — (a que se refere o n.º 1 do artigo 56.º)
+## Anexo — (a que se refere o n.º 1 do artigo 56.º)
 
 Transferências das entidades municipais para o SNS
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2013/03/04900/0129401318.pdf)
+(ver documento original)

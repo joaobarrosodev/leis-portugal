@@ -1,0 +1,333 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:1148213726:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2026-1148538175",
+ "dre_path": "/dr/detalhe/decreto-lei/143-2026-1148213726",
+ "source_lastmod": "2026-07-27",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1148538375",
+    "1148538575",
+    "1148538775",
+    "1148538975",
+    "1154551475",
+    "1148539375",
+    "1148539575",
+    "1148539775",
+    "1148539975",
+    "1148540175",
+    "1148540375",
+    "1148540575",
+    "1148540775",
+    "1148540975",
+    "1154553675",
+    "1148541375",
+    "1148541575",
+    "1148541775",
+    "1148541975",
+    "1148542175",
+    "1148542375",
+    "1148542575",
+    "1148542775",
+    "1148542975",
+    "1148543175",
+    "1148543375",
+    "1148543575",
+    "1148543775",
+    "1148543975",
+    "1148544175",
+    "1148544375",
+    "1148544575",
+    "1148544775",
+    "1148544975"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1148538375": {
+   "fragment_id": "1148538275",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "O XXV Governo Constitucional assumiu como um dos seus desígnios, no âmbito de uma política que dê prioridade às pessoas, o fortalecimento do Serviço Nacional de Saúde (SNS), apostando em modelos de governação da saúde baseados na melhoria contínua da qualidade do serviço prestado. Efetivamente, o Governo considera urgente dotar o SNS de capacidade para responder melhor e mais depressa às necessidades dos cidadãos.\n\nTorna-se, por isso, fundamental implementar um conjunto de reformas organizativas necessárias para que as diversas instituições que operam na área da saúde possam cumprir de forma adequada a missão que lhes está atribuída.\n\nNeste contexto, importa dar uma maior coerência e capacidade de resposta ao Instituto Nacional de Emergência Médica, I. P. (INEM, I. P.), nas suas funções em prol dos cidadãos, considerando-se indispensável proceder à revisão da sua estrutura orgânica.\n\nPara o efeito, o novo modelo de funcionamento do INEM, I. P., agora criado, tem em consideração a avaliação efetuada pela Comissão Técnica Independente (CTI), criada com o objetivo de estudar e enquadrar as competências do INEM, I. P., com vista a apresentar uma proposta do modelo organizacional crítico deste instituto público. O relatório da CTI evidenciou limitações na articulação entre entidades, insuficiências na capacidade de comando e coordenação, constrangimentos resultantes de modelos organizativos ultrapassados ea necessidade de reforçar a autoridade técnica e a sustentabilidade financeira do INEM, I. P.\n\nNo plano da articulação institucional, a presente reforma consagra um modelo reforçado de cooperação no âmbito do Sistema Integrado de Emergência Médica (SIEM), assente numa lógica de governação integrada e de valorização das sinergias entre as entidades que integram este ecossistema. Em particular, aprofunda-se a articulação com as Unidades Locais de Saúde (ULS), designadamente no que respeita à operacionalização dos meios de emergência pré-hospitalar, promovendo soluções de gestão articulada que visam assegurar uma utilização mais eficiente dos recursos disponíveis, reforçar a coordenação operacional e garantir elevados padrões de qualidade na resposta assistencial.\n\nA revisão da orgânica do INEM, I. P., concretiza, ainda, a orientação constante do Pilar da Resiliência do PTRR - Portugal Transformação, Recuperação e Resiliência, que prevê expressamente a reforma da emergência médica.\n\nDa nova orgânica do INEM, I. P., é possível destacar a alteração da natureza jurídica para instituto público de regime especial previsto na Lei-Quadro dos Institutos Públicos, aprovada pela Lei n.º 3/2004, de 15 de janeiro, uma melhor e mais detalhada definição e caracterização das suas atribuições e da sua atividade nas diversas vertentes e áreas de atuação.\n\nA orgânica do INEM, I. P., consubstancia, assim, uma opção estrutural de reforço da capacidade institucional do Estado na área da emergência médica, visando assegurar uma governação mais eficiente, uma maior clareza na distribuição de competências e uma melhor articulação entre as funções de prestação de cuidados, regulação e planeamento. Com esta alteração criam-se as condições necessárias para uma atuação mais integrada, resiliente e orientada para o interesse público, garantindo que o INEM, I. P., dispõe dos meios organizativos adequados para responder, de forma sustentada, às atuais e futuras exigências do SIEM.\n\nAssim:\n\nAo abrigo do disposto nos n.<sup>os </sup>3 e 6 do artigo 3.º e no artigo 6.º do Decreto-Lei n.º 200/2006, de 25 de outubro, no n.º 1 do artigo 16.º da Lei n.º 3/2004, de 15 de janeiro, e nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:\n\n> Nota: [Diploma, Declaração de Retificação n.º 29/2026/1 - Diário da República n.º 143/2026, Série I de 2026-07-27](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/29-2026-1152409212) No sumário, onde se lê: «Aprova a orgânica do INEM - Autoridade Nacional de Emergência Médica, I. P.» deve ler-se: «Aprova a orgânica do INEM - Instituto Nacional de Emergência Médica, I. P.»"
+  },
+  "1148538575": {
+   "fragment_id": "1148538475",
+   "type": 1,
+   "heading": "Capítulo I — DISPOSIÇÃO GERAL",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo I — DISPOSIÇÃO GERAL"
+  },
+  "1148538775": {
+   "fragment_id": "1148538675",
+   "type": 11,
+   "heading": "Artigo 1.º — Objeto",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 1.º — Objeto\n\nO presente decreto-lei procede:\n\na) À reestruturação do Instituto Nacional de Emergência Médica, I. P., aprovado pelo Decreto-Lei n.º 34/2012, de 14 de fevereiro, alterado pela Lei n.º 82-B/2014, de 31 de dezembro, e pelos Decretos-Leis n.<sup>os </sup>19/2023, de 22 de março, e 13-A/2025, de 10 de março, e aprova a respetiva orgânica em anexo ao presente decreto-lei e do qual faz parte integrante.\n\nb) À nona alteração ao Decreto-Lei n.º 124/2011, de 29 de dezembro, que aprova a Lei Orgânica do Ministério da Saúde."
+  },
+  "1148538975": {
+   "fragment_id": "1148538875",
+   "type": 1,
+   "heading": "Capítulo II — ALTERAÇÕES LEGISLATIVAS",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo II — ALTERAÇÕES LEGISLATIVAS"
+  },
+  "1154551475": {
+   "fragment_id": "1148539075",
+   "type": 11,
+   "heading": "Artigo 2.º — Alteração ao Decreto-Lei n.º 124/2011, de 29 de dezembro",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 29/2026/1 - Diário da República n.º 143/2026, Série I de 2026-07-27](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/29-2026-1152409212), com efeitos a partir de 2026-08-01."
+   ],
+   "markdown": "###### Artigo 2.º — Alteração ao Decreto-Lei n.º 124/2011, de 29 de dezembro\n\nO artigo 16.º do Decreto-Lei n.º 124/2011, de 29 de dezembro, passa a ter a seguinte redação:\n\n«Artigo 16.º\n\nINEM - Instituto Nacional de Emergência Médica, I. P.\n\n1 - O INEM - Instituto Nacional de Emergência Médica, I. P., abreviadamente designado por INEM, I. P., tem por missão assegurar a prestação de cuidados de saúde de emergência médica aos sinistrados ou vítimas de doença súbita, bem como definir, coordenar, gerir e avaliar o funcionamento do Sistema Integrado de Emergência Médica (SIEM), garantindo uma resposta atempada, adequada e tecnicamente diferenciada, desde o local da ocorrência até à referenciação e encaminhamento para a unidade de saúde mais apropriada.\n\n2 - O INEM, I. P., prossegue, designadamente, as seguintes atribuições:\n\na) Garantir a prestação de cuidados de emergência médica em ambiente extra-hospitalar;\n\nb) Assegurar o atendimento, triagem, aconselhamento das chamadas que lhe sejam encaminhadas pelo número telefónico de emergência e acionamento dos meios de emergência médica apropriados;\n\nc) Garantir o transporte dos doentes que necessitem de cuidados hospitalares para as unidades de saúde adequadas;\n\nd) Promover, coordenar e participar no transporte inter-hospitalar do doente crítico, em articulação com as unidades de saúde envolvidas;\n\ne) Colaborar, no âmbito do Ministério da Saúde, nas atividades conducentes à definição de políticas nos domínios da emergência médica;\n\nf) Colaborar no planeamento civil de emergência de âmbito nacional e na elaboração e operacionalização de planos específicos de emergência e/ou catástrofe;\n\ng) Assegurar a representação internacional, no domínio das suas competências e atribuições específicas e promover a cooperação com as comunidades lusófonas, sem prejuízo das competências próprias do Ministério dos Negócios Estrangeiros, sob coordenação da Secretaria-Geral do Ministério da Saúde, enquanto entidade responsável pela coordenação da atividade do Ministério da Saúde no domínio das relações internacionais.\n\n3 - O INEM, I. P., é dirigido por um conselho diretivo, constituído por um presidente, um vice-presidente e dois vogais.»\n\n> Retificado pelo/a [Declaração de Retificação n.º 29/2026/1 - Diário da República n.º 143/2026, Série I de 2026-07-27](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/29-2026-1152409212), com efeitos a partir de 2026-08-01."
+  },
+  "1148539375": {
+   "fragment_id": "1148539275",
+   "type": 1,
+   "heading": "Capítulo III — DISPOSIÇÕES FINAIS",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo III — DISPOSIÇÕES FINAIS"
+  },
+  "1148539575": {
+   "fragment_id": "1148539475",
+   "type": 11,
+   "heading": "Artigo 3.º — Norma transitória",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 3.º — Norma transitória\n\n1 - Após a entrada em vigor do presente decreto-lei, o Governo promove, no prazo de 180 dias, a revisão do Decreto-Lei n.º 38/92, de 28 de março, alterado pelo Decreto-Lei n.º 24/2023, de 6 de abril.\n\n2 - Até à alteração prevista no número anterior, cabe ao INEM, I. P., o exercício das competências previstas no Decreto-Lei n.º 38/92, de 28 de março, alterado pelo Decreto-Lei n.º 24/2023, de 6 de abril.\n\n3 - As disposições constantes das alíneas m) e n) do n.º 3 do artigo 3.º do Decreto-Lei n.º 34/2012, de 14 de fevereiro, mantêm-se em vigor até à revisão do Decreto-Lei n.º 38/92, de 28 de março, alterado pelo Decreto-Lei n.º 24/2023, de 6 de abril, a que se refere o n.º 1."
+  },
+  "1148539775": {
+   "fragment_id": "1148539675",
+   "type": 11,
+   "heading": "Artigo 4.º — Avaliação da reestruturação do INEM - Instituto Nacional de Emergência Médica, I. P.",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 4.º — Avaliação da reestruturação do INEM - Instituto Nacional de Emergência Médica, I. P.\n\n1 - No prazo de três anos após a entrada em vigor do presente decreto-lei, o Governo promove uma avaliação independente do modelo de governação, financiamento e desempenho do INEM, I. P., devendo os respetivos resultados ser remetidos aos membros do Governo responsáveis pelas áreas das finanças e da saúde, bem como à Assembleia da República.\n\n2 - Para efeitos da avaliação prevista no número anterior, devem, obrigatoriamente, ser considerados os resultados da projeção financeira plurianual desenvolvida nos termos e ao abrigo do artigo 16.º do anexo ao presente decreto-lei."
+  },
+  "1148539975": {
+   "fragment_id": "1148539875",
+   "type": 11,
+   "heading": "Artigo 5.º — Norma revogatória",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 5.º — Norma revogatória\n\nÉ revogado o Decreto-Lei n.º 34/2012, de 14 de fevereiro, sem prejuízo do disposto no n.º 3 do artigo 3.º"
+  },
+  "1148540175": {
+   "fragment_id": "1148540075",
+   "type": 11,
+   "heading": "Artigo 6.º — Entrada em vigor",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 6.º — Entrada em vigor\n\nO presente decreto-lei entra em vigor no primeiro dia do mês seguinte ao da sua publicação."
+  },
+  "1148540375": {
+   "fragment_id": "1148540275",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "Visto e aprovado em Conselho de Ministros de 7 de maio de 2026. - Luís Montenegro - Joaquim Miranda Sarmento - Gonçalo Nuno da Cruz Saraiva Matias - Nuno Maria Herculano de Carvalho Pinheiro Torres - Luís António Trindade Nunes das Neves - Ana Paula Martins.\n\nPromulgado em 7 de julho de 2026.\n\nPublique-se.\n\nO Presidente da República, António José Martins Seguro.\n\nReferendado em 9 de julho de 2026.\n\nO Primeiro-Ministro, Luís Montenegro."
+  },
+  "1148540575": {
+   "fragment_id": "1148540475",
+   "type": 14,
+   "heading": "Anexo — [a que se refere a alínea a) do n.º 1 do artigo 1.º]",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "## Anexo — [a que se refere a alínea a) do n.º 1 do artigo 1.º]"
+  },
+  "1148540775": {
+   "fragment_id": "1148540675",
+   "type": 11,
+   "heading": "Artigo 1.º — Natureza",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 1.º — Natureza\n\n1 - O INEM - Instituto Nacional de Emergência Médica, I. P., abreviadamente designado por INEM, I. P., é um instituto público de regime especial, nos termos da lei, integrado na administração indireta do Estado, dotado de autonomia administrativa e financeira e património próprio.\n\n2 - O INEM, I. P., prossegue as atribuições do Ministério da Saúde, sob superintendência e tutela do respetivo ministro."
+  },
+  "1148540975": {
+   "fragment_id": "1148540875",
+   "type": 11,
+   "heading": "Artigo 2.º — Jurisdição territorial e sede",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 2.º — Jurisdição territorial e sede\n\n1 - O INEM, I. P., é um organismo central com jurisdição sobre o território de Portugal continental.\n\n2 - O INEM, I. P., tem sede em Lisboa."
+  },
+  "1154553675": {
+   "fragment_id": "1148541075",
+   "type": 11,
+   "heading": "Artigo 3.º — Missão e atribuições",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 29/2026/1 - Diário da República n.º 143/2026, Série I de 2026-07-27](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/29-2026-1152409212), com efeitos a partir de 2026-08-01."
+   ],
+   "markdown": "###### Artigo 3.º — Missão e atribuições\n\n1 - O INEM, I. P., tem por missão assegurar a prestação de cuidados de saúde de emergência médica aos sinistrados ou vítimas de doença súbita, bem como definir, coordenar, gerir e avaliar o funcionamento do Sistema Integrado de Emergência Médica (SIEM), garantindo uma resposta atempada, adequada e tecnicamente diferenciada, desde o local da ocorrência até à referenciação e encaminhamento para a unidade de saúde mais apropriada.\n\n2 - São atribuições do INEM, I. P., no âmbito da emergência médica extra-hospitalar:\n\na) Assegurar o atendimento, triagem e aconselhamento das chamadas que lhe sejam encaminhadas pelo número telefónico de emergência e acionar os meios de emergência médica apropriados;\n\nb) Garantir a prestação de cuidados de emergência médica em ambiente extra-hospitalar;\n\nc) Garantir o transporte dos doentes que necessitem de cuidados hospitalares para as unidades de saúde adequadas;\n\nd) Promover, coordenar e participar no transporte inter-hospitalar do doente crítico, em articulação com as unidades de saúde envolvidas.\n\n3 - São ainda atribuições do INEM, I. P., no âmbito do SIEM:\n\na) Definir a rede de meios de emergência médica pré-hospitalar;\n\nb) Promover a articulação com os serviços de urgência dos estabelecimentos de saúde;\n\nc) Assegurar o transporte secundário emergente;\n\nd) Garantir a resposta integrada e a correta referenciação do doente urgente ou emergente;\n\ne) Assegurar a adequação do transporte inter-hospitalar do doente crítico;\n\nf) Promover a formação operacional dos elementos do SIEM;\n\ng) Promover as ações de sensibilização e informação dos cidadãos no que respeita ao SIEM;\n\nh) Assegurar o planeamento estratégico plurianual do SIEM, incluindo a avaliação periódica da adequação do dispositivo operacional, dos tempos de resposta e da articulação com os demais estabelecimentos e serviços do Serviço Nacional de Saúde (SNS).\n\n4 - São, também, atribuições do INEM, I. P.:\n\na) Colaborar, no âmbito do Ministério da Saúde, nas atividades conducentes à definição de políticas nos domínios da emergência médica;\n\nb) Orientar a atuação coordenada dos agentes de saúde nas situações de catástrofe ou calamidade, integrando a organização definida em planos de emergência ou catástrofe, sem prejuízo das atribuições de outras entidades;\n\nc) Colaborar na elaboração dos planos de emergência ou catástrofe com a Direção Executiva do SNS, I. P., com a Direção-Geral de Saúde (DGS) e com a Autoridade Nacional de Emergência e Proteção Civil (ANEPC), no âmbito das respetivas atribuições;\n\nd) Contribuir, em articulação com a DGS, para a definição e atualização das políticas de planeamento civil de emergência na área da saúde;\n\ne) Colaborar com a DGS na elaboração de normas de orientação clínica relativas à atividade de emergência médica;\n\nf) Assegurar a representação internacional, no domínio das suas competências e atribuições específicas e promover a cooperação com as comunidades lusófonas, sem prejuízo das competências próprias do Ministério dos Negócios Estrangeiros, sob coordenação da Secretaria-Geral do Ministério da Saúde, enquanto entidade responsável pela coordenação da atividade do Ministério da Saúde no domínio das relações internacionais.\n\n5 - A prossecução das atribuições do INEM, I. P., respeita o princípio da separação funcional entre prestação de cuidados, regulação técnica, formação e avaliação, a concretizar nos respetivos estatutos e regulamentos internos.\n\n6 - O INEM, I. P., para efeitos de apoio à prossecução das suas atribuições, articula-se com as Forças Armadas, nos termos da lei.\n\n7 - A colaboração referida no número anterior concretiza-se através de instrumentos de coordenação e colaboração a estabelecer entre as áreas governativas da defesa nacional e da saúde, com respeito pelas atribuições e competências próprias de cada entidade.\n\n8 - O INEM, I. P., pode, ainda, no âmbito das suas atribuições, estabelecer e desenvolver formas de cooperação e articulação com entidades públicas, do setor social, privadas, com ou sem fins lucrativos, designadamente, através da celebração de protocolos, acordos ou outros instrumentos jurídicos adequados, respeitando os procedimentos legais aplicáveis para o efeito.\n\n9 - No âmbito do número anterior, a operacionalização dos meios de emergência pré-hospitalar, integrados na rede nacional de emergência médica, é assegurada em articulação com as Unidades Locais de Saúde (ULS), nas respetivas áreas geográficas de influência, nos termos a definir por instrumentos de cooperação, os quais devem garantir a coordenação operacional, a afetação eficiente de recursos e a qualidade da resposta assistencial.\n\n> Retificado pelo/a [Declaração de Retificação n.º 29/2026/1 - Diário da República n.º 143/2026, Série I de 2026-07-27](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/29-2026-1152409212), com efeitos a partir de 2026-08-01."
+  },
+  "1148541375": {
+   "fragment_id": "1148541275",
+   "type": 11,
+   "heading": "Artigo 4.º — Órgãos",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 4.º — Órgãos\n\nSão órgãos do INEM, I. P.:\n\na) O conselho diretivo;\n\nb) O fiscal único;\n\nc) O conselho consultivo."
+  },
+  "1148541575": {
+   "fragment_id": "1148541475",
+   "type": 11,
+   "heading": "Artigo 5.º — Conselho diretivo",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 5.º — Conselho diretivo\n\n1 - O conselho diretivo é composto por um presidente, um vice-presidente e dois vogais, que correspondem ao diretor clínico e ao enfermeiro diretor.\n\n2 - Os membros do conselho diretivo são designados por resolução do Conselho de Ministros, mediante proposta do membro do Governo responsável pela área da saúde, e, no caso do vice-presidente, do membro do Governo responsável pela área das finanças, observando-se o disposto nos artigos 12.º e 13.º do Estatuto do Gestor Público, aprovado pelo Decreto-Lei n.º 71/2007, de 27 de março.\n\n3 - O mandato dos membros do conselho diretivo tem a duração de três anos, renovável duas vezes, por igual período, permanecendo no exercício de funções até à designação dos novos titulares, sem prejuízo de eventual renúncia.\n\n4 - Para efeitos remuneratórios, aos membros do conselho diretivo é aplicável o Estatuto do Gestor Público, tendo por referência as empresas públicas classificadas como grupo B.\n\n5 - Aos membros do conselho diretivo que sejam médicos é aplicável o disposto no n.º 3 do artigo 77.º do Decreto-Lei n.º 52/2022, de 4 de agosto, sem acréscimo de qualquer retribuição."
+  },
+  "1148541775": {
+   "fragment_id": "1148541675",
+   "type": 11,
+   "heading": "Artigo 6.º — Competências do conselho diretivo",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 6.º — Competências do conselho diretivo\n\nSem prejuízo das competências que lhe forem conferidas por lei, ou nele delegadas ou subdelegadas, compete ao conselho diretivo:\n\na) Definir a atuação do INEM, I. P., dirigir os respetivos serviços, em conformidade com as orientações da tutela;\n\nb) Designar representantes do INEM, I. P., junto de outras entidades, nacionais e internacionais, neste último caso, em articulação com o respetivo membro do Governo;\n\nc) Proceder à definição de parcerias estratégicas, com entidades, públicas ou privadas, e celebrar os respetivos protocolos;\n\nd) Propor ao membro do Governo responsável pela área da saúde a aprovação da tabela de preços dos serviços prestados pelo INEM, I. P., bem como das respetivas atualizações;\n\ne) Autorizar a cedência de equipamentos, em conformidade com planos aprovados e no estrito cumprimento da lei;\n\nf) Elaborar um plano estratégico plurianual, com horizonte temporal de quatro anos, definindo objetivos assistenciais, operacionais e financeiros do SIEM, indicadores de desempenho e metas quantificadas, o qual é aprovado pelos membros do Governo responsáveis pelas áreas das finanças e da saúde;\n\ng) Publicar anualmente um relatório de desempenho do SIEM, que inclui, designadamente, tempos de resposta, resultados clínicos agregados, indicadores regionais e utilização de recursos."
+  },
+  "1148541975": {
+   "fragment_id": "1148541875",
+   "type": 11,
+   "heading": "Artigo 7.º — Competências do diretor clínico",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 7.º — Competências do diretor clínico\n\n1 - Compete ao vogal com funções de diretor clínico, que exerce as suas funções com autonomia técnica e clínica:\n\na) Dirigir, coordenar e supervisionar toda a atividade assistencial;\n\nb) Garantir a qualidade técnica e científica dos cuidados de saúde;\n\nc) Promover a segurança do doente;\n\nd) Assegurar a aplicação dos protocolos clínicos do INEM, I. P., orientações da DGS e boas práticas clínicas;\n\ne) Exercer coordenação funcional sobre os médicos;\n\nf) Implementar um sistema de governação clínica;\n\ng) Promover a melhoria contínua da qualidade;\n\nh) Monitorizar os indicadores clínicos;\n\ni) Fazer a gestão do risco clínico e eventos adversos;\n\nj) Promover auditorias clínicas internas;\n\nk) Coordenar os diretores dos serviços clínicos;\n\nl) Harmonizar práticas clínicas entre os níveis de cuidados;\n\nm) Promover integração assistencial entre o INEM, I. P., e as entidades prestadoras de cuidados de saúde.\n\n2 - O diretor clínico é, por inerência, o diretor do Departamento de Orientação de Doentes Urgentes."
+  },
+  "1148542175": {
+   "fragment_id": "1148542075",
+   "type": 11,
+   "heading": "Artigo 8.º — Competências do enfermeiro diretor",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 8.º — Competências do enfermeiro diretor\n\nCompete ao vogal com funções de enfermeiro diretor, que exerce as suas funções com autonomia técnica e clínica:\n\na) Dirigir, coordenar e supervisionar toda a prática profissional de enfermagem;\n\nb) Garantir a qualidade científica e técnica dos cuidados de enfermagem;\n\nc) Harmonizar práticas de enfermagem entre os níveis de cuidados;\n\nd) Implementar sistemas de governação clínica de enfermagem;\n\ne) Monitorizar indicadores sensíveis aos cuidados de enfermagem;\n\nf) Promover a melhoria contínua da qualidade;\n\ng) Fazer a gestão do risco clínico associado à prática de enfermagem;\n\nh) Participar em auditorias clínicas;\n\ni) Exercer coordenação funcional sobre os enfermeiros;\n\nj) Definir orientações técnicas e organizativas da prática de enfermagem;\n\nk) Participar na gestão do pessoal de enfermagem, designadamente nos processos de admissão e de mobilidade dos enfermeiros, bem como elaboração e aprovação das escalas;\n\nl) Aprovar ou validar normas e procedimentos internos de enfermagem."
+  },
+  "1148542375": {
+   "fragment_id": "1148542275",
+   "type": 11,
+   "heading": "Artigo 9.º — Fiscal único",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 9.º — Fiscal único\n\nO fiscal único é designado e tem as competências previstas na Lei-Quadro dos Institutos Públicos, aprovada pela Lei n.º 3/2004, de 15 de janeiro."
+  },
+  "1148542575": {
+   "fragment_id": "1148542475",
+   "type": 11,
+   "heading": "Artigo 10.º — Conselho consultivo",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 10.º — Conselho consultivo\n\n1 - O conselho consultivo é um órgão de consulta, apoio e participação na definição das linhas gerais de atuação do INEM, I. P.\n\n2 - O conselho consultivo é presidido pelo presidente do conselho diretivo do INEM, I. P., e é composto, entre outros, por:\n\na) Um representante da DGS;\n\nb) Um representante da Direção Executiva do SNS, I. P.;\n\nc) Um representante da ANEPC;\n\nd) Um representante da Ordem dos Médicos;\n\ne) Um representante da Ordem dos Enfermeiros;\n\nf) Um representante da Liga dos Bombeiros Portugueses;\n\ng) Um representante da Cruz Vermelha Portuguesa;\n\nh) Duas personalidades de reconhecido mérito técnico-científico na área da emergência médica, designadas pelo membro do Governo responsável pela área da saúde, sob proposta do presidente do conselho diretivo do INEM, I. P.;\n\ni) Um representante da Agência para a Reforma Tecnológica do Estado, I. P. (ARTE, I. P.).\n\n3 - Compete ao conselho consultivo:\n\na) Emitir parecer sobre todos os assuntos que lhe sejam submetidos pelo presidente do conselho diretivo do INEM, I. P.;\n\nb) Emitir parecer sobre os critérios específicos para a distribuição dos meios de emergência médica pré-hospitalar e que considerem, designadamente, a área de cobertura territorial, a densidade populacional, a acessibilidade e os tempos de resposta máximos;\n\nc) Os pareceres referidos nos números anteriores devem ser publicitados no sítio institucional do INEM, I. P., juntamente com a deliberação final do conselho diretivo;\n\nd) Os membros representantes de entidades operacionais do SIEM não participam na emissão de pareceres relativos a regimes de financiamento, subvenções ou contratos-programa que lhes digam respeito.\n\n4 - O conselho consultivo pode, ainda, integrar especialistas ou personalidades de reconhecido mérito convidados pelo conselho diretivo em função das matérias que constituam a ordem de trabalhos das reuniões.\n\n5 - O conselho consultivo reúne, ordinariamente, duas vezes por ano e, extraordinariamente, sempre que convocado pelo seu presidente.\n\n6 - A composição, organização e funcionamento do conselho consultivo constam de despacho do membro do Governo responsável pela área da saúde, mediante proposta do conselho diretivo do INEM, I. P.\n\n7 - A participação nas reuniões do conselho consultivo não é remunerada."
+  },
+  "1148542775": {
+   "fragment_id": "1148542675",
+   "type": 11,
+   "heading": "Artigo 11.º — Organização interna",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 11.º — Organização interna\n\nA organização interna do INEM, I. P., é a prevista nos respetivos estatutos e regulamentos internos, a aprovar nos termos da Lei-Quadro dos Institutos Públicos."
+  },
+  "1148542975": {
+   "fragment_id": "1148542875",
+   "type": 11,
+   "heading": "Artigo 12.º — Cargos de direção intermédia",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 12.º — Cargos de direção intermédia\n\n1 - São cargos de direção intermédia de 1.º grau do INEM, I. P., os diretores de serviço.\n\n2 - São cargos de direção intermédia de 2.º grau do INEM, I. P., os coordenadores de gabinete.\n\n3 - A remuneração base dos cargos de direção intermédia, sem prejuízo do disposto nos n.<sup>os </sup>5 e 6, é determinada em percentagem da remuneração base do vogal do conselho diretivo, nas seguintes proporções:\n\na) Diretor de serviço - 80 %;\n\nb) Coordenador de gabinete - 65 %.\n\n4 - As despesas de representação dos cargos de direção intermédia são determinadas em 40 % da remuneração base auferida nos termos do número anterior.\n\n5 - Os diretores dos serviços assistenciais são médicos.\n\n6 - Quando as unidades orgânicas devam, nos termos a prever nos estatutos do INEM, I. P., ser dirigidas por médicos, em derrogação do regime previsto nos n.<sup>os </sup>3 e 4, aplicam-se as regras estabelecidas no artigo 23.º do Decreto-Lei n.º 177/2009, de 4 de agosto, quanto à comissão de serviço, ao regime remuneratório e à manutenção da atividade de prestação de cuidados de saúde."
+  },
+  "1148543175": {
+   "fragment_id": "1148543075",
+   "type": 11,
+   "heading": "Artigo 13.º — Receitas",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 13.º — Receitas\n\n1 - O INEM, I. P., dispõe das receitas provenientes de dotações que lhe forem atribuídas no Orçamento do Estado.\n\n2 - O INEM, I. P., dispõe ainda das seguintes receitas próprias:\n\na) A percentagem de 2,5 % dos prémios ou contribuições relativas a contratos de seguros, em caso de morte, do ramo «Vida» e respetivas coberturas complementares, e contratos de seguros dos ramos «Doença», «Acidentes», «Veículos terrestres» e «Responsabilidade civil de veículos terrestres a motor», celebrados por entidades sediadas ou residentes no continente;\n\nb) As quantias cobradas pela prestação de serviços no âmbito das suas atribuições;\n\nc) O produto da venda de publicações editadas;\n\nd) Os subsídios, subvenções e comparticipações de entidades públicas e privadas;\n\ne) Quaisquer outras receitas que lhe sejam atribuídas por lei, contrato ou por outro título."
+  },
+  "1148543375": {
+   "fragment_id": "1148543275",
+   "type": 11,
+   "heading": "Artigo 14.º — Tutela financeira",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 14.º — Tutela financeira\n\n1 - O INEM, I. P., assegura uma programação orçamental plurianual compatível com os objetivos de estabilidade financeira previstos no artigo seguinte, devendo qualquer desequilíbrio estrutural ser comunicado aos membros do Governo responsáveis pelas áreas das finanças e da saúde.\n\n2 - O INEM, I. P., assegura uma função interna de compliance, controlo interno e gestão de risco."
+  },
+  "1148543575": {
+   "fragment_id": "1148543475",
+   "type": 11,
+   "heading": "Artigo 15.º — Sustentabilidade financeira e disciplina orçamental",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 15.º — Sustentabilidade financeira e disciplina orçamental\n\n1 - O INEM, I. P., deve assegurar a sustentabilidade financeira estrutural do exercício das suas atribuições, garantindo a adequação entre as receitas disponíveis e o nível de despesa necessário à prossecução da sua missão, numa perspetiva de médio e longo prazos.\n\n2 - Para efeitos do disposto no número anterior, o conselho diretivo elabora e mantém atualizada uma projeção financeira plurianual, com horizonte mínimo de quatro anos, a qual deve conter, designadamente:\n\na) A evolução previsional das receitas próprias, com especial incidência nas provenientes da percentagem sobre os prémios de seguros;\n\nb) A evolução previsional das transferências do Orçamento do Estado;\n\nc) A estimativa da despesa corrente e de capital, discriminada por grandes categorias económicas;\n\nd) A identificação de riscos financeiros relevantes e respetivos fatores de sensibilidade;\n\ne) A demonstração da compatibilidade do modelo financeiro com o Plano Estratégico do SIEM.\n\n3 - Os documentos estratégicos referidos no número anterior acompanham a proposta de orçamento do INEM, I. P., sendo enviados aos membros do Governo responsáveis pelas áreas das finanças e da saúde."
+  },
+  "1148543775": {
+   "fragment_id": "1148543675",
+   "type": 11,
+   "heading": "Artigo 16.º — Apoios, subsídios e comparticipações atribuídos pelo INEM - Instituto Nacional de Emergência Médica, I. P.",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 16.º — Apoios, subsídios e comparticipações atribuídos pelo INEM - Instituto Nacional de Emergência Médica, I. P.\n\n1 - O regime a observar para atribuição, pelo INEM, I. P., de apoios financeiros, subsídios ou comparticipações a entidades parceiras do SIEM, designadamente associações humanitárias de bombeiros e outras entidades do setor social, é fixado por portaria dos membros do Governo responsáveis pelas áreas das finanças e da saúde.\n\n2 - O regime referido no número anterior deve prever, obrigatoriamente:\n\na) Critérios objetivos de atribuição;\n\nb) Regras de contratualização e prestação de contas;\n\nc) Mecanismos de verificação da inexistência de duplo financiamento público;\n\nd) Penalidades por incumprimento;\n\ne) Possibilidade de reposição de montantes indevidamente recebidos."
+  },
+  "1148543975": {
+   "fragment_id": "1148543875",
+   "type": 11,
+   "heading": "Artigo 17.º — Despesas",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 17.º — Despesas\n\nConstituem despesas do INEM, I. P., as que resultem de encargos decorrentes da prossecução das respetivas atribuições."
+  },
+  "1148544175": {
+   "fragment_id": "1148544075",
+   "type": 11,
+   "heading": "Artigo 18.º — Património",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 18.º — Património\n\nO património do INEM, I. P., é constituído pela universalidade dos bens, direitos e obrigações de que é titular."
+  },
+  "1148544375": {
+   "fragment_id": "1148544275",
+   "type": 11,
+   "heading": "Artigo 19.º — Cobrança de prémios",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 19.º — Cobrança de prémios\n\n1 - As empresas de seguros cobram a percentagem prevista na alínea a) do n.º 2 do artigo 13.º, conjuntamente com o prémio ou contribuição, sendo responsáveis por essa cobrança perante o INEM, I. P.\n\n2 - Até ao dia 10 do segundo mês seguinte às cobranças, as empresas de seguros transferem para a conta aberta no Instituto de Gestão e da Tesouraria do Crédito Público, I. P., em nome do INEM, I. P., o total mensal, sem qualquer dedução.\n\n3 - Nos 10 dias seguintes ao termo do prazo do número anterior, as empresas de seguros enviam ao INEM, I. P., uma relação das cobranças efetuadas por ramo de atividade, bem como a confirmação da data e valor da transferência, de acordo com um modelo predefinido.\n\n4 - A Autoridade de Supervisão de Seguros e Fundos de Pensões deve comunicar ao INEM, I. P., até 31 de março e 30 de setembro de cada ano, as importâncias cobradas a título de prémio ou contribuição nos semestres terminados, respetivamente, a 31 de dezembro e 30 de junho de cada ano."
+  },
+  "1148544575": {
+   "fragment_id": "1148544475",
+   "type": 11,
+   "heading": "Artigo 20.º — Promoção do bem-estar dos profissionais",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 20.º — Promoção do bem-estar dos profissionais\n\n1 - O INEM, I. P., promove programas de prevenção do bem-estar, apoio psicossocial e saúde ocupacional dos seus profissionais, integrados na política de recursos humanos.\n\n2 - Os programas referidos no número anterior devem ser objeto de avaliação periódica, com reporte agregado no relatório anual do SIEM."
+  },
+  "1148544775": {
+   "fragment_id": "1148544675",
+   "type": 11,
+   "heading": "Artigo 21.º — Sistemas de informação",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 21.º — Sistemas de informação\n\n1 - O INEM, I. P., assegura a interoperabilidade dos seus sistemas de informação, designadamente os utilizados nos Centros de Orientação de Doentes Urgentes, com os sistemas do SNS, nos termos a definir por portaria, em articulação com a ARTE, I. P.\n\n2 - O INEM, I. P., recorre às tecnologias de informação, incluindo inteligência artificial, entre outros, para efeitos de gestão dos recursos e na dimensão operacional.\n\n3 - A governação dos sistemas de informação deve garantir, designadamente, a continuidade operacional, a segurança da informação, a qualidade e fiabilidade dos dados e a capacidade de reporte e análise."
+  },
+  "1148544975": {
+   "fragment_id": "1148544875",
+   "type": 11,
+   "heading": "Artigo 22.º — Transporte de doentes e respetivos veículos",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 22.º — Transporte de doentes e respetivos veículos\n\n1 - Nos veículos utilizados na atividade de transporte de doentes devem ser implementados sistemas que permitam a sua geolocalização, interoperabilidade e controlo dos meios.\n\n2 - A obrigação referida no número anterior está sujeita aos poderes de regulação, regulamentação, supervisão, fiscalização e sancionatórios das entidades competentes."
+  }
+ },
+ "unavailable_dates": [
+  "2026-07-16"
+ ]
+}

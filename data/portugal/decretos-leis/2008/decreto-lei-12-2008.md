@@ -83,18 +83,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/12/2008/p/cons/20190916/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34455875
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34455875
-  retrieved_at: '2026-10-22T11:43:03Z'
+  retrieved_at: '2026-12-20T10:23:40Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: c7dab20de5461b22f22c995c6726dd9885010349d9eef1f08d5b0f437e149bac
+  source_sha256: 441470f0e5718d1c9cce572aa90c3afaf33fac771bf6d9caca74048a0c7c15d5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:43:03Z'
+  generated_at: '2026-12-20T10:23:40Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-12-2008.versoes.json.
 reuse:
   status: permitted
@@ -142,16 +142,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:43:03Z'
+  checked_at: '2026-12-20T10:23:40Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 12/2008
-
-Decreto-Lei n.º 12/2008
-
-de 17 de Janeiro
 
 A promoção dos direitos e a protecção das crianças e dos jovens, conformemente aos princípios enformadores da Lei n.º 147/99, de 1 de Setembro, Lei de Protecção de Crianças e Jovens em Perigo que define o regime jurídico da intervenção social do Estado e da comunidade nas situações em que aquelas se encontrem em perigo, tem por pressuposto essencial uma intervenção que permita assegurar às famílias condições para garantirem um desenvolvimento pleno das crianças e dos jovens no âmbito do exercício de uma parentalidade responsável.
 
@@ -176,6 +172,8 @@ Foi ouvida a Comissão Nacional de Protecção de Crianças e Jovens em Risco.
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 108/2009 - Diário da República n.º 178/2009, Série I de 2009-09-14](https://diariodarepublica.pt/dr/detalhe/lei/108-2009-489759), em vigor a partir de 2010-01-01
 
 ### Capítulo I — Disposições gerais
 

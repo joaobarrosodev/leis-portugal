@@ -40,18 +40,14 @@ notes: []
 language: por
 version:
   kind: consolidated
-  label: 'Versão consolidada pelo leis-portugal, sem valor oficial: alterações aplicadas por regra e verificadas às cegas'
+  label: Versão consolidada pelo DRE
   language: por
   consolidation_date: '2002-06-02'
 version_history:
   file: decreto-lei-6-2000.versoes.json
-  count: 2
-  source_lastmod: null
+  count: 1
+  source_lastmod: '2026-11-25'
   versions:
-  - date: '2000-01-29'
-    amending: null
-    amending_title: null
-    changes: []
   - date: '2002-06-02'
     amending: pt:dre:153105:por
     amending_title: Decreto-Lei n.º 153/2002
@@ -69,21 +65,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-2000-405938
   metadata_url: https://data.dre.pt/eli/dec-lei/6/2000/01/29/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-2000-405938
-  consolidated_url: null
-  retrieved_at: '2026-10-23T02:22:38Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2000-1009146166
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2000-1009146166
+  retrieved_at: '2026-12-20T10:03:47Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-11-25T00:00:00Z'
 integrity:
-  source_sha256: 3061679af049e8c699c17ac05e14c969c31d7bc78cdca18bd0ed174e2df1fa65
+  source_sha256: a35ad15c287b7f2789e06d8a763c9a2c20fecda13c2bd09da72f7564e9ad5394
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T02:22:38Z'
-  notes: 'Texto em vigor consolidado pelo leis-portugal com as alterações publicadas em: Decreto-Lei n.º 153/2002. Método
-    e verificação: consolidacao/README.md e consolidacao/piloto/portugal/decretos-leis/2000/decreto-lei-6-2000.alteracoes.json'
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:03:47Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-6-2000.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -118,28 +114,26 @@ relationships:
 article_structure:
   article_count: 3
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:22:38Z'
+  checked_at: '2026-12-20T10:03:47Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 6/2000
 
-de 29 de Janeiro
-
 Considerando que os espaços afectos aos organismos tutelados pelo Ministério da Cultura revestem características únicas de que resulta a solicitação, por diversas entidades, da cedência de tais espaços para a realização de eventos, fora do horário normal do respectivo funcionamento, podendo excepcionalmente entender-se que, pelos efeitos de imagem envolvidos, poderá a cedência dos mesmos espaços implicar, ainda que de forma indirecta, a representação do Estado;
 
 Considerando que a utilização desses espaços requer necessariamente a prestação de serviços de apoio por funcionários do Ministério da Cultura e organismos sob a sua tutela, bem como frequentemente o apoio de funcionários do Ministério dos Negócios Estrangeiros;
 
-Considerando que, ao contrário do previsto no [Decreto-Lei n.º 232/86](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-1986-218906), de 14 de Agosto, que estabeleceu uma retribuição pela prestação desses serviços aos funcionários do Ministério dos Negócios Estrangeiros, não existe dispositivo legal na matéria para os funcionários do Ministério da Cultura e dos organismos sob a sua tutela;
+Considerando que, ao contrário do previsto no Decreto-Lei n.º 232/86, de 14 de Agosto, que estabeleceu uma retribuição pela prestação desses serviços aos funcionários do Ministério dos Negócios Estrangeiros, não existe dispositivo legal na matéria para os funcionários do Ministério da Cultura e dos organismos sob a sua tutela;
 
-Considerando que foram observados os procedimentos decorrentes da [Lei n.º 23/98](https://diariodarepublica.pt/dr/detalhe/lei/23-1998-459419), de 26 de Maio:
+Considerando que foram observados os procedimentos decorrentes da Lei n.º 23/98, de 26 de Maio:
 
 Assim:
 
@@ -149,7 +143,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 Os funcionários das carreiras de vigilante-recepcionista, de pessoal operário e auxiliar do Ministério da Cultura e organismos tutelados que forem designados para o serviço de apoio nos espaços dos organismos tutelados, aquando da cedência dos mesmos, fora do horário normal de trabalho, têm direito, por cada acto para que forem escalados, a uma retribuição que será fixada conjuntamente em tabela a aprovar por despacho conjunto dos Ministros das Finanças, da Cultura e da Reforma do Estado e da Administração Pública.
 
-> Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 153/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-2002-153105), publicado em 2002-05-28.
+> Alterado pelo/a Artigo ÚNICO do/a [Decreto-Lei n.º 153/2002 - Diário da República n.º 123/2002, Série I-A de 2002-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-2002-153105), em vigor a partir de 2002-06-02.
 
 ###### Artigo 2.º
 

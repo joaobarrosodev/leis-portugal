@@ -1,0 +1,43 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:1171008174:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/aviso-extrato/2026-1201469575",
+ "dre_path": "/dr/detalhe/aviso-extrato/22754-2026-1171008174",
+ "source_lastmod": "2026-12-02",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1201471875",
+    "1201469975"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1201471875": {
+   "fragment_id": "1201469675",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 1019/2026/2 - Diário da República n.º 229/2026, Série II de 2026-11-25](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/1019-2026-1198074187), com efeitos a partir de 2026-09-15."
+   ],
+   "markdown": "Nos termos do n.º 4 do artigo 11.º da Portaria n.º 233/2022, de 9 de setembro, torna-se público que, por despacho do Magnífico Reitor, Prof. Doutor Amílcar Celta Falcão Ramos Ferreira, exarado a 12/08/2026, se encontra aberto, pelo prazo de 10 dias úteis, contados a partir da data de publicação do presente Extrato no Diário da República, procedimento concursal comum para ocupação de dois postos de trabalho da carreira e categoria de técnico superior, na modalidade de contrato de trabalho em funções públicas a termo resolutivo incerto, do mapa de pessoal da Universidade de Coimbra.\n\n1 - Referência do procedimento: IT160-26-40.\n\n2 - Local de trabalho: Reitoria, Universidade de Coimbra.\n\n3 - Habilitações literárias: Licenciatura nas áreas CNAEF: 421 (Biologia e Bioquímica); 440 (Ciências Físicas); 480 (Informática); 520 (Engenharia e técnicas afins); 543 (Materiais); 640 (Ciências Veterinárias); 721 (Medicina); 723 (Enfermagem); 725 (Tecnologias de diagnóstico e terapêutica) e 727 (Farmácia).\n\n4 - Caracterização do posto de trabalho: Funções consultivas, de estudo, planeamento, programação, avaliação e aplicação de métodos e processos de natureza técnica e ou científica, que fundamentam e preparam a decisão, elaboração, autonomamente ou em grupo, de pareceres e projetos, com diversos graus de complexidade e execução de outras atividades de apoio geral ou especializado nas áreas de atuação comuns, instrumentais e operativas dos órgãos e serviços, no âmbito do projeto CENTRO2030-FEDER-02195100, nomeadamente desenho e implementação do Sistema de Gestão, capacitação dos recursos humanos, dinamização interna e externa do ecossistema, gestão, monitorização e avaliação do projeto, representação do órgão ou serviço em assuntos da sua especialidade, tomando opções de índole técnica enquadradas por diretivas ou orientações superiores. As funções a desempenhar requerem um apoio especializado, designadamente, no âmbito do projeto financiado por quadro comunitário, nomeadamente pelo CENTRO2030, promovido pela Comissão de Coordenação e Desenvolvimento Regional do Centro e deverão ser exercidas com responsabilidade e autonomia técnica, ainda que com enquadramento superior qualificado. Para o exercício das funções é necessário o seguinte perfil de competências, respeitando o nível de exigência fixado na Portaria n.º 236/2024/1, de 27 de setembro, para as carreiras de grau de complexidade funcional 3: orientação para o serviço público, orientação para a colaboração, orientação para a mudança e inovação, orientação para os resultados, análise crítica e resolução de problemas.\n\n5 - O Aviso de abertura do concurso encontra-se publicado, na íntegra, na Bolsa de Emprego Público (BEP), acessível em www.bep.gov.pt e na plataforma eletrónica https://apply.uc.pt/.\n\n> Retificado pelo/a [Declaração de Retificação n.º 1019/2026/2 - Diário da República n.º 229/2026, Série II de 2026-11-25](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/1019-2026-1198074187), com efeitos a partir de 2026-09-15."
+  },
+  "1201469975": {
+   "fragment_id": "1201469875",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "1 de setembro de 2026. - A Chefe da Divisão de Recrutamento e Gestão de Contratos, Lília Sofia Lopes Marques."
+  }
+ },
+ "unavailable_dates": [
+  "2026-09-15"
+ ]
+}

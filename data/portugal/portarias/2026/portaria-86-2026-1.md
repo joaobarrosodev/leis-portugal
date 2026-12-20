@@ -42,10 +42,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: portaria-86-2026-1.versoes.json
+  count: 1
+  source_lastmod: '2026-03-19'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/port/86/2026/02/20/p/dre/pt/html
@@ -58,20 +68,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/86-2026-1055043922
   metadata_url: https://data.dre.pt/eli/port/86/2026/02/20/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/86-2026-1055043922
-  consolidated_url: null
-  retrieved_at: '2026-10-22T18:32:53Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2026-1055633974
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2026-1055633974
+  retrieved_at: '2026-12-20T09:49:46Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-03-19T00:00:00Z'
 integrity:
-  source_sha256: 718f26b3ca46223e9415cb314301ee72fd82e89175451020356706b00e229211
+  source_sha256: decb9d6172bda0295873dca6f5e61dac61cbc1717a6363f87395874ee33327a3
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-22T18:32:53Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:49:46Z'
+  notes: 1 versão(ões); histórico completo em portaria-86-2026-1.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -181,23 +192,25 @@ relationships:
   date: '2026-03-19'
 article_structure:
   article_count: 3
-  section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 1
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T18:32:53Z'
+  checked_at: '2026-12-20T09:49:46Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 86/2026/1
 
+Portaria n.º 86/2026/1
+
 de 20 de fevereiro
 
-O Regulamento Específico da Área Temática Demografia, Qualificações e Inclusão, para o período de programação 2021-2027, aprovado pela deliberação n.º 34/2023/PL da Comissão Interministerial de Coordenação do Portugal 2030 (CIC Portugal 2030), de 19 de outubro, e adotado através da [Portaria n.º 325/2023](https://diariodarepublica.pt/dr/detalhe/portaria/325-2023-223473637), de 30 de outubro, foi objeto de duas alterações, a primeira introduzida pela [Portaria n.º 152/2024/1](https://diariodarepublica.pt/dr/detalhe/portaria/152-2024-860806291), de 17 de abril, e a segunda, efetuada mais recentemente, pela [Portaria n.º 268/2025/1](https://diariodarepublica.pt/dr/detalhe/portaria/268-2025-924866617), de 15 de julho, aprovadas, respetivamente, pelas deliberações n.os08/2024/PL, de 27 de março, e 16/2025/PL, de 4 de junho, ambas da CIC Portugal 2030.
+O Regulamento Específico da Área Temática Demografia, Qualificações e Inclusão, para o período de programação 2021-2027, aprovado pela deliberação n.º 34/2023/PL da Comissão Interministerial de Coordenação do Portugal 2030 (CIC Portugal 2030), de 19 de outubro, e adotado através da Portaria n.º 325/2023, de 30 de outubro, foi objeto de duas alterações, a primeira introduzida pela Portaria n.º 152/2024/1, de 17 de abril, e a segunda, efetuada mais recentemente, pela Portaria n.º 268/2025/1, de 15 de julho, aprovadas, respetivamente, pelas deliberações n.os 08/2024/PL, de 27 de março, e 16/2025/PL, de 4 de junho, ambas da CIC Portugal 2030.
 
 As alterações introduzidas ao referido regulamento específico justificaram-se em grande parte por ter sido assumido que, quer em face da sua abrangência temática quer do caráter inovador de algumas tipologias de operação nele reguladas, a sua consolidação far-se-ia de forma incremental. Na presente data, encontram-se reguladas as tipologias de operação que integram a área temática demografia, qualificações e inclusão.
 
@@ -207,7 +220,7 @@ Assim, adota-se, pela presente, a terceira alteração ao Regulamento Específic
 
 Foram ouvidos os parceiros sociais com assento permanente na Concertação Social, os parceiros da economia social com assento no Conselho Nacional para a Economia Social e a Associação Nacional de Municípios Portugueses.
 
-Nos termos do n.º 7 do artigo 9.º do [Decreto-Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2023-206478423), de 25 de janeiro, alterado pelos Decretos-Leis n.os[31/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2024-864060322), de 8 de maio, e [39/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2024-868097436), de 6 de junho, as deliberações da CIC Portugal 2030, no exercício da aprovação de regulamentação específica, são adotadas por portaria do membro do Governo responsável pela gestão global dos fundos europeus.
+Nos termos do n.º 7 do artigo 9.º do Decreto-Lei n.º 5/2023, de 25 de janeiro, alterado pelos Decretos-Leis n.os 31/2024, de 8 de maio, e 39/2024, de 6 de junho, as deliberações da CIC Portugal 2030, no exercício da aprovação de regulamentação específica, são adotadas por portaria do membro do Governo responsável pela gestão global dos fundos europeus.
 
 Assim:
 
@@ -215,17 +228,19 @@ Manda o Governo, pelo Ministro da Economia e da Coesão Territorial, o seguinte:
 
 1 - Adotar a terceira alteração ao Regulamento Específico da Área Temática Demografia, Qualificações e Inclusão, em anexo à presente portaria, da qual faz parte integrante, aprovado pela deliberação n.º 03/2026/PL da CIC Portugal 2030, de 20 de janeiro de 2026.
 
-2 - Determinar, para efeitos do disposto no número anterior, que o Regulamento Específico da Área Temática Demografia, Qualificações e Inclusão, publicado em anexo à [Portaria n.º 325/2023](https://diariodarepublica.pt/dr/detalhe/portaria/325-2023-223473637), de 30 de outubro, na versão adotada pela [Portaria n.º 268/2025/1](https://diariodarepublica.pt/dr/detalhe/portaria/268-2025-924866617), de 15 de julho, é alterado nos termos constantes do anexo i à presente portaria.
+2 - Determinar, para efeitos do disposto no número anterior, que o Regulamento Específico da Área Temática Demografia, Qualificações e Inclusão, publicado em anexo à Portaria n.º 325/2023, de 30 de outubro, na versão adotada pela Portaria n.º 268/2025/1, de 15 de julho, é alterado nos termos constantes do anexo i à presente portaria.
 
-3 - Determinar que a presente portaria entra em vigor no dia seguinte ao da sua publicação, sem prejuízo das alterações aos artigos 71.º e 111.º que produzem efeitos à data de entrada em vigor da [Portaria n.º 325/2023](https://diariodarepublica.pt/dr/detalhe/portaria/325-2023-223473637), de 30 de outubro, e das alterações ao artigo 230.º-AAA e ao anexo i relativa à tipologia de operação capacitação de públicos estratégicos para a cidadania e inclusão, com vista à inclusão de pessoas com deficiência e ou incapacidade, bem como aos artigos 230.º-EEEE, 230.º-FFFF, 230.º-GGGG, 230.º-HHHH e 230.º-IIII, aditados pelo artigo 2.º da presente portaria, que produzem efeitos a 29 de março de 2025.
+3 - Determinar que a presente portaria entra em vigor no dia seguinte ao da sua publicação, sem prejuízo das alterações aos artigos 71.º e 111.º e ao anexo i relativo à formação avançada que produzem efeitos à data da entrada em vigor da Portaria n.º 325/2023, de 30 de outubro, e das alterações ao artigo 230.º-AAA e ao anexo i relativo à tipologia de operação capacitação de públicos estratégicos para a cidadania e inclusão, com vista à inclusão de pessoas com deficiência e ou incapacidade, bem como aos artigos 230.º-EEEE, 230.º-FFFF, 230.º-GGGG, 230.º-HHHH e 230.º-IIII, aditados pelo artigo 2.º da presente portaria, que produzem efeitos a 29 de março de 2025.
+
+> Retificado pelo/a [Declaração de Retificação n.º 12/2026/1 - Diário da República n.º 55/2026, Série I de 2026-03-19](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/12-2026-1074104063), com efeitos a partir de 2026-02-21.
 
 O Ministro da Economia e da Coesão Territorial, Manuel Castro Almeida, em 13 de fevereiro de 2026.
 
-## ANEXO I — (a que se refere o n.º 2)
+## Anexo I — (a que se refere o n.º 2)
 
 ###### Artigo 1.º — Alteração ao Regulamento Específico da Área Temática Demografia, Qualificações e Inclusão
 
-Os artigos 22.º, 44.º, 49.º, 57.º-A, 57.º-B, 57.º-C e 57.º-D, 71.º, 111.º, 115.º, 230.º-C, 230.º-AAA, 272.º-B, a designação da secção v do capítulo ii e da secção xxxvi do capítulo iv, todos do título iii, e artigo 273.º do título iv, do Regulamento Específico da Área Temática Demografia, Qualificações e Inclusão, publicado em anexo à [Portaria n.º 325/2023](https://diariodarepublica.pt/dr/detalhe/portaria/325-2023-223473637), de 30 de outubro, com as alterações introduzidas pelas Portarias n.os[152/2024/1](https://diariodarepublica.pt/dr/detalhe/portaria/152-2024-860806291), de 17 de abril, e [268/2025/1](https://diariodarepublica.pt/dr/detalhe/portaria/268-2025-924866617), de 15 de julho, que procedeu à sua republicação, passam a ter a seguinte redação:
+Os artigos 22.º, 44.º, 49.º, 57.º-A, 57.º-B, 57.º-C e 57.º-D, 71.º, 111.º, 115.º, 230.º-C, 230.º-AAA, 272.º-B, a designação da secção v do capítulo ii e da secção xxxvi do capítulo iv, todos do título iii, e artigo 273.º do título iv, do Regulamento Específico da Área Temática Demografia, Qualificações e Inclusão, publicado em anexo à Portaria n.º 325/2023, de 30 de outubro, com as alterações introduzidas pelas Portarias n.<sup>os </sup>152/2024/1, de 17 de abril, e 268/2025/1, de 15 de julho, que procedeu à sua republicação, passam a ter a seguinte redação:
 
 «TÍTULO II
 
@@ -237,7 +252,7 @@ CAPÍTULO IV
 
 Artigo 22.º
 
-1 - Sem prejuízo do período de elegibilidade previsto no n.º 2 do artigo 20.º do [Decreto-Lei n.º 20-A/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-a-2023-210543862), de 22 de março, o período de elegibilidade das despesas está compreendido entre os 60 dias úteis anteriores à data da apresentação da candidatura e a data de submissão do pedido de pagamento de saldo final, nos termos definidos nos n.os6 e 7 do artigo 35.º do presente Regulamento.
+1 - Sem prejuízo do período de elegibilidade previsto no n.º 2 do artigo 20.º do Decreto-Lei n.º 20-A/2023, de 22 de março, o período de elegibilidade das despesas está compreendido entre os 60 dias úteis anteriores à data da apresentação da candidatura e a data de submissão do pedido de pagamento de saldo final, nos termos definidos nos n.<sup>os </sup>6 e 7 do artigo 35.º do presente Regulamento.
 
 2 - [...]
 
@@ -265,7 +280,7 @@ Artigo 44.º
 
 1 - [...]
 
-2 - Os apoios à contratação contribuem para a melhoria da qualidade do mercado de trabalho, fomentando a criação e a sustentabilidade do emprego, incentivando, em particular, a inserção profissional de públicos com maiores dificuldades de integração no mercado de trabalho, enquadrando-se nos programas de apoio à contratação definidos nos termos do [Decreto-Lei n.º 13/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2015-66325237), de 26 de janeiro, na sua atual redação, nomeadamente os definidos pelas Portarias n.os[207/2020](https://diariodarepublica.pt/dr/detalhe/portaria/207-2020-141259625), de 27 de agosto, [187/2023](https://diariodarepublica.pt/dr/detalhe/portaria/187-2023-215086004), de 3 de julho, [39-A/2024](https://diariodarepublica.pt/dr/detalhe/portaria/39-a-2024-839926119), de 1 de fevereiro, [220/2024/1](https://diariodarepublica.pt/dr/detalhe/portaria/220-2024-888585890), de 23 de setembro, e [Portaria n.º 221/2024/1](https://diariodarepublica.pt/dr/detalhe/portaria/221-2024-888585891), de 23 de setembro, na sua atual redação.
+2 - Os apoios à contratação contribuem para a melhoria da qualidade do mercado de trabalho, fomentando a criação e a sustentabilidade do emprego, incentivando, em particular, a inserção profissional de públicos com maiores dificuldades de integração no mercado de trabalho, enquadrando-se nos programas de apoio à contratação definidos nos termos do Decreto-Lei n.º 13/2015, de 26 de janeiro, na sua atual redação, nomeadamente os definidos pelas Portarias n.<sup>os </sup>207/2020, de 27 de agosto, 187/2023, de 3 de julho, 39-A/2024, de 1 de fevereiro, 220/2024/1, de 23 de setembro, e Portaria n.º 221/2024/1, de 23 de setembro, na sua atual redação.
 
 3 - [...]
 
@@ -277,7 +292,7 @@ Artigo 49.º
 
 [...]
 
-1 - A tipologia de operação prevista na presente secção visa possibilitar a realização de uma experiência prática em contexto de trabalho em entidades empregadoras, com o objetivo de promover a integração profissional de jovens no mercado de trabalho ou a reconversão profissional de desempregados, bem como potenciar o desenvolvimento das competências socioprofissionais, pessoais, sociais e básicas de grupos mais vulneráveis, incentivando a sua empregabilidade e o reforço das oportunidades para a sua integração socioprofissional e cultural, enquadrada nos programas de apoio à inserção definidos nos termos do [Decreto-Lei n.º 13/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2015-66325237), de 26 de janeiro, na sua atual redação, nomeadamente através das Portarias n.os[206/2020](https://diariodarepublica.pt/dr/detalhe/portaria/206-2020-141259624), de 27 de agosto, [219/2024/1](https://diariodarepublica.pt/dr/detalhe/portaria/219-2024-888585889), de 23 de setembro, e [Portaria n.º 221/2024/1](https://diariodarepublica.pt/dr/detalhe/portaria/221-2024-888585891), de 23 de setembro, na sua atual redação.
+1 - A tipologia de operação prevista na presente secção visa possibilitar a realização de uma experiência prática em contexto de trabalho em entidades empregadoras, com o objetivo de promover a integração profissional de jovens no mercado de trabalho ou a reconversão profissional de desempregados, bem como potenciar o desenvolvimento das competências socioprofissionais, pessoais, sociais e básicas de grupos mais vulneráveis, incentivando a sua empregabilidade e o reforço das oportunidades para a sua integração socioprofissional e cultural, enquadrada nos programas de apoio à inserção definidos nos termos do Decreto-Lei n.º 13/2015, de 26 de janeiro, na sua atual redação, nomeadamente através das Portarias n.<sup>os </sup>206/2020, de 27 de agosto, 219/2024/1, de 23 de setembro, e Portaria n.º 221/2024/1, de 23 de setembro, na sua atual redação.
 
 2 - [...]
 
@@ -311,7 +326,7 @@ Artigo 57.º-B
 
 No âmbito da presente tipologia de operação, são elegíveis, nomeadamente, as seguintes ações:
 
-a) Implementação de uma nova geração de Gabinetes de Inserção Profissional (GIP), de acordo com o estabelecido na [Portaria n.º 117/2025/1](https://diariodarepublica.pt/dr/detalhe/portaria/117-2025-911089450), de 17 de março, serviços com capacidade de disseminação territorial e que complementam a ação das unidades locais da rede do SPE na definição ou desenvolvimento de percursos de (re)inserção no mercado de trabalho, através de atividades de apoio à procura ativa de emprego, de informação e acompanhamento personalizado, de captação e divulgação de ofertas de emprego, de encaminhamento para ofertas de qualificação e para medidas de apoio ao emprego e ao empreendedorismo, com base em sistemas de profilling e matching;
+a) Implementação de uma nova geração de Gabinetes de Inserção Profissional (GIP), de acordo com o estabelecido na Portaria n.º 117/2025/1, de 17 de março, serviços com capacidade de disseminação territorial e que complementam a ação das unidades locais da rede do SPE na definição ou desenvolvimento de percursos de (re)inserção no mercado de trabalho, através de atividades de apoio à procura ativa de emprego, de informação e acompanhamento personalizado, de captação e divulgação de ofertas de emprego, de encaminhamento para ofertas de qualificação e para medidas de apoio ao emprego e ao empreendedorismo, com base em sistemas de profilling e matching;
 
 b) Desenvolvimento da classificação ESCO - European Skills, Competences, Qualifications and Occupations no sistema informático de ajustamento entre oferta e procura de emprego do SPE, com a valorização da dimensão de competências (procuradas e oferecidas), a par das qualificações e profissões;
 
@@ -335,7 +350,7 @@ Artigo 57.º-D
 
 1 - Pode aceder aos apoios a conceder no âmbito da presente tipologia de operação:
 
-a) IEFP, IP, enquanto organismo responsável pela concretização do respetivo instrumento de política pública, assumindo perante a autoridade de gestão a qualidade de beneficiário, nos termos previstos no n.º 2 do artigo 13.º do [Decreto-Lei n.º 20-A/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-a-2023-210543862), de 22 de março, para efeitos do disposto na alínea a) do artigo 57.º-B;
+a) IEFP, IP, enquanto organismo responsável pela concretização do respetivo instrumento de política pública, assumindo perante a autoridade de gestão a qualidade de beneficiário, nos termos previstos no n.º 2 do artigo 13.º do Decreto-Lei n.º 20-A/2023, de 22 de março, para efeitos do disposto na alínea a) do artigo 57.º-B;
 
 b) IEFP, IP, tendo em conta a sua qualidade de serviço público de emprego nacional que tem por missão promover a criação e a qualidade do emprego e combater o desemprego, através da execução de políticas ativas de emprego, para efeitos do disposto na alínea b) do artigo 57.º-B;
 
@@ -437,11 +452,13 @@ Artigo 273.º
 
 3 - No que respeita a candidaturas relativas às tipologias de operação «Reforço do Sistema de Ajustamento do Mercado de Trabalho» e «Aprender mais Agora», previstas, respetivamente, na secção v do capítulo ii e na secção xxxix do capítulo iv, o disposto no n.º 1, sem prejuízo do estabelecido no n.º 2 do artigo 22.º, aplica-se a avisos para apresentação de candidaturas abertos ou a publicar até 30 de abril de 2026.
 
-4 - As candidaturas submetidas até ao limite dos prazos estabelecidos nos n.os2 e 3 não estão sujeitas ao período inicial de elegibilidade das despesas previsto no n.º 1 do artigo 22.º, desde que o período a considerar para este efeito seja estabelecido em sede de aviso para apresentação de candidaturas.»
+4 - As candidaturas submetidas até ao limite dos prazos estabelecidos nos n.<sup>os </sup>2 e 3 não estão sujeitas ao período inicial de elegibilidade das despesas previsto no n.º 1 do artigo 22.º, desde que o período a considerar para este efeito seja estabelecido em sede de aviso para apresentação de candidaturas.»
+
+Artigo 2.
 
 ###### Artigo 2.º — Aditamento ao Regulamento Específico da Área Temática Demografia, Qualificações e Inclusão
 
-É aditada ao Regulamento Específico da Área Temática Demografia, Qualificações e Inclusão, publicado em anexo à [Portaria n.º 325/2023](https://diariodarepublica.pt/dr/detalhe/portaria/325-2023-223473637), de 30 de outubro, com as alterações introduzidas pelas Portarias n.os[152/2024/1](https://diariodarepublica.pt/dr/detalhe/portaria/152-2024-860806291), de 17 de abril, e [268/2025/1](https://diariodarepublica.pt/dr/detalhe/portaria/268-2025-924866617), de 15 de julho, a secção xxxix, no capítulo iv do título iii, denominada «Aprender Mais Agora», que integra os artigos 230.º-EEEE a 230.º-IIII.
+É aditada ao Regulamento Específico da Área Temática Demografia, Qualificações e Inclusão, publicado em anexo à Portaria n.º 325/2023, de 30 de outubro, com as alterações introduzidas pelas Portarias n.<sup>os </sup>152/2024/1, de 17 de abril, e 268/2025/1, de 15 de julho, a secção xxxix, no capítulo iv do título iii, denominada «Aprender Mais Agora», que integra os artigos 230.º-EEEE a 230.º-IIII.
 
 «CAPÍTULO IV
 
@@ -499,17 +516,13 @@ Artigo 230.º-IIII
 
 Modalidade de apresentação de candidaturas
 
-As candidaturas são apresentadas individualmente nos termos do n.º 1 e da alínea a) do n.º 2 do artigo 23.º do [Decreto-Lei n.º 20-A/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-a-2023-210543862), de 22 de março, nos termos a definir nos avisos para apresentação de candidaturas.»
+As candidaturas são apresentadas individualmente nos termos do n.º 1 e da alínea a) do n.º 2 do artigo 23.º do Decreto-Lei n.º 20-A/2023, de 22 de março, nos termos a definir nos avisos para apresentação de candidaturas.»
+
+Artigo 3.
 
 ###### Artigo 3.º — Alteração ao anexo i
 
-O anexo i do Regulamento Específico da Área Temática Demografia, Qualificações e Inclusão para o período de programação 2021-2027, publicado em anexo à [Portaria n.º 325/2023](https://diariodarepublica.pt/dr/detalhe/portaria/325-2023-223473637), de 30 de outubro, na redação conferida pela [Portaria n.º 268/2025/1](https://diariodarepublica.pt/dr/detalhe/portaria/268-2025-924866617), de 15 de julho, é alterado com a seguinte redação:
-
-«ANEXO I
-
-(a que se referem os n.os5, 6 e 7 do artigo 2.º do Regulamento Específico da Área Temática Demografia, Qualificações e Inclusão para o período de programação 2021-2027)
-
-Emprego e empreendedorismo
+O anexo i do Regulamento Específico da Área Temática Demografia, Qualificações e Inclusão para o período de programação 2021-2027, publicado em anexo à Portaria n.º 325/2023, de 30 de outubro, na redação conferida pela Portaria n.º 268/2025/1, de 15 de julho, é alterado com a seguinte redação: «ANEXO I (a que se referem os n.os 5, 6 e 7 do artigo 2.º do Regulamento Específico da Área Temática Demografia, Qualificações e Inclusão para o período de programação 2021-2027) Emprego e empreendedorismo
 
 | Tipologia de operação | Programa | Área geográfica |
 | --- | --- | --- |

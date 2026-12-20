@@ -1,0 +1,43 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:1180337944:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/aviso-extrato/2026-1195787175",
+ "dre_path": "/dr/detalhe/aviso-extrato/25438-2026-1180337944",
+ "source_lastmod": "2026-11-17",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1195795075",
+    "1195787575"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1195795075": {
+   "fragment_id": "1195787275",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 929/2026/2 - Diário da República n.º 210/2026, Série II de 2026-10-29](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/929-2026-1187561733), com efeitos a partir de 2026-10-15."
+   ],
+   "markdown": "Nos termos do previsto no artigo 21.º da Lei n.º 2/2004, de 15 de janeiro, que aprova o estatuto do pessoal dirigente dos serviços e organismos da Administração Central, Regional e Local do Estado (EPD), na sua redação atual, faz-se público que, na sequência da Deliberação do Conselho Diretivo do Instituto dos Registos e do Notariado, I. P., datado de 29 de abril de 2026, se encontra aberto, pelo prazo de 10 dias úteis, a contar da data de publicação do presente aviso na Bolsa de Emprego Público (BEP), procedimento concursal para provimento, em comissão de serviço, de cargo de direção intermédia de 1.º grau - de Diretor/a do Departamento de Recursos Humanos do IRN, I. P. (DRH), decorrentes do artigo 2.º da Deliberação do Conselho Diretivo Deliberação n.º 819/2020, publicada na 2.ª série do Diário da República n.º 163, de 21 de agosto, na versão republicada pela Deliberação do Conselho Diretivo do IRN, I. P. n.º 551/2026, 2.ª série do Diário da República, n.º 89/2026, de 08 de maio.\n\nO referido procedimento concursal será publicitado na Bolsa de Emprego Público (BEP), até ao segundo dia útil após a publicação deste aviso, dele devendo constar a indicação dos requisitos formais de provimento, do perfil exigido, da composição do júri e dos métodos de seleção a aplicar. O aviso em texto integral poderá ser consultado na BEP, em www.bep.gov.pt, e na página eletrónica do IRN, I. P. em https://irn.justica.gov.pt/recrutamento/procedimentos_abertos.\n\n> Retificado pelo/a [Declaração de Retificação n.º 929/2026/2 - Diário da República n.º 210/2026, Série II de 2026-10-29](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/929-2026-1187561733), com efeitos a partir de 2026-10-15."
+  },
+  "1195787575": {
+   "fragment_id": "1195787475",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "30 de setembro de 2026. - A Vice-Presidente do Conselho Diretivo do IRN, I. P., Cristina Maria Rosa Mesquita Fernandes.\n\n320048184"
+  }
+ },
+ "unavailable_dates": [
+  "2026-10-15"
+ ]
+}

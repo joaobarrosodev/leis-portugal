@@ -501,7 +501,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/73/2010/p/cons/20260415/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2010-34478675
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2010-34478675
-  retrieved_at: '2026-12-01T11:57:12Z'
+  retrieved_at: '2026-12-20T10:17:33Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2026-11-09T00:00:00Z'
@@ -512,7 +512,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-12-01T11:57:12Z'
+  generated_at: '2026-12-20T10:17:33Z'
   notes: 26 versão(ões); histórico completo em decreto-lei-73-2010.versoes.json.
 reuse:
   status: permitted
@@ -872,7 +872,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-12-01T11:57:12Z'
+  checked_at: '2026-12-20T10:17:33Z'
   warnings: []
   errors: []
 ---
@@ -2229,6 +2229,8 @@ c) Permite os controlos que possibilitem à autoridade aduaneira comprovar a efe
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 126-C/2025 - Diário da República n.º 235/2025, Suplemento, Série I de 2025-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-c-2025-964514222), em vigor a partir de 2026-01-01
 
+> Aditado pelo/a Artigo 5.º do/a [Lei n.º 24-E/2022 - Diário da República n.º 251/2022, 3º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-e-2022-205557185), em vigor a partir de 2023-01-01
+
 ###### Artigo 60.º-B — Estatuto de expedidor certificado
 
 1 - Constitui 'expedidor certificado' a pessoa singular ou coletiva registada junto da autoridade aduaneira a fim de expedir, no exercício da sua atividade, produtos sujeitos a impostos especiais de consumo que tenham sido introduzidos no consumo e posteriormente transportados para o território de outro Estado-Membro.
@@ -2773,6 +2775,8 @@ b) O álcool contido resultar inteiramente de fermentação, sem prejuízo da ad
 
 4 - As taxas do imposto relativas às bebidas que os pequenos produtores independentes anualmente produzam e declarem para introdução no consumo, são fixadas em 50 % da taxa normal aplicável aos produtos intermédios e a outras bebidas fermentadas.
 
+> Aditado pelo/a Artigo 5.º do/a [Lei n.º 24-E/2022 - Diário da República n.º 251/2022, 3º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-e-2022-205557185), em vigor a partir de 2023-01-01
+
 ###### Artigo 81.º — Pequenos produtores de vinho
 
 1 - Salvo disposição em contrário, os pequenos produtores de vinho ficam dispensados das obrigações relacionadas com a produção, circulação e controlo previstos no presente Código.
@@ -2886,6 +2890,8 @@ c) Apresentar prova de estarem habilitados a exercer a actividade de venda por g
 3 - As receções em território nacional de produtos provenientes de pequenos produtores independentes, situados noutros Estados-Membros, podem igualmente beneficiar do estatuto de pequeno produtor, desde que o comprovem através de um certificado anual, emitido pelas autoridades desse Estado-Membro, que preencha os requisitos previstos no n.º 1.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 126-C/2025 - Diário da República n.º 235/2025, Suplemento, Série I de 2025-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-c-2025-964514222), em vigor a partir de 2026-01-01
+
+> Aditado pelo/a Artigo 5.º do/a [Lei n.º 24-E/2022 - Diário da República n.º 251/2022, 3º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-e-2022-205557185), em vigor a partir de 2023-01-01
 
 ###### Artigo 86.º — Sistema de selagem
 
@@ -3275,6 +3281,8 @@ g) Com a taxa compreendida entre 100 (euro) e 400 (euro)/1000 l, o gasóleo de a
 
 12 - Os aditivos classificados pelo código NC 3811 90 00 estão sujeitos à taxa aplicável aos produtos petrolíferos e energéticos nos quais se destinam a ser incorporados.
 
+> Nota: [Artigo 2.º, Lei n.º 12-B/2026 - Diário da República n.º 73/2026, Suplemento, Série I de 2026-04-15](https://diariodarepublica.pt/dr/detalhe/lei/12-b-2026-1086140525) Os limites mínimos das taxas unitárias do ISP, determinados nos termos do presente artigo, relativos à gasolina sem chumbo, classificada pelos códigos NC 2710 12 41 a 2710 12 49, e ao gasóleo, classificado pelos códigos NC 2710 19 43 a 2710 19 48 e 2710 20 11 a 2710 20 19, são fixados em 199,89 € e 156,66 €, respetivamente.
+
 > Nota: [Artigo 8.º, Lei n.º 24-E/2022 - Diário da República n.º 251/2022, 3º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-e-2022-205557185) revoga o disposto na quarta linha da tabela prevista no presente artigo.
 
 > Nota: [Artigo 1.º, Lei n.º 10-A/2022 - Diário da República n.º 82/2022, 1º Suplemento, Série I de 2022-04-28](https://diariodarepublica.pt/dr/detalhe/lei/10-a-2022-182727789) Estão suspensos, até 31.12.2022, os limites mínimos das taxas unitárias do imposto sobre os produtos petrolíferos e energéticos (ISP) estabelecidos no presente artigo, aplicáveis à gasolina sem chumbo e ao gasóleo.
@@ -3447,6 +3455,8 @@ d) As condições de exigibilidade e especificações técnicas de aditivos para
 
 (ver documento original)
 
+> Nota: [Artigo 2.º, Lei n.º 12-B/2026 - Diário da República n.º 73/2026, Suplemento, Série I de 2026-04-15](https://diariodarepublica.pt/dr/detalhe/lei/12-b-2026-1086140525) Os limites mínimos das taxas unitárias do ISP, determinados nos termos do presente artigo, relativos à gasolina sem chumbo, classificada pelos códigos NC 2710 12 41 a 2710 12 49, e ao gasóleo, classificado pelos códigos NC 2710 19 43 a 2710 19 48 e 2710 20 11 a 2710 20 19, são fixados em 199,89 € e 156,66 €, respetivamente.
+
 > Nota: [Artigo 1.º, Lei n.º 10-A/2022 - Diário da República n.º 82/2022, 1º Suplemento, Série I de 2022-04-28](https://diariodarepublica.pt/dr/detalhe/lei/10-a-2022-182727789) Estão suspensos, até 31.12.2022, os limites mínimos das taxas unitárias do imposto sobre os produtos petrolíferos e energéticos (ISP) estabelecidos no presente artigo, aplicáveis à gasolina sem chumbo e ao gasóleo.
 
 > Alterado pelo/a Artigo 79.º do/a [Lei n.º 73-A/2025 - Diário da República n.º 250/2025, Suplemento, Série I de 2025-12-30](https://diariodarepublica.pt/dr/detalhe/lei/73-a-2025-993270096), em vigor a partir de 2026-01-01
@@ -3470,6 +3480,8 @@ d) As condições de exigibilidade e especificações técnicas de aditivos para
 Os valores das taxas unitárias do imposto sobre os produtos petrolíferos e energéticos, aplicável às gasolinas, aos gasóleos, aos petróleos, aos fuelóleos e à eletricidade, são fixados, para a Região Autónoma da Madeira, por portaria do membro competente do Governo Regional da Madeira, tendo em consideração o princípio da liberdade de mercado e os diferentes impactos ambientais de cada um dos produtos energéticos, favorecendo gradualmente os menos poluentes, dentro dos seguintes intervalos:
 
 (ver documento original)
+
+> Nota: [Artigo 2.º, Lei n.º 12-B/2026 - Diário da República n.º 73/2026, Suplemento, Série I de 2026-04-15](https://diariodarepublica.pt/dr/detalhe/lei/12-b-2026-1086140525) Os limites mínimos das taxas unitárias do ISP, determinados nos termos do presente artigo, relativos à gasolina sem chumbo, classificada pelos códigos NC 2710 12 41 a 2710 12 49, e ao gasóleo, classificado pelos códigos NC 2710 19 43 a 2710 19 48 e 2710 20 11 a 2710 20 19, são fixados em 199,89 € e 156,66 €, respetivamente.
 
 > Nota: [Artigo 1.º, Lei n.º 10-A/2022 - Diário da República n.º 82/2022, 1º Suplemento, Série I de 2022-04-28](https://diariodarepublica.pt/dr/detalhe/lei/10-a-2022-182727789) Estão suspensos, até 31.12.2022, os limites mínimos das taxas unitárias do imposto sobre os produtos petrolíferos e energéticos (ISP) estabelecidos no presente artigo, aplicáveis à gasolina sem chumbo e ao gasóleo.
 
@@ -3550,6 +3562,8 @@ b) Permitir os controlos que possibilitem à autoridade aduaneira relacionar as 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 24-E/2022 - Diário da República n.º 251/2022, 3º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-e-2022-205557185), em vigor a partir de 2023-01-01
 
 > Alterado pelo/a Artigo 210.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
+
+> Aditado pelo/a Artigo 208.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
 ###### Artigo 97.º — Controlo fiscal de biocombustíveis
 
@@ -4045,6 +4059,8 @@ b) Elemento ad valorem - 9 %.
 
 > Alterado pelo/a Artigo 207.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
+> Aditado pelo/a Artigo 5.º do/a [Lei n.º 14-A/2012 - Diário da República n.º 65/2012, 2º Suplemento, Série I de 2012-03-30](https://diariodarepublica.pt/dr/detalhe/lei/14-a-2012-427611), em vigor a partir de 2012-04-01
+
 ###### Artigo 106.º — Regras especiais de introdução no consumo
 
 1 - A introdução no consumo de tabaco manufaturado está sujeita a regras de condicionamento aplicáveis no período que medeia entre o dia 1 de setembro e o dia 31 de dezembro de cada ano civil.
@@ -4248,6 +4264,8 @@ b) Volume de vendas anual: (euro) 50 000 000.
 > Alterado pelo/a Artigo 253.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
 
 > Alterado pelo/a Artigo 280.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
+
+> Aditado pelo/a Artigo 208.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 
 ### Capítulo IV — Disposições finais
 

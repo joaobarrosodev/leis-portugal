@@ -40,10 +40,22 @@ legal_status: in_force
 notes: []
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-11'
+version_history:
+  file: decreto-lei-165-2026.versoes.json
+  count: 1
+  source_lastmod: '2026-12-11'
+  versions:
+  - date: '2026-12-11'
+    amending: pt:dre:1203683810:por
+    amending_title: Decreto-Lei n.º 226-A/2026
+    changes:
+    - Altera Artigo 4.º
+    - Altera Artigo 5.º
+    - Altera Artigo 6.º
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/165/2026/08/13/p/dre/pt/html
@@ -56,20 +68,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-2026-1156670555
   metadata_url: https://data.dre.pt/eli/dec-lei/165/2026/08/13/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-2026-1156670555
-  consolidated_url: null
-  retrieved_at: '2026-10-22T18:49:54Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2026-1157853675
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2026-1157853675
+  retrieved_at: '2026-12-20T10:08:47Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-12-11T00:00:00Z'
 integrity:
-  source_sha256: 959ec3dd44a0da56a0bddb1e782cca7841d5c5a58b2c1c35a8cb0010f8133f64
+  source_sha256: 38ec0c6d5a9c689295099cc4370e27525e9269c73d43eed8ec9e78eaf11f3db0
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-22T18:49:54Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:08:47Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-165-2026.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -93,6 +106,11 @@ subjects:
 - Política de Cooperação
 - Portugal 2030
 relationships:
+- type: amended_by
+  target: pt:dre:1203683810:por
+  label: Altera Artigo 4.º; Altera Artigo 5.º; Altera Artigo 6.º
+  source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2026-1203683810
+  date: '2026-12-10'
 - type: amends
   target: pt:numero:decreto-lei:5/2023
   label: Altera, a partir de 14 de agosto de 2026, os artigos 33.º e 35.º e revoga a alínea j) do n.º 2 do artigo 9.º do Decreto-Lei
@@ -144,54 +162,36 @@ relationships:
 article_structure:
   article_count: 8
   section_count: 4
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T18:49:54Z'
+  checked_at: '2026-12-20T10:08:47Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 165/2026
 
-de 13 de agosto
-
-A aplicação dos fundos europeus no âmbito do Portugal 2030 rege-se pelo [Regulamento (UE) 2021/1060](https://data.europa.eu/eli/reg/2021/1060/oj?locale=pt), do Parlamento Europeu e do Conselho, de 24 de junho de 2021, que estabelece disposições comuns relativas ao Fundo Europeu de Desenvolvimento Regional, ao Fundo Social Europeu Mais, ao Fundo de Coesão, ao Fundo para uma Transição Justa e ao Fundo Europeu dos Assuntos Marítimos, das Pescas e da Aquicultura, bem como regras financeiras aplicáveis a esses fundos e ao Fundo para o Asilo, a Migração e a Integração, ao Fundo para a Segurança Interna e ao Instrumento de Apoio Financeiro à Gestão das Fronteiras e à Política de Vistos, designado por Regulamento das Disposições Comuns.
-
-Num contexto marcado por dificuldades de execução associadas, designadamente, ao aumento dos custos de investimento, à escassez de matérias-primas e de mão de obra e aos constrangimentos nas cadeias de abastecimento, importa adotar medidas que promovam a aceleração da execução dos fundos europeus, maximizando a absorção dos recursos disponíveis e contribuindo para o cumprimento das metas de execução financeira estabelecidas para o atual período de programação.
-
-Procede-se, assim, à quarta alteração do [Decreto-Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2023-206478423), de 25 de janeiro, que estabelece o modelo de governação dos fundos europeus para o período de programação 2021-2027, tendo em vista flexibilizar a aplicação do Instrumento Territorial Integrado Redes Urbanas, reforçando a capacidade de implementação das respetivas estratégias territoriais, bem como a revogação da necessidade de homologação pela CIC Portugal 2030 plenária de uma proposta de reprogramação depois de a mesma ter sido aprovada pelo Comité de Acompanhamento.
-
-Procede-se igualmente à segunda alteração ao [Decreto-Lei n.º 20-A/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-a-2023-210543862), de 22 de março, que estabelece o regime geral de aplicação dos fundos europeus do Portugal 2030 e do Fundo para o Asilo, a Migração e a Integração para o período de programação de 2021-2027, com vista a acelerar a execução dos programas, assegurar o cumprimento da regra N+3, a maximizar a realização das operações no terreno e introduzir ajustamentos em matéria de pagamentos e de elegibilidade, incluindo os decorrentes da revisão intercalar dos programas.
-
-Por último, cria-se um regime especial no âmbito do Portugal 2030 aplicável a operações promovidas por beneficiários públicos e do setor social e solidário cujo financiamento tenha sido revogado ou cessado no âmbito do Plano de Recuperação e Resiliência (PRR). Este regime abrange operações que tenham sido objeto de contrato de financiamento celebrado com a Estrutura de Missão «Recuperar Portugal», diretamente ou através de beneficiário intermediário, bem como operações tituladas por termo de aceitação, desde que o respetivo apoio tenha sido posteriormente revogado ou cessado e originado a constituição de dívida ao PRR.
-
-Pretende-se, deste modo, permitir, a título excecional e mediante verificação das condições legalmente previstas, a integração destas operações no Portugal 2030, assegurando a continuidade de investimentos relevantes para a prossecução de objetivos de interesse público e para a execução dos fundos europeus. Simultaneamente, estabelecem-se mecanismos destinados a assegurar a recuperação dos montantes em dívida decorrentes da revogação ou cessação dos apoios com origem em subvenções não reembolsáveis concedidos no âmbito do PRR, designadamente através da respetiva compensação com pagamentos a efetuar ao abrigo do Portugal 2030, em observância dos princípios da boa gestão financeira, da proteção dos interesses financeiros da União Europeia e da inexistência de duplo financiamento das mesmas despesas.
-
-Assim:
-
-Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
-
-### CAPÍTULO I — DISPOSIÇÃO GERAL
+### Capítulo I — DISPOSIÇÃO GERAL
 
 ###### Artigo 1.º — Objeto
 
 1 - O presente decreto-lei procede:
 
-a) À quarta alteração ao [Decreto-Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2023-206478423), de 25 de janeiro, alterado pelos Decretos-Leis n.os[31/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2024-864060322), de 8 de maio, [39/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2024-868097436), de 6 de junho, e [40/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2026-1049254412), de 13 de fevereiro, que estabelece o modelo de governação dos fundos europeus para o período de programação 2021-2027;
+a) À quarta alteração ao Decreto-Lei n.º 5/2023, de 25 de janeiro, alterado pelos Decretos-Leis n.<sup>os </sup>31/2024, de 8 de maio, 39/2024, de 6 de junho, e 40/2026, de 13 de fevereiro, que estabelece o modelo de governação dos fundos europeus para o período de programação 2021-2027;
 
-b) À segunda alteração ao [Decreto-Lei n.º 20-A/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-a-2023-210543862), de 22 de março, alterado pelo [Decreto-Lei n.º 40/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2026-1049254412), de 13 de fevereiro, que estabelece o regime geral de aplicação dos fundos europeus do Portugal 2030 e do Fundo para o Asilo, a Migração e a Integração para o período de programação de 2021-2027.
+b) À segunda alteração ao Decreto-Lei n.º 20-A/2023, de 22 de março, alterado pelo Decreto-Lei n.º 40/2026, de 13 de fevereiro, que estabelece o regime geral de aplicação dos fundos europeus do Portugal 2030 e do Fundo para o Asilo, a Migração e a Integração para o período de programação de 2021-2027.
 
 2 - O presente decreto-lei estabelece ainda um regime especial no âmbito do Portugal 2030 aplicável a operações promovidas por beneficiários públicos e do setor social e solidário cujo apoio tenha sido revogado ou cessado no âmbito do Plano de Recuperação e Resiliência (PRR).
 
-### CAPÍTULO II — ALTERAÇÕES LEGISLATIVAS
+### Capítulo II — ALTERAÇÕES LEGISLATIVAS
 
-###### Artigo 2.º — Alteração ao [Decreto-Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2023-206478423), de 25 de janeiro
+###### Artigo 2.º — Alteração ao Decreto-Lei n.º 5/2023, de 25 de janeiro
 
-Os artigos 33.º e 35.º do [Decreto-Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2023-206478423), de 25 de janeiro, passam a ter a seguinte redação:
+Os artigos 33.º e 35.º do Decreto-Lei n.º 5/2023, de 25 de janeiro, passam a ter a seguinte redação:
 
 «Artigo 33.º
 
@@ -239,9 +239,9 @@ Artigo 35.º
 
 8 - [...]»
 
-###### Artigo 3.º — Alteração ao [Decreto-Lei n.º 20-A/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-a-2023-210543862), de 22 de março
+###### Artigo 3.º — Alteração ao Decreto-Lei n.º 20-A/2023, de 22 de março
 
-Os artigos 12.º, 14.º, 20.º, 21.º e 28.º do [Decreto-Lei n.º 20-A/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-a-2023-210543862), de 22 de março, passam a ter a seguinte redação:
+Os artigos 12.º, 14.º, 20.º, 21.º e 28.º do Decreto-Lei n.º 20-A/2023, de 22 de março, passam a ter a seguinte redação:
 
 «Artigo 12.º
 
@@ -351,7 +351,7 @@ k) [...]
 
 7 - [...]
 
-8 - Para os programas que tenham mobilizado pelo menos 10 % da respetiva dotação para as novas prioridades estratégicas da União Europeia introduzidas pelo [Regulamento (UE) 2025/1914](https://data.europa.eu/eli/reg/2025/1914/oj?locale=pt) do Parlamento Europeu e do Conselho, de 18 de setembro de 2025, são elegíveis as despesas que tenham sido realizadas e efetivamente pagas pelos beneficiários até 31 de dezembro de 2030.
+8 - Para os programas que tenham mobilizado pelo menos 10 % da respetiva dotação para as novas prioridades estratégicas da União Europeia introduzidas pelo Regulamento (UE) 2025/1914 do Parlamento Europeu e do Conselho, de 18 de setembro de 2025, são elegíveis as despesas que tenham sido realizadas e efetivamente pagas pelos beneficiários até 31 de dezembro de 2030.
 
 9 - O disposto na alínea a) do n.º 5 não é aplicável a operações executadas ao abrigo de regimes de auxílios de Estado.
 
@@ -419,7 +419,7 @@ d) [...]
 
 20 - [...]»
 
-### CAPÍTULO III — REGIME ESPECIAL PARA OPERAÇÕES REVOGADAS OU CESSADAS NO ÂMBITO DO PLANO DE RECUPERAÇÃO E RESILIÊNCIA
+### Capítulo III — REGIME ESPECIAL PARA OPERAÇÕES REVOGADAS OU CESSADAS NO ÂMBITO DO PLANO DE RECUPERAÇÃO E RESILIÊNCIA
 
 ###### Artigo 4.º — Regime especial
 
@@ -435,45 +435,59 @@ c) Tenham sido objeto de, pelo menos, um pagamento efetuado ao abrigo do PRR at�
 
 d) Não revistam a natureza de auxílios de Estado; e
 
-e) Tenham sido objeto de revogação integral do respetivo apoio, determinada pela Estrutura de Missão «Recuperar Portugal» ou pelo beneficiário intermediário, e notificada ao beneficiário nos termos do [Decreto-Lei n.º 29-B/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-b-2021-162756795), de 4 de maio.
+e) Tenham sido objeto de revogação integral do respetivo apoio, determinada pela Estrutura de Missão «Recuperar Portugal» ou pelo beneficiário intermediário, e notificada ao beneficiário nos termos do Decreto-Lei n.º 29-B/2021, de 4 de maio.
 
-3 - Verificadas as condições previstas no número anterior, consideram-se, excecionalmente elegíveis, no momento da aprovação da candidatura ao Portugal 2030, as entidades candidatas que não tenham a situação regularizada em matéria de restituição do financiamento no âmbito do PRR, e tenham sido notificadas da dívida correspondente à operação aprovada no âmbito do presente regime específico nos termos do artigo 10.º-A do [Decreto-Lei n.º 29-B/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-b-2021-162756795), de 4 de maio.
+3 - Verificadas as condições previstas no número anterior, consideram-se, excecionalmente elegíveis, no momento da aprovação da candidatura ao Portugal 2030, as entidades candidatas que não tenham a situação regularizada em matéria de restituição do financiamento no âmbito do PRR, e tenham sido notificadas da dívida correspondente à operação aprovada no âmbito do presente regime específico nos termos do artigo 10.º-A do Decreto-Lei n.º 29-B/2021, de 4 de maio.
 
-4 - O disposto no presente artigo apenas é aplicável quando o montante da dívida PRR a restituir, apurado à data da aprovação da candidatura no Portugal 2030 e no momento da realização dos respetivos pagamentos, seja inferior ao montante de financiamento europeu a aprovar ou aprovado ao abrigo do presente regime.
+4 - O disposto no presente artigo apenas é aplicável quando o montante global de dívida PRR a restituir, apurado à data da aprovação da candidatura no Portugal 2030 e no momento da realização dos respetivos pagamentos, seja inferior ao montante de financiamento europeu a aprovar ou aprovado ao abrigo do presente regime.
 
 5 - Para efeitos do presente regime, consideram-se beneficiários públicos as entidades da administração central, regional e autárquica, os institutos públicos que revistam a natureza de serviços personalizados, as associações públicas exclusivamente constituídas por pessoas coletivas de direito público, bem como as empresas públicas e demais entidades integradas no setor público empresarial.
 
-6 - Para efeitos do presente regime, consideram-se beneficiários do setor social e solidário as instituições particulares de solidariedade social, ou legalmente equiparadas, definidas no artigo 1.º do Estatuto das Instituições Particulares Solidariedade Social, aprovado em anexo ao [Decreto-Lei n.º 119/83](https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-1983-311401), de 25 de fevereiro.
+6 - Para efeitos do presente regime, consideram-se beneficiários do setor social e solidário as instituições particulares de solidariedade social, ou legalmente equiparadas, definidas no artigo 1.º do Estatuto das Instituições Particulares Solidariedade Social, aprovado em anexo ao Decreto-Lei n.º 119/83, de 25 de fevereiro.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 226-A/2026 - Diário da República n.º 238/2026, Suplemento, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2026-1203683810), em vigor a partir de 2026-12-11, com efeitos a partir de 2026-08-14.
 
 ###### Artigo 5.º — Aceitação da decisão de aprovação e compensação de créditos
 
-1 - Nas operações aprovadas ao abrigo do presente regime cujo apoio revogado ou cessado no âmbito do PRR corresponda a subvenções não reembolsáveis, a aceitação da decisão de aprovação é efetuada mediante assinatura do termo de aceitação previsto no artigo 26.º do [Decreto-Lei n.º 20-A/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-a-2023-210543862), de 22 de março.
+1 - Nas operações aprovadas ao abrigo do presente regime cujo apoio tenha sido revogado ou cessado no âmbito do PRR, a aceitação da decisão de aprovação é efetuada mediante assinatura do termo de aceitação previsto no artigo 26.º do Decreto-Lei n.º 20-A/2023, de 22 de março.
 
-2 - A assinatura do termo de aceitação implica a concordância do beneficiário com a compensação dos montantes em dívida decorrentes da revogação ou cessação de apoios PRR concedidos sob a forma de subvenção não reembolsável através dos pagamentos a efetuar ao abrigo do Portugal 2030.
+2 - A assinatura do termo de aceitação implica a concordância do beneficiário com a compensação do montante global em dívida decorrente de apoios PRR, concedidos sob a forma de subvenção não reembolsável ou sob a forma de empréstimos, com os pagamentos a efetuar ao abrigo do Portugal 2030.
 
 3 - Enquanto subsistirem montantes em dívida referidos no número anterior, a Agência para o Desenvolvimento e Coesão, I. P. (Agência I. P.), procede à respetiva compensação com os pagamentos a efetuar ao beneficiário no âmbito do Portugal 2030.
 
-4 - O disposto nos números anteriores não é aplicável às dívidas decorrentes de apoios PRR concedidos sob a forma de empréstimo, às quais é aplicável o disposto na alínea a) do n.º 1 do artigo 29.º do [Decreto-Lei n.º 20-A/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-a-2023-210543862), de 22 de março.
+4 - Para efeitos do disposto no presente artigo, não é aplicável o previsto na alínea a) do n.º 1 do artigo 29.º do Decreto-Lei n.º 20-A/2023, de 22 de março, relativamente às dívidas objeto de compensação, exceto quando, no momento do pagamento, o montante global de dívida PRR do beneficiário, seja superior ao montante de financiamento europeu aprovado em sede de Portugal 2030, deduzido dos montantes já pagos.
 
-5 - Para efeitos do disposto no presente artigo, não é aplicável o previsto na alínea a) do n.º 1 do artigo 29.º do [Decreto-Lei n.º 20-A/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-a-2023-210543862), de 22 de março, relativamente às dívidas objeto de compensação.
+5 - Considera-se que os beneficiários com candidatura aprovada no Portugal 2030 ao abrigo do presente regime, apresentam situação regularizada perante o PRR, enquanto o montante global de dívida PRR for inferior ao montante de financiamento europeu aprovado em sede de Portugal 2030 deduzido dos montantes já pagos.
 
-###### Artigo 6.º — Competências da Agência para o Desenvolvimento e Coesão, I. P.
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 226-A/2026 - Diário da República n.º 238/2026, Suplemento, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2026-1203683810), em vigor a partir de 2026-12-11, com efeitos a partir de 2026-08-14.
+
+###### Artigo 6.º — Competências das entidades
 
 1 - Compete à Agência, I. P.:
 
 a) Proceder à compensação dos montantes em dívida nos termos do artigo anterior;
 
-b) Adotar os procedimentos financeiros e contabilísticos necessários à execução do presente regime, assegurando a adequada gestão dos fluxos financeiros entre o Portugal 2030 e o PRR.
+b) Adotar os procedimentos financeiros e contabilísticos necessários à execução do presente regime, incluindo o registo das compensações em rubricas extraorçamentais, assegurando a adequada gestão dos fluxos financeiros entre o Portugal 2030 e o PRR.
 
-2 - A Agência, I. P., comunica à Estrutura de Missão «Recuperar Portugal» e à Entidade Orçamental os montantes compensados ao abrigo do presente regime.
+2 - A Agência, I. P., comunica à Estrutura de Missão «Recuperar Portugal» (EMRP) e à Entidade Orçamental as operações aprovadas no Portugal 2030 e o respetivo montante de fundo europeu aprovado, bem como os montantes compensados ao abrigo do presente regime, cabendo à EMRP a comunicação aos organismos intermediários e à ETF, quando aplicável.
 
-3 - A Estrutura de Missão «Recuperar Portugal» disponibiliza à Agência, I. P., toda a informação necessária à execução do presente regime.
+3 - A Agência, I. P., entrega trimestralmente à Entidade do Tesouro e Finanças (ETF) os montantes recuperados por compensação nos termos do artigo anterior quando se trate de dívidas decorrentes de apoios PRR concedidos sob a forma de empréstimo.
 
-### CAPÍTULO IV — DISPOSIÇÕES FINAIS
+4 - A Agência, I. P., pode, mediante articulação com a ETF, proceder ao encontro de contas das verbas mencionadas no número anterior com os montantes decorrentes do previsto no artigo 3.º da Portaria n.º 193/2021, de 15 de setembro.
+
+5 - As operações aprovadas no Portugal 2030, cujo apoio PRR tenha sido aprovado na Componente 1 (C01), Investimento 01 (i01) - Cuidados de Saúde Primários com mais respostas e na Componente 03 (C03), Investimento 01 (i01) - Nova Geração de Equipamentos e Respostas Sociais e integralmente revogado, são financiadas pelos respetivos beneficiários intermediários do PRR, através de dotações inscritas nos respetivos orçamentos de atividades, no montante de financiamento PRR aprovado, deduzido do financiamento concedido e pago através do Portugal 2030.
+
+6 - As operações aprovadas no âmbito do Portugal 2030 para reforço do parque habitacional para arrendamento a custos acessíveis, cujos projetos tenham sido aprovados em avisos do PRR e sido integralmente revogados, são financiadas pelo Instituto da Habitação e da Reabilitação Urbana, I. P., pelo montante correspondente à taxa de financiamento por si suportada majorada em 10 pontos percentuais, deduzido do montante de financiamento concedido e pago através da operação aprovada no Portugal 2030, quando aplicável.
+
+7 - A Estrutura de Missão «Recuperar Portugal», a Agência, I. P., e os beneficiários intermediários a que se refere o número anterior, trocam, entre si, toda a informação necessária à execução do presente regime.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 226-A/2026 - Diário da República n.º 238/2026, Suplemento, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2026-1203683810), em vigor a partir de 2026-12-11, com efeitos a partir de 2026-08-14.
+
+### Capítulo IV — DISPOSIÇÕES FINAIS
 
 ###### Artigo 7.º — Norma revogatória
 
-É revogada a alínea j) do n.º 2 do artigo 9.º do [Decreto-Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2023-206478423), de 25 de janeiro, na sua redação atual.
+É revogada a alínea j) do n.º 2 do artigo 9.º do Decreto-Lei n.º 5/2023, de 25 de janeiro, na sua redação atual.
 
 ###### Artigo 8.º — Entrada em vigor
 
@@ -490,5 +504,3 @@ O Presidente da República, António José Martins Seguro.
 Referendado em 10 de agosto de 2026.
 
 O Primeiro-Ministro, Luís Montenegro.
-
-119949327

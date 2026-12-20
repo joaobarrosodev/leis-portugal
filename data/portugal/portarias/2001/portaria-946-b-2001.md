@@ -41,10 +41,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: portaria-946-b-2001.versoes.json
+  count: 1
+  source_lastmod: '2026-03-18'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/port/946-b/2001/08/01/p/dre/pt/html
@@ -57,20 +67,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/946-b-2001-289609
   metadata_url: https://data.dre.pt/eli/port/946-b/2001/08/01/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/946-b-2001-289609
-  consolidated_url: null
-  retrieved_at: '2026-10-23T14:35:39Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2001-1002139651
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2001-1002139651
+  retrieved_at: '2026-12-20T09:49:42Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-03-18T00:00:00Z'
 integrity:
-  source_sha256: ce108a1050b7e2f173b04ad98d87bab86d768978d8757e86f95dda18fbc3f924
+  source_sha256: 892320d3c464c348f538a03c4763b2b581afa4a5eb20fc6bee0aca5992cf737d
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T14:35:39Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:49:42Z'
+  notes: 1 versão(ões); histórico completo em portaria-946-b-2001.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -124,22 +135,20 @@ relationships:
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/declaracao-rectificacao/15-n-2001-437859
   date: '2001-08-31'
 article_structure:
-  article_count: 0
-  section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  article_count: 3
+  section_count: 1
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T14:35:39Z'
+  checked_at: '2026-12-20T09:49:42Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 946-B/2001
-
-de 1 de Agosto
 
 A experiência adquirida com a aplicação da acção n.º 2 «Desenvolvimento dos produtos de qualidade», da Medida AGRIS, dos programas operacionais regionais, justifica a introdução de pequenos ajustamentos ao seu Regulamento de Aplicação, designadamente por forma a tornar elegíveis despesas associadas à concepção e implementação de sistemas de análise de risco e pontos de controlo críticos na produção dos produtos alimentares tradicionais de qualidade e a permitir a decisão de candidaturas ao longo de todo o ano.
 
@@ -147,7 +156,9 @@ Assim, ao abrigo do n.º 2 do artigo 22.º do Decreto-Lei n.º 163-A/2000, de 27
 
 Manda o Governo, pelos Ministros do Planeamento e da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Os artigos 7.º, 8.º, 10.º, 12.º, 13.º, 17.º, 23.º e 26.º do Regulamento aprovado pela Portaria n.º 1109-D/2000, de 27 de Novembro, passam a ter a seguinte redacção:
+###### 1.º
+
+Os artigos 7.º, 8.º, 10.º, 12.º, 13.º, 17.º, 23.º e 26.º do Regulamento aprovado pela Portaria n.º 1109-D/2000, de 27 de Novembro, passam a ter a seguinte redacção:
 
 «Artigo 7.º
 
@@ -167,7 +178,7 @@ e) ...
 
 f) ...
 
-g) Comprovem estar autorizados pelo agrupamento definido no Regulamento (CEE) n.º [2081/92](http://data.europa.eu/eli/reg/1992/2081/oj?locale=pt), do Conselho, de 14 de Julho, e estar sujeitos a acções de controlo pelos organismos de controlo reconhecidos, referidos nos Regulamentos (CEE) n.os [2082/92](http://data.europa.eu/eli/reg/1992/2082/oj?locale=pt), de 14 de Julho, e [2092/91](http://data.europa.eu/eli/reg/1991/2092/oj?locale=pt), de 24 de Junho, ou nos respectivos regulamentos específicos dos modos particulares de produção ou noutra legislação que suporte as menções que venham a ser legalmente consignadas;
+g) Comprovem estar autorizados pelo agrupamento definido no Regulamento (CEE) n.º 2081/92, do Conselho, de 14 de Julho, e estar sujeitos a acções de controlo pelos organismos de controlo reconhecidos, referidos nos Regulamentos (CEE) n.os 2082/92, de 14 de Julho, e 2092/91, de 24 de Junho, ou nos respectivos regulamentos específicos dos modos particulares de produção ou noutra legislação que suporte as menções que venham a ser legalmente consignadas;
 
 h) ...
 
@@ -273,17 +284,23 @@ Artigo 26.º
 
 3 - (Anterior n.º 2.)»
 
-2.º Os anexos I, II e III do Regulamento referido no número anterior passam a ter a redacção constante do anexo ao presente diploma, do qual faz parte integrante.
+###### 2.º
 
-3.º Os prazos previstos no artigo 28.º do Regulamento a que se refere o n.º 1.º são prorrogados até 31 de Agosto do corrente ano no que respeita à subacção regulada no capítulo III.
+Os anexos I, II e III do Regulamento referido no número anterior passam a ter a redacção constante do anexo ao presente diploma, do qual faz parte integrante.
+
+###### 3.º
+
+Os prazos previstos no artigo 28.º do Regulamento a que se refere o n.º 1.º são prorrogados até 31 de Outubro do corrente ano no que respeita à subacção regulada no capítulo III.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 15-N/2001 - Diário da República n.º 202/2001, 4º Suplemento, Série I-B de 2001-08-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-n-2001-437859), com efeitos a partir de 2001-08-06.
 
 Em 25 de Agosto de 2001.
 
 Pela Ministra do Planeamento, António Ricardo Rocha de Magalhães, Secretário de Estado Adjunto da Ministra do Planeamento. - O Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, Luís Manuel Capoulas Santos.
 
-## ANEXO
+## Anexo
 
-## ANEXO I
+Anexo I
 
 [...]
 
@@ -327,11 +344,15 @@ III - [...]
 
 ...
 
-## ANEXO II — [...]
+Anexo II
 
-[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2001/08/177b02/00040006.pdf)](https://files.diariodarepublica.pt/1s/2001/08/177b02/00040006.pdf)
+[...]
 
-## ANEXO III — [...]
+(ver quadro no documento original)
+
+Anexo III
+
+[...]
 
 1 - ...
 
@@ -361,7 +382,7 @@ iv) Realização de ensaios de aplicação do sistema.
 
 2 - Os montantes máximos elegíveis por grupo de despesa, em cada período de três anos e por beneficiário, são os seguintes:
 
-[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2001/08/177b02/00040006.pdf)](https://files.diariodarepublica.pt/1s/2001/08/177b02/00040006.pdf)
+(ver quadro no documento original)
 
 3 - ...
 

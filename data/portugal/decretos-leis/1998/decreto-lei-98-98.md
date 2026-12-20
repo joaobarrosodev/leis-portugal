@@ -71,18 +71,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/98/1998/p/cons/20150810/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1998-34435475
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1998-34435475
-  retrieved_at: '2026-10-22T11:41:19Z'
+  retrieved_at: '2026-12-20T10:21:18Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 3a56e56d028ea6a433260f971fda652b1cc453e1203da77e2f1f0204335752bb
+  source_sha256: d1bf2993becb67f37ed10f54291e22386a8daee8e8eb891a92afda8085812a4f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:41:19Z'
+  generated_at: '2026-12-20T10:21:18Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-98-98.versoes.json.
 reuse:
   status: permitted
@@ -124,16 +124,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:41:19Z'
+  checked_at: '2026-12-20T10:21:18Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 98/98
-
-Decreto-Lei n.º 98/98
-
-de 18 de Abril
 
 No cumprimento do imperativo constitucional - v. g. artigos 67.º, 69.º e 70.º - que confere um direito especial de protecção por parte do Estado e da sociedade às crianças e jovens órfãos, abandonados ou por qualquer forma privados de um meio familiar normal e da promoção efectiva dos direitos das crianças consagrados na Convenção sobre os Direitos da Criança, o XIII Governo Constitucional consagrou no seu Programa do Governo, como uma das suas prioridades, a promoção da família e a protecção das crianças e jovens em risco.
 

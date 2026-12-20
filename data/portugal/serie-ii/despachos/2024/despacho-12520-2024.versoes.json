@@ -1,0 +1,43 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:891997301:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/despacho/2024-1196217675",
+ "dre_path": "/dr/detalhe/despacho/12520-2024-891997301",
+ "source_lastmod": "2026-11-18",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1196218875",
+    "1196218075"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1196218875": {
+   "fragment_id": "1196217775",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 899/2024/2 - Diário da República n.º 211/2024, Série II de 2024-10-30](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/899-2024-893862038), com efeitos a partir de 2020-10-22."
+   ],
+   "markdown": "Nos termos da competência que me é conferida pelo n.º 1 do artigo 49.º e atento o disposto no artigo 44.º, ambos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo Decreto-Lei n.º 316/2002, de 27 de dezembro, na sua atual redação, concedo a Medalha dos Feridos em Campanha ao ex-Primeiro-Cabo DFA NIM 11547073, Manuel de Oliveira Alberto.\n\n> Retificado pelo/a [Declaração de Retificação n.º 899/2024/2 - Diário da República n.º 211/2024, Série II de 2024-10-30](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/899-2024-893862038), com efeitos a partir de 2020-10-22."
+  },
+  "1196218075": {
+   "fragment_id": "1196217975",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "15 de outubro de 2024. - O Ministro da Defesa Nacional, Nuno Melo.\n\n318240717"
+  }
+ },
+ "unavailable_dates": [
+  "2024-10-22"
+ ]
+}

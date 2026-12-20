@@ -28,10 +28,24 @@ legal_status: unknown
 notes: []
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: despacho-extrato-13102-2024.versoes.json
+  count: 2
+  source_lastmod: '2026-11-23'
+  versions:
+  - date: '2024-11-06'
+    amending: null
+    amending_title: null
+    changes: []
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: null
@@ -44,20 +58,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-extrato/13102-2024-895649939
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-extrato/13102-2024-895649939
-  consolidated_url: null
-  retrieved_at: '2026-10-26T12:05:01Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/despacho-extrato/2024-1196612875
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/despacho-extrato/2024-1196612875
+  retrieved_at: '2026-12-20T10:02:57Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-11-23T00:00:00Z'
 integrity:
-  source_sha256: 5711f70b3403c57557943507c330458a8eabd2e7bdd0a1b4c1435cb791c4b946
+  source_sha256: 4cb79e1e5378a117bc3f62a7573e2e7a0aeb3993d1512fec5d248c9dcc5f6f6e
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-26T12:05:01Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:02:57Z'
+  notes: 2 versão(ões); histórico completo em despacho-extrato-13102-2024.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -69,20 +84,22 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-26T12:05:01Z'
+  checked_at: '2026-12-20T10:02:57Z'
   warnings: []
   errors: []
 ---
 
 # Despacho (extrato) n.º 13102/2024
 
-Licenciado José Augusto Rodrigues de Sá, Procurador da República no Juízo do Comércio de Oliveira de Azeméis, Comarca do Porto, cessa funções por efeito de aposentação/jubilação.
+Licenciado José Augusto Rodrigues de Sá, Procurador da República no Juízo de Comércio de Oliveira de Azeméis, Comarca de Aveiro, cessa funções por efeito de aposentação/jubilação.
+
+> Retificado pelo/a [Declaração de Retificação n.º 1014/2024/2 - Diário da República n.º 230/2024, Série II de 2024-11-27](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/1014-2024-898014575), com efeitos a partir de 2024-11-06.
 
 29 de outubro de 2024. - A Secretária-Geral da Procuradoria-Geral da República, Carla Botelho.
 

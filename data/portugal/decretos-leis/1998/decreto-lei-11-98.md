@@ -113,18 +113,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/11/1998/p/cons/20060103/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1998-171672342
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1998-171672342
-  retrieved_at: '2026-10-22T11:40:57Z'
+  retrieved_at: '2026-12-20T10:20:46Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 1ff38b25410bc2ddef983b3bde12982e8f7351d199b24010321c57b16f374cee
+  source_sha256: 399a7dfb02962614bfa5fe2ef0b7ed38d4768ecb25f02d1aae359f36c99810d7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:40:57Z'
+  generated_at: '2026-12-20T10:20:46Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-11-98.versoes.json.
 reuse:
   status: permitted
@@ -213,16 +213,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:40:57Z'
+  checked_at: '2026-12-20T10:20:46Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 11/98
-
-Decreto-Lei n.º 11/98
-
-de 24 de Janeiro
 
 1 - A Carta de Lei de 17 de Agosto de 1899, que constituiu o primeiro diploma legislativo que seriamente se debruçou sobre a realização de perícias médico-legais no nosso país, dividiu Portugal em três circunscrições médico-legais, em cujas sedes, Lisboa, Porto e Coimbra, passou a funcionar um conselho médico-legal, ao mesmo tempo que criou uma morgue junto da Faculdade de Medicina de Coimbra e das Escolas Médicas de Lisboa e do Porto, com vista a garantir a realização de autópsias médico-legais e o ensino prático da medicina legal, sem deixar de prever a realização de investigações químicas e bacteriológicas nos institutos técnicos do Estado e nos laboratórios municipais de Lisboa e do Porto. Quase de imediato, em 16 de Novembro desse ano, o Governo publicou o Regulamento dos Serviços Médico-Legais, onde fixou os termos de funcionamento dos conselhos médico-legais, bem como o formalismo a observar na realização dos diversos exames médico-legais.
 
@@ -283,6 +279,8 @@ Foi ouvido o Conselho Superior de Medicina Legal.
 Assim:
 
 No uso da autorização concedida pela Lei n.º 92/97, de 16 de Agosto, e nos termos do artigo 198.º, n.º 1, alíneas a) e b), da Constituição, o Governo decreta o seguinte:
+
+> Retificado pelo/a [Declaração de Rectificação n.º 9-B/98 - Diário da República n.º 100/1998, 1º Suplemento, Série I-A de 1998-04-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/9-b-1998-276576)
 
 ### Capítulo I — Disposições gerais
 

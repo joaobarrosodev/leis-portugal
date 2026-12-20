@@ -1,0 +1,268 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:2934922:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/despacho/2009-1201670675",
+ "dre_path": "/dr/detalhe/despacho/18897-2009-2934922",
+ "source_lastmod": "2026-12-02",
+ "versions": [
+  {
+   "date": "2021-08-17",
+   "future": false,
+   "acts": [
+    {
+     "id": "pt:dre:169491158:por",
+     "title": "Despacho (extrato) n.º 7956/2021 - 2.ª Série",
+     "published": "2021-08-12",
+     "dre_path": "/dr/detalhe/despacho-extrato/7956-2021-169491158"
+    }
+   ],
+   "changes": [
+    "Altera Artigo 3.º",
+    "Altera Artigo 4.º",
+    "Altera Artigo 5.º",
+    "Altera Artigo 16.º"
+   ],
+   "fragments": [
+    "1201670875",
+    "1201689875",
+    "1201690075",
+    "1201690275",
+    "1201690475",
+    "1201690675",
+    "1201695275",
+    "1201695475",
+    "1201695675",
+    "1201691475",
+    "1201691675",
+    "1201691875",
+    "1201692075",
+    "1201692275",
+    "1201692475",
+    "1201692675",
+    "1201692875",
+    "1201693075",
+    "1201693275",
+    "1201693475",
+    "1201693675",
+    "1201693875",
+    "1201695875",
+    "1201694275",
+    "1201694475"
+   ],
+   "acts_without_text_change": []
+  }
+ ],
+ "fragments": {
+  "1201670875": {
+   "fragment_id": "1201670775",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "Considerando que Portugal é Parte na Convenção da Haia de 5 de Outubro de 1961, relativa à supressão da exigência da legalização dos actos públicos estrangeiros, também designada por Convenção Apostila;\n\nConsiderando que a emissão de apostilas ou a sua verificação, previstas, respectivamente, nos artigos 3.º e 7.º da Convenção Apostila, competem ao Procurador-Geral da República, nos termos do disposto no n.º 1 do artigo 2.º do Decreto-Lei n.º 86/2009, de 3 de Abril;\n\nConsiderando que o Decreto-Lei n.º 86/2009, de 3 de Abril, determina, no artigo 1.º, que pela emissão ou verificação da apostila já emitida é cobrada pela Procuradoria-Geral da República a importância de um décimo de unidade de conta (UC);\n\nConsiderando que, através do Despacho n.º 10266/2009, publicado no Diário da República, 2.ª Série, n.º 75, de 17 de Abril de 2009, foi delegada nos Procuradores-Gerais Distritais do Porto, Coimbra e Évora e nos Procuradores-Gerais-Adjuntos colocados junto dos Representantes da República para as Regiões Autónomas da Madeira e dos Açores, a competência para emissão de apostilas ou a sua verificação;\n\nConsiderando, finalmente, a necessidade de uniformizar procedimentos no que respeita à aplicação da Convenção pelas autoridades competentes;\n\nNestes termos e ao abrigo do disposto no n.º 1 do artigo 2.º do Decreto-Lei n.º 86/2009, de 3 de Abril, aprovo o Regulamento do Serviço de Apostila anexo ao presente despacho, do qual faz parte integrante."
+  },
+  "1201689875": {
+   "fragment_id": "1201689775",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "15 de Julho de 2009. - O Procurador-Geral da República, Fernando José Matos Pinto Monteiro."
+  },
+  "1201690075": {
+   "fragment_id": "1201689975",
+   "type": 14,
+   "heading": "Anexo — Regulamento do Serviço de Apostila",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "## Anexo — Regulamento do Serviço de Apostila"
+  },
+  "1201690275": {
+   "fragment_id": "1201690175",
+   "type": 1,
+   "heading": "Capítulo I — Disposições gerais",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo I — Disposições gerais"
+  },
+  "1201690475": {
+   "fragment_id": "1201690375",
+   "type": 11,
+   "heading": "Artigo 1.º — Objecto e âmbito",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 1.º — Objecto e âmbito\n\n1 - O presente Regulamento estabelece:\n\na) As regras de aplicação da Convenção da Haia de 5 de Outubro de 1961, relativa à supressão da exigência da legalização dos actos públicos estrangeiros, doravante designada por Convenção Apostila ou por Convenção, publicada em anexo ao Decreto-Lei n.º 48 450, de 24 de Junho de 1968;\n\nb) As formalidades relativas à delegação e à subdelegação de competência para passar a apostila;\n\nc) As regras gerais relativas à cobrança e à isenção de pagamento pela emissão de apostila e pela verificação de apostila já emitida, prevista no artigo 1.º do Decreto-Lei n.º 86/2009, de 3 de Abril.\n\n2 - O presente regulamento é aplicável às entidades com competência para passar a apostila, ao abrigo do disposto nos n.os 1 e 2 do artigo 2.º do Decreto-Lei n.º 86/2009, de 3 de Abril, e dos despachos de delegação e subdelegação de competências em vigor.\n\n3 - As entidades referidas no número anterior são designadas por autoridades competentes.\n\n4 - As autoridades competentes devem divulgar junto dos intervenientes os procedimentos administrativos constantes do presente Regulamento."
+  },
+  "1201690675": {
+   "fragment_id": "1201690575",
+   "type": 11,
+   "heading": "Artigo 2.º — Definição e âmbito da apostila",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 2.º — Definição e âmbito da apostila\n\n1 - A apostila é a formalidade pela qual uma autoridade competente do Estado Português reconhece a assinatura, a qualidade em que o signatário do acto público actuou e, sendo caso disso, a autenticidade do selo ou do carimbo que constam do acto público.\n\n2 - A apostila atesta apenas a autenticidade da assinatura, a qualidade em que o signatário do acto actuou e, sendo caso disso, a autenticidade do selo ou do carimbo que constam do acto."
+  },
+  "1201695275": {
+   "fragment_id": "1201690775",
+   "type": 11,
+   "heading": "Artigo 3.º — Autoridades competentes",
+   "in_force_from": "2021-08-17",
+   "changed_by": [
+    "Alterado pelo/a [Despacho (extrato) n.º 7956/2021 - Diário da República n.º 156/2021, Série II de 2021-08-12](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/7956-2021-169491158), em vigor a partir de 2021-08-17."
+   ],
+   "markdown": "###### Artigo 3.º — Autoridades competentes\n\n1 - A emissão de apostila ou a sua verificação competem ao Procurador-Geral da República que poderá delegar nos procuradores-gerais regionais do Porto, Coimbra, Évora, bem como nos magistrados do Ministério Público coordenadores dos serviços do Ministério Público no Tribunal da Relação de Guimarães e das comarcas dos Açores e da Madeira, nos termos do disposto no n.º 2 do artigo 2.º do [Decreto-Lei n.º 86/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2009-603250), de 3 de abril.\n\n2 - As autoridades com competência delegada ou subdelegada devem mencionar a qualidade de delegado ou subdelegado.\n\n3 - A subdelegação de competências está sujeita a publicação no Diário da República.\n\n> Alterado pelo/a [Despacho (extrato) n.º 7956/2021 - Diário da República n.º 156/2021, Série II de 2021-08-12](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/7956-2021-169491158), em vigor a partir de 2021-08-17."
+  },
+  "1201695475": {
+   "fragment_id": "1201690975",
+   "type": 11,
+   "heading": "Artigo 4.º — Competência territorial",
+   "in_force_from": "2021-08-17",
+   "changed_by": [
+    "Alterado pelo/a [Despacho (extrato) n.º 7956/2021 - Diário da República n.º 156/2021, Série II de 2021-08-12](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/7956-2021-169491158), em vigor a partir de 2021-08-17."
+   ],
+   "markdown": "###### Artigo 4.º — Competência territorial\n\n1 - As autoridades com competência delegada emitem apostilas em atos públicos provenientes de entidades sediadas nas respetivas circunscrições judiciais.\n\n2 - Sem prejuízo do disposto no número anterior, as autoridades competentes podem proceder à passagem de apostilas em actos provenientes de entidades sedeadas noutra circunscrição que lhes sejam presentes, desde que disponham dos elementos necessários e relevantes para a emissão da apostila.\n\n> Alterado pelo/a [Despacho (extrato) n.º 7956/2021 - Diário da República n.º 156/2021, Série II de 2021-08-12](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/7956-2021-169491158), em vigor a partir de 2021-08-17."
+  },
+  "1201695675": {
+   "fragment_id": "1201691175",
+   "type": 11,
+   "heading": "Artigo 5.º — Apoio ao Serviço de Apostilas",
+   "in_force_from": "2021-08-17",
+   "changed_by": [
+    "Alterado pelo/a [Despacho (extrato) n.º 7956/2021 - Diário da República n.º 156/2021, Série II de 2021-08-12](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/7956-2021-169491158), em vigor a partir de 2021-08-17."
+   ],
+   "markdown": "###### Artigo 5.º — Apoio ao Serviço de Apostilas\n\nO apoio administrativo ao serviço de apostila é assegurado:\n\na) Na Procuradoria-Geral da República, pelos serviços de Apoio Técnico e Administrativo;\n\nb) Nas Procuradorias-Gerais Regionais e no Tribunal da Relação de Guimarães, pela Secção de apoio ao Ministério Público ou por funcionário designado para o efeito;\n\nc) Nas Regiões Autónomas dos Açores e da Madeira, pelos Serviços do Ministério Público da comarca respetiva.\n\n> Alterado pelo/a [Despacho (extrato) n.º 7956/2021 - Diário da República n.º 156/2021, Série II de 2021-08-12](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/7956-2021-169491158), em vigor a partir de 2021-08-17."
+  },
+  "1201691475": {
+   "fragment_id": "1201691375",
+   "type": 11,
+   "heading": "Artigo 6.º — Atendimento ao público",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 6.º — Atendimento ao público\n\nO período normal de atendimento ao público é fixado, consoante os casos, pelo Secretário da Procuradoria-Geral da República ou pelas autoridades com competência delegada ou subdelegada, dentro dos limites do horário de abertura ao público dos serviços referidos no artigo anterior."
+  },
+  "1201691675": {
+   "fragment_id": "1201691575",
+   "type": 11,
+   "heading": "Artigo 7.º — Registo de assinaturas, carimbos e selos",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 7.º — Registo de assinaturas, carimbos e selos\n\n1 - As autoridades competentes dispõem de um registo, em ficheiro ou base de dados, incluindo especímenes de assinaturas, carimbos e ou selos das entidades habilitadas a lavrar actos públicos sedeadas na área da respectiva circunscrição.\n\n2 - As autoridades competentes contactam a entidade autora do acto, por forma a confirmar a autenticidade da assinatura, carimbo e ou selo, sempre que:\n\na) Não disponham de um espécimen da assinatura carimbo e ou selo;\n\nb) Verifiquem existirem divergências na assinatura ou no nome.\n\n3 - Quando solicitada a passagem de apostila em actos provenientes de entidades sedeadas noutra circunscrição, a autoridade competente na circunscrição de origem do acto público para confirmação da autenticidade da assinatura, carimbo e ou selo, pode também ser contactada."
+  },
+  "1201691875": {
+   "fragment_id": "1201691775",
+   "type": 11,
+   "heading": "Artigo 8.º — Actos públicos",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 8.º — Actos públicos\n\nÀs entidades habilitadas para a prática dos actos públicos abrangidos pela Convenção Apostila compete fornecer às autoridades competentes os dados necessários e relevantes para a emissão da apostila, nos termos do artigo 2.º e para os efeitos do n.º 1 do artigo 7.º do presente Regulamento."
+  },
+  "1201692075": {
+   "fragment_id": "1201691975",
+   "type": 1,
+   "heading": "Capítulo II — Apostila",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo II — Apostila"
+  },
+  "1201692275": {
+   "fragment_id": "1201692175",
+   "type": 11,
+   "heading": "Artigo 9.º — Forma, aposição e menções suplementares",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 9.º — Forma, aposição e menções suplementares\n\n1 - O modelo do certificado de apostila passado pelas autoridades Portuguesas é o constante do anexo 1 ao presente regulamento.\n\n2 - A apostila é reproduzida numa folha de papel branco comum, agrafada e ligada com lacre ao documento onde consta o acto público a apostilar.\n\n3 - No caso de documento de uma só folha com frente e verso, a apostila é ligada à página onde figura a assinatura do acto público.\n\n4 - No caso de documento com várias folhas, a apostila é ligada à página onde figura a assinatura do acto público a apostilar."
+  },
+  "1201692475": {
+   "fragment_id": "1201692375",
+   "type": 11,
+   "heading": "Artigo 10.º — Assinatura da Apostila",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 10.º — Assinatura da Apostila\n\nAs autoridades competentes podem utilizar um dos seguintes métodos para assinar as apostilas:\n\na) Assinatura manuscrita;\n\nb) Assinatura reproduzida por meio de carimbo;\n\nc) Assinatura electrónica."
+  },
+  "1201692675": {
+   "fragment_id": "1201692575",
+   "type": 11,
+   "heading": "Artigo 11.º — Numeração da apostila",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 11.º — Numeração da apostila\n\n1 - As apostilas são numeradas por ordem sequencial, iniciada em 1 de Janeiro e encerrada em 31 de Dezembro de cada ano civil.\n\n2 - Sem prejuízo do disposto no número anterior a numeração é atribuída autonomamente por cada autoridade competente."
+  },
+  "1201692875": {
+   "fragment_id": "1201692775",
+   "type": 1,
+   "heading": "Capítulo IV — Emissão e registos",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo IV — Emissão e registos"
+  },
+  "1201693075": {
+   "fragment_id": "1201692975",
+   "type": 11,
+   "heading": "Artigo 12.º — Pedido de apostila",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 12.º — Pedido de apostila\n\n1 - A apostila pode ser requerida presencialmente ou por via postal, pelo interessado (requerente) ou por qualquer outro portador do acto público (apresentante), através do preenchimento de formulário.\n\n2 - O portador do acto público a apostilar preenche e assina um impresso, sendo-lhe entregue um recibo que deve ser exibido quando da devolução do documento apostilado.\n\n3 - O impresso e o recibo referidos no número anterior obedecem aos modelos constantes dos anexos 2 e 3 ao presente regulamento."
+  },
+  "1201693275": {
+   "fragment_id": "1201693175",
+   "type": 11,
+   "heading": "Artigo 13.º — Registo das apostilas",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 13.º — Registo das apostilas\n\nAs autoridades competentes dispõem de um ficheiro ou registo electrónico no qual se anotam as apostilas emitidas, com os elementos constantes das alíneas a) e b) do 1.º parágrafo do artigo 7.º da Convenção e elementos relativos ao documento apostilado, ao requerente e ao apresentante."
+  },
+  "1201693475": {
+   "fragment_id": "1201693375",
+   "type": 1,
+   "heading": "Capítulo V — Cobrança e isenções",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo V — Cobrança e isenções"
+  },
+  "1201693675": {
+   "fragment_id": "1201693575",
+   "type": 11,
+   "heading": "Artigo 14.º — Preço e pagamento da Apostila",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 14.º — Preço e pagamento da Apostila\n\n1 - Pela emissão de apostila e pela consulta ao registo de apostila já emitida é cobrada a importância correspondente a um décimo da unidade de Conta (UC).\n\n2 - As modalidades de pagamento da importância referida no número anterior são estabelecidas pela Procuradoria-Geral da República."
+  },
+  "1201693875": {
+   "fragment_id": "1201693775",
+   "type": 11,
+   "heading": "Artigo 15.º — Pedido através de postos consulares",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 15.º — Pedido através de postos consulares\n\n1 - Quando o pedido de emissão de apostila for remetido por intermédio de posto consular, as entidades intervenientes devem obter dos requerentes ou dos apresentantes o pagamento da apostila, a remeter à PGR.\n\n2 - Ao pagamento da apostila solicitada através dos postos consulares é aplicável o disposto no n.º 2 do artigo anterior."
+  },
+  "1201695875": {
+   "fragment_id": "1201693975",
+   "type": 11,
+   "heading": "Artigo 16.º — Isenção",
+   "in_force_from": "2021-08-17",
+   "changed_by": [
+    "Alterado pelo/a [Despacho (extrato) n.º 7956/2021 - Diário da República n.º 156/2021, Série II de 2021-08-12](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/7956-2021-169491158), em vigor a partir de 2021-08-17."
+   ],
+   "markdown": "###### Artigo 16.º — Isenção\n\n1 - Estão isentos do pagamento da taxa devida pela emissão ou verificação de apostila os requerentes que provem a sua insuficiência económica.\n\n2 - A insuficiência económica é apreciada, com as necessárias adaptações, nos termos do artigo 8.º-A da [Lei n.º 34/2004](https://diariodarepublica.pt/dr/detalhe/lei/34-2004-502394), de 29 de julho.\n\n3 - A insuficiência económica é provada mediante a apresentação, nomeadamente, dos seguintes documentos:\n\na) Cópias da última declaração de rendimentos para efeitos de imposto sobre o rendimento das pessoas singulares (IRS) que tenha sido apresentada e da respetiva nota de liquidação, se já tiver sido emitida, ou, na falta da referida declaração, de certidão emitida pelo serviço de finanças competente;\n\nb) Cópias das declarações de imposto sobre o valor acrescentado (IVA) referentes aos dois últimos trimestres e documentos comprovativos do respetivo pagamento, bem como cópias dos recibos emitidos nos últimos seis meses, no caso de se tratar de trabalhador independente;\n\nc) Documento comprovativo do valor atualizado de qualquer prestação social de que seja beneficiário que tenha sido atribuída por sistema diverso do sistema de segurança social português;\n\nd) Declaração de inscrição no centro de emprego, se se tratar de desempregado que não beneficie de qualquer subsídio.\n\n4 - Os pedidos de isenção são apreciados e decididos pelo Secretário-Geral da Procuradoria-Geral da República ou pela entidade competente para a emissão da apostila.\n\n> Alterado pelo/a [Despacho (extrato) n.º 7956/2021 - Diário da República n.º 156/2021, Série II de 2021-08-12](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/7956-2021-169491158), em vigor a partir de 2021-08-17."
+  },
+  "1201694275": {
+   "fragment_id": "1201694175",
+   "type": 1,
+   "heading": "Capítulo VI — Disposições finais",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo VI — Disposições finais"
+  },
+  "1201694475": {
+   "fragment_id": "1201694375",
+   "type": 11,
+   "heading": "Artigo 17.º — Entrada em vigor",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 17.º — Entrada em vigor\n\nO presente regulamento entra em vigor no dia 15 de Julho de 2009."
+  }
+ },
+ "unavailable_dates": [
+  "2009-08-14"
+ ]
+}

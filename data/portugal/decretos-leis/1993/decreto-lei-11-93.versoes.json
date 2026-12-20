@@ -486,7 +486,7 @@
     "50320175",
     "50320275",
     "50320375",
-    "50320475",
+    "57152003",
     "50320575",
     "52644975",
     "50320775",
@@ -508,7 +508,7 @@
     "50322275",
     "50322375",
     "50322475",
-    "50322575",
+    "57152004",
     "57152001",
     "50322775",
     "50322875",
@@ -1357,7 +1357,8 @@
     "187132918",
     "187132919",
     "187132920"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -1366,8 +1367,12 @@
    "type": 15,
    "heading": "Diploma",
    "in_force_from": "2022-08-05",
-   "changed_by": [],
-   "markdown": "A regulamentação da Lei de Bases da Saúde - Lei n.º 48/90, de 24 de Agosto - torna imperativa a aprovação de um novo estatuto do Serviço Nacional de Saúde (n.º 2 do base XII).\n\nA incessante preocupação de propiciar aos utentes cuidados compreensivos e de elevada qualidade aconselha alterações estruturais de vulto na sua orgânica, a fim de a compatibilizar com os princípios consagrados no capítulo II da referida lei.\n\nA tradicional dicotomia entre cuidados primários e cuidados diferenciados revelou-se não só incorrecta do ponto de vista médico mas também geradora de disfunções sob o ponto de vista organizativo.\n\nDaí a criação de unidades integradas de cuidados de saúde - unidades de saúde -, que hão-de viabilizar a imprescindível articulação entre grupos personalizados de centros de saúde e hospitais. A indivisibilidade da saúde, por um lado, e a criteriosa gestão de recursos, por outro, impõem a consagração de tal modelo, em que radica um dos aspectos essenciais da nova orgânica do Serviço Nacional de Saúde.\n\nAs crescentes exigências das populações em termos de qualidade e de prontidão de resposta aos seus anseios e necessidades sanitárias aconselham que a gestão dos recursos se faça tão próximo quanto possível dos seus destinatários. Daí a criação das regiões de saúde, dirigidas por administrações com competências e atribuições reforçadas.\n\nA exigência legal de participação das populações na definição da política de saúde implicou a criação de órgãos consultivos de âmbito nacional, regional e concelhio.\n\nA flexibilidade na gestão de recursos impõe não apenas a adopção de mecanismos especiais de mobilidade e de contratação de pessoal como o incentivo a métodos e práticas concorrenciais, no respeito pela relevância social do direito à saúde e com estrita observância das obrigações que ao Estado competem nesta matéria.\n\nDa acção conjugada de tais mecanismos e métodos resultará inquestionavelmente o travejamento jurídico em que hão-de estribar-se mais e melhores respostas para os múltiplos e complexos problemas que a área da saúde permanentemente coloca.\n\nFoi ouvida a Associação Nacional dos Municípios Portugueses.\n\nFoi ouvida a Ordem dos Médicos.\n\nForam ouvidas as organizações representativas dos trabalhadores envolvidos.\n\nAssim:\n\nNo desenvolvimento do regime jurídico estabelecido pela Lei n.º 48/90, de 24 de Agosto, e nos termos da alínea c) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:\n\n> Nota: [Artigo 105.º, Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881) revoga o presente diploma, a partir de 05.08.2022, sem prejuízo do regime transitório constante do seu artigo 104.º."
+   "changed_by": [
+    "Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05",
+    "Alterado pelo/a [Decreto-Lei n.º 77/96 - Diário da República n.º 139/1996, Série I-A de 1996-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-1996-435395), em vigor a partir de 1996-06-23",
+    "Rectificado pelo/a [Declaração de Rectificação n.º 42/93 - Diário da República n.º 76/1993, Suplemento n.º 2, Série I-A de 1993-03-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/42-1993-682866), em vigor a partir de 1993-03-31"
+   ],
+   "markdown": "A regulamentação da Lei de Bases da Saúde - Lei n.º 48/90, de 24 de Agosto - torna imperativa a aprovação de um novo estatuto do Serviço Nacional de Saúde (n.º 2 do base XII).\n\nA incessante preocupação de propiciar aos utentes cuidados compreensivos e de elevada qualidade aconselha alterações estruturais de vulto na sua orgânica, a fim de a compatibilizar com os princípios consagrados no capítulo II da referida lei.\n\nA tradicional dicotomia entre cuidados primários e cuidados diferenciados revelou-se não só incorrecta do ponto de vista médico mas também geradora de disfunções sob o ponto de vista organizativo.\n\nDaí a criação de unidades integradas de cuidados de saúde - unidades de saúde -, que hão-de viabilizar a imprescindível articulação entre grupos personalizados de centros de saúde e hospitais. A indivisibilidade da saúde, por um lado, e a criteriosa gestão de recursos, por outro, impõem a consagração de tal modelo, em que radica um dos aspectos essenciais da nova orgânica do Serviço Nacional de Saúde.\n\nAs crescentes exigências das populações em termos de qualidade e de prontidão de resposta aos seus anseios e necessidades sanitárias aconselham que a gestão dos recursos se faça tão próximo quanto possível dos seus destinatários. Daí a criação das regiões de saúde, dirigidas por administrações com competências e atribuições reforçadas.\n\nA exigência legal de participação das populações na definição da política de saúde implicou a criação de órgãos consultivos de âmbito nacional, regional e concelhio.\n\nA flexibilidade na gestão de recursos impõe não apenas a adopção de mecanismos especiais de mobilidade e de contratação de pessoal como o incentivo a métodos e práticas concorrenciais, no respeito pela relevância social do direito à saúde e com estrita observância das obrigações que ao Estado competem nesta matéria.\n\nDa acção conjugada de tais mecanismos e métodos resultará inquestionavelmente o travejamento jurídico em que hão-de estribar-se mais e melhores respostas para os múltiplos e complexos problemas que a área da saúde permanentemente coloca.\n\nFoi ouvida a Associação Nacional dos Municípios Portugueses.\n\nFoi ouvida a Ordem dos Médicos.\n\nForam ouvidas as organizações representativas dos trabalhadores envolvidos.\n\nAssim:\n\nNo desenvolvimento do regime jurídico estabelecido pela Lei n.º 48/90, de 24 de Agosto, e nos termos da alínea c) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:\n\n> Nota: [Artigo 105.º, Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881) revoga o presente diploma, a partir de 05.08.2022, sem prejuízo do regime transitório constante do seu artigo 104.º.\n\n> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05\n\n> Alterado pelo/a [Decreto-Lei n.º 77/96 - Diário da República n.º 139/1996, Série I-A de 1996-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-1996-435395), em vigor a partir de 1996-06-23\n\n> Rectificado pelo/a [Declaração de Rectificação n.º 42/93 - Diário da República n.º 76/1993, Suplemento n.º 2, Série I-A de 1993-03-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/42-1993-682866), em vigor a partir de 1993-03-31"
   },
   "50319975": {
    "fragment_id": "36013575",
@@ -1857,10 +1862,10 @@
    "heading": "Diploma",
    "in_force_from": "1996-06-23",
    "changed_by": [
-    "Rectificado pelo/a [Declaração de Rectificação n.º 42/93 - Diário da República n.º 76/1993, Suplemento n.º 2, Série I-A de 1993-03-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/42-1993-682866), em vigor a partir de 1993-03-31",
-    "Alterado pelo/a [Decreto-Lei n.º 77/96 - Diário da República n.º 139/1996, Série I-A de 1996-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-1996-435395), em vigor a partir de 1996-06-23"
+    "Alterado pelo/a [Decreto-Lei n.º 77/96 - Diário da República n.º 139/1996, Série I-A de 1996-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-1996-435395), em vigor a partir de 1996-06-23",
+    "Rectificado pelo/a [Declaração de Rectificação n.º 42/93 - Diário da República n.º 76/1993, Suplemento n.º 2, Série I-A de 1993-03-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/42-1993-682866), em vigor a partir de 1993-03-31"
    ],
-   "markdown": "A regulamentação da Lei de Bases da Saúde - Lei n.º 48/90, de 24 de Agosto - torna imperativa a aprovação de um novo estatuto do Serviço Nacional de Saúde (n.º 2 do base XII).\n\nA incessante preocupação de propiciar aos utentes cuidados compreensivos e de elevada qualidade aconselha alterações estruturais de vulto na sua orgânica, a fim de a compatibilizar com os princípios consagrados no capítulo II da referida lei.\n\nA tradicional dicotomia entre cuidados primários e cuidados diferenciados revelou-se não só incorrecta do ponto de vista médico mas também geradora de disfunções sob o ponto de vista organizativo.\n\nDaí a criação de unidades integradas de cuidados de saúde - unidades de saúde -, que hão-de viabilizar a imprescindível articulação entre grupos personalizados de centros de saúde e hospitais. A indivisibilidade da saúde, por um lado, e a criteriosa gestão de recursos, por outro, impõem a consagração de tal modelo, em que radica um dos aspectos essenciais da nova orgânica do Serviço Nacional de Saúde.\n\nAs crescentes exigências das populações em termos de qualidade e de prontidão de resposta aos seus anseios e necessidades sanitárias aconselham que a gestão dos recursos se faça tão próximo quanto possível dos seus destinatários. Daí a criação das regiões de saúde, dirigidas por administrações com competências e atribuições reforçadas.\n\nA exigência legal de participação das populações na definição da política de saúde implicou a criação de órgãos consultivos de âmbito nacional, regional e concelhio.\n\nA flexibilidade na gestão de recursos impõe não apenas a adopção de mecanismos especiais de mobilidade e de contratação de pessoal como o incentivo a métodos e práticas concorrenciais, no respeito pela relevância social do direito à saúde e com estrita observância das obrigações que ao Estado competem nesta matéria.\n\nDa acção conjugada de tais mecanismos e métodos resultará inquestionavelmente o travejamento jurídico em que hão-de estribar-se mais e melhores respostas para os múltiplos e complexos problemas que a área da saúde permanentemente coloca.\n\nFoi ouvida a Associação Nacional dos Municípios Portugueses.\n\nFoi ouvida a Ordem dos Médicos.\n\nForam ouvidas as organizações representativas dos trabalhadores envolvidos.\n\nAssim:\n\nNo desenvolvimento do regime jurídico estabelecido pela Lei n.º 48/90, de 24 de Agosto, e nos termos da alínea c) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:\n\n> Rectificado pelo/a [Declaração de Rectificação n.º 42/93 - Diário da República n.º 76/1993, Suplemento n.º 2, Série I-A de 1993-03-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/42-1993-682866), em vigor a partir de 1993-03-31\n\n> Alterado pelo/a [Decreto-Lei n.º 77/96 - Diário da República n.º 139/1996, Série I-A de 1996-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-1996-435395), em vigor a partir de 1996-06-23"
+   "markdown": "A regulamentação da Lei de Bases da Saúde - Lei n.º 48/90, de 24 de Agosto - torna imperativa a aprovação de um novo estatuto do Serviço Nacional de Saúde (n.º 2 do base XII).\n\nA incessante preocupação de propiciar aos utentes cuidados compreensivos e de elevada qualidade aconselha alterações estruturais de vulto na sua orgânica, a fim de a compatibilizar com os princípios consagrados no capítulo II da referida lei.\n\nA tradicional dicotomia entre cuidados primários e cuidados diferenciados revelou-se não só incorrecta do ponto de vista médico mas também geradora de disfunções sob o ponto de vista organizativo.\n\nDaí a criação de unidades integradas de cuidados de saúde - unidades de saúde -, que hão-de viabilizar a imprescindível articulação entre grupos personalizados de centros de saúde e hospitais. A indivisibilidade da saúde, por um lado, e a criteriosa gestão de recursos, por outro, impõem a consagração de tal modelo, em que radica um dos aspectos essenciais da nova orgânica do Serviço Nacional de Saúde.\n\nAs crescentes exigências das populações em termos de qualidade e de prontidão de resposta aos seus anseios e necessidades sanitárias aconselham que a gestão dos recursos se faça tão próximo quanto possível dos seus destinatários. Daí a criação das regiões de saúde, dirigidas por administrações com competências e atribuições reforçadas.\n\nA exigência legal de participação das populações na definição da política de saúde implicou a criação de órgãos consultivos de âmbito nacional, regional e concelhio.\n\nA flexibilidade na gestão de recursos impõe não apenas a adopção de mecanismos especiais de mobilidade e de contratação de pessoal como o incentivo a métodos e práticas concorrenciais, no respeito pela relevância social do direito à saúde e com estrita observância das obrigações que ao Estado competem nesta matéria.\n\nDa acção conjugada de tais mecanismos e métodos resultará inquestionavelmente o travejamento jurídico em que hão-de estribar-se mais e melhores respostas para os múltiplos e complexos problemas que a área da saúde permanentemente coloca.\n\nFoi ouvida a Associação Nacional dos Municípios Portugueses.\n\nFoi ouvida a Ordem dos Médicos.\n\nForam ouvidas as organizações representativas dos trabalhadores envolvidos.\n\nAssim:\n\nNo desenvolvimento do regime jurídico estabelecido pela Lei n.º 48/90, de 24 de Agosto, e nos termos da alínea c) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:\n\n> Alterado pelo/a [Decreto-Lei n.º 77/96 - Diário da República n.º 139/1996, Série I-A de 1996-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-1996-435395), em vigor a partir de 1996-06-23\n\n> Rectificado pelo/a [Declaração de Rectificação n.º 42/93 - Diário da República n.º 76/1993, Suplemento n.º 2, Série I-A de 1993-03-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/42-1993-682866), em vigor a partir de 1993-03-31"
   },
   "52644975": {
    "fragment_id": "36014275",
@@ -1944,6 +1949,16 @@
    ],
    "markdown": "###### Artigo 25.º — Preços dos cuidados de saúde\n\n1 - Os limites mínimos e máximos dos preços a cobrar pelos cuidados prestados no quadro do SNS são estabelecidos por portaria do Ministro da Saúde, tendo em conta os custos reais directos e indirectos e o necessário equilíbrio de exploração.\n\n2 - Os preçários são fixados em cada região de saúde pelo respectivo conselho de administração, dentro dos limites estabelecidos no número anterior.\n\n3 - O Instituto de Gestão Informática e Financeira da Saúde (IGIF) pode celebrar acordos, de âmbito nacional, com as entidades responsáveis pelo pagamento das prestações de saúde, relativos a tabelas de preços e a pagamentos.\n\n4 - As instituições e serviços integrados no Serviço Nacional de Saúde podem estabelecer acordos especiais para a fixação de preços dos cuidados de saúde, os quais só são eficazes após aprovação das respectivas administrações regionais de saúde.\n\n5 - As instituições e serviços integrados no Serviço Nacional de Saúde podem ainda celebrar acordos de pagamentos com as entidades responsáveis pelos encargos relativos à prestação de cuidados de saúde, de acordo com critérios a fixar por despacho do Ministro da Saúde.\n\n6 - A responsabilidade por encargos relativos a prestações de saúde pode ser transferida para entidades públicas ou privadas, mediante uma comparticipação financeira a estabelecer em protocolo com o IGIF, nos termos e montantes a definir em portaria do Ministro da Saúde.\n\n> Alterado pelo/a Artigo Único do/a [Decreto-Lei n.º 401/98 - Diário da República n.º 290/1998, Série I-A de 1998-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/401-1998-191553), em vigor a partir de 1998-12-22"
   },
+  "57152003": {
+   "fragment_id": "36014075",
+   "type": 11,
+   "heading": "Artigo 6.º — Centros de saúde",
+   "in_force_from": "1999-07-09",
+   "changed_by": [
+    "Revogado pelo/a Artigo 59.º do/a [Decreto-Lei n.º 157/99 - Diário da República n.º 108/1999, Série I-A de 1999-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-1999-331179), em vigor a partir de 1999-07-09"
+   ],
+   "markdown": "###### Artigo 6.º — Centros de saúde\n\n1 - Os centros de saúde dependem orgânica e funcionalmente da administração regional de saúde da respectiva área, a qual assegura as verbas necessárias ao seu funcionamento, enquanto não forem criados os grupos personalizados de centros de saúde.\n\n2 - Por despacho do Ministro da Saúde, são fixadas normas de articulação provisória entre hospitais e centros de saúde com vista à criação das futuras unidades de saúde.\n\n> Revogado pelo/a Artigo 59.º do/a [Decreto-Lei n.º 157/99 - Diário da República n.º 108/1999, Série I-A de 1999-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-1999-331179), em vigor a partir de 1999-07-09"
+  },
   "57152000": {
    "fragment_id": "40762175",
    "type": 11,
@@ -1964,26 +1979,6 @@
    ],
    "markdown": "###### Artigo 9.º — Coordenadores sub-regionais\n\n1 - Em cada sub-região há um coordenador sub-regional de saúde, com funções de coordenação, representação e outras que lhe sejam delegadas.\n\n2 - O coordenador é apoiado por uma estrutura técnica e administrativa.\n\n3 - O coordenador sub-regional é nomeado pelo Ministro da Sáude, sob proposta do conselho de administração da respectiva ARS, e é equiparado a subdirector-geral.\n\n> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 156/99 - Diário da República n.º 108/1999, Série I-A de 1999-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/156-1999-331072), em vigor a partir de 1999-05-15"
   },
-  "57152001": {
-   "fragment_id": "40762875",
-   "type": 11,
-   "heading": "Artigo 14.º — Unidades de saúde",
-   "in_force_from": "1999-05-15",
-   "changed_by": [
-    "Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 156/99 - Diário da República n.º 108/1999, Série I-A de 1999-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/156-1999-331072), em vigor a partir de 1999-05-15"
-   ],
-   "markdown": "###### Artigo 14.º — Unidades de saúde\n\n1 - Os hospitais e os grupos personalizados de centros de saúde agrupam-se em unidades de saúde, de dimensão a definir, caso a caso, em despacho do Ministro da Saúde, sob proposta do conselho de administração das ARS.\n\n2 - Às unidades de saúde cabe assegurar a continuidade da prestação de cuidados, com respeito pelas atribuições das instituições que as integram.\n\n3 - Em cada unidade de saúde há um conselho interno, composto por representantes dos hospitais e dos grupos personalizados de centros de saúde, presidido pelo coordenador sub-regional de saúde da área respectiva.\n\n4 - O exercício de funções no conselho interno não dá lugar a qualquer remuneração suplementar.\n\n5 - Os regulamentos internos das unidades de saúde são aprovados por portaria do Ministro da Saúde.\n\n> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 156/99 - Diário da República n.º 108/1999, Série I-A de 1999-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/156-1999-331072), em vigor a partir de 1999-05-15"
-  },
-  "57152003": {
-   "fragment_id": "36014075",
-   "type": 11,
-   "heading": "Artigo 6.º — Centros de saúde",
-   "in_force_from": "1999-07-09",
-   "changed_by": [
-    "Revogado pelo/a Artigo 59.º do/a [Decreto-Lei n.º 157/99 - Diário da República n.º 108/1999, Série I-A de 1999-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-1999-331179), em vigor a partir de 1999-07-09"
-   ],
-   "markdown": "###### Artigo 6.º — Centros de saúde\n\n1 - Os centros de saúde dependem orgânica e funcionalmente da administração regional de saúde da respectiva área, a qual assegura as verbas necessárias ao seu funcionamento, enquanto não forem criados os grupos personalizados de centros de saúde.\n\n2 - Por despacho do Ministro da Saúde, são fixadas normas de articulação provisória entre hospitais e centros de saúde com vista à criação das futuras unidades de saúde.\n\n> Revogado pelo/a Artigo 59.º do/a [Decreto-Lei n.º 157/99 - Diário da República n.º 108/1999, Série I-A de 1999-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-1999-331179), em vigor a partir de 1999-07-09"
-  },
   "57152004": {
    "fragment_id": "40762775",
    "type": 11,
@@ -1993,6 +1988,16 @@
     "Revogado pelo/a Artigo 59.º do/a [Decreto-Lei n.º 157/99 - Diário da República n.º 108/1999, Série I-A de 1999-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-1999-331179), em vigor a partir de 1999-07-09"
    ],
    "markdown": "###### Artigo 13.º — Grupos personalizados de centros de saúde\n\n1 - Os centros de saúde integram-se em grupos de centros de saúde dotados de personalidade jurídica, a criar por decreto-lei.\n\n2 - A direcção dos grupos personalizados de centros de saúde cabe a três directores de centros de saúde, um dos quais preside, nomeados por despacho do Ministro da Saúde.\n\n3 - O exercício dos cargos de direcção referidos no número anterior não dá lugar a qualquer remuneração suplementar.\n\n> Revogado pelo/a Artigo 59.º do/a [Decreto-Lei n.º 157/99 - Diário da República n.º 108/1999, Série I-A de 1999-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-1999-331179), em vigor a partir de 1999-07-09"
+  },
+  "57152001": {
+   "fragment_id": "40762875",
+   "type": 11,
+   "heading": "Artigo 14.º — Unidades de saúde",
+   "in_force_from": "1999-05-15",
+   "changed_by": [
+    "Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 156/99 - Diário da República n.º 108/1999, Série I-A de 1999-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/156-1999-331072), em vigor a partir de 1999-05-15"
+   ],
+   "markdown": "###### Artigo 14.º — Unidades de saúde\n\n1 - Os hospitais e os grupos personalizados de centros de saúde agrupam-se em unidades de saúde, de dimensão a definir, caso a caso, em despacho do Ministro da Saúde, sob proposta do conselho de administração das ARS.\n\n2 - Às unidades de saúde cabe assegurar a continuidade da prestação de cuidados, com respeito pelas atribuições das instituições que as integram.\n\n3 - Em cada unidade de saúde há um conselho interno, composto por representantes dos hospitais e dos grupos personalizados de centros de saúde, presidido pelo coordenador sub-regional de saúde da área respectiva.\n\n4 - O exercício de funções no conselho interno não dá lugar a qualquer remuneração suplementar.\n\n5 - Os regulamentos internos das unidades de saúde são aprovados por portaria do Ministro da Saúde.\n\n> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 156/99 - Diário da República n.º 108/1999, Série I-A de 1999-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/156-1999-331072), em vigor a partir de 1999-05-15"
   },
   "57152010": {
    "fragment_id": "39142675",

@@ -1,0 +1,52 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:903770555:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/despacho/2025-1170426075",
+ "dre_path": "/dr/detalhe/despacho/749-2025-903770555",
+ "source_lastmod": "2026-09-15",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1170426275",
+    "1170427775",
+    "1170426675"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1170426275": {
+   "fragment_id": "1170426175",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "Pela Resolução de Conselho de Ministros n.º 201/2024, de 30 de dezembro, foi aprovado o desenvolvimento de um Modelo de Linguagem em Grande Escala da Língua Portuguesa de Portugal (LLM Português), como umas das medidas que concretiza a visão e a ambição de Portugal para a Inteligência Artificial (IA), designadamente para apoiar a investigação, a inovação e o empreendedorismo em Inteligência Artificial e estimular a adoção e a utilização da IA nos setores público e privado.\n\nO n.º 7 da Resolução de Conselho de Ministros n.º 201/2024, de 30 de dezembro, determina a criação do Comité de Acompanhamento Especializado responsável por assegurar as melhores práticas de desenvolvimento de Modelos de Linguagem de Grande Escala, o cumprimento dos princípios éticos e de segurança e por aconselhar sobre o potencial de aplicações do modelo nos diversos setores de atividade. Este Comité terá ainda a responsabilidade de aconselhar acerca da elaboração e da execução da Agenda Nacional de Inteligência Artificial, sendo esta uma iniciativa integrante da Estratégia Digital Nacional.\n\nPor fim, determinou-se que o referido Comité é constituído por peritos em Inteligência Artificial e presidido por uma personalidade de reconhecido mérito, os quais são designados pelos membros do Governo competentes em matéria da Ciência e da Modernização e Digitalização.\n\nAssim, nos termos e para os efeitos do n.º 7 da citada resolução de Conselho de Ministros, determina-se o seguinte:\n\n1 - São designados para integrar o Comité de Acompanhamento Especializado, como peritos:\n\na) Arlindo Oliveira, presidente do INESC e professor catedrático no Instituto Superior Técnico da Universidade de Lisboa, que preside ao Comité;\n\nb) Goreti Marreiros, presidente da Associação Portuguesa para Inteligência Artificial e professora coordenadora principal Instituto Superior de Engenharia do Porto;\n\nc) Daniela Braga, em representação do consórcio Accelerat.ai, agenda mobilizadora no âmbito do Plano de Recuperação e Resiliência;\n\nd) Paulo Dimas, em representação do consórcio Center for Responsible AI, agenda mobilizadora no âmbito do Plano de Recuperação e Resiliência.\n\n2 - As designações referidas no número anterior fundamentam-se na idoneidade, reconhecida experiência e competência profissional para o desempenho dos cargos, evidenciada nas notas curriculares anexas ao presente despacho, do qual fazem parte integrante.\n\n3 - O exercício das funções previstas no presente despacho não confere o direito a qualquer prestação, independentemente da respetiva natureza, designadamente a título de remuneração, abono, compensação, subsídio, senhas de presença ou ajudas de custo.\n\n4 - O presente despacho entra em vigor no dia seguinte ao da sua publicação no Diário da República."
+  },
+  "1170427775": {
+   "fragment_id": "1170426375",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 168/2025/2 - Diário da República n.º 32/2025, Série II de 2025-02-14](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/168-2025-907468380), com efeitos a partir de 2025-01-17."
+   ],
+   "markdown": "12 de janeiro de 2025. - O Ministro da Educação, Ciência e Inovação, Fernando Alexandre. - 9 de janeiro de 2025. - A Ministra da Juventude e Modernização, Margarida Balseiro Lopes.\n\n> Retificado pelo/a [Declaração de Retificação n.º 168/2025/2 - Diário da República n.º 32/2025, Série II de 2025-02-14](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/168-2025-907468380), com efeitos a partir de 2025-01-17."
+  },
+  "1170426675": {
+   "fragment_id": "1170426575",
+   "type": 14,
+   "heading": "Anexo — Notas curriculares",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "## Anexo — Notas curriculares\n\nProf. Doutor Arlindo Oliveira\n\nÉ doutorado em Engenharia Eletrotécnica e de Computadores pela Universidade da Califórnia em Berkeley, tem licenciatura e mestrado em Engenharia Eletrotécnica e de Computadores pelo Instituto Superior Técnico (IST).\n\nÉ professor catedrático do IST.\n\nÉ presidente do Instituto de Engenharia de Sistemas e Computadores (INESC), administrador não executivo da Caixa Geral de Depósitos e professor convidado da Universidade de Ciência e Tecnologia de Macau.\n\nPublicou cinco livros, traduzidos em diversas línguas, e centenas de artigos científicos e de divulgação, nas áreas da inteligência artificial, aprendizagem automática, algoritmia e otimização, tendo feito contribuições científicas nas áreas da visão por computador, arquiteturas para aprendizagem profunda e algoritmos para análise de dados.\n\nFoi presidente do IST, da Associação Portuguesa para a Inteligência Artificial e do INESC-ID, diretor do nó português da rede europeia de dados biológicos ELIXIR, membro do Conselho Nacional de Ciência, Tecnologia e Inovação e do Conselho Consultivo do Painel de Ciência e Tecnologia do Parlamento Europeu (STOA), professor visitante do MIT e da Universidade de Tóquio e investigador do CERN e dos Cadence Research Laboratories.\n\nÉ membro da Academia das Ciências de Lisboa, da Academia da Engenharia, do ACM e do IEEE.\n\nRecebeu diversos prémios e distinções, entre os quais o prémio Universidade Técnica de Lisboa/Santander por excelência na investigação, em 2009.\n\nProf.ª Doutora Goreti Marreiros\n\nÉ doutorada em Informática pela Universidade do Minho, tem mestrado em Gestão de Informação e licenciatura em Ciências da Computação pela Universidade do Porto.\n\nÉ professora coordenadora principal do Departamento de Engenharia Informática do Instituto Superior de Engenharia do Porto (ISEP) - Instituto Politécnico do Porto (IPP) - e diretora do GECAD (Grupo de Investigação em Engenharia Inteligente e Computação para Inovação Avançada e Desenvolvimento).\n\nÉ presidente da APPIA (Associação Portuguesa para a Inteligência Artificial), é membro sénior do IEEE, (Institute of Electrical and Electronics Engineers), é ainda subdiretora do mestrado em Engenharia de IA e membro do Conselho Científico do ISEP.\n\nÉ coautora de mais de 200 artigos científicos publicados em revistas internacionais, conferências e livros.\n\nÉ perita na Fundação para a Ciência e Tecnologia e na Agência Nacional de Inovação, entre outras entidades.\n\nProf.ª Doutora Daniela Braga\n\nÉ doutorada em Síntese de Fala conjuntamente pela Universidades da Corunha, Universidade do Minho e pela Universidade Federal do Rio de Janeiro. Tem licenciatura em Línguas e Literaturas Modernas: Estudos Portugueses pela Universidade do Porto e Mestrado em Linguística Aplicada pela Universidade do Minho.\n\nÉ fundadora e diretora executiva da Defined.ai, uma das scale-ups de crescimento mais rápido no setor da Inteligência Artificial (IA).\n\nLecionou em universidades na Europa e na Universidade de Washington, sendo autora de mais de 100 artigos científicos e detentora de várias patentes.\n\nTrabalhou na Microsoft durante 7 anos antes de fundar a Defined.ai em 2015, o maior marketplace de dados de treino para IA obtidos de forma ética.\n\nFoi nomeada em 2021 para o National Artificial Intelligence (AI) Research Resource Task Force (NAIR), um grupo de 12 membros que aconselhou o presidente dos EUA sobre a estratégia nacional de IA.\n\nTem contribuído para o Fórum Económico Mundial, é frequentemente oradora nas Nações Unidas e é consultada por vários países sobre o futuro da IA Ética.\n\nPaulo Dimas\n\nFrequentou o curso de Engenharia Informática, ramo de inteligência artificial, no Instituto Superior Técnico (IST).\n\nÉ diretor executivo do Centro para Inteligência Artificial Responsável, um consórcio de startups, centros de investigação e líderes de indústria cuja missão é criar a próxima geração de produtos de IA baseados nos princípios e tecnologias da IA responsável.\n\nÉ vice-presidente de Inovação na Unbabel, empresa na área da Inteligência Artificial, líder mundial em tradução automática combinada com intervenção humana. Liderou o desenvolvimento de novos produtos inovadores baseados em IA.\n\nIngressou no INESC aos 16 anos para desenvolver investigação em tecnologias de software.\n\n318559007"
+  }
+ },
+ "unavailable_dates": [
+  "2025-01-16"
+ ]
+}

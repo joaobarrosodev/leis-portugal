@@ -45,11 +45,11 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2026-09-09'
+  consolidation_date: '2026-12-08'
 version_history:
   file: portaria-303-a-2024-1.versoes.json
-  count: 2
-  source_lastmod: '2026-11-10'
+  count: 3
+  source_lastmod: '2026-12-18'
   versions:
   - date: '2026-08-01'
     amending: pt:dre:1153698652:por
@@ -68,6 +68,12 @@ version_history:
     - Altera Artigo 21.º
     - Altera Artigo 23.º
     - Altera Anexo III
+  - date: '2026-12-08'
+    amending: pt:dre:1203143808:por
+    amending_title: Portaria n.º 563-A/2026/1
+    changes:
+    - Altera Artigo 5.º
+    - Altera Artigo 6.º
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/port/303-a/2024/11/26/p/dre/pt/html
@@ -82,19 +88,19 @@ source:
   metadata_url: https://data.dre.pt/eli/port/303-a/2024/11/26/p/dre/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2024-938020064
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2024-938020064
-  retrieved_at: '2026-11-20T13:50:50Z'
+  retrieved_at: '2026-12-20T10:10:58Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
-  source_modified_at: '2026-11-10T00:00:00Z'
+  source_modified_at: '2026-12-18T00:00:00Z'
 integrity:
-  source_sha256: d858aa1353749614a807339d912f3b7f9366b3d1feb35eca111ca20bcbfc5cb5
+  source_sha256: 3876cf660f200a870121e7432a54ac82a054be082d8c57d606f11d2d2d057c3c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-11-20T13:50:50Z'
-  notes: 2 versão(ões); histórico completo em portaria-303-a-2024-1.versoes.json.
+  generated_at: '2026-12-20T10:10:58Z'
+  notes: 3 versão(ões); histórico completo em portaria-303-a-2024-1.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -129,6 +135,11 @@ relationships:
     21.º; Altera Artigo 23.º; Altera Anexo III
   source: https://diariodarepublica.pt/dr/detalhe/portaria/426-2026-1167945131
   date: '2026-09-08'
+- type: amended_by
+  target: pt:dre:1203143808:por
+  label: Altera Artigo 5.º; Altera Artigo 6.º
+  source: https://diariodarepublica.pt/dr/detalhe/portaria/563-a-2026-1203143808
+  date: '2026-12-07'
 - type: cites
   target: celex:32021R2115
   label: null
@@ -162,7 +173,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-11-20T13:50:50Z'
+  checked_at: '2026-12-20T10:10:58Z'
   warnings: []
   errors: []
 ---
@@ -259,17 +270,19 @@ c) Serem titulares da exploração agrícola e efetuarem o respetivo registo no 
 
 d) Possuírem formação agrícola adequada, nos termos do artigo seguinte;
 
-e) Não terem recebido quaisquer ajudas no âmbito do pedido único, exceto nos dois anos anteriores ao ano de apresentação da candidatura;
+e) Não terem recebido quaisquer ajudas no âmbito do pedido único ou da tipologia C.1.1.6 do PEPAC ‘Apoio à apicultura para a biodiversidade’, exceto nos dois anos anteriores ao ano de apresentação da candidatura;
 
-f) Não estarem inscritos na autoridade tributária com atividade agrícola, exceto nos dois anos anteriores ao ano de apresentação da candidatura;
+f) Não estarem inscritos na autoridade tributária com atividade agrícola há mais de dois anos relativamente ao ano de apresentação da candidatura, exceto no caso de pessoas coletivas relativamente às quais não se aplica o limite temporal, sem prejuízo do disposto no n.º 3;
 
-g) Não terem recebido quaisquer ajudas aos investimentos no setor agrícola, nem terem recebido prémio à primeira instalação;
+g) Não serem nem terem sido beneficiários de ajudas aos investimentos no setor agrícola de projetos aprovados no âmbito do FEADER, exceto quando a qualidade de beneficiário tenha sido adquirida por transmissão da operação nos dois anos anteriores ao ano de apresentação da candidatura, nos termos do n.º 11 do presente artigo;
 
-h) Apresentar um plano de negócios, nos termos do disposto no n.º 1 do artigo 8.º, com a duração de cinco anos.
+h) Apresentar um plano de negócios, nos termos do disposto no n.º 1 do artigo 8.º, com a duração de cinco anos;
 
-3 - No caso de candidaturas apresentadas por pessoas coletivas, os sócios-gerentes devem reunir individualmente as condições previstas nas alíneas b), d), e) e f) do número anterior.
+i) Não terem recebido prémio à primeira instalação, no caso de pessoas singulares, ou não terem recebido prémio à primeira instalação ao abrigo da presente portaria, no caso de pessoas coletivas.
 
-4 - As condições previstas nas alíneas a), c) e d) do n.º 1 e nas alíneas b), e), f) e g) do n.º 2 do presente artigo devem encontrar-se cumpridas à data de submissão da candidatura.
+3 - No caso de candidaturas apresentadas por pessoas coletivas, os sócios-gerentes devem reunir individualmente as condições previstas nas alíneas b), d), e), f), g) e i) do número anterior, bem como a condição de não terem assumido a gerência de sociedade com atividade agrícola há mais de dois anos relativamente ao ano de apresentação da candidatura.
+
+4 - As condições previstas nas alíneas a) e d) do n.º 1 e nas alíneas b), e), f) e g) do n.º 2 do presente artigo devem encontrar-se cumpridas à data de submissão da candidatura.
 
 5 - A condição prevista na alínea b) do n.º 1 pode ser aferida até ao momento da apresentação do primeiro pedido de pagamento e a condição prevista na alínea a) do n.º 2 pode ser aferida até à data da decisão da candidatura.
 
@@ -277,19 +290,29 @@ h) Apresentar um plano de negócios, nos termos do disposto no n.º 1 do artigo 
 
 7 - A condição prevista na alínea c) do n.º 1 é cumprida, quando aplicável, com a apresentação, nomeadamente, dos seguintes documentos:
 
-a) Declaração de início de atividade;
+a) Declaração de início de atividade, até à data de assinatura do termo de aceitação;
 
-b) Licenciamento pecuário, ou demonstração de que a exploração se encontra em processo de licenciamento, no âmbito do novo regime de exercício da atividade pecuária (NREAP), para explorações em que seja desenvolvida a atividade;
+b) Licenciamento pecuário no âmbito do novo regime de exercício da atividade pecuária (NREAP), aprovado pelo Decreto-Lei n.º 81/2013, de 14 de junho, para explorações em que seja desenvolvida a atividade à data de apresentação da candidatura, ou até ao último pedido de pagamento quando à data de apresentação da candidatura seja demonstrado que a exploração se encontra em processo de licenciamento;
 
-c) Título de utilização dos recursos hídricos (TURH), para captações de água existentes na exploração;
+c) Título de utilização dos recursos hídricos (TURH), para captações de água existentes na exploração, até à data de assinatura do termo de aceitação;
 
-d) Registo vitícola (RV) atualizado, quando seja desenvolvida a atividade de produção de uva.
+d) Registo vitícola (RV) atualizado, quando seja desenvolvida a atividade de produção de uva, na data de apresentação da candidatura.
 
 8 - As condições previstas nas alíneas a) e c) n.º 2 do presente artigo, devem encontrar-se cumpridas até à data de assinatura do termo de aceitação, quando o candidato não tenha desenvolvido qualquer atividade agrícola.
 
-9 - A condição prevista na alínea g) do n.º 2 não é aplicável a candidaturas que tenham sido aprovadas nos 24 meses anteriores à submissão da candidatura no âmbito do domínio B.3, «Programa Nacional para Apoio ao Setor da Vitivinicultura», do eixo B, «Abordagem sectorial integrada».
+9 - [Revogado.]
+
+10 - Para efeitos do cumprimento das condições previstas nas alíneas e) e g) do n.º 2 do presente artigo, não são consideradas as ajudas recebidas antes de o jovem ter assumido a gerência da sociedade, no caso de candidaturas apresentadas por pessoas coletivas.
+
+11 - Para efeitos da aplicação da exceção prevista na alínea g) do n.º 2 do presente artigo, considera-se o seguinte:
+
+a) A qualidade de beneficiário considera-se adquirida na data da decisão que aprova a transmissão;
+
+b) A operação deve encontrar-se em período de perenidade à data daquela decisão.
 
 > Nota: [Artigo 25.º, Portaria n.º 426/2026/1 - Diário da República n.º 174/2026, Série I de 2026-09-08](https://diariodarepublica.pt/dr/detalhe/portaria/426-2026-1167945131) A alteração ao n.º 2 do presente artigo produz os seus efeitos a 27 de novembro de 2024.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 563-A/2026/1 - Diário da República n.º 236/2026, Suplemento, Série I de 2026-12-07](https://diariodarepublica.pt/dr/detalhe/portaria/563-a-2026-1203143808), em vigor a partir de 2026-12-08.
 
 > Alterado pelo/a Artigo 5.º do/a [Portaria n.º 426/2026/1 - Diário da República n.º 174/2026, Série I de 2026-09-08](https://diariodarepublica.pt/dr/detalhe/portaria/426-2026-1167945131), em vigor a partir de 2026-09-09.
 
@@ -309,11 +332,13 @@ d) Curso técnico profissional ou superior especializado na área agrícola, ani
 
 2 - Quando o candidato não possua formação agrícola adequada nos termos do número anterior, deve obter a mesma, cumulativamente, nas seguintes ações:
 
-a) Formação em unidades de curta duração do referencial de formação 621312, «Técnico/a de Produção Agropecuária», de nível 4, do Catálogo Nacional de Qualificações, constituída pelo código 11026 - Agricultura Sustentável, de 50 horas de duração;
+a) Formação constituída pela unidade de formação de curta duração (UC) 05205 - «Implementar medidas de sustentabilidade e economia circular na agricultura», integrada no referencial de formação de técnico/a de produção agropecuária, de nível 4 do Catálogo Nacional de Qualificações, com a duração de 50 horas e correspondente a 4,5 unidades de crédito;
 
 b) Formação na tipologia «formação-ação» ou formação modular do Catálogo Nacional de Qualificações, ou unidades curriculares concluídas com aproveitamento em curso técnico superior profissional especializado, com a duração mínima de 100 horas, na área da produção agrícola, animal ou de gestão.
 
 3 - O candidato deve comprometer-se a iniciar a formação prevista no número anterior no prazo máximo de 12 meses após a submissão eletrónica e autenticação do termo de aceitação.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 563-A/2026/1 - Diário da República n.º 236/2026, Suplemento, Série I de 2026-12-07](https://diariodarepublica.pt/dr/detalhe/portaria/563-a-2026-1203143808), em vigor a partir de 2026-12-08.
 
 ###### Artigo 7.º — Critérios de seleção das candidaturas
 

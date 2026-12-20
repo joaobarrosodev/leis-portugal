@@ -38,10 +38,25 @@ legal_status: in_force
 notes: []
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-08'
+version_history:
+  file: decreto-lei-82-2026.versoes.json
+  count: 1
+  source_lastmod: '2026-12-09'
+  versions:
+  - date: '2026-12-08'
+    amending: pt:dre:1202480842:por
+    amending_title: Decreto-Lei n.º 220/2026
+    changes:
+    - Altera Artigo 1.º
+    - Altera Artigo 3.º
+    - Altera Artigo 4.º
+    - Altera Artigo 7.º
+    - Altera Artigo 13.º
+    - Altera Artigo 14.º
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/82/2026/04/07/p/dre/pt/html
@@ -54,20 +69,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2026-1082345416
   metadata_url: https://data.dre.pt/eli/dec-lei/82/2026/04/07/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2026-1082345416
-  consolidated_url: null
-  retrieved_at: '2026-10-22T18:37:29Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2026-1082784975
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2026-1082784975
+  retrieved_at: '2026-12-20T10:07:53Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-12-09T00:00:00Z'
 integrity:
-  source_sha256: 7ccaf29cd2790463d7025ebc978215060c8fee700ab24636882b2d773948f974
+  source_sha256: 0dfc137835640eb7ef029bd037647686dec94c2f972fc61ab777c84694b3c0a9
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-22T18:37:29Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:07:53Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-82-2026.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -88,6 +104,11 @@ subjects:
 - Transporte
 - Transporte de Passageiros
 relationships:
+- type: amended_by
+  target: pt:dre:1202480842:por
+  label: Altera Artigo 1.º; Altera Artigo 3.º; Altera Artigo 4.º; Altera Artigo 7.º; Altera Artigo 13.º; Altera Artigo 14.º
+  source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2026-1202480842
+  date: '2026-12-07'
 - type: amends
   target: pt:numero:lei:52/2015
   label: Altera, a partir de 8 de abril de 2026, o artigo 12.º do anexo à Lei n.º 52/2015, de 9 de junho, Diário da República
@@ -164,35 +185,19 @@ relationships:
   date: '2018-04-13'
 article_structure:
   article_count: 26
-  section_count: 3
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 4
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T18:37:29Z'
+  checked_at: '2026-12-20T10:07:53Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 82/2026
-
-de 7 de abril
-
-O artigo 12.º do Regime Jurídico do Serviço Público de Transporte de Passageiros, aprovado em anexo à [Lei n.º 52/2015](https://diariodarepublica.pt/dr/detalhe/lei/52-2015-67442930), de 9 de junho, alterada pela [Lei n.º 7-A/2016](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), de 30 de março, e pelos Decretos-Leis n.os[86-D/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-d-2016-105673279), de 30 de dezembro, [58/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2019-122195231), de 30 de abril, [151/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-2019-125234992), de 11 de outubro, e [169-A/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-a-2019-126787030), de 29 de novembro, prevê a criação de um fundo para o serviço público de transportes, por forma a auxiliar o financiamento das autoridades de transportes.
-
-A [Portaria n.º 359-A/2017](https://diariodarepublica.pt/dr/detalhe/portaria/359-a-2017-114223842), de 20 de novembro, alterada pela [Portaria n.º 41/2019](https://diariodarepublica.pt/dr/detalhe/portaria/41-2019-118748851), de 30 de janeiro, criou o Fundo para o Serviço Público de Transportes (FSPT), com o intuito de, primordialmente, contribuir para o financiamento e o funcionamento das autoridades de transporte, e, em complemento, financiar ações destinadas à promoção e desenvolvimento do sistema de transporte público de passageiros.
-
-Porém, passados quase oito anos da criação e aplicação do FSPT, é necessário redenominá-lo e alargar o seu âmbito, através do aumento das finalidades e entidades beneficiárias, para que fique plenamente alinhado com os objetivos de eficiência, descarbonização, digitalização, sustentabilidade e intermodalidade da política de mobilidade do XXV Governo Constitucional.
-
-Em face do exposto, o presente decreto-lei procede ao alargamento do âmbito e alteração da designação do Fundo para o Serviço Público de Transportes, que passa a designar-se por Fundo para a Mobilidade e Transportes.
-
-Foram ouvidos a Direção-Geral das Autarquias Locais, a Agência para o Clima, I. P., o Instituto da Mobilidade e dos Transportes, I. P., a Autoridade da Mobilidade e dos Transportes e a Associação Nacional de Municípios Portugueses.
-
-Assim:
-
-Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
 ###### Artigo 1.º — Objeto
 
@@ -200,19 +205,19 @@ O presente decreto-lei procede:
 
 a) À redenominação do Fundo para o Serviço Público de Transportes, que passa a designar-se por Fundo para a Mobilidade e Transportes;
 
-b) À sexta alteração à [Lei n.º 52/2015](https://diariodarepublica.pt/dr/detalhe/lei/52-2015-67442930), de 9 de junho, alterada pela [Lei n.º 7-A/2016](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), de 30 de março, e pelos Decretos-Leis n.os[86-D/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-d-2016-105673279), de 30 de dezembro, [58/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2019-122195231), de 30 de abril, [151/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-2019-125234992), de 11 de outubro, e [169-A/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-a-2019-126787030), de 29 de novembro, que aprova o Regime Jurídico do Serviço Público de Transporte de Passageiros;
+b) À sexta alteração à Lei n.º 52/2015, de 9 de junho, alterada pela Lei n.º 7-A/2016, de 30 de março, e pelos Decretos-Leis n.<sup>os </sup>86-D/2016, de 30 de dezembro, 58/2019, de 30 de abril, 151/2019, de 11 de outubro, e 169-A/2019, de 29 de novembro, que aprova o Regime Jurídico do Serviço Público de Transporte de Passageiros;
 
 c) À Regulamentação do Fundo para a Mobilidade e Transportes.
 
-###### Artigo 2.º — Alteração à [Lei n.º 52/2015](https://diariodarepublica.pt/dr/detalhe/lei/52-2015-67442930), de 9 de junho
+###### Artigo 2.º — Alteração à Lei n.º 52/2015, de 9 de junho
 
-O artigo 12.º do anexo à [Lei n.º 52/2015](https://diariodarepublica.pt/dr/detalhe/lei/52-2015-67442930), de 9 de junho, na sua redação atual, passa a ter a seguinte redação:
+O artigo 12.º do anexo à Lei n.º 52/2015, de 9 de junho, na sua redação atual, passa a ter a seguinte redação:
 
 «Artigo 12.º
 
 Fundo para a Mobilidade e Transportes
 
-O Fundo para a Mobilidade e Transportes destina-se a auxiliar o financiamento das autoridades de transporte, bem como a promover a mobilidade e funciona sob tutela do membro do Governo responsável pela área da mobilidade, nos termos previstos no Decreto-Lei n.º [82/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2026-1082345416), de 7 de abril.»
+O Fundo para a Mobilidade e Transportes destina-se a auxiliar o financiamento das autoridades de transporte, bem como a promover a mobilidade e funciona sob tutela do membro do Governo responsável pela área da mobilidade, nos termos previstos no Decreto-Lei n.º 82/2026, de 7 de abril.»
 
 ###### Artigo 3.º — Regulamento do Fundo para a Mobilidade e Transportes
 
@@ -226,9 +231,9 @@ Todas as referências legais e regulamentares feitas ao Fundo para o Serviço P�
 
 São revogados:
 
-a) A [Portaria n.º 359-A/2017](https://diariodarepublica.pt/dr/detalhe/portaria/359-a-2017-114223842), de 20 de novembro, alterada pela [Portaria n.º 41/2019](https://diariodarepublica.pt/dr/detalhe/portaria/41-2019-118748851), de 30 de janeiro;
+a) A Portaria n.º 359-A/2017, de 20 de novembro, alterada pela Portaria n.º 41/2019, de 30 de janeiro;
 
-b) O [Despacho n.º 3741/2018](https://diariodarepublica.pt/dr/detalhe/despacho/3741-2018-115093548), publicado no Diário da República, 2.ª série, n.º 73, de 13 de abril de 2018.
+b) O Despacho n.º 3741/2018, publicado no Diário da República, 2.ª série, n.º 73, de 13 de abril de 2018.
 
 ###### Artigo 6.º — Aplicação no tempo
 
@@ -252,15 +257,17 @@ Referendado em 23 de março de 2026.
 
 O Primeiro-Ministro, Luís Montenegro.
 
-## ANEXO — (a que se refere o artigo 3.º)
+## Anexo — Regulamento do Fundo para a Mobilidade e Transportes
 
-Regulamento do Fundo para a Mobilidade e Transportes
+(a que se refere o artigo 3.º)
 
-### CAPÍTULO I — DISPOSIÇÕES GERAIS
+### Capítulo I — DISPOSIÇÕES GERAIS
 
 ###### Artigo 1.º — Objeto
 
-O Fundo para a Mobilidade e Transportes previsto no artigo 12.º do anexo à [Lei n.º 52/2015](https://diariodarepublica.pt/dr/detalhe/lei/52-2015-67442930), de 9 de junho, doravante designado por Fundo, destina-se a auxiliar o financiamento das autoridades de transporte, bem como a promover a mobilidade e funciona sob tutela do membro do Governo responsável pela área da mobilidade.
+O Fundo para a Mobilidade e Transportes previsto no artigo 12.º do anexo à Lei n.º 52/2015, de 9 de junho, doravante designado por Fundo, destina-se a auxiliar o financiamento das autoridades de transporte, bem como a promover a mobilidade, a descarbonização e a inovação no domínio dos transportes e funciona sob tutela, em razão da matéria, dos membros do Governo responsáveis pelas áreas das infraestruturas e da mobilidade.
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 220/2026 - Diário da República n.º 236/2026, Série I de 2026-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2026-1202480842), em vigor a partir de 2026-12-08.
 
 ###### Artigo 2.º — Natureza jurídica
 
@@ -296,7 +303,11 @@ l) Promover, participar e apoiar a melhoria da imagem do transporte público;
 
 m) Apoiar o desenvolvimento de projetos relativos à mobilidade ativa e modos suaves de transporte;
 
-n) Apoiar outras rubricas que venham a ser identificadas por despacho do membro do Governo responsável pela área da mobilidade, dentro dos limites definidos no plano plurianual de atividades do Fundo.
+n) Promover e apoiar a descarbonização, a segurança e a inovação no setor da aviação civil, incluindo através, designadamente, do apoio a projetos e outras iniciativas;
+
+o) Apoiar outras rubricas que venham a ser identificadas por despacho do membro do Governo responsável pela área das infraestruturas ou da mobilidade, dentro dos limites definidos no plano plurianual de atividades do Fundo.
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 220/2026 - Diário da República n.º 236/2026, Série I de 2026-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2026-1202480842), em vigor a partir de 2026-12-08.
 
 ###### Artigo 4.º — Gestão e competências
 
@@ -344,7 +355,11 @@ s) Verificar junto dos serviços e entidades competentes a conformidade dos apoi
 
 3 - As competências previstas nos números anteriores são delegáveis, sem que essa delegação implique aumento de despesa.
 
-4 - O Fundo é dirigido por um diretor, equiparado para todos os efeitos a cargo de direção intermédia de 1.º grau.
+4 - O Fundo é dirigido por um diretor, cargo de direção intermédia de 1.º grau, com o estatuto remuneratório atribuído aos cargos de direção intermédia de 1.º grau do IMT, I. P.
+
+> Nota: [Artigo 17.º, Decreto-Lei n.º 220/2026 - Diário da República n.º 236/2026, Série I de 2026-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2026-1202480842) Para efeitos do disposto nas alíneas a), b), d), e), m), n) e p) do n.º 2 do presente artigo, as referências ao membro do Governo responsável pela área da mobilidade constantes do presente diploma consideram-se feitas aos membros do Governo responsáveis pelas áreas das infraestruturas e da mobilidade.
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 220/2026 - Diário da República n.º 236/2026, Série I de 2026-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2026-1202480842), em vigor a partir de 2026-12-08.
 
 ###### Artigo 5.º — Apoio técnico, administrativo e logístico e respetivos encargos
 
@@ -362,6 +377,8 @@ O apoio técnico, administrativo e logístico e os respetivos encargos associado
 
 5 - A contabilidade do Fundo e do IMT, I. P., deve ser organizada de modo a permitir uma clara identificação de quaisquer fluxos financeiros entre eles e da respetiva natureza.
 
+> Nota: [Artigo 17.º, Decreto-Lei n.º 220/2026 - Diário da República n.º 236/2026, Série I de 2026-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2026-1202480842) Para efeitos do disposto nos n.os 2 e 4 do presente artigo, as referências ao membro do Governo responsável pela área da mobilidade constantes do presente diploma consideram-se feitas aos membros do Governo responsáveis pelas áreas das infraestruturas e da mobilidade. No n.º 3 do presente artigo, as referências ao membro do Governo responsável pela área da mobilidade constantes do presente diploma consideram-se feitas aos membros do Governo responsáveis pelas áreas das infraestruturas ou da mobilidade.
+
 ###### Artigo 7.º — Receitas do Fundo
 
 1 - Constituem receitas do Fundo:
@@ -372,9 +389,9 @@ b) Os apoios atribuídos pelo Fundo Ambiental em cada ano;
 
 c) O produto de doações, heranças, legados, ou contribuições mecenáticas;
 
-d) Os valores resultantes da contribuição de regulação e supervisão, tal como previsto na alínea a) do n.º 8 do artigo 30.º da [Lei n.º 45/2018](https://diariodarepublica.pt/dr/detalhe/lei/45-2018-115991688), de 10 de agosto;
+d) Os valores resultantes da contribuição de regulação e supervisão, tal como previsto na alínea a) do n.º 8 do artigo 30.º da Lei n.º 45/2018, de 10 de agosto;
 
-e) Os valores resultantes da distribuição das coimas cobradas no âmbito das contraordenações do uso de transportes coletivos de passageiros, tal como previsto na alínea c) do n.º 1 do artigo 11.º da [Lei n.º 28/2006](https://diariodarepublica.pt/dr/detalhe/lei/28-2006-538026), de 4 de julho;
+e) Os valores resultantes da distribuição das coimas cobradas no âmbito das contraordenações do uso de transportes coletivos de passageiros e das contraordenações aeronáuticas civis, tal como previsto na alínea c) do n.º 1 do artigo 11.º da Lei n.º 28/2006, de 4 de julho, e no n.º 2 do artigo 32.º do Decreto-Lei n.º 10/2004, de 9 de janeiro;
 
 f) Os reembolsos de subsídios, apoios ou contrapartidas prestadas, quando aplicável;
 
@@ -385,6 +402,8 @@ g) Quaisquer outras receitas que lhe sejam atribuídas.
 3 - De modo a permitir a elaboração dos documentos previsionais referidos no artigo anterior, o membro do Governo responsável pela área das finanças propõe, até ao mês de julho de cada ano civil, o montante a transferir das receitas gerais do Estado para o Fundo, por via da Lei do Orçamento do Estado do ano seguinte.
 
 4 - Caso não tenha sido apresentado qualquer montante nos termos do número anterior, o gestor do Fundo deve considerar como valor a transferir das receitas gerais do Estado o montante transferido no ano anterior.
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 220/2026 - Diário da República n.º 236/2026, Série I de 2026-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2026-1202480842), em vigor a partir de 2026-12-08.
 
 ###### Artigo 8.º — Despesas
 
@@ -404,9 +423,13 @@ b) De ações de curto e médio prazo que contribuam para a concretização das 
 
 4 - Os atos de gestão do Fundo e a movimentação da conta de depósito do Fundo efetuam-se mediante a assinatura conjunta de dois membros do conselho diretivo do IMT, I. P.
 
+> Nota: [Artigo 17.º, Decreto-Lei n.º 220/2026 - Diário da República n.º 236/2026, Série I de 2026-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2026-1202480842) Para efeitos do disposto no n.º 1 do presente artigo, as referências ao membro do Governo responsável pela área da mobilidade constantes do presente diploma consideram-se feitas aos membros do Governo responsáveis pelas áreas das infraestruturas ou da mobilidade.
+
 ###### Artigo 10.º — Orientações estratégicas do Fundo
 
 As orientações estratégicas do Fundo são aprovadas por despacho dos membros do Governo responsáveis pelas áreas das finanças, das autarquias locais e da mobilidade.
+
+> Nota: [Artigo 17.º, Decreto-Lei n.º 220/2026 - Diário da República n.º 236/2026, Série I de 2026-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2026-1202480842) Para efeitos do disposto no presente artigo, as referências ao membro do Governo responsável pela área da mobilidade constantes do presente diploma consideram-se feitas aos membros do Governo responsáveis pelas áreas das infraestruturas e da mobilidade.
 
 ###### Artigo 11.º — Relatório de atividades e contas
 
@@ -418,7 +441,9 @@ As orientações estratégicas do Fundo são aprovadas por despacho dos membros 
 
 4 - Os relatórios de atividades e contas dos últimos cinco anos devem ser publicitados no sítio da Internet do Fundo.
 
-### CAPÍTULO II — ATRIBUIÇÃO DE APOIOS
+> Nota: [Artigo 17.º, Decreto-Lei n.º 220/2026 - Diário da República n.º 236/2026, Série I de 2026-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2026-1202480842) Para efeitos do disposto no n.º 3 do presente artigo, as referências ao membro do Governo responsável pela área da mobilidade constantes do presente diploma consideram-se feitas aos membros do Governo responsáveis pelas áreas das infraestruturas e da mobilidade.
+
+### Capítulo II — ATRIBUIÇÃO DE APOIOS
 
 ###### Artigo 12.º — Regras de atribuição de apoios
 
@@ -446,17 +471,21 @@ a) A publicação de avisos para candidaturas quando se verifiquem casos de for�
 
 b) O apoio do Fundo a intervenções urgentes ou de especial relevância, quando o membro do Governo responsável pela área da mobilidade declare, mediante despacho, determinada intervenção como urgente ou de especial relevância
 
+> Nota: [Artigo 17.º, Decreto-Lei n.º 220/2026 - Diário da República n.º 236/2026, Série I de 2026-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2026-1202480842) Para efeitos do disposto no n.º 1 do presente artigo, as referências ao membro do Governo responsável pela área da mobilidade constantes do presente diploma consideram-se feitas aos membros do Governo responsáveis pelas áreas das infraestruturas e da mobilidade. Nas alíneas a) e b) do n.º 4 do presente artigo, as referências ao membro do Governo responsável pela área da mobilidade constantes do presente diploma consideram-se feitas aos membros do Governo responsáveis pelas áreas das infraestruturas ou da mobilidade.
+
 ###### Artigo 13.º — Entidades beneficiárias do Fundo
 
 1 - São beneficiárias do Fundo:
 
 a) As autoridades de transportes, bem como qualquer forma de associação entre estas entidades das quais resulte o exercício partilhado da função de autoridade de transportes;
 
-b) Os operadores de transporte de passageiros, os operadores de transporte de mercadorias, designadamente rodoviário e ferroviário, e outros participantes na cadeia de valor do setor da mobilidade qualquer que seja a sua natureza;
+b) Os operadores de transporte de passageiros, os operadores de transporte de mercadorias, designadamente rodoviário e ferroviário, e outros participantes na cadeia de valor do setor da mobilidade e transportes qualquer que seja a sua natureza, bem como os operadores do setor da aviação civil;
 
 c) Outras pessoas coletivas, qualquer que seja a sua natureza, na medida em que sejam promotoras ou participantes de qualquer das atividades financiadas pelo Fundo.
 
 2 - Apenas as entidades mencionadas na alínea a) do número anterior podem ser objeto de transferências diretas do Fundo para efeitos de financiamento previsto no artigo 16.º, sem que seja necessária avaliação específica do objeto financiado.
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 220/2026 - Diário da República n.º 236/2026, Série I de 2026-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2026-1202480842), em vigor a partir de 2026-12-08.
 
 ###### Artigo 14.º — Financiamento de ações
 
@@ -464,11 +493,13 @@ c) Outras pessoas coletivas, qualquer que seja a sua natureza, na medida em que 
 
 2 - O procedimento deve ser publicitado por aviso, a publicar no sítio do IMT, I. P.
 
-3 - De todos os avisos que não sejam dirigidos a entidades específicas deve ser dado conhecimento à Associação Nacional de Municípios Portugueses, à Autoridade da Mobilidade e dos Transportes e às associações empresariais do setor legalmente constituídas, sem prejuízo da transmissão de informação considerada relevante nos termos da alínea q) do n.º 2 do artigo 4.º
+3 - De todos os avisos que não sejam dirigidos a entidades específicas deve ser dado conhecimento à Associação Nacional de Municípios Portugueses, à Autoridade da Mobilidade e dos Transportes, à Autoridade Nacional da Aviação Civil e às associações empresariais do setor legalmente constituídas, sem prejuízo da transmissão de informação considerada relevante nos termos da alínea q) do n.º 2 do artigo 4.º
 
 4 - Os procedimentos devem privilegiar processos de candidaturas abertos, concorrenciais, avaliadas pelo mérito, salvo em situações de manifesto interesse público devidamente fundamentado.
 
 5 - O Fundo pode atribuir financiamento reembolsável ou não reembolsável.
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 220/2026 - Diário da República n.º 236/2026, Série I de 2026-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2026-1202480842), em vigor a partir de 2026-12-08.
 
 ###### Artigo 15.º — Mecanismo de partilha de informação entre o Fundo e a Direção-Geral das Autarquias Locais
 
@@ -476,7 +507,7 @@ c) Outras pessoas coletivas, qualquer que seja a sua natureza, na medida em que 
 
 a) Após a aprovação dos valores, a DGAL procede ao envio em formato editável dos dados relativos ao valor previsto para as transferências para os municípios por via do Fundo de Equilíbrio Financeiro necessários para o cálculo previsto no artigo 16.º;
 
-b) O Fundo procede aos cálculos dos montantes do financiamento regular nos termos dos n.os1 a 4 e 7 do artigo 16.º, remetendo-os à DGAL para efeitos de confirmação;
+b) O Fundo procede aos cálculos dos montantes do financiamento regular nos termos dos n.<sup>os </sup>1 a 4 e 7 do artigo 16.º, remetendo-os à DGAL para efeitos de confirmação;
 
 c) O Fundo disponibiliza à DGAL semestralmente, em suporte digital, os montantes relativos ao financiamento regular e por ações das autoridades de transportes metropolitanas, intermunicipais e municipais, desagregados por entidade beneficiária, bem como os relatórios de atividades e contas.
 
@@ -536,11 +567,13 @@ c) Pronunciar-se sobre qualquer outra matéria no domínio da gestão económica
 
 7 - Sem prejuízo das competências do fiscal único e das competências atribuídas por lei a outros organismos, a fiscalização do Fundo é assegurada pela Inspeção-Geral de Finanças.
 
+> Nota: [Artigo 17.º, Decreto-Lei n.º 220/2026 - Diário da República n.º 236/2026, Série I de 2026-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2026-1202480842) Para efeitos do disposto no n.º 3 do presente artigo, as referências ao membro do Governo responsável pela área da mobilidade constantes do presente diploma consideram-se feitas aos membros do Governo responsáveis pelas áreas das infraestruturas e da mobilidade. Na alínea c) do n.º 4 do presente artigo, as referências ao membro do Governo responsável pela área da mobilidade constantes do presente diploma consideram-se feitas aos membros do Governo responsáveis pelas áreas das infraestruturas ou da mobilidade.
+
 ###### Artigo 18.º — Recuperação dos financiamentos indevidamente atribuídos pelo Fundo
 
 1 - Sempre que se verifique que os beneficiários do Fundo receberam indevidamente ou não justificaram adequadamente os financiamentos, há lugar à sua recuperação, a promover por deliberação do conselho diretivo do IMT, I. P., através de compensação com créditos já apurados ou da restituição de tais montantes.
 
-2 - A recuperação dos financiamentos referidos no número anterior deve preferencialmente ser realizada por compensação com montantes financiados pelo Fundo relativos ao mesmo ou a outros investimentos titulados pelo mesmo beneficiário, precedida de notificação ao beneficiário nos termos do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual.
+2 - A recuperação dos financiamentos referidos no número anterior deve preferencialmente ser realizada por compensação com montantes financiados pelo Fundo relativos ao mesmo ou a outros investimentos titulados pelo mesmo beneficiário, precedida de notificação ao beneficiário nos termos do Código do Procedimento Administrativo, aprovado em anexo ao Decreto-Lei n.º 4/2015, de 7 de janeiro, na sua redação atual.
 
 3 - As recuperações por restituição a que se refere o n.º 1 são objeto de ordens de restituição, emitidas por deliberação do conselho diretivo do IMT, I. P., devendo o beneficiário ser notificado do montante em dívida, juntamente com a respetiva fundamentação, nos termos do Código do Procedimento Administrativo.
 
@@ -548,7 +581,7 @@ c) Pronunciar-se sobre qualquer outra matéria no domínio da gestão económica
 
 5 - Findo o prazo referido no número anterior, é extraída certidão de dívida para efeitos de cobrança coerciva.
 
-6 - Compete à Autoridade Tributária e Aduaneira (AT), nos termos do Código de Procedimento e de Processo Tributário, aprovado pelo [Decreto-Lei n.º 433/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/433-1999-692261), de 26 de outubro, na sua redação atual, promover a respetiva cobrança coerciva com recurso ao processo de execução fiscal.
+6 - Compete à Autoridade Tributária e Aduaneira (AT), nos termos do Código de Procedimento e de Processo Tributário, aprovado pelo Decreto-Lei n.º 433/99, de 26 de outubro, na sua redação atual, promover a respetiva cobrança coerciva com recurso ao processo de execução fiscal.
 
 7 - Constituem títulos executivos as certidões de dívida emitidas por deliberação do conselho diretivo do IMT, I. P., relativamente aos financiamentos cuja recuperação devam assegurar.
 
@@ -556,10 +589,8 @@ c) Pronunciar-se sobre qualquer outra matéria no domínio da gestão económica
 
 9 - Em sede de execução fiscal são subsidiariamente responsáveis pela restituição dos montantes em dívida os administradores, diretores, gerentes e outras pessoas que exerçam, ainda que somente de facto, funções de administração ou gestão de pessoas coletivas e entes fiscalmente equiparados, nos termos previstos na lei geral tributária.
 
-### CAPÍTULO III — DISPOSIÇÕES FINAIS
+### Capítulo III — DISPOSIÇÕES FINAIS
 
 ###### Artigo 19.º — Regime supletivo
 
 Aos casos omissos, aplicam-se as normas do Código do Procedimento Administrativo.
-
-119948110

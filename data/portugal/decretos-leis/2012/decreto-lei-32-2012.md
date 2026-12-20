@@ -41,25 +41,19 @@ notes:
 language: por
 version:
   kind: consolidated
-  label: 'Versão consolidada pelo leis-portugal, sem valor oficial: alterações aplicadas por regra e verificadas às cegas'
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2012-12-21'
+  consolidation_date: '2026-12-20'
 version_history:
   file: decreto-lei-32-2012.versoes.json
-  count: 2
-  source_lastmod: null
+  count: 1
+  source_lastmod: '2026-11-18'
   versions:
-  - date: '2012-02-13'
+  - date: '2026-12-20'
     amending: null
     amending_title: null
     changes: []
-  - date: '2012-12-21'
-    amending: pt:dre:190201:por
-    amending_title: Lei n.º 64/2012; Declaração de Retificação n.º 14/2012
-    changes:
-    - Altera Artigo 30.º
-    - Retifica Artigo 52
-    - Retifica Artigo 57
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/32/2012/02/13/p/dre/pt/html
@@ -72,22 +66,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2012-543049
   metadata_url: https://data.dre.pt/eli/dec-lei/32/2012/02/13/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2012-543049
-  consolidated_url: null
-  retrieved_at: '2026-10-23T03:19:15Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-34582375
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-34582375
+  retrieved_at: '2026-12-20T10:01:37Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-11-18T00:00:00Z'
 integrity:
-  source_sha256: 31bf2acd1cb5432c5148b0ed35d967d4c2f52c3240428868cb0561b99794c1c1
+  source_sha256: 99abd7bdcc1d77c8a00daf8d536e3928fad098ceaea54dcaa84fb347bbb140c2
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T03:19:15Z'
-  notes: 'Texto em vigor consolidado pelo leis-portugal com as alterações publicadas em: Lei n.º 64/2012. Método e verificação:
-    consolidacao/README.md e consolidacao/piloto/portugal/decretos-leis/2012/decreto-lei-32-2012.alteracoes.json. Retificações
-    aplicadas por regra (consolidacao/retificacoes.py): Declaração de Retificação n.º 14/2012.'
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:01:37Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-32-2012.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -309,39 +302,21 @@ relationships:
   date: '2012-03-16'
 article_structure:
   article_count: 95
-  section_count: 12
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 14
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:19:15Z'
+  checked_at: '2026-12-20T10:01:37Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 32/2012
 
-de 13 de fevereiro
-
-O presente decreto-lei estabelece as disposições necessárias à execução do Orçamento do Estado para 2012, aprovado pela Lei n.º 64-B/2011, de 30 de dezembro.
-
-Este decreto-lei é marcado pela necessidade de garantir um efetivo e rigoroso controlo da execução orçamental, pois dele depende a boa aplicação da política definida no Orçamento do Estado para 2012, a inversão do ciclo orçamental e, finalmente, o cumprimento das metas orçamentais do Programa de Assistência Económica e Financeira (PAEF).
-
-Neste domínio destaca-se pela sua relevância a clarificação da matéria do registo de compromissos orçamentais, ficando mais claro o que os serviços e organismos da Administração Central devem manter registado e atualizado nos sistemas informáticos da Direção-Geral do Orçamento, permitindo um mais rigoroso acompanhamento da execução orçamental.
-
-Relativamente ao dever de informação, continua a estabelecer-se a obrigatoriedade de disponibilização pelos serviços e organismos de um conjunto substancial de elementos informativos, de modo a permitir a permanente verificação do cumprimento dos objetivos da execução orçamental para 2012.
-
-Deve destacar-se, ainda, a importância da utilização intensiva das tecnologias de informação e comunicação nos procedimentos de informação relativos ao controlo da execução orçamental.
-
-Foram ouvidos os órgãos de governo próprio das Regiões Autónomas, a Associação Nacional de Municípios Portugueses e a Associação Nacional de Freguesias.
-
-Assim:
-
-Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
-
-### CAPÍTULO I — Disposições iniciais
+### Capítulo I — Disposições iniciais
 
 ###### Artigo 1.º — Objeto
 
@@ -353,9 +328,9 @@ O presente diploma estabelece as disposições necessárias à execução do Or�
 
 2 - Fica a Direção-Geral do Orçamento (DGO) autorizada a proceder às alterações da classificação orgânica necessárias à concretização da plena adesão das instituições referidas no artigo 2.º do Decreto-Lei n.º 29-A/2011, de 1 de março, ao Regime da Administração Financeira da Estado, desde que reunidas as condições técnicas.
 
-### CAPÍTULO II — Disciplina orçamental
+### Capítulo II — Disciplina orçamental
 
-#### SECÇÃO I — Disposições comuns
+#### Secção I — Disposições comuns
 
 ###### Artigo 3.º — Âmbito
 
@@ -407,7 +382,7 @@ b) À retenção de montante igual ao da infração até ao limite de um duodéc
 
 2 - Os montantes a que se refere o número anterior são repostos no mês seguinte ao da correção da infração.
 
-#### SECÇÃO II — Administração Central
+#### Secção II — Administração Central
 
 ###### Artigo 7.º — Cativações
 
@@ -573,9 +548,7 @@ c) A Caixa Geral de Aposentações, I. P.
 
 6 - O princípio da unidade de tesouraria é aplicável às instituições do ensino superior, incluindo as de natureza fundacional, nos termos previstos no artigo 115.º da Lei n.º 62/2007, de 10 de setembro.
 
-###### Artigo 17.º
-
-Cartão «Tesouro Português»
+###### Artigo 17.º — Cartão «Tesouro Português»
 
 1 - Os pagamentos que sejam efetuados por meios eletrónicos ou através de cartão de crédito pelas entidades sujeitas ao princípio da unidade de tesouraria só podem ser realizados mediante a utilização do cartão «Tesouro Português».
 
@@ -735,15 +708,13 @@ a) Solicitar à DGO informação prévia sobre o cabimento dos empréstimos e ou
 
 b) Registar nos serviços on-line da DGO, mensalmente, até ao dia 10 do mês seguinte àquele a que respeitam, os movimentos relativos a empréstimos e operações ativas por si concedidas.
 
-2 - A concessão de financiamentos no âmbito do empréstimo-quadro contratado entre a República Portuguesa e o Banco Europeu de Investimento é objeto de despacho dos membros do Governo responsáveis pelas áreas das finanças e da coordenação do QREN, fixando as condições de acesso e de utilização dos financiamentos a conceder pelo Estado, através do Instituto Financeiro para o Desenvolvimento Regional, I. P. (IFDR, I. P.) ou das instituições de crédito aderentes à utilização desses financiamentos, às entidades beneficiárias do empréstimo-quadro.
+2 - A concessão de financiamentos no âmbito do empréstimo-quadro contratado entre a República Portuguesa e o Banco Europeu de Investimento é objeto de despacho dos membros do Governo responsáveis pelas áreas das finanças e da coordenação do QREN, fixando as condições de acesso e de utilização dos financiamentos a conceder pelo Estado através do Instituto Financeiro para o Desenvolvimento Regional, I. P. (IFDR, I. P.), às entidades beneficiárias do empréstimo-quadro.
 
 3 - Para efeitos do disposto no número anterior, o IFDR, I. P., recebe mensalmente da DGTF os montantes por si indicados para execução dos financiamentos aprovados.
 
 4 - O IFDR, I. P., presta informação trimestral, a reportar até ao final do mês subsequente, sobre as verbas desembolsadas a favor dos beneficiários dos financiamentos e os montantes por estes reembolsados ou recuperados.
 
 5 - Os montantes reembolsados ou recuperados pelo IFDR, I. P., em cada trimestre, são transferidos para a DGTF até ao final do mês subsequente, para efeito da respetiva regularização orçamental.
-
-> Alterado pelo/a Artigo 14.º do/a [Lei n.º 64/2012](https://diariodarepublica.pt/dr/detalhe/lei/64-2012-190201), publicado em 2012-12-20.
 
 ###### Artigo 31.º — Pagamento de despesas decorrentes de acidentes em serviço e de doenças profissionais
 
@@ -847,7 +818,7 @@ f) Pessoal com destino ao exercício de funções de secretariado clínico.
 
 2 - O disposto no número anterior aplica-se às situações de mobilidade interna em curso à data da entrada em vigor da Lei n.º 64-B/2011, de 30 de dezembro.
 
-#### SECÇÃO III — Disposições específicas
+#### Secção III — Disposições específicas
 
 ###### Artigo 41.º — Gestão Financeira do Programa de Representação Externa
 
@@ -929,7 +900,7 @@ No âmbito da execução do Investimento do Ministério da Saúde, e para execu�
 
 4 - O arrendamento das habitações transferidas fica sujeito ao regime da renda apoiada, nos termos do Decreto-Lei n.º 166/93, de 7 de maio.
 
-### CAPÍTULO III — Execução do orçamento da segurança social
+### Capítulo III — Execução do orçamento da segurança social
 
 ###### Artigo 47.º — Execução do orçamento da segurança social
 
@@ -969,9 +940,9 @@ c) Até ao final do mês seguinte ao fim do trimestre, a previsão da execução
 
 d) Na data a indicar na circular da DGO relativa à preparação do Orçamento do Estado, a previsão da execução orçamental anual e o orçamento para o ano seguinte;
 
-e) Até 31 de janeiro e 31 de julho, os dados referentes à situação da dívida e dos ativos expressos em títulos de dívida emitidos pelas administrações públicas, de acordo com o Regulamento (CE) n.º [3605/93](https://data.europa.eu/eli/reg/1993/3605/oj?locale=pt), do Conselho, de 22 de novembro;
+e) Até 31 de janeiro e 31 de julho, os dados referentes à situação da dívida e dos ativos expressos em títulos de dívida emitidos pelas administrações públicas, de acordo com o Regulamento (CE) n.º 3605/93, do Conselho, de 22 de novembro;
 
-f) Até ao final do mês seguinte ao fim do trimestre, a dívida contraída e os ativos expressos em títulos de dívida emitidos pelas administrações públicas, em cumprimento do Regulamento (CE) n.º [1222/2004](https://data.europa.eu/eli/reg/2004/1222/oj?locale=pt), do Conselho, de 28 de junho.
+f) Até ao final do mês seguinte ao fim do trimestre, a dívida contraída e os ativos expressos em títulos de dívida emitidos pelas administrações públicas, em cumprimento do Regulamento (CE) n.º 1222/2004, do Conselho, de 28 de junho.
 
 ###### Artigo 52.º — Alterações orçamentais
 
@@ -999,7 +970,7 @@ c) Rendimentos obtidos na gestão do Fundo de Estabilização Financeira da Segu
 
 9 - As alterações orçamentais referidas nas alíneas c) e d) do n.º 2 do artigo 51.º da Lei de Enquadramento Orçamental, aprovada pela Lei n.º 91/2001, de 20 de agosto, alterada e republicada pela Lei n.º 52/2011, de 13 de outubro, são autorizadas pelo membro do Governo responsável pela área da segurança social.
 
-> Retificado pelo/a [Declaração de Retificação n.º 14/2012](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/14-2012-553576), publicado em 2012-03-16.
+> Retificado pelo/a [Declaração de Retificação n.º 14/2012 - Diário da República n.º 55/2012, Série I de 2012-03-16](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/14-2012-553576), com efeitos a partir de 2012-02-14.
 
 ###### Artigo 53.º — Transferências orçamentais
 
@@ -1043,7 +1014,9 @@ A assunção de encargos com ações de cooperação externa com suporte em dota
 
 2 - Às despesas com contratos de seguros relativos a imóveis da carteira do Fundo de Estabilização Financeira da Segurança Social não se aplica o disposto no artigo 19.º do Decreto-Lei n.º 197/99, de 8 de junho, sendo a respetiva autorização da competência do membro do Governo responsável pela área da segurança social, ainda que com possibilidade de delegação de competências.
 
-### CAPÍTULO IV — Administração regional e local
+> Retificado pelo/a [Declaração de Retificação n.º 14/2012 - Diário da República n.º 55/2012, Série I de 2012-03-16](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/14-2012-553576), com efeitos a partir de 2012-02-14.
+
+### Capítulo IV — Administração regional e local
 
 ###### Artigo 58.º — Limites de endividamento
 
@@ -1071,7 +1044,7 @@ Na ausência de deliberação ou de comunicação por parte do município, de ac
 
 3 - Os municípios são a entidade responsável por receber dos serviços municipalizados e das empresas municipais os montantes que lhes competem e entregá-los ao Serviço Nacional de Saúde.
 
-### CAPÍTULO V — Suspensão de remunerações e subsídios
+### Capítulo V — Suspensão de remunerações e subsídios
 
 ###### Artigo 62.º — Norma interpretativa
 
@@ -1081,9 +1054,7 @@ O artigo 24.º da Lei n.º 64-B/2011, de 30 de dezembro, apenas se aplica às en
 
 Os órgãos ou serviços com autonomia financeira processadores das remunerações dos trabalhadores em funções públicas referidos nas alíneas s) e u) do n.º 9 do artigo 19.º da Lei n.º 55-A/2010, de 31 de dezembro, procedem à entrega das quantias correspondentes às reduções remuneratórias previstas naquela disposição e aos subsídios cujo pagamento seja suspenso nos termos do artigo 21.º da Lei n.º 64-B/2011, de 30 de dezembro, nos cofres do Estado, nos termos a definir por despacho do membro do Governo responsável pela área das finanças.
 
-CAPITULO VI
-
-Prestação de informação
+### Capítulo VI — Prestação de informação
 
 ###### Artigo 64.º — Informação sobre fundos disponíveis, compromissos, contas a pagar e pagamentos em atraso
 
@@ -1111,7 +1082,7 @@ a) Do relatório da execução orçamental, elaborado pelo competente órgão fi
 
 b) Da previsão da execução orçamental para o conjunto do ano, incluindo a previsão de despesas de anos anteriores a suportar, e, no caso das entidades públicas reclassificadas, o balanço e a demonstração de resultados previsionais do ano corrente;
 
-c) Da situação da dívida e dos ativos expressos em títulos da dívida emitidos pelas administrações públicas, avaliados ao valor nominal de acordo com o Regulamento (CE) n.º [3605/93](https://data.europa.eu/eli/reg/1993/3605/oj?locale=pt), do Conselho, de 22 de novembro de 1993.
+c) Da situação da dívida e dos ativos expressos em títulos da dívida emitidos pelas administrações públicas, avaliados ao valor nominal de acordo com o Regulamento (CE) n.º 3605/93, do Conselho, de 22 de novembro de 1993.
 
 5 - Até 15 de maio de 2012, tais entidades procedem à prestação de contas do exercício de 2011, acompanhadas de informação detalhada, nos termos definidos pela DGO, relativa ao rácio de autofinanciamento, definido nos termos do artigo 6.º da Lei n.º 8/90, de 20 de fevereiro, e ao cumprimento da regra do equilíbrio, estabelecida no artigo 25.º da Lei de Enquadramento Orçamental, relativamente aos anos de 2010 e 2011, excluindo-se desta obrigatoriedade as entidades públicas reclassificadas.
 
@@ -1189,9 +1160,9 @@ c) A execução orçamental trimestral especificada pela classificação económ
 
 d) A previsão da execução orçamental anual, até ao final do mês seguinte ao fim do trimestre;
 
-e) Os dados referentes à situação da dívida e dos ativos expressos em títulos de dívida emitidos pelas administrações públicas, de acordo com o Regulamento (CE) n.º [3605/93](https://data.europa.eu/eli/reg/1993/3605/oj?locale=pt), do Conselho, de 22 de novembro, até 31 de janeiro e 31 de julho;
+e) Os dados referentes à situação da dívida e dos ativos expressos em títulos de dívida emitidos pelas administrações públicas, de acordo com o Regulamento (CE) n.º 3605/93, do Conselho, de 22 de novembro, até 31 de janeiro e 31 de julho;
 
-f) A dívida contraída e os ativos expressos em títulos de dívida emitidos pelas administrações públicas, em cumprimento do Regulamento (CE) n.º [1222/2004](https://data.europa.eu/eli/reg/2004/1222/oj?locale=pt), do Conselho, de 28 de junho, até ao final do mês seguinte ao fim do trimestre.
+f) A dívida contraída e os ativos expressos em títulos de dívida emitidos pelas administrações públicas, em cumprimento do Regulamento (CE) n.º 1222/2004, do Conselho, de 28 de junho, até ao final do mês seguinte ao fim do trimestre.
 
 ###### Artigo 71.º — Incumprimento na prestação de informação
 
@@ -1205,7 +1176,7 @@ b) Não tramitação de quaisquer processos que sejam dirigidos à DGO pela enti
 
 3 - Os montantes a que se refere o número anterior são repostos no mês seguinte, após a prestação da informação cujo incumprimento determinou a retenção prevista no número anterior.
 
-### CAPÍTULO VII — Consolidação orçamental
+### Capítulo VII — Consolidação orçamental
 
 ###### Artigo 72.º — Combate à fraude e à evasão fiscais
 
@@ -1231,7 +1202,7 @@ O regime previsto no artigo 173.º da Lei n.º 64-B/2011, de 30 de dezembro, é 
 
 2 - As operações a que se refere o número anterior devem ser regularizadas aquando da venda das mercadorias ou do reembolso europeu sempre que aplicável.
 
-### CAPÍTULO VIII — Alterações legislativas
+### Capítulo VIII — Alterações legislativas
 
 ###### Artigo 75.º — Alteração ao Decreto-Lei n.º 137/2010, de 28 de dezembro
 
@@ -1395,7 +1366,7 @@ O artigo 59.º da Lei Geral Tributária, aprovada pelo Decreto-Lei n.º 398/98, 
 
 7 - As comunicações previstas nas alíneas m) e n) do n.º 3 são efetuadas por via eletrónica.»
 
-### CAPÍTULO IX — Disposições transitórias
+### Capítulo IX — Disposições transitórias
 
 ###### Artigo 82.º — Definições
 
@@ -1497,7 +1468,7 @@ As entidades que tenham violado o disposto no presente capítulo ou que apresent
 
 2 - Até à entrada em vigor do diploma referido no número anterior, as normas constantes do capítulo ii e do presente capítulo aplicam-se apenas às entidades pertencentes aos subsectores da Administração Central e Segurança Social e entidades públicas do Serviço Nacional de Saúde.
 
-### CAPÍTULO X — Disposições finais
+### Capítulo X — Disposições finais
 
 ###### Artigo 93.º — Norma interpretativa
 
@@ -1523,8 +1494,8 @@ Referendado em 9 de fevereiro de 2012.
 
 O Primeiro-Ministro, Pedro Passos Coelho.
 
-## ANEXO I — (a que se refere o artigo 61.º)
+## Anexo I — (a que se refere o artigo 61.º)
 
 Transferências das entidades municipais para o SNS
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2012/02/03100/0069900725.pdf)
+(ver documento original)

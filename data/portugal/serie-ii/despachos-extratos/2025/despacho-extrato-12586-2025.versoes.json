@@ -1,0 +1,49 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:942401354:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/despacho-extrato/2025-1196975375",
+ "dre_path": "/dr/detalhe/despacho-extrato/12586-2025-942401354",
+ "source_lastmod": "2026-11-23",
+ "versions": [
+  {
+   "date": "2025-10-28",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1196983275"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1196983275",
+    "1196975775"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1196983275": {
+   "fragment_id": "1196975475",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 479/2026/2 - Diário da República n.º 107/2026, Série II de 2026-06-03](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/479-2026-1129302339), com efeitos a partir de 2025-10-28."
+   ],
+   "markdown": "Por despacho do Secretário de Estado Adjunto da Presidência e Imigração, de 08 de outubro de 2025, no uso das competências delegadas pelo Ministro da Presidência, através do Despacho n.º 10322/2025, publicado no Diário da República, 2.ª série, n.º 167, de 01 de setembro, nos termos e ao abrigo das disposições conjugadas dos artigos 12.º e 15.º do Tratado de Amizade, Cooperação e Consulta entre a República Portuguesa e a República Federativa do Brasil, assinado em Porto Seguro, a 22 de abril de 2000, aprovado para ratificação pela Resolução da Assembleia da República n.º 83/2000, de 14 de dezembro, e ratificado pelo Decreto do Presidente da República n.º 79/2000, da mesma data, e do artigo 4.º e do n.º 1 do artigo 5.º do Decreto-Lei n.º 154/2003, de 15 de julho, foi concedido, sob proposta fundamentada da Agência para a Integração, Migrações e Asilo, I. P., o Estatuto de Igualdade de Direitos e Deveres, aos seguintes cidadãos de nacionalidade brasileira:\n\nLista 280/2025\n\n| Nome | Data de nascimento |\n| --- | --- |\n| Izamara Cristina Millnitz | 30/05/1995 |\n| Rodrigo Lopes de Paula | 04/03/1986 |\n| Renata Cabral de Castro | 22/03/1977 |\n| Patrick Luã Pereira Barbosa | 12/12/1996 |\n| Leticia Souza Alves | 11/01/1985 |\n| Maria Eduarda Costa Torre Guimaraes | 28/06/2002 |\n| Ian Torres Camargo | 09/01/2005 |\n| Cleberton Reiz | 09/05/1991 |\n| Magali Teixeira de Jesus Oliveira | 27/12/1965 |\n| Valdinei Domingos dos Santos | 11/10/1969 |\n| Luis Carlos Kriewall Filho | 24/05/1987 |\n| Joao Vitor da Silva Bonadiman | 29/07/1996 |\n| Daniela Bastos da Silva Idehen | 08/10/1983 |\n| Fabiana de Lima Batista | 19/05/1978 |\n| Aminadabe Rodrigues da Silva | 05/04/1992 |\n| Mateus dos Santos Dal Pra | 18/04/1993 |\n| Jonathas Teles de Oliveira | 09/04/1985 |\n| Cleber Martins de Carvalho | 17/11/1989 |\n| Gabriel Ribeiro | 25/02/1994 |\n| Sergio Augusto Jacintho | 08/03/1975 |\n| Thaynna dos Santos Amaral Alves | 02/11/1990 |\n| Adriana Paes Florencio | 10/08/1989 |\n| Charles Vinicio de Souza | 31/03/1982 |\n| Danieli dos Santos Souza | 18/10/1980 |\n| Alex Samuel Miranda | 11/08/1985 |\n| Aline Moreira Soares | 10/09/1983 |\n| Brasilina Felizarda Belfort | 03/02/1956 |\n| Alik Rosa Rodrigues | 18/10/1998 |\n| Claudio Roberto da Silva Filho | 31/07/1990 |\n| Vanderlucia Viana Silva | 05/05/1977 |\n| Priscila Carvalho Pereira Morais de Brito | 14/03/1988 |\n| Eduardo Cardoso Vidigal | 01/03/1996 |\n| Daniela de Andrade Mota | 18/10/1994 |\n| Nathalia Gomes de Mattos Lorena Dias | 03/09/1985 |\n| Marco Antonio Brito Borba Júnior | 08/09/1994 |\n| Samuel Igor dos Santos Carneiro | 07/11/1998 |\n| Nicole Cristina Fernandes Leite | 24/05/1989 |\n| Ivoneti Kempim | 26/10/1993 |\n| Samila Batista Colodetti | 17/02/1992 |\n| Mayara Gonçalves Costa Melo | 01/09/1997 |\n\n> Retificado pelo/a [Declaração de Retificação n.º 479/2026/2 - Diário da República n.º 107/2026, Série II de 2026-06-03](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/479-2026-1129302339), com efeitos a partir de 2025-10-28."
+  },
+  "1196975775": {
+   "fragment_id": "1196975675",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "10 de outubro de 2025. - O Presidente do Conselho Diretivo, Pedro Portugal Gaspar.\n\n319661563"
+  }
+ }
+}

@@ -43,11 +43,11 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2023-05-06'
+  consolidation_date: '2026-12-11'
 version_history:
   file: decreto-lei-35-b-2016.versoes.json
-  count: 2
-  source_lastmod: '2024-06-25'
+  count: 3
+  source_lastmod: '2026-12-10'
   versions:
   - date: '2016-06-30'
     amending: null
@@ -59,6 +59,11 @@ version_history:
     changes:
     - Altera Artigo 1.º
     - Altera Artigo 2.º
+  - date: '2026-12-11'
+    amending: pt:dre:1203684887:por
+    amending_title: Decreto-Lei n.º 226/2026
+    changes:
+    - Altera Artigo 1.º
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/35-b/2016/p/cons/20260601/pt/html
@@ -73,19 +78,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/35-b/2016/p/cons/20260601/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2016-122417403
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2016-122417403
-  retrieved_at: '2026-10-22T12:26:17Z'
+  retrieved_at: '2026-12-20T10:08:38Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
-  source_modified_at: '2024-06-25T00:00:00Z'
+  source_modified_at: '2026-12-10T00:00:00Z'
 integrity:
-  source_sha256: cc61a0b18e1345f35c710a86be1790dce3122c08ebc52ef69a184af2cda3ce67
+  source_sha256: 88ee8d820d092ab4b958b36be9a65680a4739d95788b08de5847d6828a6bd007
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:26:17Z'
-  notes: 2 versão(ões); histórico completo em decreto-lei-35-b-2016.versoes.json.
+  generated_at: '2026-12-20T10:08:38Z'
+  notes: 3 versão(ões); histórico completo em decreto-lei-35-b-2016.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -103,6 +108,11 @@ relationships:
   label: Altera Artigo 1.º; Altera Artigo 2.º
   source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2023-212665075
   date: '2023-05-05'
+- type: amended_by
+  target: pt:dre:1203684887:por
+  label: Altera Artigo 1.º
+  source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887
+  date: '2026-12-10'
 - type: cites
   target: pt:dre:248485:por
   label: null
@@ -148,16 +158,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:26:17Z'
+  checked_at: '2026-12-20T10:08:38Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 35-B/2016
-
-Decreto-Lei n.º 35-B/2016
-
-de 30 de junho
 
 As remunerações e abonos dos trabalhadores das diferentes carreiras do Ministério dos Negócios Estrangeiros em funções nos serviços periféricos externos portugueses, o pessoal dos centros culturais portugueses e os demais trabalhadores que exerçam funções na dependência funcional dos chefes de missão diplomática são, na generalidade dos casos, fixados em euros. Estas remunerações e abonos, por não serem fixados na moeda local, podem sofrer impactos relevantes por força das variações cambiais entre o euro e as diversas moedas locais onde existe rede diplomática e consular do Estado Português, o que cria instabilidade aos trabalhadores e afeta fortemente a capacidade de representação externa de Portugal. Torna-se necessária a criação de um mecanismo permanente e flexível que compense estas variações cambiais de acordo com uma avaliação periódica.
 
@@ -168,6 +174,8 @@ Foram observados os procedimentos decorrentes da Lei n.º 35/2014, de 20 de junh
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Nota: [Anexo, Portaria n.º 243/2026/1 - Diário da República n.º 105/2026, Série I de 2026-06-01](https://diariodarepublica.pt/dr/detalhe/portaria/243-2026-1128264730) As percentagens do mecanismo de correção cambial são as fixadas na tabela anexa à Portaria n.º 243/2026/1, de 1 de junho.
 
 > Nota: [Artigo 2.º, Portaria n.º 276/2024/1 - Diário da República n.º 205/2024, Série I de 2024-10-22](https://diariodarepublica.pt/dr/detalhe/portaria/276-2024-892125867) As percentagens do mecanismo de correção cambial são as fixadas na tabela anexa à Portaria n.º 276/2024/1, de 22 de outubro</`�. A Portaria n.º 276/2024/1, de 22 de outubro, produz efeitos a 1 de julho de 2024.
 
@@ -187,7 +195,7 @@ c) Aos abonos previstos no n.º 1 do artigo 14.º-B do Decreto-Lei n.º 127/2010
 
 d) Ao abono previsto no artigo único do Decreto n.º 214/75, de 24 de abril;
 
-e) Às remunerações e abonos previstos no n.º 1 do artigo 18.º e no n.º 1 do artigo 34.º do Decreto-Lei n.º 165/2006, de 11 de agosto, alterado pelos Decretos-Leis n.os 165-C/2009, de 28 de julho, 22/2010, de 25 de março, e 234/2012, de 30 de outubro;
+e) Às remunerações e abonos previstos no regime jurídico do ensino português no estrangeiro;
 
 f) Às remunerações previstas nos artigos 7.º e 14.º do Decreto-Lei n.º 165-B/2009, de 28 de julho, alterado pelo Decreto-Lei n.º 118/2012, de 15 de junho.
 
@@ -198,6 +206,8 @@ h) Às remunerações previstas no artigo 9.º do Decreto-Lei n.º 49/2018, de 2
 2 - O disposto no presente decreto-lei é também aplicável às remunerações e aos abonos auferidos pelos trabalhadores da Agência para o Investimento e Comércio Externo de Portugal, E. P. E., e do Turismo de Portugal, I. P., que exerçam funções na dependência funcional dos chefes de missão diplomática.
 
 3 - O disposto no presente decreto-lei aplica-se ainda às remunerações e aos abonos auferidos pelo pessoal militar e civil das Forças Armadas em comissão de serviço em cargos internacionais no estrangeiro, em missões militares junto das representações diplomáticas ou em missões militares portuguesas na Organização do Tratado do Atlântico Norte ou na União Europeia.
+
+> Alterado pelo/a Artigo 58.º do/a [Decreto-Lei n.º 226/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887), em vigor a partir de 2026-12-11.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 32/2023 - Diário da República n.º 87/2023, Série I de 2023-05-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2023-212665075), em vigor a partir de 2023-05-06, produz efeitos a partir de 2023-01-01
 

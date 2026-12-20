@@ -42,23 +42,19 @@ notes:
 language: por
 version:
   kind: consolidated
-  label: 'Versão consolidada pelo leis-portugal, sem valor oficial: alterações aplicadas com um LLM e verificadas às cegas'
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '1998-05-30'
+  consolidation_date: '2026-12-20'
 version_history:
   file: portaria-290-98.versoes.json
-  count: 2
-  source_lastmod: null
+  count: 1
+  source_lastmod: '2026-05-26'
   versions:
-  - date: '1998-05-06'
+  - date: '2026-12-20'
     amending: null
     amending_title: null
     changes: []
-  - date: '1998-05-30'
-    amending: pt:dre:248873:por
-    amending_title: Declaração de Rectificação n.º 10-M/98
-    changes:
-    - Altera Artigo unidades 7-7
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/port/290/1998/05/06/p/dre/pt/html
@@ -71,21 +67,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/290-1998-516926
   metadata_url: https://data.dre.pt/eli/port/290/1998/05/06/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/290-1998-516926
-  consolidated_url: null
-  retrieved_at: '2026-10-23T14:07:54Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/1998-1017674702
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/1998-1017674702
+  retrieved_at: '2026-12-20T09:50:05Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-05-26T00:00:00Z'
 integrity:
-  source_sha256: 9d133d8d7829a2124c093bdb8c1db95e78dc4e174e5309273efe063a360992ae
+  source_sha256: 7883e92aa9308695f8c59c88333510d0c6de1c07211bfde43b52ab5f58598bcd
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T14:07:54Z'
-  notes: 'Texto em vigor consolidado pelo leis-portugal com as alterações publicadas em: Declaração de Rectificação n.º 10-M/98.
-    Método e verificação: consolidacao/README.md e consolidacao/piloto/portugal/portarias/1998/portaria-290-98.alteracoes.json'
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:50:05Z'
+  notes: 1 versão(ões); histórico completo em portaria-290-98.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -119,40 +115,52 @@ relationships:
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/declaracao-rectificacao/10-m-1998-248873
   date: '1998-05-29'
 article_structure:
-  article_count: 0
-  section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  article_count: 5
+  section_count: 1
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T14:07:54Z'
+  checked_at: '2026-12-20T09:50:05Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 290/98
 
-de 6 de Maio
+Pela Portaria n.º 22968, de 19 de Outubro de 1967, foi autorizada a criação de cartões de identidade para todos os funcionários dos serviços centrais do Ministério da Educação.
 
-Pela [Portaria n.º 22968](https://diariodarepublica.pt/dr/detalhe/portaria/22968-1967-388244), de 19 de Outubro de 1967, foi autorizada a criação de cartões de identidade para todos os funcionários dos serviços centrais do Ministério da Educação.
-
-Com a entrada em vigor do [Decreto-Lei n.º 271/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/271-1995-668484), de 23 de Outubro, alterado, por ratificação, pela [Lei n.º 18/96](https://diariodarepublica.pt/dr/detalhe/lei/18-1996-431038), de 20 de Junho, a Inspecção-Geral da Educação passou a dispor de um quadro próprio para o pessoal inspectivo, sendo a sua gestão da competência do inspector-geral face à extinção no quadro único do Ministério da Educação de todos os lugares relativos à anterior carreira de inspecção.
+Com a entrada em vigor do Decreto-Lei n.º 271/95, de 23 de Outubro, alterado, por ratificação, pela Lei n.º 18/96, de 20 de Junho, a Inspecção-Geral da Educação passou a dispor de um quadro próprio para o pessoal inspectivo, sendo a sua gestão da competência do inspector-geral face à extinção no quadro único do Ministério da Educação de todos os lugares relativos à anterior carreira de inspecção.
 
 Considerando que, por força da referida alteração orgânica, se torna necessário proceder a uma adequação do modelo de cartão de identidade aprovado pelo citado diploma:
 
 Manda o Governo, pelo Ministro da Educação, ao abrigo do disposto na alínea c) do artigo 199.º da Constituição, o seguinte:
 
-1.º É aprovado o modelo, anexo a esta portaria, de cartões de identidade para uso pessoal dos funcionários integrados na carreira técnica superior de inspecção da Inspecção-Geral da Educação.
+###### 1.º
 
-> Alterado pelo/a [Declaração de Rectificação n.º 10-M/98](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/10-m-1998-248873), publicado em 1998-05-30.
+É aprovado o modelo, anexo a esta portaria, de cartões de identidade para uso pessoal dos funcionários integrados na carreira técnica superior de inspecção da Inspecção-Geral da Educação.
 
-2.º Os cartões serão de cor branca, com faixa vertical, com as cores verde e vermelha no lado esquerdo.
+> Retificado pelo/a [Declaração de Rectificação n.º 10-M/98 - Diário da República n.º 125/1998, 3º Suplemento, Série I-B de 1998-05-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/10-m-1998-248873), com efeitos a partir de 1998-05-11.
 
-3.º Os cartões serão emitidos pela Inspecção-Geral da Educação, assinados pelo inspector-geral e autenticados com a aposição do selo branco, de modo que este apanhe o canto inferior esquerdo da fotografia.
+###### 2.º
 
-4.º Os cartões serão restituídos quando se verificar qualquer alteração nos cargos ou categorias dos seus titulares e recolhidos quando estes deixarem de os exercer.
+Os cartões serão de cor branca, com faixa vertical, com as cores verde e vermelha no lado esquerdo.
+
+###### 3.º
+
+Os cartões serão emitidos pela Inspecção-Geral da Educação, assinados pelo inspector-geral e autenticados com a aposição do selo branco, de modo que este apanhe o canto inferior esquerdo da fotografia.
+
+###### 4.º
+
+Os cartões serão restituídos quando se verificar qualquer alteração nos cargos ou categorias dos seus titulares e recolhidos quando estes deixarem de os exercer.
+
+5.º Em caso de extravio, de destruição ou de deterioração será emitida uma 2.ª via, de que se fará referência expressa no cartão, mantendo este o número anterior.
+
+Ministério da Educação.
+
+###### 5.º
 
 5.º Em caso de extravio, de destruição ou de deterioração será emitida uma 2.ª via, de que se fará referência expressa no cartão, mantendo este o número anterior.
 
@@ -162,6 +170,6 @@ Assinada em 15 de Abril de 1998.
 
 O Ministro da Educação, Eduardo Carrega Marçal Grilo.
 
-## ANEXO — Modelo de cartão de identidade
+## Anexo — Modelo de cartão de identidade
 
-[(ver modelos no documento original)](https://files.diariodarepublica.pt/1s/1998/05/104b00/20802080.pdf)
+(ver modelos no documento original)

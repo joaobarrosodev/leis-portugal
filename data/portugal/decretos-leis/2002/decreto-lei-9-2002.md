@@ -93,7 +93,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/9/2002/p/cons/20130416/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2002-34449275
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2002-34449275
-  retrieved_at: '2026-10-22T11:42:31Z'
+  retrieved_at: '2026-12-20T10:22:50Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -104,7 +104,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:42:31Z'
+  generated_at: '2026-12-20T10:22:50Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-9-2002.versoes.json.
 reuse:
   status: permitted
@@ -185,7 +185,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:42:31Z'
+  checked_at: '2026-12-20T10:22:50Z'
   warnings: []
   errors: []
 ---
@@ -205,6 +205,8 @@ Foram ouvidas a Associação Nacional de Municípios Portugueses, a Confederaç�
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:
+
+> Alterado pelo/a [Declaração de Rectificação n.º 3-A/2002 - Diário da República n.º 26/2002, Suplemento n.º 3, Série I-A de 2002-01-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/3-a-2002-145053), em vigor a partir de 2002-02-01
 
 ###### Artigo 1.º — Definições
 

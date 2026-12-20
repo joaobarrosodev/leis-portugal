@@ -1,0 +1,43 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:2769448:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/despacho/2011-1194532975",
+ "dre_path": "/dr/detalhe/despacho/15005-2011-2769448",
+ "source_lastmod": "2026-11-11",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1194535275",
+    "1194533375"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1194535275": {
+   "fragment_id": "1194533075",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 129/2012 - Diário da República n.º 24/2012, Série II de 2012-02-02](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/129-2012-3590440), com efeitos a partir de 2012-11-07."
+   ],
+   "markdown": "Considerando os relevantes serviços prestados pelo senhor António Maria da Costa na direcção da Associação de Futebol de Portalegre durante 50 anos, que fazem dele um exemplo para todos os dirigentes;\n\nConsiderando o seu extraordinário currículo como dirigente desportivo, designadamente, no Sport Clube Estela, na Associação de Futebol de Portalegre e na Federação Portuguesa de Futebol;\n\nAtendendo a que os galardões atribuídos, como a medalha de ouro ao mérito da Federação Portuguesa de Futebol, em 1991, a medalha de bons serviços desportivos concedida pelo Governo Português, em 1992, e a Medalha de ouro ao mérito municipal da autarquia de Portalegre, em 2007, patenteiam a consideração e o respeito pelo trabalho desenvolvido por António Maria da Costa;\n\nConsiderando a forma graciosa com que desempenhou as funções constantes do seu currículo e que granjeou de todos os que com ele tem privado o reconhecimento e amizade pelo empenho dedicação e competência demonstrados;\n\nConsiderando que deve ser dado o justo reconhecimento público pela acção desenvolvida em prol do desporto.\n\nDetermina-se:\n\nÉ concedida a António Maria da Costa a medalha de honra ao mérito desportivo nos termos dos artigos 4.º e 6.º do Decreto-Lei n.º 55/86, de 15 de Março.\n\n> Retificado pelo/a [Declaração de Retificação n.º 129/2012 - Diário da República n.º 24/2012, Série II de 2012-02-02](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/129-2012-3590440), com efeitos a partir de 2012-11-07."
+  },
+  "1194533375": {
+   "fragment_id": "1194533275",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "17 de Outubro de 2011. - O Secretário de Estado do Desporto e Juventude, Alexandre Miguel Cavaco Picanço Mestre.\n\n17952011"
+  }
+ },
+ "unavailable_dates": [
+  "2011-11-07"
+ ]
+}

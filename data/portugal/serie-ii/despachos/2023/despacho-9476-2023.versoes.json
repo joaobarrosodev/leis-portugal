@@ -1,0 +1,43 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:221611601:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/despacho/2023-1169141975",
+ "dre_path": "/dr/detalhe/despacho/9476-2023-221611601",
+ "source_lastmod": "2026-09-16",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1169142175",
+    "1169142875"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1169142175": {
+   "fragment_id": "1169142075",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "Ao abrigo do disposto no artigo 104.º, alínea a), conjugado com a alínea b) do artigo 6.º da Lei n.º 98/97, de 26 de agosto (Lei de Organização e Processo do Tribunal de Contas), e no uso das competências previstas no artigo 79.º, n.º 1, do Regulamento do Tribunal de Contas, publicado no Diário da República, 2.ª série, n.º 33, de 15 de fevereiro de 2018, determino o seguinte:\n\n1 - É revogada a Instrução n.º 1/2006-SRMTC - Aplicação à Região Autónoma da Madeira (RAM) das instruções para a inventariação das participações e das concessões do Estado e de outros entes públicos e equiparados, publicada no Diário da República, 2.ª série, n.º 193, de 6 de outubro de 2006, e no Jornal Oficial da Região Autónoma da Madeira, 2.ª série, n.º 192, de 4 de outubro de 2006, considerando que a informação a enviar anualmente à Secção Regional da Madeira do Tribunal de Contas em cumprimento do referido regulamento é atualmente prestada de forma consolidada e centralizada pelo Governo Regional da Madeira do âmbito do Relatório Anual do Setor Empresarial da Região Autónoma da Madeira e dos trabalhos preparatórios do Parecer sobre a Conta da Região Autónoma da Madeira.\n\n2 - Publique-se o presente despacho na 2.ª série do Diário da República e na 2.ª série do Jornal Oficial da Região Autónoma da Madeira, nos termos dos n.os 2, alínea d), e 3 do artigo 9.º da Lei n.º 98/97, de 26 de agosto.\n\n3 - O presente despacho produz efeitos a partir da data da sua publicação no Diário da República."
+  },
+  "1169142875": {
+   "fragment_id": "1169142275",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 449/2024/2 - Diário da República n.º 127/2024, Série II de 2024-07-03](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/449-2024-870653238), com efeitos a partir de 2023-09-14."
+   ],
+   "markdown": "25 de agosto de 2023. - O Juiz Conselheiro da Secção Regional da Madeira do Tribunal de Contas, Paulo Heliodoro Pereira Gouveia.\n\n316807277\n\n> Retificado pelo/a [Declaração de Retificação n.º 449/2024/2 - Diário da República n.º 127/2024, Série II de 2024-07-03](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/449-2024-870653238), com efeitos a partir de 2023-09-14."
+  }
+ },
+ "unavailable_dates": [
+  "2023-09-14"
+ ]
+}

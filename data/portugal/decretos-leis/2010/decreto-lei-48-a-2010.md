@@ -128,7 +128,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/48-a/2010/p/cons/20150601/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2010-34446775
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2010-34446775
-  retrieved_at: '2026-10-22T11:42:05Z'
+  retrieved_at: '2026-12-20T10:22:20Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -139,7 +139,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:42:05Z'
+  generated_at: '2026-12-20T10:22:20Z'
   notes: 7 versão(ões); histórico completo em decreto-lei-48-a-2010.versoes.json.
 reuse:
   status: permitted
@@ -240,7 +240,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:42:05Z'
+  checked_at: '2026-12-20T10:22:20Z'
   warnings: []
   errors: []
 ---
@@ -852,6 +852,8 @@ b) Se após o início da comercialização, o medicamento não estiver disponív
 8 - Para efeitos deste regime geral, entende-se por medicamento genérico existente no mercado o medicamento genérico que registe vendas efectivas ou cuja comercialização, conforme notificação do titular, se inicie até à data da elaboração pelo INFARMED, I. P., das listas de grupos homogéneos.
 
 9 - O quinto preço mais baixo referido no n.º 2 é actualizado trimestralmente pelo INFARMED, I. P., após a aprovação dos preços de referência dos grupos homogéneos, e produz efeitos em simultâneo com estes.
+
+> Nota: [Artigo 40.º, Decreto-Lei n.º 97/2015 - Diário da República n.º 105/2015, Série I de 2015-06-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2015-67356991) revoga o regime geral das comparticipações do Estado no preço dos medicamentos, constante do anexo I. O presente regime especial de comparticipação mantém-se, todavia, em vigor até à sua substituição, nos termos do n.º 2 do art. 39.º do mesmo diploma.
 
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 106-A/2010 - Diário da República n.º 192/2010, 1º Suplemento, Série I de 2010-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-a-2010-480967), em vigor a partir de 2010-10-02
 

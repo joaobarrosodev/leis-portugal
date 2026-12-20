@@ -41,11 +41,11 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2022-06-01'
+  consolidation_date: '2026-12-01'
 version_history:
   file: decreto-lei-163-2012.versoes.json
-  count: 2
-  source_lastmod: '2024-06-25'
+  count: 3
+  source_lastmod: '2026-11-27'
   versions:
   - date: '2012-07-31'
     amending: null
@@ -58,6 +58,12 @@ version_history:
     - Altera Artigo 3.º
     - Altera Anexo
     - Revoga Artigo 9.º
+  - date: '2026-12-01'
+    amending: pt:dre:1200665673:por
+    amending_title: Decreto-Lei n.º 218/2026
+    changes:
+    - Altera Artigo 2.º
+    - Altera Artigo 4.º
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/163/2012/p/cons/20220530/pt/html
@@ -72,19 +78,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/163/2012/p/cons/20220530/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-184180980
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-184180980
-  retrieved_at: '2026-10-22T12:50:43Z'
+  retrieved_at: '2026-12-20T10:05:21Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
-  source_modified_at: '2024-06-25T00:00:00Z'
+  source_modified_at: '2026-11-27T00:00:00Z'
 integrity:
-  source_sha256: 3dc63b3088d4e5e3f6e0f5c7b71093285eaefc6a760eab36dee21f45e856ba20
+  source_sha256: 45e3ac994fa9010b17bb42d7e62b5c8f0da1954cf952b37511fbbcf69c8b1e87
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:50:43Z'
-  notes: 2 versão(ões); histórico completo em decreto-lei-163-2012.versoes.json.
+  generated_at: '2026-12-20T10:05:21Z'
+  notes: 3 versão(ões); histórico completo em decreto-lei-163-2012.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -107,6 +113,11 @@ relationships:
   label: Altera Artigo 3.º; Altera Anexo; Revoga Artigo 9.º
   source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2022-184108564
   date: '2022-05-30'
+- type: amended_by
+  target: pt:dre:1200665673:por
+  label: Altera Artigo 2.º; Altera Artigo 4.º
+  source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673
+  date: '2026-11-26'
 - type: cites
   target: pt:dre:520979:por
   label: null
@@ -124,14 +135,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:50:43Z'
+  checked_at: '2026-12-20T10:05:21Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 163/2012
-
-Decreto-Lei n.º 163/2012
 
 de 31 de julho
 
@@ -161,7 +170,7 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 2.º — Missão e atribuições
 
-1 - A DGPJ tem por missão prestar apoio técnico, acompanhar e monitorizar políticas, organizar e fomentar o recurso aos tribunais arbitrais, aos julgados de paz e a outros meios extrajudiciais de resolução de conflitos, assegurando o planeamento estratégico e a coordenação das relações externas e de cooperação, e é responsável pela informação estatística da área da justiça.
+1 - A DGPJ tem por missão prestar apoio técnico, acompanhar e monitorizar as políticas na área da justiça, organizar e fomentar o recurso aos tribunais arbitrais, aos julgados de paz e a outros meios extrajudiciais de resolução de conflitos, assegurando o planeamento estratégico e a coordenação das relações externas e de cooperação, e é responsável pela informação estatística e demais indicadores da área da justiça, designadamente pela recolha e processamento de dados para uso pelo INE, I. P., para produção e difusão das estatísticas oficiais na área da justiça.
 
 2 - A DGPJ prossegue as seguintes atribuições:
 
@@ -189,7 +198,7 @@ k) Assegurar o desenvolvimento dos sistemas de avaliação de serviços e organi
 
 l) Liquidar, cobrar e registar as receitas próprias;
 
-m) Assegurar a recolha, utilização, tratamento, análise e difusão da informação estatística da justiça, no quadro do sistema estatístico nacional, definindo normas e procedimentos a observar pelos serviços e organismos do MJ, desenvolvendo as operações necessárias ao aperfeiçoamento da produção estatística de interesse para a área da justiça;
+m) Assegurar a recolha e o processamento de dados provenientes de fontes e processos administrativos relativos à área da justiça ou com esta relacionados, tendo em vista a sua transmissão ao INE, I. P., para efeitos da produção e divulgação de estatísticas oficiais, bem como a produção, a análise e a difusão de informação estatística, de indicadores, de estudos e de outros instrumentos de monitorização e avaliação destinados a apoiar a gestão, o planeamento, a definição, o acompanhamento e a avaliação das políticas públicas na área da justiça;
 
 n) Conduzir a política e articular as ações de cooperação na área da justiça, coordenar a ação e prestar apoio aos representantes do Estado Português nos órgãos internacionais do setor e promover e apoiar as medidas de cooperação jurídica e judiciária com outros Estados, sem prejuízo das atribuições próprias do Ministério dos Negócios Estrangeiros;
 
@@ -199,7 +208,23 @@ p) Acompanhar as questões relativas ao contencioso da União Europeia nas maté
 
 q) Recolher e estudar as normas de direito internacional e de direito da União Europeia aplicáveis ou em relação às quais o Estado Português se pretenda vincular, bem como estudar e divulgar a jurisprudência, a doutrina e a política da União Europeia para o sector;
 
-r) Assegurar o desenvolvimento e a manutenção do Sistema de Informação das Estatísticas da Justiça (SIEJ), designadamente das componentes tecnológica e aplicacional.
+r) Assegurar o desenvolvimento e a manutenção do Sistema de Informação das Estatísticas da Justiça (SIEJ), designadamente das componentes tecnológica e aplicacional;
+
+s) Definir as normas e os procedimentos a observar pelos serviços e organismos do Ministério da Justiça e demais entidades fornecedoras de dados que assegurem a qualidade, a fiabilidade, a coerência e a comparabilidade da informação e dos indicadores produzidos, promovendo as ações necessárias ao seu contínuo aperfeiçoamento;
+
+t) Promover, acompanhar e apoiar a utilização da informação estatística e dos indicadores produzidos, designadamente através do apoio metodológico;
+
+u) Conceber, promover a produção e difundir informação técnica e estatística, designadamente guias informativos, bem como promover estudos de natureza científica relevantes para a ação do Ministério da Justiça;
+
+v) Garantir a transmissão regular e atempada ao INE, I. P., de todos os dados resultantes de fontes e processos administrativos, assim como os conjuntos de dados e bases de dados imprescindíveis para a produção de estatísticas oficiais da responsabilidade do INE, I. P., relevantes para os Sistemas Estatístico Nacional e Europeu, nos domínios das respetivas competências;
+
+w) Assegurar a articulação com o INE, I. P., quanto ao desenvolvimento, alteração ou eliminação de fontes de dados, bases de dados ou sistemas de interoperabilidade administrativa por si desenvolvidos e mantidos, de modo a assegurar a sua adequada utilização para efeitos de produção de estatísticas nacionais e europeias;
+
+x) Cooperar com o INE, I. P., em matérias de natureza técnica, com vista à melhoria e aperfeiçoamento da produção e difusão de estatísticas de interesse nos domínios das respetivas competências, assim como de apoio à participação e discussão técnica em fóruns nacionais e internacionais.
+
+> Nota: [Artigo 41.º, Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673) As alterações introduzidas ao presente artigo são aplicáveis a partir da data de conclusão do processo de reestruturação da Direção-Geral da Política de Justiça (DGPJ).
+
+> Alterado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673), em vigor a partir de 2026-12-01.
 
 ###### Artigo 3.º — Órgãos
 
@@ -264,6 +289,12 @@ x) Acompanhar as questões relativas ao contencioso da União Europeia nas maté
 y) Recolher e estudar as normas de direito internacional e de direito da União Europeia aplicáveis ou em relação às quais o Estado Português se pretenda vincular, bem como estudar e divulgar a jurisprudência, a doutrina e a política da União Europeia para o sector.
 
 2 - Os subdiretores-gerais exercem as competências que lhes sejam delegadas ou subdelegadas pelo diretor-geral, devendo este identificar a quem compete substituí-lo nas suas faltas e impedimentos.
+
+3 - As atribuições previstas nas alíneas v) a x) do n.º 2 do artigo 2.º são da responsabilidade do dirigente superior de 1.º grau com possibilidade de delegação noutro cargo de direção ou chefia.
+
+> Nota: [Artigo 41.º, Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673) A alteração introduzida ao presente artigo é aplicável a partir da data de conclusão do processo de reestruturação da Direção-Geral da Política de Justiça (DGPJ).
+
+> Alterado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673), em vigor a partir de 2026-12-01.
 
 ###### Artigo 5.º — Tipo de organização interna
 

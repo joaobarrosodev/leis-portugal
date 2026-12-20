@@ -1,0 +1,43 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:543574:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-presidente-republica/2012-962954753",
+ "dre_path": "/dr/detalhe/decreto-presidente-republica/24-2012-543574",
+ "source_lastmod": "2026-11-18",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1196419375",
+    "963336075"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1196419375": {
+   "fragment_id": "963335775",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 6-A/2012 - Diário da República n.º 24/2012, 1º Suplemento, Série I de 2012-02-02](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/6-a-2012-420672), com efeitos a partir de 2012-02-01."
+   ],
+   "markdown": "O Presidente da República decreta, nos termos do artigo 135.º, alínea a) da Constituição, o seguinte:\n\nÉ nomeado, sob proposta do Governo, o ministro plenipotenciário de 2.ª classe Jaime Van Zeller Leitão como Embaixador de Portugal não residente no Estado do Kuwait.\n\n> Retificado pelo/a [Declaração de Retificação n.º 6-A/2012 - Diário da República n.º 24/2012, 1º Suplemento, Série I de 2012-02-02](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/6-a-2012-420672), com efeitos a partir de 2012-02-01."
+  },
+  "963336075": {
+   "fragment_id": "963335975",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "Assinado em 12 de janeiro de 2012.\n\nPublique-se.\n\nO Presidente da República, Aníbal Cavaco Silva.\n\nReferendado em 26 de janeiro de 2012.\n\nO Primeiro-Ministro, Pedro Passos Coelho. - O Ministro de Estado e dos Negócios Estrangeiros, Paulo de Sacadura Cabral Portas."
+  }
+ },
+ "unavailable_dates": [
+  "2012-02-01"
+ ]
+}

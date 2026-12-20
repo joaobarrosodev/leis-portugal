@@ -148,7 +148,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/278/1987/p/cons/20200923/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1987-34492275
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1987-34492275
-  retrieved_at: '2026-10-22T11:45:40Z'
+  retrieved_at: '2026-12-20T10:27:28Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -159,7 +159,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:45:40Z'
+  generated_at: '2026-12-20T10:27:28Z'
   notes: 7 versão(ões); histórico completo em decreto-lei-278-87.versoes.json.
 reuse:
   status: permitted
@@ -234,7 +234,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:45:40Z'
+  checked_at: '2026-12-20T10:27:28Z'
   warnings: []
   errors: []
 ---
@@ -254,6 +254,8 @@ Nestes termos:
 Ouvidos os órgãos de governo próprio das regiões autónomas:
 
 O Governo decreta, nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o seguinte:
+
+> Nota: [Artigo 47.º, Decreto-Lei n.º 40/2017 - Diário da República n.º 67/2017, Série I de 2017-04-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2017-106824982) São eliminadas todas as referências a «culturas de espécies marinhas» constantes do Decreto-Lei n.º 278/87, de 7 de julho
 
 ### Capítulo I — Disposições gerais
 

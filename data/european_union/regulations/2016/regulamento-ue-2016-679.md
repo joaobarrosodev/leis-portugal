@@ -247,6 +247,10 @@ relationships:
   label: null
   source: null
 - type: cited_by
+  target: pt:dre:108228009:por
+  label: null
+  source: null
+- type: cited_by
   target: pt:dre:1082604109:por
   label: null
   source: null
@@ -2160,6 +2164,10 @@ relationships:
   source: null
 - type: cited_by
   target: pt:dre:212536259:por
+  label: null
+  source: null
+- type: cited_by
+  target: pt:dre:212591474:por
   label: null
   source: null
 - type: cited_by

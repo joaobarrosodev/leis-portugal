@@ -41,10 +41,10 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2011-06-18'
+  consolidation_date: '2026-12-20'
 version_history:
   file: decreto-lei-46-2008.versoes.json
-  count: 2
+  count: 3
   source_lastmod: '2024-06-25'
   versions:
   - date: '2008-03-12'
@@ -58,6 +58,11 @@ version_history:
     - Altera Artigo 1.º
     - Altera Anexo I
     - Entrada Vigor Diploma
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/46/2008/p/cons/20201210/pt/html
@@ -72,19 +77,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/46/2008/p/cons/20201210/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34454475
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34454475
-  retrieved_at: '2026-10-22T11:42:49Z'
+  retrieved_at: '2026-12-20T10:23:16Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: f7127c38e0974c9c4f03a65c7421582a41fc85186db9a039d074139f84b42857
+  source_sha256: a09bed0e28c3de8155f44828f7b28260508f82029102f3dd2fd20d6796f1186d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:42:49Z'
-  notes: 2 versão(ões); histórico completo em decreto-lei-46-2008.versoes.json.
+  generated_at: '2026-12-20T10:23:16Z'
+  notes: 3 versão(ões); histórico completo em decreto-lei-46-2008.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -141,16 +146,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:42:49Z'
+  checked_at: '2026-12-20T10:23:16Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 46/2008
-
-Decreto-Lei n.º 46/2008
-
-de 12 de Março
 
 O sector da construção civil é responsável por uma parte muito significativa dos resíduos gerados em Portugal, situação comum à generalidade dos demais Estados membros da União Europeia em que se estima uma produção anual global de 100 milhões de toneladas de resíduos de construção e demolição (RCD).
 
@@ -202,19 +203,27 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 > Alterado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 73/2011 - Diário da República n.º 116/2011, Série I de 2011-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2011-670034), em vigor a partir de 2011-06-18
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ###### Artigo 1.º — Objecto
 
 O presente decreto-lei estabelece o regime das operações de gestão de resíduos resultantes de obras ou demolições de edificações ou de derrocadas, abreviadamente designados 'resíduos de construção e demolição' ou 'RCD', compreendendo a sua prevenção e reutilização e as suas operações de recolha, transporte, armazenagem, tratamento, valorização e eliminação.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 > Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 73/2011 - Diário da República n.º 116/2011, Série I de 2011-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2011-670034), em vigor a partir de 2011-06-18
 
 ###### Artigo 2.º — Princípios de gestão
 
 A gestão de RCD realiza-se de acordo com os princípios da auto-suficiência, da prevenção e redução, da hierarquia das operações de gestão de resíduos, da responsabilidade do cidadão, da regulação da gestão de resíduos e da equivalência, previstos no Decreto-Lei n.º 178/2006, de 5 de Setembro.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 3.º — Responsabilidade da gestão de RCD
 
@@ -226,13 +235,21 @@ A gestão de RCD realiza-se de acordo com os princípios da auto-suficiência, d
 
 4 - A responsabilidade das entidades referidas nos números anteriores extingue-se pela transmissão dos resíduos a operador licenciado de gestão de resíduos ou pela sua transferência, nos termos da lei, para as entidades responsáveis por sistemas de gestão de fluxos de resíduos.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ###### Artigo 4.º — Plano específico de gestão de RCD
 
 Os objectivos quantitativos e qualitativos a atingir em conformidade com os objectivos definidos pela legislação nacional ou comunitária aplicável aos RCD, bem como as prioridades, metas e acções relativas à sua gestão, constam do plano específico de gestão de RCD, aprovado nos termos do artigo 15.º do Decreto-Lei n.º 178/2006, de 5 de Setembro.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ### Capítulo II — Operações de RCD
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 #### Secção I — Normas técnicas
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 5.º — Metodologias e práticas a adoptar nas fases de projecto e de execução da obra
 
@@ -244,11 +261,15 @@ b) Maximizem a valorização de resíduos, designadamente por via da utilizaçã
 
 c) Favoreçam os métodos construtivos que facilitem a demolição orientada para a aplicação dos princípios da prevenção e redução e da hierarquia das operações de gestão de resíduos.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ###### Artigo 6.º — Reutilização de solos e rochas
 
 1 - Os solos e as rochas que não contenham substâncias perigosas provenientes de actividades de construção devem ser reutilizados no trabalho de origem de construção, reconstrução, ampliação, alteração, reparação, conservação, reabilitação, limpeza e restauro, bem como em qualquer outro trabalho de origem que envolva processo construtivo, abreviadamente designado por obra de origem.
 
 2 - Os solos e as rochas referidos no número anterior que não sejam reutilizados na respectiva obra de origem podem ser utilizados noutra obra sujeita a licenciamento ou comunicação prévia, na recuperação ambiental e paisagística de explorações mineiras e de pedreiras, na cobertura de aterros destinados a resíduos ou, ainda, em local licenciado pela câmara municipal, nos termos do artigo 1.º do Decreto-Lei n.º 139/89, de 28 de Abril.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 7.º — Utilização de RCD em obra
 
@@ -264,6 +285,8 @@ c) Agregados reciclados em camadas não ligadas de pavimentos;
 
 d) Misturas betuminosas a quente em central.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ###### Artigo 8.º — Triagem e fragmentação de RCD
 
 1 - Os materiais que não seja possível reutilizar e que constituam RCD são obrigatoriamente objecto de triagem em obra com vista ao seu encaminhamento, por fluxos e fileiras de materiais, para reciclagem ou outras formas de valorização.
@@ -272,9 +295,13 @@ d) Misturas betuminosas a quente em central.
 
 3 - As instalações de triagem e de operação de corte e ou britagem de RCD, abreviadamente designada fragmentação de RCD, estão sujeitas aos requisitos técnicos mínimos constantes do anexo i ao presente decreto-lei, do qual faz parte integrante.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ###### Artigo 9.º — Deposição de RCD em aterro
 
 A deposição de RCD em aterro só é permitida após a submissão a triagem, nos termos do artigo anterior.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 10.º — Plano de prevenção e gestão de RCD
 
@@ -308,6 +335,8 @@ d) A manutenção em obra dos RCD pelo mínimo tempo possível que, no caso de r
 
 6 - A Agência Portuguesa do Ambiente disponibiliza no seu sítio na Internet um modelo de plano de prevenção e gestão de RCD.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ###### Artigo 11.º — Gestão de RCD em obras particulares
 
 Nas obras sujeitas a licenciamento ou comunicação prévia nos termos do regime jurídico de urbanização e edificação, o produtor de RCD está, designadamente, obrigado a:
@@ -324,13 +353,19 @@ e) Cumprir as demais normas técnicas respectivamente aplicáveis;
 
 f) Efectuar e manter, conjuntamente com o livro de obra, o registo de dados de RCD, de acordo com o modelo constante do anexo ii ao presente decreto-lei, do qual faz parte integrante.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ###### Artigo 12.º — Transporte
 
 1 - Ao transporte de RCD aplica-se o disposto na Portaria n.º 335/97, de 16 de Maio, com excepção dos n.os 5, 6 e 7 relativos à utilização da guia de acompanhamento de resíduos.
 
 2 - O transporte de RCD é acompanhado de uma guia cujo o modelo é definido por portaria do membro do Governo responsável pela área do ambiente.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 #### Secção II — Licenciamento
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 13.º — Licenciamento de operações de gestão de RCD
 
@@ -352,23 +387,35 @@ e) A utilização de RCD em obra;
 
 f) A utilização de solos e rochas não contendo substâncias perigosas, resultantes de actividades de construção, na recuperação ambiental e paisagística de explorações mineiras e de pedreiras ou na cobertura de aterros destinados a resíduos, nos termos previstos no artigo 6.º
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ###### Artigo 14.º — Fluxos específicos
 
 1 - Os produtores e os operadores de gestão de RCD devem dar cumprimento às disposições legais aplicáveis aos fluxos específicos de resíduos contidos nos RCD, designadamente os relativos aos resíduos de embalagens, de equipamentos eléctricos e electrónicos, óleos usados e pneus usados e resíduos contendo polibifenilos policlorados (PCB).
 
 2 - As normas para a correcta remoção dos materiais contendo amianto e para o acondicionamento dos respectivos RCD gerados, seu transporte e gestão, são aprovadas por portaria dos membros do Governo responsáveis pelas áreas do ambiente, da saúde e do trabalho.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ### Capítulo III — Informação
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 15.º — Dever de informação
 
 Estão obrigados ao registo no SIRER e à prestação de informação nele exigida os produtores e operadores de gestão de RCD, nos termos do artigo 48.º do Decreto-Lei n.º 178/2006, de 5 de Setembro.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ###### Artigo 16.º — Certificado de recepção
 
 O operador de gestão de RCD envia ao produtor, no prazo máximo de 30 dias, um certificado de recepção dos RCD recebidos na sua instalação, nos termos constantes do anexo iii ao presente decreto-lei e que dele faz parte integrante, devendo ser disponibilizada cópia às autoridades de fiscalização sempre que solicitado.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ### Capítulo IV — Fiscalização e contra-ordenações
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 17.º — Fiscalização
 
@@ -377,6 +424,8 @@ O operador de gestão de RCD envia ao produtor, no prazo máximo de 30 dias, um 
 2 - No uso da competência fixada no número anterior, qualquer entidade fiscalizadora pode, com fundamento no risco sério e iminente de ocorrência de acidentes que possam afectar o ambiente, a saúde pública ou a segurança de pessoas e bens, determinar à entidade licenciada a adopção das medidas necessárias para prevenir a sua ocorrência.
 
 3 - As autoridades policiais prestam toda a colaboração necessária às restantes entidades fiscalizadoras.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 18.º — Classificação das contra-ordenações
 
@@ -416,11 +465,15 @@ c) Não efectuar o registo de dados de RCD ou não manter o registo de dados de 
 
 6 - A decisão de condenação pela prática das contra-ordenações previstas no presente artigo é comunicada ao Instituto da Construção e do Imobiliário, I. P., quando aplicada a empresários em nome individual ou sociedades comerciais que exerçam a actividade da construção.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ###### Artigo 19.º — Sanções acessórias e apreensão cautelar
 
 1 - Relativamente às infracções muito graves e graves previstas no artigo anterior, pode a autoridade competente, simultaneamente com a coima, determinar a aplicação das sanções acessórias que se mostrem adequadas, nos termos previstos na Lei n.º 50/2006, de 29 de Agosto.
 
 2 - A autoridade administrativa pode ainda, sempre que necessário, determinar a apreensão provisória de bens e documentos, nos termos previstos no artigo 42.º da Lei n.º 50/2006, de 29 de Agosto.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 20.º — Instrução dos processos e aplicação das coimas
 
@@ -428,15 +481,23 @@ c) Não efectuar o registo de dados de RCD ou não manter o registo de dados de 
 
 2 - Quando a entidade autuante não tenha competência para instruir o processo, o mesmo é instruído e decidido pela Inspecção-Geral do Ambiente e do Ordenamento do Território.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ### Capítulo V — Disposições complementares, finais e transitórias
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 21.º — Taxa de gestão de resíduos
 
 A taxa de gestão de resíduos devida nos termos do artigo 58.º do Decreto-Lei n.º 178/2006, de 5 de Setembro, reveste, para os resíduos inertes de RCD depositados em aterro, o valor de (euro) 2 por tonelada.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ###### Artigo 22.º — Regime subsidiário
 
 Em tudo o que não estiver especialmente regulado no presente decreto-lei em matéria de gestão de RCD, aplica-se subsidiariamente o Decreto-Lei n.º 178/2006, de 5 de Setembro.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ###### Artigo 23.º — Regime transitório
 
@@ -444,13 +505,19 @@ Em tudo o que não estiver especialmente regulado no presente decreto-lei em mat
 
 2 - Findo o prazo referido no número anterior, os operadores de gestão de RCD licenciados devem requerer vistoria à CCDR territorialmente competente para verificação das condições da instalação e eventual actualização da licença.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ###### Artigo 24.º — Regiões Autónomas
 
 O presente decreto-lei aplica-se às Regiões Autónomas dos Açores e da Madeira, sem prejuízo das necessárias adaptações à estrutura própria dos órgãos das respectivas administrações regionais.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 ###### Artigo 25.º — Entrada em vigor
 
 O presente decreto-lei entra em vigor 90 dias após a data da sua publicação.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 Visto e aprovado em Conselho de Ministros de 22 de Novembro de 2007. - José Sócrates Carvalho Pinto de Sousa - Rui Carlos Pereira - João Tiago Valente Almeida da Silveira - Francisco Carlos da Graça Nunes Correia - Bernardo Luís Amador Trindade - Mário Lino Soares Correia - Francisco Ventura Ramos - José Mariano Rebelo Pires Gago.
 
@@ -463,6 +530,8 @@ O Presidente da República, Aníbal Cavaco Silva.
 Referendado em 11 de Fevereiro de 2008.
 
 O Primeiro-Ministro, José Sócrates Carvalho Pinto de Sousa.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ## Anexo I — (a que se refere o n.º 3 do artigo 8.º)
 
@@ -498,6 +567,8 @@ b) Zona de armazenagem da fracção inerte de RCD já triados, enquanto aguardam
 
 4 - (Revogado).
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
+
 > Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 73/2011 - Diário da República n.º 116/2011, Série I de 2011-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2011-670034), em vigor a partir de 2011-06-18
 
 ## Anexo II — [a que se refere a alínea f) do artigo 11.º]
@@ -511,6 +582,8 @@ I - Materiais reutilizados e RCD produzidos
 II - Responsável pelo preenchimento
 
 (ver documento original)
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01
 
 ## Anexo III — (a que se refere o artigo 16.º)
 
@@ -561,3 +634,5 @@ Identificação das operações de valorização ou de eliminação dos RCD.
 6 - Assinatura e carimbo:
 
 Emissor do certificado.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), produz efeitos a partir de 2021-07-01

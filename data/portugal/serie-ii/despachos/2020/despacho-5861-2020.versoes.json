@@ -1,0 +1,43 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:134676827:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/despacho/2020-1194782375",
+ "dre_path": "/dr/detalhe/despacho/5861-2020-134676827",
+ "source_lastmod": "2026-11-11",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1194782975",
+    "1194782775"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1194782975": {
+   "fragment_id": "1194782475",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 899/2020 - Diário da República n.º 250/2020, Série II de 2020-12-28](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/899-2020-152173758), com efeitos a partir de 2020-05-28."
+   ],
+   "markdown": "1 - Nos termos do disposto no n.º 1 do artigo 63.º do Decreto-Lei n.º 30/2017, de 22 de março, que aprovou o Estatuto dos Militares da Guarda Nacional Republicana (EMGNR), conjugado com o n.º 3 do artigo 6.º do Decreto-Lei n.º 3/2012, de 4 de dezembro, e por proposta do Comandante-Geral da GNR, autorizo a nomeação do Cabo TIE José Manuel Afonso Rodrigues Figueira Fonseca para o desempenho de funções no Gabinete Nacional de Segurança pelo período de três anos.\n\n2 - Nos termos do disposto na alínea c) do n.º 1 do artigo 71.º do EMGNR, o militar prestará serviço em comissão normal.\n\n3 - A remuneração do nomeado ficará a cargo da Guarda Nacional Republicana.\n\n4 - O presente despacho produz efeitos a partir de 1 de julho de 2020.\n\n> Retificado pelo/a [Declaração de Retificação n.º 899/2020 - Diário da República n.º 250/2020, Série II de 2020-12-28](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/899-2020-152173758), com efeitos a partir de 2020-05-28."
+  },
+  "1194782775": {
+   "fragment_id": "1194782675",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "21 de maio de 2020. - O Ministro da Administração Interna, Eduardo Arménio do Nascimento Cabrita.\n\n313264693"
+  }
+ },
+ "unavailable_dates": [
+  "2020-05-28"
+ ]
+}

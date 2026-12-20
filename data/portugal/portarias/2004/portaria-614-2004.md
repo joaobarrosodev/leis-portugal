@@ -40,10 +40,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: portaria-614-2004.versoes.json
+  count: 1
+  source_lastmod: '2026-07-23'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/port/614/2004/06/03/p/dre/pt/html
@@ -56,20 +66,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/614-2004-281177
   metadata_url: https://data.dre.pt/eli/port/614/2004/06/03/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/614-2004-281177
-  consolidated_url: null
-  retrieved_at: '2026-10-23T15:00:14Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2004-1142125275
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2004-1142125275
+  retrieved_at: '2026-12-20T09:51:38Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-07-23T00:00:00Z'
 integrity:
-  source_sha256: 94575b26c69eeb85747ef0f3ac8809d823993170e7f45a9c371dd5415a32df63
+  source_sha256: 7ab634572f67c6d4a4b8e0181157500c157f9cc7daf4330557ee50e19e4b41ac
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T15:00:14Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:51:38Z'
+  notes: 1 versão(ões); histórico completo em portaria-614-2004.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -116,43 +127,41 @@ relationships:
   date: '2004-07-23'
 article_structure:
   article_count: 0
-  section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 1
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T15:00:14Z'
+  checked_at: '2026-12-20T09:51:38Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 614/2004
 
-de 3 de Junho
+O Decreto-Lei n.º 208/2002, de 17 de Outubro, aprovou a orgânica do Ministério da Educação, tendo o Decreto Regulamentar n.º 10/2004, de 28 de Abril, aprovado a estrutura orgânica da Direcção Regional de Educação do Centro.
 
-O [Decreto-Lei n.º 208/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2002-432449), de 17 de Outubro, aprovou a orgânica do Ministério da Educação, tendo o [Decreto Regulamentar n.º 10/2004](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/10-2004-302351), de 28 de Abril, aprovado a estrutura orgânica da Direcção Regional de Educação do Centro.
+A presente portaria aprova o quadro de pessoal não dirigente da Direcção Regional de Educação do Centro, incluindo, nos termos do n.º 3 do artigo 27.º do Decreto-Lei n.º 208/2002, de 17 de Outubro, a dotação de pessoal docente para desempenho de funções ao abrigo do n.º 1 do artigo 67.º do Estatuto da Carreira dos Educadores de Infância e dos Professores dos Ensinos Básico e Secundário, aprovado pelo Decreto-Lei n.º 139-A/90, de 28 de Abril.
 
-A presente portaria aprova o quadro de pessoal não dirigente da Direcção Regional de Educação do Centro, incluindo, nos termos do n.º 3 do artigo 27.º do [Decreto-Lei n.º 208/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2002-432449), de 17 de Outubro, a dotação de pessoal docente para desempenho de funções ao abrigo do n.º 1 do artigo 67.º do Estatuto da Carreira dos Educadores de Infância e dos Professores dos Ensinos Básico e Secundário, aprovado pelo [Decreto-Lei n.º 139-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-a-1990-411815), de 28 de Abril.
-
-A presente portaria regula ainda a intercomunicabilidade de carreiras prevista no artigo 58.º do citado Estatuto, nos termos do n.º 5 do artigo 27.º do [Decreto-Lei n.º 208/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2002-432449), de 17 de Outubro.
+A presente portaria regula ainda a intercomunicabilidade de carreiras prevista no artigo 58.º do citado Estatuto, nos termos do n.º 5 do artigo 27.º do Decreto-Lei n.º 208/2002, de 17 de Outubro.
 
 Assim:
 
-Ao abrigo do n.º 2 do artigo 24.º da [Lei n.º 4/2004](https://diariodarepublica.pt/dr/detalhe/lei/4-2004-603475), de 15 de Janeiro, dos artigos 25.º e 27.º do [Decreto-Lei n.º 208/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2002-432449), de 17 de Outubro, do artigo 58.º do Estatuto da Carreira dos Educadores de Infância e dos Professores dos Ensinos Básico e Secundário, aprovado pelo [Decreto-Lei n.º 139-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-a-1990-411815), de 28 de Abril, bem como do n.º 2 do artigo 11.º do [Decreto Regulamentar n.º 10/2004](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/10-2004-302351), de 28 de Abril:
+Ao abrigo do n.º 2 do artigo 24.º da Lei n.º 4/2004, de 15 de Janeiro, dos artigos 25.º e 27.º do Decreto-Lei n.º 208/2002, de 17 de Outubro, do artigo 58.º do Estatuto da Carreira dos Educadores de Infância e dos Professores dos Ensinos Básico e Secundário, aprovado pelo Decreto-Lei n.º 139-A/90, de 28 de Abril, bem como do n.º 2 do artigo 11.º do Decreto Regulamentar n.º 10/2004, de 28 de Abril:
 
 Manda o Governo, pelos Ministros de Estado e das Finanças e da Educação, o seguinte:
 
 1.º É aprovado o quadro de pessoal não dirigente da Direcção Regional de Educação do Centro do Ministério da Educação, adiante designado «quadro de pessoal», constante do anexo ao presente diploma, que dele faz parte integrante.
 
-2.º O número de lugares das carreiras técnica superior, especialista de informática e técnica previsto no quadro de pessoal inclui a dotação a que se refere o n.º 3 do artigo 27.º do [Decreto-Lei n.º 208/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2002-432449), de 17 de Outubro.
+2.º O número de lugares das carreiras técnica superior, especialista de informática e técnica previsto no quadro de pessoal inclui a dotação a que se refere o n.º 3 do artigo 27.º do Decreto-Lei n.º 208/2002, de 17 de Outubro.
 
-3.º É prevista no quadro de pessoal a carreira de jurista, para a qual podem transitar técnicos superiores licenciados em Direito, que o declarem por escrito, nos termos do n.º 2 do artigo 27.º do [Decreto-Lei n.º 208/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2002-432449), de 17 de Outubro.
+3.º É prevista no quadro de pessoal a carreira de jurista, para a qual podem transitar técnicos superiores licenciados em Direito, que o declarem por escrito, nos termos do n.º 2 do artigo 27.º do Decreto-Lei n.º 208/2002, de 17 de Outubro.
 
-4.º No quadro de pessoal são ainda previstos, no grupo de pessoal de informática, nos termos do artigo 17.º do [Decreto-Lei n.º 97/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2001-345277), de 26 de Março, um coordenador técnico ou um coordenador de projecto.
+4.º No quadro de pessoal são ainda previstos, no grupo de pessoal de informática, nos termos do artigo 17.º do Decreto-Lei n.º 97/2001, de 26 de Março, um coordenador técnico ou um coordenador de projecto.
 
-5.º A intercomunicabilidade de carreiras prevista no artigo 58.º do Estatuto da Carreira dos Educadores de Infância e dos Professores dos Ensinos Básico e Secundário, aprovado pelo [Decreto-Lei n.º 139-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-a-1990-411815), de 28 de Abril, aplica-se aos lugares do quadro de pessoal e concretiza-se por concurso, para as áreas funcionais constantes do referido quadro, a identificar em cada caso, observando-se as seguintes regras:
+5.º A intercomunicabilidade de carreiras prevista no artigo 58.º do Estatuto da Carreira dos Educadores de Infância e dos Professores dos Ensinos Básico e Secundário, aprovado pelo Decreto-Lei n.º 139-A/90, de 28 de Abril, aplica-se aos lugares do quadro de pessoal e concretiza-se por concurso, para as áreas funcionais constantes do referido quadro, a identificar em cada caso, observando-se as seguintes regras:
 
 a) Para a carreira técnica superior, os docentes habilitados com licenciatura ou com habilitação legalmente equiparada;
 
@@ -168,6 +177,8 @@ Em 20 de Maio de 2004.
 
 A Ministra de Estado e das Finanças, Maria Manuela Dias Ferreira Leite. - O Ministro da Educação, José David Gomes Justino.
 
-## ANEXO — Quadro de pessoal não dirigente da Direcção Regional de Educação do Centro
+## Anexo — Quadro de pessoal não dirigente da Direcção Regional de Educação do Centro
 
-[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2004/06/130b00/35383541.pdf)
+(ver quadro no documento original)
+
+> Nota: [Diploma, Declaração de Rectificação n.º 67/2004 - Diário da República n.º 182/2004, Série I-B de 2004-08-04](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/67-2004-515189) Retifica o presente anexo, nos seguintes termos: Onde se lê «f) Um lugar criado a extinguir quando vagarem» deve ler-se «f) Um lugar criado a extinguir quando vagar», onde se lê «g) Três lugares a extinguir quando vagarem» deve ler-se «g) Três lugares criados a extinguir quando vagarem» e onde se lê «h) Um lugar criado a extinguir quando vagar (Lei n.º 89-F/98, de 13 de Abril)» deve ler-se «h) Um lugar criado a extinguir quando vagar (Decreto-Lei n.º 89-F/98, de 13 de Abril)».

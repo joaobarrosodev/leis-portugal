@@ -1,0 +1,43 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:1167945100:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/despacho/2026-1195151475",
+ "dre_path": "/dr/detalhe/despacho/11090-2026-1167945100",
+ "source_lastmod": "2026-11-12",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1195152775",
+    "1195151875"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1195152775": {
+   "fragment_id": "1195151575",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 982/2026/2 - Diário da República n.º 219/2026, Série II de 2026-11-11](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/982-2026-1194527620), com efeitos a partir de 2026-09-08."
+   ],
+   "markdown": "Em cumprimento do disposto na alínea b) do n.º 1 do artigo 4.º da Lei n.º 35/2014, de 20 de junho, torna-se público que, na sequência do procedimento concursal, publicitado na 2.ª série do Diário da República n.º 85, de 4 de maio de 2026 pelo Aviso n.º 10143/2026/2 e na Bolsa de Emprego Público na mesma data com o Código de Oferta OE202605/0107, para o recrutamento um posto de trabalho carreira/categoria de assistente operacional (cantoneiro), na modalidade de contrato de trabalho em funções públicas por tempo indeterminado, na Carreira/Categoria de Assistente Operacional, com a remuneração correspondente à 1.ª posição remuneratória, nível 5, com o seguinte trabalhador: Nuno Pedro Saraiva Batista, assistente operacional (cantoneiro), com início em dezassete de agosto de dois mil e vinte e seis. O período experimental inicia-se com a celebração do contrato e tem a duração de 90 dias, aplicável nos termos da alínea a) do n.º 1 do artigo 49.º do anexo à Lei n.º 35/2014, de 20 de junho. Para efeitos do disposto no artigo 46.º da Lei Geral de Trabalho em Funções Públicas aprovada em anexo à Lei n.º 35/2014, de 20/06/2014, e conforme deliberação da Junta de Freguesia de 6 de janeiro de 2026, o júri do período experimental terá a seguinte composição: Presidente: Rui Filipe Marques Ferreira Felícia Mendes, Presidente da Junta de Freguesia de Silgueiros; Vogais efetivos: Cláudia Patrícia Carvalho Saraiva, Tesoureira da Junta de Freguesia da União de Freguesias de Farminhão, Boaldeia e Torredeita e Assistente Operacional da Câmara Municipal de Viseu, e Amândio Manuel dos Santos Marques, Cantoneiro da Câmara Municipal de Viseu.\n\n> Retificado pelo/a [Declaração de Retificação n.º 982/2026/2 - Diário da República n.º 219/2026, Série II de 2026-11-11](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/982-2026-1194527620), com efeitos a partir de 2026-09-08."
+  },
+  "1195151875": {
+   "fragment_id": "1195151775",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "2 de setembro de 2026. - A Presidente da Junta de Freguesia de Coutos de Viseu, Melânia Rodrigues.\n\n320039001"
+  }
+ },
+ "unavailable_dates": [
+  "2026-09-08"
+ ]
+}

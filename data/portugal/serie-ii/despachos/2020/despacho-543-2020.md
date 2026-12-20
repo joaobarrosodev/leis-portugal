@@ -30,10 +30,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: despacho-543-2020.versoes.json
+  count: 1
+  source_lastmod: '2026-11-11'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: null
@@ -46,20 +56,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho/543-2020-128144674
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho/543-2020-128144674
-  consolidated_url: null
-  retrieved_at: '2026-10-26T11:14:49Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/despacho/2020-1194868875
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/despacho/2020-1194868875
+  retrieved_at: '2026-12-20T09:57:46Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-11-11T00:00:00Z'
 integrity:
-  source_sha256: 02b79ece3c514b0d2b9530a0d4ad89ab0bfa972943f58a28cee3b880143e3ea9
+  source_sha256: 05f440c0d39055f55906f2bcf7362dcb7df865dba1fd80439d976e6bebf77cce
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-26T11:14:49Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:57:46Z'
+  notes: 1 versão(ões); histórico completo em despacho-543-2020.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -134,20 +145,20 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-26T11:14:49Z'
+  checked_at: '2026-12-20T09:57:46Z'
   warnings: []
   errors: []
 ---
 
 # Despacho n.º 543/2020
 
-1 - Nos termos das disposições conjugadas dos artigos 44.º a 50.º do Código do Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e do disposto no n.º 6 do artigo 3.º, no n.º 3 do artigo 8.º e nos n.os 3, 4, 5 e 7 do artigo 16.º, todos do [Decreto-Lei n.º 251-A/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-a-2015-72909765), de 17 de dezembro, alterado pelo [Decreto-Lei n.º 26/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2017-106578565), de 9 de março, pelo [Decreto-Lei n.º 99/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2017-108021183), de 18 de agosto, e pelo [Decreto-Lei n.º 138/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2017-114177785), de 10 de novembro, delego no Secretário de Estado Adjunto e da Administração Interna, Antero Luís, as minhas competências em relação aos seguintes serviços:
+1 - Nos termos das disposições conjugadas dos artigos 44.º a 50.º do Código do Procedimento Administrativo (CPA), aprovado pelo Decreto-Lei n.º 4/2015, de 7 de janeiro, e do disposto no n.º 7 do artigo 3.º, no n.º 3 do artigo 9.º e nos n.os 2, 3, 4 e 5 do artigo 19.º, todos do Decreto-Lei n.º 169-B/2019, de 23 de dezembro, delego no Secretário de Estado Adjunto e da Administração Interna, Antero Luís, as minhas competências em relação aos seguintes serviços:
 
 a) Secretaria-Geral do Ministério da Administração Interna, com exceção:
 
@@ -191,21 +202,23 @@ i) Processo de angariação de receitas.
 
 6 - Delego, outrossim no Secretário de Estado Adjunto e da Administração Interna, com exceção das competências relativas a estas matérias delegadas na Secretária de Estado da Administração Interna:
 
-a) A competência quanto à decisão de contratar e autorizar a realização da despesa inerente a todos os contratos a celebrar em relação a todos os serviços integrados da área governativa da Administração Interna até aos montantes referidos na alínea c) do n.º 1 e na alínea c) do n.º 3, do artigo 17.º e na alínea a) do n.º 1 do artigo 20.º, ambos do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho;
+a) A competência quanto à decisão de contratar e autorizar a realização da despesa inerente a todos os contratos a celebrar em relação a todos os serviços integrados da área governativa da Administração Interna até aos montantes referidos na alínea c) do n.º 1 e na alínea c) do n.º 3, do artigo 17.º e na alínea a) do n.º 1 do artigo 20.º, ambos do Decreto-Lei n.º 197/99, de 8 de junho;
 
-b) As competências atribuídas pelo Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, nos termos dos n.os 1 a 3 do artigo 109.º do referido diploma legal;
+b) As competências atribuídas pelo Código dos Contratos Públicos, aprovado pelo Decreto-Lei n.º 18/2008, de 29 de janeiro, nos termos dos n.os 1 a 3 do artigo 109.º do referido diploma legal;
 
-c) A competência para, nos termos do n.º 1 do artigo 19.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, autorizar a realização de despesas com seguros;
+c) A competência para, nos termos do n.º 1 do artigo 19.º do Decreto-Lei n.º 197/99, de 8 de junho, autorizar a realização de despesas com seguros;
 
-d) A competência para, nos termos do n.º 1 do artigo 20.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, autorizar a realização de despesas com arrendamento de imóveis; e,
+d) A competência para, nos termos do n.º 1 do artigo 20.º do Decreto-Lei n.º 197/99, de 8 de junho, autorizar a realização de despesas com arrendamento de imóveis; e,
 
-e) A competência para, nos termos da alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, alterada e republicada pela [Lei n.º 22/2015](https://diariodarepublica.pt/dr/detalhe/lei/22-2015-66773610), de 17 de março, do artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, alterado e republicado pelo [Decreto-Lei n.º 99/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2015-67356343), de 2 de junho, e do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, autorizar a assunção de encargos plurianuais em relação a todos os serviços integrados na área governativa da Administração Interna.
+e) A competência para, nos termos da alínea a) do n.º 1 do artigo 6.º da Lei n.º 8/2012, de 21 de fevereiro, alterada e republicada pela Lei n.º 22/2015, de 17 de março, do artigo 11.º do Decreto-Lei n.º 127/2012, de 21 de junho, alterado e republicado pelo Decreto-Lei n.º 99/2015, de 2 de junho, e do artigo 22.º do Decreto-Lei n.º 197/99, de 8 de junho, autorizar a assunção de encargos plurianuais em relação a todos os serviços integrados na área governativa da Administração Interna.
 
 7 - As delegações de competências referidas nos números anteriores incluem o poder de subdelegar, quando legalmente admissível.
 
 8 - O Secretário de Estado Adjunto e da Administração Interna substituir-me-á nas minhas faltas ou impedimentos.
 
 9 - O presente despacho produz efeitos desde a data da sua assinatura, ficando ratificados, ao abrigo do disposto no n.º 3 artigo 164.º do CPA, todos os atos que, no âmbito dos poderes ora delegados, tenham sido praticados pelo Secretário de Estado Adjunto e da Administração Interna desde a data da respetiva posse no dia 26 de outubro de 2019.
+
+> Retificado pelo/a [Declaração de Retificação n.º 109/2020 - Diário da República n.º 26/2020, Série II de 2020-02-06](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/109-2020-128951212), com efeitos a partir de 2020-01-16.
 
 2 de janeiro de 2020. - O Ministro da Administração Interna, Eduardo Arménio do Nascimento Cabrita.
 

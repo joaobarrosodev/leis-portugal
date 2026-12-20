@@ -3,7 +3,7 @@
  "id": "pt:dre:163728569:por",
  "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2021-163807823",
  "dre_path": "/dr/detalhe/lei/30-2021-163728569",
- "source_lastmod": "2026-09-11",
+ "source_lastmod": "2026-12-18",
  "versions": [
   {
    "date": "2021-05-21",
@@ -145,7 +145,8 @@
     "Adita Artigo 17.º-A",
     "Adita Artigo 25.º-A",
     "Adita Artigo 25.º-B",
-    "Adita Artigo 25.º-C"
+    "Adita Artigo 25.º-C",
+    "Altera Artigo 1.º"
    ],
    "fragments": [
     "163783403",
@@ -338,15 +339,72 @@
     "163783442",
     "163783443",
     "163783444"
-   ],
-   "acts_without_text_change": [
+   ]
+  },
+  {
+   "date": "2027-03-17",
+   "future": true,
+   "acts": [
     {
-     "id": "pt:dre:898553932:por",
-     "title": "Lei n.º 43/2024",
-     "published": "2024-12-02",
-     "dre_path": "/dr/detalhe/lei/43-2024-898553932",
-     "date": "2924-12-16"
+     "id": "pt:dre:1206154005:por",
+     "title": "Lei n.º 71/2026",
+     "published": "2026-12-18",
+     "dre_path": "/dr/detalhe/lei/71-2026-1206154005"
     }
+   ],
+   "changes": [
+    "Revoga Artigo 17.º",
+    "Revoga Artigo 17.º-A",
+    "Revoga Artigo 20.º"
+   ],
+   "fragments": [
+    "163783403",
+    "163783404",
+    "898694283",
+    "163783406",
+    "163783407",
+    "1168045375",
+    "941852816",
+    "1168045575",
+    "1168047775",
+    "1168047975",
+    "1168048175",
+    "1168048375",
+    "1168048675",
+    "163783415",
+    "1168048875",
+    "1168049075",
+    "1168049275",
+    "1168049475",
+    "1168049675",
+    "1168049875",
+    "1168050075",
+    "1168050275",
+    "163783424",
+    "1206549575",
+    "1206549775",
+    "898694285",
+    "898694286",
+    "1206549975",
+    "163783429",
+    "167907386",
+    "163783431",
+    "163783432",
+    "163783433",
+    "163783434",
+    "898694288",
+    "898694289",
+    "898694290",
+    "163783435",
+    "163783436",
+    "163783437",
+    "163783438",
+    "163783439",
+    "163783440",
+    "163783441",
+    "163783442",
+    "163783443",
+    "163783444"
    ]
   }
  ],
@@ -357,7 +415,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Lei n.º 30/2021\n\nde 21 de maio\n\nSumário: Aprova medidas especiais de contratação pública e altera o Código dos Contratos Públicos, aprovado em anexo ao Decreto-Lei n.º 18/2008, de 29 de janeiro, o Código de Processo nos Tribunais Administrativos, aprovado em anexo à Lei n.º 15/2002, de 22 de fevereiro, e o Decreto-Lei n.º 200/2008, de 9 de outubro.\n\nAprova medidas especiais de contratação pública e altera o Código dos Contratos Públicos, aprovado em anexo ao Decreto-Lei n.º 18/2008, de 29 de janeiro, o Código de Processo nos Tribunais Administrativos, aprovado em anexo à Lei n.º 15/2002, de 22 de fevereiro, e o Decreto-Lei n.º 200/2008, de 9 de outubro.\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:\n\n> Nota: [Artigo 9.º, Decreto-Lei n.º 78/2022 - Diário da República n.º 214/2022, Série I de 2022-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2022-203083713) As alterações introduzidas aplicam-se aos procedimentos de formação de contratos públicos que se iniciem após a sua data de entrada em vigor e aos contratos celebrados ao abrigo desses procedimentos, sem prejuízo do disposto no n.º 2 do artigo 27.º da Lei n.º 30/2021, de 21 de maio, no que respeita às alterações ao artigo 370.º do CCP."
+   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:\n\n> Nota: [Artigo 9.º, Decreto-Lei n.º 78/2022 - Diário da República n.º 214/2022, Série I de 2022-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2022-203083713) As alterações introduzidas aplicam-se aos procedimentos de formação de contratos públicos que se iniciem após a sua data de entrada em vigor e aos contratos celebrados ao abrigo desses procedimentos, sem prejuízo do disposto no n.º 2 do artigo 27.º da Lei n.º 30/2021, de 21 de maio, no que respeita às alterações ao artigo 370.º do CCP."
   },
   "163783404": {
    "fragment_id": "163807825",
@@ -789,11 +847,11 @@
    "fragment_id": "163807826",
    "type": 11,
    "heading": "Artigo 1.º — Objeto",
-   "in_force_from": "2924-12-16",
+   "in_force_from": "2024-12-16",
    "changed_by": [
-    "Alterado pelo/a Artigo 2.º do/a [Lei n.º 43/2024 - Diário da República n.º 233/2024, Série I de 2024-12-02](https://diariodarepublica.pt/dr/detalhe/lei/43-2024-898553932), em vigor a partir de 2924-12-16"
+    "Alterado pelo/a Artigo 2.º do/a [Lei n.º 43/2024 - Diário da República n.º 233/2024, Série I de 2024-12-02](https://diariodarepublica.pt/dr/detalhe/lei/43-2024-898553932), em vigor a partir de 2024-12-16."
    ],
-   "markdown": "###### Artigo 1.º — Objeto\n\nA presente lei procede à:\n\na) Aprovação de medidas especiais de contratação pública em matéria de projetos financiados ou cofinanciados por fundos europeus, de habitação e descentralização, de tecnologias de informação e conhecimento, de saúde e apoio social, de execução do Programa de Estabilização Económica e Social e do Plano de Recuperação e Resiliência, de gestão de combustíveis no âmbito do Sistema de Gestão Integrada de Fogos Rurais (SGIFR) e, ainda, de bens agroalimentares;\n\nb) Alteração ao Código dos Contratos Públicos, aprovado em anexo ao Decreto-Lei n.º 18/2008, de 29 de janeiro;\n\nc) Alteração ao Código de Processo nos Tribunais Administrativos, aprovado em anexo à Lei n.º 15/2002, de 22 de fevereiro;\n\nd) Alteração ao Decreto-Lei n.º 200/2008, de 9 de outubro, que aprova o regime jurídico aplicável à constituição, estrutura orgânica e funcionamento das centrais de compras.\n\ne) Aprovação de um regime de fiscalização prévia especial pelo Tribunal de Contas dos atos e contratos que se destinem à execução de projetos financiados ou cofinanciados por fundos europeus;\n\nf) Aprovação de um regime excecional aplicável às ações administrativas urgentes de contencioso pré-contratual que tenham por objeto a impugnação de atos de adjudicação relativos a procedimentos de formação de contratos que se destinem à execução de projetos financiados ou cofinanciados por fundos europeus;\n\ng) Aprovação de um regime de recurso à arbitragem nos contratos de empreitada de obra pública ou de fornecimento de bens ou serviços públicos que sejam financiados ou cofinanciados por fundos europeus;\n\nh) Aprovação de um regime especial de formação de contratos no âmbito da concentração de serviços no edifício Campus XXI.\n\n> Alterado pelo/a Artigo 2.º do/a [Lei n.º 43/2024 - Diário da República n.º 233/2024, Série I de 2024-12-02](https://diariodarepublica.pt/dr/detalhe/lei/43-2024-898553932), em vigor a partir de 2924-12-16"
+   "markdown": "###### Artigo 1.º — Objeto\n\nA presente lei procede à:\n\na) Aprovação de medidas especiais de contratação pública em matéria de projetos financiados ou cofinanciados por fundos europeus, de habitação e descentralização, de tecnologias de informação e conhecimento, de saúde e apoio social, de execução do Programa de Estabilização Económica e Social e do Plano de Recuperação e Resiliência, de gestão de combustíveis no âmbito do Sistema de Gestão Integrada de Fogos Rurais (SGIFR) e, ainda, de bens agroalimentares;\n\nb) Alteração ao Código dos Contratos Públicos, aprovado em anexo ao Decreto-Lei n.º 18/2008, de 29 de janeiro;\n\nc) Alteração ao Código de Processo nos Tribunais Administrativos, aprovado em anexo à Lei n.º 15/2002, de 22 de fevereiro;\n\nd) Alteração ao Decreto-Lei n.º 200/2008, de 9 de outubro, que aprova o regime jurídico aplicável à constituição, estrutura orgânica e funcionamento das centrais de compras.\n\ne) Aprovação de um regime de fiscalização prévia especial pelo Tribunal de Contas dos atos e contratos que se destinem à execução de projetos financiados ou cofinanciados por fundos europeus;\n\nf) Aprovação de um regime excecional aplicável às ações administrativas urgentes de contencioso pré-contratual que tenham por objeto a impugnação de atos de adjudicação relativos a procedimentos de formação de contratos que se destinem à execução de projetos financiados ou cofinanciados por fundos europeus;\n\ng) Aprovação de um regime de recurso à arbitragem nos contratos de empreitada de obra pública ou de fornecimento de bens ou serviços públicos que sejam financiados ou cofinanciados por fundos europeus;\n\nh) Aprovação de um regime especial de formação de contratos no âmbito da concentração de serviços no edifício Campus XXI.\n\n> Alterado pelo/a Artigo 2.º do/a [Lei n.º 43/2024 - Diário da República n.º 233/2024, Série I de 2024-12-02](https://diariodarepublica.pt/dr/detalhe/lei/43-2024-898553932), em vigor a partir de 2024-12-16."
   },
   "898694284": {
    "fragment_id": "898686963",
@@ -803,7 +861,7 @@
    "changed_by": [
     "Aditado pelo/a Artigo 3.º do/a [Lei n.º 43/2024 - Diário da República n.º 233/2024, Série I de 2024-12-02](https://diariodarepublica.pt/dr/detalhe/lei/43-2024-898553932), em vigor a partir de 2024-12-16"
    ],
-   "markdown": "###### Artigo 17.º-A — Fiscalização pelo Tribunal de Contas dos atos e contratos financiados por fundos europeus\n\n1 - Os atos e contratos que se destinem à execução de projetos financiados ou cofinanciados por fundos europeus estão sujeitos a fiscalização prévia especial pelo Tribunal de Contas, que se rege pela Lei n.º 98/97, de 26 de agosto, e pelo Decreto-Lei n.º 66/96, de 31 de maio, em especial pelas normas aplicáveis à fiscalização prévia, com as especificidades previstas nos números seguintes.\n\n2 - Os atos e contratos referidos no número anterior são eficazes e podem produzir todos os seus efeitos antes da decisão do Tribunal de Contas, nos termos do número seguinte, não sendo aplicável o disposto no artigo 45.º da Lei n.º 98/97, de 26 de agosto.\n\n3 - Quando, no decurso da análise, os atos e contratos estejam conformes às leis em vigor, o Tribunal de Contas emite uma decisão de procedência, podendo essa decisão ser acompanhada de recomendações, designadamente quando se verifiquem as situações previstas na alínea c) do n.º 3 do artigo 44.º da Lei n.º 98/97, de 26 de agosto, sem que isso obste à execução do ato ou contrato em causa.\n\n4 - Caso se verifiquem indícios de desconformidade legal, o Tribunal de Contas remete o processo para fiscalização concomitante e eventual apuramento de responsabilidades financeiras, nos termos gerais, sem que isso obste à execução do ato ou contrato em causa, sem prejuízo do disposto no número seguinte.\n\n5 - Nos casos em que se verifique a preterição total de procedimento de formação do contrato ou a assunção de encargos sem cabimento em verba orçamental própria, o Tribunal de Contas emite decisão de improcedência, da qual resulta a imediata cessação dos efeitos dos atos ou contratos objeto da decisão.\n\n6 - Das decisões referidas nos números anteriores cabe recurso, nos termos do artigo 96.º e seguintes da Lei n.º 98/97, de 26 de agosto.\n\n7 - O presente regime aplica-se aos contratos formados ao abrigo do regime procedimental previsto na presente lei e no regime procedimental que resulta do Código dos Contratos Públicos.\n\n8 - O disposto no presente artigo não é aplicável aos atos e contratos que, nos termos gerais, se encontram isentos de fiscalização prévia.\n\n> Nota: [Artigo 4.º, Lei n.º 43/2024 - Diário da República n.º 233/2024, Série I de 2024-12-02](https://diariodarepublica.pt/dr/detalhe/lei/43-2024-898553932) O disposto no presente artigo, prevalece sobre o disposto na demais legislação, incluindo o disposto na Lei n.º 98/97, de 26 de agosto.\n\n> Nota: [Artigo 5.º, Lei n.º 43/2024 - Diário da República n.º 233/2024, Série I de 2024-12-02](https://diariodarepublica.pt/dr/detalhe/lei/43-2024-898553932) O disposto no presente artigo, aplica-se aos atos e contratos que se destinem à execução de projetos financiados ou cofinanciados por fundos europeus, incluindo os que se encontrem pendentes de decisão do Tribunal de Contas na data da sua entrada em vigor.\n\n> Aditado pelo/a Artigo 3.º do/a [Lei n.º 43/2024 - Diário da República n.º 233/2024, Série I de 2024-12-02](https://diariodarepublica.pt/dr/detalhe/lei/43-2024-898553932), em vigor a partir de 2024-12-16"
+   "markdown": "###### Artigo 17.º-A — Fiscalização pelo Tribunal de Contas dos atos e contratos financiados por fundos europeus\n\n1 - Os atos e contratos que se destinem à execução de projetos financiados ou cofinanciados por fundos europeus estão sujeitos a fiscalização prévia especial pelo Tribunal de Contas, que se rege pela Lei n.º 98/97, de 26 de agosto, e pelo Decreto-Lei n.º 66/96, de 31 de maio, em especial pelas normas aplicáveis à fiscalização prévia, com as especificidades previstas nos números seguintes.\n\n2 - Os atos e contratos referidos no número anterior são eficazes e podem produzir todos os seus efeitos antes da decisão do Tribunal de Contas, nos termos do número seguinte, não sendo aplicável o disposto no artigo 45.º da Lei n.º 98/97, de 26 de agosto.\n\n3 - Quando, no decurso da análise, os atos e contratos estejam conformes às leis em vigor, o Tribunal de Contas emite uma decisão de procedência, podendo essa decisão ser acompanhada de recomendações, designadamente quando se verifiquem as situações previstas na alínea c) do n.º 3 do artigo 44.º da Lei n.º 98/97, de 26 de agosto, sem que isso obste à execução do ato ou contrato em causa.\n\n4 - Caso se verifiquem indícios de desconformidade legal, o Tribunal de Contas remete o processo para fiscalização concomitante e eventual apuramento de responsabilidades financeiras, nos termos gerais, sem que isso obste à execução do ato ou contrato em causa, sem prejuízo do disposto no número seguinte.\n\n5 - Nos casos em que se verifique a preterição total de procedimento de formação do contrato ou a assunção de encargos sem cabimento em verba orçamental própria, o Tribunal de Contas emite decisão de improcedência, da qual resulta a imediata cessação dos efeitos dos atos ou contratos objeto da decisão.\n\n6 - Das decisões referidas nos números anteriores cabe recurso, nos termos do artigo 96.º e seguintes da Lei n.º 98/97, de 26 de agosto.\n\n7 - O presente regime aplica-se aos contratos formados ao abrigo do regime procedimental previsto na presente lei e no regime procedimental que resulta do Código dos Contratos Públicos.\n\n8 - O disposto no presente artigo não é aplicável aos atos e contratos que, nos termos gerais, se encontram isentos de fiscalização prévia.\n\n> Nota: [Artigo 5.º, Lei n.º 43/2024 - Diário da República n.º 233/2024, Série I de 2024-12-02](https://diariodarepublica.pt/dr/detalhe/lei/43-2024-898553932) O disposto no presente artigo, aplica-se aos atos e contratos que se destinem à execução de projetos financiados ou cofinanciados por fundos europeus, incluindo os que se encontrem pendentes de decisão do Tribunal de Contas na data da sua entrada em vigor.\n\n> Nota: [Artigo 4.º, Lei n.º 43/2024 - Diário da República n.º 233/2024, Série I de 2024-12-02](https://diariodarepublica.pt/dr/detalhe/lei/43-2024-898553932) O disposto no presente artigo, prevalece sobre o disposto na demais legislação, incluindo o disposto na Lei n.º 98/97, de 26 de agosto.\n\n> Aditado pelo/a Artigo 3.º do/a [Lei n.º 43/2024 - Diário da República n.º 233/2024, Série I de 2024-12-02](https://diariodarepublica.pt/dr/detalhe/lei/43-2024-898553932), em vigor a partir de 2024-12-16"
   },
   "898694285": {
    "fragment_id": "163807847",
@@ -1039,6 +1097,44 @@
     "Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01."
    ],
    "markdown": "###### Artigo 16.º — Impugnações administrativas\n\nOs prazos de apresentação, de pronúncia dos contrainteressados e de decisão de impugnações administrativas previstos nos artigos 270.º, 273.º e 274.º do Código dos Contratos Públicos são de três dias.\n\n> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 177/2026 - Diário da República n.º 172/2026, Série I de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779), em vigor a partir de 2026-10-01."
+  },
+  "1206549575": {
+   "fragment_id": "163807846",
+   "type": 11,
+   "heading": "Artigo 17.º — Tribunal de Contas",
+   "in_force_from": "2027-03-17",
+   "changed_by": [
+    "Revogado pelo/a Artigo 118.º do/a [Lei n.º 71/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/lei/71-2026-1206154005), em vigor a partir de 2027-03-17."
+   ],
+   "markdown": "###### Artigo 17.º — Tribunal de Contas\n\n1 - Os contratos celebrados na sequência de procedimentos de concurso público ou concurso limitado por prévia qualificação simplificados adotados ao abrigo do disposto na secção i do presente capítulo de valor igual ou superior ao fixado no artigo 48.º da Lei n.º 98/97, de 26 de agosto, ficam sujeitos a fiscalização prévia do Tribunal de Contas, nos termos gerais.\n\n2 - Os contratos celebrados na sequência de quaisquer procedimentos adotados ao abrigo do disposto na secção i do presente capítulo de valor inferior ao fixado no artigo 48.º da Lei n.º 98/97, de 26 de agosto, devem ser eletronicamente remetidos ao Tribunal de Contas para efeitos de fiscalização concomitante, até 10 dias após a respetiva celebração e acompanhados do respetivo processo administrativo.\n\n3 - Em caso de apuramento de alguma ilegalidade no âmbito da fiscalização concomitante pelo Tribunal de Contas:\n\na) Caso a ilegalidade seja apurada antes do início da execução do contrato, deve a entidade adjudicante ser notificada para o submeter a fiscalização prévia e não lhe dar execução antes do visto, sob pena de responsabilidade financeira, nos termos do n.º 2 do artigo 49.º da Lei n.º 98/97, de 26 de agosto;\n\nb) Caso já tenha sido iniciada a execução, e mesmo quando o contrato já tenha sido integralmente executado, o relatório de auditoria deve ser remetido ao Ministério Público, para efeitos de efetivação de eventuais responsabilidades financeiras, nos termos do n.º 3 do artigo 49.º da Lei n.º 98/97, de 26 de agosto.\n\n4 - A remessa prevista no n.º 2 é condição de eficácia do respetivo contrato, independentemente da sua redução ou não a escrito, nomeadamente para efeitos de quaisquer pagamentos.\n\n> Revogado pelo/a Artigo 118.º do/a [Lei n.º 71/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/lei/71-2026-1206154005), em vigor a partir de 2027-03-17."
+  },
+  "1206549775": {
+   "fragment_id": "898686963",
+   "type": 11,
+   "heading": "Artigo 17.º-A — Fiscalização pelo Tribunal de Contas dos atos e contratos financiados por fundos europeus",
+   "in_force_from": "2027-03-17",
+   "changed_by": [
+    "Revogado pelo/a Artigo 118.º do/a [Lei n.º 71/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/lei/71-2026-1206154005), em vigor a partir de 2027-03-17.",
+    "Aditado pelo/a Artigo 3.º do/a [Lei n.º 43/2024 - Diário da República n.º 233/2024, Série I de 2024-12-02](https://diariodarepublica.pt/dr/detalhe/lei/43-2024-898553932), em vigor a partir de 2024-12-16"
+   ],
+   "markdown": "###### Artigo 17.º-A — Fiscalização pelo Tribunal de Contas dos atos e contratos financiados por fundos europeus\n\n1 - Os atos e contratos que se destinem à execução de projetos financiados ou cofinanciados por fundos europeus estão sujeitos a fiscalização prévia especial pelo Tribunal de Contas, que se rege pela Lei n.º 98/97, de 26 de agosto, e pelo Decreto-Lei n.º 66/96, de 31 de maio, em especial pelas normas aplicáveis à fiscalização prévia, com as especificidades previstas nos números seguintes.\n\n2 - Os atos e contratos referidos no número anterior são eficazes e podem produzir todos os seus efeitos antes da decisão do Tribunal de Contas, nos termos do número seguinte, não sendo aplicável o disposto no artigo 45.º da Lei n.º 98/97, de 26 de agosto.\n\n3 - Quando, no decurso da análise, os atos e contratos estejam conformes às leis em vigor, o Tribunal de Contas emite uma decisão de procedência, podendo essa decisão ser acompanhada de recomendações, designadamente quando se verifiquem as situações previstas na alínea c) do n.º 3 do artigo 44.º da Lei n.º 98/97, de 26 de agosto, sem que isso obste à execução do ato ou contrato em causa.\n\n4 - Caso se verifiquem indícios de desconformidade legal, o Tribunal de Contas remete o processo para fiscalização concomitante e eventual apuramento de responsabilidades financeiras, nos termos gerais, sem que isso obste à execução do ato ou contrato em causa, sem prejuízo do disposto no número seguinte.\n\n5 - Nos casos em que se verifique a preterição total de procedimento de formação do contrato ou a assunção de encargos sem cabimento em verba orçamental própria, o Tribunal de Contas emite decisão de improcedência, da qual resulta a imediata cessação dos efeitos dos atos ou contratos objeto da decisão.\n\n6 - Das decisões referidas nos números anteriores cabe recurso, nos termos do artigo 96.º e seguintes da Lei n.º 98/97, de 26 de agosto.\n\n7 - O presente regime aplica-se aos contratos formados ao abrigo do regime procedimental previsto na presente lei e no regime procedimental que resulta do Código dos Contratos Públicos.\n\n8 - O disposto no presente artigo não é aplicável aos atos e contratos que, nos termos gerais, se encontram isentos de fiscalização prévia.\n\n> Nota: [Artigo 5.º, Lei n.º 43/2024 - Diário da República n.º 233/2024, Série I de 2024-12-02](https://diariodarepublica.pt/dr/detalhe/lei/43-2024-898553932) O disposto no presente artigo, aplica-se aos atos e contratos que se destinem à execução de projetos financiados ou cofinanciados por fundos europeus, incluindo os que se encontrem pendentes de decisão do Tribunal de Contas na data da sua entrada em vigor.\n\n> Nota: [Artigo 4.º, Lei n.º 43/2024 - Diário da República n.º 233/2024, Série I de 2024-12-02](https://diariodarepublica.pt/dr/detalhe/lei/43-2024-898553932) O disposto no presente artigo, prevalece sobre o disposto na demais legislação, incluindo o disposto na Lei n.º 98/97, de 26 de agosto.\n\n> Revogado pelo/a Artigo 118.º do/a [Lei n.º 71/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/lei/71-2026-1206154005), em vigor a partir de 2027-03-17.\n\n> Aditado pelo/a Artigo 3.º do/a [Lei n.º 43/2024 - Diário da República n.º 233/2024, Série I de 2024-12-02](https://diariodarepublica.pt/dr/detalhe/lei/43-2024-898553932), em vigor a partir de 2024-12-16"
+  },
+  "1206549975": {
+   "fragment_id": "163807849",
+   "type": 11,
+   "heading": "Artigo 20.º — Contraordenações",
+   "in_force_from": "2027-03-17",
+   "changed_by": [
+    "Revogado pelo/a Artigo 118.º do/a [Lei n.º 71/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/lei/71-2026-1206154005), em vigor a partir de 2027-03-17."
+   ],
+   "markdown": "###### Artigo 20.º — Contraordenações\n\nOs montantes mínimos e máximos das coimas previstos nos artigos 456.º a 458.º do Código dos Contratos Públicos são elevados para o dobro quando, no âmbito de procedimentos pré-contratuais abrangidos pelas medidas especiais de contratação pública previstas na presente lei, se aplicável, sejam praticadas as correspondentes contraordenações.\n\n> Revogado pelo/a Artigo 118.º do/a [Lei n.º 71/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/lei/71-2026-1206154005), em vigor a partir de 2027-03-17."
   }
- }
+ },
+ "suspect_dates": [
+  {
+   "act": "Declaração de Retificação n.º 25/2021",
+   "date": "2021-06-20",
+   "published": "2021-07-21"
+  }
+ ]
 }

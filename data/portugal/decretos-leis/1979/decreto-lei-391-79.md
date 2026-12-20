@@ -128,7 +128,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/391/1979/p/cons/20150818/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1979-34483775
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1979-34483775
-  retrieved_at: '2026-10-22T11:44:57Z'
+  retrieved_at: '2026-12-20T10:26:22Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -139,7 +139,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:44:57Z'
+  generated_at: '2026-12-20T10:26:22Z'
   notes: 7 versão(ões); histórico completo em decreto-lei-391-79.versoes.json.
 reuse:
   status: permitted
@@ -204,7 +204,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:44:57Z'
+  checked_at: '2026-12-20T10:26:22Z'
   warnings: []
   errors: []
 ---
@@ -224,6 +224,16 @@ validation:
 Nestes termos:
 
 O Governo decreta, nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o seguinte:
+
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 98/2015 - Diário da República n.º 160/2015, Série I de 2015-08-18](https://diariodarepublica.pt/dr/detalhe/lei/98-2015-70042475), em vigor a partir de 2015-11-16
+
+> Alterado pelo/a [Decreto-Lei n.º 75/2004 - Diário da República n.º 74/2004, Série I-A de 2004-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2004-210424), em vigor a partir de 2004-04-01
+
+> Alterado pelo/a Artigo 44.º do/a [Decreto-Lei n.º 365/99 - Diário da República n.º 218/1999, Série I-A de 1999-09-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/365-1999-570109), em vigor a partir de 1999-11-16
+
+> Alterado pelo/a [Decreto-Lei n.º 171/99 - Diário da República n.º 116/1999, Série I-A de 1999-05-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-1999-323950), em vigor a partir de 1999-05-24
+
+> Alterado pelo/a [Decreto-Lei n.º 57/98 - Diário da República n.º 63/1998, Série I-A de 1998-03-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-1998-186542), em vigor a partir de 1998-03-21
 
 ###### Artigo 1.º
 

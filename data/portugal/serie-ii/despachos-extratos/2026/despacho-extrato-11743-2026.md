@@ -30,10 +30,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: despacho-extrato-11743-2026.versoes.json
+  count: 1
+  source_lastmod: '2026-10-12'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: null
@@ -46,20 +56,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-extrato/11743-2026-1173180203
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-extrato/11743-2026-1173180203
-  consolidated_url: null
-  retrieved_at: '2026-10-26T12:06:52Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/despacho-extrato/2026-1179175475
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/despacho-extrato/2026-1179175475
+  retrieved_at: '2026-12-20T09:54:30Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-10-12T00:00:00Z'
 integrity:
-  source_sha256: 49d5ea4572912a675cfc02f6b0acf1865e05cbf23081921acfb8bbe32df1a631
+  source_sha256: 6159ee28ad01fbb6111f6d54955d2a7890207f4e51fecc827929eb82b9c3935e
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-26T12:06:52Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:54:30Z'
+  notes: 1 versão(ões); histórico completo em despacho-extrato-11743-2026.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -71,28 +82,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-26T12:06:52Z'
+  checked_at: '2026-12-20T09:54:30Z'
   warnings: []
   errors: []
 ---
 
 # Despacho (extrato) n.º 11743/2026
 
-Por despacho de 21 de abril de 2026, do Presidente do Instituto Politécnico da Guarda, foi autorizada, findo o período experimental de 5 anos, a manutenção do contrato de trabalho em funções públicas por tempo indeterminado, com a Doutora Marisa Filipa Ramos Teixeira, como professora adjunta, do mapa de pessoal docente do Instituto Politécnico da Guarda para o exercício de funções na Escola Superior de Tecnologia e Gestão, em regime de exclusividade, com efeitos a partir de 23 de outubro de 2026, inclusive, índice remuneratório 185, da tabela remuneratória do Pessoal Docente do Ensino Superior Politécnico.
+Por despacho de 21 de abril de 2026 do presidente do Instituto Politécnico da Guarda, foi autorizada, findo o período experimental de cinco anos, a manutenção do contrato de trabalho em funções públicas por tempo indeterminado com a Doutora Marisa Filipa Ramos Teixeira, como professora adjunta, do mapa de pessoal docente do Instituto Politécnico da Guarda para o exercício de funções na Escola Superior de Educação, Comunicação e Desporto, em regime de exclusividade, com efeitos a partir de 23 de outubro de 2026, inclusive, índice remuneratório 185, da tabela remuneratória do pessoal docente do ensino superior politécnico.
 
-Por despacho de 16 de abril de 2025, do Presidente do Instituto Politécnico da Guarda, foi autorizada, findo o período experimental de 5 anos, a manutenção do contrato de trabalho em funções públicas por tempo indeterminado, com a Doutora Paula Alexandra Cebola Amaro Rodrigues, como professora adjunta, do mapa de pessoal docente do Instituto Politécnico da Guarda para o exercício de funções na Escola Superior de Tecnologia e Gestão, em regime de exclusividade, com efeitos a partir de 15 de dezembro de 2025, inclusive, índice remuneratório 185, da tabela remuneratória do Pessoal Docente do Ensino Superior Politécnico.
+Por despacho de 16 de abril de 2025 do presidente do Instituto Politécnico da Guarda, foi autorizada, findo o período experimental de cinco anos, a manutenção do contrato de trabalho em funções públicas por tempo indeterminado com a Doutora Ana Isabel Ventura Lopes Ferreira, como professora adjunta, do mapa de pessoal docente do Instituto Politécnico da Guarda para o exercício de funções na Escola Superior de Educação, Comunicação e Desporto, em regime de exclusividade, com efeitos a partir de 26 de novembro de 2025, inclusive, índice remuneratório 185, da tabela remuneratória do pessoal docente do ensino superior politécnico.
 
-Por despacho de 16 de abril de 2025, do Presidente do Instituto Politécnico da Guarda, foi autorizada, findo o período experimental de 5 anos, a manutenção do contrato de trabalho em funções públicas por tempo indeterminado, com o Doutor Gonçalo Nuno Paula De Campos Vinhas Leitão, como professor adjunto, do mapa de pessoal docente do Instituto Politécnico da Guarda para o exercício de funções na Escola Superior de Tecnologia e Gestão, em regime de exclusividade, com efeitos a partir de 07 de novembro de 2025, inclusive, índice remuneratório 185, da tabela remuneratória do Pessoal Docente do Ensino Superior Politécnico.
+Por despacho de 16 de abril de 2025 do presidente do Instituto Politécnico da Guarda, foi autorizada, findo o período experimental de cinco anos, a manutenção do contrato de trabalho em funções públicas por tempo indeterminado com o Doutor Guilherme Francisco Rosa Monteiro, como professor adjunto, do mapa de pessoal docente do Instituto Politécnico da Guarda para o exercício de funções na Escola Superior de Educação, Comunicação e Desporto, em regime de exclusividade, com efeitos a partir de 10 de novembro de 2025, inclusive, índice remuneratório 185, da tabela remuneratória do pessoal docente do ensino superior politécnico.
 
-Por despacho de 16 de abril de 2025, do Presidente do Instituto Politécnico da Guarda, foi autorizada, findo o período experimental de 5 anos, a manutenção do contrato de trabalho em funções públicas por tempo indeterminado, com a Doutora Ana Isabel Ventura Lopes Ferreira, como professora adjunta, do mapa de pessoal docente do Instituto Politécnico da Guarda para o exercício de funções na Escola Superior de Tecnologia e Gestão, em regime de exclusividade, com efeitos a partir de 26 de novembro de 2025, inclusive, índice remuneratório 185, da tabela remuneratória do Pessoal Docente do Ensino Superior Politécnico.
-
-Por despacho de 16 de abril de 2025, do Presidente do Instituto Politécnico da Guarda, foi autorizada, findo o período experimental de 5 anos, a manutenção do contrato de trabalho em funções públicas por tempo indeterminado, com o Doutor Guilherme Francisco Rosa Monteiro, como professor adjunto, do mapa de pessoal docente do Instituto Politécnico da Guarda para o exercício de funções na Escola Superior de Tecnologia e Gestão, em regime de exclusividade, com efeitos a partir de 10 de novembro de 2025, inclusive, índice remuneratório 185, da tabela remuneratória do Pessoal Docente do Ensino Superior Politécnico.
+> Retificado pelo/a [Declaração de Retificação n.º 844/2026/2 - Diário da República n.º 190/2026, Série II de 2026-09-30](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/844-2026-1175169001), com efeitos a partir de 2026-09-24.
 
 21 de setembro de 2026. - O Reitor da Universidade Politécnica da Guarda, Joaquim Manuel Fernandes Brigas.
 

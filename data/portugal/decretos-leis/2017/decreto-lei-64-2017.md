@@ -41,11 +41,11 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2023-11-18'
+  consolidation_date: '2026-12-13'
 version_history:
   file: decreto-lei-64-2017.versoes.json
-  count: 4
-  source_lastmod: '2024-06-25'
+  count: 5
+  source_lastmod: '2026-12-09'
   versions:
   - date: '2017-06-12'
     amending: null
@@ -87,6 +87,11 @@ version_history:
     - Altera Artigo 3.º
     - Altera Artigo 3.º-A
     - Altera Artigo 5.º
+  - date: '2026-12-13'
+    amending: pt:dre:1202480792:por
+    amending_title: Decreto-Lei n.º 219-A/2026
+    changes:
+    - Altera Artigo 2.º
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/64/2017/p/cons/20231117/pt/html
@@ -101,19 +106,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/64/2017/p/cons/20231117/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2017-107811262
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2017-107811262
-  retrieved_at: '2026-10-22T12:13:33Z'
+  retrieved_at: '2026-12-20T10:08:08Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
-  source_modified_at: '2024-06-25T00:00:00Z'
+  source_modified_at: '2026-12-09T00:00:00Z'
 integrity:
-  source_sha256: b35ea0ccfecb270703c9fd8c0a91cbd2f50b7293b4284b4129fe526b3e04e394
+  source_sha256: 808eb082af545f1970acc16bf219beea58d65ec818a71473dcd0223526f6074a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:13:33Z'
-  notes: 4 versão(ões); histórico completo em decreto-lei-64-2017.versoes.json.
+  generated_at: '2026-12-20T10:08:08Z'
+  notes: 5 versão(ões); histórico completo em decreto-lei-64-2017.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -152,6 +157,11 @@ relationships:
   label: Altera Artigo 1.º; Altera Artigo 2.º-A; Altera Artigo 3.º; Altera Artigo 3.º-A; Altera Artigo 5.º
   source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2023-224427487
   date: '2023-11-17'
+- type: amended_by
+  target: pt:dre:1202480792:por
+  label: Altera Artigo 2.º
+  source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792
+  date: '2026-12-03'
 - type: cites
   target: pt:dre:146221:por
   label: null
@@ -197,16 +207,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:13:33Z'
+  checked_at: '2026-12-20T10:08:08Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 64/2017
-
-Decreto-Lei n.º 64/2017
-
-de 12 de junho
 
 Os espaços florestais ocupam cerca de 35 % do território continental e são fornecedores de diversos produtos essenciais para atividades industriais como a pasta e papel, cortiça e mobiliário, contribuindo para gerar 2 % do PIB, 12 mil postos de trabalho diretos, 8 % do PIB industrial e 5,6 % das exportações, havendo estimativas que apontam para 2907 milhões de euros, o valor da floresta portuguesa, segundo as contas nacionais do Instituto Nacional de Estatística, I. P., relativas a 2014.
 
@@ -238,11 +244,11 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 2 - O regime aprovado pelo presente decreto-lei é limitado:
 
-a) Revogada;
+a) [Revogada.]
 
 b) A um máximo de potência de injeção na rede elétrica de serviço público (RESP), no continente, de 60 MW e, por cada central, de 10 MW.
 
-> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 105/2023 - Diário da República n.º 223/2023, Série I de 2023-11-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2023-224427487), em vigor a partir de 2023-11-18
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 105/2023 - Diário da República n.º 223/2023, Série I de 2023-11-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2023-224427487), em vigor a partir de 2023-11-18.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2022 - Diário da República n.º 205/2022, Série I de 2022-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2022-202552706), em vigor a partir de 2022-10-25
 
@@ -256,17 +262,19 @@ a) «Biomassa» a biomassa agrícola, a biomassa florestal residual e a resultan
 
 i) «Biomassa agrícola», o material residual da atividade agrícola e da indústria agroalimentar, onde se incluem nomeadamente sobrantes das cadeias de valor de cereais (milho, trigo, cevada, girassol, etc.), do arroz, dos pomares, do olival, da vinha, e de outras atividades agroindustriais (desde que resultantes da preparação da matéria-prima) e ainda os provenientes das explorações pecuárias;
 
-ii) 'Biomassa florestal residual', a fração biodegradável dos produtos e desperdícios resultantes da instalação, gestão e exploração florestal (cepos, toiças, raízes, folhas, ramos e bicadas), do material lenhoso resultante de cortes fitossanitários e de medidas de gestão integrada de fogos rurais, e do controlo de áreas com invasoras lenhosas, excluindo os sobrantes das indústrias transformadoras da madeira, designadamente cascas, restos, aparas e serradura;
+ii) «Biomassa florestal residual», a biomassa florestal residual, na aceção da alínea n) do artigo 2.º do [Decreto-Lei n.º 219-A/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), de 3 de dezembro;
 
 iii) «Culturas energéticas», as culturas florestais de rápido crescimento, cuja produção e respetiva silvicultura preveja rotações inferiores a seis anos e cuja transformação industrial seja dedicada à produção de energia elétrica ou térmica;
 
-b) 'Central a biomassa' a instalação destinada à produção de energia elétrica e térmica, com produção em cogeração ou trigeração, que utilize como combustível a biomassa, podendo incorporar uma percentagem máxima de 5 % de combustível fóssil como combustível auxiliar e de arranque, em cômputo anual;
+b) «Central a biomassa» a instalação destinada à produção de energia elétrica e térmica, com produção em cogeração ou trigeração, que utilize como combustível a biomassa, podendo incorporar uma percentagem máxima de 5 % de combustível fóssil como combustível auxiliar e de arranque, em cômputo anual;
 
-c) 'Territórios vulneráveis' as freguesias identificadas nos termos do n.º 3 do artigo 2.º do Decreto-Lei n.º 28-A/2020, de 26 de junho, na sua redação atual.
+c) «Territórios vulneráveis» as freguesias identificadas nos termos do n.º 3 do artigo 2.º do Decreto-Lei n.º 28-A/2020, de 26 de junho, na sua redação atual.
 
-> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2022 - Diário da República n.º 205/2022, Série I de 2022-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2022-202552706), em vigor a partir de 2022-10-25
+> Alterado pelo/a Artigo 64.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-13.
 
-> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 120/2019 - Diário da República n.º 160/2019, Série I de 2019-08-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2019-124134339), em vigor a partir de 2019-08-23
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2022 - Diário da República n.º 205/2022, Série I de 2022-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2022-202552706), em vigor a partir de 2022-10-25.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 120/2019 - Diário da República n.º 160/2019, Série I de 2019-08-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2019-124134339), em vigor a partir de 2019-08-23.
 
 ###### Artigo 2.º-A — Apresentação de pedidos
 

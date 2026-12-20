@@ -48,23 +48,19 @@ notes: []
 language: por
 version:
   kind: consolidated
-  label: 'Versão consolidada pelo leis-portugal, sem valor oficial: alterações aplicadas com um LLM e verificadas às cegas'
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2019-10-13'
+  consolidation_date: '2026-12-20'
 version_history:
   file: decreto-lei-109-2019.versoes.json
-  count: 2
-  source_lastmod: null
+  count: 1
+  source_lastmod: '2026-12-07'
   versions:
-  - date: '2019-08-14'
+  - date: '2026-12-20'
     amending: null
     amending_title: null
     changes: []
-  - date: '2019-10-13'
-    amending: pt:dre:124097551:por
-    amending_title: Declaração de Retificação n.º 38/2019
-    changes:
-    - Altera Artigo 4.º
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/109/2019/08/14/p/dre/pt/html
@@ -77,21 +73,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-2019-123968666
   metadata_url: https://data.dre.pt/eli/dec-lei/109/2019/08/14/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-2019-123968666
-  consolidated_url: null
-  retrieved_at: '2026-10-23T03:36:48Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2019-123968879
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2019-123968879
+  retrieved_at: '2026-12-20T10:07:27Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-12-07T00:00:00Z'
 integrity:
-  source_sha256: 04dbcf43a1b358be04b0cfdc92a19bf3389b08768bc42793feac21760ad244b3
+  source_sha256: 50bc43e5a62e6ab00207fc47e28286656b1d5ceb9f6d6ae17c1c0e2458f1b3ab
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T03:36:48Z'
-  notes: 'Texto em vigor consolidado pelo leis-portugal com as alterações publicadas em: Declaração de Retificação n.º 38/2019.
-    Método e verificação: consolidacao/README.md e consolidacao/piloto/portugal/decretos-leis/2019/decreto-lei-109-2019.alteracoes.json'
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:07:27Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-109-2019.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -182,51 +178,27 @@ relationships:
   date: '2019-08-21'
 article_structure:
   article_count: 26
-  section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 1
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:36:48Z'
+  checked_at: '2026-12-20T10:07:27Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 109/2019
 
-de 14 de agosto
-
-Ao abrigo do disposto no [Decreto-Lei n.º 70/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2007-520472), de 26 de março, na sua redação atual, que regula as práticas comerciais com reduções de preço, recai sobre os comerciantes a obrigatoriedade de comunicação prévia de vendas em saldo ou em liquidação, realizadas em estabelecimento físico ou online, à Autoridade de Segurança Alimentar e Económica (ASAE). De acordo com esse regime, as comunicações obrigatórias acima mencionadas podem ser efetuadas através do «Balcão do empreendedor» previsto no artigo 3.º do [Decreto-Lei n.º 48/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2011-277581), de 1 de abril, na sua redação atual, ou por qualquer outro meio legalmente admissível.
-
-Desde então, as comunicações são recebidas na ASAE por várias vias, nomeadamente através do preenchimento de um formulário criado para o efeito, designado «Declaração de Comunicação», disponível no sítio da ASAE na Internet, e subsequente envio por correio eletrónico ou por qualquer outra forma de comunicação.
-
-A inexistência de um modelo de comunicação uniforme implica um trabalho acrescido de tratamento dos dados comunicados, não se conformando com o objetivo de desmaterialização de procedimentos que deve nortear a Administração Pública, nem com a necessidade de centralização da submissão de pedidos e comunicações, à semelhança de demais documentos administrativos.
-
-Assim, torna-se necessário estipular que as comunicações obrigatórias sejam efetuadas apenas através do Portal «e.Portugal», criado pela [Resolução do Conselho de Ministros n.º 46/2019](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/46-2019-120038537), de 22 de fevereiro, à semelhança do que já sucede com a apresentação de outros documentos, como, por exemplo, a comunicação prévia para o exercício de determinadas atividades de comércio. Aproveita-se, ainda, para autonomizar a obrigação de indicação da morada do estabelecimento, bem como, no caso de se realizarem vendas à distância, do endereço eletrónico da página, por serem dados essenciais à verificação do cumprimento da lei.
-
-Por outro lado, o preenchimento da «Declaração de Comunicação» para realizar vendas em saldo ou em liquidação, a ser cumprido por parte do comerciante, pode implicar a repetição de informação anteriormente reportada, pelo que devem ser implementadas medidas que evitem esta repetição e permitam a melhoria do procedimento, possibilitando um preenchimento mais simples, fácil e célere para o utilizador.
-
-Esta alteração vem assim concretizar a medida «Procedimento de comunicação dos saldos mais simples» do Programa Simplex+ 2018, com o objetivo de simplificar e harmonizar os procedimentos a que estão sujeitos os operadores económicos.
-
-Por último, e tendo em vista uma maior transparência nas relações entre os consumidores e as empresas, considera-se oportuno introduzir o conceito de preço mais baixo anteriormente praticado e de percentagem de redução dotando o consumidor de uma informação mais precisa que lhe permite comparar os preços, avaliar o desconto praticado, o montante da sua poupança e o custo-benefício da decisão de compra.
-
-Foram ouvidos os órgãos de governo próprio da Região Autónoma dos Açores.
-
-Foi promovida a audição dos órgãos de governo próprio da Região Autónoma da Madeira e do Conselho Nacional do Consumo.
-
-Assim:
-
-Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
-
 ###### Artigo 1.º — Objeto
 
-O presente decreto-lei procede à segunda alteração ao [Decreto-Lei n.º 70/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2007-520472), de 26 de março, alterado pelo [Decreto-Lei n.º 10/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), de 16 de janeiro, que regula as práticas comerciais com redução de preço.
+O presente decreto-lei procede à segunda alteração ao Decreto-Lei n.º 70/2007, de 26 de março, alterado pelo Decreto-Lei n.º 10/2015, de 16 de janeiro, que regula as práticas comerciais com redução de preço.
 
-###### Artigo 2.º — Alteração ao [Decreto-Lei n.º 70/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2007-520472), de 26 de março
+###### Artigo 2.º — Alteração ao Decreto-Lei n.º 70/2007, de 26 de março
 
-Os artigos 3.º, 5.º, 10.º, 11.º, 13.º e 16.º do [Decreto-Lei n.º 70/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2007-520472), de 26 de março, na sua redação atual, passam a ter a seguinte redação:
+Os artigos 3.º, 5.º, 10.º, 11.º, 13.º e 16.º do Decreto-Lei n.º 70/2007, de 26 de março, na sua redação atual, passam a ter a seguinte redação:
 
 «Artigo 3.º
 
@@ -334,9 +306,9 @@ b) De (euro) 250 a 30 000, a violação do disposto nos n.os 3 e 4 do artigo 3.�
 
 2 - [...].»
 
-###### Artigo 3.º — Aditamento ao [Decreto-Lei n.º 70/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2007-520472), de 26 de março
+###### Artigo 3.º — Aditamento ao Decreto-Lei n.º 70/2007, de 26 de março
 
-É aditado ao [Decreto-Lei n.º 70/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2007-520472), de 26 de março, na sua redação atual, o artigo 17.º-A, com a seguinte redação:
+É aditado ao Decreto-Lei n.º 70/2007, de 26 de março, na sua redação atual, o artigo 17.º-A, com a seguinte redação:
 
 «Artigo 17.º-A
 
@@ -348,13 +320,13 @@ Regiões Autónomas
 
 ###### Artigo 4.º — Norma transitória
 
-Não obstante o disposto no n.º 5 do artigo 10.º e no n.º 1 do artigo 13.º do [Decreto-Lei n.º 70/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2007-520472), de 26 de março, com a redação introduzida pelo presente decreto-lei, os operadores económicos podem, até ao dia 30 de junho de 2020, notificar a Autoridade de Segurança Alimentar e Económica através de qualquer meio de comunicação legalmente admissível.
+Não obstante o disposto no n.º 5 do artigo 10.º e no n.º 1 do artigo 13.º do Decreto-Lei n.º 70/2007, de 26 de março, com a redação introduzida pelo presente decreto-lei, os operadores económicos podem, até ao dia 30 de junho de 2020, notificar a Autoridade de Segurança Alimentar e Económica através de qualquer meio de comunicação legalmente admissível.
 
-> Alterado pelo/a [Declaração de Retificação n.º 38/2019](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/38-2019-124097551), publicado em 2019-08-21.
+> Retificado pelo/a [Declaração de Retificação n.º 38/2019 - Diário da República n.º 159/2019, Série I de 2019-08-21](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/38-2019-124097551), com efeitos a partir de 2019-10-13.
 
 ###### Artigo 5.º — Republicação
 
-1 - É republicado, no anexo ao presente decreto-lei e do qual faz parte integrante, o [Decreto-Lei n.º 70/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2007-520472), de 26 de março, com a redação introduzida pelo presente decreto-lei.
+1 - É republicado, no anexo ao presente decreto-lei e do qual faz parte integrante, o Decreto-Lei n.º 70/2007, de 26 de março, com a redação introduzida pelo presente decreto-lei.
 
 2 - Para efeitos de republicação onde se lê «Autoridade de Segurança Alimentar e Económica» deve ler-se «ASAE».
 
@@ -374,9 +346,9 @@ Referendado em 1 de agosto de 2019.
 
 Pelo Primeiro-Ministro, Augusto Ernesto Santos Silva, Ministro dos Negócios Estrangeiros.
 
-## ANEXO — (a que se refere o artigo 5.º)
+## Anexo — Republicação do Decreto-Lei n.º 70/2007, de 15 de março
 
-Republicação do [Decreto-Lei n.º 70/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2007-520472), de 15 de março
+(a que se refere o artigo 5.º)
 
 ###### Artigo 1.º — Objeto
 
@@ -432,7 +404,7 @@ b) «Percentagem de redução», a percentagem de redução relativamente ao pre
 
 2 - (Revogado.)
 
-3 - O preço a praticar na venda com redução de preço deve respeitar o disposto no regime jurídico das práticas individuais restritivas de comércio relativamente às vendas com prejuízo, aprovado pelo [Decreto-Lei n.º 166/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2013-483672), de 27 de dezembro.
+3 - O preço a praticar na venda com redução de preço deve respeitar o disposto no regime jurídico das práticas individuais restritivas de comércio relativamente às vendas com prejuízo, aprovado pelo Decreto-Lei n.º 166/2013, de 27 de dezembro.
 
 4 - Excetuam-se do disposto no número anterior, a venda com redução de preço sob a forma de venda em saldos e as liquidações.
 
@@ -440,7 +412,7 @@ b) «Percentagem de redução», a percentagem de redução relativamente ao pre
 
 ###### Artigo 6.º — Afixação de preços em estabelecimentos comerciais
 
-Na realização de práticas comerciais abrangidas pelo presente diploma em estabelecimentos comerciais, a afixação de preços obedece, sem prejuízo do disposto no [Decreto-Lei n.º 138/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-1990-332222), de 26 de abril, alterado pelo [Decreto-Lei n.º 162/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-1999-321723), de 13 de maio, aos seguintes requisitos:
+Na realização de práticas comerciais abrangidas pelo presente diploma em estabelecimentos comerciais, a afixação de preços obedece, sem prejuízo do disposto no Decreto-Lei n.º 138/90, de 26 de abril, alterado pelo Decreto-Lei n.º 162/99, de 13 de maio, aos seguintes requisitos:
 
 a) Os letreiros, etiquetas ou listas devem exibir, de forma bem visível, o novo preço e o preço anteriormente praticado ou, em substituição deste último, a percentagem de redução;
 
@@ -448,7 +420,7 @@ b) No caso de se tratar de um conjunto de produtos perfeitamente identificados, 
 
 c) No caso de se tratar do lançamento de um produto não comercializado anteriormente pelo agente económico, deve constar o preço promocional e o preço efetivo a praticar findo o período promocional;
 
-d) No caso de venda de produtos com condições promocionais deve constar especificamente o preço anterior e o preço promocional e, caso existam, os encargos inerentes às mesmas, ao abrigo do disposto no [Decreto-Lei n.º 133/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2009-494264), de 2 de junho, alterado pelos [Decretos-Leis n.os 72-A/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-a-2010-569757), de 18 de junho, e [42-A/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-a-2013-276440), de 28 de março.
+d) No caso de venda de produtos com condições promocionais deve constar especificamente o preço anterior e o preço promocional e, caso existam, os encargos inerentes às mesmas, ao abrigo do disposto no Decreto-Lei n.º 133/2009, de 2 de junho, alterado pelos Decretos-Leis n.os 72-A/2010, de 18 de junho, e 42-A/2013, de 28 de março.
 
 ###### Artigo 7.º — Obrigações do comerciante
 
@@ -464,7 +436,7 @@ a) O estado de conservação do produto corresponda ao do momento em que o mesmo
 
 b) Seja apresentado o respetivo comprovativo da compra com indicação expressa da possibilidade de efetuar a substituição do produto;
 
-c) Seja efetuada pelo menos nos primeiros cinco dias úteis a contar da data da sua aquisição e sem prejuízo da aplicação do regime jurídico das garantias dos bens de consumo, a que se refere o [Decreto-Lei n.º 67/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/67-2003-223630), de 8 de abril.
+c) Seja efetuada pelo menos nos primeiros cinco dias úteis a contar da data da sua aquisição e sem prejuízo da aplicação do regime jurídico das garantias dos bens de consumo, a que se refere o Decreto-Lei n.º 67/2003, de 8 de abril.
 
 ###### Artigo 9.º — Produtos com defeito
 
@@ -578,7 +550,7 @@ c) (Revogada.)
 
 ###### Artigo 18.º — Norma revogatória
 
-É revogado o [Decreto-Lei n.º 253/86](https://diariodarepublica.pt/dr/detalhe/decreto-lei/253-1986-219123), de 26 de agosto, e o artigo 72.º do [Decreto-Lei n.º 28/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-1984-659911), de 20 de janeiro.
+É revogado o Decreto-Lei n.º 253/86, de 26 de agosto, e o artigo 72.º do Decreto-Lei n.º 28/84, de 20 de janeiro.
 
 ###### Artigo 19.º — Entrada em vigor
 

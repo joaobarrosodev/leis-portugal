@@ -1,0 +1,91 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:434006:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/1999-34496075",
+ "dre_path": "/dr/detalhe/lei/128-1999-434006",
+ "source_lastmod": "2026-12-11",
+ "versions": [
+  {
+   "date": "2015-08-30",
+   "future": false,
+   "acts": [
+    {
+     "id": "pt:dre:70095693:por",
+     "title": "Lei n.º 107/2015",
+     "published": "2015-08-25",
+     "dre_path": "/dr/detalhe/lei/107-2015-70095693"
+    }
+   ],
+   "changes": [
+    "Revoga Artigo 1.º",
+    "Revoga Artigo 3.º"
+   ],
+   "fragments": [
+    "52055675",
+    "1204129575",
+    "52055875",
+    "1204129775",
+    "52056075",
+    "52056175"
+   ],
+   "acts_without_text_change": []
+  }
+ ],
+ "fragments": {
+  "52055675": {
+   "fragment_id": "35115875",
+   "type": 15,
+   "heading": "Diploma",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, para valer como lei geral da República, o seguinte:"
+  },
+  "1204129575": {
+   "fragment_id": "36203075",
+   "type": 11,
+   "heading": "Artigo 1.º",
+   "in_force_from": "2015-08-30",
+   "changed_by": [
+    "Revogado pelo/a Artigo 12.º do/a [Lei n.º 107/2015 - Diário da República n.º 165/2015, Série I de 2015-08-25](https://diariodarepublica.pt/dr/detalhe/lei/107-2015-70095693), em vigor a partir de 2015-08-30."
+   ],
+   "markdown": "###### Artigo 1.º\n\nOs artigos 2.º e 3.º da Lei n.º 10/97, de 12 de Maio, passam a ter a seguinte redacção:\n\n«Artigo 2.º\n\n[...]\n\n1 - Sem prejuízo de outras competências previstas na lei, as associações de mulheres com representatividade genérica, bem como as associações de mulheres representadas no conselho consultivo da Comissão para a Igualdade e os Direitos das Mulheres (CIDM) colectivamente consideradas, gozam do estatuto de parceiro social, com direito, nomeadamente, a representação no Conselho Económico e Social.\n\n2 - ...\n\nArtigo 3.º\n\n[...]\n\n1 - As associações de mulheres com representatividade genérica, bem como as associações de mulheres representadas no conselho consultivo da CIDM que não tenham representatividade genérica e colectivamente consideradas, têm direito a tempo de antena na rádio e na televisão nos mesmos termos das associações profissionais.\n\n2 - Na proporção de tempo destinado nos termos do número anterior, não pode ser atribuído às associações com representatividade genérica tempo inferior a metade do tempo de antena estabelecido na lei da rádio e da televisão para as associações profissionais.»\n\n> Revogado pelo/a Artigo 12.º do/a [Lei n.º 107/2015 - Diário da República n.º 165/2015, Série I de 2015-08-25](https://diariodarepublica.pt/dr/detalhe/lei/107-2015-70095693), em vigor a partir de 2015-08-30."
+  },
+  "52055875": {
+   "fragment_id": "36203175",
+   "type": 11,
+   "heading": "Artigo 2.º",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 2.º\n\nOs artigos 3.º e 4.º da Lei n.º 108/91, de 17 de Agosto, com a redacção que lhe foi dada pela Lei n.º 80/98, de 24 de Novembro, passam a ter a seguinte redacção:\n\n«Artigo 3.º\n\n1 - ...\n\na) ...\n\nb) ...\n\nc) ...\n\nd) ...\n\ne) ...\n\nf) ...\n\ng) ...\n\nh) ...\n\ni) ...\n\nj) ...\n\nl) ...\n\nm) ...\n\nn) ...\n\no) ...\n\np) ...\n\nq) ...\n\nr) ...\n\ns) ...\n\nt) ...\n\nu) Um representante de cada uma das associações de mulheres com representatividade genérica;\n\nv) Um representante das associações de mulheres representadas no conselho consultivo da Comissão para a Igualdade e os Direitos das Mulheres, colectivamente consideradas;\n\nx) [Anterior alínea u).]\n\nz) [Anterior alínea v).]\n\naa) [Anterior alínea x).]\n\n2 - ...\n\n3 - ...\n\n4 - ...\n\n5 - ...\n\n6 - ...\n\nArtigo 4.º\n\n[...]\n\n1 - Dentro dos primeiros 15 dias após a sua posse, o presidente do Conselho Económico e Social dá início ao processo de designação dos membros das categorias referidas nas alíneas c) a aa) do n.º 1 do artigo anterior.\n\n2 - Nos casos das alíneas c), d), g), i), j), l), p), q), u) e v) do n.º 1 do artigo anterior o presidente do Conselho Económico e Social dirige-se, por carta, aos presidentes ou outros responsáveis dos órgãos referidos solicitando a indicação, no prazo de 30 dias, dos membros que integrarão o Conselho.\n\n3 - Do início do processo de designação dos membros referidos nas alíneas e), f), h), m), n), o), r), s), t), x) e z) do n.º 1 do artigo anterior deve ser dada publicidade, pelo presidente do Conselho, através de edital publicado em três jornais de grande circulação nacional, fixando um prazo de 30 dias dentro do qual devem candidatar-se, juntando elementos justificativos do seu grau de representatividade, todas as entidades que se julguem representativas das categorias em causa.\n\n4 - ...\n\n5 - ...\n\n6 - ...\n\n7 - ...»"
+  },
+  "1204129775": {
+   "fragment_id": "36203275",
+   "type": 11,
+   "heading": "Artigo 3.º",
+   "in_force_from": "2015-08-30",
+   "changed_by": [
+    "Revogado pelo/a Artigo 12.º do/a [Lei n.º 107/2015 - Diário da República n.º 165/2015, Série I de 2015-08-25](https://diariodarepublica.pt/dr/detalhe/lei/107-2015-70095693), em vigor a partir de 2015-08-30."
+   ],
+   "markdown": "###### Artigo 3.º\n\nÉ aditado à Lei n.º 10/97, de 12 de Maio, o artigo 5.º-A, com a seguinte redacção:\n\n«Artigo 5.º-A\n\nNorma remissiva\n\nÀs associações de mulheres são aplicáveis as regras do mecenato, nos termos definidos no Decreto-Lei n.º 74/99, de 16 de Março.»\n\n> Revogado pelo/a Artigo 12.º do/a [Lei n.º 107/2015 - Diário da República n.º 165/2015, Série I de 2015-08-25](https://diariodarepublica.pt/dr/detalhe/lei/107-2015-70095693), em vigor a partir de 2015-08-30."
+  },
+  "52056075": {
+   "fragment_id": "36203375",
+   "type": 11,
+   "heading": "Artigo 4.º",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 4.º\n\nA presente lei entra em vigor no dia seguinte ao da sua publicação.\n\nAprovada em 1 de Julho de 1999."
+  },
+  "52056175": {
+   "fragment_id": "36203475",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "O Presidente da Assembleia da República, António de Almeida Santos.\n\nPromulgada em 4 de Agosto de 1999.\n\nPublique-se.\n\nO Presidente da República, JORGE SAMPAIO.\n\nReferendada em 12 de Agosto de 1999.\n\nO Primeiro-Ministro, em exercício, Jaime José Matos da Gama."
+  }
+ },
+ "unavailable_dates": [
+  "1999-08-20"
+ ]
+}

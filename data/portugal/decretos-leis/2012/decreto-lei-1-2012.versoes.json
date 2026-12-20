@@ -1,0 +1,90 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:477146:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-962954914",
+ "dre_path": "/dr/detalhe/decreto-lei/1-2012-477146",
+ "source_lastmod": "2026-11-18",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1196423575",
+    "963498575",
+    "963498775",
+    "963498975",
+    "963499175",
+    "963499375",
+    "1196423775"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1196423575": {
+   "fragment_id": "963498275",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 12-A/2012 - Diário da República n.º 50/2012, 1º Suplemento, Série I de 2012-03-09](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/12-a-2012-565266), com efeitos a partir de 2012-01-12."
+   ],
+   "markdown": "O presente diploma procede à 5.ª alteração ao Decreto-Lei n.º 196/2003, de 23 de Agosto, que transpõe para a ordem jurídica nacional a Diretiva n.º 2000/53/CE, do Parlamento Europeu e do Conselho, de 18 de Setembro, relativa aos veículos em fim de vida e transpõe para a ordem jurídica interna a Directiva n.º 2011/37/UE, da Comissão, de 30 de Março de 2011, que altera o anexo ii da Directiva n.º 2000/53/CE, do Parlamento Europeu e do Conselho, de 18 de Setembro de 2000.\n\nPretende-se, assim, alterar o anexo i do Decreto-Lei n.º 196/2003, de 23 de Agosto, prorrogando-se o prazo de isenção da proibição imposta à utilização de materiais e componentes de veículos enumerados no referido anexo, que contenham chumbo, cádmio, mercúrio e crómio hexavalente.\n\nTendo em conta que a utilização dessas substâncias em materiais e componentes específicos continua a ser inevitável de um ponto de vista científico ou técnico, considera-se conveniente prorrogar o prazo das isenções inicialmente impostas até ser possível evitar a utilização das substâncias proibidas.\n\nRelativamente à utilização de peças sobressalentes comercializadas após 1 de Julho de 2003 e destinadas a utilização em veículos comercializados até 1 de Julho de 2003, o presente diploma vem permitir que a reparação destes veículos possa continuar a ser feita com recurso a peças sobressalentes iguais às originais, ainda que contenham metais pesados, sempre que tecnicamente seja impossível proceder à reparação dos veículos com peças sobressalentes diferentes das originais.\n\nAssim:\n\nNos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:\n\n> Retificado pelo/a [Declaração de Retificação n.º 12-A/2012 - Diário da República n.º 50/2012, 1º Suplemento, Série I de 2012-03-09](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/12-a-2012-565266), com efeitos a partir de 2012-01-12."
+  },
+  "963498575": {
+   "fragment_id": "963498475",
+   "type": 11,
+   "heading": "Artigo 1.º — Objecto",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 1.º — Objecto\n\n1 - O presente diploma procede à 5.ª alteração ao Decreto-Lei n.º 196/2003, de 23 de Agosto, alterado pelos Decretos-Lei n.º 178/2006, de 5 de Setembro, 64/2008, de 8 de Abril, 98/2010, de 11 de Agosto, 73/2011, de 17 de Junho, que transpõe para a ordem jurídica nacional a Directiva n.º 200/53/CE, do Parlamento Europeu e do Conselho, de 18 de Setembro, relativa aos veículos em fim de vida.\n\n2 - O presente diploma procede, ainda, à transposição da Directiva n.º 2011/37/UE da Comissão, de 30 de Março de 2011, que altera o anexo ii da Directiva n.º 2000/53/CE do Parlamento Europeu e do Conselho, relativa aos veículos em fim de vida."
+  },
+  "963498775": {
+   "fragment_id": "963498675",
+   "type": 11,
+   "heading": "Artigo 2.º — Alteração ao Decreto-Lei n.º 196/2003, de 23 de Agosto",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 2.º — Alteração ao Decreto-Lei n.º 196/2003, de 23 de Agosto\n\nO anexo i do Decreto-Lei n.º 196/2003, de 23 de Agosto, passa a ter a redacção constante do anexo do presente diploma, do qual faz parte integrante."
+  },
+  "963498975": {
+   "fragment_id": "963498875",
+   "type": 11,
+   "heading": "Artigo 3.º — Entrada em vigor",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 3.º — Entrada em vigor\n\nO presente decreto-lei entra em vigor no dia seguinte ao da sua publicação."
+  },
+  "963499175": {
+   "fragment_id": "963499075",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "Visto e aprovado em Conselho de Ministros de 2 de Dezembro de 2011. - Pedro Passos Coelho - Paulo de Sacadura Cabral Portas - Maria de Assunção Oliveira Cristas Machado da Graça.\n\nPromulgado em 27 de Dezembro de 2011.\n\nPublique-se.\n\nO Presidente da República, Aníbal Cavaco Silva.\n\nReferendado em 28 de Dezembro de 2011.\n\nO Primeiro-Ministro, Pedro Passos Coelho."
+  },
+  "963499375": {
+   "fragment_id": "963499275",
+   "type": 14,
+   "heading": "Anexo — (a que se refere o artigo 2.º)",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "## Anexo — (a que se refere o artigo 2.º)\n\n(ver documento original)"
+  },
+  "1196423775": {
+   "fragment_id": "1196425175",
+   "type": 14,
+   "heading": "Anexo I — Materiais e componentes isentos da aplicação do disposto no n.º 2 do artigo 6.º",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 12-A/2012 - Diário da República n.º 50/2012, 1º Suplemento, Série I de 2012-03-09](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/12-a-2012-565266), com efeitos a partir de 2012-01-12."
+   ],
+   "markdown": "## Anexo I — Materiais e componentes isentos da aplicação do disposto no n.º 2 do artigo 6.º\n\n(ver documento original)\n\n> Retificado pelo/a [Declaração de Retificação n.º 12-A/2012 - Diário da República n.º 50/2012, 1º Suplemento, Série I de 2012-03-09](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/12-a-2012-565266), com efeitos a partir de 2012-01-12."
+  }
+ },
+ "unavailable_dates": [
+  "2012-01-11"
+ ]
+}

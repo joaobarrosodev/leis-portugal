@@ -92,7 +92,8 @@
     "47604575",
     "47604675",
     "47604775"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -101,8 +102,10 @@
    "type": 15,
    "heading": "Diploma — Aprova o Regime da Responsabilidade Civil Extracontratual do Estado e Demais Entidades Públicas",
    "in_force_from": "2008-07-18",
-   "changed_by": [],
-   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:"
+   "changed_by": [
+    "Alterado pelo/a Artigo 3.º do/a [Lei n.º 31/2008 - Diário da República n.º 137/2008, Série I de 2008-07-17](https://diariodarepublica.pt/dr/detalhe/lei/31-2008-456813), em vigor a partir de 2008-07-18"
+   ],
+   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:\n\n> Alterado pelo/a Artigo 3.º do/a [Lei n.º 31/2008 - Diário da República n.º 137/2008, Série I de 2008-07-17](https://diariodarepublica.pt/dr/detalhe/lei/31-2008-456813), em vigor a partir de 2008-07-18"
   },
   "47601875": {
    "fragment_id": "35619975",

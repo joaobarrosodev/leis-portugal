@@ -76,7 +76,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/313/2003/p/cons/20190627/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-34495875
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-34495875
-  retrieved_at: '2026-10-22T11:45:45Z'
+  retrieved_at: '2026-12-20T10:27:42Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -87,7 +87,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:45:45Z'
+  generated_at: '2026-12-20T10:27:42Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-313-2003.versoes.json.
 reuse:
   status: permitted
@@ -138,7 +138,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:45:45Z'
+  checked_at: '2026-12-20T10:27:42Z'
   warnings: []
   errors: []
 ---
@@ -168,6 +168,10 @@ Foram ouvidos os órgãos de governo próprio das Regiões Autónomas, a Associa
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Revogado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 82/2019 - Diário da República n.º 121/2019, Série I de 2019-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2019-122728684), em vigor a partir de 2019-10-25
+
+> Alterado pelo/a [Lei n.º 49/2007 - Diário da República n.º 168/2007, Série I de 2007-08-31](https://diariodarepublica.pt/dr/detalhe/lei/49-2007-641156), em vigor a partir de 2007-09-05
 
 ###### Artigo 1.º — Âmbito
 

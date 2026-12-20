@@ -40,10 +40,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: portaria-159-2002.versoes.json
+  count: 1
+  source_lastmod: '2026-05-12'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/port/159/2002/02/22/p/dre/pt/html
@@ -56,20 +66,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/159-2002-280924
   metadata_url: https://data.dre.pt/eli/port/159/2002/02/22/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/159-2002-280924
-  consolidated_url: null
-  retrieved_at: '2026-10-23T14:39:32Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2002-1001264289
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2002-1001264289
+  retrieved_at: '2026-12-20T09:49:57Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-05-12T00:00:00Z'
 integrity:
-  source_sha256: 5519deeb428073ea98ef25a7891122f94bc132728464c59adb9c91435e3df299
+  source_sha256: 7548cba68d4d6d0156c82a84ed6a60997b9deec993aa1c5e8f3ebd7ca469b118
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T14:39:32Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:49:57Z'
+  notes: 1 versão(ões); histórico completo em portaria-159-2002.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -104,47 +115,77 @@ relationships:
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/declaracao-rectificacao/15-j-2002-459456
   date: '2002-03-30'
 article_structure:
-  article_count: 0
-  section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  article_count: 3
+  section_count: 2
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T14:39:32Z'
+  checked_at: '2026-12-20T09:49:57Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 159/2002
 
-de 22 de Fevereiro
-
-O [Decreto-Lei n.º 207/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-1999-310798), de 9 de Junho, veio criar a Unidade Local de Saúde de Matosinhos (ULS), estabelecimento público, com natureza empresarial, dotado de personalidade jurídica, autonomia administrativa, financeira e patrimonial, que integra o Hospital de Pedro Hispano e os Centros de Saúde de Leça da Palmeira, Matosinhos, São Mamede de Infesta e Senhora da Hora.
+O Decreto-Lei n.º 207/99, de 9 de Junho, veio criar a Unidade Local de Saúde de Matosinhos (ULS), estabelecimento público, com natureza empresarial, dotado de personalidade jurídica, autonomia administrativa, financeira e patrimonial, que integra o Hospital de Pedro Hispano e os Centros de Saúde de Leça da Palmeira, Matosinhos, São Mamede de Infesta e Senhora da Hora.
 
 Nos termos do artigo 40.º deste diploma, é criado na ULS um quadro de pessoal que deverá permitir a integração e o acesso dos funcionários pertencentes aos serviços supra-referenciados que não optem pelo regime do contrato individual de trabalho e o ingresso dos agentes que à data da entrada em vigor do mesmo diploma se encontrem vinculados às instituições integradas nesta Unidade Local de Saúde.
 
 Assim:
 
-Ao abrigo do disposto no n.º 2 do artigo 1.º do [Decreto-Lei n.º 59/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-1976-505986), de 23 de Janeiro, conjugado com os n.os 4, 5 e 7 do artigo 40.º do [Decreto-Lei n.º 207/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-1999-310798), de 9 de Junho:
+Ao abrigo do disposto no n.º 2 do artigo 1.º do Decreto-Lei n.º 59/76, de 23 de Janeiro, conjugado com os n.os 4, 5 e 7 do artigo 40.º do Decreto-Lei n.º 207/99, de 9 de Junho:
 
 Manda o Governo, pelos Ministros das Finanças, da Saúde e da Reforma do Estado e da Administração Pública, o seguinte:
 
-1.º É criado o quadro de pessoal da Unidade Local de Saúde de Matosinhos constante do mapa anexo à presente portaria, da qual faz parte integrante.
+###### 1.º
 
-2.º Os lugares de chefes de repartição e de secção constantes do mapa referido no número anterior correspondem às unidades orgânicas departamentalizadas de acordo com o indicado no mapa anexo à presente portaria.
+É criado o quadro de pessoal da Unidade Local de Saúde de Matosinhos constante do mapa anexo à presente portaria, da qual faz parte integrante.
 
-3.º Os lugares constantes do quadro de pessoal referido no n.º 1.º da presente portaria são a extinguir à medida que vagarem, da base para o topo, nos termos do n.º 7 do artigo 40.º do [Decreto-Lei n.º 207/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-1999-310798), de 9 de Junho.
+###### 2.º
+
+Os lugares de chefes de repartição e de secção constantes do mapa referido no número anterior correspondem às unidades orgânicas departamentalizadas de acordo com o indicado no mapa anexo à presente portaria.
+
+###### 3.º
+
+Os lugares constantes do quadro de pessoal referido no n.º 1.º da presente portaria são a extinguir à medida que vagarem, da base para o topo, nos termos do n.º 7 do artigo 40.º do Decreto-Lei n.º 207/99, de 9 de Junho.
 
 Em 21 de Janeiro de 2002.
 
 Pelo Ministro das Finanças, Rui Pedro da Conceição Coimbra Fernandes, Secretário de Estado do Orçamento. - Pelo Ministro da Saúde, Francisco Ventura Ramos, Secretário de Estado da Saúde. - Pelo Ministro da Reforma do Estado e da Administração Pública, Alexandre António Cantigas Rosa, Secretário de Estado da Administração Pública e da Modernização Administrativa.
 
-MAPA ANEXO
+(ver mapa no documento original)
 
-[[(ver mapa no documento original)](https://files.diariodarepublica.pt/1s/2002/02/045b00/14701474.pdf)](https://files.diariodarepublica.pt/1s/2002/02/045b00/14701474.pdf)
+Pessoal abrangido pelo n.º 2 do artigo 41.º do Decreto-Lei n.º 124/79, de 18 de Agosto
 
-Pessoal abrangido pelo n.º 2 do artigo 41.º do [Decreto-Lei n.º 124/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-1979-383206), de 18 de Agosto
+(ver mapa no documento original)
 
-[[(ver mapa no documento original)](https://files.diariodarepublica.pt/1s/2002/02/045b00/14701474.pdf)](https://files.diariodarepublica.pt/1s/2002/02/045b00/14701474.pdf)
+> Nota: [Ato , Declaração de Rectificação n.º 15-J/2002 - Diário da República n.º 75/2002, 2º Suplemento, Série I-B de 2002-03-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-j-2002-459456) O presente Mapa foi retificado, nos seguintes termos: No grupo de pessoal técnico, carreira de técnico de diagnóstico e terapêutica, área funcional de cardiopneumologia, onde se lê: «Técnico director. Técnico especialista de 1.ª classe.» deve ler-se: «Técnico especialista de 1.ª classe.»
+
+## ANEXO I — Unidades orgânicas
+
+Unidades orgânicas de natureza administrativa
+
+Repartição de Admissão de Doentes:
+
+Secção de Admissão de Doentes do Hospital de Pedro Hispano;
+
+Secção de Admissão de Doentes do Centro de Saúde de Leça da Palmeira;
+
+Secção de Admissão de Doentes do Centro de Saúde de Matosinhos;
+
+Secção de Admissão de Doentes do Centro de Saúde de São Mamede de Infesta;
+
+Secção de Admissão de Doentes do Centro de Saúde de Senhora da Hora.
+
+Repartição de Aprovisionamento:
+
+Secção de Gestão de Stocks;
+
+Secção de Aquisições e Armazéns;
+
+Secção de Pessoal e Expediente Geral;
+
+> pelo/a [Declaração de Rectificação n.º 15-J/2002 - Diário da República n.º 75/2002, 2º Suplemento, Série I-B de 2002-03-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-j-2002-459456), com efeitos a partir de 2002-02-27.

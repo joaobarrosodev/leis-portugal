@@ -353,10 +353,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:477146:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:498489:por
   label: null
   source: null
@@ -430,6 +426,10 @@ relationships:
   source: null
 - type: transposed_by
   target: pt:dre:224427488:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:477146:por
   label: null
   source: null
 - type: transposed_by

@@ -1,0 +1,43 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:1154234650:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/aviso-extrato/2026-1197331575",
+ "dre_path": "/dr/detalhe/aviso-extrato/19345-2026-1154234650",
+ "source_lastmod": "2026-11-23",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1197327275",
+    "1197331975"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1197327275": {
+   "fragment_id": "1197331675",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 998/2026/2 - Diário da República n.º 223/2026, Série II de 2026-11-17](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/998-2026-1195843334), com efeitos a partir de 2026-08-04."
+   ],
+   "markdown": "Alteração de posicionamento remuneratório por opção gestionária\n\nTendo em consideração que:\n\nEncontram-se reunidos os requisitos legais para se efetuarem alterações de posicionamento remuneratório por opção gestionária, ao abrigo dos artigos 156.º a 158.º da Lei Geral do Trabalho em Funções Públicas, aprovada em Anexo à Lei n.º 35/2014, de 20 de junho, com a redação dada pelo Decreto-Lei n.º 12/2024, de 10 de janeiro;\n\nPor meu despacho de 9 de junho de 2026, determino a alteração do posicionamento remuneratório por opção gestionária, com efeitos a 1 de janeiro de 2026, dos/as trabalhores/as elencados no presente despacho.\n\n| Nome | Categoria | Posição remuneratória (a 31/12/2025) | Posição remuneratória (a 01/01/2026) |\n| --- | --- | --- | --- |\n| Maria Lucinda Correia da Silva | TS | P1.ª N16 | P2.ª N21 |\n| Sandra Sofia Lourenço Lopes Dias | TS | P1.ª N16 | P2.ª N21 |\n| Mário João Lopes Moutinho Neto | TS | P1.ª N16 | P2.ª N21 |\n\nPara constar e devidos efeitos, se publica o presente aviso nos termos legais.\n\n> Retificado pelo/a [Declaração de Retificação n.º 998/2026/2 - Diário da República n.º 223/2026, Série II de 2026-11-17](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/998-2026-1195843334), com efeitos a partir de 2026-08-04."
+  },
+  "1197331975": {
+   "fragment_id": "1197331875",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "17 de julho de 2026. - O Vereador dos Recursos Humanos, Paulo Jorge Pereira Pinto."
+  }
+ },
+ "unavailable_dates": [
+  "2026-08-04"
+ ]
+}

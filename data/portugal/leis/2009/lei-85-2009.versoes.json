@@ -52,6 +52,26 @@
     "45294475",
     "45294875"
    ]
+  },
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "172401375",
+    "909467219",
+    "45293775",
+    "45293875",
+    "909467220",
+    "45294075",
+    "45294175",
+    "45294275",
+    "45294375",
+    "45294475",
+    "45294875"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
   }
  ],
  "fragments": {
@@ -60,8 +80,10 @@
    "type": 15,
    "heading": "Diploma — Estabelece o regime da escolaridade obrigatória para as crianças e jovens que se encontram em idade escolar e consagra a universalidade da educação pré-escolar para as crianças a partir dos 4 anos de idade.",
    "in_force_from": "2015-08-02",
-   "changed_by": [],
-   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:"
+   "changed_by": [
+    "Alterado pelo/a Artigo 1.º do/a [Lei n.º 65/2015 - Diário da República n.º 128/2015, Série I de 2015-07-03](https://diariodarepublica.pt/dr/detalhe/lei/65-2015-67664945), em vigor a partir de 2015-08-02"
+   ],
+   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:\n\n> Alterado pelo/a Artigo 1.º do/a [Lei n.º 65/2015 - Diário da República n.º 128/2015, Série I de 2015-07-03](https://diariodarepublica.pt/dr/detalhe/lei/65-2015-67664945), em vigor a partir de 2015-08-02"
   },
   "45293675": {
    "fragment_id": "35374675",
@@ -162,6 +184,28 @@
    "in_force_from": null,
    "changed_by": [],
    "markdown": "Aprovada em 10 de Julho de 2009.\n\nO Presidente da Assembleia da República, Jaime Gama.\n\nPromulgada em 18 de Agosto de 2009.\n\nPublique-se.\n\nO Presidente da República, Aníbal Cavaco Silva.\n\nReferendada em 20 de Agosto de 2009.\n\nO Primeiro-Ministro, José Sócrates Carvalho Pinto de Sousa."
+  },
+  "909467219": {
+   "fragment_id": "35374675",
+   "type": 11,
+   "heading": "Artigo 1.º — Objecto",
+   "in_force_from": null,
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Lei n.º 22/2025 - Diário da República n.º 44/2025, Série I de 2025-03-04](https://diariodarepublica.pt/dr/detalhe/lei/22-2025-909595543)",
+    "Alterado pelo/a Artigo 1.º do/a [Lei n.º 65/2015 - Diário da República n.º 128/2015, Série I de 2015-07-03](https://diariodarepublica.pt/dr/detalhe/lei/65-2015-67664945), em vigor a partir de 2015-08-02"
+   ],
+   "markdown": "###### Artigo 1.º — Objecto\n\n1 - A presente lei estabelece o regime da escolaridade obrigatória para as crianças e jovens que se encontram em idade escolar.\n\n2 - A presente lei consagra, ainda, a universalidade da educação pré-escolar para todas as crianças a partir do ano em que atinjam os 3 anos de idade.\n\n> Nota: [Artigo 2.º, Lei n.º 22/2025 - Diário da República n.º 44/2025, Série I de 2025-03-04](https://diariodarepublica.pt/dr/detalhe/lei/22-2025-909595543) A alteração ao presente artigo entra em vigor com a entrada em vigor do Orçamento do Estado subsequente à sua publicação.\n\n> Alterado pelo/a Artigo 2.º do/a [Lei n.º 22/2025 - Diário da República n.º 44/2025, Série I de 2025-03-04](https://diariodarepublica.pt/dr/detalhe/lei/22-2025-909595543)\n\n> Alterado pelo/a Artigo 1.º do/a [Lei n.º 65/2015 - Diário da República n.º 128/2015, Série I de 2015-07-03](https://diariodarepublica.pt/dr/detalhe/lei/65-2015-67664945), em vigor a partir de 2015-08-02"
+  },
+  "909467220": {
+   "fragment_id": "35374975",
+   "type": 11,
+   "heading": "Artigo 4.º — Educação pré-escolar",
+   "in_force_from": null,
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Lei n.º 22/2025 - Diário da República n.º 44/2025, Série I de 2025-03-04](https://diariodarepublica.pt/dr/detalhe/lei/22-2025-909595543)",
+    "Alterado pelo/a Artigo 1.º do/a [Lei n.º 65/2015 - Diário da República n.º 128/2015, Série I de 2015-07-03](https://diariodarepublica.pt/dr/detalhe/lei/65-2015-67664945), em vigor a partir de 2015-08-02"
+   ],
+   "markdown": "###### Artigo 4.º — Educação pré-escolar\n\n1 - A educação pré-escolar é universal para todas as crianças a partir do ano em que atinjam os 3 anos de idade.\n\n2 - A universalidade prevista no número anterior implica, para o Estado, o dever de garantir a existência de uma rede de educação pré-escolar que permita a inscrição de todas as crianças por ela abrangidas e o de assegurar que essa frequência se efectue em regime de gratuitidade da componente educativa.\n\n> Nota: [Artigo 2.º, Lei n.º 22/2025 - Diário da República n.º 44/2025, Série I de 2025-03-04](https://diariodarepublica.pt/dr/detalhe/lei/22-2025-909595543) A alteração ao presente artigo entra em vigor com a entrada em vigor do Orçamento do Estado subsequente à sua publicação.\n\n> Alterado pelo/a Artigo 2.º do/a [Lei n.º 22/2025 - Diário da República n.º 44/2025, Série I de 2025-03-04](https://diariodarepublica.pt/dr/detalhe/lei/22-2025-909595543)\n\n> Alterado pelo/a Artigo 1.º do/a [Lei n.º 65/2015 - Diário da República n.º 128/2015, Série I de 2015-07-03](https://diariodarepublica.pt/dr/detalhe/lei/65-2015-67664945), em vigor a partir de 2015-08-02"
   }
  }
 }

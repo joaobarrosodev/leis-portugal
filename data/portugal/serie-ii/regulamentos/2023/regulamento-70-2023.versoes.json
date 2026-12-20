@@ -1,0 +1,556 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:206269634:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/regulamento/2023-1169154275",
+ "dre_path": "/dr/detalhe/regulamento/70-2023-206269634",
+ "source_lastmod": "2026-09-15",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1169154475",
+    "1171522775",
+    "1171523175",
+    "1169166575",
+    "1169166775",
+    "1169166975",
+    "1169167175",
+    "1169167375",
+    "1169167575",
+    "1169167775",
+    "1169167975",
+    "1169168175",
+    "1169168375",
+    "1169168575",
+    "1169168775",
+    "1169168975",
+    "1169169175",
+    "1169169375",
+    "1169169575",
+    "1169169775",
+    "1169169975",
+    "1169170175",
+    "1169170375",
+    "1169170575",
+    "1169170775",
+    "1169170975",
+    "1169171175",
+    "1169171375",
+    "1169171575",
+    "1169171775",
+    "1169171975",
+    "1169172175",
+    "1171531075",
+    "1169172575",
+    "1169172775",
+    "1169172975",
+    "1169173175",
+    "1169173375",
+    "1169173575",
+    "1169173775",
+    "1169173975",
+    "1169174175",
+    "1169174375",
+    "1169174575",
+    "1169174775",
+    "1169174975",
+    "1169175175",
+    "1169175375",
+    "1169175575",
+    "1169175775",
+    "1169175975",
+    "1169176175",
+    "1169176375",
+    "1169176575",
+    "1169176775",
+    "1169176975",
+    "1169177175",
+    "1169177375",
+    "1169177575"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1169154475": {
+   "fragment_id": "1169154375",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "Luís Manuel Mendes Vaz, Presidente da Junta de Freguesia de Aranhas, torna público, para os efeitos previstos no artigo 139.º do Código do Procedimento Administrativo, que a Assembleia de Freguesia de Aranhas, reunida em sessão ordinária em 27 de dezembro de 2022, deliberou, por unanimidade, aprovar o Regulamento do Cemitério da Freguesia de Aranhas, sob proposta da Junta de Freguesia, conforme deliberação tomada em reunião de 15 de dezembro de 2022. Mais se torna público que o presente Regulamento foi objeto de apreciação pública, pelo período de 30 dias, em observância do disposto no artigo 101.º do Código do Procedimento Administrativo conforme resulta do Edital (extrato) n.º 970/2022, publicado no Diário da República, 2.ª série, n.º 199, de 14 de outubro de 2022."
+  },
+  "1171522775": {
+   "fragment_id": "1171522675",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "3 de janeiro de 2023. - O Presidente da Junta de Freguesia, Luís Manuel Mendes Vaz."
+  },
+  "1171523175": {
+   "fragment_id": "1171523075",
+   "type": 14,
+   "heading": "Regulamento do Cemitério da Freguesia de Aranhas",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "## Regulamento do Cemitério da Freguesia de Aranhas\n\nPreâmbulo\n\nA entidade responsável pela administração dos Cemitérios, pertença da Freguesia, é a Junta de Freguesia (artigo 2.º, alínea m) do DL n.º 411/98, de 30 de dezembro).\n\nDeve esta matéria ser objeto de Regulamento, cuja aprovação compete à Assembleia de Freguesia, sob proposta da Junta (artigos 9.º n.º 1, alínea f) e 16.º n.º 1 alínea h), do Anexo I, da Lei n.º 75/2013, de 12 de setembro).\n\nO Direito Mortuário encontra-se regulado de forma reduzida e algo dispersa. Assim, o DL n.º 411/98, de 30 de dezembro, na sua redação atual, consignou importantes alterações ao direito mortuário vigente.\n\nRegia, até então, o Decreto 48770, de 18 de dezembro do 1968, que ainda se encontra em vigor, em tudo o que não contrarie o diploma citado no parágrafo anterior.\n\nA respeito da construção e polícia de Cemitérios regem as normas, ainda vigentes, do Decreto n.º 44220, de 3 de março de 1962, que, sobre a matéria, podemos consultar.\n\nOutros preceitos dispersos são aplicáveis, contidos em diplomas que não regulam especialmente a matéria, mas que lhe fazem referência (como a atrás referida Lei das Autarquias Locais, entre outras).\n\nQuestão que se presta a alguns equívocos, designadamente entre os particulares, é a dos terrenos do Cemitério destinados a sepulturas perpétuas e jazigos, porque estes estão sujeitos ao regime de concessão (conforme o artigo 16.º, n.º 1, alínea gg), do Anexo I, da Lei n.º 75/2013, de 12 de setembro) e não ao direito de propriedade pelos particulares. Os referidos terrenos continuam sempre no domínio da Junta de Freguesia que os concede para as respetivas finalidades.\n\nDesta forma, não é possível que esses terrenos sejam objeto de contrato de compra e venda; não lhes é atribuído artigo matricial, não se inscrevem nas Finanças nem se registam nas Conservatórias do Registo Predial.\n\nConsiderando a normal atividade e finalidade do Cemitério, à luz do respetivo enquadramento jurídico, é elaborado o presente Regulamento."
+  },
+  "1169166575": {
+   "fragment_id": "1169166475",
+   "type": 1,
+   "heading": "Capítulo I — Organização e Funcionamento dos Serviços",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo I — Organização e Funcionamento dos Serviços"
+  },
+  "1169166775": {
+   "fragment_id": "1169166675",
+   "type": 11,
+   "heading": "Artigo 1.º — Âmbito",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 1.º — Âmbito\n\n1 - O Cemitério da Freguesia de Aranhas destina-se à inumação de cadáveres de indivíduos falecidos na área desta Freguesia.\n\n2 - Podem ainda ser aqui inumados:\n\na) Os cadáveres de indivíduos falecidos noutras Freguesias do Concelho quando, por motivo de insuficiência de espaço, não seja possível inumá-los nos respetivos Cemitérios de Freguesia ou estes sejam inexistentes;\n\nb) Os cadáveres de indivíduos falecidos fora da área da Freguesia que se destinem a jazigos ou sepulturas perpétuas;\n\nc) Os cadáveres de indivíduos não abrangidos nas alíneas anteriores, mediante autorização do Presidente da Junta de Freguesia, concedida em face de circunstâncias que se reputem ponderosas."
+  },
+  "1169166975": {
+   "fragment_id": "1169166875",
+   "type": 11,
+   "heading": "Artigo 2.º — Horário de Funcionamento",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 2.º — Horário de Funcionamento\n\nO Cemitério funciona todos os dias das 09:00 às 17:00 horas (Horário de Inverno) e das 09:00 às 19:00 horas (Horário de Verão)."
+  },
+  "1169167175": {
+   "fragment_id": "1169167075",
+   "type": 11,
+   "heading": "Artigo 3.º — Receção e Inumação de Cadáveres",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 3.º — Receção e Inumação de Cadáveres\n\n1 - Considera-se inumação a colocação de cadáver em sepultura ou jazigo.\n\n2 - A receção e inumação de cadáveres está a cargo do coveiro de serviço.\n\n3 - Compete ainda ao coveiro cumprir e fazer cumprir as disposições do presente Regulamento e Leis gerais, bem como as deliberações da Junta de Freguesia."
+  },
+  "1169167375": {
+   "fragment_id": "1169167275",
+   "type": 11,
+   "heading": "Artigo 4.º — Procedimento",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 4.º — Procedimento\n\n1 - A pessoa ou entidade encarregada do funeral deve exibir o assento ou boletim de óbito que será arquivado na secretaria da Junta.\n\n2 - A inumação deve ser requerida à Junta de Freguesia em modelo próprio que consta da Lei e do Anexo I deste Regulamento, dele fazendo parte integrante.\n\n3 - São devidas taxas pelas inumações e outras prestações de serviços relativos ao Cemitério, bem como pela concessão de terrenos para jazigos e sepulturas, as quais constarão de Tabela aprovada."
+  },
+  "1169167575": {
+   "fragment_id": "1169167475",
+   "type": 11,
+   "heading": "Artigo 5.º — Serviço de Registo e Expediente",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 5.º — Serviço de Registo e Expediente\n\nOs serviços de registo e expediente geral funcionam no Edifício Sede da Junta de Freguesia, que dispõe de livros de registo de inumações, exumações, transladações e quaisquer outros atos considerados necessários ao bom funcionamento dos serviços."
+  },
+  "1169167775": {
+   "fragment_id": "1169167675",
+   "type": 1,
+   "heading": "Capítulo II — Das Inumações",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo II — Das Inumações"
+  },
+  "1169167975": {
+   "fragment_id": "1169167875",
+   "type": 11,
+   "heading": "Artigo 6.º — Inumação no Cemitério",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 6.º — Inumação no Cemitério\n\n1 - A inumação não pode ter lugar fora do Cemitério público, devendo ser efetuada em sepultura ou jazigo.\n\n2 - Podem, excecionalmente, ser permitidas inumações fora do local designado no número anterior, nos termos legalmente consagrados."
+  },
+  "1169168175": {
+   "fragment_id": "1169168075",
+   "type": 11,
+   "heading": "Artigo 7.º — Locais de Inumação",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 7.º — Locais de Inumação\n\n1 - As inumações serão efetuadas em sepulturas ou jazigos.\n\n2 - Os jazigos podem ser de três espécies:\n\na) Subterrâneos - aproveitando apenas o solo;\n\nb) De capela - constituídos somente por edificação acima do solo;\n\nc) Mistos - dos dois tipos anteriores, conjuntamente.\n\n3 - As sepulturas classificam-se em temporárias e perpétuas:\n\na) Consideram-se temporárias as sepulturas para inumação por três anos (período legal), findos os quais poderá proceder-se à exumação;\n\nb) Definem-se como perpétuas aquelas cuja utilização foi exclusiva e perpetuamente concedida pela Junta de Freguesia, a requerimento dos interessados.\n\n4 - É proibido, nas sepulturas temporárias, o enterramento em caixões de zinco e de madeiras muito densas, dificilmente deterioráveis ou nas quais tenham sido aplicados tintas ou vernizes que demorem a sua destruição.\n\n5 - Nos jazigos só é permitido inumar cadáveres encerrados em caixões de zinco a cuja folha, empregue no seu fabrico, tenha a espessura mínima de 0,4 mm."
+  },
+  "1169168375": {
+   "fragment_id": "1169168275",
+   "type": 11,
+   "heading": "Artigo 8.º — Prazo de Inumação",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 8.º — Prazo de Inumação\n\n1 - Nenhum cadáver pode ser inumado em sepultura ou encerrado em caixão de zinco, antes de decorridas vinte e quatro horas sobre o óbito e sem que, previamente, se tenha lavrado o respetivo assento ou boletim de óbito, referidos no artigo 4.º\n\n2 - Excecionalmente, a inumação ou encerramento poderão ocorrer antes de decorrido o prazo referido no número anterior, quando ordenada pela autoridade de saúde nos termos da Lei."
+  },
+  "1169168575": {
+   "fragment_id": "1169168475",
+   "type": 11,
+   "heading": "Artigo 9.º — Procedimento",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 9.º — Procedimento\n\n1 - Recebidos os documentos e pagas as taxas (referidas no artigo 4.º), é emitida guia pelos serviços de Secretaria da Junta de Freguesia (em modelo por esta aprovado), que deverá ser exibida ao Coveiro, procedendo-se então à inumação.\n\n2 - Os elementos constantes da guia referida no número anterior serão registados no livro de inumações, mencionando o seu número de ordem, bem como a data de entrada do cadáver no Cemitério e o local da inumação."
+  },
+  "1169168775": {
+   "fragment_id": "1169168675",
+   "type": 11,
+   "heading": "Artigo 10.º — Taxas",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 10.º — Taxas\n\nPelo serviço de inumação é devida a respetiva taxa, constante da Tabela em vigor, emitindo-se o competente recibo em conformidade com o disposto no artigo 5.º"
+  },
+  "1169168975": {
+   "fragment_id": "1169168875",
+   "type": 1,
+   "heading": "Capítulo III — Das Exumações",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo III — Das Exumações"
+  },
+  "1169169175": {
+   "fragment_id": "1169169075",
+   "type": 11,
+   "heading": "Artigo 11.º — Noção",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 11.º — Noção\n\n1 - Entende-se por exumação, a abertura de sepultura ou caixão de metal onde se encontra inumado o cadáver.\n\n2 - Após a inumação é proibido abrir qualquer sepultura antes de decorridos três anos, salvo em cumprimento de mandado da autoridade judiciária."
+  },
+  "1169169375": {
+   "fragment_id": "1169169275",
+   "type": 11,
+   "heading": "Artigo 12.º — Procedimento",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 12.º — Procedimento\n\n1 - Passados três anos sobre a data da inumação, poderá proceder-se à exumação.\n\n2 - Logo que seja decidida uma exumação relativa a sepultura temporária, a Junta fará publicar avisos convidando os interessados a acordarem com os serviços do Cemitério, no prazo estabelecido, quanto à data em que aquela terá lugar e sobre o destino a dar às ossadas.\n\n3 - Decorrido esse prazo, sem que os interessados promovam qualquer diligência, será feita a exumação, considerando-se abandonadas as ossadas existentes, que serão enterradas no próprio coval a maior profundidade."
+  },
+  "1169169575": {
+   "fragment_id": "1169169475",
+   "type": 11,
+   "heading": "Artigo 13.º — Nova Exumação",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 13.º — Nova Exumação\n\nSe, no momento da exumação, não estiverem terminados os fenómenos de destruição da matéria orgânica, recobre-se de novo o cadáver, mantendo-se inumado por períodos sucessivos de dois anos até à mineralização do esqueleto."
+  },
+  "1169169775": {
+   "fragment_id": "1169169675",
+   "type": 1,
+   "heading": "Capítulo IV — Das Trasladações",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo IV — Das Trasladações"
+  },
+  "1169169975": {
+   "fragment_id": "1169169875",
+   "type": 11,
+   "heading": "Artigo 14.º — Noção",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 14.º — Noção\n\n1 - Entende-se por trasladação o transporte de cadáver inumado em jazigo ou de ossadas para local diferente daquele em que se encontram, a fim de serem, de novo, inumados, cremados ou colocados em ossário.\n\n2 - Antes de decorridos três anos sobre a data da inumação, só serão permitidas trasladações de restos mortais já inumados quando estes se encontrem em caixões de metal devidamente resguardados."
+  },
+  "1169170175": {
+   "fragment_id": "1169170075",
+   "type": 11,
+   "heading": "Artigo 15.º — Processo",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 15.º — Processo\n\n1 - A trasladação de cadáver é efetuada em caixão de zinco, devendo a folha empregue no seu fabrico ter a espessura mínima de 0,4 mm.\n\n2 - Pode também ser efetuada a trasladação de cadáver ou ossadas que tenham sido inumados em caixão de chumbo, ao tempo em que estes eram permitidos.\n\n3 - A trasladação de ossadas é efetuada em caixa de zinco com a espessura mínima de 0,4 mm ou de madeira."
+  },
+  "1169170375": {
+   "fragment_id": "1169170275",
+   "type": 11,
+   "heading": "Artigo 16.º — Requerimento",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 16.º — Requerimento\n\n1 - A trasladação, dentro do Cemitério de Aranhas, deve ser requerida pelo interessado à Junta de Freguesia, em modelo legal próprio, que consta do Anexo II deste Regulamento.\n\n2 - A trasladação, para Cemitério diferente, deve ser requerida pelo interessado à Junta de Freguesia, em modelo previsto no Decreto-Lei n.º 411/98, de 30 de dezembro.\n\n3 - A autorização será concedida mediante guia (modelo aprovado pela Junta) de condução do cadáver a trasladar, que será exibida ao coveiro, o qual realizará o respetivo trabalho."
+  },
+  "1169170575": {
+   "fragment_id": "1169170475",
+   "type": 11,
+   "heading": "Artigo 17.º — Averbamento",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 17.º — Averbamento\n\n1 - No livro de registo respetivo far-se-ão os averbamentos correspondentes às trasladações efetuadas.\n\n2 - Pelo serviço de trasladação é devida a respetiva taxa, constante da Tabela em vigor."
+  },
+  "1169170775": {
+   "fragment_id": "1169170675",
+   "type": 1,
+   "heading": "Capítulo V — Da Concessão de Terrenos",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo V — Da Concessão de Terrenos"
+  },
+  "1169170975": {
+   "fragment_id": "1169170875",
+   "type": 11,
+   "heading": "Artigo 18.º — Requerimento",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 18.º — Requerimento\n\n1 - A requerimento dos interessados, poderá a Junta de Freguesia fazer concessão de terrenos no Cemitério, para sepulturas e jazigos (também já erigidos).\n\n2 - No caso de os interessados não serem familiares diretos em 1.º grau dos inumados, serão publicados nos lugares de estilo da freguesia editais pelo período de 30 dias para que os familiares diretos em 1.º grau requeiram a concessão se assim o entenderem.\n\n3 - Se no período referido no número anterior os familiares diretos em 1.º grau requererem a concessão, o requerimento inicial será diferido.\n\n4 - Decorrido o período referido no número anterior sem que os familiares diretos em 1.º grau requeiram a concessão é dado seguimento ao requerimento inicial.\n\n5 - Deliberada a concessão, a Junta notificará os interessados para efetuarem o pagamento da taxa de concessão, de acordo com a Tabela em vigor, no prazo de 8 dias.\n\n6 - Decorrido o prazo referido no número anterior sem que tenha sido efetuado o pagamento, a concessão torna-se sem efeito."
+  },
+  "1169171175": {
+   "fragment_id": "1169171075",
+   "type": 11,
+   "heading": "Artigo 19.º — Escolha e Demarcação",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 19.º — Escolha e Demarcação\n\n1 - Deliberada a concessão, a Junta notificará os interessados para comparecerem no Cemitério, a fim de se proceder à escolha e demarcação do terreno, sob pena, na falta de comparência, de caducidade da deliberação tomada.\n\n2 - O prazo para pagamento da taxa de concessão, de acordo com a Tabela em vigor, é de 8 dias a partir da atribuição referida no número anterior.\n\n3 - A título excecional, será permitida a inumação antes de requerida a concessão, desde que os interessados depositem antecipadamente, na Secretaria da Junta, a importância correspondente à taxa de concessão, devendo, nesse caso, apresentar-se o requerimento dentro dos oito dias seguintes à referida inumação.\n\n4 - O não cumprimento dos prazos fixados neste artigo implica a perda das importâncias pagas ou depositadas, bem como a caducidade dos atos a que alude o n.º 1, ficando a inumação, antecipadamente perpétua, sujeita ao regime das sepulturas temporárias."
+  },
+  "1169171375": {
+   "fragment_id": "1169171275",
+   "type": 11,
+   "heading": "Artigo 20.º — Alvará",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 20.º — Alvará\n\n1 - A concessão de terrenos para sepulturas perpétuas, jazigos e ossários será titulada por alvará do Presidente da Junta, a emitir dentro dos 30 dias seguintes ao cumprimento das formalidades descritas no artigo anterior.\n\n2 - Do alvará constarão os elementos de identificação do concessionário e a sua morada, referências do jazigo, sepultura ou ossada respetivos, nele devendo mencionar-se, por averbamento, todas as entradas e saídas de restos mortais, bem como as alterações de concessionário quando ocorra.\n\n3 - A cada concessão corresponde um título ou alvará.\n\n4 - Extraviado ou inutilizado o título ou alvará, poderá a Junta passar uma 2.ª via, desde que requerida pelo concessionário.\n\n5 - A haver mais de um concessionário, deverá o requerimento ser assinado por todos e, no caso de algum ou alguns serem já falecidos, tal deverá ser comprovado."
+  },
+  "1169171575": {
+   "fragment_id": "1169171475",
+   "type": 11,
+   "heading": "Artigo 21.º — Construção",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 21.º — Construção\n\n1 - A construção de jazigos particulares e o revestimento das sepulturas perpétuas devem concluir-se no prazo de 24 e 12 meses, respetivamente, contados da passagem do alvará de construção.\n\n2 - Poderá o Presidente da Junta prorrogar estes prazos em casos devidamente fundamentados.\n\n3 - A inobservância do prazo fará caducar a concessão, com perda das importâncias pagas, revertendo para a Junta todos os materiais encontrados no local da obra."
+  },
+  "1169171775": {
+   "fragment_id": "1169171675",
+   "type": 11,
+   "heading": "Artigo 22.º — Autorização dos Atos",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 22.º — Autorização dos Atos\n\n1 - As inumações, exumações e transladações a efetuar em jazigos ou sepulturas perpétuas dependem de autorização do concessionário ou de quem o represente.\n\n2 - Sendo vários os concessionários, a autorização pode ser dada por aquele que estiver na posse do título.\n\n3 - Os restos mortais do concessionário serão inumados, independentemente de autorização.\n\n4 - Sempre que o concessionário não declare, por escrito, que a inumação tem carácter temporário, ter-se-á a mesma como perpétua."
+  },
+  "1169171975": {
+   "fragment_id": "1169171875",
+   "type": 11,
+   "heading": "Artigo 23.º — Trasladação pelo Concessionário",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 23.º — Trasladação pelo Concessionário\n\n1 - O concessionário de jazigo particular pode promover a transladação dos restos mortais aí depositados a título temporário, após publicação de avisos, em que aqueles sejam devidamente identificados, bem como o dia e a hora a que terá lugar a referida trasladação.\n\n2 - Será dado conhecimento da promoção da trasladação à Junta de Freguesia.\n\n3 - A trasladação só poderá efetuar-se para outro jazigo ou ossário.\n\n4 - Os restos mortais, depositados a título perpétuo, não podem ser trasladados por simples vontade do concessionário."
+  },
+  "1169172175": {
+   "fragment_id": "1169172075",
+   "type": 11,
+   "heading": "Artigo 24.º — Trasladação de Jazigo",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 24.º — Trasladação de Jazigo\n\n1 - O concessionário de jazigo que, a pedido do interessado legítimo, não faculte a respetiva abertura para efeitos de trasladação de restos mortais no mesmo inumados, será notificado a fazê-lo em dia e hora certos, sob pena dos serviços promoverem a abertura do jazigo.\n\n2 - Neste último caso, será lavrado auto da ocorrência, assinado por quem presida ao ato e por duas testemunhas.\n\n3 - O concessionário não pode receber quaisquer importâncias pelo depósito de corpos ou ossadas no seu jazigo."
+  },
+  "1171531075": {
+   "fragment_id": "1169172275",
+   "type": 1,
+   "heading": "Capítulo VI — Das Construções Funerárias",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 110/2023 - Diário da República n.º 29/2023, Série II de 2023-02-09](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/110-2023-207226910), com efeitos a partir de 2023-01-19."
+   ],
+   "markdown": "### Capítulo VI — Das Construções Funerárias\n\n> Retificado pelo/a [Declaração de Retificação n.º 110/2023 - Diário da República n.º 29/2023, Série II de 2023-02-09](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/110-2023-207226910), com efeitos a partir de 2023-01-19."
+  },
+  "1169172575": {
+   "fragment_id": "1169172475",
+   "type": 8,
+   "heading": "Secção I — Das Obras",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "#### Secção I — Das Obras"
+  },
+  "1169172775": {
+   "fragment_id": "1169172675",
+   "type": 11,
+   "heading": "Artigo 25.º — Licenças",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 25.º — Licenças\n\n1 - O pedido de licença para construção, reconstrução ou modificação de jazigos ou para revestimento de sepulturas perpétuas deverá ser formulado pelo concessionário em requerimento instruído com o projeto da obra, elaborado por técnico inscrito na Câmara Municipal.\n\n2 - É dispensada a intervenção de técnico para pequenas alterações que não afetem a estrutura da obra inicial."
+  },
+  "1169172975": {
+   "fragment_id": "1169172875",
+   "type": 11,
+   "heading": "Artigo 26.º — Projeto",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 26.º — Projeto\n\n1 - Do projeto referido no artigo anterior devem constar os seguintes elementos:\n\na) Desenhos devidamente cotados, à escala mínima de 1:20;\n\nb) Memória descritiva da obra, em que se especifiquem as características das fundações, natureza dos materiais a empregar, aparelhos, cor e demais elementos.\n\n2 - Na elaboração e apreciação dos projetos deverá atender-se à sobriedade própria das construções funerárias, exigida pelo fim a que se destinam.\n\n3 - Os projetos serão enviados à Junta de Freguesia."
+  },
+  "1169173175": {
+   "fragment_id": "1169173075",
+   "type": 11,
+   "heading": "Artigo 27.º — Sepulturas",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 27.º — Sepulturas\n\n1 - As sepulturas terão, em planta, a forma retangular, obedecendo às seguintes dimensões mínimas:\n\n1.1 - Para adultos:\n\na) Comprimento - 2 m;\n\nb) Largura - 0,65 m;\n\nc) Profundidade - 1,15 m.\n\n1.2 - Para crianças:\n\na) Comprimento - 1 m;\n\nb) Largura - 0,55 m;\n\nc) Profundidade - 1 m.\n\n2 - As sepulturas, devidamente numeradas, agrupam-se em talhões, havendo secções para inumação de crianças, separadas dos locais que se destinam aos adultos.\n\n3 - Procurar-se-á o melhor aproveitamento do terreno não podendo, porém, os intervalos entre as sepulturas e entre estas e os lados dos talhões, ser inferiores a 0,40 m, e mantendo-se para cada sepultura acesso com o mínimo de 0,60 m de largura."
+  },
+  "1169173375": {
+   "fragment_id": "1169173275",
+   "type": 11,
+   "heading": "Artigo 28.º — Revestimento de Sepulturas",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 28.º — Revestimento de Sepulturas\n\n1 - As sepulturas perpétuas deverão ser revestidas em alvenaria de bloco, tijolo ou pedra, com a espessura máxima de 0,10 m.\n\n2 - Para colocação sobre as sepulturas de lousas, de tipo aprovado pela Junta, dispensa-se a apresentação de projeto."
+  },
+  "1169173575": {
+   "fragment_id": "1169173475",
+   "type": 11,
+   "heading": "Artigo 29.º — Jazigos",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 29.º — Jazigos\n\n1 - Os jazigos serão compartimentados em células com as seguintes dimensões mínimas:\n\na) Comprimento - 2 m;\n\nb) Largura - 0,75 m;\n\nc) Altura - 0,55 m.\n\n2 - Nos jazigos não haverá mais de cinco células sobrepostas, acima do nível do terreno, podendo também dispor de subterrâneos.\n\n3 - Na parte subterrânea dos jazigos exigir-se-ão condições especiais de construção, tendentes e proporcionar arejamento adequado, fácil acesso e boa iluminação, bem como a impedir as infiltrações de água.\n\n4 - Os jazigos de capela não poderão ter dimensões inferiores a 1,50 m de frente e 2,30 m de fundo."
+  },
+  "1169173775": {
+   "fragment_id": "1169173675",
+   "type": 11,
+   "heading": "Artigo 30.º — Caixões Deteriorados",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 30.º — Caixões Deteriorados\n\n1 - Quando um caixão, depositado em jazigo, apresente rutura ou qualquer outra deterioração, serão os interessados avisados, a fim de o mandarem reparar, marcando-se prazo julgado conveniente.\n\n2 - Em caso de urgência, ou quando não se efetue a reparação prevista no número anterior, a Junta ordená-la-á, correndo as despesas por conta dos interessados.\n\n3 - Quando não possa reparar-se convenientemente o caixão deteriorado, encerrar-se-á noutro caixão de zinco ou será removido para sepultura, à escolha dos interessados ou por decisão do Presidente da Junta de Freguesia, tendo esta lugar em casos de manifesta urgência ou sempre que aqueles não se pronunciem dentro do prazo que lhes for fixado para optarem por uma das referidas soluções"
+  },
+  "1169173975": {
+   "fragment_id": "1169173875",
+   "type": 11,
+   "heading": "Artigo 31.º — Manutenção",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 31.º — Manutenção\n\n1 - Nos jazigos devem efetuar-se obras de conservação periódicas ou sempre que as circunstâncias o imponham.\n\n2 - O mesmo princípio deve aplicar-se, com as devidas adaptações, às sepulturas perpétuas.\n\n3 - Os concessionários serão avisados da necessidade das obras, marcando-se prazo para a execução destas, que poderá ser prorrogado pela Junta face a circunstâncias atendíveis e comprovadas.\n\n4 - Em caso de urgência ou quando não se respeite o prazo concedido, a Junta pode ordenar diretamente as obras, a expensas dos interessados. Sendo vários os concessionários, considera-se cada um deles, solidariamente, responsável pela totalidade das despesas."
+  },
+  "1169174175": {
+   "fragment_id": "1169174075",
+   "type": 11,
+   "heading": "Artigo 32.º — Trabalhos no Cemitério",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 32.º — Trabalhos no Cemitério\n\nA realização por particulares, ou a seu cargo, de quaisquer trabalhos no Cemitério fica sujeita a prévia autorização da Junta e à orientação e fiscalização dos respetivos serviços."
+  },
+  "1169174375": {
+   "fragment_id": "1169174275",
+   "type": 8,
+   "heading": "Secção II — Dos Sinais Funerários e do Embelezamento de Jazigos e Sepulturas",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "#### Secção II — Dos Sinais Funerários e do Embelezamento de Jazigos e Sepulturas"
+  },
+  "1169174575": {
+   "fragment_id": "1169174475",
+   "type": 11,
+   "heading": "Artigo 33.º — Noção",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 33.º — Noção\n\n1 - Nas sepulturas e jazigos permite-se a colocação de cruzes e caixas para coroas ou flores, assim como a inscrição de epitáfios e outros sinais funerários de acordo com os usos e costumes.\n\n2 - Não serão consentidos epitáfios que exaltem ideias políticas ou religiosas que possam ferir a suscetibilidade pública ou possam considerar-se desrespeitosos e despropositados.\n\n3 - A avaliação destes conceitos compete à Junta de Freguesia.\n\n4 - É permitido embelezar as construções funerárias através de revestimento adequado, ajardinamento, bordaduras, vasos para plantas ou por qualquer outra forma que não afete a dignidade própria do local."
+  },
+  "1169174775": {
+   "fragment_id": "1169174675",
+   "type": 1,
+   "heading": "Capítulo VII — Das Sepulturas e Jazigos Abandonados",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo VII — Das Sepulturas e Jazigos Abandonados"
+  },
+  "1169174975": {
+   "fragment_id": "1169174875",
+   "type": 11,
+   "heading": "Artigo 34.º — Concessionários Desconhecidos",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 34.º — Concessionários Desconhecidos\n\n1 - Consideram-se abandonados, podendo declarar-se prescritos a favor da Freguesia, os jazigos ou sepulturas perpétuas, cujos concessionários não sejam conhecidos ou residam em parte incerta e não exerçam os seus direitos por período superior a dez anos, nem se apresentem a reivindicá-lo dentro do prazo de sessenta dias, depois de citados por meio de editais afixados nos locais habituais e publicados em dois dos jornais mais lidos no Concelho.\n\n2 - O prazo referido no número anterior, conta-se a partir da última inumação ou da realização mais recente de obras de conservação ou beneficiação, sem prejuízo de quaisquer outros atos dos concessionários ou de situações suscetíveis de interromper a prescrição, nos termos da lei civil.\n\n3 - Simultaneamente, colocar-se-á no jazigo ou sepultura placa indicativa do abandono."
+  },
+  "1169175175": {
+   "fragment_id": "1169175075",
+   "type": 11,
+   "heading": "Artigo 35.º — Desinteresse dos Concessionários",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 35.º — Desinteresse dos Concessionários\n\n1 - Consideram-se ainda abandonados, podendo declarar-se prescritos a favor da Freguesia, os jazigos e sepulturas perpétuas cujos concessionários, após notificação judicial, mantenham desinteresse na sua conservação e manutenção de forma inequívoca e duradoura.\n\n2 - O artigo anterior aplicar-se-á, com as necessárias adaptações, aos casos de desinteresse dos concessionários."
+  },
+  "1169175375": {
+   "fragment_id": "1169175275",
+   "type": 11,
+   "heading": "Artigo 36.º — Declaração de Prescrição",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 36.º — Declaração de Prescrição\n\n1 - Decorrido o prazo de sessenta dias previsto no artigo 34.º ou após a notificação judicial do artigo 35.º, sem que os respetivos concessionários se apresentem a reivindicar os seus direitos, será o processo instruído com todos os elementos comprovativos dos factos constitutivos do abandono e do cumprimento das formalidades exigidas, presente à reunião da Junta de Freguesia para ser declarada a prescrição a favor da Freguesia.\n\n2 - Feita a declaração de prescrição, ser-lhe-á dada publicidade nos termos do artigo 34.º, n.º 1."
+  },
+  "1169175575": {
+   "fragment_id": "1169175475",
+   "type": 11,
+   "heading": "Artigo 37.º — Destino dos Restos Mortais",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 37.º — Destino dos Restos Mortais\n\nOs restos mortais existentes em jazigo ou sepultura perpétua declarados prescritos, quando deles sejam retirados, depositar-se-ão com caráter de perpetuidade, em local reservado pela Junta para o efeito, caso não sejam reclamados no prazo de trinta dias sobre a data de declaração de abandono."
+  },
+  "1169175775": {
+   "fragment_id": "1169175675",
+   "type": 1,
+   "heading": "Capítulo VIII — Disposições finais",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "### Capítulo VIII — Disposições finais"
+  },
+  "1169175975": {
+   "fragment_id": "1169175875",
+   "type": 11,
+   "heading": "Artigo 38.º — Proibições no Recinto do Cemitério",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 38.º — Proibições no Recinto do Cemitério\n\nNo recinto do Cemitério é proibido:\n\na) Proferir palavras ou praticar atos ofensivos da memória dos mortos ou do respeito devido ao local;\n\nb) Entrar acompanhado de quaisquer animais, com exceção dos indivíduos de deficiência acompanhados de cães de assistência;\n\nc) Transitar fora dos arruamentos ou das vias de acesso às sepulturas;\n\nd) Colher flores ou danificar plantas ou árvores;\n\ne) Plantar árvores de fruto ou quaisquer plantas de uso alimentar;\n\nf) Danificar jazigos, sepulturas, sinais funerários e quaisquer outros objetos;\n\ng) Realizar manifestações de caráter político;\n\nh) A permanência de crianças, salvo quando acompanhadas."
+  },
+  "1169176175": {
+   "fragment_id": "1169176075",
+   "type": 11,
+   "heading": "Artigo 39.º — Incineração de Urnas",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 39.º — Incineração de Urnas\n\nNão podem sair do Cemitério, aí devendo ser incinerados, os caixões ou urnas que tenham contido corpos ou ossadas."
+  },
+  "1169176375": {
+   "fragment_id": "1169176275",
+   "type": 11,
+   "heading": "Artigo 40.º — Realização de Cerimónias",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 40.º — Realização de Cerimónias\n\n1 - Dentro do espaço do Cemitério, carecem de autorização da Junta de Freguesia e podem ser sujeitas a pagamento de taxa:\n\na) A entrada de força armada;\n\nb) Banda ou qualquer agrupamento musical;\n\nc) Missas campais ou outras cerimónias similares;\n\nd) Reportagens sobre a atividade cemiterial.\n\n2 - O pedido de autorização deve ser feito com, pelo menos, vinte e quatro horas de antecedência, salvo motivos ponderosos."
+  },
+  "1169176575": {
+   "fragment_id": "1169176475",
+   "type": 11,
+   "heading": "Artigo 41.º — Taxas",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 41.º — Taxas\n\nAs taxas devidas pela prestação de serviços relativos ao Cemitério ou pela concessão de terrenos para jazigos ou sepulturas, constarão de tabela aprovada pela Assembleia de Freguesia, sob proposta da Junta."
+  },
+  "1169176775": {
+   "fragment_id": "1169176675",
+   "type": 11,
+   "heading": "Artigo 42.º — Sanções",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 42.º — Sanções\n\n1 - A violação das disposições deste Regulamento constitui contraordenação sancionada com coima.\n\n2 - A infração da alínea f), do artigo 38.º será punida, para além de indemnização pelos danos provocados, com coima de 250,00 (euro) (duzentos e cinquenta euros).\n\n3 - As infrações ao presente Regulamento para as quais não se preveem penalidades especiais, serão punidas com coima de 100,00 (euro) (cem euros).\n\n4 - A competência para determinar a instrução de processos de contraordenação e para a aplicação das coimas, pertence ao Presidente da Junta de Freguesia, podendo ser delegada em qualquer dos restantes membros."
+  },
+  "1169176975": {
+   "fragment_id": "1169176875",
+   "type": 11,
+   "heading": "Artigo 43.º — Omissões",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 43.º — Omissões\n\nRelativamente a situações não contempladas no presente Regulamento, serão as mesmas resolvidas caso a caso, por deliberação da Junta de Freguesia."
+  },
+  "1169177175": {
+   "fragment_id": "1169177075",
+   "type": 11,
+   "heading": "Artigo 44.º — Entrada em Vigor",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 44.º — Entrada em Vigor\n\nO presente Regulamento entra em vigor após a sua publicação no Diário da República."
+  },
+  "1169177375": {
+   "fragment_id": "1169177275",
+   "type": 14,
+   "heading": "Anexo I — Requerimento para inumação de cadáveres ou ossadas",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "## Anexo I — Requerimento para inumação de cadáveres ou ossadas\n\n(ver documento original)"
+  },
+  "1169177575": {
+   "fragment_id": "1169177475",
+   "type": 14,
+   "heading": "Anexo II — Requerimento para transladação de cadáveres ou ossadas",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "## Anexo II — Requerimento para transladação de cadáveres ou ossadas\n\n(ver documento original)\n\n316031596"
+  }
+ },
+ "unavailable_dates": [
+  "2023-01-18"
+ ]
+}

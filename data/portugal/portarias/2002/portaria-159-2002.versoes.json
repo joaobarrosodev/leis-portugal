@@ -1,0 +1,88 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:280924:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2002-1001264289",
+ "dre_path": "/dr/detalhe/portaria/159-2002-280924",
+ "source_lastmod": "2026-05-12",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1001316375",
+    "1119816475",
+    "1119816675",
+    "1119816875",
+    "1001316575",
+    "1001316775",
+    "1119819475"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1001316375": {
+   "fragment_id": "1001316275",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "O Decreto-Lei n.º 207/99, de 9 de Junho, veio criar a Unidade Local de Saúde de Matosinhos (ULS), estabelecimento público, com natureza empresarial, dotado de personalidade jurídica, autonomia administrativa, financeira e patrimonial, que integra o Hospital de Pedro Hispano e os Centros de Saúde de Leça da Palmeira, Matosinhos, São Mamede de Infesta e Senhora da Hora.\n\nNos termos do artigo 40.º deste diploma, é criado na ULS um quadro de pessoal que deverá permitir a integração e o acesso dos funcionários pertencentes aos serviços supra-referenciados que não optem pelo regime do contrato individual de trabalho e o ingresso dos agentes que à data da entrada em vigor do mesmo diploma se encontrem vinculados às instituições integradas nesta Unidade Local de Saúde.\n\nAssim:\n\nAo abrigo do disposto no n.º 2 do artigo 1.º do Decreto-Lei n.º 59/76, de 23 de Janeiro, conjugado com os n.os 4, 5 e 7 do artigo 40.º do Decreto-Lei n.º 207/99, de 9 de Junho:\n\nManda o Governo, pelos Ministros das Finanças, da Saúde e da Reforma do Estado e da Administração Pública, o seguinte:"
+  },
+  "1119816475": {
+   "fragment_id": "1119816375",
+   "type": 11,
+   "heading": "1.º",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### 1.º\n\nÉ criado o quadro de pessoal da Unidade Local de Saúde de Matosinhos constante do mapa anexo à presente portaria, da qual faz parte integrante."
+  },
+  "1119816675": {
+   "fragment_id": "1119816575",
+   "type": 11,
+   "heading": "2.º",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### 2.º\n\nOs lugares de chefes de repartição e de secção constantes do mapa referido no número anterior correspondem às unidades orgânicas departamentalizadas de acordo com o indicado no mapa anexo à presente portaria."
+  },
+  "1119816875": {
+   "fragment_id": "1119816775",
+   "type": 11,
+   "heading": "3.º",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### 3.º\n\nOs lugares constantes do quadro de pessoal referido no n.º 1.º da presente portaria são a extinguir à medida que vagarem, da base para o topo, nos termos do n.º 7 do artigo 40.º do Decreto-Lei n.º 207/99, de 9 de Junho."
+  },
+  "1001316575": {
+   "fragment_id": "1001316475",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "Em 21 de Janeiro de 2002.\n\nPelo Ministro das Finanças, Rui Pedro da Conceição Coimbra Fernandes, Secretário de Estado do Orçamento. - Pelo Ministro da Saúde, Francisco Ventura Ramos, Secretário de Estado da Saúde. - Pelo Ministro da Reforma do Estado e da Administração Pública, Alexandre António Cantigas Rosa, Secretário de Estado da Administração Pública e da Modernização Administrativa."
+  },
+  "1001316775": {
+   "fragment_id": "1001316675",
+   "type": 14,
+   "heading": null,
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "(ver mapa no documento original)\n\nPessoal abrangido pelo n.º 2 do artigo 41.º do Decreto-Lei n.º 124/79, de 18 de Agosto\n\n(ver mapa no documento original)\n\n> Nota: [Ato , Declaração de Rectificação n.º 15-J/2002 - Diário da República n.º 75/2002, 2º Suplemento, Série I-B de 2002-03-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-j-2002-459456) O presente Mapa foi retificado, nos seguintes termos: No grupo de pessoal técnico, carreira de técnico de diagnóstico e terapêutica, área funcional de cardiopneumologia, onde se lê: «Técnico director. Técnico especialista de 1.ª classe.» deve ler-se: «Técnico especialista de 1.ª classe.»"
+  },
+  "1119819475": {
+   "fragment_id": "1119819375",
+   "type": 14,
+   "heading": "ANEXO I — Unidades orgânicas",
+   "in_force_from": null,
+   "changed_by": [
+    "pelo/a [Declaração de Rectificação n.º 15-J/2002 - Diário da República n.º 75/2002, 2º Suplemento, Série I-B de 2002-03-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-j-2002-459456), com efeitos a partir de 2002-02-27."
+   ],
+   "markdown": "## ANEXO I — Unidades orgânicas\n\nUnidades orgânicas de natureza administrativa\n\nRepartição de Admissão de Doentes:\n\nSecção de Admissão de Doentes do Hospital de Pedro Hispano;\n\nSecção de Admissão de Doentes do Centro de Saúde de Leça da Palmeira;\n\nSecção de Admissão de Doentes do Centro de Saúde de Matosinhos;\n\nSecção de Admissão de Doentes do Centro de Saúde de São Mamede de Infesta;\n\nSecção de Admissão de Doentes do Centro de Saúde de Senhora da Hora.\n\nRepartição de Aprovisionamento:\n\nSecção de Gestão de Stocks;\n\nSecção de Aquisições e Armazéns;\n\nSecção de Pessoal e Expediente Geral;\n\n> pelo/a [Declaração de Rectificação n.º 15-J/2002 - Diário da República n.º 75/2002, 2º Suplemento, Série I-B de 2002-03-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-j-2002-459456), com efeitos a partir de 2002-02-27."
+  }
+ },
+ "unavailable_dates": [
+  "2002-02-22"
+ ]
+}

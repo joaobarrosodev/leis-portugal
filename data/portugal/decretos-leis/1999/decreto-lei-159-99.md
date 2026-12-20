@@ -75,18 +75,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/159/1999/p/cons/20241107/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-34476375
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-34476375
-  retrieved_at: '2026-10-22T11:44:02Z'
+  retrieved_at: '2026-12-20T10:25:00Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 80a82645ac040dd9ca7c26aff52af7ee2f5e6c23deb0ae774763ebc5afa74e74
+  source_sha256: d8b8ce6883775cf507c7a831892327c69a0226f966ac70bd4cf8217be86b6f6e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:44:02Z'
+  generated_at: '2026-12-20T10:25:00Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-159-99.versoes.json.
 reuse:
   status: permitted
@@ -130,16 +130,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:44:02Z'
+  checked_at: '2026-12-20T10:25:00Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 159/99
-
-Decreto-Lei n.º 159/99
-
-de 11 de Maio
 
 O presente decreto-lei visa regulamentar o seguro obrigatório de acidentes de trabalho para os trabalhadores independentes, previsto no artigo 3.º da Lei n.º 100/97, de 13 de Setembro.
 

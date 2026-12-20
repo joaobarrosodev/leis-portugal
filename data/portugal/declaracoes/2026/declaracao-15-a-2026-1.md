@@ -30,10 +30,20 @@ legal_status: unknown
 notes: []
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: declaracao-15-a-2026-1.versoes.json
+  count: 1
+  source_lastmod: '2026-11-27'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/decl/15-a/2026/10/14/p/dre/pt/html
@@ -46,20 +56,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/15-a-2026-1180337913
   metadata_url: https://data.dre.pt/eli/decl/15-a/2026/10/14/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/15-a-2026-1180337913
-  consolidated_url: null
-  retrieved_at: '2026-10-22T18:54:55Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/declaracao/2026-1181804575
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/declaracao/2026-1181804575
+  retrieved_at: '2026-12-20T10:05:24Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-11-27T00:00:00Z'
 integrity:
-  source_sha256: 563786b9365c03f2dfef45840c4b88a24c05e28dcabbbb43b438c180cead184a
+  source_sha256: e128093b81a0c2364e08491e809d25ab60236c7215ab7708d561196019b8fc38
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-22T18:54:55Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:05:24Z'
+  notes: 1 versão(ões); histórico completo em declaracao-15-a-2026-1.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -84,13 +95,13 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T18:54:55Z'
+  checked_at: '2026-12-20T10:05:24Z'
   warnings: []
   errors: []
 ---
@@ -99,7 +110,7 @@ validation:
 
 Constituição da comissão parlamentar de inquérito para avaliação da intervenção de Luís Neves enquanto diretor da Polícia Judiciária durante todos os seus mandatos (2018-2026) e eventual responsabilidade de membros do Governo que o nomearam e tutelaram
 
-A Assembleia da República declara, nos termos do artigo 7.º do Regime Jurídico dos Inquéritos Parlamentares, aprovado pela [Lei n.º 5/93](https://diariodarepublica.pt/dr/detalhe/lei/5-1993-626806), de 1 de março, que foi constituída uma comissão parlamentar de inquérito para avaliação da intervenção de Luís Neves enquanto diretor da Polícia Judiciária durante todos os seus mandatos (2018-2026) e eventual responsabilidade de membros do Governo que o nomearam e tutelaram, com o seguinte objeto:
+A Assembleia da República declara, nos termos do artigo 7.º do Regime Jurídico dos Inquéritos Parlamentares, aprovado pela Lei n.º 5/93, de 1 de março, que foi constituída uma comissão parlamentar de inquérito para avaliação da intervenção de Luís Neves enquanto diretor da Polícia Judiciária durante todos os seus mandatos (2018-2026) e eventual responsabilidade de membros do Governo que o nomearam e tutelaram, com um prazo de funcionamento de 120 dias e o seguinte objeto:
 
 «Apurar os procedimentos e decisões adotados no âmbito da Polícia Judiciária durante os mandatos de Luís Neves como diretor nacional (2018-2026):
 
@@ -119,8 +130,8 @@ g) Verificar da existência ou não de conflitos de interesse na contratação d
 
 h) Avaliar a definição, por parte da tutela governativa, das orientações gerais de gestão e de fiscalização da atividade de gestão da Polícia Judiciária, no mesmo período temporal (2018-2026);
 
-i) Apurar se, na sequência do afastamento da Polícia Judiciária da investigação da Operação Influencer, a tutela da Polícia Judiciária terá questionado o diretor nacional Luís Neves sobre quais as explicações lhe foram dadas para uma tal decisão, e por quem foram dadas e, bem assim, se as explicações terão dado azo à promoção, pela tutela, de alguma das medidas de fiscalização previstas no artigo 71.º do [Decreto-Lei n.º 137/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2019-124680594), de 13 de setembro.»
+i) Apurar se, na sequência do afastamento da Polícia Judiciária da investigação da Operação Influencer, a tutela da Polícia Judiciária terá questionado o diretor nacional Luís Neves sobre quais as explicações lhe foram dadas para uma tal decisão, e por quem foram dadas e, bem assim, se as explicações terão dado azo à promoção, pela tutela, de alguma das medidas de fiscalização previstas no artigo 71.º do Decreto-Lei n.º 137/2019, de 13 de setembro.»
+
+> Retificado pelo/a [Declaração de Retificação n.º 42/2026/1 - Diário da República n.º 231/2026, Série I de 2026-11-27](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/42-2026-1200412673), com efeitos a partir de 2026-10-15.
 
 Assembleia da República, 14 de outubro de 2026. - A Secretária-Geral, Anabela Cabral Ferreira.
-
-119949736

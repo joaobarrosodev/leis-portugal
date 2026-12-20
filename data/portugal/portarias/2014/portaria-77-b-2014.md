@@ -41,11 +41,11 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2025-12-30'
+  consolidation_date: '2026-11-25'
 version_history:
   file: portaria-77-b-2014.versoes.json
-  count: 7
-  source_lastmod: '2024-06-25'
+  count: 8
+  source_lastmod: '2026-11-27'
   versions:
   - date: '2014-04-01'
     amending: null
@@ -87,6 +87,11 @@ version_history:
     amending_title: Portaria n.º 474/2025/1
     changes:
     - Altera Artigo 3.º-A
+  - date: '2026-11-25'
+    amending: pt:dre:1197651190:por
+    amending_title: Portaria n.º 530/2026/1
+    changes:
+    - Altera Artigo 3.º
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/port/77-b/2014/p/cons/20251229/pt/html
@@ -101,19 +106,19 @@ source:
   metadata_url: https://data.dre.pt/eli/port/77-b/2014/p/cons/20251229/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2014-58904618
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2014-58904618
-  retrieved_at: '2026-10-22T11:56:18Z'
+  retrieved_at: '2026-12-20T10:04:55Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
-  source_modified_at: '2024-06-25T00:00:00Z'
+  source_modified_at: '2026-11-27T00:00:00Z'
 integrity:
-  source_sha256: 222ecddd2e9b558a22305a0891f8bfcf17bd179720e07a646fcc3c4b0d796be4
+  source_sha256: 59cad1d43db6e4a2bd40d4be534047777ba94e3c6095f604246e3563feb43704
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:56:18Z'
-  notes: 7 versão(ões); histórico completo em portaria-77-b-2014.versoes.json.
+  generated_at: '2026-12-20T10:04:55Z'
+  notes: 8 versão(ões); histórico completo em portaria-77-b-2014.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -166,6 +171,11 @@ relationships:
   label: Altera Artigo 3.º-A
   source: https://diariodarepublica.pt/dr/detalhe/portaria/474-2025-992879813
   date: '2025-12-29'
+- type: amended_by
+  target: pt:dre:1197651190:por
+  label: Altera Artigo 3.º
+  source: https://diariodarepublica.pt/dr/detalhe/portaria/530-2026-1197651190
+  date: '2026-11-24'
 - type: cites
   target: pt:dre:190615:por
   label: null
@@ -183,14 +193,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:56:18Z'
+  checked_at: '2026-12-20T10:04:55Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 77-B/2014
-
-Portaria n.º 77-B/2014
 
 de 1 de abril
 
@@ -338,7 +346,9 @@ A partir de 29 de outubro de 2023, por força disposto no artigo 49.º do Decret
 
 ###### Artigo 3.º — Determinação do quantitativo da taxa de segurança da componente referida na alínea b) do artigo 49.º do Decreto-Lei n.º 254/2012, de 28 de novembro - Contrapartida da ANA, S. A.
 
-O montante da taxa de segurança, na componente a que se refere a alínea b) do artigo 49.º e o n.º 2 do artigo 52.º do Decreto-Lei n.º 254/2012, de 28 de novembro, respeitante aos aeroportos integrados na rede ANA, é fixado em (euro) 1,80 por passageiro embarcado, independentemente do respetivo destino.
+O montante da taxa de segurança, na componente a que se refere a alínea b) do artigo 49.º e o n.º 2 do artigo 52.º do Decreto-Lei n.º 254/2012, de 28 de novembro, respeitante aos aeroportos integrados na rede ANA, é fixado em 1,99 € por passageiro embarcado, independentemente do respetivo destino.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 530/2026/1 - Diário da República n.º 228/2026, Série I de 2026-11-24](https://diariodarepublica.pt/dr/detalhe/portaria/530-2026-1197651190), em vigor a partir de 2026-11-25.
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 268-A/2023 - Diário da República n.º 163/2023, 1º Suplemento, Série I de 2023-08-23](https://diariodarepublica.pt/dr/detalhe/portaria/268-a-2023-220280198), em vigor a partir de 2023-08-24
 

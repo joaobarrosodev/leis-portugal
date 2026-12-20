@@ -40,10 +40,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: decreto-legislativo-regional-16-2012-m.versoes.json
+  count: 1
+  source_lastmod: '2026-11-11'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/declegreg/16/2012/08/13/m/dre/pt/html
@@ -56,20 +66,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2012-175275
   metadata_url: https://data.dre.pt/eli/declegreg/16/2012/08/13/m/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2012-175275
-  consolidated_url: null
-  retrieved_at: '2026-10-23T15:41:29Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2012-897216817
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2012-897216817
+  retrieved_at: '2026-12-20T09:57:30Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-11-11T00:00:00Z'
 integrity:
-  source_sha256: 4314834b3a477d0f78e2b7b5bb36d30fbbbddfe3d6a87eab5d5ed5c31b310de9
+  source_sha256: 8e97c99c51679c49fd34a037b9d55bb37426e15356a7c35690ccc01903cc7983
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T15:41:29Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:57:30Z'
+  notes: 1 versão(ões); histórico completo em decreto-legislativo-regional-16-2012-m.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -156,14 +167,14 @@ relationships:
   date: '2012-10-12'
 article_structure:
   article_count: 103
-  section_count: 30
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 39
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T15:41:29Z'
+  checked_at: '2026-12-20T09:57:30Z'
   warnings: []
   errors: []
 ---
@@ -172,7 +183,7 @@ validation:
 
 Alteração da estrutura orgânica da Assembleia Legislativa da Região Autónoma da Madeira
 
-Não obstante a prorrogação do prazo para o cumprimento do imperativo legal de revisão das carreiras que decorre do artigo 101.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, por força da disposição normativa contida no artigo 20.º, n.º 1, da [Lei n.º 64-B/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), de 30 de dezembro, face ao ponto 16 do Programa de Ajustamento Económico e Financeiro da Região Autónoma da Madeira, mostra-se absolutamente necessário reformular a estrutura orgânica da Assembleia Legislativa da Região Autónoma da Madeira contida no [Decreto Legislativo Regional n.º 24/89/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/24-1989-547059), de 7 de setembro, na redação atual, de forma a ajustar os seus preceitos normativos ao regime legal vigente em matéria de vinculação, de carreiras e de remunerações dos trabalhadores que exercem funções públicas.
+Não obstante a prorrogação do prazo para o cumprimento do imperativo legal de revisão das carreiras que decorre do artigo 101.º da Lei n.º 12-A/2008, de 27 de fevereiro, por força da disposição normativa contida no artigo 20.º, n.º 1, da Lei n.º 64-B/2011, de 30 de dezembro, face ao ponto 16 do Programa de Ajustamento Económico e Financeiro da Região Autónoma da Madeira, mostra-se absolutamente necessário reformular a estrutura orgânica da Assembleia Legislativa da Região Autónoma da Madeira contida no Decreto Legislativo Regional n.º 24/89/M, de 7 de setembro, na redação atual, de forma a ajustar os seus preceitos normativos ao regime legal vigente em matéria de vinculação, de carreiras e de remunerações dos trabalhadores que exercem funções públicas.
 
 Dado que se tratam de carreiras cujos conteúdos funcionais caracterizam postos de trabalho em que os órgãos revestem natureza parlamentar, a partir deste pressuposto o desenvolvimento das respetivas atividades e atuais carreiras devem manter assim a natureza de carreiras especiais, designadamente as de consultor parlamentar, técnico de apoio parlamentar e assistente operacional parlamentar, sendo o número de posições em que as carreiras especiais e as categorias se desdobram, bem como os níveis remuneratórios correspondentes a cada uma, constante dos anexos.
 
@@ -180,17 +191,17 @@ No âmbito das necessidades de racionalização de recursos humanos, materiais e
 
 Por outro lado, toda a coordenação dos serviços, à exceção dos que são desempenhados nos Gabinetes da Presidência, das Vice-Presidências e os integrados na atividade dos Partidos com assento parlamentar, ficam sob a responsabilidade do secretário-geral, que passa a deter competências ao nível da avaliação de desempenho dos objetivos fixados, no âmbito do SIADAP, com um reforço do apoio técnico, através da reposição da figura do adjunto do secretário, existente nos demais parlamentos nacionais e aliás preexistente na anterior estrutura orgânica da Assembleia Legislativa da Região Autónoma da Madeira, e do apoio direto do Departamento de Assessoria Técnica.
 
-Em cumprimento das normas de contenção orçamental, designadamente da [Lei n.º 64-B/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), de 30 de dezembro, e do Plano de Ajustamento Financeiro da Região Autónoma da Madeira, por um lado, são aprovadas alterações que visam reduzir o volume de despesa emergente do funcionamento da estrutura organizacional e, por outro, é expressamente assumido que das presentes alterações não pode resultar, durante a vigência do PAEF, qualquer acréscimo de encargos para o Orçamento da Assembleia Legislativa da Região Autónoma da Madeira.
+Em cumprimento das normas de contenção orçamental, designadamente da Lei n.º 64-B/2011, de 30 de dezembro, e do Plano de Ajustamento Financeiro da Região Autónoma da Madeira, por um lado, são aprovadas alterações que visam reduzir o volume de despesa emergente do funcionamento da estrutura organizacional e, por outro, é expressamente assumido que das presentes alterações não pode resultar, durante a vigência do PAEF, qualquer acréscimo de encargos para o Orçamento da Assembleia Legislativa da Região Autónoma da Madeira.
 
-Foram observados os procedimentos decorrentes da [Lei n.º 23/98](https://diariodarepublica.pt/dr/detalhe/lei/23-1998-459419), de 26 de maio.
+Foram observados os procedimentos decorrentes da Lei n.º 23/98, de 26 de maio.
 
 Assim:
 
-A Assembleia Legislativa da Região Autónoma da Madeira decreta, nos termos do disposto na alínea a) do n.º 1 do artigo 227.º da Constituição da República Portuguesa e na alínea c) do artigo 37.º do Estatuto Político-Administrativo da Região Autónoma da Madeira, aprovado pela [Lei n.º 13/91](https://diariodarepublica.pt/dr/detalhe/lei/13-1991-629666), de 5 de junho, revisto e alterado pelas Leis n.os [130/99](https://diariodarepublica.pt/dr/detalhe/lei/130-1999-434224), de 21 de agosto, e [12/2000](https://diariodarepublica.pt/dr/detalhe/lei/12-2000-303585), de 21 de junho, o seguinte:
+A Assembleia Legislativa da Região Autónoma da Madeira decreta, nos termos do disposto na alínea a) do n.º 1 do artigo 227.º da Constituição da República Portuguesa e na alínea c) do artigo 37.º do Estatuto Político-Administrativo da Região Autónoma da Madeira, aprovado pela Lei n.º 13/91, de 5 de junho, revisto e alterado pelas Leis n.os 130/99, de 21 de agosto, e 12/2000, de 21 de junho, o seguinte:
 
 ###### Artigo 1.º
 
-Os artigos 9.º, 11.º, 12.º-B, 14.º, 20.º e 21.º do [Decreto Legislativo Regional n.º 24/89/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/24-1989-547059), de 7 de setembro, com as alterações introduzidas pelos Decretos Legislativos Regionais n.os [2/93/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-1993-656824), de 20 de fevereiro, [11/94/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-1994-157622), de 28 de abril, [10-A/2000/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-a-2000-241999), de 27 de abril, e [14/2005/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2005-241858), de 5 de agosto, passam a ter a seguinte redação:
+Os artigos 9.º, 11.º, 12.º-B, 14.º, 20.º e 21.º do Decreto Legislativo Regional n.º 24/89/M, de 7 de setembro, com as alterações introduzidas pelos Decretos Legislativos Regionais n.os 2/93/M, de 20 de fevereiro, 11/94/M, de 28 de abril, 10-A/2000/M, de 27 de abril, e 14/2005/M, de 5 de agosto, passam a ter a seguinte redação:
 
 «Artigo 9.º
 
@@ -306,7 +317,7 @@ j) [Anterior alínea k).]
 
 ###### Artigo 2.º
 
-É alterada a subsecção ii da secção ii do capítulo v do [Decreto Legislativo Regional n.º 24/89/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/24-1989-547059), de 7 de setembro, com as alterações introduzidas pelos Decretos Legislativos Regionais n.os [2/93/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-1993-656824), de 20 de fevereiro, [11/94/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-1994-157622), de 28 de abril, [10-A/2000/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-a-2000-241999), de 27 de abril, e [14/2005/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2005-241858), de 5 de agosto, passando a ter a seguinte redação:
+É alterada a subsecção ii da secção ii do capítulo v do Decreto Legislativo Regional n.º 24/89/M, de 7 de setembro, com as alterações introduzidas pelos Decretos Legislativos Regionais n.os 2/93/M, de 20 de fevereiro, 11/94/M, de 28 de abril, 10-A/2000/M, de 27 de abril, e 14/2005/M, de 5 de agosto, passando a ter a seguinte redação:
 
 «SUBSECÇÃO II
 
@@ -314,7 +325,7 @@ Gabinete da Presidência»
 
 ###### Artigo 3.º
 
-O artigo 22.º do [Decreto Legislativo Regional n.º 24/89/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/24-1989-547059), de 7 de setembro, com as alterações introduzidas pelos Decretos Legislativos Regionais n.os [2/93/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-1993-656824), de 20 de fevereiro, [11/94/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-1994-157622), de 28 de abril, [10-A/2000/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-a-2000-241999), de 27 de abril, e [14/2005/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2005-241858), de 5 de agosto, passa a ter a seguinte redação:
+O artigo 22.º do Decreto Legislativo Regional n.º 24/89/M, de 7 de setembro, com as alterações introduzidas pelos Decretos Legislativos Regionais n.os 2/93/M, de 20 de fevereiro, 11/94/M, de 28 de abril, 10-A/2000/M, de 27 de abril, e 14/2005/M, de 5 de agosto, passa a ter a seguinte redação:
 
 «Artigo 22.º
 
@@ -336,11 +347,11 @@ c) Planear e colaborar na realização de solenidades, comemorações e visitas 
 
 ###### Artigo 4.º
 
-Em todo o normativo do [Decreto Legislativo Regional n.º 24/89/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/24-1989-547059), de 7 de setembro, com as alterações introduzidas pelos Decretos Legislativos Regionais n.os [2/93/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-1993-656824), de 20 de fevereiro, [11/94/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-1994-157622), de 28 de abril, [10-A/2000/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-a-2000-241999), de 27 de abril, e [14/2005/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2005-241858), de 5 de agosto, onde se lê «Gabinete de Informática» passa a vigorar «Departamento de Informática», onde se lê «Divisão de Documentação» passa a vigorar «Centro de Documentação» e onde se lê «quadro de pessoal» passa a vigorar «mapa de pessoal».
+Em todo o normativo do Decreto Legislativo Regional n.º 24/89/M, de 7 de setembro, com as alterações introduzidas pelos Decretos Legislativos Regionais n.os 2/93/M, de 20 de fevereiro, 11/94/M, de 28 de abril, 10-A/2000/M, de 27 de abril, e 14/2005/M, de 5 de agosto, onde se lê «Gabinete de Informática» passa a vigorar «Departamento de Informática», onde se lê «Divisão de Documentação» passa a vigorar «Centro de Documentação» e onde se lê «quadro de pessoal» passa a vigorar «mapa de pessoal».
 
 ###### Artigo 5.º
 
-Os artigos 23.º e 24.º do [Decreto Legislativo Regional n.º 24/89/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/24-1989-547059), de 7 de setembro, com as alterações introduzidas pelos Decretos Legislativos Regionais n.os [2/93/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-1993-656824), de 20 de fevereiro, [11/94/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-1994-157622), de 28 de abril, [10-A/2000/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-a-2000-241999), de 27 de abril, e [14/2005/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2005-241858), de 5 de agosto, passam a ter a seguinte redação:
+Os artigos 23.º e 24.º do Decreto Legislativo Regional n.º 24/89/M, de 7 de setembro, com as alterações introduzidas pelos Decretos Legislativos Regionais n.os 2/93/M, de 20 de fevereiro, 11/94/M, de 28 de abril, 10-A/2000/M, de 27 de abril, e 14/2005/M, de 5 de agosto, passam a ter a seguinte redação:
 
 «Artigo 23.º
 
@@ -450,7 +461,7 @@ e) [Anterior alínea f).]
 
 ###### Artigo 6.º
 
-É alterada a subsecção iv da secção iii do capítulo v do [Decreto Legislativo Regional n.º 24/89/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/24-1989-547059), de 7 de setembro, com as alterações introduzidas pelos Decretos Legislativos Regionais n.os [2/93/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-1993-656824), de 20 de fevereiro, [11/94/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-1994-157622), de 28 de abril, [10-A/2000/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-a-2000-241999), de 27 de abril, e [14/2005/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2005-241858), de 5 de agosto, passando a ter a seguinte redação:
+É alterada a subsecção iv da secção iii do capítulo v do Decreto Legislativo Regional n.º 24/89/M, de 7 de setembro, com as alterações introduzidas pelos Decretos Legislativos Regionais n.os 2/93/M, de 20 de fevereiro, 11/94/M, de 28 de abril, 10-A/2000/M, de 27 de abril, e 14/2005/M, de 5 de agosto, passando a ter a seguinte redação:
 
 «SUBSECÇÃO IV
 
@@ -458,7 +469,7 @@ Núcleo de Atividade Parlamentar»
 
 ###### Artigo 7.º
 
-É alterado o artigo 26.º-A do [Decreto Legislativo Regional n.º 24/89/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/24-1989-547059), de 7 de setembro, com as alterações introduzidas pelos Decretos Legislativos Regionais n.os [2/93/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-1993-656824), de 20 de fevereiro, [11/94/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-1994-157622), de 28 de abril, [10-A/2000/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-a-2000-241999), de 27 de abril, e [14/2005/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2005-241858), de 5 de agosto, que passa a ter a seguinte redação:
+É alterado o artigo 26.º-A do Decreto Legislativo Regional n.º 24/89/M, de 7 de setembro, com as alterações introduzidas pelos Decretos Legislativos Regionais n.os 2/93/M, de 20 de fevereiro, 11/94/M, de 28 de abril, 10-A/2000/M, de 27 de abril, e 14/2005/M, de 5 de agosto, que passa a ter a seguinte redação:
 
 «Artigo 26.º-A
 
@@ -494,7 +505,7 @@ h) Canalizar para o chefe de gabinete o expediente decorrente da relação das c
 
 ###### Artigo 8.º
 
-É alterada a subsecção v da secção iii do capítulo v do [Decreto Legislativo Regional n.º 24/89/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/24-1989-547059), de 7 de setembro, com as alterações introduzidas pelos Decretos Legislativos Regionais n.os [2/93/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-1993-656824), de 20 de fevereiro, [11/94/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-1994-157622), de 28 de abril, [10-A/2000/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-a-2000-241999), de 27 de abril, e [14/2005/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2005-241858), de 5 de agosto, que deverá constar antes do artigo 26.º-B, passando a ter a seguinte redação:
+É alterada a subsecção v da secção iii do capítulo v do Decreto Legislativo Regional n.º 24/89/M, de 7 de setembro, com as alterações introduzidas pelos Decretos Legislativos Regionais n.os 2/93/M, de 20 de fevereiro, 11/94/M, de 28 de abril, 10-A/2000/M, de 27 de abril, e 14/2005/M, de 5 de agosto, que deverá constar antes do artigo 26.º-B, passando a ter a seguinte redação:
 
 «SUBSECÇÃO V
 
@@ -502,7 +513,7 @@ Departamento de Assessoria Técnica»
 
 ###### Artigo 9.º
 
-O artigo 26.º-B do [Decreto Legislativo Regional n.º 24/89/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/24-1989-547059), de 7 de setembro, com as alterações introduzidas pelos Decretos Legislativos Regionais n.os [2/93/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-1993-656824), de 20 de fevereiro, [11/94/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-1994-157622), de 28 de abril, [10-A/2000/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-a-2000-241999), de 27 de abril, e [14/2005/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2005-241858), de 5 de agosto, passa a ter a seguinte redação:
+O artigo 26.º-B do Decreto Legislativo Regional n.º 24/89/M, de 7 de setembro, com as alterações introduzidas pelos Decretos Legislativos Regionais n.os 2/93/M, de 20 de fevereiro, 11/94/M, de 28 de abril, 10-A/2000/M, de 27 de abril, e 14/2005/M, de 5 de agosto, passa a ter a seguinte redação:
 
 «Artigo 26.º-B
 
@@ -530,7 +541,7 @@ g) Assegurar o escrutínio das iniciativas legislativas europeias, em coordenaç
 
 ###### Artigo 10.º
 
-É alterada a subsecção vi da secção iii do capítulo v do [Decreto Legislativo Regional n.º 24/89/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/24-1989-547059), de 7 de setembro, com as alterações introduzidas pelos Decretos Legislativos Regionais n.os [2/93/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-1993-656824), de 20 de fevereiro, [11/94/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-1994-157622), de 28 de abril, [10-A/2000/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-a-2000-241999), de 27 de abril, e [14/2005/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2005-241858), de 5 de agosto, que deverá constar antes do artigo 26.º-C, passando a ter a seguinte redação:
+É alterada a subsecção vi da secção iii do capítulo v do Decreto Legislativo Regional n.º 24/89/M, de 7 de setembro, com as alterações introduzidas pelos Decretos Legislativos Regionais n.os 2/93/M, de 20 de fevereiro, 11/94/M, de 28 de abril, 10-A/2000/M, de 27 de abril, e 14/2005/M, de 5 de agosto, que deverá constar antes do artigo 26.º-C, passando a ter a seguinte redação:
 
 «SUBSECÇÃO VI
 
@@ -538,7 +549,7 @@ Departamento de Relações Externas e para a Comunicação Social»
 
 ###### Artigo 11.º
 
-O artigo 26.º-C do [Decreto Legislativo Regional n.º 24/89/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/24-1989-547059), de 7 de setembro, com as alterações introduzidas pelos Decretos Legislativos Regionais n.os [2/93/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-1993-656824), de 20 de fevereiro, [11/94/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-1994-157622), de 28 de abril, [10-A/2000/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-a-2000-241999), de 27 de abril, e [14/2005/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2005-241858), de 5 de agosto, passa a ter a seguinte redação:
+O artigo 26.º-C do Decreto Legislativo Regional n.º 24/89/M, de 7 de setembro, com as alterações introduzidas pelos Decretos Legislativos Regionais n.os 2/93/M, de 20 de fevereiro, 11/94/M, de 28 de abril, 10-A/2000/M, de 27 de abril, e 14/2005/M, de 5 de agosto, passa a ter a seguinte redação:
 
 «Artigo 26.º-C
 
@@ -572,7 +583,7 @@ i) Assegurar a gestão, exploração e manutenção do sistema de áudio e do si
 
 ###### Artigo 12.º
 
-É aditada a subsecção vii da secção iii do capítulo v do [Decreto Legislativo Regional n.º 24/89/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/24-1989-547059), de 7 de setembro, com as alterações introduzidas pelos Decretos Legislativos Regionais n.os [2/93/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-1993-656824), de 20 de fevereiro, [11/94/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-1994-157622), de 28 de abril, [10-A/2000/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-a-2000-241999), de 27 de abril, e [14/2005/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2005-241858), de 5 de agosto, que deverá constar antes do artigo 27.º, passando a ter a seguinte redação:
+É aditada a subsecção vii da secção iii do capítulo v do Decreto Legislativo Regional n.º 24/89/M, de 7 de setembro, com as alterações introduzidas pelos Decretos Legislativos Regionais n.os 2/93/M, de 20 de fevereiro, 11/94/M, de 28 de abril, 10-A/2000/M, de 27 de abril, e 14/2005/M, de 5 de agosto, que deverá constar antes do artigo 27.º, passando a ter a seguinte redação:
 
 «SUBSECÇÃO VII
 
@@ -580,7 +591,7 @@ Departamento Financeiro»
 
 ###### Artigo 13.º
 
-Os artigos 27.º, 28.º e 32.º do [Decreto Legislativo Regional n.º 24/89/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/24-1989-547059), de 7 de setembro, com as alterações introduzidas pelos Decretos Legislativos Regionais n.os [2/93/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-1993-656824), de 20 de fevereiro, [11/94/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-1994-157622), de 28 de abril, [10-A/2000/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-a-2000-241999), de 27 de abril, e [14/2005/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2005-241858), de 5 de agosto, passam a ter a seguinte redação:
+Os artigos 27.º, 28.º e 32.º do Decreto Legislativo Regional n.º 24/89/M, de 7 de setembro, com as alterações introduzidas pelos Decretos Legislativos Regionais n.os 2/93/M, de 20 de fevereiro, 11/94/M, de 28 de abril, 10-A/2000/M, de 27 de abril, e 14/2005/M, de 5 de agosto, passam a ter a seguinte redação:
 
 «Artigo 27.º
 
@@ -638,7 +649,7 @@ b) De funções que, nos termos desta Estrutura, só possam ser exercidas neste 
 
 ###### Artigo 14.º
 
-É aditado um novo artigo ao [Decreto Legislativo Regional n.º 24/89/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/24-1989-547059), de 7 de setembro, com as alterações introduzidas pelos Decretos Legislativos Regionais n.os [2/93/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-1993-656824), de 20 de fevereiro, [11/94/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-1994-157622), de 28 de abril, [10-A/2000/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-a-2000-241999), de 27 de abril, e [14/2005/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2005-241858), de 5 de Agosto, que passa a ter a seguinte numeração e redação:
+É aditado um novo artigo ao Decreto Legislativo Regional n.º 24/89/M, de 7 de setembro, com as alterações introduzidas pelos Decretos Legislativos Regionais n.os 2/93/M, de 20 de fevereiro, 11/94/M, de 28 de abril, 10-A/2000/M, de 27 de abril, e 14/2005/M, de 5 de Agosto, que passa a ter a seguinte numeração e redação:
 
 «Artigo 32.º-A
 
@@ -662,7 +673,7 @@ c) Assistente operacional parlamentar.
 
 ###### Artigo 15.º
 
-O artigo 34.º do [Decreto Legislativo Regional n.º 24/89/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/24-1989-547059), de 7 de setembro, com as alterações introduzidas pelos Decretos Legislativos Regionais n.os [2/93/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-1993-656824), de 20 de fevereiro, [11/94/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-1994-157622), de 28 de abril, [10-A/2000/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-a-2000-241999), de 27 de abril, e [14/2005/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2005-241858), de 5 de agosto, passa a ter a seguinte redação:
+O artigo 34.º do Decreto Legislativo Regional n.º 24/89/M, de 7 de setembro, com as alterações introduzidas pelos Decretos Legislativos Regionais n.os 2/93/M, de 20 de fevereiro, 11/94/M, de 28 de abril, 10-A/2000/M, de 27 de abril, e 14/2005/M, de 5 de agosto, passa a ter a seguinte redação:
 
 «Artigo 34.º
 
@@ -682,7 +693,7 @@ Estágio probatório
 
 ###### Artigo 16.º
 
-É aditado um novo artigo ao [Decreto Legislativo Regional n.º 24/89/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/24-1989-547059), de 7 de setembro, com as alterações introduzidas pelos Decretos Legislativos Regionais n.os [2/93/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-1993-656824), de 20 de fevereiro, [11/94/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-1994-157622), de 28 de abril, [10-A/2000/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-a-2000-241999), de 27 de abril, e [14/2005/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2005-241858), de 5 de agosto, que passa a ter a seguinte numeração e redação:
+É aditado um novo artigo ao Decreto Legislativo Regional n.º 24/89/M, de 7 de setembro, com as alterações introduzidas pelos Decretos Legislativos Regionais n.os 2/93/M, de 20 de fevereiro, 11/94/M, de 28 de abril, 10-A/2000/M, de 27 de abril, e 14/2005/M, de 5 de agosto, que passa a ter a seguinte numeração e redação:
 
 «Artigo 34.º-A
 
@@ -698,7 +709,7 @@ Orientação e avaliação de estágio
 
 ###### Artigo 17.º
 
-O artigo 35.º do [Decreto Legislativo Regional n.º 24/89/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/24-1989-547059), de 7 de setembro, com as alterações introduzidas pelos Decretos Legislativos Regionais n.os [2/93/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-1993-656824), de 20 de fevereiro, [11/94/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-1994-157622), de 28 de abril, [10-A/2000/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-a-2000-241999), de 27 de abril, e [14/2005/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2005-241858), de 5 de agosto, passa a ter a seguinte redação:
+O artigo 35.º do Decreto Legislativo Regional n.º 24/89/M, de 7 de setembro, com as alterações introduzidas pelos Decretos Legislativos Regionais n.os 2/93/M, de 20 de fevereiro, 11/94/M, de 28 de abril, 10-A/2000/M, de 27 de abril, e 14/2005/M, de 5 de agosto, passa a ter a seguinte redação:
 
 «Artigo 35.º
 
@@ -716,7 +727,7 @@ Carreira de consultor parlamentar
 
 ###### Artigo 18.º
 
-Os artigos 36.º, 36.º-A, 38.º, 39.º e 40.º do [Decreto Legislativo Regional n.º 24/89/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/24-1989-547059), de 7 de setembro, com as alterações introduzidas pelos Decretos Legislativos Regionais n.os [2/93/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-1993-656824), de 20 de fevereiro, [11/94/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-1994-157622), de 28 de abril, [10-A/2000/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-a-2000-241999), de 27 de abril, e [14/2005/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2005-241858), de 5 de agosto, passam a ter a seguinte redação:
+Os artigos 36.º, 36.º-A, 38.º, 39.º e 40.º do Decreto Legislativo Regional n.º 24/89/M, de 7 de setembro, com as alterações introduzidas pelos Decretos Legislativos Regionais n.os 2/93/M, de 20 de fevereiro, 11/94/M, de 28 de abril, 10-A/2000/M, de 27 de abril, e 14/2005/M, de 5 de agosto, passam a ter a seguinte redação:
 
 «Artigo 36.º
 
@@ -726,7 +737,7 @@ Técnico de apoio parlamentar
 
 2 - À categoria de técnico de apoio parlamentar correspondem nove posições remuneratórias e à de técnico de apoio parlamentar-coordenador quatro posições.
 
-3 - O acesso à categoria de técnico de apoio parlamentar-coordenador efetiva-se através de procedimento concursal, com exceção do posicionamento decorrente do disposto no n.º 2 do artigo 59.º
+3 - O acesso à categoria de técnico de apoio parlamentar-coordenador efetiva-se através de procedimento concursal, com exceção do posicionamento decorrente do disposto no n.º 3 do artigo 59.º
 
 4 - Podem candidatar-se à categoria de técnico de apoio parlamentar-coordenador os técnicos de apoio parlamentar posicionados, pelo menos, na 6.ª posição remuneratória que tenham, nos 10 anos anteriores, obtido avaliação positiva de desempenho de funções na Assembleia Legislativa da Região Autónoma da Madeira.
 
@@ -830,9 +841,11 @@ Recrutamento
 
 4 - Ao recrutamento de pessoal para cargos de direção intermédia aplica-se, com as necessárias adaptações e em tudo o que não se encontre expressamente previsto no presente diploma, o regime da lei geral com as adaptações que vigorem na Região Autónoma da Madeira.»
 
+> Retificado pelo/a [Declaração de Retificação n.º 57/2012 - Diário da República n.º 198/2012, Série I de 2012-10-12](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/57-2012-176366), com efeitos a partir de 2012-08-14.
+
 ###### Artigo 19.º
 
-É alterada a secção iii do capítulo vi do [Decreto Legislativo Regional n.º 24/89/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/24-1989-547059), de 7 de setembro, com as alterações introduzidas pelos Decretos Legislativos Regionais n.os [2/93/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-1993-656824), de 20 de fevereiro, [11/94/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-1994-157622), de 28 de abril, [10-A/2000/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-a-2000-241999), de 27 de abril, e [14/2005/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2005-241858), de 5 de agosto, passando a ter a seguinte redação:
+É alterada a secção iii do capítulo vi do Decreto Legislativo Regional n.º 24/89/M, de 7 de setembro, com as alterações introduzidas pelos Decretos Legislativos Regionais n.os 2/93/M, de 20 de fevereiro, 11/94/M, de 28 de abril, 10-A/2000/M, de 27 de abril, e 14/2005/M, de 5 de agosto, passando a ter a seguinte redação:
 
 «SECÇÃO III
 
@@ -840,7 +853,7 @@ Mobilidade, cedência de interesse público, prestação de serviços e pessoal 
 
 ###### Artigo 20.º
 
-O artigo 43.º do [Decreto Legislativo Regional n.º 24/89/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/24-1989-547059), de 7 de setembro, com as alterações introduzidas pelos Decretos Legislativos Regionais n.os [2/93/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-1993-656824), de 20 de fevereiro, [11/94/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-1994-157622), de 28 de abril, [10-A/2000/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-a-2000-241999), de 27 de abril, e [14/2005/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2005-241858), de 5 de agosto, passa a ter a seguinte redação:
+O artigo 43.º do Decreto Legislativo Regional n.º 24/89/M, de 7 de setembro, com as alterações introduzidas pelos Decretos Legislativos Regionais n.os 2/93/M, de 20 de fevereiro, 11/94/M, de 28 de abril, 10-A/2000/M, de 27 de abril, e 14/2005/M, de 5 de agosto, passa a ter a seguinte redação:
 
 «Artigo 43.º
 
@@ -864,7 +877,7 @@ c) Estas cedências só podem ser realizadas com a concordância dos trabalhador
 
 ###### Artigo 21.º
 
-Os artigos 57.º, 58.º e 59.º do [Decreto Legislativo Regional n.º 24/89/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/24-1989-547059), de 7 de setembro, com as alterações introduzidas pelos Decretos Legislativos Regionais n.os [2/93/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-1993-656824), de 20 de fevereiro, [11/94/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-1994-157622), de 28 de abril, [10-A/2000/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-a-2000-241999), de 27 de abril, e [14/2005/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2005-241858), de 5 de agosto, passam a ter a seguinte redação:
+Os artigos 57.º, 58.º e 59.º do Decreto Legislativo Regional n.º 24/89/M, de 7 de setembro, com as alterações introduzidas pelos Decretos Legislativos Regionais n.os 2/93/M, de 20 de fevereiro, 11/94/M, de 28 de abril, 10-A/2000/M, de 27 de abril, e 14/2005/M, de 5 de agosto, passam a ter a seguinte redação:
 
 «Artigo 57.º
 
@@ -880,7 +893,7 @@ Artigo 58.º
 
 Carreiras subsistentes
 
-A carreira técnica de informática parlamentar subsiste, enquanto existirem funcionários parlamentares nela integrados, mantendo-se quanto a estes o regime aplicável à data da entrada em vigor do presente diploma, designadamente para efeitos de procedimentos concursais, e extinguem-se à medida que vagarem os correspondentes postos de trabalho, mantendo os funcionários o posicionamento remuneratório previsto no artigo seguinte.
+A carreira técnica de informática parlamentar subsiste, enquanto existirem funcionários parlamentares nela integrados, mantendo-se quanto a estes o regime aplicável à data da entrada em vigor do presente diploma, designadamente para efeitos de procedimentos concursais, e extingue-se à medida que vagarem os correspondentes postos de trabalho, mantendo os funcionários o posicionamento remuneratório previsto nos artigos seguintes.
 
 Artigo 59.º
 
@@ -902,9 +915,11 @@ c) Entrevista de avaliação de competências.
 
 5 - Transita para a categoria de encarregado operacional parlamentar o atual encarregado de pessoal auxiliar, contando-se o período já decorrido na atual comissão de serviço para efeitos da eventual renovação da comissão de serviço.»
 
+> Retificado pelo/a [Declaração de Retificação n.º 57/2012 - Diário da República n.º 198/2012, Série I de 2012-10-12](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/57-2012-176366), com efeitos a partir de 2012-08-14.
+
 ###### Artigo 22.º
 
-São aditados dois novos artigos ao [Decreto Legislativo Regional n.º 24/89/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/24-1989-547059), de 7 de setembro, com as alterações introduzidas pelos Decretos Legislativos Regionais n.os [2/93/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-1993-656824), de 20 de fevereiro, [11/94/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-1994-157622), de 28 de abril, [10-A/2000/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-a-2000-241999), de 27 de abril, e [14/2005/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2005-241858), de 5 de agosto, que passam a ter a seguinte numeração e redação:
+São aditados dois novos artigos ao Decreto Legislativo Regional n.º 24/89/M, de 7 de setembro, com as alterações introduzidas pelos Decretos Legislativos Regionais n.os 2/93/M, de 20 de fevereiro, 11/94/M, de 28 de abril, 10-A/2000/M, de 27 de abril, e 14/2005/M, de 5 de agosto, que passam a ter a seguinte numeração e redação:
 
 «Artigo 60.º
 
@@ -972,45 +987,51 @@ Publique-se.
 
 O Representante da República para a Região Autónoma da Madeira, Ireneu Cabral Barreto.
 
-## ANEXO I — Carreira de consultor parlamentar
+## Anexo I
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2012/08/15600/0436704398.pdf)
+Carreira de consultor parlamentar
+
+(ver documento original)
 
 Carreira de técnico de apoio parlamentar
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2012/08/15600/0436704398.pdf)
+(ver documento original)
 
 Carreira de assistente operacional parlamentar
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2012/08/15600/0436704398.pdf)
+(ver documento original)
 
-## ANEXO II — Cartão de identidade
+## Anexo II
+
+Cartão de identidade
 
 Modelo de cartão a que alude o n.º 2 do artigo 9.º, o n.º 1 do artigo 12.º e os n.os 6 e 7 do artigo 20.º
 
 (Anverso)
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2012/08/15600/0436704398.pdf)
+(ver documento original)
 
 (Reverso)
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2012/08/15600/0436704398.pdf)
+(ver documento original)
 
 Observações. - O cartão é de cor branca, com uma faixa diagonal, com as cores azul e ouro, no canto superior esquerdo. Será autenticado com a assinatura do Presidente da Assembleia e com a aposição do selo branco, de forma que abranja o canto inferior esquerdo da fotografia.
 
 Dimensões: 105 mm x 70 mm.
 
-## ANEXO III — Cartão de identidade
+## Anexo III
+
+Cartão de identidade
 
 Modelo de cartão que alude o n.º 3 do artigo 30.º, o n.º 4 do artigo 43.º e o n.º 3 do artigo 45.º
 
 (Anverso)
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2012/08/15600/0436704398.pdf)
+(ver documento original)
 
 (Reverso)
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2012/08/15600/0436704398.pdf)
+(ver documento original)
 
 Observações. - O cartão é de cor branca, com uma faixa diagonal, com as cores azul e ouro, no canto superior esquerdo. Será autenticado com a assinatura do Secretário-Geral da Assembleia Legislativa e com a aposição do selo branco, de forma que abranja o canto inferior esquerdo da fotografia.
 
@@ -1022,21 +1043,23 @@ Modelo de cartão a que alude o n.º 9 do artigo 46.º
 
 (Anverso)
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2012/08/15600/0436704398.pdf)
+(ver documento original)
 
 (Reverso)
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2012/08/15600/0436704398.pdf)
+(ver documento original)
 
 Observações. - O cartão é de cor branca, com uma faixa diagonal, com as cores azul e ouro, no canto superior esquerdo. Será autenticado com a assinatura do Presidente da Assembleia e com a aposição do selo branco, de forma que abranja o canto inferior esquerdo da fotografia.
 
 Dimensões: 105 mm x 70 mm.
 
-## ANEXO IV — [(ver documento original)](https://files.diariodarepublica.pt/1s/2012/08/15600/0436704398.pdf)
+## Anexo IV
 
-## ANEXO — Estrutura Orgânica da Assembleia Legislativa da Região Autónoma da Madeira
+(ver documento original)
 
-### CAPÍTULO I — Âmbito
+## Estrutura Orgânica da Assembleia Legislativa da Região Autónoma da Madeira
+
+### Capítulo I — Âmbito
 
 ###### Artigo 1.º — Objeto
 
@@ -1046,7 +1069,7 @@ Dimensões: 105 mm x 70 mm.
 
 3 - Para efeitos do disposto no n.º 1, a Assembleia Legislativa dispõe de serviços hierarquizados, conforme o organograma anexo ao presente diploma.
 
-### CAPÍTULO II — Sede, instalações e segurança
+### Capítulo II — Sede, instalações e segurança
 
 ###### Artigo 2.º — Sede
 
@@ -1074,7 +1097,7 @@ A Assembleia Legislativa pode requisitar ao departamento competente da Administr
 
 3 - As condições de permanência e de atuação da Polícia de Segurança Pública são definidas pelo Presidente da Assembleia Legislativa, sob proposta do Conselho de Administração, ouvidos o Conselho Consultivo e o Comando Regional da Polícia de Segurança Pública.
 
-### CAPÍTULO III — Plenário
+### Capítulo III — Plenário
 
 ###### Artigo 5.º — Competência
 
@@ -1084,9 +1107,9 @@ a) O orçamento anual das receitas e despesas da Assembleia e os orçamentos sup
 
 b) O relatório e a conta.
 
-### CAPÍTULO IV — Administração da Assembleia Legislativa
+### Capítulo IV — Administração da Assembleia Legislativa
 
-#### SECÇÃO I — Órgãos da Assembleia Legislativa
+#### Secção I — Órgãos da Assembleia Legislativa
 
 ###### Artigo 6.º — Órgãos
 
@@ -1098,7 +1121,7 @@ b) O Conselho Consultivo;
 
 c) O Conselho de Administração.
 
-#### SECÇÃO II — Presidente da Assembleia Legislativa
+#### Secção II — Presidente da Assembleia Legislativa
 
 ###### Artigo 7.º — Competência
 
@@ -1142,7 +1165,7 @@ Os membros do Gabinete cessam funções no termo do mandato do Presidente da Ass
 
 2 - Ao pessoal referido no número anterior é aplicável o disposto no artigo 11.º do presente diploma.
 
-#### SECÇÃO III — Conselho Consultivo
+#### Secção III — Conselho Consultivo
 
 ###### Artigo 12.º-A — Definição e composição
 
@@ -1182,7 +1205,7 @@ e) Demais matérias relativamente às quais o Presidente da Assembleia entenda o
 
 No termo da legislatura ou em caso de dissolução da Assembleia Legislativa, os membros do Conselho Consultivo mantêm-se em funções até à primeira reunião da Assembleia da nova legislatura.
 
-#### SECÇÃO IV — Conselho de Administração
+#### Secção IV — Conselho de Administração
 
 ###### Artigo 13.º — Definição e composição
 
@@ -1226,9 +1249,9 @@ h) Pronunciar-se sobre os regulamentos necessários à organização interna e a
 
 No termo da legislatura ou em caso de dissolução da Assembleia Legislativa, os membros do Conselho de Administração mantêm-se em funções até à nomeação do novo Conselho de Administração.
 
-### CAPÍTULO V — Serviços da Assembleia Legislativa
+### Capítulo V — Serviços da Assembleia Legislativa
 
-#### SECÇÃO I — Disposições gerais
+#### Secção I — Disposições gerais
 
 ###### Artigo 17.º — Serviços da Assembleia Legislativa
 
@@ -1244,9 +1267,9 @@ c) A execução das tarefas necessárias à atividade da Assembleia Legislativa.
 
 A organização interna dos serviços e as suas condições de funcionamento são definidas em regulamento próprio, aprovado por despacho do Presidente da Assembleia Legislativa, sob proposta do secretário-geral, obtido o parecer favorável do Conselho de Administração.
 
-#### SECÇÃO II — Órgão e serviços na dependência direta do Presidente da Assembleia Legislativa
+#### Secção II — Órgão e serviços na dependência direta do Presidente da Assembleia Legislativa
 
-##### SUBSECÇÃO I — Secretário-geral da Assembleia Legislativa
+##### Subsecção I — Secretário-geral da Assembleia Legislativa
 
 ###### Artigo 19.º — Atribuições e competências
 
@@ -1300,7 +1323,7 @@ j) Exercer outras funções que superiormente lhe sejam atribuídas.
 
 3 - Das decisões do secretário-geral cabe recurso hierárquico para o Presidente da Assembleia Legislativa.
 
-##### SUBSECÇÃO II — Gabinete da Presidência
+##### Subsecção II — Gabinete da Presidência
 
 ###### Artigo 22.º — Âmbito funcional
 
@@ -1318,9 +1341,9 @@ c) Planear e colaborar na realização de solenidades, comemorações e visitas 
 
 4 - O apoio administrativo a este Gabinete é assegurado pela Secretaria-Geral.
 
-#### SECÇÃO III — Organização dos serviços
+#### Secção III — Organização dos serviços
 
-##### SUBSECÇÃO I — Estrutura orgânica
+##### Subsecção I — Estrutura orgânica
 
 ###### Artigo 23.º — Unidades orgânicas
 
@@ -1342,7 +1365,7 @@ f) Departamento Financeiro.
 
 3 - Nas unidades orgânicas para as quais não se encontre especificamente atribuído cargo dirigente, poderão ser desempenhadas funções de coordenação, por funcionário pertencente ao mapa de pessoal, designado para o efeito, ao qual poderá ser atribuído um suplemento remuneratório, mediante despacho do Presidente da Assembleia Legislativa, sob proposta do secretário-geral e ouvido o Conselho de Administração, sem prejuízo dos limites máximos estipulados para a carreira de técnico de apoio parlamentar.
 
-##### SUBSECÇÃO II — Direção de Serviços
+##### Subsecção II — Direção de Serviços
 
 ###### Artigo 24.º — Atribuições
 
@@ -1426,7 +1449,7 @@ e) Coordenar a gestão do parque automóvel.
 
 9 - Os Serviços Gerais serão coordenados por um encarregado operacional parlamentar.
 
-##### SUBSECÇÃO III — Departamento de Informática
+##### Subsecção III — Departamento de Informática
 
 ###### Artigo 25.º — Atribuições
 
@@ -1448,7 +1471,7 @@ e) Estudar e promover a implementação de uma arquitetura de informação globa
 
 2 - O Departamento de Informática é dirigido por um diretor, equiparado a diretor de serviços.
 
-##### SUBSECÇÃO IV — Núcleo de Atividade Parlamentar
+##### Subsecção IV — Núcleo de Atividade Parlamentar
 
 ###### Artigo 26.º-A — Atribuições
 
@@ -1480,7 +1503,7 @@ h) Canalizar para o chefe de gabinete o expediente decorrente da relação das C
 
 4 - O Núcleo de Atividade Parlamentar é dirigido por um diretor, equiparado a diretor de serviços.
 
-##### SUBSECÇÃO V — Departamento de Assessoria Técnica
+##### Subsecção V — Departamento de Assessoria Técnica
 
 ###### Artigo 26.º-B — Competências
 
@@ -1504,7 +1527,7 @@ g) Assegurar o escrutínio das iniciativas legislativas europeias, em coordenaç
 
 3 - O Departamento de Assessoria Técnica é superintendido pelo adjunto do secretário-geral.
 
-##### SUBSECÇÃO VI — Departamento de Relações Externas e para a Comunicação Social
+##### Subsecção VI — Departamento de Relações Externas e para a Comunicação Social
 
 ###### Artigo 26.º-C — Atribuições
 
@@ -1534,7 +1557,7 @@ i) Assegurar a gestão, exploração e manutenção do sistema de áudio e do si
 
 4 - O apoio administrativo a este departamento é assegurado pela Secretaria-Geral.
 
-##### SUBSECÇÃO VII — Departamento Financeiro
+##### Subsecção VII — Departamento Financeiro
 
 ###### Artigo 27.º — Atribuições
 
@@ -1564,9 +1587,9 @@ g) Velar pelo cumprimento de serviços relativos à conservação do património
 
 Todos os serviços e organismos da administração regional e local, os institutos públicos, empresas públicas e organizações cooperativas ficam obrigados a enviar ao Centro de Documentação da Assembleia Legislativa, sob o regime de depósito legal, um exemplar de todas as publicações oficiais e oficiosas que não sejam de mera circulação interna dos serviços.
 
-### CAPÍTULO VI — Pessoal dos serviços da Assembleia Legislativa
+### Capítulo VI — Pessoal dos serviços da Assembleia Legislativa
 
-#### SECÇÃO I — Disposições gerais
+#### Secção I — Disposições gerais
 
 ###### Artigo 30.º — Estatuto do pessoal parlamentar
 
@@ -1786,7 +1809,7 @@ c) Atividade docente no ensino superior ou de investigação sem prejuízo do cu
 
 d) Realização de conferências, palestras, ações de formação de curta duração e outras atividades de idêntica natureza.
 
-#### SECÇÃO II — Pessoal dirigente
+#### Secção II — Pessoal dirigente
 
 ###### Artigo 40.º — Recrutamento
 
@@ -1820,7 +1843,7 @@ d) Realização de conferências, palestras, ações de formação de curta dura
 
 2 - Ao pessoal dirigente podem ser abonadas despesas de representação em montantes a fixar por despacho do Presidente da Assembleia Legislativa e mediante parecer do Conselho de Administração.
 
-#### SECÇÃO III — Mobilidade, cedência de interesse público, prestação de serviços e pessoal além do mapa
+#### Secção III — Mobilidade, cedência de interesse público, prestação de serviços e pessoal além do mapa
 
 ###### Artigo 43.º — Mobilidade e cedência de interesse público
 
@@ -1862,7 +1885,7 @@ c) Contratar pessoal em regime de tarefa.
 
 3 - Ao pessoal contratado, nos termos do presente artigo, que tenha vínculo à função pública ou que pertença a qualquer organismo público é garantido o seu lugar de origem e contagem de tempo de serviço para todos os efeitos profissionais, sendo portador de um cartão de identidade, conforme o anexo iii do presente diploma.
 
-### CAPÍTULO VII — Apoio aos partidos e grupos parlamentares
+### Capítulo VII — Apoio aos partidos e grupos parlamentares
 
 ###### Artigo 46.º — Gabinetes dos partidos e dos grupos parlamentares
 
@@ -1904,9 +1927,9 @@ a) Representação de um só deputado e grupos parlamentares - 1 SMNR x número 
 
 2 - Os locais de trabalho podem situar-se dentro ou fora das instalações centrais da Assembleia.
 
-### CAPÍTULO VIII — Regime financeiro
+### Capítulo VIII — Regime financeiro
 
-#### SECÇÃO I — Orçamento
+#### Secção I — Orçamento
 
 ###### Artigo 49.º — Elaboração do orçamento
 
@@ -1968,7 +1991,7 @@ b) Até ao limite fixado para os secretários regionais do governo da Região Au
 
 3 - Sempre que tal se revele estritamente necessário, pode ser autorizada pelo Conselho de Administração, mediante proposta do secretário-geral, a realização de despesas com a aquisição de bens ou a prestação de serviços com dispensa de formalidades legais, sem prejuízo de, em todos os casos, serem observados procedimentos que preservem a transparência e a economia das contratações.
 
-#### SECÇÃO II — Execução orçamental
+#### Secção II — Execução orçamental
 
 ###### Artigo 53.º-A — Execução
 
@@ -1996,7 +2019,7 @@ O Conselho de Administração pode autorizar a constituição de fundos de manei
 
 3 - A conta é publicada no Diário da Assembleia Legislativa, no Diário da República e no Jornal Oficial da Região.
 
-### CAPÍTULO IX — Disposições finais e transitórias
+### Capítulo IX — Disposições finais e transitórias
 
 ###### Artigo 58.º — Carreiras subsistentes
 
@@ -2040,45 +2063,45 @@ b) Para categoria de outra carreira correspondente às funções que efetivament
 
 3 - Os funcionários que atualmente se encontram na situação de licença de longa duração são abrangidos por este diploma, para efeitos de integração nas carreiras e categorias, quando, nos termos da lei geral, regressarem ao serviço da Assembleia.
 
-## ANEXO I — Carreira de consultor parlamentar
+## Anexo I — Carreira de consultor parlamentar
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2012/08/15600/0436704398.pdf)
+(ver documento original)
 
 Carreira de técnico de apoio parlamentar
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2012/08/15600/0436704398.pdf)
+(ver documento original)
 
 Carreira de assistente operacional parlamentar
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2012/08/15600/0436704398.pdf)
+(ver documento original)
 
-## ANEXO II — Cartão de identidade
+## Anexo II — Cartão de identidade
 
 Modelo de cartão a que alude o n.º 2 do artigo 9.º, o n.º 1 do artigo 12.º e os n.os 6 e 7 do artigo 20.º
 
 (Anverso)
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2012/08/15600/0436704398.pdf)
+(ver documento original)
 
 (Reverso)
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2012/08/15600/0436704398.pdf)
+(ver documento original)
 
 Observações. - O cartão é de cor branca, com uma faixa diagonal, com as cores azul e ouro, no canto superior esquerdo. Será autenticado com a assinatura do Presidente da Assembleia e com a aposição do selo branco, de forma que abranja o canto inferior esquerdo da fotografia.
 
 Dimensões: 105 mm x 70 mm.
 
-## ANEXO III — Cartão de identidade
+## Anexo III — Cartão de identidade
 
 Modelo de cartão que alude o n.º 3 do artigo 30.º, o n.º 4 do artigo 43.º e o n.º 3 do artigo 45.º
 
 (Anverso)
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2012/08/15600/0436704398.pdf)
+(ver documento original)
 
 (Reverso)
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2012/08/15600/0436704398.pdf)
+(ver documento original)
 
 Observações. - O cartão é de cor branca, com uma faixa diagonal, com as cores azul e ouro, no canto superior esquerdo. Será autenticado com a assinatura do Secretário-Geral da Assembleia Legislativa e com a aposição do selo branco, de forma que abranja o canto inferior esquerdo da fotografia.
 
@@ -2090,14 +2113,16 @@ Modelo de cartão a que alude o n.º 9 do artigo 46.º
 
 (Anverso)
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2012/08/15600/0436704398.pdf)
+(ver documento original)
 
 (Reverso)
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2012/08/15600/0436704398.pdf)
+(ver documento original)
 
 Observações. - O cartão é de cor branca, com uma faixa diagonal, com as cores azul e ouro, no canto superior esquerdo. Será autenticado com a assinatura do Presidente da Assembleia e com a aposição do selo branco, de forma que abranja o canto inferior esquerdo da fotografia.
 
 Dimensões: 105 mm x 70 mm.
 
-## ANEXO IV — [(ver documento original)](https://files.diariodarepublica.pt/1s/2012/08/15600/0436704398.pdf)
+## Anexo IV
+
+(ver documento original)

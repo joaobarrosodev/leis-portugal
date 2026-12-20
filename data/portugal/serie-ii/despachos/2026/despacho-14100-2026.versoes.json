@@ -1,0 +1,52 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:1195517657:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/despacho/2026-1202917675",
+ "dre_path": "/dr/detalhe/despacho/14100-2026-1195517657",
+ "source_lastmod": "2026-12-09",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1202921575",
+    "1202918075",
+    "1202918275"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1202921575": {
+   "fragment_id": "1202917775",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 1036/2026/2 - Diário da República n.º 234/2026, Série II de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/1036-2026-1201986702), com efeitos a partir de 2026-11-17."
+   ],
+   "markdown": "1 - Nos termos do disposto no artigo 62.º da Lei n.º 53/2007, de 31 de agosto, na sua redação atual, conjugado com os artigos 62.º e 79.º do Decreto-Lei n.º 243/2015, de 19 de outubro, e por proposta do diretor nacional da Polícia de Segurança Pública, designo, em comissão de serviço, pelo período de três anos, o superintendente M/100180, Manuel Albertino Nunes Carrilho, recrutado na categoria de superintendente-chefe, para o exercício do cargo de diretor nacional adjunto da Unidade Orgânica de Estrangeiros, Fronteiras e Segurança Aeroportuária, da Polícia de Segurança Pública, cuja competência e experiência profissionais constam da síntese curricular em anexo.\n\n2 - O presente despacho produz efeitos a 12 de janeiro de 2027.\n\n3 - O presente despacho revoga o Despacho n.º 6251/2024, publicado no Diário da República, 2.ª série, n.º 107, de 4 de junho de 2024.\n\n> Retificado pelo/a [Declaração de Retificação n.º 1036/2026/2 - Diário da República n.º 234/2026, Série II de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/1036-2026-1201986702), com efeitos a partir de 2026-11-17."
+  },
+  "1202918075": {
+   "fragment_id": "1202917975",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "6 de novembro de 2026. - O Ministro da Administração Interna, Luís António Trindade Nunes das Neves."
+  },
+  "1202918275": {
+   "fragment_id": "1202918175",
+   "type": 14,
+   "heading": "Síntese curricular",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "## Síntese curricular\n\nManuel Albertino Nunes Carrilho tem 55 anos e é superintendente da Polícia de Segurança Pública (PSP).\n\nÉ licenciado em Ciências Policiais pelo Instituto Superior de Ciências Policiais e Segurança Interna (ISCPSI) (1995).\n\nNeste momento, desempenha as funções de Oficial de Ligação junto da Europol desde setembro de 2024. Foi Comandante do Comando Distrital de Portalegre (2020-2024), inspetor da Inspeção Nacional da PSP (2019-2020) e 2.º Comandante do Comando Distrital de Portalegre (2014-2018 e 2010-2011). Exerceu ainda funções de chefia das áreas operacional e de apoio daquele Comando, comandou a Divisão Policial de Elvas (2002-2004) e desempenhou funções de comando de Esquadras em Portalegre e Lisboa e de chefia no Comando Metropolitano do Porto.\n\nNo plano internacional, foi observador policial/militar na Missão de Verificação das Nações Unidas na Colômbia (2018-2019); oficial de planeamento estratégico na Divisão de Polícia das Nações Unidas, em Nova Iorque (2011-2013); perito nacional destacado Watch Keeping Capability (WKC), European Union Military Staff (EUMS), Secretariado-Geral do Conselho da União Europeia, Bruxelas, Bélgica (FEV2008-JAN2010); perito sénior em Assuntos Policiais da Comissão Especial Independente de Inquérito que, sob a égide do Alto Comissariado das Nações Unidas para os Direitos Humanos, averiguou os incidentes que ocorreram em Timor-Leste em abril e maio de 2006, Díli, Timor Leste (AGO2006-SET2006). Foi ainda diretor-adjunto de Logística da Polícia Civil, no âmbito da missão da ONU no Kosovo, e oficial de logística na missão da ONU na Bósnia e Herzegovina (1998).\n\nEm termos de formação profissional, destacam-se o Curso de Direção e Estratégia Policial (ISCPSI, 2017), o Curso de Tráfico de Seres Humanos (2016), o Curso de Comando e Liderança (PSP, 2010), o Curso de Gestão de Projetos Policiais (PSP, 2010) e o United Nations Training Course for Police Planners (Nações Unidas, 2012).\n\nFoi distinguido com oito louvores e diversas medalhas atribuídas por entidades nacionais e estrangeiras.\n\n320062933"
+  }
+ },
+ "unavailable_dates": [
+  "2026-11-17"
+ ]
+}

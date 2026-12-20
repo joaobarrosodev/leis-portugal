@@ -91,7 +91,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/99/1997/p/cons/20070227/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1997-34508275
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1997-34508275
-  retrieved_at: '2026-10-22T11:47:01Z'
+  retrieved_at: '2026-12-20T10:28:59Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -102,7 +102,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:47:01Z'
+  generated_at: '2026-12-20T10:28:59Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-99-97.versoes.json.
 reuse:
   status: permitted
@@ -158,7 +158,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:47:01Z'
+  checked_at: '2026-12-20T10:28:59Z'
   warnings: []
   errors: []
 ---
@@ -174,6 +174,14 @@ Tem, agora, o Governo, com a estrutura que foi recentemente aprovada no Ministé
 Assim:
 
 Nos termos do disposto no n.º 1 do artigo 16.º do Decreto-Lei n.º 74/96, de 18 de Junho, e no n.º 2 do artigo 201.º da Constituição, o Governo decreta o seguinte:
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 46/2007 - Diário da República n.º 41/2007, Série I de 2007-02-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2007-518856), em vigor a partir de 2007-03-01
+
+> Alterado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 237/2005 - Diário da República n.º 250/2005, Série I-A de 2005-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/237-2005-473500), em vigor a partir de 2006-01-01
+
+> Alterado pelo/a [Decreto-Lei n.º 166/2000 - Diário da República n.º 180/2000, Série I-A de 2000-08-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2000-335901), em vigor a partir de 2000-08-10
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 295/97 - Diário da República n.º 247/1997, Série I-A de 1997-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-1997-671935), em vigor a partir de 1997-11-23
 
 ### Capítulo I — Denominação, natureza, atribuições e competências
 

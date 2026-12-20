@@ -1,0 +1,43 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:1195477322:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/despacho-extrato/2026-1201467775",
+ "dre_path": "/dr/detalhe/despacho-extrato/14043-2026-1195477322",
+ "source_lastmod": "2026-12-02",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1201469075",
+    "1201468175"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1201469075": {
+   "fragment_id": "1201467875",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 1016/2026/2 - Diário da República n.º 229/2026, Série II de 2026-11-25](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/1016-2026-1197996131), com efeitos a partir de 2026-11-16."
+   ],
+   "markdown": "Por despacho de 03-11-2026, de Sua Exa. o Diretor Nacional, e após anuência da Câmara Municipal de Faro, foi autorizada a consolidação da mobilidade interna na categoria da Assistente Técnica - M/003323 Isa Carla Mendes Lopes Barras, no mapa de pessoal da PSP, nos termos dos artigos 92.º e seguintes, da Lei n.º 35/2014, de 20 de junho, sendo as funções exercidas na UNEF-DSACF - Faro, com efeitos a 1 de agosto de 2026, nos termos da mesma legislação.\n\n> Retificado pelo/a [Declaração de Retificação n.º 1016/2026/2 - Diário da República n.º 229/2026, Série II de 2026-11-25](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/1016-2026-1197996131), com efeitos a partir de 2026-11-16."
+  },
+  "1201468175": {
+   "fragment_id": "1201468075",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "05-11-2026. - O Diretor do DRH, Luís Guerra, superintendente."
+  }
+ },
+ "unavailable_dates": [
+  "2026-11-16"
+ ]
+}

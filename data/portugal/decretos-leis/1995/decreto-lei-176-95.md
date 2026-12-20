@@ -90,7 +90,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/176/1995/p/cons/20080416/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-34512475
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-34512475
-  retrieved_at: '2026-10-22T11:47:43Z'
+  retrieved_at: '2026-12-20T10:29:34Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -101,7 +101,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:47:43Z'
+  generated_at: '2026-12-20T10:29:34Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-176-95.versoes.json.
 reuse:
   status: permitted
@@ -167,7 +167,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:47:43Z'
+  checked_at: '2026-12-20T10:29:34Z'
   warnings: []
   errors: []
 ---
@@ -191,6 +191,14 @@ Por outro lado, tornou-se necessário estabelecer uma correspondência inequívo
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 72/2008 - Diário da República n.º 75/2008, Série I de 2008-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2008-249804), em vigor a partir de 2009-01-01
+
+> Alterado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
+
+> Alterado pelo/a [Decreto-Lei n.º 60/2004 - Diário da República n.º 69/2004, Série I-A de 2004-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2004-541272), em vigor a partir de 2004-03-27
+
+> Alterado pelo/a [Declaração de Rectificação n.º 118/95 - Diário da República n.º 227/1995, Suplemento n.º 1, Série I-A de 1995-09-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/118-1995-419790), em vigor a partir de 1995-09-30
 
 ### Capítulo I — Disposições gerais
 

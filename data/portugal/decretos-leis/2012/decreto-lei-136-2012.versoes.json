@@ -3,7 +3,7 @@
  "id": "pt:dre:178531:por",
  "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-960670621",
  "dre_path": "/dr/detalhe/decreto-lei/136-2012-178531",
- "source_lastmod": "2026-07-28",
+ "source_lastmod": "2026-11-27",
  "versions": [
   {
    "date": "2026-07-29",
@@ -39,6 +39,44 @@
     "961734575",
     "961734775"
    ]
+  },
+  {
+   "date": "2026-12-01",
+   "future": false,
+   "acts": [
+    {
+     "id": "pt:dre:1200665673:por",
+     "title": "Decreto-Lei n.º 218/2026",
+     "published": "2026-11-26",
+     "dre_path": "/dr/detalhe/decreto-lei/218-2026-1200665673"
+    }
+   ],
+   "changes": [
+    "Altera Artigo 4.º",
+    "Altera Artigo 8.º",
+    "Altera Artigo 13.º"
+   ],
+   "fragments": [
+    "961731375",
+    "961731575",
+    "961731775",
+    "961731975",
+    "1201078675",
+    "961732375",
+    "961732575",
+    "961732775",
+    "1201078875",
+    "961733175",
+    "961733375",
+    "961733575",
+    "961733775",
+    "1201079075",
+    "961734175",
+    "961734375",
+    "961734575",
+    "961734775"
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -187,6 +225,37 @@
    "in_force_from": null,
    "changed_by": [],
    "markdown": "Visto e aprovado em Conselho de Ministros de 3 de maio de 2012. - Pedro Passos Coelho - Vítor Louçã Rabaça Gaspar - Miguel Fernando Cassola de Miranda Relvas.\n\nPromulgado em 19 de junho de 2012.\n\nPublique-se.\n\nO Presidente da República, Aníbal Cavaco Silva.\n\nReferendado em 21 de junho de 2012.\n\nPelo Primeiro-Ministro, Vítor Louçã Rabaça Gaspar, Ministro de Estado e das Finanças."
+  },
+  "1201078675": {
+   "fragment_id": "961732075",
+   "type": 11,
+   "heading": "Artigo 4.º — Missão e atribuições",
+   "in_force_from": "2026-12-01",
+   "changed_by": [
+    "Alterado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673), em vigor a partir de 2026-12-01.",
+    "Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 150/2026 - Diário da República n.º 144/2026, Série I de 2026-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/150-2026-1152696596), em vigor a partir de 2026-07-29."
+   ],
+   "markdown": "###### Artigo 4.º — Missão e atribuições\n\n1 - O INE, I. P., tem por missão a produção e divulgação de informação estatística oficial, promovendo a coordenação, o desenvolvimento e a divulgação da atividade estatística nacional.\n\n2 - O INE, I. P., é o órgão central de produção e difusão de estatísticas oficiais, responsável pela coordenação de todas as atividades de produção e difusão da informação estatística oficial da sua esfera de competências, sendo o interlocutor nacional junto da Comissão Europeia (Eurostat) para fins estatísticos no âmbito do Sistema Estatístico Europeu.\n\n3 - São atribuições do INE, I. P.:\n\na) Produzir informação estatística oficial, com o objetivo de apoiar a tomada de decisão pública, privada, individual e coletiva, bem como a investigação científica;\n\nb) Elaborar as Contas Nacionais Portuguesas, em articulação com as demais entidades competentes, assegurando o cumprimento das obrigações nacionais no quadro do Sistema Estatístico Europeu, designadamente no que se refere ao Procedimento dos Défices Excessivos;\n\nc) Assegurar a recolha e tratamento de dados necessários à produção e difusão das estatísticas oficiais no sector cooperativo e da economia social e assegurar a coordenação e manutenção da conta satélite da economia social, a que se refere o n.º 2 do artigo 6.º da Lei n.º 30/2013, de 8 de maio;\n\nd) Elabora e divulgar estudos, análises estatísticas e indicadores sobre o sector cooperativo e da economia social;\n\ne) Divulgar, de forma acessível, a informação estatística produzida;\n\nf) Coordenar e exercer a supervisão técnico-científica e metodológica das estatísticas oficiais produzidas pelas entidades com delegação de competências e pelos Serviços Regionais de Estatística das Regiões Autónomas;\n\ng) Cooperar com as entidades nacionais e de outros Estados, da União Europeia e das organizações internacionais, na área da informação estatística;\n\nh) Intervir na conceção, desenvolvimento e melhoria das bases de dados necessárias às operações estatísticas;\n\ni) Facultar o acesso às bases de dados de difusão existentes da sua responsabilidade, atentas as normas em vigor em matéria de respeito do princípio do segredo estatístico;\n\nj) Assegurar a articulação com as áreas governativas setoriais e respetivas entidades relevantes nos domínios abrangidos pela atividade estatística oficial, designadamente com as áreas governativas da educação, ciência e inovação, da energia e geologia, do emprego e formação profissional, das pescas e aquicultura e da justiça.\n\n4 - Sem prejuízo do disposto nos números anteriores, o INE, I. P., pode produzir e difundir outra informação de natureza estatística que permita satisfazer as necessidades dos utilizadores, públicos ou privados.\n\n5 - O INE, I. P., no exercício da sua atividade na qualidade de autoridade estatística nacional, pode exigir a prestação de informações, com caráter obrigatório e gratuito, nos termos da Lei do Sistema Estatístico Nacional.\n\n> Nota: [Artigo 41.º, Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673) As alíneas h) a j) do n.º 3 do presente artigo, com a redação conferida pelo Decreto-Lei n.º 218/2026, de 26 de novembro, aplicam-se a partir da primeira data de início de transição referida no anexo II do Decreto-Lei n.º 218/2026, de 26 de novembro.\n\n> Nota: [Artigo 17.º, Decreto-Lei n.º 150/2026 - Diário da República n.º 144/2026, Série I de 2026-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/150-2026-1152696596) As alterações ao presente artigo, produzidas pelo Decreto-Lei n.º 150/2026, de 28 de julho, produzem efeitos à data em que opere a exoneração da participação do Estado na Cooperativa António Sérgio para a Economia Social (CASES), nos termos no n.º 3 da Resolução do Conselho de Ministros n.º 16/2026, de 3 de fevereiro.\n\n> Alterado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673), em vigor a partir de 2026-12-01.\n\n> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 150/2026 - Diário da República n.º 144/2026, Série I de 2026-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/150-2026-1152696596), em vigor a partir de 2026-07-29."
+  },
+  "1201078875": {
+   "fragment_id": "961732875",
+   "type": 11,
+   "heading": "Artigo 8.º — Organização interna",
+   "in_force_from": "2026-12-01",
+   "changed_by": [
+    "Alterado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673), em vigor a partir de 2026-12-01."
+   ],
+   "markdown": "###### Artigo 8.º — Organização interna\n\n1 - A organização interna do INE, I. P., é definida nos respetivos Estatutos.\n\n2 - O INE, I. P., designa um interlocutor para a promoção e acompanhamento das diligências necessárias ao cumprimento das obrigações decorrentes das atribuições previstas nas alíneas h), i) e j) do n.º 3 do artigo 4.º\n\n> Alterado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673), em vigor a partir de 2026-12-01."
+  },
+  "1201079075": {
+   "fragment_id": "961733875",
+   "type": 11,
+   "heading": "Artigo 13.º — Cargos dirigentes intermédios",
+   "in_force_from": "2026-12-01",
+   "changed_by": [
+    "Alterado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673), em vigor a partir de 2026-12-01."
+   ],
+   "markdown": "###### Artigo 13.º — Cargos dirigentes intermédios\n\n1 - São cargos de direção intermédia de 1.º grau do INE, I. P., os diretores de departamento e os diretores adjuntos.\n\n2 - São cargos de direção intermédia de 2.º grau do INE, I. P., os diretores de serviços e os diretores de núcleo.\n\n3 - A remuneração base dos cargos de direção intermédia identificados nos números anteriores é determinada em percentagem da remuneração base do vogal do conselho diretivo do INE, I. P., nas seguintes proporções:\n\na) Diretor de departamento, 75 %;\n\nb) Diretor adjunto, 65 %;\n\nc) Diretor de serviços, 55 %;\n\nd) Diretor de núcleo, 50 %.\n\n4 - As despesas de representação dos cargos de direção intermédia de 1.º e 2.º graus do INE, I. P., são determinadas em percentagem das despesas de representação do vogal do conselho diretivo do INE, I. P., nos termos do número anterior.\n\n5 - O secretário do Conselho Superior de Estatística, nomeado em comissão de serviço com a duração de três anos, renovável, tem uma remuneração equiparada a dirigente intermédio de 2.º grau do INE, I. P. - diretor de serviços, determinada nos termos dos n.os 2, 3 e 4 anteriores.\n\n> Alterado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673), em vigor a partir de 2026-12-01."
   }
  },
  "unavailable_dates": [

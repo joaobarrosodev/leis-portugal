@@ -210,7 +210,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/202/2004/p/cons/20241011/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2004-34510375
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2004-34510375
-  retrieved_at: '2026-10-22T11:47:25Z'
+  retrieved_at: '2026-12-20T10:29:18Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -221,7 +221,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:47:25Z'
+  generated_at: '2026-12-20T10:29:18Z'
   notes: 9 versão(ões); histórico completo em decreto-lei-202-2004.versoes.json.
 reuse:
   status: permitted
@@ -383,7 +383,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:47:25Z'
+  checked_at: '2026-12-20T10:29:18Z'
   warnings: []
   errors: []
 ---
@@ -403,6 +403,18 @@ Foram ouvidos os órgãos de governo próprio das Regiões Autónomas e a Associ
 Assim:
 
 No desenvolvimento do regime jurídico estabelecido pela Lei n.º 173/99, de 21 de Setembro, e nos termos da alínea c) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Alterado pelo/a Artigo 68.º do/a [Decreto-Lei n.º 81/2013 - Diário da República n.º 113/2013, Série I de 2013-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2013-496729), em vigor a partir de 2013-06-15, produz efeitos a partir de 2013-06-15
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 2/2011 - Diário da República n.º 4/2011, Série I de 2011-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2011-485605), em vigor a partir de 2011-01-10
+
+> Alterado pelo/a [Decreto-Lei n.º 9/2009 - Diário da República n.º 6/2009, Série I de 2009-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2009-396926), em vigor a partir de 2009-01-14
+
+> Alterado pelo/a Artigo 82.º do/a [Decreto-Lei n.º 214/2008 - Diário da República n.º 218/2008, Série I de 2008-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2008-439393), em vigor a partir de 2009-02-08
+
+> Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 159/2008 - Diário da República n.º 153/2008, Série I de 2008-08-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/159-2008-455127), em vigor a partir de 2008-09-01
+
+> Alterado pelo/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29
 
 ### Capítulo I — Disposições gerais
 

@@ -39,10 +39,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: portaria-304-a-2026-1.versoes.json
+  count: 1
+  source_lastmod: '2026-09-22'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/port/304-a/2026/07/20/p/dre/pt/html
@@ -55,20 +65,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/304-a-2026-1149478584
   metadata_url: https://data.dre.pt/eli/port/304-a/2026/07/20/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/304-a-2026-1149478584
-  consolidated_url: null
-  retrieved_at: '2026-10-22T18:47:07Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2026-1150344875
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2026-1150344875
+  retrieved_at: '2026-12-20T09:53:10Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-09-22T00:00:00Z'
 integrity:
-  source_sha256: ad4a80537e5ace91444667e74006e5494307678df4440208307c4ec482e453d0
+  source_sha256: d76c9a948756cfc855ebc5bdce113c88841012e401df9248875c1b312cadd8c4
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-22T18:47:07Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:53:10Z'
+  notes: 1 versão(ões); histórico completo em portaria-304-a-2026-1.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -153,53 +164,51 @@ relationships:
   date: '2026-09-17'
 article_structure:
   article_count: 10
-  section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 6
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T18:47:07Z'
+  checked_at: '2026-12-20T09:53:10Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 304-A/2026/1
 
-de 20 de julho
+O Decreto-Lei n.º 103/2026, de 22 de maio, assegura a execução e garante o cumprimento, na ordem jurídica interna, das obrigações decorrentes do Regulamento (UE) 2017/625 do Parlamento Europeu e do Conselho, de 15 de março de 2017 [Regulamento (UE) 2017/625], relativo aos controlos oficiais e outras atividades oficiais que visam assegurar a aplicação da legislação em matéria de géneros alimentícios e alimentos para animais e das regras sobre saúde e bem-estar animal, fitossanidade e produtos fitofarmacêuticos, denominado genericamente como regulamento sobre os controlos oficiais.
 
-O [Decreto-Lei n.º 103/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2026-1125313602), de 22 de maio, assegura a execução e garante o cumprimento, na ordem jurídica interna, das obrigações decorrentes do [Regulamento (UE) 2017/625](https://data.europa.eu/eli/reg/2017/625/oj?locale=pt) do Parlamento Europeu e do Conselho, de 15 de março de 2017 [[Regulamento (UE) 2017/625](https://data.europa.eu/eli/reg/2017/625/oj?locale=pt)], relativo aos controlos oficiais e outras atividades oficiais que visam assegurar a aplicação da legislação em matéria de géneros alimentícios e alimentos para animais e das regras sobre saúde e bem-estar animal, fitossanidade e produtos fitofarmacêuticos, denominado genericamente como regulamento sobre os controlos oficiais.
+Nos termos do Regulamento (UE) 2017/625, os Estados-Membros devem assegurar a existência de recursos financeiros adequados para a realização dos controlos oficiais e de outras atividades oficiais, prevendo-se, para esse efeito, a cobrança de taxas ou encargos destinados a cobrir os custos associados à realização dessas atividades, nos termos e condições nele estabelecidos.
 
-Nos termos do [Regulamento (UE) 2017/625](https://data.europa.eu/eli/reg/2017/625/oj?locale=pt), os Estados-Membros devem assegurar a existência de recursos financeiros adequados para a realização dos controlos oficiais e de outras atividades oficiais, prevendo-se, para esse efeito, a cobrança de taxas ou encargos destinados a cobrir os custos associados à realização dessas atividades, nos termos e condições nele estabelecidos.
+O mesmo Regulamento prevê a possibilidade de delegação de determinadas tarefas de controlo oficial ou relacionadas com outras atividades oficiais, solução acolhida pelo artigo 6.º do Decreto-Lei n.º 103/2026, de 22 de maio, sem prejuízo da manutenção das competências e responsabilidades da Direção-Geral de Alimentação e Veterinária enquanto autoridade competente, designadamente em matéria de planeamento, coordenação, supervisão, auditoria, harmonização técnica, monitorização e avaliação do sistema nacional de controlos oficiais.
 
-O mesmo Regulamento prevê a possibilidade de delegação de determinadas tarefas de controlo oficial ou relacionadas com outras atividades oficiais, solução acolhida pelo artigo 6.º do [Decreto-Lei n.º 103/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2026-1125313602), de 22 de maio, sem prejuízo da manutenção das competências e responsabilidades da Direção-Geral de Alimentação e Veterinária enquanto autoridade competente, designadamente em matéria de planeamento, coordenação, supervisão, auditoria, harmonização técnica, monitorização e avaliação do sistema nacional de controlos oficiais.
+Impõe-se, por isso, assegurar que o regime financeiro aplicável à realização dos controlos oficiais e de outras atividades oficiais, incluindo quando estas sejam objeto de delegação, salvaguarda os meios necessários ao exercício das competências que permanecem cometidas à autoridade competente, garantindo a sustentabilidade e a eficácia do sistema nacional de controlos oficiais, em conformidade com o Regulamento (UE) 2017/625.
 
-Impõe-se, por isso, assegurar que o regime financeiro aplicável à realização dos controlos oficiais e de outras atividades oficiais, incluindo quando estas sejam objeto de delegação, salvaguarda os meios necessários ao exercício das competências que permanecem cometidas à autoridade competente, garantindo a sustentabilidade e a eficácia do sistema nacional de controlos oficiais, em conformidade com o [Regulamento (UE) 2017/625](https://data.europa.eu/eli/reg/2017/625/oj?locale=pt).
-
-Neste contexto, o [Decreto-Lei n.º 103/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2026-1125313602), de 22 de maio, consagra a exigibilidade de taxas ou encargos destinados a cobrir os custos dos controlos oficiais e de outras atividades oficiais, remetendo para portaria dos membros do Governo responsáveis pelas áreas das finanças e da agricultura a fixação dos respetivos montantes, bem como das regras aplicáveis à sua liquidação, cobrança e pagamento.
+Neste contexto, o Decreto-Lei n.º 103/2026, de 22 de maio, consagra a exigibilidade de taxas ou encargos destinados a cobrir os custos dos controlos oficiais e de outras atividades oficiais, remetendo para portaria dos membros do Governo responsáveis pelas áreas das finanças e da agricultura a fixação dos respetivos montantes, bem como das regras aplicáveis à sua liquidação, cobrança e pagamento.
 
 Importa, assim, fixar os montantes das taxas ou encargos devidos, bem como regras de liquidação, cobrança e pagamento.
 
 Assim:
 
-Ao abrigo do disposto no n.º 2 do artigo 9.º do [Decreto-Lei n.º 103/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2026-1125313602), de 22 de maio, manda o Governo, pelo Ministro de Estado e das Finanças e pelo Secretário de Estado da Agricultura, no uso das competências delegadas nos termos do [Despacho n.º 9586/2025](https://diariodarepublica.pt/dr/detalhe/despacho/9586-2025-928659567), de 12 de agosto, publicado no Diário da República, 2.ª série, n.º 154, de 12 de agosto de 2025, alterado pelo [Despacho n.º 15290/2025](https://diariodarepublica.pt/dr/detalhe/despacho/15290-2025-992394047), de 16 de dezembro, publicado no Diário da República, 2.ª série, n.º 246, de 23 de dezembro de 2025, o seguinte:
+Ao abrigo do disposto no n.º 2 do artigo 9.º do Decreto-Lei n.º 103/2026, de 22 de maio, manda o Governo, pelo Ministro de Estado e das Finanças e pelo Secretário de Estado da Agricultura, no uso das competências delegadas nos termos do Despacho n.º 9586/2025, de 12 de agosto, publicado no Diário da República, 2.ª série, n.º 154, de 12 de agosto de 2025, alterado pelo Despacho n.º 15290/2025, de 16 de dezembro, publicado no Diário da República, 2.ª série, n.º 246, de 23 de dezembro de 2025, o seguinte:
 
 ###### Artigo 1.º — Objeto
 
-1 - A presente portaria estabelece as normas relativas à fixação, cálculo, atualização, liquidação, cobrança e pagamento das taxas ou encargos devidos pela realização de controlos oficiais e de outras atividades oficiais relativamente a estabelecimentos ou operadores que desenvolvam atividades abrangidas pelo anexo iv do [Regulamento (UE) 2017/625](https://data.europa.eu/eli/reg/2017/625/oj?locale=pt) do Parlamento Europeu e do Conselho, de 15 de março de 2017 [[Regulamento (UE) 2017/625](https://data.europa.eu/eli/reg/2017/625/oj?locale=pt)].
+1 - A presente portaria estabelece as normas relativas à fixação, cálculo, atualização, liquidação, cobrança e pagamento das taxas ou encargos devidos pela realização de controlos oficiais e de outras atividades oficiais relativamente a estabelecimentos ou operadores que desenvolvam atividades abrangidas pelo anexo iv do Regulamento (UE) 2017/625 do Parlamento Europeu e do Conselho, de 15 de março de 2017 [Regulamento (UE) 2017/625].
 
-2 - A presente portaria estabelece, ainda, as normas relativas à fixação, cálculo, atualização, liquidação, cobrança e pagamento das taxas ou encargos devidos pela realização de controlos oficiais e de outras atividades oficiais relativamente a estabelecimentos ou operadores cujas atividades não se encontram previstas no referido anexo iv do [Regulamento (UE) 2017/625](https://data.europa.eu/eli/reg/2017/625/oj?locale=pt), designadamente no âmbito das atividades abrangidas pelos:
+2 - A presente portaria estabelece, ainda, as normas relativas à fixação, cálculo, atualização, liquidação, cobrança e pagamento das taxas ou encargos devidos pela realização de controlos oficiais e de outras atividades oficiais relativamente a estabelecimentos ou operadores cujas atividades não se encontram previstas no referido anexo iv do Regulamento (UE) 2017/625, designadamente no âmbito das atividades abrangidas pelos:
 
-a) Regulamentos (CE) n.º [852/2004](https://data.europa.eu/eli/reg/2004/852/oj?locale=pt) e n.º [853/2004](https://data.europa.eu/eli/reg/2004/853/oj?locale=pt) do Parlamento Europeu e do Conselho, de 29 de abril de 2004, pelo [Regulamento (UE) n.º 210/2013](https://data.europa.eu/eli/reg/2013/210/oj?locale=pt) da Comissão, de 11 de março de 2013, pelo [Regulamento (CE) n.º 1069/2009](https://data.europa.eu/eli/reg/2009/1069/oj?locale=pt) do Parlamento Europeu e do Conselho, de 21 de outubro de 2009, e pelo [Regulamento (CE) n.º 183/2005](https://data.europa.eu/eli/reg/2005/183/oj?locale=pt) do Parlamento Europeu e do Conselho, de 12 de janeiro de 2005, bem como por demais legislação aplicável;
+a) Regulamentos (CE) n.º 852/2004 e n.º 853/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, pelo Regulamento (UE) n.º 210/2013 da Comissão, de 11 de março de 2013, pelo Regulamento (CE) n.º 1069/2009 do Parlamento Europeu e do Conselho, de 21 de outubro de 2009, e pelo Regulamento (CE) n.º 183/2005 do Parlamento Europeu e do Conselho, de 12 de janeiro de 2005, bem como por demais legislação aplicável;
 
-b) [Regulamento (CE) n.º 1935/2004](https://data.europa.eu/eli/reg/2004/1935/oj?locale=pt) do Parlamento Europeu e do Conselho, de 27 outubro de 2004, pelo [Regulamento (CE) n.º 2023/2006](https://data.europa.eu/eli/reg/2006/2023/oj?locale=pt) da Comissão, de 22 de dezembro de 2006, e pelo [Regulamento (UE) 2022/1616](https://data.europa.eu/eli/reg/2022/1616/oj?locale=pt) da Comissão, de 15 de setembro de 2022.
+b) Regulamento (CE) n.º 1935/2004 do Parlamento Europeu e do Conselho, de 27 outubro de 2004, pelo Regulamento (CE) n.º 2023/2006 da Comissão, de 22 de dezembro de 2006, e pelo Regulamento (UE) 2022/1616 da Comissão, de 15 de setembro de 2022.
 
 ###### Artigo 2.º — Fixação do montante das taxas ou encargos
 
-1 - Os estabelecimentos ou operadores cujas atividades se encontrem abrangidas pelo anexo iv do [Regulamento (UE) 2017/625](https://data.europa.eu/eli/reg/2017/625/oj?locale=pt), ficam sujeitos ao pagamento das taxas ou encargos aí estabelecidos, nos termos e montantes estabelecidos no anexo i à presente portaria, da qual faz parte integrante.
+1 - Os estabelecimentos ou operadores cujas atividades se encontrem abrangidas pelo anexo iv do Regulamento (UE) 2017/625, ficam sujeitos ao pagamento das taxas ou encargos aí estabelecidos, nos termos e montantes estabelecidos no anexo i à presente portaria, da qual faz parte integrante.
 
-2 - Os estabelecimentos ou operadores cujas atividades não se encontram abrangidas pelo anexo iv do [Regulamento (UE) 2017/625](https://data.europa.eu/eli/reg/2017/625/oj?locale=pt) ficam sujeitos ao pagamento das taxas ou encargos, fixados no anexo ii à presente portaria, da qual faz parte integrante, quando sejam realizados controlos oficiais ou outras atividades oficiais relativamente às respetivas atividades.
+2 - Os estabelecimentos ou operadores cujas atividades não se encontram abrangidas pelo anexo iv do Regulamento (UE) 2017/625 ficam sujeitos ao pagamento das taxas ou encargos, fixados no anexo ii à presente portaria, da qual faz parte integrante, quando sejam realizados controlos oficiais ou outras atividades oficiais relativamente às respetivas atividades.
 
 3 - Sempre que um estabelecimento ou operador exerça mais do que uma atividade sujeita a taxa periódica de controlo oficial prevista no anexo ii à presente portaria, da qual faz parte integrante, é devida apenas a taxa correspondente à atividade de montante mais elevado, sem prejuízo das taxas ou encargos devidos por atos específicos, controlos oficiais não planeados, certificação oficial, aprovação de estabelecimentos ou outras atividades oficiais expressamente previstas na presente portaria.
 
@@ -207,11 +216,11 @@ b) [Regulamento (CE) n.º 1935/2004](https://data.europa.eu/eli/reg/2004/1935/oj
 
 5 - Pelos atos praticados pela Direção-Geral de Alimentação e Veterinária (DGAV) para efeitos de aprovação de estabelecimentos, quando não exista taxa especificamente prevista na legislação aplicável ao respetivo processo de licenciamento ou quando a aprovação é atribuída fora do procedimento de licenciamento, é devida a taxa fixada no anexo ii à presente portaria, da qual faz parte integrante.
 
-6 - Pelos atos de certificação sanitária para efeitos de exportação e trocas intracomunitárias, emissão de certificados oficiais e demais atos de certificação relativos a animais, produtos de origem não animal e alimentos para animais, exames periciais no momento do desembaraço aduaneiro à importação, pelos atos de reconhecimento ou designação de laboratórios, bem como pelos controlos oficiais não planeados, diligências adicionais decorrentes de incumprimento e demais atividades oficiais realizadas ao abrigo do [Regulamento (UE) 2017/625](https://data.europa.eu/eli/reg/2017/625/oj?locale=pt), são devidas as taxas fixadas no anexo iii à presente portaria, da qual faz parte integrante.
+6 - Pelos atos de certificação sanitária para efeitos de exportação e trocas intracomunitárias, emissão de certificados oficiais e demais atos de certificação relativos a animais, produtos de origem não animal e alimentos para animais, exames periciais no momento do desembaraço aduaneiro à importação, pelos atos de reconhecimento ou designação de laboratórios, bem como pelos controlos oficiais não planeados, diligências adicionais decorrentes de incumprimento e demais atividades oficiais realizadas ao abrigo do Regulamento (UE) 2017/625, são devidas as taxas fixadas no anexo iii à presente portaria, da qual faz parte integrante.
 
 ###### Artigo 3.º — Abrangência das taxas ou encargos
 
-1 - Os montantes das taxas ou encargos fixados no artigo 2.º abrangem os custos associados à realização de controlos oficiais e, quando aplicável, de outras atividades oficiais, nos termos do [Regulamento (UE) 2017/625](https://data.europa.eu/eli/reg/2017/625/oj?locale=pt), incluindo, designadamente:
+1 - Os montantes das taxas ou encargos fixados no artigo 2.º abrangem os custos associados à realização de controlos oficiais e, quando aplicável, de outras atividades oficiais, nos termos do Regulamento (UE) 2017/625, incluindo, designadamente:
 
 a) A inspeção sanitária oficial, sempre que obrigatória;
 
@@ -219,11 +228,11 @@ b) Os controlos oficiais regulares, planeados ou decorrentes do normal funcionam
 
 c) A colheita de amostras para análise laboratorial, realizadas no âmbito do controlo oficial;
 
-d) Os controlos relativos à proteção e bem-estar dos animais no abate e occisão, nos termos do [Decreto-Lei n.º 113/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2019-124044595), de 19 de agosto;
+d) Os controlos relativos à proteção e bem-estar dos animais no abate e occisão, nos termos do Decreto-Lei n.º 113/2019, de 19 de agosto;
 
 e) As demais atividades oficiais expressamente previstas na presente portaria e respetivos anexos.
 
-2 - Sem prejuízo do disposto no número anterior, aos custos relativos a controlos oficiais inicialmente não planeados, bem como aos custos das diligências adicionais que se tornem necessárias na sequência da deteção de um caso de incumprimento imputável ao mesmo operador, no âmbito de um controlo oficial realizado nos termos do [Regulamento (UE) 2017/625](https://data.europa.eu/eli/reg/2017/625/oj?locale=pt), são aplicáveis as taxas previstas no anexo iii à presente portaria, da qual faz parte integrante.
+2 - Sem prejuízo do disposto no número anterior, aos custos relativos a controlos oficiais inicialmente não planeados, bem como aos custos das diligências adicionais que se tornem necessárias na sequência da deteção de um caso de incumprimento imputável ao mesmo operador, no âmbito de um controlo oficial realizado nos termos do Regulamento (UE) 2017/625, são aplicáveis as taxas previstas no anexo iii à presente portaria, da qual faz parte integrante.
 
 ###### Artigo 4.º — Majoração e redução das taxas ou encargos
 
@@ -239,7 +248,7 @@ e) As demais atividades oficiais expressamente previstas na presente portaria e 
 
 ###### Artigo 5.º — Isenção de taxas ou encargos
 
-1 - Estão isentos do pagamento da taxa anual de controlo oficial os operadores da produção primária registados como misturadores móveis ao abrigo do [Regulamento (CE) n.º 183/2005](https://data.europa.eu/eli/reg/2005/183/oj?locale=pt) do Parlamento Europeu e do Conselho, de 12 de janeiro de 2005.
+1 - Estão isentos do pagamento da taxa anual de controlo oficial os operadores da produção primária registados como misturadores móveis ao abrigo do Regulamento (CE) n.º 183/2005 do Parlamento Europeu e do Conselho, de 12 de janeiro de 2005.
 
 2 - Sem prejuízo pelo disposto no número anterior, estão isentas do pagamento de taxas ou encargos as pessoas coletivas públicas ou privadas às quais a lei confira tal isenção.
 
@@ -247,15 +256,15 @@ e) As demais atividades oficiais expressamente previstas na presente portaria e 
 
 4 - Para efeitos da concessão da isenção prevista no número anterior, o requerente deve demonstrar a natureza da entidade, a finalidade do ato ou atividade em causa e a sua direta relação com a prossecução dos fins de interesse público ou solidariedade social invocados.
 
-5 - As isenções a que se refere o presente artigo não dispensam a realização dos controlos oficiais ou de outras atividades oficiais, quando legalmente exigíveis, nos termos do [Regulamento (UE) 2017/625](https://data.europa.eu/eli/reg/2017/625/oj?locale=pt).
+5 - As isenções a que se refere o presente artigo não dispensam a realização dos controlos oficiais ou de outras atividades oficiais, quando legalmente exigíveis, nos termos do Regulamento (UE) 2017/625.
 
 ###### Artigo 6.º — Testes de Trichinella spp. em matadouros
 
-1 - Os operadores de matadouros que procedam ao abate de animais sujeitos a pesquisa de Trichinella spp., designadamente suínos e solípedes, devem assegurar a realização dos respetivos testes, nos termos e condições previstos no [Regulamento de Execução (UE) 2015/1375](https://data.europa.eu/eli/reg/2015/1375/oj?locale=pt) da Comissão, de 10 de agosto de 2015, suportando os custos inerentes à colheita de amostras e ao procedimento analítico, quando aplicável.
+1 - Os operadores de matadouros que procedam ao abate de animais sujeitos a pesquisa de Trichinella spp., designadamente suínos e solípedes, devem assegurar a realização dos respetivos testes, nos termos e condições previstos no Regulamento de Execução (UE) 2015/1375 da Comissão, de 10 de agosto de 2015, suportando os custos inerentes à colheita de amostras e ao procedimento analítico, quando aplicável.
 
 2 - Nos casos em que os operadores procedam à realização dos testes previstos no número anterior, o valor base da taxa aplicável aos suínos com peso de carcaça igual ou superior a 25 kg é reduzido em 0,15 € por animal testado.
 
-3 - O disposto nos números anteriores não é aplicável às carcaças e à carne de suínos domésticos isentas de pesquisa de Trichinella spp. ao abrigo do n.º 3 do artigo 3.º do [Regulamento de Execução (UE) 2015/1375](https://data.europa.eu/eli/reg/2015/1375/oj?locale=pt) da Comissão, de 10 de agosto de 2015, sempre que os animais provenham de uma exploração ou de um compartimento oficialmente reconhecido como aplicando condições de habitação controladas, nos termos do anexo iv do referido regulamento, e se encontrem verificadas as demais condições aí previstas.
+3 - O disposto nos números anteriores não é aplicável às carcaças e à carne de suínos domésticos isentas de pesquisa de Trichinella spp. ao abrigo do n.º 3 do artigo 3.º do Regulamento de Execução (UE) 2015/1375 da Comissão, de 10 de agosto de 2015, sempre que os animais provenham de uma exploração ou de um compartimento oficialmente reconhecido como aplicando condições de habitação controladas, nos termos do anexo iv do referido regulamento, e se encontrem verificadas as demais condições aí previstas.
 
 ###### Artigo 7.º — Atualização das taxas ou encargos
 
@@ -267,7 +276,7 @@ e) As demais atividades oficiais expressamente previstas na presente portaria e 
 
 ###### Artigo 8.º — Apuramento das taxas ou encargos
 
-1 - Os operadores económicos cujas atividades sejam abrangidas pelo anexo iv, capítulo ii, pontos i, ii e iii, do [Regulamento (UE) 2017/625](https://data.europa.eu/eli/reg/2017/625/oj?locale=pt) devem preencher e submeter na plataforma informática +SIPACE a correspondente declaração de taxa até ao dia 10 do mês seguinte ao período a que respeita.
+1 - Os operadores económicos cujas atividades sejam abrangidas pelo anexo iv, capítulo ii, pontos i, ii e iii, do Regulamento (UE) 2017/625 devem preencher e submeter na plataforma informática +SIPACE a correspondente declaração de taxa até ao dia 10 do mês seguinte ao período a que respeita.
 
 2 - Sempre que aplicável, a declaração referida no número anterior deve ser acompanhada dos elementos necessários ao apuramento dos montantes devidos, designadamente dos documentos comprovativos dos quantitativos de produtos movimentados sobre os quais incida a taxa ou encargo.
 
@@ -275,7 +284,7 @@ e) As demais atividades oficiais expressamente previstas na presente portaria e 
 
 4 - O apuramento oficioso da taxa ou encargo é calculado com base nos elementos de que a DGAV disponha ou, na sua ausência, com base na média da taxa aplicada ao operador no período correspondente dos 3 anos anteriores.
 
-5 - Após validação dos elementos submetidos nos termos dos n.os1 e 2, ou após o apuramento oficioso previsto no número anterior, bem como nas demais situações em que sejam devidas taxas ou encargos ao abrigo da presente portaria, a DGAV procede à emissão da correspondente fatura, nota de débito ou documento equivalente de cobrança.
+5 - Após validação dos elementos submetidos nos termos dos n.<sup>os </sup>1 e 2, ou após o apuramento oficioso previsto no número anterior, bem como nas demais situações em que sejam devidas taxas ou encargos ao abrigo da presente portaria, a DGAV procede à emissão da correspondente fatura, nota de débito ou documento equivalente de cobrança.
 
 ###### Artigo 9.º — Pagamento das taxas ou encargos
 
@@ -283,19 +292,19 @@ e) As demais atividades oficiais expressamente previstas na presente portaria e 
 
 2 - O pagamento dos montantes devidos é efetuado através dos meios de pagamento disponibilizados pela DGAV.
 
-3 - Excetuam-se do disposto nos números anteriores os montantes previstos no anexo iv, capítulo i, do [Regulamento (UE) 2017/625](https://data.europa.eu/eli/reg/2017/625/oj?locale=pt), cujo pagamento é efetuado previamente à realização dos controlos oficiais nos postos de controlo fronteiriço.
+3 - Excetuam-se do disposto nos números anteriores os montantes previstos no anexo iv, capítulo i, do Regulamento (UE) 2017/625, cujo pagamento é efetuado previamente à realização dos controlos oficiais nos postos de controlo fronteiriço.
 
 4 - As taxas ou encargos relativos a controlos oficiais inicialmente não planeados, bem como a diligências adicionais realizadas na sequência da deteção de incumprimento imputável ao operador, são objeto de emissão de fatura, nota de débito ou documento equivalente de cobrança, sendo pagas nos termos do n.º 1.
 
-5 - O incumprimento da obrigação de pagamento das taxas nos prazos fixados na presente portaria determina a aplicação do regime de cobrança coerciva e demais consequências previstas nos artigos 10.º e 11.º do [Decreto-Lei n.º 103/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2026-1125313602), de 22 de maio
+5 - O incumprimento da obrigação de pagamento das taxas nos prazos fixados na presente portaria determina a aplicação do regime de cobrança coerciva e demais consequências previstas nos artigos 10.º e 11.º do Decreto-Lei n.º 103/2026, de 22 de maio
 
 ###### Artigo 10.º — Entrada em vigor
 
-A presente portaria entra em vigor à data de produção de efeitos do [Decreto-Lei n.º 103/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2026-1125313602), de 22 de maio.
+A presente portaria entra em vigor à data de produção de efeitos do Decreto-Lei n.º 103/2026, de 22 de maio.
 
 O Ministro de Estado e das Finanças, Joaquim Miranda Sarmento, em 16 de julho de 2026. - O Secretário de Estado da Agricultura, João Manuel Moura Rodrigues, em 17 de julho de 2026.
 
-## ANEXO I — (a que se refere o n.º 1 do artigo 2.º)
+## Anexo I — (a que se refere o n.º 1 do artigo 2.º)
 
 |  | Valor |
 | --- | --- |
@@ -356,31 +365,31 @@ O Ministro de Estado e das Finanças, Joaquim Miranda Sarmento, em 16 de julho d
 | ii) Bovinos jovens | 2,05 €/animal |
 | b) Carne de solípedes: equídeos | 3,09 €/animal |
 | c) Carne de suíno: animais com um peso por carcaça: |  |
-| i) Inferior a 25 kg | 0,51 €/animal |
-| ii) Igual ou superior a 25 kg | 1,03 €/animal |
+| i) Inferior a 25 kg | 0,514€/ animal |
+| ii) Igual ou superior a 25 kg | 1,032 €/ animal |
 | d) Carne de ovino e caprino: animais com um peso por carcaça: |  |
-| i) Inferior a 12 kg | 0,15 €/animal |
-| ii) Igual ou superior a 12 kg | 0,26 €/animal |
+| i) Inferior a 12 kg | 0,154 €/ animal |
+| ii) Igual ou superior a 12 kg | 0,256€/ animal |
 | e) Carne de aves de capoeira: |  |
-| i) Aves do género gallus e pintadas | 0,01 €/animal |
-| ii) Patos e gansos | 0,01 €/animal |
-| iii) Perus | 0,03 €/animal |
-| iv) Carne de coelho de criação | 0,01 €/animal |
+| i) Aves do género gallus e pintadas | 0,005€/ animal |
+| ii) Patos e gansos | 0,010 €/animal |
+| iii) Perus | 0,026€/ animal |
+| iv) Carne de coelho de criação | 0,005 €/animal |
 | v) Codornizes e perdizes | 0,002 €/animal |
 | II. Taxas ou encargos para os controlos oficiais nas instalações de desmancha |  |
 | a) Carne de vaca, vitela, suíno, solípedes/equídeos, ovino e caprino | 2,05 €/tonelada |
-| b) Carne de aves de capoeira e de coelho de criação | 1,51 €/tonelada |
+| b) Carne de aves de capoeira e de coelho de criação | 1,54€/ tonelada |
 | c) Carne de caça selvagem e de criação: |  |
 | i) caça menor de penas e de pelo | 1,54€/tonelada |
 | ii) Ratites (avestruz, emu, nandu) | 3,09€/ tonelada |
 | iii) javalis e ruminantes | 2,05 €/tonelada |
 | III. Taxas ou encargos para os controlos oficiais nas instalações de transformação de caça |  |
-| a) Caça menor de penas | 0,01 €/animal |
-| b) Caça menor de pelo | 0,01 €/animal |
-| c) Ratites | 0,51 €/animal |
+| a) Caça menor de penas | 0,005€/ animal |
+| b) Caça menor de pelo | 0,010€/ animal |
+| c) Ratites | 0,514€/ animal |
 | d) Mamíferos terrestres: |  |
 | i) Javalis | 1,54 €/animal |
-| ii) Ruminantes | 0,51€/animal |
+| ii) Ruminantes | 0,514€/ animal |
 | IV. Taxas ou encargos para os controlos oficiais da produção do leite |  |
 | a) Por 30 toneladas | 1,02 € |
 | b) por tonelada suplementar | 0,51 € |
@@ -389,31 +398,29 @@ O Ministro de Estado e das Finanças, Joaquim Miranda Sarmento, em 16 de julho d
 | i) Para as primeiras 50 toneladas do mês | 1,03 €/tonelada |
 | ii) Por tonelada suplementar | 0,51€ |
 | b) Primeira venda no mercado do pescado |  |
-| i) Para as primeiras 50 toneladas do mês | 0,51€/tonelada |
+| i) Para as primeiras 50 toneladas do mês | 0,514€/ tonelada |
 | ii) Por tonelada suplementar | 0,26 € |
 | c) Primeira venda em caso de não classificação por categoria de frescura e/ou de calibragem, ou de classificação: |  |
 | i) Para as primeiras 50 toneladas do mês | 1,03 €/tonelada |
 | ii) Por tonelada suplementar | 0,51 € |
 
-## ANEXO II — (a que se referem os n.os 2, 3 e 5 do artigo 2.º)
+> Retificado pelo/a [Declaração de Retificação n.º 35-B/2026/1 - Diário da República n.º 182/2026, Suplemento, Série I de 2026-09-18](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/35-b-2026-1172319694), com efeitos a partir de 2026-07-21.
+
+## Anexo II — (a que se referem os n.os 2, 3 e 5 do artigo 2.º)
 
 | Tipo de controlo oficial | Forma de cálculo | Frequência de liquidação |  |
 | --- | --- | --- | --- |
-| Controlos oficiais de estabelecimentos com atividades abrangidas pelo capítulo ii do anexo iv do [Regulamento (UE) 2017/625](https://data.europa.eu/eli/reg/2017/625/oj?locale=pt) | Valor Base = Quantidade (1) × Montante mínimo previsto pelo anexo iv do [Regulamento (UE) 2017/625](https://data.europa.eu/eli/reg/2017/625/oj?locale=pt) | Mensal para o anexo iv, capítulo ii eventual para o anexo iv, capítulo i |  |
-| Controlos oficiais de estabelecimentos com atividades da área alimentar não abrangidas pelo anexo iv do [Regulamento (UE) 2017/625](https://data.europa.eu/eli/reg/2017/625/oj?locale=pt); controlos oficiais de estabelecimentos com atividades abrangidas pelo [Regulamento (CE) n.º 1069/2009](https://data.europa.eu/eli/reg/2009/1069/oj?locale=pt) e de estabelecimentos com atividades abrangidas pelo [Regulamento (CE) n.º 183/2005](https://data.europa.eu/eli/reg/2005/183/oj?locale=pt),[Regulamento (CE) n.º 1935/2004](https://data.europa.eu/eli/reg/2004/1935/oj?locale=pt),[Regulamento (CE) n.º 2023/2006](https://data.europa.eu/eli/reg/2006/2023/oj?locale=pt) e[Regulamento (UE) 2022/1616](https://data.europa.eu/eli/reg/2022/1616/oj?locale=pt) | Risco Estimado do estabelecimento (2)Risco 1 | Valor Base51,35€ | Anual, no mês de outubro |
+| Controlos oficiais de estabelecimentos com atividades abrangidas pelo capítulo ii do anexo iv do Regulamento (UE) 2017/625 | Valor Base = Quantidade (1) × Montante mínimo previsto pelo anexo iv do Regulamento (UE) 2017/625 | Mensal para o anexo iv, capítulo ii eventual para o anexo iv, capítulo i |  |
+| Controlos oficiais de estabelecimentos com atividades da área alimentar não abrangidas pelo anexo iv do Regulamento (UE) 2017/625; controlos oficiais de estabelecimentos com atividades abrangidas pelo Regulamento (CE) n.º 1069/2009 e de estabelecimentos com atividades abrangidas pelo Regulamento (CE) n.º 183/2005,Regulamento (CE) n.º 1935/2004,Regulamento (CE) n.º 2023/2006 eRegulamento (UE) 2022/1616 | Risco Estimado do estabelecimento (2)Risco 1 | Valor Base51,35€ | Anual, no mês de outubro |
 | Risco 2Risco 3Risco 4Risco 5 | 51,35€102,69€153,85€359,42€ | Trimestral nos meses de abril, julho, outubro e janeiro, referente ao trimestre anterior |  |
 | Controlos oficiais realizados em território nacional a navios fábrica e congeladores aprovados (3) | 308,07 € por processo | Por ato |  |
 | Controlos oficiais realizados noutros Estados-Membros ou países terceiros a navios fábrica e congeladores aprovados | 308,07€ por processo, acrescido dos encargos efetivamente suportados pela DGAV com a deslocação, alojamento e ajudas de custo/subsistência dos técnicos intervenientes, quando aplicáveis, nos termos do regime legal em vigor para deslocações em serviço público | Por ato |  |
 | Controlo oficial a bordo de navio de transporte de gado durante a viagem de certificação | 613,08 € por dia de viagem | Eventual (por ato) |  |
 | Controlos oficiais realizados para efeitos de aprovação de estabelecimento (n.º 5 do artigo 2.º) | 308,07 € por processo | Eventual (por ato). |  |
 
-(1) Quantidade expressa de acordo com a unidade prevista pelo anexo iv do [Regulamento (UE) 2017/625](https://data.europa.eu/eli/reg/2017/625/oj?locale=pt).
+(1) Quantidade expressa de acordo com a unidade prevista pelo anexo iv do Regulamento (UE) 2017/625. (2) Cálculo automático no +SIPACE de acordo com os critérios de risco definidos em cada plano de controlo oficial da DGAV. (3) Nos controlos oficiais realizados noutros Estados-Membros ou em países terceiros a navios-fábrica e navios congeladores aprovados, ao valor da taxa fixada acrescem os encargos efetivamente suportados pela DGAV com deslocações, alojamento e ajudas de custo ou subsistência dos técnicos intervenientes, quando aplicáveis, calculados nos termos.
 
-(2) Cálculo automático no +SIPACE de acordo com os critérios de risco definidos em cada plano de controlo oficial da DGAV.
-
-(3) Nos controlos oficiais realizados noutros Estados-Membros ou em países terceiros a navios-fábrica e navios congeladores aprovados, ao valor da taxa fixada acrescem os encargos efetivamente suportados pela DGAV com deslocações, alojamento e ajudas de custo ou subsistência dos técnicos intervenientes, quando aplicáveis, calculados nos termos.
-
-## ANEXO III — (a que se referem o n.º 6 do artigo 2.º e o n.º 2 do artigo 3.º)
+## Anexo III — (a que se referem o n.º 6 do artigo 2.º e o n.º 2 do artigo 3.º)
 
 |  | Valor |
 | --- | --- |
@@ -445,25 +452,21 @@ O Ministro de Estado e das Finanças, Joaquim Miranda Sarmento, em 16 de julho d
 | 19 - Processo de reconhecimento/designação de laboratórios | 153,27 € |
 | 20 - Controlos oficiais não planeados (n.º 2 do artigo 3.º). | 77, 02 € (2) |
 
-(1) Num mínimo de 58,39 € e máximo de 445,85 €.
+(1) Num mínimo de 58,39 € e máximo de 445,85 €. (2) Quando envolva a visita de controlo ao estabelecimento. Ao valor fixado acresce o custo das análises realizadas. (3) Ao valor fixado acrescem as despesas de deslocação do técnico (15,85 €/h, min. 1h), bem como o custo de quilómetro percorrido (0,53 €/km).
 
-(2) Quando envolva a visita de controlo ao estabelecimento. Ao valor fixado acresce o custo das análises realizadas.
+## Anexo IV — Fatores de redução
 
-(3) Ao valor fixado acrescem as despesas de deslocação do técnico (15,85 €/h, min. 1h), bem como o custo de quilómetro percorrido (0,53 €/km).
-
-## ANEXO IV — (a que se referem os n.os 1 e 2 do artigo 4.º)
-
-Fatores de redução
+(a que se referem os n.os 1 e 2 do artigo 4.º)
 
 | Fatores de ponderação | Descrição | Redução | Valor máximo de redução cumulativa | Aplicação |  |
 | --- | --- | --- | --- | --- | --- |
 | 1 - Apoio à inspeção sanitária. | Disponibilização de condições materiais, técnicas e administrativas de apoio à inspeção sanitária, nos termos dos critérios mínimos e elementos comprovativos publicados no portal da DGAV | 15 % | 20 % | 35 % | Fator aplicável no cálculo mensal. |
-| Participação em tarefas de inspeção e apoio ao controlo oficial, designadamente as previstas no artigo 18.º, n.os3 e 4, e n.º 7, alínea k) do [Regulamento (UE) 2017/625](https://data.europa.eu/eli/reg/2017/625/oj?locale=pt). | 10 % |  |  |  |  |
-| 2 - Controlo de estabelecimentos. | Estabelecimentos certificados para a produção de produtos DOP (denominação de origem protegida), IGP (indicação geográfica protegida) ou ETG (especialidade tradicional garantida), e desde que pelo menos30 % da sua produção seja de produtos certificados.ouEstabelecimentos aderentes ao sistema complementar de controlo na importação de alimentos para animais | 20 % | 30 % | Fator aplicável no cálculo mensal, trimestral e anual |  |
+| Participação em tarefas de inspeção e apoio ao controlo oficial, designadamente as previstas no artigo 18.º, n.os 3 e 4, e n.º 7, alínea k) do Regulamento (UE) 2017/625. | 10 % |  |  |  |  |
+| 2 - Controlo de estabelecimentos. | Estabelecimentos certificados para a produção de produtos DOP (denominação de origem protegida), IGP (indicação geográfica protegida) ou ETG (especialidade tradicional garantida), e desde que pelo menos30 % da sua produção seja de produtos certificados.ou Estabelecimentos aderentes ao sistema complementar de controlo na importação de alimentos para animais | 20 % | 30 % | Fator aplicável no cálculo mensal, trimestral e anual |  |
 | Estabelecimentos que na sequência de controlos oficiais não apresentem incumprimentos em todas as atividades autorizadas ou registadas | 20 % |  |  |  |  |
 | Estabelecimento certificado com base na série ISO 22000 ou certificação equivalente | 5 % |  |  |  |  |
 
-Fatores de majoração
+## Anexo — Fatores de majoração
 
 | Fatores de ponderação | Descrição | Majoração | Valor máximo cumulativo de majoração | Aplicação |  |
 | --- | --- | --- | --- | --- | --- |
@@ -471,7 +474,7 @@ Fatores de majoração
 | Serviços de inspeção sanitária realizados em dias feriados, de descanso semanal ou complementar por solicitação do operador. | 50 % no período |  |  |  |  |
 | Serviços de inspeção sanitária solicitados aos serviços da DGAV ou entidades delegadas, com menos de quarenta e oito horas de antecedência. | 50 % no ato de inspeção | NA |  |  |  |
 
-Cálculo das taxas
+## Anexo — Cálculo das taxas
 
 1 - Os fatores de redução 1 e os fatores de majoração 3 apenas são aplicáveis a estabelecimentos com atividades abrangidas pelo anexo iv, capítulo ii. Pontos i, ii e iii do Regulamento.
 
@@ -482,5 +485,3 @@ Taxa = Valor base × (Fatores de redução 1 e/ou 2 aplicáveis) × (Fatores de 
 3 - Os fatores de redução 1 e 2 apenas são aplicáveis ao cálculo da taxa no período em que forem observados. No caso de taxas cobradas mensalmente são considerados os fatores de redução aplicáveis no último dia do período em causa; nas taxas trimestrais e anuais a aplicação é efetuada a partir do dia seguinte ao que o respetivo fator for validado na plataforma informática +SIPACE
 
 4 - O fator de ponderação 3 é calculado em proporção das horas laboradas no período, tendo em consideração a proporção dos períodos ou atos definidos, sendo os fatores cumulativos entre si.
-
-119949098

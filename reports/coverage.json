@@ -2,14 +2,14 @@
   "generated_at": "2026-12-20",
   "methodology": "Contagem direta dos ficheiros Markdown em data/ com front matter válido; sem estimativas de completude. Ano = data de publicação.",
   "totals": {
-    "documents": 461764,
+    "documents": 461888,
     "sources_registered": 6,
     "sources_operational": 5,
-    "validated_documents": 461764
+    "validated_documents": 461888
   },
   "by_jurisdiction": {
     "european_union": 55466,
-    "portugal": 374398,
+    "portugal": 374522,
     "regional": 31900
   },
   "by_document_type": {
@@ -28,9 +28,9 @@
     "anuncio": 101,
     "anuncio-extracto": 1,
     "assento": 190,
-    "aviso": 13337,
+    "aviso": 13348,
     "aviso-banco-portugal": 243,
-    "aviso-extrato": 771,
+    "aviso-extrato": 781,
     "carta-confirmacao-ratificacao": 3,
     "carta-lei": 3,
     "carta-ratificacao": 1,
@@ -59,10 +59,10 @@
     "deliberacao-assembleia-republica": 1,
     "deliberacao-extracto": 8,
     "deliberacao-extrato": 79,
-    "despacho": 3380,
+    "despacho": 3477,
     "despacho-conjunto": 150,
     "despacho-conjunto-regulamentar": 3,
-    "despacho-extrato": 588,
+    "despacho-extrato": 591,
     "despacho-interpretativo": 1,
     "despacho-ministerial": 72,
     "despacho-ministerial-conjunto": 3,
@@ -73,7 +73,7 @@
     "diploma-legislativo-colonial": 3,
     "directive": 4195,
     "diretiva": 53,
-    "edital": 39378,
+    "edital": 39381,
     "edital-extrato": 2,
     "edito": 1,
     "instrucao": 8,
@@ -126,7 +126,7 @@
     "tabela": 1
   },
   "by_source": {
-    "dre": 406298,
+    "dre": 406422,
     "eurlex-cellar": 55466
   },
   "by_year": {
@@ -270,59 +270,59 @@
     "2006": 9869,
     "2007": 9093,
     "2008": 9545,
-    "2009": 12420,
+    "2009": 12421,
     "2010": 11086,
-    "2011": 8779,
-    "2012": 7076,
+    "2011": 8781,
+    "2012": 7077,
     "2013": 6750,
-    "2014": 5954,
+    "2014": 5957,
     "2015": 6677,
-    "2016": 6251,
+    "2016": 6252,
     "2017": 5611,
-    "2018": 5818,
-    "2019": 6719,
-    "2020": 6329,
-    "2021": 6491,
+    "2018": 5823,
+    "2019": 6723,
+    "2020": 6338,
+    "2021": 6498,
     "2022": 9345,
     "2023": 11126,
-    "2024": 11262,
-    "2025": 11467,
-    "2026": 9858
+    "2024": 11281,
+    "2025": 11480,
+    "2026": 9917
   },
   "by_territory": {
     "acores": 28328,
     "madeira": 3572,
-    "nacional": 429864
+    "nacional": 429988
   },
   "by_version_kind": {
-    "consolidated": 14795,
-    "original": 445725,
+    "consolidated": 15087,
+    "original": 445557,
     "translation": 1244
   },
   "by_legal_status": {
-    "in_force": 203448,
-    "not_in_force": 38888,
+    "in_force": 203558,
+    "not_in_force": 38902,
     "partially_in_force": 790,
     "repealed": 15242,
     "unknown": 203396
   },
   "by_origin": {
     "importacao_inicial": 1,
-    "recolha_direta": 461763
+    "recolha_direta": 461887
   },
   "by_text_quality": {
     "metadados": 27324,
     "pdf": 69591,
-    "texto": 364849
+    "texto": 364973
   },
-  "with_version_history": 11070,
+  "with_version_history": 11362,
   "relationships_by_type": {
-    "amended_by": 171579,
+    "amended_by": 171647,
     "amends": 36750,
     "based_on": 77453,
-    "cited_by": 29148,
-    "cites": 998101,
-    "corrected_by": 27247,
+    "cited_by": 29149,
+    "cites": 998508,
+    "corrected_by": 27263,
     "corrects": 829,
     "implicitly_repeals": 8199,
     "interpreted_by": 9670,
@@ -330,11 +330,11 @@
     "repeals": 11016,
     "republished_by": 36,
     "republishes": 13,
-    "transposed_by": 2941,
-    "transposes": 2949
+    "transposed_by": 2951,
+    "transposes": 2959
   },
   "by_validation_status": {
-    "validated": 461764
+    "validated": 461888
   },
   "documents_listed": false,
   "documents": []

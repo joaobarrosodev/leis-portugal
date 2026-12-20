@@ -42,10 +42,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: portaria-482-a-2025-1.versoes.json
+  count: 1
+  source_lastmod: '2026-03-05'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/port/482-a/2025/12/31/p/dre/pt/html
@@ -58,20 +68,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/482-a-2025-993315590
   metadata_url: https://data.dre.pt/eli/port/482-a/2025/12/31/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/482-a-2025-993315590
-  consolidated_url: null
-  retrieved_at: '2026-10-23T16:05:04Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2025-993782298
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2025-993782298
+  retrieved_at: '2026-12-20T09:49:38Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-03-05T00:00:00Z'
 integrity:
-  source_sha256: 797ed2d7b5199e4bab12d85a30bc31d2ec525bef240c4b1f6e96cb1ec11243e7
+  source_sha256: 0fb138db1657e3b01299cb5e84f619cf66a9b8d2f0a7b74c9db664f79832ed60
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T16:05:04Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:49:38Z'
+  notes: 1 versão(ões); histórico completo em portaria-482-a-2025-1.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -191,75 +202,77 @@ relationships:
   date: '2026-02-27'
 article_structure:
   article_count: 13
-  section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 5
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T16:05:04Z'
+  checked_at: '2026-12-20T09:49:38Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 482-A/2025/1
 
+Portaria n.º 482-A/2025/1
+
 de 31 de dezembro
 
-A [Portaria n.º 54-D/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-d-2023-207942898), de 27 de fevereiro, veio estabelecer as normas nacionais de aplicação das intervenções de pagamentos diretos dissociados previstas nos artigos 21.º, 28.º e 29.º do [Regulamento (UE) 2021/2115](https://data.europa.eu/eli/reg/2021/2115/oj?locale=pt), do Parlamento Europeu e do Conselho, no que se refere à aplicação do Plano Estratégico da Política Agrícola Comum para Portugal (PEPAC Portugal), no continente.
+A Portaria n.º 54-D/2023, de 27 de fevereiro, veio estabelecer as normas nacionais de aplicação das intervenções de pagamentos diretos dissociados previstas nos artigos 21.º, 28.º e 29.º do Regulamento (UE) 2021/2115, do Parlamento Europeu e do Conselho, no que se refere à aplicação do Plano Estratégico da Política Agrícola Comum para Portugal (PEPAC Portugal), no continente.
 
-A [Portaria n.º 54-E/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-e-2023-207942899), de 27 de fevereiro, veio estabelecer o regime de aplicação dos apoios a conceder no Domínio «Sustentabilidade - Ecorregime» do Eixo «A - Rendimento e sustentabilidade» do PEPAC Portugal, no continente.
+A Portaria n.º 54-E/2023, de 27 de fevereiro, veio estabelecer o regime de aplicação dos apoios a conceder no Domínio «Sustentabilidade - Ecorregime» do Eixo «A - Rendimento e sustentabilidade» do PEPAC Portugal, no continente.
 
-A [Portaria n.º 54-I/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-i-2023-207942903), de 27 de fevereiro, veio estabelecer o regime de aplicação das normas nacionais de apoio associado ao rendimento e do pagamento específico para o algodão, previstas nos artigos 32.º a 36.º do [Regulamento (UE) 2021/2115](https://data.europa.eu/eli/reg/2021/2115/oj?locale=pt), do Parlamento Europeu e do Conselho, no que se refere à aplicação do domínio «A.1 - Rendimento e resiliência» do eixo «A - Rendimento e Sustentabilidade» do PEPAC Portugal, no continente.
+A Portaria n.º 54-I/2023, de 27 de fevereiro, veio estabelecer o regime de aplicação das normas nacionais de apoio associado ao rendimento e do pagamento específico para o algodão, previstas nos artigos 32.º a 36.º do Regulamento (UE) 2021/2115, do Parlamento Europeu e do Conselho, no que se refere à aplicação do domínio «A.1 - Rendimento e resiliência» do eixo «A - Rendimento e Sustentabilidade» do PEPAC Portugal, no continente.
 
-A [Portaria n.º 54-Q/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-q-2023-207942911), de 27 de fevereiro, veio estabelecer a nomenclatura das ocupações culturais, os elementos lineares e de paisagem a integrar na área útil da subparcela agrícola, as regras de elegibilidade da superfície agrícola, os requisitos legais de gestão e as normas mínimas para as boas condições agrícolas e ambientais das terras, nos termos e para os efeitos do disposto no n.º 1 do artigo 12.º do [Regulamento (UE) 2021/2115](https://data.europa.eu/eli/reg/2021/2115/oj?locale=pt), do Parlamento Europeu e do Conselho, no que se refere à aplicação do PEPAC Portugal, no continente.
+A Portaria n.º 54-Q/2023, de 27 de fevereiro, veio estabelecer a nomenclatura das ocupações culturais, os elementos lineares e de paisagem a integrar na área útil da subparcela agrícola, as regras de elegibilidade da superfície agrícola, os requisitos legais de gestão e as normas mínimas para as boas condições agrícolas e ambientais das terras, nos termos e para os efeitos do disposto no n.º 1 do artigo 12.º do Regulamento (UE) 2021/2115, do Parlamento Europeu e do Conselho, no que se refere à aplicação do PEPAC Portugal, no continente.
 
-Na [Portaria n.º 54-D/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-d-2023-207942898), de 27 de fevereiro, tendo em conta a cessação dos direitos a pagamento do «Apoio ao Rendimento Base» no dia 31 de dezembro de 2025, procede-se à divulgação dos montantes unitários indicativos médios, bem como mínimos e máximos para as intervenções de pagamentos diretos dissociados programados para o ano de 2026.
+Na Portaria n.º 54-D/2023, de 27 de fevereiro, tendo em conta a cessação dos direitos a pagamento do «Apoio ao Rendimento Base» no dia 31 de dezembro de 2025, procede-se à divulgação dos montantes unitários indicativos médios, bem como mínimos e máximos para as intervenções de pagamentos diretos dissociados programados para o ano de 2026.
 
-Na [Portaria n.º 54-E/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-e-2023-207942899), de 27 de fevereiro, no regime ecológico «Maneio da pastagem permanente» a epizootia é equiparada à situação de seca extrema ou severa, que quando reconhecida pelas autoridades nacionais competentes permite derrogação no nível de encabeçamento mínimo.
+Na portaria n.º 54-E/2023, de 27 de fevereiro, no regime ecológico «Maneio da pastagem permanente» a epizootia é equiparada à situação de seca extrema ou severa, que quando reconhecida pelas autoridades nacionais competentes permite derrogação no nível de encabeçamento mínimo.
 
 Quanto ao regime ecológico «Promoção de fertilização orgânica», importa promover uma maior adesão dos agricultores a este regime ecológico prevendo-se assim um aumento do montante indicativo de apoio.
 
 No âmbito do regime ecológico «Práticas promotoras da biodiversidade», para o cálculo do equivalente de superfície de interesse ecológico ou ambiental (ESIAE) do elemento «Valas de drenagem/rega sem revestimento» deve ser considerado apenas o fator de ponderação, sem tomar em consideração o fator de conversão, uma vez que este elemento é contabilizado através da sua área.
 
-Na [Portaria n.º 54-I/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-i-2023-207942903), de 27 de fevereiro, é introduzida na intervenção «Pagamento ao arroz» a prática da regeneração produtiva de arrozais, que visa promover a sustentabilidade ambiental e económica, a melhoria da produtividade e qualidade do solo, assim como promover a biodiversidade, deixando em pousio os canteiros de arroz, desde que se efetue a prática da falsa sementeira. No âmbito da intervenção do «Pagamento às sementes certificadas» procura-se incentivar através de uma majoração do apoio a produção de semente certificada produzida em modo de produção biológico.
+Na Portaria n.º 54-I/2023, de 27 de fevereiro, é introduzida na intervenção «Pagamento ao arroz» a prática da regeneração produtiva de arrozais, que visa promover a sustentabilidade ambiental e económica, a melhoria da produtividade e qualidade do solo, assim como promover a biodiversidade, deixando em pousio os canteiros de arroz, desde que se efetue a prática da falsa sementeira. No âmbito da intervenção do «Pagamento às sementes certificadas» procura-se incentivar através de uma majoração do apoio a produção de semente certificada produzida em modo de produção biológico.
 
 Relativamente às intervenções de pagamento ao milho grão e ao milho silagem, face à atual conjuntura importa ajustar os valores unitários indicativos, bem como alargar a elegibilidade do pagamento ao milho silagem aos produtores que comercializem através de organizações de produtores de carne.
 
-Na [Portaria n.º 54-Q/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-q-2023-207942911), de 27 de fevereiro, torna-se necessário clarificar um dos conceitos nos elementos lineares e de paisagem.
+Na Portaria n.º 54-Q/2023, de 27 de fevereiro, torna-se necessário clarificar um dos conceitos nos elementos lineares e de paisagem.
 
 Verificou-se, ainda, necessário proceder à alteração das disposições referentes às reduções e exclusões do apoio no âmbito das referidas portarias, assegurando uma maior proporcionalidade das sanções, sem prejuízo do seu efeito dissuasor, com efeitos a 1 de janeiro de 2025, o que exige a manutenção à referência a «direitos ao pagamento». É ainda de salientar que referências a «direitos ao pagamento», em outras disposições para além das atrás referidas, apesar de não terem aplicação nos anos 2026 e seguintes, permanecem no diploma por terem aplicação para efeitos dos anos de 2023 a 2025.
 
-Ainda no que respeita às Portarias n.os[54-D/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-d-2023-207942898), [54-E/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-e-2023-207942899) e [54-I/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-i-2023-207942903), num contexto de uma gestão administrativa das dotações financeiras das intervenções são agora divulgados, no que aos montantes unitários médios, mínimos e máximos, ao nível de cada intervenção ou grupo de pagamento, com o objetivo do cumprimento do quadro de desempenho.
+Ainda no que respeita às Portarias n.<sup>os </sup>54-D/2023, 54-E/2023 e 54-I/2023, num contexto de uma gestão administrativa das dotações financeiras das intervenções são agora divulgados, no que aos montantes unitários médios, mínimos e máximos, ao nível de cada intervenção ou grupo de pagamento, com o objetivo do cumprimento do quadro de desempenho.
 
 Nestes termos, cumpre adaptar em conformidade as normas nacionais de aplicação das intervenções mencionadas anteriormente.
 
 Assim:
 
-Manda o Governo, pelo Ministro da Agricultura e Mar, ao abrigo da alínea b) do n.º 3 do artigo 3.º do [Decreto-Lei n.º 12/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2023-207760041), de 24 de fevereiro, o seguinte:
+Manda o Governo, pelo Ministro da Agricultura e Mar, ao abrigo da alínea b) do n.º 3 do artigo 3.º do Decreto-Lei n.º 12/2023, de 24 de fevereiro, o seguinte:
 
 ###### Artigo 1.º — Objeto
 
 A presente portaria procede à:
 
-a) Sexta alteração da [Portaria n.º 54-D/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-d-2023-207942898), de 27 de fevereiro, na sua redação atual, que estabelece as normas nacionais de aplicação das intervenções de pagamentos diretos dissociados previstas nos artigos 21.º, 28.º e 29.º do [Regulamento (UE) 2021/2115](https://data.europa.eu/eli/reg/2021/2115/oj?locale=pt), do Parlamento Europeu e do Conselho, no que se refere à aplicação do Plano Estratégico da Política Agrícola Comum para Portugal (PEPAC), no continente;
+a) Sexta alteração da Portaria n.º 54-D/2023, de 27 de fevereiro, na sua redação atual, que estabelece as normas nacionais de aplicação das intervenções de pagamentos diretos dissociados previstas nos artigos 21.º, 28.º e 29.º do Regulamento (UE) 2021/2115, do Parlamento Europeu e do Conselho, no que se refere à aplicação do Plano Estratégico da Política Agrícola Comum para Portugal (PEPAC), no continente;
 
-b) Décima alteração da [Portaria n.º 54-E/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-e-2023-207942899), de 27 de fevereiro, que estabelece o regime de aplicação dos apoios a conceder no domínio «Sustentabilidade - Ecorregime» do Eixo «A - Rendimento e sustentabilidade» do Plano Estratégico da Política Agrícola Comum para Portugal (PEPAC Portugal), no continente;
+b) Décima alteração da Portaria n.º 54-E/2023, de 27 de fevereiro, que estabelece o regime de aplicação dos apoios a conceder no domínio «Sustentabilidade - Ecorregime» do Eixo «A - Rendimento e sustentabilidade» do Plano Estratégico da Política Agrícola Comum para Portugal (PEPAC Portugal), no continente;
 
-c) Quarta alteração da [Portaria n.º 54-I/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-i-2023-207942903), de 27 de fevereiro, alterada pelas Portarias n.os [147-A/2023](https://diariodarepublica.pt/dr/detalhe/portaria/147-a-2023-213761245), de 30 de maio, [314/2023](https://diariodarepublica.pt/dr/detalhe/portaria/314-2023-222939646), de 19 de outubro, e [80-C/2024/1](https://diariodarepublica.pt/dr/detalhe/portaria/80-c-2024-854130987), de 4 de março, que estabelece as normas nacionais de aplicação das intervenções de apoio associado ao rendimento e do pagamento específico para o algodão previstas nos artigos 32.º a 36.º do [Regulamento (UE) 2021/2115](https://data.europa.eu/eli/reg/2021/2115/oj?locale=pt), do Parlamento Europeu e do Conselho, no que se refere à aplicação do domínio «A.1 - Rendimento e resiliência» do eixo «A - Rendimento e Sustentabilidade» do PEPAC Portugal, no continente;
+c) Quarta alteração da Portaria n.º 54-I/2023, de 27 de fevereiro, alterada pelas Portarias n.<sup>os</sup> 147-A/2023, de 30 de maio, 314/2023, de 19 de outubro, e 80-C/2024/1, de 4 de março, que estabelece as normas nacionais de aplicação das intervenções de apoio associado ao rendimento e do pagamento específico para o algodão previstas nos artigos 32.º a 36.º do Regulamento (UE) 2021/2115, do Parlamento Europeu e do Conselho, no que se refere à aplicação do domínio «A.1 - Rendimento e resiliência» do eixo «A - Rendimento e Sustentabilidade» do PEPAC Portugal, no continente;
 
-d) Quinta alteração da [Portaria n.º 54-Q/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-q-2023-207942911), de 27 de fevereiro, na sua redação atual, que estabelece a nomenclatura das ocupações culturais, os elementos lineares e de paisagem a integrar na área útil da subparcela agrícola, as regras de elegibilidade da superfície agrícola, os requisitos legais de gestão e as normas mínimas para as boas condições agrícolas e ambientais das terras.
+d) Quinta alteração da Portaria n.º 54-Q/2023, de 27 de fevereiro, na sua redação atual, que estabelece a nomenclatura das ocupações culturais, os elementos lineares e de paisagem a integrar na área útil da subparcela agrícola, as regras de elegibilidade da superfície agrícola, os requisitos legais de gestão e as normas mínimas para as boas condições agrícolas e ambientais das terras.
 
-###### Artigo 2.º — Alteração à [Portaria n.º 54-D/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-d-2023-207942898), de 27 de fevereiro
+###### Artigo 2.º — Alteração à Portaria n.º 54-D/2023, de 27 de fevereiro
 
-Os artigos 27.º, 29.º e 31.º da [Portaria n.º 54-D/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-d-2023-207942898), de 27 de fevereiro, na sua redação atual, passam a ter a seguinte redação:
+Os artigos 27.º, 29.º e 31.º da Portaria n.º 54-D/2023, de 27 de fevereiro, na sua redação atual, passam a ter a seguinte redação:
 
 «Artigo 27.º
 
 [...]
 
-1 - Sem prejuízo do previsto no capítulo ii da [Portaria n.º 54-P/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-p-2023-207942910), de 27 de fevereiro, alterada pela [Portaria n.º 364/2024/1](https://diariodarepublica.pt/dr/detalhe/portaria/364-2024-901536096), de 30 de dezembro, as intervenções de apoios dissociados são concedidas sob a forma de pagamentos anuais no âmbito do sistema integrado de gestão e de controlo, nos termos do [Regulamento (UE) 2021/2116](https://data.europa.eu/eli/reg/2021/2116/oj?locale=pt) do Parlamento Europeu e do Conselho (Pagamentos SIGC), efetuados pelo IFAP, I. P.
+1 - Sem prejuízo do previsto no capítulo ii da Portaria n.º 54-P/2023, de 27 de fevereiro, alterada pela Portaria n.º 364/2024/1, de 30 de dezembro, as intervenções de apoios dissociados são concedidas sob a forma de pagamentos anuais no âmbito do sistema integrado de gestão e de controlo, nos termos do Regulamento (UE) 2021/2116 do Parlamento Europeu e do Conselho (Pagamentos SIGC), efetuados pelo IFAP, I. P.
 
 2 - Os pagamentos relativos ao Apoio ao Rendimento Base são efetuados num montante indicativo previsto no anexo iv da presente portaria, da qual faz parte integrante, por hectare elegível.
 
@@ -307,7 +320,7 @@ iv) Se a diferença entre a superfície candidata e a superfície determinada fo
 
 3 - Caso se verifique que a superfície determinada de um grupo de culturas é maior do que a superfície candidata, a superfície a utilizar no cálculo da ajuda ou do apoio será a superfície candidata.
 
-4 - Para efeitos do presente artigo, são aplicáveis as definições constantes do artigo 1.º-A da [Portaria n.º 54-L/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-l-2023-207942906), de 27 de fevereiro, na sua redação atual.
+4 - Para efeitos do presente artigo, são aplicáveis as definições constantes do artigo 1.º-A da Portaria n.º 54-L/2023, de 27 de fevereiro, na sua redação atual.
 
 Artigo 31.º
 
@@ -323,9 +336,9 @@ b) [...]
 
 c) (Revogada.)»
 
-###### Artigo 3.º — Alteração à [Portaria n.º 54-E/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-e-2023-207942899), de 27 de fevereiro
+###### Artigo 3.º — Alteração à Portaria n.º 54-E/2023, de 27 de fevereiro
 
-Os artigos 25.º, 33.º, 55.º e 57.º da [Portaria n.º 54-E/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-e-2023-207942899), de 27 de fevereiro, na sua redação atual, passam a ter a seguinte redação:
+Os artigos 25.º, 33.º, 55.º e 57.º da Portaria n.º 54-E/2023, de 27 de fevereiro, na sua redação atual, passam a ter a seguinte redação:
 
 «Artigo 25.º
 
@@ -383,7 +396,7 @@ c) Se a diferença entre a superfície candidata e a superfície determinada for
 
 8 - Caso se verifique que a superfície determinada de um grupo de culturas é maior do que a superfície candidata, a superfície a utilizar no cálculo da ajuda ou do apoio será a superfície candidata.
 
-9 - Para efeitos do presente artigo, são aplicáveis as definições constantes do artigo 1.º-A da [Portaria n.º 54-L/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-l-2023-207942906), de 27 de fevereiro, na sua redação atual.
+9 - Para efeitos do presente artigo, são aplicáveis as definições constantes do artigo 1.º-A da Portaria n.º 54-L/2023, de 27 de fevereiro, na sua redação atual.
 
 Artigo 57.º
 
@@ -419,9 +432,9 @@ Artigo 57.º
 
 15 - [...]»
 
-###### Artigo 4.º — Alterações à [Portaria n.º 54-I/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-i-2023-207942903), de 27 de fevereiro
+###### Artigo 4.º — Alterações à Portaria n.º 54-I/2023, de 27 de fevereiro
 
-Os artigos 3.º, 29.º, 35.º e 37.º da [Portaria n.º 54-I/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-i-2023-207942903), de 27 de fevereiro, na sua redação atual, passam a ter a seguinte redação:
+Os artigos 3.º, 29.º, 35.º e 37.º da Portaria n.º 54-I/2023, de 27 de fevereiro, na sua redação atual, passam a ter a seguinte redação:
 
 «Artigo 3.º
 
@@ -447,7 +460,7 @@ a) [...]
 
 b) [...]
 
-c) Efetue entregas de leite ou produtos lácteos, durante o período de retenção, a uma OP, na qualidade de membro ou de produtor associado de pessoa coletiva membro da OP ou através de contrato celebrado com a OP nos termos do [Decreto-Lei n.º 42/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-2013-259405), de 22 de março;
+c) Efetue entregas de leite ou produtos lácteos, durante o período de retenção, a uma OP, na qualidade de membro ou de produtor associado de pessoa coletiva membro da OP ou através de contrato celebrado com a OP nos termos do Decreto-Lei n.º 42/2013, de 22 de março;
 
 d) Comercialize a sua produção de carne através de uma OP reconhecida do setor da carne.
 
@@ -497,11 +510,11 @@ c) Se a diferença entre a superfície candidata e a superfície determinada for
 
 7 - Caso se verifique que a superfície determinada elegível à intervenção é maior do que a superfície candidata, a superfície a utilizar no cálculo da ajuda ou do apoio será a superfície candidata.
 
-8 - Para efeitos do presente artigo, são aplicáveis as definições constantes do artigo 1.º-A da [Portaria n.º 54-L/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-l-2023-207942906), de 27 de fevereiro.»
+8 - Para efeitos do presente artigo, são aplicáveis as definições constantes do artigo 1.º-A da Portaria n.º 54-L/2023, de 27 de fevereiro.»
 
-###### Artigo 5.º — Alteração à [Portaria n.º 54-Q/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-q-2023-207942911), de 27 de fevereiro
+###### Artigo 5.º — Alteração à Portaria n.º 54-Q/2023, de 27 de fevereiro
 
-O artigo 3.º da [Portaria n.º 54-Q/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-q-2023-207942911), de 27 de fevereiro, na sua redação atual, passa a ter a seguinte redação:
+O artigo 3.º da Portaria n.º 54-Q/2023, de 27 de fevereiro, na sua redação atual, passa a ter a seguinte redação:
 
 «Artigo 3.º
 
@@ -517,19 +530,19 @@ O artigo 3.º da [Portaria n.º 54-Q/2023](https://diariodarepublica.pt/dr/detal
 
 5 - Para efeitos da alínea b) do n.º 1, são incluídas em ‘Árvores em linha’ as vinhas em sistema de enforcado.»
 
-###### Artigo 6.º — Aditamento à [Portaria n.º 54-E/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-e-2023-207942899), de 27 de fevereiro
+###### Artigo 6.º — Aditamento à Portaria n.º 54-E/2023, de 27 de fevereiro
 
-É aditado à [Portaria n.º 54-E/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-e-2023-207942899), de 27 de fevereiro, o artigo 56.º-A com a seguinte redação:
+É aditado à Portaria n.º 54-E/2023, de 27 de fevereiro, o artigo 56.º-A com a seguinte redação:
 
 «Artigo 56.º-A
 
 Gestão financeira
 
-Para efeitos de aplicação das disposições de gestão financeira definidas no capítulo ii da [Portaria n.º 54-P/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-p-2023-207942910) são definidos ao nível de intervenção ou grupo de pagamento no anexo x os montantes unitários indicativos médio, mínimo e máximo.»
+Para efeitos de aplicação das disposições de gestão financeira definidas no capítulo ii da Portaria n.º 54-P/2023 são definidos ao nível de intervenção ou grupo de pagamento no anexo x os montantes unitários indicativos médio, mínimo e máximo.»
 
-###### Artigo 7.º — Aditamento à [Portaria n.º 54-I/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-i-2023-207942903), de 27 de fevereiro
+###### Artigo 7.º — Aditamento à Portaria n.º 54-I/2023, de 27 de fevereiro
 
-São aditados à [Portaria n.º 54-I/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-i-2023-207942903), de 27 de fevereiro, os artigos 18.º-A e 38.º-A com a seguinte redação:
+São aditados à Portaria n.º 54-I/2023, de 27 de fevereiro, os artigos 18.º-A e 38.º-A com a seguinte redação:
 
 «Artigo 18.º-A
 
@@ -543,27 +556,27 @@ Artigo 38.º-A
 
 Gestão financeira
 
-Para efeitos de aplicação das disposições de gestão financeira definidas no capítulo ii da [Portaria n.º 54-P/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-p-2023-207942910) são definidos ao nível de intervenção ou grupo de pagamento no anexo x os montantes unitários indicativos médio, mínimo e máximo.»
+Para efeitos de aplicação das disposições de gestão financeira definidas no capítulo ii da Portaria n.º 54-P/2023 são definidos ao nível de intervenção ou grupo de pagamento no anexo x os montantes unitários indicativos médio, mínimo e máximo.»
 
-###### Artigo 8.º — Alteração ao anexo da [Portaria n.º 54-E/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-e-2023-207942899), de 27 de fevereiro
+###### Artigo 8.º — Alteração ao anexo da Portaria n.º 54-E/2023, de 27 de fevereiro
 
-É alterado o anexo xiv à [Portaria n.º 54-E/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-e-2023-207942899), de 27 de fevereiro, de acordo com o anexo i da presente portaria, que dela faz parte integrante.
+É alterado o anexo xiv à Portaria n.º 54-E/2023, de 27 de fevereiro, de acordo com o anexo i da presente portaria, que dela faz parte integrante.
 
-###### Artigo 9.º — Alteração ao anexo da [Portaria n.º 54-I/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-i-2023-207942903), de 27 de fevereiro
+###### Artigo 9.º — Alteração ao anexo da Portaria n.º 54-I/2023, de 27 de fevereiro
 
-É alterado o anexo vii à [Portaria n.º 54-I/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-i-2023-207942903), de 27 de fevereiro, de acordo com o anexo ii da presente portaria, que dela faz parte integrante.
+É alterado o anexo vii à Portaria n.º 54-I/2023, de 27 de fevereiro, de acordo com o anexo ii da presente portaria, que dela faz parte integrante.
 
-###### Artigo 10.º — Aditamento à [Portaria n.º 54-D/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-d-2023-207942898), de 27 de fevereiro
+###### Artigo 10.º — Aditamento à Portaria n.º 54-D/2023, de 27 de fevereiro
 
-É aditado o anexo iv à [Portaria n.º 54-D/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-d-2023-207942898), de 27 de fevereiro, de acordo com o anexo iii da presente portaria, da qual faz parte integrante.
+É aditado o anexo iv à Portaria n.º 54-D/2023, de 27 de fevereiro, de acordo com o anexo iii da presente portaria, da qual faz parte integrante.
 
-###### Artigo 11.º — Aditamento à [Portaria n.º 54-E/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-e-2023-207942899), de 27 de fevereiro
+###### Artigo 11.º — Aditamento à Portaria n.º 54-E/2023, de 27 de fevereiro
 
-É aditado o anexo xvi à [Portaria n.º 54-E/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-e-2023-207942899), de 27 de fevereiro, de acordo com o anexo iv da presente portaria, da qual faz parte integrante.
+É aditado o anexo xvi à Portaria n.º 54-E/2023, de 27 de fevereiro, de acordo com o anexo iv da presente portaria, da qual faz parte integrante.
 
-###### Artigo 12.º — Aditamento à [Portaria n.º 54-I/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-i-2023-207942903), de 27 de fevereiro
+###### Artigo 12.º — Aditamento à Portaria n.º 54-I/2023, de 27 de fevereiro
 
-É aditado o anexo x à [Portaria n.º 54-I/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-i-2023-207942903), de 27 de fevereiro, de acordo com o anexo v da presente portaria, da qual faz parte integrante.
+É aditado o anexo x à Portaria n.º 54-I/2023, de 27 de fevereiro, de acordo com o anexo v da presente portaria, da qual faz parte integrante.
 
 ###### Artigo 13.º — Entrada em vigor e produção de efeitos
 
@@ -571,18 +584,17 @@ Para efeitos de aplicação das disposições de gestão financeira definidas no
 
 2 - A presente portaria produz efeitos a 1 de janeiro de 2025 relativamente às disposições seguintes:
 
-a) Artigo 29.º da [Portaria n.º 54-D/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-d-2023-207942898), de 27 de fevereiro;
+a) Artigo 29.º da Portaria n.º 54-D/2023, de 27 de fevereiro;
 
-b) Artigo 55.º e n.º 4 do artigo 57.º da [Portaria n.º 54-E/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-e-2023-207942899), de 27 de fevereiro;
+b) Artigo 55.º e n.º 4 do artigo 57.º da Portaria n.º 54-E/2023, de 27 de fevereiro;
 
-c) Artigo 37.º da [Portaria n.º 54-I/2023](https://diariodarepublica.pt/dr/detalhe/portaria/54-i-2023-207942903), de 27 de fevereiro.
+c) Artigo 37.º da Portaria n.º 54-I/2023, de 27 de fevereiro.
 
 O Ministro da Agricultura e Mar, José Manuel Fernandes, em 28 de dezembro de 2025.
 
-## ANEXO I — (a que se refere o artigo 8.º)
+## Anexo I — (a que se refere o artigo 8.º)
 
 «ANEXO XIV
-
 [...]
 
 | [...] | [...] | [...] |
@@ -595,7 +607,7 @@ O Ministro da Agricultura e Mar, José Manuel Fernandes, em 28 de dezembro de 20
 | [...] | [...] | [...] |
 | [...] | [...] | [...] |
 | [...] | [...] | [...] |
-| [...] | [...] | [...] |
+| [...] | [...] | [2] |
 | [...] | [...] | [...] |
 | [...] | [...] | [...] |
 | [...] | [...] | [...] |
@@ -605,7 +617,9 @@ O Ministro da Agricultura e Mar, José Manuel Fernandes, em 28 de dezembro de 20
 
 [...]»
 
-## ANEXO II — (a que se refere o artigo 9.º)
+> Retificado pelo/a [Declaração de Retificação n.º 9/2026/1 - Diário da República n.º 41/2026, Série I de 2026-02-27](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/9-2026-1062753817), com efeitos a partir de 2026-01-01.
+
+## Anexo II — (a que se refere o artigo 9.º)
 
 «ANEXO VII
 
@@ -624,23 +638,23 @@ O Ministro da Agricultura e Mar, José Manuel Fernandes, em 28 de dezembro de 20
 | Pagamento ao milho silagem | 165 |  |
 | Pagamento à multiplicação de sementes certificadas | [...] | » |
 
-## ANEXO III — (a que se refere o artigo 10.º)
+## Anexo III — (a que se refere o artigo 10.º)
 
 «ANEXO IV
-
 Montantes unitários indicativos, médios, mínimo e máximo
-
-(a que se refere o artigo 35.º)
+(a que se refere o artigo 27.º)
 
 | Apoio ao rendimento base, por hectare elegível: |  |  |
 | --- | --- | --- |
-| Montante médio indicativo (€)107,96 | Montante mínimo indicativo (€)80,97 | Montante máximo indicativo (€)134,95 |
+| Montante médio indicativo (€) 107,96 | Montante mínimo indicativo (€) 80,97 | Montante máximo indicativo (€) 134,95 |
 | Pagamento aos pequenos agricultores: |  |  |
-| Montante médio indicativo (€)770,00 | Montante mínimo indicativo (€)577,50 | Montante máximo indicativo (€)962,50 |
+| Montante médio indicativo (€) 770,00 | Montante mínimo indicativo (€) 577,50 | Montante máximo indicativo (€) 962,50 |
 | Apoio redistributivo ao rendimento, por hectare elegível: |  |  |
-| Montante médio indicativo (€)120,00 | Montante mínimo indicativo (€)90,00 | Montante máximo indicativo (€)150,00» |
+| Montante médio indicativo (€) 120,00 | Montante mínimo indicativo (€) 90,00 | Montante máximo indicativo (€) 150,00» |
 
-## ANEXO IV — (a que se refere o artigo 11.º)
+> Retificado pelo/a [Declaração de Retificação n.º 9/2026/1 - Diário da República n.º 41/2026, Série I de 2026-02-27](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/9-2026-1062753817), com efeitos a partir de 2026-01-01.
+
+## Anexo IV — (a que se refere o artigo 11.º)
 
 «ANEXO XVI
 
@@ -666,7 +680,7 @@ Montantes unitários indicativos, médios, mínimo e máximo
 | Práticas promotoras da biodiversidade: |  |  |
 | Montante médio indicativo (€)44,80 | Montante mínimo indicativo (€)31,36 | Montante máximo indicativo (€)58,24» |
 
-## ANEXO V — (a que se refere o artigo 12.º)
+## Anexo V — (a que se refere o artigo 12.º)
 
 «ANEXO X
 

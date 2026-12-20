@@ -71,18 +71,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/115/2015/p/cons/20170809/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2015-107986077
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2015-107986077
-  retrieved_at: '2026-10-22T11:40:48Z'
+  retrieved_at: '2026-12-20T10:20:26Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: c3cbcc234c82ccd6fbb00e008df3b0cc817f8d8cea7550933cd7374f669d80ef
+  source_sha256: ea4d1f906b316b5a116e774a2b0a6c58a73faee7eaa66aa67ec72c8f21a27d06
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:40:48Z'
+  generated_at: '2026-12-20T10:20:26Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-115-2015.versoes.json.
 reuse:
   status: permitted
@@ -171,16 +171,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:40:48Z'
+  checked_at: '2026-12-20T10:20:26Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 115/2015
-
-Decreto-Lei n.º 115/2015
-
-de 22 de junho
 
 O Decreto-Lei n.º 158/84, de 17 de maio, regulamentado pelo Despacho Normativo n.º 5/85, de 18 de janeiro, estabeleceu o regime jurídico aplicável à atividade exercida pelas amas e as condições do seu enquadramento em creches familiares, no âmbito da intervenção do apoio às famílias. O objetivo principal era o de assegurar, em colaboração com as famílias, o acolhimento de crianças até aos três anos de idade.
 

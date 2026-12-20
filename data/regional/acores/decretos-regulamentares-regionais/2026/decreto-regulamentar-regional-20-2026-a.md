@@ -41,10 +41,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: decreto-regulamentar-regional-20-2026-a.versoes.json
+  count: 1
+  source_lastmod: '2026-11-09'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/decregulreg/20/2026/09/07/a/dre/pt/html
@@ -57,20 +67,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2026-1167773580
   metadata_url: https://data.dre.pt/eli/decregulreg/20/2026/09/07/a/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2026-1167773580
-  consolidated_url: null
-  retrieved_at: '2026-10-22T18:52:39Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar-regional/2026-1169088275
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar-regional/2026-1169088275
+  retrieved_at: '2026-12-20T09:56:04Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-11-09T00:00:00Z'
 integrity:
-  source_sha256: 7a2b4b41853cee97bfad6f1c1534ead5f340525956b3bd8f482cefa7eba0d772
+  source_sha256: 4f649ad40ad6cf0abc432990d9d881db2a6e5ddc15d992ea5bf181d581354a4d
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-22T18:52:39Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:56:04Z'
+  notes: 1 versão(ões); histórico completo em decreto-regulamentar-regional-20-2026-a.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -104,15 +115,15 @@ relationships:
   label: null
   source: http://data.dre.pt/eli/dec-lei/4/2015/01/07/p/dre
 article_structure:
-  article_count: 41
-  section_count: 7
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  article_count: 67
+  section_count: 13
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T18:52:39Z'
+  checked_at: '2026-12-20T09:56:04Z'
   warnings: []
   errors: []
 ---
@@ -125,7 +136,7 @@ O Programa do Governo Regional estabeleceu como uma das prioridades da ação go
 
 Na população da Região Autónoma dos Açores, doravante designada por RAA, regista-se uma elevada incidência da doença de Machado-Joseph, também designada de ataxia espinocerebelar tipo 3, doença essa genética e hereditária, que provoca a degeneração contínua do sistema nervoso central provocando a incapacidade progressiva.
 
-Neste sentido, o [Decreto Legislativo Regional n.º 39/2023/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2023-224661317), de 23 de novembro, criou um conjunto de medidas de apoio aos indivíduos diagnosticados com a doença de Machado-Joseph, nomeadamente a atribuição de material clínico, onde se incluem os equipamentos de apoio à mobilidade, higiene e conforto, bem como previu a figura do cuidador ao domicílio e a atribuição de uma subvenção ao acompanhante.
+Neste sentido, o Decreto Legislativo Regional n.º 39/2023/A, de 23 de novembro, criou um conjunto de medidas de apoio aos indivíduos diagnosticados com a doença de Machado-Joseph, nomeadamente a atribuição de material clínico, onde se incluem os equipamentos de apoio à mobilidade, higiene e conforto, bem como previu a figura do cuidador ao domicílio e a atribuição de uma subvenção ao acompanhante.
 
 Este diploma legal privilegia, sempre que possível, a autonomia da vontade dos indivíduos diagnosticados com a doença de Machado-Joseph, materializando-a na possibilidade de escolha, por parte do beneficiário, da resposta que melhor se adequa às suas necessidades e ao seu projeto de vida.
 
@@ -133,15 +144,15 @@ Há uma preocupação do Governo Regional em dar continuidade ao regime de prote
 
 Os tradicionais paradigmas na prestação de cuidados e serviços têm-se revelado desajustados em muitos casos particulares, e insensíveis às reais necessidades dos beneficiários, não atendendo, de forma desejável, a certos princípios reputados como fundamentais, como é o caso do supremo princípio da autonomia da vontade, da humanidade e da intervenção mínima.
 
-Assim sendo, o [Decreto Legislativo Regional n.º 39/2023/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2023-224661317), de 23 de novembro, representa uma rutura com o passado, especialmente no que respeita à forma de encarar a prestação de cuidados e serviços, reforçando os pilares para a construção de uma sociedade mais inclusiva, justa e coesa, centrada no livre desenvolvimento da personalidade humana.
+Assim sendo, o Decreto Legislativo Regional n.º 39/2023/A, de 23 de novembro, representa uma rutura com o passado, especialmente no que respeita à forma de encarar a prestação de cuidados e serviços, reforçando os pilares para a construção de uma sociedade mais inclusiva, justa e coesa, centrada no livre desenvolvimento da personalidade humana.
 
 O período definido visa permitir uma avaliação preliminar da exequibilidade e adequação do modelo organizacional adotado, identificando constrangimentos e necessidades de ajustamento antes da consolidação da medida.
 
-Assim, nos termos da alínea d) do n.º 1 do artigo 227.º da Constituição da República Portuguesa, da alínea b) do n.º 1 do artigo 89.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e do artigo 19.º do [Decreto Legislativo Regional n.º 39/2023/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2023-224661317), de 23 de novembro, o Governo Regional decreta o seguinte:
+Assim, nos termos da alínea d) do n.º 1 do artigo 227.º da Constituição da República Portuguesa, da alínea b) do n.º 1 do artigo 89.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e do artigo 19.º do Decreto Legislativo Regional n.º 39/2023/A, de 23 de novembro, o Governo Regional decreta o seguinte:
 
 ###### Artigo 1.º — Objeto
 
-O presente diploma aprova o regulamento de atribuição de material clínico e dos apoios específicos na prestação de cuidados aos indivíduos diagnosticados com a doença de Machado-Joseph, a que se referem os artigos 3.º, 4.º, 8.º a 10.º do [Decreto Legislativo Regional n.º 39/2023/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2023-224661317), de 23 de novembro, que consta do anexo ao presente diploma, e do qual faz parte integrante.
+O presente diploma aprova o regulamento de atribuição de material clínico e dos apoios específicos na prestação de cuidados aos indivíduos diagnosticados com a doença de Machado-Joseph, a que se referem os artigos 3.º, 4.º, 8.º a 10.º do Decreto Legislativo Regional n.º 39/2023/A, de 23 de novembro, que consta do anexo ao presente diploma, e do qual faz parte integrante.
 
 ###### Artigo 2.º — Entrada em vigor
 
@@ -157,11 +168,11 @@ Publique-se.
 
 A Representante da República para a Região Autónoma dos Açores, Susana Goulart Costa.
 
-## ANEXO — (a que se refere o artigo 1.º)
+## Anexo — Regulamento de atribuição de material clínico e de apoios específicos na prestação de cuidados aos indivíduos diagnosticados com a doença de Machado-Joseph
 
-Regulamento de atribuição de material clínico e de apoios específicos na prestação de cuidados aos indivíduos diagnosticados com a doença de Machado-Joseph
+(a que se refere o artigo 1.º)
 
-### CAPÍTULO I — DISPOSIÇÕES INICIAIS
+### Capítulo I — DISPOSIÇÕES INICIAIS
 
 ###### Artigo 1.º — Objeto
 
@@ -183,7 +194,7 @@ c) «Rede formal», a rede de apoio social formada pelos serviços e organismos 
 
 d) «Rede informal», a rede de apoio social formada pelos indivíduos e grupos sociais que prestem apoio nas atividades quotidianas, de forma gratuita;
 
-e) «Estabelecimento de apoio social», os serviços e os equipamentos através dos quais sejam prestados serviços às pessoas e às famílias, com ou sem estruturas associadas, e que prossigam os objetivos do sistema de ação social mencionados no artigo 2.º do Código da Ação Social dos Açores, aprovado pelo [Decreto Legislativo Regional n.º 16/2012/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2012-554387), de 4 de abril, na sua redação atual.
+e) «Estabelecimento de apoio social», os serviços e os equipamentos através dos quais sejam prestados serviços às pessoas e às famílias, com ou sem estruturas associadas, e que prossigam os objetivos do sistema de ação social mencionados no artigo 2.º do Código da Ação Social dos Açores, aprovado pelo Decreto Legislativo Regional n.º 16/2012/A, de 4 de abril, na sua redação atual.
 
 ###### Artigo 4.º — Princípios
 
@@ -207,13 +218,13 @@ h) Inviolabilidade do domicílio e da correspondência;
 
 i) Participação e corresponsabilização do indivíduo diagnosticado com doença de Machado-Joseph e/ou do representante legal, e dos seus familiares, na elaboração do Plano Individual de Cuidados, doravante designado por PIC.
 
-### CAPÍTULO II — MATERIAL CLÍNICO
+### Capítulo II — MATERIAL CLÍNICO
 
 ###### Artigo 5.º — Material clínico de apoio à mobilidade, higiene e conforto
 
 1 - Os indivíduos diagnosticados com a doença de Machado-Joseph têm direito à prescrição médica, à comparticipação em valor total, à entrega gratuita e/ou à disponibilização em regime de empréstimo de qualquer produto, instrumento, equipamento ou sistema técnico utilizado para prevenir, compensar, atenuar ou neutralizar a limitação funcional provocada pela doença.
 
-2 - Os produtos de apoio previstos no n.º 1 do artigo 3.º e no artigo 4.º do [Decreto Legislativo Regional n.º 39/2023/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2023-224661317), de 23 de novembro, são cedidos gratuitamente, ou a título de empréstimo, por entidade prescritora pertencente ao SRS.
+2 - Os produtos de apoio previstos no n.º 1 do artigo 3.º e no artigo 4.º do Decreto Legislativo Regional n.º 39/2023/A, de 23 de novembro, são cedidos gratuitamente, ou a título de empréstimo, por entidade prescritora pertencente ao SRS.
 
 3 - Os produtos de apoio referidos no número anterior constam de lista aprovada e homologada por despacho do membro do Governo Regional com competência em matéria de saúde, a qual identifica os produtos de apoio suscetíveis de reutilização e as especialidades médicas competentes para a respetiva prescrição.
 
@@ -237,7 +248,7 @@ i) Participação e corresponsabilização do indivíduo diagnosticado com doen�
 
 4 - A prescrição médica em suporte de papel deve conter menção expressa ao presente decreto regulamentar regional.
 
-### CAPÍTULO III — APOIOS NA PRESTAÇÃO DE CUIDADOS
+### Capítulo III — APOIOS NA PRESTAÇÃO DE CUIDADOS
 
 ###### Artigo 8.º — Objetivos
 
@@ -273,7 +284,7 @@ b) Subvenção ao acompanhante.
 
 2 - A concessão dos apoios a que se refere o número anterior depende da apresentação, pelo requerente, de atestado médico de incapacidade multiúso, ou de outro documento idóneo descritivo do grau de incapacidade, ou da perda de locomoção.
 
-#### SECÇÃO I — APOIO NA MODALIDADE DE CUIDADOR AO DOMICÍLIO
+#### Secção I — APOIO NA MODALIDADE DE CUIDADOR AO DOMICÍLIO
 
 PROCEDIMENTO
 
@@ -305,7 +316,7 @@ a) Documento de identificação do interessado e/ou do representante legal;
 
 b) Decisão judicial decretada no âmbito de processo de maior acompanhado, ou cópia do comprovativo da instauração da ação de maior acompanhado, quando aplicável;
 
-c) Declaração comprovativa da composição do agregado familiar, nos termos definidos no artigo 4.º do [Decreto-Lei n.º 70/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2010-335683), de 16 de junho, na sua redação atual;
+c) Declaração comprovativa da composição do agregado familiar, nos termos definidos no artigo 4.º do Decreto-Lei n.º 70/2010, de 16 de junho, na sua redação atual;
 
 d) Declaração relativa à situação laboral dos membros do agregado familiar;
 
@@ -339,7 +350,7 @@ b) Certificado de habilitações literárias;
 
 c) Registo criminal atualizado;
 
-d) Certificado de participação na formação básica prevista na alínea e) do n.º 1 do artigo 11.º do [Decreto Legislativo Regional n.º 39/2023/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2023-224661317), de 23 de novembro, ou compromisso escrito atestando que, caso a candidatura seja aprovada, será realizada a formação, em sequência de convocatória para o efeito;
+d) Certificado de participação na formação básica prevista na alínea e) do n.º 1 do artigo 11.º do Decreto Legislativo Regional n.º 39/2023/A, de 23 de novembro, ou compromisso escrito atestando que, caso a candidatura seja aprovada, será realizada a formação, em sequência de convocatória para o efeito;
 
 e) Documento, emitido pela entidade bancária, comprovativo do número internacional de conta bancária, doravante designado por IBAN.
 
@@ -365,7 +376,7 @@ a) Condições socioeconómicas do candidato e, quando aplicável, do respetivo 
 
 b) Sustentabilidade da rede de suporte disponível, expressa pelo número de horas e meios afetos;
 
-c) Ataraxia;
+c) Ataxia;
 
 d) Qualidade de vida do candidato;
 
@@ -387,11 +398,13 @@ c) Condição funcional do candidato, aferida nos termos do Anexo II.
 
 6 - Salvo disposição em contrário, a ordenação das candidaturas é efetuada por referência ao concelho de residência dos candidatos.
 
+> Retificado pelo/a [Declaração de Retificação n.º 1-A/2026/A/1 - Diário da República n.º 216/2026, Suplemento, Série I de 2026-11-06](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/1-a-2026-1192521456), com efeitos a partir de 2026-09-08.
+
 ###### Artigo 16.º — Cálculo do rendimento per capita
 
 1 - O cálculo do rendimento per capita do agregado familiar (RC) é apurado com recurso à seguinte fórmula:
 
-RC = (RAF/12-D)/N
+RC = (RAF/12-D) / N
 
 sendo que:
 
@@ -403,7 +416,7 @@ D = Despesas mensais fixas;
 
 N = Número de elementos do agregado familiar.
 
-2 - Para efeitos do presente regime, são considerados os rendimentos do candidato e do seu agregado familiar previstos no artigo 3.º do [Decreto-Lei n.º 70/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2010-335683), de 16 de junho, na sua redação atual, e constituem o agregado familiar as pessoas referidas no artigo 4.º do referido diploma legal.
+2 - Para efeitos do presente regime, são considerados os rendimentos do candidato e do seu agregado familiar previstos no artigo 3.º do Decreto-Lei n.º 70/2010, de 16 de junho, na sua redação atual, e constituem o agregado familiar as pessoas referidas no artigo 4.º do referido diploma legal.
 
 ###### Artigo 17.º — Sinalização em casos especiais
 
@@ -563,13 +576,13 @@ d) A identificação e o contacto do familiar e/ou representante legal.
 
 2 - O ato de homologação é notificado a todos os candidatos e publicitado no Jornal Oficial da Região Autónoma dos Açores.
 
-##### SUBSECÇÃO I — DO CUIDADOR AO DOMICÍLIO
+##### Subsecção I — DO CUIDADOR AO DOMICÍLIO
 
 ###### Artigo 27.º — Cuidador ao domicílio
 
-1 - Para a prossecução dos objetivos previstos no artigo 8.º, o cuidador ao domicílio proporciona um conjunto diversificado de serviços e cuidados, atendendo às necessidades dos indivíduos diagnosticados com a doença de Machado-Joseph, nos termos previstos no artigo 10.º do [Decreto Legislativo Regional n.º 39/2023/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2023-224661317), de 23 de novembro.
+1 - Para a prossecução dos objetivos previstos no artigo 8.º, o cuidador ao domicílio proporciona um conjunto diversificado de serviços e cuidados, atendendo às necessidades dos indivíduos diagnosticados com a doença de Machado-Joseph, nos termos previstos no artigo 10.º do Decreto Legislativo Regional n.º 39/2023/A, de 23 de novembro.
 
-2 - O cuidador ao domicílio encontra-se obrigado a reunir os requisitos previstos no artigo 11.º do [Decreto Legislativo Regional n.º 39/2023/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2023-224661317), de 23 de novembro.
+2 - O cuidador ao domicílio encontra-se obrigado a reunir os requisitos previstos no artigo 11.º do Decreto Legislativo Regional n.º 39/2023/A, de 23 de novembro.
 
 3 - O cuidador ao domicílio obriga-se a prestar, com carácter regular, os seguintes serviços e cuidados:
 
@@ -625,7 +638,7 @@ g) Identificação do IBAN.
 
 2 - O contrato é elaborado em triplicado, ficando um exemplar com o indivíduo diagnosticado com a doença de Machado-Joseph, que receba apoios específicos na prestação de cuidados, na modalidade de cuidador ao domicílio, ou seu representante legal, um com o cuidador ao domicílio e outro com o departamento do Governo Regional competente em matéria de solidariedade e segurança social, igualdade e inclusão social.
 
-3 - O contrato de prestação de serviços e cuidados cessa nos termos previstos nos n.os3, 4 e 5 do artigo 12.º do [Decreto Legislativo Regional n.º 39/2023/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2023-224661317), de 23 de novembro.
+3 - O contrato de prestação de serviços e cuidados cessa nos termos previstos nos n.<sup>os </sup>3, 4 e 5 do artigo 12.º do Decreto Legislativo Regional n.º 39/2023/A, de 23 de novembro.
 
 4 - O pagamento dos serviços contratados, nos termos do PIC, pelo indivíduo diagnosticado com a doença de Machado-Joseph, é realizado por transferência bancária do mesmo ao respetivo cuidador ao domicílio.
 
@@ -637,9 +650,9 @@ O cuidador ao domicílio é portador de um cartão de identificação, emitido d
 
 ###### Artigo 30.º — Seleção do cuidador ao domicílio
 
-1 - O candidato pode nomear o cuidador ao domicílio, ou solicitar a atribuição de um cuidador ao domicílio pela entidade de enquadramento, desde que estejam verificados os requisitos previstos no artigo 11.º do [Decreto Legislativo Regional n.º 39/2023/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2023-224661317), de 23 de novembro.
+1 - O candidato pode nomear o cuidador ao domicílio, ou solicitar a atribuição de um cuidador ao domicílio pela entidade de enquadramento, desde que estejam verificados os requisitos previstos no artigo 11.º do Decreto Legislativo Regional n.º 39/2023/A, de 23 de novembro.
 
-2 - Sem prejuízo dos requisitos previstos no artigo 11.º do [Decreto Legislativo Regional n.º 39/2023/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2023-224661317), de 23 de novembro, o cuidador ao domicílio não pode ser o cônjuge, o unido de facto, nem parente ou afim até ao 2.º grau da linha reta, do candidato.
+2 - Sem prejuízo dos requisitos previstos no artigo 11.º do Decreto Legislativo Regional n.º 39/2023/A, de 23 de novembro, o cuidador ao domicílio não pode ser o cônjuge, o unido de facto, nem parente ou afim até ao 2.º grau da linha reta, do candidato.
 
 3 - Em casos devidamente fundamentados, a limitação a que se refere o número anterior, pode ser afastada por razões atendíveis de interesse público.
 
@@ -659,7 +672,7 @@ b) Entrevista.
 
 O apoio pela prestação de cuidados na modalidade de cuidador ao domicílio é pago pelo ISSA, IPRA, ao indivíduo diagnosticado com a doença de Machado-Joseph, para que este possa fazer face às despesas decorrentes da disponibilização dos serviços previstos na concretização do PIC, pelo cuidador ao domicílio.
 
-#### SECÇÃO II — SUBVENÇÃO AO ACOMPANHANTE
+#### Secção II — SUBVENÇÃO AO ACOMPANHANTE
 
 ###### Artigo 32.º — Condições de atribuição
 
@@ -709,11 +722,11 @@ e) Condições de cessação do Plano de Acompanhamento.
 
 ###### Artigo 36.º — Pagamento da subvenção ao acompanhante
 
-1 - A cada indivíduo diagnosticado com a doença de Machado-Joseph é atribuída uma subvenção não reembolsável ao acompanhante, fixada nos termos previstos no n.º 3 do artigo 9.º do [Decreto Legislativo Regional n.º 39/2023/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2023-224661317), de 23 de novembro.
+1 - A cada indivíduo diagnosticado com a doença de Machado-Joseph é atribuída uma subvenção não reembolsável ao acompanhante, fixada nos termos previstos no n.º 3 do artigo 9.º do Decreto Legislativo Regional n.º 39/2023/A, de 23 de novembro.
 
 2 - O pagamento da subvenção ao acompanhante é realizado pelo ISSA, IPRA.
 
-### CAPÍTULO IV — DISPOSIÇÕES FINAIS
+### Capítulo IV — DISPOSIÇÕES FINAIS
 
 ###### Artigo 37.º — Duração e objeto do projeto-piloto
 
@@ -733,25 +746,25 @@ e) Condições de cessação do Plano de Acompanhamento.
 
 ###### Artigo 39.º — Legislação subsidiária
 
-Em tudo o que não se encontre previsto no presente regulamento, é subsidiariamente aplicável o disposto no Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, e o Código da Ação Social dos Açores, aprovado pelo [Decreto Legislativo Regional n.º 16/2012/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2012-554387), de 4 de abril, na sua redação atual.
+Em tudo o que não se encontre previsto no presente regulamento, é subsidiariamente aplicável o disposto no Código do Procedimento Administrativo, aprovado pelo Decreto-Lei n.º 4/2015, de 7 de janeiro, na sua redação atual, e o Código da Ação Social dos Açores, aprovado pelo Decreto Legislativo Regional n.º 16/2012/A, de 4 de abril, na sua redação atual.
 
-## ANEXO I — (a que se referem o n.º 7 do artigo 13.º e o n.º 7 do artigo 34.º)
+## Anexo I — Formulário para requerer o Apoio na Prestação de Cuidados
 
-Formulário para requerer o Apoio na Prestação de Cuidados
+(a que se referem o n.º 7 do artigo 13.º e o n.º 7 do artigo 34.º)
 
-| ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1167773580/1167773503.png) |
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/1167773503) |
 | --- |
 
-## ANEXO II — (a que se refere o n.º 2 do artigo 15.º)
+## Anexo II — Critérios de Ponderação e Instrumentos de Avaliação Multidimensional
 
-Critérios de Ponderação e Instrumentos de Avaliação Multidimensional
+(a que se refere o n.º 2 do artigo 15.º)
 
-| ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1167773580/1167773504.png) |
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/1167773504) |
 | --- |
 
-## ANEXO III — (a que se refere o n.º 6 do artigo 25.º)
+## Anexo III — Plano Individual de Cuidados (PIC)
 
-Plano Individual de Cuidados (PIC)
+(a que se refere o n.º 6 do artigo 25.º)
 
 | ÁREAS | SERVIÇOS | OBSERVAÇÕES |
 | --- | --- | --- |
@@ -780,81 +793,71 @@ Plano Individual de Cuidados (PIC)
 | 1) Identificação do beneficiário:2) N.º de processo da candidatura:3) Início e fim da prestação de serviços:4) Identificação e contacto do familiar ou representante legal: |  |  |
 | Anexos:[...];Data: [...] /Assinatura [...] |  |  |
 
-## ANEXO IV — (a que se refere o n.º 5 do artigo 28.º)
+## Anexo IV — Contrato de Prestação de Serviços e Cuidados
 
-Contrato de Prestação de Serviços e Cuidados
+(a que se refere o n.º 5 do artigo 28.º)
 
 Entre:
 
-A Secretaria Regional ___, representada no ato por___, NIPC___, no uso das competências que lhe foram cometidas, nos termos do disposto ___, na qualidade de Primeiro Outorgante.
+A Secretaria Regional _________________, representada no ato por________________________________________, NIPC_____________, no uso das competências que lhe foram cometidas, nos termos do disposto ____________________________________________________, na qualidade de Primeiro Outorgante.
 
 E
 
-(nome)1, ___, portador do Cartão de Cidadão com o n.º ___, válido até ___, residente em ___, na freguesia de ___, concelho de ___, beneficiário do direito a cuidador ao domicílio, adiante designado por Segundo Outorgante, ciente do conteúdo do [Decreto Legislativo Regional n.º 39/2023/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2023-224661317), de 23 de novembro, e do Decreto Regulamentar Regional n.º [...], (nomeou ou foi-lhe atribuído) o seguinte cuidador ao domicílio: (nome), ___,
+(nome)<sup>1</sup>, _______________________________________________, portador do Cartão de Cidadão com o n.º ______________, válido até ______________, residente em _______________, na freguesia de ________________, concelho de _________________, beneficiário do direito a cuidador ao domicílio, adiante designado por Segundo Outorgante, ciente do conteúdo do Decreto Legislativo Regional n.º 39/2023/A, de 23 de novembro, e do Decreto Regulamentar Regional n.º [...], (nomeou ou foi-lhe atribuído) o seguinte cuidador ao domicílio: (nome), ________________________________________________,
 
 E
 
-(nome), ___, portador do Cartão de Cidadão com o n.º ___, válido até ___, residente em ___, na freguesia de ___, concelho de ___, na qualidade de Terceiro Outorgante.
+(nome), ________________________________________________, portador do Cartão de Cidadão com o n.º ____________________, válido até _______________, residente em _______________, na freguesia de ________________, concelho de _________________, na qualidade de Terceiro Outorgante.
 
 É, livremente, celebrado o presente contrato de prestação de serviços e cuidados, que se regerá pelas seguintes cláusulas:
 
-Cláusula 1.ª
-
-Objeto
+###### Cláusula 1.º — Objeto
 
 O presente contrato tem por objeto estabelecer os termos da prestação de serviços e cuidados, a qual tem subjacente o Plano Individual de Cuidados (PIC) do indivíduo diagnosticado com a doença de Machado-Joseph, o qual faz parte integrante do presente contrato.
 
-Cláusula 2.ª
+###### Cláusula 2.º — Duração
 
-Duração
-
-1 - O presente contrato tem início em ___/___/___, vigorando até ___/___/___, salvo se for denunciado por alguma das partes, por carta registada com aviso de receção, com uma antecedência mínima de 30 (trinta) dias.
+1 - O presente contrato tem início em ___/___/______, vigorando até ___/___/______, salvo se for denunciado por alguma das partes, por carta registada com aviso de receção, com uma antecedência mínima de 30 (trinta) dias.
 
 2 - O não cumprimento do prazo de denúncia previsto no número anterior poderá dar origem à obrigação de indemnizar e de reposição do indevidamente recebido nos termos legais aplicáveis.
 
-Cláusula 3.ª
-
-Carga horária e distribuição das tarefas
+###### Cláusula 3.º — Carga horária e distribuição das tarefas
 
 1 - A prestação de serviços e cuidados deverá executar-se nos seguintes termos (assinalar com ×):
 
-a) Segunda a sexta-feira ☐
+a) Segunda a sexta-feira 
 
-b) Sábado ☐
+b) Sábado 
 
-c) Domingo ☐
+c) Domingo 
 
-d) Feriados ☐
+d) Feriados 
 
-e) N.º de horas atribuídas: ___
+e) N.º de horas atribuídas: _______________________________________________
 
 2 - Distribuição das tarefas:
 
-a) Cuidados de higiene e imagem ☐ Periodicidade: ___
+a) Cuidados de higiene e imagem  Periodicidade: _________________________
 
-b) Nutrição e Alimentação ☐ Periodicidade: ___
+b) Nutrição e Alimentação  Periodicidade: ________________________________
 
-c) Cuidados de saúde ☐ Periodicidade: ___
+c) Cuidados de saúde  Periodicidade: ____________________________________
 
-d) Atividades do quotidiano ☐ Periodicidade: ___
+d) Atividades do quotidiano  Periodicidade: ______________________________
 
-e) Educação e formação ☐ Periodicidade: ___
+e) Educação e formação  Periodicidade: _________________________________
 
-f) Relações interpessoais ☐ Periodicidade: ___
+f) Relações interpessoais  Periodicidade: ________________________________
 
-g) Outras ☐ Quais: ___ Periodicidade: ___
+g) Outras  Quais: __________________________ Periodicidade: ______________
 
-h) Observações: ___
+h) Observações: __________________________________________________________
 
-Cláusula 4.ª
+###### Cláusula 4.º — Deveres principais
 
-Deveres principais
+Os outorgantes devem proceder de boa-fé, com isenção, imparcialidade e no cumprimento estrito dos objetivos definidos no artigo 8.º do anexo ao Decreto Regulamentar Regional n.º _________________________ que regulamenta o Decreto Legislativo Regional n.º 39/2023/A, de 23 de novembro.
 
-Os outorgantes devem proceder de boa-fé, com isenção, imparcialidade e no cumprimento estrito dos objetivos definidos no artigo 8.º do anexo ao Decreto Regulamentar Regional n.º ___ que regulamenta o [Decreto Legislativo Regional n.º 39/2023/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2023-224661317), de 23 de novembro.
-
-Cláusula 5.ª
-
-Plano Individual de Cuidados (PIC)
+###### Cláusula 5.º — Plano Individual de Cuidados (PIC)
 
 1 - Para alcançar os objetivos definidos no artigo 8.º a que se refere a cláusula anterior será definido um Plano Individual de Cuidados (PIC) para cada indivíduo diagnosticado com a doença de Machado-Joseph, idóneo a integrar no projeto-piloto, a quem seja atribuído, ou nomeado um cuidador ao domicílio.
 
@@ -872,9 +875,7 @@ d) A identificação e o contacto do familiar e/ou representante legal.
 
 4 - O PIC é revisto sempre que ocorram alterações suscetíveis de afetar o respetivo conteúdo.
 
-Cláusula 6.ª
-
-Deveres principais do primeiro outorgante
+###### Cláusula 6.º — Deveres principais do primeiro outorgante
 
 1 - São deveres principais do primeiro outorgante, através dos seus serviços e organismos:
 
@@ -894,9 +895,7 @@ g) Proceder à revisão, suspensão ou cessação do apoio, sempre que se verifi
 
 2 - O primeiro outorgante deve aferir o nível de satisfação do segundo outorgante e/ou do seu representante legal, e respetiva família, relativamente à prestação de serviços e cuidados.
 
-Cláusula 7.ª
-
-Deveres do segundo outorgante
+###### Cláusula 7.º — Deveres do terceiro outorgante
 
 1 - O segundo outorgante compromete-se a:
 
@@ -926,7 +925,7 @@ k) Comunicar à entidade de enquadramento qualquer alteração significativa das
 
 Clausula 8.ª
 
-Deveres do terceiro outorgante
+Deveres do segundo outorgante
 
 1 - O terceiro outorgante compromete-se a cumprir os seguintes deveres principais:
 
@@ -948,9 +947,7 @@ h) Participar na formação básica e em ações de atualização de conheciment
 
 i) Dever de sigilo.
 
-Cláusula 9.ª
-
-Direitos do segundo outorgante
+###### Cláusula 9.º — Direitos do segundo outorgante
 
 O segundo outorgante tem direito:
 
@@ -960,55 +957,39 @@ b) Ao apoio especializado, designadamente nas áreas psicossocial, psicológica,
 
 c) À disponibilização de equipamentos e serviços necessários.
 
-Cláusula 10.ª
+###### Cláusula 10.º — Gestor do processo
 
-Gestor do processo
+Para a prestação de serviços e cuidados foi nomeado, como gestor do processo, (nome e contacto): ________________________________
 
-Para a prestação de serviços e cuidados foi nomeado, como gestor do processo, (nome e contacto): ___
+###### Cláusula 11.º — Retribuição do cuidador ao domicílio
 
-Cláusula 11.ª
+Os pagamentos feitos pelo segundo outorgante ao cuidador ao domicílio são efetuados por transferência bancária nos seguintes termos: IBAN _______________, na entidade bancária ______________________, preferencialmente até ao dia 8 do mês seguinte a que respeita.
 
-Retribuição do cuidador ao domicílio
-
-Os pagamentos feitos pelo segundo outorgante ao cuidador ao domicílio são efetuados por transferência bancária nos seguintes termos: IBAN ___, na entidade bancária ___, preferencialmente até ao dia 8 do mês seguinte a que respeita.
-
-Cláusula 12.ª
-
-Cessação do contrato de prestação de serviços e cuidados
+###### Cláusula 12.º — Cessação do contrato de prestação de serviços e cuidados
 
 Para além da cessação por denúncia, nos termos previstos no n.º 1 da cláusula 2.ª, o contrato de prestação de serviços e cuidados cessa os seus efeitos por morte do segundo e do terceiro outorgante ou por acordo entre as partes.
 
-Cláusula 13.ª
-
-Resolução
+###### Cláusula 13.º — Resolução
 
 1 - Constitui fundamento para a resolução imediata do contrato de prestação de serviços e cuidados a violação negligente ou dolosa dos direitos e deveres das partes ou a alteração substancial das circunstâncias que levaram à contratualização.
 
 2 - A resolução imediata, prevista no número anterior, não exclui a responsabilidade em matéria civil e/ou criminal.
 
-Cláusula 14.ª
-
-Contagem dos prazos
+###### Cláusula 14.º — Contagem dos prazos
 
 Salvo estipulação em contrário, a contagem dos prazos previstos no contrato de prestação de serviços e cuidados é contínua, correndo igualmente aos sábados, domingos e dias feriados.
 
-Cláusula 15.ª
-
-Comunicações
+###### Cláusula 15.º — Comunicações
 
 1 - As notificações e as comunicações entre as partes devem ser dirigidas para o domicílio ou sede de cada uma delas.
 
 2 - Qualquer alteração das informações de contacto de uma das partes deverá ser comunicada às outras partes, por escrito, com uma antecedência mínima de cinco dias úteis.
 
-Cláusula 16.ª
-
-Omissões
+###### Cláusula 16.º — Omissões
 
 Em tudo o que não estiver previsto no presente contrato aplicam-se as disposições legais europeias, nacionais e regionais vigentes.
 
-Cláusula 17.ª
-
-Proteção de dados pessoais
+###### Cláusula 17.º — Proteção de dados pessoais
 
 O tratamento de dados pessoais é assegurado em conformidade com todas as normas jurídicas vigentes em matéria de proteção de dados pessoais e de segurança da informação.
 
@@ -1016,73 +997,65 @@ O presente contrato é celebrado em triplicado, ficando um exemplar na posse de 
 
 O segundo e terceiro outorgantes declaram ainda:
 
-a) Compreender o sentido e o alcance dos direitos e obrigações, bem como do conteúdo do presente contrato de prestação de serviços e cuidados celebrado nos termos do [Decreto Legislativo Regional n.º 39/2023/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2023-224661317), de 23 de novembro, e do Decreto Regulamentar Regional n.º ___ de ___.
+a) Compreender o sentido e o alcance dos direitos e obrigações, bem como do conteúdo do presente contrato de prestação de serviços e cuidados celebrado nos termos do Decreto Legislativo Regional n.º 39/2023/A, de 23 de novembro, e do Decreto Regulamentar Regional n.º __ de _.
 
 b) Autorizar a utilização dos seus dados pessoais e estar cientes e plenamente informados/as de que o tratamento dos mesmos inclui todas as operações efetuadas sobre os dados transmitidos, por meios automatizados ou não, a serem utilizados pelos intervenientes no processo.
 
-(Local), ___ de ___de 202___
+(Local), _____ de ________________ de 202___
 
 Primeiro Outorgante,
 
-___
+___________________________________________
 
 Segundo Outorgante,
 
-___
+___________________________________________
 
 O Terceiro Outorgante,
 
-___
+___________________________________________
 
 Anexo:
 
 Plano Individual de Cuidados (PIC)
 
-1 Do beneficiário ou do representante legal.
+<sup>1</sup> Do beneficiário ou do representante legal.
 
-## ANEXO V — (a que se refere o n.º 3 do artigo 35.º)
+## Anexo V — Plano de Acompanhamento do indivíduo diagnosticado com a doença de Machado-Joseph
 
-Plano de Acompanhamento do indivíduo diagnosticado com a doença de Machado-Joseph
+(a que se refere o n.º 3 do artigo 35.º)
 
 Entre:
 
-O Instituto da Segurança Social dos Açores, IPRA, NIPC n.º 510 928 897, com sede na Avenida Tenente-Coronel José Agostinho, 9700-108 Angra do Heroísmo, adiante designado por ISSA, IPRA, neste ato representado por ___, Presidente do Conselho Diretivo,
+O Instituto da Segurança Social dos Açores, IPRA, NIPC n.º 510 928 897, com sede na Avenida Tenente-Coronel José Agostinho, 9700-108 Angra do Heroísmo, adiante designado por ISSA, IPRA, neste ato representado por __________________________, Presidente do Conselho Diretivo,
 
 E
 
-(nome)1, ___, portador do cartão de cidadão com o n.º ___, válido até ___, residente em ___, na freguesia de ___, concelho de ___, beneficiário do direito a subvenção ao acompanhante, na qualidade de indivíduo diagnosticado com a doença de Machado-Joseph, ciente do conteúdo do [Decreto Legislativo Regional n.º 39/2023/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2023-224661317), de 23 de novembro, e do Decreto Regulamentar Regional n.º [...], nomeou o seguinte acompanhante:
+(nome)<sup>1</sup>, _______________________________________________, portador do cartão de cidadão com o n.º ______________, válido até ______________, residente em _______________, na freguesia de ________________, concelho de _________________, beneficiário do direito a subvenção ao acompanhante, na qualidade de indivíduo diagnosticado com a doença de Machado-Joseph, ciente do conteúdo do Decreto Legislativo Regional n.º 39/2023/A, de 23 de novembro, e do Decreto Regulamentar Regional n.º [...], nomeou o seguinte acompanhante:
 
-(nome), ___, portador do cartão de cidadão n.º___, válido até ___, residente em ___, na freguesia de ___, concelho de ___.
+(nome), ______________________________________, portador do cartão de cidadão n.º________________, válido até ___________, residente em _______________________, na freguesia de ________________, concelho de _________________.
 
 É livremente celebrado o presente Plano de acompanhamento do indivíduo diagnosticado com a doença de Machado-Joseph, doravante designado por Plano, que se regerá pelas seguintes cláusulas:
 
-Cláusula 1.ª
-
-Objeto
+###### Cláusula 1.º — Objeto
 
 O presente Plano tem por objeto estabelecer os termos do acompanhamento do indivíduo diagnosticado com a doença de Machado-Joseph que beneficie da subvenção ao acompanhante.
 
-Cláusula 2.ª
-
-Duração
+###### Cláusula 2.º — Duração
 
 1 - O presente Plano mantém-se em vigor enquanto se mantiver a atribuição da subvenção ao acompanhante, nos termos da legislação aplicável.
 
 2 - O indivíduo diagnosticado com a doença de Machado-Joseph, beneficiário da subvenção ao acompanhante, deve informar o ISSA, IPRA, da cessação do acompanhamento, ou da substituição do acompanhante, até ao último dia do mês em que tal facto se verifique.
 
-Cláusula 3.ª
+###### Cláusula 3.º — Deveres principais
 
-Deveres principais
+As partes devem proceder de boa-fé, e no cumprimento estrito dos dispositivos ora definidos, no Decreto Legislativo Regional n.º 39/2023/A, de 23 de novembro, e na legislação que o regulamenta.
 
-As partes devem proceder de boa-fé, e no cumprimento estrito dos dispositivos ora definidos, no [Decreto Legislativo Regional n.º 39/2023/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2023-224661317), de 23 de novembro, e na legislação que o regulamenta.
+###### Cláusula 4.º — Deveres do Instituto da Segurança Social dos Açores, IPRA
 
-Cláusula 4.ª
+Incumbe ao ISSA, IPRA, nomeadamente, através da equipa multidisciplinar, criada nos termos do artigo 17.º do Decreto Legislativo Regional n.º 39/2023/A, de 23 de novembro:
 
-Deveres do Instituto da Segurança Social dos Açores, IPRA
-
-Incumbe ao ISSA, IPRA, nomeadamente, através da equipa multidisciplinar, criada nos termos do artigo 17.º do [Decreto Legislativo Regional n.º 39/2023/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2023-224661317), de 23 de novembro:
-
-a) Transferir para o indivíduo diagnosticado com a doença de Machado-Joseph beneficiário do apoio financeiro, não reembolsável, previsto no n.º 3 do artigo 9.º do [Decreto Legislativo Regional n.º 39/2023/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2023-224661317), de 23 de novembro;
+a) Transferir para o indivíduo diagnosticado com a doença de Machado-Joseph beneficiário do apoio financeiro, não reembolsável, previsto no n.º 3 do artigo 9.º do Decreto Legislativo Regional n.º 39/2023/A, de 23 de novembro;
 
 b) Recolher e disponibilizar informação necessária à construção e implementação de instrumentos adequados para resposta às necessidades efetivas;
 
@@ -1092,13 +1065,11 @@ d) Zelar pelo cumprimento dos deveres das partes;
 
 e) Emitir pareceres sempre que necessário, nomeadamente, apreciar reclamações que sejam apresentadas, ou situações de que tenha conhecimento, relativas à aplicação do presente Plano;
 
-f) Apresentar ao membro do Governo Regional competente em matéria de segurança social um relatório anual sobre a atividade desenvolvida, com propostas tendentes à melhoria da execução do [Decreto Legislativo Regional n.º 39/2023/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2023-224661317), de 23 de novembro.
+f) Apresentar ao membro do Governo Regional competente em matéria de segurança social um relatório anual sobre a atividade desenvolvida, com propostas tendentes à melhoria da execução do Decreto Legislativo Regional n.º 39/2023/A, de 23 de novembro.
 
-Cláusula 5.ª
+###### Cláusula 5.º — Deveres do indivíduo diagnosticado com a doença de Machado-Joseph beneficiário
 
-Deveres do indivíduo diagnosticado com a doença de Machado-Joseph beneficiário
-
-No âmbito do regime de apoio, de subvenção ao acompanhante, previsto no [Decreto Legislativo Regional n.º 39/2023/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2023-224661317), de 23 de novembro, e respetiva legislação que o regulamenta, deve o indivíduo diagnosticado com a doença de Machado-Joseph:
+No âmbito do regime de apoio, de subvenção ao acompanhante, previsto no Decreto Legislativo Regional n.º 39/2023/A, de 23 de novembro, e respetiva legislação que o regulamenta, deve o indivíduo diagnosticado com a doença de Machado-Joseph:
 
 a) Cumprir e fazer cumprir o regulamento e o Plano de acompanhamento;
 
@@ -1110,9 +1081,7 @@ d) Utilizar o apoio prestado no âmbito do regime de subvenção ao acompanhante
 
 e) Proceder à transferência, para o acompanhante, do valor correspondente à subvenção ao acompanhante, auferida nos termos da legislação aplicável.
 
-Cláusula 6.ª
-
-Deveres do acompanhante do indivíduo diagnosticado com a doença de Machado-Joseph
+###### Cláusula 6.º — Deveres do acompanhante do indivíduo diagnosticado com a doença de Machado-Joseph
 
 1 - O acompanhante do indivíduo diagnosticado com a doença de Machado-Joseph exerce a sua função tendo por referência os direitos do indivíduo diagnosticado com a doença de Machado-Joseph, designadamente o direito a ser tratado com respeito, dignidade e correção, receber o acompanhamento adequado à sua situação, ver salvaguardado o seu bem-estar, segurança e conforto, a sua privacidade e reserva da sua vida privada.
 
@@ -1130,17 +1099,13 @@ e) Comunicar ao ISSA, IPRA, ou à equipa multidisciplinar, qualquer alteração 
 
 f) Dever de sigilo.
 
-Cláusula 7.ª
+###### Cláusula 7.º — Pagamento da subvenção ao Acompanhante
 
-Pagamento da subvenção ao Acompanhante
+1 - Para efeitos da atribuição do apoio, pelo ISSA, IPRA, ao indivíduo diagnosticado com a doença de Machado-Joseph, a realizar no âmbito do presente Plano e da legislação em vigor, é definida a conta por ele titulada, aberta no Banco _____________________, com o IBAN _______________________.
 
-1 - Para efeitos da atribuição do apoio, pelo ISSA, IPRA, ao indivíduo diagnosticado com a doença de Machado-Joseph, a realizar no âmbito do presente Plano e da legislação em vigor, é definida a conta por ele titulada, aberta no Banco ___, com o IBAN ___.
+2 - Os pagamentos mensais, a realizar nos termos previstos no n.º 3 do artigo 9.º do Decreto Legislativo Regional n.º 39/2023/A, de 23 de novembro, efetuam-se, verificadas as condições de cumprimento do presente Plano, pelo indivíduo diagnosticado com a doença de Machado-Joseph ao acompanhante, por transferência bancária, através de conta aberta no Banco ___________________________, com o IBAN n.º ______________________________, titulada por este último, preferencialmente até ao dia 8 do mês seguinte a que respeita.
 
-2 - Os pagamentos mensais, a realizar nos termos previstos no n.º 3 do artigo 9.º do [Decreto Legislativo Regional n.º 39/2023/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2023-224661317), de 23 de novembro, efetuam-se, verificadas as condições de cumprimento do presente Plano, pelo indivíduo diagnosticado com a doença de Machado-Joseph ao acompanhante, por transferência bancária, através de conta aberta no Banco ___, com o IBAN n.º ___, titulada por este último, preferencialmente até ao dia 8 do mês seguinte a que respeita.
-
-Cláusula 8.ª
-
-Cessação do Plano de acompanhamento
+###### Cláusula 8.º — Cessação do Plano de acompanhamento
 
 Para além da cessação por denúncia de qualquer das partes, o Plano de acompanhamento cessa nas seguintes situações:
 
@@ -1158,34 +1123,28 @@ f) O indivíduo diagnosticado com a doença de Machado-Joseph passar a receber o
 
 g) Quando se verifique a institucionalização do indivíduo diagnosticado com a doença de Machado-Joseph em resposta social ou em unidade da Rede Regional de Cuidados Continuados Integrados, ou o internamento hospitalar, por período superior a seis meses.
 
-Cláusula 9.ª
-
-Omissões
+###### Cláusula 9.º — Omissões
 
 Em tudo o que não estiver previsto no presente Plano aplicam-se as disposições legais vigentes.
 
-Cláusula 10.ª
-
-Proteção de dados pessoais
+###### Cláusula 10.º — Proteção de dados pessoais
 
 O tratamento de dados pessoais é assegurado em conformidade com todas as normas vigentes em matéria de proteção de dados pessoais e de segurança da informação.
 
 O presente Plano é celebrado em triplicado, ficando um exemplar para cada uma das partes.
 
-(Local), ___ de ___de 202___
+(Local), _____ de ________________ de 202___
 
 O Instituto da Segurança Social dos Açores, IPRA,
 
-___
+___________________________________________
 
 O Beneficiário,
 
-___
+___________________________________________
 
 O Acompanhante,
 
-___
+___________________________________________
 
-1 Do beneficiário ou do representante legal.
-
-119949514
+<sup>1</sup> Do beneficiário ou do representante legal.

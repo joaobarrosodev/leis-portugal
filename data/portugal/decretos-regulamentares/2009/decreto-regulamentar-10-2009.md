@@ -39,23 +39,18 @@ notes: []
 language: por
 version:
   kind: consolidated
-  label: 'Versão consolidada pelo leis-portugal, sem valor oficial: alterações aplicadas com um LLM e verificadas às cegas'
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2009-07-28'
+  consolidation_date: '2009-05-29'
 version_history:
   file: decreto-regulamentar-10-2009.versoes.json
-  count: 2
+  count: 1
   source_lastmod: '2024-06-25'
   versions:
   - date: '2009-05-29'
     amending: null
     amending_title: null
     changes: []
-  - date: '2009-07-28'
-    amending: pt:dre:492752:por
-    amending_title: Declaração de Rectificação n.º 54/2009
-    changes:
-    - Altera Artigo 3.º
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/decregul/10/2009/p/cons/20090728/pt/html
@@ -70,7 +65,7 @@ source:
   metadata_url: https://data.dre.pt/eli/decregul/10/2009/p/cons/20090728/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar/2009-34518775
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar/2009-34518775
-  retrieved_at: '2026-10-22T11:48:21Z'
+  retrieved_at: '2026-12-20T10:30:04Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -81,9 +76,8 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:48:21Z'
-  notes: 'Texto em vigor consolidado pelo leis-portugal sobre a versão consolidada pelo DRE de 2009-05-29 com as alterações
-    publicadas em: Declaração de Rectificação n.º 54/2009. Método e verificação: consolidacao/README.md e consolidacao/piloto/portugal/decretos-regulamentares/2009/decreto-regulamentar-10-2009.alteracoes.json'
+  generated_at: '2026-12-20T10:30:04Z'
+  notes: 1 versão(ões); histórico completo em decreto-regulamentar-10-2009.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -137,7 +131,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:48:21Z'
+  checked_at: '2026-12-20T10:30:04Z'
   warnings: []
   errors: []
 ---
@@ -198,7 +192,7 @@ j) «Peças gráficas que integram os instrumentos de gestão territorial» as p
 
 1 - A cartografia de referência a utilizar na elaboração dos instrumentos de gestão territorial é obrigatoriamente:
 
-a) Cartografia topográfica oficial;
+a) Cartografia topográfica;
 
 b) Cartografia temática de base topográfica ou hidrográfica oficial; ou
 
@@ -213,8 +207,6 @@ c) A cartografia homologada nos termos da legislação em vigor, nas suas versõ
 5 - A informação cadastral a utilizar na elaboração dos instrumentos de gestão territorial é a que consta da cartografia cadastral do cadastro predial, sempre que disponível.
 
 6 - As listas da cartografia oficial ou homologada são publicadas nas páginas da Internet dos organismos responsáveis pela sua produção ou homologação.
-
-> Alterado pelo/a [Declaração de Rectificação n.º 54/2009](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/54-2009-492752), publicado em 2009-07-28.
 
 ###### Artigo 4.º — Carta base
 

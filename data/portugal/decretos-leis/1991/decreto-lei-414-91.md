@@ -120,7 +120,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/414/1991/p/cons/20170830/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1991-34481375
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1991-34481375
-  retrieved_at: '2026-10-22T11:44:35Z'
+  retrieved_at: '2026-12-20T10:25:36Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -131,7 +131,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:44:35Z'
+  generated_at: '2026-12-20T10:25:36Z'
   notes: 8 versão(ões); histórico completo em decreto-lei-414-91.versoes.json.
 reuse:
   status: permitted
@@ -201,7 +201,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:44:35Z'
+  checked_at: '2026-12-20T10:25:36Z'
   warnings: []
   errors: []
 ---
@@ -225,6 +225,20 @@ Importa ainda referir que foram ouvidas as associações sindicais representativ
 Assim:
 
 Ao abrigo do disposto no n.º 1 da base XXXI da Lei n.º 48/90, de 24 de Agosto, e nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 838/2010 - Diário da República n.º 170/2010, Série I de 2010-09-01](https://diariodarepublica.pt/dr/detalhe/portaria/838-2010-344395), em vigor a partir de 2010-09-02, produz efeitos a partir de 2010-09-02
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 229/2005 - Diário da República n.º 249/2005, Série I-A de 2005-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/229-2005-469069), em vigor a partir de 2006-01-01
+
+> Alterado pelo/a [Portaria n.º 1359/2003 - Diário da República n.º 287/2003, Série I-B de 2003-12-13](https://diariodarepublica.pt/dr/detalhe/portaria/1359-2003-431239), em vigor a partir de 2003-12-18
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 501/99 - Diário da República n.º 270/1999, Série I-A de 1999-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/501-1999-634934), em vigor a partir de 1999-11-20
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 9/98 - Diário da República n.º 13/1998, Série I-A de 1998-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-1998-239580), em vigor a partir de 1996-09-27
+
+> Alterado pelo/a [Decreto-Lei n.º 241/94 - Diário da República n.º 220/1994, Série I-A de 1994-09-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/241-1994-604441), em vigor a partir de 1994-09-27
+
+> Alterado pelo/a [Decreto-Lei n.º 240/93 - Diário da República n.º 158/1993, Série I-A de 1993-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/240-1993-375434), em vigor a partir de 1993-07-13
 
 ### Capítulo I — Objecto, âmbito e disposições gerais
 
@@ -367,6 +381,10 @@ Licenciatura em Psicologia e em Psicologia Clínica.
 3 - Por portaria conjunta dos Ministros da Saúde e das Finanças podem incluir-se no âmbito da carreira prevista neste diploma outros ramos de actividade.
 
 4 - O elenco das licenciaturas previstas no n.º 1 deste artigo pode ser alterado por portaria do Ministro da Saúde.
+
+> Nota: [Artigo 24.º, Decreto-Lei n.º 109/2017 - Diário da República n.º 167/2017, Série I de 2017-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-2017-108074438) Revogado, a partir de 31 de agosto de 2017, o n.º 1 do presente artigo, na parte que respeita ao ramo de farmácia.
+
+> Nota: [Artigo 1.º, Portaria n.º 159/2016 - Diário da República n.º 110/2016, Série I de 2016-06-08](https://diariodarepublica.pt/dr/detalhe/portaria/159-2016-74604862) Para efeitos de ingresso no estágio da carreira de técnico superior de saúde é aditado ao elenco das licenciaturas previstas no n.º 1 do presente artigo, para o ramo de nutrição, as licenciaturas em Dietética e em Dietética e Nutrição, e posse da respetiva cédula profissional.
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 838/2010 - Diário da República n.º 170/2010, Série I de 2010-09-01](https://diariodarepublica.pt/dr/detalhe/portaria/838-2010-344395), em vigor a partir de 2010-09-02, produz efeitos a partir de 2010-09-02
 

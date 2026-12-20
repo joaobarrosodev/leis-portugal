@@ -38,10 +38,24 @@ legal_status: in_force
 notes: []
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: resolucao-conselho-ministros-111-2025.versoes.json
+  count: 2
+  source_lastmod: '2026-12-04'
+  versions:
+  - date: '2025-07-17'
+    amending: null
+    amending_title: null
+    changes: []
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/resolconsmin/111/2025/07/17/p/dre/pt/html
@@ -54,20 +68,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/111-2025-925086639
   metadata_url: https://data.dre.pt/eli/resolconsmin/111/2025/07/17/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/111-2025-925086639
-  consolidated_url: null
-  retrieved_at: '2026-10-23T13:34:53Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/resolucao-conselho-ministros/2025-926483706
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/resolucao-conselho-ministros/2025-926483706
+  retrieved_at: '2026-12-20T10:07:17Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-12-04T00:00:00Z'
 integrity:
-  source_sha256: 7127fd1a2ee69a52bbb1037640fb9ceec9f78d68c62ff1d160c4ac01654f1985
+  source_sha256: 0654acbcd184274e575af9c48a5c2a24c2a653413953069494f309e35e75db7e
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T13:34:53Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:07:17Z'
+  notes: 2 versão(ões); histórico completo em resolucao-conselho-ministros-111-2025.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -115,20 +130,20 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T13:34:53Z'
+  checked_at: '2026-12-20T10:07:17Z'
   warnings: []
   errors: []
 ---
 
 # Resolução do Conselho de Ministros n.º 111/2025
 
-A decisão da localização do Novo Aeroporto de Lisboa (NAL) no Campo de Tiro de Alcochete, localizado no concelho de Benavente, foi determinada através da [Resolução do Conselho de Ministros n.º 66/2024](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/66-2024-867194462), de 27 de maio, com base nas recomendações da Comissão Técnica Independente.
+A decisão da localização do Novo Aeroporto de Lisboa (NAL) no Campo de Tiro de Alcochete, localizado no concelho de Benavente, foi determinada através da Resolução do Conselho de Ministros n.º 66/2024, de 27 de maio, com base nas recomendações da Comissão Técnica Independente.
 
 Ao abrigo da cláusula 45.ª do Contrato de Concessão do Serviço Público Aeroportuário nos Aeroportos de Portugal Continental e da Região Autónoma dos Açores, celebrado entre o Estado e a ANA - Aeroportos de Portugal, SA (ANA, SA), em 14 de dezembro de 2012, e, face à entrega ao Governo do Relatório Inicial pela ANA, SA, o Governo comunicou à ANA, SA, em 16 de janeiro de 2025, que pretende que esta elabore a candidatura ao NAL, estando atualmente a decorrer o prazo de 36 meses para a sua entrega.
 
@@ -142,13 +157,17 @@ No que concerne ao espaço aéreo, tanto a construção do NAL no Campo de Tiro 
 
 Assim:
 
-Nos termos da alínea e) do n.º 1 do artigo 17.º e do n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, na sua redação atual, da alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, na sua redação atual, do n.º 1 do artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, na sua redação atual, dos artigos 44.º a 47.º do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, da alínea c) do n.º 2 do artigo 14.º-A do [Decreto-Lei n.º 183/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2014-65983260), de 29 de dezembro, alterado pelo [Decreto-Lei n.º 68/2025](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2025-914713264), de 11 de abril, e da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
+Nos termos da alínea e) do n.º 1 do artigo 17.º e do n.º 1 do artigo 22.º do Decreto-Lei n.º 197/99, de 8 de junho, na sua redação atual, da alínea a) do n.º 1 do artigo 6.º da Lei n.º 8/2012, de 21 de fevereiro, na sua redação atual, do n.º 1 do artigo 11.º do Decreto-Lei n.º 127/2012, de 21 de junho, na sua redação atual, dos artigos 44.º a 47.º do Código do Procedimento Administrativo, aprovado em anexo ao Decreto-Lei n.º 4/2015, de 7 de janeiro, na sua redação atual, da alínea c) do n.º 2 do artigo 14.º-A do Decreto-Lei n.º 183/2014, de 29 de dezembro, alterado pelo Decreto-Lei n.º 68/2025, de 11 de abril, e da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Determinar que a Força Aérea elabore os estudos necessários relativos à localização escolhida, às infraestruturas, equipamentos e demais requisitos essenciais para a instalação e operação do novo campo de tiro, devendo os mesmos ser apresentados ao Governo, através do membro do Governo responsável pela área da defesa nacional, até 31 de dezembro de 2025.
+1 - Determinar que a Força Aérea elabore os estudos necessários relativos à localização escolhida, às infraestruturas, equipamentos e demais requisitos essenciais para a instalação e operação do novo campo de tiro, devendo os mesmos ser apresentados ao Governo, através do membro do Governo responsável pela área da defesa nacional, até 31 de dezembro de 2027.
 
 2 - Atribuir à Direção-Geral de Armamento e Património da Defesa Nacional, em articulação com a Força Aérea, quando legalmente habilitada, as competências para a prática dos atos subsequentes e necessários à instalação do campo de tiro na futura localização, incluindo no âmbito dos eventuais procedimentos expropriativos, salvaguardando o disposto no Código das Expropriações.
 
-3 - Autorizar a Força Aérea a realizar despesa necessária à execução dos estudos referidos no n.º 1, até ao montante máximo de € 1 000 000, a que acresce o imposto sobre o valor acrescentado à taxa legal em vigor.
+3 - Autorizar a Força Aérea a assumir o encargo plurianual e a realizar a respetiva despesa com a execução dos estudos referidos no n.º 1, até ao montante global máximo de 1 000 000,00 €, ao qual acresce o imposto sobre o valor acrescentado (IVA) à taxa legal em vigor, com a seguinte programação:
+
+a) 2026: 0,00 €;
+
+b) 2027: 1 000 000,00 €.
 
 4 - Determinar que os encargos decorrentes da presente resolução são suportados pelas verbas adequadas inscritas e a inscrever no orçamento da Força Aérea, suportados por reforço por contrapartida do capítulo 60 - «Despesas excecionais», gerido pela Entidade do Tesouro e Finanças.
 
@@ -159,6 +178,8 @@ Nos termos da alínea e) do n.º 1 do artigo 17.º e do n.º 1 do artigo 22.º d
 7 - Delegar, com faculdade de subdelegação, nos membros do Governo responsáveis pelas áreas da defesa nacional e das infraestruturas a competência para a prática de todos os atos subsequentes a realizar no âmbito da presente resolução, no âmbito das respetivas áreas governativas.
 
 8 - Determinar que a presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 236/2026 - Diário da República n.º 235/2026, Série I de 2026-12-04](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/236-2026-1202480783), com efeitos a partir de 2026-11-26.
 
 Presidência do Conselho de Ministros, 10 de julho de 2025. - O Primeiro-Ministro, Luís Montenegro.
 

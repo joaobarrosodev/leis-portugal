@@ -211,7 +211,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/276/2001/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2001-34555875
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2001-34555875
-  retrieved_at: '2026-10-22T11:52:28Z'
+  retrieved_at: '2026-12-20T10:34:37Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -222,7 +222,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:52:28Z'
+  generated_at: '2026-12-20T10:34:37Z'
   notes: 9 versão(ões); histórico completo em decreto-lei-276-2001.versoes.json.
 reuse:
   status: permitted
@@ -344,7 +344,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:52:28Z'
+  checked_at: '2026-12-20T10:34:37Z'
   warnings: []
   errors: []
 ---
@@ -1263,6 +1263,8 @@ e) Número de animais da ninhada.
 
 4 - No caso de anúncios de animais de raça indeterminada é proibida qualquer referência a raças no texto do anúncio.
 
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 95/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/lei/95-2017-108038374), em vigor a partir de 2017-08-24
+
 ###### Artigo 53.º-A — Plataformas de Internet para anunciar a venda de animais
 
 As plataformas de Internet disponíveis para anunciar a venda de animais apenas podem publicitar os anúncios que cumpram os requisitos dispostos no artigo 53.º
@@ -1281,6 +1283,8 @@ c) Declaração médico-veterinária, com prazo de pelo menos 15 dias, que atest
 
 d) Informação de vacinas e historial clínico do animal.
 
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 95/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/lei/95-2017-108038374), em vigor a partir de 2017-08-24
+
 > Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 255/2009 - Diário da República n.º 186/2009, Série I de 2009-09-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/255-2009-490439), em vigor a partir de 2009-09-25
 
 ###### Artigo 55.º — Proibição de venda na Internet de animais selvagens
@@ -1291,15 +1295,21 @@ d) Informação de vacinas e historial clínico do animal.
 
 3 - A compra e venda de animais selvagens é feita exclusivamente nas condições legalmente previstas para o efeito, não podendo estes, em qualquer caso, ser expostos em montras ou vitrinas que confrontem com espaços exteriores à loja, permitindo que sejam visíveis fora desta.
 
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 95/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/lei/95-2017-108038374), em vigor a partir de 2017-08-24
+
 ###### Artigo 56.º — Importação de animais de companhia
 
 A importação de animais de companhia provenientes de outros Estados é admitida desde que sejam cumpridas as regras sanitárias portuguesas.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 95/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/lei/95-2017-108038374), em vigor a partir de 2017-08-24
 
 ###### Artigo 57.º — Local de venda dos animais
 
 1 - Os animais de companhia podem ser publicitados na Internet mas a compra e venda dos mesmos apenas é admitida no local de criação ou em estabelecimentos devidamente licenciados para o efeito, sendo expressamente proibida a venda de animais por entidade transportadora.
 
 2 - Os estabelecimentos devidamente licenciados para o efeito estão impedidos de expor os animais em montras ou vitrinas.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 95/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/lei/95-2017-108038374), em vigor a partir de 2017-08-24
 
 > Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 255/2009 - Diário da República n.º 186/2009, Série I de 2009-09-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/255-2009-490439), em vigor a partir de 2009-09-25
 

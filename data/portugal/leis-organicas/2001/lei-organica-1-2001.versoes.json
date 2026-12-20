@@ -3599,7 +3599,7 @@
    "heading": "Diploma — Lei que regula a eleição dos titulares dos órgãos das autarquias locais e segunda alteração à Lei n.º 56/98, de 18 de Agosto, com a redacção que lhe foi conferida pela Lei n.º 23/2000, de 23 de Agosto, que altera o regime do financiamento dos partidos políticos e das campanhas eleitorais.",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, para valer como lei geral da República, a lei orgânica seguinte:\n\n> Nota: [Acórdão do Tribunal Constitucional n.º 247/2021 - Diário da República n.º 111/2021, Série I de 2021-06-09](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/247-2021-164870238) Declara a inconstitucionalidade, com força obrigatória geral, das normas contidas nos n.os 4 e 5 do artigo 19.º."
+   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, para valer como lei geral da República, a lei orgânica seguinte:"
   },
   "43803175": {
    "fragment_id": "35255375",
@@ -6903,5 +6903,12 @@
    ],
    "markdown": "###### Artigo 113.º — Votação dos elementos da mesa e dos delegados\n\nNão havendo nenhuma irregularidade, votam imediatamente o presidente e restantes membros da mesa, bem como os delegados dos partidos, desde que se encontrem inscritos no caderno de recenseamento da assembleia de voto.\n\n> Alterado pelo/a Artigo 4.º do/a [Lei Orgânica n.º 1/2021 - Diário da República n.º 108/2021, Série I de 2021-06-04](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2021-164590039), em vigor a partir de 2021-06-05"
   }
- }
+ },
+ "suspect_dates": [
+  {
+   "act": "Declaração de Rectificação n.º 20-A/2001",
+   "date": "2001-08-19",
+   "published": "2001-10-12"
+  }
+ ]
 }

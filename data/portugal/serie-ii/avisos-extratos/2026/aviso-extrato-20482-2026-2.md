@@ -31,10 +31,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: aviso-extrato-20482-2026-2.versoes.json
+  count: 1
+  source_lastmod: '2026-09-21'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: null
@@ -47,20 +57,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/aviso-extrato/20482-2026-1159105737
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/aviso-extrato/20482-2026-1159105737
-  consolidated_url: null
-  retrieved_at: '2026-10-26T13:40:30Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/aviso-extrato/2026-1171077675
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/aviso-extrato/2026-1171077675
+  retrieved_at: '2026-12-20T09:53:01Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-09-21T00:00:00Z'
 integrity:
-  source_sha256: 469aee331ce0a2a495cc750caac8f0edfa37f9341f738327a2413ddf390859c8
+  source_sha256: 5d8beb647744077c70d29129930d58ceb0f5f49906950fc3b9215d44c3f914fb
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-26T13:40:30Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:53:01Z'
+  notes: 1 versão(ões); histórico completo em aviso-extrato-20482-2026-2.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -76,22 +87,22 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-26T13:40:30Z'
+  checked_at: '2026-12-20T09:53:01Z'
   warnings: []
   errors: []
 ---
 
 # Aviso (extrato) n.º 20482/2026/2
 
-Procedimento concursal comum, para preenchimento de 1 (um) posto de trabalho da carreira e categoria assistente técnica do mapa de pessoal do Instituto Português do Desporto e Juventude, I. P. para exercício de funções na Divisão de Programas do Departamento de Programas de Juventude.
+Procedimento concursal comum para preenchimento de 1 (um) posto de trabalho da carreira técnica superior do mapa de pessoal do Instituto Português do Desporto e Juventude, I. P., para exercício de funções na Divisão de Programas do Departamento de Programas de Juventude.
 
-Nos termos do disposto no artigo 33.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na redação atual e no n.º 4 do artigo 11.º da Portaria n.º 233/2022, de 9 de setembro, torna-se público que se encontra aberto o procedimento concursal em epígrafe, nos seguintes termos:
+Nos termos do disposto no artigo 33.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela Lei n.º 35/2014, de 20 de junho, na redação atual e no n.º 4 do artigo 11.º da Portaria n.º 233/2022, de 9 de setembro, torna-se público que se encontra aberto o procedimento concursal em epígrafe, nos seguintes termos:
 
 1 - Entidade que realiza o procedimento: Instituto Português do Desporto e Juventude, I. P.
 
@@ -172,6 +183,8 @@ Experiência na coordenação e gestão operacional de programas de atribuição
 10 - Prazo de candidatura: 10 dias úteis a contar do dia seguinte ao da publicação integral do Aviso do procedimento na Bolsa de Emprego Público (BEP)
 
 11 - Publicação integral: A publicação integral do procedimento pode ser consultada na BEP, em www.bep.gov.pt e no Portal do IPDJ, IP, em https://ipdj.gov.pt/documentos-de-recursos-humanos
+
+> Retificado pelo/a [Declaração de Retificação n.º 766/2026/2 - Diário da República n.º 171/2026, Série II de 2026-09-03](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/766-2026-1166173597), com efeitos a partir de 2026-08-18.
 
 12 de agosto de 2026. - O Vice-Presidente do Conselho Diretivo, Paulo Santos.
 

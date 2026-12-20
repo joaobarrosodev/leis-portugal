@@ -41,10 +41,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: decreto-lei-200-2012.versoes.json
+  count: 1
+  source_lastmod: '2026-01-16'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/200/2012/08/27/p/dre/pt/html
@@ -57,20 +67,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2012-174556
   metadata_url: https://data.dre.pt/eli/dec-lei/200/2012/08/27/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2012-174556
-  consolidated_url: null
-  retrieved_at: '2026-10-23T03:17:49Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-108111881
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-108111881
+  retrieved_at: '2026-12-20T09:49:27Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-01-16T00:00:00Z'
 integrity:
-  source_sha256: 8bb7bfcd16d3f4f0dd022090735c366c51abaa6675ca974fa271526815dc5372
+  source_sha256: 4b7cbf038aec6a7632443366e9bfd9281acf1100533501fbf335254c1fffc1f7
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T03:17:49Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:49:27Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-200-2012.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -144,19 +155,21 @@ relationships:
   date: '2012-10-03'
 article_structure:
   article_count: 34
-  section_count: 5
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 7
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:17:49Z'
+  checked_at: '2026-12-20T09:49:27Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 200/2012
+
+Decreto-Lei n.º 200/2012
 
 de 27 de agosto
 
@@ -230,11 +243,11 @@ Referendado em 23 de agosto de 2012.
 
 O Primeiro-Ministro, Pedro Passos Coelho.
 
-## ANEXO I — (a que se refere o n.º 1 do artigo 1.º)
+## Anexo I — Estatutos da Agência de Gestão da Tesouraria e da Dívida Pública - IGCP, E. P. E.
 
-Estatutos da Agência de Gestão da Tesouraria e da Dívida Pública - IGCP, E. P. E.
+(a que se refere o n.º 1 do artigo 1.º)
 
-### CAPÍTULO I — Denominação, natureza, regime, sede e objeto
+### Capítulo I — Denominação, natureza, regime, sede e objeto
 
 ###### Artigo 1.º — Denominação e natureza
 
@@ -266,7 +279,7 @@ O IGCP, E. P. E., tem sede em Lisboa.
 
 3 - Nas atividades previstas no número anterior compreende-se a função de leiloeiro no contexto do mercado regulamentado europeu de leilões de licenças de emissão de gases com efeito de estufa, estabelecido em execução da Diretiva do Comércio Europeu de Licenças de Emissões, em articulação com os serviços e organismos competentes do Ministério da Agricultura, do Mar, do Ambiente e do Ordenamento do Território.
 
-### CAPÍTULO II — Atribuições e competências
+### Capítulo II — Atribuições e competências
 
 ###### Artigo 6.º — Atribuições principais
 
@@ -314,7 +327,7 @@ p) Prestar apoio, nos termos da lei, às Regiões Autónomas na organização de
 
 6 - Na gestão das disponibilidades da tesouraria do Estado, o IGCP, E. P. E., tem como objetivo primordial a minimização do volume da dívida pública direta do Estado e dos respetivos encargos, garantindo, subsidiariamente, a eficiente remuneração dos excedentes.
 
-7 - As aquisições de bens e serviços que o IGCP, E. P. E., tenha de realizar para efeito da atribuição indicada na alínea d) do n.º 1 podem ser feitas por ajuste direto, independentemente da natureza da entidade adjudicante, quando os contratos tenham valor igual ou inferior ao previsto na alínea b) do artigo 7.º da Diretiva n.º [2004/18/CE](https://data.europa.eu/eli/dir/2004/18/oj?locale=pt) do Parlamento Europeu e do Conselho, de 31 de março de 2004.
+7 - As aquisições de bens e serviços que o IGCP, E. P. E., tenha de realizar para efeito da atribuição indicada na alínea d) do n.º 1 podem ser feitas por ajuste direto, independentemente da natureza da entidade adjudicante, quando os contratos tenham valor igual ou inferior ao previsto na alínea b) do artigo 7.º da Diretiva n.º 2004/18/CE do Parlamento Europeu e do Conselho, de 31 de março de 2004.
 
 ###### Artigo 7.º — Exercício de atribuições
 
@@ -366,7 +379,7 @@ u) Desempenhar as demais funções que lhe forem cometidas por lei.
 
 3 - Os documentos relativos ao exercício das atribuições e competências do IGCP, E. P. E., designadamente os respeitantes à emissão, subscrição, transmissão e reembolso de valores de dívida pública colocada junto de particulares, são arquivados em obediência às regras de arquivo previstas na lei para as instituições de crédito, com as necessárias adaptações.
 
-### CAPÍTULO III — Administração e fiscalização
+### Capítulo III — Administração e fiscalização
 
 ###### Artigo 8.º — Órgãos do IGCP, E. P. E.
 
@@ -384,9 +397,11 @@ c) O fiscal único.
 
 ###### Artigo 9.º — Remuneração dos membros do conselho de administração
 
-1 - A remuneração dos membros do conselho de administração é fixada por despacho do membro do Governo responsável pela área das finanças, devidamente fundamentado, sendo aplicável o n.º 8 do artigo 28.º do Estatuto do Gestor Público.
+1 - A remuneração dos membros do conselho de administração é fixada por despacho do membro do Governo responsável pela área das finanças, devidamente fundamentado, sendo aplicável o n.º 9 do artigo 28.º do Estatuto do Gestor Público.
 
 2 - Os membros do conselho de administração não podem exercer durante o seu mandato qualquer outra função pública ou atividade profissional, com exceção das funções inerentes às desempenhadas no IGCP, E. P. E., e da atividade de docência no ensino superior, que pode ser autorizada pelo membro do Governo responsável pela área das finanças, desde que exercida em condições que não prejudiquem o adequado desempenho das funções de membro do conselho de administração.
+
+> Retificado pelo/a [Declaração de Retificação n.º 56/2012 - Diário da República n.º 192/2012, Série I de 2012-10-03](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/56-2012-175809), produz efeitos a partir de 2012-09-01
 
 ###### Artigo 10.º — Competências do presidente do conselho de administração
 
@@ -544,7 +559,7 @@ O fiscal único reúne ordinariamente com o conselho de administração uma vez 
 
 3 - Os membros dos órgãos do IGCP, E. P. E., não podem abster-se de votar nas deliberações tomadas em reuniões em que estejam presentes, considerando-se o seu silêncio ou abstenção como voto favorável à proposta sujeita a votação.
 
-### CAPÍTULO IV — Regime patrimonial e financeiro
+### Capítulo IV — Regime patrimonial e financeiro
 
 ###### Artigo 24.º — Património
 
@@ -584,7 +599,7 @@ j) Quaisquer outras receitas que lhe sejam atribuídas nos termos da lei.
 
 2 - A receita indicada na alínea a) do número anterior é fixada em função do contributo do IGCP, E. P. E., para minimização dos encargos com a gestão da dívida pública direta do Estado, nesta se incluindo a dívida das empresas públicas cujo financiamento seja assegurado através do Orçamento do Estado, a avaliar segundo critérios a definir por despacho do membro do Governo responsável pela área das finanças, com respeito pelos demais objetivos da gestão da dívida pública do Estado, e integra, em cada exercício orçamental, por forma discriminada, o cômputo dos encargos do Estado com a dívida pública.
 
-### CAPÍTULO V — Pessoal
+### Capítulo V — Pessoal
 
 ###### Artigo 27.º — Regime dos trabalhadores do IGCP, E. P. E.
 
@@ -610,7 +625,7 @@ j) Quaisquer outras receitas que lhe sejam atribuídas nos termos da lei.
 
 3 - Sem prejuízo da responsabilidade civil e criminal que dela resulte, a violação do dever de sigilo estabelecido no presente artigo, quando cometida por um membro dos órgãos do IGCP, E. P. E., ou pelo seu pessoal, implica para o infrator as sanções disciplinares correspondentes à sua gravidade, que pode ir até à destituição ou à rescisão do respetivo contrato de trabalho, e, quando praticada por pessoa ou entidade vinculada ao IGCP, E. P. E., por um contrato de prestação de serviços, dá ao conselho de administração o direito de resolver imediatamente esse contrato.
 
-## ANEXO II — (a que se refere o artigo 3.º)
+## Anexo II — (a que se refere o artigo 3.º)
 
 «ANEXO II
 
@@ -618,4 +633,4 @@ j) Quaisquer outras receitas que lhe sejam atribuídas nos termos da lei.
 
 Dirigentes de organismos da administração indireta
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2012/08/16500/0470304710.pdf)
+(ver documento original)»

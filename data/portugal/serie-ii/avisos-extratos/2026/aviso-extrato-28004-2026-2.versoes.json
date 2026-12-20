@@ -1,0 +1,43 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:1192911519:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/aviso-extrato/2026-1201466975",
+ "dre_path": "/dr/detalhe/aviso-extrato/28004-2026-1192911519",
+ "source_lastmod": "2026-12-02",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1201467575",
+    "1201467375"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1201467575": {
+   "fragment_id": "1201467075",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 1017/2026/2 - Diário da República n.º 229/2026, Série II de 2026-11-25](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/1017-2026-1197996144), com efeitos a partir de 2026-11-10."
+   ],
+   "markdown": "1 - Nos termos do disposto no artigo 33.º da Lei Geral do Trabalho em Funções Públicas (LTFP), aprovada em anexo à Lei n.º 35/2014 de 20 de junho, na sua versão atual e de acordo com o previsto no artigo 11.º da Portaria n.º 233/2022, de 9 de setembro, torna-se público que, por Deliberação do Conselho Diretivo do Instituto para os Comportamentos Aditivos e as Dependências, I. P. (ICAD, I. P.), datada de 21 de outubro de 2026, se encontra aberto procedimento concursal comum para o preenchimento de 1 (um) posto de trabalho na carreira e categoria de assistente técnico, previsto e não ocupado no mapa de pessoal do ICAD, I. P., na modalidade de contrato de trabalho em funções públicas por tempo indeterminado.\n\n2 - Local de trabalho: ICAD, I. P./Polo de Santa Maria da Feira do Centro de Respostas Integradas do Porto Central - Rua Germano Silva Santos n.º 71, 4520-195 Santa Maria da Feira.\n\n3 - Caracterização do posto de trabalho: Exercer as atividades inerentes à carreira e categoria de assistente técnico, nos termos do anexo a que se refere o n.º 2 do artigo 88.º da LTFP, compreendendo as seguintes funções e competências: Funções de natureza executiva, de aplicação de métodos e processos, com base em diretivas bem definidas e instruções gerais, de grau médio de complexidade, nas áreas de atuação comuns e instrumentais e nos vários domínios de atuação dos órgãos e serviços, nomeadamente no apoio administrativo ao dirigente e aos técnicos da unidade orgânica;\n\nA descrição da função não prejudica a atribuição ao trabalhador de funções que lhe sejam semelhantes ou funcionalmente ligadas, para as quais detenha qualificação profissional e que não implique desvalorização profissional.\n\n4 - Nível habilitacional exigido: Ser titular do nível habilitacional 12.º ano de escolaridade, ou curso que lhe seja equiparado. Não havendo possibilidade de substituição do nível habilitacional por formação ou experiência profissional.\n\n5 - Prazo de candidatura: 10 (dez) dias úteis contados a partir da publicitação integral do aviso na Bolsa de Emprego Público (BEP).\n\n6 - A publicitação integral do presente procedimento estará disponível, para consulta, na BEP, em www.bep.gov.pt, assim como no sítio da internet do ICAD, I. P. em:\n\nhttps://www.icad.pt/, na área de Procedimentos Concursais/Recrutamento\n\n(https://www.icad.pt/Accordion/Index/85?languageId=0).\n\n> Retificado pelo/a [Declaração de Retificação n.º 1017/2026/2 - Diário da República n.º 229/2026, Série II de 2026-11-25](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/1017-2026-1197996144), com efeitos a partir de 2026-11-10."
+  },
+  "1201467375": {
+   "fragment_id": "1201467275",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "29 de outubro de 2026. - A Presidente do Conselho Diretivo, Joana Teixeira."
+  }
+ },
+ "unavailable_dates": [
+  "2026-11-10"
+ ]
+}

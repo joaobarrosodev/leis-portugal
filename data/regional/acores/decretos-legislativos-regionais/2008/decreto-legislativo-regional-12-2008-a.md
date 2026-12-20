@@ -41,11 +41,11 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2014-10-31'
+  consolidation_date: '2026-12-20'
 version_history:
   file: decreto-legislativo-regional-12-2008-a.versoes.json
-  count: 3
-  source_lastmod: '2024-08-20'
+  count: 4
+  source_lastmod: '2026-11-25'
   versions:
   - date: '2008-05-19'
     amending: null
@@ -65,6 +65,11 @@ version_history:
     - Altera Artigo 12.º
     - Altera Artigo 13.º
     - Altera Artigo 25.º
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/declegreg/12/2008/a/cons/20190107/pt/html
@@ -79,19 +84,19 @@ source:
   metadata_url: https://data.dre.pt/eli/declegreg/12/2008/a/cons/20190107/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2008-884790071
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2008-884790071
-  retrieved_at: '2026-10-22T13:12:21Z'
+  retrieved_at: '2026-12-20T10:03:57Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
-  source_modified_at: '2024-08-20T00:00:00Z'
+  source_modified_at: '2026-11-25T00:00:00Z'
 integrity:
-  source_sha256: ea3cbe27d8eaea21857749c28bec150f7400bb89b699f02a9adb46f4a003a728
+  source_sha256: fb3eddb838bbf49be813e085861ade1cd8ae256a0ab2cf7ec15b2a7bd266b118
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:12:21Z'
-  notes: 3 versão(ões); histórico completo em decreto-legislativo-regional-12-2008-a.versoes.json.
+  generated_at: '2026-12-20T10:03:57Z'
+  notes: 4 versão(ões); histórico completo em decreto-legislativo-regional-12-2008-a.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -126,14 +131,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:12:21Z'
+  checked_at: '2026-12-20T10:03:57Z'
   warnings: []
   errors: []
 ---
 
 # Decreto Legislativo Regional n.º 12/2008/A
-
-Decreto Legislativo Regional n.º 12/2008/A
 
 Estatuto do gestor público regional
 
@@ -225,21 +228,33 @@ Aos gestores públicos regionais é vedada a realização ou o benefício de qua
 
 1 - Os gestores públicos regionais são escolhidos de entre pessoas com comprovadas idoneidade, capacidade e experiência de gestão, bem como sentido de interesse público.
 
-2 - Os gestores públicos regionais são designados por nomeação ou eleição, sendo que, nos casos de entidade que integre o setor público empresarial da Região Autónoma dos Açores, com participação direta da Região Autónoma dos Açores superior a 50 %, a nomeação deve ser precedida pela audição do indigitado ou proposto para presidente do órgão executivo, em sede de Assembleia Legislativa da Região Autónoma dos Açores.
+2 - Os gestores públicos regionais são designados por nomeação ou eleição.
 
-3 - A nomeação é feita mediante resolução do Conselho do Governo Regional, sob proposta do membro do Governo Regional responsável pela área das finanças e do membro do Governo Regional responsável pelo respetivo setor de atividade, depois de cumprido o disposto no número seguinte.
+3 - A nomeação é feita mediante resolução do Conselho do Governo Regional, devidamente fundamentada e publicada no Jornal Oficial juntamente com uma nota relativa ao currículo académico e profissional do designado, sob proposta dos membros do Governo Regional responsáveis pela área das finanças e pelo respetivo setor de atividade.
 
-4 - O gestor público indigitado ou proposto para o cargo de presidente de órgão executivo de entidade que integre o setor público empresarial, com participação direta da Região Autónoma dos Açores superior a 50 %, é, obrigatoriamente, ouvido pela comissão especializada permanente da Assembleia Legislativa da Região Autónoma dos Açores competente em razão da matéria.
+4 - A proposta referida no número anterior deve ser acompanhada de avaliação, não vinculativa, de currículo e de adequação de competências ao cargo de gestor público da personalidade a que respeita a proposta de designação, realizada pela Comissão de Recrutamento e Seleção para a Administração Pública Regional dos Açores, adiante designada por CReSAPRA.
 
-5 - Não pode ocorrer a nomeação ou proposta para eleição entre a convocação de eleições para a Assembleia Legislativa da Região Autónoma dos Açores ou a demissão do Governo Regional e a investidura parlamentar do Governo Regional recém-nomeado, salvo se se verificar a vacatura dos cargos em causa e a urgência da designação, caso em que as referidas nomeação ou proposta, de que não tenha ainda resultado eleição, dependem de confirmação pelo Governo Regional recém-nomeado.
+5 - Para efeitos do número anterior, o membro do Governo Regional responsável pelo respetivo setor de atividade procede à definição do perfil, experiência profissional e competências de gestão adequadas às funções do cargo, dos quais deve informar a CReSAPRA.
 
-6 - A eleição é feita nos termos da lei comercial.
+6 - É competência da CReSAPRA a definição, por regulamento, dos critérios aplicáveis na avaliação de candidatos a cargos de gestor público, podendo realizar entrevista de avaliação de competências exigíveis ao exercício das funções de gestor público e aplicar outros métodos de avaliação aos casos não abrangidos pelo disposto no número seguinte.
+
+7 - Nos casos de entidade que integre o setor público empresarial da Região Autónoma dos Açores, com participação direta da Região Autónoma dos Açores superior a 50 %, a nomeação deve ser precedida pela audição do indigitado ou proposto para presidente do órgão executivo, em sede de Assembleia Legislativa da Região Autónoma dos Açores, após parecer da CReSAPRA.
+
+8 - O gestor público indigitado ou proposto para o cargo de presidente de órgão executivo de entidade que integre o setor público empresarial, com participação direta da Região Autónoma dos Açores superior a 50 %, é, obrigatoriamente, ouvido pela comissão especializada permanente da Assembleia Legislativa da Região Autónoma dos Açores competente em razão da matéria.
+
+9 - Não pode ocorrer a nomeação ou proposta para eleição entre a convocação de eleições para a Assembleia Legislativa da Região Autónoma dos Açores ou a demissão do Governo Regional e a investidura parlamentar do Governo Regional recém-nomeado, salvo se se verificar a vacatura dos cargos em causa e a urgência da designação, caso em que as referidas nomeação ou proposta, de que não tenha ainda resultado eleição, dependem de confirmação pelo Governo Regional recém-nomeado.
+
+10 - A eleição é feita nos termos da lei comercial.
+
+> Nota: [Artigo 11.º, Decreto Legislativo Regional n.º 20/2026/A - Diário da República n.º 226/2026, Série I de 2026-11-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2026-1196863270) A alteração introduzida no presente artigo entra em vigor com o próximo Orçamento da Região Autónoma dos Açores.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto Legislativo Regional n.º 20/2026/A - Diário da República n.º 226/2026, Série I de 2026-11-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2026-1196863270).
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 19/2014/A - Diário da República n.º 210/2014, Série I de 2014-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2014-58661944), em vigor a partir de 2014-10-31
 
 ###### Artigo 12.º-A — Audição pela Assembleia Legislativa da Região Autónoma dos Açores
 
-1 - O processo de audição referido no n.º 2 do artigo anterior inicia-se com a comunicação, pelo Presidente do Governo Regional dos Açores ao Presidente da Assembleia Legislativa da Região Autónoma dos Açores, do nome do indigitado ou proposto e da entidade respetiva, bem como do currículo e outros elementos relevantes para a justificação da proposta.
+1 - O processo de audição referido no n.º 7 do artigo anterior inicia-se com a comunicação, pelo Presidente do Governo Regional dos Açores ao Presidente da Assembleia Legislativa da Região Autónoma dos Açores, do nome do indigitado ou proposto e da entidade respetiva, bem como do currículo e outros elementos relevantes para a justificação da proposta, designadamente o parecer da CReSAPRA.
 
 2 - Recebida a comunicação referida no número anterior, o Presidente da Assembleia Legislativa da Região Autónoma dos Açores, no prazo de três dias úteis, despacha para a comissão especializada permanente, competente em razão da matéria, a fim de ser realizada a respetiva audição.
 
@@ -250,6 +265,10 @@ Aos gestores públicos regionais é vedada a realização ou o benefício de qua
 5 - O relatório é obrigatoriamente enviado, no prazo de cinco dias, pelo Presidente da Assembleia Legislativa da Região Autónoma dos Açores ao Presidente do Governo Regional dos Açores, para os devidos efeitos.
 
 6 - Decorridos trinta dias sobre a data da comunicação referida no n.º 1 sem que tenha sido enviado pelo Presidente da Assembleia Legislativa da Região Autónoma dos Açores ao Presidente do Governo Regional dos Açores o relatório da audição, a nomeação poderá concretizar-se mesmo sem este.
+
+> Nota: [Artigo 11.º, Decreto Legislativo Regional n.º 20/2026/A - Diário da República n.º 226/2026, Série I de 2026-11-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2026-1196863270) A alteração introduzida no presente artigo entra em vigor com o próximo Orçamento da Região Autónoma dos Açores.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto Legislativo Regional n.º 20/2026/A - Diário da República n.º 226/2026, Série I de 2026-11-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2026-1196863270).
 
 > Aditado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 19/2014/A - Diário da República n.º 210/2014, Série I de 2014-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2014-58661944), em vigor a partir de 2014-10-31
 
@@ -285,9 +304,15 @@ c) Outros objectivos específicos;
 
 d) Os elementos referidos no n.º 1 do artigo 27.º
 
-2 - O contrato de gestão é celebrado no prazo de três meses contado a partir da data da designação do gestor público entre este, os titulares do capital social e o membro do Governo Regional responsável pelo respectivo sector de actividade.
+2 - O contrato é celebrado anualmente, com limite no termo do mandato do gestor público, entre este, os membros do Governo Regional responsáveis pelo respetivo setor de atividade e o membro do Governo Regional responsável pelas finanças, nos seguintes termos:
+
+a) Nos primeiros três meses de cada ano, para os gestores com mandatos em curso;
+
+b) No prazo de três meses contados a partir da data da designação do gestor público, para os novos mandatos.
 
 3 - Nos casos em que se estipularem objectivos de gestão de exigência acrescida, o contrato de gestão pode ainda, excepcionalmente, mediante prévia autorização do Conselho do Governo Regional através de resolução, estabelecer um regime específico de indemnização por cessação de funções.
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto Legislativo Regional n.º 1/2019/A - Diário da República n.º 4/2019, Série I de 2019-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/1-2019-117612825), produz efeitos a partir de 2019-01-01
 
 ### Capítulo IV — Natureza das funções, impedimentos e incompatibilidades dos gestores
 
@@ -422,6 +447,12 @@ d) A violação do dever de sigilo profissional.
 7 - A componente variável corresponde a um prémio estabelecido, nos termos dos números anteriores, atendendo especialmente ao desempenho de cada gestor público regional e dependendo a sua atribuição, nos termos do artigo 6.º, da efectiva concretização de objectivos previamente determinados.
 
 8 - Nos casos previstos no n.º 1 e na primeira parte do n.º 2 do artigo 14.º, e quando ocorrer autorização expressa do membro do Governo Regional responsável pela área das finanças, os gestores podem optar pela remuneração fixa do lugar de origem, mantendo as regalias ou benefícios remuneratórios que aí detinham, sem prejuízo da componente variável nos termos do número anterior.
+
+9 - A CReSAPRA acompanha a definição dos critérios que determinam a fixação do vencimento mensal dos gestores públicos e a sua aplicação.
+
+> Nota: [Artigo 11.º, Decreto Legislativo Regional n.º 20/2026/A - Diário da República n.º 226/2026, Série I de 2026-11-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2026-1196863270) A alteração introduzida no presente artigo entra em vigor com o próximo Orçamento da Região Autónoma dos Açores.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto Legislativo Regional n.º 20/2026/A - Diário da República n.º 226/2026, Série I de 2026-11-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2026-1196863270).
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 19/2014/A - Diário da República n.º 210/2014, Série I de 2014-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2014-58661944), em vigor a partir de 2014-10-31
 

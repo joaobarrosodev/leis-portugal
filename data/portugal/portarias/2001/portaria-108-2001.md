@@ -40,10 +40,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: portaria-108-2001.versoes.json
+  count: 1
+  source_lastmod: '2026-10-07'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/port/108/2001/02/22/p/dre/pt/html
@@ -56,20 +66,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/108-2001-386816
   metadata_url: https://data.dre.pt/eli/port/108/2001/02/22/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/108-2001-386816
-  consolidated_url: null
-  retrieved_at: '2026-10-23T14:27:47Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2001-1005132380
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2001-1005132380
+  retrieved_at: '2026-12-20T09:53:46Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-10-07T00:00:00Z'
 integrity:
-  source_sha256: 8954bef0f2c80f1f4700aa4482bfda31cd2d89c728b32c0e53da4a29a8bab0cd
+  source_sha256: 5965a3b7632c0f6e6eee503057328432ae8210d3e08033649d73ae23e1b9f96e
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T14:27:47Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:53:46Z'
+  notes: 1 versão(ões); histórico completo em portaria-108-2001.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -105,37 +116,37 @@ relationships:
   date: '2001-02-28'
 article_structure:
   article_count: 7
-  section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 1
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T14:27:47Z'
+  checked_at: '2026-12-20T09:53:46Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 108/2001
 
-de 22 de Fevereiro
-
-Ao abrigo do disposto no n.º 3 do artigo 27.º do [Decreto-Lei n.º 90/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2000-274382), de 18 de Maio, manda o Governo, pelo Secretário de Estado da Presidência do Conselho de Ministros, que seja homologado o Regulamento da Orgânica Complementar do Instituto Português da Droga e da Toxicodependência (IPDT), que se publica em anexo à presente portaria e que dela faz parte integrante.
+Ao abrigo do disposto no n.º 3 do artigo 27.º do Decreto-Lei n.º 90/2000, de 18 de Maio, manda o Governo, pelo Secretário de Estado da Presidência do Conselho de Ministros, que seja homologado o Regulamento da Orgânica Complementar do Instituto Português da Droga e da Toxicodependência (IPDT), que se publica em anexo à presente portaria e que dela faz parte integrante.
 
 O Secretário de Estado da Presidência do Conselho de Ministros, Vitalino José Ferreira Prova Canas, em 6 de Fevereiro de 2001.
 
-## ANEXO — REGULAMENTO DA ORGÂNICA COMPLEMENTAR DO INSTITUTO PORTUGUÊS DA DROGA E DA TOXICODEPENDÊNCIA
+## Anexo — REGULAMENTO DA ORGÂNICA COMPLEMENTAR DO INSTITUTO PORTUGUÊS DA DROGA E DA TOXICODEPENDÊNCIA
 
-Atendendo ao modelo orgânico que o [Decreto-Lei n.º 90/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2000-274382), de 18 de Maio, instituiu, torna-se necessário garantir a operacionalidade do Instituto Português da Droga e da Toxicodependência (IPDT), reforçando a flexibilidade e a coerência da sua estrutura de coordenação e a concertação das políticas prosseguidas pelas diferentes entidades com competência em matéria de luta contra a droga.
+Atendendo ao modelo orgânico que o Decreto-Lei n.º 90/2000, de 18 de Maio, instituiu, torna-se necessário garantir a operacionalidade do Instituto Português da Droga e da Toxicodependência (IPDT), reforçando a flexibilidade e a coerência da sua estrutura de coordenação e a concertação das políticas prosseguidas pelas diferentes entidades com competência em matéria de luta contra a droga.
 
-Simultaneamente, urge incrementar os apoios técnicos e financeiros às organizações não governamentais sem fins lucrativos com vista a promover as acções de tratamento, reabilitação e reintegração de toxicodependentes, procurando mobilizar a sociedade nestas acções.
+Simultaneamente, urge incrementar os apoios técnicos e financeiros às organizações não governamentais sem fins lucrativos, com vista a promover as acções de tratamento, reabilitação e reintegração de toxicodependentes, procurando mobilizar a sociedade nestas acções.
 
-Nestes termos, deliberou o conselho de administração, ao abrigo do disposto no n.º 2 e no n.º 3 do artigo 27.º do [Decreto-Lei n.º 90/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2000-274382), de 18 de Maio, aprovar o Regulamento da Orgânica Complementar do Instituto Português da Droga e da Toxicodependência.
+Nestes termos, deliberou o conselho de administração do IPDT, em reunião de 17 de Janeiro de 2001, ao abrigo do disposto no n.º 2 e no n.º 3 do artigo 27.º do Decreto-Lei n.º 90/2000, de 18 de Maio, aprovar o Regulamento da Orgânica Complementar do Instituto Português da Droga e da Toxicodependência:
+
+> Retificado pelo/a Anexo do/a [Declaração de Rectificação n.º 4-G/2001 - Diário da República n.º 50/2001, 3º Suplemento, Série I-B de 2001-02-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/4-g-2001-563583), com efeitos a partir de 2001-02-23.
 
 ###### Artigo 1.º — Departamento de Intervenção na Comunidade
 
-1 - Para além das competências previstas no artigo 21.º do [Decreto-Lei n.º 90/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2000-274382), compete ainda ao Departamento de Intervenção na Comunidade (DIC):
+1 - Para além das competências previstas no artigo 21.º do Decreto-Lei n.º 90/2000, de 18 de Maio, compete ainda ao Departamento de Intervenção na Comunidade (DIC):
 
 a) Promover o apoio técnico a programas e projectos no âmbito da integração social de toxicodependentes, procurando mobilizar a sociedade nestas acções;
 
@@ -145,40 +156,54 @@ c) Promover e apoiar a realização de programas, projectos e acções no âmbit
 
 d) Promover projectos, programas e acções no âmbito da redução dos riscos e inserção na vida activa.
 
-2 - Para além dos núcleos previstos no n.º 2 do artigo 21.º do [Decreto-Lei n.º 90/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2000-274382), de 18 de Maio, são criados no DIC:
+2 - Para além dos núcleos previstos no n.º 2 do artigo 21.º do Decreto-Lei n.º 90/2000, de 18 de Maio, são criados no DIC:
 
 a) O Núcleo de Inserção na Vida Activa, ao qual cabe o exercício das competências enunciadas no número anterior;
 
-b) O Núcleo de Atendimento e Informação, ao qual cabe o exercício da competência constante da alínea f) do n.º 1 do artigo 21.º do [Decreto-Lei n.º 90/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2000-274382), de 18 de Maio, deixando esta competência de caber ao Núcleo Operacional.
+b) O Núcleo de Atendimento e Informação, ao qual cabe o exercício da competência constante da alínea f) do n.º 1 do artigo 21.º do Decreto-Lei n.º 90/2000, de 18 de Maio, deixando esta competência de caber ao Núcleo Operacional.
 
-###### Artigo 2.º — Direcção de Planeamento e Administração Geral
+> Retificado pelo/a Anexo do/a [Declaração de Rectificação n.º 4-G/2001 - Diário da República n.º 50/2001, 3º Suplemento, Série I-B de 2001-02-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/4-g-2001-563583), com efeitos a partir de 2001-02-23.
+
+###### Artigo 2.º — Departamento de Apoio às Comissões de Processamento de Contra-Ordenações
+
+É criado no Departamento de Apoio às Comissões de Processamento de Contra-Ordenações (DACPC) o Núcleo de Apoio Técnico, ao qual cabe o exercício da competência constante da alínea a) do artigo 23.º do Decreto-Lei n.º 90/2000, de 18 de Maio.
+
+> Retificado pelo/a Anexo do/a [Declaração de Rectificação n.º 4-G/2001 - Diário da República n.º 50/2001, 3º Suplemento, Série I-B de 2001-02-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/4-g-2001-563583), com efeitos a partir de 2001-02-23.
+
+###### Artigo 3.º — Departamento de Planeamento e Administração Geral
 
 1 - O Departamento de Planeamento e Administração Geral compreende a Divisão de Gestão de Recursos Humanos, a Divisão Financeira e a Divisão de Informática.
 
-2 - A Divisão de Gestão de Recursos Humanos exerce as competências definidas nas alíneas a) a d) do artigo 24.º do [Decreto-Lei n.º 90/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2000-274382), de 18 de Maio.
+2 - A Divisão de Gestão de Recursos Humanos exerce as competências definidas nas alíneas a) a d) do artigo 24.º do Decreto-Lei n.º 90/2000, de 18 de Maio.
 
-3 - A Divisão Financeira exerce as competências definidas nas alíneas e) a j) do artigo 24.º do [Decreto-Lei n.º 90/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2000-274382), de 18 de Maio.
+3 - A Divisão Financeira exerce as competências definidas nas alíneas e) a j) do artigo 24.º do Decreto-Lei n.º 90/2000, de 18 de Maio.
 
-4 - A Divisão de Informática exerce as competências definidas nas restantes alíneas do artigo 24.º do [Decreto-Lei n.º 90/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2000-274382), de 18 de Maio.
+4 - A Divisão de Informática exerce as competências definidas nas restantes alíneas do artigo 24.º do Decreto-Lei n.º 90/2000, de 18 de Maio.
 
-###### Artigo 3.º — Adjunto do conselho de administração
+> Retificado pelo/a Anexo do/a [Declaração de Rectificação n.º 4-G/2001 - Diário da República n.º 50/2001, 3º Suplemento, Série I-B de 2001-02-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/4-g-2001-563583), com efeitos a partir de 2001-02-23.
 
-É criado o cargo de adjunto do conselho de administração, cargo equiparado para todos os efeitos legais ao de director de serviços.
+###### Artigo 4.º — Adjunto do conselho de administração
 
-###### Artigo 4.º — Níveis de direcção
+É criado o cargo de adjunto do conselho de administração, cargo equiparado, para todos os efeitos legais, ao de director de serviços.
 
-1 - Cada um dos responsáveis pelas unidades orgânicas previstas nas alíneas a) e e) do artigo 19.º do [Decreto-Lei n.º 90/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2000-274382), de 18 de Maio, é designado por director, cargo equiparado para todos os efeitos legais ao de director de serviços.
+> Retificado pelo/a Anexo do/a [Declaração de Rectificação n.º 4-G/2001 - Diário da República n.º 50/2001, 3º Suplemento, Série I-B de 2001-02-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/4-g-2001-563583), com efeitos a partir de 2001-02-23.
 
-2 - Cada um dos responsáveis pelas unidades orgânicas previstas nas alíneas f) e g) do artigo 19.º, no n.º 2 do artigo 20.º, no n.º 2 do artigo 21.º e no n.º 2 do artigo 22.º do [Decreto-Lei n.º 90/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2000-274382), de 18 de Maio, e no n.º 2 do artigo 2.º do presente Regulamento é designado por coordenador, cargo equiparado para todos os efeitos legais ao de chefe de divisão.
+###### Artigo 5.º — Níveis de direcção
 
-###### Artigo 5.º — Estatuto dos cargos dirigentes
+1 - Cada um dos responsáveis pelas unidades orgânicas previstas nas alíneas a) a e) do n.º 2 do artigo 19.º do Decreto-Lei n.º 90/2000, de 18 de Maio, é designado director, cargo equiparado, para todos os efeitos legais, ao de director de serviços.
 
-Os cargos de adjunto do conselho de administração, chefe da Divisão de Gestão de Recursos Humanos, chefe da Divisão Financeira, chefe da Divisão de Informática, director e coordenador estão sujeitos ao estatuto do pessoal dirigente da função pública, constante da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho.
+2 - Cada um dos responsáveis pelas unidades orgânicas previstas nas alíneas f) e g) do n.º 2 do artigo 19.º, no n.º 2 do artigo 20.º, no n.º 2 do artigo 21.º e no n.º 2 do artigo 22.º do Decreto-Lei n.º 90/2000, de 18 de Maio, e no n.º 2 do artigo 1.º e no artigo 2.º do presente Regulamento é designado coordenador, cargo equiparado, para todos os efeitos legais, ao de chefe de divisão.
 
-###### Artigo 6.º — Equipas de trabalho
+> Retificado pelo/a Anexo do/a [Declaração de Rectificação n.º 4-G/2001 - Diário da República n.º 50/2001, 3º Suplemento, Série I-B de 2001-02-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/4-g-2001-563583), com efeitos a partir de 2001-02-23.
 
-Quando, em função do plano de actividades a executar, se tornar necessária a realização de determinada missão, de carácter interdepartamental e ou interdisciplinar, que não possa ser eficazmente prosseguida através dos serviços existentes, serão criadas equipas de trabalho, funcionando na directa dependência do conselho de administração, cujos objectivos, duração, hierarquia funcional interna e remunerações dos efectivos são estabelecidas no acto da respectiva criação.
+###### Artigo 6.º — Estatuto dos cargos dirigentes
+
+Os cargos de adjunto do conselho de administração, chefe da Divisão de Gestão de Recursos Humanos, chefe da Divisão Financeira, chefe da Divisão de Informática, director e coordenador estão sujeitos ao estatuto do pessoal dirigente da função pública, constante da Lei n.º 49/99, de 22 de Junho.
+
+> Retificado pelo/a Anexo do/a [Declaração de Rectificação n.º 4-G/2001 - Diário da República n.º 50/2001, 3º Suplemento, Série I-B de 2001-02-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/4-g-2001-563583), com efeitos a partir de 2001-02-23.
 
 ###### Artigo 7.º — Entrada em vigor
 
-O presente Regulamento produz efeitos a partir do dia imediato ao da sua publicação.
+O presente Regulamento entra em vigor no dia imediato ao da sua publicação.
+
+> Retificado pelo/a Anexo do/a [Declaração de Rectificação n.º 4-G/2001 - Diário da República n.º 50/2001, 3º Suplemento, Série I-B de 2001-02-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/4-g-2001-563583), com efeitos a partir de 2001-02-23.

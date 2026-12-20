@@ -41,10 +41,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: decreto-lei-147-2026.versoes.json
+  count: 1
+  source_lastmod: '2026-09-21'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/147/2026/07/20/p/dre/pt/html
@@ -57,20 +67,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2026-1149265696
   metadata_url: https://data.dre.pt/eli/dec-lei/147/2026/07/20/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2026-1149265696
-  consolidated_url: null
-  retrieved_at: '2026-10-22T18:47:02Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2026-1149360075
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2026-1149360075
+  retrieved_at: '2026-12-20T09:52:54Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-09-21T00:00:00Z'
 integrity:
-  source_sha256: 19224540c022e2e49ab5cf8fc71987ee75cf3224ea78a20ceb475bf091ecab5c
+  source_sha256: 918b5558e1ab762a262febd4d13a1f78cb3cf353030cf46e7af470b4ba575c17
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-22T18:47:02Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:52:54Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-147-2026.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -188,20 +199,18 @@ relationships:
 article_structure:
   article_count: 17
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T18:47:02Z'
+  checked_at: '2026-12-20T09:52:54Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 147/2026
-
-de 20 de julho
 
 As políticas agrícolas implementadas em Portugal têm promovido o aumento da rentabilidade da produção, com o consequente incremento da capacidade dos estabelecimentos de abate próximos das regiões em que se verifica produção intensiva e, paralelamente, com a diminuição progressiva, em especial nos meios rurais, do número de estabelecimentos de abate ativos. Por conseguinte, uma parte significativa dos pequenos produtores de animais está sujeita a uma distância considerável dos estabelecimentos aprovados para abate.
 
@@ -211,19 +220,19 @@ Assim, os matadouros móveis podem configurar uma solução aos referidos constr
 
 Ademais, considerando a crescente preocupação dos consumidores relativamente ao bem-estar dos animais produtores de géneros alimentícios, estas instalações móveis contribuem para redução do stress provocado aos animais durante o seu carregamento, transporte e descarga no matadouro.
 
-Por outro lado, de acordo com o [Regulamento (CE) n.º 853/2004](https://data.europa.eu/eli/reg/2004/853/oj?locale=pt) do Parlamento Europeu e do Conselho, de 29 de abril de 2004, que estabelece regras específicas de higiene aplicáveis aos géneros alimentícios de origem animal [[Regulamento (CE) n.º 853/2004](https://data.europa.eu/eli/reg/2004/853/oj?locale=pt)], a preparação e inspeção sanitária de peças de caça de criação e de caça selvagem destinadas à colocação no mercado deve ser feita em estabelecimentos de manipulação de caça devidamente aprovados. Em Portugal, estes estabelecimentos são ainda reduzidos e nem sempre se localizam nas zonas de caça onde se verifica o maior número de animais destinados ao consumo humano. Tal situação obriga a que as peças de caça tenham de ser transportadas em longos percursos até ao estabelecimento de manipulação de caça.
+Por outro lado, de acordo com o Regulamento (CE) n.º 853/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, que estabelece regras específicas de higiene aplicáveis aos géneros alimentícios de origem animal [Regulamento (CE) n.º 853/2004], a preparação e inspeção sanitária de peças de caça de criação e de caça selvagem destinadas à colocação no mercado deve ser feita em estabelecimentos de manipulação de caça devidamente aprovados. Em Portugal, estes estabelecimentos são ainda reduzidos e nem sempre se localizam nas zonas de caça onde se verifica o maior número de animais destinados ao consumo humano. Tal situação obriga a que as peças de caça tenham de ser transportadas em longos percursos até ao estabelecimento de manipulação de caça.
 
 Ora, a aprovação de estabelecimentos móveis de manipulação de caça diminuirá o tempo de transporte e a distância percorrida pelas peças de caça, bem como promoverá a economia local, já que viabiliza que a carne de caça permaneça na região onde é caçada.
 
-Tanto o [Regulamento (CE) n.º 852/2004](https://data.europa.eu/eli/reg/2004/852/oj?locale=pt) do Parlamento Europeu e do Conselho, de 29 de abril de 2004, relativo à higiene dos géneros alimentícios [[Regulamento (CE) n.º 852/2004](https://data.europa.eu/eli/reg/2004/852/oj?locale=pt)], como o [Regulamento (CE) n.º 853/2004](https://data.europa.eu/eli/reg/2004/853/oj?locale=pt), preveem o abate dos animais e a preparação de caça em instalações móveis, desde que estas obedeçam aos requisitos legalmente estabelecidos.
+Tanto o Regulamento (CE) n.º 852/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, relativo à higiene dos géneros alimentícios [Regulamento (CE) n.º 852/2004], como o Regulamento (CE) n.º 853/2004, preveem o abate dos animais e a preparação de caça em instalações móveis, desde que estas obedeçam aos requisitos legalmente estabelecidos.
 
-Apesar do licenciamento dos estabelecimentos de abate e dos estabelecimentos de manipulação de caça ser regulamentado pelo Sistema da Indústria Responsável (SIR), aprovado pelo [Decreto-Lei n.º 169/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-2012-179275), de 1 de agosto, é possível verificar que os procedimentos estabelecidos não enquadram o exercício desta atividade em unidades móveis.
+Apesar do licenciamento dos estabelecimentos de abate e dos estabelecimentos de manipulação de caça ser regulamentado pelo Sistema da Indústria Responsável (SIR), aprovado pelo Decreto-Lei n.º 169/2012, de 1 de agosto, é possível verificar que os procedimentos estabelecidos não enquadram o exercício desta atividade em unidades móveis.
 
 Neste contexto, ainda que esteja prevista a revisão do SIR, importa assegurar a aprovação de regime jurídico que permita o adequado licenciamento destas unidades móveis.
 
 Por conseguinte, o presente decreto-lei estabelece as normas a que deve obedecer o licenciamento e o exercício da atividade dos matadouros móveis e de estabelecimentos móveis de manipulação de caça.
 
-O presente decreto-lei foi submetido ao procedimento previsto na [Diretiva (UE) 2015/1535](https://data.europa.eu/eli/dir/2015/1535/oj?locale=pt) do Parlamento Europeu e do Conselho, de 9 de setembro de 2015, relativa a um procedimento de informação no domínio das regulamentações técnicas e das regras relativas aos serviços da sociedade da informação, em conformidade com o disposto nos n.os3 e 7 do artigo 10.º do [Regulamento (CE) n.º 853/2004](https://data.europa.eu/eli/reg/2004/853/oj?locale=pt).
+O presente decreto-lei foi submetido ao procedimento previsto na Diretiva (UE) 2015/1535 do Parlamento Europeu e do Conselho, de 9 de setembro de 2015, relativa a um procedimento de informação no domínio das regulamentações técnicas e das regras relativas aos serviços da sociedade da informação, em conformidade com o disposto nos n.<sup>os </sup>3 e 7 do artigo 10.º do Regulamento (CE) n.º 853/2004.
 
 Foram ouvidos os órgãos de governo próprio das Regiões Autónomas.
 
@@ -257,7 +266,7 @@ e) «Unidade móvel» o matadouro móvel ou o estabelecimento móvel de manipula
 
 2 - As atividades de abate em matadouros móveis de animais de produções específicas, incluindo animais provenientes de explorações em modo de produção biológico, devem cumprir ainda as disposições legais previstas na legislação aplicável a esses modos de produção específicos, com as devidas adaptações previstas no presente decreto-lei.
 
-3 - As atividades de abate de animais e preparação de carcaças, incluindo o atordoamento, sangria, esfola, depilação ou depena, evisceração e inspeção, devem ocorrer no matadouro móvel, não sendo permitida a sua realização nas instalações das explorações pecuárias, exceto nas situações previstas nos n.os4 e 5 do artigo 7.º
+3 - As atividades de abate de animais e preparação de carcaças, incluindo o atordoamento, sangria, esfola, depilação ou depena, evisceração e inspeção, devem ocorrer no matadouro móvel, não sendo permitida a sua realização nas instalações das explorações pecuárias, exceto nas situações previstas nos n.<sup>os </sup>4 e 5 do artigo 7.º
 
 4 - Em matadouros móveis, as carcaças de ungulados domésticos podem ser desmanchadas em meias carcaças ou quartos e as meias carcaças num máximo de três grandes peças.
 
@@ -267,7 +276,7 @@ e) «Unidade móvel» o matadouro móvel ou o estabelecimento móvel de manipula
 
 ###### Artigo 4.º — Licenciamento
 
-1 - Sem prejuízo do disposto no presente decreto-lei, o licenciamento de matadouros móveis e de estabelecimentos móveis de manipulação de caça está sujeito ao regime previsto no Sistema da Indústria Responsável (SIR), aprovado pelo [Decreto-Lei n.º 169/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-2012-179275), de 1 de agosto.
+1 - Sem prejuízo do disposto no presente decreto-lei, o licenciamento de matadouros móveis e de estabelecimentos móveis de manipulação de caça está sujeito ao regime previsto no Sistema da Indústria Responsável (SIR), aprovado pelo Decreto-Lei n.º 169/2012, de 1 de agosto.
 
 2 - Os operadores responsáveis por matadouros móveis e por estabelecimentos móveis de manipulação de caça devem assegurar que os respetivos equipamentos se encontram nos locais de estacionamento, sempre que não estejam em funcionamento ou em deslocação entre os locais de abate e de preparação de carnes, salvo em situações devidamente justificadas e necessárias ao exercício da atividade, nomeadamente reparações, alterações ou inspeções.
 
@@ -275,7 +284,7 @@ e) «Unidade móvel» o matadouro móvel ou o estabelecimento móvel de manipula
 
 4 - A vistoria prévia ao início da exploração prevista no artigo 25.º-A do SIR realiza-se no local de estacionamento.
 
-5 - A descrição dos processos e respetivos diagramas de fabrico prevista na subalínea v) da alínea b) do n.º 1 do artigo 7.º da [Portaria n.º 279/2015](https://diariodarepublica.pt/dr/detalhe/portaria/279-2015-70280718), de 14 de setembro, deve ser suficientemente detalhada e incluir as seguintes informações:
+5 - A descrição dos processos e respetivos diagramas de fabrico prevista na subalínea v) da alínea b) do n.º 1 do artigo 7.º da Portaria n.º 279/2015, de 14 de setembro, deve ser suficientemente detalhada e incluir as seguintes informações:
 
 a) As espécies, quantidades máximas e tipos de animais abatidos ou preparados em função da idade, aptidão ou outras características;
 
@@ -289,7 +298,7 @@ e) Os procedimentos de higienização e desinfeção dos utensílios, equipament
 
 f) Os procedimentos de higienização e desinfeção da unidade móvel;
 
-g) As condições de manutenção da carne retida e da carne declarada imprópria para consumo humano, nomeadamente para efeitos de interposição de recurso, nos termos do artigo 4.º do [Decreto-Lei n.º 113/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2006-346743), de 12 de junho;
+g) As condições de manutenção da carne retida e da carne declarada imprópria para consumo humano, nomeadamente para efeitos de interposição de recurso, nos termos do artigo 4.º do Decreto-Lei n.º 113/2006, de 12 de junho;
 
 h) A origem da água utilizada no processo, nos locais de atividade;
 
@@ -331,7 +340,7 @@ k) Sempre que sejam armazenadas na unidade móvel as carcaças dos animais abati
 
 1 - Os locais de atividade do matadouro móvel devem cumprir os seguintes requisitos:
 
-a) Tratando-se de explorações pecuárias, estas devem estar licenciadas, nos termos do [Decreto-Lei n.º 81/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2013-496729), de 14 de junho, que aprova o novo regime de exercício da atividade pecuária (NREAP);
+a) Tratando-se de explorações pecuárias, estas devem estar licenciadas, nos termos do Decreto-Lei n.º 81/2013, de 14 de junho, que aprova o novo regime de exercício da atividade pecuária (NREAP);
 
 b) Os animais destinados ao abate devem ser separados dos restantes animais da exploração previamente à chegada do matadouro móvel;
 
@@ -339,7 +348,7 @@ c) O matadouro móvel deve ficar estacionado junto ao local de carga e descarga 
 
 d) Sempre que os matadouros móveis exerçam atividade em mais de uma exploração no mesmo dia, o matadouro móvel não se pode deslocar para outra exploração sem ser devidamente higienizado e desinfetado, abrangendo todas as superfícies interiores e exteriores;
 
-e) Sempre que, durante a operação de abate dos animais, se verifique a suspeita ou a presença de lesões compatíveis com doenças transmissíveis abrangidas pelo [Regulamento (UE) 2016/429](https://data.europa.eu/eli/reg/2016/429/oj?locale=pt) do Parlamento Europeu e do Conselho, de 9 de março de 2016, o matadouro móvel não se pode deslocar para outra exploração sem esvaziar os contentores de subprodutos e ser devidamente higienizado e desinfetado, sem prejuízo da aplicação das demais medidas de controlo previstas na legislação em vigor em matéria de saúde animal.
+e) Sempre que, durante a operação de abate dos animais, se verifique a suspeita ou a presença de lesões compatíveis com doenças transmissíveis abrangidas pelo Regulamento (UE) 2016/429 do Parlamento Europeu e do Conselho, de 9 de março de 2016, o matadouro móvel não se pode deslocar para outra exploração sem esvaziar os contentores de subprodutos e ser devidamente higienizado e desinfetado, sem prejuízo da aplicação das demais medidas de controlo previstas na legislação em vigor em matéria de saúde animal.
 
 2 - Os locais de atividade do estabelecimento móvel de manipulação de caça devem cumprir os seguintes requisitos:
 
@@ -347,19 +356,21 @@ a) Tratando-se de explorações pecuárias de caça de criação, estas devem es
 
 b) Tratando-se de zonas de caça, estas devem ter o seu processo regularizado no Instituto de Conservação da Natureza e Florestas, I. P. (ICNF, I. P.);
 
-c) Tratando-se de centros de recolha de caça, estes devem estar registados ou aprovados de acordo com o referido no ponto 9 do capítulo ii e no ponto 7 do capítulo iii da secção iv do anexo iii do [Regulamento (CE) n.º 853/2004](https://data.europa.eu/eli/reg/2004/853/oj?locale=pt) do Parlamento Europeu e do Conselho, de 29 de abril de 2004, que estabelece regras específicas de higiene aplicáveis aos géneros alimentícios de origem animal [[Regulamento (CE) n.º 853/2004](https://data.europa.eu/eli/reg/2004/853/oj?locale=pt)];
+c) Tratando-se de centros de recolha de caça, estes devem estar registados ou aprovados de acordo com o referido no ponto 9 do capítulo ii e no ponto 7 do capítulo iii da secção iv do anexo iii do Regulamento (CE) n.º 853/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, que estabelece regras específicas de higiene aplicáveis aos géneros alimentícios de origem animal [Regulamento (CE) n.º 853/2004];
 
 d) Sempre que os estabelecimentos móveis de manipulação de caça exerçam a atividade em mais de uma exploração, zona de caça ou centro de recolha de caça no mesmo dia, a entrada na exploração seguinte apenas pode ocorrer após a realização da higienização e desinfeção das respetivas instalações, incluindo a estrutura externa;
 
-e) Sempre que, durante a operação de preparação das peças de caça, se verifique a suspeita ou a presença de lesões compatíveis com doenças transmissíveis abrangidas pelo [Regulamento (UE) 2016/429](https://data.europa.eu/eli/reg/2016/429/oj?locale=pt) do Parlamento Europeu e do Conselho, de 9 de março de 2016, o matadouro móvel não se pode deslocar para outro local de atividade sem esvaziar os contentores de subprodutos e ser devidamente higienizado e desinfetado, sem prejuízo da aplicação das demais medidas de controlo previstas na legislação em vigor em matéria de saúde animal.
+e) Sempre que, durante a operação de preparação das peças de caça, se verifique a suspeita ou a presença de lesões compatíveis com doenças transmissíveis abrangidas pelo Regulamento (UE) 2016/429 do Parlamento Europeu e do Conselho, de 9 de março de 2016, a unidade móvel não se pode deslocar para outro local de atividade sem esvaziar os contentores de subprodutos e ser devidamente higienizada e desinfetada, sem prejuízo da aplicação das demais medidas de controlo previstas na legislação em vigor em matéria de saúde animal.
+
+> Retificado pelo/a [Declaração de Retificação n.º 35-A/2026/1 - Diário da República n.º 182/2026, Suplemento, Série I de 2026-09-18](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/35-a-2026-1171923317), com efeitos a partir de 2026-10-18.
 
 ###### Artigo 7.º — Proteção dos animais no momento do abate e occisão
 
 1 - As operações e procedimentos de abate no matadouro móvel não devem ser visíveis ao público, nem causar constrangimentos à circulação de animais, pessoas e viaturas.
 
-2 - Aos matadouros móveis aplicam-se os requisitos previstos no [Regulamento (CE) n.º 1099/2009](https://data.europa.eu/eli/reg/2009/1099/oj?locale=pt) do Conselho, de 24 de setembro de 2009, e no [Decreto-Lei n.º 113/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2019-124044595), de 19 de agosto, relativos à proteção dos animais no momento da occisão.
+2 - Aos matadouros móveis aplicam-se os requisitos previstos no Regulamento (CE) n.º 1099/2009 do Conselho, de 24 de setembro de 2009, e no Decreto-Lei n.º 113/2019, de 19 de agosto, relativos à proteção dos animais no momento da occisão.
 
-3 - Em derrogação do número anterior, os matadouros móveis estão isentos do cumprimento das disposições e requisitos em matéria de configuração e construção de equipamentos constantes dos pontos 1 e 2 do anexo ii do [Regulamento (CE) n.º 1099/2009](https://data.europa.eu/eli/reg/2009/1099/oj?locale=pt) do Conselho, de 24 de setembro de 2009.
+3 - Em derrogação do número anterior, os matadouros móveis estão isentos do cumprimento das disposições e requisitos em matéria de configuração e construção de equipamentos constantes dos pontos 1 e 2 do anexo ii do Regulamento (CE) n.º 1099/2009 do Conselho, de 24 de setembro de 2009.
 
 4 - Podem ser utilizadas as instalações da exploração para a imobilização e o atordoamento dos animais, desde que a contenção permita imobilizar os animais de modo a evitar lesões ou sofrimento aos mesmos, não represente perigo para os manipuladores e garanta que o içamento dos animais e a sangria sejam realizados o mais rápido possível na unidade móvel, em conformidade com o intervalo de tempo entre o atordoamento e a sangria previsto nos procedimentos operacionais normalizados aplicáveis.
 
@@ -371,7 +382,7 @@ b) A segurança dos operadores envolvidos nas operações;
 
 c) A recolha e o encaminhamento adequado do sangue, em conformidade com as normas higiossanitárias aplicáveis.
 
-6 - As atividades de abate de animais e preparação de carcaças previstas nos n.os4 e 5 só podem ser realizadas nas instalações das explorações pecuárias, desde que se verifiquem os seguintes requisitos:
+6 - As atividades de abate de animais e preparação de carcaças previstas nos n.<sup>os </sup>4 e 5 só podem ser realizadas nas instalações das explorações pecuárias, desde que se verifiquem os seguintes requisitos:
 
 a) Seja assegurada a higienização e, sempre que necessário, a desinfeção das estruturas de contenção da exploração usadas no apoio à atividade de abate;
 
@@ -381,9 +392,9 @@ b) Sempre que esteja apenas designado um responsável pelo procedimento de atord
 
 ###### Artigo 8.º — Requisitos de higiene das unidades móveis
 
-1 - As unidades móveis devem cumprir o disposto no [Regulamento (CE) n.º 852/2004](https://data.europa.eu/eli/reg/2004/852/oj?locale=pt) do Parlamento Europeu e do Conselho, de 29 de abril de 2024, relativo à higiene dos géneros alimentícios [[Regulamento (CE) n.º 852/2004](https://data.europa.eu/eli/reg/2004/852/oj?locale=pt)], e no [Regulamento (CE) n.º 853/2004](https://data.europa.eu/eli/reg/2004/853/oj?locale=pt).
+1 - As unidades móveis devem cumprir o disposto no Regulamento (CE) n.º 852/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2024, relativo à higiene dos géneros alimentícios [Regulamento (CE) n.º 852/2004], e no Regulamento (CE) n.º 853/2004.
 
-2 - Sem prejuízo do disposto no número anterior, as unidades móveis podem beneficiar de derrogações às exigências previstas no anexo iii do [Regulamento (CE) n.º 853/2004](https://data.europa.eu/eli/reg/2004/853/oj?locale=pt), nos seguintes casos:
+2 - Sem prejuízo do disposto no número anterior, as unidades móveis podem beneficiar de derrogações às exigências previstas no anexo iii do Regulamento (CE) n.º 853/2004, nos seguintes casos:
 
 a) Quando o transporte dos animais da exploração de origem seja direto e o abate realizado de imediato, os matadouros móveis ficam dispensados de dispor de local designado para receção e alojamento temporário dos animais destinados ao abate, em derrogação da alínea a) do ponto 1 do capítulo ii da secção i e do ponto 1 do capítulo ii da secção ii do anexo iii;
 
@@ -423,23 +434,23 @@ h) A responsabilidade pela segurança das carnes se mantenha com o operador do m
 
 i) O estabelecimento de destino assuma a responsabilidade pela segurança das carnes a partir do momento da receção, devendo registar eventuais não conformidades detetadas e comunicá-las de imediato ao operador do matadouro móvel e às autoridades competentes.
 
-6 - No caso previsto no número anterior, o operador do matadouro móvel é responsável pela retirada imediata do mercado das referidas carnes, se, no decurso do transporte ou até à receção seja verificada a presença ou suspeita de carne considerada não segura nos termos do [Regulamento (CE) n.º 178/2002](https://data.europa.eu/eli/reg/2002/178/oj?locale=pt) do Parlamento Europeu e do Conselho, de 28 de janeiro de 2002.
+6 - No caso previsto no número anterior, o operador do matadouro móvel é responsável pela retirada imediata do mercado das referidas carnes, se, no decurso do transporte ou até à receção seja verificada a presença ou suspeita de carne considerada não segura nos termos do Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho, de 28 de janeiro de 2002.
 
 7 - O disposto no número anterior não prejudica a responsabilidade do transportador quando a não conformidade lhe seja imputável, caso em que o operador do matadouro móvel pode exercer direito de regresso contra este.
 
 ###### Artigo 9.º — Controlos oficiais
 
-1 - A inspeção ante-mortem e post-mortem, bem como os demais atos de controlo oficial, são efetuados por médicos veterinários oficiais, nomeadamente nos termos previstos no [Regulamento (UE) 2017/625](https://data.europa.eu/eli/reg/2017/625/oj?locale=pt) do Parlamento Europeu e do Conselho, de 15 de março de 2017, no [Regulamento Delegado (UE) 2019/624](https://data.europa.eu/eli/reg/2019/624/oj?locale=pt) da Comissão, de 8 de fevereiro de 2019, no [Regulamento de Execução (UE) 2019/627](https://data.europa.eu/eli/reg/2019/627/oj?locale=pt) da Comissão, de 15 de março de 2019.
+1 - A inspeção ante-mortem e post-mortem, bem como os demais atos de controlo oficial, são efetuados por médicos veterinários oficiais, nomeadamente nos termos previstos no Regulamento (UE) 2017/625 do Parlamento Europeu e do Conselho, de 15 de março de 2017, no Regulamento Delegado (UE) 2019/624 da Comissão, de 8 de fevereiro de 2019, no Regulamento de Execução (UE) 2019/627 da Comissão, de 15 de março de 2019.
 
-2 - Para efeitos do disposto no número anterior, os operadores das unidades móveis devem proceder ao registo das operações envolvidas no abate na base de dados do Sistema Nacional de Informação e Registo Animal (SNIRA), nos termos do [Decreto-Lei n.º 142/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-2006-539227), de 27 de julho, no prazo máximo de 24 horas após a decisão de abate.
+2 - Para efeitos do disposto no número anterior, os operadores das unidades móveis devem proceder ao registo das operações envolvidas no abate na base de dados do Sistema Nacional de Informação e Registo Animal (SNIRA), nos termos do Decreto-Lei n.º 142/2006, de 27 de julho, no prazo máximo de 24 horas após a decisão de abate.
 
-3 - Nos termos do [Regulamento de Execução (UE) 2015/1375](https://data.europa.eu/eli/reg/2015/1375/oj?locale=pt) da Comissão, de 10 de agosto de 2015, no caso de abate de suínos e solípedes e na preparação de javalis, deve ser assegurado um sistema para a realização de análises para pesquisa de Trichinella ou, em alternativa, o envio das amostras para laboratório autorizado, devendo as carcaças permanecer em observação até obtenção dos resultados.
+3 - Nos termos do Regulamento de Execução (UE) 2015/1375 da Comissão, de 10 de agosto de 2015, no caso de abate de suínos e solípedes e na preparação de javalis, deve ser assegurado um sistema para a realização de análises para pesquisa de Trichinella ou, em alternativa, o envio das amostras para laboratório autorizado, devendo as carcaças permanecer em observação até obtenção dos resultados.
 
 4 - A Autoridade de Segurança Alimentar e Económica (ASAE) tem acesso à base de dados do SNIRA, para efeitos do disposto no presente decreto-lei.
 
 ###### Artigo 10.º — Subprodutos animais
 
-Todos os subprodutos animais resultantes da laboração das unidades móveis, incluindo o sangue, devem ser recolhidos, classificados e encaminhados nos termos do [Regulamento (CE) n.º 1069/2009](https://data.europa.eu/eli/reg/2009/1069/oj?locale=pt) do Parlamento Europeu e do Conselho, de 21 de outubro de 2009, que define regras sanitárias relativas a subprodutos animais e produtos derivados não destinados ao consumo humano, e restante legislação aplicável, conjugado com o definido no [Decreto-Lei n.º 33/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2017-106647823), de 23 de março.
+Todos os subprodutos animais resultantes da laboração das unidades móveis, incluindo o sangue, devem ser recolhidos, classificados e encaminhados nos termos do Regulamento (CE) n.º 1069/2009 do Parlamento Europeu e do Conselho, de 21 de outubro de 2009, que define regras sanitárias relativas a subprodutos animais e produtos derivados não destinados ao consumo humano, e restante legislação aplicável, conjugado com o definido no Decreto-Lei n.º 33/2017, de 23 de março.
 
 ###### Artigo 11.º — Proteção do ambiente
 
@@ -449,7 +460,7 @@ Todos os subprodutos animais resultantes da laboração das unidades móveis, in
 
 ###### Artigo 12.º — Taxas
 
-As unidades móveis abrangidas pelo presente decreto-lei estão sujeitas ao pagamento das taxas de controlo oficial previstas no [Regulamento (UE) n.º 2017/625](https://data.europa.eu/eli/reg/2017/625/oj?locale=pt) do Parlamento Europeu do Conselho, de 15 de março de 2017, sem prejuízo dos valores e procedimentos que venham a ser definidos por portaria dos membros do Governo responsáveis pelas áreas das finanças e da agricultura.
+As unidades móveis abrangidas pelo presente decreto-lei estão sujeitas ao pagamento das taxas de controlo oficial previstas no Regulamento (UE) n.º 2017/625 do Parlamento Europeu do Conselho, de 15 de março de 2017, sem prejuízo dos valores e procedimentos que venham a ser definidos por portaria dos membros do Governo responsáveis pelas áreas das finanças e da agricultura.
 
 ###### Artigo 13.º — Fiscalização
 
@@ -461,7 +472,7 @@ As unidades móveis abrangidas pelo presente decreto-lei estão sujeitas ao paga
 
 ###### Artigo 14.º — Contraordenações
 
-1 - Para efeitos do presente decreto-lei, constitui contraordenação económica grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE), aprovado pelo [Decreto-Lei n.º 9/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), de 29 de janeiro:
+1 - Para efeitos do presente decreto-lei, constitui contraordenação económica grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE), aprovado pelo Decreto-Lei n.º 9/2021, de 29 de janeiro:
 
 a) A realização de operações de abate e preparação de animais nas instalações das explorações pecuárias fora dos matadouros móveis, em incumprimento do n.º 3 do artigo 3.º;
 
@@ -481,7 +492,7 @@ h) A não observância dos requisitos previstos no artigo 7.º em matéria de pr
 
 i) A não observância dos requisitos previstos no artigo 8.º em matéria de higiene dos matadouros móveis e dos estabelecimentos móveis de manipulação de caça;
 
-j) A não observância das obrigações previstas nos n.os1 a 3 do artigo 9.º em matéria de controlos oficiais;
+j) A não observância das obrigações previstas nos n.<sup>os </sup>1 a 3 do artigo 9.º em matéria de controlos oficiais;
 
 k) A inexistência de um sistema de gestão de efluentes de forma a evitar a contaminação de águas superficiais e subterrâneas, em incumprimento do artigo 11.º
 
@@ -501,7 +512,7 @@ k) A inexistência de um sistema de gestão de efluentes de forma a evitar a con
 
 1 - Os produtos legalmente comercializados noutro Estado-Membro da União Europeia ou na Turquia, ou que tenham origem e sejam legalmente comercializados nas Partes Contratantes no Acordo sobre o Espaço Económico Europeu (Acordo EEE), são consideradas compatíveis com o presente decreto-lei.
 
-2 - A aplicação do presente decreto-lei não dispensa o disposto no [Regulamento (UE) 2019/515](https://data.europa.eu/eli/reg/2019/515/oj?locale=pt) do Parlamento Europeu e do Conselho, de 19 de março de 2019, relativo ao reconhecimento mútuo de mercadorias comercializadas legalmente noutro Estado-Membro.
+2 - A aplicação do presente decreto-lei não dispensa o disposto no Regulamento (UE) 2019/515 do Parlamento Europeu e do Conselho, de 19 de março de 2019, relativo ao reconhecimento mútuo de mercadorias comercializadas legalmente noutro Estado-Membro.
 
 ###### Artigo 17.º — Entrada em vigor
 
@@ -518,5 +529,3 @@ O Presidente da República, António José Martins Seguro.
 Referendado em 13 de julho de 2026.
 
 O Primeiro-Ministro, Luís Montenegro.
-
-119949061

@@ -41,17 +41,24 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2026-07-29'
+  consolidation_date: '2026-12-01'
 version_history:
   file: decreto-lei-136-2012.versoes.json
-  count: 1
-  source_lastmod: '2026-07-28'
+  count: 2
+  source_lastmod: '2026-11-27'
   versions:
   - date: '2026-07-29'
     amending: pt:dre:1152696596:por
     amending_title: Decreto-Lei n.º 150/2026
     changes:
     - Altera Artigo 4.º
+  - date: '2026-12-01'
+    amending: pt:dre:1200665673:por
+    amending_title: Decreto-Lei n.º 218/2026
+    changes:
+    - Altera Artigo 4.º
+    - Altera Artigo 8.º
+    - Altera Artigo 13.º
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/136/2012/07/02/p/dre/pt/html
@@ -66,19 +73,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/136/2012/07/02/p/dre/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-960670621
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-960670621
-  retrieved_at: '2026-11-23T15:12:31Z'
+  retrieved_at: '2026-12-20T10:05:10Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
-  source_modified_at: '2026-07-28T00:00:00Z'
+  source_modified_at: '2026-11-27T00:00:00Z'
 integrity:
-  source_sha256: 0d7188c3b6b003227f0c306bc99051229a4650c78b4fa367260cefb1c551fa9b
+  source_sha256: 0d32992657bd9fcccb49868834db8fbee0b965aad7e4dc6f9a005e2d57c4bb6d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-11-23T15:12:31Z'
-  notes: 1 versão(ões); histórico completo em decreto-lei-136-2012.versoes.json.
+  generated_at: '2026-12-20T10:05:10Z'
+  notes: 2 versão(ões); histórico completo em decreto-lei-136-2012.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -104,6 +111,11 @@ relationships:
   label: Altera Artigo 4.º
   source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/150-2026-1152696596
   date: '2026-07-28'
+- type: amended_by
+  target: pt:dre:1200665673:por
+  label: Altera Artigo 4.º; Altera Artigo 8.º; Altera Artigo 13.º
+  source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673
+  date: '2026-11-26'
 - type: cites
   target: pt:dre:521259:por
   label: null
@@ -121,7 +133,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-11-23T15:12:31Z'
+  checked_at: '2026-12-20T10:05:10Z'
   warnings: []
   errors: []
 ---
@@ -194,13 +206,23 @@ e) Divulgar, de forma acessível, a informação estatística produzida;
 
 f) Coordenar e exercer a supervisão técnico-científica e metodológica das estatísticas oficiais produzidas pelas entidades com delegação de competências e pelos Serviços Regionais de Estatística das Regiões Autónomas;
 
-g) Cooperar com as entidades nacionais e de outros Estados, da União Europeia e das organizações internacionais, na área da informação estatística.
+g) Cooperar com as entidades nacionais e de outros Estados, da União Europeia e das organizações internacionais, na área da informação estatística;
+
+h) Intervir na conceção, desenvolvimento e melhoria das bases de dados necessárias às operações estatísticas;
+
+i) Facultar o acesso às bases de dados de difusão existentes da sua responsabilidade, atentas as normas em vigor em matéria de respeito do princípio do segredo estatístico;
+
+j) Assegurar a articulação com as áreas governativas setoriais e respetivas entidades relevantes nos domínios abrangidos pela atividade estatística oficial, designadamente com as áreas governativas da educação, ciência e inovação, da energia e geologia, do emprego e formação profissional, das pescas e aquicultura e da justiça.
 
 4 - Sem prejuízo do disposto nos números anteriores, o INE, I. P., pode produzir e difundir outra informação de natureza estatística que permita satisfazer as necessidades dos utilizadores, públicos ou privados.
 
 5 - O INE, I. P., no exercício da sua atividade na qualidade de autoridade estatística nacional, pode exigir a prestação de informações, com caráter obrigatório e gratuito, nos termos da Lei do Sistema Estatístico Nacional.
 
+> Nota: [Artigo 41.º, Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673) As alíneas h) a j) do n.º 3 do presente artigo, com a redação conferida pelo Decreto-Lei n.º 218/2026, de 26 de novembro, aplicam-se a partir da primeira data de início de transição referida no anexo II do Decreto-Lei n.º 218/2026, de 26 de novembro.
+
 > Nota: [Artigo 17.º, Decreto-Lei n.º 150/2026 - Diário da República n.º 144/2026, Série I de 2026-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/150-2026-1152696596) As alterações ao presente artigo, produzidas pelo Decreto-Lei n.º 150/2026, de 28 de julho, produzem efeitos à data em que opere a exoneração da participação do Estado na Cooperativa António Sérgio para a Economia Social (CASES), nos termos no n.º 3 da Resolução do Conselho de Ministros n.º 16/2026, de 3 de fevereiro.
+
+> Alterado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673), em vigor a partir de 2026-12-01.
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 150/2026 - Diário da República n.º 144/2026, Série I de 2026-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/150-2026-1152696596), em vigor a partir de 2026-07-29.
 
@@ -262,7 +284,11 @@ s) Estabelecer relações de cooperação, no âmbito das suas atribuições, co
 
 ###### Artigo 8.º — Organização interna
 
-A organização interna do INE, I. P., é definida nos respetivos Estatutos.
+1 - A organização interna do INE, I. P., é definida nos respetivos Estatutos.
+
+2 - O INE, I. P., designa um interlocutor para a promoção e acompanhamento das diligências necessárias ao cumprimento das obrigações decorrentes das atribuições previstas nas alíneas h), i) e j) do n.º 3 do artigo 4.º
+
+> Alterado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673), em vigor a partir de 2026-12-01.
 
 ###### Artigo 9.º — Estatuto dos membros do conselho diretivo
 
@@ -325,6 +351,10 @@ c) Diretor de serviços, 55 %;
 d) Diretor de núcleo, 50 %.
 
 4 - As despesas de representação dos cargos de direção intermédia de 1.º e 2.º graus do INE, I. P., são determinadas em percentagem das despesas de representação do vogal do conselho diretivo do INE, I. P., nos termos do número anterior.
+
+5 - O secretário do Conselho Superior de Estatística, nomeado em comissão de serviço com a duração de três anos, renovável, tem uma remuneração equiparada a dirigente intermédio de 2.º grau do INE, I. P. - diretor de serviços, determinada nos termos dos n.os 2, 3 e 4 anteriores.
+
+> Alterado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 218/2026 - Diário da República n.º 230/2026, Série I de 2026-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2026-1200665673), em vigor a partir de 2026-12-01.
 
 ###### Artigo 14.º — Norma transitória
 

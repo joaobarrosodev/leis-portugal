@@ -41,16 +41,21 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '1979-06-25'
+  consolidation_date: '2026-12-20'
 version_history:
   file: decreto-lei-191-a-79.versoes.json
-  count: 1
+  count: 2
   source_lastmod: '2024-06-25'
   versions:
   - date: '1979-06-25'
     amending: null
     amending_title: null
     changes: []
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/191-a/1979/p/cons/19790820/pt/html
@@ -65,19 +70,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/191-a/1979/p/cons/19790820/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1979-34495675
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1979-34495675
-  retrieved_at: '2026-10-22T11:45:39Z'
+  retrieved_at: '2026-12-20T10:27:20Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: f588fbc6649a4072fcce41eb9f90c1bd0c2085dd0505fd72f3787edbe495b328
+  source_sha256: 909dc56a24b1276be397be1244bd83e3fde97a8f6ac370b9b6b3605a6af42bb9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:45:39Z'
-  notes: 1 versão(ões); histórico completo em decreto-lei-191-a-79.versoes.json.
+  generated_at: '2026-12-20T10:27:20Z'
+  notes: 2 versão(ões); histórico completo em decreto-lei-191-a-79.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -103,7 +108,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:45:39Z'
+  checked_at: '2026-12-20T10:27:20Z'
   warnings: []
   errors: []
 ---
@@ -145,6 +150,8 @@ Com todo este conjunto de alterações considera-se que são dados passos import
 Nestes termos:
 
 Usando da autorização conferida pela Lei n.º 17/79, de 26 de Maio, o Governo decreta, nos termos da alínea b) do n.º 1 do artigo 201.º da Constituição, o seguinte:
+
+> Retificado pelo/a [Declaração - Diário da República n.º 191/1979, Série I de 1979-08-20](https://diariodarepublica.pt/dr/detalhe/declaracao/1979-378950), produz efeitos a partir de 1979-07-01
 
 ###### Artigo 1.º
 
@@ -232,7 +239,7 @@ ARTIGO 38.º
 
 (Aposentação extraordinária)
 
-A aposentação extraordinária verifica-se, independente do pressuposto de tempo de serviço estabelecido no n.º 2 do artigo anterior, e precedendo exame médico, em qualquer dos casos seguintes:
+A aposentação extraordinária verifica-se, independentemente do pressuposto de tempo de serviço estabelecido no n.º 2 do artigo anterior, e precedendo exame médico, em qualquer dos casos seguintes:
 
 a) ...
 
@@ -384,6 +391,8 @@ O pagamento suspende-se sempre que o aposentado sofra condenação disciplinar o
 
 ARTIGO 73.º
 
+(Passagem à aposentação)
+
 1 - ...
 
 2 - Os subscritores abrangidos por lei especial referida no n.º 3 do artigo 99.º passam à aposentação na data em que devam considerar-se desligados do serviço.
@@ -408,13 +417,15 @@ ARTIGO 77.º
 
 ARTIGO 99.º
 
-(Tempo de serviço)
+(Termo de serviço)
 
 1 - ...
 
 2 - ...
 
 3 - Salvo o disposto em lei especial, o subscritor desligado do serviço abre vaga e fica com direito a receber, pela verba destinada ao pessoal fora do serviço aguardando aposentação, pensão transitória de aposentação, fixada de harmonia com a comunicação da Caixa, a partir do dia em que for desligado do serviço.
+
+4 - ...
 
 ARTIGO 100.º
 
@@ -434,6 +445,10 @@ ARTIGO 136.º
 
 2 - O acréscimo não excederá, todavia, 25% da remuneração considerada para o cálculo da pensão e o total desta não poderá ultrapassar o montante da que caberia ao subscritor com base em 36 anos de serviço.
 
+> Retificado pelo/a [Declaração - Diário da República n.º 191/1979, Série I de 1979-08-20](https://diariodarepublica.pt/dr/detalhe/declaracao/1979-378950), produz efeitos a partir de 1979-07-01
+
+> Retificado pelo/a [Declaração - Diário da República n.º 188/1979, Série I de 1979-08-16](https://diariodarepublica.pt/dr/detalhe/declaracao/1979-377533), produz efeitos a partir de 1979-07-01
+
 ###### Artigo 2.º
 
 1 - O exercício de funções públicas por aposentados e reformados será objecto de decreto-lei a publicar até 31 de Dezembro de 1979.
@@ -442,7 +457,9 @@ ARTIGO 136.º
 
 ###### Artigo 3.º
 
-Aos subscritores que à data da entrada em vigor do presente diploma se encontrem na situação de desligados de serviço aguardando aposentação passará a aplicar-se, na medida das disponibilidades orçamentais dos respectivos serviços, o disposto no n.º 3 do artigo 99.º e n.º 2 do artigo 100.º
+Aos subscritores que à data da entrada em vigor do presente diploma se encontrem na situação de desligados do serviço aguardando aposentação passará a aplicar-se, na medida das disponibilidades orçamentais dos respectivos serviços, o disposto no n.º 3 do artigo 99.º e n.º 2 do artigo 100.º
+
+> Retificado pelo/a [Declaração - Diário da República n.º 191/1979, Série I de 1979-08-20](https://diariodarepublica.pt/dr/detalhe/declaracao/1979-378950), produz efeitos a partir de 1979-07-01
 
 ###### Artigo 4.º
 
@@ -450,9 +467,11 @@ Aos subscritores que à data da entrada em vigor do presente diploma se encontre
 
 a) Que perderam a qualidade de subscritor por, findo o período máximo de licença por doença, não preencherem as condições legais para passarem à situação de aposentado, e que, por entretanto terem atingido o limite de idade, não podem beneficiar do novo regime estabelecido no n.º 1 do artigo 40.º;
 
-b) Que forem demitidos por efeito de pena disciplinar ou de condenação penal definitiva.
+b) Que foram demitidos por efeito de pena disciplinar ou de condenação penal definitiva.
 
 2 - O disposto no número anterior produz efeitos a partir da data da entrada em vigor do presente diploma, desde que a aposentação seja requerida no prazo de seis meses contados da mesma data.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 191/1979, Série I de 1979-08-20](https://diariodarepublica.pt/dr/detalhe/declaracao/1979-378950), produz efeitos a partir de 1979-07-01
 
 ###### Artigo 5.º
 
@@ -473,3 +492,11 @@ As dúvidas que forem suscitadas pela aplicação das disposições contidas no 
 ###### Artigo 9.º
 
 O presente diploma entra em vigor no dia 1 do mês seguinte ao da sua publicação.
+
+Visto e aprovado em Conselho de Ministros de 31 de Maio de 1979. - Carlos Alberto da Mota Pinto - Manuel Jacinto Nunes - António Jorge de Figueiredo Lopes.
+
+Promulgado em 19 de Junho de 1979.
+
+Publique-se.
+
+O Presidente da República, ANTÓNIO RAMALHO EANES.

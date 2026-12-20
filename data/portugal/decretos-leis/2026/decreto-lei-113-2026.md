@@ -41,23 +41,19 @@ notes:
 language: por
 version:
   kind: consolidated
-  label: 'Versão consolidada pelo leis-portugal, sem valor oficial: alterações aplicadas com um LLM e verificadas às cegas'
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2026-07-13'
+  consolidation_date: '2026-12-20'
 version_history:
   file: decreto-lei-113-2026.versoes.json
-  count: 2
-  source_lastmod: null
+  count: 1
+  source_lastmod: '2026-07-13'
   versions:
-  - date: '2026-06-08'
+  - date: '2026-12-20'
     amending: null
     amending_title: null
     changes: []
-  - date: '2026-07-13'
-    amending: pt:dre:1146287135:por
-    amending_title: Declaração de Retificação n.º 27/2026/1
-    changes:
-    - Altera Artigo 16.º
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/113/2026/06/08/p/dre/pt/html
@@ -70,21 +66,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2026-1130121306
   metadata_url: https://data.dre.pt/eli/dec-lei/113/2026/06/08/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2026-1130121306
-  consolidated_url: null
-  retrieved_at: '2026-10-22T18:43:11Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2026-1130230575
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2026-1130230575
+  retrieved_at: '2026-12-20T09:51:33Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-07-13T00:00:00Z'
 integrity:
-  source_sha256: a7c6563f256b81251dffd2ac8bd22c45401d3f12ef710e88420ef8034c959833
+  source_sha256: 580e5cad539f19361150277faa5f29c056e297c12405eb14b1e51f999991490e
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-22T18:43:11Z'
-  notes: 'Texto em vigor consolidado pelo leis-portugal com as alterações publicadas em: Declaração de Retificação n.º 27/2026/1.
-    Método e verificação: consolidacao/README.md e consolidacao/piloto/portugal/decretos-leis/2026/decreto-lei-113-2026.alteracoes.json'
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:51:33Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-113-2026.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -144,24 +140,22 @@ relationships:
 article_structure:
   article_count: 36
   section_count: 9
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T18:43:11Z'
+  checked_at: '2026-12-20T09:51:33Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 113/2026
 
-de 8 de junho
-
 O setor automóvel assiste a uma revolução tecnológica associada à automação e os seus benefícios já se fazem sentir na economia nacional. Os sistemas de apoio à condução, muitos dos quais já introduzidos no mercado, têm contribuído para a redução progressiva do número de acidentes.
 
-Com o propósito de estudar as alterações legislativas necessárias à introdução das novas tecnologias ligadas à condução autónoma no setor automóvel, designadamente a execução de testes de circulação de veículos devidamente equipados, foi criado, por [Despacho n.º 2930/2019](https://diariodarepublica.pt/dr/detalhe/despacho/2930-2019-121246157), publicado no Diário da República, 2.ª série, n.º 55, de 19 de março, um grupo de trabalho com essa missão.
+Com o propósito de estudar as alterações legislativas necessárias à introdução das novas tecnologias ligadas à condução autónoma no setor automóvel, designadamente a execução de testes de circulação de veículos devidamente equipados, foi criado, por Despacho n.º 2930/2019, publicado no Diário da República, 2.ª série, n.º 55, de 19 de março, um grupo de trabalho com essa missão.
 
 Num futuro próximo, os veículos serão capazes de interagir diretamente uns com os outros ou com a infraestrutura rodoviária. Esta interação corresponde ao domínio dos Sistemas Cooperativos de Transporte Inteligentes que permitirão aos utilizadores e aos gestores de via partilhar e utilizar informações que não se encontravam anteriormente disponíveis e coordenar as suas ações. Este elemento de cooperação - viabilizado pela conectividade digital - melhorará significativamente a segurança rodoviária, a eficiência da gestão da mobilidade e o conforto da condução, ao ajudar o condutor a tomar as decisões corretas e a adaptar as suas escolhas e o seu comportamento à situação do tráfego.
 
@@ -185,7 +179,7 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
-### CAPÍTULO I — DISPOSIÇÕES GERAIS
+### Capítulo I — DISPOSIÇÕES GERAIS
 
 ###### Artigo 1.º — Objeto
 
@@ -241,7 +235,7 @@ p) «Veículo não homologado», veículo que não dispõe de homologação euro
 
 4 - No âmbito dos procedimentos administrativos abrangidos pelo presente decreto-lei é obrigatória a identificação da entidade responsável pela partilha de dados, estando esta sujeita ao dever de sigilo e confidencialidade dos dados pessoais recolhidos.
 
-### CAPÍTULO II — PRINCÍPIOS E REGRAS GERAIS PARA A REALIZAÇÃO DE TESTES DE SISTEMAS AUTOMÁTICOS DE CONDUÇÃO
+### Capítulo II — PRINCÍPIOS E REGRAS GERAIS PARA A REALIZAÇÃO DE TESTES DE SISTEMAS AUTOMÁTICOS DE CONDUÇÃO
 
 ###### Artigo 5.º — Licenciamento
 
@@ -259,7 +253,7 @@ e) Elaboração de um plano de segurança específico, nos termos do artigo 12.�
 
 f) Provimento dos veículos com um sistema de registo de dados, nos termos do artigo 13.º;
 
-g) Não transportar mercadorias perigosas, nos termos do [Decreto-Lei n.º 150/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/150-2015-69951097), de 5 de agosto.
+g) Não transportar mercadorias perigosas, nos termos do Decreto-Lei n.º 150/2015, de 5 de agosto.
 
 2 - São reconhecidas as licenças para a realização de testes de SAC emitidas por outros Estados, nos termos estabelecidos no presente decreto-lei.
 
@@ -395,23 +389,23 @@ q) As condições de trânsito e da via, designadamente intensidade de tráfego 
 
 2 - Os elementos de prova obtidos através do sistema de registo de dados fazem fé em processo contraordenacional, até prova em contrário.
 
-### CAPÍTULO III — PROCEDIMENTOS DE LICENCIAMENTO E DE RECONHECIMENTO
+### Capítulo III — PROCEDIMENTOS DE LICENCIAMENTO E DE RECONHECIMENTO
 
-#### SECÇÃO I — PROCEDIMENTO DE LICENCIAMENTO DE TESTES DE SISTEMAS AUTOMÁTICOS DE CONDUÇÃO
+#### Secção I — PROCEDIMENTO DE LICENCIAMENTO DE TESTES DE SISTEMAS AUTOMÁTICOS DE CONDUÇÃO
 
 ###### Artigo 14.º — Desmaterialização dos procedimentos
 
-1 - Nos procedimentos de licenciamento devem ser utilizados mecanismos de autenticação segura, incluindo os do cartão de cidadão e chave móvel digital, com possibilidade de recurso ao sistema de certificação de atributos profissionais (SCAP), bem como outros meios de identificação eletrónica emitidos noutros Estados-Membros reconhecidos para o efeito nos termos do artigo 6.º do [Regulamento (UE) n.º 910/2014](https://data.europa.eu/eli/reg/2014/910/oj?locale=pt) do Parlamento Europeu e do Conselho.
+1 - Nos procedimentos de licenciamento devem ser utilizados mecanismos de autenticação segura, incluindo os do cartão de cidadão e chave móvel digital, com possibilidade de recurso ao sistema de certificação de atributos profissionais (SCAP), bem como outros meios de identificação eletrónica emitidos noutros Estados-Membros reconhecidos para o efeito nos termos do artigo 6.º do Regulamento (UE) n.º 910/2014 do Parlamento Europeu e do Conselho.
 
 2 - Os documentos submetidos pelas entidades requerentes devem ser assinados com recurso a assinaturas eletrónicas qualificadas, incluindo as do cartão de cidadão e chave móvel digital, com possibilidade de recurso ao SCAP.
 
-3 - As entidades requerentes são dispensadas da apresentação de documentos que já se encontrem na posse de serviços e entidades da Administração Pública, quando derem o seu consentimento para que se proceda à sua obtenção, utilizando a plataforma de interoperabilidade da Administração Pública ou recorrendo ao mecanismo previsto no n.º 2 do artigo 4.º-A da [Lei n.º 37/2014](https://diariodarepublica.pt/dr/detalhe/lei/37-2014-25345579), de 26 de junho.
+3 - As entidades requerentes são dispensadas da apresentação de documentos que já se encontrem na posse de serviços e entidades da Administração Pública, quando derem o seu consentimento para que se proceda à sua obtenção, utilizando a plataforma de interoperabilidade da Administração Pública ou recorrendo ao mecanismo previsto no n.º 2 do artigo 4.º-A da Lei n.º 37/2014, de 26 de junho.
 
-4 - As notificações aos requerentes são realizadas por carta registada ou pessoalmente, ou, mediante consentimento prévio, por correio eletrónico para o endereço digital indicado pelo requerente, e ainda, cumulativamente, através do serviço público de notificações eletrónicas (SPNE), sempre que se verifique que o notificando a ele tenha aderido, nos termos do [Decreto-Lei n.º 93/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2017-107791615), de 1 de agosto.
+4 - As notificações aos requerentes são realizadas por carta registada ou pessoalmente, ou, mediante consentimento prévio, por correio eletrónico para o endereço digital indicado pelo requerente, e ainda, cumulativamente, através do serviço público de notificações eletrónicas (SPNE), sempre que se verifique que o notificando a ele tenha aderido, nos termos do Decreto-Lei n.º 93/2017, de 1 de agosto.
 
 5 - A notificação postal presume-se feita no terceiro dia útil posterior ao do registo.
 
-6 - A notificação por via eletrónica presume-se feita no terceiro dia útil posterior ao do envio, salvo quando tenha sido realizada através do SPNE, caso em que se aplica o disposto no artigo 8.º do [Decreto-Lei n.º 93/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2017-107791615), de 1 de agosto.
+6 - A notificação por via eletrónica presume-se feita no terceiro dia útil posterior ao do envio, salvo quando tenha sido realizada através do SPNE, caso em que se aplica o disposto no artigo 8.º do Decreto-Lei n.º 93/2017, de 1 de agosto.
 
 ###### Artigo 15.º — Procedimento
 
@@ -461,7 +455,7 @@ h) Certificado de registo individual do condutor relativo aos condutores e opera
 
 6 - O requerimento referido no n.º 4 é deferido caso o condutor ou operador substituto observe os requisitos previstos no presente decreto-lei.
 
-> Alterado pelo/a [Declaração de Retificação n.º 27/2026/1](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/27-2026-1146287135), publicado em 2026-07-13.
+> Alterado pelo/a [Declaração de Retificação n.º 27/2026/1 - Diário da República n.º 133/2026, Série I de 2026-07-13](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/27-2026-1146287135), com efeitos a partir de 2026-07-08.
 
 ###### Artigo 17.º — Competência
 
@@ -519,7 +513,7 @@ e) A apresentação dos relatórios de ocorrências com periodicidade diferente 
 
 8 - Os encargos, diretos ou indiretos, associados à realização dos testes de SAC que decorram das obrigações referidas no número anterior são da responsabilidade da entidade licenciada.
 
-#### SECÇÃO II — PROCEDIMENTO DE RECONHECIMENTO
+#### Secção II — PROCEDIMENTO DE RECONHECIMENTO
 
 ###### Artigo 19.º — Reconhecimento de licenciamento estrangeiro
 
@@ -535,7 +529,7 @@ e) A apresentação dos relatórios de ocorrências com periodicidade diferente 
 
 6 - Aos testes de SAC realizados ao abrigo de reconhecimento, nos termos do número anterior, é aplicável o disposto no presente decreto-lei em tudo o que não se encontra previsto no acordo mútuo de reconhecimento.
 
-### CAPÍTULO IV — REALIZAÇÃO DE TESTES
+### Capítulo IV — REALIZAÇÃO DE TESTES
 
 ###### Artigo 20.º — Testes de sistemas automáticos de condução
 
@@ -597,7 +591,7 @@ f) As comunicações V2V, V2I e V2X registadas;
 
 g) A identificação do condutor ou do operador.
 
-### CAPÍTULO V — SUSPENSÃO E REVOGAÇÃO DA LICENÇA
+### Capítulo V — SUSPENSÃO E REVOGAÇÃO DA LICENÇA
 
 ###### Artigo 23.º — Suspensão
 
@@ -641,7 +635,7 @@ b) No termo do prazo máximo da suspensão, se as razões que a motivaram se man
 
 2 - A revogação da licença ou do reconhecimento de licença emitida por Estado estrangeiro implica a impossibilidade de emissão de nova licença a favor da mesma entidade no prazo de um ano.
 
-### CAPÍTULO VI — FISCALIZAÇÃO E REGIME SANCIONATÓRIO
+### Capítulo VI — FISCALIZAÇÃO E REGIME SANCIONATÓRIO
 
 ###### Artigo 25.º — Fiscalização
 
@@ -663,13 +657,13 @@ d) PSP.
 
 a) A violação do disposto no n.º 1 do artigo 5.º, no n.º 2 do artigo 6.º, no n.º 3 do artigo 11.º, no n.º 1 e alínea a) do n.º 7 do artigo 20.º, no n.º 2 do artigo 22.º e no n.º 6 do artigo 23.º, sancionada com coima de 600,00 € a 3000,00 € ou de 8000,00 € a 40 000,00 €, consoante o infrator seja pessoa singular ou coletiva;
 
-b) A violação do disposto nos n.os2 e 6 do artigo 20.º, sancionada com coima de 300,00 € a 1500,00 € ou de 4000,00 € a 20 000,00 €, consoante o infrator seja pessoa singular ou coletiva;
+b) A violação do disposto nos n.<sup>os </sup>2 e 6 do artigo 20.º, sancionada com coima de 300,00 € a 1500,00 € ou de 4000,00 € a 20 000,00 €, consoante o infrator seja pessoa singular ou coletiva;
 
 c) A violação do disposto nas alíneas b) e c) do n.º 7 do artigo 20.º, sancionada com coima de 150,00 € a 750,00 € ou de 2000,00 € a 10 000,00 €, consoante o infrator seja pessoa singular ou coletiva;
 
 d) A violação do disposto no n.º 1 do artigo 22.º, sancionada com coima de 600,00 € a 3000,00 €;
 
-e) A violação do disposto nos n.os1 a 3 do artigo 8.º, no artigo 10.º e nos n.os1 e 3 a 5 do artigo 21.º, sancionada com coima de 250,00 € a 1250,00 €;
+e) A violação do disposto nos n.<sup>os </sup>1 a 3 do artigo 8.º, no artigo 10.º e nos n.<sup>os </sup>1 e 3 a 5 do artigo 21.º, sancionada com coima de 250,00 € a 1250,00 €;
 
 3 - Considera-se contraordenação grave a violação do disposto no n.º 1 do artigo 5.º e no n.º 6 do artigo 23.º, aplicando-se, quanto a estas, a sanção acessória de perda de veículo, nos termos do presente decreto-lei.
 
@@ -695,15 +689,15 @@ As contraordenações por violação do disposto no n.º 1 do artigo 5.º e no n
 
 a) Titular do documento de identificação do veículo relativamente à violação do disposto no n.º 1 do artigo 5.º;
 
-b) Titular da licença relativamente à violação do disposto no n.º 2 do artigo 6.º, no n.º 3 do artigo 11.º, nos n.os1, 2, 6 e 7 do artigo 20.º, no n.º 2 do artigo 22.º e no n.º 6 do artigo 23.º;
+b) Titular da licença relativamente à violação do disposto no n.º 2 do artigo 6.º, no n.º 3 do artigo 11.º, nos n.<sup>os </sup>1, 2, 6 e 7 do artigo 20.º, no n.º 2 do artigo 22.º e no n.º 6 do artigo 23.º;
 
-c) Condutor do veículo relativamente à violação do disposto nos n.os1 e 3 do artigo 8.º, no artigo 10.º, no n.º 1 do artigo 21.º e no n.º 1 do artigo 22.º;
+c) Condutor do veículo relativamente à violação do disposto nos n.<sup>os </sup>1 e 3 do artigo 8.º, no artigo 10.º, no n.º 1 do artigo 21.º e no n.º 1 do artigo 22.º;
 
-d) Operador do veículo relativamente à violação do disposto nos n.os2 e 3 do artigo 8.º, e no artigo 10.º e no n.º 1 do artigo 22.º;
+d) Operador do veículo relativamente à violação do disposto nos n.<sup>os </sup>2 e 3 do artigo 8.º, e no artigo 10.º e no n.º 1 do artigo 22.º;
 
-e) Entidade promotora relativamente à violação do disposto nos n.os3 a 5 do artigo 21.º
+e) Entidade promotora relativamente à violação do disposto nos n.<sup>os </sup>3 a 5 do artigo 21.º
 
-2 - O condutor notificado pela violação do disposto no n.º 1 do artigo 21.º pode excluir a sua responsabilidade se, em sede de defesa, identificar a entidade promotora dos testes de conectividade comprovando a sua relação contratual com a mesma, aplicando-se o disposto nos n.os3 e 4 do artigo 171.º e seguintes do Código da Estrada, com as necessárias adaptações.
+2 - O condutor notificado pela violação do disposto no n.º 1 do artigo 21.º pode excluir a sua responsabilidade se, em sede de defesa, identificar a entidade promotora dos testes de conectividade comprovando a sua relação contratual com a mesma, aplicando-se o disposto nos n.<sup>os </sup>3 e 4 do artigo 171.º e seguintes do Código da Estrada, com as necessárias adaptações.
 
 ###### Artigo 30.º — Competência para o processamento e aplicação das sanções
 
@@ -723,7 +717,7 @@ c) 20 % para o IMT, I. P.;
 
 d) 40 % para o Estado.
 
-### CAPÍTULO VII — DISPOSIÇÕES FINAIS
+### Capítulo VII — DISPOSIÇÕES FINAIS
 
 ###### Artigo 32.º — Regulamentação
 
@@ -731,7 +725,7 @@ São fixados por portaria dos membros do Governo responsáveis pelas áreas das 
 
 ###### Artigo 33.º — Serviços prestados pelas forças de segurança
 
-Os serviços prestados pelas forças de segurança, nos termos do presente decreto-lei, são regulados e remunerados nos termos do disposto na [Portaria n.º 298/2016](https://diariodarepublica.pt/dr/detalhe/portaria/298-2016-105276963), de 29 de novembro.
+Os serviços prestados pelas forças de segurança, nos termos do presente decreto-lei, são regulados e remunerados nos termos do disposto na Portaria n.º 298/2016, de 29 de novembro.
 
 ###### Artigo 34.º — Regiões autónomas
 
@@ -756,5 +750,3 @@ O Presidente da República, António José Martins Seguro.
 Referendado em 29 de maio de 2026.
 
 O Primeiro-Ministro, Luís Montenegro.
-
-119948689

@@ -1,0 +1,49 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:939532483:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/despacho-extrato/2025-1196960375",
+ "dre_path": "/dr/detalhe/despacho-extrato/12070-2025-939532483",
+ "source_lastmod": "2026-11-23",
+ "versions": [
+  {
+   "date": "2025-10-14",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1196968175"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1196968175",
+    "1196960975"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1196968175": {
+   "fragment_id": "1196960475",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 478/2026/2 - Diário da República n.º 107/2026, Série II de 2026-06-03](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/478-2026-1129302338), com efeitos a partir de 2025-10-14."
+   ],
+   "markdown": "Por despacho do Secretário de Estado Adjunto da Presidência e Imigração, de 18 de agosto de 2025, no uso das competências delegadas pelo Ministro da Presidência, através do Despacho n.º 10322/2025, publicado no Diário da República, 2.ª série, n.º 167, de 01 de setembro, nos termos e ao abrigo das disposições conjugadas dos artigos 12.º e 15.º do Tratado de Amizade, Cooperação e Consulta entre a República Portuguesa e a República Federativa do Brasil, assinado em Porto Seguro, a 22 de abril de 2000, aprovado para ratificação pela Resolução da Assembleia da República n.º 83/2000, de 14 de dezembro, e ratificado pelo Decreto do Presidente da República n.º 79/2000, da mesma data, e do artigo 4.º e do n.º 1 do artigo 5.º do Decreto-Lei n.º 154/2003, de 15 de julho, foi concedido, sob proposta fundamentada da Agência para a Integração, Migrações e Asilo, I. P., o Estatuto de Igualdade de Direitos e Deveres, aos seguintes cidadãos de nacionalidade brasileira:\n\nLista 253/2025\n\n| Nome | Data de nascimento |\n| --- | --- |\n| Regiany Paula de Jesus | 29/10/1997 |\n| Everaldo Bezerra da Silva | 12/02/1977 |\n| Thaylon Yuri Soeiro Santana | 03/05/1999 |\n| Leonardo Miranda Teixeira | 21/01/1979 |\n| Uneliton Souto Ferreira | 14/12/1986 |\n| Daria Baranova | 05/04/1983 |\n| Paulo Roberto Silva Sales | 16/10/1978 |\n| Rafaella Silva de Sousa | 11/06/2003 |\n| Victor da Silva Rossi | 25/12/1997 |\n| Adilson da Silva Alves | 16/02/1976 |\n| Leandro Chaves de Abreu | 29/03/1996 |\n| Tiago Pedro da Silva | 31/07/1989 |\n| Icaro Marcel Lopes de Souza | 10/12/1988 |\n| Nathália Xavier Velasco | 15/08/1998 |\n| Marcela Inacio dos Santos | 16/11/1984 |\n| Camila Sales da Silva | 27/11/1986 |\n| Nicolas Zattar Ferraz | 21/12/2005 |\n| Suellen Kretzschmar Rosa | 10/05/1996 |\n| Jeovana Souza Barbosa | 16/01/1982 |\n| Daniel Andrade Moreira | 13/04/1998 |\n| Abdu Seidi | 31/01/1990 |\n| Larissa de Souza Santos | 16/02/1995 |\n| Alyson Moreira Nogueira | 12/12/1996 |\n| Nurian Brandao | 11/02/1994 |\n| Cristofer Lucio de Jesus | 30/01/1986 |\n| Adriana Vital de Albuquerque Santana | 30/07/1980 |\n| Anderson Ferreira da Silva | 07/06/1985 |\n| Matheus Muniz Lacerda | 08/02/1997 |\n| Gabriel Marques Barbosa | 13/02/1996 |\n| Allan Yoshio Suzuki | 03/07/1993 |\n| Ewerton Jose de Almeida | 28/12/1981 |\n| Edval Bernardo Nunes | 17/09/1968 |\n| Angélica Cynara Aurélio Feitosa | 18/11/1983 |\n| Carlos Eduardo dos Santos Pereira | 07/04/1981 |\n| Carla de Freitas Pires | 17/03/1982 |\n| Douglas Souza Soares | 23/01/1982 |\n| Vitoria Costanti do Nascimento | 18/11/2002 |\n| Marília Natália da Silva Almeida | 04/05/1989 |\n| Gean Rodrigo Lopes Antunes | 13/02/1995 |\n| Eduardo Patrik Pereira Peres dos Santos | 04/08/1998 |\n\n> Retificado pelo/a [Declaração de Retificação n.º 478/2026/2 - Diário da República n.º 107/2026, Série II de 2026-06-03](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/478-2026-1129302338), com efeitos a partir de 2025-10-14."
+  },
+  "1196960975": {
+   "fragment_id": "1196960775",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "4 de setembro de 2025. - O Presidente do Conselho Diretivo, Pedro Portugal Gaspar.\n\n319611634"
+  }
+ }
+}

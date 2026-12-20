@@ -39,10 +39,25 @@ legal_status: in_force
 notes: []
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-16'
+version_history:
+  file: portaria-118-2011.versoes.json
+  count: 1
+  source_lastmod: '2026-12-16'
+  versions:
+  - date: '2026-12-16'
+    amending: pt:dre:1204759032:por
+    amending_title: Portaria n.º 567/2026/1
+    changes:
+    - Altera Artigo 1.º
+    - Altera Anexo II
+    - Altera Anexo III
+    - Altera Anexo IV
+    - Altera Anexo V
+    - Revoga Anexo I
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/port/118/2011/03/28/p/dre/pt/html
@@ -55,20 +70,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/118-2011-277649
   metadata_url: https://data.dre.pt/eli/port/118/2011/03/28/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/118-2011-277649
-  consolidated_url: null
-  retrieved_at: '2026-10-23T15:50:47Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2011-964512734
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2011-964512734
+  retrieved_at: '2026-12-20T10:09:57Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-12-16T00:00:00Z'
 integrity:
-  source_sha256: b10eb34e8a3e9f994fbd2dee3f53ae020e8c0a3d0118c7bc4d2eeb2ce864d848
+  source_sha256: df5d5f709834982ec5ec5c5319d5b826e03e04d748eb62d70c8a702707a6fb67
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T15:50:47Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:09:57Z'
+  notes: 1 versão(ões); histórico completo em portaria-118-2011.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -84,6 +100,11 @@ subjects:
 - Saúde Pública
 - Zona de Proteção
 relationships:
+- type: amended_by
+  target: pt:dre:1204759032:por
+  label: Altera Artigo 1.º; Altera Anexo II; Altera Anexo III; Altera Anexo IV; Altera Anexo V; Revoga Anexo I
+  source: https://diariodarepublica.pt/dr/detalhe/portaria/567-2026-1204759032
+  date: '2026-12-15'
 - type: cites
   target: pt:dre:340237:por
   label: null
@@ -98,35 +119,33 @@ relationships:
   source: http://data.dre.pt/eli/dec-lei/382/1999/09/22/p/dre
 article_structure:
   article_count: 6
-  section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 5
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T15:50:47Z'
+  checked_at: '2026-12-20T10:09:57Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 118/2011
 
-de 28 de Março
-
-O [Decreto-Lei n.º 382/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/382-1999-559021) de 22 de Setembro, estabelece as normas e os critérios para a delimitação de perímetros de protecção de captações de águas subterrâneas destinadas ao abastecimento público, com a finalidade de proteger a qualidade das águas dessas captações.
+O Decreto-Lei n.º 382/99 de 22 de Setembro, estabelece as normas e os critérios para a delimitação de perímetros de protecção de captações de águas subterrâneas destinadas ao abastecimento público, com a finalidade de proteger a qualidade das águas dessas captações.
 
 Os perímetros de protecção visam prevenir, reduzir e controlar a poluição das águas subterrâneas (por infiltração de águas pluviais lixiviantes e de águas excedentes de rega e de lavagens), potenciar os processos naturais de diluição e de autodepuração, prevenir, reduzir e controlar as descargas acidentais de poluentes e, por último, proporcionar a criação de sistemas de aviso e alerta para a protecção dos sistemas de abastecimento de água.
 
-Todas as captações de água subterrânea destinadas ao abastecimento público de água para consumo humano, e a delimitação dos respectivos perímetros de protecção, estão sujeitas às regras estabelecidas no mencionado [Decreto-Lei n.º 382/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/382-1999-559021) de 22 de Setembro, bem como ao disposto no artigo 37.º da Lei da Água ([Lei n.º 58/2005](https://diariodarepublica.pt/dr/detalhe/lei/58-2005-469068), de 29 de Dezembro) e na Portaria n.º 702/2009, de 6 de Julho.
+Todas as captações de água subterrânea destinadas ao abastecimento público de água para consumo humano, e a delimitação dos respectivos perímetros de protecção, estão sujeitas às regras estabelecidas no mencionado Decreto-Lei n.º 382/99 de 22 de Setembro, bem como ao disposto no artigo 37.º da Lei da Água (Lei n.º 58/2005, de 29 de Dezembro) e na Portaria n.º 702/2009, de 6 de Julho.
 
-Na sequência de uma proposta da Águas de Alenquer, S. A., a Administração da Região Hidrográfica (ARH) do Tejo, I. P., ao abrigo do n.º 2 do artigo 4.º do [Decreto-Lei n.º 382/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/382-1999-559021), de 22 de Setembro, elaborou uma proposta de delimitação e respectivos condicionamentos dos perímetros de protecção para as captações nos pólos de captação de «Rabissaca», «Casais Brancos» e «Fiandal», no concelho de Alenquer.
+Na sequência de uma proposta da Águas de Alenquer, S. A., a Administração da Região Hidrográfica (ARH) do Tejo, I. P., ao abrigo do n.º 2 do artigo 4.º do Decreto-Lei n.º 382/99, de 22 de Setembro, elaborou uma proposta de delimitação e respectivos condicionamentos dos perímetros de protecção para as captações nos pólos de captação de «Rabissaca», «Casais Brancos» e «Fiandal», no concelho de Alenquer.
 
 Compete, agora, ao Governo aprovar as referidas zonas de protecção.
 
 Assim:
 
-Ao abrigo do disposto no n.º 1 do artigo 4.º do [Decreto-Lei n.º 382/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/382-1999-559021), de 22 de Setembro, na redacção dada pelo [Decreto-Lei n.º 226-A/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2007-340237), de 31 de Maio, manda o Governo, pela Ministra do Ambiente e do Ordenamento do Território, o seguinte:
+Ao abrigo do disposto no n.º 1 do artigo 4.º do Decreto-Lei n.º 382/99, de 22 de Setembro, na redacção dada pelo Decreto-Lei n.º 226-A/2007, de 31 de Maio, manda o Governo, pela Ministra do Ambiente e do Ordenamento do Território, o seguinte:
 
 ###### Artigo 1.º — Delimitação de perímetros de protecção
 
@@ -136,23 +155,25 @@ a) F1 do pólo de captação de Rabissaca;
 
 b) F2 do pólo de captação de Casais Brancos;
 
-c) F3 do pólo de captação de Fiandal;
+c) [Revogada.]
 
 localizadas no concelho de Alenquer, nos termos dos artigos seguintes.
 
-2 - As coordenadas das captações referidas no número anterior constam do anexo i à presente portaria, que dela faz parte integrante.
+2 - [Revogado.]
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 567/2026/1 - Diário da República n.º 241/2026, Série I de 2026-12-15](https://diariodarepublica.pt/dr/detalhe/portaria/567-2026-1204759032), em vigor a partir de 2026-12-16.
 
 ###### Artigo 2.º — Zona de protecção imediata
 
 1 - A zona de protecção imediata respeitante aos perímetros de protecção mencionados no artigo anterior corresponde à área da superfície do terreno envolvente à captação delimitada através de polígonos que resultam da união dos vértices indicados nos quadros constantes do anexo ii à presente portaria, que dela faz parte integrante.
 
-2 - É interdita qualquer instalação ou actividade na zona de protecção imediata a que se refere o número anterior, com excepção das que têm por objectivo a conservação, manutenção e melhor exploração da captação, devendo o terreno nesta zona ser vedado e mantido limpo de quaisquer resíduos, produtos ou líquidos que possam provocar infiltração de substâncias indesejáveis para a qualidade da água da captação, nos termos do n.º 1 do artigo 6.º do [Decreto-Lei n.º 382/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/382-1999-559021), de 22 de Setembro.
+2 - É interdita qualquer instalação ou actividade na zona de protecção imediata a que se refere o número anterior, com excepção das que têm por objectivo a conservação, manutenção e melhor exploração da captação, devendo o terreno nesta zona ser vedado e mantido limpo de quaisquer resíduos, produtos ou líquidos que possam provocar infiltração de substâncias indesejáveis para a qualidade da água da captação, nos termos do n.º 1 do artigo 6.º do Decreto-Lei n.º 382/99, de 22 de Setembro.
 
 ###### Artigo 3.º — Zona de protecção intermédia
 
 1 - A zona de protecção intermédia respeitante aos perímetros de protecção mencionados no artigo 1.º corresponde à área da superfície do terreno delimitada através de polígonos que resultam da união dos vértices indicados nos quadros constantes do anexo iii à presente portaria, que dela faz parte integrante.
 
-2 - Na zona de protecção intermédia a que se refere o número anterior são interditas, nos termos dos n.os 2 e 3 do artigo 6.º do [Decreto-Lei n.º 382/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/382-1999-559021), de 22 de Setembro, as seguintes actividades e instalações:
+2 - Na zona de protecção intermédia a que se refere o número anterior são interditas, nos termos dos n.os 2 e 3 do artigo 6.º do Decreto-Lei n.º 382/99, de 22 de Setembro, as seguintes actividades e instalações:
 
 a) Infra-estruturas aeronáuticas;
 
@@ -184,7 +205,7 @@ o) Depósitos de sucata;
 
 p) Espaços destinados a práticas desportivas e a instalação de parques de campismo.
 
-3 - Na zona de protecção intermédia a que se refere o n.º 1, são condicionadas, nos termos do n.º 2 do artigo 6.º do [Decreto-Lei n.º 382/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/382-1999-559021), de 22 de Setembro, ficando sujeitas a parecer prévio vinculativo da ARH do Tejo, I. P., as seguintes actividades e instalações:
+3 - Na zona de protecção intermédia a que se refere o n.º 1, são condicionadas, nos termos do n.º 2 do artigo 6.º do Decreto-Lei n.º 382/99, de 22 de Setembro, ficando sujeitas a parecer prévio vinculativo da ARH do Tejo, I. P., as seguintes actividades e instalações:
 
 a) A pastorícia, a qual pode ser desenvolvida desde que não cause problemas de poluição da água subterrânea, nomeadamente através do pastoreio intensivo;
 
@@ -202,7 +223,7 @@ f) As fossas de esgoto, as quais podem ser permitidas desde que respeitem rigoro
 
 1 - A zona de protecção alargada respeitante aos perímetros de protecção mencionados no artigo 1.º corresponde à área da superfície do terreno delimitada através de polígonos que resultam da união dos vértices indicados nos quadros constantes do anexo iv à presente portaria, que dela faz parte integrante.
 
-2 - Na zona de protecção alargada referida no número anterior são interditas, nos termos dos n.os 4 e 5 do artigo 6.º do [Decreto-Lei n.º 382/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/382-1999-559021), de 22 de Setembro, as seguintes actividades e instalações:
+2 - Na zona de protecção alargada referida no número anterior são interditas, nos termos dos n.os 4 e 5 do artigo 6.º do Decreto-Lei n.º 382/99, de 22 de Setembro, as seguintes actividades e instalações:
 
 a) Transporte de hidrocarbonetos, de materiais radioactivos ou de outras substâncias perigosas;
 
@@ -230,7 +251,7 @@ m) Postos de abastecimento e áreas de serviço de combustíveis;
 
 n) Depósitos de sucata.
 
-3 - Na zona de protecção alargada referida no n.º 1 são condicionadas, nos termos do n.º 4 do artigo 6.º do [Decreto-Lei n.º 382/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/382-1999-559021), de 22 de Setembro, ficando sujeitas a parecer prévio vinculativo da ARH do Tejo, I. P., as seguintes actividades e instalações:
+3 - Na zona de protecção alargada referida no n.º 1 são condicionadas, nos termos do n.º 4 do artigo 6.º do Decreto-Lei n.º 382/99, de 22 de Setembro, ficando sujeitas a parecer prévio vinculativo da ARH do Tejo, I. P., as seguintes actividades e instalações:
 
 a) Utilização de pesticidas móveis e persistentes na água ou que possam formar substâncias tóxicas, persistentes ou bioacumuláveis;
 
@@ -250,84 +271,88 @@ A presente portaria entra em vigor no dia seguinte ao da sua publicação.
 
 A Ministra do Ambiente e do Ordenamento do Território, Dulce dos Prazeres Fidalgo Álvaro Pássaro, em 11 de Março de 2011.
 
-## ANEXO I — Coordenadas das captações
+## Anexo I — Coordenadas das captações
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2011/03/06100/0170101705.pdf)
+(ver documento original)
 
-## ANEXO II — Zona de protecção imediata
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 567/2026/1 - Diário da República n.º 241/2026, Série I de 2026-12-15](https://diariodarepublica.pt/dr/detalhe/portaria/567-2026-1204759032), em vigor a partir de 2026-12-16.
 
-Pólo de captação de Rabissaca
-
-Captação F1
-
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2011/03/06100/0170101705.pdf)
-
-Pólo de captação de Casais Brancos
-
-Captação F2
-
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2011/03/06100/0170101705.pdf)
-
-Pólo de captação de Fiandal
-
-Captação F3
-
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2011/03/06100/0170101705.pdf)
-
-## ANEXO III — Zona de protecção intermédia
+## Anexo II — Zona de protecção imediata
 
 Pólo de captação de Rabissaca
 
 Captação F1
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2011/03/06100/0170101705.pdf)
+(ver documento original)
 
 Pólo de captação de Casais Brancos
 
 Captação F2
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2011/03/06100/0170101705.pdf)
+(ver documento original)
 
 Pólo de captação de Fiandal
 
-Captação F3
+[Revogado.]
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2011/03/06100/0170101705.pdf)
+> Alterado pelo/a Anexo II do/a [Portaria n.º 567/2026/1 - Diário da República n.º 241/2026, Série I de 2026-12-15](https://diariodarepublica.pt/dr/detalhe/portaria/567-2026-1204759032), em vigor a partir de 2026-12-16.
 
-## ANEXO IV — Zona de protecção alargada
+## Anexo III — Zona de protecção intermédia
 
 Pólo de captação de Rabissaca
 
 Captação F1
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2011/03/06100/0170101705.pdf)
+(ver documento original)
 
 Pólo de captação de Casais Brancos
 
 Captação F2
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2011/03/06100/0170101705.pdf)
+(ver documento original)
 
 Pólo de captação de Fiandal
 
-Captação F3
+[Revogado.]
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2011/03/06100/0170101705.pdf)
+> Alterado pelo/a Anexo II do/a [Portaria n.º 567/2026/1 - Diário da República n.º 241/2026, Série I de 2026-12-15](https://diariodarepublica.pt/dr/detalhe/portaria/567-2026-1204759032), em vigor a partir de 2026-12-16.
+
+## Anexo IV — Zona de protecção alargada
+
+Pólo de captação de Rabissaca
+
+Captação F1
+
+(ver documento original)
+
+Pólo de captação de Casais Brancos
+
+Captação F2
+
+(ver documento original)
+
+Pólo de captação de Fiandal
+
+[Revogado.]
 
 Nota. - As coordenadas das captações e dos vértices que delimitam as zonas de protecção encontram-se no sistema de coordenadas EPSG 3763 (PT-TM06/ETRS89, origem no ponto central).
 
-## ANEXO V — Planta de localização das zonas de protecção
+> Alterado pelo/a Anexo II do/a [Portaria n.º 567/2026/1 - Diário da República n.º 241/2026, Série I de 2026-12-15](https://diariodarepublica.pt/dr/detalhe/portaria/567-2026-1204759032), em vigor a partir de 2026-12-16.
+
+## Anexo V — Planta de localização das zonas de protecção
 
 Extracto da Carta Militar de Portugal. Série M888 - 1/25 000 (IGeoE)
 
 Pólo de captação de Rabissaca
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2011/03/06100/0170101705.pdf)
+(ver documento original)
 
 Pólo de captação de Casais Brancos
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2011/03/06100/0170101705.pdf)
+(ver documento original)
 
 Pólo de captação de Fiandal
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2011/03/06100/0170101705.pdf)
+[Revogado.]
+
+> Alterado pelo/a Anexo II do/a [Portaria n.º 567/2026/1 - Diário da República n.º 241/2026, Série I de 2026-12-15](https://diariodarepublica.pt/dr/detalhe/portaria/567-2026-1204759032), em vigor a partir de 2026-12-16.

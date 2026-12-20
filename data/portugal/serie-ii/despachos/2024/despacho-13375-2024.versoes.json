@@ -1,0 +1,43 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:896168263:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/despacho/2024-1195532175",
+ "dre_path": "/dr/detalhe/despacho/13375-2024-896168263",
+ "source_lastmod": "2026-11-13",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1195533375",
+    "1195534575"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1195533375": {
+   "fragment_id": "1195534275",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 988/2024/2 - Diário da República n.º 226/2024, Série II de 2024-11-21](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/988-2024-897217611), com efeitos a partir de 2024-11-12."
+   ],
+   "markdown": "1 - Nos termos do disposto nos n.os 1 e 2 do artigo 8.º dos Estatutos da Fundação Luso-Americana para o Desenvolvimento, aprovados em anexo ao Decreto-Lei n.º 168/85, de 20 de maio, na sua redação atual, e sob proposta do respetivo Conselho de Curadores, designo como membros do Conselho de Administração da Fundação:\n\na) Dr. Nuno Maria Herculano de Carvalho Pinheiro Torres;\n\nb) Prof.ª Doutora Maria Luísa Silva Rocha;\n\nc) Prof.ª Doutora Daniela Braga;\n\nd) Prof. Doutor Michael Alvin Baum.\n\n2 - Nos termos do disposto nos n.os 1 e 2 do artigo 9.º dos Estatutos da Fundação Luso-Americana para o Desenvolvimento, designo como membros do Conselho Executivo da Fundação:\n\na) Dr. Nuno Maria Herculano de Carvalho Pinheiro Torres;\n\nb) Prof. Doutor Michael Alvin Baum.\n\n3 - O presente despacho produz efeitos a 15 de novembro de 2024.\n\n> Retificado pelo/a [Declaração de Retificação n.º 988/2024/2 - Diário da República n.º 226/2024, Série II de 2024-11-21](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/988-2024-897217611), com efeitos a partir de 2024-11-12."
+  },
+  "1195534575": {
+   "fragment_id": "1195534475",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "5 de novembro de 2024. - O Primeiro-Ministro, Luís Montenegro.\n\n318322405"
+  }
+ },
+ "unavailable_dates": [
+  "2024-11-12"
+ ]
+}

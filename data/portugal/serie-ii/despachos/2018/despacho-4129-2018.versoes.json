@@ -1,0 +1,43 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:115157386:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/despacho/2018-1194923475",
+ "dre_path": "/dr/detalhe/despacho/4129-2018-115157386",
+ "source_lastmod": "2026-11-12",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1194925175",
+    "1194923875"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1194925175": {
+   "fragment_id": "1194923575",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 354/2018 - Diário da República n.º 91/2018, Série II de 2018-05-11](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/354-2018-115264929), com efeitos a partir de 2018-04-23."
+   ],
+   "markdown": "Nos termos conjugados do disposto nos artigos 2.º e 13.º, números 1 e 2, do Decreto-Lei n.º 170/2009, de 3 de agosto e dos artigos 53.º, 54.º, 56.º e 57.º do Estatuto dos Magistrados Judiciais, aprovado pela Lei n.º 21/85, de 30 de julho, alterada pela Lei n.º 9/2011, de 12 de abril, e tendo sido obtida autorização prévia do Conselho Superior dos Tribunais Administrativos e Fiscais, renovo a comissão de serviço do licenciado Pedro Nuno de Carvalho Figueiredo, Juiz de Direito no Tribunal Administrativo e Fiscal de Sintra, como Inspetor da Inspeção-Geral da Administração Interna, até 31 de dezembro de 2018, sem prejuízo da sua prévia cessação, nos termos do disposto nos artigos 53.º, 54.º, 56.º e 57.º do referido estatuto.\n\nA remuneração do nomeado é calculada nos termos do disposto no n.º 3 do artigo 13.º do Decreto-Lei n.º 170/2009, de 3 de agosto.\n\nO presente despacho produz efeitos a 1 de abril de 2018.\n\n> Retificado pelo/a [Declaração de Retificação n.º 354/2018 - Diário da República n.º 91/2018, Série II de 2018-05-11](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/354-2018-115264929), com efeitos a partir de 2018-04-23."
+  },
+  "1194923875": {
+   "fragment_id": "1194923775",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "13 de abril de 2018. - O Ministro da Administração Interna, Eduardo Arménio do Nascimento Cabrita.\n\n311276937"
+  }
+ },
+ "unavailable_dates": [
+  "2018-04-23"
+ ]
+}

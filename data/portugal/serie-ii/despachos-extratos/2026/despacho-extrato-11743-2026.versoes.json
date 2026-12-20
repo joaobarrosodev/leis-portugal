@@ -1,0 +1,43 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:1173180203:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/despacho-extrato/2026-1179175475",
+ "dre_path": "/dr/detalhe/despacho-extrato/11743-2026-1173180203",
+ "source_lastmod": "2026-10-12",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1179176675",
+    "1179175875"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1179176675": {
+   "fragment_id": "1179175575",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 844/2026/2 - Diário da República n.º 190/2026, Série II de 2026-09-30](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/844-2026-1175169001), com efeitos a partir de 2026-09-24."
+   ],
+   "markdown": "Por despacho de 21 de abril de 2026 do presidente do Instituto Politécnico da Guarda, foi autorizada, findo o período experimental de cinco anos, a manutenção do contrato de trabalho em funções públicas por tempo indeterminado com a Doutora Marisa Filipa Ramos Teixeira, como professora adjunta, do mapa de pessoal docente do Instituto Politécnico da Guarda para o exercício de funções na Escola Superior de Educação, Comunicação e Desporto, em regime de exclusividade, com efeitos a partir de 23 de outubro de 2026, inclusive, índice remuneratório 185, da tabela remuneratória do pessoal docente do ensino superior politécnico.\n\nPor despacho de 16 de abril de 2025 do presidente do Instituto Politécnico da Guarda, foi autorizada, findo o período experimental de cinco anos, a manutenção do contrato de trabalho em funções públicas por tempo indeterminado com a Doutora Ana Isabel Ventura Lopes Ferreira, como professora adjunta, do mapa de pessoal docente do Instituto Politécnico da Guarda para o exercício de funções na Escola Superior de Educação, Comunicação e Desporto, em regime de exclusividade, com efeitos a partir de 26 de novembro de 2025, inclusive, índice remuneratório 185, da tabela remuneratória do pessoal docente do ensino superior politécnico.\n\nPor despacho de 16 de abril de 2025 do presidente do Instituto Politécnico da Guarda, foi autorizada, findo o período experimental de cinco anos, a manutenção do contrato de trabalho em funções públicas por tempo indeterminado com o Doutor Guilherme Francisco Rosa Monteiro, como professor adjunto, do mapa de pessoal docente do Instituto Politécnico da Guarda para o exercício de funções na Escola Superior de Educação, Comunicação e Desporto, em regime de exclusividade, com efeitos a partir de 10 de novembro de 2025, inclusive, índice remuneratório 185, da tabela remuneratória do pessoal docente do ensino superior politécnico.\n\n> Retificado pelo/a [Declaração de Retificação n.º 844/2026/2 - Diário da República n.º 190/2026, Série II de 2026-09-30](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/844-2026-1175169001), com efeitos a partir de 2026-09-24."
+  },
+  "1179175875": {
+   "fragment_id": "1179175775",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "21 de setembro de 2026. - O Reitor da Universidade Politécnica da Guarda, Joaquim Manuel Fernandes Brigas.\n\n320044629"
+  }
+ },
+ "unavailable_dates": [
+  "2026-09-24"
+ ]
+}

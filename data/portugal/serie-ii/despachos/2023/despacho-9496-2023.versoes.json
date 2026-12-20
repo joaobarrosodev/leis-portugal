@@ -1,0 +1,43 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:221642455:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/despacho/2023-1173557575",
+ "dre_path": "/dr/detalhe/despacho/9496-2023-221642455",
+ "source_lastmod": "2026-09-30",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1173551275",
+    "1173557975"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1173551275": {
+   "fragment_id": "1173557675",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 767/2023 - Diário da República n.º 196/2023, Série II de 2023-10-10](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/767-2023-222586212), com efeitos a partir de 2023-09-15."
+   ],
+   "markdown": "Por despacho do Presidente da Assembleia da República, de 25 de julho de 2023, e nos termos do disposto no artigo 41.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República (LOFAR), aprovada pela Lei n.º 28/2003, de 30 de julho, na sua atual redação, foi nomeada, em comissão de serviço, para o cargo de Chefe da Divisão de Recursos Humanos e Formação da Assembleia da República, a mestre Laura Teimão Lopes Costa, com efeitos a partir de 1 de agosto de 2023.\n\n> Retificado pelo/a [Declaração de Retificação n.º 767/2023 - Diário da República n.º 196/2023, Série II de 2023-10-10](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/767-2023-222586212), com efeitos a partir de 2023-09-15."
+  },
+  "1173557975": {
+   "fragment_id": "1173557875",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "26 de julho de 2023. - O Secretário-Geral da Assembleia da República, Albino de Azevedo Soares.\n\n316797063"
+  }
+ },
+ "unavailable_dates": [
+  "2023-09-15"
+ ]
+}

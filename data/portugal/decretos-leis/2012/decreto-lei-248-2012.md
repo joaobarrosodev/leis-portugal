@@ -39,10 +39,20 @@ legal_status: in_force
 notes: []
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: decreto-lei-248-2012.versoes.json
+  count: 1
+  source_lastmod: '2026-12-10'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/248/2012/11/21/p/dre/pt/html
@@ -55,20 +65,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-2012-190872
   metadata_url: https://data.dre.pt/eli/dec-lei/248/2012/11/21/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-2012-190872
-  consolidated_url: null
-  retrieved_at: '2026-10-23T03:18:41Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-75452741
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-75452741
+  retrieved_at: '2026-12-20T10:08:25Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-12-10T00:00:00Z'
 integrity:
-  source_sha256: 1053f6e11d5e0786431111c17c3aa5a503af775cb970997c524bd01074f4074c
+  source_sha256: 9a22dd454a108f860d1d492132339d6bf613d49b53025976b61980f114706609
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T03:18:41Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:08:25Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-248-2012.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -118,14 +129,14 @@ relationships:
   date: '2013-01-18'
 article_structure:
   article_count: 38
-  section_count: 9
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 10
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:18:41Z'
+  checked_at: '2026-12-20T10:08:25Z'
   warnings: []
   errors: []
 ---
@@ -136,7 +147,7 @@ de 21 de novembro
 
 O papel dos corpos de bombeiros profissionais, mistos ou voluntários, no socorro às populações em Portugal é, como é publicamente reconhecido, absolutamente fundamental, sem prejuízo da existência de outros agentes ou forças de intervenção de proteção e socorro.
 
-O [Decreto-Lei n.º 247/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-2007-635841), de 27 de junho, veio estabelecer o regime jurídico aplicável à constituição, organização, funcionamento e extinção dos corpos de bombeiros, no território continental, operando uma profunda mudança ao nível da estruturação dos corpos de bombeiros e da sua articulação operacional, promovendo uma redução do número de quadros e definindo as bases da atividade operacional.
+O Decreto-Lei n.º 247/2007, de 27 de junho, veio estabelecer o regime jurídico aplicável à constituição, organização, funcionamento e extinção dos corpos de bombeiros, no território continental, operando uma profunda mudança ao nível da estruturação dos corpos de bombeiros e da sua articulação operacional, promovendo uma redução do número de quadros e definindo as bases da atividade operacional.
 
 Decorridos mais de cinco anos sobre a vigência do referido diploma, constata-se a necessidade de se proceder a alguns reajustamentos, fundamentalmente, no âmbito da organização e funcionamento dos bombeiros, essenciais ao eficaz cumprimento da sua missão, com vista a garantir a melhoria da qualidade da prestação do socorro às populações e das ações de proteção civil.
 
@@ -162,11 +173,11 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objeto
 
-O presente diploma procede à primeira alteração ao [Decreto-Lei n.º 247/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-2007-635841), de 27 de junho, que define o regime jurídico aplicável à constituição, organização, funcionamento e extinção dos corpos de bombeiros, no território continental.
+O presente diploma procede à primeira alteração ao Decreto-Lei n.º 247/2007, de 27 de junho, que define o regime jurídico aplicável à constituição, organização, funcionamento e extinção dos corpos de bombeiros, no território continental.
 
-###### Artigo 2.º — Alteração ao [Decreto-Lei n.º 247/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-2007-635841), de 27 de junho
+###### Artigo 2.º — Alteração ao Decreto-Lei n.º 247/2007, de 27 de junho
 
-Os artigos 4.º, 5.º, 6.º, 9.º, 10.º, 11.º, 12.º, 13.º, 14.º, 15.º, 18.º, 20.º, 21.º, 24.º e 29.º do [Decreto-Lei n.º 247/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-2007-635841), de 27 de junho, passam a ter a seguinte redação:
+Os artigos 4.º, 5.º, 6.º, 9.º, 10.º, 11.º, 12.º, 13.º, 14.º, 15.º, 18.º, 20.º, 21.º, 24.º e 29.º do Decreto-Lei n.º 247/2007, de 27 de junho, passam a ter a seguinte redação:
 
 «Artigo 4.º
 
@@ -212,7 +223,7 @@ b) Se existirem vários corpos de bombeiros voluntários no mesmo município, as
 
 2 - No caso previsto na alínea b) do número anterior, quando exista acordo entre os corpos de bombeiros e parecer favorável da câmara municipal e do comandante operacional distrital, pode a ANPC fixar áreas de atuação não coincidentes com os limites da freguesia ou, mesmo na falta de acordo, quando seja considerado necessário para assegurar a rapidez e prontidão do socorro.
 
-3 - Havendo no mesmo município um corpo de bombeiros profissional ou misto detido por município e um ou mais corpos de bombeiros voluntários ou misto detidos por associações humanitárias, a responsabilidade de atuação prioritária cabe ao corpo de bombeiros profissional ou, quando este não exista, ao corpo de bombeiros misto detido por município, sem prejuízo de eventual primeira intervenção de algum dos outros em benefício da rapidez e prontidão do socorro.
+3 - Havendo no mesmo município um corpo de bombeiros profissional ou misto detido por município e um ou mais corpos de bombeiros voluntários ou mistos detidos por associações humanitárias, a responsabilidade de atuação prioritária cabe ao corpo de bombeiros profissional ou, quando este não exista, ao corpo de bombeiros misto detido por município, sem prejuízo de eventual primeira intervenção de algum dos outros em benefício da rapidez e prontidão do socorro.
 
 4 - Fora dos casos previstos no número anterior, havendo no mesmo município vários corpos de bombeiros voluntários ou mistos detidos pelas associações humanitárias, a responsabilidade de atuação prioritária cabe ao corpo de bombeiros da respetiva área de atuação, ainda que exista intervenção conjunta de outros corpos de bombeiros, sem prejuízo de eventual primeira intervenção de algum dos outros em benefício da rapidez e prontidão do socorro.
 
@@ -264,7 +275,7 @@ Artigo 10.º
 
 1 - ...
 
-2 - A estrutura do quadro de comando dos corpos de bombeiros voluntários ou mistos detidos pelas associações humanitárias de bombeiros têm a dotação máxima de cinco elementos.
+2 - A estrutura do quadro de comando dos corpos de bombeiros voluntários ou mistos detidos pelas associações humanitárias de bombeiros tem a dotação máxima de cinco elementos.
 
 3 - ...
 
@@ -484,9 +495,11 @@ Artigo 29.º
 
 7 - ...»
 
-###### Artigo 3.º — Aditamento ao [Decreto-Lei n.º 247/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-2007-635841), de 27 de junho
+> Retificado pelo/a [Declaração de Retificação n.º 4/2013 - Diário da República n.º 13/2013, Série I de 2013-01-18](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/4-2013-257041), com efeitos a partir de 2012-11-21.
 
-São aditados ao [Decreto-Lei n.º 247/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-2007-635841), de 27 de junho, os artigos 18.º-A e 19.º-A, com a seguinte redação:
+###### Artigo 3.º — Aditamento ao Decreto-Lei n.º 247/2007, de 27 de junho
+
+São aditados ao Decreto-Lei n.º 247/2007, de 27 de junho, os artigos 18.º-A e 19.º-A, com a seguinte redação:
 
 «Artigo 18.º-A
 
@@ -508,11 +521,11 @@ Dispositivo operacional dos corpos de bombeiros
 
 ###### Artigo 4.º — Norma revogatória
 
-É revogado o artigo 22.º do [Decreto-Lei n.º 247/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-2007-635841), de 27 de junho.
+É revogado o artigo 22.º do Decreto-Lei n.º 247/2007, de 27 de junho.
 
 ###### Artigo 5.º — Republicação
 
-1 - É republicado em anexo ao presente diploma, do qual faz parte integrante, o [Decreto-Lei n.º 247/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-2007-635841), de 27 de junho, com a redação atual.
+1 - É republicado em anexo ao presente diploma, do qual faz parte integrante, o Decreto-Lei n.º 247/2007, de 27 de junho, com a redação atual.
 
 2 - Para efeitos de republicação, onde se lê «membro do Governo responsável pela área da administração interna» deve ler-se «membro do Governo responsável pela área da proteção civil».
 
@@ -528,11 +541,11 @@ Referendado em 15 de novembro de 2012.
 
 O Primeiro-Ministro, Pedro Passos Coelho.
 
-## ANEXO — (a que se refere o n.º 1 do artigo 5.º)
+## Anexo — (a que se refere o n.º 1 do artigo 5.º)
 
-Republicação do [Decreto-Lei n.º 247/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-2007-635841), de 27 de junho
+Republicação do Decreto-Lei n.º 247/2007, de 27 de junho
 
-### CAPÍTULO I — Disposições gerais
+### Capítulo I — Disposições gerais
 
 ###### Artigo 1.º — Objeto
 
@@ -576,9 +589,9 @@ i) A prestação de outros serviços previstos nos regulamentos internos e demai
 
 2 - O exercício da atividade definida nas alíneas a), b), c) e e) do número anterior é exclusivo dos corpos de bombeiros e demais agentes de proteção civil.
 
-### CAPÍTULO II — Criação e extinção, área de atuação e tutela
+### Capítulo II — Criação e extinção, área de atuação e tutela
 
-#### SECÇÃO I — Criação e extinção, área de atuação e tutela
+#### Secção I — Criação e extinção, área de atuação e tutela
 
 ###### Artigo 4.º — Criação e extinção de corpos de bombeiros
 
@@ -650,7 +663,7 @@ b) Homologação dos quadros de pessoal.
 
 3 - As câmaras municipais dão conhecimento à ANPC dos regulamentos internos e dos quadros de pessoal dos respetivos corpos de bombeiros.
 
-#### SECÇÃO II — Organização dos corpos de bombeiros
+#### Secção II — Organização dos corpos de bombeiros
 
 ###### Artigo 7.º — Espécies de corpos de bombeiros
 
@@ -706,7 +719,7 @@ e) A sua criação e manutenção constituem encargo das entidades a que pertenc
 
 Os tipos, características, classificações, normalização técnica e dotações mínimas de veículos e demais equipamentos operacionais que podem ser detidos pelos corpos de bombeiros, dos diversos tipos e espécies, são definidos por regulamento da ANPC, depois de ouvido o Conselho Nacional de Bombeiros, e homologados por despacho do Ministro da Administração Interna.
 
-#### SECÇÃO III — Quadros dos corpos de bombeiros
+#### Secção III — Quadros dos corpos de bombeiros
 
 ###### Artigo 9.º — Quadros de pessoal
 
@@ -896,7 +909,7 @@ c) Colaborar nas diversas atividades desenvolvidas pelo corpo de bombeiros, comp
 
 10 - Os elementos do quadro de honra não podem solicitar o seu regresso ao quadro ativo, podendo, no entanto, ser nomeados para a estrutura de comando.
 
-#### SECÇÃO IV — Atividade operacional
+#### Secção IV — Atividade operacional
 
 ###### Artigo 16.º — Unidade de comando
 
@@ -948,7 +961,7 @@ Os corpos de bombeiros organizam-se de acordo com o princípio da unidade de com
 
 É definido por portaria do membro do Governo responsável pela área da proteção civil o dispositivo operacional dos corpos de bombeiros, para efeitos de coordenação, comando e controlo, em articulação com a ANPC e as câmaras municipais das áreas de atuação envolvidas.
 
-### CAPÍTULO III — Instrução e formação
+### Capítulo III — Instrução e formação
 
 ###### Artigo 20.º — Instrução
 
@@ -982,7 +995,7 @@ d) Formação de quadro de comando, destinada a habilitar os elementos nomeados 
 
 (Revogado.)
 
-### CAPÍTULO IV — Registo e recenseamento
+### Capítulo IV — Registo e recenseamento
 
 ###### Artigo 23.º — Processos individuais
 
@@ -996,7 +1009,7 @@ d) Formação de quadro de comando, destinada a habilitar os elementos nomeados 
 
 2 - Os corpos de bombeiros, através da sua entidade detentora, devem manter permanentemente atualizada no Recenseamento Nacional dos Bombeiros Portugueses, por via informática, a informação sobre os seus quadros ativo, de reserva e de honra, com base nos elementos fornecidos pelo comandante.
 
-### CAPÍTULO V — Disposições transitórias e finais
+### Capítulo V — Disposições transitórias e finais
 
 ###### Artigo 25.º — Regulamentos internos
 
@@ -1034,9 +1047,9 @@ A regulamentação prevista no presente decreto-lei deve ser aprovada dentro de 
 
 São revogados:
 
-a) O [Decreto-Lei n.º 295/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-2000-616186), de 17 de novembro;
+a) O Decreto-Lei n.º 295/2000, de 17 de novembro;
 
-b) O [Decreto Regulamentar n.º 41/97](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/41-1997-667281), de 7 de outubro.
+b) O Decreto Regulamentar n.º 41/97, de 7 de outubro.
 
 ###### Artigo 31.º — Entrada em vigor
 

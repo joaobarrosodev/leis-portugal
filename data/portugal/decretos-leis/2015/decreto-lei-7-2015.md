@@ -41,10 +41,20 @@ legal_status: unknown
 notes: []
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: decreto-lei-7-2015.versoes.json
+  count: 1
+  source_lastmod: '2026-12-16'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/7/2015/01/13/p/dre/pt/html
@@ -57,20 +67,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2015-66145328
   metadata_url: https://data.dre.pt/eli/dec-lei/7/2015/01/13/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2015-66145328
-  consolidated_url: null
-  retrieved_at: '2026-10-23T03:30:07Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2015-106642778
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2015-106642778
+  retrieved_at: '2026-12-20T10:10:05Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-12-16T00:00:00Z'
 integrity:
-  source_sha256: eb9ef15243bd4e17d22cd8f6dbb679ca6d86bbff7521df74d757770a56a2414a
+  source_sha256: a5f4f7a8737796af57d3aab22d6bfdcbb43c839a0f256091ff53637b9e74d1e6
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T03:30:07Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:10:05Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-7-2015.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -163,20 +174,18 @@ relationships:
 article_structure:
   article_count: 9
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:30:07Z'
+  checked_at: '2026-12-20T10:10:05Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 7/2015
-
-de 13 de janeiro
 
 A tributação dos organismos de investimento coletivo é um domínio de primordial importância para a aplicação de poupanças e para a atração de investimento, designadamente investimento estrangeiro.
 
@@ -200,17 +209,17 @@ Foram ouvidos o Banco de Portugal e a Comissão do Mercado de Valores Mobiliári
 
 Assim:
 
-No uso da autorização legislativa concedida pelo artigo 241.º da [Lei n.º 83-C/2013](https://diariodarepublica.pt/web/guest/pesquisa/-/search/164404/details/normal?l=1), de 31 de dezembro, e nos termos das alíneas a) e b) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+No uso da autorização legislativa concedida pelo artigo 241.º da Lei n.º 83-C/2013, de 31 de dezembro, e nos termos das alíneas a) e b) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
 ###### Artigo 1.º — Objeto
 
 O presente decreto-lei procede à reforma do regime de tributação dos organismos de investimento coletivo, alterando:
 
-a) O Estatuto dos Benefícios Fiscais (EBF), aprovado pelo [Decreto-Lei n.º 215/89](https://diariodarepublica.pt/web/guest/pesquisa/-/search/620928/details/normal?l=1), de 1 de julho;
+a) O Estatuto dos Benefícios Fiscais (EBF), aprovado pelo Decreto-Lei n.º 215/89, de 1 de julho;
 
-b) O Código do Imposto do Selo, aprovado pela [Lei n.º 150/99](https://diariodarepublica.pt/web/guest/pesquisa/-/search/571194/details/normal?l=1), de 11 de setembro;
+b) O Código do Imposto do Selo, aprovado pela Lei n.º 150/99, de 11 de setembro;
 
-c) O regime especial aplicável aos fundos de investimento imobiliário para arrendamento habitacional e às sociedades de investimento imobiliário para arrendamento habitacional, aprovado pelo artigo 102.º da [Lei n.º 64-A/2008](https://diariodarepublica.pt/web/guest/pesquisa/-/search/243747/details/normal?l=1), de 30 de dezembro.
+c) O regime especial aplicável aos fundos de investimento imobiliário para arrendamento habitacional e às sociedades de investimento imobiliário para arrendamento habitacional, aprovado pelo artigo 102.º da Lei n.º 64-A/2008, de 30 de dezembro.
 
 ###### Artigo 2.º — Alteração ao Estatuto dos Benefícios Fiscais
 
@@ -254,7 +263,7 @@ b) No ano da cessação da atividade, em que é constituído pelo período decor
 
 15 - As entidades gestoras de sociedades ou fundos referidos no n.º 1 são solidariamente responsáveis pelas dívidas de imposto das sociedades ou fundos cuja gestão lhes caiba.
 
-16 - No caso de entidades referidas no n.º 1 divididas em compartimentos patrimoniais autónomos, as regras previstas no presente artigo são aplicáveis, com as necessárias adaptações, a cada um dos referidos compartimentos, sendo-lhes ainda aplicável o disposto no [Decreto-Lei n.º 14/2013](https://diariodarepublica.pt/web/guest/pesquisa/-/search/257001/details/normal?l=1), de 28 de janeiro.
+16 - No caso de entidades referidas no n.º 1 divididas em compartimentos patrimoniais autónomos, as regras previstas no presente artigo são aplicáveis, com as necessárias adaptações, a cada um dos referidos compartimentos, sendo-lhes ainda aplicável o disposto no Decreto-Lei n.º 14/2013, de 28 de janeiro.
 
 Artigo 24.º
 
@@ -368,7 +377,7 @@ a) Os titulares sejam residentes em país, território ou região sujeito a um r
 
 b) Os titulares sejam entidades não residentes que sejam detidas, direta ou indiretamente, em mais de 25 % por entidades ou pessoas singulares residentes em território nacional.
 
-4 - Nas situações referidas nas alíneas c) e d) do n.º 1, os titulares dos rendimentos devem fazer prova da qualidade de não residente em território português perante a entidade que se encontra obrigada a efetuar a retenção na fonte, até ao termo do prazo estabelecido para a entrega do imposto, devendo observar-se, com as necessárias adaptações, o disposto nos artigos 15.º, 16.º e 18.º do [Decreto-Lei n.º 193/2005](https://diariodarepublica.pt/web/guest/pesquisa/-/search/583429/details/normal?l=1), de 7 de novembro.
+4 - Nas situações referidas nas alíneas c) e d) do n.º 1, os titulares dos rendimentos devem fazer prova da qualidade de não residente em território português perante a entidade que se encontra obrigada a efetuar a retenção na fonte, até ao termo do prazo estabelecido para a entrega do imposto, devendo observar-se, com as necessárias adaptações, o disposto nos artigos 15.º, 16.º e 18.º do Decreto-Lei n.º 193/2005, de 7 de novembro.
 
 5 - Quando não seja efetuada a prova prevista no número anterior, o substituto tributário fica obrigado a entregar a totalidade do imposto que deveria ter sido deduzido nos termos das alíneas a) ou b) do n.º 1.
 
@@ -394,7 +403,7 @@ b) Acompanhado de documento emitido pelas autoridades competentes do respetivo E
 
 ###### Artigo 4.º — Alteração ao Código do Imposto do Selo
 
-Os artigos 1.º, 2.º, 3.º, 4.º, 5.º, 9.º e 23.º do Código do Imposto do Selo, aprovado pela [Lei n.º 150/99](https://diariodarepublica.pt/web/guest/pesquisa/-/search/571194/details/normal?l=1), de 11 de setembro, passam a ter a seguinte redação:
+Os artigos 1.º, 2.º, 3.º, 4.º, 5.º, 9.º e 23.º do Código do Imposto do Selo, aprovado pela Lei n.º 150/99, de 11 de setembro, passam a ter a seguinte redação:
 
 «Artigo 1.º
 
@@ -464,7 +473,11 @@ o) [...];
 
 p) [...];
 
-q) As entidades abrangidas pelo regime estabelecido no artigo 22.º do EBF, quando estas tenham personalidade jurídica, ou as respetivas sociedades gestoras, nos restantes casos.
+q) [...];
+
+r) [...];
+
+s) As entidades abrangidas pelo regime estabelecido no artigo 22.º do EBF, quando estas tenham personalidade jurídica, ou as respetivas sociedades gestoras, nos restantes casos
 
 2 - [...].
 
@@ -522,7 +535,9 @@ t) [...];
 
 u) [...];
 
-v) Nas situações previstas na verba n.º 29 da Tabela Geral, os fundos de investimento mobiliário, fundos de investimento imobiliário, sociedades de investimento mobiliário e sociedades de investimento imobiliário.
+v) [...];
+
+x) Nas situações previstas na verba n.º 29 da Tabela Geral, os fundos de investimento mobiliário, fundos de investimento imobiliário, sociedades de investimento mobiliário e sociedades de investimento imobiliário.
 
 4 - [...].
 
@@ -590,7 +605,9 @@ t) [...];
 
 u) [...];
 
-v) Nas situações previstas na verba n.º 29 da Tabela Geral, no último dia dos meses de março, junho, setembro e dezembro de cada ano.
+v) [...];
+
+w) Nas situações previstas na verba n.º 29 da Tabela Geral, no último dia dos meses de março, junho, setembro e dezembro de cada ano.
 
 2 - [...].
 
@@ -606,7 +623,7 @@ Artigo 9.º
 
 4 - [...].
 
-5 - Para efeitos da verba n.º 29 da Tabela Geral, o valor líquido global das entidades previstas na alínea v) do n.º 3 do artigo 3.º corresponde à média dos valores comunicados à CMVM ou divulgados pelas entidades gestoras, com exceção do valor correspondente aos ativos relativos a unidades de participação ou participações sociais detidas em organismos de investimento coletivo abrangidos pelo regime estabelecido no artigo 22.º do EBF, no último dia de cada mês do trimestre.
+5 - Para efeitos da verba n.º 29 da Tabela Geral, o valor líquido global das entidades previstas na alínea x) do n.º 3 do artigo 3.º corresponde à média dos valores comunicados à CMVM ou divulgados pelas entidades gestoras, com exceção do valor correspondente aos ativos relativos a unidades de participação ou participações sociais detidas em organismos de investimento coletivo abrangidos pelo regime estabelecido no artigo 22.º do EBF, no último dia de cada mês do trimestre.
 
 Artigo 23.º
 
@@ -626,21 +643,27 @@ Artigo 23.º
 
 7 - [...].
 
-8 - Tratando-se do imposto devido pelas situações previstas na verba n.º 29 da Tabela Geral, o imposto é liquidado trimestralmente pelo sujeito passivo, até ao último dia do mês subsequente ao do nascimento da obrigação tributária.»
+8 - [...].
+
+9 - Tratando-se do imposto devido pelas situações previstas na verba n.º 29 da Tabela Geral, o imposto é liquidado trimestralmente pelo sujeito passivo, até ao último dia do mês subsequente ao do nascimento da obrigação tributária.
+
+> Retificado pelo/a [Declaração de Retificação n.º 12/2015 - Diário da República n.º 49/2015, Série I de 2015-03-11](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/12-2015-66707710), com efeitos a partir de 2015-07-01.
 
 ###### Artigo 5.º — Aditamento à Tabela Geral do Imposto do Selo
 
-É aditada à Tabela Geral do Imposto do Selo, anexa ao Código do Imposto do Selo, aprovado pela [Lei n.º 150/99](https://diariodarepublica.pt/web/guest/pesquisa/-/search/571194/details/normal?l=1), de 11 de setembro, a verba n.º 29, com a seguinte redação:
+É aditada à Tabela Geral do Imposto do Selo, anexa ao Código do Imposto do Selo, aprovado pela Lei n.º 150/99, de 11 de setembro, a verba n.º 29, com a seguinte redação:
 
-«29 - Valor líquido global dos organismos de investimento coletivo:
+«29 - Valor líquido global dos organismos de investimento coletivo abrangidos pelo artigo 22.º do EBF:
 
 29.1 - Organismos de investimento coletivo que invistam, exclusivamente, em instrumentos do mercado monetário e depósitos - sobre o referido valor, por cada trimestre 0,0025 %
 
 29.2 - Outros organismos de investimento coletivo - sobre o referido valor, por cada trimestre 0,0125 %»
 
+> Retificado pelo/a [Declaração de Retificação n.º 12/2015 - Diário da República n.º 49/2015, Série I de 2015-03-11](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/12-2015-66707710), com efeitos a partir de 2015-07-01.
+
 ###### Artigo 6.º — Alteração ao regime especial aplicável aos fundos de investimento imobiliário para arrendamento habitacional e às sociedades de investimento imobiliário para arrendamento habitacional
 
-O artigo 8.º do regime especial aplicável aos fundos de investimento imobiliário para arrendamento habitacional e às sociedades de investimento imobiliário para arrendamento habitacional, aprovado pelo artigo 102.º da [Lei n.º 64-A/2008](https://diariodarepublica.pt/web/guest/pesquisa/-/search/243747/details/normal?l=1), de 31 de dezembro, passa a ter a seguinte redação:
+O artigo 8.º do regime especial aplicável aos fundos de investimento imobiliário para arrendamento habitacional e às sociedades de investimento imobiliário para arrendamento habitacional, aprovado pelo artigo 102.º da Lei n.º 64-A/2008, de 31 de dezembro, passa a ter a seguinte redação:
 
 «Artigo 8.º
 
@@ -668,7 +691,7 @@ O artigo 8.º do regime especial aplicável aos fundos de investimento imobiliá
 
 11 - [...].
 
-12 - Caso os requisitos referidos no n.º 1 deixem de se verificar, cessa a aplicação do regime previsto no presente artigo, passando a aplicar-se o regime previsto no artigo 22.º do Estatuto dos Benefícios Fiscais, aprovado pelo [Decreto-Lei n.º 215/89](https://diariodarepublica.pt/web/guest/pesquisa/-/search/620928/details/normal?l=1), de 1 de julho, devendo os rendimentos dos fundos de investimento referidos no n.º 1 que, à data, não tenham ainda sido pagos ou colocados à disposição dos respetivos titulares ser tributados às taxas previstas no artigo 22.º-A do referido diploma, acrescendo os juros compensatórios correspondentes.
+12 - Caso os requisitos referidos no n.º 1 deixem de se verificar, cessa a aplicação do regime previsto no presente artigo, passando a aplicar-se o regime previsto no artigo 22.º do Estatuto dos Benefícios Fiscais, aprovado pelo Decreto-Lei n.º 215/89, de 1 de julho, devendo os rendimentos dos fundos de investimento referidos no n.º 1 que, à data, não tenham ainda sido pagos ou colocados à disposição dos respetivos titulares ser tributados às taxas previstas no artigo 22.º-A do referido diploma, acrescendo os juros compensatórios correspondentes.
 
 13 - [...].»
 

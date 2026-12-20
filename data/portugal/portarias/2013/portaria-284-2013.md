@@ -39,10 +39,20 @@ legal_status: in_force
 notes: []
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: portaria-284-2013.versoes.json
+  count: 1
+  source_lastmod: '2026-12-16'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/port/284/2013/08/30/p/dre/pt/html
@@ -55,20 +65,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/284-2013-499549
   metadata_url: https://data.dre.pt/eli/port/284/2013/08/30/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/284-2013-499549
-  consolidated_url: null
-  retrieved_at: '2026-10-23T15:55:33Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2013-116458568
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2013-116458568
+  retrieved_at: '2026-12-20T10:10:06Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-12-16T00:00:00Z'
 integrity:
-  source_sha256: 03367b24049089acd5eb82a31739884dcc6a8b8dcace62c4e97bad271f9839fc
+  source_sha256: 129c2e5c8d3d6778b5a86a3b67809de2c115b7cc1f03663a615a25fafad4e883
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T15:55:33Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:10:06Z'
+  notes: 1 versão(ões); histórico completo em portaria-284-2013.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -120,40 +131,26 @@ relationships:
 article_structure:
   article_count: 3
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T15:55:33Z'
+  checked_at: '2026-12-20T10:10:06Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 284/2013
 
-de 30 de agosto
-
-Considerando a necessidade de adaptar a regulamentação existente ao novo Código de Processo Civil, aprovado pela [Lei n.º 41/2013](https://diariodarepublica.pt/dr/detalhe/lei/41-2013-497406), de 26 de junho, a presente portaria procede à atualização das remissões para aquele diploma constantes da [Portaria n.º 419-A/2009](https://diariodarepublica.pt/dr/detalhe/portaria/419-a-2009-288868), de 17 de abril, que regula o modo de elaboração, contabilização, liquidação, pagamento, processamento e destino das custas processuais, multas e outras penalidades.
-
-Atento o facto de a [Lei n.º 7/2012](https://diariodarepublica.pt/dr/detalhe/lei/7-2012-543045), de 13 de fevereiro, que operou a padronização do regime das custas processuais, ter revogado o artigo 22.º do Regulamento das Custas Processuais, e, na sua sequência, ter sido revogado o n.º 2 do artigo 30.º da [Portaria n.º 419-A/2009](https://diariodarepublica.pt/dr/detalhe/portaria/419-a-2009-288868), de 17 de abril, através da Portaria n.º 82/2012, de 29 de março, aproveita-se o ensejo para ajustar o regime constante do artigo 31.º àquele que é o regime atualmente em vigor.
-
-Por fim, e com o mesmo intuito de garantir a atualização dos preceitos que integram a portaria que ora se altera, introduzem-se pequenas alterações terminológicas, adaptando-os à realidade vigente.
-
-Foram promovidas as audições do Conselho Superior da Magistratura, do Conselho Superior do Ministério Público, do Conselho Superior dos Tribunais Administrativos e Fiscais, da Ordem dos Advogados, da Câmara dos Solicitadores, da Associação Sindical dos Juízes Portugueses, do Sindicato dos Magistrados do Ministério Público, do Sindicato dos Funcionários Judiciais, da Associação dos Oficiais de Justiça, do Conselho dos Oficiais de Justiça e do Sindicato dos Oficiais de Justiça.
-
-Assim:
-
-Ao abrigo do disposto na alínea c) do artigo 199.º da Constituição da República Portuguesa, e no artigo 25.º e no n.º 8 do artigo 32.º do Regulamento das Custas Processuais, aprovado pelo [Decreto-Lei n.º 34/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2008-247448), manda o Governo, pela Ministra da Justiça, o seguinte:
-
 ###### Artigo 1.º — Objeto
 
-A presente portaria procede à quinta alteração da [Portaria n.º 419-A/2009](https://diariodarepublica.pt/dr/detalhe/portaria/419-a-2009-288868), de 17 de abril, que regula o modo de elaboração, contabilização, liquidação, pagamento, processamento e destino das custas processuais, multas e outras penalidades.
+A presente portaria procede à quinta alteração da Portaria n.º 419-A/2009, de 17 de abril, que regula o modo de elaboração, contabilização, liquidação, pagamento, processamento e destino das custas processuais, multas e outras penalidades.
 
-###### Artigo 2.º — Alteração à [Portaria n.º 419-A/2009](https://diariodarepublica.pt/dr/detalhe/portaria/419-a-2009-288868), de 17 de abril
+###### Artigo 2.º — Alteração à Portaria n.º 419-A/2009, de 17 de abril
 
-Os artigos 19.º, 21.º, 22.º, 25.º, 31.º e 46.º da [Portaria n.º 419-A/2009](https://diariodarepublica.pt/dr/detalhe/portaria/419-a-2009-288868), de 17 de abril, alterada pelas Portarias n.os 179/2011, de 2 de maio, 200/2011, de 20 de maio, 1/2012, de 2 de janeiro, e 82/2012, de 29 de março, passam a ter a seguinte redação:
+Os artigos 19.º, 21.º, 22.º, 25.º, 31.º e 46.º da Portaria n.º 419-A/2009, de 17 de abril, alterada pelas Portarias n.os 179/2011, de 2 de maio, 200/2011, de 20 de maio, 1/2012, de 2 de janeiro, e 82/2012, de 29 de março, passam a ter a seguinte redação:
 
 «Artigo 19.º
 
@@ -172,6 +169,8 @@ Artigo 21.º
 2 - [...]
 
 3 - [...]
+
+4 - [...].
 
 Artigo 22.º
 
@@ -206,6 +205,8 @@ Artigo 46.º
 [...]
 
 Até à publicação da portaria prevista no n.º 5 do artigo 533.º do Código de Processo Civil, as custas da parte vencedora são suportadas pela parte vencida e são garantidas as isenções e benefícios previstos na lei, independentemente do recurso a qualquer estrutura de resolução alternativa de litígios.»
+
+> Retificado pelo/a [Declaração de Retificação n.º 43/2013 - Diário da República n.º 207/2013, Série I de 2013-10-25](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/43-2013-502991), com efeitos a partir de 2013-09-01.
 
 ###### Artigo 3.º — Entrada em vigor
 

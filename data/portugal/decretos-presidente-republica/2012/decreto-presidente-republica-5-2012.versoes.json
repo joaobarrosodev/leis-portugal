@@ -1,0 +1,43 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:477120:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-presidente-republica/2012-962954928",
+ "dre_path": "/dr/detalhe/decreto-presidente-republica/5-2012-477120",
+ "source_lastmod": "2026-11-18",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1196418975",
+    "963523575"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1196418975": {
+   "fragment_id": "963523275",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 5/2012 - Diário da República n.º 21/2012, Série I de 2012-01-30](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/5-2012-543923), com efeitos a partir de 2012-01-03."
+   ],
+   "markdown": "O Presidente da República decreta, nos termos do artigo 135.º, alínea a), da Constituição, o seguinte:\n\nÉ exonerado, sob proposta do Governo, o ministro plenipotenciário de 1.ª classe Mário Fernando Damas Nunes; do cargo de Embaixador de Portugal em Andorra.\n\n> Retificado pelo/a [Declaração de Retificação n.º 5/2012 - Diário da República n.º 21/2012, Série I de 2012-01-30](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/5-2012-543923), com efeitos a partir de 2012-01-03."
+  },
+  "963523575": {
+   "fragment_id": "963523475",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "Assinado em 13 de Dezembro de 2011.\n\nPublique-se.\n\nO Presidente da República, Aníbal Cavaco Silva.\n\nReferendado em 23 de Dezembro de 2011.\n\nO Primeiro-Ministro, Pedro Passos Coelho. - O Ministro de Estado e dos Negócios Estrangeiros, Paulo de Sacadura Cabral Portas."
+  }
+ },
+ "unavailable_dates": [
+  "2012-01-03"
+ ]
+}

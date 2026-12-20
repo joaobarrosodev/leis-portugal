@@ -1,0 +1,43 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:223826465:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/despacho/2023-1169184875",
+ "dre_path": "/dr/detalhe/despacho/11305-2023-223826465",
+ "source_lastmod": "2026-09-15",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1169179775",
+    "1169185275"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1169179775": {
+   "fragment_id": "1169184975",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 965/2023 - Diário da República n.º 249/2023, Série II de 2023-12-28](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/965-2023-835810284), com efeitos a partir de 2023-11-06."
+   ],
+   "markdown": "Afetação de Pessoal na Estrutura Flexível dos Serviços Municipais\n\nA Assembleia Municipal, no uso das competências previstas no artigo 6.º do Decreto-Lei n.º 305/2009, de 23 de outubro, aprovou, por deliberação datada 27 de abril de 2018, o modelo de estrutura orgânica e definiu o número máximo de unidades orgânicas flexíveis e de subunidades orgânicas, e a Câmara Municipal, usando da competência prevista na alínea a) do artigo 7.º daquele diploma, aprovou, por deliberação datada de 10 de maio de 2018, a reorganização das unidades orgânicas flexíveis, procedendo a uma alteração transversal das respetivas competências.\n\nConstando-se alterações nos Recursos Humanos dignamente pela entrada de novos colaboradores e saída de outros importa deste modo concretizar a estrutura dos serviços, através da afetação do pessoal do respetivo mapa nas diversas unidades orgânicas criadas, com vista assegurar o desenvolvimento das atribuições municipais, segundo critérios de unidade e eficácia de ação, racionalização de meios e eficiência na afetação de recursos públicos, no sentido da melhoria quantitativa e qualitativa do serviço a prestar à população.\n\nAssim, no uso de competências próprias, previstas na parte final do n.º 3 do artigo 10.º, conjugado com o artigo 8.º do Decreto-Lei n.º 305/2009, de 23 de outubro, determino a afetação dos trabalhadores, em exercício de funções públicas, do mapa de pessoal do Município de São Vicente, nos termos seguintes:\n\nNa Divisão Administrativa e de Gestão de Recursos Humanos\n\n1 - Jerónimo Filipe de Sousa Pereira\n\n2 - Maria Livramento Pestana\n\n3 - Ricardo Nuno Franco Teixeira\n\n4 - Anildo Cândido Freitas Andrade\n\n5 - Maria Lina Ponte Castro Marcos\n\n6 - Célia Raquel da Silva Gonçalves Pedro\n\n7 - Alexandra Maria Freitas de Carvalho\n\n8 - Ana Maria Ponte França Nóbrega\n\n9 - Maria La-Salete Ferreirinha Gonçalves\n\n10 - Luísa Magna Pereira Câmara Gouveia\n\n11 - Maria Manuela Vieira Pereira Abreu Serafim\n\n12 - Maria da Luz Andrade Faria\n\n13 - Elisabete Rosa França Francisco\n\n14 - Sara Isabel Vieira da Silva\n\n15 - Cátia Sousa Geraldes\n\n16 - Fátima Letícia Ponte Júnior\n\n17 - Carla Patrícia Fernandes Sousa\n\n18 - Olga Sofia Rodrigues\n\n19 - Célio Berto Freitas Pereira\n\n20 - Nigel Freitas Teixeira\n\nNa Divisão de Gestão Financeira\n\n21 - Rosybell Jackeline Claudino dos Santos\n\n22 - Susana Marta Sousa Gomes Medeiros\n\n23 - Rui Alberto da Silva Ponte\n\n24 - Ana Isabel Góis Santos Martins\n\n25 - Maria Verónica Andrade Freitas Góis\n\nNa Divisão Jurídica e de Urbanismo\n\n26 - Maria Helena Andrade Gouveia\n\n27 - Carlos José Gonçalves\n\n28 - Sílvio Nuno Barros Fernandes\n\n29 - Francisco Cruz Nunes Faria\n\n30 - Ana Cláudia Santos Mendez\n\n31 - Lucibel Dias Neves dos Santos\n\n32 - João França Ribeiro\n\n33 - Célio Ângelo Macedo Fernandes\n\nDivisão Águas e Gestão de Equipamentos\n\n34 - Jacinto Farinha Gouveia\n\n35 - Amélia Filipa Ferreira França\n\n36 - Ana Maria Andrade Moniz\n\n37 - Maria Jacinta Pereira Pacheco\n\n38 - Juvenal Silva Caldeira\n\n39 - Maria Lídia Andrade Gomes\n\n40 - Ferdinando Pestana Serrão\n\n41 - António Teodoro Freitas Fernandes\n\n42 - Manuel Raimundo Gouveia\n\n43 - António Jesus Caldeira Silva\n\n44 - Manuel Fernandes de Freitas\n\n45 - José Abreu Barbosa\n\n46 - João Ferdinando Fernandes\n\n47 - João Miguel Costa Figueira\n\n48 - Fernando França Fernandes Cristóvão\n\n49 - Virgílio Encarnação Gouveia\n\n50 - Alino Pestana Silva\n\n51 - Tomás Freitas de Jesus\n\n52 - Carlos Vítor Pestana Encarnação\n\n53 - João Pestana Reis\n\n54 - Maria Conceição Afonso Gonçalves\n\n55 - António Miguel Garcês Gomes\n\n56 - Manuel José Fernandes Perestrelo\n\n57 - António João Teixeira Freitas\n\n58 - Carlos Alberto Pereira Câmara\n\n59 - Emanuel Sousa Santos\n\n60 - Manuel Marcolino Pestana Gonçalves\n\n61 - Fábio Adelino Fernandes de Freitas\n\n62 - Luís Miguel Góis Santos\n\n63 - Pedro Aleixo Pestana de Jesus\n\n64 - Rui Daniel Oliveira de Vasconcelos\n\n65 - Carlos Daniel Fernandes Silva\n\n66 - Emanuel Freitas da Silva\n\n67 - Marco Cláudio Lira Santos\n\n68 - Isidro Ezequiel Farinha\n\n69 - Igor Filipe Lira Andrade\n\n70 - Hélder Bernardino Gouveia Andrade\n\n71 - Egídio Santos Fernandes\n\n72 - Sérgio Rodrigues da Silva\n\n73 - Artur Faria da Silva\n\n74 - José Emídio do Pão\n\n75 - Luís Alberto da Encarnação\n\n76 - Marina Brazão Vasconcelos\n\n77 - Fátima Orlanda Rodrigues Alexandre da Silva\n\n78 - Fernanda da Garcia de Abreu Gomes\n\n79 - Élsio Gomes de Andrade\n\n80 - Rosária Sousa da Silva Mendes\n\n81 - Paulo Jorge Amadeu Ferreira\n\n82 - Márcia Cristina Teixeira Ganância Câmara\n\n83 - Sérgio do Nascimento Gonçalves\n\n84 - José António da Silva Câmara\n\nNo Serviço de Informática (sob dependência direta da presidência)\n\n85 - Maria da Paz de Jesus Góis\n\n86 - João Bruno Pestana\n\nNo Serviço de Proteção Civil (sob dependência direta da presidência)\n\n87 - João Paulo Rocha Encarnação\n\n> Retificado pelo/a [Declaração de Retificação n.º 965/2023 - Diário da República n.º 249/2023, Série II de 2023-12-28](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/965-2023-835810284), com efeitos a partir de 2023-11-06."
+  },
+  "1169185275": {
+   "fragment_id": "1169185175",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "Publique-se no Diário da República, no Boletim Municipal, por edital e no sítio oficial do Município na internet.\n\n16 de outubro de 2023. - O Presidente da Câmara Municipal, José António Gonçalves Garcês.\n\n316974234"
+  }
+ },
+ "unavailable_dates": [
+  "2023-11-06"
+ ]
+}

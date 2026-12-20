@@ -93,7 +93,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/51/2007/p/cons/20170623/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-34523675
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-34523675
-  retrieved_at: '2026-10-22T11:48:45Z'
+  retrieved_at: '2026-12-20T10:30:18Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -104,7 +104,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:48:45Z'
+  generated_at: '2026-12-20T10:30:18Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-51-2007.versoes.json.
 reuse:
   status: permitted
@@ -161,7 +161,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:48:45Z'
+  checked_at: '2026-12-20T10:30:18Z'
   warnings: []
   errors: []
 ---
@@ -195,6 +195,14 @@ Foi ouvido o Banco de Portugal.
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Revogado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 74-A/2017 - Diário da República n.º 120/2017, 1º Suplemento, Série I de 2017-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-a-2017-107561581), em vigor a partir de 2018-01-01
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 226/2012 - Diário da República n.º 202/2012, Série I de 2012-10-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2012-192421), em vigor a partir de 2013-01-16, produz efeitos a partir de 2013-01-16
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 192/2009 - Diário da República n.º 158/2009, Série I de 2009-08-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-2009-493693), em vigor a partir de 2009-10-16
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 88/2008 - Diário da República n.º 103/2008, Série I de 2008-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2008-448970), em vigor a partir de 2008-06-28
 
 ###### Artigo 1.º — Objecto
 

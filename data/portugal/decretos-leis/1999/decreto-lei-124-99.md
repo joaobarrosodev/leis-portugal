@@ -81,7 +81,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/124/1999/p/cons/20250428/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-34528275
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-34528275
-  retrieved_at: '2026-10-22T11:49:27Z'
+  retrieved_at: '2026-12-20T10:31:08Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -92,7 +92,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:49:27Z'
+  generated_at: '2026-12-20T10:31:08Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-124-99.versoes.json.
 reuse:
   status: permitted
@@ -177,7 +177,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:49:27Z'
+  checked_at: '2026-12-20T10:31:08Z'
   warnings: []
   errors: []
 ---
@@ -221,6 +221,12 @@ Assim:
 No uso da autorização legislativa concedida pelo artigo 9.º da Lei n.º 127-B/97, de 20 de Dezembro, e nos termos das alíneas a) e b) do n.º 1 do artigo 198.º da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:
 
 > Nota: [Artigo 3.º, Lei n.º 55/2025 - Diário da República n.º 81/2025, Série I de 2025-04-28](https://diariodarepublica.pt/dr/detalhe/lei/55-2025-916177977) Mantêm-se em vigor, até à sua integral conclusão, os procedimentos concursais abertos ao abrigo do presente diploma.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 55/2025 - Diário da República n.º 81/2025, Série I de 2025-04-28](https://diariodarepublica.pt/dr/detalhe/lei/55-2025-916177977), em vigor a partir de 2025-05-28
+
+> Alterado pelo/a [Decreto-Lei n.º 373/99 - Diário da República n.º 219/1999, Série I-A de 1999-09-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/373-1999-569881), em vigor a partir de 1999-09-23
+
+> Alterado pelo/a [Lei n.º 157/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/157-1999-570560), em vigor a partir de 1999-09-19
 
 ### Capítulo I — Das disposições introdutórias
 

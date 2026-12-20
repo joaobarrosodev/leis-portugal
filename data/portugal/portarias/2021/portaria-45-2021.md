@@ -42,11 +42,11 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2025-05-23'
+  consolidation_date: '2026-07-30'
 version_history:
   file: portaria-45-2021.versoes.json
-  count: 8
-  source_lastmod: '2024-06-25'
+  count: 9
+  source_lastmod: '2026-11-25'
   versions:
   - date: '2021-02-24'
     amending: null
@@ -105,6 +105,12 @@ version_history:
     amending_title: Portaria n.º 229/2025/1
     changes:
     - Altera Anexo I
+  - date: '2026-07-30'
+    amending: pt:dre:1152781826:por
+    amending_title: Portaria n.º 315/2026/1
+    changes:
+    - Altera Anexo I
+    - Altera Anexo II
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/port/45/2021/p/cons/20250522/pt/html
@@ -119,19 +125,19 @@ source:
   metadata_url: https://data.dre.pt/eli/port/45/2021/p/cons/20250522/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2021-158238428
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2021-158238428
-  retrieved_at: '2026-10-22T12:40:00Z'
+  retrieved_at: '2026-12-20T10:03:59Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
-  source_modified_at: '2024-06-25T00:00:00Z'
+  source_modified_at: '2026-11-25T00:00:00Z'
 integrity:
-  source_sha256: bff53a362f05f38c7f8fe0e4b3f075f7c437b8f21c74a8ba9dabb3ddd5aee23d
+  source_sha256: df5e3bd889ea51cb3e8dd1d37f006281ddaf6ab40fdaffb161267fa90eeb33ee
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:40:00Z'
-  notes: 8 versão(ões); histórico completo em portaria-45-2021.versoes.json.
+  generated_at: '2026-12-20T10:03:59Z'
+  notes: 9 versão(ões); histórico completo em portaria-45-2021.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -195,6 +201,11 @@ relationships:
   label: Altera Anexo I
   source: https://diariodarepublica.pt/dr/detalhe/portaria/229-2025-918999082
   date: '2025-05-22'
+- type: amended_by
+  target: pt:dre:1152781826:por
+  label: Altera Anexo I; Altera Anexo II
+  source: https://diariodarepublica.pt/dr/detalhe/portaria/315-2026-1152781826
+  date: '2026-07-29'
 - type: cites
   target: pt:dre:106471884:por
   label: null
@@ -240,18 +251,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:40:00Z'
+  checked_at: '2026-12-20T10:03:59Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 45/2021
-
-Portaria n.º 45/2021
-
-de 24 de fevereiro
-
-Sumário: Estabelece o regime de definição de preços e de responsabilidade na repartição e assunção dos encargos pelas diferentes entidades envolvidas.
 
 A Rede Nacional de Cuidados Continuados Integrados (RNCCI), criada pelo Decreto-Lei n.º 101/2006, de 6 de junho, tem vindo a constituir uma resposta essencial, no atual contexto epidemiológico e pandémico provocado pelo novo coronavírus e pela doença COVID-19.
 
@@ -445,20 +450,22 @@ O Ministro de Estado e das Finanças, João Rodrigo Reis Carvalho Leão, em 22 d
 
 ## Anexo I — (a que se referem o n.º 1 do artigo 4.º, o n.º 1 do artigo 8.º, o n.º 1 do artigo 9.º, os n.ºs 1 e 2 do artigo 10.º e o n.º 1 do artigo 12.º)
 
-Tabela de preços aplicáveis às unidades de internamento e de ambulatório da RNCCI e às UCP-RNCCI
+Tabela de preços aplicáveis às unidades de internamento e de ambulatório da RNCCI UCP-RNCCI
 
 Unidades
 
 Aplicável nas situações de adesão e não adesão ao Regime PP-SNS para UCCI e UCP-RNCCI (Portaria n.º 322-C/2024/1, de 10 de dezembro)
 
-| Tipologia | Encargos com cuidados de saúde (utente/dia) | Encargos com cuidados de apoio social (utente/dia) | Encargos com utilização de fraldas (utente/dia) | Total(utente/dia) |
+| Tipologia | Encargos com cuidados de saúde (utente/dia) | Encargos com cuidados de apoio social (utente/dia) | Encargos com utilização de fraldas (utente/dia) | Total<br>(utente/dia) |
 | --- | --- | --- | --- | --- |
 | I - Unidades de internamento: |  |  |  |  |
-| I.1 - Unidade de convalescença | 120,87 € | - | - | 120,87 € |
-| I.2 - Unidade de média duração e reabilitação | 81,26 € | 23,95 € | - | 105,21 € |
-| I.3 - Unidade de longa duração e manutenção | 40,30 € | 45,81 € | 1,51 € | 87,62 € |
-| II - Unidade de dia e de promoção da autonomia | 19,11 € | 16,18 € | - | 35,29 € |
-| III - Unidade de cuidados paliativos | 120,87 € | - | - | 120,87 € |
+| I.1 - Unidade de convalescença | 126,62 € | - | - | 126,62 € |
+| I.2 - Unidade de média duração e reabilitação | 85,12 € | 25,09 € | - | 110,21 € |
+| I.3 - Unidade de longa duração e manutenção | 42,21 € | 47,99 € | 1,59 € | 91,79 € |
+| II - Unidade de dia e de promoção da autonomia | 20,02 € | 16,95 € | - | 36,97 € |
+| III - Unidade de cuidados paliativos | 126,62 € | - | - | 126,62 € |
+
+> Alterado pelo/a Anexo I do/a [Portaria n.º 315/2026/1 - Diário da República n.º 145/2026, Série I de 2026-07-29](https://diariodarepublica.pt/dr/detalhe/portaria/315-2026-1152781826), em vigor a partir de 2026-07-30, com efeitos a partir de 2026-01-01.
 
 > Alterado pelo/a Anexo I do/a [Portaria n.º 229/2025/1 - Diário da República n.º 98/2025, Série I de 2025-05-22](https://diariodarepublica.pt/dr/detalhe/portaria/229-2025-918999082), em vigor a partir de 2025-05-23, produz efeitos a partir de 2025-01-01
 
@@ -474,7 +481,7 @@ Aplicável nas situações de adesão e não adesão ao Regime PP-SNS para UCCI 
 
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 140/2021 - Diário da República n.º 131/2021, Série I de 2021-07-08](https://diariodarepublica.pt/dr/detalhe/portaria/140-2021-166658186), em vigor a partir de 2021-07-09, produz efeitos a partir de 2021-07-01
 
-## Anexo II — (a que se referem o n.º 3 do artigo 4.º e o artigo 13.º)
+## Anexo II — (a que se referem o n.º 3 do artigo 4.º, o n.º 1 do artigo 8.º, o n.º 1 do artigo 9.º e o artigo 13.º)
 
 Tabela de preços aplicáveis às unidades e equipas de cuidados continuados integrados de saúde mental da RNCCI
 
@@ -484,24 +491,26 @@ Unidades
 | --- | --- | --- | --- | --- |
 | I - Adultos: |  |  |  |  |
 | I.1 - Unidades residenciais: |  |  |  |  |
-| a) Residência de treino de autonomia | 31,77 € | 1,15 € | 22,65 € | 55,57 € |
-| b) Residência autónoma de saúde mental | 9,37 € | – | 10,33 € | 19,70 € |
-| c) Residência de apoio moderado | 21,49 € | – | 23,62 € | 45,11 € |
-| d) Residência de apoio máximo | 32,42 € | 5,78 € | 22,27 € | 60,47 € |
-| I.2 - Unidade socio-ocupacional | 15,61 € | – | 15,61 € | 31,22 € |
+| a) Residência de treino de autonomia | 33,28 € | 1,21 € | 23,73 € | 58,22 € |
+| b) Residência autónoma de saúde mental | 9,82 € | – | 10,82 € | 20,64 € |
+| c) Residência de apoio moderado | 22,51 € | – | 24,74 € | 47,25 € |
+| d) Residência de apoio máximo | 33,96 € | 6,06 € | 23,33 € | 63,35 € |
+| I.2 - Unidade socio-ocupacional | 16,36 € | – | 16,36 € | 32,72 € |
 | II - Infância e adolescência: |  |  |  |  |
 | II.1 - Unidades residenciais: |  |  |  |  |
-| a) Residência de treino de autonomia tipo A | 73,84 € | 1,11 € | 35,10 € | 110,05 € |
-| b) Residência de treino de autonomia tipo B | 77,68 € | 1,11 € | 38,95 € | 117,74 € |
-| c) Residência de apoio máximo | 76,73 € | 5,53 € | 45,77 € | 128,03 € |
-| II.2 - Unidade Socio-ocupacional | 22,54 € | – | 22,54 € | 45,08 € |
+| a) Residência de treino de autonomia tipo A | 77,35 € | 1,17 € | 36,77 € | 115,29 € |
+| b) Residência de treino de autonomia tipo B | 81,38 € | 1,17 € | 40,80 € | 123,35 € |
+| c) Residência de apoio máximo | 80,38 € | 5,79 € | 47,95 € | 134,12 € |
+| II.2 - Unidade Socio-ocupacional | 23,61 € | – | 23,61 € | 47,22 € |
 
 Equipas de apoio domiciliário
 
-| Tipologia | Encargos com cuidados de saúde (utente/visita) | Encargos com cuidados de apoio social (utente/visita) | Encargos globais (utente/visita) |  |
-| --- | --- | --- | --- | --- |
-| I - Adultos | 27,35 € | 13,09 € | 40,44 € |  |
-| II - Infância e adolescência | 25,58 € | 11,90 € | 37,48 € |  |
+| Tipologia | Encargos com cuidados de saúde (utente/visita) | Encargos com cuidados de apoio social (utente/visita) | Encargos globais (utente/visita) |
+| --- | --- | --- | --- |
+| I - Adultos | 28,65 € | 13,72 € | 42,37 € |
+| II - Infância e adolescência | 26,80 € | 12,47 € | 39,27 € |
+
+> Alterado pelo/a Anexo I do/a [Portaria n.º 315/2026/1 - Diário da República n.º 145/2026, Série I de 2026-07-29](https://diariodarepublica.pt/dr/detalhe/portaria/315-2026-1152781826), em vigor a partir de 2026-07-30, com efeitos a partir de 2026-01-01.
 
 > Alterado pelo/a Anexo II do/a [Portaria n.º 162/2025/1 - Diário da República n.º 70/2025, Série I de 2025-04-09](https://diariodarepublica.pt/dr/detalhe/portaria/162-2025-914375907), em vigor a partir de 2025-04-10, produz efeitos a partir de 2025-01-01
 

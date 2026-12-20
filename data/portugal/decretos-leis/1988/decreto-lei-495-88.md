@@ -103,7 +103,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/495/1988/p/cons/20011227/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1988-34489975
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1988-34489975
-  retrieved_at: '2026-10-22T11:45:18Z'
+  retrieved_at: '2026-12-20T10:26:50Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -114,7 +114,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:45:18Z'
+  generated_at: '2026-12-20T10:26:50Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-495-88.versoes.json.
 reuse:
   status: permitted
@@ -162,7 +162,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:45:18Z'
+  checked_at: '2026-12-20T10:26:50Z'
   warnings: []
   errors: []
 ---
@@ -194,6 +194,14 @@ Relativamente à forma de constituição das SGPS, refira-se que não há depend
 Assim:
 
 No uso da autorização legislativa concedida pela Lei n.º 98/88, de 17 de Agosto, e nos termos das alíneas a) e b) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
+
+> Alterado pelo/a Artigo 86.º do/a [Lei n.º 109-B/2001 - Diário da República n.º 298/2001, Suplemento n.º 2, Série I-A de 2001-12-27](https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157), em vigor a partir de 2002-01-01
+
+> Alterado pelo/a [Decreto-Lei n.º 378/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/378-1998-217320), em vigor a partir de 1998-12-02
+
+> Alterado pelo/a [Decreto-Lei n.º 318/94 - Diário da República n.º 296/1994, Série I-A de 1994-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/318-1994-575291), em vigor a partir de 1994-12-29
+
+> Alterado pelo/a [Declaração - Diário da República n.º 49/1989, Suplemento n.º 1, Série I de 1989-02-28](https://diariodarepublica.pt/dr/detalhe/declaracao/1989-244913), em vigor a partir de 1989-02-28
 
 ###### Artigo 1.º — Sociedades gestoras de participações sociais
 

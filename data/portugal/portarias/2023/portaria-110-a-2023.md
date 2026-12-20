@@ -42,11 +42,11 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2024-04-03'
+  consolidation_date: '2026-12-13'
 version_history:
   file: portaria-110-a-2023.versoes.json
-  count: 2
-  source_lastmod: '2024-06-25'
+  count: 3
+  source_lastmod: '2026-12-04'
   versions:
   - date: '2023-04-24'
     amending: null
@@ -61,6 +61,11 @@ version_history:
     - Altera Anexo I
     - Altera Anexo II
     - Altera Anexo III
+  - date: '2026-12-13'
+    amending: pt:dre:1202480792:por
+    amending_title: Decreto-Lei n.º 219-A/2026
+    changes:
+    - Revoga Diploma
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/port/110-a/2023/p/cons/20240402/pt/html
@@ -75,19 +80,19 @@ source:
   metadata_url: https://data.dre.pt/eli/port/110-a/2023/p/cons/20240402/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2023-858593753
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2023-858593753
-  retrieved_at: '2026-10-22T13:04:30Z'
+  retrieved_at: '2026-12-20T10:07:12Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
-  source_modified_at: '2024-06-25T00:00:00Z'
+  source_modified_at: '2026-12-04T00:00:00Z'
 integrity:
-  source_sha256: ff9c5e5e8f6a993eb43557ed96a87ed4af0f7d669907ec7f995059896d3c4b21
+  source_sha256: 9623c9ce959851e269b06e2f8b8dc8074e21f7798582c3e634207e9ac383d359
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:04:30Z'
-  notes: 2 versão(ões); histórico completo em portaria-110-a-2023.versoes.json.
+  generated_at: '2026-12-20T10:07:12Z'
+  notes: 3 versão(ões); histórico completo em portaria-110-a-2023.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -112,6 +117,11 @@ relationships:
   label: Altera Artigo 1.º; Altera Artigo 2.º; Altera Anexo I; Altera Anexo II; Altera Anexo III
   source: https://diariodarepublica.pt/dr/detalhe/portaria/135-2024-858576219
   date: '2024-04-02'
+- type: amended_by
+  target: pt:dre:1202480792:por
+  label: Revoga Diploma
+  source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792
+  date: '2026-12-03'
 - type: cites
   target: celex:32015L1513
   label: null
@@ -141,18 +151,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:04:30Z'
+  checked_at: '2026-12-20T10:07:12Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 110-A/2023
-
-Portaria n.º 110-A/2023
-
-de 24 de abril
-
-Sumário: Regulamenta o Decreto-Lei n.º 84/2022, de 9 de dezembro, complementando a transposição da Diretiva (UE) 2018/2001 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2018.
 
 O Decreto-Lei n.º 84/2022, de 9 de dezembro, alterado pelo Decreto-Lei n.º 23/2023, de 5 de abril, estabelece metas nacionais de utilização de energia renovável no consumo final bruto de energia e para a quota de energia proveniente de fontes renováveis consumida nos transportes, transpondo parcialmente a Diretiva (UE) 2018/2001 do Parlamento Europeu e do Conselho, de 11 de dezembro, relativa à promoção da utilização de energia proveniente de fontes renováveis.
 
@@ -168,6 +172,8 @@ Não obstante, são apresentadas na presente portaria estimativas provisórias d
 
 Assim, no uso das competências delegadas pelo Ministro do Ambiente e da Ação Climática, através da alínea e) do n.º 1 do Despacho n.º 2291/2023, publicado no Diário da República, 2.ª série, n.º 34, de 16 de fevereiro de 2023, e nos termos das alíneas a) do n.º 3 e b) do n.º 5 do artigo 4.º e dos n.os 1 e 2 do artigo 17.º do Decreto-Lei n.º 84/2022, de 9 de dezembro, na sua redação atual, manda o Governo, pela Secretária de Estado da Energia e Clima, o seguinte:
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-13.
+
 ###### Artigo 1.º — Objeto
 
 A presente portaria regulamenta:
@@ -181,6 +187,8 @@ c) As regras para o cálculo do impacto dos combustíveis biomássicos e dos com
 d) A fórmula para o cálculo da energia obtida a partir de bombas de calor, nos termos constantes do anexo iv, que dela faz parte integrante;
 
 e) Estimativas provisórias de emissões de GEE decorrentes da alteração indireta do uso do solo para biocombustíveis, biolíquidos e combustíveis biomássicos, atendendo ao tipo de matéria-prima utilizada na sua produção, nos termos constantes do anexo v, que dela faz parte integrante.
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-13.
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 135/2024/1 - Diário da República n.º 65/2024, Série I de 2024-04-02](https://diariodarepublica.pt/dr/detalhe/portaria/135-2024-858576219), em vigor a partir de 2024-04-03
 
@@ -202,17 +210,23 @@ f) «Terrenos agrícolas», os terrenos de cultura tal como definidos pelo Paine
 
 g) ‘Valor típico’, uma estimativa das emissões e da redução das emissões de GEE num determinado modo de produção de biocombustível, biolíquido ou combustível biomássico, que é representativo do consumo da União.
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-13.
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 135/2024/1 - Diário da República n.º 65/2024, Série I de 2024-04-02](https://diariodarepublica.pt/dr/detalhe/portaria/135-2024-858576219), em vigor a partir de 2024-04-03
 
 ###### Artigo 3.º — Entrada em vigor e produção de efeitos
 
 A presente portaria entra em vigor no dia seguinte ao da sua publicação.
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-13.
+
 A Secretária de Estado da Energia e Clima, Ana Cláudia Fontoura Gouveia, em 20 de abril de 2023.
 
 (ver documento original)
 
 116400875
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-13.
 
 ## Anexo I — Fórmula de normalização para a contabilização da eletricidade gerada a partir da energia hídrica e eólica
 
@@ -228,11 +242,15 @@ A Secretária de Estado da Energia e Clima, Ana Cláudia Fontoura Gouveia, em 20
 
 ![A imagem não se encontra disponível.](https://dre.pt/application/file/858523442)
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-13.
+
 > Alterado pelo/a Anexo do/a [Portaria n.º 135/2024/1 - Diário da República n.º 65/2024, Série I de 2024-04-02](https://diariodarepublica.pt/dr/detalhe/portaria/135-2024-858576219), em vigor a partir de 2024-04-03
 
 ## Anexo II — Regras para o cálculo do impacto dos biocombustíveis, dos biolíquidos e dos combustíveis fósseis de referência na formação de GEE
 
 (ver documento original)
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-13.
 
 > Alterado pelo/a Anexo do/a [Portaria n.º 135/2024/1 - Diário da República n.º 65/2024, Série I de 2024-04-02](https://diariodarepublica.pt/dr/detalhe/portaria/135-2024-858576219), em vigor a partir de 2024-04-03
 
@@ -240,12 +258,18 @@ A Secretária de Estado da Energia e Clima, Ana Cláudia Fontoura Gouveia, em 20
 
 (ver documento original)
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-13.
+
 > Alterado pelo/a Anexo do/a [Portaria n.º 135/2024/1 - Diário da República n.º 65/2024, Série I de 2024-04-02](https://diariodarepublica.pt/dr/detalhe/portaria/135-2024-858576219), em vigor a partir de 2024-04-03
 
 ## Anexo IV — Cálculo da energia obtida a partir de bombas de calor
 
 (ver documento original)
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-13.
+
 ## Anexo V
 
 (ver documento original)
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 219-A/2026 - Diário da República n.º 234/2026, Suplemento, Série I de 2026-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792), em vigor a partir de 2026-12-13.

@@ -40,10 +40,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: decreto-lei-143-2026.versoes.json
+  count: 1
+  source_lastmod: '2026-07-27'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/143/2026/07/16/p/dre/pt/html
@@ -56,20 +66,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2026-1148213726
   metadata_url: https://data.dre.pt/eli/dec-lei/143/2026/07/16/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2026-1148213726
-  consolidated_url: null
-  retrieved_at: '2026-10-22T18:46:47Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2026-1148538175
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2026-1148538175
+  retrieved_at: '2026-12-20T09:51:44Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-07-27T00:00:00Z'
 integrity:
-  source_sha256: c42d1376ea3842c8a410969981f4e3f088751d6d077c92d9a815c9fb62dd71f5
+  source_sha256: b077d9f276eb8021ebca00e8d9cb7f4473e2f8676a087d323a859ee1b684fcc7
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-22T18:46:47Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:51:44Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-143-2026.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -163,21 +174,19 @@ relationships:
   date: '2012-02-14'
 article_structure:
   article_count: 28
-  section_count: 3
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 4
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T18:46:47Z'
+  checked_at: '2026-12-20T09:51:44Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 143/2026
-
-de 16 de julho
 
 O XXV Governo Constitucional assumiu como um dos seus desígnios, no âmbito de uma política que dê prioridade às pessoas, o fortalecimento do Serviço Nacional de Saúde (SNS), apostando em modelos de governação da saúde baseados na melhoria contínua da qualidade do serviço prestado. Efetivamente, o Governo considera urgente dotar o SNS de capacidade para responder melhor e mais depressa às necessidades dos cidadãos.
 
@@ -191,29 +200,31 @@ No plano da articulação institucional, a presente reforma consagra um modelo r
 
 A revisão da orgânica do INEM, I. P., concretiza, ainda, a orientação constante do Pilar da Resiliência do PTRR - Portugal Transformação, Recuperação e Resiliência, que prevê expressamente a reforma da emergência médica.
 
-Da nova orgânica do INEM, I. P., é possível destacar a alteração da natureza jurídica para instituto público de regime especial previsto na Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, uma melhor e mais detalhada definição e caracterização das suas atribuições e da sua atividade nas diversas vertentes e áreas de atuação.
+Da nova orgânica do INEM, I. P., é possível destacar a alteração da natureza jurídica para instituto público de regime especial previsto na Lei-Quadro dos Institutos Públicos, aprovada pela Lei n.º 3/2004, de 15 de janeiro, uma melhor e mais detalhada definição e caracterização das suas atribuições e da sua atividade nas diversas vertentes e áreas de atuação.
 
 A orgânica do INEM, I. P., consubstancia, assim, uma opção estrutural de reforço da capacidade institucional do Estado na área da emergência médica, visando assegurar uma governação mais eficiente, uma maior clareza na distribuição de competências e uma melhor articulação entre as funções de prestação de cuidados, regulação e planeamento. Com esta alteração criam-se as condições necessárias para uma atuação mais integrada, resiliente e orientada para o interesse público, garantindo que o INEM, I. P., dispõe dos meios organizativos adequados para responder, de forma sustentada, às atuais e futuras exigências do SIEM.
 
 Assim:
 
-Ao abrigo do disposto nos n.os3 e 6 do artigo 3.º e no artigo 6.º do [Decreto-Lei n.º 200/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2006-545779), de 25 de outubro, no n.º 1 do artigo 16.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, e nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+Ao abrigo do disposto nos n.<sup>os </sup>3 e 6 do artigo 3.º e no artigo 6.º do Decreto-Lei n.º 200/2006, de 25 de outubro, no n.º 1 do artigo 16.º da Lei n.º 3/2004, de 15 de janeiro, e nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
-### CAPÍTULO I — DISPOSIÇÃO GERAL
+> Nota: [Diploma, Declaração de Retificação n.º 29/2026/1 - Diário da República n.º 143/2026, Série I de 2026-07-27](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/29-2026-1152409212) No sumário, onde se lê: «Aprova a orgânica do INEM - Autoridade Nacional de Emergência Médica, I. P.» deve ler-se: «Aprova a orgânica do INEM - Instituto Nacional de Emergência Médica, I. P.»
+
+### Capítulo I — DISPOSIÇÃO GERAL
 
 ###### Artigo 1.º — Objeto
 
 O presente decreto-lei procede:
 
-a) À reestruturação do Instituto Nacional de Emergência Médica, I. P., aprovado pelo [Decreto-Lei n.º 34/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2012-543036), de 14 de fevereiro, alterado pela [Lei n.º 82-B/2014](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), de 31 de dezembro, e pelos Decretos-Leis n.os[19/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-2023-210531716), de 22 de março, e [13-A/2025](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-a-2025-910323298), de 10 de março, e aprova a respetiva orgânica em anexo ao presente decreto-lei e do qual faz parte integrante.
+a) À reestruturação do Instituto Nacional de Emergência Médica, I. P., aprovado pelo Decreto-Lei n.º 34/2012, de 14 de fevereiro, alterado pela Lei n.º 82-B/2014, de 31 de dezembro, e pelos Decretos-Leis n.<sup>os </sup>19/2023, de 22 de março, e 13-A/2025, de 10 de março, e aprova a respetiva orgânica em anexo ao presente decreto-lei e do qual faz parte integrante.
 
-b) À nona alteração ao [Decreto-Lei n.º 124/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2011-145186), de 29 de dezembro, que aprova a Lei Orgânica do Ministério da Saúde.
+b) À nona alteração ao Decreto-Lei n.º 124/2011, de 29 de dezembro, que aprova a Lei Orgânica do Ministério da Saúde.
 
-### CAPÍTULO II — ALTERAÇÕES LEGISLATIVAS
+### Capítulo II — ALTERAÇÕES LEGISLATIVAS
 
-###### Artigo 2.º — Alteração ao [Decreto-Lei n.º 124/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2011-145186), de 29 de dezembro
+###### Artigo 2.º — Alteração ao Decreto-Lei n.º 124/2011, de 29 de dezembro
 
-O artigo 16.º do [Decreto-Lei n.º 124/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2011-145186), de 29 de dezembro, passa a ter a seguinte redação:
+O artigo 16.º do Decreto-Lei n.º 124/2011, de 29 de dezembro, passa a ter a seguinte redação:
 
 «Artigo 16.º
 
@@ -235,19 +246,21 @@ e) Colaborar, no âmbito do Ministério da Saúde, nas atividades conducentes à
 
 f) Colaborar no planeamento civil de emergência de âmbito nacional e na elaboração e operacionalização de planos específicos de emergência e/ou catástrofe;
 
-g) Assegurar a representação internacional, no domínio das suas competências e atribuições específicas e promover a cooperação com as comunidades lusófonas, sem prejuízo das competências próprias do Ministério dos Negócios Estrangeiros, sob coordenação da Direção-Geral de Saúde, enquanto entidade responsável pela coordenação da atividade do Ministério da Saúde no domínio das relações internacionais.
+g) Assegurar a representação internacional, no domínio das suas competências e atribuições específicas e promover a cooperação com as comunidades lusófonas, sem prejuízo das competências próprias do Ministério dos Negócios Estrangeiros, sob coordenação da Secretaria-Geral do Ministério da Saúde, enquanto entidade responsável pela coordenação da atividade do Ministério da Saúde no domínio das relações internacionais.
 
 3 - O INEM, I. P., é dirigido por um conselho diretivo, constituído por um presidente, um vice-presidente e dois vogais.»
 
-### CAPÍTULO III — DISPOSIÇÕES FINAIS
+> Retificado pelo/a [Declaração de Retificação n.º 29/2026/1 - Diário da República n.º 143/2026, Série I de 2026-07-27](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/29-2026-1152409212), com efeitos a partir de 2026-08-01.
+
+### Capítulo III — DISPOSIÇÕES FINAIS
 
 ###### Artigo 3.º — Norma transitória
 
-1 - Após a entrada em vigor do presente decreto-lei, o Governo promove, no prazo de 180 dias, a revisão do [Decreto-Lei n.º 38/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-1992-187932), de 28 de março, alterado pelo [Decreto-Lei n.º 24/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2023-211499215), de 6 de abril.
+1 - Após a entrada em vigor do presente decreto-lei, o Governo promove, no prazo de 180 dias, a revisão do Decreto-Lei n.º 38/92, de 28 de março, alterado pelo Decreto-Lei n.º 24/2023, de 6 de abril.
 
-2 - Até à alteração prevista no número anterior, cabe ao INEM, I. P., o exercício das competências previstas no [Decreto-Lei n.º 38/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-1992-187932), de 28 de março, alterado pelo [Decreto-Lei n.º 24/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2023-211499215), de 6 de abril.
+2 - Até à alteração prevista no número anterior, cabe ao INEM, I. P., o exercício das competências previstas no Decreto-Lei n.º 38/92, de 28 de março, alterado pelo Decreto-Lei n.º 24/2023, de 6 de abril.
 
-3 - As disposições constantes das alíneas m) e n) do n.º 3 do artigo 3.º do [Decreto-Lei n.º 34/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2012-543036), de 14 de fevereiro, mantêm-se em vigor até à revisão do [Decreto-Lei n.º 38/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-1992-187932), de 28 de março, alterado pelo [Decreto-Lei n.º 24/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2023-211499215), de 6 de abril, a que se refere o n.º 1.
+3 - As disposições constantes das alíneas m) e n) do n.º 3 do artigo 3.º do Decreto-Lei n.º 34/2012, de 14 de fevereiro, mantêm-se em vigor até à revisão do Decreto-Lei n.º 38/92, de 28 de março, alterado pelo Decreto-Lei n.º 24/2023, de 6 de abril, a que se refere o n.º 1.
 
 ###### Artigo 4.º — Avaliação da reestruturação do INEM - Instituto Nacional de Emergência Médica, I. P.
 
@@ -257,7 +270,7 @@ g) Assegurar a representação internacional, no domínio das suas competências
 
 ###### Artigo 5.º — Norma revogatória
 
-É revogado o [Decreto-Lei n.º 34/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2012-543036), de 14 de fevereiro, sem prejuízo do disposto no n.º 3 do artigo 3.º
+É revogado o Decreto-Lei n.º 34/2012, de 14 de fevereiro, sem prejuízo do disposto no n.º 3 do artigo 3.º
 
 ###### Artigo 6.º — Entrada em vigor
 
@@ -275,7 +288,7 @@ Referendado em 9 de julho de 2026.
 
 O Primeiro-Ministro, Luís Montenegro.
 
-## ANEXO — [a que se refere a alínea a) do n.º 1 do artigo 1.º]
+## Anexo — [a que se refere a alínea a) do n.º 1 do artigo 1.º]
 
 ###### Artigo 1.º — Natureza
 
@@ -333,7 +346,7 @@ d) Contribuir, em articulação com a DGS, para a definição e atualização da
 
 e) Colaborar com a DGS na elaboração de normas de orientação clínica relativas à atividade de emergência médica;
 
-f) Assegurar a representação internacional, no domínio das suas competências e atribuições específicas e promover a cooperação com as comunidades lusófonas, sem prejuízo das competências próprias do Ministério dos Negócios Estrangeiros, sob coordenação da DGS, enquanto entidade responsável pela coordenação da atividade do Ministério da Saúde no domínio das relações internacionais.
+f) Assegurar a representação internacional, no domínio das suas competências e atribuições específicas e promover a cooperação com as comunidades lusófonas, sem prejuízo das competências próprias do Ministério dos Negócios Estrangeiros, sob coordenação da Secretaria-Geral do Ministério da Saúde, enquanto entidade responsável pela coordenação da atividade do Ministério da Saúde no domínio das relações internacionais.
 
 5 - A prossecução das atribuições do INEM, I. P., respeita o princípio da separação funcional entre prestação de cuidados, regulação técnica, formação e avaliação, a concretizar nos respetivos estatutos e regulamentos internos.
 
@@ -344,6 +357,8 @@ f) Assegurar a representação internacional, no domínio das suas competências
 8 - O INEM, I. P., pode, ainda, no âmbito das suas atribuições, estabelecer e desenvolver formas de cooperação e articulação com entidades públicas, do setor social, privadas, com ou sem fins lucrativos, designadamente, através da celebração de protocolos, acordos ou outros instrumentos jurídicos adequados, respeitando os procedimentos legais aplicáveis para o efeito.
 
 9 - No âmbito do número anterior, a operacionalização dos meios de emergência pré-hospitalar, integrados na rede nacional de emergência médica, é assegurada em articulação com as Unidades Locais de Saúde (ULS), nas respetivas áreas geográficas de influência, nos termos a definir por instrumentos de cooperação, os quais devem garantir a coordenação operacional, a afetação eficiente de recursos e a qualidade da resposta assistencial.
+
+> Retificado pelo/a [Declaração de Retificação n.º 29/2026/1 - Diário da República n.º 143/2026, Série I de 2026-07-27](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/29-2026-1152409212), com efeitos a partir de 2026-08-01.
 
 ###### Artigo 4.º — Órgãos
 
@@ -359,13 +374,13 @@ c) O conselho consultivo.
 
 1 - O conselho diretivo é composto por um presidente, um vice-presidente e dois vogais, que correspondem ao diretor clínico e ao enfermeiro diretor.
 
-2 - Os membros do conselho diretivo são designados por resolução do Conselho de Ministros, mediante proposta do membro do Governo responsável pela área da saúde, e, no caso do vice-presidente, do membro do Governo responsável pela área das finanças, observando-se o disposto nos artigos 12.º e 13.º do Estatuto do Gestor Público, aprovado pelo [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de março.
+2 - Os membros do conselho diretivo são designados por resolução do Conselho de Ministros, mediante proposta do membro do Governo responsável pela área da saúde, e, no caso do vice-presidente, do membro do Governo responsável pela área das finanças, observando-se o disposto nos artigos 12.º e 13.º do Estatuto do Gestor Público, aprovado pelo Decreto-Lei n.º 71/2007, de 27 de março.
 
 3 - O mandato dos membros do conselho diretivo tem a duração de três anos, renovável duas vezes, por igual período, permanecendo no exercício de funções até à designação dos novos titulares, sem prejuízo de eventual renúncia.
 
 4 - Para efeitos remuneratórios, aos membros do conselho diretivo é aplicável o Estatuto do Gestor Público, tendo por referência as empresas públicas classificadas como grupo B.
 
-5 - Aos membros do conselho diretivo que sejam médicos é aplicável o disposto no n.º 3 do artigo 77.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, sem acréscimo de qualquer retribuição.
+5 - Aos membros do conselho diretivo que sejam médicos é aplicável o disposto no n.º 3 do artigo 77.º do Decreto-Lei n.º 52/2022, de 4 de agosto, sem acréscimo de qualquer retribuição.
 
 ###### Artigo 6.º — Competências do conselho diretivo
 
@@ -447,7 +462,7 @@ l) Aprovar ou validar normas e procedimentos internos de enfermagem.
 
 ###### Artigo 9.º — Fiscal único
 
-O fiscal único é designado e tem as competências previstas na Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro.
+O fiscal único é designado e tem as competências previstas na Lei-Quadro dos Institutos Públicos, aprovada pela Lei n.º 3/2004, de 15 de janeiro.
 
 ###### Artigo 10.º — Conselho consultivo
 
@@ -501,7 +516,7 @@ A organização interna do INEM, I. P., é a prevista nos respetivos estatutos e
 
 2 - São cargos de direção intermédia de 2.º grau do INEM, I. P., os coordenadores de gabinete.
 
-3 - A remuneração base dos cargos de direção intermédia, sem prejuízo do disposto nos n.os5 e 6, é determinada em percentagem da remuneração base do vogal do conselho diretivo, nas seguintes proporções:
+3 - A remuneração base dos cargos de direção intermédia, sem prejuízo do disposto nos n.<sup>os </sup>5 e 6, é determinada em percentagem da remuneração base do vogal do conselho diretivo, nas seguintes proporções:
 
 a) Diretor de serviço - 80 %;
 
@@ -511,7 +526,7 @@ b) Coordenador de gabinete - 65 %.
 
 5 - Os diretores dos serviços assistenciais são médicos.
 
-6 - Quando as unidades orgânicas devam, nos termos a prever nos estatutos do INEM, I. P., ser dirigidas por médicos, em derrogação do regime previsto nos n.os3 e 4, aplicam-se as regras estabelecidas no artigo 23.º do [Decreto-Lei n.º 177/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010), de 4 de agosto, quanto à comissão de serviço, ao regime remuneratório e à manutenção da atividade de prestação de cuidados de saúde.
+6 - Quando as unidades orgânicas devam, nos termos a prever nos estatutos do INEM, I. P., ser dirigidas por médicos, em derrogação do regime previsto nos n.<sup>os </sup>3 e 4, aplicam-se as regras estabelecidas no artigo 23.º do Decreto-Lei n.º 177/2009, de 4 de agosto, quanto à comissão de serviço, ao regime remuneratório e à manutenção da atividade de prestação de cuidados de saúde.
 
 ###### Artigo 13.º — Receitas
 
@@ -606,5 +621,3 @@ O património do INEM, I. P., é constituído pela universalidade dos bens, dire
 1 - Nos veículos utilizados na atividade de transporte de doentes devem ser implementados sistemas que permitam a sua geolocalização, interoperabilidade e controlo dos meios.
 
 2 - A obrigação referida no número anterior está sujeita aos poderes de regulação, regulamentação, supervisão, fiscalização e sancionatórios das entidades competentes.
-
-119949049

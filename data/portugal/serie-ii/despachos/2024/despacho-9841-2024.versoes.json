@@ -1,0 +1,43 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:885604981:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/despacho/2024-1196949375",
+ "dre_path": "/dr/detalhe/despacho/9841-2024-885604981",
+ "source_lastmod": "2026-11-25",
+ "versions": [
+  {
+   "date": "2026-12-20",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1196953775",
+    "1196949775"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1196953775": {
+   "fragment_id": "1196949475",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 886/2024/2 - Diário da República n.º 210/2024, Série II de 2024-10-29](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/886-2024-893763404), com efeitos a partir de 2024-08-26."
+   ],
+   "markdown": "Torna-se público que foram concedidas as seguintes licenças sem remuneração:\n\nHenrique Carlos Morais Pestana Henriques, conselheiro de embaixada - por despacho do Secretário-Geral, de 30 de julho de 2024, foi concedida licença sem remuneração por 4 meses e 1 dia, com efeitos a partir de 30 de agosto de 2024, nos termos do disposto nos artigos 280.º e 281.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela Lei n.º 35/2014, de 20 de junho, na sua redação atual.\n\nSérgio Amaral Alves de Carvalho, Técnico Superior - por despacho da Secretária-Geral Adjunta, de 5 de agosto de 2024, foi concedida licença sem remuneração superior a 1 ano, com efeitos a partir de 01 de dezembro de 2024, nos termos do disposto nos artigos 280.º e 281.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela Lei n.º 35/2014, de 20 de junho, na sua redação atual;\n\nElsa Rodrigues Alcântara Mateus, Técnica superior - por despacho da Secretária-Geral Adjunta, de 05 de agosto de 2024, foi concedida renovação da licença sem remuneração até um 1 ano, com efeitos a partir de 18 de agosto de 2024, nos termos do disposto nos artigos 280.º e 281.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela Lei n.º 35/2014, de 20 de junho, na sua redação atual;\n\n> Retificado pelo/a [Declaração de Retificação n.º 886/2024/2 - Diário da República n.º 210/2024, Série II de 2024-10-29](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/886-2024-893763404), com efeitos a partir de 2024-08-26."
+  },
+  "1196949775": {
+   "fragment_id": "1196949675",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "8 de agosto de 2024. - A Diretora-Adjunta do Departamento Geral de Administração, Maria da Luz Andrade.\n\n318010028"
+  }
+ },
+ "unavailable_dates": [
+  "2024-08-26"
+ ]
+}

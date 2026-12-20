@@ -3,7 +3,7 @@
  "id": "pt:dre:554633:por",
  "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2000-1005970517",
  "dre_path": "/dr/detalhe/portaria/1109-i-2000-554633",
- "source_lastmod": "2026-11-19",
+ "source_lastmod": "2026-11-25",
  "versions": [
   {
    "date": "2001-09-20",
@@ -42,6 +42,50 @@
     "1197660575",
     "1197660875"
    ]
+  },
+  {
+   "date": "2003-10-18",
+   "future": false,
+   "acts": [
+    {
+     "id": "pt:dre:481481:por",
+     "title": "Portaria n.º 1197/2003",
+     "published": "2003-10-13",
+     "dre_path": "/dr/detalhe/portaria/1197-2003-481481"
+    }
+   ],
+   "changes": [
+    "Altera Artigo 6.º",
+    "Altera Artigo 10.º",
+    "Altera Artigo 11.º",
+    "Altera Artigo 13.º",
+    "Altera Artigo 15.º",
+    "Revoga Artigo 16.º",
+    "Revoga Artigo 17.º"
+   ],
+   "fragments": [
+    "1006330775",
+    "1006330975",
+    "1006331175",
+    "1006331375",
+    "1006331575",
+    "1006331775",
+    "1006331975",
+    "1197655775",
+    "1197658775",
+    "1006332575",
+    "1006332775",
+    "1006332975",
+    "1197659475",
+    "1197659675",
+    "1006333575",
+    "1197658975",
+    "1006333975",
+    "1197659175",
+    "1197660575",
+    "1197660875"
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -150,16 +194,20 @@
    "type": 11,
    "heading": "Artigo 10.º — Decisão sobre as candidaturas",
    "in_force_from": "2003-10-18",
-   "changed_by": [],
-   "markdown": "###### Artigo 10.º — Decisão sobre as candidaturas\n\n1 - A decisão das candidaturas compete ao Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, sem prejuízo da faculdade de delegação e subdelegação dessas competências nos termos do Decreto-Lei n.º 54-A/2000, de 7 de Abril.\n\n2 - (Revogado.)\n\n3 - São recusadas as candidaturas que não reúnam todas as condições estabelecidas neste Regulamento bem como as que não sejam aprovadas, por insuficiência orçamental, em três períodos de decisão consecutivos.\n\n4 - As candidaturas são aprovadas em função da dotação orçamental.\n\n5 - As candidaturas serão hierarquizadas tendo em conta os seguintes critérios:\n\na) Candidaturas relativas a caminhos agrícolas apresentadas por organizações de agricultores ou por estas em conjunto com autarquias locais;\n\nb) Existência de outras infra-estruturas colectivas já realizadas ou em fase de execução;\n\nc) Articulação com outros projectos de investimento;\n\nd) Manchas de aptidão agrícola com acessos muito deficientes;\n\ne) Número de explorações agrícolas servidas;\n\nf) Custo do projecto/quilómetro;\n\ng) Zonas abrangidas por acções integradas de desenvolvimento de base territorial em que as actividades agrícolas ou florestais tenham carácter dominante e integrador;\n\nh) Localização em zonas desfavorecidas."
+   "changed_by": [
+    "Alterado pelo/a Artigo 3.º do/a [Portaria n.º 1197/2003 - Diário da República n.º 237/2003, Série I-B de 2003-10-13](https://diariodarepublica.pt/dr/detalhe/portaria/1197-2003-481481), em vigor a partir de 2003-10-18."
+   ],
+   "markdown": "###### Artigo 10.º — Decisão sobre as candidaturas\n\n1 - A decisão das candidaturas compete ao Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, sem prejuízo da faculdade de delegação e subdelegação dessas competências nos termos do Decreto-Lei n.º 54-A/2000, de 7 de Abril.\n\n2 - (Revogado.)\n\n3 - São recusadas as candidaturas que não reúnam todas as condições estabelecidas neste Regulamento bem como as que não sejam aprovadas, por insuficiência orçamental, em três períodos de decisão consecutivos.\n\n4 - As candidaturas são aprovadas em função da dotação orçamental.\n\n5 - As candidaturas serão hierarquizadas tendo em conta os seguintes critérios:\n\na) Candidaturas relativas a caminhos agrícolas apresentadas por organizações de agricultores ou por estas em conjunto com autarquias locais;\n\nb) Existência de outras infra-estruturas colectivas já realizadas ou em fase de execução;\n\nc) Articulação com outros projectos de investimento;\n\nd) Manchas de aptidão agrícola com acessos muito deficientes;\n\ne) Número de explorações agrícolas servidas;\n\nf) Custo do projecto/quilómetro;\n\ng) Zonas abrangidas por acções integradas de desenvolvimento de base territorial em que as actividades agrícolas ou florestais tenham carácter dominante e integrador;\n\nh) Localização em zonas desfavorecidas.\n\n> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 1197/2003 - Diário da República n.º 237/2003, Série I-B de 2003-10-13](https://diariodarepublica.pt/dr/detalhe/portaria/1197-2003-481481), em vigor a partir de 2003-10-18."
   },
   "1197659675": {
    "fragment_id": "1006333275",
    "type": 11,
    "heading": "Artigo 11.º — Contrato de atribuição das ajudas",
    "in_force_from": "2003-10-18",
-   "changed_by": [],
-   "markdown": "###### Artigo 11.º — Contrato de atribuição das ajudas\n\n1 - A atribuição das ajudas previstas neste Regulamento faz-se ao abrigo de contratos celebrados entre o Instituto de Financiamento e Apoio ao Desenvolvimento da Agricultura e Pescas (IFADAP) e o beneficiário no prazo máximo de 30 dias a contar da data da notificação ao interessado e àquele Instituto da aprovação da candidatura.\n\n2 -  (Revogado.)"
+   "changed_by": [
+    "Alterado pelo/a Artigo 3.º do/a [Portaria n.º 1197/2003 - Diário da República n.º 237/2003, Série I-B de 2003-10-13](https://diariodarepublica.pt/dr/detalhe/portaria/1197-2003-481481), em vigor a partir de 2003-10-18."
+   ],
+   "markdown": "###### Artigo 11.º — Contrato de atribuição das ajudas\n\n1 - A atribuição das ajudas previstas neste Regulamento faz-se ao abrigo de contratos celebrados entre o Instituto de Financiamento e Apoio ao Desenvolvimento da Agricultura e Pescas (IFADAP) e o beneficiário no prazo máximo de 30 dias a contar da data da notificação ao interessado e àquele Instituto da aprovação da candidatura.\n\n2 -  (Revogado.)\n\n> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 1197/2003 - Diário da República n.º 237/2003, Série I-B de 2003-10-13](https://diariodarepublica.pt/dr/detalhe/portaria/1197-2003-481481), em vigor a partir de 2003-10-18."
   },
   "1006333575": {
    "fragment_id": "1006333475",
@@ -174,8 +222,10 @@
    "type": 11,
    "heading": "Artigo 13.º — Execução dos investimentos",
    "in_force_from": "2003-10-18",
-   "changed_by": [],
-   "markdown": "###### Artigo 13.º — Execução dos investimentos\n\n1 - A elaboração dos estudos e dos projectos de investimento e a execução das obras são da responsabilidade dos proponentes.\n\n2 - O início das obras só se poderá concretizar após a data de apresentação da candidatura.\n\n3 - Os prazos de início e conclusão das obras são estabelecidos no contrato."
+   "changed_by": [
+    "Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1197/2003 - Diário da República n.º 237/2003, Série I-B de 2003-10-13](https://diariodarepublica.pt/dr/detalhe/portaria/1197-2003-481481), em vigor a partir de 2003-10-18."
+   ],
+   "markdown": "###### Artigo 13.º — Execução dos investimentos\n\n1 - A elaboração dos estudos e dos projectos de investimento e a execução das obras são da responsabilidade dos proponentes.\n\n2 - O início das obras só se poderá concretizar após a data de apresentação da candidatura.\n\n3 - Os prazos de início e conclusão das obras são estabelecidos no contrato.\n\n> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1197/2003 - Diário da República n.º 237/2003, Série I-B de 2003-10-13](https://diariodarepublica.pt/dr/detalhe/portaria/1197-2003-481481), em vigor a partir de 2003-10-18."
   },
   "1006333975": {
    "fragment_id": "1006333875",
@@ -190,24 +240,41 @@
    "type": 11,
    "heading": "Artigo 15.º — Acompanhamento e pagamento das ajudas",
    "in_force_from": "2003-10-18",
-   "changed_by": [],
-   "markdown": "###### Artigo 15.º — Acompanhamento e pagamento das ajudas\n\n1 - Os pedidos de pagamento serão apresentados através das direcções regionais de agricultura ao coordenador da medida, que, após análise dos mesmos, procederá ao envio de um recapitulativo das despesas ao IFADAP, conforme formulário pré-definido, com base no qual este procederá ao processamento das ajudas.\n\n2 - O primeiro pagamento da ajuda só será efectuado após a realização de 5% do investimento elegível.\n\n3 - Poderão ser estabelecidos contratualmente mecanismos de adiantamento das ajudas, nos termos e condições previstos no artigo 52.º do Regulamento (CE) n.º 445/2002, da Comissão, de 26 de Fevereiro."
+   "changed_by": [
+    "Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1197/2003 - Diário da República n.º 237/2003, Série I-B de 2003-10-13](https://diariodarepublica.pt/dr/detalhe/portaria/1197-2003-481481), em vigor a partir de 2003-10-18."
+   ],
+   "markdown": "###### Artigo 15.º — Acompanhamento e pagamento das ajudas\n\n1 - Os pedidos de pagamento serão apresentados através das direcções regionais de agricultura ao coordenador da medida, que, após análise dos mesmos, procederá ao envio de um recapitulativo das despesas ao IFADAP, conforme formulário pré-definido, com base no qual este procederá ao processamento das ajudas.\n\n2 - O primeiro pagamento da ajuda só será efectuado após a realização de 5% do investimento elegível.\n\n3 - Poderão ser estabelecidos contratualmente mecanismos de adiantamento das ajudas, nos termos e condições previstos no artigo 52.º do Regulamento (CE) n.º 445/2002, da Comissão, de 26 de Fevereiro.\n\n> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1197/2003 - Diário da República n.º 237/2003, Série I-B de 2003-10-13](https://diariodarepublica.pt/dr/detalhe/portaria/1197-2003-481481), em vigor a partir de 2003-10-18."
   },
   "1197660575": {
    "fragment_id": "1006334275",
    "type": 11,
    "heading": "Artigo 16.º — Candidaturas apresentadas no âmbito do QCA II",
    "in_force_from": "2003-10-18",
-   "changed_by": [],
-   "markdown": "###### Artigo 16.º — Candidaturas apresentadas no âmbito do QCA II\n\nAs candidaturas apresentadas no âmbito do anterior Quadro Comunitário de Apoio e que não foram objecto de decisão, podem beneficiar das presentes ajudas, desde que reúnam as condições estabelecidas neste Regulamento e sejam reformuladas no prazo de 60 dias após a entrada em vigor deste Regulamento."
+   "changed_by": [
+    "Revogado pelo/a Artigo 3.º do/a [Portaria n.º 1197/2003 - Diário da República n.º 237/2003, Série I-B de 2003-10-13](https://diariodarepublica.pt/dr/detalhe/portaria/1197-2003-481481), em vigor a partir de 2003-10-18."
+   ],
+   "markdown": "###### Artigo 16.º — Candidaturas apresentadas no âmbito do QCA II\n\nAs candidaturas apresentadas no âmbito do anterior Quadro Comunitário de Apoio e que não foram objecto de decisão, podem beneficiar das presentes ajudas, desde que reúnam as condições estabelecidas neste Regulamento e sejam reformuladas no prazo de 60 dias após a entrada em vigor deste Regulamento.\n\n> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 1197/2003 - Diário da República n.º 237/2003, Série I-B de 2003-10-13](https://diariodarepublica.pt/dr/detalhe/portaria/1197-2003-481481), em vigor a partir de 2003-10-18."
   },
   "1197660875": {
    "fragment_id": "1006334475",
    "type": 11,
    "heading": "Artigo 17.º — Despesas já realizadas",
    "in_force_from": "2003-10-18",
-   "changed_by": [],
-   "markdown": "###### Artigo 17.º — Despesas já realizadas\n\n1 - Nas situações referidas no artigo anterior, são elegíveis as despesas realizadas a partir da data da apresentação da candidatura.\n\n2 - As despesas efectuadas a partir de 19 de Novembro de 1999 relativamente à elaboração de estudos e projectos e à realização de projectos de investimento ainda não apresentados, poderão ser consideradas elegíveis desde que os proponentes apresentem a respectiva candidatura no prazo de 60 dias contados a partir da data de entrada em vigor deste Regulamento."
+   "changed_by": [
+    "Revogado pelo/a Artigo 3.º do/a [Portaria n.º 1197/2003 - Diário da República n.º 237/2003, Série I-B de 2003-10-13](https://diariodarepublica.pt/dr/detalhe/portaria/1197-2003-481481), em vigor a partir de 2003-10-18."
+   ],
+   "markdown": "###### Artigo 17.º — Despesas já realizadas\n\n1 - Nas situações referidas no artigo anterior, são elegíveis as despesas realizadas a partir da data da apresentação da candidatura.\n\n2 - As despesas efectuadas a partir de 19 de Novembro de 1999 relativamente à elaboração de estudos e projectos e à realização de projectos de investimento ainda não apresentados, poderão ser consideradas elegíveis desde que os proponentes apresentem a respectiva candidatura no prazo de 60 dias contados a partir da data de entrada em vigor deste Regulamento.\n\n> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 1197/2003 - Diário da República n.º 237/2003, Série I-B de 2003-10-13](https://diariodarepublica.pt/dr/detalhe/portaria/1197-2003-481481), em vigor a partir de 2003-10-18."
+  },
+  "1197658775": {
+   "fragment_id": "1006332275",
+   "type": 11,
+   "heading": "Artigo 6.º — Despesas elegíveis",
+   "in_force_from": "2003-10-18",
+   "changed_by": [
+    "Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1197/2003 - Diário da República n.º 237/2003, Série I-B de 2003-10-13](https://diariodarepublica.pt/dr/detalhe/portaria/1197-2003-481481), em vigor a partir de 2003-10-18.",
+    "Alterado pelo/a Assinatura 11.º do/a [Portaria n.º 1103-B/2001 - Diário da República n.º 215/2001, 2º Suplemento, Série I-B de 2001-09-15](https://diariodarepublica.pt/dr/detalhe/portaria/1103-b-2001-650304), em vigor a partir de 2001-09-20."
+   ],
+   "markdown": "###### Artigo 6.º — Despesas elegíveis\n\n1 - São elegíveis as despesas com:\n\na) Elaboração de estudos e projectos até ao limite de 5% do custo da obra;\n\nb) Construção ou beneficiação de caminhos, incluindo obras de arte, sinalização e acções minimizadoras de impacte ambiental;\n\nc) Acompanhamento e fiscalização das obras;\n\nd) Controlo de qualidade em ensaios.\n\n2 - Para efeitos da elegibilidade das despesas mencionadas no número anterior, é considerada a data de apresentação da candidatura.\n\n3 - O disposto no número anterior é aplicável a todas as candidaturas aprovadas no âmbito da presente subacção.\n\n> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1197/2003 - Diário da República n.º 237/2003, Série I-B de 2003-10-13](https://diariodarepublica.pt/dr/detalhe/portaria/1197-2003-481481), em vigor a partir de 2003-10-18.\n\n> Alterado pelo/a Assinatura 11.º do/a [Portaria n.º 1103-B/2001 - Diário da República n.º 215/2001, 2º Suplemento, Série I-B de 2001-09-15](https://diariodarepublica.pt/dr/detalhe/portaria/1103-b-2001-650304), em vigor a partir de 2001-09-20."
   }
  },
  "unavailable_dates": [

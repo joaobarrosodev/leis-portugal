@@ -30,10 +30,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: resolucao-assembleia-republica-256-2026.versoes.json
+  count: 1
+  source_lastmod: '2026-11-11'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/resolassrep/256/2026/10/08/p/dre/pt/html
@@ -46,20 +56,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/256-2026-1178225507
   metadata_url: https://data.dre.pt/eli/resolassrep/256/2026/10/08/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/256-2026-1178225507
-  consolidated_url: null
-  retrieved_at: '2026-10-22T18:54:30Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/resolucao-assembleia-republica/2026-1178374675
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/resolucao-assembleia-republica/2026-1178374675
+  retrieved_at: '2026-12-20T09:57:03Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-11-11T00:00:00Z'
 integrity:
-  source_sha256: b688b758bfc333c83e57527b1083c52f822597707e432bb9fdd1036909e06375
+  source_sha256: b6234fb2b1a31b374002671c1ce1d0a428dc08527d24dff764a399a94e963935
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-22T18:54:30Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:57:03Z'
+  notes: 1 versão(ões); histórico completo em resolucao-assembleia-republica-256-2026.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -237,52 +248,47 @@ relationships:
   source: http://data.dre.pt/eli/lei/3/2024/01/15/p/dre
 article_structure:
   article_count: 0
-  section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 4
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T18:54:30Z'
+  checked_at: '2026-12-20T09:57:03Z'
   warnings: []
   errors: []
 ---
 
 # Resolução da Assembleia da República n.º 256/2026
 
-Orçamento da Assembleia da República para 2027
-
-A Assembleia da República resolve, nos termos do n.º 5 do artigo 166.º da Constituição, aprovar o seu orçamento para o ano de 2027, anexo à presente resolução, declarando ainda que, nos termos da alínea f) do n.º 1 do artigo 51.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, aprovada pela [Lei n.º 77/88](https://diariodarepublica.pt/dr/detalhe/lei/77-1988-144263), de 1 de julho, constituem receitas da Assembleia da República as decorrentes da cobrança a terceiros pela utilização das suas instalações, de forma a permitir compensar os custos com a disponibilização desses espaços.
-
 Aprovada em 30 de setembro de 2026.
 
 O Presidente da Assembleia da República, José Pedro Aguiar-Branco.
 
-## ANEXO — Mapa das Receitas 2027 (por Classificação económica)
+## Anexo — Mapa das Receitas 2027 (por Classificação económica)
 
-| ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1178225507/1177819857.png) |
-| --- |
+![A imagem não se encontra disponível.](https://dre.pt/application/file/1177819857)
 
 Mapa das Despesas 2027 (por Classificação económica)
 
-| ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1178225507/1177819858.png) |
-| --- |
+![A imagem não se encontra disponível.](https://dre.pt/application/file/1177819858)
 
-| ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1178225507/1177819859.png) |
-| --- |
+![A imagem não se encontra disponível.](https://dre.pt/application/file/1177819859)
 
-| ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1178225507/1177819860.png) |
-| --- |
+![A imagem não se encontra disponível.](https://dre.pt/application/file/1177819860)
 
-| ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1178225507/1177819861.png) |
-| --- |
+![A imagem não se encontra disponível.](https://dre.pt/application/file/1177819861)
 
-Notas explicativas
+> Nota: [Diploma, Declaração de Retificação n.º 40/2026/1 - Diário da República n.º 219/2026, Série I de 2026-11-11](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/40-2026-1194495724) No Mapa das Despesas 2027 (por Classificação económica), no presente anexo, onde se lê: «OAR 2026» deve ler-se: «OAR 2027»
 
-Receita
+> Retificado pelo/a [Declaração de Retificação n.º 40/2026/1 - Diário da República n.º 219/2026, Série I de 2026-11-11](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/40-2026-1194495724).
 
-1 - Alínea a) do n.º 1 do artigo 51.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República (LOFAR), aprovada pela [Lei n.º 77/88](https://diariodarepublica.pt/dr/detalhe/lei/77-1988-144263), de 1 de julho, e republicada pela [Lei n.º 28/2003](https://diariodarepublica.pt/dr/detalhe/lei/28-2003-651724), de 30 de julho, na sua redação atual.
+## Anexo — Notas explicativas
+
+## .º — Receita
+
+1 - Alínea a) do n.º 1 do artigo 51.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República (LOFAR), aprovada pela Lei n.º 77/88, de 1 de julho, e republicada pela Lei n.º 28/2003, de 30 de julho, na sua redação atual.
 
 2 - Alínea f) do n.º 1 do artigo 51.º da LOFAR.
 
@@ -290,73 +296,75 @@ Receita
 
 4 - Alínea f) do n.º 1 do artigo 51.º da LOFAR, reposição de importâncias indevidamente pagas em anos anteriores.
 
-5 - Nos termos da Circular n.º 1417 da EO não é vertido qualquer previsão de saldo de gerência em orçamento previsional para 2027. Nos termos da alínea b) do n.º 51.º da LOFAR, eventual saldo de gerência da Assembleia da República relativo a 2026 será integrado em OAR 2027 após apuramento.
+5 - Nos termos da Circular n.º 1417 da EO não é vertida qualquer previsão de Saldo de Gerência em orçamento previsional para 2027. Nos termos da alínea b) do n.º 1 do artigo 51.º da LOFAR, eventual saldo de gerência da Assembleia da República relativo a 2026 será integrado em OAR 2027 após apuramento.
 
-6 - [Lei n.º 59/90](https://diariodarepublica.pt/dr/detalhe/lei/59-1990-564586), de 21 de novembro, que aprova a autonomia administrativa dos órgãos independentes que funcionam junto da Assembleia da República, e artigo 9.º da [Lei n.º 71/78](https://diariodarepublica.pt/dr/detalhe/lei/71-1978-325307), de 27 de dezembro, na sua redação atual.
+6 - Lei n.º 59/90, de 21 de novembro, que aprova a autonomia administrativa dos órgãos independentes que funcionam junto da Assembleia da República, e artigo 9.º da Lei n.º 71/78, de 27 de dezembro, na sua redação atual.
 
-7 - [Lei n.º 59/90](https://diariodarepublica.pt/dr/detalhe/lei/59-1990-564586), de 21 de novembro, e artigo 6.º do Regulamento Orgânico da Comissão de Acesso aos Documentos Administrativos, aprovado pela [Lei n.º 10/2012](https://diariodarepublica.pt/dr/detalhe/lei/10-2012-542458), de 29 de fevereiro, na sua redação atual.
+7 - Lei n.º 59/90, de 21 de novembro, e artigo 6.º do Regulamento Orgânico da Comissão de Acesso aos Documentos Administrativos, aprovado pela Lei n.º 10/2012, de 29 de fevereiro, na sua redação atual.
 
-8 - [Lei n.º 59/90](https://diariodarepublica.pt/dr/detalhe/lei/59-1990-564586), de 21 de novembro, e n.º 1 do artigo 7.º da [Lei n.º 24/2009](https://diariodarepublica.pt/dr/detalhe/lei/24-2009-494178), de 29 de maio, na sua redação atual.
+8 - Lei n.º 59/90, de 21 de novembro, e n.º 1 do artigo 7.º da Lei n.º 24/2009, de 29 de maio, na sua redação atual.
 
-9 - [Lei n.º 59/90](https://diariodarepublica.pt/dr/detalhe/lei/59-1990-564586), de 21 de novembro, e n.º 1 do artigo 9.º da [Lei n.º 71/2019](https://diariodarepublica.pt/dr/detalhe/lei/71-2019-124346822), de 2 de setembro, na sua redação atual.
+9 - Lei n.º 59/90, de 21 de novembro, e n.º 1 do artigo 9.º da Lei n.º 71/2019, de 2 de setembro, na sua redação atual.
 
-10 - [Lei n.º 59/90](https://diariodarepublica.pt/dr/detalhe/lei/59-1990-564586), de 21 de novembro, e n.º 1 do artigo 10.º da [Lei n.º 43/2023](https://diariodarepublica.pt/dr/detalhe/lei/43-2023-219915285), de 14 de agosto.
+10 - Lei n.º 59/90, de 21 de novembro, e n.º 1 do artigo 10.º da Lei n.º 43/2023, de 14 de agosto.
 
-11 - [Lei n.º 59/90](https://diariodarepublica.pt/dr/detalhe/lei/59-1990-564586), de 21 de novembro, e artigo 2.º da [Lei n.º 3/2024](https://diariodarepublica.pt/dr/detalhe/lei/3-2024-836604892), de 15 de janeiro.
+11 - Lei n.º 59/90, de 21 de novembro, e artigo 2.º da Lei n.º 3/2024, de 15 de janeiro.
 
-12 - [Lei n.º 59/90](https://diariodarepublica.pt/dr/detalhe/lei/59-1990-564586), de 21 de novembro, e artigo 20.º da [Lei n.º 43/2004](https://diariodarepublica.pt/dr/detalhe/lei/43-2004-480712), de 18 de agosto, na sua redação atual.
+12 - Lei n.º 59/90, de 21 de novembro, e artigo 20.º da Lei n.º 43/2004, de 18 de agosto, na sua redação atual.
 
-13 - [Lei n.º 59/90](https://diariodarepublica.pt/dr/detalhe/lei/59-1990-564586), de 21 de novembro, n.º 2 do artigo 40.º e n.º 2 do artigo 43.º da [Lei n.º 9/91](https://diariodarepublica.pt/dr/detalhe/lei/9-1991-614291), de 9 de abril, na sua redação atual, e artigo 28.º do [Decreto-Lei n.º 80/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2021-172420961), de 6 de outubro.
+13 - Lei n.º 59/90, de 21 de novembro, n.º 2 do artigo 40.º e n.º 2 do artigo 43.º da Lei n.º 9/91, de 9 de abril, na sua redação atual, e artigo 28.º do Decreto-Lei n.º 80/2021, de 6 de outubro.
 
-14 - [Lei n.º 59/90](https://diariodarepublica.pt/dr/detalhe/lei/59-1990-564586), de 21 de novembro, e n.º 5 do artigo 48.º da [Lei n.º 53/2005](https://diariodarepublica.pt/dr/detalhe/lei/53-2005-583192), de 8 de novembro.
+14 - Lei n.º 59/90, de 21 de novembro, e n.º 5 do artigo 48.º da Lei n.º 53/2005, de 8 de novembro.
 
-15 - Artigo 5.º da [Lei n.º 19/2003](https://diariodarepublica.pt/dr/detalhe/lei/19-2003-692850), de 20 de junho, na sua redação atual.
+15 - Artigo 5.º da Lei n.º 19/2003, de 20 de junho, na sua redação atual.
 
-Despesa
+> Retificado pelo/a [Declaração de Retificação n.º 40/2026/1 - Diário da República n.º 219/2026, Série I de 2026-11-11](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/40-2026-1194495724), com efeitos a partir de 2026-10-13.
 
-1 - [Lei n.º 4/85](https://diariodarepublica.pt/dr/detalhe/lei/4-1985-325545), de 9 de abril, que aprova o Estatuto Remuneratório dos Titulares de Cargos Políticos, na sua redação atual.
+## .º — Despesa
 
-2 - Artigos 23.º, 25.º e 38.º da LOFAR, e artigos 47.º a 54.º do Estatuto dos Funcionários Parlamentares (EFP), aprovado pela [Lei n.º 23/2011](https://diariodarepublica.pt/dr/detalhe/lei/23-2011-287780), de 20 de maio, na sua redação atual. Inclui ainda as remunerações devidas aos membros das seguintes entidades: Conselho de Fiscalização do Sistema de Informações da República Portuguesa (artigo 13.º da [Lei n.º 30/84](https://diariodarepublica.pt/dr/detalhe/lei/30-1984-373663), de 5 de setembro, na sua redação atual, e [Despacho Conjunto n.º 206/2005](https://diariodarepublica.pt/dr/detalhe/despacho-conjunto/206-2005-3104813), de 25 de fevereiro, do Primeiro-Ministro e do Ministro das Finanças e da Administração Pública); Conselho de Fiscalização do Sistema Integrado de Informação Criminal (n.º 8 do artigo 8.º da [Lei n.º 73/2009](https://diariodarepublica.pt/dr/detalhe/lei/73-2009-493508), de 12 de agosto, na sua redação atual); Conselho de Fiscalização da Base de Dados de Perfis de ADN (n.º 1 do artigo 10.º da [Lei n.º 40/2013](https://diariodarepublica.pt/dr/detalhe/lei/40-2013-497417), de 25 de junho, na sua redação atual, e [Despacho Conjunto n.º 22383/2009](https://diariodarepublica.pt/dr/detalhe/despacho/22383-2009-2417869), de 30 de setembro, do Ministro de Estado e das Finanças, do Ministro da Administração Interna, e do Ministro da Justiça); Entidade Fiscalizadora do Segredo de Estado (artigo 7.º da [Lei Orgânica n.º 3/2014](https://diariodarepublica.pt/dr/detalhe/lei-organica/3-2014-55235778), de 6 de agosto, na sua redação atual); e Comissão Independente de Acompanhamento e Fiscalização das Medidas Especiais de Contratação Pública (artigo 18.º da [Lei n.º 30/2021](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), de 21 de maio, na sua redação atual).
+1 - Lei n.º 4/85, de 9 de abril, que aprova o Estatuto Remuneratório dos Titulares de Cargos Políticos, na sua redação atual.
+
+2 - Artigos 23.º, 25.º e 38.º da LOFAR, e artigos 47.º a 54.º do Estatuto dos Funcionários Parlamentares (EFP), aprovado pela Lei n.º 23/2011, de 20 de maio, na sua redação atual. Inclui ainda as remunerações devidas aos membros das seguintes entidades: Conselho de Fiscalização do Sistema de Informações da República Portuguesa (artigo 13.º da Lei n.º 30/84, de 5 de setembro, na sua redação atual, e Despacho Conjunto n.º 206/2005, de 25 de fevereiro, do Primeiro-Ministro e do Ministro das Finanças e da Administração Pública); Conselho de Fiscalização do Sistema Integrado de Informação Criminal (n.º 8 do artigo 8.º da Lei n.º 73/2009, de 12 de agosto, na sua redação atual); Conselho de Fiscalização da Base de Dados de Perfis de ADN (n.º 1 do artigo 10.º da Lei n.º 40/2013, de 25 de junho, na sua redação atual, e Despacho Conjunto n.º 22383/2009, de 30 de setembro, do Ministro de Estado e das Finanças, do Ministro da Administração Interna, e do Ministro da Justiça); Entidade Fiscalizadora do Segredo de Estado (artigo 7.º da Lei Orgânica n.º 3/2014, de 6 de agosto, na sua redação atual); e Comissão Independente de Acompanhamento e Fiscalização das Medidas Especiais de Contratação Pública (artigo 18.º da Lei n.º 30/2021, de 21 de maio, na sua redação atual).
 
 3 - Artigo 46.º da LOFAR.
 
-4 - N.º 2 do artigo 10.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual (Pessoal em regime de tarefa ou avença). Inclui, ainda, os contratos a termo, no âmbito da Cooperação Interparlamentar, e os inerentes ao Conselho dos Julgados de Paz (n.º 5 do artigo 65.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de julho, na sua redação atual) e ao Conselho Nacional de Procriação Medicamente Assistida (n.º 1 do artigo 32.º da [Lei n.º 32/2006](https://diariodarepublica.pt/dr/detalhe/lei/32-2006-539239), de 26 de julho, na sua redação atual).
+4 - N.º 2 do artigo 10.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela Lei n.º 35/2014, de 20 de junho, na sua redação atual (Pessoal em regime de tarefa ou avença). Inclui, ainda, os contratos a termo, no âmbito da Cooperação Interparlamentar, e os inerentes ao Conselho dos Julgados de Paz (n.º 5 do artigo 65.º da Lei n.º 78/2001, de 13 de julho, na sua redação atual) e ao Conselho Nacional de Procriação Medicamente Assistida (n.º 1 do artigo 32.º da Lei n.º 32/2006, de 26 de julho, na sua redação atual).
 
-5 - Artigo 99.º do Estatuto da Aposentação, aprovado pelo [Decreto-Lei n.º 498/72](https://diariodarepublica.pt/dr/detalhe/decreto-lei/498-1972-685188), de 9 de dezembro, na sua redação atual.
+5 - Artigo 99.º do Estatuto da Aposentação, aprovado pelo Decreto-Lei n.º 498/72, de 9 de dezembro, na sua redação atual.
 
 6 - Artigo 44.º da LOFAR e artigo 14.º do EFP.
 
-7 - [Lei n.º 4/85](https://diariodarepublica.pt/dr/detalhe/lei/4-1985-325545), de 9 de abril, na sua redação atual, artigos 23.º, 25.º e 38.º da LOFAR, e despacho do Presidente da Assembleia da República n.º 171/IX, de 18 de janeiro de 2005. Artigo 13.º do Regulamento de Acesso, Circulação e Permanência nas Instalações da Assembleia da República, aprovado pelo [Despacho n.º 1/93](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/1-1993-588260), de 19 de março, do Presidente da Assembleia da República, com as alterações introduzidas pelo Despacho n.º 124/VII, de 13 de fevereiro de 1998, do Presidente da Assembleia da República, e pelo Despacho n.º 58/XIII, de 2 de outubro de 2017, do Presidente da Assembleia da República.
+7 - Lei n.º 4/85, de 9 de abril, na sua redação atual, artigos 23.º, 25.º e 38.º da LOFAR, e despacho do Presidente da Assembleia da República n.º 171/IX, de 18 de janeiro de 2005. Artigo 13.º do Regulamento de Acesso, Circulação e Permanência nas Instalações da Assembleia da República, aprovado pelo Despacho n.º 1/93, de 19 de março, do Presidente da Assembleia da República, com as alterações introduzidas pelo Despacho n.º 124/VII, de 13 de fevereiro de 1998, do Presidente da Assembleia da República, e pelo Despacho n.º 58/XIII, de 2 de outubro de 2017, do Presidente da Assembleia da República.
 
-8 - Artigo 4.º do [Decreto-Lei n.º 381/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/381-1989-549430), de 28 de outubro (atribuição de suplemento de risco dos motoristas), na sua redação atual.
+8 - Artigo 4.º do Decreto-Lei n.º 381/89, de 28 de outubro (atribuição de suplemento de risco dos motoristas), na sua redação atual.
 
 9 - N.º 4 do artigo 48.º e artigo 52.º do EFP.
 
 10 - Artigos 53.º e 54.º do EFP.
 
-11 - Artigo 15.º e seguintes da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), na sua redação atual. Artigo 33.º e seguintes do Código do Trabalho, aprovado pela [Lei n.º 7/2009](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), de 12 de fevereiro, na sua redação atual.
+11 - Artigo 15.º e seguintes da Lei Geral do Trabalho em Funções Públicas, aprovada pela Lei n.º 35/2014, de 20 de junho, na sua redação atual. Artigo 33.º e seguintes do Código do Trabalho, aprovado pela Lei n.º 7/2009, de 12 de fevereiro, na sua redação atual.
 
 12 - N.º 3 do artigo 9.º do Regulamento dos horários de funcionamento e de atendimento da Assembleia da República e do período normal de trabalho dos funcionários parlamentares e demais pessoal em funções nos órgãos e serviços da Assembleia da República, aprovado pelo Despacho n.º 64/XIII, de 13 de dezembro de 2017, do Presidente da Assembleia da República, e Despacho n.º 27/XVI/1.ª, de 29 de setembro de 2025, do Presidente da Assembleia da República (Trabalho suplementar realizado por funcionários parlamentares em dias de descanso semanal obrigatório ou complementar e em feriados).
 
 13 - N.os 1 e 2 do artigo 9.º do Regulamento dos horários de funcionamento e de atendimento da Assembleia e do período normal de trabalho dos funcionários parlamentares e demais pessoal em funções nos órgãos e serviços da Assembleia da República, aprovado pelo Despacho n.º 64/XIII, de 13 de dezembro de 2017, do Presidente da Assembleia da República.
 
-14 - [Decreto-Lei n.º 106/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-1998-176328), de 24 de abril, que estabelece normas relativas ao abono de ajudas de custo e de transporte pelas deslocações em serviço público, na sua redação atual.
+14 - Decreto-Lei n.º 106/98, de 24 de abril, que estabelece normas relativas ao abono de ajudas de custo e de transporte pelas deslocações em serviço público, na sua redação atual.
 
 15 - Ajudas de custo aos membros do Conselho de Fiscalização do Sistema de Informações da República Portuguesa, do Conselho Nacional de Procriação Medicamente Assistida, do Conselho de Fiscalização do Sistema Integrado de Informação Criminal, do Conselho de Fiscalização da Base de Dados dos Perfis de ADN, da Entidade Fiscalizadora do Segredo de Estado e da Comissão Independente de Acompanhamento e Fiscalização das Medidas Especiais da Contratação Pública.
 
-16 - Artigos 16.º, 16.º-A e 16.º-B do Estatuto dos Deputados, aprovado pela [Lei n.º 7/93](https://diariodarepublica.pt/dr/detalhe/lei/7-1993-626808), de 1 de março, na sua redação atual, [Decreto-Lei n.º 192/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1995-484656), de 28, de julho, que regula a atribuição de ajudas de custo por deslocações em serviço ao estrangeiro, na sua redação atual, e [Resolução da Assembleia da República n.º 113/2019](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/113-2019-123407852), de 23 de julho, que estabelece os princípios gerais de atribuição de abonos para apoio à atividade política dos Deputados, na sua redação atual.
+16 - Artigos 16.º, 16.º-A e 16.º-B do Estatuto dos Deputados, aprovado pela Lei n.º 7/93, de 1 de março, na sua redação atual, Decreto-Lei n.º 192/95, de 28, de julho, que regula a atribuição de ajudas de custo por deslocações em serviço ao estrangeiro, na sua redação atual, e resolução da Assembleia da República n.º 113/2019, de 23 de julho, que estabelece os princípios gerais de atribuição de abonos para apoio à atividade política dos Deputados, na sua redação atual.
 
-17 - [Decreto-Lei n.º 4/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-1989-234497), de 6 de janeiro, que estabelece condições de processamento uniforme do abono para falhas aos funcionários e agentes da Administração, na sua redação atual.
+17 - Decreto-Lei n.º 4/89, de 6 de janeiro, que estabelece condições de processamento uniforme do abono para falhas aos funcionários e agentes da Administração, na sua redação atual.
 
 18 - Despacho do Secretário-Geral da Assembleia da República n.º 53/XV/SG (Despesas com habitação do Representante Permanente da Assembleia da República junto da União Europeia).
 
-19 - Artigo 31.º da [Lei n.º 4/85](https://diariodarepublica.pt/dr/detalhe/lei/4-1985-325545), de 9 de abril, na sua redação atual.
+19 - Artigo 31.º da Lei n.º 4/85, de 9 de abril, na sua redação atual.
 
-20 - Despesas relativas a senhas de presença, incluindo as despesas no âmbito das atividades do Conselho Nacional de Procriação Medicamente Assistida (n.º 3 do artigo 32.º da [Lei n.º 32/2006](https://diariodarepublica.pt/dr/detalhe/lei/32-2006-539239), de 26 de julho, na sua redação atual).
+20 - Despesas relativas a senhas de presença, incluindo as despesas no âmbito das atividades do Conselho Nacional de Procriação Medicamente Assistida (n.º 3 do artigo 32.º da Lei n.º 32/2006, de 26 de julho, na sua redação atual).
 
 21 - Artigo 38.º da LOFAR (Subsídio de lavagem de viaturas, de fardamento e de venda de senhas).
 
-22 - [Decreto-Lei n.º 176/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/176-2003-652702), de 2 de agosto, na sua redação atual, que institui o abono de família para crianças e jovens e define a proteção na eventualidade de encargos familiares no âmbito do subsistema de proteção familiar.
+22 - Decreto-Lei n.º 176/2003, de 2 de agosto, na sua redação atual, que institui o abono de família para crianças e jovens e define a proteção na eventualidade de encargos familiares no âmbito do subsistema de proteção familiar.
 
 23 - Regulamento dos Apoios Sociais e Subsídios de Estudo da Assembleia da República, aprovado pelo Despacho n.º 97/XIII, de 28 de setembro de 2018, do Presidente da Assembleia da República, com as alterações introduzidas pelo Despacho n.º 50/XVI, de 18 de setembro de 2024, do Presidente da Assembleia da República.
 
@@ -364,15 +372,15 @@ Despesa
 
 25 - Encargo da Assembleia da República, enquanto entidade patronal, para a Caixa Geral de Aposentações: artigo 6.º-A do Estatuto da Aposentação, na sua redação atual.
 
-26 - Encargo da Assembleia da República, enquanto entidade patronal, para a segurança social relativo aos funcionários parlamentares. N.º 4 do artigo 48.º do EFP, na sua redação atual, [Lei n.º 4/2007](https://diariodarepublica.pt/dr/detalhe/lei/4-2007-522781), de 16 de janeiro, que define as bases gerais em que assenta o sistema de segurança social, na sua redação atual, e Código dos Regimes Contributivos do Sistema Previdencial de Segurança Social, aprovado pela [Lei n.º 110/2009](https://diariodarepublica.pt/dr/detalhe/lei/110-2009-490249), de 16 de setembro, na sua redação atual.
+26 - Encargo da Assembleia da República, enquanto entidade patronal, para a segurança social relativo aos funcionários parlamentares. N.º 4 do artigo 48.º do EFP, na sua redação atual, Lei n.º 4/2007, de 16 de janeiro, que define as bases gerais em que assenta o sistema de segurança social, na sua redação atual, e Código dos Regimes Contributivos do Sistema Previdencial de Segurança Social, aprovado pela Lei n.º 110/2009, de 16 de setembro, na sua redação atual.
 
-27 - Encargo da Assembleia da República, enquanto entidade patronal, para a segurança social relativo ao pessoal que presta apoio aos grupos parlamentares. N.º 7 do artigo 46.º da LOFAR, [Lei n.º 4/2007](https://diariodarepublica.pt/dr/detalhe/lei/4-2007-522781), de 16 de janeiro, na sua redação atual, e Código dos Regimes Contributivos do Sistema Previdencial de Segurança Social.
+27 - Encargo da Assembleia da República, enquanto entidade patronal, para a segurança social relativo ao pessoal que presta apoio aos grupos parlamentares. N.º 7 do artigo 46.º da LOFAR, Lei n.º 4/2007, de 16 de janeiro, na sua redação atual, e Código dos Regimes Contributivos do Sistema Previdencial de Segurança Social.
 
-28 - Encargo da Assembleia da República, enquanto entidade patronal, para a segurança social relativo aos Deputados. Artigo 18.º do Estatuto dos Deputados, [Lei n.º 4/2007](https://diariodarepublica.pt/dr/detalhe/lei/4-2007-522781), de 16 de janeiro, na sua redação atual, e Código dos Regimes Contributivos do Sistema Previdencial de Segurança Social.
+28 - Encargo da Assembleia da República, enquanto entidade patronal, para a segurança social relativo aos Deputados. Artigo 18.º do Estatuto dos Deputados, Lei n.º 4/2007, de 16 de janeiro, na sua redação atual, e Código dos Regimes Contributivos do Sistema Previdencial de Segurança Social.
 
 29 - Outros encargos a suportar pela Assembleia da República, inerentes à opção pelos regimes contributivos do serviço de origem, efetuada pelo pessoal em regime de nomeação e pelos Deputados.
 
-30 - [Decreto-Lei n.º 503/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/503-1999-643282), de 20 de novembro, que aprova o regime jurídico dos acidentes em serviço e das doenças profissionais no âmbito da Administração Pública, na sua redação atual.
+30 - Decreto-Lei n.º 503/99, de 20 de novembro, que aprova o regime jurídico dos acidentes em serviço e das doenças profissionais no âmbito da Administração Pública, na sua redação atual.
 
 31 - Atribuição de seguro em situações de missão prolongada no estrangeiro (funcionários parlamentares). N.º 8 do artigo 46.º da LOFAR (Seguro de acidentes de trabalho para os funcionários dos grupos parlamentares).
 
@@ -398,7 +406,7 @@ Despesa
 
 42 - Despesas com a aquisição de materiais (peças) que não sejam consideradas em «Material de transporte - peças».
 
-43 - Despesas com a aquisição de artigos destinados às ofertas no âmbito das relações institucionais (inclui a atribuição de prémio dos direitos humanos - [Resolução da Assembleia da República n.º 69/98](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/69-1998-186525), de 10 de dezembro, que institui o dia 10 de Dezembro como Dia Nacional dos Direitos Humanos, com as alterações introduzidas pela [Resolução n.º 48/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/48-2002-187719), de 4 de julho, e no Regulamento do Prémio Direitos Humanos).
+43 - Despesas com a aquisição de artigos destinados às ofertas no âmbito das relações institucionais (inclui a atribuição de prémio dos direitos humanos - Resolução da Assembleia da República n.º 69/98, de 10 de dezembro, que institui o dia 10 de dezembro como Dia Nacional dos Direitos Humanos, com as alterações introduzidas pela Resolução n.º 48/2002, de 4 de julho, e Regulamento do Prémio Direitos Humanos).
 
 44 - Despesas com a aquisição de artigos destinados a venda na Livraria Parlamentar.
 
@@ -428,7 +436,7 @@ Despesa
 
 57 - Despesas com comunicações, fixas (voz) e móveis, de acessos à Internet, incluindo correspondência via CTT e os serviços inerentes às próprias comunicações, abrangendo as despesas com o Conselho de Fiscalização do Sistema de Informações da República Portuguesa, com o Conselho dos Julgados de Paz e com o Conselho de Fiscalização da Base de Dados de Perfis de ADN.
 
-58 - N.os 1 e 2 do artigo 16.º do Estatuto dos Deputados e [Resolução da Assembleia da República n.º 113/2019](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/113-2019-123407852), de 23 de julho.
+58 - N.os 1 e 2 do artigo 16.º do Estatuto dos Deputados e Resolução da Assembleia da República n.º 113/2019, de 23 de julho.
 
 59 - Despesas com o transporte de pessoal (aluguer permanente de veículos). Inclui ainda as despesas com transporte de bens já na posse dos serviços e as despesas com o Conselho de Fiscalização do Sistema de Informações da República Portuguesa.
 
@@ -436,7 +444,7 @@ Despesa
 
 61 - Despesas com a constituição e prémios de seguros de pessoas e bens, com exceção de seguros de saúde.
 
-62 - [Resolução da Assembleia da República n.º 113/2019](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/113-2019-123407852), de 23 de julho. Engloba essencialmente despesas de deslocação e alojamento, em território nacional e/ou no estrangeiro, no âmbito, das organizações internacionais, das comissões parlamentares, da receção de delegações e entidades oficiais, do Programa Parlamento dos Jovens e da cooperação interparlamentar. Inclui ainda as despesas previstas pelo Conselho de Fiscalização do Sistema de Informações da República Portuguesa, pelo Conselho dos Julgados de Paz, pelo Conselho Nacional de Procriação Medicamente Assistida, pelo Conselho de Fiscalização do Sistema Integrado de Informação Criminal, pelo Conselho de Fiscalização da Base de Dados de Perfis de ADN, pela Entidade Fiscalizadora do Segredo de Estado e pela Comissão Independente de Acompanhamento e Fiscalização das Medidas Especiais de Contratação Pública.
+62 - Resolução da Assembleia da República n.º 113/2019, de 23 de julho. Engloba essencialmente despesas de deslocação e alojamento, em território nacional e/ou no estrangeiro, no âmbito, das organizações internacionais, das comissões parlamentares, da receção de delegações e entidades oficiais, do Programa Parlamento dos Jovens e da cooperação interparlamentar. Inclui ainda as despesas previstas pelo Conselho de Fiscalização do Sistema de Informações da República Portuguesa, pelo Conselho dos Julgados de Paz, pelo Conselho Nacional de Procriação Medicamente Assistida, pelo Conselho de Fiscalização do Sistema Integrado de Informação Criminal, pelo Conselho de Fiscalização da Base de Dados de Perfis de ADN, pela Entidade Fiscalizadora do Segredo de Estado e pela Comissão Independente de Acompanhamento e Fiscalização das Medidas Especiais de Contratação Pública.
 
 63 - Despesas relativas a estudos, pareceres, projetos e consultoria, de organização, apoio à gestão e serviços de natureza técnica prestados por particulares ou outras entidades. Inclui as despesas no âmbito do Conselho dos Julgados de Paz, do Conselho Nacional de Procriação Medicamente Assistida e da Comissão Independente de Acompanhamento e Fiscalização das Medidas Especiais de Contratação Pública.
 
@@ -450,9 +458,9 @@ Despesa
 
 68 - Despesas referentes à assistência técnica de bens no âmbito de contratos realizados. Inclui as despesas com o Conselho dos Julgados de Paz, com o Conselho Nacional de Procriação Medicamente Assistida, com o Conselho de Fiscalização da Base de Dados dos Perfis de ADN e com a Comissão Independente de Acompanhamento e Fiscalização das Medidas Especiais de Contratação Pública.
 
-69 - Despesas relativas a serviços técnicos prestados por empresas e que a Assembleia da República não pode executar pelos seus meios. Inclui ainda as despesas neste âmbito previstas pelas seguintes Entidades: Conselho de Fiscalização dos Serviços da República Portuguesa, Conselho dos Julgados de Paz, Conselho Nacional de Procriação Medicamente Assistida, Conselho de Fiscalização do Sistema de Integrado de Informação Criminal, Conselho de Fiscalização da Base de Dados dos Perfis de ADN, Entidade Fiscalizadora do Segredo de Estado e Comissão de Acompanhamento e Fiscalização das Medidas Especiais de Contratação Pública.
+69 - Despesas relativas a serviços técnicos prestados por empresas e que a Assembleia da República não pode executar pelos seus meios. Inclui ainda as despesas neste âmbito previstas pelas seguintes Entidades: Conselho de Fiscalização do Sistema de Informações da República Portuguesa, Conselho dos Julgados de Paz, Conselho Nacional de Procriação Medicamente Assistida, Conselho de Fiscalização do Sistema Integrado de Informação Criminal, Conselho de Fiscalização da Base de Dados dos Perfis de ADN, Entidade Fiscalizadora do Segredo de Estado e Comissão Independente de Acompanhamento e Fiscalização das Medidas Especiais de Contratação Pública.
 
-70 - Despesas relativas a serviços de restauração e cafetaria. Inclui as despesas com o Conselho de Fiscalização do Sistema de Informações da República Portuguesa, com o Conselho Nacional de Procriação Medicamente Assistida, com o Conselho de Fiscalização da Base de Dados dos Perfis de ADN e com a Comissão de Acompanhamento e Fiscalização das Medidas Especiais de Contratação Pública.
+70 - Despesas relativas a serviços de restauração e cafetaria. Inclui as despesas com o Conselho de Fiscalização do Sistema de Informações da República Portuguesa, com o Conselho Nacional de Procriação Medicamente Assistida, com o Conselho de Fiscalização da Base de Dados dos Perfis de ADN e com a Comissão Independente de Acompanhamento e Fiscalização das Medidas Especiais de Contratação Pública.
 
 71 - Despesas relacionadas com pagamentos de portagens.
 
@@ -468,7 +476,7 @@ Despesa
 
 77 - N.º 3 do artigo 28.º do Estatuto dos Deputados (despesas efetuadas no âmbito da Associação dos Ex-Deputados da Assembleia da República).
 
-78 - N.os 4, 5 e 6 do artigo 5.º da [Lei n.º 19/2003](https://diariodarepublica.pt/dr/detalhe/lei/19-2003-692850), de 20 de junho (Financiamento dos Partidos Políticos e das Campanhas Eleitorais), na sua redação atual.
+78 - N.os 4, 5 e 6 do artigo 5.º da Lei n.º 19/2003, de 20 de junho (Financiamento dos Partidos Políticos e das Campanhas Eleitorais), na sua redação atual.
 
 79 - N.º 6 do artigo 12.º do Estatuto dos Deputados.
 
@@ -494,26 +502,26 @@ Despesa
 
 90 - Despesas com obras no Palácio de São Bento, classificado como «Bem de domínio público».
 
-91 - [Lei n.º 59/90](https://diariodarepublica.pt/dr/detalhe/lei/59-1990-564586), de 21 de novembro, e artigo 9.º da [Lei n.º 71/78](https://diariodarepublica.pt/dr/detalhe/lei/71-1978-325307), de 27 de dezembro, na sua redação atual.
+91 - Lei n.º 59/90, de 21 de novembro, e artigo 9.º da Lei n.º 71/78, de 27 de dezembro, na sua redação atual.
 
-92 - [Lei n.º 59/90](https://diariodarepublica.pt/dr/detalhe/lei/59-1990-564586), de 21 de novembro, e artigo 6.º do Regulamento Orgânico da Comissão de Acesso aos Documentos Administrativos, aprovado pela [Lei n.º 10/2012](https://diariodarepublica.pt/dr/detalhe/lei/10-2012-542458), de 29 de fevereiro, na sua redação atual.
+92 - Lei n.º 59/90, de 21 de novembro, e artigo 6.º do Regulamento Orgânico da Comissão de Acesso aos Documentos Administrativos, aprovado pela Lei n.º 10/2012, de 29 de fevereiro, na sua redação atual.
 
-93 - [Lei n.º 59/90](https://diariodarepublica.pt/dr/detalhe/lei/59-1990-564586), de 21 de novembro, e n.º 1 do artigo 7.º da [Lei n.º 24/2009](https://diariodarepublica.pt/dr/detalhe/lei/24-2009-494178), de 29 de maio, na sua redação atual.
+93 - Lei n.º 59/90, de 21 de novembro, e n.º 1 do artigo 7.º da Lei n.º 24/2009, de 29 de maio, na sua redação atual.
 
-94 - [Lei n.º 59/90](https://diariodarepublica.pt/dr/detalhe/lei/59-1990-564586), de 21 de novembro, e [Lei n.º 71/2019](https://diariodarepublica.pt/dr/detalhe/lei/71-2019-124346822), de 2 de setembro, na sua redação atual.
+94 - Lei n.º 59/90, de 21 de novembro, e Lei n.º 71/2019, de 2 de setembro, na sua redação atual.
 
-95 - [Lei n.º 59/90](https://diariodarepublica.pt/dr/detalhe/lei/59-1990-564586), de 21 de novembro, e n.º 1 do artigo 10.º da [Lei n.º 43/2023](https://diariodarepublica.pt/dr/detalhe/lei/43-2023-219915285), de 14 de agosto.
+95 - Lei n.º 59/90, de 21 de novembro, e n.º 1 do artigo 10.º da Lei n.º 43/2023, de 14 de agosto.
 
-96 - [Lei n.º 59/90](https://diariodarepublica.pt/dr/detalhe/lei/59-1990-564586), de 21 de novembro, e artigo 2.º da [Lei n.º 3/2024](https://diariodarepublica.pt/dr/detalhe/lei/3-2024-836604892), de 15 de janeiro.
+96 - Lei n.º 59/90, de 21 de novembro, e artigo 2.º da Lei n.º 3/2024, de 15 de janeiro.
 
-97 - [Lei n.º 59/90](https://diariodarepublica.pt/dr/detalhe/lei/59-1990-564586), de 21 de novembro, e artigo 20.º da [Lei n.º 43/2004](https://diariodarepublica.pt/dr/detalhe/lei/43-2004-480712), de 18 de agosto, na sua redação atual.
+97 - Lei n.º 59/90, de 21 de novembro, e artigo 20.º da Lei n.º 43/2004, de 18 de agosto, na sua redação atual.
 
-98 - [Lei n.º 59/90](https://diariodarepublica.pt/dr/detalhe/lei/59-1990-564586), de 21 de novembro, n.º 2 do artigo 40.º e n.º 2 do artigo 43.º da [Lei n.º 9/91](https://diariodarepublica.pt/dr/detalhe/lei/9-1991-614291), de 9 de abril, e artigo 28.º do [Decreto-Lei n.º 80/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2021-172420961), de 6 de outubro.
+98 - Lei n.º 59/90, de 21 de novembro, n.º 2 do artigo 40.º e n.º 2 do artigo 43.º da Lei n.º 9/91, de 9 de abril, e artigo 28.º do Decreto-Lei n.º 80/2021, de 6 de outubro.
 
-99 - [Lei n.º 59/90](https://diariodarepublica.pt/dr/detalhe/lei/59-1990-564586), de 21 de novembro, e n.º 5 do artigo 48.º da [Lei n.º 53/2005](https://diariodarepublica.pt/dr/detalhe/lei/53-2005-583192), de 8 de novembro.
+99 - Lei n.º 59/90, de 21 de novembro, e n.º 5 do artigo 48.º da Lei n.º 53/2005, de 8 de novembro.
 
-100 - Artigo 5.º da [Lei n.º 19/2003](https://diariodarepublica.pt/dr/detalhe/lei/19-2003-692850), de 20 de junho, na sua redação atual (Subvenção pública para financiamento dos Partidos Políticos).
+100 - Artigo 5.º da Lei n.º 19/2003, de 20 de junho, na sua redação atual (Subvenção pública para financiamento dos Partidos Políticos).
 
 101 - Constituição de reserva de dotação orçamental equivalente a 7,5 % do orçamento de funcionamento da Assembleia da República (excluindo despesas de investimento e dotações provisionais).
 
-119949693
+> Retificado pelo/a [Declaração de Retificação n.º 40/2026/1 - Diário da República n.º 219/2026, Série I de 2026-11-11](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/40-2026-1194495724), com efeitos a partir de 2026-10-13.

@@ -41,10 +41,19 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '1985-11-13'
+version_history:
+  file: decreto-lei-479-85.versoes.json
+  count: 1
+  source_lastmod: '2026-10-29'
+  versions:
+  - date: '1985-11-13'
+    amending: null
+    amending_title: null
+    changes: []
 identifiers:
   celex: null
   eli: null
@@ -57,20 +66,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/479-1985-171897
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/479-1985-171897
-  consolidated_url: null
-  retrieved_at: '2026-10-23T00:08:46Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-1067112986
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-1067112986
+  retrieved_at: '2026-12-20T09:55:24Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-10-29T00:00:00Z'
 integrity:
-  source_sha256: 58cd85ea5e06d3549c77c0b1bef6b29e6f4e4f140e45e109fdcbb58b0461b6c0
+  source_sha256: 326bc150124f45837e7a9ccb40468afa607a222f93d7c87d9425c54c4b8096d4
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T00:08:46Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:55:24Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-479-85.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -91,21 +101,19 @@ relationships:
   date: '1986-01-31'
 article_structure:
   article_count: 6
-  section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 2
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:08:46Z'
+  checked_at: '2026-12-20T09:55:24Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 479/85
-
-de 13 de Novembro
 
 Os resultados de investigação em diversas áreas científicas, nomeadamente os obtidos nas duas últimas décadas, saldaram-se num importante conjunto de dados sobre a compreensão da doença neoplástica. De entre estas avulta o facto de se estimar que uma percentagem maioritária das neoplasias humanas é atribuível a factores de ambiente, o que revela a perspectiva encorajadora de poder actuar-se profilacticamente por medidas adequadas de contenção da exposição. Tais medidas assumem particular relevo quando se trata de exposição ocupacional, constituindo esta o objecto do presente diploma, na sequência do processo tendente à ratificação por Portugal da Convenção n.º 139 da Organização Internacional do Trabalho.
 
@@ -155,10 +163,14 @@ Referendado em 30 de Outubro de 1985
 
 O Primeiro-Ministro, Mário Soares.
 
-LISTA I
+## LISTA I
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1985/11/26100/37863787.pdf)
+(ver documento original)
 
-LISTA II
+> Nota: [Diploma, Declaração - Diário da República n.º 26/1986, 1º Suplemento, Série I de 1986-01-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1986-168182) Retifica, com efeitos a 18 de novembro de 1985, a presente lista, nos seguintes termos: No n.º 1 onde se lê «1.4 - Aminobifenil» deve ler-se «1-4 - Aminobifenil», no n.º 3, na coluna «Órgãos predominantemente atingidos», onde se lê «3 - [...] pleural, canal gastrintestinal» deve ler-se «3 - [...] pleural», no n.º 10, onde se lê «10 - Fabricação de álcool isotropílico» deve ler-se «10 - Fabricação de álcool isopropílico» e, no n.º 12, onde se lê «12.2 - Naftilamina» deve ler-se «12-2 -Naftilamina».
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1985/11/26100/37863787.pdf)
+## LISTA II
+
+(ver documento original)
+
+> Nota: [Diploma, Declaração - Diário da República n.º 26/1986, 1º Suplemento, Série I de 1986-01-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1986-168182) Retifica, com efeitos a 18 de novembro de 1985, a presente lista, nos seguintes termos: No n.º 12, onde se lê «12 - Binafil-policlorados» deve ler-se «12 - Bifenil-policlorados».

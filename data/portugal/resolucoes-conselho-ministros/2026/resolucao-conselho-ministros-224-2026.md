@@ -39,10 +39,20 @@ legal_status: unknown
 notes: []
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: resolucao-conselho-ministros-224-2026.versoes.json
+  count: 1
+  source_lastmod: '2026-12-10'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/resolconsmin/224/2026/11/18/p/dre/pt/html
@@ -55,20 +65,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/224-2026-1195884750
   metadata_url: https://data.dre.pt/eli/resolconsmin/224/2026/11/18/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/224-2026-1195884750
-  consolidated_url: null
-  retrieved_at: '2026-11-19T15:52:32Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/resolucao-conselho-ministros/2026-1196265075
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/resolucao-conselho-ministros/2026-1196265075
+  retrieved_at: '2026-12-20T10:08:42Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-12-10T00:00:00Z'
 integrity:
-  source_sha256: c0607f95df1efe1b92b37ec237ba6a8fc90f10f807de03234cac070a9fb68864
+  source_sha256: fa678a262bd9c7aef8234897ef4b5ad0b074ec2ada2cb82b44e05be77d9854fb
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-11-19T15:52:32Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T10:08:42Z'
+  notes: 1 versão(ões); histórico completo em resolucao-conselho-ministros-224-2026.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -118,53 +129,35 @@ relationships:
   source: null
 article_structure:
   article_count: 76
-  section_count: 21
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 24
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-11-19T15:52:32Z'
+  checked_at: '2026-12-20T10:08:42Z'
   warnings: []
   errors: []
 ---
 
 # Resolução do Conselho de Ministros n.º 224/2026
 
-O Município de Loulé, segundo dados dos Censos 2021, conta com 72 332 habitantes, distribuídos por um território com 764,39 km2, no qual se encontram integradas as Freguesias de Almancil, Alte, Ameixial, Benafim, Boliqueime, Quarteira, Querença, Salir, São Clemente, São Sebastião e Tôr.
-
-A [Lei Constitucional n.º 1/97](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1997-653562), de 20 de setembro, que procedeu à quarta revisão constitucional, veio permitir que os municípios possam criar polícias municipais que, além das competências de polícia administrativa já anteriormente reconhecidas, disponham, ainda, de poderes de atuação nos domínios da manutenção da tranquilidade pública e da proteção das comunidades locais, nos termos do n.º 3 do artigo 237.º da Constituição da República Portuguesa, em cooperação com as forças de segurança.
-
-Com a criação da Polícia Municipal de Loulé, o Município pretende passar a dispor de um serviço municipal especialmente vocacionado para o exercício de funções de polícia administrativa, com a atribuição prioritária de fiscalizar, no território do município, o cumprimento das leis e regulamentos que disciplinam matérias relativas às atribuições da autarquia local e à competência dos seus órgãos.
-
-A [Lei n.º 19/2004](https://diariodarepublica.pt/dr/detalhe/lei/19-2004-270386), de 20 de maio, na sua redação atual, que procede à revisão da lei-quadro que define o regime e forma de criação das polícias municipais, determina, no n.º 3 do seu artigo 11.º, que a eficácia da deliberação de assembleia municipal que, sob proposta da respetiva câmara municipal, proceda à criação de polícia municipal depende de ratificação através de resolução do Conselho de Ministros.
-
-A referida resolução do Conselho de Ministros é aprovada mediante proposta dos membros do Governo responsáveis pelas áreas da administração interna e das autarquias locais, nos termos do n.º 2 do artigo 5.º do [Decreto-Lei n.º 197/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2008-452928), de 7 de outubro, que regulamenta a [Lei n.º 19/2004](https://diariodarepublica.pt/dr/detalhe/lei/19-2004-270386), de 20 de maio, estabelecendo as regras a observar na deliberação da assembleia municipal que crie, para o respetivo município, a polícia municipal, e regulando, nesse âmbito, as relações entre a administração central e os municípios.
-
-Nestes termos, entende o Governo que se encontram reunidas as condições necessárias para ratificar a deliberação da Assembleia Municipal de Loulé que decidiu a criação da Polícia Municipal e aprovou o seu Regulamento de Organização e Funcionamento.
-
-Assim:
-
-Nos termos do n.º 3 do artigo 11.º da [Lei n.º 19/2004](https://diariodarepublica.pt/dr/detalhe/lei/19-2004-270386), de 20 de maio, dos n.os1 e 2 do artigo 5.º do [Decreto-Lei n.º 197/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2008-452928), de 7 de outubro, e da alínea g) do artigo 199.º e da alínea g) do n.º 1 do artigo 200.º da Constituição, o Conselho de Ministros resolve:
-
-1 - Ratificar a deliberação da Assembleia Municipal de Loulé, de 24 de março de 2024, que aprovou a criação da Polícia Municipal de Loulé e o respetivo Regulamento de Organização e Funcionamento da Polícia Municipal de Loulé, que consta do anexo à presente resolução e da qual faz parte integrante.
-
-2 - Estabelecer que a eficácia da presente ratificação fica condicionada ao estrito cumprimento do disposto no [Decreto-Lei n.º 39/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2000-514657), de 17 de março, mantido em vigor pelo [Decreto-Lei n.º 197/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2008-452928), de 7 de outubro.
+> Retificado pelo/a [Declaração de Retificação n.º 44/2026/1 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/44-2026-1203684888), com efeitos a partir de 2026-11-23.
 
 Presidência do Conselho de Ministros, 5 de novembro de 2026. - Pelo Primeiro-Ministro, Joaquim Miranda Sarmento, Ministro de Estado e das Finanças.
 
-## ANEXO — (a que se refere o n.º 1)
+## Anexo — (a que se refere o n.º 1)
 
-Regulamento Municipal de Organização e Funcionamento da Polícia Municipal de Loulé
+## Anexo — Regulamento Municipal de Organização e Funcionamento da Polícia Municipal de Loulé
 
-## TÍTULO I — DISPOSIÇÕES GERAIS
+## Título I — DISPOSIÇÕES GERAIS
 
-### CAPÍTULO I — OBJETIVOS
+### Capítulo I — OBJETIVOS
 
 ###### Artigo 1.º — Lei habilitante
 
-O presente Regulamento é aprovado nos termos e para os efeitos previstos nos artigos 112.º, n.º 7, 237.º e 241.º da Constituição da República Portuguesa, no uso das competências conferidas pela alínea o) do n.º 2 do artigo 23.º e pelas alíneas g), m), o) e w) do n.º 1 do artigo 25.º, ambos da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, e em cumprimento do disposto na [Lei n.º 19/2004](https://diariodarepublica.pt/dr/detalhe/lei/19-2004-270386), de 20 de maio, no [Decreto-Lei n.º 197/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2008-452928), de 7 de outubro, no [Decreto-Lei n.º 239/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2009-490248), de 16 de setembro, e no artigo 146.º do Código de Procedimento Administrativo.
+O presente Regulamento é aprovado nos termos e para os efeitos previstos nos artigos 112.º, n.º 7, 237.º e 241.º da Constituição da República Portuguesa, no uso das competências conferidas pela alínea o) do n.º 2 do artigo 23.º e pelas alíneas g), m), o) e w) do n.º 1 do artigo 25.º, ambos da Lei n.º 75/2013, de 12 de setembro, e em cumprimento do disposto na Lei n.º 19/2004, de 20 de maio, no Decreto-Lei n.º 197/2008, de 7 de outubro, no Decreto-Lei n.º 239/2009, de 16 de setembro, e no artigo 146.º do Código de Procedimento Administrativo.
 
 ###### Artigo 2.º — Objeto
 
@@ -172,15 +165,15 @@ O presente Regulamento tem por objeto a definição da organização e funcionam
 
 ###### Artigo 3.º — Competência territorial
 
-1 - A Polícia Municipal de Loulé exerce as suas competências na área do município, que é constituído por 9 freguesias, inseridas numa extensão de 764,39 km2 com uma população de 72 373 habitantes.
+1 - A Polícia Municipal de Loulé exerce as suas competências na área do município, que é constituído por 9 freguesias, inseridas numa extensão de 764,39 km<sup>2</sup> com uma população de 72 373 habitantes.
 
 2 - Os agentes de Polícia Municipal não podem atuar fora da área de circunscrição do Município de Loulé, exceto em situação de flagrante delito ou em situação de emergência mediante solicitação da autoridade competente.
 
-### CAPÍTULO II — NATUREZA E COMPETÊNCIAS
+### Capítulo II — NATUREZA E COMPETÊNCIAS
 
 ###### Artigo 4.º — Natureza e atribuições
 
-1 - A Polícia Municipal de Loulé é um serviço de polícia administrativa, com poderes de autoridade, estrutura, organização e hierarquia próprias nos termos da [Lei n.º 19/2004](https://diariodarepublica.pt/dr/detalhe/lei/19-2004-270386) de 20 de maio, dependendo diretamente do Presidente da Câmara Municipal de Loulé.
+1 - A Polícia Municipal de Loulé é um serviço de polícia administrativa, com poderes de autoridade, estrutura, organização e hierarquia próprias nos termos da Lei n.º 19/2004 de 20 de maio, dependendo diretamente do Presidente da Câmara Municipal de Loulé.
 
 2 - No exercício das funções de polícia administrativa, compete à Polícia Municipal fiscalizar, na área da sua jurisdição, o cumprimento das leis e regulamentos que disciplinam matérias relativas às atribuições da autarquia e à competência dos seus órgãos e demais competências que a lei lhe atribua.
 
@@ -280,11 +273,11 @@ e) Garantir a execução coerciva de despejo sumário dos prédios ou parte dos 
 
 f) Apreender objetos, no âmbito da aplicação de sanções acessórias decididas, em processos de contraordenação da competência da Câmara.
 
-### CAPÍTULO III — DIREITOS E DEVERES DOS AGENTES DE POLÍCIA MUNICIPAL
+### Capítulo III — DIREITOS E DEVERES DOS AGENTES DE POLÍCIA MUNICIPAL
 
 ###### Artigo 9.º — Princípio geral
 
-1 - Os agentes de Polícia Municipal gozam de todos os direitos e estão sujeitos aos deveres e incompatibilidades consignados na Constituição e no estatuto disciplinar dos trabalhadores que exercem funções públicas, sem prejuízo do regime próprio previsto no presente Regulamento, e no [Decreto-Lei n.º 239/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2009-490248), de 16 de setembro.
+1 - Os agentes de Polícia Municipal gozam de todos os direitos e estão sujeitos aos deveres e incompatibilidades consignados na Constituição e no estatuto disciplinar dos trabalhadores que exercem funções públicas, sem prejuízo do regime próprio previsto no presente Regulamento, e no Decreto-Lei n.º 239/2009, de 16 de setembro.
 
 2 - São agentes de Polícia Municipal todos os que prestam serviço na carreira de Polícia Municipal.
 
@@ -326,7 +319,7 @@ b) O direito de detenção, uso e porte de arma fora do serviço;
 
 c) O direito a regime penitenciário especial.
 
-2 - Os direitos acima descritos têm o seu conteúdo material definido no [Decreto-Lei n.º 239/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2009-490248), de 16 de setembro.
+2 - Os direitos acima descritos têm o seu conteúdo material definido no Decreto-Lei n.º 239/2009, de 16 de setembro.
 
 ###### Artigo 14.º — Deveres dos agentes de Polícia Municipal
 
@@ -342,11 +335,11 @@ d) O dever de uso de uniforme;
 
 e) O dever de identificação.
 
-2 - Os deveres acima descritos têm o seu conteúdo material definido no [Decreto-Lei n.º 239/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2009-490248), de 16 de setembro.
+2 - Os deveres acima descritos têm o seu conteúdo material definido no Decreto-Lei n.º 239/2009, de 16 de setembro.
 
-## TÍTULO II — ESTRUTURA E ORGANIZAÇÃO
+## Título II — ESTRUTURA E ORGANIZAÇÃO
 
-### CAPÍTULO I — ASPETOS GERAIS
+### Capítulo I — ASPETOS GERAIS
 
 ###### Artigo 15.º — Estrutura da Polícia Municipal
 
@@ -388,7 +381,7 @@ Compete ao Adjunto de Comando coadjuvar o Comandante da Polícia Municipal na ge
 
 A coordenação entre a Polícia Municipal e as forças de segurança é assegurada, em articulação, pelo presidente da Câmara e pelos Comandantes das forças de segurança na área do município.
 
-### CAPÍTULO II — PESSOAL
+### Capítulo II — PESSOAL
 
 ###### Artigo 19.º — Constituição do Serviço da Polícia Municipal
 
@@ -398,7 +391,7 @@ A coordenação entre a Polícia Municipal e as forças de segurança é assegur
 
 ###### Artigo 20.º — Efetivos
 
-O número máximo de efetivos da Polícia Municipal de Loulé é fixado de acordo com os fatores previstos no artigo 4.º do [Decreto-Lei n.º 197/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2008-452928), de 7 de outubro.
+O número máximo de efetivos da Polícia Municipal de Loulé é fixado de acordo com os fatores previstos no artigo 4.º do Decreto-Lei n.º 197/2008, de 7 de outubro.
 
 ###### Artigo 21.º — Mapa de pessoal
 
@@ -450,7 +443,7 @@ d) Fiscal municipal de 2.ª classe para agente municipal de 2.ª classe.
 
 6 - Nas situações previstas no n.º 2, o tempo de serviço prestado na anterior categoria da carreira fiscal municipal conta, para todos os efeitos legais, designadamente para promoção na carreira de polícia municipal e progressão na categoria para a qual o funcionário venha a transitar.
 
-### CAPÍTULO III — REGIME DISCIPLINAR
+### Capítulo III — REGIME DISCIPLINAR
 
 ###### Artigo 27.º — Princípio geral
 
@@ -458,9 +451,9 @@ d) Fiscal municipal de 2.ª classe para agente municipal de 2.ª classe.
 
 2 - O Regime Disciplinar dos Trabalhadores em Funções Públicas é ainda aplicável ao pessoal e outros serviços que desempenhe funções de comando ou direção nas polícias municipais, por conveniência para o interesse público, ou que ali se encontre em comissão de serviço, salvo se houver lugar à aplicação de regime disciplinar especial ao abrigo do estatuto do lugar de origem.
 
-## TÍTULO III — UNIFORMES, ARMAMENTO E EQUIPAMENTO
+## Título III — UNIFORMES, ARMAMENTO E EQUIPAMENTO
 
-### CAPÍTULO I — UNIFORMES
+### Capítulo I — UNIFORMES
 
 ###### Artigo 28.º — Uniforme e distintivos heráldicos
 
@@ -474,19 +467,19 @@ b) De identificação de veículos.
 
 3 - Sem prejuízo do disposto no número anterior, os Agentes de Polícia Municipal devem exibir prontamente o cartão de identificação pessoal, sempre que isso seja solicitado ou as circunstâncias do serviço exijam, para certificar a sua qualidade.
 
-4 - Os distintivos heráldicos e gráficos, próprios da Polícia Municipal, a exibir nos uniformes e nas viaturas, têm por finalidade a identificação externa dos elementos da Polícia Municipal, conforme definidos no anexo ii ao presente regulamento, nos termos da [Portaria n.º 304-A/2015](https://diariodarepublica.pt/dr/detalhe/portaria/304-a-2015-70361627), de 22 de setembro.
+4 - Os distintivos heráldicos e gráficos, próprios da Polícia Municipal, a exibir nos uniformes e nas viaturas, têm por finalidade a identificação externa dos elementos da Polícia Municipal, conforme definidos no anexo ii ao presente regulamento, nos termos da Portaria n.º 304-A/2015, de 22 de setembro.
 
 5 - É da responsabilidade do município o fornecimento e substituição dos uniformes e seus componentes, bem como o suporte dos seus custos.
 
 6 - Os encargos resultantes da alteração do fardamento serão suportados pelo Município.
 
-7 - Os modelos de uniforme e distintivos heráldicos e gráficos são aqueles que estão definidos na [Portaria n.º 304-A/2015](https://diariodarepublica.pt/dr/detalhe/portaria/304-a-2015-70361627), de 22 de setembro, não sendo permitido introduzir quaisquer modificações, acessórios, insígnias, emblemas, enfeites ou outras peças ao uniforme que não estejam previstos na referida portaria.
+7 - Os modelos de uniforme e distintivos heráldicos e gráficos são aqueles que estão definidos na Portaria n.º 304-A/2015, de 22 de setembro, não sendo permitido introduzir quaisquer modificações, acessórios, insígnias, emblemas, enfeites ou outras peças ao uniforme que não estejam previstos na referida portaria.
 
 8 - Os membros da Polícia Municipal terão de manter em bom estado de conservação, cuidado e limpeza, o vestuário, equipamento e armamento, zelando pela sua adequada conservação, sendo individualmente responsáveis pelo seu estado.
 
 9 - O boné deve usar-se permanentemente e segundo as regras sociais.
 
-10 - O fornecimento e substituição das peças encontra-se estipulado no anexo vi e no n.º 1 do artigo 7.º da [Portaria n.º 304-A/2015](https://diariodarepublica.pt/dr/detalhe/portaria/304-a-2015-70361627), de 22 de setembro.
+10 - O fornecimento e substituição das peças encontra-se estipulado no anexo vi e no n.º 1 do artigo 7.º da Portaria n.º 304-A/2015, de 22 de setembro.
 
 ###### Artigo 29.º — Obrigatoriedade do uso do uniforme
 
@@ -496,7 +489,7 @@ b) De identificação de veículos.
 
 ###### Artigo 30.º — Modo de utilização
 
-1 - O uniforme regulamentar deve ser utilizado corretamente, nos termos do artigo 6.º da [Portaria n.º 304-A/2015](https://diariodarepublica.pt/dr/detalhe/portaria/304-a-2015-70361627), de 22 de setembro, sendo proibida a inclusão de aditamentos ou modificações.
+1 - O uniforme regulamentar deve ser utilizado corretamente, nos termos do artigo 6.º da Portaria n.º 304-A/2015, de 22 de setembro, sendo proibida a inclusão de aditamentos ou modificações.
 
 2 - As peças de uniforme deverão ser utilizadas com o maior cuidado e limpeza, sendo responsáveis pelo seu estado cada um dos agentes de Polícia Municipal e pela respetiva verificação o seu imediato superior hierárquico.
 
@@ -528,11 +521,11 @@ Nos casos de perda, roubo ou deterioração prematura de algum componente do ves
 
 ###### Artigo 36.º — Finalidade dos elementos heráldicos e gráficos
 
-Os emblemas, distintivos heráldicos e gráficos próprios da Polícia Municipal a exibir nos uniformes e nas viaturas, nos termos definidos nos artigos 2.º e 12.º da [Portaria n.º 304-A/2015](https://diariodarepublica.pt/dr/detalhe/portaria/304-a-2015-70361627), de 22 de setembro.
+Os emblemas, distintivos heráldicos e gráficos próprios da Polícia Municipal a exibir nos uniformes e nas viaturas, nos termos definidos nos artigos 2.º e 12.º da Portaria n.º 304-A/2015, de 22 de setembro.
 
 ###### Artigo 37.º — Crachá e cartão de identificação
 
-Os agentes da Polícia Municipal usam crachá e cartão de identificação, nos termos e para os efeitos previstos, respetivamente, nos artigos 8.º e 9.º da [Portaria n.º 304-A/2015](https://diariodarepublica.pt/dr/detalhe/portaria/304-a-2015-70361627), de 22 de setembro, distinguindo-os dos demais corpos de segurança.
+Os agentes da Polícia Municipal usam crachá e cartão de identificação, nos termos e para os efeitos previstos, respetivamente, nos artigos 8.º e 9.º da Portaria n.º 304-A/2015, de 22 de setembro, distinguindo-os dos demais corpos de segurança.
 
 ###### Artigo 38.º — Emblema de braço e peito
 
@@ -540,13 +533,13 @@ Do emblema de braço e do peito fará parte o emblema da cidade de Loulé, que d
 
 ###### Artigo 39.º — Placa de identificação
 
-Os agentes da Polícia Municipal usam uma placa de identificação pessoal, onde conste o seu nome, em conformidade com o artigo 4.º da [Portaria n.º 304-A/2015](https://diariodarepublica.pt/dr/detalhe/portaria/304-a-2015-70361627), de 22 de setembro.
+Os agentes da Polícia Municipal usam uma placa de identificação pessoal, onde conste o seu nome, em conformidade com o artigo 4.º da Portaria n.º 304-A/2015, de 22 de setembro.
 
 ###### Artigo 40.º — Distintivos de categoria
 
-Os agentes da Polícia Municipal usam distintivos que se destinam à respetiva identificação e a revelar a sua categoria profissional, nos termos definidos do artigo 5.º da [Portaria n.º 304-A/2015](https://diariodarepublica.pt/dr/detalhe/portaria/304-a-2015-70361627), de 22 de setembro.
+Os agentes da Polícia Municipal usam distintivos que se destinam à respetiva identificação e a revelar a sua categoria profissional, nos termos definidos do artigo 5.º da Portaria n.º 304-A/2015, de 22 de setembro.
 
-### CAPÍTULO II — ARMAMENTO E EQUIPAMENTO
+### Capítulo II — ARMAMENTO E EQUIPAMENTO
 
 ###### Artigo 41.º — Meios coercivos
 
@@ -556,7 +549,7 @@ Os agentes da Polícia Municipal usam distintivos que se destinam à respetiva i
 
 ###### Artigo 42.º — Do equipamento
 
-1 - A Câmara Municipal de Loulé dotará o pessoal do Corpo de Polícia Municipal do correspondente armamento e equipamento definidos no artigo 18.º do [Decreto-Lei n.º 239/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2009-490248), de 16 de setembro, e no artigo 11.º da [Portaria n.º 304-A/2015](https://diariodarepublica.pt/dr/detalhe/portaria/304-a-2015-70361627), de 22 de setembro.
+1 - A Câmara Municipal de Loulé dotará o pessoal do Corpo de Polícia Municipal do correspondente armamento e equipamento definidos no artigo 18.º do Decreto-Lei n.º 239/2009, de 16 de setembro, e no artigo 11.º da Portaria n.º 304-A/2015, de 22 de setembro.
 
 2 - O equipamento de serviço operacional dos agentes da Polícia Municipal é constituído por:
 
@@ -592,7 +585,7 @@ i) Outras armas de fogo e suas munições, de produção industrial, unicamente 
 
 3 - Em tal caso, o agente de Polícia Municipal deve esforçar-se por reduzir ao mínimo as lesões e danos, respeitando e preservando a vida humana.
 
-4 - Ficará proibido aos agentes da Polícia Municipal o uso ou porte de quaisquer dos equipamentos constantes na [Portaria n.º 304-A/2015](https://diariodarepublica.pt/dr/detalhe/portaria/304-a-2015-70361627), de 22 de setembro, fora do exercício das suas funções.
+4 - Ficará proibido aos agentes da Polícia Municipal o uso ou porte de quaisquer dos equipamentos constantes na Portaria n.º 304-A/2015, de 22 de setembro, fora do exercício das suas funções.
 
 5 - Fica proibido aos agentes da Polícia Municipal o uso ou porte de qualquer armamento e equipamento da Polícia Municipal de Loulé fora do exercício das suas funções.
 
@@ -664,17 +657,15 @@ O agente de Polícia Municipal que tenha recorrido a arma de fogo é obrigado a 
 
 O recurso a arma de fogo é imediatamente comunicado aos superiores hierárquicos, comunicação sucedida, no mais curto prazo possível, de um relato escrito, se não tiver sido desde logo utilizada essa via.
 
-## TÍTULO IV — VEÍCULOS, COMUNICAÇÕES E INSTALAÇÕES
+## Título IV — VEÍCULOS, COMUNICAÇÕES E INSTALAÇÕES
 
-### CAPÍTULO I — VEÍCULOS
+### Capítulo I — VEÍCULOS
 
 ###### Artigo 55.º — Tipos de veículos
 
 O município colocará à disposição do Corpo da Polícia Municipal veículos de duas ou quatro rodas assim como outros veículos necessários ao desempenho eficaz e eficiente das suas atribuições.
 
-###### Artigo 56.º
-
-## Livro de registos
+###### Artigo 56.º — Livro de registos
 
 1 - Cada veículo tem um livro de registos no qual devem constar os seguintes elementos:
 
@@ -714,7 +705,7 @@ d) Quilometragem efetuada.
 
 Na condução das viaturas, os agentes de Polícia Municipal deverão observar as normas do Código da Estrada e seus regulamentos.
 
-### CAPÍTULO II — TELECOMUNICAÇÕES
+### Capítulo II — TELECOMUNICAÇÕES
 
 ###### Artigo 59.º — Sistema e redes de telecomunicações
 
@@ -744,7 +735,7 @@ Para o eficaz exercício das suas funções e cumprimento eficiente da respetiva
 
 2 - As mensagens deverão ser rápidas, curtas e expressas de forma clara, utilizando sempre a linguagem de código e de transmissões.
 
-### CAPÍTULO III — INSTALAÇÕES E OUTRO MATERIAL
+### Capítulo III — INSTALAÇÕES E OUTRO MATERIAL
 
 ###### Artigo 63.º — Instalações
 
@@ -756,9 +747,9 @@ O município dotará o Serviço de Polícia Municipal de instalações, devidame
 
 2 - Quando detetarem alguma anomalia no material, danos nas instalações ou funcionamento incorreto destas, devem informar imediatamente os seus superiores hierárquicos.
 
-## TÍTULO V — NORMA DE FUNCIONAMENTO
+## Título V — NORMA DE FUNCIONAMENTO
 
-### CAPÍTULO I — NORMAS DE FUNCIONAMENTO INTERNO
+### Capítulo I — NORMAS DE FUNCIONAMENTO INTERNO
 
 ###### Artigo 65.º — Informação aos meios de comunicação social
 
@@ -788,7 +779,7 @@ O cumprimento de atos processuais, judiciais ou outros deve ser antecedido de co
 
 3 - Todos os agentes da Polícia Municipal estão obrigados a efetuar a continência aos seus superiores hierárquicos.
 
-### CAPÍTULO II — HORÁRIO E DISPONIBILIDADE DE SERVIÇO
+### Capítulo II — HORÁRIO E DISPONIBILIDADE DE SERVIÇO
 
 ###### Artigo 70.º — Período normal de trabalho e organização temporal
 
@@ -802,7 +793,7 @@ c) As situações de trabalho suplementar, de descanso semanal e descanso comple
 
 d) As situações de trabalho suplementar e a prestação de trabalho em dias de descanso semanal e descanso complementar são igualmente remunerados nos termos da lei.
 
-### CAPÍTULO III — RECOMPENSAS, LOUVORES E CONDECORAÇÕES
+### Capítulo III — RECOMPENSAS, LOUVORES E CONDECORAÇÕES
 
 ###### Artigo 71.º — Recompensas
 
@@ -820,7 +811,7 @@ A atribuição de medalhas aos agentes de Polícia Municipal e demais pessoal da
 
 As medalhas concedidas ao pessoal da Polícia Municipal podem ser utilizadas no uniforme de cerimónia, nos termos da legislação em vigor, substituindo-se as mesmas pelos passadores regulamentares no uniforme diário.
 
-## TÍTULO VI — DISPOSIÇÕES FINAIS
+## Título VI — DISPOSIÇÕES FINAIS
 
 ###### Artigo 74.º — Enquadramento legal e casos omissos
 
@@ -836,7 +827,7 @@ O presente regulamento revoga o Regulamento Municipal de Organização e Funcion
 
 O presente regulamento entra em vigor no dia imediato ao da sua publicação, nos termos legais.
 
-## ANEXO I — Polícia Municipal de Loulé
+## Anexo I — Polícia Municipal de Loulé
 
 Mapa de pessoal
 
@@ -856,20 +847,17 @@ Mapa de pessoal
 | Assistente técnico | 20 |  |
 | Assistente operacional | Assistente operacional | 5 |
 
-## ANEXO II — Identificação Heráldica da Polícia Municipal de Loulé
+## Anexo II — Identificação Heráldica da Polícia Municipal de Loulé
 
-| ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1195884750/1196221037.png) |
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/###IMAGE_ID###119949897#Img-DR126-00164985-119949897-Aversao_final_Page_38_Image_0001.jpg###IMAGE_ID###) |
 | --- |
 
 Crachá de peito: Assume um formato oval de 5,5 cm de largura e 7,5 cm de altura, onde a fundo preto com raiado cinzento se enquadra o brasão da cidade de Loulé (escudo de negro, com castelo de prata aberto e iluminado de púrpura, a torre central carregada de uma cruz da Ordem de Santiago, de vermelho e rematada por um loureiro de verde, frutado de ouro; acantonadas em chefe, duas cabeças, uma de rei cristão, coroada de ouro, e outra de rei mouro, fotada de prata. Coroa mural de prata de cinco torres. Listel branco, com os dizeres a negro «LOULÉ», possuindo no topo a inscrição Polícia Municipal a preto sob um fundo branco.
-
 Crachá de boné: As mesmas indicações que o crachá de peito com as devidas adaptações de tamanho de acordo com a peça de uniforme.
 
-| ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1195884750/1196221038.png) |
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/###IMAGE_ID###119949897#Img-DR126-00164985-119949897-Aversao_final_Page_39_Image_0001.jpg###IMAGE_ID###) |
 | --- |
 
 Emblema de braço: Assume um formato de um trapézio com as bordas arredondadas com o brasão da cidade de Loulé ao centro e no topo a inscrição Polícia Municipal a branco sob um fundo preto. Placa com a identificação: assume uma forma retangular com cerca de 6 cm de largura e 1,5 cm de altura, de fundo cinzento e letras pretas, com a inscrição Ag. seguida do primeiro e último nome de cada elemento.
-
-O crachá e cartão de identificação, as divisas e o modelo de caracterização das viaturas encontram-se definidos na [Portaria n.º 304-A/2015](https://diariodarepublica.pt/dr/detalhe/portaria/304-a-2015-70361627), devendo a estes ser acrescentado o brasão da cidade de Loulé, conforme descrito em cima.
-
+O crachá e cartão de identificação, as divisas e o modelo de caracterização das viaturas encontram-se definidos na Portaria n.º 304-A/2015, devendo a estes ser acrescentado o brasão da cidade de Loulé, conforme descrito em cima.
 119949897

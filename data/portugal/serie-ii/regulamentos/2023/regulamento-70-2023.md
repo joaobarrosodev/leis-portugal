@@ -40,10 +40,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: regulamento-70-2023.versoes.json
+  count: 1
+  source_lastmod: '2026-09-15'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: null
@@ -56,20 +66,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/regulamento/70-2023-206269634
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/regulamento/70-2023-206269634
-  consolidated_url: null
-  retrieved_at: '2026-10-26T11:17:41Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/regulamento/2023-1169154275
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/regulamento/2023-1169154275
+  retrieved_at: '2026-12-20T09:52:13Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-09-15T00:00:00Z'
 integrity:
-  source_sha256: 58040343396cd0f339f0b225ab67a2132639117f20acdd60438256ca1d5854bd
+  source_sha256: 0092170dd9496f3907917a4feaab3b1505bce6e022ffbc3f685de0d7663425c7
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-26T11:17:41Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:52:13Z'
+  notes: 1 versão(ões); histórico completo em regulamento-70-2023.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -92,14 +103,14 @@ relationships:
   source: null
 article_structure:
   article_count: 44
-  section_count: 10
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 13
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-26T11:17:41Z'
+  checked_at: '2026-12-20T09:52:13Z'
   warnings: []
   errors: []
 ---
@@ -110,29 +121,29 @@ Luís Manuel Mendes Vaz, Presidente da Junta de Freguesia de Aranhas, torna púb
 
 3 de janeiro de 2023. - O Presidente da Junta de Freguesia, Luís Manuel Mendes Vaz.
 
-Regulamento do Cemitério da Freguesia de Aranhas
+## Regulamento do Cemitério da Freguesia de Aranhas
 
 Preâmbulo
 
 A entidade responsável pela administração dos Cemitérios, pertença da Freguesia, é a Junta de Freguesia (artigo 2.º, alínea m) do DL n.º 411/98, de 30 de dezembro).
 
-Deve esta matéria ser objeto de Regulamento, cuja aprovação compete à Assembleia de Freguesia, sob proposta da Junta (artigos 9.º n.º 1, alínea f) e 16.º n.º 1 alínea h), do Anexo I, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro).
+Deve esta matéria ser objeto de Regulamento, cuja aprovação compete à Assembleia de Freguesia, sob proposta da Junta (artigos 9.º n.º 1, alínea f) e 16.º n.º 1 alínea h), do Anexo I, da Lei n.º 75/2013, de 12 de setembro).
 
 O Direito Mortuário encontra-se regulado de forma reduzida e algo dispersa. Assim, o DL n.º 411/98, de 30 de dezembro, na sua redação atual, consignou importantes alterações ao direito mortuário vigente.
 
 Regia, até então, o Decreto 48770, de 18 de dezembro do 1968, que ainda se encontra em vigor, em tudo o que não contrarie o diploma citado no parágrafo anterior.
 
-A respeito da construção e polícia de Cemitérios regem as normas, ainda vigentes, do [Decreto n.º 44220](https://diariodarepublica.pt/dr/detalhe/decreto/44220-1962-517993), de 3 de março de 1962, que, sobre a matéria, podemos consultar.
+A respeito da construção e polícia de Cemitérios regem as normas, ainda vigentes, do Decreto n.º 44220, de 3 de março de 1962, que, sobre a matéria, podemos consultar.
 
 Outros preceitos dispersos são aplicáveis, contidos em diplomas que não regulam especialmente a matéria, mas que lhe fazem referência (como a atrás referida Lei das Autarquias Locais, entre outras).
 
-Questão que se presta a alguns equívocos, designadamente entre os particulares, é a dos terrenos do Cemitério destinados a sepulturas perpétuas e jazigos, porque estes estão sujeitos ao regime de concessão (conforme o artigo 16.º, n.º 1, alínea gg), do Anexo I, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro) e não ao direito de propriedade pelos particulares. Os referidos terrenos continuam sempre no domínio da Junta de Freguesia que os concede para as respetivas finalidades.
+Questão que se presta a alguns equívocos, designadamente entre os particulares, é a dos terrenos do Cemitério destinados a sepulturas perpétuas e jazigos, porque estes estão sujeitos ao regime de concessão (conforme o artigo 16.º, n.º 1, alínea gg), do Anexo I, da Lei n.º 75/2013, de 12 de setembro) e não ao direito de propriedade pelos particulares. Os referidos terrenos continuam sempre no domínio da Junta de Freguesia que os concede para as respetivas finalidades.
 
 Desta forma, não é possível que esses terrenos sejam objeto de contrato de compra e venda; não lhes é atribuído artigo matricial, não se inscrevem nas Finanças nem se registam nas Conservatórias do Registo Predial.
 
 Considerando a normal atividade e finalidade do Cemitério, à luz do respetivo enquadramento jurídico, é elaborado o presente Regulamento.
 
-### CAPÍTULO I — Organização e Funcionamento dos Serviços
+### Capítulo I — Organização e Funcionamento dos Serviços
 
 ###### Artigo 1.º — Âmbito
 
@@ -170,7 +181,7 @@ O Cemitério funciona todos os dias das 09:00 às 17:00 horas (Horário de Inver
 
 Os serviços de registo e expediente geral funcionam no Edifício Sede da Junta de Freguesia, que dispõe de livros de registo de inumações, exumações, transladações e quaisquer outros atos considerados necessários ao bom funcionamento dos serviços.
 
-### CAPÍTULO II — Das Inumações
+### Capítulo II — Das Inumações
 
 ###### Artigo 6.º — Inumação no Cemitério
 
@@ -216,7 +227,7 @@ b) Definem-se como perpétuas aquelas cuja utilização foi exclusiva e perpetua
 
 Pelo serviço de inumação é devida a respetiva taxa, constante da Tabela em vigor, emitindo-se o competente recibo em conformidade com o disposto no artigo 5.º
 
-### CAPÍTULO III — Das Exumações
+### Capítulo III — Das Exumações
 
 ###### Artigo 11.º — Noção
 
@@ -236,7 +247,7 @@ Pelo serviço de inumação é devida a respetiva taxa, constante da Tabela em v
 
 Se, no momento da exumação, não estiverem terminados os fenómenos de destruição da matéria orgânica, recobre-se de novo o cadáver, mantendo-se inumado por períodos sucessivos de dois anos até à mineralização do esqueleto.
 
-### CAPÍTULO IV — Das Trasladações
+### Capítulo IV — Das Trasladações
 
 ###### Artigo 14.º — Noção
 
@@ -256,7 +267,7 @@ Se, no momento da exumação, não estiverem terminados os fenómenos de destrui
 
 1 - A trasladação, dentro do Cemitério de Aranhas, deve ser requerida pelo interessado à Junta de Freguesia, em modelo legal próprio, que consta do Anexo II deste Regulamento.
 
-2 - A trasladação, para Cemitério diferente, deve ser requerida pelo interessado à Junta de Freguesia, em modelo previsto no [Decreto-Lei n.º 411/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/411-1998-286106), de 30 de dezembro.
+2 - A trasladação, para Cemitério diferente, deve ser requerida pelo interessado à Junta de Freguesia, em modelo previsto no Decreto-Lei n.º 411/98, de 30 de dezembro.
 
 3 - A autorização será concedida mediante guia (modelo aprovado pela Junta) de condução do cadáver a trasladar, que será exibida ao coveiro, o qual realizará o respetivo trabalho.
 
@@ -266,7 +277,7 @@ Se, no momento da exumação, não estiverem terminados os fenómenos de destrui
 
 2 - Pelo serviço de trasladação é devida a respetiva taxa, constante da Tabela em vigor.
 
-### CAPÍTULO V — Da Concessão de Terrenos
+### Capítulo V — Da Concessão de Terrenos
 
 ###### Artigo 18.º — Requerimento
 
@@ -340,9 +351,11 @@ Se, no momento da exumação, não estiverem terminados os fenómenos de destrui
 
 3 - O concessionário não pode receber quaisquer importâncias pelo depósito de corpos ou ossadas no seu jazigo.
 
-### CAPÍTULO VI — Da Concessão de Terrenos
+### Capítulo VI — Das Construções Funerárias
 
-#### SECÇÃO I — Das Obras
+> Retificado pelo/a [Declaração de Retificação n.º 110/2023 - Diário da República n.º 29/2023, Série II de 2023-02-09](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/110-2023-207226910), com efeitos a partir de 2023-01-19.
+
+#### Secção I — Das Obras
 
 ###### Artigo 25.º — Licenças
 
@@ -430,7 +443,7 @@ c) Altura - 0,55 m.
 
 A realização por particulares, ou a seu cargo, de quaisquer trabalhos no Cemitério fica sujeita a prévia autorização da Junta e à orientação e fiscalização dos respetivos serviços.
 
-#### SECÇÃO II — Dos Sinais Funerários e do Embelezamento de Jazigos e Sepulturas
+#### Secção II — Dos Sinais Funerários e do Embelezamento de Jazigos e Sepulturas
 
 ###### Artigo 33.º — Noção
 
@@ -442,7 +455,7 @@ A realização por particulares, ou a seu cargo, de quaisquer trabalhos no Cemit
 
 4 - É permitido embelezar as construções funerárias através de revestimento adequado, ajardinamento, bordaduras, vasos para plantas ou por qualquer outra forma que não afete a dignidade própria do local.
 
-### CAPÍTULO VII — Das Sepulturas e Jazigos Abandonados
+### Capítulo VII — Das Sepulturas e Jazigos Abandonados
 
 ###### Artigo 34.º — Concessionários Desconhecidos
 
@@ -468,7 +481,7 @@ A realização por particulares, ou a seu cargo, de quaisquer trabalhos no Cemit
 
 Os restos mortais existentes em jazigo ou sepultura perpétua declarados prescritos, quando deles sejam retirados, depositar-se-ão com caráter de perpetuidade, em local reservado pela Junta para o efeito, caso não sejam reclamados no prazo de trinta dias sobre a data de declaração de abandono.
 
-### CAPÍTULO VIII — Disposições finais
+### Capítulo VIII — Disposições finais
 
 ###### Artigo 38.º — Proibições no Recinto do Cemitério
 
@@ -530,8 +543,12 @@ Relativamente a situações não contempladas no presente Regulamento, serão as
 
 O presente Regulamento entra em vigor após a sua publicação no Diário da República.
 
-## ANEXO I — [(ver documento original)](https://files.diariodarepublica.pt/2s/2023/01/013000000/0055200564.pdf)
+## Anexo I — Requerimento para inumação de cadáveres ou ossadas
 
-## ANEXO II — [(ver documento original)](https://files.diariodarepublica.pt/2s/2023/01/013000000/0055200564.pdf)
+(ver documento original)
+
+## Anexo II — Requerimento para transladação de cadáveres ou ossadas
+
+(ver documento original)
 
 316031596

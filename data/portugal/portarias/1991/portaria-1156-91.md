@@ -72,7 +72,7 @@ source:
   metadata_url: https://data.dre.pt/eli/port/1156/1991/p/cons/19960704/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/1991-34476275
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/1991-34476275
-  retrieved_at: '2026-10-22T11:43:57Z'
+  retrieved_at: '2026-12-20T10:24:57Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -83,7 +83,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:43:57Z'
+  generated_at: '2026-12-20T10:24:57Z'
   notes: 2 versão(ões); histórico completo em portaria-1156-91.versoes.json.
 reuse:
   status: permitted
@@ -116,7 +116,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:43:57Z'
+  checked_at: '2026-12-20T10:24:57Z'
   warnings: []
   errors: []
 ---
@@ -136,6 +136,8 @@ Manda o Governo, pelo Ministro da Defesa Nacional, nos termos do disposto nos n.
 3.º O regime de prestações de serviço e o desenvolvimento das carreiras do pessoal militar feminino regulam-se pelas normas estatutárias vigentes para o pessoal do Exército, com salvaguarda dos princípios constitucionais aplicáveis à protecção da igualdade dos cidadãos e da função social da maternidade e a especificidade do desempenho das funções militares.
 
 4.º De acordo com o interesse e necessidades específicas do Exército, serão fixadas, por despacho do Chefe do Estado-Maior do Exército, as especialidades das armas e serviços referidos no n.º 1 em que o ingresso é estendido a cidadãos do sexo feminino.
+
+> Alterado pelo/a [Portaria n.º 238/96 - Diário da República n.º 153/1996, Série I-B de 1996-07-04](https://diariodarepublica.pt/dr/detalhe/portaria/238-1996-424143), em vigor a partir de 1996-07-09
 
 Ministério da Defesa Nacional.
 

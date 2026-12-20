@@ -32,10 +32,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: despacho-extrato-11558-2026.versoes.json
+  count: 1
+  source_lastmod: '2026-11-12'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: null
@@ -48,20 +58,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-extrato/11558-2026-1172208520
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-extrato/11558-2026-1172208520
-  consolidated_url: null
-  retrieved_at: '2026-10-26T12:06:52Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/despacho-extrato/2026-1194935475
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/despacho-extrato/2026-1194935475
+  retrieved_at: '2026-12-20T09:58:35Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-11-12T00:00:00Z'
 integrity:
-  source_sha256: cbd11983696f85410de3ef6239e9c47beeaaa3c8cf395e23f1269ea93b2613b1
+  source_sha256: a2504975459970572fcc5e512964728d447e10bdc50c9cb104175b90d338ee08
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-26T12:06:52Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:58:35Z'
+  notes: 1 versão(ões); histórico completo em despacho-extrato-11558-2026.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -81,13 +92,13 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-26T12:06:52Z'
+  checked_at: '2026-12-20T09:58:35Z'
   warnings: []
   errors: []
 ---
@@ -96,11 +107,13 @@ validation:
 
 Tendo em consideração que:
 
-De acordo com o Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476) de 15 de janeiro, na sua redação atual, a comissão de serviço dos titulares de cargos dirigentes pode cessar a requerimento do interessado.
+De acordo com o Estatuto do Pessoal Dirigente, aprovado pela Lei n.º 2/2004 de 15 de janeiro, na sua redação atual, a comissão de serviço dos titulares de cargos dirigentes pode cessar a requerimento do interessado.
 
-Por força do disposto na alínea d) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua atual redação, devem ser publicados na 2.ª série do Diário da República, por extrato, os atos de cessação das comissões de serviço.
+Por força do disposto na alínea d) do n.º 1 do artigo 4.º da Lei n.º 35/2014, de 20 de junho, na sua atual redação, devem ser publicados na 2.ª série do Diário da República, por extrato, os atos de cessação das comissões de serviço.
 
-Assim, nos termos do disposto na alínea d) do n.º 1 do artigo 7.º e nos artigos 25.º e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, e por meu despacho de 2 de setembro de 2026 determino a cessação da comissão de serviço, em substituição, para o exercício de funções de Diretora do Departamento de Acompanhamento Setorial da Economia e da Coesão Territorial, e da Agricultura e Mar, a seu pedido e com efeitos a 30 de outubro de 2026, da licenciada Maria José Loureiro Simões, para as quais foi designada pelo Despacho n.º 6385/2025, publicado na 2.ª série do Diário da República n.º 109, de 6 de junho.
+Assim, nos termos do disposto na alínea d) do n.º 1 do artigo 7.º e nos artigos 25.º e 27.º da Lei n.º 2/2004, de 15 de janeiro, na sua redação atual, e por meu despacho de 2 de setembro de 2026, determino a cessação da comissão de serviço, em substituição, do exercício de funções de Diretora do Departamento de Acompanhamento Setorial da Economia e da Coesão Territorial, e da Agricultura e Mar, a seu pedido e com efeitos a 31 de outubro de 2026, da licenciada Maria José Loureiro Simões, para as quais foi designada pelo Despacho n.º 6385/2025, publicado na 2.ª série do Diário da República n.º 109, de 6 de junho.
+
+> Retificado pelo/a [Declaração de Retificação n.º 903/2026/2 - Diário da República n.º 205/2026, Série II de 2026-10-22](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/903-2026-1184128922), com efeitos a partir de 2026-09-21.
 
 15 de setembro de 2026. - O Diretor-Geral da Entidade Orçamental, Jaime Alves.
 

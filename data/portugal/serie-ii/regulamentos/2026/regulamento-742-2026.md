@@ -40,10 +40,20 @@ notes:
   2026-11-20).'
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-20'
+version_history:
+  file: regulamento-742-2026.versoes.json
+  count: 1
+  source_lastmod: '2026-11-02'
+  versions:
+  - date: '2026-12-20'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: null
@@ -56,20 +66,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/regulamento/742-2026-1132816437
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/regulamento/742-2026-1132816437
-  consolidated_url: null
-  retrieved_at: '2026-10-26T11:06:12Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/regulamento/2026-1134056075
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/regulamento/2026-1134056075
+  retrieved_at: '2026-12-20T09:55:34Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-11-02T00:00:00Z'
 integrity:
-  source_sha256: 831d64f5469ba2ab705ffa75147f4b0f9abbb196c7285797e42a079a1ef98186
+  source_sha256: 81c186c9a7f0c493805efa377a79747fec7f5f21f422642787c81a36126daab7
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-26T11:06:12Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-20T09:55:34Z'
+  notes: 1 versão(ões); histórico completo em regulamento-742-2026.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -113,14 +124,14 @@ relationships:
   date: '2022-05-24'
 article_structure:
   article_count: 26
-  section_count: 4
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 5
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-26T11:06:12Z'
+  checked_at: '2026-12-20T09:55:34Z'
   warnings: []
   errors: []
 ---
@@ -129,19 +140,19 @@ validation:
 
 Considerando que:
 
-O [Regulamento n.º 502/2022](https://diariodarepublica.pt/dr/detalhe/regulamento/502-2022-183909185), aprovado por Deliberação do Conselho Diretivo no dia 8 de fevereiro de 2022 e publicado na 2.ª série do Diário da República, de 24 de maio, regula os Estágios Curriculares e Extracurriculares do Instituto Nacional de Administração, I. P. (INA I. P.).
+O Regulamento n.º 502/2022, aprovado por Deliberação do Conselho Diretivo no dia 8 de fevereiro de 2022 e publicado na 2.ª série do Diário da República, de 24 de maio, regula os Estágios Curriculares e Extracurriculares do Instituto Nacional de Administração, I. P. (INA I. P.).
 
-O INA I. P. “tem por missão fundamental a criação, transmissão e difusão do conhecimento no domínio da Administração Pública”, conforme resulta do artigo 3.º do [Decreto-Lei n.º 19/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-2021-159432382) de 15 de março, retificado pela Declaração de Retificação n.º 16/2021 de 14 de maio, publicada no Diário da República, 1.ª série, n.º 94, de 14 de maio.
+O INA I. P. “tem por missão fundamental a criação, transmissão e difusão do conhecimento no domínio da Administração Pública”, conforme resulta do artigo 3.º do Decreto-Lei n.º 19/2021 de 15 de março, retificado pela Declaração de Retificação n.º 16/2021 de 14 de maio, publicada no Diário da República, 1.ª série, n.º 94, de 14 de maio.
 
-Decorridos quatro anos sobre a entrada em vigor do [Regulamento n.º 502/2022](https://diariodarepublica.pt/dr/detalhe/regulamento/502-2022-183909185), verifica-se a necessidade proceder à sua revisão, de modo a suprir necessidades entretanto identificadas no decurso da respetiva aplicação prática, a introduzir melhorias no regime vigente, designadamente quanto às condições de realização dos estágios, e a assegurar o alinhamento com as alterações legislativas entretanto ocorridas, em especial as introduzidas pela [Lei n.º 13/2023](https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863), de 3 de abril.
+Decorridos quatro anos sobre a entrada em vigor do Regulamento n.º 502/2022, verifica-se a necessidade proceder à sua revisão, de modo a suprir necessidades entretanto identificadas no decurso da respetiva aplicação prática, a introduzir melhorias no regime vigente, designadamente quanto às condições de realização dos estágios, e a assegurar o alinhamento com as alterações legislativas entretanto ocorridas, em especial as introduzidas pela Lei n.º 13/2023, de 3 de abril.
 
-Assim, no uso da competência prevista na alínea i) do n.º 3 do artigo 8.º do [Decreto-Lei n.º 19/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-2021-159432382), de 15 de março, retificado pela Declaração de Retificação n.º 16/2021 de 14 de maio, o Conselho Diretivo, deliberou no dia 1 de junho de 2026, aprovar o presente Regulamento de Estágios Curriculares e Extracurriculares do INA, I. P.
+Assim, no uso da competência prevista na alínea i) do n.º 3 do artigo 8.º do Decreto-Lei n.º 19/2021, de 15 de março, retificado pela Declaração de Retificação n.º 16/2021 de 14 de maio, o Conselho Diretivo, deliberou no dia 1 de junho de 2026, aprovar o presente Regulamento de Estágios Curriculares e Extracurriculares do INA, I. P.
 
 9 de junho de 2026. - A Presidente do Conselho Diretivo, Luísa Neto.
 
-Regulamento de Estágios Curriculares e Extracurriculares do Instituto Nacional de Administração, I. P.
+## Anexo — Regulamento de Estágios Curriculares e Extracurriculares do Instituto Nacional de Administração, I. P.
 
-### CAPÍTULO I — DISPOSIÇÕES GERAIS
+### Capítulo I — DISPOSIÇÕES GERAIS
 
 ###### Artigo 1.º — Objeto
 
@@ -235,17 +246,21 @@ b) O/A orientador/a, no caso dos estágios extracurriculares.
 
 a) Subsídio de refeição por cada dia de estágio;
 
-b) Seguro de acidentes pessoais;
+b) Seguro de acidentes de trabalho.
 
 4 - Nos estágios extracurriculares de duração superior a três meses, o/a estagiário/a tem ainda direito ao pagamento de um subsídio de estágio, nos termos previstos no artigo 21.º
 
 5 - O pagamento do subsídio de refeição obedece ao disposto no artigo 21.º
 
+> Retificado pelo/a [Declaração de Retificação n.º 808/2026/2 - Diário da República n.º 183/2026, Série II de 2026-09-21](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/808-2026-1172208490), com efeitos a partir de 2026-06-18.
+
 ###### Artigo 7.º — Seguros
 
-1 - Nos estágios curriculares, a IES é responsável pela contratação de um seguro de acidentes pessoais e de responsabilidade civil que cubra eventuais danos sofridos ou causados pelo/a estagiário/a, em resultado de deslocações e da sua atividade no INA, I. P.
+1 - Nos estágios curriculares, compete à IES assegurar a cobertura do/a estagiário/a por seguro escolar.
 
-2 - Nos estágios extracurriculares, o INA, I. P. é responsável pela contratação, em benefício do/a estagiário/a, de um seguro de acidentes pessoais que cubra os riscos de eventualidades que possam ocorrer durante e por causa das atividades desenvolvidas pelo/a estagiário/a no decurso do estágio, bem como nas deslocações entre a residência e o local de estágio.
+2 - Nos estágios extracurriculares, o INA, I. P. é responsável pela contratação, em benefício do/a estagiário/a, de um seguro de acidentes de trabalho.
+
+> Retificado pelo/a [Declaração de Retificação n.º 808/2026/2 - Diário da República n.º 183/2026, Série II de 2026-09-21](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/808-2026-1172208490), com efeitos a partir de 2026-06-18.
 
 ###### Artigo 8.º — Direitos e deveres do estagiário
 
@@ -289,9 +304,11 @@ d) A impossibilidade superveniente, absoluta e definitiva, de o/a estagiário/a 
 
 ###### Artigo 11.º — Vagas
 
-1 - É da competência do Conselho Diretivo fixar anualmente o número máximo de estágios curriculares e extracurriculares a admitir no INA, I. P., bem como as áreas temáticas sobre os quais podem incidir, até ao dia 1 de novembro de cada ano.
+1 - O número máximo de estágios curriculares e extracurriculares a realizar anualmente no INA, I. P., é de 20, considerando ambas as modalidades em conjunto, ficando a sua realização condicionada à capacidade de acolhimento dos serviços e à disponibilidade orçamental.
 
 2 - O/A mesmo estagiário/a não pode frequentar mais do que um estágio curricular ou extracurricular em períodos anuais sucessivos, ainda que em diferentes unidades orgânicas.
+
+> Retificado pelo/a [Declaração de Retificação n.º 808/2026/2 - Diário da República n.º 183/2026, Série II de 2026-09-21](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/808-2026-1172208490), com efeitos a partir de 2026-06-18.
 
 ###### Artigo 12.º — Apresentação do pedido de estágio
 
@@ -323,7 +340,7 @@ c) Declaração do interessado que ateste grau de deficiência ou se necessita d
 
 d) Manifestação de interesse pelas áreas que pretende aprofundar conhecimentos.
 
-### CAPÍTULO II — ESTÁGIOS CURRICULARES
+### Capítulo II — ESTÁGIOS CURRICULARES
 
 ###### Artigo 13.º — Objetivo
 
@@ -349,7 +366,7 @@ O Estágio curricular tem a duração máxima de seis meses, não renováveis, c
 
 No fim do estágio o/a estagiário/a deve entregar ao INA, I. P. uma cópia do relatório de estágio apresentado junto da IES, após o qual será emitido um certificado de frequência do estágio.
 
-### CAPÍTULO III — ESTÁGIOS EXTRACURRICULARES
+### Capítulo III — ESTÁGIOS EXTRACURRICULARES
 
 ###### Artigo 18.º — Objetivo
 
@@ -387,17 +404,17 @@ d) Pelas faltas justificadas que excedam 15 dias, seguidos ou interpolados, ocor
 
 ###### Artigo 22.º — Faltas
 
-É aplicável, em matéria de faltas e descanso diário semanal, com as devidas adaptações, o regime estabelecido para os trabalhadores com contrato de trabalho em funções públicas, constante da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho.
+É aplicável, em matéria de faltas e descanso diário semanal, com as devidas adaptações, o regime estabelecido para os trabalhadores com contrato de trabalho em funções públicas, constante da Lei Geral do Trabalho em Funções Públicas, aprovada pela Lei n.º 35/2014, de 20 de junho.
 
 ###### Artigo 23.º — Relatório
 
 No fim do estágio o/a estagiário/a deve entregar ao INA, I. P. um relatório de estágio com a descrição das atividades realizados e uma reflexão crítica relativa à instituição e ao trabalho realizado, após o qual será emitido um certificado de frequência do estágio.
 
-### CAPÍTULO IV — DISPOSIÇÕES FINAIS
+### Capítulo IV — DISPOSIÇÕES FINAIS
 
 ###### Artigo 24.º — Norma revogatória
 
-O presente Regulamento revoga o [Regulamento n.º 502/2022](https://diariodarepublica.pt/dr/detalhe/regulamento/502-2022-183909185), publicado na 2.ª série do Diário da República, de 24 de maio.
+O presente Regulamento revoga o Regulamento n.º 502/2022, publicado na 2.ª série do Diário da República, de 24 de maio.
 
 ###### Artigo 25.º — Revisão
 
@@ -406,5 +423,3 @@ O presente Regulamento pode ser alterado a todo o tempo, por iniciativa do Conse
 ###### Artigo 26.º — Entrada em vigor
 
 O presente regulamento entra em vigor no dia seguinte ao da sua publicação.
-
-320011249

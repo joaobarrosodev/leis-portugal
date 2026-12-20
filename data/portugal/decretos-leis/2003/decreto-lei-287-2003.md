@@ -483,7 +483,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/287/2003/p/cons/20260520/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-34499575
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-34499575
-  retrieved_at: '2026-12-01T11:56:43Z'
+  retrieved_at: '2026-12-20T10:17:03Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -494,7 +494,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-12-01T11:56:43Z'
+  generated_at: '2026-12-20T10:17:03Z'
   notes: 38 versão(ões); histórico completo em decreto-lei-287-2003.versoes.json.
 reuse:
   status: permitted
@@ -833,7 +833,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-12-01T11:56:43Z'
+  checked_at: '2026-12-20T10:17:03Z'
   warnings: []
   errors: []
 ---
@@ -853,6 +853,12 @@ Foi ouvida a Associação Nacional dos Municípios Portugueses.
 Assim:
 
 No uso da autorização legislativa concedida pela Lei n.º 26/2003, de 30 de Julho, e nos termos das alíneas a) e b) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Alterado pelo/a Artigo 108.º do/a [Lei n.º 60-A/2005 - Diário da República n.º 250/2005, Suplemento n.º 1, Série I-A de 2005-12-30](https://diariodarepublica.pt/dr/detalhe/lei/60-a-2005-376234), em vigor a partir de 2006-01-01
+
+> Alterado pelo/a [Decreto-Lei n.º 211/2005 - Diário da República n.º 234/2005, Série I-A de 2005-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/211-2005-490257), em vigor a partir de 2005-12-12
+
+> Alterado pelo/a Artigo 79.º do/a [Lei n.º 55-B/2004 - Diário da República n.º 304/2004, Suplemento n.º 2, Série I-A de 2004-12-30](https://diariodarepublica.pt/dr/detalhe/lei/55-b-2004-689420), em vigor a partir de 2005-01-01
 
 ### Capítulo I — Aprovação
 
