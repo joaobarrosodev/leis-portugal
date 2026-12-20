@@ -53,7 +53,7 @@ ROTAS_API = {
     "/api/relacoes": ("relacoes", {"limite"}),
     "/api/prazo": ("contar_prazo", {"quantidade", "dilacao"}),
 }
-PESADAS = {"pesquisar", "ler_artigo", "diploma", "relacoes"}  # as que leem o índice: uma de cada vez
+PESADAS = {"pesquisar", "ler_artigo", "diploma", "relacoes", "caso_pesquisar", "caso_completar"}  # as que leem o índice: uma de cada vez
 CORS = {"Access-Control-Allow-Origin": "*", "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
         "Access-Control-Allow-Headers": "Content-Type", "Access-Control-Max-Age": "86400"}
 
