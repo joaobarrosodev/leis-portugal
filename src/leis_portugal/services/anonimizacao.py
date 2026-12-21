@@ -192,7 +192,7 @@ _ROLES = (
     r"eng\.?[ªº]?|engenheir[oa]|anexo\s+[IVXL]+(?:-[A-Z]{1,2})?\s*[-–—]"
 )
 _UPPER_NAME = r"[A-ZÁÉÍÓÚÂÊÔÃÕÇ]{3,}(?:\s+(?:D[AOE]S?\s+)?[A-ZÁÉÍÓÚÂÊÔÃÕÇ]{3,}){0,4}"  # «a autora TERESA …»
-_ROLE_NAME = re.compile(rf"\b(?P<role>(?i:{_ROLES}))\s*,?\s*(?i:o |a |os |as |seu |sua )?({_NAME}|{_UPPER_NAME})\b")
+_ROLE_NAME = re.compile(rf"\b(?P<role>(?i:{_ROLES}))\s*[,:]?\s*(?i:o |a |os |as |seu |sua )?({_NAME}|{_UPPER_NAME})\b")
 # Tratamentos: depois deles vêm também juízes, ministros e autores, por isso passam pelos mesmos filtros do
 # reconhecimento de entidades (nomes públicos, contexto de juiz ou de autor).
 _HONORIFICS = re.compile(r"(?i:sr\.?|sra\.?|srª\.?|dona|d\.|senhor|senhora)")

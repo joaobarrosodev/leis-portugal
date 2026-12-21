@@ -284,10 +284,10 @@ def test_cargos_e_anexos_do_tribunal_de_contas():
         "− Anexo II-D - Jorge Tomás Lemos Barreto, páginas 10 a 20; − Anexo II-E - Rui Tomás Quintela, páginas 21. "
         "Foi elaborada, pela técnica superior Sónia Vilarinho, a Informação. Para: Eng.ª Rita Mourato, data: 2008. "
         "Envia o e-mail da assistente técnica Ana Belmonte, da Secção. Estava presente o Chefe de Divisão José Carlos Tavira. "
-        "O demandado Tomás Rui Penedo recorreu."
+        "O demandado Tomás Rui Penedo recorreu. Demandante: Ministério Público Demandado: Rui Tomás Quintela Grave Em processo."
     )
     clean, _ = anonymize(text)
-    for word in ("Lemos Barreto", "Quintela", "Vilarinho", "Mourato", "Belmonte", "Tavira", "Penedo"):
+    for word in ("Lemos Barreto", "Quintela", "Vilarinho", "Mourato", "Belmonte", "Tavira", "Penedo", "Grave"):
         assert word not in clean, word
 
 
