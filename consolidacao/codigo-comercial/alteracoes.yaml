@@ -311,13 +311,13 @@ redacoes:
 
 # Matérias que o DRE não dá como revogadas mas que hoje estão reguladas noutro diploma. O leis-portugal não
 # encontrou a revogação expressa no acervo: o texto fica, com esta nota em cada artigo, até haver fonte.
-sem_revogacao_registada:
+revogacao_tacita:
   - artigos: "45-61"
-    nota: "O DRE não regista a revogação deste artigo (título V, «Do registo»). O registo comercial é hoje regulado pelo Código do Registo Comercial (Decreto-Lei n.º 403/86), e antes dele pelo Decreto-Lei n.º 42644, de 1959. O leis-portugal não encontrou a norma que revogou este título: leia-o como texto histórico até haver fonte."
+    nota: "Revogação tácita marcada pelo leis-portugal: o DRE não regista a norma que revogou este título (título V, «Do registo»), mas a matéria foi regulada de novo por inteiro, primeiro pelo Código do Registo Comercial aprovado pelo Decreto-Lei n.º 42644, de 1959, e hoje pelo Código do Registo Comercial aprovado pelo Decreto-Lei n.º 403/86 (artigo 7.º, n.º 2, do Código Civil)."
   - artigos: "278-340, 343"
-    nota: "O DRE não regista a revogação deste artigo (título VI, «Das letras, livranças e cheques»). As letras, livranças e cheques são hoje regulados pelas Leis Uniformes das Convenções de Genebra, aprovadas para ratificação pelo Decreto-Lei n.º 23721, de 1934. O leis-portugal não encontrou a norma que revogou estes artigos: leia-os como texto histórico até haver fonte."
+    nota: "Revogação tácita marcada pelo leis-portugal: o DRE não regista a norma que revogou estes artigos (título VI, «Das letras, livranças e cheques»), mas a matéria foi regulada de novo por inteiro pelas Leis Uniformes das Convenções de Genebra sobre letras e livranças e sobre cheques, aprovadas para ratificação pelo Decreto-Lei n.º 23721, de 1934 (artigo 7.º, n.º 2, do Código Civil)."
   - artigos: "692-749"
-    nota: "O DRE não regista a revogação deste artigo (livro IV, «Das fallencias»). A insolvência é hoje regulada pelo Código da Insolvência e da Recuperação de Empresas (Decreto-Lei n.º 53/2004),. O leis-portugal não encontrou a norma que revogou este livro: leia-o como texto histórico até haver fonte."
+    nota: "Revogação tácita marcada pelo leis-portugal: o DRE não regista a norma que revogou este livro (livro IV, «Das fallencias»), mas a matéria foi regulada de novo por inteiro; hoje rege o Código da Insolvência e da Recuperação de Empresas, aprovado pelo Decreto-Lei n.º 53/2004 (artigo 7.º, n.º 2, do Código Civil)."
 
 # Gralhas de numeração da edição de 1896: o texto fica como impresso, mas o artigo conta com o número certo.
 numeracao_impressa:

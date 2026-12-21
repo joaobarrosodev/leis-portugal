@@ -133,4 +133,6 @@ def test_o_consolidado_gravado_tem_as_redacoes_e_as_revogacoes():
     assert "3.º Os créditos garantidos por hipotecas e penhores sobre o navio." in _artigo(texto, 578)
     assert "15.º A indemnisação devida aos carregadores" in _artigo(texto, 578)
     assert "transporte rodoviário de mercadorias" in _artigo(texto, 380)
-    assert "Nota do leis-portugal" in _artigo(texto, 700)
+    for n in (50, 300, 700):
+        assert _artigo(texto, n).strip().startswith("(Revogado.)")
+        assert "Revogação tácita marcada pelo leis-portugal" in _artigo(texto, n)

@@ -65,7 +65,7 @@ um único PDF, à mão, no browser.
 | Em vigor, texto original | 237 |
 | Em vigor, com redação nova | 17 |
 | Revogado só em parte (fica o texto, com a nota do âmbito) | 62 |
-| Sem revogação registada, mas com a matéria hoje regulada noutro diploma (fica o texto, com a nota) | 139 |
+| Revogado tacitamente pelo leis-portugal (texto «(Revogado.)», com a nota que diz o que o substituiu) | 139 |
 | **Total** | **749** |
 
 As revogações em parte são as do DL 142-A/91 (bolsas de valores e corretores, arts. 64.º a 92.º e 351.º a 360.º) e dos
@@ -73,12 +73,13 @@ DL 239/2003 e 57/2021 (transporte rodoviário de mercadorias, arts. 366.º a 393
 
 ## Lacunas e ressalvas
 
-- **139 artigos sem revogação registada.** O DRE não dá como revogados o título V do livro I (registo comercial, arts.
-  45.º a 61.º), o capítulo das letras, livranças e cheques (arts. 278.º a 340.º e 343.º) nem o livro IV (falências,
-  arts. 692.º a 749.º), e o acervo não tem a norma que os revogou. A matéria está hoje noutros diplomas (Código do
-  Registo Comercial, Leis Uniformes de Genebra, CIRE). O texto fica, com uma «Nota do leis-portugal» em cada artigo a
-  dizer que deve ler-se como histórico. **Isto precisa de uma decisão do João ou de uma fonte:** marcá-los como
-  revogados sem a norma seria inventar.
+- **139 artigos revogados tacitamente, por decisão do João (21/12/2026).** O DRE não dá como revogados o título V do
+  livro I (registo comercial, arts. 45.º a 61.º), o capítulo das letras, livranças e cheques (arts. 278.º a 340.º e
+  343.º) nem o livro IV (falências, arts. 692.º a 749.º), e o acervo não tem uma norma que os revogue expressamente. Mas
+  cada uma destas matérias foi regulada de novo por inteiro (Código do Registo Comercial, Leis Uniformes de Genebra,
+  CIRE), o que é revogação tácita (art. 7.º, n.º 2, do Código Civil). Ficam «(Revogado.)», com uma «Nota do
+  leis-portugal» em cada artigo que diz que a marcação é nossa e que lei regula hoje a matéria. Não têm data de
+  revogação: o histórico mostra-os em vigor na versão de 1889 e revogados na de 2021.
 - **A lista do DRE pode não estar completa.** Já se acrescentou o DL 57/2021, que não estava lá. Não se fez uma
   pesquisa sistemática no acervo por outros diplomas que alterem ou revoguem o código, nem se tratam revogações
   genéricas («é revogada a legislação em contrário»).
