@@ -196,7 +196,7 @@ def test_http_de_ponta_a_ponta(capsys):
         assert erro.value.code == 400
         pedido = urllib.request.Request(base + "/mcp", data=rpc("tools/list"), headers=MCP, method="POST")
         with urllib.request.urlopen(pedido) as resposta:
-            assert len(json.loads(resposta.read())["result"]["tools"]) == 5
+            assert len(json.loads(resposta.read())["result"]["tools"]) == 7
     finally:
         http.shutdown()
         http.server_close()
