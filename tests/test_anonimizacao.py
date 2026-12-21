@@ -277,3 +277,15 @@ def test_nomes_depois_de_tratamentos_listas_e_ocr_mau():
     finally:
         module.SURNAMES.difference_update({"Câmara", "Andrade", "Gouveia", "Mendonça"})
         module.EXTRA_FIRST_NAMES.discard("Liliana")
+
+
+def test_cargos_e_anexos_do_tribunal_de_contas():
+    text = (
+        "− Anexo II-D - Jorge Tomás Lemos Barreto, páginas 10 a 20; − Anexo II-E - Rui Tomás Quintela, páginas 21. "
+        "Foi elaborada, pela técnica superior Sónia Vilarinho, a Informação. Para: Eng.ª Rita Mourato, data: 2008. "
+        "Envia o e-mail da assistente técnica Ana Belmonte, da Secção. Estava presente o Chefe de Divisão José Carlos Tavira. "
+        "O demandado Tomás Rui Penedo recorreu."
+    )
+    clean, _ = anonymize(text)
+    for word in ("Lemos Barreto", "Quintela", "Vilarinho", "Mourato", "Belmonte", "Tavira", "Penedo"):
+        assert word not in clean, word

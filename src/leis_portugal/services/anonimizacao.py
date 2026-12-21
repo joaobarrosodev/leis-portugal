@@ -185,7 +185,11 @@ _ROLES = (
     r"lesad[oa]s?|condutor(?:a|es)?|pe[ãa]o|propriet[áa]ri[oa]s?|senhorio|inquilin[oa]s?|arrendat[áa]ri[oa]s?|"
     r"falecid[oa]|expropriad[oa]s?|s[óo]ci[oa]s?|gerentes?|colaborador(?:a|es)?|comandante|declarante|denunciante|"
     r"queixos[oa]|interveniente|habilitad[oa]s?|inventariad[oa]s?|cabe[çc]a[- ]de[- ]casal|de cujus|"
-    r"sr\.?|sra\.?|srª\.?|dona|d\.|senhor|senhora|chamad[oa]|de nome|nome de"
+    r"sr\.?|sra\.?|srª\.?|dona|d\.|senhor|senhora|chamad[oa]|de nome|nome de|"
+    # Tribunal de Contas (medição de 21/12/2026): demandados, funcionários pelo cargo e os anexos com o nome de cada um.
+    r"demandad[oa]s?|responsáve(?:l|is)|técnic[oa]s? superior(?:es)?|assistentes? técnic[oa]s?|assistentes? operacion(?:al|ais)|"
+    r"chefe d[eao] (?:gabinete|divisão|serviço|secção|departamento)|auditor(?:a|es)?(?: coordenador(?:a)?)?|"
+    r"eng\.?[ªº]?|engenheir[oa]|anexo\s+[IVXL]+(?:-[A-Z]{1,2})?\s*[-–—]"
 )
 _UPPER_NAME = r"[A-ZÁÉÍÓÚÂÊÔÃÕÇ]{3,}(?:\s+(?:D[AOE]S?\s+)?[A-ZÁÉÍÓÚÂÊÔÃÕÇ]{3,}){0,4}"  # «a autora TERESA …»
 _ROLE_NAME = re.compile(rf"\b(?P<role>(?i:{_ROLES}))\s*,?\s*(?i:o |a |os |as |seu |sua )?({_NAME}|{_UPPER_NAME})\b")
