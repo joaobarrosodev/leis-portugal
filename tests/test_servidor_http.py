@@ -199,3 +199,38 @@ def test_http_de_ponta_a_ponta(capsys):
         http.server_close()
     registos = capsys.readouterr().err
     assert "/api/prazo 400" in registos and "segredo" not in registos and "inicio" not in registos
+
+
+def test_registos_dos_pedidos_mal_formados_sem_ip_nem_pedido(capsys):
+    """O `log_error` e o `log_message` da biblioteca escreviam o IP e a linha do pedido; aqui não."""
+    classe = sh.manipulador(sh.Servico())
+    m = classe.__new__(classe)  # sem socket: só os métodos dos registos
+    m.client_address = ("203.0.113.7", 50000)
+    m.requestline = "GET /api/pesquisar?q=despedimento+da+Maria HTTP/9.9"
+    m.command = None  # como o parse_request deixa um pedido mal formado
+    m.log_error("code %d, message %s", 400, "Bad request version ('HTTP/9.9') q=despedimento+da+Maria")
+    m.log_message('"%s" %s %s', m.requestline, "400", "-")
+    m.log_request(400)
+    registos = capsys.readouterr().err
+    assert "pedido recusado 400" in registos and " - - 400 " in registos
+    assert "203.0.113.7" not in registos and "Maria" not in registos and "despedimento" not in registos
+
+
+def test_http_pedido_mal_formado_pelo_socket(capsys):
+    import socket
+
+    try:
+        http = sh.ThreadingHTTPServer(("127.0.0.1", 0), sh.manipulador(sh.Servico()))
+    except PermissionError:
+        pytest.skip("sem permissão para escutar numa porta local")
+    fio = threading.Thread(target=http.serve_forever, daemon=True)
+    fio.start()
+    try:
+        with socket.create_connection(("127.0.0.1", http.server_address[1])) as s:
+            s.sendall(b"GET /api/pesquisar?q=segredo HTTP/9.9\r\n\r\n")
+            s.recv(1024)
+    finally:
+        http.shutdown()
+        http.server_close()
+    registos = capsys.readouterr().err
+    assert "segredo" not in registos and "127.0.0.1" not in registos

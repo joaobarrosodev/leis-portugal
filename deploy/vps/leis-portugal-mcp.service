@@ -1,0 +1,37 @@
+# O servidor MCP por HTTP e a API, só em 127.0.0.1:8765; o Caddy é que está virado para fora.
+[Unit]
+Description=leis-portugal: servidor MCP por HTTP
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=leis
+Group=leis
+WorkingDirectory=/opt/leis-portugal
+Environment=RAG_INDICE=/var/lib/leis-portugal/indice
+Environment=PYTHONPATH=/opt/leis-portugal/src:/opt/leis-portugal
+Environment=HF_HUB_OFFLINE=1
+# 0 = só o BM25 (rápido, pesquisa pior). Para o reranker: 1, com o fastembed instalado (ver o README).
+Environment=RAG_RERANKER=0
+ExecStart=/opt/leis-portugal/.venv/bin/python mcp/servidor_http.py --host 127.0.0.1 --porta 8765 --atras-de-proxy
+Restart=on-failure
+RestartSec=5
+# O aquecimento abre o índice e faz uma pesquisa: com o disco frio leva perto de um minuto, e mais com o reranker.
+TimeoutStartSec=600
+
+# Endurecimento: o processo só lê o código e o índice.
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/var/lib/leis-portugal/cache
+Environment=HF_HOME=/var/lib/leis-portugal/cache
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+LockPersonality=yes
+MemoryMax=6G
+
+[Install]
+WantedBy=multi-user.target
