@@ -100,3 +100,23 @@ def test_pesquisa_poe_o_artigo_de_cada_parte_logo_a_seguir_ao_primeiro(tmp_path)
     assert inteira.resultados[0].chave == dividida.resultados[0].chave == "4.º"
     assert inteira.resultados[0].reranker == dividida.resultados[0].reranker
     assert [x.chave for x in dividida.resultados[1:3]] == ["2.º", "3.º"]
+
+
+def test_o_lexico_le_se_sem_repeticoes_e_cada_linha_junta_termos_novos():
+    from rag.texto import termos
+
+    lexico = coloquial.ler_lexico()
+    assert len(lexico) > 400
+    expressoes = [e.lower() for e, _ in lexico]
+    assert len(expressoes) == len(set(expressoes))
+    for expressao, juridico in lexico:
+        assert expressao and juridico
+        assert set(termos(juridico)) - set(termos(expressao)), expressao
+
+
+def test_termos_juridicos_de_outros_temas():
+    assert "contrato celebrado à distância" in coloquial.termos_juridicos("comprei online e quero devolver")
+    assert "repúdio da herança" in coloquial.termos_juridicos("posso recusar a herança do meu pai?")
+    assert "assembleia de condóminos" in coloquial.termos_juridicos("quem convoca a reunião de condomínio")
+    assert "incapacidade temporária" in coloquial.termos_juridicos("estou de baixa")
+    assert coloquial.termos_juridicos("a taxa mais baixa") == ""

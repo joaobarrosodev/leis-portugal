@@ -9,13 +9,14 @@ Duas coisas, sem LLM (com LLM a pergunta já se reescreve em consulta jurídica,
   BM25 e da pesquisa semântica, para trazer o artigo aos candidatos; o reranker continua a ler a
   pergunta (normalizada) e não estas palavras, por isso a nota do «não sei» não muda por causa delas.
 
-O léxico está escrito a partir do vocabulário geral de quem pergunta, por temas, e não pergunta a
+O léxico (`rag/termos-coloquiais.tsv`) está escrito a partir do vocabulário geral de quem pergunta, por temas, e não pergunta a
 pergunta: medir sempre nas perguntas que não serviram para o escrever (`rag/README.md`).
 """
 
 from __future__ import annotations
 
 import re
+from pathlib import Path
 
 from rag.texto import radical, termos
 
@@ -56,168 +57,19 @@ SIGLAS = {
     "act": "Autoridade para as Condições do Trabalho",
 }
 
-# Expressão do dia a dia → termos da lei. A expressão casa pelos radicais (`rag.texto.radical`), por
-# isso «patrões», «patroa» e «patrão» são a mesma; várias palavras casam seguidas e pela ordem.
-LEXICO: tuple[tuple[str, str], ...] = (
-    # trabalho
-    ("patrão", "empregador entidade empregadora"),
-    ("patroa", "empregador entidade empregadora"),
-    ("chefe", "empregador"),
-    ("empresa onde trabalho", "empregador"),
-    ("pôr na rua", "despedimento"),
-    ("pôs na rua", "despedimento"),
-    ("pôs-me na rua", "despedimento"),
-    ("pôr-me na rua", "despedimento"),
-    ("puseram-me na rua", "despedimento"),
-    ("mandar embora", "despedimento"),
-    ("mandou embora", "despedimento"),
-    ("despedir", "despedimento"),
-    ("despediu", "despedimento"),
-    ("despedir-me", "denúncia do contrato pelo trabalhador"),
-    ("demitir", "denúncia do contrato pelo trabalhador resolução"),
-    ("ordenado", "retribuição"),
-    ("salário", "retribuição"),
-    ("vencimento", "retribuição"),
-    ("horas extra", "trabalho suplementar"),
-    ("horas extraordinárias", "trabalho suplementar"),
-    ("trabalho de noite", "trabalho noturno"),
-    ("trabalhar de noite", "trabalho noturno"),
-    ("por turnos", "trabalho por turnos"),
-    ("contrato a prazo", "contrato de trabalho a termo"),
-    ("contrato a termo", "contrato de trabalho a termo"),
-    ("faltar", "faltas falta justificada"),
-    ("faltas", "falta justificada injustificada"),
-    ("baixa", "incapacidade temporária doença subsídio de doença"),
-    ("casar", "casamento"),
-    ("vou casar", "casamento faltas justificadas"),
-    ("funeral", "falecimento faltas"),
-    ("morreu", "falecimento"),
-    ("bebé", "filho nascimento"),
-    ("grávida", "trabalhadora grávida gravidez"),
-    ("recém-parida", "trabalhadora puérpera parto"),
-    ("amamentar", "amamentação aleitação"),
-    ("ficar em casa com", "licença"),
-    ("trabalho em casa", "teletrabalho"),
-    ("trabalhar em casa", "teletrabalho"),
-    ("trabalhar a partir de casa", "teletrabalho"),
-    ("câmara ligada", "teletrabalho controlo à distância meios de vigilância"),
-    ("férias aos bocados", "férias gozo interpolado"),
-    ("aos bocados", "interpolado"),
-    ("estudar", "trabalhador-estudante"),
-    ("trabalha e estuda", "trabalhador-estudante"),
-    ("aponta as horas", "registo dos tempos de trabalho"),
-    ("registo das horas", "registo dos tempos de trabalho"),
-    ("recibos verdes", "trabalhador independente"),
-    ("por conta própria", "trabalhador independente"),
-    ("fundo de desemprego", "subsídio de desemprego"),
-    ("estágio", "estágio profissional"),
-    ("sindicato", "associação sindical"),
-    # reforma e segurança social
-    ("reformar", "pensão de velhice antecipação reforma"),
-    ("reforma", "pensão de velhice"),
-    ("reformado", "pensionista pensão de velhice"),
-    ("descontos", "carreira contributiva contribuições"),
-    ("anos de descontos", "carreira contributiva"),
-    ("trato da minha", "cuidador informal"),
-    ("cuido", "cuidador informal pessoa cuidada"),
-    ("cuidar", "cuidador informal"),
-    ("abono", "abono de família prestações familiares"),
-    ("rsi", "rendimento social de inserção"),
-    # impostos
-    ("finanças", "administração tributária autoridade tributária"),
-    ("fisco", "administração tributária"),
-    ("às prestações", "pagamento em prestações"),
-    ("devolvem", "reembolso"),
-    ("devolver o dinheiro", "reembolso restituição"),
-    ("devem a mim", "compensação crédito"),
-    ("descontar uma coisa na outra", "compensação de dívidas"),
-    ("acerto de contas", "compensação"),
-    ("passar a fatura", "emissão da fatura obrigação de faturação"),
-    ("passar fatura", "emissão da fatura"),
-    ("papéis", "documentos declaração"),
-    ("cobrar iva", "isenção liquidação do imposto"),
-    ("cobra iva", "isenção liquidação do imposto"),
-    ("três em três meses", "trimestral periodicidade"),
-    ("todos os meses", "mensal periodicidade"),
-    ("conta num banco lá fora", "contas no estrangeiro instituição financeira não residente"),
-    ("lá fora", "estrangeiro"),
-    ("herança", "sucessão por morte transmissão gratuita imposto do selo participação"),
-    ("herdar", "sucessão herança"),
-    ("herdeiros", "herdeiros sucessíveis"),
-    ("doação", "transmissão gratuita"),
-    ("avaliam uma casa", "avaliação de prédios urbanos"),
-    ("avaliação da casa", "avaliação de prédios urbanos"),
-    ("idade do prédio", "coeficiente de vetustez"),
-    ("idade da casa", "coeficiente de vetustez"),
-    ("pelo uso", "usucapião"),
-    ("uso há muitos anos", "usucapião"),
-    ("multa das finanças", "coima contraordenação tributária"),
-    # casa
-    ("casa alugada", "arrendamento arrendatário locado"),
-    ("alugar", "arrendamento locação"),
-    ("aluguei", "arrendamento"),
-    ("alugo", "arrendamento senhorio"),
-    ("aluguer", "arrendamento renda"),
-    ("inquilino", "arrendatário"),
-    ("dono da casa", "senhorio"),
-    ("contrato de casa", "contrato de arrendamento"),
-    ("de boca", "forma escrita"),
-    ("em papel", "forma escrita"),
-    ("acabar com o contrato", "denúncia oposição à renovação cessação"),
-    ("sair de casa", "desocupação entrega do locado"),
-    ("pôr fora de casa", "despejo"),
-    ("obras grandes", "obras de remodelação ou restauro profundos"),
-    ("condomínio", "condomínio propriedade horizontal"),
-    ("ajuda para a renda", "apoio financeiro ao arrendamento"),
-    # estrada
-    ("multa", "coima contraordenação"),
-    ("multas de trânsito", "contraordenações rodoviárias coima"),
-    ("carta de condução", "título de condução"),
-    ("carro", "veículo automóvel"),
-    ("mota", "motociclo"),
-    ("polícia mandou-me parar", "fiscalização agente de autoridade"),
-    ("mandou-me parar", "fiscalização"),
-    ("beber", "álcool"),
-    ("bêbado", "influência de álcool"),
-    ("reincidente", "reincidência"),
-    ("já não tem volta", "decisão definitiva"),
-    # família
-    ("divorciar", "divórcio"),
-    ("separar", "divórcio separação"),
-    ("guarda dos filhos", "responsabilidades parentais"),
-    ("pensão de alimentos", "alimentos"),
-    ("mesada", "alimentos"),
-    # saúde
-    ("operação", "cirurgia tempos máximos de resposta garantidos"),
-    ("tempo que me prometeram", "tempos máximos de resposta garantidos"),
-    ("queixo", "reclamação"),
-    ("queixar", "reclamação"),
-    ("queixa", "reclamação queixa"),
-    ("médico de família", "cuidados de saúde primários"),
-    ("centro de saúde", "cuidados de saúde primários"),
-    ("taxas moderadoras", "taxas moderadoras isenção"),
-    ("interromper a gravidez", "interrupção voluntária da gravidez"),
-    ("abortar", "interrupção voluntária da gravidez"),
-    ("decida por mim os tratamentos", "procurador de cuidados de saúde diretivas antecipadas de vontade"),
-    ("testamento vital", "diretivas antecipadas de vontade"),
-    ("atestado multiuso", "atestado médico de incapacidade multiuso"),
-    ("multiuso", "atestado médico de incapacidade multiuso"),
-    ("deficiência", "pessoa com deficiência"),
-    # justiça e outros
-    ("advogado", "mandatário"),
-    ("processar", "ação judicial"),
-    ("queixa na polícia", "queixa crime denúncia"),
-    ("roubaram", "furto roubo"),
-    ("bateu", "ofensa à integridade física"),
-    ("ameaçou", "ameaça"),
-    ("julgado de paz", "julgados de paz"),
-    ("comprei", "compra e venda consumidor"),
-    ("garantia", "garantia de bens de consumo"),
-    ("lojinha", "sujeito passivo comerciante"),
-    ("devo dinheiro", "dívida devedor"),
-    ("emprestei", "mútuo empréstimo"),
-    ("empréstimo", "mútuo crédito"),
-)
+# Expressão do dia a dia → termos da lei, por temas, em `rag/termos-coloquiais.tsv` (as regras de como
+# se escreve estão no cabeçalho do ficheiro).
+FICHEIRO_LEXICO = Path(__file__).resolve().parent / "termos-coloquiais.tsv"
+
+
+def ler_lexico(caminho: Path = FICHEIRO_LEXICO) -> tuple[tuple[str, str], ...]:
+    """As linhas «expressão<TAB>termos» do ficheiro, sem comentários nem linhas vazias."""
+    linhas = []
+    for linha in caminho.read_text(encoding="utf-8").splitlines():
+        if linha.strip() and not linha.startswith("#"):
+            expressao, juridico = linha.split("\t")
+            linhas.append((expressao.strip(), juridico.strip()))
+    return tuple(linhas)
 
 _PALAVRA = re.compile(r"\w+", re.UNICODE)
 _SEQUENCIAS: list[tuple[tuple[str, ...], str]] | None = None
@@ -230,7 +82,7 @@ def _radicais(texto: str) -> list[str]:
 def _sequencias() -> list[tuple[tuple[str, ...], str]]:
     global _SEQUENCIAS
     if _SEQUENCIAS is None:
-        _SEQUENCIAS = [(tuple(_radicais(expressao)), juridico) for expressao, juridico in LEXICO]
+        _SEQUENCIAS = [(tuple(_radicais(expressao)), juridico) for expressao, juridico in ler_lexico()]
     return _SEQUENCIAS
 
 
