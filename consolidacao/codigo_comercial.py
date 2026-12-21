@@ -13,8 +13,8 @@ Gera em `consolidacao/codigo-comercial/`:
 
 - `carta-lei-1888-09-06-321492.md`: o registo da Carta de Lei com o código em anexo, no texto em vigor, com as notas
   «> Alterado/Revogado pelo/a …» em cada artigo e o rótulo de consolidação sem valor oficial;
-- `consolidacao.json`: o estado de cada artigo (em vigor, alterado, revogado, revogado em parte, sem revogação
-  registada), para o relatório.
+- `consolidacao.json`: o estado de cada artigo (em vigor, alterado, revogado, revogado em parte, revogado
+  tacitamente), para o relatório.
 
 Não escreve no `data/` (regra do `CLAUDE.md`: o `data/` só muda no checkout principal). Com `--aplicar`, grava o registo
 em `data/portugal/outros/carta-lei/1888/` e, ao lado, o histórico `carta-lei-1888-09-06-321492.versoes.json`, com duas
@@ -274,14 +274,14 @@ def verificar_e_anotar(dados: dict, artigos: dict[int, Artigo], divisoes: list[D
                 texto_parte = re.sub(r"^\d+\.º", numero_novo, texto_parte)
             paragrafos.append(texto_parte)
         artigo.paragrafos = paragrafos
-    # Matérias sem revogação registada.
-    for bloco in dados.get("sem_revogacao_registada", []):
+    # Revogações tácitas: matéria regulada de novo por inteiro, sem norma revogatória no DRE (decisão do João, 21/12/2026).
+    for bloco in dados.get("revogacao_tacita", []):
         for n in intervalo(bloco["artigos"]):
             artigo = artigos[n]
-            if artigo.estado == "revogado":
-                raise ValueError(f"art. {n}.º está revogado e também na lista sem revogação registada")
+            if artigo.estado != "original":
+                raise ValueError(f"art. {n}.º já tem o estado «{artigo.estado}» e também está na revogação tácita")
             artigo.notas.append(f"> Nota do leis-portugal: {bloco['nota']}")
-            artigo.estado = "sem-revogacao-registada"
+            artigo.estado = "revogado-tacitamente"
     return sorted(aplicados.values(), key=lambda a: a["date"])
 
 
@@ -315,7 +315,7 @@ def markdown_codigo(cabecalho: list[str], blocos: list[Divisao | Artigo], fecho:
             partes.append(_divisao(bloco))
             continue
         partes.append(_titulo_artigo(bloco))
-        if consolidado and bloco.estado == "revogado":
+        if consolidado and bloco.estado in ("revogado", "revogado-tacitamente"):
             partes.append("(Revogado.)")
         else:
             partes.extend(bloco.paragrafos)
