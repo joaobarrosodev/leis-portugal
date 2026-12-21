@@ -131,7 +131,7 @@ O estudo e a recomendação estão em [`reports/usar-sem-instalar.md`](reports/u
 
   Em ambos os casos, um preço fixo, onde o abuso dá «ocupado» e não fatura. Os passos estão na secção 6 da proposta.
 
-  Antes de ligar: o `mcp/servidor_http.py` regista só o método, o caminho sem a consulta, o estado e o tempo, mas nos pedidos mal formados o `log_error` do `BaseHTTPRequestHandler` ainda escreve o IP e a linha do pedido. Tirar isso, com teste.
+  **Retomado a 21/12 (o João disse que sim a pô-lo acessível pela internet):** a configuração para uma máquina própria está em [`deploy/vps/`](deploy/vps/README.md), com o Caddy à frente para o HTTPS, sem registos de acesso, e o índice a atualizar-se sozinho. Os pedidos mal formados já não deixam o IP nem a linha do pedido nos registos (com teste). **Falta o João:** escolher o alojamento e se leva o reranker, criar a conta e a máquina, e o registo DNS `leis-portugal` no `joaobarroso.dev`. Depois, medir na máquina antes de anunciar.
 
 ## Usar sem instalar sem receber perguntas: páginas estáticas (7/12)
 

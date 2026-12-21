@@ -1,0 +1,10 @@
+[Unit]
+Description=leis-portugal: ver se há índice novo, todos os dias de madrugada
+
+[Timer]
+OnCalendar=*-*-* 04:20:00
+RandomizedDelaySec=20m
+Persistent=true
+
+[Install]
+WantedBy=timers.target

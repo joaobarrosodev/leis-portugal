@@ -312,10 +312,21 @@ def manipulador(servico: Servico):
         do_GET = do_POST = do_DELETE = do_OPTIONS = _tratar
 
         def log_request(self, code="-", size="-"):
-            # Sem a query nem o corpo: as perguntas não ficam registadas (princípio 6).
-            caminho = urlsplit(self.path).path
-            sys.stderr.write(f"{self.log_date_time_string()} {self.command} {caminho} {code} "
+            # Sem a query nem o corpo: as perguntas não ficam registadas (princípio 6). Num pedido mal formado o
+            # `path` pode nem existir.
+            caminho = urlsplit(getattr(self, "path", None) or "").path
+            sys.stderr.write(f"{self.log_date_time_string()} {self.command or '-'} {caminho or '-'} {code} "
                              f"{getattr(self, '_tempo', 0):.2f}s\n")
+
+        def log_error(self, format, *args):
+            # O do BaseHTTPRequestHandler escreve o IP e a linha do pedido (com a query) nos pedidos mal formados.
+            # Fica só o código; a linha de `log_request` que se segue diz o resto.
+            codigo = args[0] if args and isinstance(args[0], int) else "-"
+            sys.stderr.write(f"{self.log_date_time_string()} pedido recusado {codigo}\n")
+
+        def log_message(self, format, *args):
+            # Qualquer outra mensagem da biblioteca: sem o IP e sem os argumentos, que podem trazer o pedido.
+            sys.stderr.write(f"{self.log_date_time_string()} {format.split('%')[0].strip() or 'mensagem'}\n")
 
     return Manipulador
 

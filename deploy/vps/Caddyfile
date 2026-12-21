@@ -1,0 +1,34 @@
+# Caddy à frente do servidor MCP por HTTP: o HTTPS (certificado automático da Let's Encrypt) e mais nada.
+# Sem a diretiva `log`, o Caddy não escreve registos de acesso: nem os IP nem os endereços pedidos ficam em disco
+# (princípio 6 do COMO-DECIDIMOS.md). Não acrescentes `log` aqui.
+#
+# O domínio: um subdomínio do joaobarroso.dev (decisão do João de 7/12), com um registo A (e AAAA) para o IP da máquina.
+
+leis-portugal.joaobarroso.dev {
+	encode gzip
+
+	# Só o que o servidor serve; o resto nem chega ao Python.
+	@servido path /mcp /saude /api/*
+	handle @servido {
+		request_body {
+			max_size 64KB
+		}
+		reverse_proxy 127.0.0.1:8765 {
+			# O Caddy acrescenta o IP de quem pede ao X-Forwarded-For; o servidor lê o último valor
+			# (--atras-de-proxy), só em memória, para o limite por IP.
+			transport http {
+				read_timeout 120s
+			}
+		}
+	}
+	handle {
+		respond "Servidor MCP do leis-portugal. Ver https://github.com/joaobarrosodev/leis-portugal/tree/main/mcp" 404
+	}
+
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		X-Content-Type-Options nosniff
+		Referrer-Policy no-referrer
+		-Server
+	}
+}

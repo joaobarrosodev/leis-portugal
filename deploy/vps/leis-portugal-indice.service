@@ -1,0 +1,10 @@
+# Atualiza o índice a partir do Hugging Face quando há versão nova: para o servidor, aplica os deltas e volta a ligá-lo.
+[Unit]
+Description=leis-portugal: atualizar o índice do servidor MCP
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/opt/leis-portugal/deploy/vps/atualizar-indice.sh
+TimeoutStartSec=3h
