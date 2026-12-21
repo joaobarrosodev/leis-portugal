@@ -277,3 +277,32 @@ def test_nomes_depois_de_tratamentos_listas_e_ocr_mau():
     finally:
         module.SURNAMES.difference_update({"Câmara", "Andrade", "Gouveia", "Mendonça"})
         module.EXTRA_FIRST_NAMES.discard("Liliana")
+
+
+def test_cargos_e_anexos_do_tribunal_de_contas():
+    text = (
+        "− Anexo II-D - Jorge Tomás Lemos Barreto, páginas 10 a 20; − Anexo II-E - Rui Tomás Quintela, páginas 21. "
+        "Foi elaborada, pela técnica superior Sónia Vilarinho, a Informação. Para: Eng.ª Rita Mourato, data: 2008. "
+        "Envia o e-mail da assistente técnica Ana Belmonte, da Secção. Estava presente o Chefe de Divisão José Carlos Tavira. "
+        "O demandado Tomás Rui Penedo recorreu. Demandante: Ministério Público Demandado: Rui Tomás Quintela Grave Em processo."
+    )
+    clean, _ = anonymize(text)
+    for word in ("Lemos Barreto", "Quintela", "Vilarinho", "Mourato", "Belmonte", "Tavira", "Penedo", "Grave"):
+        assert word not in clean, word
+
+
+def test_nomes_sem_papel_em_tabelas_e_cargos_longe():
+    text = (
+        "NOMES VALORES RECEBIDOS 17 Sónia Lemos Vilarinho 01-01-2009 Venc. anterior 683,13 € "
+        "TOTAL Jesus Belmonte (h) V... atual 532,08 €. "
+        "18.150,00 24-03-2009 Rui Tomás Penedo Quintela Realização de eventos. "
+        "«TOMÁS RUI PENEDO BARRETO, Arguido no processo acima referenciado». "
+        "nomeadamente o Chefe de Divisão da Divisão de Gestão de Recursos José Tomás Mourato\", e outros. "
+        "Foi elaborada pela técnica superior Céu Tavira a Informação."
+    )
+    clean, _ = anonymize(text)
+    for word in ("Vilarinho", "Belmonte", "Penedo", "PENEDO", "Mourato", "Tavira"):
+        assert word not in clean, word
+    assert "Divisão de Gestão de Recursos" in clean
+    juiz = "Mais se decide o que consta. Lisboa, 28-11-2012 Tomás Mourato Belmonte (Relator) e mais texto da decisão."
+    assert "Tomás Mourato Belmonte" in anonymize(juiz)[0]

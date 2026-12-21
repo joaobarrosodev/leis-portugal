@@ -185,7 +185,11 @@ _ROLES = (
     r"lesad[oa]s?|condutor(?:a|es)?|pe[ãa]o|propriet[áa]ri[oa]s?|senhorio|inquilin[oa]s?|arrendat[áa]ri[oa]s?|"
     r"falecid[oa]|expropriad[oa]s?|s[óo]ci[oa]s?|gerentes?|colaborador(?:a|es)?|comandante|declarante|denunciante|"
     r"queixos[oa]|interveniente|habilitad[oa]s?|inventariad[oa]s?|cabe[çc]a[- ]de[- ]casal|de cujus|"
-    r"sr\.?|sra\.?|srª\.?|dona|d\.|senhor|senhora|chamad[oa]|de nome|nome de"
+    r"sr\.?|sra\.?|srª\.?|dona|d\.|senhor|senhora|chamad[oa]|de nome|nome de|"
+    # Tribunal de Contas (medição de 21/12/2026): demandados, funcionários pelo cargo e os anexos com o nome de cada um.
+    r"demandad[oa]s?\s*:|demandad[oa]s?|responsáve(?:l|is)|técnic[oa]s? superior(?:es)?|assistentes? técnic[oa]s?|assistentes? operacion(?:al|ais)|"
+    r"chefe d[eao] (?:gabinete|divisão|serviço|secção|departamento)|auditor(?:a|es)?(?: coordenador(?:a)?)?|"
+    r"eng\.?[ªº]?|engenheir[oa]|anexo\s+[IVXL]+(?:-[A-Z]{1,2})?\s*[-–—]"
 )
 _UPPER_NAME = r"[A-ZÁÉÍÓÚÂÊÔÃÕÇ]{3,}(?:\s+(?:D[AOE]S?\s+)?[A-ZÁÉÍÓÚÂÊÔÃÕÇ]{3,}){0,4}"  # «a autora TERESA …»
 _ROLE_NAME = re.compile(rf"\b(?P<role>(?i:{_ROLES}))\s*,?\s*(?i:o |a |os |as |seu |sua )?({_NAME}|{_UPPER_NAME})\b")
@@ -230,7 +234,7 @@ _JUDGE_BEFORE = re.compile(
 # Nomes próprios comuns: um nome encontrado pela regra dos papéis só se retira se começar por um destes (ou
 # por um nome que o reconhecimento de entidades também dá como pessoa). Assim «a ré Neste…» ou «o autor Foi…» não contam.
 FIRST_NAMES = set(
-    """Maria José João António Manuel Ana Paulo Carlos Francisco Joaquim Pedro Luís Luis Jorge Fernando Rui Miguel Rosa
+    """Céu Maria José João António Manuel Ana Paulo Carlos Francisco Joaquim Pedro Luís Luis Jorge Fernando Rui Miguel Rosa
     Teresa Isabel Paula Sandra Sónia Sofia Rita Marta Helena Fátima Conceição Luísa Margarida Cristina Susana Carla
     Patrícia Joana Catarina Armando Florinda Ricardo Nuno Sérgio Vítor Victor Alberto Mário Mario Albino Américo Abílio
     Adelino Alexandre Álvaro Artur Augusto Bruno Daniel David Diogo Eduardo Eduarda Filipe Gonçalo Hélder Henrique Hugo
@@ -438,6 +442,52 @@ def list_entities(text: str) -> list[tuple[int, int, str]]:
     return found
 
 
+# Sítios em que o nome de uma pessoa vem sem papel antes dele (medição do Tribunal de Contas, 21/12/2026): as linhas
+# das tabelas de vencimentos e de subsídios, uma parte transcrita em maiúsculas antes do papel («NOME, Arguido…») e um
+# cargo com a unidade orgânica entre ele e o nome («Chefe de Divisão da Divisão de Gestão de Recursos Nome»).
+_SALARY_ROW = re.compile(
+    rf"(?:\b\d{{1,3}}|\bTOTAL)\s+(?P<name>{_NAME})\s+(?:\([a-z]\)\s+)?(?:\d{{2}}[-/]\d{{2}}[-/]\d{{4}}\s+)?(?:Venc|V\.\.\.|S\. F/N)"
+)
+_DATED_ROW = re.compile(rf"\b\d{{2}}[-/]\d{{2}}[-/]\d{{4}}\s+(?P<name>{_NAME})")
+_UPPER_BEFORE_ROLE = re.compile(
+    rf"(?P<name>{_UPPER_NAME}),?\s+(?i:arguid[oa]|demandad[oa]|requerente|recorrente|respondente|exponente)\b"
+)
+_ROLE_THEN_UNIT = re.compile(
+    rf"(?i:chefe\s+d[eao]\s+(?:divis[ãa]o|servi[çc]o|sec[çc][ãa]o|departamento)|diret(?:or|ora)\s+d[eao]\s+(?:departamento|servi[çc]os?))"
+    rf"\s+d[ao]\s+(?:Divis[ãa]o|Departamento|Servi[çc]os?|Sec[çc][ãa]o|Unidade|N[úu]cleo)\b[^,.;:\n]{{0,80}}?\s(?P<name>{_NAME})"
+)
+
+
+def _person_part(raw: str, *, surname_start: bool = False) -> str | None:
+    """A parte de `raw` que é um nome de pessoa: a partir do 1.º nome próprio conhecido (ou, numa linha de tabela de
+    vencimentos, também de um apelido: «Jesus Vieira»), com 2 palavras ou mais."""
+    words = raw.split()
+    start = next(
+        (i for i, word in enumerate(words) if is_first_name(word.title()) or (surname_start and word.title() in SURNAMES | {"Jesus"})),
+        None,
+    )
+    if start is None:
+        return None
+    name = " ".join(words[start:])
+    return name if len([w for w in _words(name) if not re.fullmatch(_PARTICLE, w, re.I)]) >= 2 else None
+
+
+def _names_without_role(text: str) -> list[str]:
+    """Os nomes destes sítios, sem as assinaturas («Lisboa, 28-11-2012 Nome (Relator)»)."""
+    names = []
+    for pattern in (_SALARY_ROW, _DATED_ROW, _UPPER_BEFORE_ROLE, _ROLE_THEN_UNIT):
+        for match in pattern.finditer(text):
+            name = _person_part(match.group("name"), surname_start=pattern is _SALARY_ROW)
+            before = text[max(0, match.start() - 30) : match.start()]
+            after = text[match.end("name") : match.end("name") + 40]
+            if not name or re.match(r"\W{0,3}(?i:relator|juiz|ju[íi]za|conselheir|procurador)", after):
+                continue
+            if pattern is _DATED_ROW and re.search(r"[A-ZÁÉÍÓÚ][\w-]+,\s*$", before):
+                continue  # «Lisboa, 28-11-2012 Nome»: a data e o lugar de uma assinatura
+            names.append(name)
+    return names
+
+
 def find_names(text: str, entities: Iterable[tuple[int, int, str]], public: PublicNames, *, keep: Iterable[str] = ()) -> dict[str, str]:
     """Os nomes de pessoas a retirar do texto: nome -> origem («papel» ou «ner»)."""
     keep_lower = {item.lower() for item in keep if item}
@@ -467,6 +517,10 @@ def find_names(text: str, entities: Iterable[tuple[int, int, str]], public: Publ
             if name in public or match.group(2).split()[0] in _NOT_NAME or _AUTHOR_AFTER.search(following):
                 continue
         found[name] = "papel"
+    for raw in _names_without_role(text):
+        name = _strip_leading(normalize_name(raw))
+        if name and name.lower() not in keep_lower and name not in public:
+            found.setdefault(name, "papel")
     tail = signature_start(text)
     for start, end, raw in entities:
         name = _strip_leading(normalize_name(raw))
