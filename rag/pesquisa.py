@@ -31,6 +31,8 @@ from difflib import SequenceMatcher
 from pathlib import Path
 
 from rag import ambito as ambito_mod
+from rag import coloquial as coloquial_mod
+from rag import compostas as compostas_mod
 from rag import referencias as refs_mod
 from rag import texto as termos_mod
 from rag import vigencia as vigencia_mod
@@ -39,6 +41,7 @@ from rag.fontes import PASTA_INDICE, revogacao_por_produzir_efeitos, revogado, r
 
 PESOS_BM25 = (2.0, 1.0)  # cabeçalho (diploma, sumário, anexo, epígrafe), texto
 MAX_TERMOS = 24
+MAX_TERMOS_JURIDICOS = 12  # termos da lei juntos às palavras do dia a dia (`rag.coloquial`), além dos da pergunta
 PRIOR_CONSOLIDADO = 1.25
 PRIOR_ESTADO = {"repealed": 0.6, "not_in_force": 0.6, "unknown": 0.85}
 PRIOR_REPUBLICACAO = 0.6
@@ -151,6 +154,7 @@ class Pesquisa:
     def __init__(
         self, caminho: Path | None = None, *, reranker=None, candidatos: int = 100, codigos_candidatos: int = CODIGOS_CANDIDATOS,
         reranker_com_perguntas: bool = False, semantica=None, vigencia_prior: bool | None = None,
+        coloquial: bool = True, dividir_compostas: bool = True,
     ):
         caminho = caminho or PASTA_INDICE / "indice.sqlite"
         self.con = sqlite3.connect(f"file:{caminho}?mode=ro", uri=True, check_same_thread=False)
@@ -164,6 +168,9 @@ class Pesquisa:
         self.semantica = semantica
         self.candidatos = candidatos
         self.codigos_candidatos = codigos_candidatos
+        # Abreviaturas e palavras do dia a dia (`rag.coloquial`) e perguntas com duas partes (`rag.compostas`).
+        self.coloquial = coloquial
+        self.dividir_compostas = dividir_compostas
         self._codigos: dict[str, list[tuple[str, str]]] | None = None
         self._codigos_soltos: dict[str, list[tuple[str, str]]] | None = None
         self._codigo: dict[str, list[tuple[str, str]]] = {}
@@ -328,19 +335,27 @@ class Pesquisa:
 
     # ------------------------------------------------------------------ BM25
 
-    def _consulta_fts(self, pergunta: str) -> str | None:
-        vistos: list[str] = []
-        for termo in termos_mod.termos(pergunta):
-            if termo not in vistos:
-                vistos.append(termo)
-        # Os termos que aparecem em mais de 20% dos pedaços quase não distinguem e tornam o BM25 lento.
-        frequencias = {t: (self.con.execute("SELECT doc FROM vocab WHERE term = ?", (t,)).fetchone() or (0,))[0] for t in vistos}
-        uteis = [t for t in vistos if 0 < frequencias[t] < 0.2 * self.total][:MAX_TERMOS]
-        return " OR ".join(f'"{t}"' for t in uteis) or None
+    def _consulta_fts(self, pergunta: str, extra: str = "") -> str | None:
+        def uteis(texto: str, excluir: list[str], maximo: int) -> list[str]:
+            vistos: list[str] = []
+            for termo in termos_mod.termos(texto):
+                if termo not in vistos and termo not in excluir:
+                    vistos.append(termo)
+            # Os termos que aparecem em mais de 20% dos pedaços quase não distinguem e tornam o BM25 lento.
+            frequencias = {t: (self.con.execute("SELECT doc FROM vocab WHERE term = ?", (t,)).fetchone() or (0,))[0] for t in vistos}
+            return [t for t in vistos if 0 < frequencias[t] < 0.2 * self.total][:maximo]
 
-    def bm25(self, pergunta: str, data: str, *, documentos: list[str] | None = None, limite: int = 100) -> list[tuple[int, float]]:
-        """Os melhores pedaços por BM25 em vigor na data, em todo o acervo ou só nos `documentos`."""
-        consulta = self._consulta_fts(pergunta)
+        escolhidos = uteis(pergunta, [], MAX_TERMOS)
+        if extra:
+            escolhidos += uteis(extra, escolhidos, MAX_TERMOS_JURIDICOS)
+        return " OR ".join(f'"{t}"' for t in escolhidos) or None
+
+    def bm25(
+        self, pergunta: str, data: str, *, documentos: list[str] | None = None, limite: int = 100, extra: str = "",
+    ) -> list[tuple[int, float]]:
+        """Os melhores pedaços por BM25 em vigor na data, em todo o acervo ou só nos `documentos`; `extra` são
+        termos que se juntam à consulta sem contar como pergunta (os da lei, de `rag.coloquial`)."""
+        consulta = self._consulta_fts(pergunta, extra)
         if consulta is None:
             return []
         sql = f"SELECT rowid, bm25(pedacos_fts, {PESOS_BM25[0]}, {PESOS_BM25[1]}) AS s FROM pedacos_fts WHERE pedacos_fts MATCH ?"
@@ -421,6 +436,14 @@ class Pesquisa:
     def pesquisar(self, pergunta: str, data: str | None = None, *, k: int = 10) -> Consulta:
         data = data or date.today().isoformat()
         refs = refs_mod.extrair(pergunta)
+        # A pergunta como o BM25, a semântica e o reranker a leem: sem abreviaturas de mensagem; e os termos
+        # da lei para as palavras do dia a dia, só para o BM25 e a semântica (`rag.coloquial`). As referências
+        # a diplomas e artigos leem-se da pergunta original.
+        original = pergunta
+        extra = ""
+        if self.coloquial:
+            pergunta = coloquial_mod.normalizar(pergunta)
+            extra = coloquial_mod.termos_juridicos(pergunta)
         citados: list[str] = []
         em_falta: list[str] = []
         for tipo, numero, texto in refs.diplomas:
@@ -433,7 +456,7 @@ class Pesquisa:
         partes_codigo = [par for nome in refs.codigos for par in self.codigo(nome)]
         # Um código citado que o acervo não tem (o Código Comercial) fica em falta, como um diploma.
         em_falta += [nome for nome in refs.codigos if not self.codigo(nome)]
-        for nome in self.codigos_na_pergunta(pergunta, refs.codigos):
+        for nome in self.codigos_na_pergunta(original, refs.codigos):
             partes_codigo += [par for par in self.codigo(nome) if par not in partes_codigo]
 
         niveis: dict[int, tuple[int, float, str]] = {}  # id → (nível, pontuação, origem)
@@ -466,17 +489,17 @@ class Pesquisa:
         # 2. BM25 dentro dos diplomas e códigos citados.
         documentos_citados = list(dict.fromkeys([d for d, _ in alvos] + [a for d in citados for a in self._atuais(d)]))
         if documentos_citados:
-            juntar(self.bm25(pergunta, data, documentos=documentos_citados, limite=self.candidatos), 2, "bm25-citado")
+            juntar(self.bm25(pergunta, data, documentos=documentos_citados, limite=self.candidatos, extra=extra), 2, "bm25-citado")
 
         # 1. BM25 em todo o acervo.
-        globais = self.bm25(pergunta, data, limite=self.candidatos)
+        globais = self.bm25(pergunta, data, limite=self.candidatos, extra=extra)
         juntar(globais, 1, "bm25")
 
         # 0. BM25 só nos códigos principais: entram no reranker além dos melhores acima.
         dos_codigos: set[int] = set()
         if self.reranker is not None and self.codigos_candidatos:
             principais = [d for d in self.codigos_principais() if d not in documentos_citados]
-            for i, s in self.bm25(pergunta, data, documentos=principais, limite=self.codigos_candidatos):
+            for i, s in self.bm25(pergunta, data, documentos=principais, limite=self.codigos_candidatos, extra=extra):
                 dos_codigos.add(i)
                 if i not in niveis:
                     niveis[i] = (1, s, "bm25-codigos")
@@ -484,7 +507,7 @@ class Pesquisa:
         # 0. Pesquisa semântica nos consolidados e códigos (rag.semantica): também só para o reranker.
         semanticos: set[int] = set()
         if self.reranker is not None and self.semantica is not None:
-            for i, s in self.semantica.pesquisar(pergunta, excluir=set(niveis)):
+            for i, s in self.semantica.pesquisar(f"{pergunta} {extra}".strip(), excluir=set(niveis)):
                 semanticos.add(i)
                 niveis[i] = (1, s, "semantica")
 
@@ -506,14 +529,8 @@ class Pesquisa:
             extras = dos_codigos | semanticos
             topo = sorted((r for r in resultados if r.id not in extras), key=lambda r: (-r.nivel, -r.pontuacao))[: self.reranker.maximo]
             topo += [r for r in resultados if r.id in extras]
-            if getattr(self.reranker, "passagens", False):
-                # Os artigos compridos valem pela melhor passagem, não só pelo início (`Reranker.pontuar_artigos`).
-                notas = self.reranker.pontuar_artigos(pergunta, [(self._cabecalho(r), r.texto) for r in topo])
-                for r, (s, passagem) in zip(topo, notas, strict=True):
-                    r.reranker, r.passagem = s, passagem
-            else:
-                for r, s in zip(topo, self.reranker.pontuar(pergunta, [self._passagem(r) for r in topo]), strict=True):
-                    r.reranker = s
+            for r, (s, passagem) in zip(topo, self._notas(pergunta, topo), strict=True):
+                r.reranker, r.passagem = s, passagem
             resultados = topo
             # Um artigo revogado fica atrás dos outros do mesmo nível: numa pergunta sobre a lei em
             # vigor nunca é a resposta (quando o diploma é citado, os dele vêm antes na mesma).
@@ -521,9 +538,13 @@ class Pesquisa:
                 key=lambda r: (
                     -min(r.nivel, 2),
                     self._artigo_revogado(r, data),
-                    -((r.reranker if r.reranker is not None else -1e9) - self._desconto_reranker(r, pergunta)),
+                    -((r.reranker if r.reranker is not None else -1e9) - self._desconto_reranker(r, original)),
                 )
             )
+            if self.dividir_compostas and resultados:
+                partes = compostas_mod.partes(pergunta)
+                if partes:
+                    resultados = self._com_as_partes(resultados, partes, data, original)
         else:
             resultados.sort(key=lambda r: (-r.nivel, self._artigo_revogado(r, data), -r.pontuacao))
 
@@ -537,7 +558,35 @@ class Pesquisa:
                 break
         for r in unicos:
             self._avisos(r, data)
-        return Consulta(pergunta, data, refs, unicos, citados, em_falta)
+        return Consulta(original, data, refs, unicos, citados, em_falta)
+
+    def _notas(self, pergunta: str, resultados: list[Resultado]) -> list[tuple[float, str | None]]:
+        """A nota do reranker de cada resultado e a passagem que a deu (com `passagens`; senão None)."""
+        if getattr(self.reranker, "passagens", False):
+            # Os artigos compridos valem pela melhor passagem, não só pelo início (`Reranker.pontuar_artigos`).
+            return self.reranker.pontuar_artigos(pergunta, [(self._cabecalho(r), r.texto) for r in resultados])
+        return [(s, None) for s in self.reranker.pontuar(pergunta, [self._passagem(r) for r in resultados])]
+
+    def _com_as_partes(self, resultados: list[Resultado], partes: list[str], data: str, original: str) -> list[Resultado]:
+        """Numa pergunta composta, o melhor artigo de cada parte logo a seguir ao primeiro (`rag.compostas`).
+
+        O primeiro continua a ser o da pergunta inteira, com a mesma nota: a resposta sem IA e o «não sei»
+        não mudam. Cada parte só escolhe entre os candidatos do mesmo nível do primeiro (os do diploma
+        citado, se a pergunta cita um) e que não estejam revogados."""
+        primeiro = resultados[0]
+        nivel = min(primeiro.nivel, 2)
+        elegiveis = [r for r in resultados if min(r.nivel, 2) == nivel and not self._artigo_revogado(r, data)]
+        escolhidos = [primeiro]
+        chaves = {(primeiro.documento, primeiro.chave)}
+        for parte in partes:
+            notas = self._notas(parte, elegiveis)
+            if not notas:
+                continue
+            melhor = max(zip(elegiveis, notas, strict=True), key=lambda par: par[1][0] - self._desconto_reranker(par[0], original))[0]
+            if (melhor.documento, melhor.chave) not in chaves:
+                chaves.add((melhor.documento, melhor.chave))
+                escolhidos.append(melhor)
+        return escolhidos + [r for r in resultados if all(r is not e for e in escolhidos)]
 
     def _cabecalho(self, r: Resultado) -> str:
         """O que o reranker lê antes do texto de um pedaço: o caminho (e as perguntas de leigo, na variante do piloto)."""

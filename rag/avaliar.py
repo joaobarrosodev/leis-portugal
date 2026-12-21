@@ -14,6 +14,9 @@ Por tipo de pergunta:
   é certa quando o primeiro artigo é o certo e tem o excerto (nas revogadas: é do diploma
   certo e avisa da revogação por X); com LLM, quando cita o artigo certo e a resposta tem
   o mesmo sentido que a certa (`verifica.mesmo_sentido`).
+- `certas@3`: sem LLM, a aplicação mostra os 3 primeiros artigos; conta as respondidas em que o artigo
+  certo, com o excerto, está entre esses 3 (nas compostas, todos os artigos pedidos). É a única medida
+  sem LLM em que uma composta pode estar certa: `certas` exige o artigo em 1.º, e uma composta pede dois.
 
 O resumo (só números) vai para `rag/resultados/<nome>.json`; o detalhe por pergunta, com o
 texto das perguntas reais, para `rag/resultados/privado/` (fora do git).
@@ -46,6 +49,7 @@ from rag.resposta import Resposta, llm_disponivel, responder
 
 TIPOS = ("literal", "temporal", "revogada", "sem_resposta", "real")
 KS = (1, 5, 10)
+MOSTRADOS_SEM_LLM = 3  # os artigos que a aplicação sem IA mostra em cima (`SEM_IA_HIPOTESES` em rag/pagina/app.js)
 RESULTADOS = RAIZ / "rag" / "resultados"
 
 
@@ -177,6 +181,10 @@ def pontuar(p: dict, consulta: Consulta, resposta: Resposta) -> dict:
         "resposta": resposta.texto[:500] if resposta.com_llm else None,
         "certa": certa,
         "acerta_topo": acerta_topo,
+        # Nas revogadas conta o aviso no 1.º, como em `certa`.
+        "mostrada": certa if p["tipo"] == "revogada" else (
+            p["tipo"] != "sem_resposta" and resposta.responde and pos_texto is not None and pos_texto <= MOSTRADOS_SEM_LLM
+        ),
     }
 
 
@@ -194,6 +202,9 @@ def resumir(linhas: list[dict]) -> dict[str, dict]:
              "certas": sum(x["certa"] for x in respondidas) if tipo != "sem_resposta" else 0}
         if tipo == "sem_resposta":
             r["certas_nao_sei"] = sum(x["certa"] for x in xs)
+        else:
+            # As linhas de medições antigas não têm «mostrada».
+            r[f"certas@{MOSTRADOS_SEM_LLM}"] = sum(bool(x.get("mostrada")) for x in respondidas)
         for k in KS:
             r[f"artigo@{k}"] = sum(x["posicao_artigo"] is not None and x["posicao_artigo"] <= k for x in com_fonte)
             r[f"texto@{k}"] = sum(x["posicao_texto"] is not None and x["posicao_texto"] <= k for x in com_fonte)
@@ -271,6 +282,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--sem-llm", action="store_true", help="Não usar o LLM mesmo que haja chave.")
     parser.add_argument("--sem-reescrita", action="store_true", help="Com LLM, pesquisar pela pergunta tal como está, sem a reescrever (rag.reescrita).")
     parser.add_argument("--sem-reais", action="store_true")
+    parser.add_argument("--sem-coloquial", action="store_true", help="Sem desfazer abreviaturas nem juntar os termos da lei (rag.coloquial).")
+    parser.add_argument("--sem-dividir", action="store_true", help="Sem procurar à parte o artigo de cada parte de uma pergunta composta (rag.compostas).")
     parser.add_argument("--tipos", help="Só estes tipos de pergunta, separados por vírgulas (p. ex. `real`), para medir depressa.")
     parser.add_argument("--limite", type=int)
     parser.add_argument(
@@ -299,6 +312,7 @@ def main(argv: list[str] | None = None) -> int:
         semantica = Semantica(args.indice)
     pesquisa = Pesquisa(
         args.indice, reranker=reranker, candidatos=args.candidatos, reranker_com_perguntas=args.reranker_com_perguntas, semantica=semantica,
+        coloquial=not args.sem_coloquial, dividir_compostas=not args.sem_dividir,
     )
     usar_llm = llm_disponivel() and not args.sem_llm
     usar_reescrita = usar_llm and not args.sem_reescrita
@@ -315,6 +329,7 @@ def main(argv: list[str] | None = None) -> int:
                     **({"reranker_com_perguntas": True} if args.reranker_com_perguntas else {}),
                     **({"semantica": True} if args.semantica else {}), **({"maximo": args.maximo} if args.maximo != 30 else {}),
                     **({"estavel": True} if args.estavel else {}),
+                    "coloquial": not args.sem_coloquial, "dividir_compostas": not args.sem_dividir,
                     **({"passagens": [reranker.passagens_artigo, reranker.passagens_pergunta]} if reranker is not None and reranker.passagens else {})}
     parcial = RESULTADOS / "privado" / f"{args.nome}-parcial.jsonl"
     cabecalho = {"configuracao": configuracao, "indice": str(args.indice) if args.indice else None,
