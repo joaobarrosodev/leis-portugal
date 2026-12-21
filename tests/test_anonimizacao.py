@@ -294,7 +294,7 @@ def test_cargos_e_anexos_do_tribunal_de_contas():
 def test_nomes_sem_papel_em_tabelas_e_cargos_longe():
     text = (
         "NOMES VALORES RECEBIDOS 17 Sónia Lemos Vilarinho 01-01-2009 Venc. anterior 683,13 € "
-        "TOTAL Tomás Belmonte (h) V... atual 532,08 €. "
+        "TOTAL Jesus Belmonte (h) V... atual 532,08 €. "
         "18.150,00 24-03-2009 Rui Tomás Penedo Quintela Realização de eventos. "
         "«TOMÁS RUI PENEDO BARRETO, Arguido no processo acima referenciado». "
         "nomeadamente o Chefe de Divisão da Divisão de Gestão de Recursos José Tomás Mourato\", e outros. "

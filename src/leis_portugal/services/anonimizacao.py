@@ -458,10 +458,14 @@ _ROLE_THEN_UNIT = re.compile(
 )
 
 
-def _person_part(raw: str) -> str | None:
-    """A parte de `raw` que é um nome de pessoa: a partir do 1.º nome próprio conhecido, com 2 palavras ou mais."""
+def _person_part(raw: str, *, surname_start: bool = False) -> str | None:
+    """A parte de `raw` que é um nome de pessoa: a partir do 1.º nome próprio conhecido (ou, numa linha de tabela de
+    vencimentos, também de um apelido: «Jesus Vieira»), com 2 palavras ou mais."""
     words = raw.split()
-    start = next((i for i, word in enumerate(words) if is_first_name(word.title())), None)
+    start = next(
+        (i for i, word in enumerate(words) if is_first_name(word.title()) or (surname_start and word.title() in SURNAMES | {"Jesus"})),
+        None,
+    )
     if start is None:
         return None
     name = " ".join(words[start:])
@@ -473,7 +477,7 @@ def _names_without_role(text: str) -> list[str]:
     names = []
     for pattern in (_SALARY_ROW, _DATED_ROW, _UPPER_BEFORE_ROLE, _ROLE_THEN_UNIT):
         for match in pattern.finditer(text):
-            name = _person_part(match.group("name"))
+            name = _person_part(match.group("name"), surname_start=pattern is _SALARY_ROW)
             before = text[max(0, match.start() - 30) : match.start()]
             after = text[match.end("name") : match.end("name") + 40]
             if not name or re.match(r"\W{0,3}(?i:relator|juiz|ju[íi]za|conselheir|procurador)", after):
