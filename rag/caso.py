@@ -94,8 +94,18 @@ def _sem_ficheiros(ficheiro: Path) -> str:
     return _LINHA_DOS_FICHEIROS.sub("", ficheiro.read_text(encoding="utf-8")).rstrip()
 
 
+def regras_partir() -> str:
+    """As regras de partir o caso (`rag/CASO-PARTIR.md`), sem as linhas dos lotes: o texto que o servidor MCP entrega."""
+    return _sem_ficheiros(FICHEIRO_PARTIR)
+
+
+def regras_analise(modo: str = PUBLICO) -> str:
+    """As regras da análise do modo (`CASO-ANALISE.md` ou `CASO-INFORMACAO.md`), sem as linhas dos lotes."""
+    return _sem_ficheiros(FICHEIRO_ANALISE if _modo(modo) == PROFISSIONAL else FICHEIRO_INFORMACAO)
+
+
 def instrucoes_partir() -> str:
-    return _sem_ficheiros(FICHEIRO_PARTIR) + (
+    return regras_partir() + (
         '\n\nResponde só com um objeto JSON: {"consultas": ["…", "…"], "artigos_provaveis": ["…"]}'
     )
 
@@ -107,8 +117,7 @@ def _modo(modo: str) -> str:
 
 
 def instrucoes_analise(modo: str = PUBLICO) -> str:
-    ficheiro = FICHEIRO_ANALISE if _modo(modo) == PROFISSIONAL else FICHEIRO_INFORMACAO
-    return _sem_ficheiros(ficheiro) + "\n\nResponde só com esse objeto JSON."
+    return regras_analise(modo) + "\n\nResponde só com esse objeto JSON."
 
 
 @dataclass

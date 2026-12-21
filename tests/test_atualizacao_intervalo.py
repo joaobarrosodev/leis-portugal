@@ -1,7 +1,7 @@
 """Datas da atualização diária (`scripts/atualizacao_intervalo.py`): apanhar os dias saltados."""
 
 import sys
-from datetime import UTC, date, datetime
+from datetime import UTC, date, datetime, timedelta
 from pathlib import Path
 
 import pytest
@@ -76,8 +76,10 @@ def test_registo_ilegivel_conta_como_sem_registo(tmp_path):
 
 def test_linha_de_comandos(tmp_path, capsys):
     caminho = tmp_path / "ultimo.txt"
-    assert main(["registar", str(caminho), "2026-12-05", "2026-12-05"]) == 0
+    # Relativo a hoje: com uma data fixa, o teste falhava quando passava de MAXIMO_DIAS.
+    ultimo = (datetime.now(UTC) - timedelta(days=5)).date()
+    assert main(["registar", str(caminho), ultimo.isoformat(), ultimo.isoformat()]) == 0
     assert main(["intervalo", str(caminho)]) == 0
     de, ate, cortado = capsys.readouterr().out.split()
-    assert de == "2026-12-06" and cortado in {"0", "1"}
+    assert de == (ultimo + timedelta(days=1)).isoformat() and cortado in {"0", "1"}
     assert main(["outra"]) == 2

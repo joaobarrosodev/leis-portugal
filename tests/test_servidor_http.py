@@ -64,7 +64,10 @@ def test_mcp_protocolo_sem_indice():
     resultado = corpo(r)["result"]
     assert resultado["protocolVersion"] == "2025-06-18" and "advogado" in resultado["instructions"]
     nomes = [t["name"] for t in corpo(s.tratar("POST", "/mcp", MCP, rpc("tools/list", 2)))["result"]["tools"]]
-    assert nomes == ["pesquisar", "ler_artigo", "diploma", "relacoes", "contar_prazo"]
+    assert nomes == ["pesquisar", "ler_artigo", "diploma", "relacoes", "contar_prazo", "caso_pesquisar", "caso_completar"]
+    assert {"caso_pesquisar", "caso_completar"} <= sh.PESADAS  # leem o índice: esperam pela vez, como `pesquisar`
+    prompts = corpo(s.tratar("POST", "/mcp", MCP, rpc("prompts/list", 4)))["result"]["prompts"]
+    assert [p["name"] for p in prompts] == ["caso", "caso_profissional"]
     notificacao = json.dumps({"jsonrpc": "2.0", "method": "notifications/initialized"}).encode()
     assert s.tratar("POST", "/mcp", MCP, notificacao).estado == 202
     r = s.tratar("POST", "/mcp", MCP, rpc("tools/call", 3, name="contar_prazo", arguments={
@@ -193,7 +196,7 @@ def test_http_de_ponta_a_ponta(capsys):
         assert erro.value.code == 400
         pedido = urllib.request.Request(base + "/mcp", data=rpc("tools/list"), headers=MCP, method="POST")
         with urllib.request.urlopen(pedido) as resposta:
-            assert len(json.loads(resposta.read())["result"]["tools"]) == 5
+            assert len(json.loads(resposta.read())["result"]["tools"]) == 7
     finally:
         http.shutdown()
         http.server_close()
