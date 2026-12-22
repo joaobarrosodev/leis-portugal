@@ -32,7 +32,16 @@ import yaml
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
-from leis_portugal.services.joacores_atos import Cut, Expected, clean_lines, cut_issue, normalize_number, ocr_page, titles  # noqa: E402
+from leis_portugal.services.joacores_atos import (  # noqa: E402
+    Cut,
+    Expected,
+    clean_lines,
+    cut_issue,
+    normalize_number,
+    ocr_page,
+    other_subject,
+    titles,
+)
 from leis_portugal.sources.joacores import GAZETTE, NO_TEXT, parse_reference  # noqa: E402
 
 
@@ -158,7 +167,9 @@ def main() -> int:
     issues, decrees = catalogue()
     known = {(kind, normalize_number(number)) for kind, number in decrees}
     args.saida.mkdir(parents=True, exist_ok=True)
-    results = {path.stem: cut_text(texts / f"{path.stem}.txt", issues.get(path.stem, []), known) for path in pdfs}
+    with Pool(args.processos) as pool:
+        jobs = [(texts / f"{path.stem}.txt", issues.get(path.stem, []), known) for path in pdfs]
+        results = dict(zip((path.stem for path in pdfs), pool.starmap(cut_text, jobs, chunksize=4), strict=True))
     texts2 = args.pdf.parent / "texto2"
     if args.segunda_leitura:
         texts2.mkdir(exist_ok=True)
@@ -172,30 +183,32 @@ def main() -> int:
             for count, _ in enumerate(pool.imap_unordered(second_text, [(path, texts2 / f"{path.stem}.txt") for path in failed]), 1):
                 if count % 50 == 0:
                     print(f"segunda leitura: {count} de {len(failed)}", flush=True)
+    again = [path for path in pdfs if (texts2 / f"{path.stem}.txt").exists()]
+    with Pool(args.processos) as pool:
+        jobs = [(texts2 / f"{path.stem}.txt", issues.get(path.stem, []), known) for path in again]
+        seconds = dict(zip((path.stem for path in again), pool.starmap(cut_text, jobs, chunksize=4), strict=True))
+    entries: list[tuple[dict, Cut]] = []
+    for path in pdfs:
+        origin, cuts = results[path.stem]
+        others = seconds[path.stem][1] if path.stem in seconds else cuts
+        for act, first, second in zip(issues.get(path.stem, []), cuts, others, strict=True):
+            if act["falta"]:
+                entry = {key: act[key] for key in ("id", "registo", "tipo", "numero", "sumario")}
+                use_second = bool(second.text and not first.text)
+                entries.append((entry | {"jornal": path.stem, "origem": origin + "2" * use_second}, second if use_second else first))
+    different = other_subject([(entry["sumario"], cut.text) for entry, cut in entries])
     outcome: Counter[tuple[str, str]] = Counter()
     with (
         (args.saida / "atos.jsonl").open("w", encoding="utf-8") as good,
         (args.saida / "por_cortar.jsonl").open("w", encoding="utf-8") as bad,
     ):
-        for path in pdfs:
-            acts = issues.get(path.stem, [])
-            origin, cuts = results[path.stem]
-            again = texts2 / f"{path.stem}.txt"
-            sources = [origin] * len(acts)
-            if again.exists():
-                _, others = cut_text(again, acts, known)
-                sources = [origin if cut.text or not other.text else f"{origin}2" for cut, other in zip(cuts, others, strict=True)]
-                cuts = [cut if cut.text or not other.text else other for cut, other in zip(cuts, others, strict=True)]
-            for act, result, source in zip(acts, cuts, sources, strict=True):
-                if not act["falta"]:
-                    continue
-                entry = {key: act[key] for key in ("id", "registo", "tipo", "numero", "sumario")}
-                entry |= {"jornal": path.stem, "origem": source}
-                outcome[entry["origem"], result.problem or "cortado"] += 1
-                if result.text:
-                    good.write(json.dumps(entry | {"texto": result.text}, ensure_ascii=False) + "\n")
-                else:
-                    bad.write(json.dumps(entry | {"motivo": result.problem}, ensure_ascii=False) + "\n")
+        for position, (entry, result) in enumerate(entries):
+            problem = "sumario_diferente" if position in different else result.problem
+            outcome[entry["origem"], problem or "cortado"] += 1
+            if problem:
+                bad.write(json.dumps(entry | {"motivo": problem}, ensure_ascii=False) + "\n")
+            else:
+                good.write(json.dumps(entry | {"texto": result.text}, ensure_ascii=False) + "\n")
     for (origin, status), count in sorted(outcome.items()):
         print(f"{origin}\t{status}\t{count}")
     return 0

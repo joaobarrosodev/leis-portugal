@@ -18,6 +18,7 @@ import csv
 import io
 import re
 import unicodedata
+from collections import Counter
 from collections.abc import Iterable
 from dataclasses import dataclass
 from difflib import SequenceMatcher
@@ -481,3 +482,21 @@ def words(text: str) -> list[str]:
     text = re.sub(r"-\s*\n\s*", "", text)
     text = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode().lower()
     return re.findall(r"[a-z0-9]+", text)
+
+
+def other_subject(acts: list[tuple[str, str | None]], *, minimum: float = 0.35) -> set[int]:
+    """Os atos cujo texto não tem as palavras do sumário do catálogo: ou o corte lhes deu o texto de outro, ou o
+    catálogo trocou o sumário. Só contam as palavras que não são de muitos sumários, e só se houver três."""
+
+    def stems(text: str) -> set[str]:
+        return {word[:7] for word in words(text) if len(word) >= 5}
+
+    summaries = [stems(summary) for summary, _ in acts]
+    common = Counter(stem for summary in summaries for stem in summary)
+    limit = max(5, 0.05 * len(acts))
+    found = set()
+    for position, (summary, (_, text)) in enumerate(zip(summaries, acts, strict=True)):
+        rare = {stem for stem in summary if common[stem] < limit}
+        if text and len(rare) >= 3 and len(rare & stems(text)) / len(rare) < minimum:
+            found.add(position)
+    return found

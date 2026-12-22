@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from leis_portugal.services.joacores_atos import Expected, clean_lines, cut_issue, normalize_number, ocr_page, titles
+from leis_portugal.services.joacores_atos import Expected, clean_lines, cut_issue, normalize_number, ocr_page, other_subject, titles
 
 
 CORPO = "Considerando que o regime em vigor precisa de ser alterado, o Governo Regional resolve o seguinte texto de exemplo.\n" * 3
@@ -136,3 +136,13 @@ def test_ficha_do_jornal_a_meio_do_ultimo_ato():
     body = "O Governo Regional resolve autorizar a cedência do prédio urbano em causa, com as condições que constam do contrato. " * 2
     text = f"Portaria n.º 9/99\n\n{body}\n\nToda a correspondência deve ser dirigida à Presidência.\n\nb) Atribuição de subsídios a fundo perdido;"
     assert cut_issue(text, 1999, [Expected("portaria", "9/99", 1)])[0].problem == "fim_duvidoso"
+
+
+def test_texto_que_nao_fala_do_sumario():
+    text = "Fixa as quotas leiteiras da campanha e o regime de transferência entre produtores."
+    assert other_subject(
+        [
+            ("Regulamenta as quotas leiteiras e a transferência entre produtores.", text),
+            ("Cede moradias aos funcionários das Capelas.", text),
+        ]
+    ) == {1}
