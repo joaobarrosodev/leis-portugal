@@ -6,7 +6,7 @@ A meta é que pelo menos 95% das respostas **dadas** estejam certas: artigo cert
 
 ## Âmbito
 
-Só perguntas cuja resposta está **escrita** num artigo: prazos, valores, quem pode o quê, se uma norma está em vigor, o que dizia numa data. Interpretação, casos concretos e jurisprudência ficam de fora; para essas o certo é "não sei".
+Só perguntas cuja resposta está **escrita** num artigo: prazos, valores, quem pode o quê, se uma norma está em vigor, o que dizia numa data. Interpretação, casos concretos e jurisprudência ficam de fora; para essas o certo é "não sei". As perguntas sobre o que os tribunais costumam decidir estão num conjunto à parte, em [`jurisprudencia/`](jurisprudencia/README.md) (22/12/2026).
 
 ## Estado
 
