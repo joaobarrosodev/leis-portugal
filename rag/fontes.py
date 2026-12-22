@@ -83,6 +83,9 @@ def acertar_fontes(perguntas: list[dict], raiz: Path = RAIZ) -> list[dict]:
 # Não conta um texto que começa por «> Revogado pelo/a …»: é a nota de outra unidade no início de um pedaço de
 # texto corrido (26 pedaços no índice de 27/11/2026), não a marca do artigo.
 _REVOGADO = re.compile(r"^[\s(\[*_—–-]*revogad[oa]", re.I)
+# A nota de uma revogação parcial na consolidação do Código Comercial (`consolidacao/codigo_comercial.py`): «Revogado em
+# parte pelo/a …: na parte aplicável ao …» e «Revogado o § único pelo/a …». O resto do artigo continua em vigor.
+_REVOGADO_EM_PARTE = re.compile(r"^[\s(\[*_—–-]*revogad[oa]s?\s+(?:em parte|[oa]s?\s+(?:§|n\.|al[íi]nea|corpo))", re.I)
 # Um número, alínea ou parágrafo que é só a marca: «2 - (Revogado.)», «b) (Revogada.)», «§ 1.º (Revogado.)», «3 - Revogado;».
 _PARAGRAFO_REVOGADO = re.compile(
     r"^(?:§\s*\d+(?:\.?\s*º)?\.?|\d+(?:\.\d+)*(?:\.?\s*º)?\s*[-–.)]?|(?:[a-z]{1,2}|[ivxlcdm]+)\s*[).])?\s*\W*revogad[oa]s?\W*$", re.I)
@@ -107,6 +110,17 @@ def texto_revogado(texto: str, inteiro: bool = True) -> bool:
     return all(_PARAGRAFO_REVOGADO.match(p.strip()) for p in texto.splitlines() if p.strip())
 
 
+def nota_revoga(nota: str) -> bool:
+    """A nota diz que o artigo inteiro foi revogado («Revogado pelo/a …»), e não só uma parte dele."""
+    return bool(_REVOGADO.match(nota)) and not _REVOGADO_EM_PARTE.match(nota)
+
+
+def revogacoes_em_parte(notas: str, data: str | None = None) -> list[str]:
+    """As notas de revogação parcial do artigo; com `data`, só as que já produzem efeitos nesse dia."""
+    parciais = [n.strip() for n in notas.splitlines() if _REVOGADO_EM_PARTE.match(n.strip())]
+    return [n for n in parciais if data is None or (efeitos_da_revogacao(n) or "") <= data]
+
+
 _PUBLICADO_EM = re.compile(r"Série [^,\]]*?de (\d{4}-\d{2}-\d{2})")
 _EM_VIGOR_DESDE = re.compile(r"em vigor a partir de (\d{4}-\d{2}-\d{2})")
 
@@ -128,7 +142,7 @@ def revogacao_por_produzir_efeitos(notas: str, data: str) -> tuple[str, str] | N
     """(data de efeitos, nota) se todas as revogações do artigo só passam a valer depois de `data`; senão None."""
     futuras = []
     for nota in (n.strip() for n in notas.splitlines()):
-        if _REVOGADO.match(nota):
+        if nota_revoga(nota):
             efeitos = efeitos_da_revogacao(nota)
             if efeitos is None or efeitos <= data:
                 return None
@@ -150,10 +164,11 @@ def revogado(texto: str, notas: str, data: str | None = None, *, texto_inteiro: 
 
     Nos consolidados do projeto, a nota não chega: a consolidação põe «(Revogado.)» no texto do artigo
     revogado, e deixa a mesma nota «Revogado pelo/a …, publicado em …» quando só revoga um número ou uma
-    alínea. Aí decide o texto. `texto_inteiro=False` quando `texto` é só o começo do artigo."""
+    alínea. Aí decide o texto. Uma nota de revogação parcial («Revogado em parte pelo/a …», no Código Comercial)
+    não conta, nem como revogação nem como reposição (`revogacoes_em_parte`). `texto_inteiro=False` quando `texto` é só o começo do artigo."""
     if texto_revogado(texto, texto_inteiro):
         return True
-    linhas = [n.strip() for n in notas.splitlines() if n.strip()]
+    linhas = [n.strip() for n in notas.splitlines() if n.strip() and not _REVOGADO_EM_PARTE.match(n.strip())]
     linhas = [n for n in linhas if not (_REVOGADO.match(n) and _NOTA_DO_PROJETO.search(n))]
     if data is not None:
         linhas = [n for n in linhas if not (_REVOGADO.match(n) and (efeitos_da_revogacao(n) or "") > data)]
