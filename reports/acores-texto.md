@@ -5,6 +5,7 @@
 - **A causa é a fonte.** Os 23.980 registos vêm do catálogo que o DRE guarda. Em 20.150 (84 %) esse catálogo não tinha texto nem PDF em outubro.
 - **O DRE pôs entretanto texto em 364 deles**, quase todos de 2019. Com esses, a cobertura passa de 16,0 % para 17,5 %.
 - **O resto está no site oficial, em números completos do jornal.** A página inicial e os PDF por ato de <https://jo.azores.gov.pt/> respondem com uma verificação anti-robô, que não se contornou. Mas os PDF de `/pdf/jornais/` abrem sem verificação nenhuma, e o `robots.txt` não proíbe nada.
+- **Recolheram-se todos, desde 1977:** 17.364 dos 20.095 atos em falta estão cortados, e 12.351 não têm particulares à vista. Nada foi publicado.
 - **De 2002 em diante os PDF têm texto; de 1977 a 2001 são imagem** e precisam de OCR (um número por ano, 1977 a 2020).
 
 ## O que falta, por década de publicação
@@ -88,11 +89,50 @@ Muitos dos não encontrados estão nos suplementos (por exemplo, as Resoluções
 | 1976 a 2001 | 14.192 | 1.233 |
 | Data errada (1914) | 2 | 1 |
 
-## O que falta fazer
+## A recolha dos números completos (22/12, decidida pelo João: «Tudo, desde 1977»)
 
-1. **Confirmar as condições.** Leu-se o `robots.txt`; os termos do site não, porque a página está atrás da verificação. O artigo 16.º do Decreto Legislativo Regional n.º 25/2003/A diz que a edição é «um serviço público, de acesso universal e gratuito», e os textos legais não são protegidos pelo direito de autor (artigo 8.º, n.º 1, do CDADC). A recolha da fonte nova decide-a quem mantém o projeto.
-2. **Coletor** dos números completos, a 2 segundos por pedido, que para se aparecer a verificação. Grava em `recolhas/`, fora do git.
-3. **Cortar cada ato** dentro do número e conferir o corte. É a parte com mais risco de erro.
-4. **Limpar os nomes e medir** o que escapa, antes de qualquer texto entrar no repositório.
+O coletor é o `leis-portugal collect joacores` (2 segundos por pedido, só `/pdf/jornais/`, para se aparecer a verificação). Descarregaram-se **3.884 dos 3.899** números e suplementos precisos; os outros 15 dão 404. Os digitalizados passaram pelo Tesseract (português, 200 dpi) e, onde faltava algum ato, por uma segunda leitura coluna a coluna.
 
-Começar por 2002 em diante: tem texto e não precisa de OCR. O João decidiu a 22/12 não pedir uma cópia ao Jornal Oficial.
+Nada disto está no repositório nem no `data/`: **os textos têm nomes de particulares** e ficam em `recolhas/acores/`, fora do git.
+
+### O corte em atos
+
+`scripts/joacores_atos.py` corta cada número do título de um ato ao título seguinte. Na dúvida não corta.
+
+| Época | Atos em falta | Cortados | % |
+|---|--:|--:|--:|
+| 1977 a 1987, OCR | 5.658 | 4.117 | 73 |
+| 1988 a 2001, OCR | 8.509 | 7.598 | 89 |
+| 2002 a 2025, quase tudo texto do PDF | 5.928 | 5.649 | 95 |
+| **Total** | **20.095** | **17.364** | **86** |
+
+Ficam de fora mais 22 atos dos números que não se descarregaram. Os 2.731 por cortar: título não encontrado (1.022), pode ter outro ato colado (678), digitalizado sem assinatura no fim (649), texto que não fala do sumário do catálogo (215), fim duvidoso (86), corpo curto (66) e título duvidoso ou repetido (15).
+
+**O que se conferiu:**
+
+- **Contra o texto do DRE** (342 atos de 2018 a 2021, o conjunto com que o corte se afinou): 336 têm pelo menos 95 % das palavras do DRE pela mesma ordem. Por ter servido para afinar, não confirma o corte nos outros anos.
+- **Amostras ao acaso, lidos o princípio e o fim:** em 40 atos de 1990 a 2003, 2 estavam mal; noutros 40, de 1988 a 2025, 1 estava mal (da II Série, com extratos de pessoal colados). Corrigiram-se as três causas. Depois das correções não se repetiu uma amostra nova de 1988 a 2025: viram-se só 30 atos da II Série, sem outro ato colado.
+- **1977 a 1987, 30 atos curtos lidos por inteiro:** cerca de 8 tinham linhas fora de ordem, linhas de outro ato ou o fim em falta, quase todos até 1981 ou da segunda leitura. Foi por isso que se puseram de parte os que não têm assinatura. Os que têm linhas trocadas mas assinatura continuam lá.
+- **O OCR não foi corrigido** e a taxa de erro não se mediu. Os quadros de números saem muitas vezes ilegíveis. Uma página (a 23 do `I-1986-044-S0`) está danificada no PDF e ficou em branco.
+
+### Os nomes
+
+`scripts/joacores_nomes.py` não corta nada: separa os atos em que aparece alguma coisa de um particular (nome, morada, documento) ou que o OCR leu mal. Quem exerce um cargo público, as ruas, as escolas e as empresas com nome de pessoa não contam.
+
+| Época | Sem particulares à vista | Por rever |
+|---|--:|--:|
+| 1977 a 1987 | 2.585 | 1.532 |
+| 1988 a 2001 | 5.112 | 2.486 |
+| 2002 a 2025 | 4.654 | 995 |
+| **Total** | **12.351** | **5.013** |
+
+**Fugas.** Em amostras anteriores escaparam donos de prédios, nomes partidos na mudança de linha, representantes de sindicatos, um bilhete de identidade e casas atribuídas a pessoas. As regras passaram a apanhá-los. Na última amostra, de 3.000 atos ao acaso entre os prontos (1.000 por época), procuraram-se nomes por outro caminho e leram-se os que apareceram: **1 fuga em 3.000**, uma casa atribuída a uma pessoa, também já apanhada. Com 1 em 3.000, até cerca de 0,19 % ainda é compatível com a amostra (uns 20 atos nos 12.351).
+
+Ressalvas: a procura parte de uma lista de nomes próprios, por isso não vê um nome que não esteja na lista ou que o OCR tenha estragado. Não foi uma leitura integral. Ficam nos prontos os nomes de quem exerce ou é nomeado para um cargo público, e os de quem dá nome a uma empresa.
+
+## O que falta decidir
+
+1. **Publicar os prontos?** São texto de OCR até 2001. A sugestão é começar por 2002 a 2025 (4.654 atos, texto do próprio PDF) e, antes de 2002, dizer em cada registo que o texto vem de OCR.
+2. **Os 5.013 por rever:** ficam só com os metadados enquanto não forem vistos.
+3. **Os 273 textos do DRE** continuam por aplicar (acima). Onde houver os dois, vale o do DRE.
+4. **As condições do site:** leu-se o `robots.txt`; os termos não, porque a página está atrás da verificação. O artigo 16.º do Decreto Legislativo Regional n.º 25/2003/A diz que a edição é «um serviço público, de acesso universal e gratuito», e os textos legais não são protegidos pelo direito de autor (artigo 8.º, n.º 1, do CDADC). O João decidiu a 22/12 não pedir uma cópia ao Jornal Oficial.

@@ -82,3 +82,8 @@ def test_dados_pessoais_de_quem_tem_cargo():
     assert [kind for kind, _ in _kinds("Atribui ao Secretário Regional, Dr. António Silva Pereira, a habitação sita na Rua Nova.")] == [
         "residencia"
     ]
+
+
+def test_casa_atribuida_a_alguem():
+    assert ("residencia" in [kind for kind, _ in _kinds("Atribuir ao Licenciado Zulmo Xarepe o apartamento T2, 3.º Esquerdo.")]) is True
+    assert _kinds("Atribuir à Câmara Municipal da Horta uma habitação para a escola.") == []

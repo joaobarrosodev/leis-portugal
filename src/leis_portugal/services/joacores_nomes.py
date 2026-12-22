@@ -84,6 +84,13 @@ _PERSONAL_DATA = (
             r"\b(?:Dra?|Eng|Prof|Sra?|Doutora?)\b[.ªºa]*\s[^.;:]{5,90},\s+a\s+(?:habita[çc][ãa]o|moradia|casa)\s+(?:sita|situada|localizada)"
         ),
     ),
+    (
+        "residencia",
+        re.compile(
+            r"(?i)\batribu\w+\s+(?:[aà]|ao)\s+(?:dra?|eng|lic|sra?|prof|doutora?|arq)[^.;:]*?[.ªº]*\s[^.;:]{5,120}?"
+            r"\b(?:apartamento|habita[çc][ãa]o|moradia|casa|fogo)\b"
+        ),
+    ),
 )
 # Os que só dizem respeito a pessoas; dos outros vê-se o valor (`_is_private`).
 _IGNORED = {"codigo_postal", "cartao", "artigo_matricial", "descricao_predial", "beneficiario", "morada", "conta", "iban", "ip"}
