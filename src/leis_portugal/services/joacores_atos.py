@@ -31,7 +31,7 @@ _KINDS = (
     ("declaracao-retificacao", r"declara[cç][aã]o\s+de\s+rec?tifica[cç][aã]o|rec?tifica[cç][aã]o"),
     ("despacho-normativo", r"despacho\s+normativo"),
     ("resolucao", r"resolu[cç][aã]o"),
-    ("portaria", r"portaria"),
+    ("portaria", r"portarias?\s+de\s+extens[aã]o|portaria"),
     ("declaracao", r"declara[cç][aã]o"),
     ("despacho", r"despacho(?:\s+conjunto)?"),
     ("regulamento", r"regulamento"),
