@@ -66,6 +66,14 @@ O `rag/indice/indice-0712.sqlite` (checkout principal) leva o OCR do DRE e o `st
 - **O servidor MCP (`mcp/servidor.py`)** passou a usar o `rag.pesquisa.abrir()` (18/12): o mesmo reranker da aplicação, a ler as perguntas.
 - **A leitura nova das revogações** só chega a quem usa a aplicação com uma versão nova, que é decisão do João (`reports/revogacoes-por-ler-no-indice.md`).
 
+## Jornal Oficial dos Açores: 364 textos novos no DRE, o resto atrás de uma verificação anti-robô (22/12)
+
+Está tudo em [`reports/acores-texto.md`](reports/acores-texto.md). O catálogo do DRE não tinha texto nem PDF em 20.150 dos 23.980 registos. O DRE pôs entretanto texto em 364.
+
+- **Por aplicar no checkout principal:** os 273 em que a limpeza de nomes não cortou nada (`collect dre --refs reports/acores-texto-novo-sem-cortes.jsonl`). Depois valida-se e mede-se.
+- **Por rever:** 91 atos em que a limpeza cortou nomes ou não reconheceu muitas palavras. Os cortes automáticos também estragam topónimos («Madalena»).
+- **Por decidir (João):** pedir à edição do Jornal Oficial uma cópia em bloco dos cerca de 19.800 restantes. O jo.azores.gov.pt tem uma verificação anti-robô, que não se contornou. O rascunho está no relatório.
+
 ## Texto em vigor contra o DRE: o que ficou por resolver (1/12)
 
 O pormenor está em `reports/verificacao-dre.md`. Medido a 1/12 na Constituição e em 37 códigos: 99,8 % dos artigos iguais palavra a palavra ao texto consolidado do DRE.
