@@ -531,3 +531,17 @@ def other_subject(acts: list[tuple[str, str | None]], *, minimum: float = 0.35) 
         if text and len(rare) >= 3 and len(rare & stems(text)) / len(rare) < minimum:
             found.add(position)
     return found
+
+
+_SIGNER = re.compile(
+    r"(?:\d{2}\W{0,6}|[-–—.,;:]\W{0,3})[O0A]?s?\s*(?:Pel'?\s*[OA]\s*)?(?:Vice\W{0,2})?"
+    r"(?:Pr[eê]s\w{3,}|S[eé]?cr\w{4,}|Subs\w{5,}|Chefe|Adjunto|Direc?tora?)"
+)
+
+
+def is_signed(text: str) -> bool:
+    """Há, depois do título, um cargo a seguir a uma data ou a um travessão, com os erros habituais do OCR?
+
+    Nos digitalizados, a falta da assinatura quer quase sempre dizer que se perdeu o fim do ato."""
+    text = re.sub(r"\s+", " ", re.sub(r"(?<=\w)-\s*\n\s*", "", text))
+    return bool(_SIGNER.search(text[60:]))

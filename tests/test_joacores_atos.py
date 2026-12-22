@@ -2,7 +2,16 @@
 
 from __future__ import annotations
 
-from leis_portugal.services.joacores_atos import Expected, clean_lines, cut_issue, normalize_number, ocr_page, other_subject, titles
+from leis_portugal.services.joacores_atos import (
+    Expected,
+    clean_lines,
+    cut_issue,
+    is_signed,
+    normalize_number,
+    ocr_page,
+    other_subject,
+    titles,
+)
 
 
 CORPO = "Considerando que o regime em vigor precisa de ser alterado, o Governo Regional resolve o seguinte texto de exemplo.\n" * 3
@@ -158,3 +167,9 @@ def test_segunda_serie_acaba_no_extrato_seguinte():
     assert cuts[0].text.endswith("O Secretário Regional, Fulano.")
     loose = text.replace("Extracto de Despacho n.º 387/2008 de 10 de\nMarço de 2008", "Em despacho de 10 de Março de 2008:")
     assert cut_issue(loose, 2008, [Expected("portaria", "124/2008")], second_series=True)[0].problem == "pode_ter_outro_ato"
+
+
+def test_ato_digitalizado_sem_o_fim():
+    body = "Resolução n.º 74/81\n\nO Governo Regional reunido em 21 de Julho de 1981 resolveu autorizar as transferências de verbas"
+    assert not is_signed(f"{body} no Orçamento da Secretaria Regional do Comércio.")
+    assert is_signed(f"{body}.\n21 de Julho de 1981. — O Presi-\ndente do Governo Regional, Fulano.")

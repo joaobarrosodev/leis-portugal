@@ -37,6 +37,7 @@ from leis_portugal.services.joacores_atos import (  # noqa: E402
     Expected,
     clean_lines,
     cut_issue,
+    is_signed,
     normalize_number,
     ocr_page,
     other_subject,
@@ -205,6 +206,8 @@ def main() -> int:
     ):
         for position, (entry, result) in enumerate(entries):
             problem = "sumario_diferente" if position in different else result.problem
+            if not problem and entry["origem"].startswith("ocr") and not is_signed(result.text):
+                problem = "sem_assinatura"
             outcome[entry["origem"], problem or "cortado"] += 1
             if problem:
                 bad.write(json.dumps(entry | {"motivo": problem}, ensure_ascii=False) + "\n")
