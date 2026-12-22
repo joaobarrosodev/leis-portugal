@@ -103,3 +103,20 @@ def test_linhas_que_juntam_as_duas_colunas():
             width = 90 if index != 1 else 260
             rows.append(f"5\t1\t1\t1\t{number}\t{index + 1}\t{left}\t{number * 20}\t{width}\t15\t90\t{word}")
     assert ocr_page("\n".join(rows)) == "Ao abrigo\nda resolução\nsão feitas\nas seguintes"
+
+
+def test_titulo_de_outro_ato_perdido():
+    """Falta um título: o ato vizinho só se corta se tiver uma única assinatura, no fim."""
+    text = "O Governo Regional, reunido em plenário, resolve autorizar a transferência de verbas no orçamento da Secretaria Regional. " * 2
+    signed = text + "\nPresidência do Governo, 2 de Maio de 1980. — O Presidente do Governo Regional, Fulano."
+    expected = [Expected("resolucao", "10/80", 1), Expected("portaria", "7/80", 1)]
+    alone, _ = cut_issue(f"Resolução n.º 10/80\n\n{signed}", 1980, expected)
+    assert alone.problem is None
+    glued, _ = cut_issue(f"Resolução n.º 10/80\n\n{signed}\n\nPoxxria\n\n{signed}", 1980, expected)
+    assert glued.problem == "pode_ter_outro_ato"
+
+
+def test_cabecalhos_lidos_pelo_ocr():
+    assert clean_lines("366 (10) ISÉRIE NÚMERO 40\n28 DE JULHO DE 1981 196:(3)\n1 SÉRIE — NÚMERO 6\n1 de Maio de 1980") == [
+        "1 de Maio de 1980"
+    ]

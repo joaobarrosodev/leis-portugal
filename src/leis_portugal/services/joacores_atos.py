@@ -58,6 +58,8 @@ _FURNITURE = re.compile(
     r"|JORNAL\s+OFICIAL|REGI[ÃA]O\s+AUT[ÓO]NOMA\s+DOS\s+A[ÇC]ORES|P[áa]gina\s+\d+|\d{1,2}/\d{1,2}/\d{4}|\d{1,5}(?:\s*-?\s*\(\d+\))?"
     r"|I{1,2}\s+S[ÉE]RIE|N\.?[º°]\s*\d{1,3}|N[ÚU]MERO\s+\d{1,3}|[ÍI]NDICE:?"
     r"|PRESID[ÊE]NCIA\s+DO\s+GOVERNO\s+REGIONAL\s+DOS\s+A[ÇC]ORES(?:\s+GABINETE\s+DE\s+EDI.*)?|GABINETE\s+DE\s+EDI[ÇC][ÃA]O\s+DO\s+JORNAL\s+OFICIAL"
+    r"|(?:\d{1,5}\s*(?:[-:]?\s*\(\d+\))?\s*)?[I1l|\[]{1,2}\s*S[ÉE]RIE\b.{0,25}"
+    r"|\d{1,2}\s*(?:-\s*\d{1,2}\s*-\s*\d{4}|DE\s+(?-i:[A-ZÇ]{4,9})\s+DE\s+\d{4})(?:\s+\d{1,5}\s*[-:]?\s*(?:\(\d+\))?)?"
     r"|Endere[çc]o\s+ele[c]?tr[óo]nico:.*|Correio\s+ele[c]?tr[óo]nico:.*|http://jo\.azores\.gov\.pt"
     r"|(?:SEGUNDA|TER[ÇC]A|QUARTA|QUINTA|SEXTA)\s*-?\s*FEIRA\s*,.*|S[ÁA]BADO\s*,.*|(?:\d\.?[º°]?\s*)?SUPLEMENTO"
     r")\W*$",
@@ -204,7 +206,7 @@ _ANY_TITLE = re.compile(
 
 def _kind_of_damaged(line: str) -> tuple[str, str] | None:
     """O tipo e os algarismos de uma linha com ar de título («Resolução n.” 53 84»), sem confiar no número."""
-    match = _ANY_TITLE.match(line) if len(line) <= 45 and not line.rstrip().endswith((":", ",")) else None
+    match = _ANY_TITLE.match(line) if len(line) <= 45 and not line.rstrip().endswith(",") else None
     if not match or not line[:1].isupper() and not line[1:3].strip()[:1].isupper():
         return None
     compact = _compact(match["tipo"])
@@ -212,39 +214,54 @@ def _kind_of_damaged(line: str) -> tuple[str, str] | None:
     return (kind, re.sub(r"\D", "", match["numero"])) if kind else None
 
 
+def summary_end(lines: list[str], found: list[Title]) -> int | None:
+    """A última linha do sumário com um título: antes do primeiro que se repete, ou o último com dois pontos antes do
+    corpo. None se não se consegue separar o sumário do corpo."""
+    repeated = body_start(found)
+    colon = [line for line, text in enumerate(lines) if text.rstrip(" .").endswith(":") and _kind_of_damaged(text)]
+    first = next((title.line for title in found if not colon or title.line > colon[0]), len(lines))
+    ends = [line for line in colon if line < max(first, repeated)]
+    if repeated:
+        ends += [title.line for title in found if title.line < repeated]
+    return max(ends, default=None)
+
+
 def recover_titles(lines: list[str], found: list[Title], expected: list[Expected]) -> list[Title]:
     """Junta os títulos do corpo cujo número o OCR trocou («Resolução n.º 127/19», «53 84» por «53/80»).
 
     Os números de cada tipo seguem-se no jornal: entre os títulos do anterior e do seguinte, uma única linha com ar de
-    título do mesmo tipo só pode ser a do que falta. Sem os dois vizinhos, exige-se que o número ou o ano esteja certo."""
-    read = {title.line for title in found}
-    lost = [(line, *item) for line, text in enumerate(lines) if line not in read and (item := _kind_of_damaged(text))]
+    título do mesmo tipo só pode ser a do que falta. Sem os dois vizinhos, exige-se que o número esteja certo."""
+    summary = summary_end(lines, found)
+    if summary is None:
+        return found
+    read = {title.line for title in found if title.line > summary}
+    lost = [(line, *item) for line, text in enumerate(lines) if line > summary and line not in read and (item := _kind_of_damaged(text))]
     recovered = list(found)
     keys = [(item.kind, normalize_number(item.number)) for item in expected]
     for kind in {item.kind for item in expected}:
         numbers = sorted(
             {key[1] for key in keys if key[0] == kind and re.match(r"\d+/", key[1])}, key=lambda value: int(value.split("/")[0])
         )
-        places = {number: [title.line for title in found if (title.kind, title.number) == (kind, number)] for number in numbers}
-        # O sumário e o corpo trazem ambos os títulos: só falta o do corpo se houver menos de dois.
+        places = {
+            number: [title.line for title in found if title.line > summary and (title.kind, title.number) == (kind, number)]
+            for number in numbers
+        }
         for index, number in enumerate(numbers):
-            if len(places[number]) >= 2:
+            if places[number]:
                 continue
             before = places[numbers[index - 1]] if index else []
             after = places[numbers[index + 1]] if index + 1 < len(numbers) else []
-            low = before[-1] if len(before) >= 2 else None
-            high = after[-1] if len(after) >= 2 else None
-            digits, year = number.split("/")
+            low, high = before[-1] if before else None, after[-1] if after else None
+            digits = number.split("/")[0]
             options = [
                 line
                 for line, lost_kind, value in lost
                 if lost_kind == kind
-                and line > max(places[number], default=-1)
                 and (low is None or line > low)
                 and (high is None or line < high)
                 and ((low is not None and high is not None) or value.startswith(digits) and len(value) <= len(digits) + 4)
             ]
-            if len(options) == 1 and (low is not None or high is not None):
+            if len(options) == 1 and (low is not None or high is not None or len(digits) > 1):
                 recovered.append(Title(options[0], kind, number, True))
                 places[number].append(options[0])
     return sorted(recovered, key=lambda title: title.line)
@@ -284,20 +301,52 @@ def body_start(found: list[Title]) -> int:
     return 0
 
 
+_TITLE_PREFIX = re.compile(
+    r"^\W{0,3}(?P<tipo>resolu[cç][aã]o|portaria|despacho\s+normativo)\s+(?-i:N)?n?\W{0,3}[º°oª]?\W{0,3}(?P<numero>\d{1,3}\s*/\s*\d{2,4})\b",
+    re.I | re.M,
+)
+
+
+def _starts_another(text: str, others: set[tuple[str, str]]) -> bool:
+    """Uma linha a meio que começa pelo título de outro ato deste número, colado ao texto da outra coluna."""
+    return any(
+        (_kind(match["tipo"]), normalize_number(match["numero"])) in others for match in _TITLE_PREFIX.finditer(text.partition("\n")[2])
+    )
+
+
+_SIGNATURE = re.compile(
+    r"(?:19|20)?[\dlIO]{2}\s*[.,]?\s*[-–—.]{0,3}\s*[OA]s?\s+(?:Vice-?\s*)?(?:Presid|Secret|Chefe|Direc?tor|Subsecret|Coordenad)"
+)
+
+
+def is_single_act(text: str) -> bool:
+    """Uma só assinatura datada, e no fim: não há outro ato colado («…1980. — O Secretário Regional, …»)."""
+    joined = re.sub(r"-?\s*\n\s*", " ", text)
+    signatures = [match.start() for match in _SIGNATURE.finditer(joined)]
+    return len(signatures) == 1 and len(joined) - signatures[0] <= 350
+
+
 def cut_issue(text: str, year: int, expected: list[Expected]) -> list[Cut]:
     """O corte de cada ato esperado, pela mesma ordem."""
     lines = clean_lines(text)
     found = recover_titles(lines, titles(lines, year, expected), expected)
     numbered, found = found, unnumbered_titles(lines, found, expected)
     guessed = {(title.kind, title.number) for title in found} - {(title.kind, title.number) for title in numbered}
+    numbers = {(item.kind, normalize_number(item.number)) for item in expected}
     cuts = [cut(lines, found, item.kind, item.number) for item in expected]
+    cuts = [
+        Cut(None, "pode_ter_outro_ato")
+        if result.text and _starts_another(result.text, numbers - {(item.kind, normalize_number(item.number))})
+        else result
+        for item, result in zip(expected, cuts, strict=True)
+    ]
     absent = [item.page for item, result in zip(expected, cuts, strict=True) if result.problem == "titulo_nao_encontrado"]
     pages = sorted({item.page for item, result in zip(expected, cuts, strict=True) if result.text and item.page is not None})
     checked = []
     for item, result in zip(expected, cuts, strict=True):
         if result.text and (item.kind, normalize_number(item.number)) in guessed and not _mentions(item.summary, result.text):
             result = Cut(None, "titulo_duvidoso")
-        if result.text and absent:
+        if result.text and absent and not is_single_act(result.text):
             # Falta o título de outro ato: se pode começar entre este e o seguinte, está talvez colado a este.
             following = next((page for page in pages if item.page is not None and page > item.page), None)
             if item.page is None or any(
@@ -333,7 +382,7 @@ def cut(lines: list[str], found: list[Title], kind: str, number: str) -> Cut:
     last = candidates[-1]
     if any(len(body) > len(last) for body in candidates[:-1]):
         return Cut(None, "titulo_repetido")
-    if any(_LOST_TITLE.match(line) for line in last[1:]):
+    if any(_LOST_TITLE.match(line) or line.rstrip(" .").endswith(":") and _kind_of_damaged(line) for line in last[1:]):
         return Cut(None, "pode_ter_outro_ato")
     return Cut("\n".join(last).strip())
 
