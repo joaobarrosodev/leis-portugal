@@ -561,6 +561,10 @@ relationships:
   label: null
   source: null
 - type: cited_by
+  target: pt:dre:1206654086:por
+  label: null
+  source: null
+- type: cited_by
   target: pt:dre:124256706:por
   label: null
   source: null
@@ -758,6 +762,10 @@ relationships:
   date: '2008-03-20'
 - type: transposed_by
   target: pt:dre:115660003:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:1206654085:por
   label: null
   source: null
 - type: transposed_by
