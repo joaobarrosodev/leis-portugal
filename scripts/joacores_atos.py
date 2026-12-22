@@ -109,7 +109,8 @@ def cut_text(path: Path, acts: list[dict], known: set[tuple[str, str]]) -> tuple
     year = int(path.stem.split("-")[1])
     expected = [Expected(act["tipo"], act["numero"], act["pagina"], act["sumario"]) for act in acts]
     also = {(title.kind, title.number) for title in titles(clean_lines(text), year)} & known
-    cuts = cut_issue(text, year, expected + [Expected(kind, number, 0) for kind, number in sorted(also)])
+    listed = expected + [Expected(kind, number, 0) for kind, number in sorted(also)]
+    cuts = cut_issue(text, year, listed, second_series=path.stem.startswith("II-"))
     return origin.strip("%"), cuts[: len(acts)]
 
 

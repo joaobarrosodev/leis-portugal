@@ -343,20 +343,22 @@ def is_single_act(text: str) -> bool:
     return len(signatures) == 1 and len(joined) - signatures[0] <= 350
 
 
-def cut_issue(text: str, year: int, expected: list[Expected]) -> list[Cut]:
+def cut_issue(text: str, year: int, expected: list[Expected], *, second_series: bool = False) -> list[Cut]:
     """O corte de cada ato esperado, pela mesma ordem."""
     lines = clean_lines(text)
     found = recover_titles(lines, titles(lines, year, expected), expected)
     numbered, found = found, unnumbered_titles(lines, found, expected)
     guessed = {(title.kind, title.number) for title in found} - {(title.kind, title.number) for title in numbered}
     numbers = {(item.kind, normalize_number(item.number)) for item in expected}
-    cuts = [cut(lines, found, item.kind, item.number) for item in expected]
+    cuts = [cut(lines, found, item.kind, item.number, second_series=second_series) for item in expected]
     cuts = [
         Cut(None, "pode_ter_outro_ato")
         if result.text and _starts_another(result.text, numbers - {(item.kind, normalize_number(item.number))})
         else result
         for item, result in zip(expected, cuts, strict=True)
     ]
+    if second_series:
+        cuts = [Cut(None, "pode_ter_outro_ato") if result.text and has_loose_acts(result.text) else result for result in cuts]
     if interrupted_by_colophon(text):
         last = max((title for title in found if title.trusted), key=lambda title: title.line, default=None)
         cuts = [
@@ -382,7 +384,35 @@ def cut_issue(text: str, year: int, expected: list[Expected]) -> list[Cut]:
     return checked
 
 
-def cut(lines: list[str], found: list[Title], kind: str, number: str) -> Cut:
+# Na II Série há atos que o catálogo não conhece (extratos, contratos, anúncios), com o título e a data numa linha.
+_OTHER_ACT = re.compile(
+    r"^(?:Extrac?to|An[úu]ncio|Contrato|Despacho|Aditamento|Aviso|Acordo|Conven[çc][ãa]o|[ÉE]dito|Edital|Protocolo|Adenda|Listagem|"
+    r"Anula[çc][ãa]o|Louvor|Estatutos|Parecer|Constitui[çc][ãa]o|Convocat[óo]ria|Portaria|Regulamento|Delibera[çc][ãa]o|Rec?tifica[çc][ãa]o|"
+    r"Declara[çc][ãa]o|Resolu[çc][ãa]o|Regimento|Comiss(?:ão|ões))\b[^.;:,]{0,80}\sn\.?[º°]\s*[\w-]+/\d{4}(?:/A)? de \d{1,2} de "
+    + _MONTH
+    + r" de \d{4}$",
+    re.I,
+)
+# Os que não têm número só fazem desconfiar.
+_LOOSE_ACT = re.compile(r"^(?:Em\s+(?:despacho|portaria)\s+de\s+\d.*|Extrac?to\s+de\s+despachos?|Avisos?:?)$", re.I | re.M)
+_DATED_SIGNATURE = re.compile(r"\b\d{1,2}\s+de\s+[A-Za-zç]+\s+(?:de\s+)?\d{4}\.?\s?[-–—]+\s?[AO]\s")
+
+
+def _next_act(lines: list[str]) -> int:
+    """A linha onde começa outro ato com título e data por extenso (que pode passar para a linha seguinte)."""
+    for index in range(1, len(lines)):
+        following = lines[index + 1] if index + 1 < len(lines) else ""
+        if lines[index][:1].isupper() and (_OTHER_ACT.match(lines[index]) or _OTHER_ACT.match(f"{lines[index]} {following}")):
+            return index
+    return len(lines)
+
+
+def has_loose_acts(text: str) -> bool:
+    """Um ato da II Série com mais de uma assinatura datada, ou com o começo de um extrato, pode trazer outros colados."""
+    return bool(_LOOSE_ACT.search(text)) or len(_DATED_SIGNATURE.findall(text)) > 1
+
+
+def cut(lines: list[str], found: list[Title], kind: str, number: str, *, second_series: bool = False) -> Cut:
     """O texto do ato, do título ao título seguinte, ou o motivo por que não se cortou."""
     number = normalize_number(number)
     same = [title for title in found if title.number == number and title.kind == kind]
@@ -397,7 +427,8 @@ def cut(lines: list[str], found: list[Title], kind: str, number: str) -> Cut:
     candidates = []
     for title in trusted:
         end = next((other.line for other in found if other.line > title.line and other.trusted), len(lines))
-        body = _trim(lines[title.line : end])
+        body = lines[title.line : end]
+        body = _trim(body[: _next_act(body)] if second_series else body)
         if len(re.sub(r"\W", "", "".join(body[1:]))) >= MIN_BODY:
             candidates.append(body)
     if not candidates:

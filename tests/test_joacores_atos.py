@@ -146,3 +146,15 @@ def test_texto_que_nao_fala_do_sumario():
             ("Cede moradias aos funcionários das Capelas.", text),
         ]
     ) == {1}
+
+
+def test_segunda_serie_acaba_no_extrato_seguinte():
+    body = "Fixa os preços a pagar às associações de bombeiros pela comparência nos portos da Região. " * 3
+    text = (
+        f"Portaria n.º 124/2008 de 10 de Março de 2008\n{body}\n3 de Março de 2008. - O Secretário Regional, Fulano.\n"
+        "D.R. DO DESPORTO\nExtracto de Despacho n.º 387/2008 de 10 de\nMarço de 2008\nPor despacho de ontem, é renovado o contrato.\n"
+    )
+    cuts = cut_issue(text, 2008, [Expected("portaria", "124/2008")], second_series=True)
+    assert cuts[0].text.endswith("O Secretário Regional, Fulano.")
+    loose = text.replace("Extracto de Despacho n.º 387/2008 de 10 de\nMarço de 2008", "Em despacho de 10 de Março de 2008:")
+    assert cut_issue(loose, 2008, [Expected("portaria", "124/2008")], second_series=True)[0].problem == "pode_ter_outro_ato"
