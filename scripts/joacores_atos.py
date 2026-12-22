@@ -3,7 +3,7 @@
     python scripts/joacores_atos.py --pdf recolhas/acores/pdf --saida recolhas/acores/atos [--anos 2002-2025] [--processos 4]
 
 - texto do PDF com o `pdftotext -raw` (ordem do PDF: nas páginas a duas colunas é a que lê bem);
-- sem texto no PDF, OCR do Tesseract a 300 ppp, em português;
+- sem texto no PDF, OCR do Tesseract a 200 ppp, em português (a 300 lê o mesmo, em 5 atos conferidos, e demora mais);
 - corte dos atos que o acervo não tem em texto (`services/joacores_atos.py`).
 
 Grava `atos.jsonl` (cortados) e `por_cortar.jsonl` (com o motivo). Guarda o texto de cada número em
@@ -49,7 +49,7 @@ def pdf_text(job: tuple[Path, Path]) -> str:
         origin, read = "ocr", []
         with tempfile.TemporaryDirectory() as folder:
             for page in range(1, pages + 1):
-                _run("pdftoppm", "-r", "300", "-gray", "-f", str(page), "-l", str(page), "-singlefile", str(pdf), f"{folder}/p")
+                _run("pdftoppm", "-r", "200", "-gray", "-f", str(page), "-l", str(page), "-singlefile", str(pdf), f"{folder}/p")
                 read.append(_run("tesseract", f"{folder}/p.pgm", "-", "-l", "por"))
         text = "\f".join(read)
     partial = target.with_suffix(".parte")
