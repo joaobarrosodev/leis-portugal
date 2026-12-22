@@ -62,7 +62,7 @@ def test_uma_lista_de_artigos_nao_ativa_a_regra(pesquisa, artigos):
 
 
 @pytest.mark.parametrize("artigo", [
-    "o artigo 2", "o art. 2.º", "o artigo 2, n.º 1,", "o artigo 2.º, n.º 1 e 2,", "o n.º 1 do artigo 2", "a alínea a) do artigo 2",
+    "o artigo 2", "o art. 2.º", "o artigo 2, n.º 1,", "o artigo 2.º, n.º 1 e 2,", "o artigo 2.º, 1,", "o n.º 1 do artigo 2", "a alínea a) do artigo 2",
 ])
 def test_um_so_artigo_revogado_ativa_a_regra(pesquisa, artigo):
     c = pesquisa.pesquisar(f"O que diz {artigo} da Lei n.º 5/2000 sobre o sinistro?", "2026-01-01")
