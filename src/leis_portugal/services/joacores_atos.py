@@ -47,10 +47,10 @@ _TITLE = re.compile(
 )
 _FURNITURE = re.compile(
     r"^\W*(?:"
-    r"I{1,2}\s+S[ÉE]RIE\s*[-–—]\s*(?:N\W{0,3}[º°o]?|N[ÚU]MERO)\s*\d.*"
+    r"I{1,2}\s+S[ÉE]RIE\s*[-–—]?\s*(?:N\W{0,3}[º°o]?|N[ÚU]MERO)\s*\d.*"
     r"|JORNAL\s+OFICIAL|REGI[ÃA]O\s+AUT[ÓO]NOMA\s+DOS\s+A[ÇC]ORES|P[áa]gina\s+\d+|\d{1,2}/\d{1,2}/\d{4}|\d{1,5}(?:\s*-?\s*\(\d+\))?"
     r"|I{1,2}\s+S[ÉE]RIE|N\.?[º°]\s*\d{1,3}|N[ÚU]MERO\s+\d{1,3}|[ÍI]NDICE:?"
-    r"|PRESID[ÊE]NCIA\s+DO\s+GOVERNO\s+REGIONAL\s+DOS\s+A[ÇC]ORES|GABINETE\s+DE\s+EDI[ÇC][ÃA]O\s+DO\s+JORNAL\s+OFICIAL"
+    r"|PRESID[ÊE]NCIA\s+DO\s+GOVERNO\s+REGIONAL\s+DOS\s+A[ÇC]ORES(?:\s+GABINETE\s+DE\s+EDI.*)?|GABINETE\s+DE\s+EDI[ÇC][ÃA]O\s+DO\s+JORNAL\s+OFICIAL"
     r"|Endere[çc]o\s+ele[c]?tr[óo]nico:.*|Correio\s+ele[c]?tr[óo]nico:.*|http://jo\.azores\.gov\.pt"
     r"|(?:SEGUNDA|TER[ÇC]A|QUARTA|QUINTA|SEXTA)\s*-?\s*FEIRA\s*,.*|S[ÁA]BADO\s*,.*|(?:\d\.?[º°]?\s*)?SUPLEMENTO"
     r")\W*$",
@@ -208,10 +208,14 @@ def cut(lines: list[str], found: list[Title], kind: str, number: str) -> Cut:
 
 
 def _trim(body: list[str]) -> list[str]:
-    """Tira do fim as linhas vazias e o nome do departamento da secção seguinte (só maiúsculas)."""
+    """Tira do fim as linhas vazias e o nome do departamento da secção seguinte."""
     end = len(body)
     while end > 1 and (not body[end - 1] or _is_heading(body[end - 1])):
         end -= 1
+    # Nos números recentes o departamento vem em minúsculas, em uma a quatro linhas sem ponto final.
+    for start in range(max(1, end - 4), end):
+        if _DEPARTMENT.match(body[start]) and all(line and not re.search(r"[.;:]\W*$", line) for line in body[start:end]):
+            return _trim(body[:start])
     return body[:end]
 
 
