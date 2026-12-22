@@ -162,6 +162,43 @@ def test_historico_com_bases_da_um_pedaco_por_base():
         ("Base I", "Âmbito", "A presente lei consagra o direito.", None), ("Base II", "Conceitos", "Antes.", "2026-05-09"), ("Base II", "Conceitos", "Depois.", None)]
 
 
+def _historico_com_republicacao(**versao_nova):
+    """Como no DL 99-A/2009 (pergunta lit-144): o art. 14.º, que o DRE dava no articulado, passa para o anexo da republicação."""
+    anexo = "## Anexo III — Republicação\n\n"
+    return {
+        "versions": [_versao("2009-04-29", ["a1", "a14"]), {**_versao("2026-12-18", ["a1", "x", "a14"]), **versao_nova}],
+        "fragments": {"a1": {"markdown": "###### Artigo 1.º — Objeto\n\nAltera."}, "x": {"markdown": anexo},
+                      "a14": {"markdown": "###### Artigo 14.º — Direito de preferência\n\nO ICNB goza do direito de preferência."}},
+    }
+
+
+def test_artigo_que_so_muda_de_parte_na_data_da_recolha_e_uma_redacao_so():
+    pedacos = _com_historico(_historico_com_republicacao(date_note="Data da recolha."))
+    assert [(p.chave, p.desde, p.ate) for p in pedacos] == [("1.º", "2009-04-29", None), ("Anexo III — Republicação::14.º", "2009-04-29", None)]
+
+
+def test_artigo_que_muda_de_parte_numa_alteracao_a_serio_abre_redacao_nova():
+    pedacos = _com_historico(_historico_com_republicacao())
+    assert {(p.chave, p.desde, p.ate) for p in pedacos} == {
+        ("1.º", "2009-04-29", None), ("14.º", "2009-04-29", "2026-12-18"), ("Anexo III — Republicação::14.º", "2026-12-18", None)}
+
+
+def test_artigo_que_muda_de_parte_e_de_texto_na_data_da_recolha_abre_redacao_nova():
+    historico = _historico_com_republicacao(date_note="Data da recolha.")
+    historico["versions"][1]["fragments"] = ["a1", "x", "a14n"]
+    historico["fragments"]["a14n"] = {"markdown": "###### Artigo 14.º — Direito de preferência\n\nO ICNF goza do direito de preferência."}
+    assert {(p.chave, p.desde, p.ate) for p in _com_historico(historico)} == {
+        ("1.º", "2009-04-29", None), ("14.º", "2009-04-29", "2026-12-18"), ("Anexo III — Republicação::14.º", "2026-12-18", None)}
+
+
+def test_artigo_que_aparece_em_dois_anexos_na_data_da_recolha_nao_se_junta():
+    # Não se sabe qual dos dois é o que estava no articulado.
+    historico = _historico_com_republicacao(date_note="Data da recolha.")
+    historico["versions"][1]["fragments"] = ["a1", "x", "a14", "y", "a14"]
+    historico["fragments"]["y"] = {"markdown": "## Anexo IV — Outra\n\n"}
+    assert [(p.desde, p.ate) for p in _com_historico(historico) if p.numero == "14.º"].count(("2026-12-18", None)) == 2
+
+
 def test_anexo_sem_artigos_nao_da_pedacos_novos(tmp_path, monkeypatch):
     corpo = ("###### Artigo 1.º — Objeto\n\nAprova a tabela.\n\n## ANEXO — Tabela\n\nPrimeira linha da tabela.\n\nSegunda linha.\n\n"
              "## Anexo II — Regulamento\n\nPreâmbulo.\n\n###### Artigo 1.º\n\nTexto.")
