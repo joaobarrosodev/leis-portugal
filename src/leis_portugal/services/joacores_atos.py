@@ -44,7 +44,7 @@ _MONTH = r"(?:janeiro|fevereiro|mar[cç]o|abril|maio|junho|julho|agosto|setembro
 _TITLE = re.compile(
     r"^\W{0,3}(?P<tipo>" + "|".join(f"(?:{pattern})" for _, pattern in _KINDS) + r")"
     r"(?P<orgao>\s+(?:do|da|conjunt[oa])\b[^\d:;,]{0,60}?)?"
-    r"\s+n\W{0,3}[º°o0ªe.\"'*?]{0,3}\W{0,3}(?P<numero>\d+(?:\s*-\s*[A-Z]{1,2}\d?)?)\s*/\s*(?P<ano>(?:19|20)?\d{2})(?P<sufixo>\s*[/%7.,]{1,2}\s*A)?"
+    r"\s*n\W{0,3}(?:[º°o0ªe.\"'*?]{0,3}|(?<=[.,])[gsq9])\W{0,3}(?P<numero>\d+(?:\s*-\s*[A-Z]{1,2}\d?)?)\s*/\s*(?P<ano>(?:19|20)?\d{2})(?P<sufixo>\s*[/%7.,]{1,2}\s*A)?"
     r"(?:(?P<data>\s+de\s+\d{1,2}[º°.]?\s+de\s+"
     + _MONTH
     + r"\s+de\s+\d{4})|\s*,?\s*(?:de\s+)?\d{1,2}[º°.]?\s+de\s+"
@@ -172,6 +172,10 @@ def titles(lines: list[str], year: int, expected: Iterable[Expected] = ()) -> li
         if not line:
             continue
         match = _TITLE.match(line)
+        if not match and line.endswith(",") and position + 1 < len(lines) and re.match(r"de \d{1,2}[º°]? de ", lines[position + 1]):
+            match = _TITLE.match(line.rstrip(","))  # «Despacho Normativo n.º 48/2005,» e a data na linha seguinte
+            if match and (_kind(match["tipo"]), normalize_number(f"{match['numero']}/{match['ano']}")) not in wanted:
+                match = None
         if match and int(match.group("ano")) % 100 in {year % 100, (year - 1) % 100}:
             kind, number = _kind(match.group("tipo")), normalize_number(f"{match.group('numero')}/{match.group('ano')}")
             trusted = (
