@@ -8,7 +8,8 @@ Por tipo de pergunta:
 - `artigo@k`: o artigo certo (`fonte.documento` e `fonte.artigo`) está nos k primeiros;
 - `texto@k`: e o pedaço tem o excerto, isto é, é a redação em vigor na `data_referencia`
   (nas temporais é a "versão certa");
-- revogadas: se o primeiro resultado avisa da revogação e nomeia o diploma revogatório certo;
+- revogadas: se o primeiro resultado avisa da revogação e nomeia o diploma revogatório certo (com `artigo_revogado`,
+  em que só o artigo está revogado, o primeiro tem de ser esse artigo);
 - sem resposta: a taxa de "não sei";
 - "não sei", respondidas, certas e fiabilidade (certas / respondidas). Sem LLM, uma resposta
   é certa quando o primeiro artigo é o certo e tem o excerto (nas revogadas: é do diploma
@@ -33,6 +34,7 @@ import argparse
 import json
 import os
 import pickle
+import re
 import sys
 import time
 from collections import defaultdict
@@ -133,6 +135,12 @@ def pontuar(p: dict, consulta: Consulta, resposta: Resposta) -> dict:
     topo = consulta.resultados[0] if consulta.resultados else None
     avisa_revogacao = bool(topo and topo.revogado_por) or bool(topo and any("revogad" in a.lower() for a in topo.avisos))
     revogado_por_certo = bool(topo and p.get("revogado_por") and p["revogado_por"]["documento"] in topo.revogado_por)
+    if p.get("artigo_revogado"):
+        # Só o artigo está revogado e o diploma vigora em parte (o Código Comercial): `topo.revogado_por` é do diploma
+        # e vem vazio. Conta o próprio artigo no topo, com o aviso e com o diploma certo nas notas ou no texto.
+        numero = re.escape(p["revogado_por"]["titulo"].split("n.º")[-1].strip())
+        revogado_por_certo = bool(topo and avisa_revogacao and topo.documento == fonte["documento"] and topo.chave == fonte["artigo"]
+                                  and re.search(rf"n\.º {numero}(?![\w/-])", f"{topo.notas}\n{topo.texto}"))
 
     # O primeiro resultado está certo (artigo e redação; nas revogadas, diploma e aviso), responda ou não.
     if p["tipo"] == "sem_resposta":
@@ -148,7 +156,7 @@ def pontuar(p: dict, consulta: Consulta, resposta: Resposta) -> dict:
         certa = False
     elif resposta.com_llm:
         alvos = [a["artigo"] for a in fonte["artigos"]] if p["tipo"] == "composta" else [fonte["artigo"]]
-        citado = any(r.documento == fonte["documento"] and (r.chave in alvos or p["tipo"] == "revogada") for r in resposta.citacoes)
+        citado = any(r.documento == fonte["documento"] and (r.chave in alvos or (p["tipo"] == "revogada" and not p.get("artigo_revogado"))) for r in resposta.citacoes)
         if p["tipo"] == "revogada":
             certa = citado and "revogad" in resposta.texto.lower() and p["revogado_por"]["titulo"].split("n.º")[-1].strip() in resposta.texto
         else:

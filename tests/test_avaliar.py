@@ -1,6 +1,8 @@
 """rag.avaliar: cada pergunta fica gravada e uma medição interrompida retoma onde parou."""
 
 import json
+import sys
+from types import SimpleNamespace
 
 import pytest
 from rag import avaliar
@@ -87,3 +89,44 @@ def test_consultas_guardadas_nao_se_pesquisam_outra_vez(tmp_path):
     assert sorted(f.name for f in tmp_path.iterdir()) == ["p-1.pickle", "p-2.pickle"]
     avaliar.consulta_guardada(None, "p-1", 10, fazer)  # sem pasta, pesquisa sempre
     assert len(feitas) == 4
+
+
+def _codigo_comercial(chave="Anexo — Código Comercial::341.º", notas="Revogado pelo/a Artigo 32.º do/a [Decreto n.º 13004 - Diário do Govêrno]",
+                      texto="(Revogado.)", avisos=("Artigo revogado.",)):
+    """A consulta com um só resultado, num diploma que vigora em parte (`revogado_por` do diploma vem vazio)."""
+    topo = SimpleNamespace(documento="pt:dre:321492:por", chave=chave, texto=texto, notas=notas, avisos=list(avisos), revogado_por=[],
+                           rotulo="", origem="", reranker=None)
+    return SimpleNamespace(resultados=[topo], referencias=SimpleNamespace(diplomas=[], codigos=[], artigos=[]), diplomas_em_falta=[])
+
+
+ARTIGO_REVOGADO = {
+    "id": "cc", "tipo": "revogada", "pergunta": "?", "data_referencia": "2026-12-22", "artigo_revogado": True, "excerto": "(Revogado.)",
+    "fonte": {"documento": "pt:dre:321492:por", "titulo": "Código Comercial", "artigo": "Anexo — Código Comercial::341.º"},
+    "revogado_por": {"documento": "pt:dre:252410:por", "titulo": "Decreto n.º 13004", "data": "1927-01-12"},
+}
+
+
+@pytest.mark.parametrize(("consulta", "certa"), [
+    (_codigo_comercial(), True),
+    (_codigo_comercial(notas="", texto="(Revogado.)\n\n> Nota do leis-portugal: hoje rege o Decreto n.º 13004"), True),
+    (_codigo_comercial(chave="Anexo — Código Comercial::342.º"), False),  # outro artigo, revogado pelo mesmo decreto
+    (_codigo_comercial(notas="Revogado pelo/a Artigo 3.º do/a [Decreto n.º 130045 - Diário do Govêrno]"), False),
+    (_codigo_comercial(avisos=()), False),
+])
+def test_artigo_revogado_num_diploma_em_vigor(consulta, certa):
+    resposta = SimpleNamespace(responde=True, com_llm=False, motivo="", texto="", citacoes=[])
+    linha = avaliar.pontuar(ARTIGO_REVOGADO, consulta, resposta)
+    assert (linha["certa"], linha["revogado_por_certo"]) == (certa, certa)
+
+
+def test_perguntas_do_codigo_comercial_estao_no_texto():
+    """Cada excerto está letra a letra no artigo, e os artigos dados como revogados estão mesmo revogados."""
+    sys.path.insert(0, str(avaliar.RAIZ / "avaliacao"))
+    import verifica  # noqa: PLC0415
+
+    perguntas = verifica.ler(avaliar.RAIZ / "avaliacao" / "perguntas-codigo-comercial.jsonl")
+    assert len({p["id"] for p in perguntas}) == len(perguntas)
+    assert verifica.literal([p for p in perguntas if p["tipo"] != "temporal"]) == 0
+    for p in perguntas:
+        if p["tipo"] == "revogada":
+            assert verifica.texto_da_fonte(p["fonte"], None).startswith("(Revogado.)"), p["id"]

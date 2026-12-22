@@ -34,6 +34,38 @@ As novas foram tiradas com outras sementes de `amostra.py` (20261028 a 20261031)
 
 Tudo o que está aqui foi verificado por modelos. O protocolo da primeira revisão por um jurista está em [`juristas/`](juristas/README.md): cerca de 160 respostas do protótipo, incluindo recusas e respostas que os juízes deram como erradas, e 150 artigos consolidados pelo `leis-portugal`. Tem um pacote de leitura com o texto integral dos artigos, uma folha para o veredicto e a causa, e a concordância com os juízes. O `juristas.py` tira as amostras e faz as contas. Ainda não há resultados.
 
+## Perguntas sobre o Código Comercial (22/12/2026)
+
+`perguntas-codigo-comercial.jsonl`: 113 perguntas com `ambito: "codigo_comercial"` e ids `cc-`, sobre o código de 1888 consolidado pelo leis-portugal (sem valor oficial, ver [`consolidacao/codigo-comercial/`](../consolidacao/codigo-comercial/README.md)). Nenhuma das 1.298 perguntas é sobre ele. **Medem-se à parte e ainda não foram medidas.** Foram escritas sem ver nenhum resultado da pesquisa.
+
+| Tipo | Perguntas | O que são |
+|---|---:|---|
+| `literal` | 55 | 15 sobre artigos com redação nova, 34 sobre artigos com o texto de 1888 e 6 sobre artigos revogados só em parte (`revogado_em_parte`) |
+| `revogada` | 41 | 24 sobre artigos com revogação registada no DRE (16 diplomas) e 17 sobre os 139 com revogação tácita (`revogacao_tacita`): 5 do registo, 6 das letras e livranças, 6 das falências |
+| `temporal` | 6 | O que o código dizia em 1900 |
+| `premissa_errada` | 6 | |
+| `sem_resposta` | 5 | |
+
+**Escolha dos artigos.** Partiu de um sorteio por grupos (semente 20261222), completado e cortado à mão. Não é uma amostra ao acaso. Ficaram de fora, por exemplo, os artigos sobre caixeiros, por ser matéria do direito do trabalho.
+
+**Como estão escritas.** Em português de hoje, embora a maior parte dos artigos tenha a ortografia de 1888: é uma das coisas que se quer medir. 37 literais não dizem o nome do código. As revogadas citam sempre o número do artigo, porque o texto atual é só «(Revogado.)» e, sem o número, a resposta certa podia ser a lei nova.
+
+**Campos próprios.** Nas revogadas, `artigo_revogado: true` diz que só o artigo está revogado e o diploma não. Aí o `rag.avaliar` exige que o primeiro resultado seja esse artigo, com o aviso de revogação e o diploma certo nas notas ou no texto. Sem isto, contavam todas como erradas, porque a regra antiga procura a revogação do diploma inteiro. Nas tácitas, `revogado_por` é o diploma que rege hoje a matéria, segundo a nota do artigo, e `data` é `null`. `data_texto_anterior` é a versão de onde sai o texto antigo que a sessão B recebe.
+
+**Verificação.**
+- Literal: 113 de 113.
+- Às cegas, por Sonnet (`codigo-comercial/REGRAS-verificacao.md`, `verificacao/entrada-codigo-comercial.jsonl`, `respostas-b-codigo-comercial.jsonl`): 92 confirmadas automaticamente e 21 revistas à mão. Em 20, B chegou ao mesmo sentido (`cc-lit-034` ficou com `depende_de_outro`). `cc-sem-003` era ambígua, foi substituída e B recusou-a na 2.ª ronda (`*-revistas.jsonl`).
+- Nas 41 revogadas, B indicou o diploma certo e confirmou que o texto antigo tratava do assunto da pergunta.
+- `respostas-b-codigo-comercial-final.jsonl` junta as duas rondas.
+
+**Ressalvas.** Verificado por modelos, não por um jurista. A transcrição de 1888 só teve uma passagem, e o excerto confere com o texto do acervo, não com a imagem da edição. O histórico do código só tem duas versões (1889 e 2021), por isso as temporais ficam em 1900, antes da primeira alteração. As 6 sobre artigos revogados em parte falam de transporte por rio ou canal, a parte que as notas não dão como revogada.
+
+```bash
+cd avaliacao && python verifica.py literal --perguntas perguntas-codigo-comercial.jsonl
+cd avaliacao && python verifica.py compara --perguntas perguntas-codigo-comercial.jsonl --respostas verificacao/respostas-b-codigo-comercial-final.jsonl
+PYTHONPATH=src python -m rag.avaliar --nome codigo-comercial --perguntas avaliacao/perguntas-codigo-comercial.jsonl  # com um índice que tenha o código
+```
+
 ## Perguntas sobre atos da 2.ª Série (16/11/2026)
 
 `perguntas-serie-ii.jsonl` tem 54 perguntas literais com `ambito: "serie_ii"` e ids `s2-lit-`, sobre os tipos da 2.ª Série da recolha em massa de 12/11/2026, que o índice deixa de fora por omissão: 26 regulamentos, 12 editais, 12 deliberações, 3 declarações e 1 acordo coletivo de trabalho.
