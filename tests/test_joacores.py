@@ -85,3 +85,8 @@ def test_para_quando_o_site_bloqueia(tmp_path, resposta):
     http = _Http({f"{A.key}.pdf": resposta})
     summary = joacores.collect(joacores.JoAcoresClient(http), JsonlStore(tmp_path, key="chave"), [A, B, C])
     assert summary.blocked and len(http.pedidos) == 1
+
+
+def test_ano_com_o_seculo_trocado():
+    issue = parse_reference("JORNAL OFICIAL DOS AÇORES - 1.ª SÉRIE, Nº 64, de 1914-05-30, Pág. 1134")
+    assert issue is not None and issue.key == "I-2014-064-S0"
