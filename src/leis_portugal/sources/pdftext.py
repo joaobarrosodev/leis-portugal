@@ -16,6 +16,21 @@ import tempfile
 from collections.abc import Callable
 from dataclasses import dataclass
 
+from leis_portugal.errors import MetadataError
+
+
+# O Vision lê uma página digitalizada em 2 a 4 s. Às vezes fica pendurado (com o Mac carregado): em
+# vez de esperar 10 minutos e gravar o documento sem texto, dá-se a cada tentativa um tempo à medida
+# das páginas a ler (OCR_BASE + OCR_PER_PAGE por página vazia), tenta-se mais uma vez e, se voltar
+# a pendurar, dá-se uma falha, para o documento ser repetido depois.
+OCR_BASE = 60
+OCR_PER_PAGE = 15
+OCR_ATTEMPTS = 2
+
+
+class OcrTimeout(MetadataError):
+    """O utilitário PDFKit/Vision não acabou a tempo (nas duas tentativas): o documento fica para repetir."""
+
 
 def _with_pypdf(content: bytes) -> str | None:
     try:
@@ -33,8 +48,22 @@ def _with_pdfkit(content: bytes) -> str | None:
     with tempfile.NamedTemporaryFile(suffix=".pdf") as handle:
         handle.write(content)
         handle.flush()
-        command = [tool, handle.name] + (["--sem-ocr"] if os.environ.get("LEIS_PORTUGAL_OCR") == "0" else [])
-        result = subprocess.run(command, capture_output=True, timeout=600, check=False)
+        # 1.º sem OCR (centésimas de segundo): dá o texto eletrónico e quantas páginas não o têm.
+        result = subprocess.run([tool, handle.name, "--sem-ocr"], capture_output=True, timeout=120, check=False)
+        if result.returncode != 0:
+            return None
+        marker = re.match(rb"%%PAGINAS \d+ \d+ (\d+)\n", result.stdout)
+        empty = int(marker.group(1)) if marker else 0
+        if empty and os.environ.get("LEIS_PORTUGAL_OCR") != "0":
+            timeout = OCR_BASE + OCR_PER_PAGE * empty
+            for _attempt in range(OCR_ATTEMPTS):
+                try:
+                    result = subprocess.run([tool, handle.name], capture_output=True, timeout=timeout, check=False)
+                    break
+                except subprocess.TimeoutExpired:
+                    continue
+            else:
+                raise OcrTimeout(f"o OCR de {empty} páginas não acabou em {timeout} s ({OCR_ATTEMPTS} tentativas)")
     if result.returncode != 0:
         return None
     return result.stdout.decode("utf-8", "replace")

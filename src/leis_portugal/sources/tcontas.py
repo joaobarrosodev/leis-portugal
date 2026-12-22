@@ -230,6 +230,8 @@ def safe_extract(content: bytes) -> pdftext.PdfText | None:
     """O texto do PDF, ou None se o extrator falhar (PDF danificado): o registo fica com os metadados."""
     try:
         return pdftext.extract(content)
+    except pdftext.OcrTimeout:
+        raise  # não é um PDF danificado: o OCR pendurou, e o documento fica nas falhas para repetir
     except Exception:  # noqa: BLE001 - o pypdf levanta vários tipos de erro em PDF danificados
         return None
 
