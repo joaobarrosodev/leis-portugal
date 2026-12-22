@@ -17,6 +17,7 @@ NOME = "Leis de Portugal"
 datas = [
     (str(RAIZ / "rag" / "pagina"), "rag/pagina"),
     (str(RAIZ / "rag" / "REESCRITA.md"), "rag"),
+    (str(RAIZ / "rag" / "termos-coloquiais.tsv"), "rag"),  # rag.coloquial
     (str(RAIZ / "avaliacao" / "comum.py"), "avaliacao"),
     (str(RAIZ / "data" / "jurisprudencia" / "tribunal-constitucional" / "normas-julgadas.jsonl"), "data/jurisprudencia/tribunal-constitucional"),
 ]

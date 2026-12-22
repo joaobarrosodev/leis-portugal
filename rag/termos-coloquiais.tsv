@@ -1,0 +1,670 @@
+# Expressões do dia a dia → termos da lei (rag.coloquial; vai na aplicação, app/leis-portugal.spec). Uma por linha: expressão<TAB>termos.
+# A expressão casa pelos radicais (rag.texto.radical): «patrões», «patroa» e «patrão» são a mesma; várias
+# palavras casam seguidas e pela ordem. Os termos juntam-se só ao BM25 e à pesquisa semântica, nunca ao
+# reranker. Evitar palavras soltas com mais de um sentido («carta», «papel», «banco»): trazem artigos errados.
+# Escrito a partir do vocabulário geral de quem pergunta, por temas; medir nas perguntas que não serviram
+# para o escrever (rag/README.md).
+
+
+# trabalho
+patrão	empregador entidade empregadora
+patroa	empregador entidade empregadora
+chefe	empregador
+empresa onde trabalho	empregador
+pôr na rua	despedimento
+pôs na rua	despedimento
+pôs-me na rua	despedimento
+pôr-me na rua	despedimento
+puseram-me na rua	despedimento
+mandar embora	despedimento
+mandou embora	despedimento
+despedir	despedimento
+despediu	despedimento
+despedir-me	denúncia do contrato pelo trabalhador
+demitir	denúncia do contrato pelo trabalhador resolução
+ordenado	retribuição
+salário	retribuição
+vencimento	retribuição
+horas extra	trabalho suplementar
+horas extraordinárias	trabalho suplementar
+trabalho de noite	trabalho noturno
+trabalhar de noite	trabalho noturno
+por turnos	trabalho por turnos
+contrato a prazo	contrato de trabalho a termo
+contrato a termo	contrato de trabalho a termo
+faltar	faltas falta justificada
+faltas	falta justificada injustificada
+de baixa	incapacidade temporária doença subsídio de doença
+baixa médica	incapacidade temporária certificado de incapacidade subsídio de doença
+casar	casamento
+vou casar	casamento faltas justificadas
+funeral	falecimento faltas
+morreu	falecimento
+bebé	filho nascimento
+grávida	trabalhadora grávida gravidez
+recém-parida	trabalhadora puérpera parto
+amamentar	amamentação aleitação
+ficar em casa com	licença
+trabalho em casa	teletrabalho
+trabalhar em casa	teletrabalho
+trabalhar a partir de casa	teletrabalho
+câmara ligada	teletrabalho controlo à distância meios de vigilância
+férias aos bocados	férias gozo interpolado
+aos bocados	interpolado
+estudar	trabalhador-estudante
+trabalha e estuda	trabalhador-estudante
+aponta as horas	registo dos tempos de trabalho
+registo das horas	registo dos tempos de trabalho
+recibos verdes	trabalhador independente
+por conta própria	trabalhador independente
+fundo de desemprego	subsídio de desemprego
+estágio	estágio profissional
+sindicato	associação sindical
+
+# reforma e segurança social
+reformar	pensão de velhice antecipação reforma
+reforma	pensão de velhice
+reformado	pensionista pensão de velhice
+descontos	carreira contributiva contribuições
+anos de descontos	carreira contributiva
+trato da minha	cuidador informal
+cuido	cuidador informal pessoa cuidada
+cuidar	cuidador informal
+abono	abono de família prestações familiares
+rsi	rendimento social de inserção
+
+# impostos
+finanças	administração tributária autoridade tributária
+fisco	administração tributária
+às prestações	pagamento em prestações
+devolvem	reembolso
+devolver o dinheiro	reembolso restituição
+devem a mim	compensação crédito
+descontar uma coisa na outra	compensação de dívidas
+acerto de contas	compensação
+passar a fatura	emissão da fatura obrigação de faturação
+passar fatura	emissão da fatura
+papéis	documentos declaração
+cobrar iva	isenção liquidação do imposto
+cobra iva	isenção liquidação do imposto
+três em três meses	trimestral periodicidade
+todos os meses	mensal periodicidade
+conta num banco lá fora	contas no estrangeiro instituição financeira não residente
+lá fora	estrangeiro
+herança	sucessão por morte transmissão gratuita imposto do selo participação
+herdar	sucessão herança
+doação	transmissão gratuita
+avaliam uma casa	avaliação de prédios urbanos
+avaliação da casa	avaliação de prédios urbanos
+idade do prédio	coeficiente de vetustez
+idade da casa	coeficiente de vetustez
+pelo uso	usucapião
+uso há muitos anos	usucapião
+multa das finanças	coima contraordenação tributária
+
+# casa
+casa alugada	arrendamento arrendatário locado
+alugar	arrendamento locação
+aluguei	arrendamento
+alugo	arrendamento senhorio
+aluguer	arrendamento renda
+inquilino	arrendatário
+dono da casa	senhorio
+contrato de casa	contrato de arrendamento
+de boca	forma escrita
+em papel	forma escrita
+acabar com o contrato	denúncia oposição à renovação cessação
+sair de casa	desocupação entrega do locado
+pôr fora de casa	despejo
+obras grandes	obras de remodelação ou restauro profundos
+condomínio	condomínio propriedade horizontal
+ajuda para a renda	apoio financeiro ao arrendamento
+
+# estrada
+multa	coima contraordenação
+multas de trânsito	contraordenações rodoviárias coima
+carta de condução	título de condução
+carro	veículo automóvel
+mota	motociclo
+polícia mandou-me parar	fiscalização agente de autoridade
+mandou-me parar	fiscalização
+beber	álcool
+bêbado	influência de álcool
+reincidente	reincidência
+já não tem volta	decisão definitiva
+
+# família
+divorciar	divórcio
+separar	divórcio separação
+guarda dos filhos	responsabilidades parentais
+mesada	alimentos
+
+# saúde
+operação	cirurgia tempos máximos de resposta garantidos
+tempo que me prometeram	tempos máximos de resposta garantidos
+queixo	reclamação
+queixar	reclamação
+queixa	reclamação queixa
+médico de família	cuidados de saúde primários
+centro de saúde	cuidados de saúde primários
+taxas moderadoras	taxas moderadoras isenção
+interromper a gravidez	interrupção voluntária da gravidez
+abortar	interrupção voluntária da gravidez
+decida por mim os tratamentos	procurador de cuidados de saúde diretivas antecipadas de vontade
+testamento vital	diretivas antecipadas de vontade
+atestado multiuso	atestado médico de incapacidade multiuso
+multiuso	atestado médico de incapacidade multiuso
+deficiência	pessoa com deficiência
+
+# justiça e outros
+advogado	mandatário
+processar	ação judicial
+queixa na polícia	queixa crime denúncia
+roubaram	furto roubo
+bateu	ofensa à integridade física
+ameaçou	ameaça
+comprei	compra e venda consumidor
+garantia	garantia de bens de consumo
+lojinha	sujeito passivo comerciante
+devo dinheiro	dívida devedor
+emprestei	mútuo empréstimo
+empréstimo	mútuo crédito
+
+# trabalho (mais)
+contrato sem prazo	contrato de trabalho sem termo
+efetivo	contrato de trabalho sem termo
+passar a efetivo	conversão em contrato sem termo
+renovar o contrato	renovação do contrato a termo
+trabalho temporário	trabalho temporário empresa de trabalho temporário
+part-time	trabalho a tempo parcial
+meio tempo	trabalho a tempo parcial
+tempo parcial	trabalho a tempo parcial
+folga	descanso semanal
+dia de descanso	descanso semanal obrigatório
+fim de semana	descanso semanal
+pausa para almoço	intervalo de descanso
+hora de almoço	intervalo de descanso
+mudar de horário	alteração de horário de trabalho
+mudar de local	transferência de local de trabalho mobilidade geográfica
+mudar de funções	mobilidade funcional
+subsídio de natal	subsídio de Natal décimo terceiro mês
+subsídio de férias	subsídio de férias retribuição do período de férias
+13.º mês	subsídio de Natal
+décimo terceiro	subsídio de Natal
+ordenado mínimo	retribuição mínima mensal garantida
+salário mínimo	retribuição mínima mensal garantida
+recibo de vencimento	documento retribuição descontos
+pagar a horas	pagamento pontual da retribuição
+salário em atraso	falta de pagamento pontual da retribuição
+não me pagam	falta de pagamento pontual da retribuição
+indemnização por despedimento	compensação por despedimento
+justa causa	justa causa despedimento
+processo disciplinar	procedimento disciplinar
+castigo	sanção disciplinar
+suspenso	suspensão sanção disciplinar
+mobbing	assédio moral
+acidente de trabalho	acidente de trabalho reparação
+acidente no trabalho	acidente de trabalho reparação
+seguro de trabalho	seguro de acidentes de trabalho
+medicina do trabalho	segurança e saúde no trabalho
+inspeção do trabalho	Autoridade para as Condições do Trabalho
+licença de maternidade	licença parental inicial
+licença de paternidade	licença parental exclusiva do pai
+filho doente	assistência a filho falta
+assistência à família	faltas para assistência a membro do agregado familiar
+dispensa para amamentação	dispensa para amamentação ou aleitação
+consultas pré-natais	dispensa para consulta pré-natal
+filho com deficiência	filho com deficiência ou doença crónica
+ir para a greve	direito à greve
+plenário	reunião de trabalhadores
+marcar férias	marcação do período de férias
+dias de férias	duração do período de férias
+férias não gozadas	férias vencidas não gozadas
+reforma antecipada	antecipação da idade de pensão de velhice
+idade da reforma	idade normal de acesso à pensão de velhice
+rescindir	cessação do contrato resolução
+rescisão	cessação do contrato resolução
+rescisão por mútuo acordo	revogação do contrato acordo de revogação
+acordo de saída	revogação do contrato acordo
+aviso prévio	aviso prévio antecedência
+sair da empresa	denúncia do contrato pelo trabalhador
+mudar de emprego	denúncia do contrato pelo trabalhador
+lay-off	redução temporária do período normal de trabalho suspensão do contrato
+falência da empresa	insolvência do empregador
+empregada doméstica	serviço doméstico
+empregada de limpeza	serviço doméstico
+trabalho infantil	trabalho de menores
+menor a trabalhar	trabalho de menores
+contrato verbal	forma do contrato de trabalho
+uber	plataforma digital
+estafeta	plataforma digital
+
+# desemprego e segurança social (mais)
+desempregado	desemprego subsídio de desemprego
+subsídio de desemprego	prestações de desemprego subsídio de desemprego
+centro de emprego	serviço de emprego
+segurança social	segurança social sistema previdencial
+pagar à segurança social	contribuições obrigação contributiva
+pensão de viuvez	pensão de sobrevivência
+viúva	pensão de sobrevivência cônjuge sobrevivo
+viúvo	pensão de sobrevivência cônjuge sobrevivo
+órfão	pensão de sobrevivência
+invalidez	pensão de invalidez incapacidade permanente
+complemento solidário	complemento solidário para idosos
+idosos	pessoas idosas
+lar de idosos	estrutura residencial para pessoas idosas
+centro de dia	resposta social centro de dia
+creche gratuita	gratuitidade da frequência de creche
+subsídio por assistência	subsídio para assistência a terceira pessoa
+
+# impostos (mais)
+declaração de irs	declaração de rendimentos
+entregar o irs	declaração de rendimentos prazo
+irs automático	declaração automática de rendimentos
+descontar no recibo	retenção na fonte
+despesas de saúde	dedução à coleta despesas de saúde
+despesas de educação	dedução à coleta despesas de educação e formação
+deduzir	dedução à coleta
+dependentes	dependentes agregado familiar
+casados no irs	tributação conjunta sujeitos passivos casados
+irs jovem	IRS Jovem isenção parcial rendimentos
+vivo no estrangeiro	não residente
+vender a casa	alienação onerosa de imóvel mais-valias
+vendi a casa	alienação mais-valias
+mais-valias	mais-valias incrementos patrimoniais
+mais valias	mais-valias incrementos patrimoniais
+casa própria	habitação própria e permanente
+habitação própria	habitação própria e permanente
+rendas que recebo	rendimentos prediais categoria F
+arrendar a casa	rendimentos prediais
+abrir atividade	início de atividade declaração
+fechar atividade	cessação de atividade declaração
+abrir atividade nas finanças	declaração de início de atividade
+recibo verde	trabalhador independente ato isolado
+e-fatura	comunicação das faturas
+número de contribuinte	número de identificação fiscal
+nif	número de identificação fiscal
+penhora das finanças	penhora execução fiscal
+execução fiscal	processo de execução fiscal
+prescrição da dívida	prescrição da dívida tributária
+dívida às finanças	dívida tributária
+reclamar das finanças	reclamação graciosa
+contestar o imposto	reclamação graciosa impugnação judicial
+recorrer	recurso
+pagar o imi	pagamento do imposto municipal sobre imóveis
+isenção de imi	isenção imposto municipal sobre imóveis
+valor patrimonial	valor patrimonial tributário
+selo do carro	imposto único de circulação
+imposto do carro	imposto único de circulação imposto sobre veículos
+comprar casa	aquisição de imóvel imposto municipal sobre as transmissões
+lotaria	jogo prémios
+doar	doação transmissão gratuita
+doações	doação transmissão gratuita
+pagar menos imposto	benefícios fiscais
+iva da luz	taxa reduzida
+taxa de iva	taxas do imposto
+iva a 6	taxa reduzida
+iva a 23	taxa normal
+fatura sem nif	fatura número de identificação fiscal do adquirente
+pedir fatura	emissão de fatura
+
+# casa e arrendamento (mais)
+subir a renda	atualização de rendas
+aumento da renda	atualização de rendas
+atualizar a renda	atualização de rendas
+pagar a renda atrasada	mora do arrendatário falta de pagamento da renda
+não pago a renda	falta de pagamento da renda mora
+não paga a renda	falta de pagamento da renda despejo
+renda em atraso	falta de pagamento da renda
+despejo	despejo procedimento especial de despejo
+sair da casa	denúncia pelo arrendatário
+quero sair da casa	denúncia pelo arrendatário
+garantia da renda	caução
+devolver a caução	caução restituição
+reparações	obras de conservação
+humidade	obras de conservação deterioração
+infiltrações	obras de conservação
+alugar um quarto	arrendamento de quarto
+registar o contrato	comunicação do contrato de arrendamento à administração tributária
+renovação automática	renovação automática oposição à renovação
+vender a casa arrendada	direito de preferência do arrendatário
+morreu o inquilino	transmissão do arrendamento por morte
+morte do inquilino	transmissão do arrendamento por morte
+casa de férias	arrendamento para fins especiais transitórios
+loja arrendada	arrendamento para fins não habitacionais
+arrendamento comercial	arrendamento para fins não habitacionais
+apoio à renda	apoio extraordinário à renda
+empréstimo da casa	crédito à habitação
+prestação da casa	crédito à habitação prestação
+amortizar	reembolso antecipado
+spread	spread taxa de juro
+comprar casa em planta	contrato-promessa
+contrato promessa	contrato-promessa sinal
+sinal em dobro	sinal restituição em dobro
+licença de habitação	autorização de utilização
+licença de obras	licença controlo prévio operações urbanísticas
+fazer obras	operações urbanísticas
+construir uma casa	operação urbanística licença
+casa ilegal	operação urbanística sem licença
+câmara municipal	câmara municipal município
+
+# condomínio e vizinhança
+reunião de condomínio	assembleia de condóminos
+assembleia do prédio	assembleia de condóminos
+administrador do prédio	administrador do condomínio
+quotas do condomínio	encargos de conservação e fruição
+não paga o condomínio	dívida ao condomínio encargos
+obras no prédio	obras nas partes comuns
+árvore do vizinho	árvores raízes ramos prédio vizinho
+muro	muros e paredes divisórias
+terreno do vizinho	prédio vizinho
+passagem pelo terreno	servidão de passagem
+animais no prédio	animais de companhia alojamento
+
+# família (mais)
+divórcio por mútuo acordo	divórcio por mútuo consentimento
+divórcio litigioso	divórcio sem consentimento
+partilha	partilha dos bens
+partilhar os bens	partilha dos bens comuns
+bens do casal	bens comuns
+casar com separação	convenção antenupcial separação de bens
+casar na igreja	casamento católico
+viver juntos	união de facto
+viver em união	união de facto
+morar junto	união de facto
+companheiro	membro da união de facto
+namorado	união de facto
+pensão dos filhos	alimentos devidos a menores
+pagar pensão	prestação de alimentos
+não paga a pensão	incumprimento da prestação de alimentos Fundo de Garantia dos Alimentos
+guarda partilhada	residência alternada responsabilidades parentais
+visitas	regime de visitas convívio
+poder paternal	responsabilidades parentais
+perfilhar	perfilhação
+reconhecer o filho	perfilhação
+teste de paternidade	investigação de paternidade
+mudar de nome	alteração do nome
+bate na mulher	violência doméstica
+pais idosos	alimentos ascendentes
+acompanhamento de maior	maior acompanhado
+interdição	maior acompanhado
+demência	maior acompanhado
+
+# heranças (mais)
+deixar a casa	sucessão testamento legado
+quem herda	sucessíveis herdeiros legítimos
+legítima	legítima herdeiros legitimários
+deserdar	deserdação
+partilhas	partilha da herança
+renunciar à herança	repúdio da herança
+recusar a herança	repúdio da herança
+dívidas do morto	encargos da herança
+dívidas do falecido	encargos da herança
+casa do falecido	herança imóvel
+conta do falecido	herança depósitos
+
+# consumo e compras (mais)
+comprei online	contrato celebrado à distância
+compras online	contrato celebrado à distância
+compra na internet	contrato celebrado à distância
+devolver o produto	direito de livre resolução
+desistir da compra	direito de livre resolução
+arrependimento	direito de livre resolução
+14 dias	prazo de livre resolução
+avariou	falta de conformidade
+avaria	falta de conformidade
+estragado	falta de conformidade
+defeito	falta de conformidade defeito
+loja online	contrato celebrado à distância fornecedor
+publicidade enganosa	práticas comerciais desleais publicidade
+saldos	saldos práticas comerciais com redução de preço
+promoção	redução de preço
+preço errado	indicação de preços
+vendedor	profissional fornecedor
+porta a porta	contrato celebrado fora do estabelecimento comercial
+telemarketing	contrato celebrado à distância
+operadora	serviços de comunicações eletrónicas
+contrato do telemóvel	serviços de comunicações eletrónicas
+fatura da luz	serviços públicos essenciais
+fatura da água	serviços públicos essenciais
+corte da luz	suspensão do fornecimento serviço público essencial
+cortar a água	suspensão do fornecimento serviço público essencial
+gás	serviços públicos essenciais gás
+crédito ao consumo	crédito aos consumidores
+comprar a prestações	crédito aos consumidores
+taeg	taxa anual de encargos efetiva global
+conta bancária	conta de depósito
+conta à ordem	conta de depósito à ordem
+conta base	conta de serviços mínimos bancários
+mbway	serviços de pagamento
+burla no multibanco	operação de pagamento não autorizada
+roubaram o cartão	operação de pagamento não autorizada instrumento de pagamento
+viagem cancelada	viagem organizada cancelamento
+agência de viagens	agência de viagens viagens organizadas
+voo cancelado	cancelamento do voo indemnização
+voo atrasado	atraso do voo
+seguro da casa	seguro multirriscos habitação
+
+# estrada (mais)
+radar	controlo de velocidade
+álcool	condução sob influência de álcool
+taxa de álcool	taxa de álcool no sangue
+teste do balão	fiscalização da condução sob influência de álcool
+drogas	substâncias psicotrópicas
+telemóvel ao volante	utilização de telemóvel durante a condução
+cadeirinha	sistema de retenção para crianças
+reboque	remoção de veículos
+bloquear o carro	bloqueamento remoção
+apreender o carro	apreensão do veículo
+perder a carta	cassação do título de condução
+cassar a carta	cassação do título de condução
+inibição de conduzir	inibição de conduzir sanção acessória
+tirar a carta	título de condução exame
+renovar a carta	revalidação do título de condução
+carta estrangeira	título de condução emitido por Estado estrangeiro
+pontos da carta	sistema de pontos título de condução
+pagar a multa	pagamento voluntário da coima
+contestar a multa	defesa impugnação da decisão
+multa de estacionamento	contraordenação estacionamento
+acidente de carro	acidente de viação responsabilidade
+batida	acidente de viação
+declaração amigável	declaração amigável de acidente automóvel
+seguro do carro	seguro obrigatório de responsabilidade civil automóvel
+sem seguro	falta de seguro obrigatório Fundo de Garantia Automóvel
+passadeira	passagem de peões
+semáforo	sinalização luminosa
+via verde	portagens
+
+# saúde (mais)
+lista de espera	tempos máximos de resposta garantidos
+receita	prescrição de medicamentos
+genéricos	medicamentos genéricos
+consentimento	consentimento informado
+processo clínico	informação de saúde processo clínico
+ver o meu processo	acesso à informação de saúde
+segredo médico	sigilo
+negligência médica	responsabilidade erro médico
+transporte de doentes	transporte não urgente de doentes
+dador	dádiva colheita
+doar órgãos	colheita de órgãos
+eutanásia	morte medicamente assistida
+internamento compulsivo	tratamento involuntário
+
+# escola e educação
+faltas na escola	faltas escolares
+universidade	instituição de ensino superior
+faculdade	instituição de ensino superior
+manuais escolares	manuais escolares gratuitos
+refeitório	ação social escolar
+ensino especial	educação inclusiva
+professor	docente pessoal docente
+diretor da escola	diretor do agrupamento
+castigo na escola	medidas disciplinares alunos
+equivalência	equivalência reconhecimento de graus
+
+# crime e polícia
+fazer queixa	queixa denúncia
+desistir da queixa	desistência da queixa
+agressão	ofensa à integridade física
+agredido	ofensa à integridade física
+pancada	ofensa à integridade física
+preso	prisão pena de prisão
+termo de identidade	termo de identidade e residência
+cadastro	registo criminal
+registo criminal	registo criminal certificado
+pena suspensa	suspensão da execução da pena
+pulseira eletrónica	vigilância eletrónica
+condução sem carta	condução sem habilitação legal
+assédio sexual	importunação sexual
+fotografias sem autorização	gravações e fotografias ilícitas
+hackers	acesso ilegítimo
+drogas para consumo	consumo de estupefacientes
+
+# tribunais e justiça
+processo em tribunal	ação judicial
+pôr em tribunal	propor ação judicial
+pôr uma ação	propositura da ação
+fui citado	citação contestação
+prazo para contestar	prazo da contestação
+apoio judiciário	proteção jurídica apoio judiciário
+advogado oficioso	nomeação de patrono apoio judiciário
+advogado grátis	apoio judiciário
+cobrar uma dívida	injunção ação de cobrança
+penhora do ordenado	penhora de vencimentos
+perdão das dívidas	exoneração do passivo restante
+per	processo especial de revitalização
+reconhecer assinatura	reconhecimento de assinaturas
+
+# empresas
+abrir empresa	constituição de sociedade
+criar empresa	constituição de sociedade
+unipessoal	sociedade unipessoal por quotas
+assembleia geral	assembleia geral deliberação
+fechar a empresa	dissolução e liquidação da sociedade
+vender a empresa	cessão de quotas trespasse
+contas da empresa	prestação de contas
+copiar	reprodução direito de autor
+ipss	instituição particular de solidariedade social
+
+# administração pública
+funcionário público	trabalhador em funções públicas
+função pública	trabalho em funções públicas
+concurso público	procedimento concursal
+reclamar da decisão	reclamação impugnação administrativa
+recorrer da decisão	recurso hierárquico impugnação
+prazo para responder	prazo de decisão
+audiência prévia	audiência dos interessados
+pedir documentos	acesso aos documentos administrativos
+imigrante	cidadão estrangeiro
+votar	eleição recenseamento
+proteção de dados	proteção de dados pessoais
+câmaras de vigilância	videovigilância
+
+# animais e ambiente
+maus tratos a animais	maus-tratos a animais de companhia
+abandonar o animal	abandono de animais de companhia
+cão perigoso	cão perigoso ou potencialmente perigoso
+chip	identificação eletrónica
+vacina do cão	vacinação antirrábica
+limpar o terreno	gestão de combustível
+limpeza de terrenos	gestão de combustível faixas
+
+# calão (escolhido à mão; o sentido confirmado no Dicionário aberto de calão e expressões idiomáticas,
+# de José João Almeida, Universidade do Minho; não se copiou o texto dele)
+bófia	polícia agente de autoridade
+chui	polícia agente de autoridade
+judite	Polícia Judiciária
+babilónia	polícia
+gamar	furto
+gamaram	furto
+gamou	furto
+afanar	furto
+afanaram	furto
+fanar	furto
+bifar	furto
+surripiar	furto subtração
+palmar	furto
+larapiar	furto
+rapinar	furto
+mão leve	furto
+conto do vigário	burla
+vigarice	burla
+vigarista	burla
+intrujice	burla engano
+aldrabice	burla engano
+aldrabão	burla
+apanhado em flagrante	flagrante delito detenção
+boca na botija	flagrante delito
+andar a monte	fuga à justiça mandado de detenção
+ir de cana	prisão pena de prisão
+ir dentro	prisão pena de prisão
+ver o sol aos quadradinhos	prisão pena de prisão
+choldra	estabelecimento prisional prisão
+xilindró	estabelecimento prisional prisão
+chilindró	estabelecimento prisional prisão
+pildra	estabelecimento prisional prisão
+voz de prisão	detenção
+ordem de captura	mandado de detenção
+levar porrada	ofensa à integridade física
+porrada	ofensa à integridade física
+tareia	ofensa à integridade física
+sova	ofensa à integridade física
+surra	ofensa à integridade física
+estalada	ofensa à integridade física
+chapada	ofensa à integridade física
+bofetada	ofensa à integridade física
+murro	ofensa à integridade física
+pancadaria	ofensa à integridade física participação em rixa
+rixa	participação em rixa
+fogo posto	incêndio crime de incêndio
+saco azul	contabilidade irregular fraude fiscal
+caixa dois	contabilidade irregular fraude fiscal
+fuga ao fisco	fraude fiscal
+fugir aos impostos	fraude fiscal evasão
+cunha	tráfico de influência
+ganza	estupefacientes canábis
+charro	estupefacientes canábis consumo
+haxixe	estupefacientes canábis
+passador	tráfico de estupefacientes
+dealer	tráfico de estupefacientes
+pedrado	influência de estupefacientes
+com os copos	influência de álcool
+bebedeira	influência de álcool embriaguez
+piela	influência de álcool embriaguez
+grão na asa	influência de álcool
+encher a cara	influência de álcool
+bólido	veículo automóvel
+chaço	veículo automóvel
+calhambeque	veículo automóvel
+mata-velhos	quadriciclo ciclomotor
+papa-reformas	quadriciclo ciclomotor
+espetar-me	acidente de viação
+espetei-me	acidente de viação
+espetou-se	acidente de viação
+estampei-me	acidente de viação
+pisar fundo	excesso de velocidade
+sempre a abrir	excesso de velocidade
+bater a bota	falecimento morte
+esticar o pernil	falecimento morte
+ir desta para melhor	falecimento morte
+juntar os trapinhos	casamento união de facto
+dar o nó	casamento
+amarrar pano	casamento união de facto
+pôr no olho da rua	despedimento
+mostrar a porta da rua	despedimento
+ser posto a andar	despedimento
+puseram-me a andar	despedimento
+manda-chuva	empregador chefia
+arrumar as botas	reforma pensão de velhice
+teso	insuficiência económica
+sem cheta	insuficiência económica
+nas lonas	insuficiência económica
+corda na garganta	sobre-endividamento dívidas
+faca na garganta	sobre-endividamento dívidas
+calote	dívida incumprimento
+caloteiro	devedor incumprimento
+pôr no prego	penhor
+casa de penhores	penhor prestamista
+à borla	gratuito gratuitidade
+de borla	gratuito gratuitidade
+ao desbarato	preço baixo venda com prejuízo

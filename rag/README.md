@@ -1770,3 +1770,45 @@ O leitor de artigos (`avaliacao/comum.py`) deixou de juntar ao artigo anterior a
 **Medição:** com `rag.avaliar` só nas perguntas que mudaram da 0.1.1 para a 0.1.2, no índice de 27/11 (secção «Aplicação 0.1.2: o que se ligou»). Com a configuração da 0.1.1, o código novo muda o resultado de 1 delas (um ganho). O conjunto inteiro não se mediu com a configuração da 0.1.1 e o código novo. A leitura nova do `avaliacao/comum.py` só entra com a reconstrução e não está medida.
 
 Pormenor em `reports/revogacoes-por-ler-no-indice.md`.
+
+## Perguntas coloquiais e compostas: palavras do dia a dia (22/12/2026)
+
+**O problema** (medição de 18/12, `indice1812`, sem LLM): 0 certas em 100 compostas, e 135 «não sei» em 281 coloquiais.
+
+- **Compostas:** sem LLM, «certa» é o artigo certo em 1.º, e uma composta pede dois. Nunca pode ser certa. A aplicação sem IA mostra 3 artigos: os dois artigos estão nos 3 primeiros em 52 das 100 (45 respondidas) e nos 10 primeiros em 78. O `rag.avaliar` passa a contar `certas@3`, as respondidas com os artigos certos nos 3 que se mostram, e esta é a medida das compostas sem LLM.
+- **Coloquiais:** nas 135 recusas, o artigo certo já estava em 1.º em 76, abaixo do limiar 3,5 do reranker. Em 42 não estava nos 10 primeiros: palavras do dia a dia («patrão», «pôr na rua», «às prestações») e abreviaturas («qd», «d», «pq») que não estão no texto da lei.
+
+**O que muda** (`rag.coloquial`, ligado por omissão; `--sem-coloquial` desliga):
+- desfazem-se as abreviaturas de mensagem, na pergunta que o BM25 e o reranker leem (as referências a diplomas leem-se da pergunta original);
+- juntam-se ao BM25 os termos da lei das expressões do dia a dia de `rag/termos-coloquiais.tsv` (612 expressões, por temas, com ~100 de calão escolhidas à mão e confirmadas no *Dicionário aberto de calão e expressões idiomáticas* de José João Almeida, da Universidade do Minho; não se copiou o texto dele). O reranker não lê esses termos, e por isso a nota do «não sei» não sobe por causa deles.
+
+**Medição** (as 1.298, índice de 18/12, `--reranker cruzado --estavel --reranker-com-perguntas --limiar 3.5 --sem-llm`, no Mac, 21–22/12). A 1.ª versão do léxico tinha 150 expressões. Com o código novo e `--sem-coloquial`, as 40 primeiras coloquiais deram o mesmo que a 18/12. As coloquiais dividem-se em dois grupos: as **de fora** (127, ids pares que não se leram) e as **de afinação** (154, as ímpares e 12 pares que se leram ao escrever o léxico).
+
+| | 18/12 | 150 expressões | 612 expressões |
+|---|--:|--:|--:|
+| Certas (total, 1.298) | 858 | 869 | 868 |
+| `certas@3` (total) | 902 | 913 | 913 |
+| «Não sei» (total) | 312 | 302 | 302 |
+| Coloquiais de fora (127): certas / `certas@3` / «não sei» | 61 / 71 / 53 | 67 / 75 / 48 | 67 / 76 / 48 |
+| Coloquiais de afinação (154): certas / `certas@3` | 55 / 63 | 59 / 73 | 59 / 73 |
+| Reais (281): certas / `certas@3` | 177 / 214 | 176 / 212 | 176 / 211 |
+| Compostas (100): `certas@3` | 45 | 44 | 44 |
+| «Sem resposta» respondidas (de 80) | 5 | 5 | 5 |
+
+- **Ganho pequeno e localizado:** nas coloquiais de fora, +7 certas e −1 (col-310). Literais, temporais, revogadas e «sem resposta» não mudam.
+- **Nas reais perde-se 1 certa** (real-271), e `certas@3` perde real-253, real-254 e real-271.
+- **As 612 expressões dão o mesmo que as 150.** As perguntas do teste quase não usam calão nem os temas novos. O ficheiro fica pelas perguntas reais que venham a usar essas palavras, mas isso não está medido.
+- **Compostas:** experimentou-se dividir a pergunta em partes por regras («, e com que coima…») e pôr o melhor artigo de cada parte logo a seguir ao 1.º. Deu 45 → 46 sozinha e 44 com o léxico. Tirou-se do código.
+- A col-017 conta como falhada nas duas medições novas: o rótulo do artigo esperado mudou no `main` («Anexo II — Código do Imposto Único de Circulação» sem «(a que se refere…)») e o avaliar deixou de o emparelhar. Não é a pesquisa.
+
+**O que pesa mais é o limiar do «não sei».** Simulado a partir das notas gravadas, sem nova corrida (respondidas / certas em 1.º / `certas@3`):
+
+| Limiar | Coloquiais, 18/12 | Coloquiais, 612 expressões | Reais, 612 expressões | «Sem resposta» respondidas |
+|--:|--:|--:|--:|--:|
+| 3,5 (o de hoje) | 146 / 116 / 134 | 158 / 126 / 149 | 224 / 176 / 211 | 5 |
+| 3,0 | 166 / 133 / 151 | 178 / 142 / 166 | 235 / 181 / 219 | 7 |
+| 2,5 | 184 / 145 / 166 | 196 / 153 / 181 | 249 / 186 / 226 | 14 |
+
+De 3,5 para 3,0, com o léxico, o total passa de 996 para 1.044 respondidas, com mais 26 certas em 1.º e mais 34 em `certas@3`. Das 48 respostas novas, 22 não têm o artigo certo em 1.º e 14 não o têm nos 3 mostrados. O João decidiu a 22/12 manter o 3,5.
+
+**Ressalvas:** as coloquiais foram escritas por sessões do Claude a partir das reais, e as reais do Código do Trabalho são de afinação. As 127 de fora são uma amostra pequena. As notas são estáveis, por isso cada ganho e cada perda é uma pergunta e não ruído de corrida. Sem LLM e sem jurista.
