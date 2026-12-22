@@ -2,7 +2,7 @@
 
     python scripts/joacores_atos.py --pdf recolhas/acores/pdf --saida recolhas/acores/atos [--anos 2002-2025] [--processos 4]
 
-- texto do PDF com o `pdftotext -raw` (ordem do PDF: nas páginas a duas colunas é a que lê bem);
+- texto do PDF com o `pdftotext`: a ordem do `-raw`, que lê bem as páginas a duas colunas, e os espaços do modo normal;
 - sem texto no PDF, OCR do Tesseract a 200 ppp, em português (a 300 lê o mesmo, em 5 atos conferidos, e demora mais);
 - corte dos atos que o acervo não tem em texto (`services/joacores_atos.py`).
 
@@ -38,12 +38,32 @@ def _run(*command: str) -> str:
     return subprocess.run(command, capture_output=True, check=False, env=environment).stdout.decode("utf-8", "replace")
 
 
+def electronic_text(pdf: Path) -> str:
+    """O texto do PDF, com a ordem do modo `-raw` e os espaços do modo normal.
+
+    Nas páginas a duas colunas só o `-raw` respeita a ordem, mas em muitos números de 2001 a 2007 cola palavras
+    («vivosaplicáveisaoexercício»). Troca-se cada linha pela do modo normal que tenha as mesmas letras."""
+
+    def key(line: str) -> str:
+        return re.sub(r"\s+", "", line)
+
+    spaced: dict[str, str] = {}
+    for line in _run("pdftotext", str(pdf), "-").splitlines():
+        if len(line.split()) > len(spaced.get(key(line), "").split()):
+            spaced[key(line)] = line.strip()
+    lines = []
+    for line in _run("pdftotext", "-raw", str(pdf), "-").split("\n"):
+        better = spaced.get(key(line), "")
+        lines.append(better if len(better.split()) > len(line.split()) else line)
+    return "\n".join(lines)
+
+
 def pdf_text(job: tuple[Path, Path]) -> str:
     """Escreve o texto do PDF em `target`; a primeira linha diz se veio do PDF ou do OCR."""
     pdf, target = job
     if target.exists():
         return pdf.stem
-    text, origin = _run("pdftotext", "-raw", str(pdf), "-"), "pdf"
+    text, origin = electronic_text(pdf), "pdf"
     pages = int((re.search(r"Pages:\s+(\d+)", _run("pdfinfo", str(pdf))) or [0, 0])[1])
     if len(re.sub(r"\W", "", text)) < 100 * max(pages, 1):
         origin, read = "ocr", []
