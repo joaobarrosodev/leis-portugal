@@ -179,6 +179,7 @@ def _coverage_markdown(coverage: dict[str, Any], source_status: dict[str, Any], 
         "dre_dates_failures.jsonl": "Diplomas da recolha do DRE por datas que não foi possível recolher",
         "dre_missing_failures.jsonl": "Documentos listados nos sitemaps do DRE que não foi possível recolher",
         "dre_referenced_failures.jsonl": "Diplomas do DRE referidos no acervo que não foi possível recolher",
+        "eurlex_dates_failures.jsonl": "Atos da UE da recolha por datas que a fonte lista e ainda não foi possível recolher",
         "eurlex_referenced_failures.jsonl": "Atos da UE referidos no acervo que não foi possível recolher (p. ex. sem versão portuguesa)",
         "eurlex_consolidated_failures.jsonl": "Atos da UE com consolidações mas sem versão consolidada em português",
     }

@@ -13,7 +13,7 @@ from leis_portugal.errors import NoSourceText
 from leis_portugal.infrastructure.repository import ENTITIES_SCOPE, PARLIAMENT_SCOPE
 from leis_portugal.infrastructure.sitemap_cache import CachedSitemapClient
 from leis_portugal.services import dre_ocr, eu_translation
-from leis_portugal.services.common import confirmed_gap, failures_to_treat, within_access_grace
+from leis_portugal.services.common import carry_failures, confirmed_gap, failures_to_treat, within_access_grace, within_source_grace
 from leis_portugal.services.coverage import TypeCoverage, sitemap_coverage, write_coverage
 from leis_portugal.services.decisions import CnpdIngestion, DecisionRunSummary, ParlamentoIngestion, TcIngestion, ids_without_text
 from leis_portugal.services.dre import DreIngestion, imported_references
@@ -90,6 +90,19 @@ def register(commands) -> None:
     eu_target.add_argument("--referenced", action="store_true", help="Atos da UE referidos por documentos do acervo e ainda em falta.")
     eu_target.add_argument("--existing", action="store_true", help="Voltar a recolher todos os atos da UE já presentes no acervo.")
     eurlex.add_argument("--to", dest="date_to", type=date.fromisoformat, help="Fim do intervalo (inclusive; por omissão: hoje).")
+    eurlex.add_argument(
+        "--reread-days",
+        type=int,
+        default=0,
+        help="Com --from ou --date: reler também a lista dos N dias anteriores e recolher o que falta no acervo, "
+        "com os atos que ficaram em reports/eurlex_dates_failures.jsonl.",
+    )
+    eurlex.add_argument(
+        "--source-grace",
+        type=int,
+        default=0,
+        help="Com --from ou --date: um ato que falha há menos de N dias fica como aviso, e só depois dá código de saída 1.",
+    )
     eurlex.add_argument("--types", default="RLD", help="Tipos CELEX: R (regulamentos), L (diretivas), D (decisões). Por omissão: RLD.")
     eurlex.add_argument("--limit", type=int, default=None, help="Com --referenced: recolher no máximo N atos (os mais referidos primeiro).")
     eurlex.add_argument("--min-references", type=int, default=1, help="Com --referenced: só atos referidos por pelo menos N diplomas.")
@@ -474,6 +487,8 @@ def collect_missing(args, repository, service: DreIngestion) -> int:
         f"Diplomas: {len(summary.documents)}; gravados: {changed}; ignorados: {len(summary.skipped)}; "
         f"falhas: {len(failures)}{_failure_detail(len(failures) - len(to_treat))}"
     )
+    if to_treat and summary.documents:
+        _warn_partial("DRE (sitemaps)", len(to_treat), path.name)
     return 1 if to_treat and not summary.documents else 0
 
 
@@ -548,14 +563,48 @@ def collect_eurlex(args) -> int:
         # Atos referidos que não puderam ser recolhidos (p. ex. sem versão portuguesa).
         write_failures(repository.root / "reports" / "eurlex_referenced_failures.jsonl", summary.failures, sort_key="celex")
     else:
-        start = args.date or args.date_from
-        summary = service.ingest_dates(
-            start, args.date or args.date_to or date.today(), types=args.types, workers=args.workers, progress=progress
-        )
+        return _collect_eurlex_dates(args, repository, service)
     print(f"Atos recolhidos: {len(summary.results)}; alterados: {summary.changed}; falhas: {len(summary.failures)}")
     for failure in summary.failures:
         print(f"Falha: {failure['celex']}: {failure['error']}", file=sys.stderr)
     return 1 if summary.failures and not summary.results else 0
+
+
+def _collect_eurlex_dates(args, repository, service: EurLexIngestion) -> int:
+    """Os atos publicados num intervalo. Uma falha nunca passa em silêncio: fica na lista de falhas,
+    com o primeiro dia, e dá código de saída 1 (ou um aviso, dentro de `--source-grace`)."""
+    path = repository.root / "reports" / "eurlex_dates_failures.jsonl"
+    previous = read_failures(path)
+    today = date.today()
+    summary = service.ingest_dates(
+        args.date or args.date_from,
+        args.date or args.date_to or today,
+        types=args.types,
+        reread_days=args.reread_days,
+        pending=[item["celex"] for item in previous],
+        workers=args.workers,
+        progress=progress,
+    )
+    attempted = set(summary.attempted)
+    if args.reread_days > 0:
+        attempted.update(item["celex"] for item in previous)  # os que não se tentaram já estão no acervo
+    entries = carry_failures(previous, summary.failures, key="celex", attempted=attempted, today=today)
+    write_failures(path, entries, sort_key="celex")
+    failures = [item for item in entries if item["celex"] in attempted]
+    confirmed = [item for item in failures if confirmed_gap(item)]
+    tolerated = [item for item in failures if not confirmed_gap(item) and within_source_grace(item, days=args.source_grace, today=today)]
+    to_treat = len(failures) - len(confirmed) - len(tolerated)
+    detail = f" (lacunas da fonte já conferidas: {len(confirmed)}; dentro da tolerância: {len(tolerated)})" if confirmed or tolerated else ""
+    print(f"Atos recolhidos: {len(summary.results)}; alterados: {summary.changed}; falhas: {len(failures)}{detail}")
+    for failure in failures:
+        print(f"Falha: {failure['celex']}: {failure['error']}", file=sys.stderr)
+    if tolerated:
+        warn(
+            f"EUR-Lex: {len(tolerated)} ato(s) que a fonte lista e ainda não se conseguiu recolher "
+            f"({', '.join(item['celex'] for item in tolerated)}); a próxima recolha tenta de novo, e só são dados como "
+            f"falha ao fim de {args.source_grace} dias."
+        )
+    return 1 if to_treat else 0
 
 
 def collect_eurlex_without_pt(args) -> int:
@@ -658,7 +707,12 @@ def collect_eurlex_consolidated(args) -> int:
     return 1 if summary.failures and not (summary.written or summary.unchanged) else 0
 
 
-def _decision_report(summary: DecisionRunSummary, label: str, *, access_grace: int = 0) -> int:
+def _warn_partial(label: str, count: int, report: str) -> None:
+    """Falhas por conferir numa recolha que também trouxe documentos: não mudam o código de saída, mas veem-se."""
+    warn(f"{label}: {count} falha(s) por conferir, em reports/{report}; a próxima recolha tenta de novo.")
+
+
+def _decision_report(summary: DecisionRunSummary, label: str, report: str, *, access_grace: int = 0) -> int:
     """Uma falha só conta para o código de saída se for coisa a tratar: nem uma lacuna da fonte já
     conferida (com `nota` na lista de falhas), nem uma falha de acesso dentro da tolerância pedida."""
     confirmed = [item for item in summary.failures if confirmed_gap(item)]
@@ -675,6 +729,8 @@ def _decision_report(summary: DecisionRunSummary, label: str, *, access_grace: i
             f"{label}: a fonte não respondeu ({tolerated} falha(s) de acesso, desde {since}); "
             f"só é dada como falha quando durar {access_grace} dias seguidos."
         )
+    if to_treat and summary.results:
+        _warn_partial(label, len(to_treat), report)
     return 1 if to_treat and not summary.results else 0
 
 
@@ -692,7 +748,7 @@ def collect_cnpd(args) -> int:
     service = CnpdIngestion(repository, refresh=args.refresh, only=only, failures_path=repository.root / "reports" / "cnpd_failures.jsonl")
     years = list(range(args.to_year, args.from_year - 1, -1))
     summary = service.ingest(types=types, years=years, limit=args.limit, progress=progress)
-    return _decision_report(summary, "CNPD")
+    return _decision_report(summary, "CNPD", "cnpd_failures.jsonl")
 
 
 def collect_parlamento(args) -> int:
@@ -721,7 +777,7 @@ def collect_parlamento(args) -> int:
     if not args.sem_texto and not extractor_available():
         progress("Aviso: sem extrator de PDF (pypdf ou LEIS_PORTUGAL_PDFTEXT): as iniciativas em PDF ficam sem texto.")
     summary = service.ingest(legislatures=legislatures, types=types, limit=args.limit, progress=progress)
-    return _decision_report(summary, "Assembleia da República")
+    return _decision_report(summary, "Assembleia da República", "parlamento_failures.jsonl")
 
 
 def collect_tc(args) -> int:
@@ -734,7 +790,7 @@ def collect_tc(args) -> int:
     years = list(range(args.to_year, from_year - 1, -1))
     summary = service.ingest(years=years, limit=args.limit, progress=progress, collection=collection)
     label = "Tribunal Constitucional (decisões sumárias)" if args.sumarias else "Tribunal Constitucional"
-    return _decision_report(summary, label, access_grace=args.access_grace)
+    return _decision_report(summary, label, report, access_grace=args.access_grace)
 
 
 def collect_dgsi(args) -> int:
