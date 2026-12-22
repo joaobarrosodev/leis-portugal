@@ -283,7 +283,6 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--sem-reescrita", action="store_true", help="Com LLM, pesquisar pela pergunta tal como está, sem a reescrever (rag.reescrita).")
     parser.add_argument("--sem-reais", action="store_true")
     parser.add_argument("--sem-coloquial", action="store_true", help="Sem desfazer abreviaturas nem juntar os termos da lei (rag.coloquial).")
-    parser.add_argument("--sem-dividir", action="store_true", help="Sem procurar à parte o artigo de cada parte de uma pergunta composta (rag.compostas).")
     parser.add_argument("--tipos", help="Só estes tipos de pergunta, separados por vírgulas (p. ex. `real`), para medir depressa.")
     parser.add_argument("--limite", type=int)
     parser.add_argument(
@@ -312,7 +311,7 @@ def main(argv: list[str] | None = None) -> int:
         semantica = Semantica(args.indice)
     pesquisa = Pesquisa(
         args.indice, reranker=reranker, candidatos=args.candidatos, reranker_com_perguntas=args.reranker_com_perguntas, semantica=semantica,
-        coloquial=not args.sem_coloquial, dividir_compostas=not args.sem_dividir,
+        coloquial=not args.sem_coloquial,
     )
     usar_llm = llm_disponivel() and not args.sem_llm
     usar_reescrita = usar_llm and not args.sem_reescrita
@@ -329,7 +328,7 @@ def main(argv: list[str] | None = None) -> int:
                     **({"reranker_com_perguntas": True} if args.reranker_com_perguntas else {}),
                     **({"semantica": True} if args.semantica else {}), **({"maximo": args.maximo} if args.maximo != 30 else {}),
                     **({"estavel": True} if args.estavel else {}),
-                    "coloquial": not args.sem_coloquial, "dividir_compostas": not args.sem_dividir,
+                    "coloquial": not args.sem_coloquial,
                     **({"passagens": [reranker.passagens_artigo, reranker.passagens_pergunta]} if reranker is not None and reranker.passagens else {})}
     parcial = RESULTADOS / "privado" / f"{args.nome}-parcial.jsonl"
     cabecalho = {"configuracao": configuracao, "indice": str(args.indice) if args.indice else None,

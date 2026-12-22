@@ -32,7 +32,6 @@ from pathlib import Path
 
 from rag import ambito as ambito_mod
 from rag import coloquial as coloquial_mod
-from rag import compostas as compostas_mod
 from rag import referencias as refs_mod
 from rag import texto as termos_mod
 from rag import vigencia as vigencia_mod
@@ -154,7 +153,7 @@ class Pesquisa:
     def __init__(
         self, caminho: Path | None = None, *, reranker=None, candidatos: int = 100, codigos_candidatos: int = CODIGOS_CANDIDATOS,
         reranker_com_perguntas: bool = False, semantica=None, vigencia_prior: bool | None = None,
-        coloquial: bool = True, dividir_compostas: bool = True,
+        coloquial: bool = True,
     ):
         caminho = caminho or PASTA_INDICE / "indice.sqlite"
         self.con = sqlite3.connect(f"file:{caminho}?mode=ro", uri=True, check_same_thread=False)
@@ -168,9 +167,8 @@ class Pesquisa:
         self.semantica = semantica
         self.candidatos = candidatos
         self.codigos_candidatos = codigos_candidatos
-        # Abreviaturas e palavras do dia a dia (`rag.coloquial`) e perguntas com duas partes (`rag.compostas`).
+        # Abreviaturas e palavras do dia a dia (`rag.coloquial`).
         self.coloquial = coloquial
-        self.dividir_compostas = dividir_compostas
         self._codigos: dict[str, list[tuple[str, str]]] | None = None
         self._codigos_soltos: dict[str, list[tuple[str, str]]] | None = None
         self._codigo: dict[str, list[tuple[str, str]]] = {}
@@ -529,8 +527,14 @@ class Pesquisa:
             extras = dos_codigos | semanticos
             topo = sorted((r for r in resultados if r.id not in extras), key=lambda r: (-r.nivel, -r.pontuacao))[: self.reranker.maximo]
             topo += [r for r in resultados if r.id in extras]
-            for r, (s, passagem) in zip(topo, self._notas(pergunta, topo), strict=True):
-                r.reranker, r.passagem = s, passagem
+            if getattr(self.reranker, "passagens", False):
+                # Os artigos compridos valem pela melhor passagem, não só pelo início (`Reranker.pontuar_artigos`).
+                notas = self.reranker.pontuar_artigos(pergunta, [(self._cabecalho(r), r.texto) for r in topo])
+                for r, (s, passagem) in zip(topo, notas, strict=True):
+                    r.reranker, r.passagem = s, passagem
+            else:
+                for r, s in zip(topo, self.reranker.pontuar(pergunta, [self._passagem(r) for r in topo]), strict=True):
+                    r.reranker = s
             resultados = topo
             # Um artigo revogado fica atrás dos outros do mesmo nível: numa pergunta sobre a lei em
             # vigor nunca é a resposta (quando o diploma é citado, os dele vêm antes na mesma).
@@ -541,10 +545,6 @@ class Pesquisa:
                     -((r.reranker if r.reranker is not None else -1e9) - self._desconto_reranker(r, original)),
                 )
             )
-            if self.dividir_compostas and resultados:
-                partes = compostas_mod.partes(pergunta)
-                if partes:
-                    resultados = self._com_as_partes(resultados, partes, data, original)
         else:
             resultados.sort(key=lambda r: (-r.nivel, self._artigo_revogado(r, data), -r.pontuacao))
 
@@ -559,34 +559,6 @@ class Pesquisa:
         for r in unicos:
             self._avisos(r, data)
         return Consulta(original, data, refs, unicos, citados, em_falta)
-
-    def _notas(self, pergunta: str, resultados: list[Resultado]) -> list[tuple[float, str | None]]:
-        """A nota do reranker de cada resultado e a passagem que a deu (com `passagens`; senão None)."""
-        if getattr(self.reranker, "passagens", False):
-            # Os artigos compridos valem pela melhor passagem, não só pelo início (`Reranker.pontuar_artigos`).
-            return self.reranker.pontuar_artigos(pergunta, [(self._cabecalho(r), r.texto) for r in resultados])
-        return [(s, None) for s in self.reranker.pontuar(pergunta, [self._passagem(r) for r in resultados])]
-
-    def _com_as_partes(self, resultados: list[Resultado], partes: list[str], data: str, original: str) -> list[Resultado]:
-        """Numa pergunta composta, o melhor artigo de cada parte logo a seguir ao primeiro (`rag.compostas`).
-
-        O primeiro continua a ser o da pergunta inteira, com a mesma nota: a resposta sem IA e o «não sei»
-        não mudam. Cada parte só escolhe entre os candidatos do mesmo nível do primeiro (os do diploma
-        citado, se a pergunta cita um) e que não estejam revogados."""
-        primeiro = resultados[0]
-        nivel = min(primeiro.nivel, 2)
-        elegiveis = [r for r in resultados if min(r.nivel, 2) == nivel and not self._artigo_revogado(r, data)]
-        escolhidos = [primeiro]
-        chaves = {(primeiro.documento, primeiro.chave)}
-        for parte in partes:
-            notas = self._notas(parte, elegiveis)
-            if not notas:
-                continue
-            melhor = max(zip(elegiveis, notas, strict=True), key=lambda par: par[1][0] - self._desconto_reranker(par[0], original))[0]
-            if (melhor.documento, melhor.chave) not in chaves:
-                chaves.add((melhor.documento, melhor.chave))
-                escolhidos.append(melhor)
-        return escolhidos + [r for r in resultados if all(r is not e for e in escolhidos)]
 
     def _cabecalho(self, r: Resultado) -> str:
         """O que o reranker lê antes do texto de um pedaço: o caminho (e as perguntas de leigo, na variante do piloto)."""

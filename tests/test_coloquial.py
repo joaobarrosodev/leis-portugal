@@ -1,6 +1,6 @@
-"""rag.coloquial (abreviaturas e palavras do dia a dia) e rag.compostas (perguntas com duas partes)."""
+"""rag.coloquial: abreviaturas e palavras do dia a dia."""
 
-from rag import coloquial, compostas
+from rag import coloquial
 from rag.pesquisa import Pesquisa
 
 from test_dados import ENCHIMENTO, _construir
@@ -29,27 +29,6 @@ def test_termos_juridicos_nao_repete_o_que_a_pergunta_ja_diz():
     assert coloquial.termos_juridicos("Qual é o prazo do recurso?") == ""
     # «patrão» e «patroa» dão os mesmos termos: só vão uma vez.
     assert coloquial.termos_juridicos("o patrão e a patroa") == "empregador entidade empregadora"
-
-
-def test_partes_das_perguntas_compostas():
-    assert compostas.partes(
-        "Em que prazo responde o arrendatário à comunicação do senhorio, e que limites definem a microempresa que ele pode invocar?"
-    ) == ["Em que prazo responde o arrendatário à comunicação do senhorio", "que limites definem a microempresa que ele pode invocar"]
-    assert compostas.partes("Pode ser sujeito a inspeção extraordinária e com que coima é sancionado o condutor?") == [
-        "Pode ser sujeito a inspeção extraordinária", "com que coima é sancionado o condutor",
-    ]
-    assert len(compostas.partes("Quem pode pedir o apoio à renda? Qual é a taxa de esforço máxima aplicada aos rendimentos?")) == 2
-
-
-def test_partes_nao_divide_perguntas_simples():
-    for pergunta in (
-        "Qual é o prazo do recurso?",
-        "Um trabalhador-estudante cujo curso está organizado em ECTS e que opte por cumular os dias tem de pedir com que antecedência?",
-        "Segundo o Regulamento de Taxas, como e em que prazo são pagas as taxas?",
-        "O trabalhador e o empregador podem acordar a redução?",
-        "Em que condições e prazo?",
-    ):
-        assert compostas.partes(pergunta) == [], pergunta
 
 
 class _Reranker:
@@ -89,17 +68,6 @@ def test_pesquisa_junta_os_termos_da_lei_ao_bm25_mas_o_reranker_le_a_pergunta(tm
     # Sem `coloquial`, «patrão» e «rua» não trazem o artigo do despedimento.
     sem = Pesquisa(indice, reranker=_Reranker(), codigos_candidatos=0, coloquial=False).pesquisar(pergunta, "2026-01-01")
     assert not sem.resultados
-
-
-def test_pesquisa_poe_o_artigo_de_cada_parte_logo_a_seguir_ao_primeiro(tmp_path):
-    indice = _indice(tmp_path)
-    pergunta = "Em que prazo é transmitido o parecer da comissão, e em que prazo é tomada a decisão do empregador?"
-    inteira = Pesquisa(indice, reranker=_Reranker(), codigos_candidatos=0, dividir_compostas=False).pesquisar(pergunta, "2026-01-01")
-    dividida = Pesquisa(indice, reranker=_Reranker(), codigos_candidatos=0).pesquisar(pergunta, "2026-01-01")
-    # O 1.º é o mesmo (com a mesma nota); a seguir vêm os das partes.
-    assert inteira.resultados[0].chave == dividida.resultados[0].chave == "4.º"
-    assert inteira.resultados[0].reranker == dividida.resultados[0].reranker
-    assert [x.chave for x in dividida.resultados[1:3]] == ["2.º", "3.º"]
 
 
 def test_o_lexico_le_se_sem_repeticoes_e_cada_linha_junta_termos_novos():
