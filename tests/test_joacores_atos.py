@@ -120,3 +120,19 @@ def test_cabecalhos_lidos_pelo_ocr():
     assert clean_lines("366 (10) ISÉRIE NÚMERO 40\n28 DE JULHO DE 1981 196:(3)\n1 SÉRIE — NÚMERO 6\n1 de Maio de 1980") == [
         "1 de Maio de 1980"
     ]
+
+
+def test_numero_trocado_nao_passa_para_o_seguinte():
+    """O catálogo não tem a 292: a linha «29296» não pode ficar com o número da 293."""
+    body = "O Governo Regional resolve autorizar a cedência do prédio urbano em causa, com as condições que constam do contrato. " * 2
+    lines = ["Resolução n.º 291/96:", "Um.", "Resolução n.º 292/96:", "Dois.", "Resolução n.º 294/96:", "Quatro.", ""]
+    for title in ("Resolução n.º 291/96", "Resolução n.º 29296", "Resolução n.º 294/96"):
+        lines += [title, "", body, ""]
+    cuts = cut_issue("\n".join(lines), 1996, [Expected("resolucao", f"{number}/96", 1) for number in (291, 293, 294)])
+    assert cuts[1].text is None
+
+
+def test_ficha_do_jornal_a_meio_do_ultimo_ato():
+    body = "O Governo Regional resolve autorizar a cedência do prédio urbano em causa, com as condições que constam do contrato. " * 2
+    text = f"Portaria n.º 9/99\n\n{body}\n\nToda a correspondência deve ser dirigida à Presidência.\n\nb) Atribuição de subsídios a fundo perdido;"
+    assert cut_issue(text, 1999, [Expected("portaria", "9/99", 1)])[0].problem == "fim_duvidoso"

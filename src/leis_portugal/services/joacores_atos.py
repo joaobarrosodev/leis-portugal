@@ -117,6 +117,16 @@ def without_colophon(text: str) -> str:
     return text[: match.start()] if match else text
 
 
+def interrupted_by_colophon(text: str) -> bool:
+    """A ficha está a meio da última página e o último ato continua depois dela: o corte perdia-lhe o fim."""
+    text = text.rstrip()
+    rest = text[len(without_colophon(text)) :]
+    return bool(
+        re.search(r"^\W{0,3}(?:[a-z]\)|\d{1,2}\s*[-–—.]\s*[A-ZÀ-Ü][a-zà-ÿ]+\s+[a-zà-ÿ]+)", rest, re.M)
+        or _SIGNATURE.search(re.sub(r"-?\s*\n\s*", " ", rest))
+    )
+
+
 def clean_lines(text: str) -> list[str]:
     text = without_colophon(text.rstrip())
     lines = [re.sub(r"[ \t\u00a0]+", " ", line).strip() for line in text.replace("\f", "\n").splitlines()]
@@ -250,11 +260,13 @@ def recover_titles(lines: list[str], found: list[Title], expected: list[Expected
             number: [title.line for title in found if title.line > summary and (title.kind, title.number) == (kind, number)]
             for number in numbers
         }
-        for index, number in enumerate(numbers):
+        for number in numbers:
             if places[number]:
                 continue
-            before = places[numbers[index - 1]] if index else []
-            after = places[numbers[index + 1]] if index + 1 < len(numbers) else []
+            value = int(re.match(r"\d+", number).group())
+            # Só os vizinhos de número seguido: o catálogo pode não ter o ato que está pelo meio.
+            before = places.get(f"{value - 1}/{number.split('/')[1]}", [])
+            after = places.get(f"{value + 1}/{number.split('/')[1]}", [])
             low, high = before[-1] if before else None, after[-1] if after else None
             digits = number.split("/")[0]
             options = [
@@ -344,6 +356,14 @@ def cut_issue(text: str, year: int, expected: list[Expected]) -> list[Cut]:
         else result
         for item, result in zip(expected, cuts, strict=True)
     ]
+    if interrupted_by_colophon(text):
+        last = max((title for title in found if title.trusted), key=lambda title: title.line, default=None)
+        cuts = [
+            Cut(None, "fim_duvidoso")
+            if last and result.text and (item.kind, normalize_number(item.number)) == (last.kind, last.number)
+            else result
+            for item, result in zip(expected, cuts, strict=True)
+        ]
     absent = [item.page for item, result in zip(expected, cuts, strict=True) if result.problem == "titulo_nao_encontrado"]
     pages = sorted({item.page for item, result in zip(expected, cuts, strict=True) if result.text and item.page is not None})
     checked = []
