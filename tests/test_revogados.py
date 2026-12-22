@@ -173,3 +173,65 @@ def test_notas_do_titulo_de_divisao_nao_vao_para_o_artigo_anterior():
     # Depois de texto, a nota volta a ser do artigo (o texto solto fica no artigo, como antes).
     assert artigos["1064.º"].notas == [DRE_ADITADO, DRE_REVOGADO]
     assert "Texto solto da secção." in artigos["1064.º"].texto
+
+
+# As notas do art. 383.º do Código Comercial (`consolidacao/codigo_comercial.py`): dois diplomas, a mesma parte.
+EM_PARTE = ("Revogado em parte pelo/a Artigo 26.º do/a [Decreto-Lei n.º 239/2003 - Diário da República n.º 230/2003, Série I-A de 2003-10-04]"
+            "(https://x), em vigor a partir de 2003-12-03: na parte aplicável ao contrato de transporte rodoviário de mercadorias")
+PARAGRAFO = ("Revogado o § único pelo/a Artigo 24.º do/a [Decreto-Lei n.º 142-A/91 - Diário da República n.º 83/1991, Série I-A de "
+             "1991-04-10](https://x)")
+TRANSPORTE = "O transportador responderá pela perda ou deterioração que venham a soffrer."
+
+
+def test_revogado_em_parte_continua_em_vigor():
+    from rag.fontes import revogacao_por_produzir_efeitos, revogacoes_em_parte
+
+    for notas in (EM_PARTE, PARAGRAFO, EM_PARTE + "\n" + PARAGRAFO):
+        assert not revogado(TRANSPORTE, notas)
+        assert not revogado(TRANSPORTE, notas, "2026-12-22")
+        assert not pa.revogado_agora(TRANSPORTE, notas, "2026-12-22")
+    assert revogacoes_em_parte(EM_PARTE + "\n" + DRE_REVOGADO) == [EM_PARTE]
+    assert revogacoes_em_parte(EM_PARTE, "2003-01-01") == []  # antes de produzir efeitos
+    assert revogacao_por_produzir_efeitos(EM_PARTE, "2003-01-01") is None  # o artigo não tem data para acabar
+
+
+def test_revogacao_parcial_nao_esconde_nem_repoe_a_total():
+    # O art. 169.º do Código Comercial foi revogado em parte em 1972 e por inteiro em 1986.
+    assert revogado("(Revogado.)", EM_PARTE)
+    antiga = DRE_REVOGADO.replace("2021-10-18", "1986-09-02").replace("2022-01-01", "1986-11-01")
+    for notas in (antiga + "\n" + EM_PARTE, EM_PARTE + "\n" + antiga):  # a parcial é posterior e não repõe o artigo
+        assert revogado(TRANSPORTE, notas, "2026-12-22")
+        assert pa.revogado_agora(TRANSPORTE, notas, "2026-12-22")
+
+
+def test_nota_parcial_abre_redacao_no_indice():
+    """O texto não muda entre as duas versões: sem isto, o índice ficava com a versão antiga, sem a nota."""
+    from rag.indice import _com_historico
+
+    texto = f"###### Artigo 383.º\n\n{TRANSPORTE}"
+    historico = {
+        "versions": [{"date": d, "fragments": [f], "amending": None, "amending_title": None, "changes": []}
+                     for d, f in (("1889-01-01", "a"), ("2021-09-11", "b"))],
+        "fragments": {"a": {"markdown": texto}, "b": {"markdown": f"{texto}\n\n> {EM_PARTE}"}},
+    }
+    assert [(p.desde, p.ate, p.notas) for p in _com_historico(historico)] == [("1889-01-01", "2021-09-11", ""), ("2021-09-11", None, EM_PARTE)]
+
+
+def test_pesquisa_avisa_da_revogacao_parcial(tmp_path):
+    from rag.pesquisa import Pesquisa
+
+    from test_dados import ENCHIMENTO, _construir
+
+    caminho = _construir(tmp_path / "i.sqlite", {
+        **ENCHIMENTO,
+        "pt:cc": ("Carta de Lei", "Código Comercial", [("", "383.º", "Responsabilidade do transportador", TRANSPORTE, "2021-09-11", None)], []),
+    })
+    con = sqlite3.connect(caminho)
+    con.execute("UPDATE pedacos SET notas = ? WHERE documento = 'pt:cc'", (EM_PARTE,))
+    con.commit()
+    con.close()
+    pesquisa = Pesquisa(caminho)
+    r = next(r for r in pesquisa.pesquisar("responsabilidade do transportador", "2026-12-22", k=5).resultados if r.documento == "pt:cc")
+    assert not pesquisa._artigo_revogado(r, "2026-12-22")
+    assert not any(a.startswith("Artigo revogado") for a in r.avisos)
+    assert any(a.startswith("Artigo em vigor, revogado só em parte") and "transporte rodoviário" in a for a in r.avisos)

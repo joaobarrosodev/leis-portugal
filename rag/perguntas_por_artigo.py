@@ -29,8 +29,7 @@ from dataclasses import dataclass
 from datetime import date
 from pathlib import Path
 
-from rag.fontes import _REVOGADO as _TEXTO_REVOGADO
-from rag.fontes import RAIZ, efeitos_da_revogacao, revogado, revogado_por_prova, texto_revogado
+from rag.fontes import RAIZ, efeitos_da_revogacao, nota_revoga, revogacoes_em_parte, revogado, revogado_por_prova, texto_revogado
 
 
 PASTA = Path(__file__).resolve().parent / "perguntas_artigo"
@@ -236,12 +235,13 @@ def revogado_agora(texto: str, notas: str, hoje: str | None = None) -> bool:
     if texto_revogado(texto):
         return True
     hoje = hoje or date.today().isoformat()
-    notas = "\n".join(n for n in notas.splitlines() if not (_TEXTO_REVOGADO.match(n.strip()) and (efeitos_da_revogacao(n) or "") > hoje))
+    parciais = revogacoes_em_parte(notas)  # o resto do artigo continua em vigor
+    notas = "\n".join(n for n in notas.splitlines() if n.strip() not in parciais and not (nota_revoga(n.strip()) and (efeitos_da_revogacao(n) or "") > hoje))
     datadas = []
     for nota in notas.splitlines():
         m = _DATA_NOTA.search(nota)
         if m:
-            datadas.append((m.group(1) or m.group(2), bool(_TEXTO_REVOGADO.match(nota.strip()))))
+            datadas.append((m.group(1) or m.group(2), nota_revoga(nota.strip())))
     if not datadas:
         return revogado(texto, notas, hoje)
     return max(datadas)[1]

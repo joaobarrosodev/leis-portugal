@@ -40,7 +40,18 @@ from pathlib import Path
 from rag import corrido
 from rag import texto as termos_mod
 from rag.copias import impressao
-from rag.fontes import PASTA_INDICE, RAIZ, corpo, export_sqlite, fora_dos_artigos, ler_artigos, ler_historico, revogado, texto_da_versao
+from rag.fontes import (
+    PASTA_INDICE,
+    RAIZ,
+    corpo,
+    export_sqlite,
+    fora_dos_artigos,
+    ler_artigos,
+    ler_historico,
+    revogacoes_em_parte,
+    revogado,
+    texto_da_versao,
+)
 
 
 ESQUEMA = """
@@ -225,8 +236,10 @@ def _de_artigos(artigos, desde: str | None, ate: str | None) -> list[Pedaco]:
     return [Pedaco(a.parte, a.numero, a.epigrafe, a.chave, a.texto, "\n".join(a.notas), desde, ate) for a in artigos]
 
 
-def _revogado(artigo) -> bool:
-    return revogado(artigo.texto, "\n".join(artigo.notas))
+def _revogado(artigo) -> tuple[bool, list[str]]:
+    """Se o artigo está revogado, e as notas das revogações parciais: uma que só acrescenta a nota também abre redação."""
+    notas = "\n".join(artigo.notas)
+    return revogado(artigo.texto, notas), revogacoes_em_parte(notas)
 
 
 def pedacos_do_documento(doc: Documento, *, texto_corrido: bool = True) -> tuple[list[Pedaco], list[str], bool]:
