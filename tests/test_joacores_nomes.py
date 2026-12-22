@@ -5,7 +5,7 @@ from __future__ import annotations
 import pytest
 
 from leis_portugal.services import anonimizacao
-from leis_portugal.services.joacores_nomes import known_holders, private_only, scan
+from leis_portugal.services.joacores_nomes import joined, known_holders, private_only, scan
 
 
 @pytest.fixture(autouse=True)
@@ -53,3 +53,18 @@ def test_nome_colado_a_morada_numa_tabela():
 def test_presidente_de_associacao_e_particular():
     assert _kinds("Pelo sindicato, o Presidente da Direcção, António Silva Pereira.") == [("nome", "António Silva Pereira")]
     assert _kinds("O Presidente da Câmara Municipal, António Silva Pereira.") == []
+
+
+def test_dono_de_um_predio_e_particular_sem_nenhum_nome_nas_listas():
+    assert _kinds("O moinho de vento propriedade de Zulmo Xarepe, situado na vila.") == [("nome", "Zulmo Xarepe")]
+    assert _kinds("O prédio confronta a norte com Zulmo Xarepe e a sul com Caminho Velho.") == [("nome", "Zulmo Xarepe")]
+
+
+def test_nome_sem_apelido_conhecido():
+    assert _kinds("Conceder a António Xarepe do Zambujo um prazo.") == [("nome", "António Xarepe do Zambujo")]
+    assert _kinds("Portaria de 30 de Março\n\nConsiderando que são BENS NÃO DURADOUROS.") == []
+
+
+def test_nome_partido_no_fim_da_linha():
+    assert joined("Conceder a Antó-\nnio Sil-\n va Pereira") == "Conceder a António Silva Pereira"
+    assert joined("Angra -\nHorta") == "Angra -\nHorta"

@@ -12,6 +12,7 @@ Não contam como particulares:
 from __future__ import annotations
 
 import re
+import unicodedata
 from collections import Counter
 from collections.abc import Iterable
 from typing import NamedTuple
@@ -35,7 +36,7 @@ _PUBLIC_BODY = re.compile(r"Governo|Regional|C[âa]mara|Assembleia|Junta|Rep[úu
 _PLACE = re.compile(
     r"(?i:rua|r\.|avenida|av\.|largo|pra[çc]a|praceta|travessa|escola|b[áa]sica|secund[áa]ria|integrada|ES|EBS|EBI|ESG/B|hospital|"
     r"jardim|infante|funda[çc][ãa]o|pr[ée]mio|museu|biblioteca|arquivo|teatro|edif[íi]cio|pal[áa]cio|aeroporto|est[áa]dio|"
-    r"bairro|instituto|centro|navio)"
+    r"bairro|instituto|centro|navio|caminho|capela|via)"
 )
 OFFICE_REACH, PLACE_REACH = 22, 6  # palavras entre o cargo, ou o lugar, e o nome
 
@@ -92,6 +93,47 @@ def _is_private(kind: str, value: str, before: str) -> bool:
     return True
 
 
+# Quem é dono, vizinho ou tratado por senhor é um particular mesmo que nenhuma lista lhe conheça o nome.
+_PRIVATE_ROLE = re.compile(
+    r"\b(?i:propriedade\s+d[eao]|propriet[áa]ri[oa]s?,?|pertencente\s+a|pertence\s+a|herdeiros\s+de|vi[úu]va\s+de|casad[oa]\s+com|"
+    r"(?:norte|sul|nascente|poente),?\s+com|confronta\w*\s+com|residente,?|senhora?|sra?\.ª?)\s+(?:[oa]\s+)?"
+    r"([A-ZÀ-Ü][a-zà-ÿ]{2,}(?:\s+(?:(?:d[aeo]s?|e)\s+)?[A-ZÀ-Ü][a-zà-ÿ]{2,})+)"
+)
+_NOT_PERSON = set(
+    """Região Regiao Rua Caminho Canada Estrada Grota Ribeira Mar Oceano Governo Câmara Junta Freguesia Município Estado Santa Santo São
+    Cristo Bom Nosso Nossa Jesus Universidade Instituto Sociedade Empresa Associação Cooperativa Fábrica Igreja Diocese Fundo
+    Serviço Serviços Direcção Direção Secretaria Secretário Secretária Presidente Vice Subsecretário Ministro Deputado Director
+    Diretor Regional Fazenda Casa Banco Caixa Companhia Clube Grupo Avenida Largo Travessa Praça Serra Pico Ponta Porto Terreno
+    Prédio Zona Escola Hospital Misericórdia Fundação Irmandade Autoridade Administração Conselho Comissão""".split()
+)
+
+
+def _role_names(text: str) -> Iterable[str]:
+    for match in _PRIVATE_ROLE.finditer(text):
+        if not _NOT_PERSON & set(match.group(1).split()):
+            yield match.group(1)
+
+
+# Nomes próprios que nestes textos são quase sempre outra coisa («Domingos de Dezembro», «Marina de Angra»).
+_ALSO_WORDS = {"Domingos", "Marina", "Vitória", "Horta", "Coelho", "Pico", "Flores", "Angra"}
+
+
+def _is_plain_name(part: list[str]) -> bool:
+    """Sem apelido da lista («António Xarepe do Zambujo»), só vale um nome próprio seguro, e nada em maiúsculas."""
+    first, rest = part[0].strip(".,;:()"), [piece.strip(".,;:()") for piece in part[1:]]
+    return (
+        first not in _ALSO_WORDS
+        and anon.is_first_name(first)
+        and any(len(piece) >= 3 and piece[0].isupper() and piece[1:].islower() for piece in rest)
+    )
+
+
+def _is_first_name(word: str) -> bool:
+    """A lista traz muitos nomes sem acento."""
+    plain = "".join(char for char in unicodedata.normalize("NFD", word) if not unicodedata.combining(char))
+    return anon.is_first_name(word) or anon.is_first_name(plain)
+
+
 def _full_names(text: str, entities: Iterable[tuple[int, int, str]]) -> set[str]:
     """Nomes com um nome próprio conhecido e pelo menos outra palavra.
 
@@ -102,7 +144,7 @@ def _full_names(text: str, entities: Iterable[tuple[int, int, str]]) -> set[str]
     names |= {match["name"] for match in anon._UPPER_NAME.finditer(text)}
     names |= {match.group(0) for match in _CAPITALIZED.finditer(text)}
     names |= {raw for _, _, raw in entities}
-    return {part for name in names for part in _person_parts(name)}
+    return {part for name in names for part in _person_parts(name)} | set(_role_names(text))
 
 
 def _person_parts(name: str) -> Iterable[str]:
@@ -116,16 +158,21 @@ def _person_parts(name: str) -> Iterable[str]:
                 part = words[start:index]
                 while part and part[-1].lower() in {"da", "de", "do", "das", "dos", "e"}:
                     part.pop()
-                known = {piece.strip(".,;:()").capitalize() for piece in part[1:]}
-                if len(part) >= 2 and known & (anon.SURNAMES | anon.FIRST_NAMES):
+                known = {piece.strip(".,;:()").capitalize() for piece in part[1:]} & (anon.SURNAMES | anon.FIRST_NAMES)
+                if len(part) >= 2 and (known or _is_plain_name(part)):
                     yield " ".join(part).rstrip(".,;:")
             start = None
-        elif start is None and anon.is_first_name(plain) and word[:1].isupper():
+        elif start is None and word[:1].isupper() and _is_first_name(plain):
             start = index
 
 
 def _key(name: str) -> str:
     return " ".join(word.lower() for word in anon._words(name))
+
+
+def joined(text: str) -> str:
+    """Junta as palavras partidas no fim da linha: «Antó-/nio Xarepe» também é um nome."""
+    return re.sub(r"(?<=[^\W\d_])-[ \t]*\n\s*(?=[a-zà-ÿ])", "", text)
 
 
 def scan(text: str, entities: Iterable[tuple[int, int, str]]) -> tuple[list[Finding], set[str]]:

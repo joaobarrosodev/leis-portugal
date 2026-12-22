@@ -35,7 +35,7 @@ def _start() -> None:
 
 def _scan(line: str) -> tuple[str, list, set[str], float]:
     act = json.loads(line)
-    text = f"{act['sumario']}\n\n{act['texto']}"
+    text = nomes.joined(f"{act['sumario']}\n\n{act['texto']}")
     findings, holders = nomes.scan(text, anon.person_entities(_nlp, text))
     return line, findings, holders, anon.ocr_noise(_nlp.vocab, act["texto"])
 
