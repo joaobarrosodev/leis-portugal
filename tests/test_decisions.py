@@ -407,3 +407,49 @@ def test_tc_summary_decisions_listing_with_two_digit_years_and_a_repeated_row(re
     assert Acervo(repo_root).relative(result.path) == (
         "data/jurisprudencia/tribunal-constitucional/decisoes-sumarias/2025/decisao-sumaria-tc-1-2025.md"
     )
+
+
+def test_ocr_pendurado_da_falha_e_nao_documento_sem_texto(monkeypatch, tmp_path):
+    import subprocess
+
+    from leis_portugal.errors import MetadataError
+    from leis_portugal.sources import pdftext, tcontas
+
+    tool = tmp_path / "pdftext"
+    tool.write_text("#!/bin/sh\n")
+    tool.chmod(0o755)
+    monkeypatch.setenv("LEIS_PORTUGAL_PDFTEXT", str(tool))
+    calls = []
+
+    def fake_run(command, **kwargs):
+        calls.append((command[-1], kwargs["timeout"]))
+        if command[-1] == "--sem-ocr":
+            return subprocess.CompletedProcess(command, 0, b"%%PAGINAS 4 0 3\nPDF elaborado pela DATAJURIS\n", b"")
+        raise subprocess.TimeoutExpired(command, kwargs["timeout"])
+
+    monkeypatch.setattr(pdftext.subprocess, "run", fake_run)
+    with pytest.raises(pdftext.OcrTimeout) as caught:
+        tcontas.safe_extract(b"%PDF-1.4")
+    assert isinstance(caught.value, MetadataError)  # os coletores gravam-no nas falhas
+    timeout = pdftext.OCR_BASE + 3 * pdftext.OCR_PER_PAGE
+    assert calls[0][0] == "--sem-ocr" and calls[1:] == [(calls[1][0], timeout)] * pdftext.OCR_ATTEMPTS
+
+
+def test_pdf_com_texto_nao_chama_o_ocr(monkeypatch, tmp_path):
+    import subprocess
+
+    from leis_portugal.sources import pdftext
+
+    tool = tmp_path / "pdftext"
+    tool.write_text("#!/bin/sh\n")
+    tool.chmod(0o755)
+    monkeypatch.setenv("LEIS_PORTUGAL_PDFTEXT", str(tool))
+    calls = []
+
+    def fake_run(command, **kwargs):
+        calls.append(command)
+        return subprocess.CompletedProcess(command, 0, b"%%PAGINAS 1 0 0\nTexto eletronico da pagina com conteudo suficiente para contar.\n", b"")
+
+    monkeypatch.setattr(pdftext.subprocess, "run", fake_run)
+    assert pdftext.extract(b"%PDF-1.4").text.startswith("Texto eletronico")
+    assert len(calls) == 1
