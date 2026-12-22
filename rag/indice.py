@@ -314,6 +314,26 @@ def _unidades(texto: str, *, texto_corrido: bool = True, so_no_diploma: bool = F
     return artigos + blocos
 
 
+def _mudados_de_parte(fechados: dict, novos: dict) -> dict[tuple[str, int], tuple[str, int]]:
+    """Chave nova → chave antiga dos artigos que só mudaram de parte: o mesmo número, a mesma epígrafe e o mesmo texto.
+
+    Só quando há um único de cada lado; com dois iguais não se sabe qual é qual, e ficam como redações diferentes."""
+
+    def por_conteudo(artigos: Iterable[tuple[tuple[str, int], object]]) -> dict[tuple, list[tuple[str, int]]]:
+        grupos: dict[tuple, list[tuple[str, int]]] = {}
+        for chave, a in artigos:
+            if a.numero:
+                grupos.setdefault((a.numero, a.epigrafe, a.texto, _revogado(a)), []).append(chave)
+        return grupos
+
+    antes = por_conteudo((chave, artigo) for chave, (artigo, _) in fechados.items())
+    return {
+        chaves[0]: antes[conteudo][0]
+        for conteudo, chaves in por_conteudo(novos.items()).items()
+        if len(chaves) == 1 and len(antes.get(conteudo, ())) == 1 and novos[chaves[0]].parte != fechados[antes[conteudo][0]][0].parte
+    }
+
+
 def _com_historico(historico: dict, *, texto_corrido: bool = True, so_no_diploma: bool = False) -> list[Pedaco]:
     """Cada redação de cada artigo, com o intervalo [desde, ate) em que esteve em vigor.
 
@@ -322,7 +342,10 @@ def _com_historico(historico: dict, *, texto_corrido: bool = True, so_no_diploma
     vigor.
 
     Os blocos de texto (uma versão sem artigos) seguem o mesmo caminho: um bloco que muda de uma versão
-    para a outra fecha e abre outro."""
+    para a outra fecha e abre outro.
+
+    Numa versão com a data da recolha (`date_note`), a data não é a de nenhuma alteração. Um artigo que aí só mudou de
+    parte (do articulado para o anexo da republicação) fica uma redação só, na parte nova e com o início que já tinha."""
     abertos: dict[tuple[str, int], tuple[object, str]] = {}
     feitos: list[Pedaco] = []
     for versao in historico["versions"]:
@@ -332,15 +355,19 @@ def _com_historico(historico: dict, *, texto_corrido: bool = True, so_no_diploma
         for artigo in _unidades(texto_da_versao(historico, versao), texto_corrido=texto_corrido, so_no_diploma=so_no_diploma):
             vistos[artigo.chave] = vistos.get(artigo.chave, 0) + 1
             atuais[(artigo.chave, vistos[artigo.chave])] = artigo
+        fechados: dict[tuple[str, int], tuple[object, str]] = {}
         for chave in list(abertos):
-            anterior, desde = abertos[chave]
+            anterior, _ = abertos[chave]
             novo = atuais.get(chave)
             if novo is None or (novo.texto, novo.epigrafe, _revogado(novo)) != (anterior.texto, anterior.epigrafe, _revogado(anterior)):
+                fechados[chave] = abertos.pop(chave)
+        novos = {chave: artigo for chave, artigo in atuais.items() if chave not in abertos}
+        mudados = _mudados_de_parte(fechados, novos) if versao.get("date_note") else {}
+        for chave, (anterior, desde) in fechados.items():
+            if chave not in mudados.values():
                 feitos.extend(_de_artigos([anterior], desde, quando))
-                del abertos[chave]
-        for chave, artigo in atuais.items():
-            if chave not in abertos:
-                abertos[chave] = (artigo, quando)
+        for chave, artigo in novos.items():
+            abertos[chave] = (artigo, fechados[mudados[chave]][1] if chave in mudados else quando)
     for artigo, desde in abertos.values():
         feitos.extend(_de_artigos([artigo], desde, None))
     return feitos
