@@ -27,6 +27,7 @@ jobs:
             rag
             avaliacao/comum.py
             avaliacao/casos/artigo.py
+            avaliacao/jurisprudencia
             config
             schemas
             pyproject.toml

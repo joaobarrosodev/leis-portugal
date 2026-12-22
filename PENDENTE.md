@@ -42,7 +42,7 @@ Os números estão no `rag/README.md`, secção «Índice reconstruído a 01/12/
 ## Índice de 18/12 e aplicação 0.1.3: publicado no HF e em uso (19/12)
 
 O `rag/indice/indice-1812.sqlite` é o índice em uso desde 19/12 (`rag/indice/indice.sqlite` é uma cópia dele) e está publicado no HF como versão `2026-12-18`, com os extras. O `indice-0712.sqlite` ficou ao lado, para se poder voltar atrás. Os números estão no `rag/README.md`, na secção «Índice de 18/12/2026 e aplicação 0.1.3»: nas 1.298 deu 858 certas contra 859 e o artigo em 1.º em 909 contra 909; nas 221 ficou igual.
-- **Por verificar no código: o desempate entre versões com texto igual.** Na lit-144, o art. 14.º do DL 99-A/2009 tem duas entradas com o mesmo texto depois da consolidação de 2026-12-18. A pesquisa devolve a antiga, com o aviso «não a atual», e a pergunta passa a errada. Pode acontecer em qualquer diploma consolidado de novo em que o artigo não muda.
+- **A lit-144: corrigida no código, por medir no índice.** Não era um desempate. A consolidação de 2026-12-18 passou o art. 14.º do DL 99-A/2009 do articulado para o Anexo III, com o mesmo texto, e a leitura tomou a data da recolha pelo início de uma redação nova: para uma pergunta com data anterior, só a entrada antiga estava em vigor. O `rag/indice.py` passa a juntar as duas (`_mudados_de_parte`). Só entra no índice na próxima construção, e falta medir as 1.298 com ele. O pormenor está no `rag/README.md`, na secção «Índice de 18/12/2026 e aplicação 0.1.3».
 
 ## Perguntas coloquiais: léxico do dia a dia no ramo, limiar por decidir (22/12)
 
@@ -112,6 +112,12 @@ O pormenor está em `reports/parlamento-e-anacom.md`. A recolha da AR está feit
 - **Padrão por corrigir:** as 2 parciais (`caso4-arr-02` e `caso4-cons-01`) são leis pensadas afastadas por uma norma de âmbito, de exclusão ou transitória, que não chegou ao contexto (`avaliacao/casos/README.md`).
 - Quando o `casos4` confirmar uma mudança, passa a conjunto de desenho, e a mudança seguinte precisa de um `casos5`.
 - O `casos5` já existe (`avaliacao/casos/casos5.jsonl`, 24 casos, 19/12/2026): penal, processo penal e normas de âmbito e transitórias, ainda por medir. Serve para confirmar uma mudança que ataque o padrão acima, e não se afina nada com ele.
+
+## Perguntas sobre jurisprudência: verificadas por outro modelo, por medir (22/12)
+
+- `avaliacao/jurisprudencia/`: 57 perguntas do tipo «como é que os tribunais costumam decidir isto?», com 166 acórdãos do dgsi.pt confirmados no site, para medir o que a DGSI acrescenta ao índice.
+- **Falta, por esta ordem:** a medição de base com o índice em uso; e a mesma medição, com as 1.298, quando houver um índice com a DGSI.
+- **Verificação feita a 22/12** (Sonnet, às cegas e à procura de decisões contrárias): nenhuma resposta contrária em 57, e 26 perguntas corrigidas. Nenhum jurista as viu. Os pormenores estão no README da pasta.
 
 ## Histórico git das versões
 

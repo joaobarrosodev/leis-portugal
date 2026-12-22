@@ -35,7 +35,7 @@ from rag import coloquial as coloquial_mod
 from rag import referencias as refs_mod
 from rag import texto as termos_mod
 from rag import vigencia as vigencia_mod
-from rag.fontes import PASTA_INDICE, revogacao_por_produzir_efeitos, revogado, revogado_por_prova
+from rag.fontes import PASTA_INDICE, nota_revoga, revogacao_por_produzir_efeitos, revogacoes_em_parte, revogado, revogado_por_prova
 
 
 PESOS_BM25 = (2.0, 1.0)  # cabeçalho (diploma, sumário, anexo, epígrafe), texto
@@ -706,7 +706,7 @@ class Pesquisa:
         elif r.documento in getattr(self, "vigencia", {}):
             r.avisos.append(vigencia_mod.aviso(self.vigencia[r.documento]))
         if revogado(r.texto, r.notas, data):
-            nota = next((n for n in r.notas.splitlines() if n.strip().lower().startswith("revogad")), "")
+            nota = next((n for n in r.notas.splitlines() if nota_revoga(n.strip())), "")
             r.avisos.append(f"Artigo revogado ({_sem_ligacoes(nota)})." if nota else "Artigo revogado.")
         elif not r.ate and (prova := revogado_por_prova(r.documento, r.chave, data)):
             # A nota mais recente do DRE é uma «Alterado» que não repôs o artigo (só mudou a sistemática).
@@ -715,6 +715,8 @@ class Pesquisa:
         elif por_produzir := revogacao_por_produzir_efeitos(r.notas or "", data):
             # A revogação já foi publicada mas ainda não produz efeitos: o artigo está em vigor, com data para acabar.
             r.avisos.append(f"Em vigor até à véspera de {por_produzir[0]}, data em que a revogação produz efeitos ({_sem_ligacoes(por_produzir[1])}).")
+        elif parciais := revogacoes_em_parte(r.notas or "", data):
+            r.avisos.append(f"Artigo em vigor, revogado só em parte ({'; '.join(_sem_ligacoes(n) for n in parciais)}).")
         if r.ate is not None:
             r.avisos.append(f"Redação em vigor de {r.desde} a {r.ate}, não a atual.")
         alteracoes = [(titulo, quando) for tipo, _, titulo, quando in relacoes if tipo == "amended_by" and (quando or "") <= data]
