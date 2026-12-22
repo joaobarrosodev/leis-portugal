@@ -44,10 +44,10 @@ Os números estão no `rag/README.md`, secção «Índice reconstruído a 01/12/
 O `rag/indice/indice-1812.sqlite` é o índice em uso desde 19/12 (`rag/indice/indice.sqlite` é uma cópia dele) e está publicado no HF como versão `2026-12-18`, com os extras. O `indice-0712.sqlite` ficou ao lado, para se poder voltar atrás. Os números estão no `rag/README.md`, na secção «Índice de 18/12/2026 e aplicação 0.1.3»: nas 1.298 deu 858 certas contra 859 e o artigo em 1.º em 909 contra 909; nas 221 ficou igual.
 - **A lit-144: corrigida no código, por medir no índice.** Não era um desempate. A consolidação de 2026-12-18 passou o art. 14.º do DL 99-A/2009 do articulado para o Anexo III, com o mesmo texto, e a leitura tomou a data da recolha pelo início de uma redação nova: para uma pergunta com data anterior, só a entrada antiga estava em vigor. O `rag/indice.py` passa a juntar as duas (`_mudados_de_parte`). Só entra no índice na próxima construção, e falta medir as 1.298 com ele. O pormenor está no `rag/README.md`, na secção «Índice de 18/12/2026 e aplicação 0.1.3».
 
-## Perguntas coloquiais: léxico do dia a dia no ramo, limiar por decidir (22/12)
+## Perguntas coloquiais: léxico do dia a dia no ramo, limiar fica 3,5 (22/12)
 
 O `rag.coloquial` (abreviaturas e `rag/termos-coloquiais.tsv`) está num PR por juntar. Números no `rag/README.md`, secção «Perguntas coloquiais e compostas: palavras do dia a dia»: certas 858 → 868 nas 1.298, +7 −1 nas coloquiais de fora da afinação, −1 nas reais (real-271).
-- **Por decidir (João): o limiar do «não sei» sem LLM, 3,5 ou 3,0.** Com 3,0 e o léxico, o total passa de 996 para 1.044 respondidas (+26 certas em 1.º, +34 em `certas@3`) e as «sem resposta» respondidas de 5 para 7.
+- **Limiar do «não sei» sem LLM: fica 3,5 (João, 22/12).** Com 3,0 e o léxico, o total passava de 996 para 1.044 respondidas (+26 certas em 1.º, +34 em `certas@3`), e as «sem resposta» respondidas de 5 para 7: quase metade das respostas novas não tinha o artigo certo em 1.º.
 - **Compostas sem LLM:** a medida é `certas@3` (45 em 100). Dividir a pergunta em partes não ajudou e não ficou.
 - **A col-017 deixou de emparelhar** com o artigo esperado, porque o rótulo do anexo mudou no `main`. Falta corrigir o rótulo esperado ou o leitor das fontes.
 

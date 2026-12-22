@@ -1809,6 +1809,6 @@ Pormenor em `reports/revogacoes-por-ler-no-indice.md`.
 | 3,0 | 166 / 133 / 151 | 178 / 142 / 166 | 235 / 181 / 219 | 7 |
 | 2,5 | 184 / 145 / 166 | 196 / 153 / 181 | 249 / 186 / 226 | 14 |
 
-De 3,5 para 3,0, com o léxico, o total passa de 996 para 1.044 respondidas, com mais 26 certas em 1.º e mais 34 em `certas@3`. Das 48 respostas novas, 22 não têm o artigo certo em 1.º e 14 não o têm nos 3 mostrados. O limiar fica 3,5: a decisão é do João (`PENDENTE.md`).
+De 3,5 para 3,0, com o léxico, o total passa de 996 para 1.044 respondidas, com mais 26 certas em 1.º e mais 34 em `certas@3`. Das 48 respostas novas, 22 não têm o artigo certo em 1.º e 14 não o têm nos 3 mostrados. O João decidiu a 22/12 manter o 3,5.
 
 **Ressalvas:** as coloquiais foram escritas por sessões do Claude a partir das reais, e as reais do Código do Trabalho são de afinação. As 127 de fora são uma amostra pequena. As notas são estáveis, por isso cada ganho e cada perda é uma pergunta e não ruído de corrida. Sem LLM e sem jurista.
