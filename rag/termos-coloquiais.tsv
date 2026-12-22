@@ -18,8 +18,6 @@ pôr-me na rua	despedimento
 puseram-me na rua	despedimento
 mandar embora	despedimento
 mandou embora	despedimento
-despedir	despedimento
-despediu	despedimento
 despedir-me	denúncia do contrato pelo trabalhador
 demitir	denúncia do contrato pelo trabalhador resolução
 ordenado	retribuição
@@ -52,7 +50,6 @@ câmara ligada	teletrabalho controlo à distância meios de vigilância
 férias aos bocados	férias gozo interpolado
 aos bocados	interpolado
 estudar	trabalhador-estudante
-trabalha e estuda	trabalhador-estudante
 aponta as horas	registo dos tempos de trabalho
 registo das horas	registo dos tempos de trabalho
 recibos verdes	trabalhador independente
@@ -130,7 +127,6 @@ polícia mandou-me parar	fiscalização agente de autoridade
 mandou-me parar	fiscalização
 beber	álcool
 bêbado	influência de álcool
-reincidente	reincidência
 já não tem volta	decisão definitiva
 
 # família
@@ -162,7 +158,6 @@ processar	ação judicial
 queixa na polícia	queixa crime denúncia
 roubaram	furto roubo
 bateu	ofensa à integridade física
-ameaçou	ameaça
 comprei	compra e venda consumidor
 garantia	garantia de bens de consumo
 lojinha	sujeito passivo comerciante
@@ -234,7 +229,6 @@ falência da empresa	insolvência do empregador
 empregada doméstica	serviço doméstico
 empregada de limpeza	serviço doméstico
 trabalho infantil	trabalho de menores
-menor a trabalhar	trabalho de menores
 contrato verbal	forma do contrato de trabalho
 uber	plataforma digital
 estafeta	plataforma digital
@@ -311,7 +305,6 @@ pedir fatura	emissão de fatura
 # casa e arrendamento (mais)
 subir a renda	atualização de rendas
 aumento da renda	atualização de rendas
-atualizar a renda	atualização de rendas
 pagar a renda atrasada	mora do arrendatário falta de pagamento da renda
 não pago a renda	falta de pagamento da renda mora
 não paga a renda	falta de pagamento da renda despejo
@@ -380,13 +373,11 @@ não paga a pensão	incumprimento da prestação de alimentos Fundo de Garantia 
 guarda partilhada	residência alternada responsabilidades parentais
 visitas	regime de visitas convívio
 poder paternal	responsabilidades parentais
-perfilhar	perfilhação
 reconhecer o filho	perfilhação
 teste de paternidade	investigação de paternidade
 mudar de nome	alteração do nome
 bate na mulher	violência doméstica
 pais idosos	alimentos ascendentes
-acompanhamento de maior	maior acompanhado
 interdição	maior acompanhado
 demência	maior acompanhado
 
@@ -394,7 +385,6 @@ demência	maior acompanhado
 deixar a casa	sucessão testamento legado
 quem herda	sucessíveis herdeiros legítimos
 legítima	legítima herdeiros legitimários
-deserdar	deserdação
 partilhas	partilha da herança
 renunciar à herança	repúdio da herança
 recusar a herança	repúdio da herança
@@ -442,7 +432,6 @@ roubaram o cartão	operação de pagamento não autorizada instrumento de pagame
 viagem cancelada	viagem organizada cancelamento
 agência de viagens	agência de viagens viagens organizadas
 voo cancelado	cancelamento do voo indemnização
-voo atrasado	atraso do voo
 seguro da casa	seguro multirriscos habitação
 
 # estrada (mais)
@@ -491,7 +480,6 @@ eutanásia	morte medicamente assistida
 internamento compulsivo	tratamento involuntário
 
 # escola e educação
-faltas na escola	faltas escolares
 universidade	instituição de ensino superior
 faculdade	instituição de ensino superior
 manuais escolares	manuais escolares gratuitos
@@ -525,7 +513,6 @@ processo em tribunal	ação judicial
 pôr em tribunal	propor ação judicial
 pôr uma ação	propositura da ação
 fui citado	citação contestação
-prazo para contestar	prazo da contestação
 apoio judiciário	proteção jurídica apoio judiciário
 advogado oficioso	nomeação de patrono apoio judiciário
 advogado grátis	apoio judiciário
@@ -533,7 +520,6 @@ cobrar uma dívida	injunção ação de cobrança
 penhora do ordenado	penhora de vencimentos
 perdão das dívidas	exoneração do passivo restante
 per	processo especial de revitalização
-reconhecer assinatura	reconhecimento de assinaturas
 
 # empresas
 abrir empresa	constituição de sociedade

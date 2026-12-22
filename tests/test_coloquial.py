@@ -77,6 +77,8 @@ def test_o_lexico_le_se_sem_repeticoes_e_cada_linha_junta_termos_novos():
     assert len(lexico) > 400
     expressoes = [e.lower() for e, _ in lexico]
     assert len(expressoes) == len(set(expressoes))
+    # Uma linha cujos termos da lei têm os mesmos radicais que a expressão não junta nada. Corre com o
+    # radicalizador instalado (o Snowball do extra `rag`, o do índice) e com o leve do CI: tem de valer nos dois.
     for expressao, juridico in lexico:
         assert expressao and juridico
         assert set(termos(juridico)) - set(termos(expressao)), expressao
