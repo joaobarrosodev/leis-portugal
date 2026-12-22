@@ -4,6 +4,13 @@ Alterações ao formato dos dados, aos comandos e aos ficheiros gerados que poss
 
 O esquema dos registos é [`schemas/legal_document.schema.json`](schemas/legal_document.schema.json) (`schema_version: '1.0'`). Uma alteração incompatível ao esquema muda a versão e fica assinalada aqui como **incompatível**.
 
+## 2026-12-22
+
+### Atos da UE: a recolha por datas relê os dias anteriores
+- `collect eurlex --from/--date` com `--reread-days N` relê a lista dos N dias anteriores e recolhe o que falta no acervo. A atualização diária usa 30 dias.
+- As falhas ficam em `reports/eurlex_dates_failures.jsonl` (novo), com o primeiro dia em `desde`. Uma falha parcial passa a dar código de saída 1 (antes, só se falhassem todos os atos); com `--source-grace N`, só ao fim de N dias, e até lá é um aviso.
+- `collect dre --missing`, `tc`, `cnpd` e `parlamento` avisam quando trazem documentos e deixam falhas por conferir. O código de saída não muda.
+
 ## 2026-12-18
 
 ### Histórico de versões do DRE: o texto de hoje e as versões futuras
