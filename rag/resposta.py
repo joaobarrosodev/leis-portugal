@@ -96,6 +96,8 @@ def nao_sei_antes(consulta: Consulta, limiar: float | None = None) -> str | None
     if not consulta.resultados:
         return "sem artigos encontrados"
     topo = consulta.resultados[0]
+    if topo.citado_revogado:
+        return None  # a pergunta cita um artigo revogado: o aviso da revogação é a resposta
     if limiar is not None and topo.reranker is not None and topo.reranker < limiar:
         return f"artigo mais próximo pouco relevante (reranker {topo.reranker:.2f} < {limiar})"
     return None

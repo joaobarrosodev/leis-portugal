@@ -1812,3 +1812,15 @@ Pormenor em `reports/revogacoes-por-ler-no-indice.md`.
 De 3,5 para 3,0, com o léxico, o total passa de 996 para 1.044 respondidas, com mais 26 certas em 1.º e mais 34 em `certas@3`. Das 48 respostas novas, 22 não têm o artigo certo em 1.º e 14 não o têm nos 3 mostrados. O João decidiu a 22/12 manter o 3,5.
 
 **Ressalvas:** as coloquiais foram escritas por sessões do Claude a partir das reais, e as reais do Código do Trabalho são de afinação. As 127 de fora são uma amostra pequena. As notas são estáveis, por isso cada ganho e cada perda é uma pergunta e não ruído de corrida. Sem LLM e sem jurista.
+
+## Artigo revogado que a pergunta cita (22/12/2026)
+
+**O problema:** nas 41 perguntas `cc-rev` («o que diz o artigo 440.º do Código Comercial…»), a pesquisa com reranker dizia «não sei» em todas. Um artigo revogado ficava atrás dos outros do mesmo diploma, mesmo quando a pergunta o citava, e o reranker dá uma nota baixa ao texto «(Revogado.)».
+
+**O que muda:** quando a pergunta cita um artigo e todos os artigos citados que se encontram estão revogados, esse artigo fica em 1.º (`Resultado.citado_revogado`), e o limiar do «não sei» não se aplica: a resposta é que está revogado. Se algum dos citados estiver em vigor, nada muda.
+
+**Medição** (índice de 22/12, `--reranker cruzado --estavel --reranker-com-perguntas --limiar 3.5 --sem-llm`): das 41, certas 0 → 41, com o aviso e o diploma revogatório certos nas 41.
+
+**As outras perguntas não mudam:** das 1.632 (as 1.298, as 221 da UE e da 2.ª Série e as 113 do Código Comercial), só estas 41 ativam a regra. Viu-se com a pesquisa sem reranker, porque a regra decide-se antes dele.
+
+**Ressalva:** foi com estas 41 que se encontrou o problema, e todas citam o artigo pelo número num só código. Não são uma confirmação independente.

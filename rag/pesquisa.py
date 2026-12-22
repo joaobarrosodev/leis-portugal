@@ -105,6 +105,8 @@ class Resultado:
     numero_citado: str | None = None
     # Com o reranker por passagens: a passagem do artigo que lhe deu a nota, quando não é o início dele.
     passagem: str | None = None
+    # A pergunta cita este artigo e ele está revogado: a resposta é essa, tenha o texto a nota do reranker que tiver.
+    citado_revogado: bool = False
     avisos: list[str] = field(default_factory=list)
     revogado_por: list[str] = field(default_factory=list)
 
@@ -523,6 +525,14 @@ class Pesquisa:
             else:
                 resultados.append(self._redirecionar(r, data))
 
+        # O artigo citado («o art. 440.º do Código Comercial») fica à frente mesmo revogado: do texto «(Revogado.)» o reranker
+        # não tira nada. Só quando nenhum dos artigos citados está em vigor: «o artigo 5.º do Código Civil, alterado pelo
+        # DL n.º 10/90» também encontra o artigo 5.º do DL n.º 10/90, e aí o revogado não é a resposta.
+        exatos = [r for r in resultados if r.nivel == 3]
+        if exatos and all(self._artigo_revogado(r, data) for r in exatos):
+            for r in exatos:
+                r.citado_revogado = True
+
         if self.reranker is not None:
             extras = dos_codigos | semanticos
             topo = sorted((r for r in resultados if r.id not in extras), key=lambda r: (-r.nivel, -r.pontuacao))[: self.reranker.maximo]
@@ -537,10 +547,12 @@ class Pesquisa:
                     r.reranker = s
             resultados = topo
             # Um artigo revogado fica atrás dos outros do mesmo nível: numa pergunta sobre a lei em
-            # vigor nunca é a resposta (quando o diploma é citado, os dele vêm antes na mesma).
+            # vigor nunca é a resposta (quando o diploma é citado, os dele vêm antes na mesma). A exceção é o artigo
+            # citado na pergunta (`citado_revogado`).
             resultados.sort(
                 key=lambda r: (
                     -min(r.nivel, 2),
+                    not r.citado_revogado,
                     self._artigo_revogado(r, data),
                     -((r.reranker if r.reranker is not None else -1e9) - self._desconto_reranker(r, original)),
                 )
