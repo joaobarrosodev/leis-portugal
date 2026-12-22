@@ -24,21 +24,30 @@ MAX_NOISE = 0.06
 
 # Entre o cargo e o nome só pode haver palavras com maiúscula, ligações e pontuação: «o Governo resolve conceder a …»
 # não é um cargo.
-_LINK = (
-    r"(?:\s|[,.\-–—:]|\(|\)|d[aeo]s?\b|e\b|em\b|para\b|[ao]s?\b|substitui[çc][ãa]o\b|exerc[íi]cio\b|"
-    r"[A-ZÀ-Ü][\wÀ-ÿ.ºª-]*)"
-)
+_LINK = re.compile(r"(?:d[aeo]s?|e|em|para|[ao]s?|substitui[çc][ãa]o|exerc[íi]cio|[A-ZÀ-Ü].*|\W+)[,.;:)]*")
 _OFFICE = re.compile(
-    r"\b(?:Vice-)?(?:President[ea]|(?:Sub)?[Ss]ecret[áa]ri[oa](?:-[Gg]eral)?|Direc?tora?|Ministr[oa]|Representante\s+da\s+Rep[úu]blica|"
-    r"Chefe\s+d[eo]\s+Gabinete|Governo|Governador|Provedora?|Inspec?tora?|Vice-[Pp]residente|Vogal)\b"
-    rf"{_LINK}{{0,60}}$"
+    r"(?:Vice-)?(?:[Pp]resident[ea]|(?:Sub)?[Ss]ecret[áa]ri[oa](?:-[Gg]eral)?|Direc?tora?|Ministr[oa]|Representante|Chefe|"
+    r"Governo|Governador|Provedora?|Inspec?tora?|Vogal)"
 )
 _PLACE = re.compile(
-    r"(?i:\b(?:rua|r\.|avenida|av\.|largo|pra[çc]a|praceta|travessa|escola|b[áa]sica|secund[áa]ria|integrada|ES|EBS|EBI|ESG/B|hospital|"
+    r"(?i:rua|r\.|avenida|av\.|largo|pra[çc]a|praceta|travessa|escola|b[áa]sica|secund[áa]ria|integrada|ES|EBS|EBI|ESG/B|hospital|"
     r"jardim|infante|funda[çc][ãa]o|pr[ée]mio|museu|biblioteca|arquivo|teatro|edif[íi]cio|pal[áa]cio|aeroporto|est[áa]dio|"
-    r"bairro|instituto|centro|navio)\b)"
-    rf"{_LINK}{{0,14}}$"
+    r"bairro|instituto|centro|navio)"
 )
+OFFICE_REACH, PLACE_REACH = 22, 6  # palavras entre o cargo, ou o lugar, e o nome
+
+
+def _follows(before: str, opening: re.Pattern[str], reach: int) -> bool:
+    """O nome vem a seguir a uma palavra de `opening`, só com ligações pelo meio?"""
+    before = re.sub(r"-\s*\n\s*", "", before)  # «Secretá-/rio»
+    for word in reversed(before.split()[-reach:]):
+        if opening.fullmatch(word) or opening.fullmatch(word.strip('«»"(),.;:–—-')):
+            return True
+        if not _LINK.fullmatch(word):
+            return False
+    return False
+
+
 _COMPANY = re.compile(
     r"^[^.;:\n]{0,30}?(?:,?\s*(?:\bLda\b|\bLd\.ª|\bL\.da\b|\bS\.?\s?A\b\.?|\bSARL\b|&|\be\s+Filhos\b|\bUnipessoal\b|\bLimitada\b))"
 )
@@ -117,9 +126,9 @@ def scan(text: str, entities: Iterable[tuple[int, int, str]]) -> tuple[list[Find
     for name in _full_names(text, entities):
         for match in re.finditer(r"\s+".join(map(re.escape, name.split())), text):
             before, after = text[max(0, match.start() - 200) : match.start()], text[match.end() : match.end() + 60]
-            if _OFFICE.search(before):
+            if _follows(before, _OFFICE, OFFICE_REACH):
                 holders.add(_key(name))
-            elif not _PLACE.search(before[-90:]) and not _COMPANY.search(after):
+            elif not _follows(before, _PLACE, PLACE_REACH) and not _COMPANY.search(after):
                 findings.append(Finding("nome", name, match.start(), match.end()))
     for kind, pattern in anon._IDENTIFIERS:
         if kind in _IGNORED:
