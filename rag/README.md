@@ -1817,7 +1817,7 @@ De 3,5 para 3,0, com o léxico, o total passa de 996 para 1.044 respondidas, com
 
 **O problema:** nas 41 perguntas `cc-rev` («o que diz o artigo 440.º do Código Comercial…»), a pesquisa com reranker dizia «não sei» em todas. Um artigo revogado ficava atrás dos outros do mesmo diploma, mesmo quando a pergunta o citava, e o reranker dá uma nota baixa ao texto «(Revogado.)».
 
-**O que muda:** quando a pergunta cita um artigo e ele está revogado, esse artigo fica em 1.º (`Resultado.citado_revogado`), e o limiar do «não sei» não se aplica: a resposta é que está revogado. Com vários artigos citados um a um, só se estiverem todos revogados. Se algum estiver em vigor ou não se encontrar, ou se a pergunta os enumerar («os artigos 102.º e 440.º», «8.º e seguintes»), nada muda: o `rag.referencias` só lê um dos números de uma lista.
+**O que muda:** quando a pergunta cita um artigo e ele está revogado, esse artigo fica em 1.º (`Resultado.citado_revogado`), e o limiar do «não sei» não se aplica: a resposta é que está revogado. Com vários artigos citados um a um, só se estiverem todos revogados. Se algum estiver em vigor ou não se encontrar, ou se a pergunta os enumerar («os artigos 102.º e 440.º», «o artigo 102 e 440», «8.º e seguintes»), nada muda: o `rag.referencias` só lê um dos números de uma lista.
 
 **Medição** (índice de 22/12, `--reranker cruzado --estavel --reranker-com-perguntas --limiar 3.5 --sem-llm`): das 41, certas 0 → 41, com o aviso e o diploma revogatório certos nas 41.
 
