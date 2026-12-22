@@ -8,7 +8,7 @@ import pytest
 
 from leis_portugal.errors import FetchError
 from leis_portugal.sources import joacores
-from leis_portugal.sources.joacores import Issue
+from leis_portugal.sources.joacores import Issue, parse_reference
 from leis_portugal.sources.recolha_local import JsonlStore
 
 
