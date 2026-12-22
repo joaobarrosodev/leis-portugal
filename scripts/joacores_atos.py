@@ -6,6 +6,9 @@
 - sem texto no PDF, OCR do Tesseract a 200 ppp, em português (a 300 lê o mesmo, em 5 atos conferidos, e demora mais);
 - corte dos atos que o acervo não tem em texto (`services/joacores_atos.py`).
 
+Com `--segunda-leitura`, os números digitalizados onde falhou algum ato leem-se outra vez coluna a coluna
+(`joacores_colunas.py`, precisa do numpy), e aproveitam-se daí só os atos que a primeira leitura não deu.
+
 Grava `atos.jsonl` (cortados) e `por_cortar.jsonl` (com o motivo). Guarda o texto de cada número em
 `<pdf>/../texto/`, para retomar. Tudo fora do git: tem nomes de pessoas.
 """
@@ -29,7 +32,7 @@ import yaml
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
-from leis_portugal.services.joacores_atos import Expected, clean_lines, cut_issue, normalize_number, ocr_page, titles  # noqa: E402
+from leis_portugal.services.joacores_atos import Cut, Expected, clean_lines, cut_issue, normalize_number, ocr_page, titles  # noqa: E402
 from leis_portugal.sources.joacores import GAZETTE, NO_TEXT, parse_reference  # noqa: E402
 
 
@@ -78,6 +81,29 @@ def pdf_text(job: tuple[Path, Path]) -> str:
     return pdf.stem
 
 
+def second_text(job: tuple[Path, Path]) -> str:
+    """O mesmo, lido coluna a coluna."""
+    from joacores_colunas import read_page
+
+    pdf, target = job
+    if not target.exists():
+        pages = int((re.search(r"Pages:\s+(\d+)", _run("pdfinfo", str(pdf))) or [0, 0])[1])
+        text = "\f".join(read_page(pdf, page) for page in range(1, pages + 1))
+        partial = target.with_suffix(".parte")
+        partial.write_text(f"%%ocr\n{text}", encoding="utf-8")
+        partial.rename(target)
+    return pdf.stem
+
+
+def cut_text(path: Path, acts: list[dict], known: set[tuple[str, str]]) -> tuple[str, list[Cut]]:
+    origin, text = path.read_text(encoding="utf-8").split("\n", 1)
+    year = int(path.stem.split("-")[1])
+    expected = [Expected(act["tipo"], act["numero"], act["pagina"], act["sumario"]) for act in acts]
+    also = {(title.kind, title.number) for title in titles(clean_lines(text), year)} & known
+    cuts = cut_issue(text, year, expected + [Expected(kind, number, 0) for kind, number in sorted(also)])
+    return origin.strip("%"), cuts[: len(acts)]
+
+
 def catalogue() -> tuple[dict[str, list[dict]], set[tuple[str, str]]]:
     """Os atos de cada número segundo o DRE, e os decretos regionais publicados no DR (que o Jornal Oficial repete)."""
     loader = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
@@ -116,6 +142,7 @@ def main() -> int:
     parser.add_argument("--anos", default="1900-2100")
     parser.add_argument("--processos", type=int, default=4)
     parser.add_argument("--so-texto", action="store_true", help="Só passar os PDF a texto, sem cortar.")
+    parser.add_argument("--segunda-leitura", action="store_true", help="Ler outra vez, coluna a coluna, os números onde falhou algum ato.")
     args = parser.parse_args()
     first, last = (int(year) for year in (args.anos.split("-") * 2)[:2])
     texts = args.pdf.parent / "texto"
@@ -131,23 +158,39 @@ def main() -> int:
     issues, decrees = catalogue()
     known = {(kind, normalize_number(number)) for kind, number in decrees}
     args.saida.mkdir(parents=True, exist_ok=True)
+    results = {path.stem: cut_text(texts / f"{path.stem}.txt", issues.get(path.stem, []), known) for path in pdfs}
+    texts2 = args.pdf.parent / "texto2"
+    if args.segunda_leitura:
+        texts2.mkdir(exist_ok=True)
+        failed = [
+            path
+            for path in pdfs
+            if results[path.stem][0] == "ocr"
+            and any(act["falta"] and not cut.text for act, cut in zip(issues.get(path.stem, []), results[path.stem][1], strict=True))
+        ]
+        with Pool(args.processos) as pool:
+            for count, _ in enumerate(pool.imap_unordered(second_text, [(path, texts2 / f"{path.stem}.txt") for path in failed]), 1):
+                if count % 50 == 0:
+                    print(f"segunda leitura: {count} de {len(failed)}", flush=True)
     outcome: Counter[tuple[str, str]] = Counter()
     with (
         (args.saida / "atos.jsonl").open("w", encoding="utf-8") as good,
         (args.saida / "por_cortar.jsonl").open("w", encoding="utf-8") as bad,
     ):
         for path in pdfs:
-            origin, text = (texts / f"{path.stem}.txt").read_text(encoding="utf-8").split("\n", 1)
-            year = int(path.stem.split("-")[1])
             acts = issues.get(path.stem, [])
-            expected = [Expected(act["tipo"], act["numero"], act["pagina"], act["sumario"]) for act in acts]
-            also = {(title.kind, title.number) for title in titles(clean_lines(text), year)} & known
-            cuts = cut_issue(text, year, expected + [Expected(kind, number, 0) for kind, number in sorted(also)])
-            for act, result in zip(acts, cuts, strict=False):
+            origin, cuts = results[path.stem]
+            again = texts2 / f"{path.stem}.txt"
+            sources = [origin] * len(acts)
+            if again.exists():
+                _, others = cut_text(again, acts, known)
+                sources = [origin if cut.text or not other.text else f"{origin}2" for cut, other in zip(cuts, others, strict=True)]
+                cuts = [cut if cut.text or not other.text else other for cut, other in zip(cuts, others, strict=True)]
+            for act, result, source in zip(acts, cuts, sources, strict=True):
                 if not act["falta"]:
                     continue
                 entry = {key: act[key] for key in ("id", "registo", "tipo", "numero", "sumario")}
-                entry |= {"jornal": path.stem, "origem": origin.strip("%")}
+                entry |= {"jornal": path.stem, "origem": source}
                 outcome[entry["origem"], result.problem or "cortado"] += 1
                 if result.text:
                     good.write(json.dumps(entry | {"texto": result.text}, ensure_ascii=False) + "\n")
