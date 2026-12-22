@@ -1,6 +1,6 @@
 # Progresso do projeto
 
-Relatório gerado em 2026-12-21.
+Relatório gerado em 2026-12-22.
 
 ## Estado real
 
@@ -9,23 +9,23 @@ Relatório gerado em 2026-12-21.
 | Estrutura do pacote Python | Implementado | `src/leis_portugal/` |
 | Registo de fontes | Implementado | `config/sources.yml` validado por esquema |
 | Esquemas de metadados | Implementado | `schemas/` |
-| Conector EUR-Lex/CELLAR (por data, por CELEX e atos referidos) | Operacional | 55466 ato(s) da UE no acervo |
-| Conector DRE (por data, por caminho, consolidados, em falta e referidos) | Operacional | 406422 documento(s) do DRE |
+| Conector EUR-Lex/CELLAR (por data, por CELEX e atos referidos) | Operacional | 55483 ato(s) da UE no acervo |
+| Conector DRE (por data, por caminho, consolidados, em falta e referidos) | Operacional | 406445 documento(s) do DRE |
 | Verificação pelos sitemaps do DRE | Implementado | `collect dre --missing` (`reports/dre_sitemap_coverage.json`) |
 | Catálogo do Jornal Oficial dos Açores | Implementado | registos regionais em `data/regional/acores/` |
-| Recolha direta (vs. importação inicial) | Concluída | 461887 recolhidos diretamente; 1 ainda com o texto da importação inicial |
+| Recolha direta (vs. importação inicial) | Concluída | 461927 recolhidos diretamente; 1 ainda com o texto da importação inicial |
 | Relações entre diplomas | Implementado | DRE e CELLAR (alterações, revogações, retificações); citações e transposições detetadas no texto; ligações inversas nos atos da UE; referências por ELI resolvidas para ids do acervo (`link`) |
 | Índice de relações e exportação | Implementado | `leis-portugal export` (JSONL, SQLite, Parquet em `exports/`) |
 | Relatórios derivados dos dados | Implementado | `reports/` |
 | Atualização diária automática | Implementado | `.github/workflows/atualizacao-diaria.yml` (DRE + EUR-Lex do dia anterior) |
-| Histórico de versões consolidadas | Implementado | 11362 registo(s) com `<registo>.versoes.json` (DRE: `collect dre-consolidated`; UE: `collect eurlex-consolidated`) |
+| Histórico de versões consolidadas | Implementado | 11363 registo(s) com `<registo>.versoes.json` (DRE: `collect dre-consolidated`; UE: `collect eurlex-consolidated`) |
 
 ## Estado das fontes
 
 | Fonte | Estado | Última verificação | Documentos |
 |---|---|---|---:|
-| eurlex-cellar | operational | 2026-10-26 | 55466 |
-| dre | operational | 2026-10-26 | 406422 |
+| eurlex-cellar | operational | 2026-10-26 | 55483 |
+| dre | operational | 2026-10-26 | 406445 |
 | parlamento | operational | 2026-12-01 | 0 |
 | anacom | investigated_not_operational | 2026-12-01 | 0 |
 | cnpd | operational | 2026-11-12 | 0 |

@@ -1131,6 +1131,14 @@ relationships:
   label: null
   source: null
 - type: cited_by
+  target: pt:dre:1206586808:por
+  label: null
+  source: null
+- type: cited_by
+  target: pt:dre:1206586823:por
+  label: null
+  source: null
+- type: cited_by
   target: pt:dre:120696372:por
   label: null
   source: null

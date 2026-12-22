@@ -42,7 +42,7 @@ Os números estão no `rag/README.md`, secção «Índice reconstruído a 01/12/
 ## Índice de 18/12 e aplicação 0.1.3: publicado no HF e em uso (19/12)
 
 O `rag/indice/indice-1812.sqlite` é o índice em uso desde 19/12 (`rag/indice/indice.sqlite` é uma cópia dele) e está publicado no HF como versão `2026-12-18`, com os extras. O `indice-0712.sqlite` ficou ao lado, para se poder voltar atrás. Os números estão no `rag/README.md`, na secção «Índice de 18/12/2026 e aplicação 0.1.3»: nas 1.298 deu 858 certas contra 859 e o artigo em 1.º em 909 contra 909; nas 221 ficou igual.
-- **Por verificar no código: o desempate entre versões com texto igual.** Na lit-144, o art. 14.º do DL 99-A/2009 tem duas entradas com o mesmo texto depois da consolidação de 2026-12-18. A pesquisa devolve a antiga, com o aviso «não a atual», e a pergunta passa a errada. Pode acontecer em qualquer diploma consolidado de novo em que o artigo não muda.
+- **A lit-144: corrigida no código, por medir no índice.** Não era um desempate. A consolidação de 2026-12-18 passou o art. 14.º do DL 99-A/2009 do articulado para o Anexo III, com o mesmo texto, e a leitura tomou a data da recolha pelo início de uma redação nova: para uma pergunta com data anterior, só a entrada antiga estava em vigor. O `rag/indice.py` passa a juntar as duas (`_mudados_de_parte`). Só entra no índice na próxima construção, e falta medir as 1.298 com ele. O pormenor está no `rag/README.md`, na secção «Índice de 18/12/2026 e aplicação 0.1.3».
 
 ## Índice de 7/12, com o OCR do DRE: substituído pelo de 18/12
 
