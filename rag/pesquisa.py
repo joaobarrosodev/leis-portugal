@@ -82,6 +82,13 @@ def _sem_ligacoes(texto: str) -> str:
     return _LIGACAO.sub(r"\1", texto.strip().removeprefix(">").strip()).rstrip(".")
 
 
+# Uma pergunta que cita vários artigos: «os artigos 102.º e 440.º», «artigo 5.º a 9.º», «art. 8.º e seguintes». Das listas o
+# `referencias.extrair` só lê um dos números, por isso não se sabe se os outros estão em vigor.
+_VARIOS_ARTIGOS = re.compile(
+    r"\b(?:artigos|arts)\b|\d\s*\.?\s*[ºo°](?:-[A-Z]+)?\s*(?:,|;|/|-|\be\b|\bou\b|\ba\b|\bao\b|\baté\b)\s*(?:(?:e|ou|a|o|ao)\s+)*"
+    r"(?:\d+\s*\.?\s*[ºo°]|seguintes\b|ss\b)", re.I)
+
+
 @dataclass
 class Resultado:
     id: int
@@ -468,6 +475,7 @@ class Pesquisa:
 
         # 3. Referência exata ao artigo.
         alvos = [(d, None) for d in citados] + partes_codigo
+        encontrados: set[str] = set()  # os números citados que se encontraram nalgum dos diplomas citados
         seguidos: dict[int, tuple[str, str]] = {}  # artigo do texto em vigor → (diploma citado, número citado)
         if refs.artigos and alvos:
             for documento, parte in alvos:
@@ -479,9 +487,12 @@ class Pesquisa:
                     if not linhas and parte is None:
                         # O texto deste diploma já não está em vigor neste registo: responde o que o tem.
                         for i in self._no_texto_em_vigor(documento, numero, data):
+                            encontrados.add(numero)
                             seguidos.setdefault(i, (documento, numero))
                             juntar([(i, 0.995)], 3, "referência")
                         continue
+                    if linhas:
+                        encontrados.add(numero)
                     # Sem código citado, o artigo do diploma (parte "") antes do dos anexos.
                     linhas.sort(key=lambda ln: ln[1] != "")
                     juntar([(ln[0], 1.0 - 0.01 * n) for n, ln in enumerate(linhas)], 3, "referência")
@@ -527,9 +538,11 @@ class Pesquisa:
 
         # O artigo citado («o art. 440.º do Código Comercial») fica à frente mesmo revogado: do texto «(Revogado.)» o reranker
         # não tira nada. Só quando nenhum dos artigos citados está em vigor: «o artigo 5.º do Código Civil, alterado pelo
-        # DL n.º 10/90» também encontra o artigo 5.º do DL n.º 10/90, e aí o revogado não é a resposta.
+        # DL n.º 10/90» também encontra o artigo 5.º do DL n.º 10/90, e aí o revogado não é a resposta. Com uma lista de artigos
+        # (`_VARIOS_ARTIGOS`), ou com um número citado que não se encontrou, não se sabe, e fica como estava.
         exatos = [r for r in resultados if r.nivel == 3]
-        if exatos and all(self._artigo_revogado(r, data) for r in exatos):
+        sabe_se = encontrados.issuperset(refs.artigos) and not _VARIOS_ARTIGOS.search(original)
+        if exatos and sabe_se and all(self._artigo_revogado(r, data) for r in exatos):
             for r in exatos:
                 r.citado_revogado = True
 
