@@ -29,6 +29,9 @@ _OFFICE = re.compile(
     r"(?:Vice-)?(?:[Pp]resident[ea]|(?:Sub)?[Ss]ecret[áa]ri[oa](?:-[Gg]eral)?|Direc?tora?|Ministr[oa]|Representante|Chefe|"
     r"Governo|Governador|Provedora?|Inspec?tora?|Vogal)"
 )
+# Também há presidentes, vogais e diretores de associações, sindicatos e empresas: só contam os de órgãos públicos.
+_ANY_BODY = re.compile(r"(?:Vice-)?[Pp]resident[ea]|Vogal|Secret[áa]ri[oa]-[Gg]eral|Direc?tora?")
+_PUBLIC_BODY = re.compile(r"Governo|Regional|C[âa]mara|Assembleia|Junta|Rep[úu]blica|Municipal|Tribunal")
 _PLACE = re.compile(
     r"(?i:rua|r\.|avenida|av\.|largo|pra[çc]a|praceta|travessa|escola|b[áa]sica|secund[áa]ria|integrada|ES|EBS|EBI|ESG/B|hospital|"
     r"jardim|infante|funda[çc][ãa]o|pr[ée]mio|museu|biblioteca|arquivo|teatro|edif[íi]cio|pal[áa]cio|aeroporto|est[áa]dio|"
@@ -42,9 +45,13 @@ def _follows(before: str, opening: re.Pattern[str], reach: int) -> bool:
     if re.search(r"\b(?:Santa|Santo|São|Sta\.|Sto\.|S\.)\s*$", before):  # «Santa Maria», «S. João de Deus»
         return opening is _PLACE
     before = re.sub(r"-\s*\n\s*", "", before)  # «Secretá-/rio»
+    between: list[str] = []
     for word in reversed(before.split()[-reach:]):
-        if opening.fullmatch(word) or opening.fullmatch(word.strip('«»"(),.;:–—-')):
-            return True
+        plain = word.strip('«»"(),.;:–—-')
+        if opening.fullmatch(word) or opening.fullmatch(plain):
+            if opening is _PLACE or not _ANY_BODY.fullmatch(plain) or any(_PUBLIC_BODY.match(item) for item in between):
+                return True
+        between.append(plain)
         if not _LINK.fullmatch(word):
             return False
     return False

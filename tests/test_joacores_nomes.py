@@ -48,3 +48,8 @@ def test_titular_conhecido_em_tres_atos():
 
 def test_nome_colado_a_morada_numa_tabela():
     assert _kinds("Rústico - 2 Maria Costa Silva Rua Direita, n.º 14 9500-181 Ponta Delgada") == [("nome", "Maria Costa Silva")]
+
+
+def test_presidente_de_associacao_e_particular():
+    assert _kinds("Pelo sindicato, o Presidente da Direcção, António Silva Pereira.") == [("nome", "António Silva Pereira")]
+    assert _kinds("O Presidente da Câmara Municipal, António Silva Pereira.") == []
