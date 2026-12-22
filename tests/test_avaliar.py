@@ -119,6 +119,10 @@ def test_artigo_revogado_num_diploma_em_vigor(consulta, certa):
     assert (linha["certa"], linha["revogado_por_certo"]) == (certa, certa)
 
 
+CODIGO_COMERCIAL = avaliar.RAIZ / "data" / "portugal" / "outros" / "carta-lei" / "1888" / "carta-lei-1888-09-06-321492.md"
+
+
+@pytest.mark.skipif(not CODIGO_COMERCIAL.exists(), reason="precisa do acervo (data/), que os testes no GitHub não descarregam")
 def test_perguntas_do_codigo_comercial_estao_no_texto():
     """Cada excerto está letra a letra no artigo, e os artigos dados como revogados estão mesmo revogados."""
     sys.path.insert(0, str(avaliar.RAIZ / "avaliacao"))
