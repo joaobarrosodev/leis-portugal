@@ -82,6 +82,13 @@ def _sem_ligacoes(texto: str) -> str:
     return _LIGACAO.sub(r"\1", texto.strip().removeprefix(">").strip()).rstrip(".")
 
 
+# Uma pergunta que cita vários artigos: «os artigos 102.º e 440.º», «artigo 5.º a 9.º», «art. 8.º e seguintes». Das listas o
+# `referencias.extrair` só lê um dos números, por isso não se sabe se os outros estão em vigor.
+_VARIOS_ARTIGOS = re.compile(
+    r"\b(?:artigos|arts)\b|\d\s*\.?\s*[ºo°](?:-[A-Z]+)?\s*(?:,|;|/|-|\be\b|\bou\b|\ba\b|\bao\b|\baté\b)\s*(?:(?:e|ou|a|o|ao)\s+)*"
+    r"(?:\d+\s*\.?\s*[ºo°]|seguintes\b|ss\b)", re.I)
+
+
 @dataclass
 class Resultado:
     id: int
@@ -105,6 +112,8 @@ class Resultado:
     numero_citado: str | None = None
     # Com o reranker por passagens: a passagem do artigo que lhe deu a nota, quando não é o início dele.
     passagem: str | None = None
+    # A pergunta cita este artigo e ele está revogado: a resposta é essa, tenha o texto a nota do reranker que tiver.
+    citado_revogado: bool = False
     avisos: list[str] = field(default_factory=list)
     revogado_por: list[str] = field(default_factory=list)
 
@@ -466,6 +475,7 @@ class Pesquisa:
 
         # 3. Referência exata ao artigo.
         alvos = [(d, None) for d in citados] + partes_codigo
+        encontrados: set[str] = set()  # os números citados que se encontraram nalgum dos diplomas citados
         seguidos: dict[int, tuple[str, str]] = {}  # artigo do texto em vigor → (diploma citado, número citado)
         if refs.artigos and alvos:
             for documento, parte in alvos:
@@ -477,9 +487,12 @@ class Pesquisa:
                     if not linhas and parte is None:
                         # O texto deste diploma já não está em vigor neste registo: responde o que o tem.
                         for i in self._no_texto_em_vigor(documento, numero, data):
+                            encontrados.add(numero)
                             seguidos.setdefault(i, (documento, numero))
                             juntar([(i, 0.995)], 3, "referência")
                         continue
+                    if linhas:
+                        encontrados.add(numero)
                     # Sem código citado, o artigo do diploma (parte "") antes do dos anexos.
                     linhas.sort(key=lambda ln: ln[1] != "")
                     juntar([(ln[0], 1.0 - 0.01 * n) for n, ln in enumerate(linhas)], 3, "referência")
@@ -523,6 +536,16 @@ class Pesquisa:
             else:
                 resultados.append(self._redirecionar(r, data))
 
+        # O artigo citado («o art. 440.º do Código Comercial») fica à frente mesmo revogado: do texto «(Revogado.)» o reranker
+        # não tira nada. Só quando nenhum dos artigos citados está em vigor: «o artigo 5.º do Código Civil, alterado pelo
+        # DL n.º 10/90» também encontra o artigo 5.º do DL n.º 10/90, e aí o revogado não é a resposta. Com uma lista de artigos
+        # (`_VARIOS_ARTIGOS`), ou com um número citado que não se encontrou, não se sabe, e fica como estava.
+        exatos = [r for r in resultados if r.nivel == 3]
+        sabe_se = encontrados.issuperset(refs.artigos) and not _VARIOS_ARTIGOS.search(original)
+        if exatos and sabe_se and all(self._artigo_revogado(r, data) for r in exatos):
+            for r in exatos:
+                r.citado_revogado = True
+
         if self.reranker is not None:
             extras = dos_codigos | semanticos
             topo = sorted((r for r in resultados if r.id not in extras), key=lambda r: (-r.nivel, -r.pontuacao))[: self.reranker.maximo]
@@ -537,10 +560,12 @@ class Pesquisa:
                     r.reranker = s
             resultados = topo
             # Um artigo revogado fica atrás dos outros do mesmo nível: numa pergunta sobre a lei em
-            # vigor nunca é a resposta (quando o diploma é citado, os dele vêm antes na mesma).
+            # vigor nunca é a resposta (quando o diploma é citado, os dele vêm antes na mesma). A exceção é o artigo
+            # citado na pergunta (`citado_revogado`).
             resultados.sort(
                 key=lambda r: (
                     -min(r.nivel, 2),
+                    not r.citado_revogado,
                     self._artigo_revogado(r, data),
                     -((r.reranker if r.reranker is not None else -1e9) - self._desconto_reranker(r, original)),
                 )
