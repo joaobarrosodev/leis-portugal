@@ -29,7 +29,7 @@ import yaml
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
-from leis_portugal.services.joacores_atos import Expected, clean_lines, cut_issue, titles  # noqa: E402
+from leis_portugal.services.joacores_atos import Expected, clean_lines, cut_issue, normalize_number, ocr_page, titles  # noqa: E402
 from leis_portugal.sources.joacores import GAZETTE, NO_TEXT, parse_reference  # noqa: E402
 
 
@@ -70,7 +70,7 @@ def pdf_text(job: tuple[Path, Path]) -> str:
         with tempfile.TemporaryDirectory() as folder:
             for page in range(1, pages + 1):
                 _run("pdftoppm", "-r", "200", "-gray", "-f", str(page), "-l", str(page), "-singlefile", str(pdf), f"{folder}/p")
-                read.append(_run("tesseract", f"{folder}/p.pgm", "-", "-l", "por"))
+                read.append(ocr_page(_run("tesseract", f"{folder}/p.pgm", "-", "-l", "por", "tsv")))
         text = "\f".join(read)
     partial = target.with_suffix(".parte")
     partial.write_text(f"%%{origin}\n{text}", encoding="utf-8")
@@ -128,18 +128,19 @@ def main() -> int:
     if args.so_texto:
         return 0
 
-    from leis_portugal.services.joacores_atos import normalize_number
-
     issues, decrees = catalogue()
     known = {(kind, normalize_number(number)) for kind, number in decrees}
     args.saida.mkdir(parents=True, exist_ok=True)
     outcome: Counter[tuple[str, str]] = Counter()
-    with (args.saida / "atos.jsonl").open("w", encoding="utf-8") as good, (args.saida / "por_cortar.jsonl").open("w", encoding="utf-8") as bad:
+    with (
+        (args.saida / "atos.jsonl").open("w", encoding="utf-8") as good,
+        (args.saida / "por_cortar.jsonl").open("w", encoding="utf-8") as bad,
+    ):
         for path in pdfs:
             origin, text = (texts / f"{path.stem}.txt").read_text(encoding="utf-8").split("\n", 1)
             year = int(path.stem.split("-")[1])
             acts = issues.get(path.stem, [])
-            expected = [Expected(act["tipo"], act["numero"], act["pagina"]) for act in acts]
+            expected = [Expected(act["tipo"], act["numero"], act["pagina"], act["sumario"]) for act in acts]
             also = {(title.kind, title.number) for title in titles(clean_lines(text), year)} & known
             cuts = cut_issue(text, year, expected + [Expected(kind, number, 0) for kind, number in sorted(also)])
             for act, result in zip(acts, cuts, strict=False):

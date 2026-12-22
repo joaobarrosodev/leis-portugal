@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from leis_portugal.services.joacores_atos import Expected, clean_lines, cut_issue, normalize_number, titles
+from leis_portugal.services.joacores_atos import Expected, clean_lines, cut_issue, normalize_number, ocr_page, titles
 
 
 CORPO = "Considerando que o regime em vigor precisa de ser alterado, o Governo Regional resolve o seguinte texto de exemplo.\n" * 3
@@ -69,5 +69,37 @@ def test_ficha_do_jornal_na_ultima_pagina_fica_de_fora():
 
 
 def test_numero_estranho_no_catalogo_nao_parte_a_leitura():
-    cortes = cut_issue(NUMERO, 2005, [Expected("portaria", "SRAS/80/1", 1), Expected("edital", "", 1), Expected("portaria", "18/2005", 215)])
+    cortes = cut_issue(
+        NUMERO, 2005, [Expected("portaria", "SRAS/80/1", 1), Expected("edital", "", 1), Expected("portaria", "18/2005", 215)]
+    )
     assert [bool(corte.text) for corte in cortes] == [False, False, True]
+
+
+def test_sumario_sem_dois_pontos_e_numero_trocado_pelo_ocr():
+    body = (
+        "O Governo Regional resolve o que consta do texto seguinte, com várias linhas de prosa a dizer coisas diferentes sobre o assunto. "
+        * 2
+    )
+    lines = ["Resolução n.º 51/80", "Um sumário.", "Resolução n.º 52/80", "Outro sumário.", "Resolução n.º 53/80", "Mais um.", ""]
+    for title in ("Resolução n.º 51/80", "Resolução n.º 5Z 8U", "Resolução n.º 53/80"):
+        lines += [title, "", title[-5:] + body, ""]
+    cuts = cut_issue("\n".join(lines), 1980, [Expected("resolucao", f"{number}/1980", 1) for number in (51, 52, 53)])
+    assert [cut.problem for cut in cuts] == [None] * 3
+    assert "5Z 8U" in cuts[1].text and "53/80" not in cuts[1].text
+
+
+def test_declaracoes_sem_numero_pela_ordem():
+    body = "Para os devidos efeitos se declara que o despacho saiu com inexatidões, que assim se retificam, como a seguir se indica. " * 2
+    text = "\n".join(["Declaração", "", "Primeira. " + body, "", "Declaração", "", "Segunda. " + body])
+    cuts = cut_issue(text, 1978, [Expected("declaracao", "8/1978", 1), Expected("declaracao", "7/1978", 1)])
+    assert "Segunda" in cuts[0].text and "Primeira" in cuts[1].text
+
+
+def test_linhas_que_juntam_as_duas_colunas():
+    header = "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext"
+    rows = [header, "1\t1\t0\t0\t0\t0\t0\t0\t1000\t1400\t-1\t"]
+    for number, words in enumerate((["Ao", "abrigo", "são", "feitas"], ["da", "resolução", "as", "seguintes"]), 1):
+        for index, (left, word) in enumerate(zip((100, 200, 550, 650), words, strict=True)):
+            width = 90 if index != 1 else 260
+            rows.append(f"5\t1\t1\t1\t{number}\t{index + 1}\t{left}\t{number * 20}\t{width}\t15\t90\t{word}")
+    assert ocr_page("\n".join(rows)) == "Ao abrigo\nda resolução\nsão feitas\nas seguintes"

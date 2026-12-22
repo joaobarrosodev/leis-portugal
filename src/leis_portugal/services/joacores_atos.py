@@ -14,11 +14,14 @@ motivo (`Cut.problem`).
 
 from __future__ import annotations
 
+import csv
+import io
 import re
 import unicodedata
 from collections.abc import Iterable
 from dataclasses import dataclass
 from difflib import SequenceMatcher
+from statistics import median
 
 
 _KINDS = (
@@ -42,7 +45,11 @@ _TITLE = re.compile(
     r"^\W{0,3}(?P<tipo>" + "|".join(f"(?:{pattern})" for _, pattern in _KINDS) + r")"
     r"(?P<orgao>\s+(?:do|da|conjunt[oa])\b[^\d:;,]{0,60}?)?"
     r"\s+n\W{0,3}[º°o0ªe.\"'*?]{0,3}\W{0,3}(?P<numero>\d+(?:\s*-\s*[A-Z]{1,2}\d?)?)\s*/\s*(?P<ano>(?:19|20)?\d{2})(?P<sufixo>\s*[/%7.,]{1,2}\s*A)?"
-    r"(?:(?P<data>\s+de\s+\d{1,2}[º°.]?\s+de\s+" + _MONTH + r"\s+de\s+\d{4})|\s*,?\s*(?:de\s+)?\d{1,2}[º°.]?\s+de\s+" + _MONTH + r"(?:\s+de\s+\d{4})?)?\s*[.\-–]?\s*$",
+    r"(?:(?P<data>\s+de\s+\d{1,2}[º°.]?\s+de\s+"
+    + _MONTH
+    + r"\s+de\s+\d{4})|\s*,?\s*(?:de\s+)?\d{1,2}[º°.]?\s+de\s+"
+    + _MONTH
+    + r"(?:\s+de\s+\d{4})?)?\s*[.\-–]?\s*$",
     re.I,
 )
 _FURNITURE = re.compile(
@@ -121,6 +128,14 @@ class Expected:
     kind: str
     number: str
     page: int | None = None
+    summary: str = ""
+
+
+def _mentions(summary: str, text: str) -> bool:
+    """Os diplomas que o sumário do catálogo cita («Rectifica o DC 24/77») têm de estar no texto."""
+    cited = re.findall(r"\b(\d{1,4})/(\d{2,4})\b", summary)
+    found = {(number, year[-2:]) for number, year in re.findall(r"(\d{1,4})\s*[/.,:]?\s*(\d{2,4})\b", text)}
+    return not cited or any((number, year[-2:]) in found for number, year in cited)
 
 
 def _compact(text: str) -> str:
@@ -181,19 +196,113 @@ _LOST_TITLE = re.compile(
 )
 
 
+_ANY_TITLE = re.compile(
+    r"^\W{0,3}(?P<tipo>[A-Za-zÀ-ÿ]+(?:\s+(?!n\b)[A-Za-zÀ-ÿ]+){0,2}?)\s+(?:conjunt[oa]\s+)?(?:N\W{0,3}[º°oªe]?\W{0,3})?(?P<numero>\d[\dA-Za-z]{0,3}\W{0,3}[\dA-Za-z]{0,4}|\S{2,8})\W*$",
+    re.I,
+)
+
+
+def _kind_of_damaged(line: str) -> tuple[str, str] | None:
+    """O tipo e os algarismos de uma linha com ar de título («Resolução n.” 53 84»), sem confiar no número."""
+    match = _ANY_TITLE.match(line) if len(line) <= 45 and not line.rstrip().endswith((":", ",")) else None
+    if not match or not line[:1].isupper() and not line[1:3].strip()[:1].isupper():
+        return None
+    compact = _compact(match["tipo"])
+    kind = next((name for name, _ in _KINDS if SequenceMatcher(None, compact, name.replace("-", "")).ratio() >= 0.88), None)
+    return (kind, re.sub(r"\D", "", match["numero"])) if kind else None
+
+
+def recover_titles(lines: list[str], found: list[Title], expected: list[Expected]) -> list[Title]:
+    """Junta os títulos do corpo cujo número o OCR trocou («Resolução n.º 127/19», «53 84» por «53/80»).
+
+    Os números de cada tipo seguem-se no jornal: entre os títulos do anterior e do seguinte, uma única linha com ar de
+    título do mesmo tipo só pode ser a do que falta. Sem os dois vizinhos, exige-se que o número ou o ano esteja certo."""
+    read = {title.line for title in found}
+    lost = [(line, *item) for line, text in enumerate(lines) if line not in read and (item := _kind_of_damaged(text))]
+    recovered = list(found)
+    keys = [(item.kind, normalize_number(item.number)) for item in expected]
+    for kind in {item.kind for item in expected}:
+        numbers = sorted(
+            {key[1] for key in keys if key[0] == kind and re.match(r"\d+/", key[1])}, key=lambda value: int(value.split("/")[0])
+        )
+        places = {number: [title.line for title in found if (title.kind, title.number) == (kind, number)] for number in numbers}
+        # O sumário e o corpo trazem ambos os títulos: só falta o do corpo se houver menos de dois.
+        for index, number in enumerate(numbers):
+            if len(places[number]) >= 2:
+                continue
+            before = places[numbers[index - 1]] if index else []
+            after = places[numbers[index + 1]] if index + 1 < len(numbers) else []
+            low = before[-1] if len(before) >= 2 else None
+            high = after[-1] if len(after) >= 2 else None
+            digits, year = number.split("/")
+            options = [
+                line
+                for line, lost_kind, value in lost
+                if lost_kind == kind
+                and line > max(places[number], default=-1)
+                and (low is None or line > low)
+                and (high is None or line < high)
+                and ((low is not None and high is not None) or value.startswith(digits) and len(value) <= len(digits) + 4)
+            ]
+            if len(options) == 1 and (low is not None or high is not None):
+                recovered.append(Title(options[0], kind, number, True))
+                places[number].append(options[0])
+    return sorted(recovered, key=lambda title: title.line)
+
+
+_BARE_TITLE = re.compile(r"^\W{0,3}(?:(?P<ret>declara[cç][aã]o\s+de\s+rec?tifica[cç][aã]o|rec?tifica[cç][aã]o)|declara[cç][aã]o)\W*$", re.I)
+
+
+def unnumbered_titles(lines: list[str], found: list[Title], expected: list[Expected]) -> list[Title]:
+    """As declarações saíam sem número: atribui-se pela ordem, se houver no corpo tantas como as que o catálogo espera."""
+    start = body_start(found)
+    added: list[Title] = []
+    for kind in ("declaracao", "declaracao-retificacao"):
+        missing = [
+            item
+            for item in expected
+            if item.kind == kind and normalize_number(item.number) not in {title.number for title in found if title.kind == kind}
+        ]
+        bare = [
+            line
+            for line, text in enumerate(lines)
+            if line >= start and (match := _BARE_TITLE.match(text)) and bool(match["ret"]) == (kind == "declaracao-retificacao")
+        ]
+        if missing and len(missing) == len(bare) and all(re.match(r"\s*\d", item.number) for item in missing):
+            order = sorted(missing, key=lambda item: int(re.search(r"\d+", item.number).group()))
+            added += [Title(line, kind, normalize_number(item.number), True) for line, item in zip(bare, order, strict=True)]
+    return sorted(found + added, key=lambda title: title.line)
+
+
+def body_start(found: list[Title]) -> int:
+    """A linha onde acaba o sumário: a do primeiro título que já tinha aparecido (0 se nenhum se repete)."""
+    seen: set[tuple[str, str]] = set()
+    for title in found:
+        if (title.kind, title.number) in seen:
+            return title.line
+        seen.add((title.kind, title.number))
+    return 0
+
+
 def cut_issue(text: str, year: int, expected: list[Expected]) -> list[Cut]:
     """O corte de cada ato esperado, pela mesma ordem."""
     lines = clean_lines(text)
-    found = titles(lines, year, expected)
+    found = recover_titles(lines, titles(lines, year, expected), expected)
+    numbered, found = found, unnumbered_titles(lines, found, expected)
+    guessed = {(title.kind, title.number) for title in found} - {(title.kind, title.number) for title in numbered}
     cuts = [cut(lines, found, item.kind, item.number) for item in expected]
     absent = [item.page for item, result in zip(expected, cuts, strict=True) if result.problem == "titulo_nao_encontrado"]
     pages = sorted({item.page for item, result in zip(expected, cuts, strict=True) if result.text and item.page is not None})
     checked = []
     for item, result in zip(expected, cuts, strict=True):
+        if result.text and (item.kind, normalize_number(item.number)) in guessed and not _mentions(item.summary, result.text):
+            result = Cut(None, "titulo_duvidoso")
         if result.text and absent:
             # Falta o título de outro ato: se pode começar entre este e o seguinte, está talvez colado a este.
             following = next((page for page in pages if item.page is not None and page > item.page), None)
-            if item.page is None or any(page is None or (page >= item.page and (following is None or page <= following)) for page in absent):
+            if item.page is None or any(
+                page is None or (page >= item.page and (following is None or page <= following)) for page in absent
+            ):
                 result = Cut(None, "pode_ter_outro_ato")
         checked.append(result)
     return checked
@@ -208,6 +317,9 @@ def cut(lines: list[str], found: list[Title], kind: str, number: str) -> Cut:
     trusted = [title for title in same if title.trusted]
     if not trusted:
         return Cut(None, "titulo_duvidoso")
+    start = body_start(found)
+    if trusted[-1].line >= start:  # a do sumário não conta, se houver a do corpo
+        trusted = [title for title in trusted if title.line >= start]
     candidates = []
     for title in trusted:
         end = next((other.line for other in found if other.line > title.line and other.trusted), len(lines))
@@ -236,6 +348,59 @@ def _trim(body: list[str]) -> list[str]:
         if _DEPARTMENT.match(body[start]) and all(line and not re.search(r"[.;:]\W*$", line) for line in body[start:end]):
             return _trim(body[:start])
     return body[:end]
+
+
+def ocr_page(tsv: str) -> str:
+    """O texto de uma página a partir do TSV do Tesseract, desfazendo as linhas que juntam as duas colunas.
+
+    Num parágrafo curto a duas colunas, o Tesseract lê às vezes a linha de ponta a ponta («… do Governo n.º 23/77/A, …»).
+    Uma linha com um só espaço largo, a meio da página, parte-se aí; num grupo de linhas seguidas assim, lê-se primeiro
+    a coluna da esquerda e depois a da direita. As tabelas têm mais do que um espaço largo e ficam como estão."""
+    lines: dict[tuple[str, str, str], list[tuple[int, int, int, str]]] = {}
+    width = 0
+    for row in csv.DictReader(io.StringIO(tsv), delimiter="\t", quoting=csv.QUOTE_NONE):
+        if row["level"] == "1":
+            width = int(row["width"])
+        elif row["level"] == "5" and (row["text"] or "").strip():
+            left = int(row["left"])
+            box = (left, left + int(row["width"]), int(row["height"]), row["text"])
+            lines.setdefault((row["block_num"], row["par_num"], row["line_num"]), []).append(box)
+
+    out: list[str] = []
+    pending: list[tuple[str, str]] = []
+
+    def flush() -> None:
+        if len(pending) > 1:
+            out.extend([left for left, _ in pending] + [right for _, right in pending])
+        else:
+            out.extend(f"{left} {right}" for left, right in pending)
+        pending.clear()
+
+    paragraph = None
+    for key, boxes in lines.items():
+        split = _gutter(boxes, width)
+        if split is None:
+            flush()
+        if paragraph not in (None, key[:2]) and not pending:
+            out.append("")
+        paragraph = key[:2]
+        texts = [box[3] for box in boxes]
+        if split is None:
+            out.append(" ".join(texts))
+        else:
+            pending.append((" ".join(texts[:split]), " ".join(texts[split:])))
+    flush()
+    return "\n".join(out)
+
+
+def _gutter(boxes: list[tuple[int, int, int, str]], width: int) -> int | None:
+    """A posição da primeira palavra da coluna da direita, se a linha juntar as duas colunas."""
+    height = median(box[2] for box in boxes)
+    wide = [index for index in range(1, len(boxes)) if boxes[index][0] - boxes[index - 1][1] > 1.1 * height]
+    if len(wide) != 1 or wide[0] < 2 or len(boxes) - wide[0] < 2:
+        return None
+    middle = (boxes[wide[0] - 1][1] + boxes[wide[0]][0]) / 2
+    return wide[0] if 0.42 * width < middle < 0.58 * width else None
 
 
 def words(text: str) -> list[str]:
