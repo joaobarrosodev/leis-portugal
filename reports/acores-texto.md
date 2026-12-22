@@ -4,8 +4,8 @@
 
 - **A causa é a fonte.** Os 23.980 registos vêm do catálogo que o DRE guarda. Em 20.150 (84 %) esse catálogo não tinha texto nem PDF em outubro.
 - **O DRE pôs entretanto texto em 364 deles**, quase todos de 2019. Com esses, a cobertura passa de 16,0 % para 17,5 %.
-- **O resto só está no site oficial**, <https://jo.azores.gov.pt/>, que responde com uma verificação anti-robô, também nos PDF. Não se contornou e não se recolheu nada de lá.
-- **Por isso não se sabe** quanto do que falta tem texto no PDF e quanto é digitalizado: não se abriu nenhum PDF antigo. Também não se confirmou que o site tenha os números anteriores a 2007.
+- **O resto está no site oficial, em números completos do jornal.** A página inicial e os PDF por ato de <https://jo.azores.gov.pt/> respondem com uma verificação anti-robô, que não se contornou. Mas os PDF de `/pdf/jornais/` abrem sem verificação nenhuma, e o `robots.txt` não proíbe nada.
+- **De 2002 em diante os PDF têm texto; de 1977 a 2001 são imagem** e precisam de OCR (um número por ano, 1977 a 2020).
 
 ## O que falta, por década de publicação
 
@@ -61,14 +61,38 @@ leis-portugal collect dre --refs reports/acores-texto-novo-sem-cortes.jsonl
 
 Experimentou-se com 2 atos: os registos passaram a ter o texto, o PDF e as notas corrigidas. Não se gravou nada no `data/`. Depois é preciso validar, e medir antes de o índice mudar.
 
-## O que falta decidir
+## Os números completos no site oficial
 
-O caminho para os restantes ~19.800 é pedir à edição do Jornal Oficial (Governo Regional) uma cópia em bloco ou o acesso automático. O artigo 16.º do Decreto Legislativo Regional n.º 25/2003/A, na redação atual, diz que a edição é «um serviço público, de acesso universal e gratuito». Um rascunho, por enviar:
+O endereço é `https://jo.azores.gov.pt/pdf/jornais/<série>-<ano>-<número>-S<suplemento>.pdf`, por exemplo [`I-2005-003-S0.pdf`](https://jo.azores.gov.pt/pdf/jornais/I-2005-003-S0.pdf). `S0` é o número principal e `S1` o primeiro suplemento.
 
-> Assunto: Cópia em bloco do Jornal Oficial da Região Autónoma dos Açores
->
-> O leis-portugal é um projeto aberto e gratuito que reúne legislação portuguesa em texto pesquisável, com ligação à fonte oficial. Temos a referência de cerca de 19.800 atos publicados no Jornal Oficial entre 1976 e 2025, mas não o texto.
->
-> O sítio jo.azores.gov.pt tem uma verificação que impede o acesso automático, e respeitámo-la. Pedimos, por isso, uma destas soluções: uma cópia dos números da I Série em PDF ou texto, ou autorização para os descarregar a um ritmo que nos indiquem.
->
-> Pedimos também que nos digam as condições de reutilização e se os números mais antigos existem em formato digital. Indicaremos sempre o Jornal Oficial como fonte.
+Pediu-se um número da I Série por ano, de 1976 a 2020, sorteado entre os que têm atos sem texto, a 2 segundos por pedido:
+
+- **44 dos 45 abriram.** Só falhou o de 1976 (404).
+- **2002 a 2020: os 19 têm texto.** 1977 a 2001: os 25 são imagem, com 15 páginas em média.
+- Também abriram os 4 suplementos e os 2 números da II Série (1985 e 1999) que se experimentaram.
+
+**Os atos que faltam estão lá?** Procurou-se o número de cada ato em falta no texto do jornal (padrão `n.º NN/AA`, sem ver o tipo nem ler o ato):
+
+| | Atos em falta nesses números | Encontrados |
+|---|--:|--:|
+| 2002 a 2020, texto do PDF | 81 | 73 |
+| 7 números de 1977 a 2001, OCR do Tesseract | 61 | 44 |
+
+Muitos dos não encontrados estão nos suplementos (por exemplo, as Resoluções n.os 195-A/98 e 49-A/2001), que a procura não abriu. O OCR lê bem o corpo, mas falha palavras nos sumários; não se mediu a taxa de erro.
+
+**O que falta, em volume:**
+
+| Época | Atos | Números do jornal (sem contar suplementos à parte) |
+|---|--:|--:|
+| 2002 em diante | 5.592 | 2.052 |
+| 1976 a 2001 | 14.192 | 1.233 |
+| Data errada (1914) | 2 | 1 |
+
+## O que falta fazer
+
+1. **Confirmar as condições.** Leu-se o `robots.txt`; os termos do site não, porque a página está atrás da verificação. O artigo 16.º do Decreto Legislativo Regional n.º 25/2003/A diz que a edição é «um serviço público, de acesso universal e gratuito», e os textos legais não são protegidos pelo direito de autor (artigo 8.º, n.º 1, do CDADC). A recolha da fonte nova decide-a quem mantém o projeto.
+2. **Coletor** dos números completos, a 2 segundos por pedido, que para se aparecer a verificação. Grava em `recolhas/`, fora do git.
+3. **Cortar cada ato** dentro do número e conferir o corte. É a parte com mais risco de erro.
+4. **Limpar os nomes e medir** o que escapa, antes de qualquer texto entrar no repositório.
+
+Começar por 2002 em diante: tem texto e não precisa de OCR. O João decidiu a 22/12 não pedir uma cópia ao Jornal Oficial.
