@@ -1,4 +1,4 @@
-"""collect dre | eurlex | eurlex-sem-pt | eurlex-traducao | dre-consolidated | dre-ocr | cnpd | tc | parlamento | dgsi | tcontas | joram"""
+"""collect dre | eurlex | eurlex-sem-pt | eurlex-traducao | dre-consolidated | dre-ocr | cnpd | tc | parlamento | dgsi | tcontas | joram | joacores"""
 
 from __future__ import annotations
 
@@ -21,7 +21,7 @@ from leis_portugal.services.eu_versions import collect_eu_versions
 from leis_portugal.services.eurlex import EurLexIngestion
 from leis_portugal.services.referenced import missing_references, referenced_refs
 from leis_portugal.services.versions import collect_versions, entries_for_urls, merge_failures
-from leis_portugal.sources import cnpd, dgsi, joram, parlamento, tc, tcontas
+from leis_portugal.sources import cnpd, dgsi, joacores, joram, parlamento, tc, tcontas
 from leis_portugal.sources.dre.client import DreApiError, DreClient, DreEmptyRecord, dre_id_from_ref, split_sitemap_ref
 from leis_portugal.sources.dre.consolidated import parse_sitemap
 from leis_portugal.sources.pdftext import extractor_available
@@ -323,6 +323,22 @@ def register(commands) -> None:
     )
     joram_parser.add_argument("--contar", action="store_true", help="Só mostrar quantos PDF tem cada ano.")
     joram_parser.set_defaults(handler=collect_joram)
+
+    joacores_parser = sources.add_parser(
+        "joacores",
+        help="Descarregar os números do Jornal Oficial dos Açores com atos sem texto no acervo, para uma pasta local fora do git; não escreve no data/.",
+    )
+    joacores_parser.add_argument("--anos", default=None, help="Anos, por exemplo 2005 ou 1977-2001 (por omissão, todos).")
+    joacores_parser.add_argument("--limit", type=int, default=None, help="Descarregar no máximo N números nesta corrida.")
+    joacores_parser.add_argument(
+        "--saida", type=Path, default=None, help="Pasta dos PDF (por omissão: recolhas/acores na raiz do repositório, que o git ignora)."
+    )
+    joacores_parser.add_argument(
+        "--intervalo", type=float, default=joacores.MIN_INTERVAL,
+        help=f"Segundos entre pedidos (por omissão {joacores.MIN_INTERVAL:g}; não se recomenda menos).",
+    )
+    joacores_parser.add_argument("--contar", action="store_true", help="Só mostrar quantos números e atos faltam em cada ano.")
+    joacores_parser.set_defaults(handler=collect_joacores)
 
 
 def _refs_from_file(path: Path) -> list[str]:
@@ -861,4 +877,30 @@ def collect_joram(args) -> int:
         f"(com texto: {summary.with_text}; digitalizados: {summary.scanned}; com alertas de dados pessoais: "
         f"{summary.with_alerts}); falhas: {summary.failed} (em {folder})"
     )
+    return 1 if summary.failed and not summary.saved else 0
+
+
+def collect_joacores(args) -> int:
+    from leis_portugal.infrastructure.http import HttpClient
+    from leis_portugal.sources.recolha_local import JsonlStore
+
+    issues, unread = joacores.missing_issues(Path(args.root) / "data" / "regional" / "acores")
+    years = set(_years(args.anos, sorted({issue.year for issue in issues})))
+    issues = {issue: ids for issue, ids in issues.items() if issue.year in years}
+    if args.contar:
+        for year in sorted(years):
+            of_year = [ids for issue, ids in issues.items() if issue.year == year]
+            print(f"{year}\t{len(of_year)}\t{sum(map(len, of_year))}")
+        print(f"total\t{len(issues)}\t{sum(map(len, issues.values()))}\t(sem número que se leia: {len(unread)})")
+        return 0
+    folder = args.saida or Path(args.root) / "recolhas" / "acores"
+    client = joacores.JoAcoresClient(HttpClient(min_interval=max(args.intervalo, 1.0)))
+    summary = joacores.collect(client, JsonlStore(folder, key="chave"), issues, limit=args.limit, progress=progress)
+    print(
+        f"Jornal Oficial dos Açores: {len(issues)} números pedidos; já gravados: {summary.skipped}; gravados: {summary.saved}; "
+        f"falhas: {len(summary.failed)} (em {folder})"
+    )
+    if summary.blocked:
+        print(f"A recolha parou, porque o site a bloqueou: {summary.blocked}")
+        return 1
     return 1 if summary.failed and not summary.saved else 0
