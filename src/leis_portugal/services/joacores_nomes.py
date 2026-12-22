@@ -39,6 +39,8 @@ OFFICE_REACH, PLACE_REACH = 22, 6  # palavras entre o cargo, ou o lugar, e o nom
 
 def _follows(before: str, opening: re.Pattern[str], reach: int) -> bool:
     """O nome vem a seguir a uma palavra de `opening`, só com ligações pelo meio?"""
+    if re.search(r"\b(?:Santa|Santo|São|Sta\.|Sto\.|S\.)\s*$", before):  # «Santa Maria», «S. João de Deus»
+        return opening is _PLACE
     before = re.sub(r"-\s*\n\s*", "", before)  # «Secretá-/rio»
     for word in reversed(before.split()[-reach:]):
         if opening.fullmatch(word) or opening.fullmatch(word.strip('«»"(),.;:–—-')):
@@ -56,7 +58,7 @@ _CAPITALIZED = re.compile(r"\b[A-ZÀ-Ü][a-zà-ÿ]+(?:(?:\s+(?:d[aeo]s?|e))?[\s-
 _BREAK = set(
     """Rua Avenida Largo Praça Travessa Escola Regional Governo Secretaria Secretário Secretária Direcção Direção Região Autónoma
     Açores Ilha Anexo Artigo Portaria Resolução Regulamento Presidente Diretor Director Hospital Cargo Endereço Naturalidade
-    Número Nome Morada Nacional Municipal Heroísmo Heroismo Grau Portuguesa Portugal""".split()
+    Número Nome Morada Nacional Municipal Heroísmo Heroismo São Santa Santo Ponta Graciosa Grau Portuguesa Portugal""".split()
 )
 # Os que só dizem respeito a pessoas; dos outros vê-se o valor (`_is_private`).
 _IGNORED = {"codigo_postal", "cartao", "artigo_matricial", "descricao_predial", "beneficiario", "morada", "conta", "iban", "ip"}
