@@ -68,3 +68,17 @@ def test_nome_sem_apelido_conhecido():
 def test_nome_partido_no_fim_da_linha():
     assert joined("Conceder a Antó-\nnio Sil-\n va Pereira") == "Conceder a António Silva Pereira"
     assert joined("Angra -\nHorta") == "Angra -\nHorta"
+
+
+def test_quem_assina_pelo_sindicato_nao_tem_o_cargo_do_governante():
+    text = "O Presidente do Governo Regional, Manuel Costa Silva. - Pela Associação Sindical: António Silva Pereira, mandatário."
+    assert _kinds(text) == [("nome", "António Silva Pereira")]
+
+
+def test_dados_pessoais_de_quem_tem_cargo():
+    assert [kind for kind, _ in _kinds("O Presidente do Governo, António Silva Pereira, titular do bilhete de identidade")] == [
+        "identificacao"
+    ]
+    assert [kind for kind, _ in _kinds("Atribui ao Secretário Regional, Dr. António Silva Pereira, a habitação sita na Rua Nova.")] == [
+        "residencia"
+    ]

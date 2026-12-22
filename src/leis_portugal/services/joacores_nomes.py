@@ -38,6 +38,8 @@ _PLACE = re.compile(
     r"jardim|infante|funda[çc][ãa]o|pr[ée]mio|museu|biblioteca|arquivo|teatro|edif[íi]cio|pal[áa]cio|aeroporto|est[áa]dio|"
     r"bairro|instituto|centro|navio|caminho|capela|via)"
 )
+# Quem assina por uma associação ou empresa a seguir ao governante não tem o cargo dele.
+_OTHER_SIDE = {"Pela", "Pelo", "Associação", "Associações", "Sindicato", "Sindicatos", "Sindical", "Sindicais", "Empresa", "Sociedade"}
 OFFICE_REACH, PLACE_REACH = 22, 6  # palavras entre o cargo, ou o lugar, e o nome
 
 
@@ -52,6 +54,8 @@ def _follows(before: str, opening: re.Pattern[str], reach: int) -> bool:
         if opening.fullmatch(word) or opening.fullmatch(plain):
             if opening is _PLACE or not _ANY_BODY.fullmatch(plain) or any(_PUBLIC_BODY.match(item) for item in between):
                 return True
+        if opening is _OFFICE and plain in _OTHER_SIDE:
+            return False
         between.append(plain)
         if not _LINK.fullmatch(word):
             return False
@@ -67,6 +71,19 @@ _BREAK = set(
     """Rua Avenida Largo Praça Travessa Escola Regional Governo Secretaria Secretário Secretária Direcção Direção Região Autónoma
     Açores Ilha Anexo Artigo Portaria Resolução Regulamento Presidente Diretor Director Hospital Cargo Endereço Naturalidade
     Número Nome Morada Nacional Municipal Heroísmo Heroismo São Santa Santo Ponta Graciosa Grau Portuguesa Portugal""".split()
+)
+# Dados de identificação e casas de quem até pode ter um cargo: a limpeza geral só vê os que trazem o número a seguir.
+_PERSONAL_DATA = (
+    (
+        "identificacao",
+        re.compile(r"(?i)\b(?:titular|portadora?)\s+d[oa]\s+(?:seu\s+)?(?:bilhete|cart[ãa]o\s+d[eo]\s+cidad|B\.?\s?I\b|passaporte)"),
+    ),
+    (
+        "residencia",
+        re.compile(
+            r"\b(?:Dra?|Eng|Prof|Sra?|Doutora?)\b[.ªºa]*\s[^.;:]{5,90},\s+a\s+(?:habita[çc][ãa]o|moradia|casa)\s+(?:sita|situada|localizada)"
+        ),
+    ),
 )
 # Os que só dizem respeito a pessoas; dos outros vê-se o valor (`_is_private`).
 _IGNORED = {"codigo_postal", "cartao", "artigo_matricial", "descricao_predial", "beneficiario", "morada", "conta", "iban", "ip"}
@@ -193,6 +210,8 @@ def scan(text: str, entities: Iterable[tuple[int, int, str]]) -> tuple[list[Find
             value = match.group(1) if match.lastindex else match.group(0)
             if _is_private(kind, value, text[max(0, match.start() - 60) : match.start()]):
                 findings.append(Finding(kind, value, match.start(), match.end()))
+    for kind, pattern in _PERSONAL_DATA:
+        findings.extend(Finding(kind, match.group(0), match.start(), match.end()) for match in pattern.finditer(text))
     return findings, holders
 
 
