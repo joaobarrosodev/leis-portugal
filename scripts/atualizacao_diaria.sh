@@ -17,6 +17,7 @@
 # Não são falhas a tratar (ficam no registo e em reports/, sem pôr a execução a vermelho):
 #   - um documento que a fonte lista mas não tem (página do TC sem texto, ficha vazia no DRE),
 #     depois de conferido à mão: a entrada em reports/*_failures.jsonl tem uma "nota";
+#   - um ato da UE que o CELLAR lista e ainda não entrega, durante os primeiros 7 dias;
 #   - o site do TC a recusar a ligação aos servidores do GitHub, enquanto não durar
 #     TC_ACCESS_GRACE dias seguidos (fica um aviso na execução). Ver o PENDENTE.md.
 set -uo pipefail
@@ -67,7 +68,7 @@ run() {
 }
 
 echo "Atualização de $FROM a $TO"
-# O último dia recolhido só avança se a recolha por datas (DRE e EUR-Lex) correr sem falhas.
+# O último dia recolhido só avança se a recolha do DRE por datas correr sem falhas.
 por_datas_ok=1
 run leis-portugal collect dre --from "$FROM" --to "$TO" || por_datas_ok=0
 # 2.ª Série: os cinco tipos mais prováveis de ter regras gerais (regulamentos,
@@ -75,7 +76,13 @@ run leis-portugal collect dre --from "$FROM" --to "$TO" || por_datas_ok=0
 # sitemaps do DRE, não pela lista diária da 1.ª Série. --limit trava a recolha se
 # houver um atraso grande acumulado.
 run leis-portugal collect dre --missing --types regulamento,deliberacao,acordo-coletivo-trabalho,edital,declaracao --limit 300
-run leis-portugal collect eurlex --from "$FROM" --to "$TO" --workers 4 || por_datas_ok=0
+# O CELLAR lista atos ainda sem texto português ou sem metadados, e às vezes responde com a
+# lista incompleta ou vazia sem dar erro: de 30/11 a 21/12/2026 ficaram 28 atos para trás. Por
+# isso relê-se a lista dos 30 dias anteriores e pede-se o que falta. Um ato que falha fica em
+# reports/eurlex_dates_failures.jsonl e volta a ser pedido todos os dias; ao fim de 7 dias a
+# execução fica a vermelho até entrar ou alguém o conferir (a "nota"). Não trava o último dia
+# recolhido, porque a releitura já apanha o que falhar.
+run leis-portugal collect eurlex --from "$FROM" --to "$TO" --workers 4 --reread-days 30 --source-grace 7
 # O TC e a CNPD não se pesquisam por data de publicação: relê-se a listagem dos
 # anos e recolhe-se só o que ainda não está no acervo.
 FROM_YEAR=$(( 10#${FROM:0:4} - 1 ))

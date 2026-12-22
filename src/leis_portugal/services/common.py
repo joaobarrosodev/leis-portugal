@@ -97,6 +97,25 @@ def within_access_grace(item: dict, *, days: int, today: date) -> bool:
     return (today - since).days < days
 
 
+def within_source_grace(item: dict, *, days: int, today: date) -> bool:
+    """Falha de qualquer motivo que dura há menos de `days` dias (o campo `desde`): a fonte já
+    lista o documento, mas ainda pode não ter o texto ou os metadados."""
+    try:
+        since = date.fromisoformat(str(item.get("desde") or ""))
+    except ValueError:
+        return False
+    return (today - since).days < days
+
+
+def carry_failures(previous: list[dict], failures: list[dict], *, key: str, attempted: Iterable[str], today: date) -> list[dict]:
+    """A lista de falhas de uma recolha, junta à anterior. Uma falha que se repete mantém os campos
+    acrescentados (a `nota`) e o primeiro dia (`desde`); as que não se tentaram ficam como estavam."""
+    earlier = {item.get(key): item for item in previous}
+    tried = set(attempted)
+    kept = [item for item in previous if item.get(key) not in tried]
+    return kept + [{"desde": today.isoformat(), **earlier.get(item[key], {}), **item} for item in failures]
+
+
 def failures_to_treat(failures: list[dict], *, access_grace: int = 0, today: date | None = None) -> list[dict]:
     """As falhas que pedem atenção: nem lacunas conferidas, nem falhas de acesso dentro da tolerância."""
     today = today or date.today()
