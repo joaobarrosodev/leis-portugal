@@ -60,3 +60,14 @@ def test_numero_recente_com_data_no_sumario():
 def test_numeros_e_anos():
     assert normalize_number("049-A/2001") == normalize_number("49-A/01") == "49-A/01"
     assert [title.number for title in titles(clean_lines("Portaria n.º 9/99\nPortaria n.º 75/2023"), 1999)] == ["9/99"]
+
+
+def test_ficha_do_jornal_na_ultima_pagina_fica_de_fora():
+    texto = NUMERO + "JORNAL OFICIAL\nToda a correspondência, quer oficial, quer relativa a\nanúncios\nPREÇO DESTE NÚMERO - 6,00\n"
+    (corte,) = cut_issue(texto, 2005, [Expected("portaria", "18/2005", 215)])
+    assert corte.text.endswith("Fim da portaria.")
+
+
+def test_numero_estranho_no_catalogo_nao_parte_a_leitura():
+    cortes = cut_issue(NUMERO, 2005, [Expected("portaria", "SRAS/80/1", 1), Expected("edital", "", 1), Expected("portaria", "18/2005", 215)])
+    assert [bool(corte.text) for corte in cortes] == [False, False, True]

@@ -92,7 +92,24 @@ def _is_heading(line: str) -> bool:
     return len(letters) > 3 and sum(char.isupper() for char in letters) / len(letters) > 0.85
 
 
+# A ficha do jornal na última página (assinaturas, preços, gráfica) não é de nenhum ato.
+_COLOPHON = re.compile(
+    r"^\W*(?:JORNAL\s+OFICIAL\s*\n\W*)?(?:ASSINATURAS\W*$|Toda\s+\S\s+correspond[êe]ncia|O\s+prazo\s+de\s+reclama[çc]|PRE[ÇC]O\s+DESTE\s+N[ÚU]MERO|"
+    r"Pre[çc]o\s+por\s+(?:p[áa]gina|linha)|Os\s+pre[çc]os\s+indicados\s+incluem|O\s+pre[çc]o\s+dos\s+an[úu]ncios|Dep[óo]sito\s+legal\s+\d|"
+    r"Informa[çc][õo]es\s+imediatas\s+est[ãa]o|Composi[çc][ãa]o,\s+Montagem)",
+    re.I | re.M,
+)
+COLOPHON_TAIL = 3000
+
+
+def without_colophon(text: str) -> str:
+    start = max(0, len(text) - COLOPHON_TAIL)
+    match = _COLOPHON.search(text, start)
+    return text[: match.start()] if match else text
+
+
 def clean_lines(text: str) -> list[str]:
+    text = without_colophon(text.rstrip())
     lines = [re.sub(r"[ \t\u00a0]+", " ", line).strip() for line in text.replace("\f", "\n").splitlines()]
     return [line for line in lines if not (line and _FURNITURE.match(line))]
 
@@ -119,7 +136,9 @@ def _damaged_title(line: str, expected: Expected) -> bool:
     match = re.fullmatch(r"([a-z]+?)([0-9]+[a-z]?[0-9]*)a?", _compact(line))
     if not match:
         return False
-    number, year = normalize_number(expected.number).split("/") if "/" in expected.number else (expected.number, "")
+    number, _, year = normalize_number(expected.number).partition("/")
+    if not number:
+        return False
     wanted = _compact(number)
     if match.group(2) not in {wanted + year, wanted + "19" + year, wanted + "20" + year}:
         return False
