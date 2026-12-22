@@ -236,10 +236,10 @@ def _de_artigos(artigos, desde: str | None, ate: str | None) -> list[Pedaco]:
     return [Pedaco(a.parte, a.numero, a.epigrafe, a.chave, a.texto, "\n".join(a.notas), desde, ate) for a in artigos]
 
 
-def _revogado(artigo) -> tuple[bool, list[str]]:
+def _revogado(artigo) -> tuple[bool, tuple[str, ...]]:
     """Se o artigo está revogado, e as notas das revogações parciais: uma que só acrescenta a nota também abre redação."""
     notas = "\n".join(artigo.notas)
-    return revogado(artigo.texto, notas), revogacoes_em_parte(notas)
+    return revogado(artigo.texto, notas), tuple(revogacoes_em_parte(notas))
 
 
 def pedacos_do_documento(doc: Documento, *, texto_corrido: bool = True) -> tuple[list[Pedaco], list[str], bool]:
