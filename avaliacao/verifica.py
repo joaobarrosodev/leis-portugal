@@ -182,6 +182,12 @@ def cegas(perguntas: list[dict], saida: Path) -> int:
                 if pergunta["tipo"] == "revogada":
                     revogador = pergunta["revogado_por"]
                     entrada["fonte"]["estado"] = f"Revogado por {revogador['titulo']} (em vigor desde {revogador['data']})"
+                    if pergunta.get("artigo_revogado"):
+                        # Só o artigo está revogado e o texto atual é «(Revogado.)»: vai também o texto antigo, para a
+                        # sessão B confirmar que a pergunta é mesmo sobre este artigo. Nas tácitas, a nota está no texto.
+                        if pergunta.get("revogacao_tacita"):
+                            entrada["fonte"]["estado"] = "Artigo revogado (ver a nota no texto)"
+                        entrada["fonte"]["texto_anterior"] = texto_da_fonte(fonte, pergunta["data_texto_anterior"])
                 if pergunta["tipo"] == "texto_alterado":
                     entrada["fonte"]["estado"] = "Texto publicado no Diário da República; o DRE regista alterações posteriores, sem consolidação"
                     entrada["alteracoes"] = [
