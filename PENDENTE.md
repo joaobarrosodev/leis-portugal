@@ -106,6 +106,12 @@ O pormenor está em `reports/parlamento-e-anacom.md`. A recolha da AR está feit
 - Quando o `casos4` confirmar uma mudança, passa a conjunto de desenho, e a mudança seguinte precisa de um `casos5`.
 - O `casos5` já existe (`avaliacao/casos/casos5.jsonl`, 24 casos, 19/12/2026): penal, processo penal e normas de âmbito e transitórias, ainda por medir. Serve para confirmar uma mudança que ataque o padrão acima, e não se afina nada com ele.
 
+## Perguntas sobre jurisprudência: verificadas por outro modelo, por medir (22/12)
+
+- `avaliacao/jurisprudencia/`: 57 perguntas do tipo «como é que os tribunais costumam decidir isto?», com 166 acórdãos do dgsi.pt confirmados no site, para medir o que a DGSI acrescenta ao índice.
+- **Falta, por esta ordem:** a medição de base com o índice em uso; e a mesma medição, com as 1.298, quando houver um índice com a DGSI.
+- **Verificação feita a 22/12** (Sonnet, às cegas e à procura de decisões contrárias): nenhuma resposta contrária em 57, e 26 perguntas corrigidas. Nenhum jurista as viu. Os pormenores estão no README da pasta.
+
 ## Histórico git das versões
 
 Feito a 1/12 (`reports/historico-git.md`).
