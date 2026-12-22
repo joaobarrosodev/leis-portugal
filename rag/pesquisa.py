@@ -86,7 +86,10 @@ def _sem_ligacoes(texto: str) -> str:
 # `referencias.extrair` só lê um dos números, por isso não se sabe se os outros estão em vigor.
 _VARIOS_ARTIGOS = re.compile(
     r"\b(?:artigos|arts)\b|\d\s*\.?\s*[ºo°](?:-[A-Z]+)?\s*(?:,|;|/|-|\be\b|\bou\b|\ba\b|\bao\b|\baté\b)\s*(?:(?:e|ou|a|o|ao)\s+)*"
-    r"(?:\d+\s*\.?\s*[ºo°]|seguintes\b|ss\b)", re.I)
+    r"(?:\d+\s*\.?\s*[ºo°]|seguintes\b|ss\b)"
+    # Sem o «º» («artigo 102 e 440») ou com «bem como»: o primeiro número tem de vir logo a seguir a «artigo».
+    r"|\bart(?:igo\b|\b\.?)\s*\d+(?:\s*\.?\s*[ºo°])?(?:-[A-Z]+)?\s*(?:[,;]\s*(?:(?:e|ou|bem\s+como)\s+)?|(?:e|ou|a|ao|até|bem\s+como)\s+)"
+    r"(?:(?:o|a|ao|também)\s+)*(?:\d|seguintes\b|ss\b)", re.I)
 
 
 @dataclass

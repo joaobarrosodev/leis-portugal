@@ -50,12 +50,23 @@ def test_dois_artigos_citados_e_ambos_revogados(pesquisa):
 @pytest.mark.parametrize("artigos", [
     "os artigos 1.º e 2.º", "os arts. 1.º e 2.º", "o artigo 1.º e 2.º", "o artigo 1.º, 2.º", "os artigos 1.º a 2.º", "o artigo 1.º ou o 2.º",
     "o artigo 2.º e seguintes",
+    # Nestes só o 2.º, revogado, é lido.
+    "o artigo 2 e 1", "o artigo 2 e o 1", "o artigo 2, 1", "o artigo 2, bem como o 1", "o artigo 2.º, bem como o 1.º,", "o art. 2 ou 1",
+    "o artigo 2 e seguintes",
 ])
 def test_uma_lista_de_artigos_nao_ativa_a_regra(pesquisa, artigos):
     # O leitor das referências só lê um dos números da lista: o que falta pode estar em vigor.
     c = pesquisa.pesquisar(f"O que dizem {artigos} da Lei n.º 5/2000 sobre o sinistro?", "2026-01-01")
     assert not any(r.citado_revogado for r in c.resultados)
     assert not responder(c, limiar=100, usar_llm=False).responde
+
+
+@pytest.mark.parametrize("artigo", [
+    "o artigo 2", "o art. 2.º", "o artigo 2, n.º 1,", "o artigo 2.º, n.º 1 e 2,", "o n.º 1 do artigo 2", "a alínea a) do artigo 2",
+])
+def test_um_so_artigo_revogado_ativa_a_regra(pesquisa, artigo):
+    c = pesquisa.pesquisar(f"O que diz {artigo} da Lei n.º 5/2000 sobre o sinistro?", "2026-01-01")
+    assert c.resultados[0].chave == "2.º" and c.resultados[0].citado_revogado
 
 
 def test_um_artigo_citado_que_nao_existe_nao_ativa_a_regra(pesquisa):
