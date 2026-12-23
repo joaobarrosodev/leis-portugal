@@ -99,11 +99,11 @@ I. Relatório
 
 2.4. Em seguida, interpôs recurso para o Tribunal Constitucional – dando origem aos presentes autos – em requerimento com o seguinte teor:
 
-«A., Arguido/Recorrente no processo à margem referenciado, notificado que foi da decisão proferida pelo Tribunal da Relação do Porto que julgou improcedente o Recurso por si interposto da decisão do Juízo Central Criminal do Porto e subsequente decisão relativa a arguição de nulidades, ao abrigo do disposto no art. 379.º, n.º 1, alíneas a) e c), e 374.º, n.º 2, do CPP, que o condenou pela prática, em autoria material, de 1 crime de homicídio simples, na forma tentada, p. e p. pelos artigos 131.º e 132.º, n.ºs 1 e 2, alínea h), conjugados com os artigos 14.º, n.º 1, 22.º, n.ºs 1 e 2, alíneas a) e b), 23.º, 26.º, 30.º, n.º 1, todos do CP, na pessoa do ofendido Gabriel Figueira, na pena de 3 anos e 6 meses de prisão, cuja execução não se suspendeu, vem a V. Ex.ª expor e requerer o seguinte:
+«A., Arguido/Recorrente no processo à margem referenciado, notificado que foi da decisão proferida pelo Tribunal da Relação do Porto que julgou improcedente o Recurso por si interposto da decisão do Juízo Central Criminal do Porto e subsequente decisão relativa a arguição de nulidades, ao abrigo do disposto no art. 379.º, n.º 1, alíneas a) e c), e 374.º, n.º 2, do CPP, que o condenou pela prática, em autoria material, de 1 crime de homicídio simples, na forma tentada, p. e p. pelos artigos 131.º e 132.º, n.ºs 1 e 2, alínea h), conjugados com os artigos 14.º, n.º 1, 22.º, n.ºs 1 e 2, alíneas a) e b), 23.º, 26.º, 30.º, n.º 1, todos do CP, na pessoa do ofendido [nome], na pena de 3 anos e 6 meses de prisão, cuja execução não se suspendeu, vem a V. Ex.ª expor e requerer o seguinte:
 
 1.º Os presentes autos tiveram origem no Acórdão proferido pelo Tribunal Coletivo, Juízo Central Criminal do Porto, Juiz 11, que julgou a acusação parcialmente procedente por parcialmente provada e, em consequência, condenou o Arguido/Recorrente, nos termos seguintes:
 
-“condena-se o arguido A. pela prática, em autoria material, de 1 crime de homicídio simples, na forma tentada, p. e p. pelos artigos 131.º e 132.º, n.ºs 1 e 2, alínea h), conjugados com os artigos 14.º, n.º 1, 22.º, n.ºs 1 e 2, alíneas a) e b), 23.º, 26.º, 30.º, n.º 1, todos do CP, na pessoa do ofendido Gabriel Figueira, na pena de 3 anos e 6 meses de prisão, cuja execução não se suspende.”
+“condena-se o arguido A. pela prática, em autoria material, de 1 crime de homicídio simples, na forma tentada, p. e p. pelos artigos 131.º e 132.º, n.ºs 1 e 2, alínea h), conjugados com os artigos 14.º, n.º 1, 22.º, n.ºs 1 e 2, alíneas a) e b), 23.º, 26.º, 30.º, n.º 1, todos do CP, na pessoa do ofendido [nome], na pena de 3 anos e 6 meses de prisão, cuja execução não se suspende.”
 
 2.º O Arguido recorreu para o venerando Tribunal da Relação do Porto do referido acórdão de primeira instância, que decidiu:
 
@@ -291,7 +291,7 @@ Impõe-se, assim, uma decisão de não conhecimento do objeto do recurso interpo
 
 1.º Os presentes autos tiveram origem no Acórdão proferido pelo Tribunal Coletivo, Juízo Central Criminal do Porto, Juiz 11, que julgou a acusação parcialmente procedente por parcialmente provada e em consequência, condenou o Arguido/Reclamante, nos termos seguintes:
 
-“condena-se o arguido A., pela prática em autoria material, de 1 crime de homicídio simples, na forma tentada, p. e p. pelos arts. 131.º e 132.º, n.ºs 1 e 2, al. h), conjugados com os arts. 14.º, n.º 1, 22.º, n.ºs 1 e 2, als. a) e b), 23.º, 26.º n.º 1, todos do Código Penal, na pessoa do ofendido Gabriel Figueira, na pena de 3 anos e 6 meses de prisão, cuja execução não se suspende.”
+“condena-se o arguido A., pela prática em autoria material, de 1 crime de homicídio simples, na forma tentada, p. e p. pelos arts. 131.º e 132.º, n.ºs 1 e 2, al. h), conjugados com os arts. 14.º, n.º 1, 22.º, n.ºs 1 e 2, als. a) e b), 23.º, 26.º n.º 1, todos do Código Penal, na pessoa do ofendido [nome], na pena de 3 anos e 6 meses de prisão, cuja execução não se suspende.”
 
 2.º O Reclamante recorreu para o Venerando Tribunal da Relação do Porto do referido acórdão de primeira instância que decidiu:
 

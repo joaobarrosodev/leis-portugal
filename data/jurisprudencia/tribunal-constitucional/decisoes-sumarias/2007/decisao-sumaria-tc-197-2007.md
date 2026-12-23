@@ -102,7 +102,7 @@ Aduzindo-se, ainda, que, no caso do artigo 174° (relações heterossexuais), o 
 
 Finalmente, apontam que no artigo 174°, para além dos requisitos inexperiência do menor e abuso da mesma pelo adulto, só são punidos a cópula, o coito oral e o coito anal, enquanto que nas relações homossexuais (artigo 175°) são puníveis todos os actos sexuais de relevo, isto é, a norma tem um sentido muito mais abrangente.
 
-No caso que se aprecia, resultou inequivocamente demonstrado que o menor Nelson Soares não era um menor inexperiente, antes pelo contrário, e que as reiteradas relações sexuais que manteve com o arguido (coito oral), em si relevantes, foram consentidas.
+No caso que se aprecia, resultou inequivocamente demonstrado que o menor [nome] não era um menor inexperiente, antes pelo contrário, e que as reiteradas relações sexuais que manteve com o arguido (coito oral), em si relevantes, foram consentidas.
 
 Sendo estes os dados essenciais da questão não faz qualquer sentido punir o arguido por uma conduta homossexual mantida com um adolescente experiente e que nela consentiu.
 

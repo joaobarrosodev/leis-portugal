@@ -247,11 +247,11 @@ Insatisfeito com esta decisão, o recorrente interpôs recurso para o Supremo Tr
 
 44 – E assim impunha-se e impõe-se a não alteração da matéria de facto provada em primeira instância, na medida em que a decisão recorrida não se mostra ilógica, arbitrária ou notoriamente violadoras das regras da experiência comum, estando desse modo o Tribunal da Relação impedido de a modificar, sob pena de violação do art.º 127.º do CPP.
 
-45 – O Tribunal da Relação viola a citada norma não só pela razão supra exposta, mas também pelo facto de não ser fundamentado a sua decisão, pois do acórdão de que ora se recorre, não resulta o raciocínio de cariz lógico para chegar a conclusão que chegou, traduzindo-se o acórdão numa decisão subjetiva, arbitrária e contrária às regras da experiência comum e da lógica que qualifica as inversões nos depoimentos das testemunhas Alcina Dias e António Silvestre como meras discrepâncias e não contradições, “passando uma esponja” sobre questões gravíssimas.
+45 – O Tribunal da Relação viola a citada norma não só pela razão supra exposta, mas também pelo facto de não ser fundamentado a sua decisão, pois do acórdão de que ora se recorre, não resulta o raciocínio de cariz lógico para chegar a conclusão que chegou, traduzindo-se o acórdão numa decisão subjetiva, arbitrária e contrária às regras da experiência comum e da lógica que qualifica as inversões nos depoimentos das testemunhas [nome] e [nome] como meras discrepâncias e não contradições, “passando uma esponja” sobre questões gravíssimas.
 
 (…)
 
-54 – O acórdão do TRP ora posto em crise viola os princípios da imediação e da oralidade, bem como das regras do art.º 127.º do CPP, na medida em que não justifica a razão de agora lhe (ao depoimento da testemunha Alcina) dar credibilidade, não constante do Douto Acórdão razões válidas que demonstrem que a decisão proferida em primeira instância é ilógica e contrárias às regras da experiência comum. Sem alteração horária e sem a credibilidade do depoimento da Alcina Dias, manter-se-á a matéria de facto e impor-se-á a absolvição do arguido, como e fez, e bem a primeira instância.
+54 – O acórdão do TRP ora posto em crise viola os princípios da imediação e da oralidade, bem como das regras do art.º 127.º do CPP, na medida em que não justifica a razão de agora lhe (ao depoimento da testemunha [nome]) dar credibilidade, não constante do Douto Acórdão razões válidas que demonstrem que a decisão proferida em primeira instância é ilógica e contrárias às regras da experiência comum. Sem alteração horária e sem a credibilidade do depoimento da [nome], manter-se-á a matéria de facto e impor-se-á a absolvição do arguido, como e fez, e bem a primeira instância.
 
 (…)
 
@@ -281,7 +281,7 @@ Insatisfeito com esta decisão, o recorrente interpôs recurso para o Supremo Tr
 
 (…)
 
-102 – Um outro ponto mal apreciado pelo TRP prende-se com o facto de, na decisão de recurso e como agravante na medida da pena, constar que a situação em apreço nos autos implicou o desaparecimento de um menor – cfr. página 125 do Acórdão do TRP, o que não faz qualquer sentido, na medida em que não está em causa o desaparecimento do menor, mas sim a circunstância de naquele dia 4-03-1998, o arguido ter levado ou não o menor a ter o contacto com a prostituta Alcina Dias. Aliás não existe nos factos provados nenhum ponto do qual conste o desaparecimento do menor Rui Pedro, o que se compreende, pois não é isso que está em caus nos presentes autos.
+102 – Um outro ponto mal apreciado pelo TRP prende-se com o facto de, na decisão de recurso e como agravante na medida da pena, constar que a situação em apreço nos autos implicou o desaparecimento de um menor – cfr. página 125 do Acórdão do TRP, o que não faz qualquer sentido, na medida em que não está em causa o desaparecimento do menor, mas sim a circunstância de naquele dia 4-03-1998, o arguido ter levado ou não o menor a ter o contacto com a prostituta [nome]. Aliás não existe nos factos provados nenhum ponto do qual conste o desaparecimento do menor [nome], o que se compreende, pois não é isso que está em caus nos presentes autos.
 
 103 – Tendo o Tribunal da Relação tido em consideração a circunstância que ele próprio qualificou como agravante, violou deliberada e frontalmente não só o art.º 71.º do CP, bem como o art.º 32.º da CRP, 379.º n.º 1, b) do CPP, o que deve ser expressamente declarado com as legais consequências.
 
@@ -293,7 +293,7 @@ O Supremo Tribunal de Justiça, por acórdão de 5 de junho de 2014, decidiu con
 
 «(…)
 
-Já atrás se referiu que a responsabilização do arguido se analisa na imputação de uma sequência de factos que não inclui o desaparecimento do Rui Pedro, e nem se pode afirmar, com segurança, que tal desaparecimento foi uma consequência do rapto praticado pelo arguido. Portanto, não deve considerar-se esse desaparecimento fator de determinação do grau de ilicitude do crime, o qual se mostra bastante baixo.
+Já atrás se referiu que a responsabilização do arguido se analisa na imputação de uma sequência de factos que não inclui o desaparecimento do [nome], e nem se pode afirmar, com segurança, que tal desaparecimento foi uma consequência do rapto praticado pelo arguido. Portanto, não deve considerar-se esse desaparecimento fator de determinação do grau de ilicitude do crime, o qual se mostra bastante baixo.
 
 Na verdade, não concorrem circunstâncias de relevo que agravem a sua responsabilidade, e o grau de culpa traduz-se em dolo direto, que dificilmente poderia deixar de ser direto face ao tipo legal em questão, como não revela especial intensidade.
 
