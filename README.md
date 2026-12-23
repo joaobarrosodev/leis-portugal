@@ -60,7 +60,7 @@ Para o RAG fora do MCP, use o id de cada diploma como identificador e o `legal_s
 | | |
 |---|---|
 | Registos | ~460 mil: ~375 mil da legislação nacional (1.ª Série desde 1833, praticamente completa face aos sitemaps do DRE, e parte da 2.ª Série), ~32 mil regionais (Açores e Madeira, incluindo o catálogo do Jornal Oficial dos Açores) e ~55 mil atos da UE (96 % dos que estão em vigor) |
-| Texto | ~364 mil com texto pesquisável; ~70 mil só com o PDF oficial (sobretudo 1910–1959, digitalizações); ~27 mil só com metadados, porque a fonte não tem texto nem PDF |
+| Texto | ~378 mil com texto pesquisável; ~70 mil só com o PDF oficial (sobretudo 1910–1959, digitalizações); ~15 mil só com metadados, porque a fonte não tem texto nem PDF |
 | Versões | ~10 mil diplomas e atos com o histórico de versões (`.versoes.json`) e consulta do texto numa data (`version-at`) |
 | Texto em vigor consolidado pelo leis-portugal | mais de 2,6 mil diplomas que o DRE dá como alterados mas não consolida: alterações aplicadas por regras ou por um LLM e verificadas às cegas por outro modelo; marcados como **sem valor oficial** (ver [`consolidacao/`](consolidacao/README.md)) |
 | Relações | ~1,42 milhões de relações registadas (alterações, revogações, retificações, citações, transposições), segundo a contagem em [`reports/COBERTURA.md`](reports/COBERTURA.md) |
@@ -434,7 +434,7 @@ Os metadados de cada ficheiro estão no cabeçalho YAML (esquema em [`schemas/`]
 | ELI | `identifiers.eli` | Só quando o DRE ou o EUR-Lex o atribuem; o CELEX em `identifiers.celex` |
 | Versão | `version`, `version_history` | Consolidada, original ou consolidada pelo leis-portugal |
 
-- **O `legal_status` é `unknown` em cerca de 205 mil dos 461 mil registos** (sobretudo diplomas antigos e da 2.ª Série), porque a fonte não diz se estão em vigor. Num RAG, trate `unknown` como «verificar», e não como «em vigor».
+- **O `legal_status` é `unknown` em cerca de 204 mil dos 462 mil registos** (sobretudo diplomas antigos e da 2.ª Série), porque a fonte não diz se estão em vigor. Num RAG, trate `unknown` como «verificar», e não como «em vigor».
 - **O ELI existe em cerca de 92 mil dos 406 mil registos portugueses.** O DRE não o atribui aos diplomas antigos.
 - **Índice mestre leve:** `leis-portugal export` gera `exports/catalogo.jsonl.gz`, com cerca de 12 MB para o acervo inteiro. Tem uma linha por registo, com o id, o título, o tipo, o número, a data, o estado, a qualidade do texto, o ELI, a ligação oficial e o caminho do ficheiro. Serve para filtrar e descarregar só os ficheiros que interessam, com `git sparse-checkout` ou pelo URL `raw` de cada caminho. O workflow [`exportacao.yml`](.github/workflows/exportacao.yml) publica-o num GitHub Release, junto com o SQLite e o Parquet, quando é corrido à mão.
 - Filtre por `text_quality = 'texto'` para indexar só documentos com texto (os restantes têm só o PDF oficial ou só os metadados).

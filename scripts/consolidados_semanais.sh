@@ -53,4 +53,7 @@ echo "::endgroup::"
 output valid true
 
 run leis-portugal reports
+# As contagens escritas no site, no README e no COMUNICACAO.md; sem isto o tests/test_site.py falha em todos os PR
+# quando o acervo cresce mais de 2 %.
+run leis-portugal contagens
 exit $status
