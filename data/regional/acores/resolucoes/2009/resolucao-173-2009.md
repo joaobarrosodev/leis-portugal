@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '3457'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-180-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2009-180-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/173-2009-31678134
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/173-2009-31678134
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-180-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0e585301d1c61f65df8cf681718616a3b58979ccd4489c6dc96ff9de3bcf88e1
+  source_sha256: 3e5c1ea0310811a4bc963ed105ad9f4aab54110b31c4a6587b57e005292d77c0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:17Z'
+  checked_at: '2026-12-23T01:23:28Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 173/2009
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2009-180-S0.pdf)
+
+Considerando o regime de cooperação técnica e financeira entre a administração regional e a administração local, previsto no Decreto Legislativo Regional n.º 32/2002/A, de 8 de Agosto;
+
+Considerando que os empreendimentos municipais nas áreas do saneamento básico, rede viária municipal, ordenamento municipal do território, edifícios escolares, turismo, cultura, lazer e desporto, podem ser objecto de cooperação financeira indirecta, de acordo com o n.º 1 do artigo 4.º do Decreto Legislativo Regional n.º 32/2002/A;
+
+Considerando que o investimento constante do quadro incluído nesta resolução foi aprovado no programa operacional PRO-CONVERGÊNCIA, pelo que é também objecto de comparticipação comunitária, situação que constitui condição de acesso à cooperação técnico-financeira, nos termos do n.º 2 do artigo 4.º do Decreto Legislativo Regional n.º 32/2002/A;
+
+Considerando o Protocolo de concessão de crédito para financiamento de investimentos municipais no âmbito da cooperação financeira indirecta, celebrado com diversas instituições de crédito, nos termos do n.º 1 do artigo 5.º do Decreto Legislativo Regional n.º 32/2002/A;
+
+Assim, nos termos da alínea e) do n.º 1 do artigo 90.º. do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1. Aprovar a inclusão do investimento, referido no quadro abaixo indicado, no programa de cooperação financeira indirecta, no âmbito do Programa 21 - Administração Pública, Planeamento e Finanças, Projecto 21.4 - Cooperação com as Autarquias Locais, do Plano da Região.
+
+2. A comparticipação financeira do Governo Regional no empreendimento abrangido pela presente resolução corresponderá ao pagamento de 70% dos juros do empréstimo a contrair para financiamento do projecto de investimento em rede viária, sendo esse pagamento efectuado por portaria do Vice-Presidente do Governo Regional.
+
+3. A concretização da comparticipação prevista nesta Resolução fica dependente da celebração de Contrato ARAAL entre a Administração Regional Autónoma, representada pelo Vice-Presidente do Governo dos Açores, e a Câmara Municipal da Madalena.
+
+4. A presente resolução entra imediatamente em vigor.
+
+Euros
+
+PROJECTO DA Investimento FEDER Empréstimo
+
+CÂMARA MUNICIPAL DA MADALENA Elegível a contrair
+
+Requalificação do Centro da Vila da Madalena e Abertura de Novo 1.265.172,81 1.075.396,89 142.332,00 Arruamento - Mata do Hospital
+
+TOTAL 1.265.172,81 1.075.396,89 142.332,00
+
+Aprovada em Conselho do Governo Regional, em Santa Cruz das Flores, em 10 de Novembro de 2009. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

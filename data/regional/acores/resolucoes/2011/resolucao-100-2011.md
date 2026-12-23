@@ -24,12 +24,13 @@ publication:
   series: I
   supplement: null
   pages: '2524'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-127-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2011-127-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/100-2011-31810727
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/100-2011-31810727
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-127-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a01ba082cc4e87dafe263c1c09b629c8dcad39d99882937b569bb1057899e3e4
+  source_sha256: c8811a5682e4b6387644ee110706fa652cd3b9e728f3fdb841dc91d35b45a6d9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +75,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:42Z'
+  checked_at: '2026-12-23T01:23:31Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 100/2011
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2011-127-S0.pdf)
+
+Considerando que a Região Autónoma dos Açores é proprietária de um lote de terreno, identificado como lote 9, sito na freguesia da Terra Chã, concelho de Angra do Heroísmo, com a área de 3.600m2, tendo sido objecto de Despacho Conjunto dos Secretários Regionais da Ciência, Tecnologia e Equipamentos e do Ambiente e do Mar, de 16 de Maio de 2011, a respectiva operação de loteamento (Parque Tecnológico da Ilha Terceira), lote de terreno esse que se encontra em fase de inscrição matricial e de registo;
+
+Considerando que a empresa Isopor – Isótopos para Diagnóstico e Terapêutica, SA, manifestou interesse na cedência definitiva e onerosa do referido lote de terreno, com vista à construção dos edifícios e infra-estruturas necessárias à implantação e desenvolvimento do projecto Isopor - Açores, o qual obteve a classificação de PIR, atribuída pelo Governo Regional;
+
+Considerando o interesse para a Região Autónoma dos Açores do projecto em causa e uma vez que, nos termos da alínea b) do n.º 2 do artigo 6.º do Decreto Legislativo Regional n.º 11/2008/A, de 19 de Maio, é permitida a cedência definitiva de imóveis do património da Região Autónoma dos Açores por motivos de interesse público e que este é um investimento com relevância na área da saúde;
+
+Assim, nos termos da alínea e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e dos artigos 6.º a 9.º do Decreto Legislativo Regional n.º 11/2008/A, de 19 de Maio, o Conselho do Governo resolve:
+
+1 - Autorizar a cedência, a título definitivo e oneroso, do lote de terreno, denominado por lote 9, sito à freguesia da Terra Chã, concelho de Angra do Heroísmo, com a área de 3.600 m2, que se encontra em fase de inscrição matricial e de registo, à empresa Isopor – Isótopos para Diagnóstico e Terapêutica, SA com vista à construção dos edifícios e infra-estruturas necessárias à implantação do Projecto Isopor – Açores, o qual obteve a classificação de PIR, atribuída pelo Governo Regional;
+
+2 - A presente cedência é efectuada pelo valor total de 75.000,00€, cujo pagamento será efectuado em três fases, a saber: 25.000,00€ no acto da assinatura do auto de cessão,
+
+25.000,00€ no prazo de dois anos a contar da assinatura do auto de cessão e os restantes
+
+25.000,00€ no prazo de três anos também a contar da assinatura do mencionado auto de cessão;
+
+3 - A cedência ora autorizada fica sujeita às restrições ao direito de propriedade previstas no artigo 8.º do Decreto Legislativo Regional n.º 11/2008/A, de 19 de Maio, as quais deverão constar do respectivo auto de cessão, que será lavrado pelos serviços competentes da Direcção de Serviços do Património e que constitui título bastante para efeitos de registo;
+
+4 - A presente Resolução entra em vigor no dia seguinte à data da sua publicação.
+
+Aprovada em Conselho do Governo Regional, na Vila do Corvo, em 13 Julho de 2011. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

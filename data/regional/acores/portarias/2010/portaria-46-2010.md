@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1400'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-075-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2010-075-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/46-2010-31736015
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/46-2010-31736015
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-075-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 28488d253220a24f765dad6d987107a3e811bffbefbefbcc757a3b3a5fdb9ed0
+  source_sha256: 0e7ee5137f6927ab87aff94bf9854f6e360ee550140aa9de55a0ffef30be6e21
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:41Z'
+  checked_at: '2026-12-23T01:23:29Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 46/2010
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2010-075-S0.pdf)
+
+Tendo em conta que durante o período experimental em que esteve em vigor o Regulamento de Acesso à Montanha da Ilha do Pico e os respectivos modelos de pedidos de autorização de acesso, com e sem guia, aprovado pela Portaria n.º 64/2009, de 3 de Agosto, não foram totalmente aplicados, opta-se pela sua aplicação no corrente ano.
+
+Manda o Governo Regional, pelo Secretário Regional do Ambiente e do Mar, nos termos da alínea a) do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e da alínea f) do artigo 7.º do Decreto Legislativo Regional n.º 20/2008/A, de 9 de Julho, o seguinte:
+
+1. Prorrogar a aplicação da Portaria n.º 64/2009, de 3 de Agosto, que aprova o Regulamento de Acesso à Montanha da Ilha do Pico e os respectivos modelos de pedidos de autorização de acesso, com e sem guia, até 30 de Setembro de 2010.
+
+2. A presente portaria entra em vigor no dia imediato à da sua publicação.
+
+Secretaria Regional do Ambiente e do Mar.
+
+Assinada em 10 de Março de 2010.
+
+O Secretário Regional do Ambiente e do Mar, José Gabriel do Álamo de Meneses.

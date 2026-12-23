@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '680'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-047-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1984-047-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/264-1984-30987490
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/264-1984-30987490
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-047-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:01:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 07051c2eae02cf2c1b77a0f4627512643050586ffb48ba257a1c7dde0eb97242
+  source_sha256: 66ba785c68111e6ae41cb5b2f277818817511f1d5fb289a5ea3e1d9e55fbdd0f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,133 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:01:26Z'
+  checked_at: '2026-12-23T01:22:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 264/84
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1984-047-S0.pdf)
+
+Considerando que compete à Região o controlo e
+
+Regional para o ano de 1985, com os valores globais de 7.075.586.8878$00 de receitas e
+
+5.292.262.257$00 de despesas, discriminados por operações conforme anexo à presente resolu
+
+administração dos meios de pagamento internacionais em circulação no seu território e bem assim a superintendência nos Serviços, institutos públicos e empresas públicas e nacionalizadas que exerçam a actividade
+
+ção.
+
+Aprovada em Conselho, em 5 de Dezembro de 1984. — O Presidente do Governo Regional, João Bosco Mota Amaral.
+
+ORÇAMENTO CAMBIAL
+
+OPERAÇÕES RELATIVAS A:
+
+1! — MERCADORIAS:
+
+1.0 — Com boletim de registo prévio .
+
+1.1 — Sem boletim de registo prévio .
+
+2— TURISMO ....
+
+3 — TRANSPORTES:
+
+3.0 — Fretes de mercadorias
+
+3.2 — Outras despesas de transportes .
+
+4-— SEGUROS E RESSEGUROS:
+
+4.0 — Seguros é resseguros de mercad:
+
+4.1 — Outros seguros e resseguros
+
+5 — RENDIMENTOS DE CAPITAIS
+
+7— OUTROS SERVIÇOS E PAGAMENTO DE RENDIMENTO!
+
+7.0 — Comissões e corretagens ..
+
+7.1 — Direitos de patentes, marcas, modelos, etc.
+
+7.2 — Encargos administrativos de exploração e outros .
+
+7.3 — Salários € outras despesas por serviços pessoais
+
+74— Diversos
+
+8 — TRANSFERÊNCIAS UNILATERA!
+
+8.0 — Transferências privadas
+
+8.0.0 — Remessas de emigrantes
+
+8.0.3 — Outras transferências privadas
+
+8.1 — Transferências do sector público ..
+
+9 — OPERAÇÕES DE CAPITAIS PRIVADOS:
+
+9.0-— Operações a curto prazo
+
+9.1 — Operações a médio e longo prazos .
+
+10 — OPERAÇÕES DE CAPITAIS PÚBLICOS:
+
+10.0 — Empréstimos e outras operações de capitais
+
+10.0.0— Curto prazo ..........
+
+10.0.1 — Médio e longo prazo
+
+10.t! — Amortizações e outras liquidações .
+
+10.10 — Curto prazo
+
+10.1.1 — Médio e longo prazo
+
+SOMA (4)
+
+11 — OPERAÇÕES DE OURO:
+
+11.0— Ouro não amoedado ...
+
+11.1 — Ouro amosdado .. ersenem
+
+12= TRANSFERÊNCIAS OU CONVERSÕES
+
+13 — COMPRAS E VENDAS ENTRE INSTITUIÇÕES NACIONAIS:
+
+130— Ao Banco de Portugal .
+
+13.1— Ao Tetouro Público ....
+
+13.2— A outras instituições monetárias .
+
+13,3 — À instituições não monetárias
+
+14 — ANULAÇÕES ...........risrnese.
+
+TOTAL (A +
+
+10.0
+
+10.0.0
+
+100.1
+
+10.10
+
+10.11

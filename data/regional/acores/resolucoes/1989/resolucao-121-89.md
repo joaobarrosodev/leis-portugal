@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '664'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-043-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-043-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/121-1989-30945930
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/121-1989-30945930
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-043-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:59:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 899a359382ddf137f987daf883283b190b4208aea291994b1c87117d69645518
+  source_sha256: e1cee3d8365bf214d71a25282c0eac26d31d0d2e0bb0c52bc44aea7298d90793
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,55 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:59:10Z'
+  checked_at: '2026-12-23T01:22:56Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 121/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-043-S0.pdf)
+
+Considerando que, na prossecução da política de habitação definida pelo Governo, a Região Autónoma dos Açores adquiriu algumas parcelas de terreno, nas
+
+quais construiu oito moradias destinadas a proporcionar a solução de carências no domínio habituacional existentes na zona do Carapacho, na freguesia de Luz, concelho de Santa Cruz da Graciosa;
+
+Considerando que constitui objectivo da Câmara Municipal de Santa Cruz da Graciosa administrar o referido conjunto habitacional, porquanto, na sua qualidade de autarquia local, é a entidade que tem um conhecimento mais próximo daquelas carências habitacionais.
+
+Assim, no uso da faculdade que lhe é conferida pela alínea h) do artigo 56.2 do Estatuto Político- Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+1 — Ceder à Câmara Municipal de Santa Cruz da Graciosa, em regime de propriedade plena e a título
+
+ratuito, as moradias que constituem o Conjunto
+
+abitacional do Carapacho, localizado numa parcela com a área total de 3.860 m2 de terreno devidamente urbanizado e infraestruturado, dos quais, 1.631 m2 são ocupados por arruamentos e os restantes 2.229 m2 assim distribuídos:
+
+— 1 moradia tipo T4 implantada num lote com 517 m2;
+
+- 1 moradia tipo T3 implantada num lote com 365 m2;
+
+- 1 moradia tipo T2 implantada num lote com 306 m2;
+
+- 1 moradia tipo T2 implantada num lote com 306 m2;
+
+- 1 moradia tipo Tl implantada num lote com 133 m2;
+
+- 1 moradia tipo Ti implantada num lote com 133 m2;
+
+- 1 moradia tipo Tl implantada num lote com 274 m2;
+
+— 1 moradia tipo Tl implantada num lote com 195 m2.
+
+2 - Autorizar a Secretaria Regional da Habitação e Obras Públicas a representar a Região na outorga da respectiva cessão.
+
+3 - O auto de cessão a celebrar constituirá título bastante para a realização dos necessários registos.
+
+Aprovada em Conselho, Santa Cruz da Graciosa, 3 de Maio de 1989. - O Presidente do Governo, João Bosco Mota Amaral.

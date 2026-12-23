@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: 1296-1297
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-050-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2002-050-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/38-2002-31114702
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/38-2002-31114702
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-050-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:05:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4e2444f954d8b85f7b03dfab77b257ebcea27b6011e5754c12a499323701410c
+  source_sha256: a8679cdfe67fde0789d85a617e73ce8c1a92dda9d0c9e70b885239f8bcdf9793
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,81 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:05:25Z'
+  checked_at: '2026-12-23T01:23:20Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Declaração n.º 38/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-050-S0.pdf)
+
+A Portaria n.º 72/2002, de 1 de Agosto, que altera a Portaria n.º 17/2001, de 1 de Março, que aprovou o Regulamento de Aplicação da Intervenção “Indemnizações Compensatórias” do Plano de Desenvolvimento Rural da Região Autónoma dos Açores, abreviadamente designado por PDRU-Açores, publicada no Jornal Oficial, I série, n.º 31, de 1 de Agosto de 2002, contém algumas incorrecções que se rectificam.
+
+Assim, no Anexo II do regulamento anexo à referida portaria, onde se lê:
+
+“1. a) Com excepção das parcelas armadas, em socalcos ou terraços, ou com acidentes fisiográficos acentuados e delimitados, quando o valor do índice de qualificação fisiográfica da parcela (IQFP) (1) for de 4:
+
+i) Não são permitidas culturas anuais;
+
+ii) A instalação de novas culturas arbóreas e arbustivas ou pastagens, apenas é permitida nas situações que os serviços da Direcção Regional do Desenvolvimento Agrário venham a
+
+considerar tecnicamente adequadas.
+
+b) Com excepção das parcelas armadas, em socalcos ou terraços, ou com acidentes fisiográficos acentuados e delimitados, quando o valor do índice de qualificação fisiográfica da parcela (IQFP) for de 5:
+
+i) Não são permitidas culturas anuais, nem a instalação de novas pastagens;
+
+ii ) É permitida a melhoria de pastagens naturais, mas sem mobilização do solo;
+
+iii) A instalação de novas culturas arbóreas e arbustivas, apenas é permitida nas situações que os serviços da Direcção Regional do Desenvolvimento Agrário venham a considerar tecnicamente adequadas.
+
+5. Não aplicar fertilizantes em parcelas quando o IQFP for de 4 ou 5, na época das chuvas.
+
+(1) Índice de qualificação fisiográfica da parcela é um indicador que traduz a relação entre a morfologia da parcela e o seu risco de erosão e consta do modelo P1 do Sistema de Identificação Parcelar Agrícola.”,
+
+deverá ler-se:
+
+“1. a) Com excepção das parcelas armadas, em socalcos ou terraços, ou com acidentes fisiográficos acentuados e delimitados, quando o valor do índice de qualificação fisiográfica da parcela (IQFP) (1) for de 4:
+
+i) Não são permitidas culturas anuais;
+
+ii) A instalação de novas culturas arbóreas e arbustivas ou pastagens, apenas é permitida nas situações que os serviços da Direcção Regional do Desenvolvimento Agrário venham a considerar tecnicamente adequadas.
+
+b) Com excepção das parcelas armadas, em socalcos ou terraços, ou com acidentes fisiográficos acentuados e delimitados, quando o valor do índice de qualificação fisiográfica da parcela (IQFP) for de 5:
+
+i) Não são permitidas culturas anuais, nem a instalação de novas pastagens;
+
+ii ) É permitida a melhoria de pastagens naturais, mas sem mobilização do solo;
+
+iii) A instalação de novas culturas arbóreas e arbustivas, apenas é permitida nas situações
+
+que os serviços da Direcção Regional do
+
+Desenvolvimento Agrário venham a considerar tecnicamente adequadas.
+
+5. Não aplicar fertilizantes em parcelas quando o IQFP for de 4 ou 5, na época das chuvas.
+
+(1) Índice de qualificação fisiográfica da parcela é um indicador que traduz a relação entre a morfologia da parcela e o seu risco de erosão e consta do modelo P1 do Sistema de Identificação Parcelar Agrícola.”.
+
+25 de Outubro de 2002. - O Secretário Regional da Agricultura e Pescas, Ricardo Manuel de Amaral Rodrigues.
+
+Toda a correspondência, quer oficial, quer relativa a anúncios e a assinatura do Jornal Oficial, deve ser dirigida a Presidência do Governo, Gabinete de Edição do Jornal Oficial, Palácio da Conceição, 9504-509 Ponta Delgada, São Miguel (Açores).
+
+As informações estão disponíveis através do telefone n.º 296301100
+
+Para envio extraordinário e urgente de diplomas, utilizar o fax n.º 296629809.
+
+O prazo de reclamação de faltas do Jornal Oficial da Região Autónoma dos Açores é de 90 dias a contar da data da sua distribuição.
+
+ASSINATURAS
+
+I série ............................................................... 34,40 II série .............................................................. 34,40 III série ............................................................. 28,40 IV série ............................................................ 28,40 I e II séries ........................................................ 62,40 I, II, III e IV séries ................................................ 113,20

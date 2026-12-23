@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '179'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-007-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1994-007-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/66-1994-30924643
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/66-1994-30924643
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-007-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3c290a9064a3032e2090073e21a070131a67e90c87799e54ce5a1b1210d9a825
+  source_sha256: 7a96d9d852bf84d958f2e58f94b9688e93971042c46fa0062bb202cead3d58f6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,65 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:04Z'
+  checked_at: '2026-12-23T01:23:02Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 66/94
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1994-007-S0.pdf)
+
+Ao abrigo do disposto no n.2 2, do artigo 11.2, do Decreto Regulamentar Regional n.º 16/93/A, de 3 de Setembro e por proposta do Secretário Regional da tutela, autorizo a seguinte transferência de verbas no orçamento em vigor da Secretaria Regional do Turismo e Ambiente:
+
+O 00 O 0 0 0 O 1 0 0 6 0 0 1 0
+
+“DCDSs - - = REFORÇOS
+
+“E A TD CE NA DESIGNAÇÕES = ANULAÇÕES ' “P.P.V.U. = = INSCRIÇÕESCI) “
+
+“ - = “
+
+. - = ”
+
+a) = SECRETARIA REGIONAL DO TURISMO E AMBIENTE = “
+
+- - - -
+
+E) = DESPESAS DO PLANO = “
+
+“ - = “
+
+“ os = DESENVOLVIMENTO TURÍSTICO = pn “ - - ”
+
+“ oa = FORMAÇÃO PROFISSIONAL NA ÁREA DO TURISMO = “ “ - = “
+
+- 04.00.00 = TRANSFERENCIAS CORRENTES: = - “ 04.03.00 = FAMILIAS: - “
+
+“ 04.03.01 = PARTICULARES = 180 « . . - “
+
+” os \* PROMOÇÃO E ANIMAÇÃO TURÍSTICA = “ . = =
+
+. 06.00.00 = OUTRAS DESPESAS CORRENTES: - a
+
+- 06.03.00 = DIVERSAS = 180 “
+
+“ - = -
+
+“ - pa “
+
+“ - - -
+
+” « anna
+
+- - TOTAL DA ALTERAÇÃO NR. 105 = 180 160 « ma 0 0 A
+
+28 de Dezembro de 1998. - O Secretário Regional das Finanças, Planeamento e Administração Pública, Joaquim José Santos de Bastos e Silva.

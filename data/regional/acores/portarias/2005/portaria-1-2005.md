@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '7'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-001-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-001-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1-2005-31223941
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1-2005-31223941
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-001-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5eda687462956da67cc902fb944f5095dcd284373fa41eb7ec971fc605eb1964
+  source_sha256: 921ab54978012cf34d1a17bbdeae6636a2ee79443a81fd382faef4daf65efc89
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:59Z'
+  checked_at: '2026-12-23T01:23:22Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 1/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-001-S0.pdf)
+
+O Decreto Legislativo Regional n.º 17/2004/A, de 22 de Abril, estabelece a obrigatoriedade da vistoria das instalações desportivas de uso público como forma de garantir a segurança dos seus utentes e o cumprimento das normas técnicas que lhes sejam aplicáveis. Pela realização de vistorias e inspecções, excepto aquelas que resultem de processos de contra-ordenação, são, nos termos do artigo 27.º daquele diploma, devidas taxas.
+
+Manda o Governo Regional, pelo Vice-Presidente e pelo Secretário Regional da Educação e Ciência, nos termos do n.º 1 do artigo 27.º do Decreto Legislativo Regional n.º 17//2004/A, de 22 de Abril, o seguinte:
+
+1. As taxas a cobrar pela vistoria de instalações desportivas são as seguintes:
+
+a) Primeira vistoria de instalações desportivas de carácter recreativo, formativo e especializadas: -
+
+- € 60,00;
+
+b) Primeira vistoria de instalações desportivas especiais para o espectáculo desportivo e recintos com diversões aquáticas: – € 120,00;
+
+c) Vistoria subsequente ou inspecção de instalações desportivas de carácter recreativo, formativo e especializadas: – € 30,00;
+
+d) Vistoria subsequente ou inspecção de instalações desportivas especializadas para o espectáculo desportivo e recintos com diversões aquáticas: -
+
+- € 60,00;
+
+e) Inspecções realizadas a pedido dos interessados:-
+
+- € 30,00.
+
+2. À taxa fixada na alínea e) do número anterior acrescem as despesas de deslocação e estadia que resultem directamente da realização da vistoria.
+
+3. A inscrição do responsável técnico das instalações desportivas, ou seu coadjuvante, está sujeita ao pagamento de uma taxa de € 10,00.
+
+Vice-Presidência do Governo Regional e Secretaria Regional da Educação e Ciência.
+
+Assinada em 2 de Dezembro de 2004.
+
+O Vice-Presidente do Governo Regional, Sérgio Humberto da Rocha de Ávila. - O Secretário Regional da Educação e Ciência, José Gabriel do Álamo de Meneses.

@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: 28-29
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2021-003-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2021-003-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/1-2021-153652910
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/1-2021-153652910
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2021-003-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:20:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3a74f6458a2a0bed2f2604e1798b721b17d847be0ca05bab9f926779edd35bc9
+  source_sha256: 882ade4650340f28eb70cf5a1213de1e942f918d25b20447f4225747fe2f0692
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:20:12Z'
+  checked_at: '2026-12-23T01:23:38Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Declaração de Rectificação n.º 1/2021
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2021-003-S0.pdf)
+
+Considerando que a Resolução do Conselho do Governo n.º 297/2020, de 24 de dezembro, que cria o “Programa de Apoio à Liquidez”, designado por Programa APOIAR.PT Açores, publicada no Jornal Oficial, I Série, n.º 183, de 24 de dezembro de 2020, carece de correção por erro material, proveniente de divergência entre o texto original e o texto editado.
+
+Assim, nos termos dos n.ºs 1 e 2, do artigo 5.º do Decreto Legislativo Regional n.º 25/2003/A, de 27 de maio, alterado e republicado pelo Decreto Legislativo Regional n.º 14/2007/A, de 25 de junho, e pelo Decreto Legislativo Regional n.º 19/2020/A, de 31 de julho, e no uso dos poderes que me foram delegados pelo Despacho n.º 1992/2020, de 15 de dezembro, publicado no Jornal Oficial, II Série, n.º 243, de 15 de dezembro de 2020, declara-se que:
+
+Na alínea a) do ponto 11 do Anexo à Resolução do Conselho do Governo n.º 297/2020, de 24 de dezembro, onde se lê:
+
+“a) Sempre que se verifique o incumprimento de qualquer das obrigações previstas no artigo 14.º ou a ocorrência de qualquer irregularidade, nomeadamente a prestação de falsas declarações no âmbito da concessão do apoio, pode haver lugar à recuperação dos apoios, nos termos previstos no artigo 26.º do Decreto-Lei n.º 159/2014, de 27 de outubro, na sua atual redação.”, deve ler-se:
+
+“a) Sempre que se verifique o incumprimento de qualquer das obrigações previstas no ponto 9 ou a ocorrência de qualquer irregularidade, nomeadamente a prestação de falsas declarações no âmbito da concessão do apoio, pode haver lugar à recuperação dos apoios, nos termos previstos no artigo 26.º do Decreto-Lei n.º 159/2014, de 27 de outubro, na sua atual redação.”.
+
+07 de janeiro de 2021. - O Chefe do Gabinete, Paulo Nascimento Cabral.

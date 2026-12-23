@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '750'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-046-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-046-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/208-1997-30905544
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/208-1997-30905544
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-046-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:10:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 28f3de4ed49ee079bfe6101239ad20cae0ce91dfcb14231ae825baa416c09bc3
+  source_sha256: 911bf38b86a67b1bd5a4e307b0b02c8199e343350bdf282b29ad7c0cf81d06dc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:10:22Z'
+  checked_at: '2026-12-23T01:23:10Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 208/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-046-S0.pdf)
+
+Nos termos do artigo 2.º do Decreto Legislativo Regional n.º 9-A/97/A, de 3 de Julho, e ao abrigo do disposto no n.º 3 do
+
+artigo 4.º do Decreto Legislativo Regional n.º 36/88/A, de 28 de Novembro, mantido em vigor pelo Decreto Legislativo Regional n.º 1/93/A, de 5 de Janeiro, por proposta dos Secretários Regionais das Finanças, Planeamento e Administração
+
+Pública e da tutela, determino a aprovação dos orçamentos para 1997 dos seguintes serviços autónomos:
+
+. Receita Despesa
+
+Organismo Orçamento
+
+Correntes Capital Contas Correntes Capital Contas de
+
+de Ordem Ordem
+
+Fundo Regional
+
+dos Transportes 2.º supl. - 250 930 20 000 214469 36 461 20 000
+
+Fundo Regional
+
+de Acção Social
+
+Escolar 1.º supl. 2693 3 158 - 2693 3 158
+
+5 de Novembro de 1997. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

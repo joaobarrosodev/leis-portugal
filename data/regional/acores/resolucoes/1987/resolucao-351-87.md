@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '562'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-042-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1987-042-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/351-1987-30966338
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/351-1987-30966338
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-042-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:59:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 349b8809df13ff173dfa0d942c8ed302236835702bc8a7e6aa23aebcb32eb4f7
+  source_sha256: a03e96ab8cbaf771a93285187b999410dcdd4894c38544409b577e5d9a374a38
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:59:49Z'
+  checked_at: '2026-12-23T01:22:53Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 351/87
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1987-042-S0.pdf)
+
+Considerando que a Resolução nº. 179/86, de 9 de Setembro, prevê o descongelamento de dois operadores de registo de dados para lugares do quadro da Secretaria Regional da Administração Pública;
+
+Considerando que, por força do art?. 4º. do Decreto-Lei nº. 110-A/80, de 10 de Maio, o ingresso naquela carreira tem, necessariamente, de ser precedido do respectivo estágio;
+
+Considerando que foram efectuados os estágios para aquela categoria, nos termos dos nºs. 5 e 7 do art. 27º. do diploma acima citado, e que terminaram no dia 19 de Setembro do correnteano;
+
+Considerando que foi aberto concurso para operadores de registo de dados, e que resulta da sua tramitação que o provimento só se possa efectivar decorridos alguns meses;
+
+Considerando, por fim, a necessidade de assegurar transitoriamente o exercício das correspondentes funções e que importa salvaguardar o disposto no ne. 11 daquele artigo, quanto à contagem do tempo de serviço;
+
+Nestes termos, o Governo resolve, ao abrigo do artº. 2º. e 5%. do Decreto Legislativo Regional nº. 3/84/A, de 13 de Janeiro, mantido em vigor por força do nº. 1 doart?. 4º. do Decreto Legislativo Regional nº. 5/87/A, de 26 de Maio, o seguinte:
+
+descongelada e autorizada a contratação além do quadro de dois operadores de registo de dados, para a Secretaria Regional da Adminis.ração Pública, com efeitos a partir do termo do respectivo estágio.
+
+Aprovada em Conselho, Ponta Deigada, 15 de Outubro de 1987 - O Presidente do Governo - João Bosco Mota Amaral.

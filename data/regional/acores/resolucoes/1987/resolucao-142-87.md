@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: null
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-019-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1987-019-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/142-1987-30962745
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/142-1987-30962745
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-019-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:59:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 25e0f4fad81f9a35cb6a4aea9278512e897e80e356faa8f3231a190089c75c05
+  source_sha256: 9854b51772a311bb260c0187b21f9de51ea08c41d107eec27d49f93218b38daa
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:59:31Z'
+  checked_at: '2026-12-23T01:22:53Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 142/87
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1987-019-S0.pdf)
+
+O Governo Regional tem assegurado nos últimos anos, por falta de uma iniciativa do sector privado de comunicação social nesse sentido, a difusão de noticiário de carácter geral da Região Autónoma dos Açores, elaborado pela Redacção do Gabinete de Imprensa dos Açores, junto das comunidades de emigrantes açoreanos residentes nos Estados Unidoseno Canadá.
+
+Trata-se de uma acção do maior alcance que constitui uma das componentes mais importantes no relacionamento existente entre os açoreanos residentes naquelas comunidades e as suas ilhas de origem.
+
+Apesar dos esforços realizados, nem sempre tem sido possível garantir, com regularidade, o estabelecimen-— to de circuitós de distribuição nas comunidades, o que tem criado algumas dificuldades de acesso à informação originária da Região.
+
+Considerando a necessidade de se melhorar quantitativa e qualitativamente esse serviço, do maior interesse para a Região e para as suas comunidades, e em presença de uma proposta apresentada por uma entidade privada de comunicação social regional.
+
+O Governo resolve:
+
+1 - Apoiar a AÇORPRESS - Agência Açoreana de Notícias, CRL na transmissão e distribuição de noticiário regional para as comunidades de emigrantes nos Estados Unidos e no Canadá.
+
+2 - Ao abrigo do protocolo a estabelecer com aquela Agência, pelo periodo inicial de um ano, à título de” experiência, ficará garantida a transmissão e distribuição diária junto dos orgãos de comunicação so - cial das comunidades, de dois blocos noticiosos da responsabilidade da Agência, num total de aproximadamente 4 000 palavras por dia;
+
+2.1 - Será incluído, de forma autónoma, o serviço
+
+noticioso oficial do Gabinete de Imprensa dos
+
+Açores.
+
+3 - O apoio financeiro regular do Governo suporta as despesas de telecomunicações entre os Açores e os Estados Unidos e Canadá inclui uma comparticipação ao custo da assinatura por parte dos orgãos de comunicação social das comunidades, daquele serviço noticioso, em moldes semelhantes ao concedido na Região.
+
+Aprovada em Conselho, Santa Cruz da Graciosa, 8 de Maio de 1987 - O Presidente do Governo - João Bosco Mota Amaral.
+
+WWW []WwWD——————
+
+[>>
+
+ww ND

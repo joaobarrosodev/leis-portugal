@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '179'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-011-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-011-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/43-1996-30928167
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/43-1996-30928167
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-011-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 1922a5c22c57646723a4b63a4d4fe3144956eed7ed6915fbf53c78e617de1d94
+  source_sha256: d063129648280d7d77cc6e3d42c8f036666b5658a8f892db6ca50f243ec8164d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:12Z'
+  checked_at: '2026-12-23T01:23:06Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 43/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-011-S0.pdf)
+
+Na prossecução da política de habitação definida pelo Governo, a Região Autónoma dos Açores tem vindo a adquirir
+
+glebas de terreno que, depois de urbanizadas, se destinam à sua cedência em propriedade plena, em condições de preço que nunca ultrapasse os custos reais dos terrenos e das respectivos infraestruturas, para empreendimentos relativos à habitação social e à construção de casa própria.
+
+Assim, no uso da faculdade de administrar e dispor do património regional, que lhe é conferida pela alínea h) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, 0 Governo resolve:
+
+1- Autorizar os Secretários Regionais das Finanças, Planeamente e Administração Pública, e da Habitação, Obras Públicas, Transportes e Comunicações, a procederem à cedência, em propriedade plena, segundo as normas constantes da Resolução n.º 91/92, de 11 de Junho, aos interessados em construir casa própria , dos lotes, pertencentes à Região, que integram os terrenos sitos à Rua Eduíno Terra Vargas, na freguesia de Ponta Garça, do concelho de Vila Franca do Campo, omissos na respectiva matriz predial, por se destinarem a construção urbana, e descritos na Conservatória do Registo Predial de Vila Franca do Campo sob o n.º01419/Ponta Garça, identificados no mapa anexo à Resolução n.º 106/84, de 12 de Junho, que declarou a sua utilidade pública urgente.
+
+2- Acessão, agora autorizada, de cada um dos lotes de terreno a que alude o número anterior será autorizada por despacho conjunto dos Secretários Regionais das Finaças, Planeamento e Administração Pública e da Habitação, Obras Públicas, Transportes e Comunicações, escolhidos que sejam os cessionários, de acordo com as regras constantes da Resolução n.º 91/92, de 11 de Junho.
+
+3- Do despacho conjunto previsto no número anterior, constarão, obrigatoriamente, os seguintes elementos:
+
+a) Identificação do cessionário;
+
+b) Descrição do lote a ceder;
+
+o) Fixação do preço base do lote e da respectiva percentagem a pagar pelo cessionário, nos termos do n.º 3 da citada Resolução n.º 91/92;
+
+d) Indicação da entidade ou funcionário que outorgará, na escritura de cessão, em representação da Região Autónoma dos Açores.
+
+4- O modelo geral da minuta das escrituras de cessão será elaborado pelos serviços competentes da Secretaria Regional das Finanças, Planeamente e Administração Pública.
+
+Aprovada em Conselho, Ponta Delgada, 7 de Março de 1996. - O Presidente do Governo, Alberto Romão Madruga da Costa.

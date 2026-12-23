@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '439'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-019-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-019-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/122-1998-31012212
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/122-1998-31012212
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-019-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:16:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 112ac369a7167a36fba966ec999c023574d7931d16b7308b6eb4ce4512f0ad53
+  source_sha256: f2082a8ae52c5d699e680eceeaba38b67db7bf990c099bf51ce9ba1fa70e18dd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:16:42Z'
+  checked_at: '2026-12-23T01:23:10Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 122/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-019-S0.pdf)
+
+Cada partido representado na Assembleia, nos termos do artigo 13.º da Orgânica da Assembleia Legislativa Regional dos Açores, com a redacção que lhe foi dada pelo artigo 1.º do Decreto Legislativo Regional n.º 30/96/A, de 27 de Dezembro, modificada pelo artigo único do Decreto Legislativo Regional n.º 4/97/A, de 18 de Março, tem o direito de dispor de apoio de pesscal da sua confiança, aos quais se aplica o regime jurídico estabelecido na legislação regional para O pessoal dos gabinetes dos membros do Governo Regional.
+
+Reconhecendo que os adjuntos necessitam de efectuar deslocações para apoio aos deputados no decurso dos trabalhos parlamentares, nomeadamente do Plenário e das Comissões e também para o exercício de outras funções de que sejam incumbidos pela Direcção do respectivo Grupo ou Representação Parlamentar, importa porém disciplinar o regime em que essas deslocações se poderão efectivar.
+
+Assim, a Mesa da Assembleia Legislativa Regional dos Açores resolve o seguinte:
+
+1. Os adjuntos dos partidos representados na Assembleia Legislativa Regional dos Açores têm direito a transporte entre o seu local habitual de trabalho, a indicar pelo Grupo ou Representação Parlamentar e aquele onde se realizem trabalhos dos mesmos, ou onde sejam incumbidos da execução de outras funções pela Direcção do respectivo Grupo ou Representação Parlamentar, mediante prévia autorização da Mesa.
+
+2. Noexercício das funções previstas no número anterior os adjuntos terão direito a abono de ajudas de custo correspondentes à respectiva categoria, de acordo com os limites temporais fixados nos n.ºs 2, 3e 6 do artigo 17.º do Decreto Legislativo Regional n.º 19/90/A, de 20 de Novembro.
+
+23 de Abril de 1998. - O Presidente da Assembleia Legislativa Regional dos Açores, Dionísio Mendes de Sousa.

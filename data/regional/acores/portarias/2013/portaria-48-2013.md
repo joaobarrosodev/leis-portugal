@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '1065'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-076-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2013-076-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/48-2013-31960388
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/48-2013-31960388
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-076-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:44:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6f6825b6475add49dae1fe8777390b0da412c51eaaa3a243d485972adb43a51e
+  source_sha256: 02d77abc99519977ee881ab14c06e84c4064f407a6ae1609f1927cf97c7bef1d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +72,41 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:44:11Z'
+  checked_at: '2026-12-23T01:23:34Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 48/2013
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2013-076-S0.pdf)
+
+Considerando a Portaria n.º 56/2012, de 17 de maio, que veio introduzir alterações à Portaria n.º 24/2009, de 30 de março, com as alterações introduzidas pela Portaria n.º 57/2009, de 9 de julho, que tem como objeto em simultâneo, estabelecer uma linha de compensação financeira relativa às despesas associadas aos empréstimos respeitantes a investimentos realizados nas explorações agrícolas da Região, destinada a reduzir o impacto negativo provocado pelo aumento generalizado dos encargos financeiros na estrutura de custos de produção e na rentabilidade da atividade agrícola; bem como continuar a linha de crédito de apoio ao fundo de maneio, visando apoiar o reforço do desenvolvimento e melhoria das condições orgânicas e funcionais da atividade agrícola;
+
+Considerando que no decurso da aplicação da Portaria n.º56/2012, de 17 de maio, que veio introduzir alterações à Portaria n.º 24/2009, de 30 de março, com as alterações introduzidas pela Portaria n.º 57/2009, de 9 de julho, verificou-se a necessidade de proceder a alterações aos prazos de candidatura dos apoios financeiros concedidos ao abrigo da referida Portaria, de forma a reforçar a garantia dos objetivos pretendidos;
+
+Assim, ao abrigo do disposto na Resolução n.º 26/2009, de 3 de Fevereiro, manda o Governo da Região Autónoma dos Açores, pelos Vice-Presidente do Governo Regional e Secretário Regional dos Recursos Naturais, o seguinte:
+
+###### Artigo 1.º
+
+O prazo de candidatura previsto no n.º 2 do artigo 11.º da Portaria n.º 56/2012, de 17 de maio, é prorrogado até 17 de julho de 2013.
+
+###### Artigo 2.º
+
+A presente portaria entra em vigor e produz efeitos no dia seguinte ao da sua publicação.
+
+Vice-Presidência do Governo Regional Emprego e Competitividade Empresarial e Secretaria Regional dos Recursos Naturais.
+
+Assinada em 13 de junho de 2013.
+
+O Vice-Presidente do Governo Regional, Sérgio Humberto Rocha Ávila. – O Secretário Regional dos Recursos Naturais, Luís Nuno da Ponte Neto de Viveiros.

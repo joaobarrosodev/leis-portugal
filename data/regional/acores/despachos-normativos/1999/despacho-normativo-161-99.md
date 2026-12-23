@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '872'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-030-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-030-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/161-1999-31016873
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/161-1999-31016873
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-030-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: fc6c3059235c2edaa38d028041f15f6cd309dc0fd92ae043325ff87588f10d79
+  source_sha256: 8ff5e05b158deb2b6a6f4b7d798c406f2cc3b3ffadbf01f6778c67519e51cab4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,61 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:08Z'
+  checked_at: '2026-12-23T01:23:13Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 161/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-030-S0.pdf)
+
+Nos termos do artigo 2.º do Decreto Legislativo Regional n.º 19-A/98/A, de 31 de Dezembro, do n.º 4 do artigo 4.º do Decreto Legislativo Regional n.º 29-A/96/A, de 3 de Dezembro, e do n.º 1 do artigo 7.º do Decreto Regulamentar Regional n.º 2-A/99/A, de 16 de Março, por proposta dos Secretários Regionais da Presidência para as Finanças e Planeamento e da tutela, determino a aprovação dos orçamentos privativos para 1999 dos seguintes serviços autónomos:
+
+Unidade: Contos
+
+Da ii
+
+Receita Despesa
+
+Organismo Orçamento
+
+. Correntes . Contas Correntes Capital Contas
+
+Capital de Ordem de Ordem
+
+Instituto de
+
+Alimentação e
+
+Mercados Agrtcolas — IAMA 2.º supl, 24 896 38540 310100 62 436 1000 310 100
+
+Unidade: Contos
+
+DS DE en e OOOINO,
+
+Receita Despesa
+
+Organismo Orçamento
+
+Correntes . Contas Correntes Capital Contas
+
+Capital de Ordem de Ordem
+
+Fundo Esc. da
+
+Esc. B Integrada
+
+da Madalena 1.º supl. 805 7494 - 5 299 3 000 -
+
+Sn
+
+22 de Julho de 1999. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

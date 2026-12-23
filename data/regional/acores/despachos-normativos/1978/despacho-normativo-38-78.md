@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '273'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-020-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1978-020-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/38-1978-31008259
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/38-1978-31008259
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-020-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:16:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e80ddbf173cb037af6c80b4e52d580dbf9ce117bec1c2d3032d55677b509cd7a
+  source_sha256: 4bf3be7ecb7260056a3a12021823d44bcc41f3955beccce0f8c12e0239c3443a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:16:24Z'
+  checked_at: '2026-12-23T01:22:43Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 38/78
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1978-020-S0.pdf)
+
+Agora que a Comissão Instaladora da Classificação do Leite nomeada pelo Despacho Conjunto das Secretarias Regionais da Agricultura e Pescas e Comércio e Indústria, de-1 de Março de 1978 apresentou o seu plano de
+
+trabalhos para os efeitos previstos no n.º 8 da Portaria Regional n.º 45/77 de 30 de Dezembro das Secretarias Regionais da Agricultura e Pescas, Assuntos Sociais e Comércio e Indústria e para que o Serviço da Classificação de Leite seja devidamente Coordenado determina-se o seguinte:
+
+1— A Comissão Instaladora da Classificação do Leite nomeado pelo Despacho Conjunto de 1 de Março de 1978 mantem-se em vigor até que seja criado o Serviço Regional da Classificação do Leite. -
+
+2 — A Comissão Instaladora da Classificação do Leite continua na dependência da Secretaria Regional do Comércio e Indústria.
+
+3 — A Comissão Instaladora proporá à SRCI todos os apoios que forem necessários para o objectivo em vista.
+
+- 4 — Todo o pessoal técnico e outro que der apoio à classificação do Leite pertencente a quadros das Secretarias Regionais constantes deste despacho continua a vencer pelos serviços a queestão vinculados, até à sua integração nos Serviços da Classificação.
+
+Secretarias Regionais da Agricultura e Pescas, dos Assuntos Sociais e do Comércio e Indústria, 3 1 de Maio de 1978. — O Secretário Regional da Agricultura e Pescas, Germano da Silva Domingos. — O Secretário Regional dos Assuntos Sociais, Rui Miranda Mesquita.
+
+— O Secretário Regional do Comércio e Indústria, Américo Natalino de Viveiros.
+
+SS SI SN EEE SAAE ad vi
+
+274 , I SÉRIE — NÚMERO 20
+
+et eee een eme
+
+. - - ni = e

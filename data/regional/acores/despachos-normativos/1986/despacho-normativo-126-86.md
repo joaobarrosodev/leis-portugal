@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '889'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-045-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1986-045-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/126-1986-30981988
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/126-1986-30981988
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-045-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:14:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3a658e619dcaa2e441e113c5a0492e80e3e65732c5937fad48a313836bff83bf
+  source_sha256: 881d752f0cf5c08bde7ad6750d2fd99c31614c20d7a00ffc3d2bf0304bed6576
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +73,83 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 9
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:14:49Z'
+  checked_at: '2026-12-23T01:22:52Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 126/86
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1986-045-S0.pdf)
+
+Revelando-se curial uniformizar a escala de classificação a adaptar nos concursos da carreira de enferma-9em, cujo Regulamento foi aprovado pelo Despacho Normativo nº. 115/84, de | de Junho de 1984, publicado no Jornal Oficial nº. 26, | Série de 24 de Julho de 1984, sendo por outro lado útil ter em consideração e classificação de serviço nos concursos em que a avaliação curricuiar entra como tipo de prova, sem contudo deixar de salvaguardar as situações em que as provas são de Soiviecimentos, os artigos 31º., 49º., 55º., 58º., 59º.
+
+85º., 66º., 68º., e 71º., do Regulamento dos Concursos ca Carre “a de Enfermagem dos Quadros de Pessoal ca Secretaria Regional dos Assuntos Sociais e Serviços dependentes, passam a ter a seguinte redacção;
+
+###### Artigo 31.º — Organização da lista
+
+2 — Os candidatos serão classificados na escala de O a 20 valores, aproximados até as décimas.
+
+###### Artigo 49.º — Classificação
+
+a)...
+
+b)...
+
+3 — A correcção referida no número anterior não poderá em caso algum ser superior a 3 valores.
+
+###### Artigo 55.º — Exclusão e Reprovação
+
+2 — Serão reprovados os candidatos que na prova escrita obtenham classificação inferior a IO valores.
+
+###### Artigo 58.º — Reprovação
+
+Serão reprovados os candidatos que na prova oral
+
+obtenham classificação inferior a IO valores.
+
+###### Artigo 39.º — Nota final
+
+| — A classificação final dos concorrentes. «era a resultante da média aritmética entre a nota va prova escrita e da prova oral.
+
+2 — Para os efeitos do presente artigo, as notas das provas serão consideradas na escala de 0 a 20 va.cres, aproximadas até as décimas.
+
+###### Artigo 65.º — Reprovação
+
+Serão reprovados os candidatos que obtenhai. classificação inferior a IO valores em qualquer dos tipos de prova (escrita, prática e oral).
+
+###### Artigo 66.º — Classificação final
+
+| — A classificação final dos concorrentes será a resultante da média aritmética entre as notas das provas escrita, prática e oral.
+
+2 — Para os efeitos do presente artigo as notas das provas serão consideradas numa escala de O a 20 valores, aproximadas até as décimas.
+
+###### Artigo 68.º — Tipo de prova
+
+| — O concurso de acesso do grau 3 para o grau 4 consiste na avaliação curricular, mediante discussão pública do currículo dos candidatos, visando determinar as qualificações e aptidões técnicas, bem como a experiência profissional daqueles para o exercicio das funções correspondentes ao grau a obter.
+
+POL DO DTLSTOS
+
+RETO NORA To ROL ROLO
+
+)
+
+\< — À classificação de serviço de cada um dos concorrentes será sempre factor aterem consideração na avaliação curricular.
+
+###### Artigo 71.º — Tipo de prova
+
+3 — A classificação de serviço de cada um dos concorrentes será sempre factor a terem consideração na avaliação curricular.
+
+”” Secretarias Regionais dos Assuntos Sociais e da Administração Pública, | de Setembro de 986. — O Secretário Regional dos Assuntos Sociais, Carlos Henrique da Costa Neves. — O Secretário Regional da Administração Pública, António Manuel Goulart Lemos de Menezes.
+
+DSCOTETLCOTEIHTESG Sagas

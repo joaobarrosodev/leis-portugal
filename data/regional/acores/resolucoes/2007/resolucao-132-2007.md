@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '4672'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-109-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2007-109-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/132-2007-31452640
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/132-2007-31452640
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-109-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 2edc9328d99ead1b97869f75d2c3c9eaeb30f569b15cf3ffce4afe823c517f1f
+  source_sha256: e669df646fa156b48749d5f1525c198d43c8df855d7706aa7a34f7628421ed57
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:44Z'
+  checked_at: '2026-12-23T01:23:25Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 132/2007
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2007-109-S0.pdf)
+
+Encontrando-se prevista a fixação de um limite orçamental para os apoios financeiros a conceder, anualmente, no âmbito do SIDET - Subsistema para o Desenvolvimento do Turismo com vista à selecção dos projectos apresentados;
+
+Considerando que a Resolução nº 19/2006, de 9 de Fevereiro, fixou, para a fase que decorreu entre 10 de Janeiro e 10 de Março de 2006, o limite orçamental de 3.500.000,00 euros para concessão de apoios financeiros aos projectos apresentados ao abrigo da alínea a) do nº 1 do artigo 3º do regulamento do SIDET;
+
+Considerando que os projectos apresentados durante esta fase de candidaturas, e não seleccionados por razões de ordem orçamental, se encontram impedidos de transitar de fase, por via do encerramento do QCA III;
+
+Considerando por isso que se torna desejável aprovar todas as candidaturas com parecer de elegibilidade no âmbito do SIDET;
+
+Nos termos das alíneas a), b) e z) do Estatuto Político-Administrativo, o Conselho do Governo resolve:
+
+1. Reforçar, em € 626.569,24 (seiscentos e vinte seis mil quinhentos e sessenta e nove euros e vinte e quatro cêntimos) o limite orçamental para a concessão de apoios financeiros ao abrigo do SIDET, nos termos do nº 1 do artigo 10º do Decreto Regulamentar Regional nº 4/2001/A, de 6 de Junho, com a redacção conferida pelos Decretos Regulamentares Regionais nºs 27/2004/A, de 15 de Julho e 25/2005/A, de 6 de Dezembro.
+
+2. A presente Resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Angra do Heroísmo, em 15 de Novembro de 2007. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

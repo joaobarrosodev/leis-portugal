@@ -24,12 +24,14 @@ publication:
   series: I
   supplement: null
   pages: '74'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-006-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1987-006-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +50,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/11-1987-30953050
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/11-1987-30953050
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-006-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:13:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9055b5eb5860b3d25a66ee1aba1cc7a49518b517890e44a7cdbf4de46cd923a5
+  source_sha256: 8c54b70d1522774e2ae4c45932ee49e19de878ff4ebf4e507d2c867fa923a68f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +76,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:13:45Z'
+  checked_at: '2026-12-23T01:22:52Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 11/87
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1987-006-S0.pdf)
+
+Considerando que o processo de preparação, análise, crítica e elaboração dos projectos a comparticipar financeiramente pelo FEDER - Fundo Europeu de Desenvolvimento Regional é complexo, ecom o objectivo de tornar mais eficaz o preceituado nas Resoluções nºs. 33/85 e 144/85, publicadas, respectivamente, no Jornal Oficial de 16 de Abril e de 20 de Agosto, que incumbiram o Departamento Regional de Estudos e Planeamento de ultimar a instrução dos processos elegíveis na área do Desenvolvimento Regional, determina-se o seguinte:
+
+1 - A abertura de concursos públicos de empreitadas de obras públicas cujo preço-base, não incluindo o Imposto sobre o Valor Acrescentado, seja superior
+
+a 130 000 000$00 (cento e trinta milhões de escudos) fica sujeita a consulta prévia do DREPA, paraefeitos de verificação dos requisitos de acesso aos fundos comunitários.
+
+2 - O disposto no presente despacho conjunto entra imediatamente em vigor.
+
+Secretarias Regionais das Finanças e do Equipamento Social, 15 de Janeiro de 1987 - O Secretário Regional das Finanças - Álvaro Cordeiro Dâmaso - O Secretário Regional do Equipamento Social - Germano da Silva Domingos.
+
+[WWW]
+
+————w—W>—>—————————
+
+\= WWW ww

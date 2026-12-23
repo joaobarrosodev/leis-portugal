@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '656'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-042-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-042-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/118-1989-30945908
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/118-1989-30945908
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-042-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:59:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: de882df1f098aa50c67f6c467c5e08a15bf6f3d3ed3fc5e720b20f8afcc6c1a0
+  source_sha256: d4c36d3750fabffe11484b4e0e7b1d70d6f5d62328a443210d1d06e5de1aa7e7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:59:09Z'
+  checked_at: '2026-12-23T01:22:56Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 118/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-042-S0.pdf)
+
+Considerando o resultado do concurso público internacional, no âmbito da Comunidade Económica Europeia, para a arrematação da "Empreitada da Ligação Rodoviária Angra do Heroismo - Praia da Vitória
+
+- Terceiro Troço (Quatro Canadas - Praia da Vitória), incluindo o acesso à Aerogare das Lajes", nomeadamente no que respeita à apreciação das propostas apresentadas, realizada com base nos critérios indicados no programa do concurso.
+
+Assim, ao abrigo do disposto no artigo 18.2, n.º 1, alínea g), do Decreto Regulamentar Regional n.º 14/89/A, de 26 de Abrii, o Governo resolve:
+
+Adjudicar ao Consórcio constituído pelas firmas “TECNOVIA - Infra-Estruturas José Guilherme da Costa, Limitada”, e "MC.S.M. - Construções Santos & Matos, Limitada", a execução da “Empreitada de Ligação Rodoviária Angra do Heroismo - Praia da Vitória
+
+- Terceiro Troço (Quatro Canadas - Praia da Vitória), incluindo o acesso à Aerogare das Lajes”, no regime de séries de preços e pelo valor base de 294 982 691$50, acrescido de IVA à taxa de 6%.
+
+Aprovada em Conselho, Ponta Delgada, 21 de Setem-.bro de 1989. - O Presidente do Governo, emexercício, Carlos Henrique da Costa Neves.

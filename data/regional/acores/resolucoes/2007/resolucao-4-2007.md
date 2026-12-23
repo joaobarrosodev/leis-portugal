@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '59'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-003-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2007-003-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/4-2007-31359464
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/4-2007-31359464
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-003-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e2c34651eb5000ad4342b50ed3428ae9510fa0c7f0ec5b6f958f41fa135352cc
+  source_sha256: 8be6f085520a621def8535f388691627412e83bc4341d871cc741ec6e591a107
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,71 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:33Z'
+  checked_at: '2026-12-23T01:23:24Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 4/2007
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2007-003-S0.pdf)
+
+O regime de cooperação técnica e financeira entre a administração regional e a administração local, está previsto no Decreto Legislativo Regional n.º 32/2002/A, de 8 de Agosto;
+
+Considerando que os empreendimentos municipais nas áreas do saneamento básico, rede viária municipal, ordenamento municipal do território, edifícios escolares, turismo, cultura, lazer e desporto, podem ser objecto de cooperação financeira indirecta, de acordo com o n.º 1 do artigo 4.º do Decreto Legislativo Regional n.º 32/2002/A;
+
+Considerando que os investimentos constantes do quadro anexo a esta resolução são também objecto de comparticipação comunitária, situação que constitui condição de acesso à cooperação técnico-financeira, nos termos do n.º 2 do artigo 4.º do Decreto Legislativo Regional n.º 32/2002/A;
+
+Considerando o Protocolo de concessão de crédito para financiamento de investimentos municipais no âmbito da cooperação financeira indirecta, celebrado com diversas instituições de crédito, nos termos do n.º 1 do artigo 5.º do Decreto Legislativo Regional n.º 32/2002/A;
+
+Assim, nos termos da alínea b) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1. Aprovar a inclusão dos investimentos, referidos no quadro anexo, no programa de cooperação financeira indirecta, no âmbito do Programa 27 - Administração Regional e Local, Projecto 27.4 - Cooperação com as Autarquias Locais, do Plano da Região.
+
+2. A comparticipação financeira do Governo Regional nos empreendimentos abrangidos pela presente resolução corresponderá ao pagamento de 50% da taxa Euribor a seis meses, em vigor à data de cada amortização e aplicada ao capital em dívida, dos empréstimos a contrair para financiamento do projecto de investimento em ordenamento do território, e de 40% para financiamento do projecto de construção do equipamento cultural de Santo António, sendo esse pagamento efectuado por portaria do Vice-Presidente do Governo Regional.
+
+3. A concretização da comparticipação prevista nesta Resolução fica dependente da celebração de Contrato ARAAL entre a Administração Regional Autónoma, representada pelo Vice-Presidente do Governo Regional, e a Câmara Municipal do
+
+Nordeste.
+
+4. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 5 de Janeiro de 2007. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.
+
+Anexo
+
+COOPERAÇÃO FINANCEIRA INDIRECTA
+
+Euros
+
+PROJECTOS DA Investimento FEDER Empréstimo CÂMARA MUNICIPAL DO NORDESTE Elegível PRODESA a contrair Planos de Pormenor da Vila do Nordeste e da Salga Construção do equipamento cultural de Santo António
+
+- polivalente e arranjos exteriores
+
+Total
+
+154.100,00
+
+892.433,94
+
+1.046.533,94
+
+130.985,00
+
+758.568,85
+
+889.553,85
+
+17.330,00
+
+100.398,00
+
+117.728,00

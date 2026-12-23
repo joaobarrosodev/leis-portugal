@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '915'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-040-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-040-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/67-2000-31091900
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/67-2000-31091900
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-040-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c04eb0c4d6e6165a09c80184a0a1171a88fc320fd9717d290396b2ebc23c950b
+  source_sha256: c17fc2eab9dcf47f4cb76adc87189daa1e6d29c42f88a9ded085fb262104226e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +72,99 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 4
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:35Z'
+  checked_at: '2026-12-23T01:23:16Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 67/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-040-S0.pdf)
+
+A Resolução n.º 121/2000, de 27 de Julho, criou a Unidade de Gestão do Programa Operacional para o Desenvolvimento Económico e Social dos Açores (PRODESA), estruturada em sub-unidades de gestão, cuja composição seria definida em posterior regulamentação.
+
+Importa então estabelecer a composição da sub-unidade de gestão relativa ao Fundo Europeu de Orientação e Garantia Agricola - Secção Orientação (FEOGA-O).
+
+Assim, ao obrigo do disposto no n.º 7 da Resolução n.º 121/2000, de 27 de Julho, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Pescas, o seguinte:
+
+###### Artigo 1.º — Composição
+
+t - À sub-unidade de gestão FEOGA-O tem a seguinte composição:
+
+a) Director Regional do Desenvolvimento Agrário, que preside;
+
+b) Director Regional dos Recursos Florestais;
+
+c) Presidente do Instituto de Alimentação e Mercados Agrícolas:
+
+&) Presidente do Instituto Regional de Ordenamento Agrário;
+
+e) Director do Gabinete de Planeamento da Secretaria Regional da Agricultura e Pescas:
+
+Representante da Direcção Regional de Estudos e Planeamento;
+
+9) Delegado Regional do Instituto de Financiamento e Apoio ao Desenvolvimento da Agricultura e Pescas (IFADAP).
+
+2 - Sempre que se verifique uma situação de impedimento, os elementos mencionados no número anterior podem fazer--Se representar.
+
+3 - Sempre que a especificidade da matéria O justificar, a sub-unidade de gestão pode integrar outros elementos a designar expressamente para o efeito.
+
+4 - À sub-unidade de gestão será responsável peta elaboração do respectivo regulamento interno.
+
+###### Artigo 2.º — Competências
+
+A sub-unidade de gestão do FEOGA-O tem as competências previstas no PRODESA, Capítulo V - Modelo Institucional, nomeadamente:
+
+a) Garantir a regularidade das operações financiadas pelo Programa Operacional, designadamente pela aplicação de medidas de controlo interno compatíveis com os princípios da boa gestão financeira, bem como pela resposta às observações, pedidos de
+
+medidas correctivas e recomendações de adaptação apresentados pela Comissão Europeia nos termos dos n.º 2 do artigo 34.º e n.º 4 do artigo 38.º do Regulamento (CE) n.º 1260/1999 do Conselho, de 21 de Junho de 1999;
+
+b) Assegurar a organização dos processos de candida turas de projectos ao financiamento pelas respectivas medidas do programa;
+
+c) Apreciar, elaborar pareceres e propor à Unidade de Gestão a aprovação de projectos candidatos às respectivas medidas;
+
+O) Assegurar o cumprimento por cada projecto ou acção das normas nacionais e comunitárias aplicáveis, nomeadamente a sua compatibilidade com as politicas comunitárias no que se refere ao respeito das regras de concorrência, à adjudicação de contratos públicos, à protecção e melhoria do ambiente e à promoção da igualdade entre homens e mulheres;
+
+e) Assegurar que são cumpridas as condições necessárias de cobertura orçamental dos projectos;
+
+9 Elaborar e submeter à Unidade d e Gestão os relatórios anuais e final de execução das respectivas medidas;
+
+9) Assegurar a aplicação de um sistema de controlo interno adequado à verificação dos processos de candidaturas e dos pagamentos conforme aos normativos aplicáveis:
+
+h) Assegurar a recolha e o tratamento de dados físicos, financeiros e estatísticos fiáveis sobre a execução para a elaboração dos indicadores de acompanhamento e para a avaliação intercalar e ex-post e para as eventuais avaliações temáticas ou transversais;
+
+i) Assegurar o cumprimento das obrigações nacionais e comunitárias em matéria de informação e de publicidade;
+
+i) Apoiar as taretas relativas à avaliação intercalar e ex-post;
+
+k) Praticar os demais actos necessários à regular e plena execução das respectivas medidas do programa.
+
+###### Artigo 3.º — Reuniões
+
+1 - À sub-unidade de gestão reunirá ordinariamente pelo menos quatro vezes por ano, uma por trimestre.
+
+2 - Poderão ocorrer reuniões extraordinárias se a natureza e urgência dos assuntos a tratar assim o justificar.
+
+3 - De cada reunião será tavrada acta, da qual devem constar a indicação das presenças, o sumário dos assuntos tratados e as deliberações tomadas.
+
+###### Artigo 4.º — Apoio técnico
+
+A sub-unidade de gestão é assistida no exercício das suas funções, por uma estrutura de apoio técnico, com a natureza
+
+de estrutura de projecto, a criar no âmbito do Gabinete de Planeamento da Secretaria Regional da Agricultura e Pescas, nos termos previstos no artigo 46.º do Decreto-Lei n.º 54-A//2000, de 7 de Abril.
+
+Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 1 Setembro de 2000.
+
+O Secretário Regional da Agricultura e Pescas, Fernando Rosa Rodrigues Lopes.

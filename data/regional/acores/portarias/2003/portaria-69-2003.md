@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1033'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-033-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-033-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/69-2003-31161177
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/69-2003-31161177
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-033-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 38b35978baf2914010ab37d45e0fc23ec18ed9e85375430fd9a3a742524cfc2e
+  source_sha256: ca16886132a4b5bef1d5dfe68613049333675152a65dab13f7cdbe614d7e3cfb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,41 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 1
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:48Z'
+  checked_at: '2026-12-23T01:23:21Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 69/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-033-S0.pdf)
+
+Considerando que se mantêm os pressupostos de aplicação da Portaria n.º 95/97, de 20 de Novembro, que estabeleceu a atribuição de uma ajuda às indústrias de leite de lacticínios das ilhas de São Miguel, Terceira e Faial, por forma a comparticipar os custos de energia eléctrica inerentes à laboração;
+
+Assim, manda o Governo Regional da Região Autónoma dos Açores, pelo Secretário Regional de Agricultura e Pescas ao abrigo do disposto na alínea z) do artigo 60.º do estatuto Político Administrativo da Região Autónoma dos Açores, e nos termos da alínea a) do artigo 13.º do Decreto Regulamentar Regional n.º 33/2000/A, de 11 de Novembro, o seguinte:
+
+###### Artigo Único
+
+São alterados os n.º 1, 2 e 3 da Portaria n.º 95/97, de 20 de Novembro, (com a redacção que lhe foi conferida pelas Portarias n.º 4/2000, de 13 de Janeiro, n.º 24/2000, de 30 de Março, n.º 68/2001, de 15 de Novembro, n.º 8/2003, de 7 de Janeiro de 2003) os quais passam a ter a seguinte redacção:
+
+“ 1. Atribuir uma ajuda de 1,25• por cada mil litros de leite, às indústrias de laticínios das ilhas de São Miguel, Terceira e Faial, de forma a comparticipar os custos de energia inerentes à laboração.
+
+2. Esta ajuda será processada pelo Programa 2 – Apoio à Transformação e Comercialização de Produtos agro - pecuários, Projecto 02.01, Transformação e Comercialização.
+
+3. A presente portaria produz efeitos de 1 de Janeiro de 2003 a 31 de Dezembro de 2003.”
+
+Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 4 de Agosto de 2003 .
+
+O Secretário Regional de Agricultura e Pescas, Ricardo Manuel Amaral Rodrigues.

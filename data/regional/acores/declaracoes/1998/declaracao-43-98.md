@@ -24,12 +24,14 @@ publication:
   series: I
   supplement: null
   pages: '1445'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-051-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-051-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +50,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/43-1998-31020541
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/43-1998-31020541
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-051-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:05:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 70ffa2ecd3462eca2c5afc89d6d0c1151e0db27d31b76022513a2411bec872bd
+  source_sha256: a4bfebaaaa5e210e4dcb62768ce9711e9bc7ebe6fc117635b54dfd887caa4c22
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +76,83 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:05:05Z'
+  checked_at: '2026-12-23T01:23:12Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Declaração n.º 43/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-051-S0.pdf)
+
+A Resolução n.º 230-A/98, de 19 de Novembro, ques. regulamenta o acesso às medidas excepcionais de apoio instituídas pelo Decreto Legislativo Regional n.º 15-A/98/A, de 25 de Setembro, publicada no Jornal Oficial, | série, n.º 47, suplemento, de 19 de Novembro de 1998, p. 1312(2), contém algumas inexactidões que se rectificam.
+
+Assim, no ponto 9, onde se lê:
+
+“9 — Os procedimentos de candidatura serão instruídos pela Secretaria Regional da Habitação e Equipamentos, através do Centro de Promoção da Reconstrução, abreviadamente designado por CPR, competindo ao Secretário Regional da Habitação e Equipamentos a direcção da instrução da candidatura..”,
+
+deverá ler-se:
+
+“9 — Os procedimentos de candidatura serão instruídos pela Secretaria Regional da Habitação e Equipamentos, através do Centro de Promoção da Reconstrução, abreviadamente designado por CPR, criado pelo Despacho Normativo n.º 171-A/98, de 9 de Julho, e:;com a composição e as competências referidas na Resolução n.º 165-A/98, de 10 de Julho, competindo ao Secretário Regional da Habitação e Equipamentos a direcção da instrução da candidatura. (...)”.
+
+No ponto 11, onde se lê:
+
+“11 — O prazo referido no número anterior poderá ser objecto de prorrogação”,
+
+deverá ler-se:
+
+“11 — O prazo referido no ponto anterior poderá ser objecto de prorrogação.”
+
+No ponto 12, alínea 9), onde se lê:
+
+“9) Informação completa sobre todas as subvenções recebidas, oriundas da administração central, regional e local ou outras entidades por elas tuteladas, com o intuito de acorrer àquele concreto sinistro;”,
+
+deverá ler-se:
+
+“g) Informação completa sobre todas as subvenções recebidas, designadamente, as oriundas da administração central, regional e loca! ou outras entidades por elas tuteladas, com intuito de acorrer àquele concreto sinistro;".
+
+No ponto 22, onde se lê:
+
+“22 — A decisão final será notificada ao candidato, no prazo de oito dias, após a emissão da proposta de decisão final, referida no número anterior”,
+
+deverá ler-se:
+
+“22 — A decisão final será notificada ao candidato, no prazo de oito dias, após a emissão da proposta de decisão final, referida no número anterior”.
+
+No ponto 27, onde se lê:
+
+“27 — Exceptuam-se do número anterior (...):”, deverá ler-se:
+
+“27 — Exceptuam-se do ponto anterior (...):”.
+
+No ponto 28, onde se lê:
+
+“28 — Os apoios previstos nos números anteriores (...)”, deverá ler-se:
+
+“28 — Os apoios previstos nos pontos anteriores (...)”.
+
+No ponto 31, onde se lê:
+
+“31 - Sem prejuízo do disposto no ponto anterior, a última fase do apoio será disponibilizada com a comunicação, por escrito, ao CPR, da conclusão das obras”,
+
+deverá ler-se:
+
+“31 — Sem prejuízo do disposto no ponto anterior, a última fase do apoio será disponibilizada com a comunicação, por escrito, ao CPR, da conclusão das obras, e a solicitação de vistoria final”.
+
+No ponto 32, onde se lê:
+
+“32 — A vistoria final prevista no número anterior será realizada com a assistência do beneficiário ou de um seu representante legal, lavrando-se auto do qual deverá constar menção de que a obra foi executada conforme a memória descritiva e demais peças exigidas aprovadas pelo CPR”, deverá ler-se:
+
+“32 — A vistoria final prevista no ponto anterior será realizada com a assistência do beneficiário ou de um seu representante legat, lavrando-se auto do qual deverá constar menção de
+
+que a obra foi executada conforme a memória descritiva e demais peças exigidas aprovadas pelo CPR”.
+
+11 de Dezembro de 1998. - O Secretário-Geral, António de Oliveira Rodrigues.

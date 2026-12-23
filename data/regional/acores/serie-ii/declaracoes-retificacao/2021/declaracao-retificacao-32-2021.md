@@ -17,17 +17,16 @@ official_date: '2021-09-07'
 publication_date: '2021-09-08'
 publication:
   gazette: Jornal Oficial dos Açores
-  reference: JORNAL OFICIAL DOS AÇORES - 2.ª SÉRIE, Nº 176/2021, de 2021-09-08, Pág. 10260 - 10263
-  number: 176/2021
+  reference: JORNAL OFICIAL DOS AÇORES - 2.ª SÉRIE, Nº 176, de 2021-09-08, Pág. 10260 - 10263
+  number: '176'
   series: II
   supplement: null
   pages: 10260-10263
-  pdf_url: null
+  pdf_url: https://files.diariodarepublica.pt/bases_especiais/legacor/2021/09/08/171035696.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+notes: []
 language: por
 version:
   kind: original
@@ -48,18 +47,18 @@ source:
   metadata_url: null
   content_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/32-2021-171035696
   consolidated_url: null
-  retrieved_at: '2026-10-23T19:19:45Z'
+  retrieved_at: '2026-12-23T01:22:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 129c657a7c82e0a694138ec86f2b56571c4b2bf56726253d7a142118ccf8863d
+  source_sha256: d655abb1c319b654c64543776511e4c86af76cfed48781d454b49d1bb31258e3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T19:19:45Z'
+  generated_at: '2026-12-23T01:22:13Z'
   notes: null
 reuse:
   status: permitted
@@ -75,15 +74,25 @@ article_structure:
   extraction_method: Classes de parágrafo do TextoFormatado do DRE
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:19:45Z'
+  checked_at: '2026-12-23T01:22:13Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Sem TextoFormatado; usado o texto simples do DRE.
   errors: []
 ---
 
 # Declaração de Rectificação n.º 32/2021
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+Declaração de Retificação n.º 32/2021 de 8 de setembro de 2021
+
+O Despacho n.º 1962/2021, publicado no Jornal Oficial, II Série, n.º 175, de 7 de setembro de 2021, saiu com uma inexatidão, pelo que, em anexo, se república o mesmo.
+
+7 de setembro de 2021. - A Secretária Regional da Educação, Sofia Heleno Santos Roque Ribeiro.
+
+Anexos
+Anexo 1
+Anexo 2
+
+(Aceder ao PDF)

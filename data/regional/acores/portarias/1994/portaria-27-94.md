@@ -24,12 +24,14 @@ publication:
   series: I
   supplement: null
   pages: '476'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-028-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1994-028-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +50,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/27-1994-30925218
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/27-1994-30925218
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-028-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b754eba836c89273c60832e1c2b0c5f4e16c64d31400aff2c8f648c0ac65866b
+  source_sha256: 317b4ac8abe6e10baf0991bca7a38f2c11ec81ea782d44a12dd73f2e8f3960f8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +76,67 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:03Z'
+  checked_at: '2026-12-23T01:23:03Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 27/94
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1994-028-S0.pdf)
+
+nistração Pública, da Juventude, Emprego, Comércio, Indústria e Energia e da Saúde e Segurança Social, ao abrigo da alide 14 de Julho nea d) do nº 1 do artigo 229.º da Constituição, o seguinte:
+
+A Portaria nº 20/89, de 18 de Abril, veio regular e unitormi- 1.º Os preços a praticar pelas associação de bombeiros, zar o regime de preços dos serviços de prevenção, pralicados pelos piquetes dos corpos de bombeiros, aquando da descomo remuneração pela comparência, nos portos da Região, de piquetes de prevenção, à descarga
+
+de combustíveis transportados a granel, são os constantes da tabela anexa.
+
+2º A presente portaria, produz efeitos desde 1 de Janeiro de 1994.
+
+Secretarias Regionais das Finanças, Planeamento e Administração Pública, da Juventude, Emprego, Comércio, Indústria e Energia e da Saúde e Segurança Social.
+
+Assinada em 6 de Junho de 1994.
+
+O Secretário Regional das Finanças, Planeamento e Administração Pública, Joaquim José Santos Bastos e Silva. - O Secretário Regional da Juventude, Emprego, Comércio, Indústria e Energia, António José Gaspar da Siva. - O Secretário Regional da Saúde e Segurança Social, António Manuel Goulart Lemos de Menezes.
+
+Tabela de preços dos serviços do piquete de bombeiros de prevenção às descargas de combustíveis a granel
+
+Preço/Hora ou Fracção Superior a 15 minutos (S/IVA)
+
+Dias úteis
+
+Períodos
+
+Sáb./Domin./Feriados
+
+Períodos
+
+Diurno
+
+Nocturno
+
+Diurno Nocturno
+
+08H00/19H00
+
+Líquidos
+
+19H00/08H00
+
+08H00/19H00 19H00/08H00
+
+10 935$00
+
+Gás/Petróleo
+
+10 665$00
+
+Liquefeito GPL

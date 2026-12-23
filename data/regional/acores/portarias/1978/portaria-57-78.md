@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '291'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-023-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1978-023-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/57-1978-31008876
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/57-1978-31008876
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-023-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ffb57ab3ce428dafd44ff7769afd98d15a782544f47745c518e4197c10d1a68a
+  source_sha256: 4a77c17868348e4803b8b4811cdb89971ea9fdd25f78984fb7c8c52b43cc3aef
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:59Z'
+  checked_at: '2026-12-23T01:22:43Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 57/78
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1978-023-S0.pdf)
+
+Os géneros alimentícios, tal como estão definidos no n.º 2 do art.” 17.º do Decreto-Lei n.º 41 204, de 24 de Julho de 1957, que entram na Região, podem, em muitos casos, veicular a transmissão de graves doenças capazes de afectar a saúde pública.
+
+Impõe-se, por isso, a criação de medidas que evitem a sua propagação e defendam convenientemente o estado sanitário da Região.
+
+Assim, usando dos poderes que lhe conferem a alinea
+
+d) do art.º 229.º da Constituição da República e o art.º
+
+4.º do Decreto-Lei n.º 100/76, de 3 de Fevereiro, conjugado com o n.º 2 do art.º 84.º do Estatuto Provisório, manda o Governo Regional dos Açores, pelas Secretarias Regionais dos Assuntos Sociais e do Comércio e Indústria, O seguinte:
+
+| — Sempre que haja conhecimento ou suspeita de que
+
+produtos alimentícios recebidos do exterior estão
+
+ou possam estar afeczados por doenças infeccio- .
+
+sas e de que o seu yso venha a tazer perigar a saúde Pública, ficam as âytoridades sanitárias obrigadas a impedir, por todos osfúeios ao seu alcance, a sua entrada na Regiãó, participando imediatamente o facto às Secretarias Regionais dos Assuntos Sociais e do Comércio e Indústria.
+
+2 — A entrada na Região de produtos desta espécie, de origem estrangeira, fica sujeita à apresentação, pelo destinatário, do competente certificado de salubridade emitido pelo pais de origem. .
+
+3 — No caso de, eventualmente, não serem emitidos tais certificados, os produtos referidos no número anterior ficam sujeitos ao regime prescrito no número | desta portaria.
+
+4 — Toda aquele que lançar no mercado regional produtos alimentícios subtraídos às inspecções sanitárias fixadas no presente diploma, fica sujeito à multa de 5 000$00 a 100 000800, graduada de harmonia com o grau de perigosidade para a saúde pública, sem prejuízo de pena que ao caso possa corresponder, de harmonia com a lei geral.
+
+5 — O conhecimento do surto de doenças infecciosas nos mercados abastecedores de produtos alimentícios para a Região, e que possam transmitir-se através deles, determinará a imediata proibição, mediante simples despacho conjunto a proferir pelos Secretários Regionais dos Assuntos Sociais e do Comércio e Indtistria.
+
+6— A presente portaria entra em vigor na data da sua publicação no Jornal Oficial.
+
+Secretarias Regionais dos Assuntos Sociais e do Comercio e Indústria, 31 de Julho de 1978. — O Secretário Regional dos Assuntos Sociais, Rui Manel Miranda de Mesquita. — O Secretário Regional do Comercio e Indústria, Américo Natalino de Viveiros.

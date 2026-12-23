@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '23'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-002-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-002-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5-2005-31223948
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5-2005-31223948
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-002-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3aa2b9064bebf3900609715f5438a5f5140eb2124b0a6eefc9840e7965b9bb7b
+  source_sha256: 900937668d37bcbf403b7aa9417aa00f45e3f4b44ab4e663490c4124b6809c10
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:59Z'
+  checked_at: '2026-12-23T01:23:22Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 5/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-002-S0.pdf)
+
+Pelo Decreto Regulamentar Regional n.º 2/2000/A, de 22 de Janeiro, foi fixado um regime de incentivos à estabilidade destinado a promover a fixação de docentes por períodos longos, em áreas consideradas carenciadas.
+
+Nos termos do artigo 7.º daquele diploma, a necessidade atribuição de incentivos é determinada por portaria, tendo em conta um conjunto de indicadores de carência. Face à evolução verificada no preenchimento dos lugares dos quadros e à elevada disponibilidade de candidatos habilitados para a docência, o âmbito de aplicação foi progressivamente reduzido, face ao cada vez maior número de candidatos com qualificação profissional para a docência.
+
+Manda o Governo Regional, pelo Secretário Regional da Educação e Ciência, nos termos do n.º 1 do artigo 7.º do Decreto Regulamentar Regional n.º 2/2000/A, de 22 de Janeiro, o seguinte:
+
+1. São mantidos, exclusivamente para os docentes que já deles beneficiam e nos termos e pelos prazos
+
+legalmente previstos, os incentivos à estabilidade atribuídos no âmbito do disposto nos artigos 4.º e 9.º do Decreto Regulamentar Regional n.º 2/2000/A, de 22 de Janeiro.
+
+2. É revogada a Portaria n.º 103/2003, de 26 de Dezembro.
+
+Secretaria Regional da Educação e Ciência.
+
+Assinada em 3 de Janeiro de 2005.
+
+O Secretário Regional da Educação e Ciência, José Gabriel do Álamo de Meneses.

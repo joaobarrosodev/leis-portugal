@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '615'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-033-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1992-033-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/167-1992-30932364
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/167-1992-30932364
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-033-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0c19fde187ac31b85a62cab7d09c3d2e7409940148baf99439a55a0e0f66fec8
+  source_sha256: d8dccfe0f8a337e040cb8a7d048b0c1e723a59ab3a0c707e5f05fa9d752d1c6d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +72,55 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:28Z'
+  checked_at: '2026-12-23T01:23:00Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 167/92
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1992-033-S0.pdf)
+
+Tendo em conta as alterações introduzidas ao quadro do pessoal da Secretaria Regional da Administração Interna com a publicação da nova Lei Orgânica - Decreto Regulamentar Regional n.º 14/92/A, de 25 de Março torna-se necessário alterar o regulamento dos concursos para lugares de ingresso e acesso do quadro do pessoal desta secretaria regional, aprovado pelo Despacho Normativo nº 140/83 de 13 de Dezembro, com as alterações constantes aos Despachos Normativos nº 88/86 e 85/90, respectivamente de 5 de Agosto e 30 de Abril, adaptando-o à situação recente.
+
+Nestes termos é aprovado, ao abrigo do n.º 2 do artigo 4.º do Decreto Legislativo Regional n.º 18/87/A de 18 de Novembro o seguinte:
+
+Artigo único - O artigo 8.º do Despacho Normativo n.º 1407 /83 com as alterações que lhe foram introduzidas pelos Despachos Normativos n.º 88/86 e 85/90, respectivamente de 5 de Agosto e 30 de Abril e o artigo 42.2 dos mesmos despachos normativos passam a ter a redacção que em anexo a este diploma lhes foi dado e que dele faz parte integrante.
+
+16 de Julho de 1992. - O Secretário Regional da Administração Interna, Carlos Henrique da Costa Neves.
+
+Anexo
+
+Regulamento dos concursos para lugares de ingresso e acesso
+
+###### Artigo 8.º — Pessoal auxiliar
+
+a)
+
+b)
+
+co)
+
+f Auxiliar de Limpeza - efectuar trabalhos indiferenciados, realizar a limpeza das instalações, proceder a tarefas de arrumação e distribuir, sempre que necessário os artigos de higiene e limpeza necessários aos serviços e respectivo pessoal,
+
+###### Artigo 42.º — Mordomo, auxiliar administrativo e auxiliar de limpeza
+
+1 - Os métodos de selecção a utilizar nos concursos para provimento nos lugares de mordomo, auxiliar administrativo e auxiliar de limpeza são os seguintes:
+
+a) Prova de conhecimentos ou prova prática;
+
+b) Entrevista.
+
+3- A prova prática com a duração máxima de quatro horas, que visará avaliar o desempenho do candidato em tarefas relacionadas com o conteúdo funcional do cargo, nomeadamente arrumação e limpeza das instalações.
+
+4 - A ordenação final dos candidatos resultará da média aritmética simples das classificações obtidas nas duas provas.

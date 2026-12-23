@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: 1071-1071
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2018-044-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2018-044-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/34-2018-115002475
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/34-2018-115002475
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2018-044-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:45:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d153f4fc9099c77ecae1f44cc5fc090aa483fd7357f33466ebdc9413ab6bbce8
+  source_sha256: b412a66762932307f9779d21e323c492f7f74614c16296e664eaea55e9021ea1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:45:01Z'
+  checked_at: '2026-12-23T01:23:37Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 34/2018
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2018-044-S0.pdf)
+
+As festas dos Impérios do Divino Espírito Santo constituem uma tradição do povo açoriano com séculos de existência, que visam fins de solidariedade;
+
+Considerando, em consequência, que se regista um aumento considerável de abate todos os anos por altura daquelas festas;
+
+Considerando, por outro lado, a necessidade de manter viva a expressão cultural do povo açoriano;
+
+Assim, no uso dos poderes conferidos pela alínea d) e h) do n.º 1 do artigo 91.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e tendo em conta o disposto na alínea a) do n.º 8 do artigo 16.º do Decreto Regulamentar Regional n.º 12/2014/A, de 24 de julho e no artigo 31.º do Decreto Regulamentar Regional n.º 47/92/A, de 27 de novembro, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Florestas, o seguinte:
+
+1. Os bovinos, suínos e aves apresentados para abate pelos mordomos das Festas dos Impérios do Divino Espírito Santo, ou seus representantes, nos matadouros públicos da Região Autónoma dos Açores, estão isentos do pagamento das taxas constantes da Portaria n.º 64/2017, de 11 de agosto, com exclusão das taxas devidas pelo transporte de carcaças e miudezas, nas seguintes condições:
+
+a) Deverão os utentes que apresentem os animais para abate fazer prova que pertencem à Direção do Império em questão;
+
+b) Deverá ser atestado pela Junta de Freguesia do local dos respetivos Impérios, que os animais a abater se destinam às festividades referidas no ponto 1.
+
+2. Revogar a Portaria n.º 39/2015, de 31 de março.
+
+3. As peles dos bovinos resultantes dos abates acima mencionados são propriedade dos mordomos.
+
+4. A presente portaria produz efeitos à data da sua publicação e até revogação expressa.
+
+Secretaria Regional da Agricultura e Florestas.
+
+Assinada em 3 de abril de 2018.
+
+O Secretário Regional da Agricultura e Florestas, João António Ferreira Ponte.

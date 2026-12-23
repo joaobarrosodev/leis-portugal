@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '384'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-035-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1978-035-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/70-1978-31009594
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/70-1978-31009594
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-035-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 8ee1be2c9a002e921ae93f2ca08ca57313219a44bf9579244dbc4f9d92e3ebee
+  source_sha256: 8d1ef0d236bb18e1c92741d50b380ee2341c3fb691d4e499bc185a3b9bc790f7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:00Z'
+  checked_at: '2026-12-23T01:22:44Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 70/78
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1978-035-S0.pdf)
+
+— Considerando à função da Imprensa na sociedade democrática;
+
+— Considerando a difícil situação económica do jornal «O Dever», da ilha do Pico;
+
+— Considerando de interesse a melhoria da qualidade do jornal, único na ilha, para o que se torna absolutamente indispensável a beneficiação do seu parque gráfico;
+
+Manda o Presidente do Governo Regional dos Açores
+
+autorizar a concessão de:
+
+— Um subsídio reembolsável, no prazo de 10 anos, com amortização a partir do terceiro ano inclusivé, no montante de 450.000$00;
+
+— Um subsídio não reembolsável no montante de
+
+150.000$00.
+
+Presidência do Governo Regional, 3 de Novembro de 1978. — O Presidente do Governo Regional, João Bosco Mota Amaral.

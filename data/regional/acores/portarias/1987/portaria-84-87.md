@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '756'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-051-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1987-051-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/84-1987-30971471
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/84-1987-30971471
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-051-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 73e76aebeff5cd505de6da299c28ee016dfa8141fb91af8566c193fc8647a58e
+  source_sha256: 196eb60f98f5c89fba8b0ae27efb936f9332145d7dc7dbae8a3d4f1b4a70cc44
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:03Z'
+  checked_at: '2026-12-23T01:22:54Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 84/87
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1987-051-S1.pdf)
+
+Os médicos que integram os quadros dos serviços dependentes da Direcção Regional de Saúde podem, na qualidade de médicos assistentes, ser solicitados a verificar e a certificar o óbito dos respectivos doentes.
+
+Muito embora, nos termos do que na lei se dispõe, a prática destes actos seja gratuita, O certo é que a mesma envolve, em geral, uma deslocação.
+
+A constatação desta situação impõe, pois, que sejam criados mecanismos que compensem os médicos: das deslocações que tenham de efectuar para o cfeito.
+
+Assim, usando das faculdades conferidas pelo Estatuto da Região Autónoma dos Açores - Lei nº. 9/87, de 26 de Março:
+
+Manda o Governo Regional dos Açores pelo Secretirio Regional dos Assuntos Sociais:
+
+Artigo ie. - Os pedidos de visita domiciliária para verificação de óbito serão formulados pelos familiares interessados, junto dos serviços de saúde onde o médico assistente presta serviço.
+
+Artigo 2%. - Aos serviços de saúde compete assegurar a deslocação ao domicílio referenciado pelo que deve ser facultado transporte ao médico assistente.
+
+Artigo 3º. - Noscasos em que tal não seja possível, poderá a deslocação efectuar-se em viatura própria sendo, nestas circunstâncias, devidas as seguintes compensações:
+
+a) Deslocação dentro do perímetro urbano -
+
+- 500$00; :
+
+b) Deslocação fora dos limites urbanos - pagamento dos quilómetros percorridos com base no valor que se encontre em: vigor na função pública para o pagamento de deslocações por quilómetro.
+
+30 de Setembro de 1987 - O Secretário Regional dos Assuntos Sociais - Carlos Nenrique da Costa
+
+Neves.

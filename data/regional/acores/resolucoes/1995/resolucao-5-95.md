@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '59'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-004-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-004-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/5-1995-30928710
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/5-1995-30928710
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-004-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0cfb8d9663bd837caa78a6ed5efadd3e56185c16e8b7de786de0fe096e513195
+  source_sha256: 1fe9682b4c292f379936140c8f8db669860dfefccc2c7eeae4b996d842b9c0b2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:15Z'
+  checked_at: '2026-12-23T01:23:04Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 5/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-004-S0.pdf)
+
+Considerando que, na prossecução da política de habitação definida pelo Governo, a Região Autónoma dos Açores tem vindo a adquirir, ou a construir, em todo o território regional, habitações destinadas ao realojamento de agregados familiares em desequilíbrio sócio-económico, desalojados de edifícios cuja demolição se mostrou necessária, por força da implantação de obras de interesse público, ou a habitar em casas degradadas ou abarracadas, sem o mínimo de condições de habitabilidade;
+
+Considerando que, na legislação regional, não existe diploma que regulamente o vínculo entre tais agregados e a Região, na qualidade de proprietária dos imóveis por eles habitados.
+
+Assim, no uso da faculdade de administrar e dispor do património regional, que lhe é conferida pela alínea h) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+1- A cedência das habitações, adquiridas ou construídas, para o realojamento de agregados familiares em desequilíbrio sócio-económico, desalojados de edifícios cuja demolição se mostrou necessária, por força da implantação de obras de interesse público, ou a habitar em casas degradadas ou abarracadas, sem o mínimo de condições de habitabilidade, se faça a título gratuito, nos primeiros cinco anos, findos os quais será estipulada uma renda apoiada, calculada nos termos do disposto no Decreto-Lei n.º 166/193, de 7 de Maio.
+
+As habitações a que se refere o número anterior são cedidas, a título definitivo e gratuito, aos arrendatários e a requerimento destes, mediante proposta da Direcção Regional da Habitação, findos vinte e cinco anos de cabal! utilização.
+
+3- O disposto na presente resolução aplica-se a todos
+
+os imóveis cedidos ou a ceder nos termos do n.º 1, independentemente da data em que foram atribuídos aos agregados familiares cessionários.
+
+4- Aprovar o modelo geral da minuta dos contratos a
+
+celebrar, entre a Região Autónoma dos Açores, através da Direcção Regional da Habitação, e os cessionários.
+
+Aprovada em Conselho, Ponta Delgada, 11 de Janeiro de 1995. - O Presidente do Governo, João Bosco Mota Amaral.

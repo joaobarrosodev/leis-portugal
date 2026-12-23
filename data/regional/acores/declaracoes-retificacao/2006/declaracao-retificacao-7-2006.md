@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '2310'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-037-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2006-037-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/7-2006-31351365
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/7-2006-31351365
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-037-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:19:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 46a2f561f101f54346145b22a3e0386302fb00570a10b0e717e595e2216c0594
+  source_sha256: 908226335f1d972b2601c568d91cb22a0f7b88c7988000cc21769b6cbe9b1c7d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:19:55Z'
+  checked_at: '2026-12-23T01:23:24Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Declaração de Rectificação n.º 7/2006
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2006-037-S0.pdf)
+
+A Portaria n.º 31/2006, de 20 de Abril, que atribui uma ajuda de 30,00€ por cabeça, aos vitelos machos criados em viteleiro, expedidos para o Continente ou para a Região Autónoma da Madeira antes de completarem a idade de 12 meses, publicada no Jornal Oficial, I série n.º 16, de 20 de Abril de 2006, rectificada pela Declaração de Rectificação n.º 4/2006, de 11 de Maio, publicada no Jornal Oficial, I série, n.º 19, de 11de Maio de 2006 e alterada pela Portaria n.º 74//2006, de 24 de Agosto, publicada no Jornal Oficial, I série n.º 34, de 24 de Agosto de 2006, contém um erro no seu artigo 8.º, que urge em se rectificar.
+
+Assim, onde se lê:
+
+«Artigo 8.º
+
+É revogada a Portaria n.º 25/2002, de 14 de Março e a Portaria n.º 80/2004, de 30 de Setembro.»
+
+deverá ler-se:
+
+«Artigo 8.º
+
+É revogada a Portaria n.º 25/2002, de 14 de Março e a Portaria n.º 80/2004, de 30 de Setembro, mantendo-se em vigor para os animais expedidos que foram adquiridos até 21 de Abril de 2006.»
+
+1 de Setembro de 2006. - O Secretário Regional da Agricultura e Florestas, Noé Venceslau Pereira Rodrigues.

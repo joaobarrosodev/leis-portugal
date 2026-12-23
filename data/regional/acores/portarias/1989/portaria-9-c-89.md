@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '66'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-009-S2.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-009-S2.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/9-c-1989-30939830
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/9-c-1989-30939830
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-009-S2.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ed448556798d95b192d7798f6690009d8cdd22cffd457e2866edda1fdb93dc5f
+  source_sha256: 3a285965df9b8c23359cb75b4d7d5fbd5b13128654c6e9a2eaac3620dcdefc3a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,67 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:27Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 9-C/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-009-S2.pdf)
+
+Tendo em consideração o agravamento de custos de produção da indústria da panificação;
+
+Tendo em conta que importa actualizar os preços do pão, nos limites da política do governo para garantir aestabilidade dos preços, e que a actualização deverá ser compatível com a evol do índice de preços ao consumidor;
+
+Considerando que os produtos alimentares derivados do trigo continuam a ter um elevado peso na estrutura das des das famílias e que não convém agravar o custo de vida das populações;
+
+Considerando ainda que a prática de manter preços uniformes em todas as Ilhas, incluindo as que não dispõem de moagens, deverá prosseguir;
+
+isto que o regime de preços declarados para o pão de 47 gr deverá manter-se.
+
+Manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Economia, ao abrigo da alínea d) doartigo 229º da Constituição, o seguinte:
+
+12 O preço de venda de farinha do tipo 75 pelo fabricante é de 59$89 por quilograma à porta da moagem, ou nos seus depósitos nas Ilhas sem moagem.
+
+2º - O preço máximo de venda das sêmeas é de 27$50 por quilograma à porta da moagem ou nos respectivos depósitos nas Ilhas onde não houver moagem.
+
+3º — O pão de farinhaespoada do tipo 75 será fabricado em unidades de pão de 47 gr, 217 gr., 450 gr. e 800 gr. respectivamente.
+
+4º - 1 - O Fundo Regional de Abastecimento pagará às moagens um diferencial de 7$50 por Kg de farinha espoada, vendida em sacos de SO Kgs para fabrico de pão, à excepção da farinha pré-embalada para uso culinário.
+
+2 - O Fundo Regional de Abastecimento suportará as despesas de colocação da farinha nas ilhas sem moagem, contra documentos comprovativos.
+
+52 - 1 - Os preços máximos de venda ao público de pão, nas padarias e outros postos e estabelecimentos de venda a retalho, são os seguintes:
+
+Peso/gramas Preço Unitário Preço por Kg 217 23$50 109$
+
+450 asgs0 102$
+
+800 81$ 102$
+
+2 - A venda pela panificação de pão de fabrico em
+
+unidades de 47 gr fica sujeita ao regime de preços
+
+geclarados previsto na Portaria nº 17/86, de 25 de Iço.
+
+3 - São livres os preços de venda de pão tipo regional.
+
+62 - Na vendaao domicílio poderão acrescer aos preços aprovados, as importâncias seguintes, por unidade:
+
+7º - Constitui crime de especulação punível nos termos da legislação em vigor a venda do pão por preço unitário ou por quilograma superior ao estipulado ou aprovado nos termos deste diploma, bem como a venda de pão em unidades de peso diferentes das previstas e da qual resulte preço por quilograma superior aos preços em vigor.
+
+8º - Fica revogada a Portaria nº 3/88, de 28 Janeiro.
+
+92 - Esta Portaria entre em vigor no dia 1 de Março de 1989.
+
+28 de Fevereiro de 1989. O Secretário Regional da Economia, Álvaro Cordeiro Dâmaso.

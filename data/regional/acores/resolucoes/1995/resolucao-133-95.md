@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '512'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-031-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-031-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/133-1995-30923307
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/133-1995-30923307
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-031-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3c80800e0e0e5707e8b05c70fd73e1f0b304ceb8b302dc7d7b35ef7b56a9639e
+  source_sha256: c40cec597ea1deb7a5faaabe209f0f478aad2f8a8763fa53f7fad70255bee80a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:29Z'
+  checked_at: '2026-12-23T01:23:05Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 133/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-031-S0.pdf)
+
+Através da Resolução n.º 154/92, de 27 de Agosto, foi autorizado o lançamento do concurso público internacional da empreitada de construção da variante à estrada regional
+
+1- 1.º, em Ponta Delgada, 2.º fase, lanço entre o nó de São Gonçalo e Aeroporto.
+
+Por seu turno, a referida empreitada, foi adjudicada pela Resolução n.º 31/94, de 24 de Fevereiro, ao Consórcio Mota & Companhia, SA/Marques, Lda., pelo valor de 1 749 037 4148, acrescido de IVA. pelo prazo de 21 meses.
+
+Atendendo à dimensão e complexidade da empreitada em questão, com uma extensão total de 5 477 metros, mostrase conveniente adquirir, a uma empresa da especialidade, serviços no âmbito do planeamento, coordenação e fiscalização.
+
+Assim, no uso da faculdade conferida pela alínea h) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, conjugada com a alínea 9) do n.º 1 do artigo 18.º do Decreto Regulamentar Regional n.º 2/95/A, de 6 de Fevereiro, o Governo resolve:
+
+1- Autorizar a abertura de concurso público internacionai para adjudicação da prestação de serviços de planeamento, coordenação, e fiscalização da
+
+empreitada de construção da variante à estrada regional 1 - 1.º, em Ponta Delgada, 2.º fase, lanço entre nó de São Gonçalo e o Aeroporto, pelo preço base de 60 000 000$, sem IVA, pelo prazo de 21 meses.
+
+2- Apresente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho, Ponta Delgada, 17 de Julho de 1995. - O Presidente do Governo, João Bosco Mota Amaral.

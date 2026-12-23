@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '4137'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-073-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2007-073-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/110-2007-31452600
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/110-2007-31452600
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-073-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 879dc1be222a9feb57073aa66c51a66e33a4b60219e100886610c62e735420eb
+  source_sha256: 63f9a002fd3849a9bb955e822de1bf9ef270021b36537d46b21280f7d954bf87
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:42Z'
+  checked_at: '2026-12-23T01:23:25Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 110/2007
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2007-073-S0.pdf)
+
+Através da Resolução n.º 141/2006, de 2 de Novembro, o Governo Regional adjudicou a Empreitada da 3ª Fase da Requalificação e Modernização da Aerogare Civil das Lajes, ilha Terceira, à empresa Teixeira Duarte, S.A., pelo valor de € 4.862.257,32, acrescido de IVA à taxa legal em vigor e com o prazo de execução de 7 meses;
+
+Considerando que, de acordo com o relatório da fiscalização da obra, é imprescindível proceder à realização de trabalhos não contemplados no projecto relativo a essa fase;
+
+Considerando que estes trabalhos não podem ser técnica ou economicamente separados da empreitada, sendo estritamente necessários à sua adequada conclusão e imprescindíveis à sua boa execução, conforme disposto no n.º 1 do artigo 26.º do Decreto-Lei n.º 59/99, de 23 de Março.
+
+Considerando que os trabalhos a mais no valor de € 617.120,60, acrescido de IVA à taxa legal em vigor, e os preços propostos pelo empreiteiro para os trabalhos de espécie diversa dos que constam no contrato, foram considerados aceitáveis pela fiscalização da obra;
+
+Considerando que o prazo de execução dos trabalhos a mais é de 65 dias, o que implica a prorrogação do prazo da empreitada pelo mesmo período;
+
+Considerando que se procedeu de acordo com o estipulado no Decreto-Lei n.º 59/99, de 2 de Março;
+
+Assim, nos termos das alíneas b) e z) do artigo 60º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1. Adjudicar a execução dos trabalhos a mais na Empreitada da 3ª Fase da Requalificação e Modernização da Aerogare Civil das Lajes, ilha Terceira, à empresa Teixeira Duarte, S.A., pelo valor de € 617.120,60 (seiscentos e dezassete mil cento e vinte euros e sessenta cêntimos), acrescido de IVA à taxa legal em vigor, o que perfaz o total de € 710.608,69 (setecentos e dez mil seiscentos e oito euros e sessenta e nove cêntimos) e com um prazo de execução de 65 dias, prorrogando-se o prazo da empreitada pelo período correspondente, ao abrigo do disposto na alínea e) do n.º 1 do artigo 20.º do Decreto Legislativo Regional n.º 1/2007/A, de 23 de Janeiro, em conjugação com o disposto na alínea a) do n.º 1 do artigo 17.º do Decreto Regulamentar Regional n.º 7/2007/A, 9 de Março, no n.º 1 do artigo 26.º, n.º 1 do artigo 45.º, artigo 151.º, n.º 3 do artigo 160.º todos do Decreto-Lei n.º 59/99, de 2 de Março.
+
+2. Delegar poderes Secretário Regional da Economia, com poderes de subdelegação, para aprovar a minuta do adicional do contrato, outorgar neste em nome e em representação da Região Autónoma dos Açores, assim como para praticar todos os actos subsequentes que, nos termos da lei, sejam cometidos à entidade adjudicante, nos termos do disposto nos artigos 35.º e 36.º do Código de Procedimento Administrativo.
+
+3. Autorizar a realização da respectiva despesa, a qual será suportada por conta das verbas inscritas no Projecto 25.1 – Infra-estruturas e Equipamentos Aeroportuários, Acção 25.1.E – Remodelação e Beneficiação da Aerogare Civil das Lajes, Código Orçamental, 07.03.03.
+
+4. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Angra do Heroísmo, em 26 de Setembro de 2007. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

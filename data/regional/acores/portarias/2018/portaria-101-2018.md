@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: 2409-2409
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2018-105-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2018-105-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/101-2018-116052656
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/101-2018-116052656
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2018-105-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:45:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e7828cf7bc6ae7a54cddb4034ac491a05f1cb25127c32569f95c5f7626ba7665
+  source_sha256: e554d637368217c033fc27f591e51eb4a328c392228af7e82009f11d9c51375c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,47 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:45:07Z'
+  checked_at: '2026-12-23T01:23:38Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 101/2018
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2018-105-S0.pdf)
+
+Considerando a Portaria n.º 10/2011, de 15 de fevereiro, alterada pelas Portarias n.ºs 22/2012, de 8 de fevereiro, 13/2013, de 1 de março, 127/2015, de 2 de outubro e 90/2106, de 17 de agosto, que estabelece o regime de ajudas a conceder aos agricultores, para fazer face ao custo acrescido do adubo e corretivos alcalinizantes, na Região Autónoma dos Açores;
+
+Considerando que a referida ajuda provinha do orçamento da Região e que, de acordo com as suas características, está sujeita ao regime dos artigos 107.º e seguintes do Tratado sobre o Funcionamento da União Europeia (TFUE);
+
+Considerando que o n.º 2 do artigo 23.º do Regulamento (UE) n.º 228/2013 do Parlamento Europeu e do Conselho, permite que os Estados-Membros concedam um financiamento complementar para a execução dos programas POSEI, com respeito pelo TFUE;
+
+Considerando que na alteração ao POSEI para 2018, foi incluído um montante complementar regional em certas medidas, como forma de compensar os custos de produção das explorações agrícolas;
+
+Considerando a necessidade de se evitar uma sobrecompensação, torna-se necessário terminar com as ajudas para fazer face ao custo acrescido do adubo e corretivos alcalinizantes, revogando a Portaria n.º 10/2011, de 15 de fevereiro;
+
+Manda o Governo Regional, pelo Secretário Regional da Agricultura e Ambiente, nos termos da alínea ) n. 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o seguinte: d
+
+###### Artigo 1.º — Revogação da Portaria n.º 10/2011, de 15 de fevereiro
+
+É revogada a Portaria n.º 10/2011, de 15 de fevereiro.
+
+###### Artigo 2.º — Entrada em vigor
+
+A presente portaria entra em vigor no dia seguinte ao da sua publicação.
+
+Secretaria Regional da Agricultura e Florestas.
+
+Assinada em 6 de agosto de 2018.
+
+O Secretário Regional da Agricultura e Florestas, João António Ferreira Ponte.

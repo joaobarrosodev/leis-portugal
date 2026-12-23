@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: 8-9
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-002-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2017-002-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3-2017-105753375
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3-2017-105753375
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-002-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:44:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 51255bbb48a9dfde64451b4fbddd841e7012a9932a0bd6b3baa57905e5ab29fd
+  source_sha256: 89848da86d5bb4f82f694e9423ef81471f2c9a300744fa935b2241c0565077bc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,49 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:44:50Z'
+  checked_at: '2026-12-23T01:23:36Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 3/2017
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2017-002-S0.pdf)
+
+Considerando a Portaria n.º 53/2014, de 4 de agosto, que estabelece, na Região Autónoma dos Açores, as normas complementares de execução do regime de apoio à “reestruturação e reconversão de vinhas”, para o período 2014-2018, adiante designada por regime de apoio (VITIS), previsto nos termos do Regulamento (CE) n.º 1234/2007, do Conselho, de 22 de outubro, e fixa os procedimentos aplicáveis à concessão das ajudas;
+
+Considerando que o regime de apoio à “reestruturação e reconversão de vinhas” se enquadra no Regulamento (CE) n.º 555/2008, da Comissão, de 27 de junho.
+
+Considerando a revisão do regime constante do Regulamento n.º 555/2008, da Comissão, de 27 de junho, efetivada com a publicação do Regulamento Delegado (UE) 2016/1149, da Comissão, de 15 de abril de 2016, que complementa o Regulamento (UE) n.º 1308/2013, do Parlamento Europeu e do Conselho, de 17 de dezembro, no que diz respeito aos programas de apoio nacionais no setor vitivinícola, e respetivas normas de execução estabelecidas no Regulamento de Execução (UE) 2016/1150, da Comissão, de 15 de abril, importa adequar a legislação regional de acordo com as novas exigências comunitárias para este regime de apoio, aplicável às candidaturas apresentadas em 2017;
+
+Considerando que a revisão da legislação regional, neste sector, tem de ser articulada com os órgãos nacionais competentes, nomeadamente o Instituto Financeiro da Agricultura e Pescas, I.P. e o Instituto da Vinha e do Vinho, IP., trabalho que está a ser ultimado junto desses órgãos;
+
+Considerando que de acordo com o n.º 1 do artigo 10.º da referida Portaria o período de apresentação de candidaturas decorre de janeiro a outubro, exceto quando circunstâncias especiais devidamente fundamentadas determinem, mediante despacho do Secretário Regional da Agricultura e Florestas, a sua suspensão temporária;
+
+Importa suspender a apresentação das candidaturas até estarem criadas as condições de operacionalização das novas exigências aplicáveis a este regime de apoio;
+
+Assim, manda o Governo Regional, pelo Secretário Regional da Agricultura e Florestas, nos termos do disposto na alínea d) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o seguinte:
+
+###### Artigo 1.º
+
+Está suspensa a apresentação de candidaturas ao regime de apoio à “reestruturação e reconversão de vinhas” previsto na Portaria n.º 53/2014, de 4 de agosto, até à publicação da revisão deste diploma.
+
+###### Artigo 2.º
+
+A presente portaria entra em vigor e produz efeitos na data da sua publicação.
+
+Secretaria Regional da Agricultura e Florestas.
+
+Assinada em 05 de janeiro de 2017.
+
+O Secretário Regional da Agricultura e Florestas, João António Ferreira Ponte.

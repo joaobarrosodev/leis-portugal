@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '3029'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-152-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2010-152-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/64-2010-31778090
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/64-2010-31778090
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-152-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:18:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c3248d309f63496e0abc73c1b627e7e96978b1ab19652fbff026fc1df219e81e
+  source_sha256: 7670212e52c6084a2137426637753eaedcfc9b5be610dec5fd36ca86a74e97c1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:18:44Z'
+  checked_at: '2026-12-23T01:23:30Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 64/2010
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2010-152-S0.pdf)
+
+Considerando que compete à Secretaria Regional do Trabalho e Solidariedade Social, através da Direcção Regional do Trabalho, Qualificação Profissional e Defesa do Consumidor, assegurar a estabilidade de funcionamento das acções de formação profissional e das acções que permitam aos jovens demonstrar as respectivas capacidades de organização e gestão de projectos;
+
+Considerando que um dos objectivos do Governo Regional assenta na formação e qualificação profissional, sendo que esta uma das intervenções necessárias ao desenvolvimento dos recursos humanos
+
+Considerando que o Programa do X Governo Regional dos Açores tem como objectivo, a promoção do emprego, quer a nível da inserção profissional, quer na promoção da qualificação e experiência profissional;
+
+Considerando que no âmbito das atribuições do Fundo Regional do Emprego se encontra o financiamento de acções e projectos de promoção da formação e reabilitação profissional;
+
+Assim, em conformidade com a alínea c) do artigo 13º do Decreto Regulamentar Regional nº 25/2008/A, de 31 de Dezembro, do artigo 2º do Decreto Legislativo Regional nº 21/2003/A, de 6 de Maio e da alínea d) do artigo 90º do Estatuto Político Administrativo da Região Autónoma dos Açores, determina-se o seguinte:
+
+1-A Secretaria Regional do Trabalho e Solidariedade Social, através da Direcção Regional do Trabalho, Qualificação Profissional e Defesa do Consumidor, celebra protocolos com as escolas profissionais da Região Autónoma dos Açores, para financiamento de despesas não elegíveis dos projectos co-financiados pelo Fundo Social Europeu, designadamente, e prioritariamente, juros de empréstimos bancários a atribuir de acordo com os seguintes critérios:
+
+a)2,5%, sobre a execução anual elegível no âmbito do Fundo Social Europeu, relativamente aos projectos abrangidos pela tipologia 1.1 do Pro-Emprego.
+
+b)3%, sobre a execução anual elegível no âmbito do Fundo Social Europeu, relativamente aos projectos candidatados à tipologia 6.1.1 do Pro-Emprego.
+
+c) O protocolo a celebrar abrange os anos lectivos de 2008/2009 e seguintes, para a tipologia 1.1 e ao ano de 2009 e seguintes para a tipologia 6.1.1.
+
+2-Compete ao Fundo Regional do Emprego proceder ao pagamento das despesas constantes dos protocolos celebrados com as escolas profissionais, desde que devidamente comprovadas, só sendo pagas mediante a justificação integral do financiamento pago.
+
+3-O presente diploma entra em vigor no dia seguinte ao da sua publicação.
+
+14 de Setembro de 2010. - A Secretária Regional do Trabalho e Solidariedade Social, Ana Paula Pereira Marques.

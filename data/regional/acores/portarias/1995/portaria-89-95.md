@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '904'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-051-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-051-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/89-1995-30923278
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/89-1995-30923278
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-051-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:39:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 48ea1ddabb892c339b0fe068a38e65b6d272f7a4ec1a463056b04fb19c35eacb
+  source_sha256: 5bb7c367ac81a11f91315c29b28eb7b5227733a4f9d030df6dbaa2fe5e30954f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:39:56Z'
+  checked_at: '2026-12-23T01:23:05Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 89/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-051-S1.pdf)
+
+Considerando as condições desfavoráveis que se verificaram durante o ano de 1995 e que influenciaram negativamente o normal desenvolvimento da cultura da chicória;
+
+Considerando quefortes chuvas e a frequência das mesmas, foram responsáveis pelo aparecimento de um forte ataque de infestantes em algumas explorações, contribuindo assim para uma quebra acentuada de produtividade;
+
+Considerando que a produtividade mínima de vinte toneladas por hectare exigida nos termos do n.º 2 do artigo 4.º da Portaria n.º 69/92, de 3 de Dezembro, para efeitos de elegibilidade das candidaturas à ajuda à produção de chicória, no âmbito do POSEIMA, não foi atingida em algumas explorações;
+
+Considerando, finalmente, que estas situações se enquadram no disposto no n.º 3 do Regulamento (CEE) n.º 2165/92, da Comissão, de 30 de Julho, desde que devidamente reconhecidas pelos organismos oficiais;
+
+Assim, ao abrigo da alínea o) do artigo 56.º do Estatuto da Região Autónoma dos Açores, manda o Governo da Região Autónoma dos Açores pelo Secretário Regional da Agricultura e Pescas, o seguinte:
+
+1. Para a campanha 1994/1995, consideram-se elegiveis à ajuda à produção de chicória, prevista no artigo 27.º do Regulamento (CEE) n.º 1600/92, do Conselho de 15 de Junho, as candidaturas que apresentem uma produtividade igual ou superior a 50% do limite fixado no n.º 2 do artigo 4.º da Portaria n.º 69/92, de 3 de Dezembro.
+
+2. O presente diploma entra em vigor no dia a seguir ao da sua publicação.
+
+Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 12 de Dezembro de 1995.
+
+O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.

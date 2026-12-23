@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '373'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1982-041-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1982-041-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/144-1982-30998714
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/144-1982-30998714
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1982-041-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:15:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e56673784dafc13f241236111751b1081a4a38b4c385fd47202b465a92b1dea9
+  source_sha256: 8b38179786072b8c86e8ece068f8200e4dddc8aa59cdeb3a4828444c85bb32c6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:15:46Z'
+  checked_at: '2026-12-23T01:22:47Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 144/82
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1982-041-S0.pdf)
+
+Considerando:
+
+1. Que a ilha do Corvo é a única da Região, que não possui estabelecimento de ensino secundário;
+
+2. Que. os estudantes da-ilha do Corvo durante a frequência no ensino secundário, têm de se deslocar para outra ilha e fazer face às despesas inerentes a essa deslocação.
+
+Determino, em cumprimento de resolução do Conselho do Governo, reunido na ilha do Corvo a 29 de Setembro de 1982. o seguinte:
+
+A Secretaria Regional da Educação e Cultura, através do seu programa de Acção Social Escolar, na rubrica de auxílios económicos directos, suportará o custo de uma passagem de ida e volta por ano escolar, para cada estudante da ilha do Corvo que de lá se desloque, a fim de frequentar o ensino secundário.
+
+O presente despacho entra em vigor a partir desta data.
+
+Secretaria Regional da Educação e Cultura,18 deOutubro
+
+de 1982. — O Secretário Regional da Educação e Cultura.
+
+José Guilherme Reis Leite.

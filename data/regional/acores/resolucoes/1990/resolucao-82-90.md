@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '348'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-025-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1990-025-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/82-1990-30941606
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/82-1990-30941606
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-025-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b5e048b761705c3c9103f9699fe57a44c5407b331d8665811e5d2f8a77399e76
+  source_sha256: d1130d2d314e307c9384bbf2518ffb7d926709df2f2a7ff0e1259f26a7493645
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:37Z'
+  checked_at: '2026-12-23T01:22:57Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 82/90
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1990-025-S0.pdf)
+
+Considerando que os Serviços Municipalizados de Ponta Delgada utilizam directamente, no abastecimento público domiciliário das freguesias dos Arrifese Relva, a água captada c reservada na Bacia Hidrográfica das Lagoas Empaladas;
+
+Considerando existirem para as mesmas Lagoas drenagens de pastagens localizadas junto àcristae na parte interior da referida Bacia Hidrográfica:
+
+IdERIE ri rito ND ———————————
+
+Considerando, por último, que o Decreto Regional n.º 12/77/A, de 14 de Junho, que estabelece medidas de protecção para as lagoas, ribeiras e nascente deáguas no Arquipélago dos Açores, dispõe, no n.º 1 do seu artigo 2.º, que a zona protegida das lagoas e ribeiras abrange as respectivas bacias hidrográficas.
+
+Assim, no uso das competências atribuídas pelo Decreto-Lei n.º 171/83, de 2 de Maio, conjugado com os artigos 10.º e 14.º do Decreto-Lei n.º 845/76; de 11 de Dezembro, com as redacções que lhe foram introduzidas pelos Decretos-Leis n.ºs 154/83, de 12 de Abril, e 413/83, de 23 de Novembro, o Governo resolve:
+
+1 - Declarar a utilidade pública, com carácter de urgência, da expropriação das parcelas de terreno constantes da planta anexa e localizadas na freguesia de Capelas, concelho de Ponta Delgada, com a superfície bem como de
+
+total de 31813.40 metros quadrados.
+
+todos os direitos aelas relativos, sem reserva ou excep-— ção alguma, e que são necessárias para a zona de protecção das águas das Lagoas Empadadas, utilizadas para abastecimento público domiciliário pelos Serviços Municipalizados de Ponta Delgada, correndo o respectivo processo de expropriação pela Secretaria Regional da Habitação e Obras Públicas.
+
+2 - Autorizar, nos termos do n.º 1 do artigo 17.º do já citado Decreto-Lei n.º 845/76, de 11 de Dezembro, a mesma Secretaria Regional da Habitação c Obras Públicas a tomar posse administrativa das referidas parcelas, por se tornar indispensável o início imediato do estabelecimento da zona de protecção em causa.
+
+Aprovada em Conselho, Angra do Heroismo, 23 de Maio de 1990. - O Presidente do Governo, Jodu Bosco Mota Amaral.

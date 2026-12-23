@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '490'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-034-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2011-034-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/33-2011-31791841
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/33-2011-31791841
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-034-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d9de83f903829dcf052bd7da1e228e0bf2f87ab8a3c83436045a8a01dabfd1af
+  source_sha256: aca8a147d97cc657eaf97ff0425a2e95f58ad454a40c06d8a25a5af3554031dc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:36Z'
+  checked_at: '2026-12-23T01:23:30Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 33/2011
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2011-034-S0.pdf)
+
+O desenvolvimento das técnicas da VLBI (Very Long Baseline Interferometry) aplicadas à geodesia e à geofísica, os resultados fundamentais que se obtiveram para estabelecer os sistemas de referência e dos parâmetros de rotação da Terra que são requeridos para o funcionamento dos sistemas espaciais de navegação e posicionamento global, a cooperação internacional obrigatória que é imposta pelas técnicas da VLBI e a particularidade da situação geográfica e tectónica dos territórios peninsulares e insulares de Espanha e Portugal, justificaram a constituição de uma parceria entre Governo Regional dos Açores, através da Secretaria Regional da Ciência, Tecnologia e Equipamentos, e o Instituto Geográfico Nacional de Espanha, a qual assumiu a forma de Memorando de Entendimento, que foi outorgado pelas partes em 29 de Abril de 2010, visando o estabelecimento de uma Rede Atlântica de Estações Geodinâmicas e Espaciais (RAEGE).
+
+A RAEGE compreende a instalação e funcionamento de quatro estações geodésicas fundamentais (EGF), destinadas à realização de estudos de astronomia, geodesia e geofísica, sendo que duas ficarão localizadas em território espanhol, mais concretamente em Yebes e nas Canárias, e as outras duas em território regional, mais concretamente nas ilhas de Santa Maria e Flores.
+
+A RAEGE compreende ainda dois centros de base, um sediado em Yebes e outro em São Miguel, cada qual com a missão de assegurar o funcionamento operativo das EGF localizadas nos respectivos territórios, bem assim a manutenção e desenvolvimento dos equipamentos, instalações e infra-estruturas correspondentes.
+
+O Memorando de Entendimento anteriormente referido prevê, na cláusula décima segunda, um período inicial de vigência de quatro anos, a contar da data da sua homologação pelo Conselho do Governo Regional, que agora se confere pela presente resolução uma vez que estão reunidas as condições para se iniciar a fase de instalação das EGF.
+
+Assim, nos termos da alínea e) do n.º 1 artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1. Homologar o Memorando de Entendimento outorgado, em 29 de Abril de 2010, entre o Governo Regional dos Açores, através da Secretaria Regional da Ciência, Tecnologia e Equipamentos, e o Instituto Geográfico Nacional de Espanha, visando o estabelecimento de uma Rede Atlântica de Estações Geodinâmicas e Espaciais (RAEGE).
+
+2. A presente resolução produz efeitos no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 14 de Fevereiro de 2011.
+
+- O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

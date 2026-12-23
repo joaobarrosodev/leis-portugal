@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '349'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-023-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2014-023-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/26-2014-31987981
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/26-2014-31987981
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-023-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:07:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0e9c7efcf24aef81c2c8e7f7589f17308b6eeb9e251a774eb2572b35fef69cf9
+  source_sha256: 030858a93c43c0c8b90a11cd309639a5f2645b59134e24a349d626f3b4b30a55
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:07:15Z'
+  checked_at: '2026-12-23T01:23:35Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 26/2014
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2014-023-S0.pdf)
+
+Considerando a relevância dos Fundos Europeus Estruturais e de Investimento no âmbito da política regional no período 2014-2020, pretende-se certificar que a aplicação dos novos programas operacionais ocorra já no decurso da segunda metade do presente ano.
+
+Do quadro legal em que se baseia o processo de programação, exige-se que sejam efetuadas determinadas avaliações. Para cumprimento dos prazos espectáveis e em prol de uma submissão à Comissão Europeia dos textos programáticos de forma oportuna e antecipada, entende-se crucial que os relatórios sejam enviados no mais curto espaço de tempo, no sentido de conferir admissibilidade ao envio dos programas para uma análise completa e atempada por parte da Comissão Europeia.
+
+Dada a existência de circunstância excecionais que se concretizam na necessidade de assegurar a submissão dos textos programáticos à Comissão Europeia, e a existência de procedimentos e mecanismos estabilizados que possibilitam a promoção e dinamização de um processo de consulta mais eficaz e participado nos processos de avaliação, é possível a redução dos prazos para realização da consulta pública e da consulta às entidades com responsabilidades ambientais específicas, sem comprometer os objetivos intrínsecos às mesmas.
+
+Pelo exposto, e na sequência do estabelecido para as avaliações do Programa Operacionais Temáticos e Regionais do Continente, surge a necessidade de uniformizar a regra do prazo estabelecido para consulta das entidades com responsabilidades ambientais específicas e para consulta pública, também na RAA, pelo que, ao abrigo do disposto no n.º 10 do artigo 11.º do Decreto Legislativo Regional n.º 30/2010/A, de 15 de novembro, o Conselho do Governo resolve:
+
+1- Os prazos para consulta das entidades com responsabilidades ambientais específicas e para consulta pública no âmbito dos procedimentos de avaliação ambiental dos programas operacionais da responsabilidade do Governo dos Açores financiados pelos Fundos Europeus Estruturais e de Investimento relativos ao período de programação 2014-2020, previstos nos n.ºs 3 e 7 do artigo 11.º do Decreto Legislativo Regional n.º 30/2010/A, de 15 de novembro, são de 20 dias.
+
+2- Sem prejuízo da redução de prazo estabelecida no número anterior, devem ser adotados mecanismos de divulgação e de promoção da participação que permitam a apresentação efetiva e atempada de observações sobre os programas operacionais de aplicação dos Fundos Europeus Estruturais e de Investimento relativos ao período de programação 2014-2020.
+
+Aprovada em Conselho do Governo Regional, na Horta, em 10 de fevereiro de 2014. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '278'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1981-039-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1981-039-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/96-1981-31002181
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/96-1981-31002181
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1981-039-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:16:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f88ea15d9fd2202c885792aebcf78cc341aeb7b4a80e29395725102f7cf66da3
+  source_sha256: 94a6e04e1cb0de52a7166e417f7d8933b429256e46c0e3202ca951786cb112a0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:16:02Z'
+  checked_at: '2026-12-23T01:22:46Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 96/81
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1981-039-S0.pdf)
+
+Considerando que o Decreto Regulamentar Regional n.º 34/81/A, de 18 de Julho, entrou em vigor nesta data, por força da Resolução n.º 89/81, de 10 de Agosto;
+
+Considerando que. não obstante o art.º 4.º do citado decreto dispor que a titularidade do património da E.1.E. se considera transterida para a EDA-E.P. na data da sua entrada em vigor, a verdade é que o art.º 4.º do Decreto Regional n.º 16/80/Acde 21 de Agosto, estabeleceu que o património da EXE so após o saneamento financeiro desta seria integrado no da EDA-E.P.:
+
+Z0DEOUTUBRO DLLTI > T
+
+Considerando que, apesar de todas as diligências ja efectuadas, ainda não toi possível concluir os respectivos trabalhos.
+
+DETERMINO que a Comissão Administrativa da E..1.E. se mantenha em funções, no uso das suas atribuições e competências, até que o saneamento seja dado por concluido, e que a Empresa continue no exercicio normal da sua
+
+ancora seantranos ia
+
+ao ndo a é
+
+actividade. explorando as instalações e serviços de produção e distribuição de energia eléctrica, que lhe estão contiados. ate a sua efectiva integração na EDA — E.P.
+
+Secretaria Regional do Comércio e Indústria, 1 de Outubro de 1981. — O Secretario Regional do Comércio e Industria. Americo Natalino de Viveiros.

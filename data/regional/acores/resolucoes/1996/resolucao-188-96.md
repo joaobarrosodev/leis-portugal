@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '689'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-035-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-035-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/188-1996-30925244
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/188-1996-30925244
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-035-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 58569a7cb559fa52afec4ac25b137e3c44978ebbf31092dbd465d5bad482f2e7
+  source_sha256: 8a016bf0b31deb5552aed00475ac711efd83ec2cc0ef7e8a2634bac4f31afdc4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:40Z'
+  checked_at: '2026-12-23T01:23:07Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 188/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-035-S0.pdf)
+
+Considerando que, pela Resolução n.º 140/96, de 4 de Julho, o Governo autorizou a concretização de concurso limitado, para execução da empreitada de reabilitação da rede viária regional do concelho de Ponta Delgada - melhoria do sistema de drenagem e reforço do pavimento dotroço da E R 1-1.ºentre a freguesia da Relva e a Vigia das Feteiras.
+
+Considerando a apreciação feita às propostas recebidas e atendendo ao critério de apreciação das mesmas.
+
+Assim, no uso da competência que lhe é conferida pela alínea
+
+h) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, conjugada com a alínea 9) do n.º 1 do artigo 18.º do Decreto Regulamentar Regional n.º 18/96/A, de 12 de Abril, o Govemo resolve:
+
+1- Adjudicar, à empresaTecnovia, SA, a empreitada de reabilitação da rede viária regional do concelho de Ponta Delgada - melhoria do sistema de drenagem e reforço do pavimento do troço da E R 1-1.º entre a freguesia da Relva e aVigia das Feteiras; por série de preços, e pelo preço de 75 733 300$, acrescido de IVA, à taxa de 12% e pelo prazo de execução de cinco meses.
+
+2- Aprovar a minuta do respectivo contrato e autorizar a sua celebração.
+
+3- Delegar no Director Regional de Obras Públicas, Dr.
+
+Gualter José Cabral Correia, os poderes necessários para a autorga, em representação da Região Autónoma dos Açores, do correspondente contrato.
+
+Aprovada em Conselho, Angra do Heroismo, 7 de Agosto de 1996.- O Presidente do Governo, Alberto Romão Madruga da Costa.

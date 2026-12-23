@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '640'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-044-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1984-044-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/75-1984-30985969
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/75-1984-30985969
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-044-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 970625b143d431bccb62af933182480ca03c8ad13b2dbcaaecf77e61fecc7628
+  source_sha256: 0829247d4106b1d2e8d282c25cd2e0509050ee50864ce8918760c6a27059bf6e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:24Z'
+  checked_at: '2026-12-23T01:22:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 75/84
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1984-044-S0.pdf)
+
+recursos naturais foi consignado nos objectivos do desenvolvimento industrial da Região;
+
+Considerando ser necessário estabelecer regras orientadoras para determinadas actividades;
+
+Considerando que a indústria de curtimenta de peles
+
+se insere num im & sector da economia regional,
+
+MANDA o Governo Regional dos Açores, pelo Secretário Regional do Comércio e Indústria, no uso dos poderes conferidos pela alínea d) do art? 229º da Constituição, o seguinte:
+
+1 — A comercialização de peles de bovinos abatidos na Região far-se-á depois de devidamente salgadas e mediante certificado e guia de trânsito a emitir pelo Serviço Regional dos Produtor Agro-Pecuários.
+
+2 — O acima disposto impõe que toau=ags comerciantes de peles tenham as instalações de salga devidamente licenciadas e vistoriadas pelos Serviços Industriais.
+
+3 — É livre a concorrência entre os comerciantes de peles, devendo no entanto, ser garantido o abastecimento de matéria prima indispensável à actividade industrial da Região.
+
+4 — Para os efeitos do número anterior, e a solicitação dos representantes da indústria regional,
+
+ser fixadas quotas aos comerciantes de peles, numa percentagem que não excederá ot 50% do volume de vendas de cada um.
+
+5 — A aquisição de peles nas condições do número anterior será feita ao preço do mercado.
+
+6— A fiscalização do disposto na te portaria compete aos Serviços de Fiscalização Industria! e aos Serviços de Fiscalização Económica.
+
+7 — O presente diploma revoga a portaria nº 108/83, de 27 de Dezembro.
+
+Secretaria Regional-do Comércio e Indústria, 6 de Novembro de 1984. — O Secretário Regional do Comércio e Indústria, Américo Natalino de Viveiros
+
+Composição, Mortagem e impresso — IMPRAÇOR — SARL — Porta Delgudo-

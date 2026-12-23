@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '408'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1982-046-S2.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1982-046-S2.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/195-1982-30999311
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/195-1982-30999311
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1982-046-S2.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:02:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e9f26488590c659404071b5f149b8fe47c42c5033be1279404c4d1a8220ffca3
+  source_sha256: b66ec29c3559db85e965026dc7f94448ef436e46c919396beb298241b9a5fc35
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:02:18Z'
+  checked_at: '2026-12-23T01:22:47Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 195/82
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1982-046-S2.pdf)
+
+Por proposta do Secretário Regional dos Transportes e Turismo, o Governo, reunido em Conselho. resolve aprovar algumas alterações à estrutura do programa n.º 46 — Apoio ao Transporte, constante do Plano para 1982. alteração esta que consiste no seguinte:
+
+UNID: CONTOS
+
+PROGRAMA/PROJECTOS/ACÇÕES DOTAÇÃO AJUSTADA
+
+46. Apoio ao Transporte
+
+46.1 — Apoio ao Transporte Terrestre
+
+46.1.6 — Aquisição de equipamento
+
+42.2 — Apoio ao Transporte Maritimo
+
+46.2.1! — Apoio Financeiro à Exploração
+
+Os ajustamentos acima descritos, encontram-se fundamentados na necessidade de se criar uma acção visando a aquisição de equipamento destinado ao controle de alcoolémia e velocidade dos condutores de automóveis.
+
+Aprovada, em Conselho, em 9 de Dezembro de 1982. — O Presidente do Governo Regional, João Bosco Mota Amaral. .

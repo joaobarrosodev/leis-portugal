@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '818'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-023-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-023-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/73-2003-31148301
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/73-2003-31148301
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-023-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5ab7bf91cff307f9097bcbb46015ed718b78f2c2cf20a042762a526cfddbf2a9
+  source_sha256: eece06353be5a77910102af1b72694e9f56d946590eaf4efcbac1c1a782735ff
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:40Z'
+  checked_at: '2026-12-23T01:23:20Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 73/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-023-S0.pdf)
+
+Ao abrigo do Decreto Legislativo Regional n.º 26/2000/A, de 10 de Agosto, que criou o Sistema de Incentivos para o Desenvolvimento Regional dos Açores (SIDER), e do
+
+Decreto Regulamentar Regional n.º 5/2001/A, de 6 de Junho, que regulamenta o Subsistema de Prémios (SIDEP), foi considerado elegível e seleccionado pela Comissão de Selecção do SIDEP, na reunião de 2 de Abril de 2003, um projecto de investimento no âmbito daquele subsistema.
+
+Assim, ao abrigo do n.º 3 do artigo 14.º do Decreto Regulamentar Regional n.º 5/2001/A, de 6 de Junho, em conjugação com o preceituado na alínea e) do n.º 1 do artigo 9.º do Decreto Legislativo Regional n.º 41/2002/A, de 23 de Dezembro, e sob proposta do Secretário Regional da Economia, o Governo Regional resolve o seguinte:
+
+1. Aprovar, nos termos e fundamentos da proposta apresentada, o projecto de investimento no âmbito do SIDEP – Subsistema de Prémios, cujas
+
+condições constam do mapa anexo à presente resolução, da qual faz parte integrante.
+
+2. Os encargos resultantes do referido projecto serão suportados pelo Orçamento Privativo do Fundo Regional de Apoio às Actividades Económicas (FRAE), nos termos da alínea e) do artigo 2.º do Decreto Legislativo Regional n.º 31/2002/A, de 17 de Julho.
+
+Aprovada em Conselho de Governo Regional, Velas – São Jorge, 20 de Maio de 2003. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.
+
+SIDER – Sistema de Incentivos para o Desenvolvimento Regional dos Açores SIDEP – Subsistema de Prémios – Tipologia A (\*) limite definido no n.º 4 do artigo 9º do Decreto Regulamentar Regional n.º 5/2001/A, de 6 de Junho

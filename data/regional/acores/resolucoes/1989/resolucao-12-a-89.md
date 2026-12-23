@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '66'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-009-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-009-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/12-a-1989-30939835
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/12-a-1989-30939835
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-009-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 034907664ab8af53513411d6929721e81528293f8fb79f0d63d7a564720e85a3
+  source_sha256: c98ed5bcf8fdbc6f2c716264173d8f1b612861980609c4d844baad61f6e7533c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:23Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 12-A/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-009-S1.pdf)
+
+Considerando que a Resolução contendo a quota global: de descongelamentos para 1989 se encontra em fase de ultimação, estando os departamentos regionais a proceder ao levantamento das respectivas necessidades;
+
+Considerando que, no que respeita ao pessoal administrativo, os elementos existentes justificam, desde já, o respectivo descongelamento.
+
+Assim, nos termos do disposto nos artigos 12º. e 13º. do Decreto-Lei nº. 41/84, de 3 de Fevereiro, aplicado à Região pelo Decreto Legislativo Regional nº. 5/87/A, de 26 de Maio, o Governo resolve:
+
+1 - São descongeladas e autorizadas, durante o ano de 1989, as admissões para a carreira de oficial administrativo, de acordo com o mapa ànexo à presente Resolução.
+
+2 - A utilização das quotas previstas pelos Serviços está condicionada à prévia existência de cobertura orçamental em matéria de pessoal e do esgotamento dos mecanismos de mobilidade previstos na lei, designadamente a transferência.
+
+3 - A presente Resolução entra em vigor na data da sua publicação e produz efeitos a partir de 1 de Janeiro de 1989.
+
+Aprovada em Conselho, Angra do Heroísmo, 22 de Fevereiro de 1989. O Presidente do Governo, João Bosco Mota Amaral.
+
+ANEXO
+
+Mapa a que se refere o nº. 1 da Resolução nº. 12-A/89, de 28 de Fevereiro

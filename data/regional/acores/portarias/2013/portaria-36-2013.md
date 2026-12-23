@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '961'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-069-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2013-069-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/36-2013-31959000
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/36-2013-31959000
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-069-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:44:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 1858faa9ec65774d99709956f42ac83bb63ace7966a70f713835a2fc941fdb68
+  source_sha256: bee5c65e2bf01e2d423875f429805a2d761cc068a506d7bc22dc19c974c1308e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,147 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 13
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:44:09Z'
+  checked_at: '2026-12-23T01:23:34Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 36/2013
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2013-069-S0.pdf)
+
+Considerando que a Portaria n.º 23/2008, de 13 de março, alterada e republicada pela Portaria n.º 35/2010, de 5 de abril, prevê a atribuição de uma comparticipação financeira aos proprietários de animais bovinos de raça brava, atingidos por paratuberculose;
+
+Considerando que os animais caprinos permanecem durante todo o ano, pelas suas características e condições de pastoreio, em pastagens menos favoráveis, nas quais existe uma maior incidência de determinadas doenças, designadamente da paratuberculose;
+
+Considerando que os animais caprinos são, desta forma, mais susceptíveis de contrair paratuberculose, com as consequentes perdas económicas dai resultantes;
+
+Considerando a importância e rentabilidade económica da produção de animais caprinos na
+
+Considerando que é necessário atribuir uma comparticipação financeira igualmente aos proprietários de animais caprinos atingidos por paratuberculose e em cujas explorações foram efetuados vazios sanitários;
+
+Considerando que é necessário proceder à alteração da classificação da despesa;
+
+Manda o Governo Regional dos Açores, pelo Secretário Regional dos Recursos Naturais, nos termos da alínea d) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o seguinte:
+
+###### Artigo 1.º — Objeto
+
+O presente diploma procede à segunda alteração à Portaria n.º 23/2008, de 13 de março, alterada pela Portaria n.º 35/2010, de 5 de abril.
+
+###### Artigo 2.º — Alteração à Portaria n.º 23/2008, de 13 de março
+
+Os artigos 1.º, 2.º, 3.º, 4.º e 6.º da Portaria nº 23/2008, de 13 de março, passam a ter a seguinte redação:
+
+«Artigo 1.º
+
+1 - Aos proprietários de animais bovinos exclusivamente de raça brava, atingidos por paratuberculose é atribuída uma comparticipação financeira de cento e setenta e cinco euros por cabeça.
+
+2 – Aos proprietários de animais caprinos que tenham idade igual ou superior a 18 meses, atingidos por paratuberculose e em cujas explorações foram efetuados vazios sanitários nos termos legais aplicáveis, é atribuída uma comparticipação financeira de cento e vinte e cinco euros por cabeça.
+
+3 – Aos proprietários de animais caprinos que tenham idade igual ou superior a 6 meses e inferior a 18 meses, atingidos por paratuberculose e em cujas explorações foram efetuados vazios sanitários nos termos legais aplicáveis, é atribuída uma comparticipação financeira de sessenta e dois euros e cinquenta cêntimos por cabeça.
+
+4 – Aos proprietários de animais caprinos que tenham idade inferior a 6 meses, atingidos por paratuberculose e em cujas explorações foram efetuados vazios sanitários nos termos legais aplicáveis, é atribuída uma comparticipação financeira de trinta e um euros e vinte e cinco cêntimos por cabeça.
+
+Artigo 2.º
+
+Os proprietários de animais, nas condições descritas no artigo anterior, para beneficiarem da comparticipação, deverão apresentar os respectivos requerimentos nos Serviços de Desenvolvimento Agrário de ilha da Secretaria Regional dos Recursos Naturais, dirigidos ao Diretor Regional da Agricultura e do Desenvolvimento Rural, acompanhados de:
+
+a)……………………………………………………………………………………………………
+
+b)……………………………………………………………………………………………………
+
+c)...…………………………………………………………………………………………………
+
+Artigo 3.º
+
+1 - Os requerimentos, relativos a animais cuja morte ocorreu antes da entrada em vigor da presente portaria, deverão dar entrada nos Serviços de Desenvolvimento Agrário de ilha da Secretaria Regional dos Recursos Naturais no prazo máximo de um mês após essa data.
+
+2 - Os requerimentos, relativos a animais cuja morte ocorra após a entrada em vigor da presente portaria, deverão dar entrada nos Serviços de Desenvolvimento Agrário de ilha, no prazo máximo de um mês após a morte.
+
+Artigo 4.º
+
+A Direção Regional da Agricultura e do Desenvolvimento Rural pode solicitar informações adicionais, bem como proceder à verificação do cumprimento das regras previstas no presente diploma, através de controlos administrativos ou no local.
+
+Artigo 6.º
+
+Os encargos resultantes do estipulado na presente portaria serão suportados pelo orçamento da Direção Regional da Agricultura e do Desenvolvimento Rural, através do capítulo 50, programa 07 – Aumento da Competitividade dos Sectores Agrícola e Florestal 07.02 – Modernização das Explorações Agrícolas e Florestais, 7.2.1 – Sanidade Animal.»
+
+###### Artigo 3.º — Republicação
+
+É republicado, em anexo, sendo parte integrante do presente diploma, a Portaria n.º 23/2008, de 13 de março.
+
+###### Artigo 4.º — Norma transitória
+
+Os requerimentos relativos a animais caprinos referidos nos n.ºs 2, 3 e 4 do artigo 1.º da Portaria n.º 23/2008, de 13 de março, cuja morte tenha ocorrido antes da entrada em vigor da presente portaria que procede à segunda alteração à referida Portaria n.º 23/2008, devem dar entrada nos respetivos Serviços de Desenvolvimento Agrário de ilha da Secretaria Regional dos Recursos Naturais no prazo máximo de trinta dias após a entrada em vigor do presente diploma.
+
+###### Artigo 5.º — Entrada em vigor
+
+O presente diploma entra em vigor no dia seguinte à sua publicação.
+
+Secretaria Regional dos Recursos Naturais
+
+Assinada em 19 de junho de 2013.
+
+O Secretário Regional dos Recursos Naturais, Luís Nuno Ponte Neto de Viveiros.
+
+Anexo
+
+Republicação da Portaria n.º 23/2008, de 13 de março
+
+(a que se refere o artigo 3.º)
+
+###### Artigo 1.º
+
+1 - Aos proprietários de animais bovinos exclusivamente de raça brava, atingidos por paratuberculose é atribuída uma comparticipação financeira de cento e setenta e cinco euros por cabeça.
+
+2 – Aos proprietários de animais caprinos que tenham idade igual ou superior a 18 meses, atingidos por paratuberculose e em cujas explorações foram efetuados vazios sanitários nos termos legais aplicáveis, é atribuída uma comparticipação financeira de cento e vinte e cinco euros por cabeça.
+
+3 – Aos proprietários de animais caprinos que tenham idade igual ou superior a 6 meses e inferior a 18 meses, atingidos por paratuberculose e em cujas explorações foram efetuados vazios sanitários nos termos legais aplicáveis, é atribuída uma comparticipação financeira de sessenta e dois euros e cinquenta cêntimos por cabeça.
+
+4 – Aos proprietários de animais caprinos que tenham idade inferior a 6 meses, atingidos por paratuberculose e em cujas explorações foram efetuados vazios sanitários nos termos legais aplicáveis, é atribuída uma comparticipação financeira de trinta e um euros e vinte e cinco cêntimos por cabeça.
+
+###### Artigo 2.º
+
+Os proprietários de animais, nas condições descritas no artigo anterior, para beneficiarem da comparticipação, deverão apresentar os respectivos requerimentos nos Serviços de Desenvolvimento Agrário de ilha da Secretaria Regional dos Recursos Naturais, dirigidos ao Diretor Regional da Agricultura e do Desenvolvimento Rural, acompanhados de:
+
+a) Identidade completa do candidato, sua residência, número de contribuinte e identificação bancária;
+
+b) Fotocópia do boletim sanitário do animal devidamente autenticado;
+
+c) Resultado do diagnóstico laboratorial positivo à paratuberculose, ou declaração de um Médico Veterinário atestando que o abate dos animais foi devido à paratuberculose.
+
+###### Artigo 3.º
+
+1 - Os requerimentos, relativos a animais cuja morte ocorreu antes da entrada em vigor da presente portaria, deverão dar entrada nos Serviços de Desenvolvimento Agrário de ilha da Secretaria Regional dos Recursos Naturais no prazo máximo de um mês após essa data.
+
+2 - Os requerimentos, relativos a animais cuja morte ocorra após a entrada em vigor da presente portaria, deverão dar entrada nos Serviços de Desenvolvimento Agrário de ilha, no prazo máximo de um mês após a morte.
+
+###### Artigo 4.º
+
+A Direção Regional da Agricultura e do Desenvolvimento Rural pode solicitar informações adicionais, bem como proceder à verificação do cumprimento das regras previstas no presente diploma, através de controlos administrativos ou no local.
+
+###### Artigo 5.º
+
+Qualquer irregularidade verificada, bem como, as falsas declarações acarretam a perda do direito à indemnização ou sua devolução caso já tenha sido atribuída, acrescida de juros à taxa legal, desde o momento em que foi posta à sua disposição.
+
+###### Artigo 6.º
+
+Os encargos resultantes do estipulado na presente portaria serão suportados pelo orçamento da Direção Regional da Agricultura e do Desenvolvimento Rural, através do capítulo 50, programa 07 – Aumento da Competitividade dos Sectores Agrícola e Florestal 07.02 – Modernização das Explorações Agrícolas e Florestais, 7.2.1 – Sanidade Animal.
+
+###### Artigo 7.º
+
+É revogada a Portaria n.º 40/99 de 17 de Junho, com as alterações introduzidas pela Portarias nºs 63/99 de 12 de Agosto, 62/2000 de 31 de Agosto, 33/2001 de 21 de Junho, 102/2002 de 7 de Novembro, 62/2003 de 31 de Julho, 12/2004 de 12 de Fevereiro e 13/2007, de 8 de Março.
+
+###### Artigo 8.º
+
+O presente diploma entra em vigor no dia seguinte ao da sua publicação.

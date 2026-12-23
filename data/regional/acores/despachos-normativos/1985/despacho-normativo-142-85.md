@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '538'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-036-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1985-036-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/142-1985-30981975
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/142-1985-30981975
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-036-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:14:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a82c58268323682f7fa6cfa169cf7ddeaeaeb8fd4235153780792fbe3ee60b40
+  source_sha256: bb225d18270e0e0347cf78721be423b9f93c15b51f302625bb2bcd47b3f115c8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,29 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:14:49Z'
+  checked_at: '2026-12-23T01:22:51Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 142/85
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1985-036-S0.pdf)
+
+Delego no Engenheiro Joaquim José Santos Bastos e Silva, Director Regional de Habitação, Urbanismo e Ambiente, poderes para representar esta Secretaria Regional do Equipamento Social nos autos de posse administrativa das parcelas necessárias à «Const de um conjunto habitacional, em Vila do Portos, de que foi autorizada a ser tomada por eia mesma, pela Resolução nº. 183/84, aprovada em Conselho do Govemo Regional de 10 de Agosto de 1984, publicada no Jornal Oficial nº. 31, | Série, de 28 de Agosto de 1984, bem como suficientes poderes para intervir nos de expropriação, podendo assinar notificações e
+
+iii a
+
+respectivos requerimentos, incluindo poderes para interpor eventuais recursos e tudo o mais que for neces-£ário para o mencionado fim, podendo subdelegar tais poderes, no todo ou em parte, no Chefe da Divisão do Equipamento Social de Santa Maria, Engenheiro Civil Victorino Ventura dos Reis.
+
+É revogado o Despacho Normativo nº. 198/84, publicado no Jornal Oficial nº. 42, | Série, de 13 de Novembro de 1984.
+
+Secretaria Regional do Equipamento Social, 09 de Setembro de 1985. — O Secretário Regional do Equipamento Social, Germano da Silva Domingos.

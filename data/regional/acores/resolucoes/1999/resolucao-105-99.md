@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '786'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-027-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-027-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/105-1999-31021630
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/105-1999-31021630
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-027-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b6a8a05ff477c07cff14509306df8a33822dd89bf2b23d22a0316623e0c55b4e
+  source_sha256: 4b1e818de309768a9e9b613f05f77e8ee86890064e37361f2c7eab236d1e732c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:41Z'
+  checked_at: '2026-12-23T01:23:13Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 105/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-027-S0.pdf)
+
+Considerando a destruição provocada na orla marítima da Vila da Povoação, pelos temporais ocorridos em Dezembro de 1996;
+
+Considerando que se encontra em condições de ser executado o projecto de Protecção da Orla Marítima da Vila da Povoação, da iniciativa do Governo Regional, já ensaiado no Laboratório Nacional de Engenharia Civil;
+
+Considerando a urgência da realização dessa obra e o interesse manifestado pela Câmara Municipal da Povoação em assumir a execução da mesma;
+
+Assim, no uso dos poderes que lhe são conferidos pela alinea
+
+z) artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e ao abrigo do disposto na alinea a) do artigo 15.º do Decreto Legislativo Regional n.º 6/95/A, de 28 de Abril, o Governo Regional resolve o seguinte:
+
+1. Autorizar a celebração dum contrato ARAAL de colaboração entre o Governo Regional e a Câmara Municipal da Povoação, com vista à execução da obra de Protecção da Oria Marítima da Vila da Povoação.
+
+2. Para efeitos do referido contrato, o custo previsto do empreendimento é fixado em 300 000 0008, sendo da responsabilidade do Governo Regional 85% desse valor, a que corresponde o montante de 255 000 0008, a suportar pelas dotações do Plano nos termos que vierem a ser definidos no mencionado contrato, sem prejuízo do seu ajustamento em função do custo final da obra, desde que devidamente justificado e autorizado.
+
+Aprovada em Conselho do Governo, Velas, São Jorge, 23 de Junho de 1999. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

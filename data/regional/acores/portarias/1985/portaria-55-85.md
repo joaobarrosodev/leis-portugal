@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '346'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-029-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1985-029-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/55-1985-30980093
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/55-1985-30980093
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-029-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 062e74b490cda736d2ff8b727ded1ae1119fe18f4c2e0d21e65ea01a25367ad9
+  source_sha256: 1889e7e5dc4c1103bd376b5d2c6d93e9c1d9f89854a7d99748b1b7f97f474ec4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:17Z'
+  checked_at: '2026-12-23T01:22:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 55/85
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1985-029-S0.pdf)
+
+Considerando o agravamento verificado no custo do plástico de cobertura das estufas e túneis e do próprio material de estrutura, torna-se necessário actualizar O valor da comparticipação a fundo perdido concedida pela Secretaria Regional da Agricultura e Pescas no âmbito da política de fomento à produção horticola.
+
+Assim, manda o Governo Regional dos Açores, pelas Secretarias Regionais das Finanças e da Agricultura e Pescas, oseguinte: '
+
+Anº. 1º.
+
+O artigo 1º. da Portaria nº. 55/82, de 28 de Setembro, passa a ter a seguinte redacção:
+
+«Artigo 1º. — Os Serviços Agricolas da Região apoiarão a aquisição e construção de estufas e abrigos de plástico, destinados à produção de primores hortícolas, através da comparticipação, a fundo perdido, de 250800 por metro quadrado da área coberta, garantindo ainda assistência técnica na instalação e montagem». . “e
+
+Anº.2º.
+
+A presente portaria entra em vigor na data da sua publicação.
+
+Secretarias Regionais das Finanças e da Agricultura e Pescas, 16 de Julho de 1985. — O Secretário Regional das Finanças, Álvaro Cordeiro Dâmaso. — O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.

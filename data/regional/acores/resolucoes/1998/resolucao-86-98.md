@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '556'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-020-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-020-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/86-1998-31012242
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/86-1998-31012242
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-020-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 69986130a2e3eb0304f64b9ba5cd5b8f4df3eeb74fb235bec7344be7860d9fda
+  source_sha256: 35f306aced1a82c6d45e54372022a0cec85f61d3ecc9571f4e02bf0ab66d23d2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:09Z'
+  checked_at: '2026-12-23T01:23:11Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 86/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-020-S0.pdf)
+
+Pela Resolução n.º 2/98, de 2 de Janeiro, o Conselho do Governo autorizou o recurso ao ajuste directo, com vista à realização da empreitada de pavimentação e remodelação da Estrada Regional 1:2.º, da ilha do Pico, ao abrigo do regime excepcional criado pelo do Decreto-Lei n.º 85/97. de 18 de Abril, que permite o recurso a esse tipo de procedimento para a execução, em regime de empreitada, das obras necessárias à reparação da rede viária regional especialmente afectadas pelas condições climatéricas desfavoráveis do Inverno de 96/97 e desde que a estimativa global dos trabalho, não considerando o IVA. fosse inferior a 350 000 0008:
+
+Considerando que as entidades consultadas apresentaram propostas de valor superior aquele limite quantitativo, deixa de existir suporte legal para se proceder ao ajuste directo da empreitada em causa, ao abrigo do regime excepcional do Decreto-Lei n.º 85/97, de 18 de Abril.
+
+Considerando a necessidade de se proceder o mais rapidamente possível às obras de pavimentação e remodelação da Estrada Regional 1-2.º na ilha do Pico, que apresenta uma degradação generalizada do seu pavimento, obstando ao regular funcionamento da rede viária regional nessa ilha.
+
+Assim, no uso da competência que lhe é conferida pelo disposto na alínea h) do artigo 56.º do Estatuto Político-“Administrativo da Região Autónoma dos Açores, conjugado com a alínea e) dos artigos 8.º e 10.º do Decreto Legislativo Regional n.º 26-B/97/A, de 30 de Dezembro, o Governo Regional resolve o seguinte:
+
+1- Revogar a Resolução n.º 2/98, de 2 de Janeiro.
+
+2 - Autorizar a abertura de um concurso público para realização da empreitada, por série de preços, de pavimentação e remodelação da Estrada Regional 1-2º, na ilha do Pico, pelo preço base de 400 000 0008 acrescido do IVA e com prazo máximo de execução de 330 dias.
+
+Aprovada em Conselho do Governo, Ponta Delgada, 17 de Abril de 1998. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

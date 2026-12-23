@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '155'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-007-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1993-007-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/49-1993-30920841
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/49-1993-30920841
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-007-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:11:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 82d11778d7d1eeb374500e1adc59ae66731978f559dc121374ba94e3b025b7b2
+  source_sha256: 71868a6f1c5da0384b900b026729596ef37805586a05d9ce71385f2ef60fddab
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,105 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:11:48Z'
+  checked_at: '2026-12-23T01:23:01Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 49/93
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1993-007-S0.pdf)
+
+Nos termos do artigo 2.º do Decreto Legislativo Regional n.º 6/92/A, de 28 de Fevereiro, e ao abrigo do disposto no n.º 3 do artigo 4.º do Decreto Legislativo Regional n.º 36/88/A, de 28 de Novembro, por proposta dos Secretários Regionais das Finanças, Planeamento e Administração Pública e da tutela, determino a aprovação do orçamento, para 1992, do seguinte
+
+serviço autónomo:
+
+A
+
+Receita
+
+Organismo Orçamento
+
+Correntes Capital
+
+Despesa
+
+ee e erre
+
+Contas
+
+de Ordem
+
+Contas
+
+Correntes Capital de Ordem
+
+O
+
+Instituto de
+
+Alimentação
+
+e Mercados
+
+Agrícolas-IAMA 2.º supl. - -
+
+- 31520 - 31520
+
+e e
+
+12 de Fevereiro de 1993. - O Presidente do Governo, João Bosco Mota Amaral.
+
+GABINETE DO MINISTRO
+
+DA REPUBLICA
+
+Decreto de 15 de Janeiro de 1993
+
+O Ministro da República para a Região Autónoma dos Açores decreta, nos termos do n.º 4 do artigo 233.º da Constituição da República Portuguesa e da alínea o) do artigo
+
+eee
+
+\==>"""""">"=>>"—="0——=—=e=em
+
+65.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o seguinte:
+
+São exonerados, sob proposta do Presidente do Governo Regional, o Dr. Gualter José Andrade Furtado do cargo de Secretário Regional das Finanças e Planeamento, o engenheiro técnico agrário António José Gaspar da Silva do cargo do Secretário Regional da Juventude e Recursos Humanos e Américo Natalino Pereira de Viveiros do cargo de Secretário Regional da Habitação e Obras Públicas.
+
+Assinado em 16 de Janeiro de 1993.
+
+Publique-se.
+
+O Ministro da República para a Região Autónoma dos Açores, Mário Fernando de Campos Pinto.
+
+Decreto de 15 de Janeiro de 1993
+
+O Ministro da República para a Região Autónoma dos Açores decreta, nos termos do n.º 4 do artigo 233.2 da Constituição da República Portuguesa e da alínea c) do artigo
+
+65.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o seguinte:
+
+São nomeados, sob proposta do Presidente do Governo Regional, o Dr. Gualter José Andrade Furtado Secretário Regionaldas Finanças, Planeamento e Administração Pública, o engenheiro técnico agrário António José Gaspar da Silva Secretário Regional da Juventude, Emprego, Comércio, Indústria e Energia e Américo Natalino Pereira de Viveiros Secretário Regional da Habitação, Obras Públicas, Transportes e Comunicações.
+
+Assinado em 16 de Janeiro de 1993.
+
+Publique-se.
+
+O Ministro da República para a Região Autónoma dos Açores, Mário Fernando de Campos Pinto.
+
+GOVERNO REGIONAL
+
+PRESIDÊNCIA
+
+LINHA DIRECTA
+
+(096-629366)
+
+Os assinantes do Jornal Oficial eo público em geral dispõem agora de um serviço de informações, de resposta imediata, sobre dados referentes à publicação de diplomas no Jornal Oficial da

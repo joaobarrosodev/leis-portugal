@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '558'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-038-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1985-038-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/21-1985-30988888
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/21-1985-30988888
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-038-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:04:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0e6b21a1f6df6ad74f13f15b64d99550ad860efac8ccc16cec44d9bfeac89303
+  source_sha256: 43b2d3dc5f09671aa5f56aa09086e4a304796b4b478a6d0b47b30a30f1e245a4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,59 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:04:37Z'
+  checked_at: '2026-12-23T01:22:51Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Declaração n.º 21/85
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1985-038-S0.pdf)
+
+Por ter saído com uma inexactidão a Resolução n.º 28/85, publicada no Jornal Oficial, | Série, n.º 11, de 9 de Abril de 1985, procede-se à respectiva rectificação:
+
+— Na 1.º Linha da Resolução n.º 28/85, a páginas 74, (2.º Coluna) em vez de:
+
+O Decreto Regional n.º 22/82/A ...........
+
+Deverá ler-se:
+
+O Decreto Regional n.º 24/82/A .......ii Gabinete da Presidência do Governo, 3 de Outubro
+
+de 1985. — O Chefe de Gabinete, Eduardo Gil Miranda Cabral.
+
+SECRETARIA REGIONAL DA EDUCAÇÃO
+
+E CULTURA
+
+Rectificação
+
+Por ter sido publicado com inexactidão no Jornal Oficial | Série, nº. 23, de 2 de Julho de 1985, a páginas 278 e 279, o Despacho Normativo n.º 77/85, da Secretaria Regional da Educação e Culture, de 19 de Abril, a seguir se rectifica:
+
+— Oponto4 2º. coluna da página: 278. porque saiu incompleto, transcreve-se de novo e integral mente:
+
+15 DE OUTUBRO DE: 1985
+
+4 — Os Directores dos EEP devem possuir habilitações próprias adequadas ao respectivo nivel de ensino ministrado no Estabelecimento e exigidas para o ensino oficial.
+
+—a 1.º linha da 1.º coluna da página 279 deverá ler-se:
+
+4.1 — Relativamente ao exposto no número anterior, exceptuam-se os Directores que, à data da aplicação plena na Região do Estatuto do Ensino Particular e Cooperativo (Decreto-Lei n.º 553/80, de 21 de Novembro). já estavam nomeados e possuiam o respectivo diploma de Director de EEP.
+
+— no ponto 7.2. na 2.º linha, 2.º coluna da página
+
+279. onde se lê: «... todas as competências...»
+
+deverá ler-se:
+
+«. todas as acções educativas do EEP — a executar de acordo con as competências...»
+
+Secretaria Regional da Educação e Cultura, 5 de Setembro de 1985. — O Secretário Regional da Educação e Cultura, António Maria de Ornelas Ourique Mendes.

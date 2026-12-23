@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '1042'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-050-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-050-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/321-1996-30928094
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/321-1996-30928094
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-050-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 81bb6f42b0d842d04bbdca55650ec9abd3185bff99830ca2e161669caa23060f
+  source_sha256: abd3bf4ec1546bd30ad791bda6cdbe4b393f6a62e8d1b597a8e79c9c09d09440
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:06Z'
+  checked_at: '2026-12-23T01:23:08Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 321/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-050-S0.pdf)
+
+Considerando que pela Resolução n.º 115/94, de 1 de Setembro, o Conselho de Governo autorizou o lançamento
+
+do concurso público internacional para arrematação da empreitada de pavimentação em betão betuminoso da estrada Regional 1 - 1.º entre Lajes e Santa Barbara - ilha Terceira;
+
+Considerando. que pela Resolução do Conselho do Governo Regional n.º 73/95, de 1 de Julho. foi autorizada a adjudicação à empresa Tecnovia, SA. da empreitada supra referida;
+
+Considerando, ainda. que pela Resolução n.º 286/96, de 24 de Outubro foram adjudicados trabalhos a mais à empresa adjudicatária da empreitada em causa, aprovada a prorrogação do prazo, aprovada a respectiva minuta do adicional, autorizada a sua celebração e delegados no ex-Director de Obras Públicas poderes para outorgar em representação da Região Autónoma dos Açores;
+
+Considerando, ainda, que nos termos do disposto na alinea
+
+c) do artigo 40.º do Código de Procedimento Administrativo, a delegação de poderes caduca por mudanças dos titulares dos órgãos delegantes e ou delegado;
+
+Assim. no uso da competência que lhe é concedida pelas alineas h) e 0) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+1 - Delegar no Director Regional de Obras Públicas, Duarte Manuel Melo Amorim da Cunha, os poderes necessários para a outorga, em representação da Região Autónoma dos Açores, no referido contrato.
+
+Aprovada em Conselho, em 27 de Novembro de 1996. - -O Presidente do Governo, Carlos Manuel Martins do Vale César.

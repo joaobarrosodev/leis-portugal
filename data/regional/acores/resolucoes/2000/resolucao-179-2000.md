@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '952'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-041-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-041-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/179-2000-31091931
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/179-2000-31091931
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-041-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f2b08f18de99b69cd38d31167fb3288c9889b1750673cdf40365dc32c57db5e2
+  source_sha256: b1f7873d88d6b360b7f56d6d50e9ddea7144347e629209ba909947ad25a6da7a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:23Z'
+  checked_at: '2026-12-23T01:23:16Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 179/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-041-S0.pdf)
+
+Considerando a política do VIl Governo Regional de apoio a instituições de solidariedade social, nomeadamente no âmbito de apoio à criança;
+
+Considerando que a Região Autónoma dos Açores possui no loteamento do Caminho da Levada dois lotes de terreno destinados a equipamentos;
+
+Considerando o pedido de cedência de terreno para a construção do edifício sede do Instituto de Apoio à Criança -
+
+- Açores;
+
+Considerando o interesse público dos objectivos do referido Instituto;
+
+Assim, nos termos das alíneas b) e Z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1. Autorizar a cedência a título definitivo e gratuito, ao Instituto de Apoio à Criança - Açores, dos lotes de terreno n.ºs 104 e 105 do Loteamento da Região Autónoma dos Açores no Caminho da Levada, com as áreas de 495,50 m2 e 418 m2, inscritos na respectiva matriz predial com os artigos 2.974 e
+
+2.975 e descrito na Conservatória do Registo Predial de Ponta Delgada com os n.ºs 1599 e 1600/São Pedro.
+
+2. Autorizar a celebração do respectivo auto de cessão.
+
+3. Os lotes acima identificados destinam-se exclusivamente à construção do edifício sede do Instituto de Apoio à Criança - Açores.
+
+4. A construção a efectuar nos lotes ora cedidos terá de ser iniciada no prazo de um ano e concluída no prazo de três anos a contar da data da outorga do auto de cessão.
+
+5. Oincumprimento do disposto nos pontos 2 e 3 desta resolução, determina a reversão para a Região Autónoma dos Açores dos lotes em causa, livres de quaisquer onús ou encargos.
+
+Aprovada em Conselho do Governo, Angra do Heroísmo, 25 de Setembro de 2000. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

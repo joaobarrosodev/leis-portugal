@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '187'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-007-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1994-007-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3-1994-30925223
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3-1994-30925223
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-007-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6571c9b4b4125230483c42b27c0033464f392c445606f22e5c316bb2b2310ba8
+  source_sha256: 7a96d9d852bf84d958f2e58f94b9688e93971042c46fa0062bb202cead3d58f6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +72,47 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:03Z'
+  checked_at: '2026-12-23T01:23:02Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3/94
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1994-007-S0.pdf)
+
+Através da Portaria n.º 61/90, de 18 de Dezembro, alterada pela Portaria n.º 23/91, de 26 de Março, a Secretaria Regional do Turismo e Ambiente aprovou um regime de bolsas destinadas a incentivar a frequência, por residentes na Região, de cursos superiores de turismo, leccionados em estabelecimentos de ensino situados noutras parcelas do território nacional.
+
+Esta medida mereceu grande aceitação por parte dos interessados, razão pela qual se pode afirmar que, no fim de cerca de três anos de vigência, os seus objectivos foram inteiramente atingidos. Ou seja, verifica-se, na presente conjuntura, uma grande apetência pelos cursos referidos, em
+
+termos que permitem afirmar, com razoável segurança, que, logo que os actuais bolseiros concluam os seus cursos, estarão plenamente satisfeitas as necessidades do mercado de trabalho, nesta específica área profissional.
+
+Assim, em razão precisamente do seu sucesso, não se justifica a continuação da atribuição de bolsas, ao abrigo da portaria citada, pelo que se procede agora à revogação desse iploma.
+
+Nestes termos, manda o Govemo da Região Autónoma dos Açores pelo Secretário Regional do Turismo e Ambiente, o seguinte:
+
+###### Artigo 1.º
+
+1. É revogada a Portaria n.º 61/90, de 18 de Dezembro.
+
+2. Contudo e sem prejuízo das limitações decorrentes das disponibilidades orçamentais da Secretaria Regional do Turismo e Ambiente, o disposto no número anterior não impede que os actuais bolseiros continuem a beneficiar das respectivas bolsas, até à conclusão dos cursos em que estão matriculados e desde que observem as condições estabelecidas no diploma revogado.
+
+###### Artigo 2.º
+
+Este diploma entra em vigor no dia seguinte ao da sua publicação.
+
+Secretaria Regional do Turismo e Ambiente.
+
+Assinada em 2 de Fevereiro de 1994.
+
+O Secretário Regional do Turismo e Ambiente, Eugénio Manuel Pereira Leal.

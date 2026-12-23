@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '308'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-007-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-007-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/30-2000-31057335
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/30-2000-31057335
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-007-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: fd6d21582c4e08e6bbb72ef9dbde091399c89c430e91765fc823586e6d1fee0d
+  source_sha256: c1495fbc14edd8d46afc395a61464e3929e7c2f88b66ee7b2e520a3b16e25a6e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:47Z'
+  checked_at: '2026-12-23T01:23:15Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 30/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-007-S0.pdf)
+
+O Perímetro.de Ordenamento Agrário de Maia / Fenais da Ajuda, na Ilha de São Miguel, criado pela Portaria n.º 8/95, de 23 de Fevereiro, e posteriormente alargado peia Portaria n.º 25/96, de 16 de Maio, constitui um núcleo agrícola com elevado potencial para a produção agro-pecuária.
+
+Prosseguindo a intervenção de ordenamento agrário projectada para o mencionado POA, designadamente ao nível da infra-estruturação viária, importa lançar a empreitada de construção e beneficiação dos caminhos agrícolas CP 2, CP3,CP4€eCS1,com uma extensão toial de 7,3 quilómetros.
+
+Assim, no uso dos poderes que lhe são conferidos pela alinea b) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, ao abrigo das disposições conjugadas da alínea e) do n.º 1 do artigo 8.º do Decreto Legislativo Regional n.º 19-A/98/A, de 31 de Dezembro, da alínea a) do n.º 2 do artigo 48.º, do artigo 60.º e do n.º 1 do artigo 62.º do Decreto-Lei n.º 59/99, de 10 de Dezembro, e do n.º 1 do artigo 4.º, do artigo 27.º e do n.º 1 do artigo 79.º do Decreto-Lei n.º 197/99, de 8 de Junho, o Governo Regional resolve o seguinte:
+
+1 - Autorizar a abertura de um concurso público para arrematação da empreitada de construção e
+
+beneficiação dos caminhos agrícolas CP 2, CP 3, CP 4e CS 1, todos no Perímetro de Ordenamento Agrário Maia / Fenais da Ajuda, na ilha de São Miguel, pelo preço base de 460 000 0008 e um prazo de execução de quatrocentos e quarenta dias.
+
+2 - Delegarno Secretário Regional da Agricultura, Pescas e Ambiente competências para aprovar os respectivos programa de concurso, caderno de encargos e aviso de abertura, bem como para a nomeação das comissões de abertura e de análise das propostas.
+
+Aprovada em Conselho do Governo, Angra do Heroísmo, 25 de Janeiro de 2000. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

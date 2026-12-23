@@ -24,12 +24,13 @@ publication:
   series: I
   supplement: null
   pages: '347'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-020-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-020-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/62-2005-31246360
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/62-2005-31246360
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-020-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f56f4d3281ccab2e8b5378a032be1ee28794b45f4a0d0e9e22b751c364b587ee
+  source_sha256: 97c1745164168484a4874484bea7e02a35099eafe4d827b5714dca8077a12327
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +75,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:06Z'
+  checked_at: '2026-12-23T01:23:23Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 62/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-020-S0.pdf)
+
+Pela Resolução n.º 83/92, de trinta de Abril, o Conselho de Governo cedeu ao Clube Naval de Ponta Delgada a exploração dos dois pisos inferiores do edifício situado na parte nascente do prolongamento da Avenida Marginal de Ponta Delgada, da rampa de varadouro, do cais de alagem e dos postos do passadiço “E”, situado a nascente da Marina, sendo tais instalações património da Região Autónoma dos Açores.
+
+Tais instalações foram cedidas provisória e gratuitamente e por tempo indeterminado em 8 de Dezembro de 1993 ao Clube Naval de Ponta Delgada, através de Contrato de Concessão registado no notariado privativo da Secretaria Regional da Habitação e Equipamentos.
+
+Após todos estes anos de meritória actividade desportiva pelo Clube, importa à Região melhorar as instalações, adaptando-as às novas realidades e criando condições para a continuidade do bom trabalho desenvolvido, continuando aquela Instituição na direcção da sua utilização, mantendo--se, pois, os pressupostos da concessão.
+
+Assim, nos termos da alínea b) do artigo 60.º do Estatuto Político-Administrativo o Conselho do Governo resolve:
+
+1. Autorizar, com poderes de delegação, o membro do Governo Regional com competência em matéria de Desporto a realizar um contrato com Clube Naval de Ponta Delgada, cujo objecto é a atribuição de financiamento no valor total de € 150.000,00 (cento e cinquenta mil euros) para aquela entidade realizar obras nas instalações da Região supra identificadas, com a obrigação das obras respeitarem o projecto aprovado e serem realizadas até ao fim do ano de 2005 e em conformidade com o que vier a ficar estabelecido naquele contrato, ao abrigo do disposto no artigo 9.º do Decreto Legislativo Regional n.º 3//2004/A, de 28 de Janeiro, e do artigo 17.º do Decreto Regulamentar Regional n.º 9/2004/A, de 26 de Março, conjugados com o disposto no n. º 1 e na alínea
+
+b) do n.º 2 do artigo 178.º e nos artigos 179.º a
+
+181.º e 184.º, todos do Código do Procedimento Administrativo.
+
+2. Por este acto, fica cedida ao Clube Naval de Ponta Delgada, nos mesmos termos da cessação provisória, gratuita e por tempo indeterminado feita em 1993, as obras agora feitas, quer antes e depois de realizadas.
+
+Aprovada em Conselho de Governo Regional, nas Velas -
+
+- São Jorge, em 27 de Abril de 2005. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

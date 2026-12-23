@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1121'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-031-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2004-031-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/110-2004-31200525
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/110-2004-31200525
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-031-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3e4bc2f201ab9f251feb9fbdbb40c24b26af5451a20960889c4c10af698aed1c
+  source_sha256: 697e1879bb74e5ee35ae505f9b64b494569e90405bef6cfd598b250e278972a6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:57Z'
+  checked_at: '2026-12-23T01:23:22Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 110/2004
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2004-031-S0.pdf)
+
+Considerando que com a publicação do Decreto-Lei n.º 565/99, de 21 de Dezembro, se regulamentou a introdução na natureza de espécies não indígenas da flora e da fauna no estado Português, e atento ao facto de as comunidades naturais dos Açores serem constituídas por várias espécies endémicas consideradas “fósseis vivos”, relacionados com as famílias dominantes na flora europeia Terciária, parcialmente extinta nas últimas glaciações.
+
+Considerando que, nos últimos anos, uma das importantes causas do desaparecimento de espécies e da perturbação do património natural encontra-se relacionada com a invasão
+
+de espécies exóticas introduzidas nos Açores e tornadas agressivas, razão que sustentou o desenvolvimento de um “Plano Regional de Erradicação e Controlo de Espécies de Flora Invasoras em Áreas Sensíveis”.
+
+Assim, ao abrigo do disposto nos artigos 18.º e 26.º do Decreto-Lei nº 565/99, de 21 de Dezembro, e do artigo 1.º do Decreto-Lei n.º 140/99, de 24 de Abril, e no uso da competência que lhe confere a alínea z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1. Aprovar o Plano Regional de Erradicação e Controlo de Espécies de Flora Invasoras em Áreas Sensíveis, bem como a sua implementação, o qual compreende quatro acções nomeadamente, Inventariação;
+
+Erradicação e Recuperação; Promoção e Divulgação; e Monitorização, visando atingir os seguintes objectivos:
+
+a) a melhoria do estado de conservação dos habitats naturais e populações de espécies prioritárias;
+
+b ) a redução dos efeitos das plantas invasoras;
+
+c) a elaboração de uma lista de espécies invasoras ou potencialmente invasoras e a consciencialização para a problemática das espécies invasoras e da introdução de novas
+
+espécies de flora no arquipélago dos Açores.
+
+2. A implementação do Plano Regional de Erradicação e Controlo de Espécies de Flora Invasoras em Áreas Sensíveis deverá decorrer até finais do ano 2009, atenta a calendarização constante dos seus anexos.
+
+Aprovada em Conselho do Governo Regional, Vila do Porto, 16 de Julho de 2004. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

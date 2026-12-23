@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '824'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-025-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2007-025-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/34-2007-31421296
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/34-2007-31421296
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-025-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7520ed050509315a5e3dce13c71a576b0301b1935f1764d0de642e9e4f6e13e3
+  source_sha256: 197f58bed57c44b704a72ca71f4175c7cb701cd358b950f903d52570436219ff
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,20 +70,61 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 3
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:17Z'
+  checked_at: '2026-12-23T01:23:25Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 34/2007
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2007-025-S0.pdf)
+
+Ao abrigo do disposto do n.º 1 do artigo 15.º de Decreto Legislativo Regional n.º 11/92/A, de 15 de Abril, manda o Governo da Região Autónoma dos Açores pelo Secretário Regional da Agricultura e Florestas o seguinte:
+
+###### Artigo 1.º
+
+1 - É aprovado o calendário venatório da Ilha do Pico, que consta do anexo à presente portaria e dela faz parte integrante.
+
+2 - O calendário venatório aprovado nos termos do número anterior é válido para a época venatória de 2007/2008, a qual se inicia a 1 de Julho de 2007 e termina a 30 de Junho de 2008.
+
+###### Artigo 2.º
+
+1 – O calendário venatório, constante do anexo à presente portaria, vigora em toda a Ilha do Pico, incluindo as áreas do Perímetro Florestal.
+
+2 – São definidas duas zonas de caça para a Galinhola, delimitadas do seguinte modo:
+
+Zona B – Partindo do Centro de Saúde da Madalena, segue pela Estrada Regional n.º 3 (Estrada Longitudinal) até encontrar a Estrada Regional n.º 2 (Corre Água).
+
+Daqui segue para a costa Sul pela Estrada Regional n.º 2 até encontrar a Estrada Regional n.º 1 (Silveira) seguindo esta até à origem.
+
+Abrange as freguesias da Madalena, Criação Velha, Candelária, São Mateus, São Caetano e São João.
+
+Zona B1 – Partindo da casa do guarda do Corre Água no entroncamento, Estrada Regional n.º 2 – Caminho Florestal da Serra do Topo segue por este passando pela Lagoa do Caiado, Caveiro, Lagoa do Peixinho, Cabeço da Laje, Cabeço Escuro até encontrar a estrada Regional n.º 1 (Altamora – Piedade). Segue pela Estrada Regional n.º 1 até São Roque do Pico continuando até à origem pela Estrada Regional n.º 2.
+
+Abrange as freguesias da Piedade, Ribeirinha, Santo Amaro, Prainha e São Roque do Pico.
+
+3 – É definida uma zona de caça para o coelho, nas áreas plantadas com vinha, milhos e terrenos cultivados com culturas hortícolas.
+
+4 – É proibido a caça nas parcelas das áreas baldias que estiverem ocupadas com animais em pastoreio.
+
+5 – É definida uma zona de caça para a codorniz delimitada do seguinte modo:
+
+Partindo de uma linha traçada sobre o caminho municipal, paralelo à estrada Regional entre o Km 66 e o Km 64, subindo pelo caminho municipal que se desenvolve para norte, a Leste do Km 66, até encontrar o caminho particular que segue para Leste que entronca no caminho rural n.º 40 (meia encosta da Almagreira) ao cruzamento com o caminho rural n.º 32 (Caminho do Arrife), seguindo depois para Sul pelo caminho municipal conhecido por Granja, até encontrar a via municipal, paralela à estrada regional, na localidade das Terras, a Leste do Km 64.
+
+###### Artigo 3.º
+
+1 - Na época venatória 2007/2008, é restringida a caça às seguintes espécies:
+
+Galinhola – É permitida a caça pelo processo de “caça de salto”, aos Domingos, das 8 horas às 17 horas, com o limite máximo de 3 (três) peças por dia e caçador.
+
+Coelho – Permitida a caça todos os dias, sem limites de peças nas áreas plantadas com vinha, milhos e culturas hortícolas. Na restante área, a caça só será permitida

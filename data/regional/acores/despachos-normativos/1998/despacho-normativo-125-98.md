@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '450'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-019-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-019-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/125-1998-31012215
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/125-1998-31012215
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-019-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:16:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 141fc1f17853150d4956bac0a373bc7b9112e392b3c62206cfc4c843e3996f40
+  source_sha256: f2082a8ae52c5d699e680eceeaba38b67db7bf990c099bf51ce9ba1fa70e18dd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:16:42Z'
+  checked_at: '2026-12-23T01:23:11Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 125/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-019-S0.pdf)
+
+Considerando o disposto no artigo 7.º, n.º 1 do Decreto Legislativo Regional n.º 5/90/A, de 16 de Maio;
+
+Considerando o aumento para os membros da comissão de gestão do grau de complexidade e de responsabilidade que se tem verificado na gestão do Fundo Regional dos Transportes, nomeadamente em virtude do acréscimo de receitas próprias, bem como dos investimentos feitos na área dos transportes;
+
+Considerando ainda que, nos termos do artigo 8.º, nº 1, alínea a) do Decreto Legislativo Regional n.º 26-B/97/A, de 30 de Dezembro, é de 20 000 0008 o valor previsto para autorização de despesas pelos órgãos máximos dos organismos dotados de autonomia administrativa e financeira, montante este que ultrapassa largamente a competência legalmente atribuída aos órgãos da administração pública regional para autorização de despesas, nomeadamente os Directores Regionais;
+
+Considerando os factos atrás expostos, há, pois, que proceder à actualização do valor da gratificação fixada pelo Despacho Normativo n.º 89/92, de 11 de Junho.
+
+Assim, ao abrigo do artigo 7.º do Decreto Legislativo Regional n.º 5/90/A de 16 de Maio, determina-se o seguinte:
+
+1- O presidente e os vogais da comissão de gestão do Fundo Regional dos Transportes em regime de acumulação, terão direito a uma gratificação mensal correspondente a 40% e a 20% da remuneração base dos cargos dirigentes, equiparados respectivamente a director de serviços e a chefe de divisão.
+
+2 - Quando se desloquem no desempenho das suas funções, os membros da comissão de gestão terão direito a abono de transporte e ajudas de custo fixadas para os vencimentos superiores ao índice 405 do sistema remuneratório da função pública.
+
+3- O presente despacho produz efeitos a partir do dia 1 de Janeiro de 1998.
+
+2 de Janeiro de 1998. - O Secretário Regional da Presidência para as Finanças e Planeamento, Roberto de Sousa Rocha Amaral. - O Secretário Regional da Economia, Duarte José Botelho da Ponte. - O Secretário Regional da Habitação e Equipamentos. José António Vieira da Silva Contente. - -O Secretário Regional Adjunto da Presidência, Francisco Manuel Coelho Lopes Cabral.

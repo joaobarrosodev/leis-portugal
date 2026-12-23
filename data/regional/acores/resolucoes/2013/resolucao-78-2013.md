@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1321'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-085-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2013-085-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/78-2013-31960439
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/78-2013-31960439
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-085-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:07:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 12c4da054a45b881944aa522432702d4910fd0085e938e254c053567e9cfd42a
+  source_sha256: f97ef04f078cad305363c9d47a929fd07e1264401db1a0d5adf2f3c53f72682d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:07:08Z'
+  checked_at: '2026-12-23T01:23:34Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 78/2013
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2013-085-S0.pdf)
+
+A Região Autónoma dos Açores é proprietária do prédio urbano, sito na Canada da Escola Velha, lugar da Lomba do Alcaide, freguesia de Nossa Senhora dos Remédios, concelho da Povoação, inscrito na matriz predial no artigo 912 da referida freguesia, descrito na competente Conservatória do Registo Predial sob o n.º 3932/20130320, com a área total de 696,00 m2, sendo a área coberta de 180,00 m2 e descoberta de 516,00 m2 e inscrito a favor da Região Autónoma dos Açores pela AP. N.º 2070 de 2013/03/20;
+
+Considerando que a Câmara Municipal da Povoação vem solicitar a transferência do imóvel acima referido, que serviu de escola primária daquela freguesia;
+
+Considerando, finalmente, que o edifício em questão está em ruínas, não sendo necessário à administração regional.
+
+Assim, no uso das competências que lhe são atribuídas pelo n.º 1 da alínea e) do artigo 90.º do Estatuto Político - Administrativo da Região Autónoma dos Açores e dos artigos 6.º, 7.º e 8.º do Decreto Legislativo Regional n.º 11/2008/A, de 19 de maio, o Conselho do Governo Regional resolve:
+
+1 - Autorizar a cedência, a título definitivo e gratuito, ao Município da Povoação do prédio urbano acima referido, sito na Canada da Escola Velha, lugar da Lomba do Alcaide, freguesia de Nossa Senhora dos Remédios, concelho da Povoação.
+
+2 - A presente cedência tem por finalidade apoiar o desenvolvimento de atividades próprias do município.
+
+3- O imóvel ora cedido fica sujeito às restrições ao direito de propriedade previstas no artigo
+
+8.º do Decreto Legislativo Regional n.º 11/2008/A, de 19 de maio.
+
+4 – O auto de cessão será elaborado pela Direção de Serviços do Património e constitui título bastante para efeitos de registo.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 23 de julho de 2013. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

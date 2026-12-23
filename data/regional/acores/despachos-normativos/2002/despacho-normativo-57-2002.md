@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '1200'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-047-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2002-047-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/57-2002-31114688
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/57-2002-31114688
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-047-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 929c1b28d9a5cbea7ab2cf6cf22dbdd05ebfc115e2f60e27d44d6528675b20ba
+  source_sha256: e726c0fd9ab29fcaa488d7999c10f5ac285ada025f63a3e6998d3c4738fbd9e6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:51Z'
+  checked_at: '2026-12-23T01:23:20Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 57/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-047-S0.pdf)
+
+Por deliberação da Mesa da Assembleia Legislativa Regional, na sua reunião de 14 de Novembro de 2002, foi autorizada a transferência de verbas no Orçamento para o ano de 2002, que consta do mapa anexo.
+
+14 de Novembro de 2002. - O Presidente da Assembleia Legislativa Regional dos Açores, Fernando Manuel Machado Menezes.
+
+Toda a correspondência, quer oficial, quer relativa a
+
+anúncios e a assinatura do Jornal Oficial, deve ser dirigida a Presidência do Governo, Gabinete de Edição do Jornal
+
+Oficial, Palácio da Conceição, 9504-509 Ponta Delgada,
+
+São Miguel (Açores).
+
+As informações estão disponíveis através do telefone
+
+n.º 296301100
+
+Para envio extraordinário e urgente de diplomas, utilizar
+
+o fax n.º 296629809.
+
+O prazo de reclamação de faltas do Jornal Oficial da
+
+Região Autónoma dos Açores é de 90 dias a contar da data
+
+da sua distribuição.
+
+ASSINATURAS
+
+I série ............................................................... 34,40 II série .............................................................. 34,40 III série ............................................................. 28,40 IV série ............................................................ 28,40 I e II séries ........................................................ 62,40 I, II, III e IV séries ................................................ 113,20

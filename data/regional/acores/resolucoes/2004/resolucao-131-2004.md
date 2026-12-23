@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '1316'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-038-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2004-038-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/131-2004-31200566
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/131-2004-31200566
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-038-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: bee009c7c0b5dc4eb8a63bdfbeee3decee5543ff7beb422f376b523ec7d2e1b1
+  source_sha256: 20399e161a1a233a5a075c68736707abfedc99c61a09c6850bcef8c1363d5395
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,75 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:58Z'
+  checked_at: '2026-12-23T01:23:22Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 131/2004
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2004-038-S0.pdf)
+
+Considerando que está confirmada a presença de, pelo menos, duas espécies de térmitas nos Açores, mais concretamente a Cryptotermes brevis, conhecida por térmita dos móveis das Índias Ocidentais de madeira seca, e a Kalotermes flavicollis, térmita europeia de madeira viva;
+
+Considerando que das duas espécies detectadas, a Cryptotermes brevis é a que constitui maior preocupação em virtude de provocar danos e até a possibilidade de destruição de edifícios habitacionais e de outro património construído;
+
+Considerando que o clima húmido dos Açores propicia o desenvolvimento desta perigosa espécie de térmita, a qual já atingiu o estatuto de praga urbana em Angra do Heroísmo, estando igualmente confirmada a sua presença em Ponta Delgada e na Praia da Vitória;
+
+Considerando que urge tomar medidas que conduzam ao combate e controlo das térmitas na Região, em especial da térmita de madeira seca.
+
+Assim, nos termos das alíneas a) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1. Criar um grupo de missão com a finalidade de estabelecer um Programa de Combate às Térmitas nos Açores e de coordenar as acções necessárias à sua execução, que funcionará na dependência do Secretário Regional da Habitação e Equipamentos.
+
+2. Ao grupo de missão compete, em colaboração com a Universidade dos Açores, o seguinte:
+
+a) Coordenar um projecto de investigação aplicada para aprofundar o estudo da praga,
+
+avaliar a distribuição da térmita de madeira seca nos Açores e a sua capacidade de expansão;
+
+b ) Estudar, testar e avaliar a eficácia das técnicas de controlo e combate às térmitas nos Açores;
+
+c) Estudar a adequação dos sistemas de apoios existentes à recuperação dos efeitos provocados em habitações e no património constituído;
+
+d) Apresentar propostas de legislação especifica, assim como propostas de adaptação, revisão ou alteração de legislação que esteja em vigor;
+
+e) Realizar inspecções fitossanitárias às mercadorias passíveis de transportarem térmitas para o arquipélago, ou dentro deste, de uma ilha para as outras;
+
+f) Realizar inspecções às moradias afectadas.
+
+3. O grupo de missão funcionará também como centro de informação e apoio ao público.
+
+4. O grupo de missão é composto pelo seguintes elementos:
+
+a) Director do Laboratório Regional de Engenharia Civil;
+
+b ) Um representante da Direcção Regional de Ciência e Tecnologia;
+
+c) Um representante da Direcção Regional da Habitação;
+
+d) Um representante da Direcção Regional da Cultura;
+
+e) Um representante da Direcção Regional do Desenvolvimento Agrário;
+
+f) Dois representantes da Associação de Municípios da Região Autónoma dos Açores.
+
+5. O grupo de missão será coordenado pelo Director do Laboratório Regional de Engenharia Civil, o qual deverá solicitar às entidades referidas no número anterior, a designação nominal dos respectivos representantes, bem como a indicação de quem os substitui nas suas faltas ou impedimentos.
+
+6. Os elementos do grupo de missão não são remunerados, sendo as despesas decorrentes do desempenho das suas funções suportadas pelas entidades de que dependem.
+
+7. O grupo de missão apresentará regularmente relatórios de evolução da missão, sem prejuízo da obrigação de, a todo o tempo, prestar a informação e os esclarecimentos que lhe forem solicitados pelo Secretário Regional da Habitação e Equipamentos.
+
+8. A Secretaria Regional da Habitação e Equipamentos, através do Laboratório Regional de Engenharia Civil, fornecerá o apoio técnico, administrativo e logístico ao grupo de missão.
+
+9. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, Ponta Delgada, 30 de Agosto de 2004. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

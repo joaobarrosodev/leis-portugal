@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: 1723-1727
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-096-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2014-096-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/55-2014-59004077
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/55-2014-59004077
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-096-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:44:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: aa5afa2a1ceeb3b8a5c5de18d509326a1370285a5f5433a511532868b836cfed
+  source_sha256: 1ca0169c2cbd1d5a1d990f5ed7dfb34ed186e55ddb2a6d403f2342633a348f14
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +72,163 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 4
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:44:21Z'
+  checked_at: '2026-12-23T01:23:35Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 55/2014
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2014-096-S0.pdf)
+
+Considerando que a Resolução do Conselho do Governo n.º 101/2013, de 8 de outubro, criou o programa REQUALIFICAR, cujo objeto visa promover a empregabilidade dos açorianos que se encontram inscritos nas agências de emprego da Região Autónoma dos Açores, por via do reajustamento das suas qualificações em cursos elegíveis de Especialização Tecnológica (nível 5), Pós-graduações (nível 6) e Mestrados (nível 7);
+
+Considerando a necessidade de fixar uma lista das licenciaturas e mestrados de baixa empregabilidade, de modo a aferir uma oferta de cursos de qualificação que seja consentânea com as necessidades objetivas do mercado de emprego;
+
+Considerando que as entidades parceiras do aludido programa são instituições de ensino sediadas na Região Autónoma dos Açores, com as quais é formalizado um acordo de parceria;
+
+Assim, ao abrigo do disposto nas alíneas a) e d) do artigo 90.º, do n.º 4 do artigo 91.º ambos do Estatuto-Político Administrativo da Região Autónoma dos Açores, e do n.º 2 do artigo 2.º e, ainda, do n.º 2 do artigo 3.º ambos da Resolução do Conselho do Governo n.°101/2013, de 8 outubro, manda o Governo Regional dos Açores, pelo Vice-Presidente do Governo Regional, o seguinte:
+
+###### Artigo 1.º — Lista das licenciaturas e mestrados de baixa empregabilidade
+
+1 - É aprovada a lista das licenciaturas e mestrados de baixa empregabilidade para o ano letivo 2014/2015, nos termos do disposto no n.º 2 do artigo 2.º da Resolução do Conselho do Governo n.º101/2013, de 8 outubro, a qual é publicada como Anexo I ao presente diploma.
+
+2 - A lista referida no número anterior é publicada anualmente, nos termos do artigo 2.º da Resolução do Conselho do Governo n.º101/2013, de 8 outubro.
+
+###### Artigo 2.º — Modelo de acordo de parceria
+
+É aprovado o modelo de acordo de parceria nos termos do disposto no n.º 2 do artigo 3.º da Resolução do Conselho do Governo n.º101/2013, de 8 outubro, o qual é publicado como
+
+Anexo II ao presente diploma.
+
+###### Artigo 3.º
+
+É revogada a Portaria n.º 82/2013, de 16 de outubro.
+
+###### Artigo 4.º — Entrada em vigor
+
+A presente portaria entra em vigor no dia seguinte ao da sua publicação.
+
+13 de agosto de 2014.- O Vice-Presidente do Governo Regional, Sérgio Humberto Rocha de Ávila.
+
+Anexo I
+
+(Lista, por áreas, das licenciaturas e mestrados de baixa empregabilidade para o ano letivo de 2014/2015)
+
+Áreas de Educação e Formação
+
+(Conforme Portaria n.º 256/2005 de 16 de março, publicada no Diário da República, I-B série, 140 a 149 | Educação
+
+222 e 223 | Línguas e Literaturas
+
+221, 225, 226, 310, 311, 312, 313, 319, 760, 761, 762 e 769 | Ciências Humanas e Sociais
+
+Comunicação e Informação | 320, 321, 322, 329 e 342
+
+Informática | 480, 481 e 489
+
+Ciências da Vida | 421, 422 e 443
+
+Arquitetura e construção | 580, 581, 582 e 589
+
+Artes | 210, 211, 213 e 214
+
+Anexo II
+
+Modelo de Acordo de Parceria
+
+(Modelo a que se refere a alínea do n.º 2 do artigo 3.º da Resolução do Conselho do Governo n.º 101/2013, de 8 de outubro)
+
+Entre:
+
+A Vice-Presidência, Emprego e Competitividade Empresarial, adiante designada por Vice-Presidência, pessoa coletiva n.º 672 002 728, com sede na Rua 16 de Fevereiro, Palácio da Conceição, com o código postal 9504-508, cidade de Ponta Delgada, representada neste ato por Sua Excelência o Vice-Presidente do Governo Regional, Dr. Sérgio Humberto Rocha de Ávila
+
+e
+
+… (instituição de ensino), adiante designada por instituição de ensino, pessoa coletiva n.º … (identificação fiscal), com sede na … (endereço), representada neste ato pelo seu Presidente do Conselho Diretivo/ Presidente do Conselho de Administração/Provedor/Reitor, … (nome do legal representante),
+
+É celebrado, nos termos do artigo 3.º da Resolução do Conselho do Governo n.º 101/2013, de 8 de outubro, o presente Acordo de Parceria o qual se rege pelas seguintes cláusulas:
+
+Cláusula 1.ª
+
+(Objeto)
+
+1 - O presente acordo de parceria, doravante designado por Acordo, tem por objeto promover a empregabilidade dos açorianos que se encontram inscritos nas agências de emprego da Região Autónoma dos Açores, por via do reajustamento das suas qualificações em curso(s) tal como previsto(s) pelo artigo 4.º Resolução do Conselho do Governo n.º 101/2013, de 8 outubro, adiante designada por Resolução.
+
+2 - O presente Acordo abrange, sem prejuízo do n.º 1, e em consonância com a lista a que se refere o n.º 2 do artigo 2.º da Resolução, os cursos identificados na cláusula 3.ª.
+
+Cláusula 2.ª
+
+(Destinatários)
+
+1 - São destinatários do presente Acordo os desempregados inscritos nas agências de emprego da Região Autónoma dos Açores que, tendo sido encaminhados por aqueles serviços no âmbito do programa REQUALIFICAR, cumpram um dos seguintes requisitos:
+
+a) Sejam titulares de licenciaturas ou mestrados com baixa empregabilidade (nível de qualificação 6 e 7);
+
+b) Sejam detentores do 12.º ano de escolaridade (nível de qualificação 3 e 4).
+
+2 - Aos destinatários cumprem as obrigações previstas no artigo 8.º da Resolução.
+
+Cláusula 3.ª
+
+(Cursos elegíveis e propinas)
+
+No âmbito do presente Acordo são elegíveis os cursos constantes da tabela seguinte:
+
+Cláusula 4.ª
+
+(Obrigações)
+
+1 - Pelo presente Acordo a Vice-Presidência obriga-se a:
+
+a) Encaminhar os desempregados inscritos que cumpram os requisitos previstos no artigo 2.º da Resolução;
+
+b) Proceder à convocatória dos mesmos para sessão de apresentação das normas e obrigações inerentes ao programa, em colaboração com a instituição de ensino;
+
+c) Atribuir uma credencial a cada um dos desempregados encaminhados;
+
+d) Proceder à análise das candidaturas e efetuar os pagamentos dos apoios a conceder aos destinatários nos termos artigo 6.º da Resolução.
+
+2 - Pelo presente Acordo a instituição de ensino obriga-se a:
+
+a) Selecionar os licenciados a que se refere a alínea a) da cláusula anterior.
+
+b) Organizar o curso e assumir todas as responsabilidades científicas e administrativas inerentes;
+
+c) Assegurar todos os meios físicos, logísticos e humanos adequados a este tipo de curso;
+
+d) Prestar, sempre que solicitado, à Vice-Presidência, informações sobre a situação escolar dos alunos abrangidos pelo presente Acordo.
+
+Cláusula 5.ª
+
+(Incumprimento)
+
+1 - O incumprimento das obrigações assumidas pela instituição de ensino, no âmbito do presente Acordo, determina a cessação da parceria.
+
+2 - Verificando-se o disposto no n.º 1, a instituição de ensino fica impedida, durante dois anos, de ser entidade parceira ao abrigo do programa REQUALIFICAR.
+
+Cláusula 6.ª
+
+(Cláusula remissiva)
+
+Em tudo o que for omisso no presente Acordo, aplica-se remissivamente a Resolução do Conselho de Governo n.º 101/2013, de 8 de outubro e, em sua insuficiência, o Código dos Contratos Públicos.
+
+Cláusula 7.ª
+
+(Efeitos)
+
+O presente Acordo produz efeitos a partir da data da sua assinatura.
+
+Este Acordo é elaborado em duplicado, sendo entregue a ambas as partes, passando a ser abaixo-assinado e rubricado pelas duas.
+
+… (dia) de … (mês) de … (ano). - O Vice-Presidente do Governo Regional, (nome). - O legal representante da Instituição de Ensino, (nome).

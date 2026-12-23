@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '651'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-015-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2004-015-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/30-2004-31189380
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/30-2004-31189380
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-015-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a4a59e32e0c0286d956b4cf7ef8f7d1fa5457a847b063525ca665d9f6555cd5b
+  source_sha256: 984c782875fe477806fc6499b8a305bbef3f2760fda7eece6431eb94cba5b64a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:50Z'
+  checked_at: '2026-12-23T01:23:22Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 30/2004
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2004-015-S0.pdf)
+
+Considerando que o Governo Regional, através da Resolução n.º 130/2003, de 9 de Outubro, alterada pela Resolução n.º 132-A/2003, de 16 de Outubro, autorizou o Secretário Regional da Economia a lançar um concurso público com vista à adjudicação da empreitada de execução do átrio público de partidas / check-in da Aerogare Civil das Lajes, ilha da Terceira, pelo valor estimado de € 2.500.000,00, com exclusão do IVA;
+
+Considerando o relatório de análise das propostas, no qual se conclui que a proposta economicamente mais vantajosa foi a apresentada pelo concorrente Teixeira Duarte, SA;
+
+Considerando que foram cumpridos todos os trâmites legais para que se possa proceder à adjudicação;
+
+Assim, no uso dos poderes que lhe são conferidos pelas alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e ao abrigo das disposições conjugadas da alínea e) do n.º 1 do artigo 9.º do Decreto Legislativo Regional n.º 3/2004/A, de 28 de Janeiro, dos artigos 35.º e 36.º do Código de Procedimento Administrativo, e dos artigos 4.º e 27.º do Decreto-Lei n.º 197/99, de 8 de Junho, bem como os artigos 110.º, n.º 1, e 116.º a
+
+120.º do Decreto-Lei n.º 59/99, de 2 de Março, o Governo Regional resolve o seguinte:
+
+1. Aprovar o relatório de análise das propostas, dando aqui por reproduzida toda a fundamentação constante do mesmo.
+
+2. Adjudicar a Empreitada de Execução do Átrio Público de Partidas / Check-in da Aerogare Civil das Lajes, ilha da Terceira, ao concorrente Teixeira Duarte, SA, pelo valor de € 2.905.987,79 (dois milhões, novecentos e cinco mil e novecentos e oitenta e sete euros e setenta e nove cêntimos), acrescido do IVA à taxa legal em vigor, e com um prazo de execução de 180 dias.
+
+3. Aprovar a minuta do respectivo contrato e autorizar a sua celebração.
+
+4. Delegar poderes no Secretário Regional da Economia, com poderes de subdelegação, para outorgar no contrato, em nome e em representação da Região Autónoma dos Açores, assim como para praticar todos os actos subsequentes que, nos termos da lei, sejam cometidos à entidade adjudicante.
+
+5. Autorizar a realização da respectiva despesa, a qual será suportada por verbas inscritas no Capítulo
+
+40 – Despesas do Plano, Programa 14 – Desenvolvimento dos Transportes Aéreos, Projecto 14.1 -
+
+- “Infra-estruturas e Equipamentos Aeroportuários”, código orçamental - 07.01.04 – Construções diversas, do Orçamento da Região Autónoma dos Açores para 2004.
+
+6. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, Santa Cruz das Flores, 25 de Março de 2004. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

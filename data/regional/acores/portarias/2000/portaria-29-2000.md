@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '465'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-016-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-016-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/29-2000-31066205
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/29-2000-31066205
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-016-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4e74c9fac425cb6fb882176d0135cf2d9f9252d66c041bdf3b75aaa283aee66d
+  source_sha256: 645e61cbc321725c5c649410affc3ab495f9b26e94c2bc87e9f483ebabc88a4e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,91 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:25Z'
+  checked_at: '2026-12-23T01:23:15Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 29/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-016-S0.pdf)
+
+Considerando que o transporte marítimo é um sector estratégico para o desenvolvimento e promoção da área produtiva e turística das diferentes ilhas do arquipélago dos Açores;
+
+Considerando que no âmbito da reestruturação do transporte marítimo nos Açores, o sector de transporte marítimo de mercadorias, tem assumido especial relevância no desenvolvimento da economia regional;
+
+Considerando que o Governo Regional da Região Autónoma dos Açores pretende incentivar o desenvolvimento deste sector; na
+
+Considerando que para a prossecução deste objectivo é necessário reduzir o custo do transporte maritimo de mercadorias, com vista à criação de um verdadeiro mercado interno;
+
+Assim, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Economia, no uso dos poderes conferidos na alinea 2) do artigo 60.º do Estatuto Politico Administrativo da Região Autónoma dos Açores, e ao abrigo do disposto no n.º 3 da Resolução n.º 191/95, de 23 de Novembro, o seguinte:
+
+1 .s
+
+A tabela anexa à Resolução n.º 191/95, de 23 de Novembro, passa a ter a redacção constante do anexo à presente portaria.
+
+2.º
+
+É revogada a Portaria n.º 10/99, de 11 de Março, bem como o anexo a ela.
+
+3.8
+
+A presente portaria entra em vigor no dia 1 de Maio de 2000.
+
+Secretaria Regional da Economia.
+
+Assinada em 3 de Abril de 2000.
+
+O Secretário Regional da Economia, Duarte José Botelho da Ponte.
+
+Tabela a que se refere o n.º 2 da Resolução n.º 191/95, de 23 de Novembro
+
+Taxas de restruturação portuária
+
+Contentor (por unidade
+
+Contentores de gado (por unidade)
+
+Granéis sólidos (por tonelada)
+
+Carga geral (por tonelada)
+
+Veículos (por unidade)
+
+Veículos transportados em contentor
+
+de gado (por unidade)
+
+Cimento descarregado em terminal próprio (por tonetada) Baideação (por tonelada)
+
+Carga transportada com origem e destino
+
+na Região Autónoma dos Açores (por tonelada)
+
+Vila do Porte, Horta,
+
+Ponta Pico. Velas de São Jorge Angra do Heroismo Delgada Graciosa c Flores e Praia da Vitória
+
+3.500S 3.5008
+
+3.5008 3.5008 3.5008
+
+2508 2505 2508
+
+2509 2508 2508
+
+5008 5008 5008
+
+5008 5008
+
+E 4085
+
+50$ 508 50S

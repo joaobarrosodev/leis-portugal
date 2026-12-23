@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '1316'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-048-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-048-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/233-1998-31020501
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/233-1998-31020501
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-048-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 03bea8174b906cc8187b8dd5c71b21fdb4fed70952d6cda6da88c6d0b49349b1
+  source_sha256: d5754d83b0f2e6498dcca452cc9d80c4e087073a5ff059f609bfc583e7a5d712
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:38Z'
+  checked_at: '2026-12-23T01:23:12Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 233/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-048-S0.pdf)
+
+Considerando que pela Resolução do Conselho do Governo Regional n.º 19/97, de 6 de Fevereiro, toi adjudicada a empreitada de reforço do molhe do porto de Vila do Porto à empresa Somague — Sociedade de Construções, SA, pelo valor de 1 589 010 7198, acrescido de IVA à taxa legal em vigor e pelo prazo de execução de vinte meses;
+
+Considerando que o projecto de execução, elaborado pelo projectista em função dos resultados dos ensaios em modelo reduzido, conduziu à necessidade de se proceder a alterações e adaptações ao Projecto Base patenteado em concurso;
+
+Considerando que tais alterações e adaptações implicam conseguências na execução dos trabalhos, bem como um aumento do custo da empreitada relativo a trabalhos a mais;
+
+Considerando que ós referidos trabalhos se referem à dragagem em rocha para construção da vala destinada à fundação dos tetrápodes colocados à cota inferior e à remoção, transporte e armazenamento de 300 tetrápodes de 25 toneladas recuperados inteiros do actual talude de protecção do Molhe, trabalhos esses que terão de ser executados por razões técnicas de segurança da obra;
+
+Assim, no uso dos poderes que lhe são conferidos pela alínea b) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e nos termos das disposições conjugadas da alínea e) do n.º 1 do artigo 8º e do artigo 10.º, ambos do Decreto Legislativo Regional n.º 26-B/97/A, de 30 de Dezembro, dos n.ºs 1 e 2 do artigo 26.º e do artigo 133.º do Decreto-Lei n.º 405/98, de 10 de Dezembro, do n.º 3 do artigo 10.8, do n.º 1 do artigo 13º, do artigo 15.º, do n.º 2 do artigo 32.º e do artigo 36.º do Decreto--Lei n.º 55/95, de 29 de Março, com as alterações do Decreto--Lei n.º 80/96, de 21 de Junho e do Decreto-Lei n.º 128/98, de 13 de Maio, o Governo Regional resolve o seguinte:
+
+1. Adjudicar a execução dos trabalhos a mais na empreitada de reforço do molhe do porto de Vila do Porto, na ilha de Santa Maria, à empresa Somague--Sociedade de Construções, SA, pelo valor
+
+75 988 3068, acrescido de IVA à taxa legal em vigor, e autorizar a correspondente despesa;
+
+2. Aprovar a minuta do adicional ao contrato e autorizar a sua celebração;
+
+3. Delegar poderes no presidente da Junta Autónoma dos do Porto de Ponta Delgada para outorgar em nome e representação da Região Autónoma dos
+
+Açores no presente adicional;
+
+4. Aprovar a prorrogação do prazo de execução da presente empreitada, em consequência deste
+
+adicional, em onze meses, de acordo com o programa de trabalhos e cronograma financeiro apresentados
+
+Aprovada em Conselho do Governo, Ponta Delgada, 16 de Novembro de 1998. — O Presidente do Governo, Carlos Manuel Martins do Vale César.

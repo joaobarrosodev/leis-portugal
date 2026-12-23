@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '270'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1977-021-S2.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1977-021-S2.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/45-1977-31008188
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/45-1977-31008188
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1977-021-S2.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 23d46fc35543f14b4b57ae2a8f5ce30ecc34b0fa49c3328a9cbbab44f72e955f
+  source_sha256: f5259fc793b4d48c03b31e9727f5e90398b6ca22e3a12c979781927d54d91192
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,63 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:57Z'
+  checked_at: '2026-12-23T01:22:43Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 45/77
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1977-021-S2.pdf)
+
+A produção de leite de vaca que ultrapassa já os 200 milhões de litros representa a maior fonte de riqueza regional, interessando cerca de nove mil lavradores e empregando mais de dez mil trabalhadores permanentes.
+
+Mais de 90% de leite produzido é a matéria prima das inúmeras unidades industriais que cobrem a Região proporcionando trabalho a milhares de operários e transformando o leite em produtos finais de alto valor acrescentado.
+
+A produção e a indústria de lacticínios estão de tal modo dependentes uma da outra que os reflexos dê má ualidade do leite, da deficiência da sua recolha, da falta de higiene em todo o seu circuito e do desiquilíbrio entre os seus custos e os seus preços de venda, estão já a produzir os seus maus efeitos pondo em eminente perigo a saúde pública, a economia regional e a segurança de direito ao trabalho de milhares de açorianos dependentes do sector.
+
+Urge ao Governo Regional, perante a crise que se avizinha, tomar as medidas imediatas e pontuais com vista à defesa intransigente do interesse colectivo que começa pela defesa imediata higiossanitária do leite e pela disciplina da sua recolha até atingir a plena valorização do mesmo.
+
+Posto isto, ao abrigo do Art.º 33.º do Estatuto Provisório da Região Autónoma dos Açores, manda o Governo Regional pelas Secretarias Regionais da Agricultura e Pescas, Assuntos Sociais e Comércio e Indústria o seguinte:
+
+1— É constituída a Brigada da Inspecção do Leite (B.I.L.) que passará a ter por missão fazer cumprir as normas oficialmente em vigor, tendo em vista a obtenção da melhoria da qualidade dc leite na Região.
+
+2 — Constituirá a Brigada de Inspecção do Leite pessoal qualificado destacado, por despacho dos titulares das Secretarias Regionais de que fizerem parte, dos seguintes órgãos:
+
+Direcção Geral de Fiscalização Económica Inspecção Geral de Produtos Agrícolas e Industriais
+
+Intendência da Pecuária
+
+Inspecção de Saúde
+
+Laboratório de Ponta Delgada
+
+3— A BIL actuará sempre orientada no sentido da melhor coordenação com as Entidades citadas
+
+no número anterior, dentro do âmbito das funções específicas daquelas. :
+
+4-— ABIL iniciará a sua actividade a partir do dia 1 de Janeiro de 1978, e a sua acção é de âmbito regional, incidindo nas diferentes ilhas conforme a urgência e as disponibilidades humanas e materiais.
+
+5 — Serão publicadas em despacho subsequente as normas de actuação da Brigada.
+
+6 — A BIL perdurará para além do estabelecimento eneralizado da classificação do leite na Região, icando nessa altura a sua actividade orientada
+
+para a fiscalização higiossanitária.
+
+7 — Para além do preço do leite, oficialmente fixado, fica proibido às entidades industriais a atribuição de qualquer remuneração adicional, salvo a que for como prémio de qualidade, após existência da classificação.
+
+8— A classificação do leite será iniciada dentro de 150 dias por ilhas, e segundo pfogramas estabelecidos a partir das já referidas disponibilidades humanas e das necessárias estruturas de apoio.
+
+9 — O Licenciamento dos Postos de Recolha é da competência da Secretaria Regional do Comércio e Indústria ouvidas a Secretaria Regional da Agricultura e Pescas e a Secretaria Regional dos Assuntos Sociais.
+
+10— A coordenação das actividades da BIL fica à responsabilidade da Secretaria Regional do Comércio e Indústria que designará para o efeito um coordenador. .
+
+Secretarias Regionais da Agricultura e Pescas, Assuntos Sociais e Comércio e Indústria, 28 de Novembro de 1977. — O Secretário Regional de Agricultura e Pescas, Germano da Silva Domingos. — O Secretário Regional dos Assuntos Sociais, Rui M. Miranda de Mesquita. — O Secretário Regional do Comércio e Indústria, Américo Natalino de Viveiros.

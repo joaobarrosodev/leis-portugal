@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '425'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-031-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-031-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/140-1997-30909136
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/140-1997-30909136
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-031-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f3de8de65b869dc6c2f94f1c62dbaf7393c584bf1bcb2e4f0c000752184c5da5
+  source_sha256: fe41785d765b50c5090c430e707f1a4de71e112255566d5b9569598da2f46ec2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,69 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:05Z'
+  checked_at: '2026-12-23T01:23:09Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 140/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-031-S0.pdf)
+
+Ao abrigo do disposto na alínea a) do n.º 1 do artigo 8.º do Decreto Legislativo Regional n.º 8/96/A, de 14 de Junho, o Governo Regional resolve conceder o seguinte incentivo financeiro:
+
+Promotor: Soturim - Sociedade Turística Imobiliária, Lda.
+
+Projecto: Ampliação, remodelação e reequipamento do hotel Vinha d'Areia
+
+Investimento: 360 320 000$
+
+Despesas elegíveis: 360 320 000$
+
+Incentivo: Apoio financeiro correspondente a 60% das despesas elegíveis constituído pelas seguintes componentes:
+
+à Subsídio a fundo perdido no valor de 43 238 000$;
+
+i) Empréstimo sem juros pelo prazo de quinze anos, com três de carência, no valor de 172 954 000$.
+
+Início da execução do projecto: 1 de Fevereiro de 1997 Conclusão da execução do projecto: 1 de Outubro de 1998 Garantia: Garantia Bancária Autónoma
+
+Pagamento: Na proporção da execução fisica e financeira do projecto, após a constituição da garantia e subscrição e apresentação, pelo promotor, de declaração de divida de valor equivalente ao empréstimo. Os pagamentos far--se-ão mediante despacho do Secretário Regional da Economia, sendo liberta em primeiro lugar a componente reembolsável do incentivo.
+
+Reembolso: Em doze prestações anuais, a vencerem-- se a contar do quarto ano da data de pagamento da última tranche da componente reembolsável, no dia e mês correspondente àquele pagamento, de acordo com o quadro seguinte:
+
+Prestação Valor
+
+1.º 9 000 000$00
+
+24 10 000 000$00
+
+3º 11 000 000$00
+
+4. 12 000 000$00
+
+5. 13 000 000$00
+
+6 14 000 000$00
+
+7a 15 000 000$00
+
+ga 16 000 000$00
+
+ER 17 000 000$00
+
+10.º 18 000 000$00
+
+1. 18 000 000$00
+
+12º 19 954 000$00
+
+Aprovada em Conselho do Govemo Regional, Povoação, 4 de Julho de 1997. - O Presidente do Govemo Regional, Carlos Manuel Martins do Vale César.

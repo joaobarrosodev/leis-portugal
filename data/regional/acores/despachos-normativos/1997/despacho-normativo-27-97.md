@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '52'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-005-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-005-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/27-1997-30907506
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/27-1997-30907506
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-005-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:10:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 2102122eba0d4d1ea0dbba9a12896d63606f5046378cd43902a679abf67be749
+  source_sha256: 26aeb58eb610ec1f0a6f7171034ae0300522f2bc321d60b25983984d81f2d19b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,83 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:10:27Z'
+  checked_at: '2026-12-23T01:23:08Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 27/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-005-S0.pdf)
+
+Ao abrigo do disposto no n.º 2, do artigo 11.º, do Decreto Regulamentar Regional n.º 18/96/A, de 12 de Abril e por proposta do Secretário Regional da Tutela, autorizo a seguinte transferência de verbas no orçamento em vigor da Secretaria Regional da Educação e Cultura: .
+
+Stoa. ll
+
+emu RD ONE CNRM nO ORM NAO MM AAA UAM NO OO A MU na amar nn ana amam
+
+“Db CDs = = REFORÇOS . ”
+
+“EA 1 D C.E. N/A = DESIGNAÇÕES. = ANULAÇÕES = “P.P VU, uv. . = INSCRIÇÕESCI) ”
+
+e DO O 0 0 0 6 0 SO RU ES
+
+po = = po
+
+“ = = “
+
+"os \* SECRETARIA REGIONAL DA EDUCAÇÃO E CULTURA = -
+
+- 02 = DIRECÇÃO REGIONAL DA EDUCAÇÃO = “
+
+- = = “
+
+“ o \* CENTRO COMUM DA DIRECÇÃO REGIONAL DA EDUCAÇÃO a “ " = E “
+
+- 04.00.00 = TRANSFERENCIAS CORRENTES: - “ “ 04.01.00 = ADMINISTRAÇÕES PUBLICAS: = ” “ 04.01.02 = FUNDOS AUTONONOS = sa 697
+
+“ 04.01.02 - FUNDOS AUTONOHOS = “
+
+- A FUNDO REGIONAL DE ACÇÃO SOCIAL ESCOLAR - sa 697 “ “ = “
+
+RR] DIRECÇÃO REGIONAL DE EDUCAÇÃO FISICA E DESPORTOS - ” . \* “
+
+- o! CENTRO COMUM DA DIRECÇÃO REGIONAL DE EDUCAÇÃO FISICA E DESPORTOS = “ . = “
+
+” 01.00.00 DESPESAS COM O PESSOAL: = -
+
+“ 01.01.00 REMUNERAÇÕES CERTAS E PERMANENTES: - “ “ O1.01.01 PESSOAL DOS QUADROS - 150
+
+“ 01.01.06 PESSOAL EM QUALQUER OUTRA Situação = 150 Led
+
+- = po
+
+“ . “
+
+“ = “
+
+“ = po
+
+- . “
+
+“ « “
+
+. = po
+
+“ = “
+
+” - .
+
+TOTAL DA ALTERAÇÃO NR. 191 s5 Ba 59 837 «
+
+e 0 0 0 8 4 DV iii sore tora,
+
+23 de Dezembro de 1996.- O Secretário Regional da Presidência para as Finanças e Planeamento, Roberto de Sousa Rocha Amaral.

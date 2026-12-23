@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '415'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-026-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1986-026-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/121-1986-30970751
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/121-1986-30970751
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-026-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:00:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e8ca932a52b9ecb4c72a40645c8e5afd677e25912b28f59b7b1b40aa0dc08143
+  source_sha256: 770df681d8c8cb4f18acdcea84550fd6eb67c282d0170e411b826720532c8ba4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:00:11Z'
+  checked_at: '2026-12-23T01:22:52Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 121/86
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1986-026-S0.pdf)
+
+Atendendo a que foram estabelecidos novos subsidios pelos Serviços Médico Sociais para os doentes que tenham de se deslocar ao continente ou inter-ilhas, para receber tratamento;
+
+Tendo em conta que os beneficiários da A.D.S.E., em idênticas circunstâncias, têm subsidio diário inferior;
+
+O Govemo resoive:
+
+1 — Aos qoentes tac 'iiários da A.D.S.E. e seus acompanhantes que se desloquem, por necessidade absoluta de tratamento, para fora da Região, ou dentro desta, será atribuido um subsidio para alojamento e alimentação, como a seguir se indica:
+
+MT [TT —-———m A DETIE NVINEIVO O
+
+a) Estadia em estabelecimento de hotelaria para a Região — 100% da despesa com o limite máximo diário «per capita», de 750$00.
+
+Para o Continente
+
+, — 100% da despesa com o limite máximo diário «per “capita, de 900$00.
+
+b) Estadia em casa de familia ou particular
+
+— 50% do limite máximo, «per capita», mencionado no número anterior.
+
+2 — As crianças menores de 10 anos tem direito a 50% das quantias previstas nas tabelas constantes no número anterior.
+
+3 — Estende-se por ecompanhante, a pessoa de familia que acompanhe o beneficiário, quando houver declaração médica ou hospitalar justificando expressamente que o seu estado de saúde não permite viajar sózinho.
+
+4 — Esta Resolução produz efeitos a partir da data da sua publicação.
+
+5 — É revogada a Resolução nº. 78/81, aprovada pelo Governo Regional, em 22 de Julho de 1981.
+
+6-— De futuro, a actualização destes subsídios, será feita por portaria conjunta dos Secretários Regionais das Finanças e da Administração Pública.
+
+Aprovada em Conselho, Ponta Delgada, 18 de Junho de 1986. — O Presidente do Governo Regional, João Bosco Mota Amaral.

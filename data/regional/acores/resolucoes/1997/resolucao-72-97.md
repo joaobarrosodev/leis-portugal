@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '189'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-015-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-015-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/72-1997-30912022
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/72-1997-30912022
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-015-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5a64a49eac3c7916ce8ad1024ba84a2ba7536a7cbaaead8f80bad6b1914a9643
+  source_sha256: 6a0e95ca4bf0e06f163343bbb2a79128e50daae89d1943cad9e32752bec52a72
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:21Z'
+  checked_at: '2026-12-23T01:23:08Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 72/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-015-S0.pdf)
+
+Considerando que, pela Resolução n.º 198/91, de 3 de Outubro foi adjudicada à Sociedade Somague, SA, no regime de série de preços a empreitada de construção do Núcleo de Pescas do Sector Sul do Porto da Praia da Vitória;
+
+Considerando que, com as restrições orçamentais verificadas durante o periodo do Plano a Médio Prazo 1993/1996, foi necessário suprimir alguns trabalhos da empreitada de construção do Núcleo de Pescas do Sector Sul do Porto da Praia da Vitória, sem no entanto comprometer a eficiência das obras construídas e a construir;
+
+Considerando que as obras estão em fase de conclusão;
+
+Considerando que, pela Resolução n.º 200/96, de 5 de Setembro, o Conselho de Governo resolveu autorizar a execução dos trabalhos previstos retirados da empreitada, referentes a redes gerais, acessos viários, estacionamentos e pavimentações; canalização de mais de um troço da Ribeira de Santa Catarina; acesso viário e pavimentação da zona de estacionamento em terra, incluindo drenagens; portaria e vedação, cujo custo total se estima em 280 000 0008, a acrescentar a revisão de preços, e o IVA à taxa legal em vigor, e com o prazo de seis meses;
+
+Considerando que já está a ser desenvolvido o Plano de Ordenamento do Núcleo de Pescas, que conduzirá em breve, à construção das infraestruturas de apoio em terra;
+
+Considerando que está em construção, na Zona Industrial do Porto da Praia da Vitória, uma fábrica de transformação de pescado que será servida por embarcações de calado superior aos fundos actualmente previstos;
+
+Considerando ainda que, com a dragagem da bacia a (-6,00m)ZH, ficarão reunidas as condições para o Núcleo de Pescas do Porto da Praia da Vitória, entrar em serviço com as condições de operacionalidade, necessárias a uma exploração portuária eficaz;
+
+Considerando finalmente, que a proposta apresentada pelo empreiteiro, para a realização das dragagens da bacia a (-6,00)ZH é vantajosa, porque estes trabalhos irão ser executados conjuntamente com as restantes dragagens, já em curso, e também porque, ao serem incluídas na presente empreitada, a Administração Regional não necessitará de suportar os elevados custos de mobilização de umã draga de sucção, caso se optasse pela sua realização no âmbito de uma empreitada específica para esse efeito.
+
+Assim, no uso dos poderes que lhe são conferidos pela alínea h) artigo 56.º do Estatuto Poliítico-Administrativo da Região Autónoma dos Açores, e ao abrigo do disposto na alínea a) do artigo 26.ºdo Decreto-Lei n.º 405/93, de 10 de Dezembro e na alínea 9) do n.º 1 do artigo 18.º Decreto Regulamentar Regional n.º 18/96/A, de 12 de Abril, o Governo resolve:
+
+1- Autorizar a Somague, SA a realizar as dragagens da bacia a (-6,00)ZH, com o recurso ao pontão actualmente mobilizado e a uma nova retroescavadora, como trabalhos a mais da empreitada de execução do Núcleo de Pescas do Sector Sul do Porto da Praia da Vitória;
+
+2- Adjudicar a execução dos trabalhos a mais referidos no nº 1, na modalidade série de preços e pelo valor estimado de 96 600 0008, a acrescentar a revisão de preços e o IVA à taxa legal em vigor, constantes da proposta apresentada pela empresa Somague, SA.
+
+Aprovada em Conselho, Vila Nova do Corvo, 21 de Março de 1997. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

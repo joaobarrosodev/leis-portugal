@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '686'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-020-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2007-020-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/24-2007-31379960
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/24-2007-31379960
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-020-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:18:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3226f1678059da62b354065058c963ab66e0e6719be1577283a133c7c9926a92
+  source_sha256: 7d5f80ae6e0f556a952671a4639b5f36d4ddbeafeaa043245526e1558f7abda7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,20 +70,183 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 12
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:18:15Z'
+  checked_at: '2026-12-23T01:23:25Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 24/2007
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2007-020-S0.pdf)
+
+A Resolução n.º 69/2003, de 5 de Junho, criou o Programa Semana da Juventude cujos os objectivos são Fomentar a educação cívica e a integração social dos jovens através da participação e envolvimento em actividades culturais, desportivas e recreativas, incentivar nos jovens a capacidade de organizar, gerir e desenvolver actividades favorecendo o desenvolvimento pessoal, a autoconfiança, a capacidade de iniciativa, a criatividade e o sentido crítico das responsabilidades e envolver a comunidade na promoção de actividades de ocupação de tempos livres dos jovens.
+
+O Secretário Regional da Educação e Ciência, nos termos do n.º 6 da Resolução n.º 69/2003, de 5 de Junto, determina o seguinte:
+
+1. É aprovado o “Regulamento da Semana da Juventude”, em anexo ao presente diploma e do qual faz parte integrante.
+
+2. O presente diploma entra em vigor no dia imediato ao da sua publicação.
+
+30 de Abril de 2007. - O Secretário Regional da Educação e Ciência, José Gabriel do Álamo de Meneses.
+
+Regulamento da Semana da Juventude
+
+###### Artigo 1.º — Natureza e objectivos
+
+1. A Secretaria Regional de Educação e Ciência, através da Direcção Regional da Juventude (DRJ), promove o Programa Semana da Juventude, com os seguintes objectivos:
+
+a) Fomentar a educação cívica e a integração social dos jovens, através da participação e envolvimento em actividades culturais, desportivas e recreativas;
+
+b) Incentivar nos jovens a capacidade de organizar, gerir e desenvolver actividades, favorecendo o desenvolvimento pessoal, a auto confiança, a capacidade de iniciativa, a criatividade e o sentido crítico das responsabilidades;
+
+c) Envolver a comunidade na promoção de actividades de ocupação de tempos livres dos jovens.
+
+###### Artigo 2.º — Âmbito
+
+O programa Semana da Juventude contempla iniciativas nas seguintes áreas:
+
+a) Defesa e valorização do património cultural e ambiental;
+
+b) Desporto;
+
+c) Teatro, música, dança e outras artes performativas;
+
+d) Cinema, fotografia e realizações multimédia;
+
+e) Literatura;
+
+f) Pintura, escultura e outras artes plásticas.
+
+###### Artigo 3.º — Destinatários
+
+A Semana da Juventude tem como destinatários jovens com idades compreendidas entre os 12 e os 30 anos.
+
+###### Artigo 4.º — Entidades promotoras
+
+1. Não obstante os eventos e as actividades promovidas pela DRJ, podem apresentar projectos destinados a integrar a Semana da Juventude as seguintes entidades:
+
+a) Associações inscritas no Registo Regional de Associações Juvenis;
+
+b) Grupos informais de jovens e jovens em nome individual com idade superior a 18 anos;
+
+c) Organizações não governamentais que exerçam actividades especificamente destinadas aos jovens;
+
+d) Instituições Particulares de Solidariedade Social e outras entidades privadas sem fins lucrativos que exerçam actividades destinadas aos jovens.
+
+2. As entidades promotoras podem candidatar-se isoladamente ou em parceria com outra (s) entidade (s) de igual natureza.
+
+###### Artigo 5.º — Duração
+
+A Semana da Juventude decorre entre o dia 12 de Julho e o dia 12 de Agosto, devendo cada candidatura integrar um ou mais projectos com a duração máxima de uma semana.
+
+###### Artigo 6.º — Apresentação de candidaturas
+
+As candidaturas são apresentadas pelas entidades promotoras, em formulário electrónico a fornecer pela DRJ, em sítio da Internet, de 15 de Maio a 15 de Junho.
+
+1. A candidatura só é considerada completa após o envio da seguinte documentação, à DRJ:
+
+a) Cópia do bilhete de identidade do responsável pelo projecto;
+
+b) Cópia do cartão de identificação fiscal da entidade promotora ou do responsável pelo projecto;
+
+c) Propostas de contrato de seguro de acidentes pessoais, sempre que as actividades propostas, pelos riscos que possam envolver, assim o aconselhem, ou, assim, seja exigido pela DRJ.
+
+###### Artigo 7.º — Critérios de apreciação dos projectos
+
+1. A apreciação dos projectos cabe à DRJ.
+
+2. A apreciação dos projectos faz-se de acordo com os seguintes critérios:
+
+a) Qualidade do projecto apresentado, tendo em conta a inovação, a diversidade dos objectivos, a imaginação nos processos de intervenção e a preocupação com a integração social dos jovens;
+
+b) Capacidade de auto-financiamento;
+
+c) Capacidade de estabelecer parcerias;
+
+d) Localização do projecto;
+
+e) Participação dos jovens na concepção e execução do projecto;
+
+f) Número de jovens a abranger;
+
+g) Cumprimento dos objectivos propostos e apoiados em anos anteriores.
+
+3. Não são aprovados projectos que envolvam, directa ou indirectamente, a promoção, venda ou consumo de bebidas alcoólicas e de produtos derivados do tabaco, bem como substâncias ilícitas.
+
+###### Artigo 8.º — Obrigações da entidade promotora
+
+1. São obrigações da entidade promotora:
+
+a) Zelar pela boa execução do projecto aprovado e pela segurança e correcto enquadramento dos jovens participantes;
+
+b) Dar conhecimento à DRJ, antecipadamente, de possíveis alterações à planificação inicial do projecto;
+
+c) Apresentar, no prazo de 30 dias, após a conclusão do evento, o relatório e contas da sua realização, em formulário próprio, com registo fotográfico, discriminando todas as actividades realizadas e todas as despesas efectuadas;
+
+d) Enviar, obrigatoriamente, à DRJ, todos os originais dos comprovativos das despesas, efectivamente realizadas, com a indicação das actividades a que se reportam;
+
+e) Publicitar em todos os suportes de divulgação da iniciativa, de forma explícita e bem visível, o apoio da DRJ ao projecto;
+
+f) Assumir a responsabilidade por quaisquer acidentes pessoais e danos materiais decorrentes das actividades desenvolvidas, sem prejuízo do disposto na alínea d) do n.º 3 do artigo 6.º do presente Regulamento.
+
+###### Artigo 9.º — Obrigações da DRJ
+
+A Semana da Juventude é gerida e acompanhada pela DRJ à qual compete:
+
+a) Proceder à divulgação do evento junto dos jovens e das entidades promotoras;
+
+b) Elaborar e fornecer os formulários de candidatura e de relatório;
+
+c) Prestar as informações e os esclarecimentos necessários;
+
+d) Analisar os projectos apresentados pelos promotores;
+
+e) Acompanhar e fiscalizar a realização das actividades.
+
+###### Artigo 10.º — Financiamento
+
+1. A aprovação dos projectos fica condicionada à dotação orçamental disponível para tal.
+
+2. A DRJ comparticipa, financeiramente, os projectos aprovados até ao montante máximo de 80% do total das despesas efectuadas, de acordo com a avaliação do projecto.
+
+3. O financiamento a que se refere o número anterior destina-se exclusivamente às rubricas constantes da tabela inserta, em anexo, ao presente Regulamento, não podendo ultrapassar as percentagens ali fixadas, calculadas relativamente ao custo total do projecto.
+
+4. Não é apoiada a aquisição de quaisquer equipamentos e materiais duradouros.
+
+5. O pagamento das comparticipações financeiras da DRJ efectua-se em duas parcelas:
+
+a) A primeira parcela correspondente a 60% do montante aprovado, sendo paga no início das actividades;
+
+b) A segunda parcela é paga após a apresentação do relatório e contas, acompanhado dos comprovativos das despesas efectuadas.
+
+6. O valor total do financiamento pode ser rectificado em função da apresentação das despesas efectivamente realizadas, nunca podendo ultrapassar o montante inicialmente aprovado.
+
+###### Artigo 11.º — Incumprimento
+
+1. A existência de quaisquer irregularidades na aplicação das verbas concedidas implica a imediata suspensão do processamento das mesmas, não podendo a entidade promotora beneficiar de qualquer apoio decorrente de outros programas da DRJ, por um período de dois anos.
+
+2. A não apresentação do relatório e contas implica a reposição das verbas concedidas, a título da primeira parcela, e a inelegibilidade de novos projectos.
+
+3. Sem prejuízo do disposto nos números anteriores, nas situações de incumprimento é sempre devida a reposição integral dos apoios financeiros recebidos, respondendo solidariamente as entidades promotoras e respectivos membros.
+
+4. Não se verificando a reposição voluntária, a cobrança é efectuada por execução fiscal.
+
+###### Artigo 12.º — Divulgação
+
+1. Todos os suportes de divulgação dos projectos realizados pelas entidades promotoras deverão conter, em primeiro plano, e de forma bem visível, indicação de que a Semana da Juventude é um evento promovido e apoiado pelo Governo Regional dos Açores, através da designação “Governo dos Açores”.
+
+2. Independentemente da divulgação realizada pelas entidades promotoras, a DRJ reserva o direito de publicitar, nos órgãos de comunicação social, o calendário de actividades constantes dos projectos aprovados para a Semana da Juventude.
+
+Anexo
+
+Rubricas e limites máximos de financiamento (a que se refere o n.º 3 do artigo 10.º do Regulamento da Semana da Juventude)

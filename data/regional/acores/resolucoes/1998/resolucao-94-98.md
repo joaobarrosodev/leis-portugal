@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '560'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-020-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-020-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/94-1998-31012250
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/94-1998-31012250
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-020-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b99aaef5ba64925d60bfc42859b9237911af13957bff9daeee21efde8bb52353
+  source_sha256: 35f306aced1a82c6d45e54372022a0cec85f61d3ecc9571f4e02bf0ab66d23d2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:09Z'
+  checked_at: '2026-12-23T01:23:11Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 94/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-020-S0.pdf)
+
+Considerando o regime de cooperação técnica e financeira entre a administração regional e a administração local, previsto no Decreto Legislativo Regional no n.º 6/95/A, de 28 de Abril;
+
+Considerando que os investimentos relativos à construção, reconstrução ou grande reparação de edifícios sede de juntas de freguesia poderão ser objecto de cooperação financeira directa, nos termos do n.º 1, alínea b), do artigo 5.º, do Decreto Legislativo Regional n.º 6/95/A, de 28 de Abril,
+
+Considerando que os investimentos referidos no ponto anterior são da competência dos municípios, de acordo com o artigo 3.º do Decreto Legislativo Regional n.º 33/84/A, de 6 de Novembro, e que a cooperação financeira directa nesta área deverá ser exercida directamente com os municípios onde as sedes de juntas de freguesia se situam, nos termos do n.º 1, do artigo 3.º do Decreto Legislativo Regional n.º 6//95/A, de 28 de Abril;
+
+Assim, nos termos do artigo 14.º, do Decreto Legislativo Regional n.º 6/95/A, de 28 de Abril, o Governo Regional resoive o seguinte:
+
+1- Aprovar a cooperação financeira directamente, relativamente à sede de juntas de freguesia referida no quadro constante no n.º 3 desta resolução.
+
+2- A verba aprovada nesta resolução e que consta da última coluna do quadro mencionado no número anterior. será transferida para o respectivo município por portaria do Secretário Regional Adjunto da Presidência, através do programa 31 - administração regional e local - projecto 31.2 - cooperação com as autarquias locais do Plano Anual da Região Autónoma dos Açores e após a celebração do contrato ARAAL entre a administração regional e administração local, nos termos do n.º 2 do artigo 8.º do Decreto Legislativo Regional n.º 6/95/A.
+
+4- Sede de junta de freguesia a comparticipar:
+
+Município Freguesia Comparticipação
+
+Angra do Heroismo Feteira | 14000 000500] 7000 000800
+
+Aprovada em Conselho do Governo, Ponta Delgada, 17 de Abril de 1998. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

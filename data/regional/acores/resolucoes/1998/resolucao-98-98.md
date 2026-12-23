@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '612'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-021-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-021-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/98-1998-31012264
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/98-1998-31012264
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-021-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9efd5c56725ec2c28263d8beac3aa6a9c25355cde908c75341d313ea0877bec0
+  source_sha256: 839065700433c11ef87358ecee339f222d57b0c964f14f443c5ae6bcbd91459a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,73 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:10Z'
+  checked_at: '2026-12-23T01:23:11Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 98/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-021-S0.pdf)
+
+de;21 de Maio
+
+Considerando o regime de cooperação técnica e financeira entre a administração regional autónoma e a administração locat, previsto no Decreto Legislativo Regional n.º 6/95/A, de 28 de Abril;
+
+Considerando que os empreendimentos municipais nas áreas do saneamento básico, rede viária municipal e ordenamento municipal do território podem ser objecto de cooperação financeira indirecta, de acordo com o n.º 1, do artigo 4.º, do Decreto Legislativo Regional n.º 6/95/A;
+
+Considerando que os investimentos constantes do quadro anexo a esta resolução são também objecto de comparticipação comunitária, situação que constitui condição de acesso à cooperação financeira indirecta, nos termos do n.º 2 do artigo 4.º, do Decreto Legislativo Regional n.º 6/95/1A;
+
+Considerando a abertura, em 24 de Julho de 1997, de uma linha de crédito destinada a investimentos municipais objecto de cooperação financeira indirecta, o Governo Regional resolve:
+
+1- Aprovar a inclusão dos investimentos, referidos no quadro anexo, no programa de cooperação financeira indirecta, no âmbito do projecto 31.2 - cooperação com a administração local, do programa 3.1 - -administração regional e local, do plano anual da Região.
+
+2- A comparticipação financeira do Governo Regional nos empreendimentos abrangidos pela presente resolução corresponderá ao pagamento de 70% dos juros devidos pelos municípios, pelos empréstimos contraídos para financiamento dos referidos projectos sendo esse pagamento efectuado por Portaria do Secretário Regional Adjunto da Presidência, semestralmente, e a favor da entidade bancária credora.
+
+3- Aconcretização das comparticipações previstas nesta resolução fica dependente da celebração de contratos ARAAL entre a Administração Regional Autónoma representada pelo Secretaria Regional Adjunto da Presidência, e os municípios contemplados.
+
+Aprovada em Conselho do Governo, Ponta Delgada, 17 de Abril de 1998. - O Presidente do Governo, Carlos Manuel Martins do Cale César.
+
+Anexo
+
+Cooperação financeira indirecta
+
+Totatda Câmara Municipal
+
+Totaida Câmara Municipal
+
+Aterro Sanitário da Ilha Terceira - 1.º 95.640.000 71.730.000 23.910.000
+
+Do Totaida Câmara Municipal 95.640.000 23.910.000 o
+
+Reabilitação e Pavim. Betum. de Estradas Municipais - 2.º fase 431.673.000 366.922.050 64.750.000
+
+Reabilitação do Caminho das Lombas 296.984.000 252.436.400 44.547.000 Calamidades - Reabilitação da E.M. do Pico da Casinha 88.215.000 74.982.750 13.232.000
+
+A 52 1 ET
+
+(Escudos)
+
+Investimento
+
+Elegivel
+
+Comparticipação
+
+Comunitária
+
+Empréstimo a
+
+contrair
+
+431.673.000 366.922.050
+
+385.199.000 327.419.150 57.779.000

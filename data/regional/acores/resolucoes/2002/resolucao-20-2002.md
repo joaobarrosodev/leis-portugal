@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '39'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-002-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2002-002-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/20-2002-31075703
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/20-2002-31075703
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-002-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: eed743503a3d76120f32f4b1b09fcac7685499a5a04a4ec93f9ad2e627480c9a
+  source_sha256: 84dcce2ec50a5b1a54b2a8b74bd4cebe01f50f2a3eaa891324df70f043a80a00
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,57 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:08Z'
+  checked_at: '2026-12-23T01:23:18Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 20/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-002-S0.pdf)
+
+Considerando que pela Resolução n.º 62/2001, de 17 de Maio, foi autorizada a abertura de concurso público internacional para adjudicação do serviço público de transporte marítimo de passageiros e viaturas entre as ilhas da Região Autónoma dos Açores e delegadas competências no Secretário Regional da Economia para representar a Região Autónoma dos Açores no âmbito deste procedimento concursal;
+
+Considerando o Relatório Final do Júri do referido concurso, datado de 10 de Dezembro de 2001;
+
+Considerando que nos procedimentos concursais regidos pelo Decreto-Lei n.º 197/99, de 8 de Junho, os concorrentes têm de respeitar as regras constantes do programa do concurso e caderno de encargos, não podendo propôr condições que apresentem divergências em relação a este último;
+
+Considerando que, nos termos do artigo 5.º do programa de concurso, o único critério de adjudicação é o preço mais baixo e que a proposta cujo preço é o mais baixo, não é firme, por o respectivo concorrente apenas admitir prestar o serviço público de transporte marítimo de passageiros e viaturas entre as ilhas da Região Autónoma dos Açores no caso de ser incluída no contrato uma cláusula destinada à reposição do equilíbrio financeiro, não admitida no caderno de encargos;
+
+Considerando que o concorrente cuja proposta apresenta um preço mais baixo formalizou a desistência do concurso, retirando, para o efeito, a respectiva proposta;
+
+Considerando que, daquele modo, o concorrente deixou de revelar uma intenção inequívoca de contratar, o que teria consequências extremamente gravosas para o interesse público, ficando o presente procedimento concursal desprovido de qualquer utilidade, com o concomitante adiamento da adjudicação do serviço em causa.
+
+Assim, no uso dos poderes que lhe são conferidos pelas alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e ao abrigo das disposições conjugadas da alínea e) do n.º 1 do artigo 10.º do Decreto Legislativo Regional n.º 8/2001/A, de 21 de Maio, em conjugação com o disposto na alínea a) do n.º 1 do artigo 17.º do Decreto Regulamentar Regional n.º 8/2001/A, de 4 de Julho, com os artigos 35.º e 36.º do Código do Procedimento Administrativo, dos artigos 4.º e 27.º do Decreto-Lei n.º 197//99, de 8 de Junho, o Governo Regional resolve o seguinte:
+
+1 – Aprovar o Relatório Final do concurso público internacional para adjudicação do serviço público de transporte marítimo de passageiros e viaturas entre as Ilhas da Região Autónoma dos Açores, datado de 26 Novembro de 2001, dando aqui por reproduzida toda a fundamentação constante do mesmo, o qual faz parte integrante da presente resolução.
+
+2 – Autorizar a adjudicação da prestação do serviço públicodetransportemarítimodepassageiroseviaturas entre as ilhas da Região Autónoma dos Açores” ao concorrente n.º 2 “Açorline – Transportes Marítimos, SA”, pelo valor de 1 796 000 000$ ou 8.958.410,23 acrescido de IVA à taxa de 12%, nas condições constantes da proposta, pelo prazo de quatro anos, de acordo com a seguinte repartição por anos económicos:
+
+Ano 2002 – 449 000 000$00 ou 2.239.602,56
+
+Ano 2003 – 449 000 000$00 ou 2.239.602,56
+
+Ano 2004 – 449 000 000$00 ou 2.239.602,56
+
+Ano 2005 – 449 000 000$00 ou 2.239.602,56
+
+3 – Autorizar o pagamento das taxas portuárias devidas às Capitanias e Juntas Autónomas, bem como a comparticipação de 75% das despesas com o
+
+abastecimento de combustível aos navios no âmbito do serviço público de transporte marítimo de passageiros.
+
+4 – Autorizar a celebração do contrato e delegar competências no Secretário Regional da Economia, com poderes de subdelegação, para aprovar a minuta do mesmo e proceder à sua outorga, em nome e em representação da Região Autónoma dos Açores, e para praticar todos os actos que, nos termos da lei, sejam cometidos à entidade adjudicante.
+
+5 – Os encargos referidos nos pontos 2 e 3 da presente resolução serão suportados conjuntamente pelos Orçamentos da Secretaria Regional da Economia e do Fundo Regional de Transportes, sendo para o efeito delegadas competências no Secretário
+
+Regional da Economia para, anualmente, autorizar a distribuição das verbas envolvidas por cada um daqueles orçamentos.
+
+Aprovada em Conselho do Governo, Ponta Delgada , 19 de Dezembro de 2001. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

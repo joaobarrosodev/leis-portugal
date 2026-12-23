@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '3849'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-194-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2009-194-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/80-2009-31678167
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/80-2009-31678167
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-194-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:18:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ae619eb64931e715fb3e22c1d33ec1927b49f02d8c4e646a5e9808072fda57ff
+  source_sha256: cfc29e7871616043840f726bbbc160e175d6870ff7b1824e30edd3c989201a92
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,20 +70,71 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 4
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:18:38Z'
+  checked_at: '2026-12-23T01:23:28Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 80/2009
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2009-194-S0.pdf)
+
+Na sequência da aprovação do Decreto Legislativo Regional n.º 28/2008/A, de 24 de Julho, rectificado pela Declaração n.º 52/2008, de 28 de Agosto, que aprovou o regime jurídico do uso e arrendamento de baldios, foram instituídas novas regras relativas ao arrendamento dos baldios transformados em pastagens destinadas às actividades agro-pecuárias, designadamente quanto à forma de fixação do valor das rendas e quanto aos procedimentos definidos para o seu pagamento.
+
+Importa pois, fixar os valores anuais das rendas a pagar pelos arrendatários das pastagens baldias sob administração dos serviços do departamento do Governo Regional com competência em matéria florestal.
+
+Assim, nos termos do disposto no n.º 2 do artigo 15.º do citado diploma, determino o seguinte:
+
+###### Artigo 1.º
+
+Os valores anuais das rendas, por cada alqueire das pastagens baldias dos Perímetros Florestais das ilhas de Santa Maria, São Miguel e Terceira, a vigorar a partir do ano de 2010, são os que constam na tabela seguinte:
+
+Classe de
+
+pastagem
+
+Valor da renda (alqueire/ano)
+
+Santa Maria São Miguel Terceira
+
+1ª classe 14,96 € 9,98 €
+
+2ª classe 3,74 € 9,98 € 7,98 €
+
+3ª classe 5,99 € 4,99 €
+
+4ª classe 3,99 € 2,99 €
+
+5ª classe 1,50 €
+
+###### Artigo 2.º
+
+Em cada uma das ilhas mencionadas no artigo anterior, entende-se por alqueire, as superfícies em metros quadrados que constam na tabela seguinte:
+
+Ilha Equivalência em m2
+
+Santa Maria 1232 m2
+
+São Miguel 1393 m2
+
+Terceira 968 m2
+
+###### Artigo 3.º
+
+Os valores das rendas fixados, estão sujeitos a actualizações nos termos previstos no n.º 2 do artigo 15.º do mencionado Decreto Legislativo Regional n.º 28/2008/A de 24 de Julho.
+
+###### Artigo 4.º
+
+É revogada a Portaria n.º 66/87, de 3 de Novembro, actualizada pelo Despacho do Secretário Regional da Agricultura e Pescas, de 10 de Abril de 1990.
+
+16 de Dezembro de 2009. - O Secretário Regional da Agricultura e Florestas, Noé Venceslau Pereira Rodrigues.

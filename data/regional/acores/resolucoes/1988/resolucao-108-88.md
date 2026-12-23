@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '447'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-025-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1988-025-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/108-1988-30936739
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/108-1988-30936739
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-025-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: be9a7658f973e999c077f742211a137cbcca392b89fcd74141890b65d646de5d
+  source_sha256: 4863ff78b7fd24378c2c5ea39389f8efc5c74a0b25214f78944451af1e62da33
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:05Z'
+  checked_at: '2026-12-23T01:22:54Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 108/88
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1988-025-S0.pdf)
+
+Por ter sido publicada com inexactidão no Jornal Oficial 1 Série, nº. 20, de 17.5.88 (pág. 347) à Resolução nº. 96/88, procede-se à sua anulação publicando-se na íntegra o seu conteúdo:
+
+Considerando que a Resolução nº. 38/85 previu a concessão de um apoio financeiro à Agraçor Lds, consubstanciado no pagamento dos juros relativos a umempréstimo de 120.000 contos, desde que fossem verificadas todas as condições constantes no seu
+
+Considerando terem sido cumpridas todas as condições constantes da referida resolução;
+
+Considerando que o processo de recuperação económica e financeira decorreu com êxito e a empresa se encontra definitivamente viabilizada e com bons índices de rentabilidade;
+
+O Governo resolve:
+
+1 - Suportar os juros que se vencem a 8 de Maio de 1988 e respeitantes à terceira anuidade do referido empréstimo à Caixa de Crédito Agrícola Mútuo de Ponta Delgada.
+
+2 - Dar por findo o apoio a partir de 8 de Maio de 1988 passando a empresa a assumir na totalidade os encargos futuros decorrentes do referido empréstimo.
+
+3 - Dar por terminadas as tarefas do seu representante junto da empresa nomeado pelo Despacho Normativo nº. 67/86.
+
+Aprovada em Conselho, Stt. Cruz da Graciosa, 27
+
+de Abril de 1988. O Presidente do Governo, João Bosco Mota Amaral.

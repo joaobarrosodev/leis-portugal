@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '8'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1979-002-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1979-002-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2-1979-30996243
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2-1979-30996243
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1979-002-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 2523f8c87130a8599d0f91609473e0ddc6f1429b5fc42e684f0c631b97815872
+  source_sha256: eb5c45557c790d10261c3a808e73765cf5b6af63b41fcd37335e29cf0f25c01e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:38Z'
+  checked_at: '2026-12-23T01:22:44Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2/79
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1979-002-S0.pdf)
+
+O mercado regional encontra-se deficientemente abastecido de banana, o que leva a ter de recorrer-se à importação, em especial nas Ilhas onde ela não é reproduzida.
+
+sta Importação implica actualmente custos que, resultantes, sobretudo, do seu transporte e manuseamento, excedem o preço máximo de venda ao público, fixado pela Portaria n.º 72/78, de 28 de Novembro.
+
+Assim, entende-se necessário criar um sistema que permita a venda deste produto no mercado local, de modo a satisfazer a procura existente.
+
+Nestes termos, manda o Governo Regional dos Açores, pelo Secretário Regional do Comércio e Indústria e ao abrigo do disposto na alínea d) do n.º 1 do artigo
+
+229.º da Constituição, o seguinte:
+
+1.º — A banana importada na Região fica sujeita ao
+
+regime de margens de comercialização fixadas.
+
+2.º — As margens de comercialização a aplicar na
+
+venda da banana importada são as seguintes, por quilo, qualquer que seja o número de intervenientes na sua venda:
+
+a) Armazenista: — 6$00, a acrescer ao custo em armazém;
+
+b) Retalhista: — 6$00, a acrescer ao preço de aquisição ao armazenista.
+
+3.º — A presente Portaria entra imediatamente em vigor.
+
+Secretaria Regional do Comércio e Indústria, 26 de Janeiro de 1979. — O Secretário Regional do Comércio e Indústria, Américo Natalino Viveiros.
+
+EFD] >>>

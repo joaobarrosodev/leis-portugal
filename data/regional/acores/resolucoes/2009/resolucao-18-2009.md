@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '95'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-013-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2009-013-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/18-2009-31591896
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/18-2009-31591896
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-013-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 8f828ddda196ada61fbebf21b6cded02867456552947aa4eab6ae37172b2475c
+  source_sha256: e48eeafc2dc30af106abaddaf8d2c8211023abf7ecc88edcab90b3eb17a515a7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:03Z'
+  checked_at: '2026-12-23T01:23:27Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 18/2009
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2009-013-S0.pdf)
+
+As mutações rápidas e profundas, quer a nível internacional, quer a nível regional, da envolvência do tecido empresarial, colocam a necessidade de uma clarividência alargada das condições de funcionamento das empresas e da estratégia que estas empresas necessitam de desenhar para o seu desenvolvimento e competitividade.
+
+Considera-se, assim, ser de particular interesse promover medidas que fomentem a clarificação das oportunidades, das fragilidades, das potencialidades e das dificuldades que se colocam às empresas açorianas.
+
+Importa, também, potenciar o estabelecido no Programa Pro-Emprego, apostando na generalização da modalidade da formação – consultadoria estratégica a micro e a PME, inserindo a formação de empresários e de activos empregados no quadro de uma visão estratégica global à empresa e identificando necessidades de formação associadas, objectivos
+
+estabelecidos naquele Programa nas Tipologias T3.2 – Formação Profissional Intra – Empresas, e T6.4 – Qualificação para a Modernização do Terceiro Sector.
+
+Assim, no uso das competências que lhe são conferidas pelas alíneas a) e d) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, com as alterações introduzidas pela Lei n.º 2/2009, de 12 de Janeiro, o Conselho do Governo resolve:
+
+1. Criar o Programa de Consultadoria Estratégica Empresarial (PCEE).
+
+2. O Programa de Consultadoria Estratégica Empresarial visa criar condições para que as empresas regionais sejam mais conscientes das suas potencialidades e das suas oportunidades, através das recomendações que decorrem de Diagnósticos estratégicos empresariais.
+
+3. O Programa de Consultadoria Estratégica Empresarial operacionaliza-se através do Despacho n.º 112/2008, de 21 de Fevereiro de 2008.
+
+4. Para executar este programa devem os Consultores estar inscritos na Bolsa Regional de Consultores estabelecida na Resolução que cria a bolsa regional de consultores.
+
+5. A presente Resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 16 de Janeiro de 2009.
+
+- O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

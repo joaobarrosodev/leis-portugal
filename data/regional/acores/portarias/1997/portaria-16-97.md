@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '94'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-007-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-007-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16-1997-30908095
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16-1997-30908095
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-007-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:39:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 8712af4a77d9315dbedebb5372183127655698b06e392c9f91663c8d0c61c5a0
+  source_sha256: 7de0cb31249f1e3b593f8d12189483d57eb46758154b2f5b567a9c4ecc0320b9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:39:33Z'
+  checked_at: '2026-12-23T01:23:08Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-007-S0.pdf)
+
+Atendendo à situação especifica das rodovias da ilha das Flores, motivada pelos estragos causados com as repetidas e intensas chuvas que ali ocorreram.
+
+Considerando que. independentemente dos esforços que estão a ser efectivados, não é viável uma recuperação imediata daquelas vias de modo a serem garantidas as condições normais de circulação em segurança do trânsito rodoviário.
+
+Sendo a velocidade instantânea de circulação um dos principais factores que agravam a sinistralidade rodoviária e que maiores desgastes provoca nos veiculos automóveis.
+
+Justifica-se que, excepcionalmente e com carácter temporário, sejam tomadas medidas de prevenção que reduzam possíveis acidentes e danos.
+
+Assim, com o parecer favorável das câmaras municipais envolvidas, nos termos da atínea b) do n.º 1 do artigo 28.º do Código da Estrada e n.º 4 do artigo 3.º do Decreto-Lei n.º 190/94, de 18 de Julho, e ao abrigo da alínea 9) don.º 1
+
+do arugo 22.º da Constituição, manda o Governo da Região Autónoma dos Açores. pelo Secretário Regional da Habitação e Equipamentos. o seguinte:
+
+1º- Nailha das Flores. fora das localidades e sem prejuízo do disposto nos artigos 24.º e 25.º do Código da Estrada e de limites inferiores fixados por sinalização existente, os condutores não podem exceder as seguintes velocidades instantâneas:
+
+Veiculos automóveis ligeiros e motociclos ... 60 Kmrhora:
+
+Veiculos automóveis pesados ...................... 50 Kmihora:
+
+Tractores agricolas .............cisrsee 30 Kmvhora.
+
+2º- Nos ramais de acesso às povoações o limite máximo de velocidade é de 30 Kmrhora.
+
+3.º- Este diploma entra em vigor na data da sua publicação, pelo periodo de um ano.
+
+Secretaria Regional da Habitação e Equipamentos
+
+Assinada em 21 de Janeiro de 1997.
+
+O Secretário Regional da Habitação e Equipamentos. José António Vieira da Silva Contente.
+
+Depósito tegul 28 190/89

@@ -24,12 +24,14 @@ publication:
   series: I
   supplement: null
   pages: '456'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-028-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1993-028-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +50,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/139-1993-30917723
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/139-1993-30917723
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-028-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:11:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 22ca9a45e7dbf6794835a6612265fc159577ffdda903b11120170dfe2b58cf06
+  source_sha256: 048ff0d30ea4523cecc811854a0eca607e828f34d5161bead475af72d36ec8be
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +76,29 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:11:05Z'
+  checked_at: '2026-12-23T01:23:02Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 139/93
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1993-028-S0.pdf)
+
+Nos termos do n.2 2 da Resolução n.º 40/93, de 8 de Abril, e para efeitos de determinação dos encargos a suportar pelo Fundo Regional de Abastecimento, são fixados, para o ano de 1993 e para cada Associação de Bombeiros, os limites máximos de aquisição de combustíveis a serem utilizados indiferentemente em gasóleo ou gasolina:
+
+Associações:
+
+Ponta Dj ..
+
+Vila Franca do Campo ..
+
+10 de Maio de 1998. - O Secretário Regional das Finanças, Planeamento e Administração Pública, Gualter José Am drade Furtado. - O Secretário Regional da Juventude, Emprego, Comércio, Indústria e Energia, António José Gaspar da Silva - O Secretário Regional da Saúde e Segurança Social, António Manuel! Goulart Lemos de Menezes.

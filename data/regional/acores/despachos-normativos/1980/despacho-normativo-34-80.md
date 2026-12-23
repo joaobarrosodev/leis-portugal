@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '184'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-018-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1980-018-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/34-1980-30994571
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/34-1980-30994571
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-018-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:15:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b14b5ab288ab3c55bb0acf8e7ed98c8a22e21fc173edd17e84884040c1579249
+  source_sha256: c40ffd9338b714ea14187e10fa7403893d56987761a7ea99204068fd5b59ac9c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:15:30Z'
+  checked_at: '2026-12-23T01:22:45Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 34/80
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1980-018-S0.pdf)
+
+— Considerando que o Sismo de 1 de Janeiro de 1980 alterou profundamente a vida escolar na Ilha Terceira, ocasionando uma paralização muito acentuada nas actividades escolares normais da Escola Secundária de Angra do Heroísmo;
+
+— Considerando que há necessidade de serem atenuadas as consequências motivadas por tal interrupção;
+
+— Considerando que, ouvido o Conselho Pedagógico
+
+daquele estabelecimento de ensino, este foi de parecer que haveria necessidade de prolongar o 3.º período;
+
+Derermino que, ao abrigo da alínea f) do n.º 1 do Art.º 3.º, conjugado com a alínea a) do n.º 1 do Art.º 6.º, do Decreto-Lei n.º 338/79, de 25 de Agosto, seja cumprido o seguinte:
+
+1.º — O encerramento das aulas no presente Ano Lectivo na Escola Secundária de Angra do Heroísmo terá lugar no dia 30 de Junho, p.f.;
+
+2.º — A avaliação dos alunos correspondente ao 3.º período será efectuada nos dias 1, 2, 3 e 4 de Julho.
+
+Secretaria Regional da Educação e Cultura, 30 de Abril de 1980. — O Secretário Regional da Educação e Cultura, José Guilherme Reis Leite.

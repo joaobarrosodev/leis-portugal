@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '694'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-035-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-035-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/196-1996-30925780
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/196-1996-30925780
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-035-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: dfd83271bc9e88b68b0209eaf14b88ea7f69104a37b26ac774cd98e48ec1ecec
+  source_sha256: 8a016bf0b31deb5552aed00475ac711efd83ec2cc0ef7e8a2634bac4f31afdc4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:41Z'
+  checked_at: '2026-12-23T01:23:07Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 196/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-035-S0.pdf)
+
+Considerando que, no passado dia 2 de Agosto corrente, despoletou, em Vila Franca do Campo, um engenho explosivo subaquático, ainda não especificado, e cuja origem se supõe ser da Il Guerra Mundial;
+
+Considerando que esse facto provocou, para além de ferimentos ligeiros em pelo menos quinze habitantes das ruas circundantes do prédio onde ocorreu a explosão, elevados prejuízos materiais em habitações ali existentes;
+
+Considerando, ainda, que esta situação se reveste de características calamitosas, a que, em presença de insufciência económica dos sinistrados, urge dar remédio, satisfazendo, tão prontamente quanto possivel, as necessidades habitacionais normais da franja de população atingida;
+
+Considerando que as autarquias locais, pelo contacto e proximidade das populações, se encontram especialmente vocacionadas para procederem à gestão de situações como a presente.
+
+Assim, no uso dos poderes que lhe são conferidos pela alinea +) do artigo 56.º do Estatuto-Politico Administrativo da Região Autónoma dos Açores, dos artigos 1.º e 2.º e da alinea 1 do artigo 15.º, todos do Decreto Legislativo Regional n.º 6/95/A, de 28 de Abril, o Govemo resolve:
+
+1- Assumir, pela dotação do Plano afecta à Secretaria Regional da Habitação, Obras Públicas, Transportes e Comunicações, capítulo 40, programa 13, projecto 4 - -calamidades e estragos -, a responsabilidade de reparação dos prejuizos emergentes da explosão de um engenho subaquático, que despoletou em 2 de Agosto corrente, em Vila Franca do Campo, até ao montante de 40 000 0008.
+
+2- Autorizar o pagamento dos prejuízos referidos no número anterior e por força da mencionada dotação.
+
+3- Autorizar, para o efeito, a celebração de um contrato ARAAL entre o Governo e a Câmara Municipal do Concelho de Vila Franca do Campo, que procederá à gestão financeira do mesmo, de acordo com os levantamentos efectuados pelos Serviços Técnicos da Secretaria Regional da Habitação, Obras Públicas, Transportes e Comunicações, dentro dos limites fixados non.º 1 da presente resolução.
+
+Aprovada em Conselho, Angra do Heroismo, 7 de Agosto de 1996.- O Presidente do Governo, Alberto Romão Madruga da Costa.

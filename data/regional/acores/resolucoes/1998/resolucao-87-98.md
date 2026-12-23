@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '557'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-020-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-020-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/87-1998-31012243
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/87-1998-31012243
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-020-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b6bd3a6284ff9cf658114733c04fa16b6c7355eedf12feb7c1700cc5e3f92dbd
+  source_sha256: 35f306aced1a82c6d45e54372022a0cec85f61d3ecc9571f4e02bf0ab66d23d2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:09Z'
+  checked_at: '2026-12-23T01:23:11Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 87/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-020-S0.pdf)
+
+Considerando que a empreitada de construção do Hospital do Divino Espirito Santo se encontra concluida;
+
+Considerando que o funcionamento pleno daquela unidade de saúde só será possível após a aquisição de diverso equipamento e material;
+
+Considerando que existe verba prevista no Plano da Região para 1998 e que o Governo Regional providenciará atempadamente as necessárias transferências para o orçamento do Hospital de Ponta Delgada, tendo em vista o financiamento da aquisição do referido material e equipamento;
+
+Assim, ao abrigo do disposto nas alíneas ) e 0) do Estatuto Político-Administrativo da Região Autónoma dos Açores e nos termos dos artigos 7.º. 31.º e 32.º do Decreto-Lei n.º 55/195, de 29 de Março, com a redacção do Decreto-Lei n.º 80/(96, de 21 de Junho, em conjugação com a alínea e) do n.º 1 do artigo 8.º do Decreto Legislativo Regional n.º 26-B/97/A, de 30 de Dezembro, o Governo Regional resolve:
+
+1. Autorizar o conselho de administração do Hospital de Ponta Delgada a proceder à abertura de concurso público internacional para o fornecimento e instalação de equipamentos médico-cirúrgico do Novo Hospital de Ponta Delgada no valor estimado de 1 200 000 contos;
+
+2. Aprovar respectivo programa de concurso, caderno de encargos a aviso de concurso;
+
+3. Aprovar, nos termos dos artigos 57.º e 65.º do Decreto-Lei n.º 55/95, de 29 de Março, a constituição proposta pelo Conselho de Administração do Hospital de Ponta Delgada para as comissões de abertura e de apreciação de propostas.
+
+Aprovada em Conselho do Governo, Ponta Delgada, 17 de Abril de 1998. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

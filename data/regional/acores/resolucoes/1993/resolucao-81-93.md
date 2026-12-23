@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '548'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-034-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1993-034-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/81-1993-30930405
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/81-1993-30930405
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-034-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 192a2bb526447e3efeead7cdb465ee9bbf9dc0de58e094b5df0cc4a3689f5a3d
+  source_sha256: a95d9b9938cb7f16bed641ea8fb97f762808624aa24a45f6bb1914c7ec176456
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,57 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:35Z'
+  checked_at: '2026-12-23T01:23:02Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 81/93
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1993-034-S0.pdf)
+
+O equilibrio económico-financeiro do sector cooperativo envolvido na industrialização do leite é importante para a própria estabilidade social da Região.
+
+Mediante a acção das suas cooperativas, os lavradores podem introduzir no mercado do leite salutares factores de concorrência.
+
+Por outro lado, o envolvimento directo, assim garantido, dos produtores do leite nos circuitos da sua industrialização e da posterior comercialização dos lacticínios, permitirá um acompanhamento mais pormenorizado das condições do mercado, fornecendo elementos de juízo realistas.
+
+A situação presente das cooperativas de lacticínios da Região não é, porém, brilhante.
+
+É notória a insuficiência dos capitais próprios envolvidos e muito difícil o processo de capitalização e até de financiamento, nas circunstâncias actuais do sector, de todos bem conhecidas.
+
+Além disso, muitas cooperativas foram fortemente penalizadas por insuficiências de gestão.
+
+E, no entanto, a Região necessita fortalecer as cooperativas leiteiras, pelas razões já invocadas e ainda porque em algumas das nossas ilhas, abandonadas pela indústria privada, por razões várias, das quais avultam talvez as derivadas da dimensão, são as cooperativas a única opção para a valorização do leite e portanto para a manutenção da actividade agropecuária, com as inerentes vantagens em termos de emprego e de rendimento para os açoreanos e até de equilíbrio ecológico.
+
+Ao intervir agora nesta matéria, complementando e concluindo mesmo acções já iniciadas anteriormente, o Governo cumpre objectivos do seu Programa e dá uma resposta estruturante aos actuais problemas da agricultura açoreana, plenamente inserida nas linhas do rumo da política nacional e comunitária.
+
+Assim, no uso das faculdades conferidas pelas alíneas h) e 0) do artigo 562 do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo resoive:
+
+1- As ajudas financeiras às cooperativas de lacticínios ficam a cargo do orçamento do Instituto de Alimentação e Mercados Agricotas - IAMA.
+
+2- As ajudas revestirão a forma de subsídio ou de empréstimo sem juros. A questão do seu eventual reembolso será objecto de apreciação futura, a realizar no prazo máximo de três anos, segundo uma fórmula, a definir caso a caso, que melhor assegure a viabilidade de cada entidade beneficiária.
+
+3- As ajudas concedidas serão devidamente contabilizadas, em conta apropriada, por cada uma das entidades beneficiárias.
+
+4- A concessão das ajudas depende do estabelecimento de um acordo com cada entidade beneficiária, o qual incluirá compromissos de ordem económica, assentes em programas previsionais de gestão, formalizados quantitativa e qualitativamente, e também compromissos de ordem financeira, incluindo nestes a impossibilidade de as entidades em causa alienarem ou onerarem os seus bens activos patrimoniais sem prévia concordância do IAMA.
+
+5- Fica o IAMA autorizado a contrair um empréstimo nas melhores condições do mercado, até ao
+
+montante de t 500 0008, para financiamento das ajudas em causa.
+
+6- Será prestado o aval da Região ao empréstimo mencionado no número anterior, uma vez estabelecidas as condições respectivas.
+
+7 - O orçamento do Instituto de Alimentação e Mercados Agrícolas - IAMA, será dotado, em cada ano, dos meios necessários para fazer face aos encargos decorrentes do empréstimo a contrair, a partir das verbas do Orçamento da Região Autónoma
+
+dos Açores atribuídas à Secretaria Regional da Agricultura e Pescas.
+
+Aprovada em Conselho, Angra do Heroismo, 28 de Julho de 1993. - O Presidente do Governo, João Bosco Mota Amaral.

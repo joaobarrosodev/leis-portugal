@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '820'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-051-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1993-051-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/146-1993-30929572
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/146-1993-30929572
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-051-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 18d6f502306a84e61d5e973edb7e3ac1fd6573158182bf90d3da6f82bdc04b25
+  source_sha256: a23833db5b7fca7121a7edfc9ce9c249a93872e222fae17c4558b17f03a06740
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,29 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:32Z'
+  checked_at: '2026-12-23T01:23:02Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 146/93
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1993-051-S0.pdf)
+
+As Festas do Natal têm nos Açores, uma profunda vivência no âmbito familiar, que se repercute em toda a sociedade.
+
+A fim de respeitar antigas tradições açoreanas e permitir mais intenso convívio familiar, o Governo tem concedido sempre algumas tolerâncias de ponto.
+
+Assim, nos termos do artigo 229.2, nº 1, alinea 9), da Constituição, o Governo resolve conceder tolerância de ponto nos próximos dias 24 e 31 de Dezembro, aos funcionários e agentes da Administração Regional e Autárquica da Região Autónoma dos Açores.
+
+Aprovada em Conselho, Horta, 15 de Dezembro de 1993.-
+
+- O Presidente do Governo, João Bosco Mota Amaral.

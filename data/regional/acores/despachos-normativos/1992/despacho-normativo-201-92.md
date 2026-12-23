@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '780'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-041-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1992-041-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/201-1992-30934322
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/201-1992-30934322
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-041-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b4455d4d83a0709632095da7ac737d4ce8fbc8290ab499100cf38d9aa276ed20
+  source_sha256: cc5ce8d4e7937ebdfddfecc9df1b434e33d289edd2cf7cc9f2a4cee62c325e90
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:34Z'
+  checked_at: '2026-12-23T01:23:00Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 201/92
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1992-041-S0.pdf)
+
+Nos termos do artigo 2.º do Decreto Legislativo Regional n.º 6/92/A, de 28 de Fevereiro, e ao abrigo do disposto no n.º3 do artigo 4.º do Decreto Legislativo Regional n.º 36/88/fA, de 28 de Novembro, por propostados Secretários Regionais das Finanças e Planeamento e da tutela, determino a aprovação dos orçamentos privativos dos seguintes fundos e serviços autónomos:
+
+\= ul DO DDD
+
+Dn O EDER a)
+
+Receita Despesa
+
+Organismo Orçamento
+
+Contas Contas
+
+Correntes Capital de ordem Correntes Capital de ordem Serviço Regional
+
+de Protecção
+
+Civil dos
+
+Açores 2.º supl. 7433 1320 - 8783 - -
+
+Instituto Regional
+
+de Ordenamento -
+
+Agrário-IROA 1.º supl. 200 40 724 - 11524 29400 - Fundo Regional de
+
+Acção Social
+
+Escolar 1.º supl, 840 61073 - 840 61073 -
+
+30 de Setembro de 1992. - O Presidente do Governo, João Bosco Mota Amaral.

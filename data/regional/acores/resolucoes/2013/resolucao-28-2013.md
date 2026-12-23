@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '478'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-034-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2013-034-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/28-2013-31947771
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/28-2013-31947771
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-034-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:07:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 62b41a3f96cee1f51ed6f999c7d88fb139824078ddcf374a336a8652bae7dae4
+  source_sha256: 8b384ad45c2231a37217faaa3baae977c5ec702d96d9532b88c5efa83dc95f1c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:07:04Z'
+  checked_at: '2026-12-23T01:23:34Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 28/2013
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2013-034-S0.pdf)
+
+O Decreto Legislativo Regional n.º 19/2007/A, de 23 de julho, que criou o Sistema de Incentivos para o Desenvolvimento Regional dos Açores (SIDER), e demais legislação com este relacionada, apresenta uma estrutura assente em quatro vetores de intervenção que se consubstanciam no Subsistema de Apoio ao Desenvolvimento Local, Subsistema de Apoio ao Desenvolvimento do Turismo, Subsistema de Apoio ao Desenvolvimento Estratégico e Subsistema de Apoio ao Desenvolvimento da Qualidade e Inovação;
+
+Considerando que o Subsistema de Apoio ao Desenvolvimento Estratégico pretende incrementar a competitividade externa da economia regional, estimulando o investimento em bens transacionáveis, que contribuam para o reforço da base económica de exportação, bem como projetos que valorizem recursos endógenos;
+
+Considerando que a Comissão de Seleção do Subsistema de Apoio ao Desenvolvimento Estratégico, propôs que fossem considerados elegíveis e selecionados para apoio, nos termos do disposto no n.º 1 do artigo 8.º do Decreto Regulamentar Regional n.º 23/2007/A, de 29 de outubro, e demais legislação com este relacionada, os projetos de investimento constantes do mapa anexo;
+
+Nos termos do artigo 10.º do Decreto Legislativo Regional n.º 19/2007/A, de 23 de julho, e demais legislação com este relacionada, conjugado com a alínea e) do n.º 1 do artigo 20.º do Decreto Legislativo Regional n.º 3/2012/A, de 13 de janeiro, o Conselho do Governo resolve:
+
+1. Conceder um incentivo financeiro para a execução dos projetos de investimento aprovados no âmbito Subsistema de Apoio ao Desenvolvimento Estratégico do Sistema de Incentivos para o Desenvolvimento Regional dos Açores (SIDER), cujas condições e montantes constam do anexo à presente Resolução, da qual faz parte integrante.
+
+2. Os encargos resultantes dos referidos projetos serão suportados pelo Programa 11 – Fomento da Competitividade.
+
+Aprovada em Conselho do Governo Regional, na Calheta – São Jorge, em 26 de março de 2013. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.
+
+Anexo

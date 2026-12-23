@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '223'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-020-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1980-020-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/40-1980-30997597
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/40-1980-30997597
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-020-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 78dc0ec6a997c572b5b529b7dc1dc788c74abefa2caf29a76b3913660e681502
+  source_sha256: 57f23717b60602342881eb0bf5f71b5fcebd24a4b1354a300e29d67f859e346c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:42Z'
+  checked_at: '2026-12-23T01:22:45Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 40/80
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1980-020-S0.pdf)
+
+Considerando que o valor da taxa de ligação das instalações de utilização de baixa tensão, incluindo a colocação da aparelhagem necessária, se encontra desactulizado; j
+
+Considerando que é necessário disciplinar e regulamentar o encargo dos consumidores com a prestação de determinados serviços. por parte do distribuidor;
+
+Considerando que o sistema tarifário aprovado pela Portaria n.º 32/78, de 10 de Maio, se traduziu, em muitos casos, na facturação de uma exagerada taxa de potência, devido ao sobredimensionamento de muitos contadores, cujo calibre, na ausência de disjuntores adequados, serve de base à determinação da potência contratada,
+
+Nestes termos, no uso da competência que lhe confere a alínea d) do n.º 1 do artigo 229.º da Constituição, manda o Governo Regional, pelo Secretário Regional do Comércio e Indústria, o seguinte:
+
+1.º — Pela ligação das instalações de utilização de baixa tensão às respectivas entradas, incluindo a colocação do equipamento de contagem de energia e do aparelho de corte de entrada os distribuidores cobrarão uma taxa de 220800.
+
+2.º — Enquanto não for regulamentarmente obrigatória a instalação de disjuntor dotado de protecção sensível à corrente diferencial — residual, se o consumidor solicitar que o aparelho de corte da entrada seja um disjuntor desse tipo, o distribuidor terá direito a cobrar do consumidor o excesso de custo de tal aparelho em relação ao do correspondente disjuntor dotado apenas de protecção contra sobreintensidades.
+
+O pagamento do referido excesso de custo poderá ser feito em prestações.
+
+3.º — Pela montagem de qualquer aparelho (relógio ou relais de telecomando, grupo de transformadores de intensidade, dispositivo de corte de potência interruptível, disjuntor, ect.) resulte de solicitação do consumidor, o distribuidor cobrará uma taxa de 808.
+
+4.º — Sempre que, se verifiquem as condições prescritas no art.º 7.º do anexo à Portaria n.º 32/78 de 10 de Maio, a instalação de um disjuntor para atender um pedido de redução de potência, será gratuita.
+
+5.º — No caso de a ligação de uma instalação de utilização não dar lugar à colocação de qualuer dos aparelhos a que se refere o nº 1.º,0 distribuidor apenas cobrará uma taxa de 6085.
+
+6.º — Sempre que, por falta acidental de energia eléctrica na instalação de utilização de um consumidor de baixa tensão já ligado à rede, o distribuidor tiver que deslocar pessoal para proceder ao restabelecimento do fornecimento de energia, poderá cobrar do referido consumidor, quando a interrupção do fornecimento for da responsabilidade dee, uma taxa de 1008, além do custo do material eventualmente danificado e substituido.
+
+7.º — A presente portaria entra imediatamente em vigor.
+
+Secretaria Regional do Comércio e Indústria, 19 de Maio de 1980. — O Secretário Regional do Comércio e Indústria, Américo Natalino de Viveiros
+
+W[[[[Ww>>w>w>w>w>w[w[w www
+
+LUWYWl""xee
+
+"""""""...€e

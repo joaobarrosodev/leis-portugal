@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '580'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-031-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-031-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/152-1996-30914444
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/152-1996-30914444
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-031-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:10:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9d7bc165d43f13441a2dada2c25a7ad543582585a8aa13b8e803704af1521a8d
+  source_sha256: fd77dd3d87a6eb2082cadc2cb69f3f4cff41d37b021cdda475b456d033d50273
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:10:42Z'
+  checked_at: '2026-12-23T01:23:07Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 152/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-031-S0.pdf)
+
+Considerando que se tem vindo a verificar o aumento do número de modalidades com praticantes abrangidos pelos critérios de alta competição das respectivas modalidades;
+
+Considerando a necessidade de dar resposta a este alargamento de modalidades, para além das consideradas prioritárias para efeitos de obtenção dos apoios previstos no Despacho Normativo n.º 118/94, de 28 de Abril.
+
+Assim o Governo da Região Autónoma dos Açores pelos Secretários Regionais da Educação e Cultura e da Saúde e Segurança Social, determina, nos termos da alinea 9), do artigo 229.º da Constituição da República o seguinte:
+
+Aditar ao Despacho Normativo n.º 118/94, de 28 de Abril o seguinte:
+
+No ponto |, n.º 1:
+
+1.4- Serão também alvo de apoio as modalidades com atletas enquadrados pelas respectivas
+
+federações e cujo processo de integração no estatuto de alta competição se encontre
+
+regularizado e que não sejam abrangidos pelo ponto 1.3.
+
+ISÉRIF-Nº31- 1-8-1996
+
+No ponto IV, n.º 4:
+
+4.3- Asverbas a disponibilizar anualmente peia Direcção Regional da Educação Fisica e Desporto para cada associação e por atleta abrangido no previsto no ponto 1.4 serão determinadas por portaria do Secretário Regional da Educação e Cultura.
+
+19 de Julho de 1996.- O Secretário Regional da Saúde e Segurança Social, António Manuel Goulart Lemos de Menezes.- -O Secretário Regional da Educação e Cultura, António Bento Fraga Barcelos.
+
+ee]
+
+LL][D]D2> "et.

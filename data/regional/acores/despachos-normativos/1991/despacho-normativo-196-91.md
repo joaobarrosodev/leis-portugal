@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '750'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-040-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1991-040-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/196-1991-30952306
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/196-1991-30952306
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-040-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:13:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c84ac105dd01f4520d5f1ddbb77fd137cecd8a029297f171518ba7a5b4b606a4
+  source_sha256: 0b6b802b4475be57cc9169c6bee776c55f471f9362383fdf06539e65139717d0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:13:38Z'
+  checked_at: '2026-12-23T01:22:58Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 196/91
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1991-040-S0.pdf)
+
+Considerando a necessidade de efectuar alguns ajustamentos de verbas, a nível de Projectos do Plano para 1991, D É DINIETRAÇÃO INTERN A ao abrigo da alínea 9) do n.º 1 do artigo 229.º da Constituição, DAS FINANÇAS E PLANEAMENTO
+
+determina-se a seguinte transferência:
+
+E DA AGRICULTURA E PESCAS
+
+Contos
+
+Designação Reforço Anulação Despacho Normativo n.º 197/91 P.14.3 - Apoio à Habitação para de 3 de Outubro Jovens . 5 000 .
+
+P.144 - Apoio ao Associativismo... 5 000 Considerando que nos termos da Portaria n.º 30-C/91, de
+
+25 de Junho, que aprovou o Regulamento de Funcionamento
+
+MT oOTlE]]]N—W————
+
+do Fundo Açoriano de Colheitas, é reconhecido à Comissão
+
+de Gestão o direito a uma gratificação mensal;
+
+Considerando que se torna necessário quantificar a remuneração prevista no n.º 9 da citada portaria, determina-se:
+
+- Aos membros da Comissão de gestão nomeados nos termos da portaria acima identificada será abonada, uma remuneração correspondente a um terço do índice 405 do valor padrão fixado para as carreiras de regime geral da função pública.
+
+20 de Agosto de 1991. - O Secretário Regional da Administração Interna, Carlos Henrique da Costa Neves. - O Secretário Regional das Finanças e Planeamento, Gualter José Andrade Furtado. - O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.

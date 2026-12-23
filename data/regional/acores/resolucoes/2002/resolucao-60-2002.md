@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '434'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-015-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2002-015-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/60-2002-31081240
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/60-2002-31081240
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-015-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6cbb2cb7453e7bf1cec312bc3ffdece82ce308cae05b607fee5311d6c0091966
+  source_sha256: 934e210111b31ebb1c93af1af0806f81145097f79f0516152d38b4d5d904109c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:13Z'
+  checked_at: '2026-12-23T01:23:19Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 60/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-015-S0.pdf)
+
+No ordenamento jurídico respeitante ao funcionalismo público, a justificação de faltas por doença, uma vez atingidos os 60 dias consecutivos, bem como as situações de incapacidade temporária resultantes de acidente em serviço ou doença profissional ocorrida no serviço, determinam a intervenção de juntas médicas.
+
+Com efeito, tanto o artigo 46.º do Decreto-Lei n.º 100/99, de 31 de Março, diploma relativo às férias, faltas e licenças dos funcionários e agentes da Administração Pública, cuja regulamentação em vigor consta do Decreto Regulamentar n.º 41/90, de 29 de Novembro, como o artigo 21.º do Decreto-Lei n.º 503/99, de 20 de Novembro, diploma no qual se estabelecem as regras respeitantes aos acidentes em serviço e doenças profissionais ocorridas em serviço, prevêem a criação, funcionamento e competências das juntas médicas, em regra, integradas na ADSE.
+
+Porém, no que respeita à Região Autónoma dos Açores, tem-se verificado uma manifesta impossibilidade de criação daqueles órgãos colegiais de natureza clínica, devido fundamentalmente à permanente carência de médicos que possam integrar a sua composição, na maioria das ilhas e ao carácter arquipelágico da Região em que, mesmo na hipótese de se criarem juntas médicas nas ilhas de maior densidade populacional e nas quais se encontram afectos um número mais significativo de médicos, acarretaria em muitos casos a impossibilidade de deslocação de doentes devido ao seu estado de saúde e, em todas as situações de deslocação de doentes, determinariam encargos financeiros dificilmente suportáveis pela Região.
+
+Neste sentido, e enquanto se verificar a carência de pessoal médico na Região por forma a operacionalizar as juntas médicas, deverão as respectivas competências ser asseguradas, como de resto sempre se verificou, pelas autoridades sanitárias de nível concelhio.
+
+Assim, nos termos das alíneas a), r) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1. As competências das juntas médicas a que se refere o artigo 46.º do Decreto-Lei n.º 100/99, de 31 de Março, na regulamentação constante do Decreto Regulamentar n.º 41/90, de 29 de Novembro, e do artigo 21.º do Decreto-Lei n.º 503/99, de 20 de Novembro, são asseguradas na Região Autónoma dos Açores pelas autoridades sanitárias concelhias.
+
+2. Fica sem efeito a Circular n.º 13/89, de 21 de Março de 1990, da Direcção Regional da Organização e Administração Pública (DROAP).
+
+3. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo, Ponta Delgada, 27 de Março de 2002. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

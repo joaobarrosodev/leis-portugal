@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '620'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-046-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1987-046-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/386-1987-30968994
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/386-1987-30968994
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-046-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:00:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 878e058525b8cea5509ce9d25b7348ac6f5919799be715d2f2f603c12de8c960
+  source_sha256: 7763358cc9831d4679a592833fdfe68829894c285fbfcf4bb1c76dff7b040e6e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:00:00Z'
+  checked_at: '2026-12-23T01:22:54Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 386/87
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1987-046-S0.pdf)
+
+O Governo resolve:
+
+1. -— Face ao resultado do concurso público realizado, adjudicar à AGERG - Gestão e Construção, Lda. a empreitada de "Construção de 6 fogos para o Departamento de Oceanografia e Pescas, da Universidade dos Açores, na urbanização das Angústias -
+
+Horta", pela quantia de 42 097 972$00;
+
+2. — autorizar acelebração entre a Região Autónoma dos Açores, através da Secretaria Regional do Equipamento Social, e a AGERG - Gestão e Construção, Lda., do contrato para a execução da empreitada referida no anterior ponto.;
+
+3. - aprovar a minuta do respectivo contrato, e;
+
+4. — delegar no Director Regional de Obras Públicas e Equipamento, Engenheiro Fernando José Violante Calado, poderes para outorgar, em representação da Região Autónoma dos Açores, no mencionado contrato.
+
+Aprovada em Conselho, Angra do Heroísmo, 30 de Outubro de 1987 - O Presidente do Governo, em exercício - Raul Gomes dos Santos.

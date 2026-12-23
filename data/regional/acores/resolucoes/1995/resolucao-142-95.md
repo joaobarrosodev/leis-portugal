@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '517'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-031-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-031-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/142-1995-30924016
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/142-1995-30924016
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-031-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7382600b4159a651d6d4ab6e1f7d1e562bb0e8047027c376c977854c16c3aba3
+  source_sha256: c40cec597ea1deb7a5faaabe209f0f478aad2f8a8763fa53f7fad70255bee80a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:31Z'
+  checked_at: '2026-12-23T01:23:05Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 142/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-031-S0.pdf)
+
+A empreitada de concepção, projecto 6 construção da escola secundária geral e básica da Madalena, foi adjudicada pelo Governo, através da Resolução n.º 69/92, de 23 de Abril. à empresa Tecnovia, SA, pelo montante de 737 818 581$, acrescido de IVA e pelo prazo de 24 meses.
+
+Os respectivos trabalhos foram iniciados em 27 de Julho de 1992, os quais foram objecto do contrato n.º 15/92, de 21 de Julho;
+
+Todavia, as restrições orçamentais do Plano de 1993, motivaram grandes perturbações no ritmo dos trabalhos, pelo que o adjudicatário em conformidade com o Decreto-Lei n.º 235/86, de 18 de Agosto, reclamou uma compensação por danos emergentes e lucros cessantes, atendendo aos muito baixos rendimentos da sua produção, referente ao período até Dezembro de 1993.
+
+O processo respectivo, devidamente documentado, apresentado pelo adjudicatário, foi objecto de avaliação pela Comissão de Acompanhamento e Avaliação desta empreitada, que o considerou em condições de ser objecto de
+
+decisão superior para efeitos da aprovação do Governo através da Resolução n.º 50/95, de 13 de Abril, no-montante de 60 854 000$, sem IVA.
+
+Entretanto, o adjudicatário apresentou novo processo de indemnização referente, agora, ao período de Janeiro a Dezembro de 1994, determinado também pelas consequências das restrições orçamentais do Plano de 1994, que motivaram ainda perturbações no ritmo dos trabalhos.
+
+Pela Comissão de Acompanhamento e Avaliação desta empreitada, O processo respectivo, devidamente documentado foi considerado também em condições de ser objecto de decisão superior, para efeitos de aprovação.
+
+Assim, no uso da faculdade conferida pela alínea 9) do n.º 1 do artigo 18.º do Decreto Regulamentar Regional n.º 2//95/A, de 6 de Fevereiro, e nos termos do Decreto-Lei n.º 235/86, de 18 de Agosto, conjugada com o disposto na alínea h) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Govemo resolve:
+
+1- Autorizar o pagamento, no montante de 25 776 000$, sem IVA, à empresa Tecnovia, SA, referente aos sobrecustos emergentes do anormal andamento de execução da empreitada de concepção , projecto e construção da escola secundária geral e básica da Madalena, referente ao período de Janeiro a Dezembro de 1994.
+
+2- Apresente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho, Ponta Delgada, 17 de Julho de 1995. - O Presidente do Governo, João Bosco Mota Amaral.

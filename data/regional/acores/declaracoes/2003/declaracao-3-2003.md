@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '250'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-006-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-006-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/3-2003-31114761
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/3-2003-31114761
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-006-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:05:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 641399957c85af6ac54814dc581082363f710f830680bed12abf98095a55cc5e
+  source_sha256: 63b5724c9041d783a1420affc5a24c99c1345d3fa60065bdeaea2c62de779813
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:05:26Z'
+  checked_at: '2026-12-23T01:23:20Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Declaração n.º 3/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-006-S0.pdf)
+
+O Despacho Normativo n.º 2/2003, de 16 de Janeiro, que aprova o regulamento de recrutamento para o cargo de coordenador geral do quadro de pessoal do Instituto de Gestão de Regimes de Segurança Social, publicado no Jornal Oficial, I série, n.º 3, de 16 de Janeiro de 2003, p. 65, contém algumas incorrecções que se rectificam.
+
+Assim, no artigo 15.º,sob a epígrafe Conteúdo do aviso de abertura, onde se lê nas alíneas:
+
+“g)………………………………………………………..............
+
+h)…………………………………………………………..........
+
+i)…………………………………………………………............
+
+j)……………………………………………………...................
+
+k)………………………………………………………..............
+
+l)…………………………………………………………........ “,
+
+deverá ler-se:
+
+“a)…………………………………………………….................
+
+b)………………………………………………………...............
+
+c)……………………………………………………………........
+
+d)……………………………………………………………….......
+
+e)………………………………………………………..................
+
+f)……………………………………………….......................... “.
+
+31 de Janeiro de 2003. – O Director Regional da Ciência e Tecnologia, Henrique Schanderl.

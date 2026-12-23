@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '262'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-020-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-020-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/103-1997-30909093
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/103-1997-30909093
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-020-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9980d96cd4893fe141d6b76837acb45c6972ae2a6ac31e56f54dba52696eca92
+  source_sha256: b0a073e8cb31e1c562cfbda5a9e47434a8be059f2fe43aa710df56186166523d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,65 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:02Z'
+  checked_at: '2026-12-23T01:23:09Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 103/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-020-S0.pdf)
+
+Clube
+
+Desportivo
+
+Sporting Clube
+
+da Horta
+
+de 15 de Maio
+
+Transferência da Tutela dos Estabelecimentos Termais da Secretaria Regional da Educação e Assuntos Sociais para a Secretaria Regional da Economia
+
+Considerando que a Região Autónoma dos Açores é proprietária da universalidade que constitui os Centros Termais das Furnas, do Varadouro e do Carapacho;
+
+Considerando que o Termalismo está por natureza ligado ao sector da Saúde mas envolve uma crescente e marcada componente vocacionada para o Turismo e actividades lúdicas;
+
+Considerando ainda que os significativos investimentos realizados no âmbito da Saúde necessitam de ser complementados com medidas que transcendem as atribuições e objectivos do sector;
+
+Considerando por último que cabe à Secretaria Regional da Economia a tutela do Turismo.
+
+Assim, no uso dos poderes que lhe são conferidos pela alinea A) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+1. Transferir para a Secretaria Regional da Economia tutela dos Estabelecimentos Termais das Furnas, Carapacho e Varadouro, que até agora cabia à Secretaria Regional da Educação e Assuntos Sociais.
+
+1.2 O património actualmente afecto ao Estabelecimento Termal das Furnas, integra, nomeadamente, cinco nascentes; o edifício do balneário, sito na freguesia das Furnas, concelho da Povoação com o registo de Finanças n.º 898; edifício do balneário denominado “Chalet”, sito na freguesia das Furnas, concelho da Povoação com o registo de Finanças n.º 591.
+
+1.3 O património actualmente afecto ao Estabelecimento Termal do Carapacho, integra, nomeadamente, uma nascente e o edifício do balneário, localizado na freguesia da Luz, concelho de Santa Cruz, inscrito na matriz predial urbana sob o artigo 378.
+
+1.4 O património actualmente afecto ao Estabelecimento Termal do Varadouro, integra, nomeadamente, uma nascente; o edifício do balneário, sito na freguesia do Capelo, concelho da Horta, com o registo de Finanças n.º 487; Casa de Repouso com duas moradias (n.ºs 1 e 2), sita na freguesia do Capelo, com o registo de Finanças n.º 405;
+
+Casa de Repouso com duas moradias (n.ºs 3 e
+
+4), sita na freguesia do Capelo, com o registo de Finanças n.º 406
+
+5. A gestão deste património terá em conta a vertente sanitária dos estabelecimentos com salvaguarda dos direitos de acesso dos utentes do Serviço Regional de Saúde mediante protocolo a estabelecer entre a Secretaria Regional da Educação e Assuntos Sociais e a Secretaria Regional da Economia.
+
+6. Oacompanhamento técnico-sanitário dos Estabelecimentos Termais será feito mediante protocolo a estabelecer entre o serviço competente da Secretaria Regional da Economia e o Centro de Saúde do concelho em que os estabelecimentos termais se localizem.
+
+7. O quadro de pessoal a que faz referência o artigo
+
+5.º do Decreto Regulamentar Regional n.º 5/90/A, de 23 de Fevereiro será regulamentado por diploma próprio.
+
+8. Os encargos decorrentes da exploração e de obras de conservação e beneficiação actualmente em curso passam a ser suportadas pelo orçamento da Secretaria da Economia.
+
+Aprovada em Conselho, Santa Cruz da Graciosa, 25 de Abril de 1997. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

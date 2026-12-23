@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '258'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-016-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1990-016-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/79-a-1990-30932304
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/79-a-1990-30932304
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-016-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 80500c194a9dc816fa64a38872fa27490964f9fffebda18f55e9c27ef73f8b25
+  source_sha256: 8de32fe1c9252222281635d35b5fbc5547ec91f25a40245178395743f722cc6e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,89 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:23Z'
+  checked_at: '2026-12-23T01:22:57Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 79-A/90
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1990-016-S1.pdf)
+
+Os prejuízos provocados pelas condições atmosféricas particularmente adversas ocorridas nos meses de Novembro de 1989 e Janeiro de 1990 determinaram acriação de uma linha especial de crédito para apoiar a recuperação e relançamento da actividade das empresas do sector primário afectadas, consubstanciada no Decreto-Lei n.º 115/90, de 5 de Abril.
+
+Uma parte do crédito a conceder ao abrigo deste diploma foi consiganda a0s prejuízos verificados na Região Autónoma dos Açores, sendo cometido à Administração Regional o estabelecimento do limite máximo de cada empréstimo e os princípios básicos para a avaliação dos prejuizos.
+
+A grande dispersão do território da Região, eo facto de as empresas potencialmente elegíveis para efeitos da concessão deste crédito se encontrarem distribuidas por todas as ilhas, tornaram necessária a concentração do total do crédito em uma única instituição cuja sede de agências subra todo o território.
+
+Assim, ao abrigo do n.º 2 doartigo 5.º do Decieto-
+
+- Lei n.º 115/90, de 5 de Abril, determina-se:
+
+1. Montante máximo do empréstimo
+
+1.1 O montante máximo do empréstimo a conceder no âmbito da presente linha de crédito será o resultante do produto das áreas das culturas e ou do número de árvores pelos valores unitários no quadro anexo.
+
+1.2 - A determinação das áreas e ou do número de árvores a considerar será efectuada a partir dos elementos indicados em declaração do interessado confirmada pela direcção regional do desenvolvimento agrário.
+
+2. Formalização dos empréstimos
+
+Os empréstimos aconceder ao abrigo desta linha especial de crédito serão formalizados mediante contrato escrito, segundo minuta tipo a definir pelo IFADAP.
+
+3. Instituição de crédito.
+
+A concessão de empréstimos no âmbito da linha especial de crédito a que se refere o presente diploma ficará a cargo do Banco Comercial dos Açores que, para O feito, acordará com a IFADAP, mediante protocolo, os procedimento atinentes.
+
+4. Regulamentação adicional
+
+As normas técnicas e financeiras necessárias à aplicação da presente linha especial de crédito serão estabelecidas pelo IFADAP, mediante circular.
+
+5. Vigência
+
+O presente diploma produz cfeitos a partir do diu 20 de Abril de 1990.
+
+16 de Abril de 1990. - O Secretário Regional das Finanças e Planeamento, Gualter José Andrade Furtado. - O Secretário Regional da Agriculturae Pescas, Adolfo Ribeiro Lima.
+
+ANEXO
+
+Quadro a que se refere o ponto 1.1.
+
+Hectare
+
+Ávore (a)
+
+1000 m3
+
+(a) Só utilizável desde que não se mencione on de hectares
+
+Actividades Montante
+
+máximo (contos)
+
+Citrinos
+
+Banana
+
+Hortofloricultura
+
+protegida
+
+Hortofloricultura
+
+ar livre
+
+Beterraba
+
+de Outuno
+
+ba
+
+“Os

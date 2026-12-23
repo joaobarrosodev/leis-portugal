@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '908'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-052-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-052-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/218-1995-30926392
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/218-1995-30926392
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-052-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b1bf9e55b7cdb979be936f4edc17440e1549d263995a6afb8173d10c7a3a6485
+  source_sha256: 2682522e6e805c73471324507e90378db91dd622dec1a7cb8f12f446c140f059
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:49Z'
+  checked_at: '2026-12-23T01:23:06Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 218/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-052-S0.pdf)
+
+Considerando que, pela Resolução n.º 4/95, de 15 de Janeiro, o Governo adjudicou à empresa Somague, SA, a empreitada de construção das obras de protecção e valorização da orla marítima adjacente à Avenida Marginal de Ponta Delgada - 2.º fase, pelo valor de 11 281 982 827$, acrescido de IVA, e com o prazo de vinte meses;
+
+Considerando que esta empreitada engloba a construção do Edifício do Clube Naval e que se encontra, ainda, por executar parte dos trabalhos referentes ao espaço destinado ao restaurante do 2.º piso do edifício;
+
+Considerando, por outro lado, que o projecto se encontra concluído e o valor actualizado do orçamento é de 37 500 0008, incluindo o IVA, à taxa de 13%;
+
+Considerando que as referidas instalações se encontram na zona abrangida pela jurisdição da Junta Autónoma do Porto de Ponta Delgada, com base na Resolução do Governo n.º 158/94, de 22 de Dezembro, que transferiu para aquela mesma entidade o acompanhamento da gestão do contrato de concessão à Marinaçores, Lda;
+
+Considerando, finalmente, que a Junta Autónoma do Porto de Ponta Delgada tem estatuto de serviço autónomo.
+
+Assim, no uso da faculdade conferida pela alínea h) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, conjugado com a alínea 9) do n.º 1 do artigo 18.º do Decreto Regulamentar Regional n.º 2/95/A, de 6 de Fevereiro, o Governo resolve:
+
+1- Autorizar a transferência para a Junta Autónoma do Porto de Ponta Delgada, da verba de 37 500 000$, tendo em vista as obras de Conclusão do Edifício do Clube Naval.
+
+2- Averba referida no número anterior será processada através do Programa 13 - Transportes Terrestres, do orçamento da Secretaria Regional da Habitação, Obras Públicas, Transportes e Comunicações.
+
+3- A presente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho, Ponta Delgada, 7 de Dezembro de 1995. - O Presidente do Governo, Alberto Romão Madruga da Costa.
+
+iotizÍrÍMcelIlVnríl] rm

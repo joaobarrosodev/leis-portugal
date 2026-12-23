@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '108'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-009-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1978-009-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/14-1978-31006341
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/14-1978-31006341
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-009-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:02:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9d537d17286ab8077565a0fd280e37c80e17c656c7f9cd35bb28e00e33038efe
+  source_sha256: fc4e0182c51d8a4014f784c993317677890e024e6f6ef2e31afbbe0853f761fd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:02:50Z'
+  checked_at: '2026-12-23T01:22:43Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 14/78
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1978-009-S0.pdf)
+
+Considerando que o Decreto-Lei n.º 76/77, de | de Março, não é aplicável aos funcionários da Administração Regional Autónoma;
+
+Considerando, porém a vantagem de adaptar algumas das suas regras que apontam para o estabelecimento de carreiras profissionais, designadamente operárias;
+
+O Governo Regional dos Açores, reunido em plenário no dia 21 de Março de 1978, resolveu:
+
+a) Na integração de pessoal, nos novos quadros regionais ter-se-ão em conta os princípios estabelecidos no Decreto-Lei n.º 76/77, de | de Março, no que respeita a carreias e reclassificações do pessoal operário, dos motoristas e dos escriturários-dactilógrafos;
+
+b) Os quadros dos departamentos regionais serão elaborados de acordo com os princípios referidos na
+
+alínea anterior, e os quadros já aprovados sofrerão as alterações necessárias;
+
+c) Relativamente ao pessoal que pertencesse às extintas Juntas Gerais a aplicação dos princípios referidos na alínea a) le ser feita antes da aprovação dos novos quadros, devendo constar de lista nominativa a publicar no Jornal Oficial, aprovada pelo Secretário Regional a culo departamento o pessoal se encontre afecto e pelo Secretário Regional da Administração Pública;
+
+d) As situações resultantes da aplicação do disposto
+
+- nas alíneas anteriores produzirão efeitos a partir de | de
+
+Janeiro de 1978.
+
+Aprovado no Plenário de 21 de Março de 1978
+
+Presidência do Governo Regional, 30 de Março de 1978.
+
+— O Presidente do Governo Regional, João Bosco Mota Amaral

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '130'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1979-016-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1979-016-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/38-1979-30999350
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/38-1979-30999350
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1979-016-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:15:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4b87761fa6245669d43f6be405c97772ac9fca7b2dfc8afd6f6512a3b58c4087
+  source_sha256: b221907442c41c2895b0acfd6ebdb0a16db40cc84b016db809c5cdc5cd2e2b49
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,91 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:15:50Z'
+  checked_at: '2026-12-23T01:22:44Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 38/79
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1979-016-S0.pdf)
+
+Ao abrigo da resolução n.º 25/79 do Governo Regional dos Açores, de 18 de Maio de 1979 e nos termos do art.º 3.º do Decreto Regulamentar Regional n.º 23/77/A, de 4 de Agosto, são efectuadas as seguintes transferências de verbas no Orçamento da Secretaria Regional do Equipamento ( Social em vigor:
+
+SECRETARIA REGIONAL DO EQUIPAMENTO SOCIAL
+
+GABINETE DO SECRETÁRIO REGIONAL, GABINETE TÉCNICO, DIRECÇÃO DOS SERVIÇOS LABORATO-RIAIS E REPARTIÇÃO DOS SERVIÇOS ADMINIS-TRATIVOS
+
+Despesas correntes
+
+Aquisição de serviços — Transportes e comunicações Aquisição de serviços — Não especificados
+
+DIRECÇÃO REGIONAL DE OBRAS PÚBLICAS E EQUIPAMENTO
+
+Despesas correntes
+
+Remunerações certas e permanentes:
+
+Pessoal dos quadros aprovados por lei Salários do pessoal eventual
+
+Bens não duradouros — Outros
+
+DIRECÇÃO DE OBRAS PÚBLICAS DE ANGRA DO HEROÍSMO
+
+Despesas correntes
+
+Remunerações certas e permanentes:
+
+Pessoal dos quadros aprovados por lei Remunerações do pessoal diverso
+
+Prestações directas — Previdência social :
+
+Outras prestações directas
+
+Bens não duradouros — Outros
+
+Aquisição de serviços — Transportes c comunicações
+
+DIRECÇÃO DE.OBRAS PÚBLICAS DA HORTA Despesas correntes
+
+Vestuário e artigos pessoais — Compensação de encargos
+
+PARQUE DE MÁQUINAS DE PONTA DELGADA
+
+Despesas correntes .
+
+Remunerações certas e permanentes:
+
+Presoal dos quadhos aprovidos gor lei
+
+Remunerações do pessoal diverso
+
+REFORÇOS OU A
+
+Outras despesas de capital 30 000 000800
+
+TOTAL 35 220 000$00 35 220 000$00
+
+Secretarias Regionais das Finanças e do Equipamento Social, 18 de Maio de 1979. — O Secretário Regional das Finanças, Raul Gomes dos Santos. — O Secretário Regional do Equipamento Social, João Bernardo Pacheco Rodrigues.
+
+IX - INVESTIMENTOS DO PLANO
+
+PROGRAMA — CONSTRUÇÕES ESCOLARES PARA ENSINO PRIMÁRIO
+
+Despesas correntes :
+
+180 Outras despesas correntes 2 000 000800 Despesas de capital
+
+1727 Outras despesas de capital 2000 00US0U PROGRAMA — ESTRADAS REGIONAIS
+
+Despesas correntes
+
+199 Outras despesas correntes 30 000 000$00 Despesas de capital

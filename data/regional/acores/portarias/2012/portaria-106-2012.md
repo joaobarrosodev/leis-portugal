@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '3546'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-159-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2012-159-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/106-2012-31920157
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/106-2012-31920157
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-159-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:44:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: fcf8fe88f804a77056c8d548d47ab064e8ccfa1b8de66b1befcd70ef6b0497c7
+  source_sha256: 7c47b36bbcf9e4d86bb9984c573a3ec6452d67c90e2f8cf660ac4ab64edf7ff7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,83 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:44:04Z'
+  checked_at: '2026-12-23T01:23:33Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 106/2012
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2012-159-S0.pdf)
+
+O Decreto-Lei n.º 208/2008, de 28 de outubro, procedeu à transposição da Directiva n.º 2006/118/CE, do Parlamento Europeu e do Conselho, de 12 de Dezembro de 2006, referente à proteção das águas subterrâneas contra a poluição e a deterioração, o qual se aplica à Região Autónoma dos Açores.
+
+Considerando que do disposto no artigo 8.º do referido decreto-lei a Região Autónoma dos Açores pode procede às adaptações que entenda adequadas.
+
+Considerando a necessidade de estabelecer limiares para os poluentes, grupos de poluentes e indicadores de poluição na Região Autónoma dos Açores.
+
+Manda o Governo Regional, pelo Secretário Regional do Ambiente e do Mar, nos termos do artigo 8.º do Decreto-Lei n.º 208/2008, o seguinte:
+
+1-Declarar que para efeitos da avaliação do estado químico de uma massa ou grupo de massas de águas subterrâneas devem-se utilizar os valores limiares constantes do quadro seguinte:
+
+Poluente Indicador de poluição Limiar
+
+pH (unidades pH) 5,5-9
+
+O2 dissolvido (%) 100
+
+Condutividade elétrica (µS/cm) 2500
+
+Cloreto (mg Cl/L) 250
+
+Sulfato (mg SO4/L) 250
+
+Nitrito (mg NO2/L) 0,50
+
+Fluoreto (mg F/L) 1,50
+
+Azoto Amoniacal (mg NH4/L) 0,50
+
+Fosfato (µg P2O5/L) 400
+
+Sódio (mg Na/L) 200
+
+Arsénio (µg/L) 10
+
+Cádmio (µg/L) 5
+
+Chumbo (µg/L) 10
+
+Mercúrio (µg/L) 1
+
+Zinco (µg/L) 250
+
+Crómio (µg/L) 50
+
+Ferro (µg/L) 200
+
+Manganês (µg/L) 50
+
+Alumínio (µg/L) 200
+
+Selénio (µg/L) 10
+
+Tricloroetileno (µg/L) 0,2
+
+Tetracloroetileno (µg/L) 0,3
+
+2. A presente portaria entra em vigor no dia imediato ao da sua publicação.
+
+Secretaria Regional do Ambiente e do Mar.
+
+Assinada em 24 de setembro de 2012.
+
+O Secretário Regional do Ambiente e do Mar, José Gabriel do Álamo de Meneses.

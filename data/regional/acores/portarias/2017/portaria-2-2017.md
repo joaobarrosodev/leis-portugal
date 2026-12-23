@@ -25,12 +25,13 @@ publication:
   series: I
   supplement: null
   pages: 3-4
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-001-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2017-001-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -49,14 +50,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2-2017-105691080
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2-2017-105691080
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-001-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:44:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 1d7e0eeb3ed6398ad0122614fb6b54a0fd7a7bcb4686bda2a99ce757dbf6ee75
+  source_sha256: d6a6543c8a6c742cbf5ba06d3950232b446f07456f45dcca09c2a57b4f4ba934
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,20 +74,71 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:44:50Z'
+  checked_at: '2026-12-23T01:23:36Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 2/2017
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2017-001-S0.pdf)
+
+Considerando que a Portaria n.º 36/2008, de 9 de maio, com as alterações introduzidas pelas Portarias n.º 13/2009, de 27 de fevereiro, n.º 33/2009, de 13 de Maio, n.º 81/2010, de 20 de Agosto, n.º 105/2010, de 9 de Novembro, n.º 66/2011, de 22 de julho e 69/2011, de 2 de agosto aprovou em anexo, o Regulamento de aplicação da Medida 1.5 “Modernização das Explorações Agrícolas”, do Eixo 1 ”Aumento da Competitividade dos Sectores Agrícola e Florestal”, do Programa de Desenvolvimento Rural da Região Autónoma dos Açores 2007-2013, abreviadamente designado por PRORURAL;
+
+Necessidade de clarificar o contexto da não elegibilidade de determinadas despesas, de modo a facilitar quer o acompanhamento dos pedidos de apoio do anterior período de programação, bem como os que transitaram para o período de programação 2014-2020;
+
+Manda, o Governo Regional, pelo Secretário Regional da Agricultura e Florestas, nos termos do disposto na alínea d) do n.º 1 do artigo 90º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o seguinte:
+
+###### Artigo 1.º
+
+O artigo 10º do Regulamento de aplicação da Medida 1.5 “Modernização das Explorações Agrícolas”, do Eixo 1 ”Aumento da Competitividade dos Sectores Agrícola e Florestal”, do Programa de Desenvolvimento Rural da Região Autónoma dos Açores 2007-2013 -
+
+PRORURAL, aprovado pela Portaria n.º 36/2008, de 9 de Maio, com as alterações introduzidas pelas Portarias n.º 13/2009, de 27 de Fevereiro, n.º 33/2009, de 13 de Maio, n.º 81/2010, de 20 de Agosto, n.º 105/2010, de 9 de Novembro, n.º 66/2011, de 22 de julho e 69/2011, de 2 de agosto, é alterado passando a ter a seguinte redação:
+
+“Artigo 10.º
+
+[….]
+
+[….]
+
+a) Resultantes de uma transação entre cônjuges ou equiparados, parentes e afins em linha reta, entre adotantes e adotados, entre tutores e tutelados, e ainda, entre uma pessoa coletiva e os seus sócios gerentes ou admnistradores;
+
+b) [….]
+
+c) [….]
+
+d) [….]
+
+e) [….]
+
+f) [….];
+
+g) [….]
+
+h) [….]
+
+i) [….]
+
+j [….]
+
+k [….].
+
+###### Artigo 2.º
+
+A presente portaria entra em vigor no dia seguinte ao da sua publicação e produz efeitos à data da entrada em vigor da Portaria n.º 36/2008, de 9 de maio.
+
+Secretaria Regional da Agricultura e Florestas.
+
+Assinada em 2 de janeiro de 2017.
+
+O Secretário Regional da Agricultura e Florestas, João António Ferreira Ponte.

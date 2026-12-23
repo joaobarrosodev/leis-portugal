@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: null
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-015-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-015-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16-1996-30921978
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16-1996-30921978
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-015-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:39:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9e86273a7470786dca57c55c177c841d18a56e2feb24cf7dc803970002afffc7
+  source_sha256: b16aabfbccae12e774a88392eae1885fe01fbf75e40644a48d102c4c256248c1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,111 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:39:42Z'
+  checked_at: '2026-12-23T01:23:06Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-015-S0.pdf)
+
+O artigo 85.º do Decreto Regulamentar Regional n.º 17//95/A, de 25 de Setembro, prevê o alargamento da área de recrutamento para as carreiras de regime geral e especial de técnico-adjunto aos funcionários da Secretaria Regional da Juventude, Emprego, Comércio, Indústria e Energia, integrados na carreira de técnico auxiliar ou que exerçam funções de conteúdo idêntico, que frequentem com aproveitamento um curso de formação.
+
+Torna-se assim necessário definir o regulamento do curso de formação para a carreira de técnico-adjunto de comércio.
+
+Assim, manda o Governo da Região Autónoma dos Açores, pelos Secretários Regionais das Finanças, Planeamento e Administração Pública e da Juventude, Emprego, Comércio, Indústria e Energia, ao abrigo do disposto no artigo 85.º do Decreto Regulamentar Regional n.º 17/95/A, de 25 de Setembro, o seguinte:
+
+1.º- Aprovar o regulamento do curso de formação para a carreira de técnico-adjunto do comércio, anexo a este diploma do qual faz parte integrante.
+
+.º- A presente portaria entra em vigor na data da sua publicação.
+
+Secretarias Regionais das Finanças, Planeamento e
+
+Administração Pública e da Juventude, Emprego, Comércio, Indústria e Energia.
+
+Assinada em 29 de Março de 1996.
+
+A Secretária Regional das Finanças, Planeamento e Administração Pública, Berta Maria Correia de Almeida de Melo Cabral. - O Secretário Regional da Juventude, Emprego, Comércio, Indústria e Energia, António José Gaspar da Silva.
+
+Anexo
+
+Regulamento do curso de formação e das provas para a carreira de técnico-adjunto do comércio.
+
+2. O presente regulamento define as normas respeitantes à organização, funcionamento e matérias a ministrar no curso de formação, bem como o respectivo programa de provas, para a carreira de técnico-adjunto do comércio, nos termos dos artigos 80.º e 85.º do Decreto Regulamentar Regional n.º 17/95/A, de 25 de Setembro.
+
+2.º0 curso de formação tem a duração mínima de 60 horas.
+
+.º- As matérias a ministrar no curso de formação são as seguintes:
+
+1. Direito Comercial
+
+1.1 - Noções gerais sobre Sociedades Comerciais
+
+2. Comércio Externo
+
+2.1 - Pauta Aduaneira Comum
+
+2.2- Classificação Pautal
+
+2.3 - Nomenclatura combinada
+
+2.4 - Análise prática de documentos de exportação/limportação
+
+2.5 - Conceitos comerciais
+
+2.5.1 - Quotas
+
+24.2 - Contigentes
+
+2.5.3 - Certificados de importação
+
+2.5.4 - Direitos niveladores
+
+2.5.5 - Restituições à exportação
+
+2.5.6 - Garantias para caução
+
+IoERIE-NOto-iláriddo ia
+
+2.6 - Regime específico de abastecimento do Poseima
+
+3 - Comércio interno
+
+3.1 - Regulamentação das diversas modalidades de exercício do comércio
+
+3.2 - Legislação sobre sistemas de incentivos ao comércio
+
+3.3- Regime de preços
+
+3.3.1 - Definições
+
+3.3.2 - Evolução
+
+3.3.3 - Análise
+
+3.4 - Cadastro Comercial
+
+2. O curso de formação é coordenado por um director de curso designado pelo Director Regional do Comércio, Indústria e Energia e monitorado por técnicos especializados na áreas a leccionar.
+
+5.º - As provas têm natureza de provas escritas teórico--práticas com a duração de três horas, podendo ser concedida tolerância de 30 minutos.
+
+6.º - Os textos das provas são elaborados e corrigidos pelo director e monitores do curso.
+
+.2- Os textos das provas são mantidos em devido sigilo e conservados em envelopes lacrados, sendo abertos no momento de início das provas.
+
+8.º - Durante a prestação das provas é permitido o recurso aos elementos de consulta autorizados pelo director de curso, designadamente da legislação referente ao sector.
+
+.º - Os candidatos devem numerar e rubricar todas as folhas que integrem a sua prova, as quais são agrafadas e rubricadas pelo director de curso.
+
+10.º - O recurso a qualquer meio fradulento durante a prestação das provas determina a sua anulação.
+
+11.2 - A classificação final do curso é expressa de zero a vinte valores.

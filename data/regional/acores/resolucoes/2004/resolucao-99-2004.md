@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1116'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-031-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2004-031-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/99-2004-31200514
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/99-2004-31200514
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-031-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4a39ec75da81dfd66d0fbc3f7db5f7dbd2e7c859205e9005fa221808865eb0b6
+  source_sha256: 697e1879bb74e5ee35ae505f9b64b494569e90405bef6cfd598b250e278972a6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:56Z'
+  checked_at: '2026-12-23T01:23:22Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 99/2004
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2004-031-S0.pdf)
+
+Considerando que o Governo Regional, através da Resolução n.º 92-A/2001, de 31 de Maio, autorizou o Secretário Regional da Economia a lançar concurso público para adjudicação da empreitada de Ampliação da Pista do Aeroporto da Ilha do Pico, tendo em vista alterar as infra--estruturas de construção civil da pista e “strip” de modo a permitir a operação de aeronaves do tipo Boeing 737-300, Airbus 319 e Airbus 320;
+
+Considerando que pela Resolução n.º 134/2002, de 8 de Agosto, a Região Autónoma dos Açores, como dono da obra, cedeu a sua posição contratual à SATA Air Açores - Sociedade Açoreana de Transportes Aéreos, S.A, na empreitada de ampliação da pista do Aeroporto da ilha do Pico;
+
+Considerando que se torna necessário proceder a obras na placa de estacionamento de aviões para fazer face às novas necessidades do Aeroporto do Pico, nomeadamente no que diz respeito à operação com aviões do tipo Boeing
+
+737-300, Airbus 319 e Airbus 320;
+
+Considerando que pela cláusula 18.ª do Contrato de Concessão da Exploração dos Aeródromos do Corvo, Graciosa, Pico, São Jorge, e Aerogare das Flores, a SATA Air Açores - Sociedade Açoreana de Transportes Aéreos, SA., é a entidade responsável pela proposta de construção de novas infra-estruturas, fundamentada em critérios de gestão de tipo empresarial, cujos projectos de execução são da responsabilidade da Região;
+
+Considerando que a SATA Air Açores irá apresentar uma candidatura ao PRODESA – Programa de Desenvolvimento Económico e Social dos Açores.
+
+Assim, no uso dos poderes que lhe são conferidos pelas alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e ao abrigo do disposto na alínea e) do n.º 1 do artigo 9.º do Decreto Legislativo Regional n.º 3/2004/A, de 28 de Janeiro, em conjugação com o disposto nos artigos 35.º e 36.º do Código de Procedimento Administrativo, nos artigos 4.º, 27.º e 79.º, n.º 1, do Decreto-Lei n.º 197/99, de 8 de Junho, nos artigos 5.º, 47.º,
+
+48.º, n.º 1 e n.º 2, alínea a), 59.º, 60.º e 62.º do Decreto-Lei n.º 59/99, de 2 de Março , o Governo Regional resolve o seguinte:
+
+1. Autorizar a SATA Air Açores - Sociedade Açoreana de Transportes Aéreos, S.A, a lançar um concurso público, com vista à adjudicação da empreitada de Concepção/ Execução da Placa de Estacionamento do Aeroporto da Ilha do Pico - Açores, pelo valor estimado de € 2.582.500,00 (dois milhões, quinhentos e oitenta e dois mil e quinhentos euros), a que acrescerá o IVA à taxa legal em vigor, e com um prazo de execução de 150 dias.
+
+2. Delegar competências no Secretário Regional da Economia, com poderes de subdelegação, para
+
+aprovar o processo de concurso e praticar todos os actos que nos termos da lei sejam cometidos à entidade adjudicante, com excepção da adjudicação.
+
+3. A presente Resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, Vila do Corvo, 12 de Julho de 2004. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

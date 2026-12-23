@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '889'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-044-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2001-044-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/151-2001-31066260
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/151-2001-31066260
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-044-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 987f69ca80f73a226ba083d062c025359e0f2c77bd11d746789264216ba7926d
+  source_sha256: fef930f3126384557858870089b28ec5cf130531a6047ba921d2150ffdec8856
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:02Z'
+  checked_at: '2026-12-23T01:23:18Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 151/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-044-S0.pdf)
+
+Considerando os efeitos da crise sísmica de 9 de Julho de 1998 e o plano de reconstrução correspondente, cuja prioridade se dirige à reconstrução habitacional;
+
+Considerando ser também objectivo do Governo Regional prosseguir o apoio com as obras de reabilitação das Igrejas e estruturas pastorais das ilhas Faial e Pico afectadas;
+
+Considerando que, por determinação da Resolução n.º 21//99, de 18 de Fevereiro, os apoios são concedidos através de contrato-programa;
+
+Tendo em conta que a Diocese de Angra assumiu a coordenação e execução das obras de reabilitação das Igrejas e estruturas pastorais daquelas duas ilhas;
+
+Assim, nos termos das alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, da Resolução n.º 21/99, de 18 de Fevereiro e ao abrigo do disposto na alínea e) do n.º 1 e do n.º 2 do artigo 10.º do Decreto Legislativo Regional n.º 8/2001/A, de 21 de Maio, e da alínea a) do n.º 1 do artigo 17.º do Decreto Regulamentar Regional n.º 8/2001/A, de 4 Julho, o Governo Regional resolve o seguinte:
+
+1 - Autorizar a celebração, com a Diocese de Angra, de um contrato-programa de apoio financeiro para comparticipação das obras de reabilitação das Igrejas e estruturas pastorais das ilhas Faial e Pico, afectadas pelo sismo de 9 de Julho de 1998, no valor global de 1 140 110 000$ ou 5.686.845,00 .
+
+2 - Aprovar a minuta do contrato-programa anexa à presente Resolução, da qual faz parte integrante.
+
+3 - Delegar no Secretário Regional da Educação e Culturaacompetêncianecessáriaparaassinaroreferido contrato-programa.
+
+Aprovada em Conselho do Governo, Angra do Heroísmo, 9 de Outubro de 2001. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '494'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-028-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2001-028-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/81-2001-31062302
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/81-2001-31062302
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-028-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4a1f258d018c5b799b5b9c3c96612aa60c7e6a47ecd3497a3c4850e714007704
+  source_sha256: 81ed4855c71bb72dbd7dd217503e3d0a9d99a1c7a6bd59eec64d1aee4d09e28b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,79 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:54Z'
+  checked_at: '2026-12-23T01:23:17Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 81/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-028-S0.pdf)
+
+Ao abrigo do disposto na alínea a) do n.º 1 do artigo 8.º do Decreto Legislativo Regional n.º 8/96/A, de 14 de Junho, alterado pelo Decreto Legislativo Regional n.º 6/2000/A, de 17 de Abril, e nos termos do disposto na Resolução n.º 11//2001, de 15 de Fevereiro, Governo Regional resolve conceder o seguinte incentiva financeiro:
+
+Promotor: Praia de Lobos, Empreendimentos Turísticos, SA;
+
+Projecto: Construção de um Hotel de 3\* em Santa Maria;
+
+Investimento: 503 000 000800
+
+Despesas elegíveis: 503 000 000$00
+
+Incentivo: Apoio financeiro correspondente a 60% das despesas elegíveis, constituído pelas seguintes componentes:
+
+à Subsídio a fundo perdido no valor de 60 360 000$00;
+
+i) Bonificação de juros relativos a um empréstimo no valor de 241 440 000800, pelo prazo de 15 anos, com 3 de carência.
+
+Início da Execução do Projecto: 25/07/2000
+
+Conclusão da Execução do Projecto: 31/5/2002 Garantia: Hipoteca do imóvel em que se encontra instalado o Hotel Praia de Lobos 3”.
+
+Pagamento: Na proporção da execução física e financeira do projecto, sem prejuízo da eventual concessão dos
+
+adiantamentos previstos no n.º 3 do artigo 11 do Decreto Regulamentar Regionai n.º 7/99/A, de 12 de Maio, após a constituição da garantia e subscrição e apresenta ção, pelo promotor, de declaração de dívida de valor equivalente ao empréstimo. Os pagamentos far-se-ão mediante despacho do Secretário Regional da Economia.
+
+Juros Previstos: Em 15 anos, de acordo com o quadro seguinte:
+
+540$00
+
+15 180 540$00
+
+3 15 180 540$00
+
+4 14 864 279800
+
+5 13 599 234800
+
+6 12 334 189$00
+
+11069 144800
+
+8 9 804 099$00
+
+9 8 539 054$00
+
+10 7274 009800
+
+6 008 964$00
+
+4 743 919600
+
+3 478 874$00
+
+2213 829$00
+
+948 784800
+
+Este apoio financeiro foi objecto de parecer favorável do Conselho Regional de Incentivos.
+
+Aprovada em Conselho do Governo, Ponta Delgada, 29 de Junho de 2001. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

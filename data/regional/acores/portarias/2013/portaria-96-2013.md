@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '2635'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-148-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2013-148-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/96-2013-31979510
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/96-2013-31979510
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-148-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:44:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d5d30eb9436519b3e0ac8dfb911103c76e38af413dfafac05b8071a8abb86624
+  source_sha256: 34f6a393675c9fb4b728004e2ff8ac3efaf5d91376191a0cd80c862e3df7cfb6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,71 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 3
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:44:15Z'
+  checked_at: '2026-12-23T01:23:35Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 96/2013
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2013-148-S0.pdf)
+
+Considerando que a Portaria n.º 55/2013, de 26 de julho, estabelece um regime de ajuda extraordinário a conceder ao produto de categoria fibrosa destinado à alimentação do efetivo pecuário adquirido pelas explorações da Região Autónoma dos Açores.
+
+Considerando que é necessário proceder a algumas alterações aos montantes ali previstos;
+
+Manda o Governo Regional dos Açores, pelo Secretário Regional dos Recursos Naturais, nos termos da alínea d) do nº 1 do artigo 90º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o seguinte:
+
+###### Artigo 1.º — Objeto
+
+O presente diploma procede à alteração da Portaria n.º 55/2013, de 26 de julho.
+
+###### Artigo 2.º — Alteração à Portaria n.º 55/2013, de 26 de julho
+
+O artigo 2.º da Portaria n.º 55/2013, de 26 de julho passa a ter a seguinte redação:
+
+«Artigo 2.º
+
+1 – É concedida uma ajuda destinada à aquisição de produto alimentar de categoria fibrosa, no montante de 0,060 euros por quilograma para as ilhas de São Miguel e Terceira e, de 0,075 euros por quilograma nas restantes ilhas, até ao montante máximo regional de 11.080,24 toneladas.
+
+2 – O montante referido no número anterior é distribuído por ilha, do seguinte modo:
+
+Santa Maria 69,56 toneladas;
+
+São Miguel 5.817,94 toneladas;
+
+Terceira 2.522,22 toneladas;
+
+Graciosa 441,96 toneladas;
+
+São Jorge 1.203,24 toneladas;
+
+Pico 483,08 toneladas;
+
+Faial 412,24 toneladas;
+
+Flores 130 toneladas;
+
+Corvo 0 toneladas.»
+
+###### Artigo 3.º — Entrada em vigor
+
+1 - O presente diploma entra em vigor no dia seguinte à sua publicação.
+
+2 - As alterações introduzidas pelo presente diploma produzem efeitos a partir de 29 de julho de 2013.
+
+Secretaria Regional dos Recursos Naturais.
+
+Assinada em 18 de dezembro de 2013.
+
+O Secretário Regional dos Recursos Naturais, Luís Nuno da Ponte Neto de Viveiros.

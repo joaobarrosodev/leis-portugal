@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '146'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-012-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1987-012-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/54-1987-30961947
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/54-1987-30961947
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-012-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:13:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5446da295d3bf51043e952c450ddbc7d84d531a1e2eec3282954138ddb821c15
+  source_sha256: e0b39994d916bf45726b6fbe30c47cf3ceea3cbdd990507cd764409f1ec38823
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:13:49Z'
+  checked_at: '2026-12-23T01:22:52Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 54/87
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1987-012-S0.pdf)
+
+Por Resolução Nº. 34/87, de 17 de Fevereiro, aprovada em Conselho do Governo em 3 de Fevereiro de 1987, foi transferida para a E.D.A. - Empresa de Electricidade dos Açores, E.P., a posição que o Governo Regional detém no Consórcio Geotérmico de S.Miguel.
+
+Torna-se agora necessário definir as condições dessa transferência por forma a que, com a publicação da referida Resolução, se encontrem já preenchidos os requisitos de funcionamento do Consórcio e a sua articulação com o acompanhamento do Projecto Geotérmico por parte do Governo Regional.
+
+I. A Secretaria Regional do Comércio e Indústria entregará à E.D.A. - E.P., fotocópia autenticada do original dos contratos referentes ao Projecto Geotérmico de S.Miguel.
+
+2. A assessoria técnico-cientifica do Projecto, será assegurada e acompanhada pelo Governo através do Laboratório de Geociências e Tecnologia da Secretaria Regional do Comércio e Indústria, através do Director do Programa Geotérmico dos Açores, do Director do LGT, do Responsável pela Central Geotérmica Piloto, e ainda pelo jurista da Comissão de Análise, sendo as despesas relativas à actividade jurídica deste último suportadas, até ao funcionamento do consórcio, pela Secretaria Regional do Comércio e Indústria.
+
+3. A estrutura do Consórcio Geotérmico de S.Miguel deverá abranger, no âmbito do acompanhamento do Projecto por parte da Secretaria Regional do Comércio e Indústria, as pessoas nomeadas no ponto anterior.
+
+4. A E.D.A. - E.P., comunicará previamente para homologação à Secretaria Regional do Comércio e Indústria a equipa que participará neste Projecto, assim como a pessoa que achefiará, o Director do Projectoe o Director Adjunto.
+
+5. AE.D.A. - E.P., fornecerá àSRCI informação periódica ou quando solicitada, sobre o andamento do Projecto, e sobre todos os assuntos a ele referentes.
+
+Secretarias Regionais das Finanças e do Comércio e Indústria, 2 de Março de 1987 - O Secretário Regional das Finanças - Álvaro Cordeiro Dâmaso - O Secretário Regional do Comércio e Indústria - António Costa Santos.

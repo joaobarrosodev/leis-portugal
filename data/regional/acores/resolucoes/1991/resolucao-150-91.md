@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '567'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-032-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1991-032-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/150-1991-30941621
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/150-1991-30941621
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-032-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7384bb9c2a21494949aebb33b08e6c3f833dc1d1efc6109692ec63b9f5490678
+  source_sha256: 3fc049e4c7a12efab81b71da5e504fc19a44852c822cd1caa211d641f3e13f65
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,29 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:38Z'
+  checked_at: '2026-12-23T01:22:58Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 150/91
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1991-032-S0.pdf)
+
+O prédio denominado das Covas, situado na freguesia da Ribeirinha, concelho da Ribeira Grande, foi adquirido com vista á realização de um projecto de ordenamento fundiário, como projecto piloto demonstrativo das vantagens da política definida pelo Governo Regional nesta matéria.
+
+Através deste projecto, prosseguiu-se o objectivo de proporcionar aos rendeiros do prédio o acesso à propriedade da terra e, ao mesmo tempo, melhoraram-se as condições técnico-económicas da exploração e a qualidade de vida dos agricultores envolvidos.
+
+O projecto encontra-se completo, carecendo apenas de aprovação nos termos legais.
+
+Assim, ao abrigo do disposto no artigo 57º do Decreto Legislativo Regional n.º 7/87/A, de 25 de Fevereiro, o Governo resolve aprovar o projecto piloto de ordenamento fundiário do prédio das Covas, freguesia da Ribeirinha, concelho da Ribeira Grande, ilha de São Miguel.
+
+Aprovada em Conselho, Velas, São Jorge, 19 de Julho de 1991. - O Presidente do Governo, João Bosco Mota Amaral.

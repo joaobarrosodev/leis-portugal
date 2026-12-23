@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '132'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-011-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-011-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/44-1997-30911990
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/44-1997-30911990
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-011-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 66b44c5793324455b195a9d91751cd4d0167d695805e22a5b571b876fc569d08
+  source_sha256: d7f3e4919b4b4f949e8473e0ed04aa23cce6439172049392d6bfa61967dc23a2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:18Z'
+  checked_at: '2026-12-23T01:23:08Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 44/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-011-S0.pdf)
+
+Considerando que a Região Autónoma dos Açores é proprietária da universalidade que constitui o Museu da Indústria Baleeira de São Roque do Pico;
+
+Considerando que foi a extinta Secretaria Regional do Turismo e Ambiente quem organizou, montou e administrou o referido Museu, tendo realizado diversas obras no referido imóvel, algumas das quais ainda em curso:
+
+Considerando que cabe à Secretaria Regional da Educação e Assuntos Sociais a tutela dos museus da Região;
+
+Assim, no uso dos poderes que lhe são conferidos pela alinea A) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+1) A universalidade que integra todo o património actualmente afecto ao Museu da Indústria Baleeira de São Roque do Pico, nomeadamente o edifício da Fábrica, sito na Rua do Poço. freguesia de São Roque do Pico inscrito na matriz predial urbana da mesma freguesia, sob o artigo n.º 835. e descrito na Conservatória do Registo Prediat de São Roque do Pico, sob o n.º 413. a fls. 8v do Livro B-2: o edificio que serve de carpintaria. sito na Rua do Poço, inscrito na matriz predial urbana da mesma freguesia, sob o artigo n.º 836, e descrito na mesma Conservatória, sob o n.º 413, a fis. Bv do Livro B-2; e o edificio que serve de serralharia e ferraria, sito na Rua do Poço, inscrito na matriz predial urbana, também da mesma freguesia, sob o artigo n.º 837, e descrito na Conservatória do Registo Predial de São Roque do Pico sob o n.º 413 a fls. 8v do Livro B-2, fica afecta ao Museu dos Baleeiros das Lajes do Pico;
+
+2) A gestão desta universalidade terá em conta a frequência predominantemente turística da mesma. assegurando as melhores condições de visita e informação turísticas, em termos a estabelecer por protocolo entre as Secretarias Regionais da Educação e Assuntos Sociais e da Economia.
+
+3) Os encargos decorrentes de contratos ainda em execução, referentes a obras ou aquisição de bens e serviços relativos ao Museu da Indústria Baleeira, passam a ser suportados pelo orçamento da
+
+Secretaria Regional da Educação e Assuntos Sociais.
+
+Aprovada em Conselho, Angra do Heroismo, 19 de
+
+Fevereiro de 1997. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

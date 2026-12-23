@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '3604'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-186-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2011-186-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/104-2011-31823653
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/104-2011-31823653
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-186-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4d6c3dfc4c0fe68dcccfc740bf0a7cf448f51e74b1e173b2d7f84bd02f8edfe4
+  source_sha256: 22df7af3eb472e3fd769df0b776e8f8632a494494f1ae16c652ddc771eb1388a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,55 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:55Z'
+  checked_at: '2026-12-23T01:23:32Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 104/2011
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2011-186-S0.pdf)
+
+O Plano Regional de Vacinação (PRV), atualmente em vigor na Região Autónoma dos Açores (RAA), foi aprovado pela Portaria n.º 25/2010, de 4 de março.
+
+Contudo, a recente alteração do Plano Nacional de Vacinação (PNV), constante do Despacho n.º 17067/2011, de 7 de dezembro, publicado no Diário da República 2.ª Série n.º 243, de 21 de dezembro de 2011, torna necessária a modificação do atual PRV, através da atualização do esquema recomendado e posterior alteração do modelo de Boletim Individual de Saúde em uso na RAA.
+
+Nestes termos e ao abrigo do disposto no n.º 2 do artigo 1.º do Decreto Legislativo Regional n.º 28/99/A, de 31 de julho, na redação dada pelos Decretos Legislativos Regionais n.ºs 2/2007/A, de 24 de janeiro e 1/2010/A, de 4 de janeiro e da alínea a) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores manda o Governo Regional, pelo Secretário Regional da Saúde, o seguinte:
+
+1-É aprovado o novo Plano Regional de Vacinação, adiante designado por PRV 2012, e respetivo calendário de imunização, constante do anexo à presente Portaria e que dela faz parte integrante.
+
+2 - O PRV 2012 é aplicável a todos os indivíduos presentes na região com idade inferior a 18 anos (17 anos e 364 dias) e, durante toda a vida, para as vacinas contra o tétano e difteria (Td).
+
+3 - É revogada a Portaria n.º 25/2010, de 4 de março.
+
+5 - A presente portaria entra em vigor a 1 de janeiro de 2012.
+
+Secretaria Regional da Saúde.
+
+Assinada em 27 de dezembro de 2011.
+
+O Secretário Regional da Saúde, Miguel Fernandes Melo de Sousa Correia.
+
+Anexo I
+
+Plano Regional de Vacinação (PRV 2012)
+
+Esquema recomendado
+
+a) À data de entrada em vigor do PRV 2012, apenas se recomenda 1 dose de MenC aos 12 meses. No período de transição, as crianças que já tenham 1 dose de MenC no 1º ano de vida, necessitam apenas da dose dos 12 meses.
+
+As crianças nascidas após 1 de outubro de 2011 são abrangidas pelo novo esquema vacinal da vacina MenC (dose única aos 12 meses).
+
+No período de transição, e respeitando o intervalo mínimo entre doses da mesma vacina: i. Às crianças que tenham 1 dose de MenC antes do ano de idade, será administrada apenas a dose dos 12 meses de idade;
+
+ii. Às crianças que tenham 2 doses de MenC antes do ano de idade, será administrada a dose dos 12 meses de idade; iii. Às crianças que em janeiro de 2012 tenham entre 12 e 15 meses de idade, deve ser antecipada a vacinação com a MenC e a VASPR para a 1ª oportunidade de vacinação.
+
+b) Aplicável apenas a raparigas, correspondendo o início da vacinação a qualquer altura ao longo do ano em que completa os 13 anos.

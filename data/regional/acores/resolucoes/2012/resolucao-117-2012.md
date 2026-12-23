@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '3117'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-131-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2012-131-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/117-2012-31920075
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/117-2012-31920075
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-131-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ccea0a807b288b73ff992c53a493c524639f41fc0921237901d80535c8582452
+  source_sha256: 20b86eb72dae1943e2bba12d5065f37c2254afe7f483d8fb86425f45ad5ea564
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:57Z'
+  checked_at: '2026-12-23T01:23:33Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 117/2012
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2012-131-S0.pdf)
+
+Considerando que a Região Autónoma dos Açores é proprietária de um prédio rústico, sito na Rua Frei Gonçalo Velho em Vila do Porto, ilha de Santa Maria, com a área de 2.163 m2, inscrito na respetiva matriz predial sob o n.º 4.630 e com a descrição n.º 2007/20090821, Ap.4507 de 2009/08/21.
+
+Considerando que foram cedidos 90 m2 do prédio acima referido, a título precário e gratuito, ao Departamento Marítimo dos Açores, para edificação de uma garagem provisória para recolha das viaturas atribuídas ao Sistema de Autoridade Marítima da Ilha.
+
+Considerando que a área sobrante deste prédio, que é de 2.073 m2, já esteve cedida, a título precário e gratuito, primeiro à Junta de Freguesia de Vila do Porto, para implantação de um parque desportivo e mais tarde à Câmara Municipal de Vila do Porto, para parque de estacionamento e outros equipamentos tendo o mesmo regressado à posse da Região Autónoma dos Açores.
+
+Considerando, ainda, que o Gabinete do Secretário Regional da Presidência solicitou a cedência de utilização do referido terreno, com vista à implantação de um parque de estacionamento de apoio à Pousada da Juventude em Santa Maria.
+
+Considerando, finalmente, o estipulado no Decreto Legislativo Regional n.º 11/2008/A, de 19 de maio, designadamente no n.º 1 do artigo 5.º quanto à cedência de utilização.
+
+Assim, no uso da competência que lhe é atribuída pela alínea e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1 – Autorizar, nos termos dos n.ºs 2 e 3 do artigo 5.º do Decreto Legislativo Regional n.º 11/2008/A, de 19 de maio, a cedência de utilização à Pousadas da Juventude dos Açores, SA, da área de 2.073 m2 do prédio rústico, sito na Rua Frei Gonçalo Velho, em Vila do Porto, ilha de Santa Maria, acima identificado.
+
+2 – O prédio cuja utilização ora é cedida destina-se à implantação de um parque de estacionamento de apoio à Pousada da Juventude de Santa Maria.
+
+3 – O imóvel reverterá para a posse do Governo Regional se não for utilizado como parque de estacionamento da Pousada da Juventude de Santa Maria, ou se a Região dele necessitar.
+
+4 – O auto de cessão será elaborado pela Direção de Serviços do Património.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 16 de agosto de 2012. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

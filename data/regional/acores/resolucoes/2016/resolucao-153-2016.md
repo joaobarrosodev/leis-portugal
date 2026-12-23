@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: 4133-4134
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2016-147-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2016-147-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/153-2016-105585077
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/153-2016-105585077
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2016-147-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:07:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ab5c6f58f009d22d51f751c505759550ab1416182b9c9b842bd276a4a9c7738c
+  source_sha256: bff73348b7a6a18586e817467ade9f89eaf84c81e891be6255626f7c83f2e2bb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:07:55Z'
+  checked_at: '2026-12-23T01:23:36Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 153/2016
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2016-147-S0.pdf)
+
+Considerando que a Região Autónoma dos Açores é proprietária do prédio urbano, com a área total de 391,28 m2, sito à Rua do Porto da Casa, freguesia e concelho do Corvo, onde funciona a lota e o entreposto frigorífico daquela ilha;
+
+Considerando o pedido da LOTAÇOR - Serviço de Lotas dos Açores, S.A. (LOTAÇOR), empresa pública que, a nível da Região, gere as lotas e os entrepostos frigoríficos, para que o referido imóvel seja transferido para o seu património;
+
+Considerando que importa dar nova redação à Resolução do Conselho do Governo n.º 42/2016, de 30 de março, que autorizou a cedência daquele imóvel à LOTAÇOR;
+
+Assim, nos termos da alínea e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1- Ceder à LOTAÇOR a propriedade do prédio urbano sito à Rua do Porto da Casa, concelho do Corvo, inscrito na matriz predial sob o artigo 475, descrito na competente Conservatória do Registo Predial sob o n.º 2714/20160118 e registado a favor da Região Autónoma dos Açores pelas AP. 2 e 3, ambas de 1996/10/24.
+
+2- Determinar que a referida cedência seja convertida em aumento de capital social da LOTAÇOR, pelo valor da correspondente avaliação, nos termos dos artigos 28.º e 89.º do Código das Sociedades Comerciais.
+
+3- Revogar a Resolução do Conselho do Governo n.º 42/2016, de 30 de março.
+
+4- A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Angra do Heroísmo, em 16 de dezembro de 2016. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

@@ -24,12 +24,13 @@ publication:
   series: I
   supplement: null
   pages: '1266'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-067-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2010-067-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/3-2010-31735996
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/3-2010-31735996
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-067-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:19:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 416a8afd00ae06df43508272595ce7ddea4d4488584e00ba5f8b6193df0a22e8
+  source_sha256: ec6210c518f479e3f1b426821eb075f180ecd588d7a082b55f100eb8e1cf6e1f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +75,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:19:59Z'
+  checked_at: '2026-12-23T01:23:29Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Declaração de Rectificação n.º 3/2010
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2010-067-S0.pdf)
+
+A Resolução n.º 22/2010, de 1 de Março, que autoriza a cedência à Câmara Municipal da Lagoa da propriedade do Convento de Santo António, situado na freguesia de Santa Cruz, concelho da Lagoa, ilha de S. Miguel e destinado à instalação do Centro Municipal de Cultura e da Biblioteca Municipal de Lagoa, publicada no Jornal Oficial, I série, n.º 35, de 1 de Março de 2010, foi publicada com algumas inexactidões, que carecem de rectificação.
+
+Assim, onde se lê :
+
+“ n.ºs 2 e 3 do artigo 5.º e do artigo 7.º”, deverá ler-se:
+
+“ artigos 6.º, 7.º, 8.º e 9.º do Decreto Legislativo Regional n.º 11/2008/A, de 19 de Maio.”.
+
+Adiante, onde se lê:
+
+“ Ceder à Câmara Municipal da Lagoa”, deverá ler-se:
+
+“ Ceder ao Municipio da Lagoa”.
+
+19 de Abril de 2010. – O Chefe de Gabinete, Luis Jorge de Araújo Soares.

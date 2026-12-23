@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '204'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-012-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1984-012-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/51-1984-30972033
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/51-1984-30972033
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-012-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:00:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c638fb967f95dd1053d68658f9c75f1d1b75cd2ed69a9b0d4de7c6c0a59dbf7e
+  source_sha256: 8674992c5682cd97d41eec7c879e71fc4fa5334e6ae435203de50d760f8d9525
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:00:19Z'
+  checked_at: '2026-12-23T01:22:49Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 51/84
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1984-012-S0.pdf)
+
+Pela Resolução nº 144/83, o Governo resolveu ampliar para 150 metros a área de defesa bacteriológica de todas as nascentes de águas minero-medicinais da Freguesia das Furnas, de acordo com o disposto no artigo 25º do Decretonº 15 40" de 17 de Abril de 1928.
+
+Porém anteriormente à tomada daquela decisão havia sido autorizado, pelo Alvará nº 2/82, de 11 de Novembro, o loteamento do terreno inscrito na matriz predial rústica da Freguesia das Furnas, sob o artigo nº 733, e descrito na Conservatória do Registo Predial da Povoação sob o nº 4768, fis do Livro B-12.
+
+Considerando aquela situação e ainda o parecer do grupo de trabalho encarregue de acompanhar o estudo geohidrológico da área das Furnas.
+
+O Governo resolve:
+
+1. Autorizar que seja dado seguimento ao processo de construção das duas moradias referentes aos lotes Be C do Alvará nº 2/82;
+
+2. O projecto de construção de cada moradia, para além dos trâmites legais normais, deve
+
+obrigatoriamente ser apreciado pela Direcção Regional da Habitação, Urbanismo e Ambiente e pela Direcção Regional da Indústria, ouvindo esta o grupo de trabalho encarregue de acompanhar o estudo geo-hidrológico das Furnas;
+
+3. As condições definidas pelas entidades referidas no número anterior serão rigorosamente cumpridas, devendo a Câmara Municipal proceder à sua fiscalização;
+
+4. Aquando da vistoria para obtenção da licença de habitação, deverão participar os elementos que consitituem o grupo de trabalho já referido.
+
+Aprovada em Conselho, em 20 de Fevereiro de 1984.
+
+— O Presidente do Governo Regional, João Bosco Mota Amaral.

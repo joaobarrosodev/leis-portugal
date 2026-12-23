@@ -24,12 +24,13 @@ publication:
   series: I
   supplement: null
   pages: '1096'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-030-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2007-030-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/83-2007-31421338
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/83-2007-31421338
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-030-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b341aec0d5ae1f765ac6e481ce4884f4148d96ad74913d426f85bd5455c5793b
+  source_sha256: f872440af40627c6315f944a29579bd92707a2ab62f96af0cc2a73cff4b59adc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +75,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:40Z'
+  checked_at: '2026-12-23T01:23:25Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 83/2007
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2007-030-S0.pdf)
+
+O Governo Regional dos Açores, através da Resolução n.a 11/06, aprovada a 9 de Janeiro de 2006 e publicada no Jornal Oficial na 3, I Série de 19 de Janeiro, autorizou a Secretaria Regional dos Assuntos Sociais a proceder a negociações destinadas à implementação de serviços de Radioterapia, na Região Autônoma dos Açores;
+
+Considerando que, actualmente, cerca de trezentas pessoas recorrem a serviços de Radioterapia fora da Região, o que se traduz numa complexidade de situações psicológicas, familiares e sociais para os utentes do Serviço Regional de Saúde, para as quais há que encontrar soluções através da disponibilização daquele tipo de serviços na Região;
+
+Considerando a dimensão da população da Região Autônoma dos Açores e da incidência de cancro na região justificativas da existência de uma unidade de radioterapia;
+
+Considerando os custos incorridos, pelo Serviço Regional de Saúde, na deslocação dos utentes para o Continente;
+
+Considerando que importa definir qual a entidade responsável pela gestão do processo relativo à implementação dos serviços de Radioterapia na Região;
+
+Assim, nos termos da alínea z) do artigo 60.9 do Estatuto Político - Administrativo da Região Autônoma dos Açores, o Conselho do Governo resolve:
+
+1. Incumbir a Secretaria Regional dos Assuntos So ciais, com a faculdade de delegar competências na SAUDAÇOR - Sociedade Gestora de Recursos e Equipamentos da Saúde dos Açores, S.A., de desencadear todos os processos e procedimentos relacionados com a implementação de um serviço de radioterapia, em Ponta Delgada, a construir no local que vier a ser definido como o mais adequado para o efeito.
+
+2. No âmbito dos processos e procedimentos referidos no número anterior, encarregar a Secretaria Regio nal dos Assuntos Sociais, com a faculdade de delegar competências na SAUDAÇOR - Sociedade Gestora de Recursos e Equipamentos da Saúde dos Açores, S.A de proceder à aquisição de estudos e de serviços de consultoria que se revelem neces sários, nomeadamente os relativos à preparação e elaboração do programa, caderno de encargos e demais elementos até à contratação da Parceria Público Privada, incluindo os necessários à disponi bilização dos terrenos necessários à construção do edifício.
+
+Aprovada em Conselho do Governo Regional, em Vila do Porto - Santa Maria, em 13 de Julho de 2007 . - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César

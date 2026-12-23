@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '413'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-037-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1978-037-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/88-1978-31009610
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/88-1978-31009610
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-037-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:02:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f42ac993d966daa131e2c52aaf09dedd8ed32431f1407ea4e69b0067b84ac723
+  source_sha256: 9237ddce8f6d0409cb38905e821133c35b791b9c73b8f5cb320388c68b30b885
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,61 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:02:59Z'
+  checked_at: '2026-12-23T01:22:44Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 88/78
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1978-037-S0.pdf)
+
+Depois de apreciada uma informação do Secretário Regional do Comércio e Indústria sobre o problema dos abastecimentos às ilhas pequenas onde as deficientes estruturas portuárias não permitem uma desejada laridade;
+
+Considerando a urgente necessidade de colmatar as roturas que se verificam, especialmente nos meses de Inverno, quanto a tão magno problema, na -base das quais estão factores geográficos ainda não controláveis e muitos outros impoderáveis próprios da nossa insularidade; -
+
+Considerando que as altas taxas de juros, actualmente praticadas pela Banca, impossibilitam os agentes económicos de a ela recorrerem sem concomitantemente procederem à elevação dos preços que se desejam tanto quantó possível conter, mantendo em vigor o actual nível que se pratica-na Região;
+
+Considerando que urge dotar essas ilhas dos produtos necessários para fazer face à alteração dos hábitos alimentares suas po) ões, resultantes do aumento da «Procura e bem assim dos rendimentos.
+
+O Governo Regional, apesar dos avultados encargos que uma medida desta natureza acarreta ao Orçamento Regional, reunido em Plenário na cidade de Angra do Heroísmo resolveu:
+
+1, — Criar um stock mínimo de produtos alimentares, nas quantidades constantes do quadro anexo, para O período de dois meses, para os seguintes géneros:
+
+— Farinha
+
+— Massas alimentícias
+
+— Óleo alimentar
+
+— Sabão
+
+— Açúcar
+
+— Batatas :
+
+2. — O armazenamento de tais produtos fica a cargo dos agentes económicos nas seguntes ilhas: — Santa Maria, São Jorge, Graciosa, Pico, Flores e Corvo.
+
+regu-
+
+3. — Os agentes económicos recorrerão ao financiamento bancário para constituirem, de acordo com as suas necessidades, o fundo de maneio indispensável para aquisição dos produtos.
+
+4. — O Governo Regional, através das Secretarias com tes, e depois de elaborada uma lista nominativa agentes económicos de cada ilha, e tendo em conta à densidade populacional que os mesmos servem, promoverá a colocação completa do stock naquelas ilhas, ficando os diferenciais dos custos de colocação, se os houver, a cargo do Fundo Regional de Abastecimento.
+
+5. — Os encargos decorrentes dos fincanciamentos referidos no n.º 3 serão suportados, a 60 dias, pelo citado organismo regional.
+
+te 6. pás encomendas dos stocks acima referidos serão feitas respectivos tes económicos no prazo 10 dias, a contar da notificação telegrágfica da Secretaria Regional do Comércio e Indústria informando as quantidades dos produtos que devem constitui-los, quanto a cada um desses agentes.
+
+7. — Na altura da encomenda a que se refere o n.º 6, que será comunicada à Secretaria por telegrama, o agente económico referirá se vai ou não recorrer ao crédito bancário, conforme o previsto no n.º 3.
+
+8. — A execução das medidas previstas nesta resolução terá de ter lugar até ao dia 15:de Dezembro de 1978.
+
+Presidência do Governo Regional, 17 de Novembro de 1978. — O Presidente do Governo Regional, João Bosco Mota Amaral.

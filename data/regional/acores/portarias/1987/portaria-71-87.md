@@ -24,12 +24,14 @@ publication:
   series: I
   supplement: null
   pages: '680'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-047-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1987-047-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +50,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/71-1987-30970025
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/71-1987-30970025
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-047-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4364e1eb54522f09dc5352f0c9cd4940c61e67cbed104c2b27c00d14bfc345c4
+  source_sha256: 7e54a2fd1b3061d17cb42c96b95a6168273f48b59bb7a2a69404e25e0a54694c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,20 +74,49 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:00Z'
+  checked_at: '2026-12-23T01:22:54Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 71/87
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1987-047-S0.pdf)
+
+Verificando-se ter saído de forma deficiente e imprecisa a concessão e distribuição do subsídio, a suportar pelo FRA, aos embaladores e fornecedores de leite de consumo comum tratado e/ou pasteurizado, torna-se necessário reformular o artigo 7º. da Portaria nº. 55/87, de 20 de Outubro.
+
+Nestes termos, manda o Governo Regional dos Açores, pelos Secretários Regionais das Finanças, da Agricultura e Pescas e do Comércio e Indústria, ao abrigo da alínea d) do artº. 229º. da Constituição o seguinte:
+
+###### Artigo 1.º
+
+É alterado o artigo 7º. da Portaria nº. 55/87, de 20 de Outubro, que passa a ter a seguinte redacção
+
+As indústrias embaladoras de leite
+
+de consumo (comum tratado e/ou pasteurizado) receberão um subsídio, asuportar pelo Fundo Regional de Abastecimento, no montante de 8$70 por litro de leite tratado, vendido para consumo da Região.
+
+2. As indústrias fornecedoras de leite de consumo para embalar, nos termos do número anterior, receberão um subsídio para transporte, a suportar pelo Fundo Regional de Abastecimento, no montante de $40 por litro de leite fornecido.
+
+###### Artigo 2.º
+
+1. Fica revogado o artigo 7º. da Portaria nº.
+
+55/87, de 20 de Outubro.
+
+2. Esta portaria produz efeitos a partir da entrada em vigor da Portaria nº. 55/87, de 20 de Outubro.
+
+- 18 de Novembro de 1987 - O Secretário Regional das Finanças - Raul Gomes dos Santos - O Secretário Regional da Agricultura e Pescas - Adolfo Ribeiro Lima - O Secretário Regional do Comércio e Indústria
+
+- António Costa Santos.
+
+Wo ———TT—T

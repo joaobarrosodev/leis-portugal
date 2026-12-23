@@ -26,12 +26,13 @@ publication:
   series: I
   supplement: null
   pages: '17'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-005-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2013-005-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -50,14 +51,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4-2013-31936624
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4-2013-31936624
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-005-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:44:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5b513d6c853d718672ff1399f5c271e231a6db8aa035313a2bc442a6357d8403
+  source_sha256: 6d0b9d218e828bcdfe2b3a2d1d00e1b07c030e8b5259c8b782c861c52354b88a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,20 +75,41 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:44:05Z'
+  checked_at: '2026-12-23T01:23:33Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 4/2013
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2013-005-S0.pdf)
+
+A Portaria n.º 87/2011, de 31 de outubro, suspende a apresentação dos pedidos de apoio à Medida 1.5 “Modernização das Explorações Agrícolas”, do Eixo 1 ”Aumento da Competitividade dos Sectores Agrícola e Florestal”, do Programa de Desenvolvimento Rural da Região Autónoma dos Açores 2007-2013, cujo Regulamento foi aprovado pela Portaria n.º 36/2008 de 9 de maio, com as alterações introduzidas pelas Portarias n.ºs 13/2009, de 27 de fevereiro, 33/2009, de 13 de maio, 81/2010, de 20 de agosto, 105/2010 de 9 de novembro, 66/2011, de 22 de julho e 69/2011, de 2 de agosto, com exceção dos pedidos de apoio relativos aos investimentos em bovinicultura de leite;
+
+Considerando que se verificam os pressupostos instituídos no n.º 6, do artigo 13.º da Portaria n.º 36/2008, de 9 de maio, no que respeita aos investimentos em bovinicultura de leite, torna-se necessário alterar o regime da Portaria 87/2011, de 31 de outubro, de modo a dar cumprimento ao disposto no referido preceito;
+
+Assim, manda o Governo Regional dos Açores, pelo Secretário Regional dos Recursos Naturais, ao abrigo da alínea l), do n.º 1, do artigo 90.º, do Estatuto Político-Administrativo da Região Autónoma dos Açores, o seguinte:
+
+###### Artigo 1.º
+
+É revogado o n.º 2, do artigo 1.º, da Portaria n.º 87/2011, de 31 de outubro.
+
+###### Artigo 2.º
+
+O presente diploma entra em vigor no dia seguinte ao da sua publicação.
+
+Secretaria Regional dos Recursos Naturais.
+
+Assinada em 28 de dezembro de 2012.
+
+O Secretário Regional dos Recursos Naturais, Luís Nuno da Ponte Neto de Viveiros.

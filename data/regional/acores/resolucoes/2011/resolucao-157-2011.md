@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '3587'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-182-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2011-182-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/157-2011-31823647
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/157-2011-31823647
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-182-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 83029457d0bc40716c00c51d7a9c672081d24078529b4bd297659109a9412a2e
+  source_sha256: 3f5a580d901de2b6adb79afc1012be349dc1979d9ef4bbea6fba81bd9d1c17ba
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:47Z'
+  checked_at: '2026-12-23T01:23:32Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 157/2011
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2011-182-S0.pdf)
+
+Considerando que o Decreto Legislativo Regional n.º 24/2010/A, de 22 de Julho, estabelece os mecanismos de acompanhamento da empregabilidade e do mercado de emprego na
+
+Considerando a experiência obtida durante o primeiro ano de vigência daquele diploma, no que respeita à definição das datas limite para a prestação de informação social pelas empresas;
+
+Considerando o resultado da audição aos empresários aquando da apresentação do conteúdo do citado diploma nas diversas ilhas;
+
+Considerando a necessidade de definir, de forma estável, o calendário de recolha da informação social das empresas.
+
+Assim, nos termos das alíneas a) e d) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e do artigo 16.º do Decreto Legislativo Regional n.º 24/2010/A, de 22 de Julho, o Conselho do Governo resolve:
+
+1. Fixar o calendário para a recolha da informação social das empresas previstas nas diferentes alíneas do n.º 1 do artigo 9.º do Decreto Legislativo Regional n.º 24/2010/A, de 22 de Julho, do seguinte modo:
+
+a) A informação mencionada nas alíneas a), b), c), d), e) e g) será recolhida, nos termos dos n.ºs 2, 3 e 4 do citado artigo, no período compreendido entre 15 de Fevereiro e 15 de Maio de cada ano;
+
+b) A informação constante da alínea f) será preenchida ao longo de cada ano civil, à medida que ocorrerem as eventuais situações de greve, no respectivo módulo disponível na plataforma eletrónica do Observatório do Emprego e Formação Profissional;
+
+c) A informação constante da alínea h) será recolhida no período compreendido entre 1 e 31 de outubro de cada ano.
+
+2. É revogada a Resolução do Conselho do Governo n.º 148/2010, de 21 de Outubro.
+
+3. A presente Resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Angra do Heroísmo, em 7 de dezembro de 2011. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

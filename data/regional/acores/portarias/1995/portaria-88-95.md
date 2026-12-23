@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '904'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-051-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-051-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/88-1995-30923277
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/88-1995-30923277
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-051-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:39:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: bbdb5b6fbb4f014349dd4b0a21d0fa52d7b537dfdc2bbce23908363b953c0cff
+  source_sha256: 5bb7c367ac81a11f91315c29b28eb7b5227733a4f9d030df6dbaa2fe5e30954f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +72,51 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:39:55Z'
+  checked_at: '2026-12-23T01:23:05Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 88/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-051-S1.pdf)
+
+Considerando a Decisão 94/526/CEE, de 27 de Julho, pela qual foi aprovado o programa de erradicação da brucelose bovina, apresentado por Portugal;
+
+Considerando o n.º 1 do artigo 3.º da referida Decisão, que fixa a participação financeira da Comunidade em 50% das despesas efectuadas por Portugal com a realização de testes, por um lado, e com a compensação dos produtores pelo abate de animais;
+
+Considerando que é conveniente ajustar o regime previsto na Portaria n.º 62/94, de 17 de Novembro, a este normativo;
+
+Assim, manda o Governo da Região Autónoma dos Açores, através do Secretário Regional da Agricultura e Pescas, o seguinte:
+
+###### Artigo 1.º
+
+É aditado um n.º 2 do artigo 3.º da Portaria n.º 62/94, de 17 de Novembro, o qual passa a ter a seguinte redacção:
+
+“Artigo 3.º
+
+Cobertura orçamental
+
+1. As indemnizações devidas nos termos dos n.ºs 1 e 2 do artigo anterior são pagas pelo Instituto Financeiro de Apoio ao Desenvolvimento da Agricultura e Pescas (IFADAP), para o qual a Secretaria Regional da Agricultura e Pescas transferirá as verbas correspondentes à comparticipação suportada pelo orçamento da Região.
+
+2. São elegíveis as despesas efectuadas com a realização de testes e análises laboratoriais, previstas no programa de erradicação da brucelose, aprovado pela Decisão 94/526/CEE, de 27 de Julho.”
+
+###### Artigo 2.º
+
+A presente portaria produz efeitos à data de entrada em vigor da Portaria n.º 62/94, de 17 de Novembro.
+
+Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 6 de Dezembro de 1995.
+
+O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.

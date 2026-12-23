@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '4037'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-059-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2007-059-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/95-2007-31452575
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/95-2007-31452575
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-059-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: fc60bf0aa1507b9d4cc006c1f813c732bfc8ffc02dba0e453b4c7a738532d4d1
+  source_sha256: c1494a90bcb557d97872a3d0d3e9f8c33dccecb0ec5861a2f088ca37fb73dea4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:41Z'
+  checked_at: '2026-12-23T01:23:25Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 95/2007
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2007-059-S0.pdf)
+
+Entre as competências da Secretaria Regional do Ambiente e do Mar encontram-se as relativas à gestão e conservação dos recursos hídricos, nos termos da alínea d) do n.º 1 do artigo 2º do Decreto Regulamentar Regional n.º 13/2007/A, de 16 de Maio;
+
+Considerando que o acesso às Termas do Carapacho é frequentemente galgado nas situações de mar forte, ocorrendo danos nas diferentes estruturas;
+
+Considerando que, por outro lado, as piscinas e solários vêm sendo fruto de intervenções desgarradas de manutenção, conducentes a uma desarticulação profunda, a que acresce a ausência de acessibilidades adequadas;
+
+Considerando que a Secretaria Regional do Ambiente e do Mar pretende proceder a obras de protecção marítima dos acessos às Termas, bem como ao redimensionamento dos acessos, solários e piscinas;
+
+Nos termos das alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+4. Autorizar a abertura de um concurso público para adjudicação da “Empreitada de Protecção e Valorização das Piscinas Naturais das Termas do Carapacho, Ilha Graciosa”, com o preço base de €700.000,00 (Setecentos mil euros), e com o prazo de execução de oito meses, nos termos do disposto nos n.ºs 1 e 2 do artigo 47.º e nos n.ºs 1 e 3, alínea b), do artigo 48.º do Decreto-Lei n.º 59/99, de 2 de Março e na alínea e) do n.º 1 do artigo 20.º do Decreto Legislativo Regional n.º 1/2007/A, de 23 de Janeiro.
+
+5. Delegar, na Secretária Regional do Ambiente e do Mar, competências para aprovar o processo de concurso, nomear as comissões de acompanhamento do mesmo, proceder à adjudicação e autorizar a correspondente despesa, bem como aprovar a minuta do contrato a celebrar e nele outorgar em representação da Região e ainda para praticar todos os demais actos que, nos termos da lei, sejam cometidos à entidade
+
+adjudicante, ao abrigo da alínea a) do n.º 1 do artigo 17.º do Decreto Regulamentar Regional n.º 7/2007/A, de 9 de Março, conjugado com o disposto no n.º 2 do artigo 20.º do Decreto Legislativo Regional n.º 1/2007/A, de 23 de Janeiro e nos artigos 35.º e 36.º do Código de Procedimento Administrativo, e ainda nos artigos 4.º e 27.º do Decreto-Lei n.º 197/99, de 8 de Junho.
+
+6. A presente Resolução entra em vigor no dia imediato ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Santa Cruz da Graciosa, em 11 de Setembro de 2007. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

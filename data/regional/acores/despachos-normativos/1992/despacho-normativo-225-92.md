@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '846'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-044-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1992-044-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/225-1992-30935365
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/225-1992-30935365
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-044-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 63630f7055937b291f0ad38a3e1b983c15b915d17058bd6db0c742d339ccc51a
+  source_sha256: 0c04c737e2c2e09b1cfd30ceb333186529e077e32cd7db95b5b60c784704b08b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:36Z'
+  checked_at: '2026-12-23T01:23:00Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 225/92
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1992-044-S0.pdf)
+
+1 - Nos termos dos artigos 2.º n.º 1, 3.º n.º 1 alínea c), 4.º n.º1,5.º n.º 1 alínea b), 7.ºn.º2e 11.ºn,º 2 do Decreto-Lei n.º 423/83, de 5 de Dezembro, conjugado com o artigo 2.º n.º1 alínea 0) do Decreto-Lei n.º 391/78, de 14 de Dezembro, é atribuída a utilidade turística, a título prévio, pelo prazo de 3 anos, ao empreendimento hoteleiro dengminado “Horta-Hotel”, sito na Horta, e pertencente à sociedade “Soturim - Sociedade Turística Imobiliária, Lda”, com sede na Quinta Santa Teresa, Ponta Delgada.
+
+2 - A requerente gozará, relativamente ao empreendimento turístico em causa, de todos os benefícios fiscais atribuídos pela legislação em vigor, nomeadamente de isenção de sisa e de contribuição autárquica, por um prazo de sete anos.
+
+3 - Sob pena de revogação e subsequente cessação dos efeitos da atribuição da Utilidade Turística, são impostos os seguintes condicionalismos:
+
+a) As obras deverão ser executadas de açordo com o projecto aprovado e no prazo administrativamente , fixado;
+
+b) A confirmação da Utilidade Turística deverá ser requerida no prazo de 6 meses, nos termos do artigo 12.º do Decreto-Lei n.º 423/83 de 5 de Dezembro.
+
+14 de Setembro de 1992. - O Secretário Regional das Finanças e Planeamento, Gualter José Andrade Furtado. - O Secretário Regional do Turismo e Ambiente, Eugénio Manuel Pereira Leal.
+
+—— mo mm

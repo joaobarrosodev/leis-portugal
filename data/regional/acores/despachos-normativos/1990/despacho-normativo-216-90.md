@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '552'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-045-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1990-045-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/216-1990-30949590
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/216-1990-30949590
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-045-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:13:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: aeb3ef154dc65ee6c39065511210fa5e406ecb74f0a4a3cd795e46fae2fba4fa
+  source_sha256: 7f9105f14269b88bc1c52d6f23789e320184dff29dbb2804dd9a12e7874068da
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:13:21Z'
+  checked_at: '2026-12-23T01:22:57Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 216/90
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1990-045-S0.pdf)
+
+O Despacho Normativo n.º 1/88, de 12 de Janeiro, aprovou o modelo de identificação do órgão ou serviço a incluir no selo branco da Região.
+
+Importa, porém, proceder a uma alteração àquele despacho normativo, no sentido de ser introduzido no selo branco uma referência expressa ao departamento governamental bem como ao órgão ou serviço utilizador.
+
+Assim, ao abrigo do disposto no nº 1 do artigo 3º do Decreto Regulamentar Regional n.º 47/80/A, de 15 de Outubro, determino:
+
+1-0 nº 1 do Despacho Normativo n.º 1/88, de 12 de Janeiro, passa a ter a seguinte redacção:
+
+"1. Nos casos previstos nas alíneas b), c), d) e e) do artigo 1.º da Portaria n.º 81/87, de 31 de Dezembro, serão apostas no segundo círculo do selo as iniciais do respectivo departamento governamental seguidas da designação do órgão ou serviço utilizador.
+
+2 - O disposto no presente despacho normativo produz efeitos a partir de 1 de Outubro de 1990.
+
+16 de Outubro de 1990. - O Presidente do Governo, João Bosco Mota Amaral.

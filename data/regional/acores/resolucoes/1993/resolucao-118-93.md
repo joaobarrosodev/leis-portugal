@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '689'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-044-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1993-044-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/118-1993-30928744
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/118-1993-30928744
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-044-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3876d683ba67160c293b89af7ccf3b079e57095ce567ade9d55b6ee46e6beacc
+  source_sha256: adff127a0be5235825f61a61ed0538af0a2097086d12e1ddfd9f0ded7169b952
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:23Z'
+  checked_at: '2026-12-23T01:23:02Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 118/93
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1993-044-S0.pdf)
+
+Considerando que o INOVA - Instituto de Inovação Tecnológica dos Açores, é uma associação sem fins lucratvos, que tem por objectivo a modemização da indústria e serviços na Região Autónoma dos Açores, desenvolvendo novos produtos e processos e introduzindo novas tecnologias, através da investigação científica, apoio técnico às empresas industriais e de serviços, e de acções de formação, entre outras medidas,
+
+Considerado, por outro lado, que o INOVA apresentou ao PEDIP, subprograma 1.1 - Infraestruturas de Base, um proiecto para a criação de uma Escola de Novas Tecnologias, vocacionda para ministrar cursos destinados, preferencialmente, à valorização profissional dos quadros médios das empresas industriais, que podem contribuir, fortemente, para melhorar o nível tecnológico das empresas;
+
+Considerando, ainda, que a execução do projecto é co financiada pelo Fundo Europeu de Desenvolvimento Regional (FEDER), no montante de 75% do custo elegível, e que, atendendo à natureza do organismo promotor desta int ciativa, os restantes 25% devem ser suportados pela Região Autónoma dos Açores.
+
+Assim, ao abrigo das alíneas h) e o) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, conjugado com a alínea 9) do n.º 1 do artigo 18.2 do Decreto Regulamentar Regional n.º 16/93/A, de 3 de Setembro, o Govemo resolve:
+
+1- Atribuir ao INOVA - Instituto de Inovação Tecnológica dos Açores, uma comparticipação financeira, no montante de 81 781 7508, correspondentes a 25% dos custos do projecto de criação de uma Escola de Novas Tecnologias.
+
+2- A comparticipação referkia no número anterior será processada, contra apresentação dos documentos comprovativos das despesas de investimento efectuadas, em duas tranches, de igual valor.
+
+3- Os encargos decorrentes do citado financiamento serão suportados pelo capítulo 40 - despesas do plano, programa 5 - desenvolvimento industrial, projecto 5.3 - desenvolvimento e investigação, classificação económica 08.03.01.
+
+Aprovada em Conselho, Horta, 20 de Outubro de 1993. - O Presidente do Govemo, João Bosco Mota Amaral.

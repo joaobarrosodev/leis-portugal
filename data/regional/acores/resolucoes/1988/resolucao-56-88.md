@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '178'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-013-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1988-013-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/56-1988-30934373
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/56-1988-30934373
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-013-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: be57932ce043e024c0358e44636f0c849c01a6c8af13f42ec2f10b6ece610720
+  source_sha256: d95c85a228507f3428be7036fe5ea9a7c6113a453e21e3dd50e6dbb40671129b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:55Z'
+  checked_at: '2026-12-23T01:22:54Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 56/88
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1988-013-S0.pdf)
+
+Considerando que na Direcção Regional da
+
+Agricultura, reestruturada pelo Decreto Regulamentar Regional nº. 30/87/A, de 4 de Novembro, se toma impossível preencher o lugar de Director de Serviços de Agricultura de Angra do Heroísmo de forma a dar-s cumprimento ao preceituado na alínea a) do nº.'2, do artigo 2º., do citado Decreto Regulamentar Regional nº.
+
+30/87/A;
+
+Considerando que, de acordo com a alínea e) constante em anexo ao Quadro do Pessoal, aprovado pelo Decreto Regulamentar Regional nº. 30/87/A, de 4 de Novembro, na impossibilidade de preenchimento dos lugares de Directores de Serviço, por Pessoal Técnico Superior, os respectivos cargos serão equiparados a Chefe de Divisão, sem competências de coordenação de áreas técnicas a nível Regional;
+
+Considerando a impossibilidade de proceder ao recrutamento de Chefes de Divisão de entre as categorias previstas na alínea b) do nº. 2 do artigo 2º., do Decreto Regional nº. 9/80/A, de 5 de Abril, e que importa dar continuidade ao funcionamento normal do serviço;
+
+Considerando o disposto no nº. 4 do artigo 2º. do Decreto Regional nº. 9/80/A, de 5 de Abril;
+
+O Governo Regional resolve o seguinte:
+
+É alargada a área de recrutamento para o lugar de Chefe de Divisão, da Direcção de Serviços de Agricultura de Angra do Heroísmo, da Direcção Regional da Agricultura, da Secretaria Regional da Agricultura e Pescas, a Técnicos Principais daquela Direcção de Serviços.
+
+Aprovada em Conselho, Horta 9 de Março dê 1988. O Presidente do Governo, João Bosco Mota Amaral.

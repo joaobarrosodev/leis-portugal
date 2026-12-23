@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1430'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-047-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2004-047-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/153-2004-31223914
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/153-2004-31223914
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-047-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 60a154eda1f0203eb12203d457b691b8ebdb9ed549e66a3938fe4b0cf9650004
+  source_sha256: 38a78efcc85e66867afe1092f41a893adb7fcfda5cf0335c36a617e2558c4f9e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:00Z'
+  checked_at: '2026-12-23T01:23:22Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 153/2004
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2004-047-S0.pdf)
+
+Considerando que, não obstante se dever manter uma política de contenção de admissões de pessoal, importa ter presente a carência de recursos humanos ao nível do Serviço Regional de Saúde, em especial dos tecnicamente qualificados que desempenham funções ao nível da prestação de cuidados de Saúde;
+
+Considerando que os encargos resultantes da admissão de novos elementos na carreira em apreço são, parcialmente, compensados com a redução quer dos regimes de horários acrescidos, quer do número de horas extraordinárias prestadas nas unidades de saúde, quer do número de contratos existentes.
+
+Considerando, por último, que para um significativo número de alunos que concluíram o curso superior de enfermagem ministrado nas Escolas Superiores de Enfermagem de Ponta Delgada e Angra do Heroísmo, ficou frustrada a possibilidade de admissão a lugares do quadro dos serviços de saúde da Secretaria Regional dos Assuntos Sociais, face ao número de vagas colocadas a concurso, por força da Resolução n.º 58/2004, de 20 de Maio.
+
+Assim, nos termos dos artigos 12.º e 13.º do Decreto-Lei n.º 41/84, de 3 de Fevereiro, aplicado à Região pelo Decreto Legislativo Regional n.º 5/87/A, de 26 de Maio, o Conselho do Governo resolve:
+
+1. É fixada, para o corrente ano, em 50 unidades, uma quota parcial de descongelamentos, para a admissão de pessoal da carreira de enfermagem nos serviços de saúde da Secretaria Regional dos Assuntos Sociais.
+
+2. A utilização das quotas está condicionada à prévia existência de cobertura orçamental em matéria de pessoal.
+
+3. A presente resolução produz efeitos no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, Horta, 3 de Novembro de 2004. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

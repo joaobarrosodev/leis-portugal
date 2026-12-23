@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: null
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-039-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-039-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/93-1989-30945260
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/93-1989-30945260
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-039-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d1141c1fa1562c85e448566afb6e296ca0e5efe3d936f324282917ab55bbaa2a
+  source_sha256: 1a8de88c4da3126804c7a7f82b444b3792e715a8ef5b1178a8cd34d286a9f73d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,79 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:57Z'
+  checked_at: '2026-12-23T01:22:56Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 93/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-039-S0.pdf)
+
+Ao abrigo do disposto n.º 2, do artigo 10.2, do Decreto Regulamentar Regional n.º 14/89/A, de 26 de Abril, e por proposta do Secretário Regional da tutela, autorizo a seguinte transferência de verbas no orçamento em vigor, da Secretaria Regional da Educação e Cultura:
+
+DOSPESELLOCLCALErSALOSLCAnOnCSS: ada doada dd DD deh ada da add dia dada da do dada dada dada da dada dado dada entnrseçaron: dude cada dada cine d . . \* REFORÇOS / é .
+
+CDEPECAP SO IV. SDY. C.E. N/a8 . DESIGNAÇÃO \* INSCRIÇÕES \* ANULAÇÕES \* . - - “ tCONTOS! \* CONTOS) «e
+
+e sessao sas: neves Ddr neta dad ad dada dd dada dd a da dada dae ada dado aaa aaa e . « . .
+
+. . . .
+
+\* 06 . SECRETARIA REGIDNAL OA EDUCAÇÃO E CULTURA , .
+
+. . . .
+
+. os =\* =» DIRECÇÃO REGIONAL DOS ASSUNTOS CULTURAIS .
+
+. . . .
+
+. 02 » BIBLIOTECA PUBLICA E ARQUIVO DE PONTA DELGADA bd d º \* 02 \* 02,00 \* REMUNERAÇÕES CERTAS E PERMANENTES: . . .
+
+I SÉRIE - Nº. 39 - 26-09-1989 617
+
+POTE ada edad add ad
+
+da DERA da ge nu ta meses a enas CEeUianc Rasa:
+
+. . . \* REFORCOS 7 \* .
+
+INDEPSCAP.SDIVASDVAS Co. N/AS DESIGNAÇÃO \* INSCRIÇÕES + ANULAÇÕES + . bd CONTOS) \* (CONTOS) »
+
+Dada de dada ad ea ad dada dad Cotee sanar
+
+. ” 02 hd = PESSOAL DOS QUADROS APROVADOS POR LEI . bd hd . . . . . . a
+
+. “ai « e CaSa ETNOGRAFICA DA GRACIOSA « . .
+
+. u . . . . .
+
+. al \* 01.00 \* REMUNERAÇÕES CERTAS E PERMANENTES: . “ \* . 1 \* 01.02 \* PESSOAL DOS QUADROS APROVADOS POR LEI . “ 300 + . . . . « . .
+
+. -12 “ \* MUSEU DOS BALEEIROS . . hd
+
+“ “12 \* 01.00 » REMUNERAÇÕES CERTAS E PERMANENTES: « “ ha hd \* 12 \* 01.02 \* PESSNAL DOS QUADROS APROVADOS POR LEI . . «00 hd “ bd e. - . .
+
+. . . . . . .
+
+. . . - . . \*
+
+. . « . . « .
+
+. . . . - . . .
+
+. . . . e
+
+. . . . TOTAL DA TRANSFERENCIA NR: 10 -
+
+Dada cnh ad dana cd da a dada da dead a dad dah a dada dd dada dad dada da dada dada dada dead DA a dado dh cada dad add
+
+1 de Agosto de 1989. - O Secretário Regional das Finanças e Planeamento, Gualter José Andrade Furtado.

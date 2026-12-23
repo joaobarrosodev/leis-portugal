@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '384'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-035-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1978-035-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/23-1978-31009590
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/23-1978-31009590
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-035-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:04:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f1f1708961587bd2b18e8541d871faf352f3311c7cc0184e456ee1008322253b
+  source_sha256: 8d1ef0d236bb18e1c92741d50b380ee2341c3fb691d4e499bc185a3b9bc790f7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,57 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:04:48Z'
+  checked_at: '2026-12-23T01:22:44Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Declaração n.º 23/78
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1978-035-S0.pdf)
+
+Para os devidos efeitos se declara que os Despachos Normativos n.ºs 79/78, 80/78, 81/78, 82/78, 83/78, 84/78, 85/78, publicados no Jornal Oficial, | Série n.º 31 de 24 de Outubro de 1978, saíram com as seguintes inexactidões que assim se rectificam: onde se lê:
+
+Ao abrigo da Resolução n.º 67/78 deverá ler-se:
+
+Ao abrigo da Resolução n.º 68/78 onde se lê:
+
+Ao abrigo da Resolução n.º 69/78 deverá ler-se:
+
+Ao abrigo da Resolução n.º 70/78 onde se lê:
+
+Ao abrigo da Resolução n.º 66/78 deverá ler-se:
+
+Ao abrigo da Resolução-n.º 67/78 onde se lê:
+
+Ao abrigo da Resolução n.º 64/78 deverá ler-se:
+
+Ao abrigo da Resolução n.º 65/78 onde se lê:
+
+Ao abrigo da Resolução n.º 63/78 deverá ler-se:
+
+Ao abrigo da Resolução n.º 64/78 onde se lê:
+
+Ao abrigo da Resolução n.º 68/78 deverá ler-se:
+
+Ao abrigo.da Resolução n.º 69/78 onde se lê:
+
+Ao abrigo da Resolução n.º 65/78,
+
+deverá ler-se:
+
+Ao abrigo da Resolução n.º 66/78
+
+-ars
+
+Gabinete da Presidência do Governo Regional, 14 de
+
+Novembro de 1978. — O Chefe de Gabinete, Eduardo Gil Miranda Cabral.

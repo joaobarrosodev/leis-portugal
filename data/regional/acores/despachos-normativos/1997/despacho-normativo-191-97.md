@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '598'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-038-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-038-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/191-1997-30905525
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/191-1997-30905525
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-038-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:10:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4881fe4d7f1a4cb684bf7e3824bae366340190740aa4a01b8ef72597f4955fa7
+  source_sha256: 3a88f924835273d685d8a1fb2cecd857378774dd5ed1a6d95a69213151d9d8fc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:10:20Z'
+  checked_at: '2026-12-23T01:23:09Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 191/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-038-S0.pdf)
+
+Considerando que, no próximo dia 15 do corrente mês de Setembro tem lugar a tradicional festa da segunda-feira da Serreta;
+
+Considerando, ainda, que é habitual a concessão de tolerância de ponto no referido dia, para os funcionários e agentes dos serviços regionais e das autarquias da ilha Terceira.
+
+Assim, nos termos do disposto na alínea d) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e ao abrigo das competências conferidas pelo n.º 4 do artigo 4.º do Decreto Legislativo Regional n.º 29-A/96, de 3 de Dezembro, determina-se o seguinte:
+
+1- É concedida tolerância de ponto, no dia 15 de Setembro de 1997, segunda-feira da Serreta, aos funcionários e agentes da Administração Regional, cujos serviços estejam sediados na ilha Terceira.
+
+2 - O presente despacho normativo entra imediatamente em vigor.
+
+8 de Setembro de 1997. - O Presidente do Governo, Carlos Manuel! Marins do Vale César.

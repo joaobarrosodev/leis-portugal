@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '346'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-020-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2001-020-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/27-2001-31060063
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/27-2001-31060063
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-020-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 547890496b11ad7469382f05ef843c4101b6bb4a1a7d97c50fcd6a78c99842c1
+  source_sha256: 78ee7481fec4b7d3b9c799cf689d4d09d69eb37070dd9411828bd35da3d7b72d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:23Z'
+  checked_at: '2026-12-23T01:23:17Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 27/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-020-S0.pdf)
+
+Considerando que o exercício de actividades do âmbito dos odontologistas, e por pessoas não qualificadas pode ter consequências graves para a Saúde Pública.
+
+Considerando que o exercício da tutela sobre as actividades desenvolvidas no âmbito do Serviço Regional de Saúde, é da Direcção Regional da Saúde, nos termos da alínea e) do artigo 48.º, do Decreto Regulamentar Regional n.º 11/98/A, de 5 de Maio.
+
+Assim, usando das faculdades conferidas pela alínea a) do artigo 60.8, do Estatuto Político-Administrativo da Região Autónoma dos Açores, aprovado pela Lei n.º 61/98, de 27 de Agosto;
+
+Manda o Governo Regional dos Açores pela Secretária Regional dos Assuntos Sociais o seguinte:
+
+1. O exercício dos actos decorrentes da profissão de Odontologista a que se refere a Lei n.º 4/99, de 27 de Janeiro, só é permitido às pessoas habilitadas nos termos da referida Lei.
+
+2. É obrigatório o registo na Direcção Regional da Saúde dos documentos referidos no número anterior.
+
+3. Os consultórios.ou laboratórios de propriedade particular só poderão prestar cuidados de saúde após o registo na Direcção Regional da Saúde.
+
+Secretaria Regional dos Assuntos Sociais.
+
+Assinada em 16 de Abril de 2001.
+
+A Secretária Regional dos Assuntos Sociais, Maria Fernanda da Silva Mendes.

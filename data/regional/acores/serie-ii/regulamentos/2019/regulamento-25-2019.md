@@ -22,12 +22,13 @@ publication:
   series: II
   supplement: null
   pages: 12171-12175
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/II-2019-226-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-13).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/II-2019-226-S0.pdf, 2026-12-23): texto do
+  próprio PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/regulamento/25-2019-126516675
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/regulamento/25-2019-126516675
+  content_url: https://jo.azores.gov.pt/pdf/jornais/II-2019-226-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-13T08:25:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 2c91bd040298726f754b7e00a3d90f8b8859169e66b5cc3f98de6ccb85c2d6eb
+  source_sha256: 1ace6d68df9badf7df8f952bd630005dde1befe38ed4ae6f23ca42784bab5588
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,139 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 10
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-13T08:25:51Z'
+  checked_at: '2026-12-23T01:23:39Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Regulamento n.º 25/2019
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/II-2019-226-S0.pdf)
+
+Cristina de Fátima Silva Calisto, Presidente da Câmara Municipal de Lagoa-Açores:
+
+Torna público, em conformidade com a deliberação tomada pela Câmara Municipal, em sua reunião ordinária realizada no dia 15 de novembro do corrente ano, e nos termos do preceituado no artigo 100.º do Código do Procedimento Administrativo, que se encontra em apreciação pública, pelo prazo de 30 dias, contados da data da publicação deste aviso no , 2.ª Série, o projeto do Diário da República
+
+Regulamento Municipal Prémio de Mérito Académico do Município de Lagoa – Açores.
+
+Mais se faz saber que os interessados deverão apresentar as suas reclamações, observações ou sugestões, por escrito, na Divisão de Administração Geral da Câmara Municipal, sendo as mesmas dirigidas ao Presidente da Câmara Municipal.
+
+20 de novembro de 2019. - A Presidente da Câmara Municipal, .
+
+Cristina de Fátima Silva Calisto
+
+Projeto do Regulamento Municipal Prémio de Mérito Académico do Município de Lagoa – Açores
+
+###### Artigo 1.º — Leis Habilitantes
+
+O presente regulamento tem como Leis Habilitantes:
+
+a) Artigo 241.º da Constituição da República Portuguesa;
+
+b) Artigo 23.º, n.º 2, alínea d), artigo 25.º, n.º 1, alínea g) e artigo 33.º, n.º 1, alínea k), da Lei n.º 75/2013, de 12 de setembro.
+
+###### Artigo 2.º — Âmbito e objetivo
+
+1. Este regulamento visa estimular e premiar o sucesso escolar.
+
+2. O presente regulamento tem por objeto estabelecer regras para a atribuição do “Prémio de Mérito Académico”, aos alunos matriculados e que tenham concluído, em estabelecimentos de ensino do concelho de Lagoa, do ensino básico e do ensino secundário, com um comportamento escolar irrepreensível e aproveitamento académico excecional.
+
+###### Artigo 3.º — Prémios
+
+1. Para cada ano letivo, em cada uma das três unidades orgânica, serão atribuídos os Prémios de Mérito Académico, desde que reúnam as condições estipuladas no artigo 4º, os seguintes montantes:
+
+a) A cada aluno premiado do 4.º ano — 50€;
+
+b) A cada aluno premiado do 6.º ano — 50€;
+
+c) A cada aluno premiado do 9.º ano — 50€;
+
+d) A cada aluno premiado do 12.º ano – 50€;
+
+e) Ao Melhor aluno do 4.º ano — 500€;
+
+f) Ao Melhor aluno do 6.º ano — 500€;
+
+g) Ao Melhor aluno do 9.º ano — 500€;
+
+h) Ao Melhor aluno do 12.º ano – 1000€.
+
+2. Conjuntamente com o prémio, será entregue um diploma alusivo à distinção concedida ao aluno premiado, assinado pelo Presidente da Câmara Municipal e pelo Presidente do Concelho Executivo.
+
+###### Artigo 4.º — Quadro de Honra
+
+Todos os alunos premiados pelo Mérito Académico, integram o Quadro de Honra da sua Escola, em cada ano letivo.
+
+###### Artigo 5.º — Candidatura
+
+1. O processo de candidatura será anualmente tornado público, através de edital publicado no sítio da Câmara Municipal de Lagoa e afixado nos seus locais de estilo e nas correspondentes escolas.
+
+2. A publicação referida no número anterior será feita em setembro de cada ano.
+
+###### Artigo 6.º — Mérito Académico e critérios de desempate
+
+Considera-se que teve aproveitamento digno de mérito académico o aluno do ensino básico e secundário que satisfaça as seguintes condições:
+
+1. No final do 1.º Ciclo, designadamente no 4.º ano de escolaridade, deverá obter menção de «Muito Bom» a Português, a Matemática e a Estudo do Meio, não podendo obter menção inferior a «Bom» nas restantes áreas.
+
+1.1. Para a seleção do melhor aluno deste nível de ensino, os critérios de desempate são os seguintes:
+
+a) Analisar os dois primeiros períodos escolares, referentes ao ano em questão;
+
+b) Analisar os anos anteriores.
+
+1.2. Não havendo alunos que reúnam estas condições o prémio será atribuído ao melhor aluno do ano terminal de ciclo.
+
+2. No final do 2.º e 3.º Ciclos, deverá obter uma média final, nas áreas de avaliação quantitativa, de igual ou superior a 4,8 (arredondado à décima), sem qualquer nível/menção inferior a 4/Bom nas restantes áreas.
+
+2.1. Para a seleção do melhor aluno deste nível de ensino, os critérios de desempate são os seguintes:
+
+a) Analisar os dois primeiros períodos escolares, referentes ao ano em questão;
+
+b) A melhor média do ano anterior.
+
+2.2. Não havendo alunos que reúnam estas condições o prémio será atribuído ao melhor aluno do ano terminal de ciclo.
+
+3. No Ensino Secundário, o aluno do 12.º ano, deverá obter a classificação final de curso igual ou superior a 16 valores, calculada apenas com as classificações internas nos termos legais e arredondada até às centésimas.
+
+3.1. Não havendo alunos que reúnam estas condições, o prémio será atribuído ao melhor aluno do 12.º ano.
+
+###### Artigo 7.º — Procedimento para atribuição de Prémios
+
+1. A seleção dos alunos candidatos de cada um dos anos finais dos ciclos de ensino cabe, exclusivamente, ao Conselho Executivo de cada Escola.
+
+2. As propostas, devidamente fundamentadas, são da iniciativa do conselho de núcleo/turma, apreciadas em Conselho Pedagógico e aprovadas pela Assembleia de Escola de cada unidade orgânica.
+
+3. O órgão executivo de cada escola remete à Câmara Municipal, até ao final de mês de agosto de cada ano, a lista definitiva de nomes dos alunos candidatos ao prémio de mérito escolar, ordenados por ano de escolaridade, e contendo os seguintes elementos:
+
+a) Nome, morada completa e número de identificação fiscal dos alunos;
+
+b) Classificações obtidas e médias finais;
+
+c) Declaração de inexistência de infrações disciplinares, faltas injustificadas e assiduidade.
+
+###### Artigo 8.º — Divulgação dos premiados e Entrega dos prémios
+
+1. A lista nominativa de premiados será divulgada através da sua publicação no site da Câmara Municipal de Lagoa - Açores, sem prejuízo da possibilidade de divulgação por outros meios.
+
+2. A atribuição dos Prémios de Mérito Académico do Município de Lagoa - Açores realizar-se-á em sessão pública, em data e local a definir, a combinar com cada uma das unidades orgânicas.
+
+###### Artigo 9.º — Casos omissos
+
+Todos os pontos omissos neste Regulamento serão resolvidos por deliberação da Câmara Municipal, não sendo as eventuais decisões passíveis de recurso ou reclamações.
+
+###### Artigo 10.º — Entrada em vigor e duração
+
+O presente regulamento entra em vigor no dia seguinte ao da sua publicação.
+
+Município de Ponta Delgada

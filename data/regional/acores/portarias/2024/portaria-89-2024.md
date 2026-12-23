@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: 3159-3159
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2024-115-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2024-115-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/89-2024-892251317
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/89-2024-892251317
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2024-115-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:39:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: de15b3ea1eb4e0ece6c1619a3ca4298e99f58204d2242842ebf50a9caa39cb54
+  source_sha256: f5eb58361ab101e4738d6ea09f91b3466a6d4212a0ee8c1d933eb3234f503029
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:39:20Z'
+  checked_at: '2026-12-23T01:23:38Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 89/2024
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2024-115-S0.pdf)
+
+A Portaria n.º 95/2018, de 2 de agosto, aprovou o Regulamento Geral de Deslocações do Serviço Regional de Saúde, considerando o condicionamento na prestação de serviços de saúde à população, decorrente da descontinuidade territorial da Região Autónoma dos Açores.
+
+Tendo em conta a necessidade de garantir a continuidade na prestação dos melhores cuidados de saúde, designadamente por via da deslocação de médicos entra as ilhas da Região, importa proceder ao aperfeiçoamento dessa vertente, ao nível do Regulamento Geral de Deslocações do Serviço Regional de Saúde.
+
+Assim, manda o Governo Regional dos Açores pelo Secretário Regional das Finanças, Planeamento e Administração Pública e pela Secretária Regional da Saúde e Segurança Social, nos termos do disposto nos artigos 9.º e 12.º do Decreto Regulamentar Regional n.º 3/2024/A de 11 de abril, e do artigo 44.º do Estatuto do Serviço Regional de Saúde, aprovado pelo Decreto Legislativo Regional nº 28/99/A, de 31 de julho, o seguinte:
+
+1 - É aditado ao Regulamento de Deslocação de Utentes do Serviço Regional de Saúde, aprovado pela Portaria n.º 95/2018, de 2 de agosto, o artigo 31.º-A, com a seguinte redação:
+
+"Artigo 31.º- A
+
+Deslocação de especialistas em medicina geral e familiar
+
+Sempre que uma unidade de saúde de ilha tenha uma taxa de cobertura de utentes com médico de família inferior a 90%, ou em qualquer outra situação excecional devidamente fundamentada, pode recorrer a médicos especialistas em medicina geral e familiar afetos a outra instituição do Serviço Regional de Saúde, nos termos previstos na presente portaria, mediante autorização do membro do Governo Regional com competência em matéria de saúde, ouvida a Direção Regional da Saúde."
+
+2 - A presente diploma entra em vigor à data da sua publicação.
+
+Secretarias Regionais das Finanças, Planeamento e Administração Pública e da Saúde e Segurança Social
+
+Assinada a 18 de outubro de 2024.
+
+O Secretário Regional das Finanças, Planeamento e Administração Pública, Duarte Nuno d’Ávila A Secretária Regional da Saúde e Segurança Social,
+
+Martins de Freitas. - Mónica Reis Simões Seidi.

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '177'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-011-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-011-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/37-1996-30928140
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/37-1996-30928140
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-011-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 422be9579fa05f4c26b9da658d4790076a2818c6890a79d6b2bcf186a314127d
+  source_sha256: d063129648280d7d77cc6e3d42c8f036666b5658a8f892db6ca50f243ec8164d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,73 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:10Z'
+  checked_at: '2026-12-23T01:23:06Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 37/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-011-S0.pdf)
+
+Pessoal técnico-profissional:
+
+\= ui a
+
+4 Decenha a Da capa sas. Considerando o montante da dívida pública regional e a ou especialista principal . .. |(ale() | necessidade de se proceder ao seu estudo e ao das . e condições dos mercados nacional e internacional de capitais, tendo em vista apurar da conveniência de se proceder à
+
+Pessoal operário:
+
+3 | Serralheiro civil ou serralheiro principa! | (aje(f respectiva renegociação;
+
+Considerando que a essa operação de prospecção se
+
+deverá associar, por razões de economia, a determinação das condições de colocação da emissão da dívida prevista para o corrente ano.
+
+Assim:
+
+Pessoal auxiliar:
+
+Servente .........reeeereerenos
+
+VI
+
+Obser- O Governo, nos termos da alínea 9) do n.º 1 rtigo 229.º Delegação da Ilha do Faial Ser m 9 do anig
+
+da Constituição e da alinea h) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, resolve:
+
+Pessoal técnico-profissional: 1. Encarregar a Secretaria Regional das Finanças, Pla-
+
+2 Secretário-recepcionista de 2.º classe, de neamento e Administração Pública de desenvolver
+
+1. classe. prncipa, especialista ou (also as diligências necessárias à identificação das especialista principal ........u... eme ? condições dos mercados nacional e internacional
+
+Pessoal administrativo: de capitais, com vista a se avaliar da oportunidade
+
+- so o ai de re iação da dívida pública regional bei 7 | | Terceiro-oficial, segundo-oficial, primeiro- negociação d pública reg m
+
+(aje(h como a se apurar das condições para a emissão da dívida prevista para 1996.
+
+p
+
+2- Aprovar as minutas, que para aquele efeito lhe forem (a)e(h presentes, dos contratos a celebrar com um operador (a)e(h especialmente qualificado naqueles mercados.
+
+3- A presente resolução entra imediatamente em vigor.
+
+-oficial ou oficial administrativo principal
+
+Pessoal auxiliar:
+
+Condutor de máquinas pesadas.
+
+Motorista de ligeiros
+
+Aprovada em Conselho, Ponta Delgada, 21 de Fevereiro de 1996. - O Presidente do Governo, Alberto Romão Madruga da Costa.

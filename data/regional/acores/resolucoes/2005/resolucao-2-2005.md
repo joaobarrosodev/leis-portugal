@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '2'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-001-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-001-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/2-2005-31223932
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/2-2005-31223932
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-001-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: dde99d4cbd584780f8327d327a434f0b9e8c1719d45cb9e33c16446c91b2d657
+  source_sha256: 921ab54978012cf34d1a17bbdeae6636a2ee79443a81fd382faef4daf65efc89
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:01Z'
+  checked_at: '2026-12-23T01:23:22Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 2/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-001-S0.pdf)
+
+Considerando que o Decreto-Lei n.º 203/2004, de 18 de Agosto, criou um novo regime jurídico da formação médica, após licenciatura;
+
+Considerando que o novo regime prevê um único internato, diferentemente do regime anterior, que integrava o internato geral e o internato complementar;
+
+Considerando que o primeiro internato regulado pelo novo regime terá início em Janeiro de 2005, dispondo a Região Autónoma dos Açores de um contingente de 28 internos, distribuídos pelos hospitais de Angra do Heroísmo, Horta e Ponta Delgada, de acordo com o Aviso n.º 10 996/2004, de 12 de Novembro de 2004, publicado na II série do Diário da República de 22 de Novembro de 2004;
+
+Considerando que a colocação dos internos se efectua através de contrato administrativo de provimento ou, se já forem funcionários, em regime de comissão de serviço extraordinária (n.º 1 do artigo 13.º do Decreto-Lei n.º 203//2004, de 18 de Agosto);
+
+Considerando que a admissão de pessoal em regime de contrato administrativo de provimento depende de prévio descongelamento, em conformidade com o disposto no n.º 1 do artigo 13.º do Decreto-Lei n.º 41/84, de 3 de Fevereiro, aplicado à Região com as adaptações constantes do Decreto Legislativo Regional n.º 5/87/A, de 26 de Maio;
+
+Nos termos do n.º 7 do artigo 12.º do Decreto-Lei n.º 41/84, de 3 de Fevereiro, aplicado à Região com as adaptações constantes do Decreto Legislativo Regional n.º 5/87/A, de 26 de Maio, o Conselho do Governo resolve:
+
+1. Descongelar a admissão de 28 internos no Serviço Regional de Saúde, em regime de contrato administrativo de provimento, para frequência do internato médico que se inicia em Janeiro de 2005.
+
+2. Condicionar a utilização das quotas de descongelamento de cada um dos serviços interessados à existência de cobertura orçamental.
+
+Aprovada em Conselho do Governo Regional, Ponta Delgada, 21 de Dezembro de 2004. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

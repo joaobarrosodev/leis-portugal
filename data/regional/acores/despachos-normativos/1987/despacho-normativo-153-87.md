@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '459'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-036-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1987-036-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/153-1987-30965586
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/153-1987-30965586
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-036-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:13:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 63b154df040ab8bb125049d6febccdec4cdc849f5a75649e18d9f19ff0e95f04
+  source_sha256: b340b2c6f967f1433a5e29b0a2abbbafdbbe8bc253f3e1fdafd44f2077421a60
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:13:58Z'
+  checked_at: '2026-12-23T01:22:53Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 153/87
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1987-036-S0.pdf)
+
+Considerando que o Regulamento (CEE) nº.
+
+2908/83, do Conselho, institui uma acção comum destinada a permitir a reestruturação, modernização e desenvolvimento das frotas de pesca comunitárias;
+
+Considerando que o Decreto-Lei nº. 341-A/86, de 8 de Outubro, comete aos orgãos de Governo Próprio das Regiões Autónomas a determinação das taxas de comparticipação financeira regionais nos projectos de investimento que mereçam a aprovação do FEOGA
+
+- Secção Orien! ;
+
+Determina-se, ao abrigo do disposto nos artigos
+
+72. e 172. do Decreto-Lei nº. 341-A/86, de 8 de Outubro, o seguinte:
+
+1º. A Região comparticipará em 5% do valor correspondente à parte do investimento que o FEOGA -
+
+ecção Orientação tenha tomado em consideração, para efeito de concessão de comparticipações comunitárias, ao abrigo do Regulamento (CEÉ) nº. 2908/83, do Conselho, as des de investimento previstas em projectos aprovados pelo FEOGA, nos termos daquele Regulamento.
+
+2º. As despesas emergentes deste diploma serão suportadas pelas dotações inscritas no Programa 37 -— Reestruturação das Frotas de Pesca, do Plano de Investimentos da Secretaria Regional da Agricultura e Pescas.
+
+3º. Este diploma entra vigor no dia imediato ao da sua publicação.
+
+- 17 de Agosto de 1987 - O Secretário Regional das Finanças -Raul Gomes dos Santos - O Secretário Regional da Agricultura e Pescas - Adolfo Ribeiro
+
+a.
+
+O
+
+“aeee eee eee
+
+e d

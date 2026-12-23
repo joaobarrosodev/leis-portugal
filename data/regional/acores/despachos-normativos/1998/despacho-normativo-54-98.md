@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '217'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-008-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-008-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/54-1998-31011586
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/54-1998-31011586
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-008-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:16:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 902927ce53b93e4cb94c117c328a32a0d37e20f4089ce553d5695eda1022c283
+  source_sha256: b7623d4ee25dc49149758afdbb31298f7ce27a4505a0eea577090606cb397e27
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,83 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:16:36Z'
+  checked_at: '2026-12-23T01:23:10Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 54/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-008-S0.pdf)
+
+Ao abrigo do disposto no n.º 2, do artigo 12.º, do Decreto Regulamentar Regional n.º 13-A/97/A, de 22 de Julho autorizo a seguinte transferência de verbas no orçamento em vigor do Secretário Regional da Presidência para as Finanças e Planeamento:
+
+a a e A O O O 6 O O A
+
+i
+
+\*!D CDS = = REFORÇOS “
+
+rE A ID CE NA= DESIGNAÇÕES = ANULAÇÕES
+
+4 P. PU. uv. = = INSCRIÇÕESCI) ”
+
+o a a a 30 0 30 80 00 O O 6 6 6 66 0 6 6 0 6 0 6 6 6 4 “ = - \*
+
+» 03 = SECRETÁRIO REGIONAL DA PRESIDÊNCIA PARA AS FINANÇAS E PLANEAMENTO = - ” = = ”
+
+“01 = GABINETE DO SECRETÁRIO = “
+
+- o! = CENTRO COMUM DO GABINETE DO SECRETÁRIO = “ ” 02.00.00 = AQUISIÇÃO DE BENS E SERVIÇOS CORRENTES: = “
+
+- 02.02.00 = BENS NÃO DURADOUROS: = “
+
+” 02.02.06 = CONSUMOS DE SECRETARIA - 140 »
+
+- 02.02.08 = QUTROS BENS NÃO DURADOUROS = no “ “ 02.03.00 = AQUISIÇÃO DE SERVIÇOS: = “ ” 02.03.06 = COMUNICAÇÕES = 30 “
+
+« - = ”
+
+“oz = DIRECÇÃO REGIONAL DO ORÇAMENTO E TESOURO = ”
+
+- = = “
+
+“ o! = CENTRO COMUM DA DIRECÇÃO REGIONAL DO ORÇAMENTO E TESOURO - ” “ = = ”
+
+” = DESPESAS COM O PESSOAL: 4 - ”
+
+“ = REMUNERAÇÕES CERTAS E PERMANENTES: pn “ ” = PESSOAL DOS QUADROS = 360 «
+
+” = AQUISIÇÃO DE E SERVIÇOS CORRENTES: = “ “ = MATERIAL DE SECRETARIA - so “
+
+” = OUTROS BENS DURADOUROS - 300 “
+
+” a =. ”
+
+“ = = ”
+
+“ = = “
+
+” = - pn
+
+- = = ”
+
+“ = - “
+
+“ - Rememieemmm
+
+” = =
+
+TOTAL DA ALTERAÇÃO NR. 085
+
+00000 0 00 0 00 0 6 00 000 0 00 009 006006 0 0 60 0888 888 O O SS 8 8 6 60 0 8 0 8 6 6 06 100604
+
+21 de Dezembro de 1997. - O Secretário Regional da Presidência para as Finanças e Planeamento, Roberto de Sousa Rocha Amaral.

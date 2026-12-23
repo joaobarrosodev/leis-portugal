@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '806'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-048-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1985-048-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/250-1985-30995197
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/250-1985-30995197
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-048-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:01:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6fc94dd53d3306fb0e393b9825f46141512718d2d171cc3e503b65e243ee86c8
+  source_sha256: 0832d535107e182eb4dd5ec91ed3b3aa13b7d88c496bd519ae013a1c994ffc63
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:01:59Z'
+  checked_at: '2026-12-23T01:22:51Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 250/85
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1985-048-S1.pdf)
+
+Considerando que a «Sociedade Produtores Açoreanos de Fapel, S.A.R.L.» requereu a cedência de uma parcela de terreno paralela à extrema poente das suas instalações industriais para montagem de mais uma máquina de fabrico de caixas de cartão e para armazenagem do produto acabado e em vias de fabrico.
+
+Considerando que a cedência do terreno irá possibilitar uma maior produção, do que resultara a consolidação e a melhor viabilização da unidade fabril, permitindo para além “disso a criação de 6 novos empregos, razões porque a cessão realizará um fim de interesse público.
+
+Considerando que a parcela de terreno taz parte do prédio rústico denominado «Mata da Doca» que transitou da Junta Autónoma do Porto de Ponta Delgada para a área afecta ao aumento do Aeroporto de S.Miguel mas que, dada a sua localização e reduzida área a parcela em referência não é necessária à ampliação da pista de aterragem.
+
+O Governo resolve:
+
+1 — Autorizar a cessão a título precário à «Sociedade Produtores Açoreanos de Papel, S.A.R.L.» da parcela de terreno de forma rectangular, com a área de 460 m q., com 10 metros de largura e 46 metros de comprimento que confronta a Leste com as instalações da fábrica de papel e faz parte integrante do prédio rústico denominado «Mata da Doca», com a área de 213.140 m.q., inscrito ná matriz predial rústica da freguesia de S.José, concelho de Ponta Delgada sob o nº. 1 Secção D
+
+2 — Encarregar a Secretaria Regional das Finanças de praticar os actas necessários à concretização e formalização do disposto no número anterior, estabelecendo as coridições apropriadas.
+
+Aprovada em Conselho, em 18 de Dezembro de 1965. — O Presidente do Govemo Regional, João Bosco Mota Amaral.

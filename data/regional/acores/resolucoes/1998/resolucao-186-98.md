@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '883'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-032-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-032-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/186-1998-31017567
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/186-1998-31017567
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-032-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 1e7db87940a1659b237c00eaecf0913a573443a34d4cec61794adab63c78cbb3
+  source_sha256: f41bd5f843712b64039a335547ad2bc9b24ede835eb3f5c9dfa19ab0b36e30bc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,93 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:30Z'
+  checked_at: '2026-12-23T01:23:11Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 186/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-032-S0.pdf)
+
+Considerando a importância da actividade científica e tecnológica;
+
+Considerando que importa apoiar o desenvolvimento tecnológico das Entidades Regionais;
+
+Considerando que a Região beneficia com a implementação da Sociedade da Informação, potenciando uma menor insularidade;
+
+Considerando que importa aumentar o nível de conhecimentos e a formação tecnológica;
+
+Considerando que o Governo Regional deve apoiar projectos de investigação científica e tecnológica;
+
+Considerando a necessidade de criar mecanismos de avaliação, selecção e controlo dos projectos a subsidiar;
+
+Assim, nos termos das alíneas h) e o) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+\+ - Criar um Programa de Apoio à Inovação Tecnológica, abreviadamente designado por PRAIT.
+
+2- O PRAIT visa apoiar projectos de:
+
+a) Investigação científica;
+
+b) Inovação tecnológica;
+
+c) Formação e divulgação científica e tecnológica.
+
+3- São abrangidas por este programa as seguintes entidades:
+
+a) Universidade e institutos públicos ou privados;
+
+b) Laboratórios e serviços dependentes do Governo Regional dos Açores;
+
+c) Instituições de solidariedade social;
+
+d) Instituições sem fins lucrativos;
+
+e) Empresas;
+
+f) Pessoas singulares.
+
+4- Asverbas afectas a este programa podem ser utilizadas para actividades de formação e divulgação.
+
+5 - As candidaturas serão publicadas por meio de edital, de acordo com as resoluções do Conselho do Governo Regional.
+
+6- Os projectos candidatados devem contribuir para:
+
+8H Tm
+
+a) Melhoria da produtividade;
+
+b) Aumento do nível de conhecimentos;
+
+c) Desenvolvimento da Sociedade de Informação;
+
+d) Desenvolvimento de know how regional.
+
+7- As entidades que se candidatem e cujos projectos sejam aprovados, beneficiam do seguinte apoio:
+
+a) Subsídio até 85% do custo do projecto;
+
+b) Divulgação do projecto na página da Internet do Governo Regional dos Açores - Ciência e Tecnologia.
+
+8- Os projectos serão sujeitos a avaliação semestral por forma a verificar a concretização dos objectivos propostos.
+
+9- O regulamento e formulários necessários à concessão dos apoios são definidos por despacho normativo do Presidente do Governo Regional.
+
+10 -Os encargos decorrentes da execução do PRAIT são suportados pelas dotações afectas ao Programa do Piano da Região Autónoma dos Açores relativo ao Desenvolvimento da Actividade Científica e Tecnológica.
+
+11 -Ficam cativas 15% das verbas atribuídas a cada projecto para acompanhamento e avaliação do mesmo.
+
+12-A propriedade do produto dos projectos apoiados pelo PRAIT é do Governo Regional, que o poderá utilizar, explorar, divulgar ou publicar, salvo o direito de autor que dependerá da vontade do titular para a sua transmissão nos termos da legislação aplicável.
+
+13-0 PRAIT inicia a sua vigência na data fixada no despacho a que se refere o n.º 9 da presente resolução.
+
+Aprovada em Conselho do Governo Regional, Ponta Delgada, 28 de Julho de 1998. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

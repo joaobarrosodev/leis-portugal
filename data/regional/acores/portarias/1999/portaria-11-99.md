@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '257'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-011-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-011-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/11-1999-31014564
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/11-1999-31014564
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-011-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c86001bbd22b314a3801fbf7bdfa54c7fde3893422c53e1909e110e034034bad
+  source_sha256: 16545d253799e74a8da677878ecc8726e7817de2b0d7ae0f6e0e5a3a208bc7f1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:05Z'
+  checked_at: '2026-12-23T01:23:12Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 11/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-011-S0.pdf)
+
+A Região conta com a colaboração de médicos e outros técnicos de saúde dos hospitais do continente, que se deslocam aos Açores para prestarem serviços especializados, com vantagem para muitos doentes que, de outro modo, teriam que deslocar-se para fora da Região, com os inerentes custos, não só económicos, como também sociais e tamiliares.
+
+Também dentro da Região se verifica a deslocação temporária de médicos às ilhas que deles carecem, em condições que constam da Portaria n.º 43/97, de 26 de Junho.
+
+Estas situações são semelhantes, pelo que se justifica que, nos dois casos, se aplique a mesma regulamentação.
+
+Assim, tendo em conta a cláusula V do Protocolo de acordo celebrado em 25 de Junho de 1984, entre a Direcção - Geral dos Hospitais e a Direcção Regional de Saúde, ao abrigo do disposto na alínea Z) do artigo 60.º do Estatuto Político- Administrativo da Região Autónoma dos Açores, manda o Governo Regional, pelos Secretários Regionais da Presidência para as Finanças e Planeameito e da Educação e Assuntos Sociais, o seguinte:
+
+1.º - Os médicos e outros técnicos de saúde dos hospitais do continente que se desloquem temporariamente para prestar os seus serviços no âmbito do Serviço Regional de Saúde, independentemente do protocolo ou acordo de enquadramento, beneficiam das condições constantes do n.º 2 do artigo 7.º da Portaria n.º 43/97, de 26 de Junho.
+
+2.º - São revogados o despacho do Secretário Regiona! da Saúde e Segurança Social, de 11 de Dezembro de 1990, publicado no Jornal Oficial, li série, de 27 de Dezembro de 199, e o despacho dos Secretários Regionais da Presidência para as Finanças e Planeamento e da Saúde e Segurança Social, de 20 de Maio de 1998, publicado no Jornal Oficial, Il série, de 2 de Junho de 1998, este com a designação D/SRFP/SREAS/98/46.
+
+3.º - A presente portaria produz efeitos a partir do dia 1 do mês seguinte ao da sua publicação, incluindo as deslocações que, tendo-se iniciado anteriormente, se mantenham nessa data.
+
+Secretário Regional da Presidência para as Finanças e Planeamento e Secretaria Regional da Educação e Assuntos Sociais.
+
+Assinada em 8 de Março de 1999.
+
+O Secretário Regional da Presidência para as Finanças e Planeamento, Roberto de Sousa Rocha Amaral.- O Secretário Regional da Educação e Assuntos Sociais, José Gabriel do Álamo Meneses.

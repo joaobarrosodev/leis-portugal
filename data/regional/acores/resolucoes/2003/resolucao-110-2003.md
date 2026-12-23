@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1180'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-037-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-037-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/110-2003-31161199
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/110-2003-31161199
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-037-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a01421d246ea73db016ca47e0f508d67ae09f63223aab780c695ff6300078fc8
+  source_sha256: 405dd787a3e9871d5dbebd61439e4497021c3aef60cea40ec1db6e3b2cd7ee49
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:43Z'
+  checked_at: '2026-12-23T01:23:21Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 110/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-037-S0.pdf)
+
+Considerando a importância da actividade que tem vindo a ser desenvolvida pela FRUTER – Cooperativa de Hortofruticultores da ilha Terceira, CRL, designadamente na promoção da modernização, produtividade e rentabilidade das explorações agrícolas, na melhoria qualitativa dos produtos dessas explorações e na prestação de serviços de natureza diversa aos agricultores;
+
+Considerando a importância económico-social do sector agro-industrial na Região Autónoma dos Açores;
+
+Considerando a necessidade de construção de novas instalações, por esta Cooperativa, para o funcionamento da respectiva sede, na cidade de Angra do Heroísmo;
+
+Nos termos da alínea b) do artigo 60.º do Estatuto Político--Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1. Autorizar a cedência, a título definitivo e gratuito, à FRUTER – Cooperativa de Hortofruticultores da ilha Terceira, CRL, de um prédio rústico composto por duas parcelas, com área total de 8 780 m2, afecto ao Serviço de Desenvolvimento Agrário da Terceira, sito ao Lameirinho, freguesia da Conceição, concelho de Angra do Heroísmo, inscrito na respectiva matriz predial rústica sob o artigo 135.º, e descrito sob o n.º 70 079, a Fls. 73 verso do livro B n.º 109, da Conservatória do Registo Predial de Angra do Heroísmo.
+
+2. O prédio rústico, objecto da presente cedência destina-se à construção e funcionamento da respectiva sede da cessionária, revertendo para o património da Região se lhe for dado fim diferente daquele para que é cedido;
+
+3. O Auto de cessão, a elaborar pelos serviços competentes da Secretaria Regional da Presidência para as Finanças e Planeamento, constitui título bastante para os registos necessários.
+
+Aprovada em Conselho do Governo Regional, Ponta Delgada, 25 de Agosto de 2003. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

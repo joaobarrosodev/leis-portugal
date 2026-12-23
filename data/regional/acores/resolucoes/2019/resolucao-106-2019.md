@@ -21,12 +21,11 @@ publication:
   series: I
   supplement: null
   pages: 2537-2650
-  pdf_url: null
+  pdf_url: https://files.diariodarepublica.pt/bases_especiais/legacor/2019/10/04/125068972.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+notes: []
 language: por
 version:
   kind: original
@@ -47,18 +46,18 @@ source:
   metadata_url: null
   content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/106-2019-125068972
   consolidated_url: null
-  retrieved_at: '2026-10-23T19:08:30Z'
+  retrieved_at: '2026-12-23T01:21:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 35bcc67aa97b9ba037e26a7c1e0e9de2d5aee6d554f4b9b089d3c3a5d72c71cb
+  source_sha256: c37e8ccf014e2ca0d87f7deff146d300d25ad47a5ac15d3995458f4ed9e785ae
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T19:08:30Z'
+  generated_at: '2026-12-23T01:21:42Z'
   notes: null
 reuse:
   status: permitted
@@ -74,15 +73,36 @@ article_structure:
   extraction_method: Classes de parágrafo do TextoFormatado do DRE
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:08:30Z'
+  checked_at: '2026-12-23T01:21:42Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Sem TextoFormatado; usado o texto simples do DRE.
   errors: []
 ---
 
 # Resolução n.º 106/2019
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+Resolução do Conselho do Governo n.º 106/2019 de 4 de outubro de 2019
+
+Considerando que para o Governo Regional dos Açores a aposta na mobilidade elétrica é uma opção estratégica de política ambiental e energética, tendo em consideração o seu importante papel na conquista dos objetivos de desenvolvimento sustentável, bem como na descarbonização da economia, na mitigação dos efeitos das alterações climáticas e na melhoria da eficácia energética;
+
+Considerando que a mobilidade elétrica é o meio mais eficaz de promover a sustentabilidade no setor dos transportes terrestres, sem o recurso a combustíveis fósseis e promovendo a melhoria na qualidade ambiental, uma vez que as emissões de gases de efeito de estufa dos veículos elétricos são praticamente nulas e o ruído é diminuto quando comparado com os tradicionais veículos de combustão interna;
+
+Considerando que o Plano para a Mobilidade Elétrica nos Açores (PMEA) constitui-se como um guia para a implementação da mobilidade elétrica na Região e integra os diagnósticos realizados aos diversos setores de atividade, contemplando o seu desempenho ambiental e os padrões de mobilidade dos particulares, empresas e entidades públicas, procurando antecipar as evoluções tecnológicas e de mercado, com vista à definição de um conjunto de medidas que promovam a utilização massificada de veículos elétricos nos Açores;
+
+Considerando, ainda, que o PMEA tem como objetivos estratégicos a redução das emissões de gases de efeito de estufa, a descarbonização da economia regional, a promoção da eficiência energética, a utilização mais eficiente do sistema elétrico, a redução de custos para famílias e organizações, bem como o ganho reputacional da Região Autónoma dos Açores.
+
+Assim, nos termos da alínea d) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1- Aprovar o Plano para a Mobilidade Elétrica nos Açores, em anexo à presente resolução e que dela faz parte integrante.
+
+2- A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 17 de setembro de 2019. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.
+
+Anexos
+Anexo 1
+
+[Aceder ao PDF]

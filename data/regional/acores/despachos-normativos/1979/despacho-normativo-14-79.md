@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '37'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1979-006-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1979-006-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/14-1979-30996259
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/14-1979-30996259
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1979-006-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:15:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c689282b5405417d1a03fa829240c82e9345e5575ff3662f00de86acec9fd375
+  source_sha256: 1cb8c760a83ced74dcd14c399d56a2a7a6aab81721e7e4b195b970bcf94798c9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,109 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:15:36Z'
+  checked_at: '2026-12-23T01:22:44Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 14/79
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1979-006-S0.pdf)
+
+Ão abrigo do disposto nos art.ºs. n.ºs. 36.º e 51.º do Decreto-Lei n.º 149-A/78, de 19 de Junho, os Secretanos Regionais das Finanças e do Comércio e Indústria determinam o seguinte:
+
+1. O tabaco produzido no Continente para consumo
+
+na Região Autónoma dos Açores, terá, provisoriamente, Os preços que constam do mapa anexo.
+
+2. êsv0udiçõe, Je cumeicialização do tabaco refe
+
+Cigarros sem filtro
+
+KENTUCKY
+
+DEFINITIVOS
+
+PROVISÓRIOS
+
+PORTUGUÊS SUAVE
+
+PARIS \*
+
+20-20-20
+
+Cigarros com filtro normal
+
+PORTO
+
+RITZ
+
+KART
+
+SAGRES
+
+NEGRITAS
+
+5G
+
+CONTINENTE
+
+RITZ KING SIZE
+
+KART LONGO
+
+NEGRITAS-GIGANTE
+
+SG-GIGANTE
+
+CT LONGO
+
+Cigarros com filtro especial
+
+2002 CONTROL
+
+SINTRA
+
+KAYAK
+
+EMBALAGEM
+
+no número anterior serão iguais às fixadas para o tabaco de idêntico tipo fiscal produzido na Região Autónoma dos Açores para consumo na mesma.
+
+Secretarias Regionais das Finanças e do Comércio € Indústria, 8 de Março de 1979. — O Secretário Regional das Finanças, Raul Gomes dos Santos. O Secretário Regional do Comércio e Indústria, Américo Natalino «e Viveiros.
+
+NUMERO |[COMPRIMEN-
+
+DE TO DOS CI-
+
+CIGARROS GARROS
+
+(MILIME-
+
+PREÇO
+
+DE VENDA
+
+AO PÚBLIO
+
+4$00
+
+20$00
+
+22$50
+
+25$00
+
+O Secretário Regional das Finanças, Raul Gomes dos Santos, O Secretário Regional do Comércio e
+
+Indústria, Américo Natalino de Viveiros.
+
+Natalino

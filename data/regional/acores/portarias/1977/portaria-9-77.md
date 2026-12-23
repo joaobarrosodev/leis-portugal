@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '71'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1977-006-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1977-006-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/9-1977-31005081
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/9-1977-31005081
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1977-006-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4a7eb9ba92480270864cb9d13720302448009b7cbfe338075abe2cbb94999945
+  source_sha256: 30942103aebff374797a18dc921b56aa396b89a79e98a20eb219034703fe32c4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,59 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:52Z'
+  checked_at: '2026-12-23T01:22:43Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 9/77
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1977-006-S0.pdf)
+
+O Governo Regional está a adoptar um conjunto de medidas económicas que visam fazer face à grave conjuntura que se atravessa.
+
+Ao decretar essas medidas o Governo Regional procura salvaguardar os interesses do público consumidor, garantindo ao mesmo tempo o abastecimento interno, sem deixar de atribuir a justa margem de comercialização. Assim, dado que o bacalhau seco consumido na Região é proveniente do mercado internacional, com cotações mais favoráveis do que as praticadas no mercado interno embora sofrendo os efeitos da desvalorização, há a necessidade, a fim do público consumidor auferir dos correspondentes benefícios, de fixar as
+
+margens de comercialização, no armazenista e retalhista, por
+
+tipos de bacalhau importado e, por outro lado, de regulamentar essa comercialização.
+
+Nestes termos:
+
+Manda o Governo Regional dos Açores, através da Secretaria Regional do Comércio e Indústria,o seguinte:
+
+1.º — No bacalhau importado é permitida ao armazenista a aplicação da percentagem máxima de 8% sobre o preço do custo, correspondente 6% à margem de lucro e 2% para despesas de conservação (frio).
+
+2.º — O armazenista só poderá fornecer o bacalhau aos retalhistas ou às Cooperativas de consumo, sediadas na Região, adentro das quantidades normais, tendo por base a média verificada nas vendas do trimestre anterior, a fim de salvaguardar políticas de abastecimento público de âmbito nacional.
+
+A
+
+3.º — Não é permitida a importação de bacalhau embalado (pequ':nas embalagens).
+
+4.º — O preço de venda do retalhista ao consumidor. e consoante o tipo de bacalhau, não poderá exceder o valor facturado, por tipo de bacalhau, pelo importador-armazenista acrescido dos quantitativos seguintes, por quilograma:
+
+— Especial e graúdo — Esc. 11800;
+
+— Crescido — Esc. 10800;
+
+— Corrente — Esc. 9800.
+
+5.º — Ostipos de bacalhau seco referidos são os que estão definidos nas alíneas a), b), c) e d) do art. 1.º da Portaria n.º 599/76, de 12 de Outubro.
+
+6.º — Ao retalhista é vedada a venda ao consumidor de bacalhau em fardo e em quantidades que, pelo senso, não seja de considerar razoáveis.
+
+7.º — É permitida a venda em embalagens desde que estas contenham um peixe inteiro ou postas provenientes de um peixe que, uma vez juntas, permitam reconstruir o peixe inteiro ou meio peixe cortado longitudinalmente.
+
+8.º — A fiscalização fica atribuída às autoridades públicas.
+
+9.º — A presente Portaria entra imediatamente em vigor.
+
+Secretaria Regional do Comércio e Indústria, 12 de Abril de 1977. — Pelo Secretário Regional do Comércio e Indústria, O Presidente do Govemo Regional, João Bosco Mota Amaral.

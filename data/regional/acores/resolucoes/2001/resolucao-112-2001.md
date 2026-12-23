@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '579'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-031-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2001-031-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/112-2001-31062346
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/112-2001-31062346
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-031-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: abe669b849258d09a8a359f78eb6aac54b25dcbbd3efd2ff267502a59bda7e90
+  source_sha256: 125123adf542263410eb9d710dacc99d66f142c3e3f061c413fff60a4ad27f39
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,93 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:57Z'
+  checked_at: '2026-12-23T01:23:18Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 112/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-031-S0.pdf)
+
+A actividade desportiva, para além da importância que
+
+assume na formação e desenvolvimento da pessoa humana, na promoção social e na acção cultural e lúdica, constitui,
+
+Tratamento e destino final dos resíduos
+
+sólidos urbanos da ilha Terceira
+
+Total (escudos) 1.460.051.464
+
+Total (euro) 7 282 TO6E 6 190 300€
+
+Empréstimo
+
+acontrair
+
+Contribuição
+
+Fundo Coesão
+
+investimento
+
+elegível
+
+876.030.959
+
+4 369 624€ 3 714 180€
+
+584.020.505 496.417.490
+
+1.241.043.725
+
+131.404.000
+
+655 440€
+
+87.603.000
+
+436 962€
+
+219.007.000
+
+1 090 402€
+
+quando praticada ao mais alto nível, um poderoso veículo de promoção e divulgação das entidades participantes, bem como das suas regiões de origem.
+
+A participação do Clube Desportivo Santa Clara numa competição nacional com a projecção do Campeonato da | Liga Profissional de Futebol representa uma mais valia inquestionável para a Região Autónoma dos Açores, com reflexos aos mais variados níveis, desde o incremento das actividades do comércio, da hotelaria e da restauração, até ao crescimento das taxas de utilização da capacidade de transporte aéreo, em resultado da promoção e divulgação no exterior da imagem da Região.
+
+Considerando que, na época desportiva de 2001/2002, o Clube Desportivo Santa Clara é o único clube na Região Autónoma dos Açores que tem uma equipa sénior de futebol, envolvida numa competição nacional de carácter profissional, e que, por esse facto, é o único com possibilidades e capacidade para divulgar e promover, com maior impacto, no exterior, a imagem dos Açores;
+
+Considerando que a execução de uma política de divulgação dos Açores, designadamente no que se refere ao reforço da sua actividade turística, pode ser ampliada através de uma colaboração contratualizada entre o Governo Regional e os agentes desportivos que participam nos mais altos níveis competitivos;
+
+Considerando, finalmente, que parte da verba a dispender pelo Governo Regional com a divulgação dos Açores, por parte do Clube Desportivo Santa Clara, reverterá para a Região, quer pela via fiscal, quer pela sua introdução indirecta nos circuitos do comércio local;
+
+Assim, ao abrigo das alíneas 9) e h) do n.º 1 do artigo 227.º da Constituição, das alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e nos termos das disposições conjugadas da
+
+alinea e) do n.º 1 do artigo 10.º e do artigo 11.º do Decreto Legislativo Regional n.º 8/2001/A, de 21 de Maio, dos n.ºs 1 e 2 do artigo 18.º do Decreto Regulamentar Regional n.º 8//2001/A, de 4 de Julho, e dos artigos 27.º, 62.º, 64.º e da alínea d) do n.º 1 do artigo 86.º, todos do Decreto-Lei n.º 197/99, de 8 de Junho, o Governo Regional resolve o seguinte:
+
+1 - Proceder à adjudicação, por ajuste directo, ao Clube Desportivo Santa Clara, instituição de utilidade pública, do fornecimento, na época desportiva 2001-2002, dos serviços de publicidade e pelos montantes referenciados na minuta do contrato a celebrar.
+
+2 - Autorizar a decorrente despesa no valor de 550 000 008, acrescido de IVA à taxa legal em vigor, como pagamento daquele serviço, a qual será suportada pelas dotações dos orçamentos de 2001 e 2002, inscritas no capítulo 40 - despesas do plano, programa 7 - desenvolvimento do turismo, projecto 1 - promoção turística, classificação económica 06.03.00, e de acordo com a seguinte repartição:
+
+2001 — 50 000 000800 , mais IVA;
+
+2002 — 50 000 000$00 , mais IVA.
+
+3 - Aprovar a minuta do contrato a celebrar, para o efeito, com o Clube Desportivo Santa Clara.
+
+4- Delegar no Secretário Regional da Economia a competência para outorgar o referido contrato, em nome e representação da Região Autónoma dos Açores.
+
+5- A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo, Angra do Heroismo, 11 de Julho de 2001. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

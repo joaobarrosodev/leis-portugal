@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: null
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-034-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-034-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/57-1989-30945182
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/57-1989-30945182
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-034-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f55e4bfaca341deeb207d1798dd9133e85de0f9e06c649effa96f3ae7b893cfa
+  source_sha256: ae874841a72905ae759eef4eec6d884e0fa5b49ffe5b48aea1bd6a8cf177e2cd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,77 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:43Z'
+  checked_at: '2026-12-23T01:22:56Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 57/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-034-S0.pdf)
+
+Considerando que a utilização racional da energia é um dos principais objectivos da política energética do Governo;
+
+Considerando queatravés da comparticipação financeira o Governo pode incentivar a realização de projectos nesta área, que de outro modo não, seriam realizados;
+
+Considerando que o esquema de apoio instituído pela Portaria n.º 33/86, de 20 de Maio, carece de ajustamentos derivados, por um lado, daexperiência colhida pela sua implementação e, por outro lado, da entrada em vigor do Sistema de Incentivos à Utilização Racional de Energia, criado pelo Decreto-
+
+-Lei n.º 188/88, de 27 de Maio.
+
+Manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Economia, nos termos da alínea d) do n.º 1 do artigo 229.2 da Constituição, o seguinte:
+
+1.º - A Secretaria Regional da Economia poderá conceder comparticipações financeiras a projectos que conduzam à utilização de energias renováveis, nomeadamente energia solar e a biomassa, ou à diminuição do consumo de derivados de petróleo.
+
+a) A comparticipação a conceder a cada projecto poderá exceder 50% das aplicações
+
+relevantes, até ao máximo de 5.000 contos.
+
+b) Não serão consideradas candidaturas de projectos elegíveis no âmbito do SIURE - Sistema
+
+de incentivos à Utilização Racional de Energia.
+
+2.º - Os interessados na obtenção de uma comparticipação financeira deverão dirigir-se à Direcção Regional de Energia, fazendo acompanhar o seu pedido de:
+
+a) Memória descritiva do projecto;
+
+b) Justificação do interesse do projecto, do ponto de vista energético;
+
+c) Orçamento detalhado do projecto, baseado na consulta a, pelo menos, duas empresas, com justificação da decisão da adjudicação;
+
+d) Datas previstas de início e fim de execução do projecto; is
+
+e) A execução dos projectos não poderá iniciar-se antes de decorrido um mês da data da apresentação na Direcção Regional de Energia do pedido de comparticipação.
+
+3.º — Até 45 dias após a apresentação do pedido de comparticipação financeira, o processo deverá ser informado é submetido a despacho do Secretário Regional da Economia.
+
+a) Os interessados serão informados, até quinze dias após a decisão do Secretário Regional da Economia, do montante e condições de
+
+atribuição da comparticipação financeira.
+
+b) A comparticipação financeira será processada após a apresentação, na Direcção Regional de
+
+nergia, dos recibos dos pagamentos efectuados por conta do projecto e de ter sido realizado a respectiva vistoria.
+
+4.º - Não serão comparticipados os projectos que “incluam equipamentos não conformes com as normas em vigor, nomeadamente equipamento eléctrico abrangido pelas disposições do reto-Lei n.º 117/88, de 12 de Abril, que transpõe para o direito interno
+
+nacional a Directiva 73/23/CEE, de 19 de Fevereiro, do Conselho das Comunidades Europeias.
+
+5.º - O montante total das comparticipações aconceder em cada ano fica dependente da verba para o efeito inscrita no Orçamento da Região Autónoma dos Açores.
+
+6.2 - A presente portaria entra em vigor no dia seguinte ao da sua publicação no Jornal Oficial.
+
+7.2 - É revogada a portaria n.º 33/86, de 20 de Maio.
+
+Secretaria Regional da Economia.
+
+Assinada em 8 de Agosto de 1989.
+
+O Secretário Regional da Economia, Álvaro Cordeiro Dâmaso.

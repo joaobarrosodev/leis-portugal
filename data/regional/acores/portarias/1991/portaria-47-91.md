@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '590'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-033-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1991-033-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/47-1991-30942472
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/47-1991-30942472
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-033-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4809cdc13f89e6b0d430c6fd78456fb96da3121323b9368b011a8be576383e6f
+  source_sha256: 6fc66f2d26d44ea73c23c4a582040ce1271152876ba4021509173cde962c785c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:36Z'
+  checked_at: '2026-12-23T01:22:58Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 47/91
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1991-033-S0.pdf)
+
+Considerando o agravamento do custo de produção de leite verificado na ilha do Faial, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Economia, o seguinte:
+
+1 - É concedido, ao abrigo do artigo 2.º da Portaria n.º 25/190, de 8 de Maio, um subsídio de 16$50 por cada litro de leite pasteurizado comum vendido no Faial a partir de Abril do corrente ano pela firma Martins & Rebelo, SARL, devendo os encargos ser suportados pelo orçamento privativo do fundo regional de abastecimento.
+
+2 - É revogada a Portaria n.º 73/89, de 31 de Outubro.
+
+Secretaria Regional da Economia,
+
+Assinada em 4 de Julho de 1991.
+
+O Secretário Regional da Economia, Humberto Trindade Borges de Melo.

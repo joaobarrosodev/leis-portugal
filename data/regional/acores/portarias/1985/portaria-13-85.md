@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '63'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-010-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1985-010-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/13-1985-30975107
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/13-1985-30975107
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-010-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 87a2aac268a33508a3403ea575e345a534d2f8b8f6d86ea7c580f44c2a9b6a05
+  source_sha256: 73ca976547ee92d0b3804e1995c5299a06a633b8aef3aa9f88263523fc707b84
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,67 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:06Z'
+  checked_at: '2026-12-23T01:22:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 13/85
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1985-010-S0.pdf)
+
+No uso das faculdades conferidas pelo Estatuto Politico — Administrativo da Região Autónoma dos Açores aprovado pela Lei nº. 39/80, de 5 de Agosto:
+
+Manda do Governo Regional dos Açores pelo Secretário Regional da Educação e Cultura:
+
+ARTIGO ÚNICO — É aprovado o Regulamento de concessão de Bolsas de Estudo
+
+para a frequência do Curso de
+
+Formação de professores de
+
+ensino especial ministrado pelo
+
+Instituto de António Aurélio da
+
+Costa Ferreira anexo à presente portaria
+
+Secretaria Regional da Educação e Cultura, 21 de
+
+Fevereiro de 1985. — O Secretário Regional da Educação e Cultura, António Maria de Ornelas Ourique Mendes
+
+REGULAMENTO DE BOLSAS DE ESTUDO PARA FREQUÊNCIA DO CURSO DE FORMAÇÃO DE
+
+PROFESSORES DE ENSINO ESPECIAL
+
+MINISTRADO NO INSTITUTO DE ANTÓNIO
+
+AURÉLIO DA COSTA FERREIRA
+
+I. Aos candidatos que se deslocam da Região Autónoma dos Açores para frequentarem o Curso de Formação de Professores de Ensino Especial ministrado no Instituto de António Aurélio da Costa Ferreira no âmbito do Protocolo assinado entre a Direcção-Geral do Ensino Superior e a Direcção Regional de Orientação Pedagógica será atribuída uma Bolsá de Estudo que consiste em:
+
+a) Concessão de subsídio de 10 000800 (DEZ MIL ESCUDOS) que será pago nos meses de Janeiro a Junho e de Outubro a Dezembro, se nestes meses tiverem lugar actividades lectivas;
+
+b) Concessão de uma passagem de ida e volta por Ano Escolar.
+
+2. Após a conclusão do Curso, os Bolseiros são obrigados a uma prestação de Serviço que englobe o mesmo de anos dispendido no respectivo Curso.
+
+3. A prorrogação do pagamento da Bolsa está dependente da obtenção de aproveitamento escolar no ano anterior.
+
+4. Constituem motivos para se proceder à anulação do direito à Bolsa:
+
+a) Desistência da frequência do Curso
+
+b) Falta de assiduidade ao Curso
+
+a
+
+. O presente Regulamento produz efeitos a partir do Ano Lectivo de 1984/85.

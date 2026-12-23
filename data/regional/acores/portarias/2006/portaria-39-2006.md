@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '742'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-018-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2006-018-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/39-2006-31322736
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/39-2006-31322736
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-018-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: fb1422b2ebc0b8aadec740ceb69e496bdabe65d3c12d4a219770272faaa4bb94
+  source_sha256: b32c64d1cc2e21897d64fa8190020a529a0f6b0596d1eef4874b36e9bb62c33f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,20 +70,55 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 4
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:10Z'
+  checked_at: '2026-12-23T01:23:24Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 39/2006
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2006-018-S0.pdf)
+
+Considerando que, de acordo com o disposto no n.º 3 do artigo 60.º do anexo I ao Decreto Regulamentar Regional n.º 1/2006/A, de 10 de Janeiro, que aprova a orgânica da Secretaria Regional da Agricultura e Florestas, o recrutamento de auxiliares técnicos de laboratório e de pecuária, bem como o de tratadores de animais, é feito de entre indivíduos habilitados com a escolaridade mínima obrigatória e formação adequada, a definir por portaria do respectivo membro do Governo;
+
+Considerando que, para poderem ser iniciados os processos de recrutamento e selecção de pessoal para os quadros da referida Secretaria Regional, é necessário definir o conteúdo da formação adequada.
+
+Assim, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Florestas, o seguinte:
+
+###### Artigo 1.º
+
+Entende-se por formação adequada ao exercício de funções, na categoria de auxiliar técnico de laboratório, definidas na alínea b) do artigo 11.º do Despacho Normativo n.º 58/96, corrigido e republicado pela Declaração n.º 5/96, de 4 de Abril, a frequência, com aproveitamento, de um curso ou acção de formação, com a duração mínima de 30 horas, cujo programa contemple os seguintes temas:
+
+Principais métodos de lavagem, desinfecção e esterilização de material e equipamento laboratoriais; elaboração de mapas, gráficos e quadros; colheita de amostras para exames laboratoriais; introdução à informática; conceitos básicos de técnicas e métodos laboratoriais.
+
+###### Artigo 2.º
+
+Entende-se por formação adequada ao exercício de funções, na categoria de auxiliar técnico de pecuária, definidas na alínea c) do artigo 11.º do Despacho Normativo n.º 58/96, corrigido e republicado pela Declaração n.º 5/96, de 4 de Abril, a frequência, com aproveitamento, de um curso ou acção de formação, com a duração mínima de 30 horas, cujo programa contemple os seguintes temas:
+
+Noção de higiene e sanidade animal; identificação e bem-estar animal; contrate leiteiro; resenhos; contenção animal; colheitas de amostras para análises laboratoriais; zoonoses mais frequentes e controlo de parasitas; higiene e saúde dos cascos; anatomia e fisiologia dos animais; introdução à informática; nutrição animal.
+
+###### Artigo 3.º
+
+Entende-se por formação adequada ao exercício de funções, na categoria de tratador de animais, definidas na alínea n) do artigo 11.º do Despacho Normativo n.º 58/96, corrigido e republicado pela Declaração n.º 5/96, de 4 de Abril, a frequência, com aproveitamento, de um curso ou acção de formação, com a duração mínima de 30 horas, cujo programa contemple os seguintes temas:
+
+Alimentação e reprodução de animais; ordenha e higiene do leite; limpeza de alojamentos; pastagens e forragens; breves noções de anatomia e fisiologia de animais; identificação e bem-estar animal.
+
+###### Artigo 4.º
+
+A presente portaria produz efeitos no dia seguinte ao da sua publicação.
+
+Secretaria Regional da Agricultura e Florestas.
+
+Assinada em 20 de Abril de 2006.
+
+O Secretário Regional da Agricultura e Florestas, Noé Venceslau Pereira Rodrigues.

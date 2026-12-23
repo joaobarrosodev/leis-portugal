@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '376'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-022-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2011-022-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/9-2011-31791817
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/9-2011-31791817
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-022-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 29907efd6409d41b6dd82fb7469ad426915b8ac27d3b8c088a486b80ab4c7d44
+  source_sha256: 99912ee32ede555dc0cd78d56ac4c3b867b6ec5da7585cb64f9251981ea1d2d5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,107 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 11
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:47Z'
+  checked_at: '2026-12-23T01:23:30Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 9/2011
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2011-022-S0.pdf)
+
+Considerando a Portaria n.º 58/2007, de 27 de Agosto, alterada e republicada pelas Portarias n.º 67/2008 de 8 de Agosto, n.º 22/2009 de 25 de Março e 17/2010 de 12 de Fevereiro, que determina a atribuição de uma comparticipação financeira aos proprietários de bovinos abatidos e rejeitados para consumo em consequência da detecção de neoplasias, quer em exame Ante-Mortem ou em inspecção Post-Mortem;
+
+Considerando que é necessário proceder a algumas alterações ao regime ali previsto;
+
+Manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Florestas, ao abrigo da alínea d) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o seguinte:
+
+###### Artigo 1.º
+
+São alterados os artigos 1.º, 3.º, 5.º e 8.º da Portaria n.º 58/2007, de 27 de Agosto, alterada e republicada pelas Portarias n.º 67/2008 de 8 de Agosto, n.º 22/2009 de 25 de Março e 17/2010 de 12 de Fevereiro, que passam a ter a seguinte redacção:
+
+“Artigo 1.º
+
+Aos proprietários de bovinos rejeitados para consumo, em consequência da detecção de neoplasias, quer em exame Ante-Mortem ou em inspecção Post-Mortem, abatidos em 2011, é atribuída uma comparticipação financeira nos termos previstos no presente diploma.
+
+Artigo 3.º
+
+1 - O requerimento a que se refere o artigo anterior deverá dar entrada, nos Serviços de Desenvolvimento Agrário da Secretaria Regional da Agricultura e Florestas, no prazo máximo de trinta dias contados da data da publicação da presente portaria para animais abatidos entre 1 de Janeiro de 2011 e a respectiva data de publicação.
+
+Artigo 5.º
+
+As ajudas previstas na presente Portaria, relativas ao primeiro semestre serão pagas até 30 de Setembro de 2011 e as relativas ao segundo semestre até 30 de Março de 2012.
+
+Artigo 8.º
+
+Os encargos resultantes do estipulado na presente portaria serão suportados pelo orçamento da Direcção Regional do Desenvolvimento Agrário, através do capítulo 40, programa 07 –
+
+Aumento da Competitividade dos Sectores Agrícola e Florestal 07.02 – Modernização das Explorações Agrícolas.”.
+
+###### Artigo 2.º
+
+A Portaria n.º 58/2007, de 27 de Agosto, alterada e republicada pelas Portarias n.º 67/2008 de 8 de Agosto, 22/2009 de 25 de Março e 17/2010 de 12 de Fevereiro, é republicada em anexo, na íntegra, com as alterações resultantes da presente Portaria.
+
+Secretaria Regional da Agricultura e Florestas.
+
+Assinada em 28 de Janeiro de 2011.
+
+O Secretário Regional da Agricultura e Florestas, Noé Venceslau Pereira Rodrigues.
+
+Anexo
+
+###### Artigo 1.º
+
+Aos proprietários de bovinos rejeitados para consumo, em consequência da detecção de neoplasias, quer em exame Ante-Mortem ou em inspecção Post-Mortem, abatidos em 2011, é atribuída uma comparticipação financeira nos termos previstos no presente diploma.
+
+###### Artigo 2.º
+
+Os proprietários de animais, nas condições descritas no artigo anterior, para beneficiarem da comparticipação, deverão dirigir os respectivos requerimentos aos Serviços de Desenvolvimento Agrário de ilha da Secretaria Regional da Agricultura e Florestas, acompanhados de:
+
+a)Identidade completa do candidato, sua residência, número de identificação fiscal e identificação bancária;
+
+b)Fotocópia do passaporte do animal.
+
+c)Declaração do Médico Veterinário atestando a presença da neoplasia se esta for identificada externamente ou do Médico Veterinário Inspector atestando a presença da neoplasia detectada no Matadouro.
+
+###### Artigo 3.º
+
+1 - O requerimento a que se refere o artigo anterior deverá dar entrada, nos Serviços de Desenvolvimento Agrário da Secretaria Regional da Agricultura e Florestas, no prazo máximo de trinta dias contados da data da publicação da presente portaria para animais abatidos entre 1 de Janeiro de 2011 e respectiva data de publicação.
+
+2 - Para animais abatidos após a data de publicação da presente portaria os requerimentos terão de dar entrada nos respectivos Serviços de Desenvolvimento Agrário da Secretaria Regional da Agricultura e Florestas no prazo máximo de trinta dias após a sua morte ou abate.
+
+###### Artigo 4.º
+
+1 – O montante máximo da comparticipação a atribuir é de 250 euros por cabeça.
+
+2 – Quando o número de animais elegíveis, por semestre, ultrapassar a dotação orçamental estabelecida, a Direcção Regional do Desenvolvimento Agrário procederá ao ajuste proporcional da comparticipação unitária por todos os beneficiários da ajuda.
+
+###### Artigo 5.º
+
+As ajudas previstas na presente Portaria, relativas ao primeiro semestre serão pagas até 30 de Setembro de 2011 e as relativas ao segundo semestre até 30 de Março de 2012.
+
+###### Artigo 6.º
+
+A Direcção Regional do Desenvolvimento Agrário, poderá solicitar informações adicionais, bem como proceder à verificação do cumprimento das regras previstas na presente portaria, através de controlos administrativos ou no local.
+
+###### Artigo 7.º
+
+Qualquer irregularidade verificada, bem como as falsas declarações, acarretam a perda do direito à comparticipação ou a sua devolução, caso já tenha sido atribuída, acrescida de juros à taxa legal, desde o momento em que foi posta à sua disposição.
+
+###### Artigo 8.º
+
+Os encargos resultantes do estipulado na presente portaria serão suportados pelo orçamento da Direcção Regional do Desenvolvimento Agrário, através do capítulo 40, programa 07 – Aumento da Competitividade dos Sectores Agrícola e Florestal 07.02 – Modernização das Explorações Agrícolas.
+
+###### Artigo 9.º
+
+O presente diploma entra em vigor no dia seguinte ao da sua publicação.

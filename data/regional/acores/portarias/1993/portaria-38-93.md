@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '462'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-029-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1993-029-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/38-1993-30923991
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/38-1993-30923991
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-029-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:39:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5670252044cf7453ebafd0a31e04cb0c3cee46547d7ffc756098205b26590209
+  source_sha256: 563dc789569a42c3dcdeb6742ec508e0dbb1e86bfa8eeb43a81398330cd00668
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,20 +71,75 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 3
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:39:59Z'
+  checked_at: '2026-12-23T01:23:02Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 38/93
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1993-029-S0.pdf)
+
+Ao abrigo do disposto no n.º 1 do artigo 15.2 do Decreto Legistativo Regional nº 11/92/A, de 15 de Abril, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Pescas, o seguinte:
+
+###### Artigo 1.º
+
+1. É aprovado o calendário venatório da ilha de São Jorge, que consta em anexo a este diploma e que dele faz parte integrante.
+
+2. O calendário venatório aprovado nos termos do número anterior é válido para a época venatória de 1993/94, que se inicia a 1 de Julho e termina a 30 de Junho.
+
+Artigo 2.2
+
+Fica estabelecido que o calendário venatório constante do presente diploma vigora em toda a ilha de São Jorge, incluindo a área do Perímetro Florestal.
+
+Artigo 3.2
+
+Na época venatória de 1993/94, é restringida a caça do seguinte modo:
+
+1) A caça à codomiz é permitida apenas aos domingos e feriados nacionais e regionais, das 9 às 13 horas, com o limite máximo de dez peças por dia e por caçador,
+
+2) Na caça ao coelho é estabelecido o limite máximo de dez peças por dia e por caçador;
+
+3) A caça à galinhola é permitida apenas aos sábados, domingos e feriados nacionais e regionais, com o limite máximo de cinco peças por dia e por caçador,
+
+4) A caça ao pombo da rocha é pemmitida com o limite máximo de quinze peças por dia e por caçador;
+
+5) É proibida a caça ao pombo da rocha com utilização de barco.
+
+###### Artigo 42.º
+
+Na época venatória de 1993/94 é proibida a caça à narceja.
+
+###### Artigo 52.º
+
+Este diploma entra em vigor no dia imediato ao da sua publicação.
+
+Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 1 de Julho de 1993.
+
+O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.
+
+Anexo
+
+Calendário venatório
+
+Ilha de São Jorge
+
+Codorniz - De 1 de Dezembro a 31 de Janeiro.
+
+Coelho - De 1 de Julho a 31 de Dezembro. Na reserva parcial do Norte Pequeno de 1 de Setembro a 31 de Outubro.
+
+Galinhola- De 1 de Setembro a 31 de Outubro.
+
+Pato e Pombo da Rocha - De 1 de Setembro a 31 de Janeiro.

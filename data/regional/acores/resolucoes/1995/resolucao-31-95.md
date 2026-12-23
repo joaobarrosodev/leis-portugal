@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '147'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-009-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-009-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/31-1995-30927471
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/31-1995-30927471
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-009-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 01ba03c742e02545e3660a9d7a5d3f2ef0521b37cd9b52a838d81e29e10dcb7c
+  source_sha256: 88560487dfe55d93fbc1709b7c6cb033ac1316ef2f0249b658d06a5116e9acfc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,69 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:04Z'
+  checked_at: '2026-12-23T01:23:04Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 31/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-009-S0.pdf)
+
+(a)
+
+235 | Terceiro-oficial, segundo-oficial, primeiro-
+
+-oficial ou oficial administrativo principal | (a)
+
+29 | Ecónomo de 3. classe, 2.º classe, 1.º clas-
+
+O Decreto Regional n.º 22/82/A, de 24 de Agosto, criou
+
+um sistema de incentivos financeiros ao investimento
+
+se ou ecónomo principal (a) produtivo, nos sectores das indústrias extractivas e transfor-(99 | Escriturário-dactilógrato (a) madoras.
+
+Ao Governo foi cometida, de acordo com o disposto nos
+
+Pessoal operário: n.ºs 3 e 4 do artigo 3.º daquele diploma, a fixação anual do factor de conversão, que transforma a pontuação final na
+
+27 | Cozinheiro-chete . (a) percentagem de compensação, dos limites máximo e mínimo 105 | Ajudante de cozinha, cozinheiro . (a) de compensação de juros, bem como da pontuação mínima
+
+29 | Auxiliar de manutenção -| (a) de acesso aos incentivos financeiros.
+
+26 | Jardineiro -| (a) Assim, em execução dos n.ºs 3 e 4 do artigo 3.º do Decreto
+
+Regional n.º 22/82/A, de 24 de Agosto, o Governo resolve:
+
+Pessoal auxiliar:
+
+1- Fixarem 0,80 factor de conversão da pontuação
+
+(a) final.
+
+117 | Auxiliar técnico ...
+
+28 Encarregado de pessoal auxiliar de ac- 2- Fixarem9e 4 pontos percentuais, respectivamente, sn aúaiiar de accão Caucaia -| (a) os limites máximo e mínimo de compensação de
+
+Ç - | (a juros, mantendo-se a pontuação mínima de acesso
+
+30 | Guarda-nocturno (a) em 5 pontos
+
+3- Apresente resolução entra imediatamente em vigor.
+
+(a) Remuneração base nos termos do Decreto-Lei n.º 353-A/89, de 16 de Outubro.
+
+(b) Remuneração base nos termos do Decreto-Lei n.º 23/91, de ( ó de é ros a extinguir quando vagarem
+
+Aprovada em Conselho, Ponta Delgada, 22 de Fevereiro
+
+de 1995. - O Presidente do Govemo, João Bosco Mota Amaral.

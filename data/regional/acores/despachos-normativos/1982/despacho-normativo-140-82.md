@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '366'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1982-040-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1982-040-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/140-1982-30998692
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/140-1982-30998692
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1982-040-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:15:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 2a7148c72caf0cb7ba0cfcffffeddb633c7d902d4e9a5fdee6c7965fe04640c0
+  source_sha256: cbe14952897deb353e64b158f54546c825e01a6692e4a49d09af83ddbfb68682
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,189 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:15:46Z'
+  checked_at: '2026-12-23T01:22:47Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 140/82
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1982-040-S1.pdf)
+
+Ao abrigo da resolução nº 142/82 do Governo Regional dos Açores, de”7 de Outubro de 1982 e nos termos do artº 3º do Decreto Regulamentar Regional nº 23/77/A, de 4 de Agosto, são efectuadas as seguintes transferências de verbas no Orçamento da Secretaria Regional dos Assuntos Sociais em vigor:
+
+CAP RUBRICAS REFORÇOS OU
+
+SECRETARIA REGIONAL DOS ASSUNTOS SOCIAIS
+
+o GABINETE DO SECRETÁRIO REGIONAL, DIRECÇÃO DOS SERVIÇOS DE EMIGRAÇÃO, GABINETE TÉCNI-
+
+| CO E SECÇÃO DOS SERVIÇOS ADMINISTRATIVOS
+
+01.00 Remunerações certas e permanentes:
+
+“01.02 Pessoal dos quadros aprovados por lei 700 000800
+
+01.05 Pessoal destacado de outros serviços do Estado 170 000800
+
+03.00 Horas extraordinárias 80 000$00
+
+11.00 Contribuições para instituições — Previdência social 109 000$00
+
+14.00 Deslocações — Compensação de encargos 1170 000800
+
+21.00 Bens duradouros 50 000800
+
+26.00 Bens não duradouros — Consumos de secretaria 20 000$00
+
+30.00 Aquisição de serviços — Transportes e comunicações 50 000$00
+
+31.00 Aquisição de serviços — Não especificados 2 120 000$00
+
+38.00 Transferências — Sector público
+
+38.03 Serviços autónomos 80 000$00
+
+42.00 Transferências — Particulares 80 000$00
+
+44.00 Outras despesas correntes:
+
+44.09 Diversas
+
+44.09 A Divulgação da Região no Exterior 1420 000800
+
+44.09 B Apoio aos emigrantes 1 250 000$00 02 DELEGAÇÃO DE EMIGRAÇÃO DE ANGRA DO
+
+HEROÍSMO
+
+03.00 Horas extraordinárias 80 000$00
+
+14.00 Deslocações — Compensacão de encargos 60 000$00 03 DELEGAÇÃO DE EMIGRAÇÃO DA HORTA
+
+01.00 Remunerações certas e permanentes
+
+01.42 Remunerações de pessoal diverso 6 000$00
+
+01.46 Subsídios de férias e de Natal 6 000$00 04 DELEGAÇÃO DE EMIGRAÇÃO DE PONTA DELGADA
+
+01.00 Remunerações certas e permanentes:
+
+01.02 Pessoal dos quadros aprovados por lei 4 000800
+
+11.00 Contribuições para instituições — Previdência social 4 000800
+
+14.00 Deslocações — Compensação de encargos 30 000800
+
+31.00 Aquisição de serviços — Não especificados 60 000800 os DIRECÇÃO REGIONAL DE SAÚDE
+
+01.00 Remunerações certas e permanentes:
+
+01.46 Subsídios de férias e de Natal 208 000300
+
+14.00 Deslocações — Compensações de encargos 1400 000$00
+
+42.00 Transferências — Particulares 150 000$00 06 INSPECÇÃO DE SAÚDE DE NAGRA DO HEROÍSMO
+
+01.00 Remunerações certas e permanentes:
+
+01.02 Pessoal dos quadros aprovados por lei 100 000800
+
+01.03 Pessoal fora do serviço aguardando aposentação 100 000$00
+
+27.00 Bens não duradouros — Outros 10 000800
+
+31.00 Aquisição de serviços — Não especificados 15 000800
+
+44.00 Outras despesas correntes:
+
+44.04 Seguros de material 5 000$00
+
+o” INSPECÇÃO DE SAÚDE DA HORTA
+
+01.00 Remunerações certas e permanentes:
+
+01.47 Diutumidades 4 000$00
+
+10.00 Prestações directas — Previdência social
+
+10.01 Abono de família
+
+21,00 Bens não duradouros — Outros 4 000800 5 000800
+
+28.00 Aquisição de serviços — Encargos das instalações 5 000800
+
+INSPECÇÃO DE SAÚDE DE PONTA DELGADA
+
+Remunerações certas e permanentes:
+
+Pessoal dos quadros aprovados por lei
+
+Pessoal fora do serviço aguardando aposentação Salários do pessoal eventual
+
+Remunerações de pessoal diverso
+
+Remunerações de pessoal diverso
+
+Subsídios de férias e de Natal
+
+Diuturnidades
+
+Horas extraordinárias
+
+Alimentação e alojamento:
+
+Subsídio de refeição
+
+Vestuário e artigos pessoais — Compensação de encargos Deslocações — Compensação de encargos
+
+Bens não duradouros — Outros
+
+Aquisição de serviços — Transportes e comunicações Aquisição de serviços — Não especificados
+
+DIRECÇÃO REGIONAL DE SEGURANÇA SOCIAL E
+
+DIRECÇÃO DE SERVIÇOS DE PRESTAÇÕES PECUÁRIAS
+
+Remunerações certas e permanentes:
+
+Pessoal dos quadros aprovados por lei
+
+Deslocações — Compensação de encargos
+
+DIRECÇÃO DE SERVIÇOS DE ACÇÃO SOCIAL
+
+Deslocações — Compensação de encargos
+
+Aquisição de serviços — Encargos das instalações Aquisição de serviços — Transportes e comunicações Aquisição de serviços — Não especificados
+
+SERVIÇOS DE ACÇÃO SOCIAL DIRECTA DE ANGRA DO HEROÍSMO
+
+Remunerações certas e permanentes:
+
+Pessoal dos quadros aprovados por lei
+
+Pessoal fora do serviço aguardando aposentação Remunerações do pessoal diverso
+
+SERVIÇO DE ACÇÃO SOCIAL DIRECTA DE PONTA
+
+DELGADA
+
+Remunerações certas e permanentes:
+
+Pessoal dos quadros aprovados por lei
+
+Pessoal fora do serviço aguardando aposentação
+
+TOTAL
+
+Secretarias Regionais das Finanças e dos Assuntos Sociais, Ze Outubro de 1982. — O Secretário Regional das
+
+Finanças, Raul Gomes dos Santos. O Secretário Regionaldos Assuntos Sociais, Carlos Henrique da Costa eves.

@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '4135'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-231-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2008-231-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/157-2008-31562551
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/157-2008-31562551
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-231-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 40391b238059a231554660aa62ef403cb0a56d6ab31a758ba6dabb8140cc57ca
+  source_sha256: c2905000449e1f92364ed5371dd2b0a55939946bc4cc518fc628aa337ed6147c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:01Z'
+  checked_at: '2026-12-23T01:23:27Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 157/2008
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2008-231-S0.pdf)
+
+A Resolução do Conselho de Governo n.º 77/2007, de 12 de Julho, procedeu à autorização da abertura de um concurso público para a adjudicação da “Empreitada de Construção da Escola Básica Integrada de Ponta Garça” em Vila Franca do Campo, São Miguel e delegou diversos poderes no Secretário Regional da Educação e Ciência.
+
+Considerando que a referida empreitada foi adjudicada após a realização de concurso público e se encontra a decorrer;
+
+Considerando que nos termos da alínea b) do artigo 40.º do Código de Procedimento Administrativo a delegação e subdelegação de poderes extinguem-se por caducidade resultante da mudança dos titulares dos órgãos delegante ou delegado, subdelegante ou subdelegado;
+
+Considerando que pelo Decreto do Representante da República para a Região dos Açores N.º 1-B/2008, de 18 de Novembro foram nomeados os novos membros do Governo dos Açores.
+
+Assim, no uso dos poderes que lhe são conferidos pelas alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e ao abrigo das disposições conjugadas da alínea e) do n.º 1 e do n.º 2 do artigo 18.º do Decreto Legislativo Regional n.º 30/2007/A, de 27 de Dezembro; da alínea a) do n.º 1 do artigo 17.º do Decreto Regulamentar Regional n.º 1/2008/A, de 28 de Janeiro e dos artigos 35.º e 36.º do Código de Procedimento Administrativo e ainda dos artigos 109.º e 111.º do Decreto-Lei n.º 18/2008, de 29 de Janeiro, o Conselho do Governo resolve:
+
+1. Delegar poderes na Secretária Regional da Educação e Formação, Maria Lina Pires de Sousa Mendes, com os de subdelegar, para praticar todos os actos relativos ao contrato de Empreitada de Construção da Escola Básica Integrada de Ponta Garça, em Vila Franca do Campo, São Miguel, que nos termos legais sejam cometidos à entidade adjudicante e ainda autorizar eventuais trabalhos a mais, nos limites legais.
+
+2. A presente Resolução entra em vigor no dia seguinte à sua publicação.
+
+Aprovada em Conselho do Governo Regional, na Horta, em 12 de Dezembro de 2008. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

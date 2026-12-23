@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '1596'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-082-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2012-082-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/72-2012-31906108
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/72-2012-31906108
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-082-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9a02d5d60589449bdfd4553cd93ac58a63388536527dc023f0cf0a22d61a5b43
+  source_sha256: c75abb75741369d74da77d4da39191eea7f43e795a6ad78136c48c4dee32e53e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,55 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:53Z'
+  checked_at: '2026-12-23T01:23:32Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 72/2012
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2012-082-S0.pdf)
+
+Considerando que o setor agrícola assume importância preponderante na economia da Região.
+
+Considerando que a SINAGA é uma agro-indústria de grande relevância para a diversificação agrícola nos Açores e, portanto, para a consolidação e desenvolvimento do setor.
+
+Assim, nos termos do n.º 1 do artigo 8.º do Decreto Legislativo Regional n.º 23/87/A, de 3 de dezembro, o Conselho do Governo resolve:
+
+1. Autorizar a concessão de um aval à SINAGA – Sociedade de Indústrias Agrícolas Açorianas, S.A. nas condições constantes da ficha técnica anexa à presente resolução, da qual faz parte integrante.
+
+2. A presente resolução entra em vigor na data da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 13 de maio de 2012. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.
+
+FICHA TÉCNICA
+
+Capital: 1.500.000 euros (um milhão e quinhentos mil euros);
+
+Mutuante: Caixa de Crédito Agrícola Mutuo dos Açores;
+
+Prazo: 2 anos;
+
+Plano de Pagamento do Capital: Amortização integral no final do período;
+
+Taxa de juro: Euribor a 6 meses com spread de 6,75%;
+
+Periodicidade do Pagamento dos Juros: mensal;
+
+Garantia: aval da Região Autónoma dos Açores;
+
+Comissões: Na concessão do empréstimo 0,3% sobre o capital; 4,5 euros em cada regularização mensal;
+
+Impostos: Aplica-se a legislação em vigor;
+
+Libertação do Financiamento: A partir do dia 02.05.2012;
+
+Amortizações antecipadas: Isentas de comissões.

@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '117'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-005-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1994-005-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/24-1994-30927447
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/24-1994-30927447
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-005-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 76ae3a1b59b941bad4987a58a52f1b607eb5f737ede8852c013e41f6ecaeb514
+  source_sha256: f6e4c6bce4837145491731a43295774079d22d919d5383f7e5825b28770ba29b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:02Z'
+  checked_at: '2026-12-23T01:23:02Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 24/94
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1994-005-S0.pdf)
+
+Considerando que, através da Resolução n.º 120/93, de 4 de Novembro, o Governo autorizou O lançamento de um concurso público para arrematação da empreitada de construção do matadouro da ilha do Faial - Açores;
+
+Considerando a apreciação feita às propostas recebidas e atendendo às condições mais vantajosas de preço e prazo.
+
+Assim, ao abrigo do disposto no artigo 18.9, n.º 1, alínea 9), do Decreto Regulamentar Regional nº 16/93A, de 3 de Setembro, e no uso dos poderes que são conferidos pela alínea h) do artigo 56.2 do Estatuto Político-Administrativo da Região Autónoma do Açores, o Governo resolve:
+
+1- Adjudicar à empresa Marques, Lda., a empreitada de construção do Matadouro da Ilha do Faial - Açores, por preço global e pela quantia de 212 680 0008, acrescidos de IVA, à taxa de 12%, e com o prazo de execução de doze meses.
+
+2- Autorizar a elaboração da respectiva minuta do contrato, para efeitos do previsto no n.2 1 do artigo 96.º do Decreto-Lei n.º 235/86, de 18 de Agosto.
+
+Aprovada em Conselho, Horta, 24 de Janeiro de 1994. - O Presidente do Govemo, João Bosco Mota Amaral.

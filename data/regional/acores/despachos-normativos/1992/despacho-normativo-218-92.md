@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '811'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-042-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1992-042-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/218-1992-30935348
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/218-1992-30935348
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-042-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7fe67f1349e43deb68ab181c82332dd04dcf935d1a3326669529c7a05def168e
+  source_sha256: 4d3cbcaca6b9cdf5a10f0d4c4f9e907be777546a6fd64fe80512726b896a2657
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:35Z'
+  checked_at: '2026-12-23T01:23:00Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 218/92
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1992-042-S0.pdf)
+
+Revelando-se conveniente ajustar o horário de funcionamento das Delegações da Contabilidade Pública Regional (DCPR) ao horário já estipulado para as Tesourarias da Região por da articulação daqueles Serviços resultar um acréscimo de produtividade e de eficiência - objectivos que se 3- Compete aos chefes das DCPR, soba orientação afiguram da maior importância para a Administração Pública -, sem prejuízo da estreita ligação das DCPR à generalidade dos serviços e organismos públicos, aprovo, nos termos do artigo 10.ºdo Decreto-Lein.? 187/88, de 27 de Maio, o período do director regional do Orçamento e Contabilidade, distribuir os funcionários por cada um dos horários referidos no n.º 2, bem como fixar, rotativamente, para cada funcionário sujeito ao horário
+
+de funcionamento e os horários de trabalho das DCPR, constantes dos números seguintes:
+
+1- O período de funcionamento das DCPR decorre das 8 horas e 30 minutos às 17 horas e 30 minutos, ininterruptamente.
+
+2- São estabelecidos os seguintes horários destasados:
+
+previsto no n.º 2,1., o intervalo para almoço, no período compreendido entre as 12 e as t4 horas, tendo em conta o funcionamento ininterrupto do serviço e o interesse da administração e dos
+
+funcionários.
+
+2.1. Hora de entrada 4- Odisposto no presente despacho normativo pro-
+
+8.30 horas; duz efeitos a partir de 8 de Outubro de 1992.
+
+Hora de saída
+
+16.30 horas;
+
+Intervalo para almoço 1 de Outubro de 1992. - O Secretário Regional das Fi-
+
+1.00 hora. nanças e Planeamento, Gualter José Andrade Furtado.

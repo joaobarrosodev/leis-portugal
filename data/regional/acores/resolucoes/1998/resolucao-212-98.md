@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '1145'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-043-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-043-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/212-1998-31019920
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/212-1998-31019920
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-043-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d385d95b72e4c20e35b8b828e2f153e0192713a8513c90afb2647b3ad0bc34f8
+  source_sha256: 5a339710666d5373f46370544fe3f1551ce00d3727d7d1a551a36ae2e9bafee2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:36Z'
+  checked_at: '2026-12-23T01:23:12Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 212/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-043-S0.pdf)
+
+Considerando que o actual editício da Aerogare do Aeródromo da Ilha Graciosa se encontra em avançado estado de degradação;
+
+Considerando que o referido edifício não tem as condições necessárias por forma a garantir a instalação condigna de todos os serviços afectos à actividade aeronáutica;
+
+Considerando que tais condicionalismos suscitam a necessidade de remodelação e ampliação do edifício em causa;
+
+Considerando que pelo n.º +, da Cláusula 18.º do contrato de concessão dá exploração dos Aeródromos do Corvo, Graciosa, Pico , São Jorge e Aerogare das Flores, a SATA--Air Açores - Serviço Açoreano de Transportes Aéreos, EP, é a entidade responsável pela construção de novas infra--estruturas;
+
+Considerando que o Governo Regional, providenciará atempadamente às necessárias transferências do orçamento da Região Autónoma dos Açores, para o orçamento da SATA--Air Açores, EP, tendo em vista o financiamento da obra em apreço.
+
+Assim, nos termos da alínea b) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e ao abrigo do disposto no artigo 48.º do Decreto-Lei n.º 405//93, de 10 de Dezembro, conjugados com a alínea d) do n.º 1 do artigo 8.º do Decreto Legisiativo Regional n.º 26-B/I97/A, de 30 de Dezembro, o Governo Regional resolve o seguinte:
+
+1 — Autorizar a Sata-Air Açores — Serviço Açoreano de Transportes Aéreos, EP, a lançar concurso público, com vista à adjudicação da empreitada de remodelação e ampliação da Aerogare do Aeródromo da ilha Graciosa.
+
+2 — Aprovar o caderno de encargos, o programa de concurso e o anúncio do concurso referido no número anterior.
+
+3 — A presente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho do Governo, Angra do Heroísmo, 2 de Outubro de 19098. — O Presidente do Governo, Carlos Manuel Martins do Vale César.

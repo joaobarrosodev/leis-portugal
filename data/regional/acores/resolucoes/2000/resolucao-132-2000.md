@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '784'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-033-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-033-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/132-2000-31086647
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/132-2000-31086647
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-033-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f846a20d60375a73e527d5b45fb5e125b9094bb80b0d6a1f19a9fe89e593ceb6
+  source_sha256: 2f66b23a1222a54bd59d592a46c65ef62d806001a3aaeed9d7b377f49a7c842c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,57 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:18Z'
+  checked_at: '2026-12-23T01:23:16Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 132/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-033-S0.pdf)
+
+Apesar do continuo aumento da cotação do petróleo bruto verificado durante o ano de 1999 e primeiro trimestre de 2000 no mercado internacional, o Governo Regional entende que esse aumento não se deve repercutir, de forma acentuada, no preço máximo de venda ao público dos óleos minerais, não aumentando assim o custo de vida das populações.
+
+Torna-se então necessário baixar a taxa do imposto sobre os produtos petrolíferos (ISP) das gasolinas sem chumbo e aditivada.
+
+Esc
+
+Furo 28816356
+
+Esc. 15627160)
+
+Euro 779479495
+
+sprri6oraD Esc 9B03.11900 | Esc 3921747800
+
+Euro 14669326 | Euro aBtor,/s
+
+73.9:9,04700 | Esc. 24.639.682,00
+
+wo 36870605 | Euro 12290227
+
+Euro 195.591,02
+
+Esc. 98.558 729,00
+
+Euro ASI GOBBT
+
+Assim, nos termos do n.º 3 do artigo 49.º da Lei n.º 3-B/12000, de 4 de Abril, e tendo em conta o disposto no n.º 4 da Resolução n.º 225/96, de 26 de Setembro, o Governo Regional resolve o seguinte:
+
+1. As alíneas a) e b) do n.º 1 da Resolução n.º 226/96, de 26 de Setembro, passam a ter a seguinte redacção:
+
+a) 70 000$00, por 1.000 litros, aplicável à gasolina com teor de chumbo iguai ou inferior a 0,013 g por litro, classificada pelos códigos da Nomenclatura Combinada (NC) 27100027 a 27100032 ;
+
+b) 70 0008$00, por 1.000 litros, aplicável à gasolina com aditivo substituto do chumbo classificada pelos códigos NC 27100032 001662)".
+
+2. A presente resolução entra em vigor a partir do dia 1 de Agosto de 2000.
+
+Aprovada em Conselho do Governo, Ponta Delgada, 25 Julho de 2000. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

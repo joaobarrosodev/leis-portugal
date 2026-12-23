@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '863'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-030-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2002-030-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/122-2002-31098831
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/122-2002-31098831
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-030-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: bc057bc14eea460b6e8e595589b619a4230f30339ac45afaa0befbe99a2b6dc9
+  source_sha256: 79fb20680e0ad9fb81f29101a170e6f2915120fc117312b72b87147cbb9734da
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,205 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:26Z'
+  checked_at: '2026-12-23T01:23:19Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 122/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-030-S0.pdf)
+
+O Governo Regional tem vindo a implementar, nos últimos anos, uma política de contenção das admissões de pessoal nos quadros dos serviços e organismos da Administração Pública Regional, independentemente de, ao abrigo de diversas medidas legislativas, quer de âmbito nacional, quer de âmbito regional, terem vindo a ser integrados nos quadros de pessoal dos Departamentos da Administração Regional e Serviços dela dependentes, um grande número de trabalhadores que se encontrava em situação de precaridade de emprego, ou sem vínculo jurídico adequado.
+
+Essa política encontra expressão no facto de, por exemplo, no ano transacto não ter sido aprovada uma Resolução contendo a quota global de descongeiamentos, sem prejuízo, porém, de se ter atendido a situações especiais e particulares, como é o caso da fixação de quotas de descongelamento para admissão de pessoal nas áreas da saúde e da segurança social.
+
+Importa, contudo, que o descongelamento de admissões nos quadros da Administração obedeça a critérios que articutem um conjunto de mecanismos de racionalização da evolução dos efectivos com a necessária qualificação dos
+
+recursos humanos e com atomada de medidas que disciplinem as contratações de pessoal a termo certo para suprir necessidades permanentes dos serviços, privilegiando, deste modo, maior segurança e estabilidade no emprego.
+
+Assim, após um exaustivo e fundamentado levantamento das carências dos serviços, da necessidade de proceder à substituição de efectivos transferidos para outros serviços e da reposição de outros desligados definitivamente da Administração, revela-se imprescindível dotar alguns serviços do pessoal necessário de modo a que possam desenvolver com normalidade as funções decorrentes das competências que legalmente lhes foram atribuídas.
+
+Nesta lógica, a quota de descongelamentos na admissão de pessoal em 2002 visa, no essencial, dotar os serviços de pessoal qualificado, cujas funções se revistam de maior tecnicidade e especialidade, como é o caso do pessoal das carreiras de inspecção, informática, técnica superior, técnica e técnico-profissional, as quais, no seu conjunto, absorvem 75,1% dos lugares descongelados. Refira-se, também que os lugares cujo ingresso na Administração Pública se encontra condicionado à detenção de habilitações ao nível da licenciatura, representam 55% daquela quota.
+
+A utilização das quotas de descongelamento agora fixadas, encontram-se, porém, condicionadas à existência de cobertura orçamental dos decorrentes encargos, e à comprovação de terem sido esgotados os mecanismos de mobilidade interna previstos na lei.
+
+Assim, nos termos dos artigos 12.º e 13.º do Decreto-Lei n.º 41/84, de 3 de Fevereiro, aplicado à Região pelo Decreto Legislativo Regional n.º 5/87/A, de 26 de Maio, o Governo Regional resolve o seguinte:
+
+1. É fixada a quota anual de descongelamentos na Administração Pública Regional dos Açores para o ano 2002.
+
+2. Onúmerode lugares, por grupo profissionale respectivo departamento regional, consta do mapa anexo à presente resolução, da qual faz parte integrante.
+
+3. Autilização pelos serviços das respectivas quotas de descongelamento está condicionada à prévia existênciade cobertura orçamentalem matéria de pessoal e do esgotamento dos mecanismos de mobilidade previstos na lei, designadamente a transferência, a requisição e a permuta.
+
+4. Os pedidos de utilização das quotas de descongelamento deverão ser acompanhados de documento comprovativo de terem sido esgotadas as hipóteses de recrutamento interno referidas no número anterior, nomeadamente através da publicitação dos recrutamentos pretendidos em órgão de comunicação social adequado.
+
+5. No âmbito da utilização das quotas de descongelamento agora fixadas, deverão os serviços responsáveis informar o Secretário Regional Adjunto da Presidência do momento da abertura dos correspondentes concursos de ingresso, bem como do respectivo desfecho.
+
+6. A presente resolução produz efeitos a partir do dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, Madalena -
+
+- Pico, 9 de Julho de 2002, - O Presidente o Governo Regional, Carlos Manuel Martins do Vale César.
+
+Anexo
+
+Mapa a que se refere o n.º 2 da presente resolução
+
+essoal Técnico Superior
+
+essoal Médico
+
+LUGARES À DESCONGELAR
+
+RAP
+
+Pessoal Técnico Superior de Saúde
+
+pecialista de Informática
+
+essoal Técnico de Informática
+
+essoal Técnico de Inspecção
+
+essoal Técnico de Diagnóstico e Terapêutica essoal de Educação de Infância
+
+Pessoal Técnico
+
+essoal Técnico-Profissional
+
+CD] D|M] 0] 0/0] 0]
+
+o jojo
+
+cn
+
+jo
+
+jo
+
+|
+
+o
+
+o
+
+Es
+
+o
+
+ca]
+
+E
+
+o
+
+a
+
+o
+
+al
+
+o
+
+El
+
+a
+
+to
+
+o
+
+o
+
+ho
+
+EM
+
+o
+
+V
+
+essoal de Apoio Educativo
+
+essoal Operário
+
+essoal Auxiliar
+
+Pessoal de Apoio Geral
+
+IRIS
+
+EA
+
+o
+
+o
+
+Eá
+
+\>
+
+o.
+
+E
+
+E
+
+S
+
+\=
+
+o
+
+Ps
+
+E)
+
+a >| >»
+
+V
+
+\>
+
+[Z)
+
+E)
+
+oo v
+
+m
+
+v
+
+ro o |no|
+
+Oju
+
+E
+
+o
+
+V
+
+o
+
+a
+
+e
+
+o
+
+ES
+
+essoal de Matadouros
+
+LA]

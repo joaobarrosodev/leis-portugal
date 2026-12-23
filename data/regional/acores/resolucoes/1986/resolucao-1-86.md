@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '5'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-002-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1986-002-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/1-1986-30966351
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/1-1986-30966351
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-002-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:59:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: bc6145f03b1ea6065fbd4be498722965e741e25425cd1988b6a9787cf83abcb5
+  source_sha256: 3cc2a26bcf838c2396f83e3e160dd96f829d2fc296988d5ed117762277e27a74
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,57 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:59:49Z'
+  checked_at: '2026-12-23T01:22:51Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 1/86
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1986-002-S0.pdf)
+
+Considerando que a estrutura de custo dos combustiveis líquidos e gasosos sofreu alguns agravamentos, que alteraram o equilibrio do seu cômputo;
+
+Considerando que a prossecução de uma política de preços reais e a necessidade de manter um conjunto de preços equilibrados entre as diferentes formas de energia exige a actualização dos preços de venda dos combustíveis:
+
+O Governo Regional resolve o seguinte:
+
+1. São fixados os seguintes preços de venda ao público para os combustíveis líquidos e para o gás de petróleo liquefeito, na Região Autónoma dos Açores:
+
+Gasolina Super 99$00/litro
+
+Gasolina Normal 96$00/Íitro
+
+Gás butano no revendedor 59$00/Kg
+
+Gás butano a granel 59$00/Kg
+
+Gás butano no domicílio 61$50/Kg
+
+Fuel-óleo 30$00/Kg
+
+Gasóleo 59$00/Iitro
+
+Petróleo iluminante 55$00/litro
+
+Petróleo carburante 55$50/litro
+
+2. O preço de venda do fuel-óleo à Empresa de Electricidade dos Açores é de 20800/Kg.
+
+3. O desconto de revenda do petróleo iluminante é fixado em 3880/litro.
+
+4. Estes preços entram em vigor às O horas do dia 18 de Janeiro de 1986.
+
+Aprovada em Conselho, aos 17 de Janeiro de 1986.
+
+— O Presidente do Governo Regional, João Bosco Mota Amaral.
+
+all pente EN

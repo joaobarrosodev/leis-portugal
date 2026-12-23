@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '456'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-013-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-013-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/38-2003-31139200
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/38-2003-31139200
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-013-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 903f54347d72e60566ff585fe047cf5d6449050cf32e8ef5479f853d95a030c3
+  source_sha256: c36d162ed5fe479c1d8fa9381ec81fe2caaf5694075d0abf9b138ac2280ff33c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:36Z'
+  checked_at: '2026-12-23T01:23:20Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 38/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-013-S0.pdf)
+
+Considerando o Projecto de Intervenção Específica em Rabo de Peixe, no âmbito do qual se pretende promover o desenvolvimento das actividades económicas e culturais daquela freguesia;
+
+Considerando que o Cine Teatro de Mira Mar, adquirido pela Região Autónoma dos Açores, se encontra em processo de remodelação e ampliação com vista à sua transformação num espaço multi-usos;
+
+Considerando que a sociedade Teatro Micaelense - Centro Cultural e de Congressos, SA, empresa maioritariamente detida por capitais públicos, se encontra vocacionada para a promoção e exploração de espaços de cariz cultural e recreativo;
+
+Considerando que a gestão conjunta do Cine Teatro Mira Mar e do Teatro Micaelense - Centro Cultural e de Congressos pela mesma sociedade trará mais-valias para a freguesia de Rabo de Peixe, beneficiando de sinergias no desenvolvimento da actividade cultural e recreativa;
+
+Assim, nos termos das alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1. Autorizar o aumento da participação da Região no capital social que detém na sociedade Teatro Micaelense – Centro Cultural e de Congressos, SA, através da entrada em espécie do bem constituído pelo prédio urbano, sito à Rua Nossa Senhora de Fátima n.º 18, freguesia de Rabo de Peixe, concelho da Ribeira Grande, descrito na Conservatória do Registo Predial da Ribeira Grande sob o n.º 1300 da freguesia de Rabo de Peixe, e inscrito na matriz predial sob o artigo 1368.
+
+2. Delegar no Secretário Regional da Economia os poderes necessários para, em nome e representação da Região Autónoma dos Açores, outorgar o contrato de cessão que corporizará o aumento da participação social da Região na sociedade Teatro Micaelense, Centro Cultural e de Congressos, SA.
+
+3. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, Ponta Delgada, 17 de Março de 2003. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

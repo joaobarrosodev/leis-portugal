@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1070'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-047-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-047-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/181-2005-31304176
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/181-2005-31304176
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-047-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 01faf90b2041a4407dba537ee91caa125826cd1a538938b806a46a15feb43f08
+  source_sha256: 4d052c269df12db785e9c6ea9c9af340559a6e3bca0c8e486d06a88031c576ba
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:16Z'
+  checked_at: '2026-12-23T01:23:24Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 181/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-047-S0.pdf)
+
+A Resolução n.º 152/2005, de 3 de Novembro, o Governo Regional aprovou o contrato de gestão de serviços de
+
+interesse económico geral relativo à exploração de navios de transporte de veículos e passageiros entre as ilhas do arquipélago dos Açores a celebrar com a Atlânticoline, S. A., cujo capital social é integralmente detido pela Portos dos Açores, SGPS, S.A, tendo em conta o disposto nos artigos
+
+20.º e 21.º do Decreto-Lei n.º 558/99, de 17 de Dezembro, aplicável supletivamente ao sector empresarial regional.
+
+Considerando que, nos termos do disposto na alínea a) do n.º 1 da cláusula 1.ª do mencionado contrato, compete à Atlânticoline, S. A., propor a organização do serviço público de transporte marítimo de veículos e passageiros entre as ilhas do arquipélago dos Açores, o lançamento do concurso público internacional relativo ao fornecimento do serviço público de transporte marítimo de passageiros e viaturas entre as ilhas da Região Autónoma dos Açores, o respectivo programa, caderno de encargos e demais peças concursais para aprovação do Governo Regional.
+
+Assim, nos termos das alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1. Aprovar a organização do serviço público de transporte marítimo de passageiros e viaturas entre as ilhas da Região Autónoma dos Açores, de acordo com a proposta apresentada pela Atlânticoline, S.A.
+
+2. Aprovar o anúncio, programa e caderno de encargos do concurso público internacional relativo ao fornecimento do serviço público de transporte marítimo de passageiros e viaturas entre as ilhas da Região Autónoma, a lançar pela Atlânticoline, S.A., nos termos do disposto na alínea a) do n.º 1 da cláusula
+
+1.ª do contrato de gestão de serviços de interesse económico geral relativo à exploração de navios de transporte de viaturas e passageiros entre as ilhas do arquipélago dos Açores celebrado entre a Região Autónoma dos Açores, o Fundo Regional de Apoio às Actividades Económicas e a Atlânticoline, S. A.
+
+3. A presente resolução produz efeitos no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, Santa Cruz das Flores, em 10 de Novembro de 2005. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

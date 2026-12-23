@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '670'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-036-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1988-036-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/175-1988-30938472
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/175-1988-30938472
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-036-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9d75b489ced9d6ec37d332c08c63c06ee9f74ac08fa53ef598b828b0fddb8a1e
+  source_sha256: 748fa37a04b3dee7ab58eb9bfbcfd3534f47b38a3a71bd86c65b554fe583ab97
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,55 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:15Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 175/88
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1988-036-S0.pdf)
+
+Ao abrigo do disposto no artigo 229%. alínea d) da Constituição, do artigo 104%. do Estatuto Político--Administrativo da Região, do Decreto-Lei nº. 171/83, de 2 de Maio e em execução do nº. 1 do artigo
+
+102. e do artigo idá2. do Decreto-Lei nº. 845/76 de 11 de Dezembro com a redacção que lhe foi dada pelo Decreto-Lei nº. 154/83 de 12 de Abril.
+
+O Governo resolve:
+
+Declarar a utilidade pública urgente das parcelas necessárias à execução da obra "Variante à E.R.1-1!. em Ponta Delgada, trecho entre a saída leste e S.Gonçalo" incluídas nas áreas referenciadas na planta anexa, autorizando a Secretaria Regional do Equipamento Social a tomar posse administrativa das mesmas, já que tal acto se considera indispensável à concretização imediata da citada obra.
+
+Aprovada em Conselho, Ponta Delgada, 11 de Agosto de 1988. O Presidente do Governo, João Bosco Mota Amaral.
+
+í
+
+\* 7" PRONCTO OE EXECUCÃO
+
+ã
+
+!
+
+á
+
+ê
+
+â
+
+i
+
+y
+
+OUMÓTÃO DA BRQNNÇOO 4 OUMS PROA
+
+042-E-80-01
+
+PLANTA PARCELAR
+
+: — mito

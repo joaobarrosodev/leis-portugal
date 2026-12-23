@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '550'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-013-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2004-013-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/27-2004-31181266
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/27-2004-31181266
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-013-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e6bb6bd6ecb3a5b58a2bb9e89e9d90f5e33e32750ab699884f0f768c1786ecab
+  source_sha256: b78cc2fa4f4592de51047ba402f02c433b5408a74667301fc3bda851d0562ef7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:50Z'
+  checked_at: '2026-12-23T01:23:21Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 27/2004
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2004-013-S0.pdf)
+
+Considerando que a UNICOL – União de Cooperativas de Lacticínios Terceirenses, U. C. R. L., agrega as cooperativas da Terceira e Graciosa, desempenhando um papel fundamental na actividade da recolha de leite e comercialização de lacticínios;
+
+Considerando que a UNICOL é a única operadora no sector de leite na ilha Graciosa, tendo um papel decisivo para o desenvolvimento da economia leiteira da respectiva ilha;
+
+Considerando que a produção de leite na Ilha Graciosa duplicou nos últimos 5 anos, situando-se nos 5.5 milhões de litros/ano, contribuindo assim para agravar a já reduzida e insuficiente capacidade de resposta das infra-estruturas locais de recepção/recolha e transformação;
+
+Considerando as elevadas exigências financeiras necessárias à execução e implementação do Projecto Global para a modernização de toda a fileira leiteira que está afecta à UNICOL;
+
+Considerando o protocolo celebrado entre a UNICOL e a Secretaria Regional da Agricultura e Pescas, com vista àquela cooperativa ser apoiada pelo Governo Regional;
+
+Assim, nos termos que das alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e do Decreto Regulamentar Regional n.º 47/92/A, de 27 de Novembro, o Conselho do Governo resolve:
+
+1. Suportar os encargos previstos na cláusula 3.ª do Protocolo celebrado entre a Secretaria Regional da Agricultura e Pescas e a UNICOL – União de Cooperativas de Lacticínios Terceirenses, U. C. R. L.
+
+2. Os encargos serão suportados pelo capítulo 40, programa 02- Apoio à transformação e comercialização de produtos agro-alimentares, projecto 01 - Transformação e Comercialização, acção 06 – Regularização de Mercados, do Plano da Região.
+
+Aprovada em Conselho do Governo Regional, Madalena – Pico, 18 de Fevereiro de 2004. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

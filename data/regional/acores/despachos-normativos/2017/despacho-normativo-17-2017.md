@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: 1073-1075
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-045-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2017-045-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/17-2017-107029176
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/17-2017-107029176
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-045-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:19:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a93858f9e79edeb56fd15a96f8a991150957a4305d1c0b7bc03a0c86771cdfb8
+  source_sha256: 2356c3d2186efd7954bed4250141def90b40a33a833f28fce81d53e0774fdd4a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,131 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 10
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:19:21Z'
+  checked_at: '2026-12-23T01:23:36Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 17/2017
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2017-045-S0.pdf)
+
+Considerando a necessidade de acompanhar a aplicação do sistema de classificação de leite à produção, tendo em vista a sua permanente atualização;
+
+Considerando a necessidade de envolver todas as entidades com interesses na fileira do leite no processo de classificação do leite cru;
+
+Considerando a importância que o sector do leite e lacticínios ocupa na economia regional;
+
+Nestes termos, ao abrigo do n.º 2 do artigo 13.º da Portaria n.º 75/2009, de 17 de setembro, alterada pela Portaria n.º 161/2015, de 14 de dezembro, que estabelece o novo sistema de classificação de leite à produção, e do n.º 2 do artigo 3.º do Decreto Regulamentar Regional 47/92/A, de 27 de novembro, determina-se o seguinte:
+
+###### Artigo 1.º
+
+objeto
+
+São criadas as comissões técnicas de acompanhamento para a classificação de leite à produção, abreviadamente designadas por Comissões Técnicas, nas ilhas das Flores e do Faial, respetivamente.
+
+###### Artigo 2.º — Atribuições
+
+1 - As Comissões Técnicas exercem, nas respetivas ilhas, as seguintes atribuições:
+
+a) Acompanhar o funcionamento dos Serviços de Classificação de Leite - SERCLA, com maior incidência no que respeita à aplicação do Sistema de Classificação de Leite à Produção;
+
+b) Propor ações ou medidas destinadas a melhorar as condições de aplicação do Sistema de Classificação de Leite à Produção;
+
+c) Emitir parecer sobre a atualização do Sistema de Classificação de Leite à Produção;
+
+d) Emitir parecer sobre todas as medidas de gestão do SERCLA relacionadas com as soluções técnicas adotadas em matéria de classificação de leite.
+
+2 - Para efeitos da emissão de pareceres previstos nas alíneas c) e d) do número anterior, as comissões técnicas poderão recorrer a peritos competentes na matéria, por forma a fundamentarem as suas posições e a orientarem o sentido das deliberações a tomar.
+
+###### Artigo 3.º — Constituição das comissões técnicas
+
+1 - A comissão técnica da ilha das Flores é constituída pelos seguintes elementos:
+
+a) Um representante do Instituto de Alimentação e Mercados Agrícolas - IAMA, que presidirá:
+
+b) Um representante da Direção Regional da Agricultura;
+
+c) Um representante da Associações Agrícola da Ilha das Flores;
+
+d) Um representante do da Cooperativa Ocidental.
+
+2 - A comissão técnica da ilha do Faial é constituída pelos seguintes elementos:
+
+a) Um representante do Instituto de Alimentação e Mercados Agrícolas - IAMA, que presidirá:
+
+b) Um representante da Direção Regional da Agricultura;
+
+c) Dois representantes das associações de produtores de leite da ilha;
+
+d) Um representante da cooperativa de lacticínios da ilha.
+
+###### Artigo 4.º — Presidência das comissões técnicas
+
+1 - A presidência das comissões técnicas cabe, por inerência, ao presidente da direção do IAMA.
+
+2 - Compete ao presidente:
+
+a) Representar as comissões técnicas;
+
+b) Convocar as reuniões com a antecedência de, pelo menos cinco dias, por sua iniciativa ou a pedido de, pelo menos, dois dos restantes membros;
+
+c) Elaborar as respetivas ordens de trabalho e dirigir aquelas;
+
+d) Realizar as demais missões que Ihe sejam confiadas no âmbito das deliberações das respetivas comissões.
+
+###### Artigo 5.º — Representantes
+
+1 - A representação dos membros que constituem as comissões técnicas é nominativa, devendo as entidades citadas indicar o seu representante e um substituto para os impedimentos do primeiro;
+
+2 - O mandato dos membros das comissões técnicas têm uma duração de dois anos e é renovável por períodos de idêntica duração.
+
+3 - Findo o prazo do mandato, os membros das comissões técnicas permanecerão em funções até à sua substituição ou à renovação dos mandatos.
+
+4 - Os mandatos dos membros das comissões técnicas poderão ser revogados sempre que os organismos que os designaram pedirem a sua substituição.
+
+5 - Sempre que se verifique a substituição de um membro, o substituto completara o mandato em curso.
+
+###### Artigo 6.º — Instalações e apoio
+
+As comissões técnicas reunirão nas instalações do IAMA, sendo assegurado por este Instituto todo o apoio técnico e administrativo necessário ao seu funcionamento.
+
+###### Artigo 7.º — Deliberações
+
+1 - As deliberações das comissões técnicas são obtidas por maioria dos seus membros.
+
+2 - O presidente das comissões técnicas tem voto de qualidade.
+
+3 - As deliberações das comissões técnicas serão lavradas em ata.
+
+###### Artigo 8.º — Plenário das comissões técnicas
+
+1 - As comissões técnicas poderão reunir em sessão plenária:
+
+a) extraordinariamente, sempre que o presidente a convocar, por sua iniciativa ou a pedido de um terço dos seus membros;
+
+b) Ordinariamente, duas vezes por ano;
+
+2 - O plenário só pode funcionar com pelo menos três membros de cada uma das comissões técnicas;
+
+3 - As deliberações do plenário não têm caráter vinculativo.
+
+###### Artigo 9.º — Constituição
+
+As comissões técnicas consideram-se constituídas logo que o seu presidente notifique os restantes membros para, no prazo de cinco dias, indicarem os seus representantes.
+
+###### Artigo 10.º — Entrada em vigor
+
+O presente despacho normativo entra em vigor na data da sua publicação.
+
+11 de maio de 2017. - O Secretário Regional da Agricultura e Florestas, João António Ferreira Ponte.

@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: 2145-2146
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2018-089-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2018-089-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/86-2018-115625186
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/86-2018-115625186
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2018-089-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:45:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c8cf34626d691294dcd60be15b912666714daac85ba2f16ecdef941834a87e2c
+  source_sha256: 1a38266351a4363846c72aed22d8b3ab997439d858cbcbaafa6298dd4ba8810c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,53 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:45:05Z'
+  checked_at: '2026-12-23T01:23:38Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 86/2018
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2018-089-S0.pdf)
+
+O Regulamento aprovado pela Portaria n.º 52/2016 de 16 de junho, estabelece as condições de acesso, a organização, a estrutura curricular e o funcionamento dos cursos de formação profissional inicial integrados no Programa Formativo de Inserção de Jovens especificamente destinados a jovens com idades compreendidas entre os 14 e os 22 anos, contados à data de início do ano escolar.
+
+Considerando a racionalidade de recursos educativos, a possibilidade de financiamento desta modalidade de ensino pelo Fundo Social Europeu e a contratação de formadores externos para as unidades de formação de curta duração, de caráter prático, que integram a componente de formação tecnológica, torna-se necessário alterar a redação daqueles números, para efeitos de maior flexibilidade na constituição de turmas e funcionamento dos cursos.
+
+Considerando, ainda, que os n.ºs 1, 2,3 e 6 do artigo 27.º do mesmo normativo têm suscitado dúvidas de interpretação importa clarificar os mesmos.
+
+Assim, manda o Governo Regional, pelo Secretário Regional da Educação e Cultura, o seguinte:
+
+1 - Os números 8 e 9 do artigo 17.º e os números 1,2,3 e 6 do artigo 27.º do Regulamento dos Cursos de Formação Profissional Integrados no Programa Formativo de Inserção de Jovens (PROFIJ) aprovado pela Portaria N.º 52/2016, de 16 de junho, com aplicação a partir do ano letivo 2016/2017, passam a ter a seguinte redação:
+
+###### Artigo 17.º
+
+8 – Sem prejuízo do disposto no número seguinte, os cursos são organizados por turmas entre 10 e 25 alunos, admitindo-se excecionalmente a constituição de turmas com um máximo de 30 alunos.
+
+9 - Em caso da lecionação do domínio de formação Tecnologias de Informação e Comunicação (TIC) e de UFCD da componente de formação tecnológica de caráter eminentemente prático, a escola pode proceder ao desdobramento equitativo da turma em turnos, mediante fundamentação da Escola e autorização excecional da direção regional competente em matéria de educação, desde que estes não impliquem grupos com número inferior a 12 alunos.
+
+###### Artigo 27.º
+
+1 - Em cada ano do curso, a média de cada uma das componentes de formação tem de ser igual ou superior a 10 valores, arredondado às unidades.
+
+2 - A classificação da componente de formação prática em contexto de trabalho não pode, no final de cada ano do curso, ser inferior a 10 valores, arredondada às unidades.
+
+3 - A classificação da PAF tem de ser igual ou superior a 10 valores, arredondada às unidades.
+
+6 - Considera-se que o aluno concluiu o itinerário formativo com aproveitamento quando a classificação final do curso (CFC) for igual ou superior a 10 valores, arredondada às unidades.
+
+Secretaria Regional da Educação e Cultura.
+
+Assinada a 06 de junho de 2018.
+
+O Secretário Regional da Educação e Cultura, Avelino de Freitas Meneses.

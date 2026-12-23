@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '154'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-007-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1993-007-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/30-1993-30930428
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/30-1993-30930428
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-007-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7e8765d40051a525a39825b42c6c265d0818c2393448c759487606c25663f2d2
+  source_sha256: 71868a6f1c5da0384b900b026729596ef37805586a05d9ce71385f2ef60fddab
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:37Z'
+  checked_at: '2026-12-23T01:23:01Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 30/93
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1993-007-S0.pdf)
+
+Considerando que, através da Resolução n.º 32/92, de 5 de Março, o Govemo decidiu adjudicar à firma MARQUES, LDA., a empreitada de concepção, projecto e construção do centro de saúde de Vila do Porto - ilha de Santa Maria, por preçogiobal e pela quantia de 515 695 0008, acrescido de IVA àtaxa de 12%, é com o prazo de execução de onze meses;
+
+Considerando, por outrc lado, que as peças escritas o desenhadas do projecto de execução caracterizam suficientemente a obra a realizar e que estão perfeitamente definidas as rectificações que o adjudicatário se obrigou a executar, dentro das condições contratuais.
+
+Assim, no uso das faculdades conferidas pelas alíneas h) e 0) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+1- Homologar o relatório relativo à apreciação do projecto de execução do centro de saúde de Vila do Porto - ilha de Santa Maria.
+
+2- Aprovar o projecto de execução do centro de saúde de Vila do Porto - ilha de Santa Maria.
+
+Aprovada em Conselho, Angra do Heroísmo, 10 de Fevereiro de 1993. - O Presidente do Governo, João Bosco Mota Amaral.

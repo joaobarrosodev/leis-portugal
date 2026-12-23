@@ -24,12 +24,13 @@ publication:
   series: I
   supplement: null
   pages: 2190-2190
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-100-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2017-100-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/114-2017-108327875
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/114-2017-108327875
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-100-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:08:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d80263f06cd19962833ba7fff7ee5e410bdd4dd6935b92219a1d3d8754db5ff9
+  source_sha256: e8a53a41c0f14ac84f9d5686d93991f25ea081d30ce32888d55ec5ef3ec16b20
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +75,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:08:06Z'
+  checked_at: '2026-12-23T01:23:37Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 114/2017
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2017-100-S0.pdf)
+
+Considerando que, pela Resolução do Conselho do Governo n.º 94/2016, de 24 de maio, foi declarada a utilidade pública, com caráter de urgência, da expropriação das parcelas de terreno e direitos a elas inerentes, por necessárias à execução da empreitada de “Intervenção nos Circuitos Logísticos Terrestres de São Jorge – reabilitação e beneficiação de um troço da Estrada Regional n.º 1 – 2.ª, entre o Aeroporto e a Ribeira do Almeida”;
+
+Considerando que, pelo n.º 3 da Resolução n.º 94/2016, de 24 de maio, foram conferidos ao Secretário Regional do Turismo e Transportes, com autorização para subdelegar, os poderes suficientes para intervir, em representação da Região Autónoma dos Açores, no processo de expropriação;
+
+Considerando que, nos termos da Orgânica do XII Governo Regional dos Açores, aprovada pelo Decreto Regulamentar Regional n.º 9/2016/A, de 21 de novembro, a Secretaria Regional do Turismo e Transportes deu lugar à Secretaria Regional dos Transportes e Obras Públicas que, nos termos do artigo 12.º do referido diploma legal, exerce as suas competências na área das obras públicas e sistema rodoviário;
+
+Considerando que, nos termos do disposto na alínea ) do artigo 50.º do Código do Procedimento b
+
+Administrativo, a delegação de poderes extingue-se por caducidade quando há mudança dos titulares dos órgãos delegante ou delegado;
+
+Considerando que a Administração deve adotar procedimentos que assegurem a celeridade, a economia e a eficiência das suas decisões.
+
+Assim, nos termos da alínea ) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região i
+
+Autónoma dos Açores, e dos artigos 44.º e seguintes do Código do Procedimento Administrativo, o Governo Regional resolve:
+
+1 - Conferir à Secretária Regional dos Transportes e Obras Públicas, com autorização para subdelegar, os poderes suficientes para intervir, em representação da Região Autónoma dos Açores, no processo de expropriação das parcelas de terreno e direitos a elas inerentes, necessárias à execução da empreitada de “Intervenção nos Circuitos Logísticos Terrestres de São Jorge – reabilitação e beneficiação de um troço da Estrada Regional n.º 1 – 2.ª, entre o Aeroporto e a Ribeira do Almeida”.
+
+2 - A presente resolução produz efeitos na data da sua publicação.
+
+Aprovada em Conselho do Governo Regional, nas Velas, em 10 de outubro de 2017. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

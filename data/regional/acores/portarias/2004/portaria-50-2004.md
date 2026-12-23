@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '957'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-026-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2004-026-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/50-2004-31189473
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/50-2004-31189473
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-026-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f443219df34fa9ac8194a5d9e0fda42ee6db1948ac0b04e2e0302156a7c286de
+  source_sha256: 281d7b50dfb19f575afcf8c90d099f42af968dea02841bc7c694fd4bb8342d87
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,95 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:55Z'
+  checked_at: '2026-12-23T01:23:22Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 50/2004
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2004-026-S0.pdf)
+
+Considerando que o processo de candidatura das empresas autorizadas a realizar inspecções periódicas obrigatórias a veículos prevê actualizações anuais do tarifário, de acordo com a variação do índice de preços ao consumidor sem habitação.
+
+Assim, ao abrigo da alínea g) do n.º 1 do artigo 227.º da Constituição, e da alínea a) do artigo 60.º do Estatuto Político--Administrativo da Região Autónoma dos Açores, manda o Governo da Região Autónoma dos Açores, pelos Secretários Regionais da Habitação e Equipamentos e da Economia, o seguinte:
+
+1.º - As tarifas a praticar pelos Centros de Inspecção de Veículos, quer fixos quer móveis, são actualizadas para os valores constantes do quadro anexo à presente portaria, da qual faz parte integrante, aos quais acrescerá o IVA à taxa legal em vigor.
+
+2.º - As tarifas fixadas no número anterior, são igualmente aplicáveis às inspecções facultativas a que alude o n.º 2 do artigo 2.º do Decreto-Lei n.º 550//99, de 15 de Dezembro.
+
+3.º - É revogada a Portaria n.º 63/2002, de 11 de Julho.
+
+4.º - A presente portaria entra em vigor oito dias após a data da sua publicação.
+
+Secretarias Regionais da Habitação e Equipamentos e da Economia.
+
+Assinada em 14 de Maio de 2004.
+
+O Secretário Regional da Habitação e Equipamentos, José António Vieira da Silva Contente. - O Secretário Regional da Economia, Duarte José Botelho da Ponte.
+
+Anexo
+
+Categoria de Veículos e Tipos de Inspecção Ligeiros, Semi-reboques e reboques
+
+(não agrícolas)
+
+Inspecção
+
+Reinspecção
+
+Pesados e Tractores de Mercadorias
+
+Inspecção
+
+Reinspecção
+
+Motociclos
+
+Inspecção
+
+Reinspecção
+
+Tractores e Reboques Agrícolas
+
+Inspecção
+
+Reinspecção
+
+Ciclomotores
+
+Inspecção
+
+Reinspecção
+
+Tarifas s/IVA (a)
+
+€ 24,42
+
+€ 14,16
+
+€ 35,84
+
+€ 20,80
+
+€ 18,05
+
+€ 10,44
+
+€ 9,12
+
+€ 5,22
+
+€ 6,37
+
+€ 3,72
+
+a) Aos valores fixados acrescerá o IVA à taxa legal em vigor.

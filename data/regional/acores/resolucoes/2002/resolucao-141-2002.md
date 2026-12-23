@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '904'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-032-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2002-032-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/141-2002-31098835
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/141-2002-31098835
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-032-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3939ccc89e496d4d9ccc83fac2d5eb0ffa40e448f43ccc51bc72f85851595681
+  source_sha256: 7cc0a911835b0a5a8a00aaae105840ab74d06886402b084e1a48bfc91e31d013
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:26Z'
+  checked_at: '2026-12-23T01:23:19Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 141/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-032-S0.pdf)
+
+Considerando as especificidades da Região Autónoma dos Açores relativamente ao transporte aéreo inter-ilhas;
+
+Considerando que o Regulamento (CEE) n.º 2408/92, do Conselho, de 23 de Julho, estabelece no seu artigo 4.º, um regime de obrigações de serviço público no transporte aéreo para as regiões periféricas ou em desenvolvimento;
+
+Considerando que de acordo com o procedimento previsto na alínea a) do n.º 1 do artigo 4.º do regulamento supra referido, o Governo Regional des Açores procedeu à imposição de obrigações de serviço público, aos serviços aéreos no interior da Região Autónoma dos Açores, publicadas no Jornal Oficial das Comunidades Europeias, de 16 de Maio de 2002;
+
+Considerando que nenhuma transportadora aérea se candidatou à exploração daqueles serviços aéreos, sem exigir compensação financeira e sem solicitar direitos exclusivos nas rotas;
+
+Assim, no uso dos poderes que lhe são conferidos pelas alíneas 9) e h) do n.º 1 do artigo 227.º da Constituição da República Portuguesa, pelas alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e ao abrigo das disposições conjugadas da alínea b) do n.º 1 do artigo 5.º e artigos 15.º e 17.º do Decreto-Lei n.º 138/99, de 23 de Abril, da alínea e) do n.º 1 do artigo 10.º e do artigo 11.º do Decreto Legislativo Regional n.º 2/2002/A, de 11 de Janeiro, dos artigos 35.º e 36.º do Código do Procedimento Administrativo, do artigo 27.º, da alínea a) do n.º 1 do artigo 78.º, do n.º 1 do artigo 79., do n.º 1 do artigo 80.8, do artigo 90.º e dos n.ºs 1 e 3 do artigo 108.º do Decreto-Lei n.º 197/99, de 8 de Junho, o Governo Regional dos Açores resolve o seguinte:
+
+1. Autorizar a abertura de concurso público internacional para adjudicação da exploração, em regime de concessão, dos serviços aéreos regulares no interior da Região Autónoma dos Açores, pelo prazo de três anos. .
+
+2. Delegar competências no Secretário Regional da Economia, com poderes de subdelegação, para
+
+aprovar o processo de concurso, bem como para praticar todos os restantes actos atinentes a este procedimento que, nostermos dalei, sejam cometidos à entidade adjudicante, com excepção dos poderes de adjudicação.
+
+3. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, Povoação — São Miguel, 21 de Julho de 2002.
+
+O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

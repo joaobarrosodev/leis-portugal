@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '486'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-029-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1994-029-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/30-1994-30925225
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/30-1994-30925225
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-029-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: bb615ae2d9fcd5db56064aae7ee56292a6f3cda8499ad8852c657ef0958aea42
+  source_sha256: d1c9fd4b3fe67b654af14beefe1e684f25de87b190cbe4214fe4a65218ff816e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,20 +71,79 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 6
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:03Z'
+  checked_at: '2026-12-23T01:23:03Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 30/94
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1994-029-S0.pdf)
+
+Ao abrigo do disposto no n.º 1 do artigo 15.º, do Decreto Legistativo Regional nº 11/92/A, de 15 de Abril, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Pescas, o seguinte:
+
+###### Artigo 1.º
+
+1. É aprovado o calendário venatório da ilha Terceira, que consta em anexo a este diploma e que dele faz parte integrante.
+
+2. O calendário venatório aprovado nos termos do número anterior é válido para a época venatória de 1994/95, que se inicia a 1 de Julho e termina a 30 de Junho.
+
+###### Artigo 2.º
+
+1. O calendário venatório constante do presente diploma vigora em toda a ilha Terceira, incluindo a área do Perímetro Florestal.
+
+2. É definida uma zona de caça ao coelho que compreende toda a ilha, com excepção das áreas abrangidas pelo Perímetro Florestal.
+
+###### Artigo 3.º
+
+1. Na época venatória de 1994/1995, é restringida a caça das seguintes espécies:
+
+Codomiz - Permita a caça apenas aos domingos até às doze horas, com limite máximo de quinze peças por dia e por caçador.
+
+Pombo da rocha - Nos dias em que é permitida a caça à codorniz, é proíbida a caça ao pombo da rocha a partir de doze horas.
+
+Pato - Permitida a caça apenas aos domingos, com limite máximo de duas peças por dia e por caçador.
+
+2. É proíbida a caça ao pombo da rocha com utilização de barco.
+
+###### Artigo 4.º
+
+Na época venatória de 1994/05, é proíbida a caça à galinhola e à narceja.
+
+###### Artigo 5.º
+
+É revogada a Portaria nº 29/93, de 24 de Junho.
+
+###### Artigo 6.º
+
+Este diploma entra e vigor no dia imediato ao da sua publicação.
+
+Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 30 de Junho de 1994.
+
+O Secretário Regional da Agricultura e Pescas, Adolio Ribeiro Lima.
+
+Anexo
+
+Calendário Venatório
+
+Ilha Terceira
+
+Coelho - Durante toda a época venatória, na zona delimitada pelo n.º 2 do artigo 2.º e de 31 de Julho a 31 de Dezembro na restante parte da ilha.
+
+Codormiz - de 1 a 31 de Janeiro.
+
+Pato - De 1 de Outubro a 31 de Janeiro.
+
+Pombo da Rocha - De 1 de Setembro a 31 de Janeiro.

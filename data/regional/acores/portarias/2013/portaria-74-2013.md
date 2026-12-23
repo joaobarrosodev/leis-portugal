@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '2097'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-107-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2013-107-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/74-2013-31969561
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/74-2013-31969561
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-107-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:44:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 95d9938fa08a5f16002b0e72c55933fedc47fdd1a76a37326b53a12ac8636bad
+  source_sha256: 70afa8543fa70a23786dc48e30b4c67f76130ac012928c6f4fa00ddd4cb78dd9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,55 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:44:13Z'
+  checked_at: '2026-12-23T01:23:34Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 74/2013
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2013-107-S0.pdf)
+
+O Decreto-Lei n.º 81/2008, de 16 de Maio, alterado pelo Decreto-Lei n.º 128/2009, de 28 de Maio e Decreto-Lei n.º 37/2010, de 20 de Abril, que estabelece o enquadramento nacional dos apoios a conceder ao sector da pesca no âmbito do Programa Operacional Pesca 2007-2013, no quadro do Fundo Europeu das Pescas (FEP) determina, na alínea a) do n.º 2 do artigo 3.º que, para as Regiões Autónomas, as diversas medidas nele previstas são objecto de regulamentação através de portaria do membro do Governo Regional responsável pelo sector das Pescas.
+
+Através da Resolução do Conselho do Governo Regional n.º 58/2010, de 13 de Maio, foi definido o modelo de governação do PROPESCAS na Região Autónoma dos Açores.
+
+A medida «Transformação e comercialização» do eixo prioritário n.º 2 do Programa Operacional Pesca 2007-2013, que tem por objeto reforçar a capacidade competitiva e concorrencial do setor da transformação e comercialização de produtos da pesca e aquicultura, encontra-se regulamentada pela Portaria n.º 51/2008, de 30 de junho, com as alterações das Portarias n.os 81/2008, de 24 de setembro, n.º 101/2009, de 14 de dezembro, n.º 70/2010, de 23 de julho e n.º 109/2010, de 9 de dezembro.
+
+Nos termos do regime de apoio o encerramento das candidaturas ocorre em 30 de setembro de 2013.
+
+No entanto, considerando a possibilidade de apreciar favoravelmente novas candidaturas, é aconselhável permitir a apresentação de candidaturas até ao final do presente ano.
+
+Assim, manda o Governo Regional, pelo Secretário Regional dos Recursos Naturais ao abrigo do disposto na alínea b) do n.º 1 do artigo 89.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, na alínea b) no n.º 2 do artigo 3.º do Decreto-Lei n.º 81/2008, de 16 de maio, e na alínea e) do artigo 13.º do Decreto Regulamentar Regional n.º 24/2012/A, de 27 de novembro o seguinte:
+
+###### Artigo 1.º
+
+Quinta alteração ao Regulamento do regime de apoio aos investimentos nos domínios da transformação e comercialização dos produtos da pesca e da aquicultura aprovado pela Portaria n.º 51/2008, de 30 de junho
+
+O artigo 13.º do Regulamento do regime de apoio aos investimentos nos domínios da transformação e comercialização dos produtos da pesca e da aquicultura, publicado em anexo à Portaria n.º 51/2008, de 30 de junho, e parte integrante da mesma, republicado pela Portaria n.º 109/2010, de 9 de dezembro, passa a ter a seguinte redação:
+
+“Artigo 13º
+
+[…]
+
+6 – O encerramento das candidaturas ocorre em 31 de dezembro de 2013 se data anterior não for determinada pelo Coordenador Regional.”
+
+###### Artigo 2.º — Entrada em vigor
+
+A presente portaria entra em vigor no dia seguinte ao da sua publicação.
+
+Secretaria Regional dos Recursos Naturais.
+
+Assinada em 26 de setembro de 2013.
+
+O Secretário Regional dos Recursos Naturais, Luís Nuno da Ponte Neto de Viveiros.

@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '1143'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-052-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-052-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/189-2000-31091963
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/189-2000-31091963
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-052-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 713089b392e71d9aeb047a7f3082709577f343ba3a6664f75c639a38c6cc6816
+  source_sha256: f1f54a75aee63780a39f51079ab07896606edc4cd640398d979f33d60bbf1abd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:24Z'
+  checked_at: '2026-12-23T01:23:17Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 189/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-052-S0.pdf)
+
+Considerando que para proceder à reestruturação do sector portuário na Região Autónoma dos Açores, o Governo Regional, através da Resolução n.º 121/95, de 13 de Juiho, autorizou o Fundo Regional dos Transportes, organismo público dotado de personalidade jurídica e autonomia administrativa e financeira, a contrair um empréstimo bancário no valor de 1 500 000 0008;
+
+Considerando que, passados que foram cinco anos desde o início do processo de reestruturação portuária, verifica-se que, no Porto da Praia da Vitória, o número de trabalhadores voluntários ficou desajustado do contingente ideal, que seria aproximadamente dezasseis trabalhadores, por acordo estabelecido entre o Governo Regional e o Sindicato dos Trabalhadores Portuários do referido porto;
+
+Considerando ainda que importa proceder a uma reestruturação do trabalho portuário no Porto da Praia da Vitória, no sentido de uma redução efectiva dos custos de movimentação de cargas naquele porto.
+
+Assim, no uso dos poderes que lhe são conferidos pelas alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e ao abrigo das disposições conjugadas da alínea e) do n.º 1 do artigo
+
+10.º do Decreto Legislativo Regional n.º 4/2000/A, de 18 de Janeiro, e da alínea 9) do'fi.º 1 do artigo 2.º do Decreto Legislativo Regional n.º 5/90/A, de 16 de Maio, o Governo Regional resolve o seguinte:
+
+1 - Autorizar o Fundo Regional dos Transportes a transferir para a OPERTERCEIRA - Sociedade de
+
+Operações Portuárias da Praia da Vitória, Lda., a importância de 43 874 6768, correspondente a 218 845,96 euros, para fazer face aos encargos com a reestruturação portuária no Porto da Praia da Vitória, através do Orçamento Privativo do Fundo Regional dos Transportes — classificação económica
+
+08.01.02.
+
+2- A presente resolução produz efeitos imediatos.
+
+Aprovada em Conselho do Governo, Angra do Heroismo, 14 de Dezembro de 2000. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

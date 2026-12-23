@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '3509'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-183-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2009-183-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/181-2009-31678146
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/181-2009-31678146
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-183-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 837cc0de21b9583eb7557c953dd40f357c5cb2ab3ac61da8fdd6c5cf2e5af558
+  source_sha256: 6072e1bcbd39379ba3ce22df68c4e597062e56333618df3570120643c38c23ad
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:18Z'
+  checked_at: '2026-12-23T01:23:28Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 181/2009
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2009-183-S0.pdf)
+
+Considerando que pela Resolução n.º 151/2008, de 7 de Novembro, o Governo Regional autorizou a abertura de um concurso público tendo em vista a adjudicação dos trabalhos que constituem a I Fase da construção do Parque de Exposições da Ilha Terceira, tendo, simultaneamente, delegado competências no Secretário Regional da Agricultura e Florestas para aprovar as peças do procedimento concursal, designar o júri do procedimento, bem como praticar todos os demais actos prévios à adjudicação;
+
+Considerando que, em decorrência, o Concurso foi publicitado através de anúncio publicado na IIª Série do Diário da República n.º 129.º, de 11 de Novembro de 2008 e no Jornal Oficial da União Europeia de 12 de Novembro de 2008, sendo prorrogado o prazo de apresentação de propostas, por decisão do Secretário Regional da Agricultura e Florestas, no uso de competência delegada, através de Aviso publicado na IIª Série do Diário da República n.º 246, de 22 de Dezembro de 2008, e no Jornal da União Europeia, de 24 de Dezembro de 2008;
+
+Considerando que foram observadas todas as formalidades legais, e considerando o Relatório Final de análise das propostas, emitido pelo júri do concurso nos termos do disposto no artigo 148.º do Código dos Contratos Públicos;
+
+Assim, no uso dos poderes que lhe são conferidos pelas alíneas d) e e) do nº 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e ao abrigo das disposições conjugadas da alínea e) do n.º 1 e do n.º 2 do artigo 18.º do Decreto Legislativo Regional n.º 6/2009/A, de 7 de Maio, da alínea a) do n.º 1 do artigo 16.º do Decreto Regulamentar Regional n.º 8/2009/A, de 5 de Junho, dos artigos 35.º e 36.º do Código de Procedimento Administrativo e, ainda, do n.º 1 do artigo 73.º, do n.º 1 do artigo 76.º, do artigo
+
+77.º, do n.º 1 do artigo 94.º, e dos artigos 98.º, 106.º e 109.º, todos do Código dos Contratos Públicos aprovado pelo Decreto-Lei n.º 18/2008, de 29 de Janeiro, aplicado à Região pelo Decreto Legislativo Regional n.º 34/2008/A, de 28 de Julho, alterado e republicado pelo Decreto Legislativo Regional n.º 15/2009/A, de 6 de Agosto, o Conselho do Governo resolve:
+
+1. Aprovar todas as propostas contidas no relatório final.
+
+2. Determinar a adjudicação da empreitada de construção da I Fase do Parque de Exposições da Ilha Terceira ao concorrente n.º 12, “Cotaçor - Construções Santos dos Açores, S.A.”, nos termos e com os fundamentos constantes do Relatório Final de Análise das propostas, pelo valor € 3.482.371,08 (três milhões, quatrocentos e oitenta e dois mil, trezentos e setenta e um euros e oito cêntimos), acrescidos de IVA à taxa legal em vigor, no montante de € 487.531,95
+
+(quatrocentos e oitenta e sete mil, quinhentos e trinta e um euros e noventa e cinco cêntimos), e pelo prazo de execução de 18 meses;
+
+3. Delegar competências no Secretário Regional da Agricultura e Florestas autorizar a realização da correspondente despesa, aprovar a minuta do respectivo contrato e outorgar o mesmo em nome e representação da Região Autónoma dos Açores, bem como praticar todos os demais actos que, no âmbito do Código dos Contratos Públicos se encontrem cometidos à entidade adjudicante, e sejam necessários à boa execução da empreitada.
+
+4. A presente Resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Santa Cruz das Flores, em 10 de Novembro de 2009. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

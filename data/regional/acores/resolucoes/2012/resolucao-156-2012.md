@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '3796'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-178-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2012-178-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/156-2012-31931122
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/156-2012-31931122
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-178-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:07:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7ac4829b3ce779980856a3e7ea988e790416ed368c1a69d420376f6ae4d303e3
+  source_sha256: 73c83730852310f72007766755515af3716f19a33a291ac1bf62c517bb0fc630
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:07:00Z'
+  checked_at: '2026-12-23T01:23:33Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 156/2012
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2012-178-S0.pdf)
+
+Considerando que a Região Autónoma dos Açores detém uma participação direta na Electricidade dos Açores, S.A. de 50,1%;
+
+Considerando que a Eletricidade dos Açores, S.A. – EDA é detentora duma participação de 50,13% do capital social da Norma Açores, S.A. representada por 40.100 ações, detendo o Banif uma participação de 12,5%, representada por 10.000 ações;
+
+Considerando que o Banif condicionou a alienação à EDA da participação que detém na Sogeo e aceitação do preço de 15,40 euros por ação, equivalente ao valor contabilístico de 31 de dezembro de 2011, à venda em simultâneo da participação, que detém na Norma Açores, S.A. ao preço equivalente;
+
+Considerando que a Norma Açores, S.A. tem vindo a apresentar uma performance muito positiva, o que lhe tem permitido reforçar os seus capitais próprios, pelo que o preço de alienação proposto se apresenta vantajoso para a EDA, S.A.;
+
+Considerando que o acionista Banif não se revela um parceiro estratégico para a Norma Açores, S.A. enquanto o Grupo EDA dispõe de condições para desenvolver as sinergias necessárias para potenciar o desenvolvimento da sua atividade;
+
+Assim, nos termos do artigo 3.º e n.º1 do artigo 46.º do Decreto Legislativo Regional n.º 7/2008/A, de 24 de março na redação que lhe foi dada pelo Decreto Legislativo Regional n.º 17/2009/A, de 14 de outubro e alíneas a) e h) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo, o Conselho do Governo resolve:
+
+1. Autorizar que a EDA, S.A. proceda à aquisição da participação social de 12,5%, representada por 10.000 (dez mil) ações, do BANIF – Banco Internacional do Funchal, S.A. na Norma Açores, S.A., ao preço de €15,40 (quinze euros e quarenta cêntimos) por ação.
+
+2. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 17 de dezembro de 2012. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

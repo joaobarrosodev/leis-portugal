@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '2551'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-130-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2008-130-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/100-2008-31544797
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/100-2008-31544797
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-130-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 2cb458ea015d10fb65aa3502de4b6f693475dab422681f76ad59bfc135e33f0c
+  source_sha256: d952d73f2d0abb09b6eb51d911501da4d9b8bf8d9bb203b1337497bd9b5b4b61
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:56Z'
+  checked_at: '2026-12-23T01:23:26Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 100/2008
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2008-130-S0.pdf)
+
+A Região Autónoma dos Açores é proprietária de um prédio rústico, com a área de 3.109 m2, sito no Caminho da Esperança, freguesia de Porto Judeu, concelho de Angra do Heroísmo, inscrito na matriz predial no artigo 2.987.º e descrito na Conservatória do Registo Predial de Angra do Heroísmo sob o n.º 1575;
+
+Considerando que a Casa do Povo de Porto Judeu, Instituição Particular de Solidariedade Social, solicitou a cedência do terreno em causa para construção do seu Centro Social;
+
+Assim, nos termos da alínea b) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e do n.º 1 do artigo 7.º do Decreto Legislativo Regional n.º 11/2008/A, de 19 de Maio, o Conselho do Governo resolve:
+
+1. Autorizar a cedência, a título definitivo e gratuito, à Casa do Povo de Porto Judeu, sob o regime do Decreto-Lei n.º 280/2007, de 7 de Agosto, aplicado à Região Autónoma dos Açores pelo Decreto Legislativo Regional n.º 11/2008/A, de 19 de Maio, de um prédio rústico, com a área de 3.109 m2, sito no Caminho da Esperança, freguesia de Porto Judeu, concelho de Angra do Heroísmo, inscrito na respectiva matriz predial no artigo 2.987.º e descrito na Conservatória do Registo Predial de Angra do Heroísmo sob o n.º 1575;
+
+2. A cedência ora autorizada destina-se à construção do Centro Social daquela Casa do Povo, revertendo para o património da Região Autónoma dos Açores se não for utilizado para aquele fim;
+
+3. O auto de cessão será elaborado pela Direcção de Serviços do Património e constitui título bastante para efeitos de registo.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 30 de Junho de 2008. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

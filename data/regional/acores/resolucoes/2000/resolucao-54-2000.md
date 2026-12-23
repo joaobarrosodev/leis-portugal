@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '395'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-013-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-013-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/54-2000-31060043
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/54-2000-31060043
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-013-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e32ed1cb34fc262101a765453ec883683ee10c2242f2369c99c2642037d652b0
+  source_sha256: 255f9a1eee13e79d7be511ba7f19ef307236eb5cacdda00e19f9232ec0b9a785
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,53 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:53Z'
+  checked_at: '2026-12-23T01:23:15Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 54/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-013-S0.pdf)
+
+Considerando que pela Resolução n.º 141/97, de 31 de
+
+Julho, o Governo Regional autorizou a celebração do contrato e adjudicou a empreitada de reabilitação do molhe principal do porto de Ponta Delgada à empresa Somague - Sociedade de Construções, SA, pelo valor de 1 078 001 9618, acrescido de IVA à taxa legal em vigor e pelo prazo de execução de quinze meses;
+
+Considerando que, após a elaboração do projecto de execução da empreitada em apreço, houve necessidade de se proceder a alterações e adaptações ao projecto base patenteado em concurso, O que provocou a execução de trabalhos a mais e a supressão de outros, originando uma despesa efectiva de 45 313 3768 S/IVA, bem como uma prorrogação de prazo de 10.3 meses, autorizados pela Resolução n.º
+
+26-C/99, de 18 de Fevereiro;
+
+Considerando que o referido projecto de execução teve em conta que a reparação efectuada no princípio da década de noventa no troço NATO tinha terminado no perfil 62, tendo-se verificado, ao invés disso, que terminou no perfil 63+5, sendo que a distância entre perfis é de 20 m;
+
+Considerando que, com o desenvolvimento dos trabalhos, foram encontrados mais blocos de betão de 875 KN para demolir e remover que o esperado (3,5 vezes mais);
+
+Considerando, também, a necessidade de fabricar e colocar mais 43 antiferes de 540 KN, bem como de colocar mais enrocamento de 30 a 60 KN, trabalhos não previstos no projecto de execução;
+
+Considerando que, por via do que atrás ficou dito, há que realizar trabalhos a mais no valor de 195 709 0698, e suprimir outros no valor de 60 717 4495;
+
+Considerando que o valor acumulado dos trabalhos a mais não ultrapassa o limite quantitativo previsto no artigo 26.º, n.º 2, do Decreto-Lei n.º 405/93, de 10 de Dezembro;
+
+Considerando, por fim, que os trabalhos a mais e a menos ora em apreço, depois de devidamente analisados, tiveram o parecer favorável tanto do dono da obra (Junta Autônoma do Porto de Ponta Delgada), como da fiscalização da obra (Norma Açores, S.A./Consulmar Açores, Lda.);
+
+Assim, no uso das competências que lhe são conferidas peto disposto na alinea b) do artigo 60º. do Estatuto Político-Administrativo da Região Autónoma dos Açores, e nos termos das disposições conjugadas da alinea e) do n.º 1 do artigo 10.º do Decreto Legislativo Regional n.º 4/2000/A, de 18 de Janeiro, dos n.ºs 1 e 2 do artigo 26.º e do n.º 4 do artigo 111.º do Decreto-Lei n.º 405/93, de 10 de Dezembro, e dos artigos 10.2, 13.º n.ºs 1 e 2 e 103.º do Decreto-Lei n.º 55/95, de 29 de Março, o Governo Regional resolve 0 seguinte:
+
+1 — Adjudicar a execução de trabalhos a mais na empreitada de reabilitação do molhe do porto de Ponta Delgada, à Somague — Sociedade de Construções, SA, no valor de 195 709 0698, acrescido do IVA à taxa legal em vigor.
+
+2 — Autorizar a supressão de trabalhos inicialmente previstos no valor de 60 717 4498, acrescido do IVA à taxa legal em vigor.
+
+3 — Aprovar a minuta do adicional ao contrato, contendo as alterações referidas nos números anteriores.
+
+4- Autorizar a realização da despesa resultante da diferença entre os trabalhos a mais ora adjudicados e os trabalhos suprimidos, no valor de 134 991 6208, aos quais acresce IVA à taxa legal em vigor, perfazendo o encargo total de 151 190 6158.
+
+5 — À presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo, Ponta Delgada, 15 de Março de 2000. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

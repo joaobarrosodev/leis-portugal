@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '393'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-017-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-017-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/75-1999-31018875
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/75-1999-31018875
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-017-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d97d5231609c6a90b8140a179db95440725efcceaf5a49d6e3880b3b5407c6af
+  source_sha256: a67e3659e3ee9473b070af70863056d25dd91944f1f663c6f90b6abce504a87d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:33Z'
+  checked_at: '2026-12-23T01:23:13Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 75/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-017-S0.pdf)
+
+Considerando que pela Resolução do Conselho do Governo Regional n.º 97-A/98, de 14 de Maio, foi adjudicada a empreitada de reparação e reabilitação do porto da Casa (ilha do Corvo) e dos portos das Lajes e das Poças (ilha das Flores), à empresa Somague - Sociedade de Construções, SA, pelo valor de 932 499 3978, acrescido de IVA à taxa legal em vigor e pelo prazo de execução de 212 dias;
+
+Considerando que pela Resolução n.º 246/98, de 10 de Dezembro, foi autorizada a execução de trabalhos a mais na referida empreitada, à empresa Somague — Sociedade de Construções, SA, pelo valor de 78 416 4808, acrescido de IVA à taxa legal em vigor, bem como a realização da correspondente despesa;
+
+Considerando que no seguimento dos trabalhos da empreitada foi constatada a imprescindibilidade de execução de trabalhos a mais e de trabalhos não previstos no Porto da Casa e no Porto das Poças no valor de 91 123 1575, acrescido de IVA à taxa legal em vigor;
+
+Considerando que no Ptano da Região aprovado para 1999, não está contemplado o valor referente a estes trabalhos;
+
+Considerando, ainda, que os trabalhos a mais agora equacionados são indispensáveis para garantir a operacionalidade dos portos da Casa e das Poças, tornando-se necessário que se retirem trabalhos contratuais, ainda não executados, por forma a que o valor final da empreitada não ultrapasse o valor da dotação prevista no Plano;
+
+Assim, no uso dos poderes que ihe são conferidos pela alínea b) do artigo 60º do Estatuto Politico-Administrativo da Região Autónoma dos Açores, e nos termos das disposições conjugadas da alínea e) do artigo 9.º e do artigo 10.º, ambos do Decreto Legislativo Regional n.º 19-A/98/A, de 31 de Dezembro, da alínea a) do n.º 1, dos n.º s2e 7 do artigo 26.º e do n.º 1 do artigo 29.º do Decreto — Lei n.º 405/193, de 10 de Dezembro, do n.º 3 do artigo 10.º, do n.º 1 do artigo 13.º e do artigo 15.º do Decreto — Lei n.º 55/95, de 29 de Março, o Governo Regional resolve o seguinte:
+
+1. Autorizar a empresa Somague, SA a executar os trabalhos a mais na empreitada de reparação e reabilitação do porto da Casa (Ilha do Corvo) e dos portos das Lajes e das Poças (ilha das Flores), no valor de 67 004 1748, acrescido de IVA, à taxa legal em vigor, e autorizar a respectiva despesa.
+
+2. Aprovar os novos preços unitários para os trabalhos não previstos, acordados com o adjudicatário.
+
+3. Autorizar a execução de trabalhos a mais com preços novos, no valor de 24 114 3618, acrescido de IVA, à taxa legal em vigor.
+
+4. Autorizar a supressão de trabalhos contratuais no valor de 91 123 1578.
+
+5. Aprovar a minuta do adicional ao contrato e autorizar a sua celebração.
+
+6. Delegar poderes no Secretário Regional da Economia, para outorgar em nome e representação da Região Autónoma dos Açores no presente adicional.
+
+Aprovada em Conselho do Governo, Vila Nova do Corvo, 8 de Abrit de 1999. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

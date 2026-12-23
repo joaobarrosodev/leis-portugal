@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '899'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-032-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-032-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/205-1998-31017555
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/205-1998-31017555
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-032-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4efbbb0aca35b2c5a3b678089691319fd1c2f5d188545b10a12fcd895a41a9b6
+  source_sha256: f41bd5f843712b64039a335547ad2bc9b24ede835eb3f5c9dfa19ab0b36e30bc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:11Z'
+  checked_at: '2026-12-23T01:23:11Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 205/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-032-S0.pdf)
+
+Considerando que na escola secundária geral e básica Dr. Manuel de Arriaga são leccionados o 3.º ciclo do ensino básico e o ensino secundário, enquanto que a escola básica 2 da Horta apenas funciona com o 2.º ciclo do ensino básico;
+
+Considerando que para o sucesso educativo é importante, entre muitos outros factores, que no mesmo estabelecimento de ensino funcione mais do que um ciclo de aprendizagem dada a interdependência dos mesmos e a correlação de ensinamentos;
+
+Considerando que apesar de na política de instalações escolares estar previsto um novo edifício para a cidade da Horta, que contenha estruturas mais amplas e adequadas e que englobe o ensino artístico, é urgente, enquanto não se concretizar esse objectivo, não sobrecarregar mais a Escola Secundária, dado o elevado número de alunos que a trequenta e a capacidade das respectivas instalações;
+
+Considerando, ainda, que a Escola Básica do 2.º ciclo da Horta dispõe de infra-estruturas que lhe permitem, sem qualquer alteração, leccionar desde já algumas turmas do
+
+3.º ciclo. o
+
+Determino, ao abrigo do disposto nos artigos 7.º e 8.º do Decreto-Lei n.º 338/79, de 25 de Agosto, o seguinte:
+
+1. Écriado o 3.ºciclo do ensino básico na Escola Básica do2.º ciclo da Horta que passa a designar-se Escola Básica dos 2.º e 3.º Ciclos.
+
+2. No ano escolar de 98/99, juntamente com o 2.º ciclo só funcionará o 7.º ano de escolaridade, com um número de turmas a acordar entre os órgãos de gestão das duas escolas.
+
+3. A leccionação é assegurada por professores da Escola Básica ou, eventualmente, por professores da Escola Secundária, em regime de acumulação.
+
+4. A alteração agora introduzida na Escola Básica da Horta não deverá acarretar aumento de despesas com recursos materiais ou humanos.
+
+5. O presente despacho normativo entra em vigor no dia seguinte ao da sua publicação.
+
+30 de Junho de 1998. - O Secretário Regional da Educação e Assuntos Sociais, José Gabris! do Álamo Meneses.

@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '348'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-030-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2009-030-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/40-2009-31591930
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/40-2009-31591930
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-030-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0bba7fcd1a3f6ffcea1b40ea643eb9a03faeada91a77088b31debe91fccd19f0
+  source_sha256: 62f7160e39ebc32c606454570d88909b957047cd6f8b53a3e04c545b3a01dc27
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:05Z'
+  checked_at: '2026-12-23T01:23:27Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 40/2009
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2009-030-S0.pdf)
+
+O Governo dos Açores, através da Resolução n.º 147/2004, de 14 de Outubro, alterada pela Resolução n.º 61/2005, de 12 de Maio, adjudicou ao concorrente Transinsular – Transportes Marítimos Insulares, S.A, o serviço de transporte marítimo de combustíveis líquidos entre as ilhas da Região Autónoma dos Açores, pelo valor de € 7.993.200,00 (sete milhões, novecentos e noventa e três mil e duzentos euros), acrescidos do valor estimado de € 8.183.613,00 (oito milhões, cento e oitenta e três mil seiscentos e treze mil euros) respeitantes a custos variáveis e com combustíveis, e autorizou a realização destas despesas;
+
+Considerando que na sequência de tal adjudicação foi outorgado contrato entre o Fundo Regional de Apoio às Actividades Económicas e a Transinsular – Transportes Marítimos Insulares, S.A, com prazo de vigência de quatro anos, contados do dia 20 de Maio de 2005;
+
+Considerando que nos termos do disposto no n.º 2 da cláusula 32.ª do referido contrato, aquele prazo de vigência pode ser prorrogado até quatro períodos sucessivos de seis meses, e que é intenção do Governo dos Açores, proceder à prorrogação do prazo de vigência do contrato por um período de seis meses;
+
+Considerando que esta prorrogação implica a realização de despesa no montante de €
+
+1.107.181,79 (um milhão, cento e sete mil cento e oitenta e um euros e setenta e nove cêntimos), respeitante à taxa de frete, acrescida de despesa no montante estimado de €
+
+568.461,32 (quinhentos e sessenta e oito mil, quatrocentos e sessenta e um euros e trinta e dois cêntimos), respeitante a custos variáveis e de € 321.164,42 (trezentos e vinte e um mil, cento e sessenta e quatro euros e quarenta e dois cêntimos) de custos com combustíveis, despesas essas que carecem de autorização;
+
+Assim, nos termos das alíneas d), e) e h) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores conjugado com a alínea 2) do n.º 1 do artigo 18.º, do Decreto Legislativo Regional n.º 30/2007/A, de 27 de Dezembro, o Conselho do Governo resolve:
+
+1. Autorizar o Fundo Regional de Coesão a realizar a despesa decorrente da prorrogação do prazo de vigência do contrato de prestação do serviço de transporte marítimo de combustíveis líquidos entre as ilhas da Região Autónoma dos Açores, por um período de seis meses, contado do dia 20 de Maio de 2009, implicando os montantes de €1.107.181,79 (um milhão, cento e sete mil, cento e oitenta e um euros e setenta e nove cêntimos), a título de pagamento da taxa de frete e os montantes estimados de €568.461,32 (quinhentos e sessenta e oito mil, quatrocentos e sessenta e um euros e trinta e dois cêntimos), respeitante a custos variáveis e de € 321.164,42 (trezentos e vinte e um mil, cento e sessenta e quatro euros e quarenta e dois cêntimos), respeitante a custos com combustíveis, despesas a suportar por verbas inscritas no código orçamental – 05.01.03 – 0100 – Subsídios/Combustíveis – do orçamento privativo do Fundo Regional de Coesão.
+
+2. A presente Resolução produz efeitos a partir do dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Angra do Heroísmo, em 11 de Fevereiro de 2009. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

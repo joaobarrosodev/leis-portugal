@@ -24,12 +24,13 @@ publication:
   series: I
   supplement: null
   pages: '101'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-007-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2010-007-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2-2010-31713797
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2-2010-31713797
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-007-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f407da8029b74a97b614c18be57a9a4eb9593e7ce7e797fa7314bfb04d4bfbe7
+  source_sha256: b834de1b3efad9a399e73064d973126877974df1af77feb5c1fd6c1a63202c5e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +75,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:38Z'
+  checked_at: '2026-12-23T01:23:28Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 2/2010
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2010-007-S0.pdf)
+
+O Decreto Legislativo Regional n.º 16/2009/A, de 13 de Outubro, cria o Sistema de Certificação Energética de Edifícios, dos Açores, que visa promover a eficiência energética e a qualidade do ar interior dos edifícios de habitação e de serviços.
+
+O cumprimento do Sistema de Certificação Energética só é possível perante a existência de peritos qualificados, tidos como técnicos imprescindíveis para a aplicação do sistema.
+
+O diploma, acima referido, estabelece que a definição das qualificações profissionais dos peritos qualificados, especificamente os mencionados na alínea d) do n.º 2 do seu artigo 12º, fica dependente da respectiva regulamentação.
+
+Perante a inexistência de peritos qualificados de equipamentos e instalações de gás, e perante a necessidade de formar técnicos para que possam vir a desempenhar, cabalmente, aquelas funções, torna-se necessário introduzir normas transitórias de carácter regulamentar, para permitir o funcionamento, em pleno, do Sistema de Certificação Energética de Edifícios, dos Açores.
+
+Manda, o Governo Regional, pela Secretária Regional do Trabalho e da Solidariedade Social e pelo Secretário Regional do Ambiente e do Mar ,nos termos da alínea d) do n.º 2 e n.º 3 do artigo 12º, do Decreto Legislativo Regional n.º 16/2009/A, de 13 de Outubro, e da alínea d) do n.º 1, do Estatuto Político-Administrativo da Região Autónoma dos Açores, o seguinte:
+
+1.º - Podem ser peritos qualificados de equipamentos e instalações de gás, no âmbito do Decreto Legislativo Regional n.º 16/2009/A, de 13 de Outubro, e até nova regulamentação:
+
+a)Os projectistas de redes de gás, registados na bolsa de peritos qualificados no portal do Governo Regional dos Açores, na internet;
+
+b)As entidades inspectoras, reconhecidas para o efeito, pelo departamento do Governo Regional com competência em matéria de energia.
+
+2.º - Os projectistas de redes de gás, mencionados na alínea a) do número anterior, podem ser coadjuvados por técnicos de gás.
+
+3.º - Nos termos do disposto, no número anterior, o responsável pela inspecção dos equipamentos e instalações de gás é o projectista de redes de gás.4.º - A presente portaria entra em vigor a 1 de Janeiro de 2010.
+
+Secretarias Regionais do Trabalho e Solidariedade Social e do Ambiente e do Mar.
+
+Assinada em 14 de Dezembro de 2009.
+
+A Secretária Regional do Trabalho e da Solidariedade Social, Ana Paula Pereira Marques. – O Secretário Regional do Ambiente e do Mar, José Gabriel do Álamo de Meneses.

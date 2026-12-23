@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '552'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-016-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-016-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/44-2003-31139227
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/44-2003-31139227
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-016-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a8e737069b2a6d3865ac23e47371864ff5ac77efb2c4c908d121ffc515c74118
+  source_sha256: 63372fa2f076213fedf06bad665efb9ed04d7d4dfb2b33be9c4a4d39fc297413
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:37Z'
+  checked_at: '2026-12-23T01:23:20Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 44/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-016-S0.pdf)
+
+Considerando que a Região Autónoma dos Açores é proprietária do lote n.º 1, com área de 272,80 m2, destinado a construção urbana, sito na Ribeira Chã, concelho de Lagoa, integrante do Alvará de Loteamento n.º 2/92, da Secretaria Regional da Habitação e Equipamentos;
+
+Considerando o pedido de cedência do referido lote efectuado pela Câmara Municipal de Lagoa, com vista à construção de uma habitação para realojamento de um agregado familiar cuja habitação é necessário demolir, em consequência do prolongamento da Rua da Boavista, na freguesia da Ribeira Chã;
+
+Considerando o interesse público subjacente à presente cedência.
+
+Assim, nos termos das alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1. Autorizar a cedência, a título definitivo e gratuito, à Câmara Municipal de Lagoa, do lote n.º 1, com área de 272,80 m2, destinado a construção urbana, sito
+
+na Ribeira Chã, concelho de Lagoa, integrante do Alvará de Loteamento n.º 2/92, da Secretaria Regional da Habitação e Equipamentos, inscrito na matriz predial urbana, com o artigo 1502, e descrito na Conservatória do Registo Predial de Lagoa, sob o n.º 138/Ribeira Chã.
+
+2. O lote acima identificado destina-se exclusivamente à construção de uma habitação para realojamento do agregado familiar cuja habitação é necessário demolir em consequência do prolongamento da Rua da Boavista, freguesia da Ribeira Chã.
+
+3. O incumprimento do disposto no número anterior determina a reversão para a Região Autónoma dos Açores do bem cedido, livre de quaisquer ónus e encargos.
+
+4. Autorizar a celebração do respectivo auto de cessão, cuja minuta será previamente aprovada por despacho do Secretário Regional da Habitação e Equipamentos.
+
+5. A presente resolução produz efeitos a partir do dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, Madalena-
+
+- Pico, 3 de Abril de 2003. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

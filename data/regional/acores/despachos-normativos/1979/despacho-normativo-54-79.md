@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '139'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1979-017-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1979-017-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/54-1979-30999368
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/54-1979-30999368
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1979-017-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:15:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 499c8786cdd9ae40ac849b65209e4c77583f2fc95dd8bc789d3db9fee9dcfe0a
+  source_sha256: 1f90f418de0be861b0845b07ee0ab52a54207e307685cdf362bf6c098145225b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,29 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:15:51Z'
+  checked_at: '2026-12-23T01:22:44Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 54/79
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1979-017-S0.pdf)
+
+Nos termos do disposto no n.º 2 do Art.º 7 do Decreto Regional n.º 6/78/A, de 30 de Março de 1978, são fixadas as gratificações mensais seguintes aos membros do Conselho Directivo do Fundo Regional de Abastecimento:
+
+Presidente — 6 000$00
+
+Vogais — 3 500$00
+
+Para efeitos de abono de ajudas de custo serão os mesmos membros do Conselho Directivo do Fundo em causa incluídos na letra F da tabela classificativa do funcionalismo público.
+
+Secretarias Regionais das Finanças e do Comércio e Indústria, 28 de Março de 1979. — O Secretário Regional das Finanças, Raul Gomes dos Santos. — O Secretário Regional do Comércio e Indústria, Américo Natalino de Viveiros.

@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '584'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-022-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-022-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/92-2000-31073563
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/92-2000-31073563
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-022-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 143504976df20fa3803ce607573db445d13b19e75cf5fab54d9a0aa8d476579b
+  source_sha256: b60b1ac0e420ec818937b9a4d27ea00b5a62b4ba67f02c917c2877e3c05ac166
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:43Z'
+  checked_at: '2026-12-23T01:23:16Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 92/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-022-S0.pdf)
+
+Nos termos do disposto no artigo 62.º do Regutamento de Concurso do Pessoal Docente, aprovado pelo Decreto Regulamentar Regional n.º 1-A/2000/A, de 3 de Janeiro, o Secretário Regional com tutela na Educação emitirá os despachos normativos necessários a boa execução deste Regulamento, ouvidas as organizações sindicais dos docentes.
+
+Nesse enquadramento, e tendo presente as especificidades próprias dos Conservatórios Regionais e as habilitações para o exercício da docência nos mesmos, bem como a dificuldade de recrutamento de docentes devidamente qualificados, torna-se necessário, sem prejuízo do disposto naquele Regulamento, fixar algumas orientações para a contratação de pessoal docente para o ano escolar de 2000/2001.
+
+Assim, e considerando o disposto no artigo 3.º do Decreto Legislativo Regional n.º 16/98/A, de 6 de Novembro e o artigo 62.º do Regulamento de Concurso do Pessoal Docente da Educação Pré-Escolar e dos Ensinos Básico e Secundário, aprovado pelo Decreto Regulamentar Regional n.º 1-A//2000/A, de 3 de Janeiro, determino:
+
+t- Para o ano escolar de 2000/2001, o recrutamento por contratação para o exercício de funções docentes nos Conservatórios Regionais rege-se pelo disposto nos artigos 39.º e seguintes do Regulamento de Concurso do Pessoal Docente, aprovado pelo Decreto Regulamentar Regional n.º 1-A/2000/A, de 3 de Janeiro e artigo 33.º do Estatuto da Carreira Docente, aprovado pelo Decreto-Lei n.º 139-A/90, de 28 de Abril, alterado pelo Decreto-Lei n.º 1/98, de 2 de Janeiro, adaptado à Região pelo Decreto Legislativo Regional n.º 16/98/A, de 6 de Novembro, considerando as especificidades próprias deste tipo de educação e ensino bem como a disciplina do presente despacho.
+
+2- A oferta de emprego para contratação é feita pela Direcção Regional da Educação, por Aviso a publicar na primeira quinzena de Julho, na Il Série do Jornal Oficial, dete devendo constar o fixado pelas alíneas do nº 1 do artigo 40.º do Regulamento de Concurso.
+
+3- Esgotadas as candidaturas ao abrigo do número anterior, podem os Conservatórios Regionais contratar outros candidatos que respeitem os requisitos para o exercício da função docente, sem prejuízo das especificidades próprias desta área da docência, devendo, para o efeito, proceder à publicitação de oferta de emprego, nos termos do Regulamento de Concurso do Pessoal Docente.
+
+4 - As habilitações profissionais, próprias e suficientes, para a docência na área do ensino vocacional da música, constam da Portaria n.º 693/98, de 3 de Setembro, e devem ser devidamente comprovadas.
+
+5 - Os candidatos oriundos de países estrangeiros, para além de estarem habilitados com diploma reconhecido em Portugal, devem também comprovar a realização com sucesso das provas de conhecimento da lingua portuguesa.
+
+6 - A ordenação dos candidatos faz-se de acordo com a sua graduação profissional ou académica, tendo em conta a respectiva classificação, e o número de anos de serviço docente prestado nos Conservatórios Regionais e Escolas de Música.
+
+f? - Sem prejuizo do disposto no artigo 21.º do Decreto-“Lei n.º 312/99, de 10 de Agosto, tendo presente a disciplina constante do n.º 1 do artigo 7.º do Decreto Regulamentar Regional n.º 11/80/A, de 13 de Março, e do n.º 1 do artigo 33.º do Estatuto da Carreira Docente, aprovado pelo Decreto-Lei n.º 139-A//90, de 28 de Abril, alterado pelo Decreto-Lei n.º 1/198, de 2 de Janeiro, adaptado à Região pelo Decreto Legislativo Regional n.º 16/98/A, de 6 de Novembro, a remuneração dos docentes a contratar para os Conservatórios Regionais processa-se nos exactos termos dos restantes contratados dos demais estabelecimentos de educação e de ensino.
+
+25 de Maio de 2000. - O Secretário Regional da Educação e Assuntos Sociais, José Gabriel do Álamo Meneses.

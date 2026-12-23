@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '272'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-025-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1980-025-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/70-1980-30997651
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/70-1980-30997651
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-025-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:15:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f5659d6531653bbd446e7560807f37c9d0b14b684b2b2a19172f7599e7b2e91f
+  source_sha256: 65c0e3698ea1232e302fa41c4f7f01d596cd722aa0e67c34152b0bcab3f50a43
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:15:44Z'
+  checked_at: '2026-12-23T01:22:45Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 70/80
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1980-025-S0.pdf)
+
+Considerando que o mar constitui, potencialmente, uma das maiores riquezas a ter em conta no panorama económico da Região Autónoma dos Açores;
+
+Considerando que, na actualidade, os processos de captura de pescado se processam de acordo com técnicas primitivas;
+
+Considerando que a integração de Portugal na Comunidade Económica Europeia implica uma nítida concorrência nos vários sectores, incluindo o marítimo, e alerta para uma necessária modernização dos meios de captura e processamento de pescado;
+
+Considerando que o factor humano, para além dos meios técnicos, é de primordial importância para concretização da renovação pretendida;
+
+Considerando que, pedagogicamente, a sensibilização a problemas que implicam uma futura opção deve ser efectuada num correcto posicionamento etário.
+
+Determino:
+
+Na Escola Secundária da Horta, e no ano lectivo de 1980/81, funcionará, como experiência pedagógica, a Área Vocacional Marinharia, Navegação e Pescas destinada a alunos do 9.º Ano de Escolaridade.
+
+Secretaria Regional da Educação e Cultura, 30 de Junho de 1980. — Q Secretário Regional da Educação e Cultura, José Guilherme Reis Leite.

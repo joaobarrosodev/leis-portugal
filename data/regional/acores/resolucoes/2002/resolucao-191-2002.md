@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1332'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-052-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2002-052-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/191-2002-31114716
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/191-2002-31114716
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-052-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 159d60f92892d7cffa7795f239e069426ba02035041347d2b7234f86e5de988f
+  source_sha256: 253937af91518bf5753ff97a4aac8bcd2f06031bd98f4227d409fd9b396115f6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,77 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:32Z'
+  checked_at: '2026-12-23T01:23:20Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 191/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-052-S0.pdf)
+
+O Governo Regional, através da Resolução n.° 149/98, de 25 de Junho, criou um grupo de trabalho multidisciplinar para o estudo das cavidades vulcânicas dos Açores, assente no facto de algumas destas estruturas, pela sua singularidade, raridade e representatividade em termos ecológicos, estéticos, científicos e culturais, exigirem a sua conservação e a manutenção da sua integridade.
+
+Considerando o relevante trabalho desenvolvido no âmbito desse grupo de trabalho, que culminou com a criação de uma base de dados informática relativa ao Inventário do Património Espeleológico dos Açores (IPEA), a qual permite a caracterização e o estudo daquele importante património natural;
+
+Considerando ser reconhecido àquele grupo de trabalho a capacidade de poder assessorar o Governo Regional e demais entidades públicas na tomada de decisões relativas às cavidades vulcânicas dos Açores, na perspectiva da caracterização, divulgação, salvaguarda, conservação, valorização, gestão e ordenamento do património espeleológico dos Açores;
+
+Considerando ainda ser necessário dotar aquele grupo de trabalho do adequado enquadramento jurídico face às actividades que tem vindo a realizar, as quais complementam significativamente as contidas na Resolução acima referida;
+
+Assim, nos termos da alínea z) do artigo 60.° do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1. É criado, no âmbito da Secretaria Regional do Ambiente, o Grupo de Trabalho para o Estudo do Património Espeleológico dos Açores (GESPEA).
+
+2. O GESPEA tem como objectivos principais:
+
+a) Propor ao Governo Regional as medidas legislativas adequadas à protecção, conservação e valorização do Património Espeleológico dos Açores (PEA);
+
+b) Propor ao Governo Regional a classificação de cavidades vulcânicas;
+
+c) Emitir parecer sobre planos de ordenamento e de gestão para as cavidades vulcânicas, que venham a ser realizados;
+
+d) Emitir pareceres e pronunciar-se sobre quaisquer actos, intervenções ou actividades, de natureza pública ou privada, que se desenvolvam nas cavidades vulcânicas dos Açores, ou que interfiram directa ou indirectamente com estas;
+
+e) Promover campanhas de sensibilização e de divulgação do PEA;
+
+f) Promover estudos de pormenor sobre as cavidades vulcânicas pouco conhecidas ou recentemente descobertas.
+
+3. O GESPEA é constituído por uma Comissão Consultiva (CC) e por uma Comissão Executiva (CE).
+
+4. A CC reúne semestralmente e é constituída por:
+
+a) Dois representantes da Direcção Regional do Ambiente, um dos quais presidirá;
+
+b) Um representante da Direcção Regional da Ciência e Tecnologia;
+
+c) Um representante da Direcção Regional do Turismo;
+
+d) Um representante da Direcção Regional da Cultura;
+
+e) Um representante da Universidade dos Açores;
+
+f) Um representante da Associação de Municípios da Região Autónoma dos Açores;
+
+g) Um representante de cada ONG da Região Autónoma dos Açores que desenvolva actividades no âmbito da espeleologia;
+
+h) Especialistas de reconhecida competência no domínio da vulcanoespeleologia, a designar pela Secretaria Regional do Ambiente, no máximo de três.
+
+5. A CE é constituída por técnicos que integram a CC, especializados na temática, no máximo de seis, e é coordenada por um dos representantes da Direcção Regional do Ambiente.
+
+6. A CE reúne ordinariamente uma vez por trimestre e extraordinariamente sempre que para tal seja convocada pelo seu coordenador, por sua iniciativa ou a pedido de, pelo menos, um terço dos seus membros.
+
+7. No prazo de 180 dias, a contar da data da publicação da presente resolução, será aprovado pelo plenário da CC, através de regulamento interno, o modo de funcionamento e o exercício das competências destes órgãos.
+
+8. É revogada a Resolução n.º 149/98, de 25 de Junho.
+
+9. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, Vila do Porto - Santa Maria, 6 de Dezembro de 2002. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

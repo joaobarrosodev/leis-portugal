@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '617'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-046-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1987-046-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/367-1987-30967514
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/367-1987-30967514
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-046-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:59:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d43d626db2fb9ef97ae094970763417c2e5fb88de10e95dfac33f5f0e988e37f
+  source_sha256: 7763358cc9831d4679a592833fdfe68829894c285fbfcf4bb1c76dff7b040e6e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,27 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:59:51Z'
+  checked_at: '2026-12-23T01:22:54Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 367/87
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1987-046-S0.pdf)
+
+O Governo resolve:
+
+1. - corrigir para 31 418 400$00, o valor da adjudicação da empreitada de: "Pavimentação betuminosa de um troço da E.R. 3-2º. (Transversal Urzelina - Santo António), entre o km 4,3 e 0 km 9,3 na extensão de S km, na Ilha de São Jorge", referido na Resolução nº. 179/87, aprovadaem Conselho de 2 de Junho, em virtude da alteração registada na base tributável do IVA, e;
+
+2. - aprovar as alterações efectuadas na respectiva minuta do contrato a celebrar e referida no ponto 2, da Resolução nº. 299/87, aprovada em Conselho de 22 de Setembro.
+
+Aprovada em Conselho, Ponta Delgada, 15 de Outubro de 1987 - O Presidente do Governo - João Bosco Mota Amaral.

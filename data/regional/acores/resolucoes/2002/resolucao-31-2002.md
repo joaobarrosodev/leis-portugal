@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '162'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-005-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2002-005-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/31-2002-31075726
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/31-2002-31075726
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-005-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0e0d5c4c7b13a72d826dc9208b483d4d60125551cbc05dc4907bdd7c8ba61b1f
+  source_sha256: 38da7e2b4a5d251d26e80139bf04101e0822eb705f5d2b94d21cc0eb150f7a05
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,25 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:09Z'
+  checked_at: '2026-12-23T01:23:18Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 31/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-005-S0.pdf)
+
+Considerando os investimentos que o Governo Regional tem vindo a realizar na reabilitação, reordenamento e reapetrechamento das diversas infra-estruturas portuárias dos Açores, nomeadamente a nível da melhoria dos núcleos de recreio náutico e dos locais de recepção de cruzeiros;
+
+Considerando as obras marítimas e de instalação de infra--estruturas executadas na Marina de Angra do Heroísmo e a recente adjudicação da Empreitada de Construção dos Edifícios de Apoio e arranjos Exteriores do Porto de Recreio de Angra do Heroísmo;
+
+Considerando que o Plano de Pormenor da Envolvente à Baía de Angra do Heroísmo integra a Recuperação do Edifício do Porto das Pipas, actualmente a funcionar como armazém portuário, prevê a readaptação daquele edifício no sentido de albergar todos os serviços de apoio à Marina, designadamente oficinas, armazenagem de embarcações, balneários, lojas, bares e restaurantes, assim como as instalações da Capitania do Porto de angra do Heroísmo e, ainda, os arranjos exteriores daquele porto.

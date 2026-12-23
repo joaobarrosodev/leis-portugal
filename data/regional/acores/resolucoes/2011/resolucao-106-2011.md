@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '2472'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-131-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2011-131-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/106-2011-31810740
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/106-2011-31810740
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-131-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b532228093a02ab30eb8c3f15d18233d69a6988c983f3d38f93343462faae5fa
+  source_sha256: 6873e46a5d6896297acb644948a83de82be55fad89c26125a91dde081be157d2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:42Z'
+  checked_at: '2026-12-23T01:23:31Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 106/2011
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2011-131-S0.pdf)
+
+Reconhece o projecto de “Construção e exploração de um complexo de apartamentos turísticos”, com a classificação de 4 Estrelas, no Concelho da Ribeira Grande, Ilha de São Miguel, promovido pela empresa NSR – North Shore Resorts, Lda., como Projecto de Interesse Regional
+
+A empresa NSR – North Shore Resorts, Lda. manifestou a intenção de desenvolver nos Açores, um projecto de investimento numa unidade hoteleira, com a classificação de 4 Estrelas, no Concelho da Ribeira Grande, Ilha de São Miguel, destinado a actividades de lazer e animação turística, relacionadas, em especial com o mar, contribuindo, assim, para a
+
+diversificação da oferta turística regional, em particular da Ilha de São Miguel, e para mitigação da sazonalidade da procura turística.
+
+Considerando que o Projecto se enquadra nos pressupostos do Plano de Ordenamento Turístico da Região Autónoma dos Açores e nos objectivos do Programa do IX Governo Regional dos Açores, tendo apresentado o respectivo pedido de reconhecimento de PIR em conformidade com o disposto no Decreto Regulamentar Regional n.º 6/2011/A, de 15 de Fevereiro.
+
+Considerando que uma das prioridades do Governo dos Açores é prosseguir o reforço da sustentabilidade do sector do turismo na Região e incremento da sua importância na sua estrutura económica, nomeadamente, através do apoio específico a infra-estruturas que promovam a qualificação da oferta.
+
+Considerando que a política de coesão territorial desenvolvida pelo Governo dos Açores, traduz-se num elemento de aproximação e de qualificação das condições oferecidas nos diferentes espaços físicos da Região, através da oferta de condições para o desenvolvimento de actividades empresariais geradoras de riqueza e de emprego.
+
+Considerando que foi apresentada pela APIA, Agência para a Promoção do Investimento dos Açores, E.P.E., a proposta de decisão sobre o reconhecimento do referido projecto como PIR, através da Deliberação n.º 3/2011, de 30 de Agosto de 2011.
+
+Nos termos da alínea d) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e ao abrigo do disposto no n.º 1 do artigo 7.º do Decreto Regulamentar Regional n.º 6/2011/A, de 15 de Fevereiro, o Conselho do Governo resolve:
+
+1. Reconhecer o projecto de “Construção e exploração de um complexo de apartamentos turísticos”, com a classificação de 4 Estrelas, no Concelho da Ribeira Grande, Ilha de São Miguel, promovido pela empresa NSR – North Shore Resorts, Lda., como Projecto de Interesse Regional (PIR).
+
+2. Determinar que o presente reconhecimento seja válido por um período de 180 dias, a contar da data da publicação da presente resolução.
+
+3. Determinar que caso se verifiquem alterações nos pressupostos iniciais do projecto apresentado junto da APIA, Agência para a Promoção do Investimento dos Açores, E.P.E., ou incumprimento por motivos imputáveis ao promotor, tal constituirá a revogação imediata do presente reconhecimento.
+
+4. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 1 de Setembro de 2011. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

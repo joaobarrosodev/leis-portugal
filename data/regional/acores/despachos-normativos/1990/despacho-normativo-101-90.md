@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '336'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-023-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1990-023-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/101-1990-30900526
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/101-1990-30900526
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-023-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:10:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: aba706da471c933b698aac67a081fd09b66237649abc62abdcc0dbb08f87d7c2
+  source_sha256: f5c1a1eacc734ae9c3f57bbc66b5ef2f96087bffad76c07af40144d34ac32c85
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,53 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:10:04Z'
+  checked_at: '2026-12-23T01:22:57Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 101/90
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1990-023-S0.pdf)
+
+de S de Junho
+
+Ao abrigo do disposto no n.º 2 do artigo 4.º do Drcreto Legislativo Regional n.º 17/87/A, de 18 de Novembro, determina-se:
+
+1. Os concursos para lugares de ingresso e acesso do quadro de pessoal do Instituto Regional de Ordenamento Agrário, anexo ao Decreto Regulamentar Regional n.º 1/90/A, de 2 de Janeiro, ficam sujeitos às disposições do Regulamento aprovado pelo Despacho Normativo n.º 109/88, de 13 de Setembro, aplicáveis acategorias e carreiras idênticas do quadro da Secretaria Regional da Agricultura e Pescas.
+
+2. Aos concursos para ingresso na carreira de fiscal de obras, não prevista no Regulamento referido no número anterior, são aplicáveis as normas seguintes:
+
+2.1. conteúdo funcional: compete genericamente ao fiscal de obras fiscalizar e orientar, sob direcção supe-: nor, a execução de obras de hidráulica agrícola e construções.
+
+2.2. Os métodos de selecção a utilizar nos concursos para ingresso na carreira de fiscal de obras são prova de conhecimentos e entrevista.
+
+2.2.1. A prova de conhecimentos referida em 2.2. revistirá a forma teórico-prática e versará sobre matéria específica no âmbito do respectivo conteúdo funcional, com vista a avaliar a preparação dos candidatos para o exercício da função.
+
+2.2.2. A ordenação final dos candidatos será a que resultar da média aritmética ponderada com os seguintes índices: entrevista - 6; prova de conhecimentos - 4.
+
+10 de Maio de 1990. - O Secretário Regional da Administração Interna, Carlos Henrique da Costa Neves. - O Secretário Regional da Agriculturae Pescas, Adolfo Ribeiro Lima.
+
+SUPLEMENTOS
+
+Foi publicado um suplemento 30 Jornal Oficial, I série, n.º 13, de 27 de Março de 1990, inserindo o seguinte:
+
+Presidência do Governo - Resolução n.º 56-A/90
+
+- Autoriza a transferência de verba para a delegação regional do IFADAP, em Ponta Delgada, destinada ao pagamento das despesas com a aplicação da regulamencomunitária.
+
+Presidência do Governo - Resolução n.º 56-B/90 = Aprovao orçamento, para 1990, das despesas a efectuar pelo Serviço Açoriano de Lotas, EP-LOTAÇOR.
+
+Presidência do Governo - Resolução n.º 56-C/90 \* Autoriza a alienação do património da Região do navio de pesca costeira denominada Grumete Silva.
+
+Depósito legal - 28.191/89
+
+Todaacorrespondência, quer oficial, quer relativa aanúncios ea assinaturas do Jornal Oficial, deve ser dirigida ao Gabinete do Subsecretário Regional da Comunicação Social, Palácio da Conceição, 9500 Ponta Delgada, São Miguel (Açores).

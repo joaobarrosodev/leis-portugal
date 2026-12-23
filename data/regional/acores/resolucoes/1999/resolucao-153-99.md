@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '1121'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-039-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-039-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/153-1999-31015260
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/153-1999-31015260
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-039-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 35c229f3bb5df6e9981a3d6705593ab67a5f6bdcf037d60e292746133558f4f2
+  source_sha256: 6f1901165be5771d2ff8fe54ec43bc6dd5a943b365ea6c22c77fc47699af05b5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:22Z'
+  checked_at: '2026-12-23T01:23:14Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 153/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-039-S0.pdf)
+
+Na prossecução da política de habitação definida pelo Vi Governo Regional, a Região Autónoma dos Açores tem vindo a adquirir glebas de terreno que depois de urbanizadas se destinam a ser cedidas à Administração Local, para construção de habitação social destinada a realojamentos;
+
+Assim, nos termos das alíneas b) e 2) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1. Autorizar a cedência, a título definitivo e gratuito, à Câmara Municipal de Vila Franca do Campo de nove lotes, com os números 60, 61, 62, 63, 64, 65, 66, 67 e 68, do Alvará de Loteamento n.º 5/98, da Secretaria Regional da Habitação e Equipamentos, sitos à Lombinha, Água D'Alto, omissos na respectiva matriz predial por se destinarem à construção urbana, mas participados pela apresentação modeto 129 em 23 de Novembro de 1998, descritos na Conservatória do Registo Predial de Vila Franca do Campo com os n.ºs 1311 a 1319/Água D'Alto, destinados exclusivamente à construção de habitação social, com vista a realojamentos de famílias em desiguilíbrio sócio-económico.
+
+2. Delegar poderes no Secretário Regional da Habitação e Equipamentos para outorgar em nome e representação da Região Autónoma dos Açores no respectivo auto de cessão.
+
+Aprovada em Conselho do Governo, Madalena — Pico, 15 de Setembro de 1999. - O Presidente do Governo, Carlos Manuel Martins do Vale César.
+
+1122 . ISÉRIE - N.º 39 - 30-9-1999
+
+li£ NJ SERIE-N£89- 30-98-1999

@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '227'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-018-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-018-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/88-1997-30907574
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/88-1997-30907574
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-018-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:10:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 8e162f259c4247246459502c553bf0776ecb0c3e5e9923bd74faee2e5c75f1e4
+  source_sha256: 755ce1238abbcd6f2bbae60208cc80130b7d3702b00f30990223274b8405abba
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:10:33Z'
+  checked_at: '2026-12-23T01:23:08Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 88/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-018-S0.pdf)
+
+Considerando a aplicação prática do disposto no Decreto Regulamentar Regional n.º 48/81/A, de 24 de Outubro, bem como dos Decretos Legislativos Regionais n.ºs 17/84/A, de 4 de Maio e 15/93/A, de 14 de Dezembro;
+
+Considerando que a prevista revisão da política de incentivos à fixação decorrente do Estatuto da Carreira Docente ainda não foi regulamentada, o que desaconselha a alteração imediata da matéria regulada nos diplomas em questão;
+
+Considerando que a atribuição de incentivos para a fixação de pessoal docente só é justificável quando vise compensar deslocações inter-ilhas;
+
+Considerando que a prática tem demonstrado que a atribuição de incentivos ao pessoal docente colocado em concelhos de uma mesma área geográfica da Região não tem incentivado à sua fixação, ao contrário do pretendido;
+
+Face ao exposto, e com vista a uma mais eficiente aplicabilidade dos citados diplomas, bem como a um ajustamento dos mesmos ao momento presente, determino:
+
+1. Por deslocado entende-se o docente que na Região Autónoma dos Açores tenha de alterar o seu domicílio profisssional em virtude de colocação nos estabelecimentos de ensino das ilhas de Santa Maria, São Jorge, Graciosa, Pico, Flores e Corvo e concelhos de Nordeste e Povoação, da ilha de São “Miguel.
+
+2. Para efeitos do Decreto Regulamentar Regional n.º 48/81/A, de 24 de Outubro, considera-se domicílio profisssional a área geográfica correspondente ao concelho onde se situa o estabelecimento de ensino em que o docente exerce as respectivas funções em 31 de Agosto de cada ano.
+
+3. Os docentes que se desloquem entre concelhos dentro da mesma ilha, não são abrangidos pelo decreto regulamentar regional acima referido.
+
+4. Para além dos docentes colocados na 1.º e 2.º parte do concurso, o n.º 2 do artigo 1.º do Decreto Regulamentar Regional n.º 48/81/A, abrange os docentes portadores de habilitação própria colocados após a 2.º parte do concurso, em “mini-concurso”.
+
+15 de Abril de 1997. - O Secretário Regional da Educação e Assuntos Sociais, José Gabriel do Álamo de Meneses.

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '271'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-019-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1986-019-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/80-1986-30969050
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/80-1986-30969050
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-019-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:00:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 8f61318f8740104dd2343204b97f40259940acdde80e29f6f571ffee7a55a936
+  source_sha256: dcc88f2d2e06e62d4966fbcab288f8706e739f93b15fbb28cfe4ed5e7c27c9c6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,53 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:00:02Z'
+  checked_at: '2026-12-23T01:22:51Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 80/86
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1986-019-S0.pdf)
+
+Considerando a necessidade de consolidar o empréstimo de curto prazo que O Serviço Regional do Açúcar e do Alcool contraiu junto do Banco Espírito Santo e Comercial de Lisboa, dada a natureza do mesmo, e a conveniência de repor o equilibrio na estrutura financeira daquele Serviço.
+
+O Governo resolve:
+
+14 — Autorizar o Serviço Regional do Açúcar e do Alcool a transformar o empréstimo de curto prazo facultado pelo Banco Espírito Santo e Comercial de Lisboa, em médio e longo prazo, nas seguintes condições:
+
+Montante: 818 147 761$90 (oitocentos e dezoito milhões, cento e quarenta e sete mil, setecentos sessenta e um escudos e noventa centavos) acrescidos dos juros vencidos até à data de assinatura do contrato.
+
+Taxa de Juro: A taxa de juro anual será indexada à taxa de referência para os depósitos a mais de 6 meses e a menos de 1 ano,
+
+fixada pelo Banco de Portugal, que
+
+estiver em vigor no primeiro dia de
+
+cada período semestral da contagem
+
+de juro, acrescida de 1%.
+
+Período de diferimento: 2 anos
+
+Período de amortização: 5 anos
+
+Pagamentos: 14 prestações semestrais postecipadas, sendo as 4 primeiras só de juros e
+
+as restantes 10 de capital igual
+
+acrescidas dos respectivos juros.
+
+Garantia: Aval do Governo Regional
+
+2 — Conceder, relativamente àquela Operação de Crédito, o aval da Região nos termos do Decreto Regional nº. 27/79/A, de 19 de Dezembro, a favor do Serviço Regional do Açúcar e do Álcool, no montante e condições previstos no número anterior.
+
+Aprovada em Conselho, Ponta Delgada, 2 de Maio de 1986. — O Presidente do Governo Regional, João Bosco Mota Amaral.

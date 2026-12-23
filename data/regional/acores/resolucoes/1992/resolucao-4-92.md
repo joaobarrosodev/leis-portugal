@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '42'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-003-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1992-003-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/4-1992-30937573
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/4-1992-30937573
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-003-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d2372da474bf3af18ce3e2d09e768c1c259d19998e3b647908972b6850f5d50c
+  source_sha256: f88fc7e3ecbf673cf933886b71cc0fd65efdc92e5d3bdf0fd33f0e4cadc1f01d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,117 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:09Z'
+  checked_at: '2026-12-23T01:22:59Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 4/92
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1992-003-S0.pdf)
+
+Considerando que se encontram em fase de conclusão os
+
+trabalhos de terraplanagem e constrição do prolongamento E da Avenida Marginal de Ponta Delgada;
+
+Con:
+
+tante aí
+
+evitem
+
+o efeitc
+
+Con!
+
+emtre o
+
+conjunt
+
+com a
+
+uso del
+
+os in
+
+Com:
+
+os terrz
+
+Com
+
+utitizade
+
+em pro
+
+uma pt
+
+terreno
+
+Con:
+
+clusão
+
+nos, é
+
+e de im
+
+Su)
+
+. de 14
+
+astarão
+
+Dercen-
+
+\+n212
+
+outorna dos
+
+ão será
+
+ra Rereiro de
+
+Amaral.
+
+lusão os
+
+zamento
+
+Considerando que a abertura ao tráfego daquela importante artéria implica a tomada de medidas de segurança, que evitem a circulação de pessoas e bens fora dos acessos para o efeito criados;
+
+Considerando, por outro lado, que o troço compreendido entre o Estabelecimento Prisional e a Pranchinha inclui um conjunto de antigos quintais, que confrontam a Sul apenas com a ora marítima, mas que os seus proprietários faziam uso deles para acesso direcio à dita orla marítima, com todos os inconvenientes daí resultantes;
+
+Considerando que tais confrontações confinam agora com os terraplenos que são pertença da Região;
+
+Considerando, ainda, que os terraplenos em causa vão ser utilizados nos termos do plano de ordenamento que está já em projecto e para cujos fins se toma necessário absorver uma pequena faixa dos quintais corfinantes com os novos terrenos;
+
+Considerando, por último, que enquanto decorre a conclusão do projecto de aproveitamento integral dos terraplenos, é urgente e indispensávet criar condições de segurança e de limpeza em toda a faixa constante da planta anexa, para
+
+evitar a circulação de pessoas e bens, que ponha em risco a vida dos próprios e a vida de terceiros. .
+
+Assim, ao abrigo do disposto nos artigos 229, nº 1, alínea
+
+9), da Constituição, 104º do Estatuto Politico-Administrativo da Região, do Decreto-Lei n.º 17183, de 2 de Maio, e em execução do n.º 1 do artigo 14.º do Decreto-Lei n.º 845/75, de 11 de Dezembro, com a redacção que lhe foi dada pelo Decreto-Lei nº 154/83, de 12 de Abril, o Governo resolve:
+
+1 - Declarar a utilidade pública da expropriação das parcetas de terreno necessárias ao prolongamento da Avenida Marginal de Ponta Delgada - IN fase, assinaladas na planta anexa, autorizando a Secretaria Regional da Habitação e Obras Públicas a tomar posse administrativa das mesmas, já que tal acto se considera indispensável à concretização imediata da citada obra.
+
+2 - A presente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho, Ponta Delgada, 8 de Janeiro de 1992. - O Presidente do Governo, João Bosco Mota Amaral,
+
+Prolongamento da Avenida Marginal de Ponta Delgada - IN fase
+
+ELZA ASEA à EXPROPRIAR
+
+!
+
+re cremes ne re re mr Oem

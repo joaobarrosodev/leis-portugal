@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '594'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-032-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1992-032-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/143-1992-30941590
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/143-1992-30941590
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-032-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c4d6fd1bd465c0cb834cc3f85276fe4aa8d62ff03825edee2cf709e5917ab61f
+  source_sha256: ded9d40beeb14e0c9af63750ba7c4dd7e89a23bda5d5a3d909f3fe3ebf842fbd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:36Z'
+  checked_at: '2026-12-23T01:23:00Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 143/92
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1992-032-S0.pdf)
+
+Considerando que de acordo com O objectivos definidos no: programa de desenvolvimento das Pescas, se torna necessário continuar a promover à construção de novos navios de pesca;
+
+Considerando, ainda, que se torna necessário continuar com assessoria técnica à Região, nas áreas da concepção e especificação da construção, inspecção e fiscalização, classificação e registo de navios de pesca;
+
+Considerando, por último, a existência de contratos antefores entre a Região Autónoma dos Açores e a Rinave - Consultadoria e Serviços, Lda., com bons resultados.
+
+Assim, nos termos do disposto na alínea a) do nº 1.€ nº 2 do artigo 1.º do Decreto Legislativo Regional n.º s/88/A, de 28 de Março, no n.º 2 do artigo 38, no nº 1 do artigo 5.º e na alínea e) do artigo 7.º do Decreto Regulamentar Regional nº 19/89/A, de 22 de Maio, conjugados com a alínea 9) do nº 1 do artigo 18.º do Decreto Regulamentar Regional nº 12/92/A, de 18 de Março e no uso da faculdade conferida pelo artigo 56.2, alínea h) do Estatuto Político-Administrativo da Região Autónoma dos Agores, o Governo resolve:
+
+1 - Adjudicar, por ajuste directo, à empresa Rinave
+
+- Consultadoria e Serviços. Lda, a prestação de serviços de assessoria técnica nas áreas da concepção e especificação da construção, inspecção e fiscalização, classificação e registo de navios de pescas, pelo valor máximo de 70 000 0008, acrescido de IVA à taxa legal
+
+2 - Autorizar a celebração, entre a Região Autónoma dos Açores, através da Secretaria Regional da Agricultura e Pescas, e a adjudicatária, Rinave - Consultadoria e Serviços, Lda., do contrato para à prestação daqueles serviços;
+
+3 - Aprovar a minuta do respectivo contrato;
+
+4 - Designar o Secretário Regional da Agricultura e Pescas, Dr. Adolfo Ribeiro Lima, para outorgar, em nome da Região Autónoma dos Açores, no mencionado contrato.
+
+Aprovada em Conselho, Vila do Porto, 23 de Julho de 1992. - O Presidente do Governo, João Bosco Mota Amaral,

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '911'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-052-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-052-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/226-1995-30926415
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/226-1995-30926415
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-052-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0b4e9c5ea72d611cb07eb37e7a811ce88e778b9a708cdb1f7e6b3e71621b592e
+  source_sha256: 2682522e6e805c73471324507e90378db91dd622dec1a7cb8f12f446c140f059
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:51Z'
+  checked_at: '2026-12-23T01:23:06Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 226/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-052-S0.pdf)
+
+Considerando que, pela Resolução n.º 172/88, de 23 de Agosto, foi declarada a utilidade pública da expropriação das parcelas de terreno necessárias à construção das infraestruturas de transporte nas ilhas das Flores e Corvo;
+
+Considerando que as instalações da Creche e Jardim de Infância “O GIRASSOL, em Santa Cruz das Flores, de que é titular o Centro de Bem Estar Social da Paróquia de Santa Cruz das Flores, foram abrangidas por tal declaração de utilidade pública;
+
+Considerando, finalmente, que, no loteamento da Região, destinado ao realojamento dos desalojados em consequência daquela obra, foi prevista a criação de um lote destinado à construção das novas instalações da Creche e Jardim de Infância “O GIRASSOL”, e que aquela instituição se encontra já em condições de dar início às obras.
+
+Assim, ao abrigo das alíneas h) e o) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+1- Autorizar a cedência da utilização, por tempo indeterminado e a título gratuito, ao Centro de Bem Estar Social da Paróquia de Santa Cruz das Flores, do lote n.º 27 da urbanização das Alfavacas, omisso na respectiva matriz predial, por se destinar a construção urbana, mas participado e descrito na Conservatória do Registo Predial, com o n.º 00635/Santa Cruz das Flores.
+
+2- Autorizar o Centro de Bem Estar Social da Paróquia de Santa Cruz das Flores a proceder aos trabalhos de construção das novas instalações da Creche e Jardim de Infância “O GIRASSOL”.
+
+3- Autorizar o Director Regional de Obras Públicas, da Secretaria Regional da Habitação, Obras Públicas, Transportes e Comunicações, ou quem ele designe, a representar a Região Autónoma dos Açores, na outorga do protocolo regulamentador da referida cedência.
+
+Aprovada em Conselho, Ponta Delgada, 18 de Dezembro de 1995. - O Presidente do Govemo, Alberto Romão Madruga da Costa.

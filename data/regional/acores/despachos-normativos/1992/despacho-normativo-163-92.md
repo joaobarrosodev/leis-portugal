@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '604'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-032-S2.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1992-032-S2.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/163-1992-30932359
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/163-1992-30932359
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-032-S2.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b320270800517b6842a45d77d3cf2677a7e8209aa4b0f56a758b41b5251c3342
+  source_sha256: 64a55f269668468a452dd5c0442c241aacfdf3499cb390db55bce6ca45191c11
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,61 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:28Z'
+  checked_at: '2026-12-23T01:23:00Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 163/92
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1992-032-S2.pdf)
+
+Ao abrigo do disposto no n.º 2, do artigo 11.2 do Decreto Regulamentar Regional nº 12/92/A, de 18 de Março e por proposta do Secretário Regional da tutela, autorizo a seguinte transferôncia de verbas no orçamento em vigor da Secretaria Regional da Habitação e Obras Públicas:
+
+DEDE OPML A UM a Mann nn ar aa nana nn nana n aaa renan anna nana amas mao
+
+“Dc Ds = . = REFORÇOS ”
+
+“E A ID C.E. NA = DESIGNAÇÕES = ANULAÇÕES «e
+
+“PP. UU. = = INSCRIÇÕESCI) "
+
+pI UEMA MAREA CRER MA MM MM a na ma estima a O mamas
+
+“ = = “
+
+” = “
+
+“1 = SECRETARIA REGIONAL DA HABITAÇÃO E OBRAS PUBLICAS “ ” 04 > DIRECÇÃO REGIONAL DE INFRAESTRUTURAS PORTUARIAS E AEROPORTUARIAS = “ ” oi = CENTRO COMUM DA DIRECÇÃO REGIONAL DE INFRAESTRUTURAS PORTUARIAS E MERO = “ ” = PORTUARIAS = ”
+
+“ = “ ”
+
+” 02.00.00, = AQUISIÇÃO DE BENS E SERVIÇOS CORRENTES: = ”
+
+E) 02.03.00 \* AQUISIÇÃO DE SERVIÇOS: = ”
+
+- 02.03.08 » REPRESENTAÇÃO DOS SERVIÇOS = ao ”
+
+” 06.00,00 = DUTRAS DESPESAS CORRENTES: = “
+
+“ 06.03.00 = DIVERSAS = » +
+
+” \< - “
+
+“ = a : po
+
+“ \< eommcomea nona meme nt Amma
+
+“ - TOTAL DA ALTERAÇÃO NR. 039 - 30 JO o
+
+ont mA 0 0 0 O a
+
+12 de Março de 1992. - O Secretário Regional das Finanças e Planeamento, Gualter José Andrade Furtado.

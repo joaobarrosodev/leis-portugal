@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '205'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-007-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-007-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/37-1998-31011581
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/37-1998-31011581
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-007-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3e940647ddf4e01330cc6c2ea62de07ba470d25ccb2f0d37da6181ae57eea7ed
+  source_sha256: b0fb02ca13224886b0c54d3c11a8cbf72fa26973d89745cf2408b89550f5c4b0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:04Z'
+  checked_at: '2026-12-23T01:23:10Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 37/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-007-S0.pdf)
+
+Pela Portaria n.º 8/95, de 23 de Fevereiro, foi criado o Perímetro de Ordenamento de Maia/Fenais da Ajuda, na ilha de São Miguel, alargado pela Portaria n.º 25/96, de 16 de Maio, com o objectivo de aí serem implementadas infraestruturas que possibilitassem melhores condições de trabalho aos agricultores, redução dos custos de exploração e consequente aumento da rentabilidade das explorações;
+
+Em execução do plano de ordenamento previsto para essa zona, designadamente ao nivel das infraestruturas viárias importa lançar a empreitada de construção e beneficiação de dois caminhos agrícolas, com uma extensão total de 5,3 Kms;
+
+Assim, ao abrigo das disposições conjugadas do artigo 48.º do Decreto-Lei n.º 405/93, de 10 de Dezembro, e da alinea 9) do n.º 1 do artigo 19.º do Decreto Regulamentar Regional n.º 13-A/97/A, de 22 de Julho, o Governo Regional resolve o seguinte:
+
+1. Autorizar a abertura de um concurso público para a arrematação da empreitada de construção e beneficiação dos caminhos agrícolas CP 1 e CS 1, no Perímetro de Ordenamento Agrário de Maia/Fenais da Ajuda, na ilha São Miguel, pelo praço base de 90 000 0008 e um prazo de execução de seis meses.
+
+2. Apresente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho do Governo, Angra do Heroísmo, 16 de Janeiro de 1998. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

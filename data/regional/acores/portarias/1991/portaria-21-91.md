@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '259'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-011-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1991-011-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/21-1991-30933640
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/21-1991-30933640
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-011-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c10e4832679ad46a863a7c040ae9860c2c7b188fc679819ded7500d19a584860
+  source_sha256: 406a1cede90ea9b85bdfcd3ba753554780596315d9aa8f7ec43b05a0fd62da55
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:11Z'
+  checked_at: '2026-12-23T01:22:58Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 21/91
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1991-011-S0.pdf)
+
+Considerando que nos serviços municipalizados de Angra do Heroismo se torna urgente prover o lugar de chefe de exploração dos serviços de águas e saneamento, dado o aumento de serviço verificado nesse sector motivado pela entrada em funcionamento de novas redes;
+
+Considerando que não existem naqueles serviços funcionários nas condições da alínea b) do n.º 2 do artigo 2º do Decreto-Lei n.º 191-F/79, de 26 de Junho;
+
+Considerando o disposto no n.º 4 do artigo 2.º do referido Decreto-Lei n.º 191-F/79.
+
+Assim, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Administração Interna, o seguinte:
+
+É alargada a área de recrutamento para o lugar de chefe de exploração dos serviços de água e saneamento dos serviços municipalizados de Angra do Heroismo a técnicos superiores de 2.2 classe, licenciados em engenharia civil, com reconhecida competência e experiência comprovada no exercício de
+
+funções de oriemação e coordenação na respectiva área.
+
+Secretaria Regional da Administração Interna.
+
+Assinada em 6 de Fevereiro de 1991.
+
+O Secretário Regional da Administração Interna, Carlos Henrique da Costa Neves.
+
+SUPLEMENTOS
+
+Foi publicado um suplemento ao Jornal Oficial, | série, n.º 39, de 25 de Setembro de 1990, inserindo o seguinte:
+
+Depósito legel 40.718/90

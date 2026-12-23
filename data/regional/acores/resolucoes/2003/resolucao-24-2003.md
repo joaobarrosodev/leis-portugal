@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '401'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-010-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-010-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/24-2003-31139247
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/24-2003-31139247
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-010-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9fdd5c9ae7496d2e96a5cbc09671a4c06e840864a6ac422f71bd34f38c98a439
+  source_sha256: 61e34e8448d30ae634232590c1b3c04a1b3c377599fab0f15bfe10bc15ac8844
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:38Z'
+  checked_at: '2026-12-23T01:23:20Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 24/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-010-S0.pdf)
+
+Considerando que, pela Resolução n.º 178/2002, de 31 de Outubro, foi autorizada a permuta dos lotes numerados de 5 a 14, propriedade da Região Autónoma dos Açores, pelos lotes numerados de 33 a 40 e 56 e 57, propriedade da Câmara Municipal de Vila Franca do Campo, livre de ónus e encargos, todos eles sitos ao loteamento da Lombinha, freguesia de Água D’Alto, concelho de Vila Franca do Campo, à data omissos na respectiva matriz predial, por se destinarem
+
+à construção urbana, e descritos na respectiva Conservatória do Registo Predial, respectivamente com os n.ºs 1256 a 1265, 1284 a 1291 e 1307 e 1308/Água D’Alto;
+
+Considerando que a referida resolução contém, no entanto, incorrecções no que concerne ao número e à identificação dos lotes a permutar, situação que importa corrigir.
+
+Assim, nos termos da alínea b) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1. O n.º 1 da Resolução n.º 178/2002, de 31 de Outubro, passa a ter a seguinte redacção:
+
+«1. Autorizar a permuta dos lotes numerados de 9 a 14 e 19, propriedade da Região Autónoma dos Açores, inscritos na respectiva matriz predial urbana sob os artigos 1139 a 1144 e 1149, e descritos na respectiva Conservatória do Registo Predial com os n.ºs 1260 a 1265 e 1270/Água D’Alto, pelos lotes numerados
+
+de 33 a 36 e 57 a 59, propriedade da Câmara Municipal de Vila Franca do Campo, inscritos na respectiva matriz predial urbana sob os artigos 1093 a 1096 e 1108 a 1110, e descritos na respectiva Conservatória do Registo
+
+Predial com os n.ºs 1284 a 1287 e 1308 a
+
+1310/Água D’Alto, livres de ónus e encargos, todos eles sitos ao Loteamento da Lombinha, freguesia de Água D’Alto, concelho de Vila Franca do Campo.»
+
+2. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, Horta, 21 de Fevereiro de 2003. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

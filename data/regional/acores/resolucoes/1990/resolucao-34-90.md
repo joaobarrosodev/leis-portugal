@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '172'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-012-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1990-012-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/34-1990-30934293
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/34-1990-30934293
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-012-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 2e25ab23fd590604e1f5de41b23872a45241294ca88be680875fbb911b15dcfe
+  source_sha256: 2f979f7a832d0432c04894bc5d0965b7067fadbf427e2b93e89359084793d159
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:52Z'
+  checked_at: '2026-12-23T01:22:56Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 34/90
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1990-012-S0.pdf)
+
+Considerando que a Comissão Administrativa do Cofre de Beneficiência Distrital deliberoua suaextin-— ção em 13 de Maio de 1983;
+
+Considerando a existência de um vasto património habitacional constituído com verbas do Cofree habitado pelos beneficiários;
+
+Considerando ainda a vontadeexpressa na última acta da Comissão Administrativa do Cofre, no sentido de as casas serem doadas aos respectivos bencficiários ou seus sucessores que nelas habitem;
+
+Considerando, por último, as dificuldades da transmissão desses bens pela via indicada na referida acta da Comissão Administrativa do Cofre, torna-se necessário regular esta matéria, integrando no domínio privado da Região os imóveis em questão, para posterior doação aos beneficiários.
+
+O Governo resolve:
+
+1 - Integrar no domínio privado da Região as casas que constituíam o património habitacional gerido pelo denominado “Cofre de Beneficiência Distrital”.
+
+2 - Atribuir o direito de propriedade desses fogos aos beneficiários do Cofre, seus sucessores ou outros a quem seja de reconhecer idêntico tratamento, desde
+
+ue neles habitem, através de escritura pública de doação, na qual outorgarão os Secretários Regionais da Administração Interna, das Finanças e Planeamento, e da Habitação e Obras Públicas.
+
+3 - A presente Resolução constitui título bastante para a realização dos necessários registos, a favor da
+
+Aprovada em Conselho, Angra do Heroísmo, 21 de Fevereiro de 1990. - O Presidente do Governo, João Bosco Mota Amaral.

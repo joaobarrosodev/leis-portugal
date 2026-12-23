@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '1014'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-032-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-032-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/67-2003-31148373
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/67-2003-31148373
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-032-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: bca7a30b158711ae81e1131f74ffd7ca938dc5f030d14355378e44141ed74489
+  source_sha256: ea773524ec26711d643fcf4c02f9f23fcc0f6e194f5275ec0ab1d2d76969f26a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +72,69 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:47Z'
+  checked_at: '2026-12-23T01:23:21Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 67/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-032-S0.pdf)
+
+O Decreto Legislativo Regional n.º 28/2000/A, de 10 de Agosto, alterado pelo Decreto Legislativo Regional n.º 12//2001/A, de 4 de Agosto e n.º 32/2003/A, de 1 de Julho, que aprovou o regime de licenciamento de exploração e registo de máquinas de diversão na Região Autónoma dos Açores, consagra no seu artigo 19.º que o deferimento dos pedidos de registo e exploração das mesmas depende do pagamento de uma taxa fixada por portaria conjunta dos Secretários Regionais da Presidência para as Finanças e Planeamento e Adjunto da Presidência.
+
+Atendendo à evolução tecnológica e à proliferação crescente de novos equipamentos lúdicos explorados comercialmente, urge proceder à aprovação do montante da taxa a pagar, por actualização do montante das taxas fixado na Portaria n.º 16/2000, de 2 de Março, aprovada ao abrigo do artigo 23º do Decreto Legislativo Regional n.º 14/86/A, de 10 de Julho, diploma revogado pelo Decreto Legislativo Regional nº 28/2000/A, de 10 de Agosto.
+
+Considerando a necessidade de determinação de um critério uniforme e objectivo, o valor da taxa a cobrar é actualizado em função do coeficiente aplicável ao regime geral das rendas habitacionais, por referência aos quantitativos fixados na Portaria n.º 16/2000, de 2 de Março.
+
+Assim:
+
+Manda o Governo Regional, pelos Secretários Regionais da Presidência para as Finanças e Planeamento e Adjunto da Presidência, nos termos do artigo 19.º do Decreto Legislativo Regional n.º 28/2000/A, de 10 de Agosto, o seguinte:
+
+###### Artigo 1.º — Taxas
+
+Taxas
+
+Taxas
+
+Taxas
+
+Taxas
+
+Os valores das taxas a cobrar pelo deferimento dos actos requeridos nos termos do Decreto Legislativo Regional n.º 28/2000/A, de 10 de Agosto, alterado pelos Decretos Legislativos Regionais n.º 12/2001/A, de 4 de Agosto e n.º 32/2003/A, de 1 de Julho, são os seguintes:
+
+a) Por cada acto de registo: € 41, 31;
+
+b) Por cada averbamento por transferência de propriedade: € 11, 82;
+
+c) Por cada licença de exploração: € 55, 08;
+
+d) Por cada segunda via do título do registo: € 13, 77.
+
+###### Artigo 2.º — Entrada em vigor
+
+Entrada em vigor
+
+Entrada em vigor
+
+Entrada em vigor
+
+Entrada em vigor
+
+O presente diploma entra em vigor no dia seguinte ao da sua publicação.
+
+Secretário Regional da Presidência para as Finanças e Planeamento e Secretária Regional Adjunta da Presidência.
+
+Assinada em 30 de Julho de 2003.
+
+O Secretário Regional da Presidência para as Finanças e Planeamento, Roberto de Sousa Rocha Amaral. – A Secretária Regional Adjunta da Presidência, Cláudia Alexandra Coelho Cardoso Meneses da Costa.

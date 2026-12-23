@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '881'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-047-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1991-047-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/239-1991-30952350
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/239-1991-30952350
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-047-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:13:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: efee17654cd377b7dbec3aef05d7c6f785503ba4899486b138853c28ab4c3de9
+  source_sha256: 667719fd6318366091abe74bd39aec2cfc0d1e7acee356f25c0bad510975e2a8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,115 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:13:42Z'
+  checked_at: '2026-12-23T01:22:59Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 239/91
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1991-047-S0.pdf)
+
+Ao abrigo do disposto no n.º 2, do artigo 11.2, do Decreto Regulamentar Regional n.º 1/91/A, de 12 de Janeiro e por proposta do Secretário Regional da tutela, autorizo a seguinte transferência de verbas em vigor no orçamento da Secretaria Regional
+
+da Habitação e Obras Públicas:
+
+mo a O a ms O 0 0 O 0 00 61-40 000 4-0 0 60 00:30 0 00000 0 0 0 0 O 0 9 1 0 O 0 0 A O 000 OD
+
+- - - - - ToRIÇÕES = -
+
+NPEP.CAP.WDIV.SDU.e CE. N/Qu DESIGNAÇÃO - INSCRI “ “ % “ “ - \* (CONTOS) = (CONTOS) a a 0 0 8 10 0 0 0 A O
+
+m
+
+“
+
+o1 » GABINETE DO SECRETARIO
+
+oi
+
+07.00.00
+
+\* AQUISIÇÃO DE BENS DE CAPITAL:
+
+\* INVESTIMENTOS:
+
+» MATERIAL DE INFORMATICA
+
+e MAQUINARIA E EQUIPAMENTO
+
+DESPESAS DE CAPITAL:
+
+“
+
+» DIRECÇÃO REGIONAL DE ESTRADAS -
+
+o
+
+» DESPESAS COM O PESSOM :
+
+01.01.00 » CERTAS E PERMANENTES:
+
+\= PESSOAL DOS QUADROS
+
+» PESSOAL ALEM DOS QUADROS.
+
+“o » DESPESAS DO PLANO
+
+“
+
+\= REDE VIARIA REGIONAL
+
+-
+
+» OUTRAS DESPESAS CORRENTES:
+
+DIVERSAS
+
+» OUTRAS DESPESAS DE CAPITAL:
+
+» DIVERSAS
+
+«
+
+ASSES SEEREERSERRR!
+
+ESSES!
+
+“
+
+PEOTacscaaasssENATESCRSCSASESIAANAAS
+
+- “ “
+
+-
+
+» SECRETARIA REGIONAL DA HABITAÇÃO E CBRAS PUBLICAS
+
+.
+
+\* CENTRO COMUM DO GARINETE DO SECRETARIO “
+
+» CENTRO COMUM DA DIRECÇÃO REGIONAL DE ESTRADAS -
+
+CSCESLSINDESIISCASCRRAASEEASANER ENSELSSINESLSENIREICSSANANEEXEIE PERES EREEEEEEEEEECEREEREEE!
+
+TOTAL DA TRANSFERENCIA NR: LIB = 30 310 =
+
+O a q 0 0-0 0009.00.09 0-0 00 60:00 0 0 3 O 0 00 00 0 a 6 O 0 0 9 O 0 0 0 O 1 0 0 O
+
+TOTAL DAS ALTERAÇÕES DE
+
+23/10/91 = 370 995 = 370 995 =
+
+ee DL OO 00-58-4020 090600000 0-0 O 0 0 0 O 6 0 0 O 00 00 0 0 01 0 O 0-0 0-0 O 00 0 0 0 mm
+
+23 de Outubro de 1991. - O Secretário Regional das Finanças e Planeamento, Gualter José Andrade Furtado.

@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1325'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-062-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2012-062-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/47-2012-31845566
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/47-2012-31845566
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-062-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6d65f140b21164f75e45fe1ed120b14cc93e95a972f55e523f61c83a16cd7b3c
+  source_sha256: 144d7f71cc8e1260663f53779930f7230e39fdc85bbf161e1721f3a84ce1882b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,67 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:59Z'
+  checked_at: '2026-12-23T01:23:32Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 47/2012
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2012-062-S0.pdf)
+
+O Decreto Legislativo Regional n.º 29/2010/A, de 9 de novembro, que institui o quadro legal da pesca açoriana, determina que as medidas de conservação, gestão e exploração dos recursos vivos marinhos no Mar dos Açores a aplicar às embarcações regionais, aos apanhadores, pescadores submarinos e aos pescadores de costa, bem como a aplicar no território de pesca dos Açores, são definidos por portaria do membro do Governo Regional responsável pelas pescas.
+
+O artigo 35.º do referido diploma legal determina que podem ser constituídas, modificadas ou extintas, por portaria do membro do Governo Regional responsável, pelas pescas, áreas ou períodos de interdição ou restrições da pesca no Mar dos Açores para as embarcações, tendo em conta as informações científicas disponíveis sobre o estado e a evolução dos recursos biológicos e ponderando as implicações económicas e sociais no setor da pesca.
+
+Através da Portaria n.º 48/2010, de 14 maio, foi estabelecida uma estação científica de observação permanente no banco Condor relevante para o conhecimento daquela zona marinha, no âmbito do projeto CONDOR, coordenado pelo Departamento de Oceanografia e Pescas da Universidade dos Açores.
+
+A referida portaria estabeleceu, no período de 1 de junho de 2010 até 30 de abril de 2012, regras de acesso específicas para o exercício da atividade da pesca no banco Condor, nomeadamente a interdição da pesca com determinadas artes, de forma garantir a plena execução do projeto CONDOR.
+
+Após cerca de dois anos de experiência de gestão deste projeto e por proposta do Departamento de Oceanografia e Pescas, importa agora efetuar o prolongamento das experiências científicas e, por isso, continuar a limitar temporariamente as atividades de pesca na área.
+
+Cumprida a audição das associações representativas do setor da pesca, a presente portaria procede aos ajustamentos necessários que permitam garantir a plena execução do projeto CONDOR.
+
+Assim:
+
+Manda o Governo Regional, pelo Subsecretário Regional das Pescas, nos termos dos artigos
+
+7.º, 9.º e 35.º do Decreto Legislativo Regional n.º 29/2010/A, de 9 de novembro, e no âmbito da competência delegada através do Despacho n.º 119/2009, publicado no Jornal Oficial, II Série, n.º 18, de 27 de janeiro, o seguinte:
+
+###### Artigo 1.º — Alteração à Portaria n.º 48/2010, de 14 de maio
+
+Os artigos 6.º e 8.º da Portaria n.º 48/2010, de 14 maio, passam a ter a seguinte redação:
+
+“Artigo 6.º
+
+[...]
+
+As infrações ao disposto neste diploma são punidas de acordo com o estabelecido no
+
+Capítulo XII do Decreto Legislativo Regional n.º 29/2010/A, de 9 de novembro, ou do capítulo VI do Decreto Legislativo Regional n.º 9/2007/A, de 19 de abril, consoante os casos.
+
+Artigo 8.º
+
+[...]
+
+A presente portaria entra em vigor no dia 1 de junho de 2010, sendo aplicável até 31 de dezembro de 2014.”.
+
+###### Artigo 2.º — Entrada em vigor
+
+A presente portaria entra em vigor no dia seguinte ao da sua publicação.
+
+Secretaria Regional do Ambiente e do Mar.
+
+Assinada em 17 de abril de 2012.
+
+O Subsecretário Regional das Pescas, Marcelo Leal Pamplona.

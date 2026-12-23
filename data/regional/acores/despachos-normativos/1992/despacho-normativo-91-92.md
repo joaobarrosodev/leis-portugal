@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '452'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-024-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1992-024-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/91-1992-30937544
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/91-1992-30937544
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-024-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4282ca1305ea9f43856b87fbf41aa1f4fd636dcccad55d5e64d354555c1053df
+  source_sha256: 460e6a158edbce022e754de16f121c3ac1b7f306ce772db548724c1bbbe4470d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,61 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:49Z'
+  checked_at: '2026-12-23T01:23:00Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 91/92
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1992-024-S0.pdf)
+
+ho abrigo do disposto no n.º 2, do artigo 11.º do Decreto Regulamentar Regional n.º 12/92/A, de 18 de Março autorizo a seguinte transferência de verbas no orçamento da Secretaria Regional das Finanças e Planeamento em vigor:
+
+DIRECÇÃO REGIONAL DO TESOURO
+
+o!
+
+DESIGNAÇÕES
+
+SECRETÁRIA REGIONAL DAS FINANÇAS E PLANEAMENTO
+
+CENTRO COMUM DA DIRECÇÃO REGIONAL DO TESOURO
+
+Mean aa
+
+e 6 A a a 0 O 0 O O 0 q 0 8 0 00 do
+
+“DC DS = = REFORÇOS “
+
+“E A ID Ce, NA = DESIGNAÇÕES - ANULAÇÕES « Pa Po SU. = = INSCRIÇÕESCE) “
+
+0 O DE dO A O O 0 a 0 a
+
+“ 01.00.00 = DESPESAS COM Q PESSOAL: = “
+
+“ 01.01.00 = REMUNERAÇÕES CERTAS E PERMANENTES: = “ “ 01.01.01 = PESSOAL DOS QUADROS . 1 000 « “ 01.01.02 = | PESSOAL ALE DOS QUADROS - 1 700 “ ” oi.01.05 = PESSOAL AGUARDANDO APOSENTAÇÃO = 1000 » “ 01.02.00 = ABONOS VARIAVEIS OU EVENTUAIS: = “ " 01.02.05 = OUTROS ABONOS EM NUMERARIO OU ESPECIE = 300 “ ” 02.00.00 = AQUISIÇÃO DE BENS E SERVICOS CORRENTES: - « " 02.03.00 = AQUISIÇÃO DE SERVIÇOS: - “
+
+“ 02.03.02 = CONSERVAÇÃO DE BENS = so -
+
+” 02.03.04 = LOCAÇÃO DE MATERIAL DE INFORMATICA = 10 » “ 02.03.06 = COMUNICAÇÕES = 10 “
+
+“ 02.03.10 = OUTROS SERVIÇOS = som
+
+” =
+
+bo - TOTAL DA ALTERAÇÃO NR. 010
+
+esmero o
+
+O O 0 0 0 00 00 0-0 0 O OO O 0 0 0 O O 6 4 O 3 6 0 6 O O O O O O 6
+
+6 de Janeiro de 1992. - O Secretário Regional das Finanças e Planeamento, Gualter José Andrade Furtado.

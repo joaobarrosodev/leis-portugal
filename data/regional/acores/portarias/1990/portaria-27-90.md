@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '322'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-022-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1990-022-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/27-1990-30940998
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/27-1990-30940998
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-022-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 782cddda7171654393a7806db8304358b05c705cb2f3f896d4c2bc58d9b9992a
+  source_sha256: 1ad7d30b8303dc4e73e6983a2affab52fb187e6c9ef1b90a8409095ad8115cd5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +73,39 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:30Z'
+  checked_at: '2026-12-23T01:22:57Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 27/90
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1990-022-S0.pdf)
+
+Em execução do artigo 5.º do Decreto Legislativo Regional n.º 24/89/A, de 29 de Novembro, eao abrigo do Despacho Normativo n.º 2/89, de 31 de Janeiro, manda o Governo da Região Autónoma dos Açores, pelo Subsecretário Regional da Comunicação Social, o seguinte:
+
+###### Artigo 1.º
+
+O n.º 1 do artigo 3.º da Portaria n.º 16/90, de 10 de Abril, passa a ter a seguinte redacção:
+
+"1 - As empresas proprietárias de órgãos de comunicação social, beneficiários do Sistema de Apoio Financeiro aos Orgãos de Comunicação Social dos Sectores Privado e Cooperativo da Região Autónoma dos Açores, ficam obrigadas a publicar anualmente, até 31 de Março, na imprensa regional, o montante total dos benefícios usufruidos no ano anterior, ao abrigo do Sistema".
+
+###### Artigo 2.º
+
+O presente diploma produz efeitos desdc o dia da entrada em vigor da Portarian.£ 16/90, de 10 de Abril.
+
+Gabinete do Subsecretário Regional da Comunicação Social.
+
+Assinada em 16 de Maio de 1990.
+
+O Subsecretário Regional da Comunicação Social, José Joaquim Ferreira Machado.

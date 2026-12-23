@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '2725'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-144-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2008-144-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/114-2008-31544821
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/114-2008-31544821
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-144-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b0be23170e1447ae0bf01565a07ac4774d99db0f8b126251b3325d45ff72cb16
+  source_sha256: 06bbbbbd86b34077d800c8cd0aabc46c2032c6104b3dc465050a83d7feee6f46
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:57Z'
+  checked_at: '2026-12-23T01:23:26Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 114/2008
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2008-144-S0.pdf)
+
+Com o objectivo de reestruturar o modelo do transporte marítimo de passageiros e veículos entre as ilhas do Arquipélago dos Açores, foi constituída a sociedade Atlânticoline, S. A., tendo sido celebrado, ao abrigo da Resolução n.º 152/2005, de 3 de Novembro, um contrato de gestão de serviços de interesse económico geral entre a Região, o Fundo Regional de Apoio
+
+às Actividades Económicas e a referida sociedade.
+
+Esse contrato foi sucessivamente modificado pelas Resoluções do Conselho de Governo n.ºs 39/2006, de 20 de Abril e 9/2007, de 25 de Janeiro, tendo esta última cometido à Atlânticoline a tarefa de assumir directamente a prestação do serviço público de transporte marítimo de passageiros e viaturas entre as ilhas da Região Autónoma dos Açores durante o ano de 2007.
+
+Acontece que as condições que determinaram a assumpção pela Atlânticoline da prestação do serviço público de transporte marítimo de passageiros e viaturas entre as ilhas da Região Autónoma dos Açores em 2007, mantiveram-se durante o ano de 2008, pelo que importa assegurar que aquela empresa continue a prestar aquele serviço público, assumindo igualmente as ligações entre as Flores e o Corvo, dentro da vocação que lhe foi atribuída de garantir a qualidade, continuidade e regularidade do serviço público de transporte marítimo de veículos e passageiros entre as ilhas do arquipélago dos Açores.
+
+Assim, nos termos das alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1. Incumbir a Atlânticoline de prosseguir a prestação serviço público de transporte marítimo de passageiros e viaturas entre as ilhas da Região Autónoma dos Açores durante o ano de 2008, incluindo as ligações entre as Flores e o Corvo, ratificando os actos que foram entretanto praticados pelo Conselho de Administração daquela empresa, nos termos do disposto no n.º 3 do artigo 137.º do Código do Procedimento Administrativo.
+
+2. Autorizar a Atlânticoline a assumir a posição contratual da “Ilhas de Valor, S.A.”, no contrato de fornecimento de uma Embarcação para o Transporte de Passageiros no Grupo Ocidental do Arquipélago dos Açores, celebrado em 20 de Fevereiro de 2008, com os Estaleiros Navais de Peniche, S.A., sendo os respectivos encargos assegurados nos termos do disposto no n.º 1 da cláusula 3.ª do contrato de gestão de serviços de interesse económico geral relativo à construção e exploração de navios de transporte de veículos e passageiros entre as ilhas do arquipélago dos Açores.
+
+3. Delegar no Secretário Regional da Economia, com a faculdade de subdelegar, os poderes necessários ao cumprimento da presente resolução, nomeadamente para proceder à alteração do contrato de interesse económico geral e para outorgar em representação da Região.
+
+4. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 21 de Julho de 2008. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

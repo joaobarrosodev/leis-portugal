@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '256'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-026-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-026-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/61-1989-30943986
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/61-1989-30943986
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-026-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f0db3da6e4b8a8ac5f85825180a5073b7989c3e81bf606eab607ff15aa99dfae
+  source_sha256: 41c957393bcce693d96ce7eba35e3fc820a490ec59145ed4ea79bb638d4be7f2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,63 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:56Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 61/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-026-S0.pdf)
+
+Nos termos do disposto no n.º 1 do artigo do Decreto Regulamentar Regional n.º 14/89/A, de 26 de Abril, e por proposta dos Secretários Regionais das Finanças e Planeamento e da tutela respectiva, determino:
+
+A aprovação dos orçamentos privativos para 1989 dos seguintes serviços autónomos:
+
+ORGANISMOS
+
+Central Leiteira de
+
+São Miguel 369.988
+
+Fundo Regional .
+
+de Abastecimento 2.237.680 Fundo Regional
+
+de Acção Cultural 19.392 - Fundo Regional de 122.316 .
+
+Acção Social Escolar Fundo Regional de .
+
+Fomento do Desporto
+
+ORGANISMOS ORÇAMENTO
+
+Gabineie de Gestão
+
+Financeiro do Emprego
+
+895.058
+
+Junta Autónoma do
+
+Porto de Ponta Delgada
+
+Junta Autónoma do
+
+Porto de Angra do
+
+Heroísmo
+
+Junta Autónoma do
+
+Ponto da Horta
+
+26 de Maio de 1989. - O Presidente do Governo, Jodo Bosco Mota Amaral

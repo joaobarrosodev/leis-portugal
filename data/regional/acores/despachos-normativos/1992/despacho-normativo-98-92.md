@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '463'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-024-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1992-024-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/98-1992-30937566
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/98-1992-30937566
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-024-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b6083dda8a18b1a9331b7ff73c94bb0d42fd3ef468c23adb9b31522186b8b39f
+  source_sha256: 460e6a158edbce022e754de16f121c3ac1b7f306ce772db548724c1bbbe4470d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,29 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:50Z'
+  checked_at: '2026-12-23T01:23:00Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 98/92
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1992-024-S0.pdf)
+
+Considerando as dificuldades sentidas pelos comerciantes de produtos alimentares da freguesia da Ribeira Quente, devido ao carácter sazonal da actividade piscatória a que se dedica a grande maioria da população daquela localidade, pelo Despacho Normativo n.º 59/92, de 19 de Março, foi criado um apoio à constituição de stocks de emergência de produtos essenciais, pelo qual se suportam os encargos financeiros com o financiamento imobilizado dos citados stocks;
+
+Considerando a necessidade de prolongar até ao final do ano em curso o período de vigência do supracitado sistema de incentivos, devido à difícil situação financeira em que se encontra o comércio local;
+
+Assim, tendo em conta o disposto na primeira parte da alínea a) do artigo 2.º do Decreto Legislativo Regional n.º 6/!T8/A, de 30 de Março, determino:
+
+1-0 período de vigência do apoio estabelecido no Despacho Normativo n.º 59/92, de 19 de Março, é prorrogado até 31 de Dezembro do corrente ano.
+
+18 de Maio de 1992. - O Secretário Regional da Economia, Humberto Trindade Borges de Melo.

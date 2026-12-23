@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: 1857-1857
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-085-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2017-085-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/67-2017-108060275
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/67-2017-108060275
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-085-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:44:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9ce3fc498d0a0219cb2a722c2d40524ab39025ffc3786c704dcd09b5f9a4e8ed
+  source_sha256: 71a0192720a36fd9ac97d8d72d532dee24abfd21e0485be5e1c7f9f481bf1074
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:44:56Z'
+  checked_at: '2026-12-23T01:23:36Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 67/2017
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2017-085-S0.pdf)
+
+Nos termos do Decreto Legislativo Regional n.º 29/2008/A, de 24 de julho, que estabelece o Regime Jurídico do Arrendamento Rural na Região Autónoma dos Açores, o membro do Governo Regional dos Açores competente em matéria de agricultura, deve estabelecer anualmente uma tabela indicativa de rendas.
+
+Assim, ao abrigo do disposto no artigo 9.º do referido Decreto Legislativo Regional, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Florestas, o seguinte:
+
+1 – Os valores indicativos das rendas de prédios rústicos para o ano agrícola de 2017/2018 são os constantes do mapa anexo à Portaria n.º 62/2007, de 4 de outubro, mantidos em vigor pela Portaria n.º 94/2016, de 8 de setembro.
+
+2 – Os valores dos novos contratos de arrendamento deverão ser expressos em euros e por hectare.
+
+Secretaria Regional da Agricultura e Florestas.
+
+Assinada em 23 de agosto de 2017.
+
+O Secretário Regional da Agricultura e Florestas, .
+
+João António Ferreira Ponte

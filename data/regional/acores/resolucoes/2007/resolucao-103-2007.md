@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '4061'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-064-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2007-064-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/103-2007-31452582
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/103-2007-31452582
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-064-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5fd85494782c796aca3652e794888a915bd70b157d3abe810beeee0fbd6c07a9
+  source_sha256: 13a8dcae0d5a88a6f59ce05bae39aaa6fc2938772f1b334736e89bdc1eaafc34
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,29 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:41Z'
+  checked_at: '2026-12-23T01:23:25Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 103/2007
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2007-064-S0.pdf)
+
+A Casa do Povo de Pico da Pedra tem desenvolvido actividades de grande relevância social no apoio às crianças e aos idosos, o que tem sido reconhecido pelo Governo Regional que tem mantido a disponibilidade para suportar e reforçar o apoio técnico e financeiro que lhe tem vindo a ser prestado.
+
+Considerando a necessidade de criação da valência de creche e de melhorar as condições das valências de atelier de tempos livres e de convívio de idosos;
+
+Nos termos das alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+Autorizar, ao abrigo da alínea e) do n.º 1 do artigo 20.º do Decreto Legislativo Regional n.º 1/2007/A, de 23 de Janeiro, e do Despacho Normativo n.º 70/99, de 1 de Abril, o Secretário Regional dos Assuntos Sociais a celebrar um acordo de cooperação-investimento com a Casa do Povo de Pico da Pedra, prevendo uma comparticipação até ao valor de €1.753.000,00 (um milhão setecentos e cinquenta e três mil euros), com o objectivo de assegurar o financiamento necessário para a obra de construção do edifício para creche, atelier de tempos livres e convívio de idosos, na freguesia de Pico da Pedra, ilha de São Miguel.
+
+Aprovada em Conselho do Governo Regional, em Santa Cruz da Graciosa, em 11 de Setembro de 2007. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

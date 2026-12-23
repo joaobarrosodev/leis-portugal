@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '3236'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-141-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2012-141-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/96-2012-31920093
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/96-2012-31920093
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-141-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:44:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 06e65805d57a31ee25a40d6d7a9f42fef14584dea958b8ed288e74f0a1c0bd16
+  source_sha256: 062957382496f8009f0ca062ae90c1e61821cc846a09f4ca5419665cd009ebeb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,73 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:44:03Z'
+  checked_at: '2026-12-23T01:23:33Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 96/2012
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2012-141-S0.pdf)
+
+O Decreto Legislativo Regional n.º 29/2011/A, de 16 de Novembro, estabelece o regime geral de prevenção e gestão de resíduos, definindo como princípio fundamental da política de gestão de resíduos designadamente a qualificação dos resíduos como recursos na salvaguarda da proteção do ambiente e da saúde pública. Nos termos do n.º 3 do artigo 31.º daquele diploma, as normas técnicas aplicáveis à gestão de determinado resíduo, no respeito pelas normas genéricas estabelecidas, são aprovadas por portaria do membro do Governo Regional competente em matéria do ambiente.
+
+A utilização de recursos endógenos é uma boa prática agrícola reconhecida pela União Europeia que tem especial importância em zonas ultraperiféricas como é o Arquipélago dos Açores. É o caso da aplicação de estrumes em solos agrícolas que é uma prática com muitos anos e largamente utilizada. Os estrumes, desde que em boas condições fitossanitárias e previamente estabilizados e tratados, podem ser aplicados para: melhorar o teor de matéria orgânica dos solos, completar o défice de nutrientes, melhorar a estrutura do solo e enriquecer a atividade biológica do solo. O solo é um dos recursos endógenos naturais mais valiosos sobretudo em ilhas isoladas e manter o solo num estado saudável e fértil é essencial ao desenvolvimento sustentável da atividade agropecuária e de todas as mais-valias que este setor representa ao nível económico, social e ambiental.
+
+Assim, os estrumes produzidos nas explorações pecuárias devem ser encarados como um fator de produção de baixo custo, que pode ser utilizado nas explorações agropecuárias, de origem ou não, na perspetiva de completar o ciclo dos nutrientes, promovendo a redução da necessidade de adubações minerais e minimizando os impactes negativos dessas adubações sobre o ambiente. Desta forma os estrumes deixam de ser uma dificuldade e passam a ter um contributo significativo para a sustentabilidade económica e ambiental das explorações agropecuárias.
+
+Manda o Governo Regional dos Açores, pelo Secretário Regional do Ambiente e do Mar, nos termos do n.º 3 do artigo 31.º do Decreto Legislativo Regional n.º 29/2011/A, de 16 de novembro, o seguinte:
+
+1. São aprovadas as normas técnicas para a armazenagem e a aplicação de estrumes produzidos em explorações pecuárias.
+
+2. Para efeitos do presente regulamento, entende-se por «estrumes» a mistura de fezes e urinas dos animais domésticos com materiais de origem vegetal, como palhas e matos, com maior ou menor grau de decomposição, nele se incluindo a fração sólida do chorume, assegurando que não tem escorrência líquida aquando da sua aplicação.
+
+3. A aplicação dos estrumes deve visar a valorização dos solos e do seu potencial para o desenvolvimento vegetal, melhorando as componentes mineral e orgânica dos solos e minimizando os impactes negativos para o ambiente e saúde pública, pelo que os estrumes, desde que em boas condições sanitárias e no respeito pelo disposto nos números seguintes, podem ser livremente aplicados para melhorar o teor de matéria orgânica do solos, reduzir o défice de nutrientes eventualmente existente, melhorar a estrutura do solo e enriquecer a atividade biológica do solo.
+
+4. Os estrumes devem ser incorporados no solo logo após a sua distribuição à superfície do terreno, não podendo decorrer mais de 72 h entre o espalhamento e a incorporação, sendo que a incorporação no solo não é obrigatória nas pastagens permanentes.
+
+5. Deve ser evitada a aplicação de estrumes em período de ocorrência de chuvadas que originem a lavagem e o arrastamento, sobretudo quando os solos estejam escassamente cobertos ou nus.
+
+6. O armazenamento e aplicação de estrumes devem obedecer às seguintes condições:
+
+a) Os estrumes devem ser armazenados em zonas adequadas a fim de manterem o seu valor como fertilizante e reduzir os riscos para a saúde pública e de poluição do ambiente;
+
+b) Apenas podem ser utilizados como fertilizantes ou corretivos orgânicos estrumes previamente tratados e estabilizados, nomeadamente por compostagem em pilhas a céu aberto;
+
+c) O local de armazenamento dos estrumes deverá cumprir o afastamento mínimo de 100 m relativamente a habitações, com exceção da habitação do seu proprietário;
+
+d) Sem prejuízo do disposto no Decreto-Lei n.º 382/99, de 22 de setembro, e nos artigos
+
+36.º e 37.º da Lei da Água, as pilhas de estrume devem distar, pelo menos:
+
+I) 10 m da margem de cursos de água ou de drenos e 30 m da margem de lagoas ou lagoeiros;
+
+II) 50 m de nascentes, furos, poços, fontes ou captações de água cujas águas sejam destinadas ao abeberamento de gados;
+
+III) 100 m de nascentes e furos destinadas ao abastecimento público, quando afastamento superior não esteja fixada na Portaria n.º 61/2012, de 31 de maio, que aprova a delimitação do perímetro de proteção das captações de água para abastecimento público.
+
+e) Não podem ser aplicados estrumes numa faixa de proteção com a seguinte largura:
+
+I) 10 m contados da margem das ribeiras, salvo quando a incorporação no solo seja imediata e comprovadamente não haja risco de arraste de materiais para a ribeira;
+
+II) 30 m contados da margem das lagoas e lagoeiros;
+
+III) 150 m de nascentes e furos destinadas ao abastecimento público, quando afastamento superior não esteja fixada na Portaria n.º 61/2012, de 31 de maio, que aprova a delimitação do perímetro de proteção das captações de água para abastecimento público.
+
+7. É revogada a Portaria n.º 75/2012, de 4 de julho
+
+8. A presente portaria entra em vigor no dia seguinte ao da sua publicação.
+
+Secretaria Regional do Ambiente e do Mar.
+
+Assinada em 28 de agosto de 2012.
+
+O Secretário Regional do Ambiente e do Mar, José Gabriel do Álamo de Meneses.

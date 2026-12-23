@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '762'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-043-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2008-043-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/20-2008-31489044
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/20-2008-31489044
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-043-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:18:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 65f99f84e316f9bf4df9332e241a8c9418dfc918d0c58d9e2321c8150186bea0
+  source_sha256: 4831be3a14fc6c8d07883527a6421de004a74b446d91d0a86861c65b7320a42e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +72,49 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 3
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:18:20Z'
+  checked_at: '2026-12-23T01:23:26Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 20/2008
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2008-043-S0.pdf)
+
+Considerando a elevada densidade do coelho bravo, que se verifica numa determinada zona da Ilha Terceira;
+
+Considerando os elevados prejuízos que esta espécie tem vindo a provocar na área semeada e que provocará na área a semear com culturas agrícolas, nomeadamente, azevém e milho forrageiro impondo-se, assim a necessidade de se estabelecer uma correcção de densidade, com vista a reduzir a população do coelho bravo;
+
+Considerando ainda que o calendário venatório da Ilha Terceira, aprovado pela Portaria nº 43/2007, de 5 de Julho, neste momento dá indícios de se revelar insuficiente para evitar aqueles prejuízos;
+
+Assim, ao abrigo do nº 7 do Artigo 13º da Portaria nº 8/94, de 21 de Abril, determino o seguinte:
+
+###### Artigo 1.º
+
+É criada uma zona de caça na Ilha Terceira, na qual é permitida a caça ao coelho bravo, sem arma de fogo, pelos processos de caça, “de corricão” e “de furão” todos os dias, do nascer ao pôr do sol, sem limite de peças, até ao dia 11 de Março do corrente ano.
+
+###### Artigo 2.º
+
+A zona de caça definida no artigo anterior, possui uma área de cerca de 5,83 ha e é delimitada do seguinte modo:
+
+Norte - Caminho do Vale;
+
+Leste – Caminho do Vale e Estrada Regional nº 1-1ª;
+
+Sul – Azormed, Etar dos SMAH e orla costeira;
+
+Oeste – Antiga Fábrica Lacticínios da Ilha Terceira e anexos
+
+###### Artigo 3.º — O presente despacho normativo entra imediatamente em vigor
+
+19 de Fevereiro de 2008. - O Secretário Regional da Agricultura e Florestas, Noé Venceslau Pereira Rodrigues.

@@ -24,12 +24,14 @@ publication:
   series: I
   supplement: null
   pages: '1041'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-034-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-034-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +50,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/72-1999-31015810
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/72-1999-31015810
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-034-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b13cc8eaecc746c98022905c7b145169b87ab1fd0326716e0818af5113d368b9
+  source_sha256: f56f249c7a1f53d2db350cee611079f221f48e3c4ff8c852113ef1eec7bbde49
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +76,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:06Z'
+  checked_at: '2026-12-23T01:23:14Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 72/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-034-S0.pdf)
+
+A Portaria n.º 32/95, de 11 de Maio, alterada peia Portaria n.º 20/96, de 26 de Abril, veio desenvolver o regime constante do Regulamento (CEE) n.º 2079/92, do Conselho, de 30 de Junho, relativo às ajudas a conceder à cessação da actividade agrícola atendendo a que o mencionado normativo comunitário foi revogado pelo Regulamento (CE) n.º 1257/11999, do Conselho, de 17 de Maio, que estabelece o novo quadro do apoio comunitário a favor de um desenvolvimento rural sustentável, dentro do qual se instituirá novo regime de apoios à cessação da actividade agrícola.
+
+Assim, nos termos da alínea q) do artigo 60.º do Estatuto Político-Administrativo e ao abrigo do disposto nos artigos 8.º.e 10.º do Decreto Legislativo Regional n.º 29-A/96/A, de 3 de Dezembro, manda o Governo da Região Autónoma dos Açores, através dos Secretários Regionais da Educação e Assuntos Sociais e da Agricultura, Pescas e Ambiente, o seguinte:
+
+[o
+
+1. É revogado a Portaria n.º 32/95, de 11 de Maio, alterado pela Portaria n.º 20/96, de.26 de Abril.
+
+2. O disposto no número anterior não prejudica os projectos já apresentados ao abrigo da mencionada portaria.
+
+3. A presente portaria produz efeitos no dia seguinte ao da sua publicação.
+
+Secretarias Regional da Educação e Assuntos Sociais e da Agricultura, Pescas e Ambiente.
+
+Assinada em 29 de Julho de 1999.
+
+O Secretário Regional da Educação e Assuntos Sociais, José Gabriel do Alamo de Meneses. — O Secretário Regional da Agricultura, Pescas e Ambiente, Fernando Rosa Rodrigues Lopes.

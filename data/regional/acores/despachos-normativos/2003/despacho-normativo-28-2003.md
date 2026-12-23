@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '951'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-028-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-028-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/28-2003-31148342
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/28-2003-31148342
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-028-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 378c67fdc28bdbd7f9ab2099fa20e3673a07ab4b03a5a51508376ec3b8901850
+  source_sha256: a8003936d9f481f4b3d43d29236f558f2876acb705b2650f1bae04af6f4bd80c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:55Z'
+  checked_at: '2026-12-23T01:23:20Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 28/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-028-S0.pdf)
+
+Tendo em conta a dispersão geográfica do arquipélago e a baixa densidade populacional de muitas das ilhas, tornou--se necessário criar condições que permitam uma efectiva igualdade de oportunidades no acesso ao ensino recorrente.
+
+Para tal, tendo em conta as potencialidades oferecidas pelas tecnologias da informação e da comunicação, foi criado o ensino recorrente mediatizado.
+
+Por outro lado a necessidade de flexibilizar a oferta educativa das escolas e de diversificar o leque de cursos oferecidos levou à criação do Programa Formativo de Inserção de Jovens (PROFIJ), o qual exige a conjugação de esforços entre a escola e as entidades onde se realizam as actividades práticas de formação.
+
+Considerando que aquelas modalidades de ensino são particularmente exigentes em matéria de preparação de materiais didácticos e de atendimento aos alunos e de coordenação com outras entidades, é necessário estabelecer um regime de gratificação que contribua para tornar mais atractiva a leccionação no ensino mediatizado e compense o esforço acrescido resultante do exercício de actividades de coordenação. Pelo presente diploma é fixada uma gratificação mensal, a ser paga em cada mês durante o qual o docente preste serviço lectivo directo no ensino recorrente mediatizado ou exerça funções de coordenação no âmbito do PROFIJ, sejam essas funções asseguradas em regime de acumulação ou em completamento de horário.
+
+Assim, tendo em conta o disposto no n.º 13 da Portaria n.º 17/2003, de 27 de Março, e no n.º 3 do artigo 13.º do Regulamento do Programa Formativo de Inserção de Jovens, aprovado pela Portaria n.º 23/2003, de 10 de Abril, ao abrigo do artigo 3.º do Decreto Legislativo Regional n.º 16/98/A, de 6 de Novembro, determina-se:
+
+1. Os docentes aos quais tenha sido atribuído serviço de atendimento directo no ensino recorrente mediatizado, nos termos da alínea a) do n.º 10 da Portaria n.º 17/2003, de 27 de Março, percebem uma
+
+gratificação equivalente a 15% do índice 108 da escala indiciária da carreira docente do ensino não superior.
+
+2. Os docentes que exerçam as funções de coordenador dos cursos do PROFIJ na respectiva unidade orgânica, quando não gozem de qualquer redução de horário lectivo especificamente atribuída para o exercício dessas funções, percebem uma gratificação equivalente a 5% do índice 108 da escala indiciária da carreira docente do ensino não superior por cada curso em funcionamento.
+
+3. A gratificação a que se refere o número anterior é apenas devida em cada mês em que o docente
+
+tenha efectivamente prestado serviço de atendimento directo a alunos do ensino recorrente
+
+mediatizado ou na coordenação dos cursos de
+
+PROFIJ.
+
+4. É revogado o Despacho Normativo n.º 42/83, de 17 de Maio.
+
+6 de Junho de 2003. - O Secretário Regional da Presidência para as Finanças e Planeamento, Roberto de Sousa Rocha Amaral. - O Secretário Regional da Educação Cultura, José Gabriel do Álamo de Meneses.

@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '36'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-002-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1993-002-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/19-1993-30918996
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/19-1993-30918996
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-002-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:11:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 498ea4f3f76a6e4579f646d43347c6e53d474c064c0d796f61f12ddbda03ceda
+  source_sha256: d4684e96a89ddefc13d3658a44bdbcc12927607bc5000f199840b1537528d3e1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,113 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:11:19Z'
+  checked_at: '2026-12-23T01:23:01Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 19/93
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1993-002-S0.pdf)
+
+Ao abrigo do disposto no n.º2, do artigo 11.º, do Decreto Regulamentar Regionaln.º 12/92/A, de 18 de Março e por proposta
+
+do Secretário Regional da tutela, autorizo a seguinte transferência de verbas no orçamento em vigor da Secretaria Regional da Agricultura e Pescas:
+
+2 co-s - REFORÇOS “
+
+WE A ID CE NAS DESIGNAÇÕES = .
+
+“P.P.U. UV. = INSCRIÇÕESCI) “
+
+TCU SRNTO CNT Ena CR Dn O A O E VV e mm mm mm mm “ = = “
+
+“ = . . “
+
+-os = SECRETARIA REGIONAL DA AGRICULTURA E PESCAS = - “ . - -
+
+- o = DIRECÇÃO REGIONAL DE DESENVOLVIMENTO AGRARIO - “ “ po = «
+
+“ o! = CENTRO COMUM DA DIRECÇÃO REGIONAL DO DESENVOLVIMENTO AGRARIO - “ “ - = -
+
+Dad 01.00.00 = DESPESAS COM O PESSOAL: = - “ 01.01.00 = CERTAS E PERMANENTES: = -
+
+- o1.01,11 - SUBSIDIOS DE FERIAS E DE NATAL = sz -
+
+- 01.07.00 = ABONOS VARIAVEIS OU EVENTUAIS: - “
+
+- 01.02.02 = HORAS EXTRAORDINARIAS = sz.
+
+“ - = “
+
+“ 06 = SERVIÇO DE DESENVOLVIMENTO AGRARIO DO FAIAL - “ “ - = -
+
+ore map
+
+msm mm tem
+
+“DC DS = “
+
+“E A TD CE. NA = - DESIGNAÇÕES = ANULAÇÕES « “PP. UU. - = INSCRIÇÕESCI) .
+
+o 8 O O O O 0 0. 0 1 0 0 8 6 e 0
+
+“ 01.00.00 = DESPESAS COM O PESSOAL: = - “ 01.03.00 = SEGURANÇA SOCIAL: = ”
+
+“ 01.03.05 = ACIDENTES EM SERVIÇO = 2436 “
+
+- 01.03.06 = S DE RESERVA - 24%
+
+“ - po “
+
+- oe = SERVIÇO DE DESENVOLVIMENTO AGRARIO DE SÃO JORGE = - “ - - -
+
+“ 01.90.00 = DESPESAS Con O PESSOAL: - “
+
+- = 5 CERTAS E PERMANENTES: = -
+
+. o1.O1.0L = PESSOAL DOS QUADROS - as “ . Oi.01.03 = PESSOAL CONTRATADO A PRAZO = 3 “ - = ”
+
+“ os = SERVIÇO DE DESENVOLUIMENTO AGRARIO DA GRACIOSA = “ ” - - “
+
+- 01.00.00 = DESPESAS COM O PESSOAL: - .
+
+- 01.01.00 = REMUNERAÇÕES CERTAS E PERMANENTES: - ” ” 01.01.01 = PESSOAL DOS QUADROS = 916 “ “ 01.01.03 = PESSOAL CONTRATADO A PRAZO - 300 + “ = SUBSIDIO DE REFEIÇÃO - 150 »
+
+“ = ABONOS VARIAVEIS OU EVENTUAIS: = ” . = AJUDAS DE CUSTO = 400 «
+
+“ = OUTROS ABONOS EM NUMERARIO OU ESPECIE = 7 . = SEGURANÇA SOCIAL: “ -
+
+” = ABONO DE FAMILIA - s “
+
+. - = “
+
+» o = SERVIÇO DE DESENVOLVIMENTO AGRARIO DA GRACIOSA = ”
+
+- - = “
+
+“ oa = DIRECÇÃO DE SERVIÇOS FLORESTAIS DE ANGRA DO HEROISHO - - po - - “
+
+“ 01.00.00 = DESPESAS COr O PESSOAL: - “ ” 01.01.00 = REMUNERAÇÕES CERTAS E PERMANENTES: = “ “ O1.01.01 = PESSDAL DOS QUADROS = 1310 “ ps - “
+
+“ o“ DIRECÇÃO DE SERVIÇOS FLORESTAIS DA HORTA = “ o =“
+
+“ 01.00.00 = DESPESAS COM O PESSOAL: - “ “ 01.01.00 = REMUNERAÇÕES CERTAS E PERMANENTES: - “ “ 01.01.01 = PESSOAL DOS QUADROS =
+
+“ = -
+
+“ = TOTAL DA ALTERAÇÃO NR. 165 = Mw
+
+mom
+
+O 3-0 0 00 0 6 0 0 0 O 0 Ee preennermmamananam ao
+
+“73 de Dezembro de 1992. - O Secretario Regional das Finanças e Planeamento. Gualter José Andrade

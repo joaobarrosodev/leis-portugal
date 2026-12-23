@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '397'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-017-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-017-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/88-1999-31018357
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/88-1999-31018357
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-017-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 089f94b430963a93452255e2eb45c624d7fc162fa520e24ae22f33e8c5c57571
+  source_sha256: a67e3659e3ee9473b070af70863056d25dd91944f1f663c6f90b6abce504a87d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:14Z'
+  checked_at: '2026-12-23T01:23:13Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 88/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-017-S0.pdf)
+
+Considerando que a maioria activa da freguesia da Ribeira Quente encontra-se afecta à actividade piscatória;
+
+Considerando que o carácter sazonal da referida actividade tem conduzido os comerciantes de produtos alimentares daguela localidade a uma situação financeira difícil, decorrente das dificuldades sentidas pelos pescadores em satisfazerem os respectivos compromissos com a aquisição de bens essenciais, situação esta agravada com a recente catástrofe que assolou a referida freguesia e cujos efeitos ainda se fazem sentir;
+
+Considerando, por último, que importa assegurar a venda a crédito pelo comércio retalhista local, prática que se tem revelado vital à população da referida freguesia.
+
+Assim, nos termos da alínea Z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, determino:
+
+1 - Apoiar na freguesia da Ribeira Quente, concelho da Povoação, durante o período compreendido entre
+
+1 de Maio a 31 de Dezembro de 1999, a manutenção de um stock de emergência formado pelos produtos essenciais, pertencentes às classes “Alimentação e Bebidas” e “ Produtos de Toucador e Higiene Pessoal.
+
+O apoio financeiro consiste no pagamento dos juros correspondentes ao financiamento imobilizado com a aquisição do citado stock, mediante a constituição de uma conta corrente caucionada, na instituição bancária por onde decorrerá a operação de crédito, cujo plafond será fixado pela Direcção Regional do Comércio, Indústria e Energia.
+
+Para efeitos de controle dos movimentos da conta, deverão os beneficiários remeter a esta Direcção Regional, cópias das facturas relativas à aquisição dos bens mencionados no n.º 1 deste diploma, bem como cópias dos respectivos cheques de liquidação.
+
+Os encargos decorrentes do financiamento no período a que se refere o n.º 1 e nos montantes aprovados pelo Director Regional do Comércio, Indústria e Energia, serão processados pelo capítulo 40 do programa 10 — desenvolvimento do comércio e exportação.
+
+Os comerciantes da mencionada freguesia interessados na utilização deste apoio apresentarão, até quinze dias após a publicação do presente despacho normativo, à Direcção Regional do Comércio, Indústria e Energia, os quantitativos e valores de stock que se propõem constituir, indicando a entidade bancária por onde decorrerá a respectiva operação de crédito.
+
+A aquisição do referido stock ficará a cargo dos próprios comerciantes, que se comprometerão a manter o nível de stock por eles solicitado e aprovado pelo Director Regional do Comércio, Indústria e Energia.
+
+Até 31 de Dezembro de 1999, deverão os comerciantes liquidar, junto da instituição de crédito, no mínimo, 50% do capital em dívida e, o valor remanescente, até 30 de Abril de 2000.
+
+É vedada a utilização das contas correntes caucionadas autorizadas ao abrigo desta linha de apoio, no período compreendido entre 1 de Janeiro e 30 de Abril de 2000.
+
+A Direcção Regional do Comércio, Indústria e Energia fará o necessário acompanhamento da execução deste sistema de apoio, devendo as irregularidades detectadas ser punidas de acordo com a legislação em vigor.
+
+Para efeitos do número anterior, as entidades beneficiárias deverão facultar, sempre que se mostre necessário, a entrada nas suas instalações do pessoal da Direcção Regional do Comércio, Indústria e Energia, devidamente identificado, e fornecer informações 'e documentos relacionados com o apoio concedido.
+
+9 de Abril de 1999.- O Secretário Regional da Economia, Duarte José Botelho da Ponte.

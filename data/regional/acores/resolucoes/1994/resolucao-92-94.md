@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '426'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-026-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1994-026-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/92-1994-30928698
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/92-1994-30928698
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-026-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d4a057a7e8b8b21bb45717d41b52b987842bc8a025b5b71515e4db2d15b28393
+  source_sha256: aa6c046ef44a50c8ed0ed4809942bada09e194bf401ce0241c1daeca349a46a2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:14Z'
+  checked_at: '2026-12-23T01:23:03Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 92/94
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1994-026-S0.pdf)
+
+Considerando a necessidade de assegurar o transporte marítimo de combustíveis inter-ilhas,
+
+Considerando que o custo deste serviço deve ser associado às receitas do Imposto sobre Produtos Petroliferos, nos termos do nº 1 do artigo 9.º da Directiva n2 92/82/CEE, do conselho, de 19 de Outubro de 1992, e do Decreto-Lei n2 124//94, de 18 de Maio, pelo que deverá ser o Fundo Regional de Abastecimento a assumir o correspondente encargo;
+
+Considerando, por último, a apreciação feita às propostas recebidas, no âmbito do concurso público efectuado, cuja abertura foi autorizada por despacho do Secretário Regional da Juventude, Emprego, Comércio, Indústria e Energia, de 25 de Março de 1994, publicado no Jornal Oficial, Il série, n.º 16, de 19 de Abril de 1994, e assegurada a garantia de capacidade técnica e financeira dos concorrentes.
+
+Assim, ao abrigo do disposto na segunda parte do n.º 1 do artigo 5.º do Decreto Regulamentar Regional n.º 19/89/A, de 22 de Maio, na alínea 9) do n.º 1 do artigo 18.2 e no nº 1 do artigo 19.º do Decreto Regulamentar Regional n.2 1/94/A, de 25 de Janeiro, o Govemo resolve:
+
+1- Autorizar o Fundo Regional de Abastecimento a celebrar um contrato para o fomecimento de serviços de transporte marítimo de combustíveis líquidos entre as ilhas da Região Autónoma dos Açores, com a Mutualista Açoreana de Transportes Marítimos, SA, com início no dia 27 de Junho de 1994 e pelo período de um ano, ao preço diário de $2.715 USD.
+
+2- Aprovar a minuta do contrato referido no número anterior, de acordo com a Charter Party Sheltime 3.
+
+3- Autorizar o Fundo Regional de Abastecimento a proceder ao pagamento dos respectivos encargos, no montante de $990.975 USD, que corresponde a
+
+165 988 312$, ao câmbio do dia 22 de Junho de 1994, sendo 85 040 587$, no ano de 1994, e 80 947 725$, em
+
+Aprovada em Conselho, Ponta Delgada, 22 de Junho de 1994. - O Presidente do Govemo, João Bosco Mota Amaral.

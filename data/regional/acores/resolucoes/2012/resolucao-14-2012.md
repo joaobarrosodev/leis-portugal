@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '504'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-022-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2012-022-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/14-2012-31833314
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/14-2012-31833314
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-022-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b062ca2b0f760f6c0b43bf4375b6cb26976e0f71b2616337c86338d180c69514
+  source_sha256: 4d4b3c4f0e638eacb838c945d5944ff4bdcfeb818429f8cd02d451fc19e09fbd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:48Z'
+  checked_at: '2026-12-23T01:23:32Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 14/2012
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2012-022-S0.pdf)
+
+O Decreto Legislativo Regional n.º 30/2006/A, de 8 de agosto, prevê a celebração de contratos-programa com associações sem fins lucrativos, com vista à realização de projetos de interesse público nos domínios da promoção e animação turísticas, da criação de uma oferta estruturada de animação turística, da qualificação da oferta turística da Região e para o suporte de estudos, monitorização e acompanhamento da atividade turística nos Açores;
+
+Considerando que o artigo 10.º, n.ºs 2 e 3, daquele diploma, estabelece que compete ao Conselho do Governo Regional fixar o limite máximo do montante global das comparticipações financeiras a atribuir, no quadro dos referidos contratos-programa, bem como estabelecer as fases de candidatura do sistema;
+
+Nos termos da alínea d) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo, conjugada com os n.ºs 2 e 3 do artigo 10.º do Decreto Legislativo Regional n.º 30/2006/A, de 8 de agosto, e com a alínea e) do n.º 1 do artigo 20.º do Decreto Legislativo Regional n.º 3/2012/A, de 13 de janeiro, o Conselho do Governo resolve:
+
+1. Fixar em € 9.000.000,00 (nove milhões de euros) o limite máximo global das comparticipações financeiras a contratar no presente ano, ao abrigo das alíneas a), c) e d) do artigo 2.º do Decreto Legislativo Regional n.º 30/2006/A, de 8 de agosto.
+
+2. Que a fase de candidatura decorrerá no prazo de 30 dias úteis após a publicação da presente Resolução, à exceção das candidaturas oriundas das Ilhas de Santa Maria, Graciosa, S. Jorge, Pico, Faial, Flores e Corvo, cujo prazo termina a 30 de junho de 2012.
+
+3. Autorizar a celebração dos contratos e delegar competências no Secretário Regional da Economia, com poderes de subdelegação, para aprovar a respectiva despesa e minutas e proceder à sua outorga, em nome e em representação da Região Autónoma dos Açores.
+
+4. Autorizar o Secretário Regional da Economia a definir, por despacho, o enquadramento orçamental com os encargos resultantes da celebração dos contratos-programa, nos programas que lhe estão adstritos no respetivo Plano Regional Anual.
+
+5. A presente Resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 13 de janeiro de 2012. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

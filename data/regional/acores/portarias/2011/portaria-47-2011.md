@@ -25,12 +25,13 @@ publication:
   series: I
   supplement: null
   pages: '1660'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-094-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2011-094-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -49,14 +50,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/47-2011-31804158
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/47-2011-31804158
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-094-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 09f1745da81c4bd700294ae4c7cab0630f8eb436aeda8e88e178f16beb25714d
+  source_sha256: ab910fc011c83ab424dc9f09022bb00567196f089ac514619a79b8e8c7e48658
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,20 +74,63 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:50Z'
+  checked_at: '2026-12-23T01:23:31Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 47/2011
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2011-094-S0.pdf)
+
+Considerando a actual situação económica nacional e internacional e o impacto no conjunto de receitas dos operadores turísticos na Região, o Governo dos Açores, no âmbito de um acompanhamento diligente e actualizado das dinâmicas económicas regionais, tem consciência de que a realidade económico-social da Região necessita de um reforço de intervenção pública condizente com as dificuldades que a iniciativa privada vem a atravessar por via dos constrangimentos do sector do crédito bancário ou dos fluxos comerciais nacionais e internacional, entende justificar-se a alteração das condições definidas na Portaria n.º 5/2004, de 29 de Janeiro, alterada pela Portaria n.º 49/2004, de 24 de Junho e pela Portaria n.º 70/2005, de 8 de Setembro, e ainda, pela Portaria n.º 17/2007, de 29 de Março, quanto à forma como se processa o pagamento das taxas por emissão ou renovação das licenças, à forma de averbamento prévio das embarcações à respectiva licença, e aos montantes actuais das coimas a aplicar pela prática das respectivas infracções.
+
+Assim, manda o Governo Regional, pelo Vice-Presidente do Governo e pelos Secretários Regionais da Economia e do Ambiente e do Mar, ao abrigo do disposto nos artigos 17.º e 31.º do Decreto Legislativo Regional n.º 9/99/A, de 22 de Março, alterado e republicado pelo Decreto Legislativo Regional n.º 10/2003/A, de 22 de Março e pelo Decreto Legislativo Regional n.º 13/2004/A, de 23 de Março, o seguinte:
+
+###### Artigo 1.º
+
+São alterados os artigos 11.º e 13.º da Portaria n.º 5/2004, de 29 de Janeiro, alterada pelas Portarias n.º 49/2004, de 24 de Junho, n.º 70/2005, de 8 de Setembro e n.º 17/2007, de 29 de Março:
+
+“Artigo 11.º
+
+(…)
+
+2.A emissão da licença obriga ao pagamento das taxas correspondentes aos cinco primeiros anos de actividade, as quais podem, a requerimento do interessado, ser pagas em prestações anuais, iguais e sucessivas, devendo a primeira ser paga previamente à sua emissão e as restantes até final do mês de Março de cada ano.
+
+3.Para efeitos da renovação anual das licenças, as respectivas taxas podem ser pagas em duas prestações anuais, sendo que a primeira em montante nunca inferior a 50% do seu valor
+
+total, deverá ser paga até final do mês de Março e a segunda até final do mês de Outubro, do ano em que se proceda à renovação.
+
+5.O incumprimento do disposto nos números dois e três, no caso de pagamento em prestações, implica a não renovação da licença e a imediata cassação da mesma.
+
+Artigo 13.º
+
+(….)
+
+1.Pratica contra-ordenação, punível com coima de €500,00 a €5000,00, quem:
+
+a)(…)
+
+b)(…)
+
+c)(…)
+
+###### Artigo 2.º
+
+A presente Portaria produz efeitos à data sua assinatura.
+
+Vice-Presidência e Secretarias Regionais da Economia e do Ambiente e do Mar.
+
+Assinada em 20 de Junho de 2011.
+
+O Vice-Presidente do Governo, Sérgio Humberto Rocha de Ávila. - O Secretário Regional da Economia, Vasco Ilídio Alves Cordeiro. - O Secretário Regional do Ambiente e do Mar, José Gabriel do Álamo Meneses.

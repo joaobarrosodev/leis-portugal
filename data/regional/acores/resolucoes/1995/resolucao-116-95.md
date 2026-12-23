@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '466'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-028-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-028-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/116-1995-30922053
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/116-1995-30922053
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-028-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6af49bbeecfcf73e55c5df81aceec527a11e253c5dc2de0ace0af8d72445bdf8
+  source_sha256: 3b77e108259427ac214b1744f398f304d9d958d3bcf92c9ad7e8a18a70e7bd1d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:26Z'
+  checked_at: '2026-12-23T01:23:05Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 116/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-028-S0.pdf)
+
+Através da Resolução n.º 32/90, de 20 de Março, o Governo autorizou o lançamento do concurso público internacional da empreitada de pavimentação e remodelação da E.R. 9 - -24 entre a Vigia das Feteiras e a Vista do Rei.
+
+,
+
+Por seu tumo, a referida empreitada foi adjudicada pela Resolução n.º 139/90, de 9 de Outubro, ao Consórcio Tecnovia, SA/Sanibetão, Lda., pelo valor de 268 500 0008, acrescido de IVA, e com o prazo de execução de quinze meses.
+
+Todavia, as perturbações verificadas nos anos de 1992 e 1993, assim como as restrições ainda constantes nos anos seguintes, produziram efeitos inevitáveis no plano de trabalhos, cronograma financeiro, prazo e custo global desta empreitada, incluindo os sobrecustos a suportar, destinados a compensar os efeitos das alterações de circunstâncias associadas às expectativas contratuais.
+
+Assim, no uso da faculdade conferida pela alínea h) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, conjugada com a alínea 9) do n.º 1 do artigo 18.º do Decreto Regulamentar Regional n.º 2/95/A, de 6 de Fevereiro, o Governo resolve:
+
+1- Homologar o relatório referente à situação processual da empreitada de pavimentação e remodelação da E.R.9- 2.º entre a Vigia das Feteiras e a Vista do Rei, reportado a 31 de Maio de 1995.
+
+2- Aprovar uma compensação no montante de 17 027 6848, determinada pelos atrasos de pagamento explicitados no referido relatório.
+
+3 - Aprovar, igualmente, a compensação global de 3 048 989$, associado às alterações de circunstâncias explicitadas no citado relatório.
+
+Aprovada em Conselho, Vila Nova, Corvo, 28 de Junho de 1995. - O Presidente do Govemo, João Bosco Mota Amaral.

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '25'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-003-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1991-003-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/1-1991-30932902
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/1-1991-30932902
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-003-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 49cf4a0ccce918960f9a40f61e982e296c41f4f97f655b4bf7669334571f0c74
+  source_sha256: ef28f8ab70072d2a392a1e10bc893fab3ddbd4c6af0a7f57fa4b36c93ab39cd6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,27 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:41Z'
+  checked_at: '2026-12-23T01:22:57Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 1/91
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1991-003-S0.pdf)
+
+Nos termos do disposto no artigo 16.2, n.º 2, do Decreto Regional n.º 3/78/A, de 18 de Janeiro, conjugado com os artigos 2.º e 18.º do Decreto Regulamentar Regional n.º 14/89//A, de 26 de Abril, o Governo resolve:
+
+Autorizar o Secretário Regional da Saúde e Segurança Social a transferir para os orçamentos dos Serviços e Estabe-Jecimentos de Saúde, de acordo com o regime de duodécimos, a dotação de 13 269 492 000800, inscrita na rubrica “Serviço Regional de Saúde”, departamento 07, capítulo 04, classificação económica 38.03, alinea 01, do orçamento para 1991 da Secretaria Regional de Saúde e Segurança Social -
+
+- Direcção Regional de Saúde.
+
+Aprovada em Conselho, Ponta Delgada, 9 de Janeiro de 1991. - O Presidente do Governo, João Bosco Mota Amaral,

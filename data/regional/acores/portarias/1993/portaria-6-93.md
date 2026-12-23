@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '164'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-008-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1993-008-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6-1993-30924029
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6-1993-30924029
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-008-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 8073dab8eb40f9bd8fb2f40700efa7c811e0f10ef0f5ee3425348e4cd55d55cd
+  source_sha256: bf9e869f84cd685d07f0a4c22d692281a37b966e0e8c82002446f079b71bb0f0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,20 +71,101 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 7
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:01Z'
+  checked_at: '2026-12-23T01:23:01Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 6/93
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1993-008-S0.pdf)
+
+Considerando o Regulamento (CEE) n.º 1600/92, do Conselho, de 15 de Junho, que estabelece as medidas específicas relativas a determinados produtos agrícolas a favor dos arquipélagos dos Açores e da Madeira.
+
+Considerando o Regulamento (CEE) n.º 3518/92, da Comissão, de 4 de Dezembro, que estabelece as normas de execução das medidas específicas afavor dos Açores no que respeita à produção de ananás.
+
+Manda o Governo da Região Autónoma dos Açores, pelo Secretário Regionalda Agricuitura e Pescas e ouvido o INGA-
+
+- Instituto Nacional de Intervenção e Garantia Agrícola, o seguinte:
+
+###### Artigo 1.º
+
+1.0sprodutores de ananás no território da Região Autónoma dos Açores, que pretendam beneficiar da ajuda prevista no artigo 30.º do Regulamento (CEE) n.º 1600/92, de 15 de Junho, deverão apresentar os seus requerimentos de candidatura no IAMA, em modelo próprio a fornecer por estes serviços.
+
+2. Aajuda será paga até ao montante máximo de 2000 ton.
+
+###### Artigo 2.º
+
+A apresentação das candidaturas deverá verificar-se, para cada ano, nos períodos seguintes:
+
+a) Embaneiro, para a produção de ananás colhida durante os meses de Julho a Dezembro do ano anterior;
+
+b) Embulho, para a produção de ananás colhida durante os meses de Janeiro a Junho do ano em curso.
+
+###### Artigo 3.º
+
+1. Para que o produtor tenha direito a beneficiar da ajuda, o requerimento de candidatura deverá conter as indicações seguintes:
+
+a) Oapelido, onome próprio e o endereço do requerente;
+
+b) A quantidade de ananás recolhida durante o período emcausa;
+
+c) Asuperfície utilizada na produção do ananás, objecto do pedido.
+
+2. Para além das exigências previstas no número anterior, o produtor deverá ainda assumir os compromissos de:
+
+a) Respeitara legislação nacional e comunitária aplicável;
+
+b) Autorizar os funcionários do organismo processador a procederem ao controlo das suas declarações, em qualquer ocasião e enquanto vigorarem os compromissos assumidos.
+
+Verte MM
+
+###### Artigo 4.º
+
+1. Anualmente, as operações de controlo serão efectuadas pelo IAMA durante os períodos seguintes:
+
+a) Para o pedido apresentado em Janeiro, durante os meses de Julho a Dezembro, do ano anterior,
+
+b) Para o pedido apresentado em Julho, durante os meses de Janeiro e Junho, do ano em curso.
+
+2. Para efeitos do número anterior, o requerente apresentará um plano de exploração, em Junho e Dezembro, respectivamente, em modelo afornecer pelo IAMA, contendo as indicações seguintes:
+
+a) Númerode estufas destinadas à plantação definitiva e identificação das mesmas;
+
+b) As datas de ptantação e o número de plantas;
+
+c) Épocas de aplicação dos "fumos";
+
+d) Data provável de colheita.
+
+3. O controlo será feito por inspecção no local, de uma formainopinada, ou através de umcontrolo físico e documental da presença dos produtos em armazém, teito de uma forma inesperada.
+
+4. O organismo processador poderá solicitar ainda qualquer informação ou documento comprovativo complementar que seja considerado útil para a determinação do montante da ajuda.
+
+###### Artigo 5.º
+
+O IAMA tomará em articulação com o INGA, as medidas consideradas necessárias para a garantia do disposto nos n.ºs2e3doartigo 2.º do Regulamento 3518/92, da Comissão, de 4 de Dezembro.
+
+###### Artigo 6.º
+
+Depois de concluídos os processos de candidatura à ajuda, e os controlos, o IAMA remeterá ao INGA, para efeitos de pagamento, os processos das candidaturas elegíveis, prestando todos os esclarecimentos que o INGA considere necessários.
+
+###### Artigo 7.º
+
+Estediploma produz efeitos no dia a seguir à sua publicação.
+
+Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 10 de Fevereiro de 1993.
+
+O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.

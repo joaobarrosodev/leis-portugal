@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '730'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-026-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-026-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/143-1998-31015236
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/143-1998-31015236
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-026-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 92bdbbaca0663f3f67ebf4032b35d956c27452e77e0d20e2d6f316ae2f13c900
+  source_sha256: 46f05c424435bc89488d6bfa7b3ad13ac7c7313a052286e919aa94b6eaa73cfe
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:21Z'
+  checked_at: '2026-12-23T01:23:11Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 143/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-026-S0.pdf)
+
+Considerando que pela Resolução n.º 258/97, de 4 de Dezembro, o Governo Regional autorizou a abertura de um concurso público para a empreitada de construção de dois blocos destinados a instalações sanitárias. gabinetes e remodelação da cozinha do Hospital de Angra do Heroismo, pelo preço base de 190.000 contos:
+
+Considerando que, no decurso do processo surgiram vários problemas e deticiências processuais que levaram a comissão de abertura de propostas a propor a anulação do concurso;
+
+Considerando que face à urgência das referidas obras, se procedeu às rectificações necessárias, aproveitando para incluir no projecto a infra-estruturas da rede informática daquela unidade de saúde:
+
+Considerando que o projecto está concluido e em condições de ser posto a concurso, tornando-se premente a sua concretização.
+
+Assim, ao abrigo do disposto na alínea h) do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1. Anular. nos termos do n.º 8, do artigo 95.º, do Decreto-Lei n.º 405/93, ce Dezembro, o concurso público para a empreitada de construção de dois blocos destinados a instalações sanitárias, gabinetes e remodelação da cozinha do Hospital de Angra do Heroísmo, a que se refere a Resolução n.º 258/97, de 4 de Dezembro
+
+2. Autorizar, nos termos das disposições conjugadas dos artigos 7.º, 31.º e 32.º do Decreto-Lei n.º 55/95. de 29 de Março. com a redacção do Decreto-Lei n.º 80/96, de 21 de Junho, da alinea e) do n.º 1 do artigo 8.º e do artigo 10.º, ambos do Decreto Legislativa Regional n.º 26-B/97/A, de 30 de Dezembro, a abertura de um novo concurso público para a empreitada de construção de dois blocos destinados as Instalações sanitárias, gabinetes, remodelação da cozinha e infra-estrutura da rede informática do Hospital de Angra do Heroismo, pelo preço base de
+
+250.000 contos.
+
+3. Delegar no Secretário Regional da Educação e Assuntos Sociais, ao abrigo do n.º 4, do artigo 9.º do Decreto-Lei n.º 55/95. de 29 de Março, competências para aprovar o respectivo programa de concurso. caderno de encargos e aviso de concurso, bem como para a nomeação da Comissão de Análise de propostas.
+
+4. Deiegar, nos termos do n.º 5, do artigo 67.º, do Decreto-Lei n.º 55/95, de 29 de Março, na Comissão de Análise de propostas a realização da audiência prévia dos concorrentes.
+
+Aprovada em Conselho do Governo, Madalena - Pico.
+
+4 de Junho de 1998. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

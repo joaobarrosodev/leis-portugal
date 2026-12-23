@@ -24,12 +24,13 @@ publication:
   series: I
   supplement: null
   pages: '3011'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-149-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2010-149-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/18-2010-31778084
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/18-2010-31778084
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-149-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:20:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 43f4a9c9ab0172fb06ccb1a6666b8c3601aa139b07eedaa4ef9e24a83101b46a
+  source_sha256: 62256ec64037712624e6c17bf9d2e9c66d65af491967e4a826ce0c40031fa752
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +75,25 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:20:00Z'
+  checked_at: '2026-12-23T01:23:30Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Declaração de Rectificação n.º 18/2010
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2010-149-S0.pdf)
+
+A Declaração de Rectificação publicada com o n.º 17/2010, no Jornal Oficial, I série, n.º 147, de 13 de Setembro de 2010, p.2984, que rectificou a Resolução n.º 123/2010, de 9 de Setembro, que declarou a utilidade pública, com carácter de urgência, da expropriação das parcelas de terreno necessárias à execução da obra pública "Lanço 3.1 - Barreiros/Algarvia - Aditamento 1", que integra a concessão outorgada à EUROSCUT AÇORES, omitiu, devido a problemas informáticos, o quadro anexo a esta Declaração de Rectificação com o n.º 0,23.2.
+
+Assim, publica-se agora o referido quadro:
+
+14 de Setembro de 2010. – O Chefe de Gabinete, Luís Jorge Araújo Soares.

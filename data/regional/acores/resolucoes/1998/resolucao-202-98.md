@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '1034'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-038-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-038-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/202-1998-31018966
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/202-1998-31018966
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-038-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: bd5a8902d834c5e07f2031908ab73e63b2d5f9244aae26acfd13043416093d1e
+  source_sha256: c53efd144cdc4ee580a808ee3f02ee943ac08feaa0764bd468fb37767f752af0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:35Z'
+  checked_at: '2026-12-23T01:23:11Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 202/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-038-S0.pdf)
+
+Considerando que a Região Autónoma dos Açores é titular de um prédio com a área de 4.780.6 m2, sito à Vila das Lajes das Flores, inscrito na respectiva matriz predial coo o artigo
+
+5.069, e descrito na Convocatória do Registo Predial de Lajes das Flores com o n.º 504/Lajes;
+
+Considerando que a Câmara Municipal das Lajes, possui sete lotes vagos, na urbanização de auto-construção na Vila das Lajes, de que é proprietária;
+
+Considerando que a Região Autónoma dos Açores tem interesse na promoção de um concurso para atribuição dos lotes em questão, em regime de auto-construção.
+
+Assim, nos termos da alínea h) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1 — Autorizar a permuta, do prédio pertencente à Região Autónoma dos Açores, sito à Padre Américo, na Vila da Lajes das Flores, inscrito na respectiva matriz predial sob o artigo 5.069 da freguesia de Lajes, e descrito na Conservatória do Registo Predial de Lajes com o n.º 504/Lajes, com a área de 4.780.6 m2, pelos lotes de terreno destinados à auto-contrução, sitos à urbanização da Câmara Municipal das Lajes das Flores, inscritos nas respectivas matrizes prediais urbanas com os artigo 485, 486, 487, 488, 489, 490 e 491 e descritos na Conservatória do Registo Predial com os n.ºs 236, 237, 238, 239, 240, 241 e 242, com a área de 475.5 m2 cada, pertencentes à Câmara Municipal das Lajes das Flores.
+
+2 — Autorizar a Secretaria Regional da Habitação e Equipamentos, a celebrar a escritura de permuta dos terrenos em questão.
+
+3 -— Delegar na Chefe de Gabinete do Secretário Regional da Habitação e Equipamentos ou em quem ela designar, poderes para outorgar na escritura de permuta, em nome e representação da Região Autónoma dos Açores.
+
+Aprovada em Conselho do Governo, Santa Cruz das Flores, 3 de Setembro de 1998. — O Presidente do Governo, Carlos M anuel Martins do Vale César.

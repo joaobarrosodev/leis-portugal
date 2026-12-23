@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '390'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1982-043-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1982-043-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/65-1982-30998724
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/65-1982-30998724
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1982-043-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 158cc4bb1d7d27256cd75789f3be3543c1233947bb2849d15211cff704453e78
+  source_sha256: 8b9a38dabd58058e4616eca1eee6722b85056d9e01999d99775d581ae7e29c79
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:43Z'
+  checked_at: '2026-12-23T01:22:47Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 65/82
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1982-043-S0.pdf)
+
+A Portaria nº 27-4/81. de 23 de Junho. autorizou a Empresa Insular de Electricidade - E.N.. cuja titularidade patrimonial foi transferida para a Empresa de Electricidade dos Açores - E.P., a emitir um empréstimo por obrigações para saneamento financeiro, ao abrigo da Resolução nº 58/“AMI, de 23 de Junho, até ao montante global de 331 721 contos.
+
+O nº 1º, 2 da Portaria noº 27-A/81 concedida também à ETE-EN a faculdade de, nos termos do nº 2 do artº 2º do Decreto-Lei nº 146/78, de 19 de Junho, pagar por meio de obrigações para saneamento financeiro. a emitir nas mesmas condições das que se destinam à liquidação do montante referido no nº 1 do artº 1º, os juros vencidos do empréstimo obrigacionista inicial nos anos de 1981, 1982 e
+
+Considerando que essa faculdade foi concedida devido à situação financeira em que encontrava a empresa à data da publicação daquela Portaria, e que se mantêm as condições
+
+a ela subjacentes.
+
+Manda o Governo Regional dos Açores, pelos Secretários Regionais das Finanças e do Comércio e Indústria, o seguinte:
+
+1º — É autorizada a Empresa de Electricidade dos Açores-EP. a emitir, usando da faculdade constante do nº 1º, 2 da Portaria nº 27-A/81, de 17 de Junho, um empréstimo por obrigações para saneamer\*n financeiro rio montante de 26 824 contos, valnr dos juros do empréstimo obrigacionista emitido no âmbito da autorização global constante do diploma atrás referido, vencidos em 15 de Dezembro de 1981.
+
+2º — As obrigações emitidas ao abrigo da presente portaria serão entregues às instituições de crédito subscritores do empréstimo autorizado pela Portaria.nº 27-4/81, de 23 de Junho, em pagamento dos juros deste empréstimo vencidos em 15 de Dezembro de 1981.
+
+3º — As obrigações cuja emissão é agora autorizada vencem juros desde 15 de Dezembro de 1981, sendos os primeiros pagos em 15 de Dezembro de 1982, - &o -período -qwe decorre
+
+desde 15 de Dezembro de 1981 até 14 de Dezembro de 1982.
+
+4º — O empréstimo autorizado pela presente portaria será amortizado em sete anuidades iguais, vencende-se a primeira em 15 de Dezembro de 1985 e a última em 15 de Dezembro de 1991.
+
+5º — Mantêm-se em vigor, em relacão ao empréstimo obrigacionista de 26 824 contos, autorizado pela presente portaria, as disposições dos nº.s 3º, 1e 3, e 5º da Portaria nº 27-A/81, de 23 de Junho.
+
+Secretarias Regionais das Finanças e do Comércio e Indústria, aos 27 de Outubro de 1982. — O Secretário Regional das Finanças, Raul Gomes dos Santos. O Secretário Regional do Comércio e Indústria, Américo Natalino de Viveiros. mo 0 sfRIE-NÓMEROS

@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1280'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-073-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2014-073-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/110-2014-32001283
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/110-2014-32001283
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-073-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:07:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0deaafc8d1f9f25e06b0cc044764f6590cd2298fc55ae66504c52ac0ae8b238e
+  source_sha256: 120fc659997011c9b66022bc7e6de373ee02448e7be7116ab545d4ced0abcaa3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:07:22Z'
+  checked_at: '2026-12-23T01:23:35Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 110/2014
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2014-073-S0.pdf)
+
+Considerando que a Açorsonho - Hotéis, Lda. requereu o reconhecimento como Projeto de Interesse Regional (PIR) do projeto de investimento, a implementar no concelho de Ponta Delgada, Ilha de São Miguel, que consiste na construção de um empreendimento turístico, na tipologia de Hotel dimensionado para a classificação de 5 estrelas, com capacidade de 125 unidades de alojamento, designado por “Pedras do Mar – Hotel Resort and Spa”;
+
+Considerando o caráter inovador do projeto, sobretudo no que toca a operacionalização da primeira atividade hoteleira de 5 estrelas em São Miguel, que permitirá reestruturar a oferta hoteleira regional, a expansão da capacidade e qualidade da hotelaria regional, numa clara aposta num modelo baseado na criação de valor acrescentado;
+
+Considerando que este projeto pode contribuir para a imagem de marca do destino em que se insere, associando-lhe uma imagem de excelência e de sustentabilidade;
+
+Considerando que a Açorsonho - Hotéis, Lda., através da unidade hoteleira “Pedras do Mar – Hotel Resort and Spa”, pretende promover sinergias com a envolvente micaelense, nomeadamente, a beleza natural, a rica cultura da ilha e infraestruturas recreativas de excelência, disponibilizando um conjunto de serviços e a vivência das características únicas da ilha de São Miguel, em termos culturais e recreativos.
+
+Considerando que o projeto em apreço contextualiza-se na estratégia de desenvolvimento regional, em linha com as medidas e objetivos gerais consagrados no Programa do XI Governo Regional para a área do turismo, uma vez que contribuirá para o desenvolvimento económico, social e turístico do concelho de Ponta Delgada, e consequentemente da ilha de S. Miguel e da Região;
+
+Considerando o elevado valor do investimento realizado em matéria de eficiência energética e o recurso a medidas de comprovada sustentabilidade ambiental.
+
+Considerando que foi apresentado o respetivo pedido de reconhecimento de PIR em conformidade com o disposto no n.º 1 do artigo 3.º do Decreto Regulamentar Regional n.º 6/2011/A, de 15 de fevereiro;
+
+Assim, nos termos da alínea d) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e ao abrigo do disposto no n.º 1 do artigo 7.º do Decreto Regulamentar Regional n.º 6/2011/A, de 15 de fevereiro, o Conselho do Governo resolve:
+
+1 - Reconhecer o projeto “PEDRAS DO MAR – HOTEL RESORT AND SPA”, a desenvolver na ilha de São Miguel, promovido pela empresa Açorsonho - Hotéis, Lda., como Projeto de Interesse Regional (PIR).
+
+2 - Determinar que o presente reconhecimento seja válido até 31 de dezembro de 2015.
+
+3 - Determinar que, caso se verifiquem alterações nos pressupostos iniciais do projeto apresentado, ou incumprimento por motivos imputáveis ao promotor, haverá lugar à revogação imediata do presente reconhecimento.
+
+4 - A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, nas Velas, em 24 de junho de 2014. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

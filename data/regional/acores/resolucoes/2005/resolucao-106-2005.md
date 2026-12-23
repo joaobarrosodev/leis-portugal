@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '643'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-027-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-027-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/106-2005-31271244
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/106-2005-31271244
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-027-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 76a81d404f47824eced2d827e5507e590d463163b6de89a7e31e9bd14a223941
+  source_sha256: db8d3ed3765cf6d149c3a59c8630c50c5521aa0c28c201ecc5fbf72c3831373a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,27 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:10Z'
+  checked_at: '2026-12-23T01:23:23Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 106/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-027-S0.pdf)
+
+Nos termos das alíneas b), z) e aa) do artigo 60.º do Estatuto Político-Administrativo, o Conselho do Governo resolve:
+
+Autorizar o Secretário Regional dos Assuntos Sociais a transferir para a SAUDAÇOR – Sociedade Gestora de Recursos e Equipamentos da Saúde dos Açores, SA, de acordo com o regime de duodécimos, a dotação de €177.795.415,00 (cento e setenta e sete milhões, setecentos e noventa e cinco mil, quatrocentos e quinze euros), ou a que resultar de eventuais revisões, inscrita no Orçamento da Região Autónoma dos Açores para o ano de 2005, da rubrica “Serviço Regional de Saúde”, Departamento 07, Capítulo 04, Divisão 01, Código 04.03.05, alínea a), do Orçamento para 2005, da Secretaria Regional dos Assuntos Sociais -
+
+- Serviço Regional de Saúde, ao abrigo do artigo 18.º da Lei n.º 79/98, de 24 de Novembro, em conjugação com o disposto na alínea e) do artigo 9.º do Decreto Legislativo Regional n.º 8/2005/A, de 20 de Maio.
+
+Aprovada em Conselho do Governo Regional, em Santa Cruz da Graciosa, em 21 de Junho de 2005. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

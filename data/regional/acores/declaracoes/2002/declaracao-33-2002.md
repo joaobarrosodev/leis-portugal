@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1018'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-038-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2002-038-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/33-2002-31104596
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/33-2002-31104596
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-038-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:05:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4a322acc88d3d1cef892da053a9c94e9792c179cc1c60df2a2058bab6a37badb
+  source_sha256: f397dbc7e8b2103763255450db241b070e4677e91b5ea7e1684a0acf50882742
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,105 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:05:21Z'
+  checked_at: '2026-12-23T01:23:19Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Declaração n.º 33/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-038-S0.pdf)
+
+O Despacho Normativo n.º 37/2002, que publica a Conta Provisória da Região Autónoma dos Açores, respeitante ao 1.º Trimestre de 2002, publicado no Jornal Oficial, I série, n.º 29, de 18 de Julho de 2002, p. 845, referente ao Mapa I, saiu com algumas incorrecções, pelo que se procede agora de novo à sua publicação.
+
+MAPA I
+
+Síntese da conta provisória
+
+Primeiro trimestre de 2002
+
+11 de Setembro de 2002. – O Director Regional da Ciência e Tecnologia, Henrique Schanderl.
+
+RECEITAS ............................................................................................................
+
+. Correntes .............................................................................................................
+
+. Capital .................................................................................................................
+
+Soma .....................
+
+. Contas de Ordem ................................................................................................
+
+. Saldos de anos findos ..................................................................................
+
+. De Contas da Região ...................................................................................
+
+. De Contas de Ordem ...................................................................................
+
+2. DESPESAS .......................................................................................................
+
+. Correntes ......................................................................................................
+
+. Capital ...........................................................................................................
+
+. Plano .............................................................................................................
+
+Soma ......................
+
+. Contas de Ordem .........................................................................................
+
+3. SALDO ..............................................................................................................
+
+. De Conta da Região .....................................................................................
+
+. De Contas de Ordem ...................................................................................
+
+264.069.376,50
+
+123.954.981,38
+
+36.954.874,49
+
+160.909.855,87
+
+74.680.294,63
+
+28.479.226,00
+
+234.282,16
+
+28.244.943,84
+
+244.978.856,35
+
+104.287.836,88
+
+329.395,00
+
+53.795.988,18
+
+158.413.220,06
+
+86.565.636,29
+
+19.090.520,15
+
+2.730.917,97
+
+16.359.602,18
+
+Designação
+
+(Euros)
+
+Valores
+
+\* Saldo provisório

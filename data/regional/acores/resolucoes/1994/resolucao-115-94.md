@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '555'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-035-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1994-035-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/115-1994-30925852
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/115-1994-30925852
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-035-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 176e5d60cf9a849abfa0ed360717935605f7095280793ded8f3a0fab4003fdf3
+  source_sha256: 81cb726d2d4986278adf8a5cd22c1fe6c6387ffefbaf2a456686b0f5d3e69d8a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:45Z'
+  checked_at: '2026-12-23T01:23:03Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 115/94
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1994-035-S0.pdf)
+
+Considerando que o Programa do V Governo faz uma aposta decisiva na recuperação da rede viária regional;
+
+Considerando, ainda, a necessidade de proceder ao melhoramento da estrada, que liga a freguesia das Lajes à Freguesia de Santa Bárbara, na Ilha Terceira.
+
+Assim, ao abrigo do disposto nas alíneas h) e 0) do arti-9056.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Govemo resolve:
+
+1- Autorizar a Secretaria Regional da Habitação, Obras Públicas, Transportes e Comunicações, através da direcção regional de Estradas, a abrir concurso público para adjudicação da empreitada de pavimentação embetão betuminoso da ER- 1 - 1.º, entre afreguesia de Lajes e a freguesia de Santa Bárbara, na ilha Terceira, com o preço base de 950 000 0008, com exclusão do IVA, e com o prazo de execução estimado em 26 meses.
+
+2- Aprovar a minuta do respectivo anúncio.
+
+3- Revogar a Resolução n.º 37/94, de 3 de Março.
+
+Aprovada em Conselho, Ponta Delgada, 18 de Agosto de 1994. - O Presidente do Govemo, João Bosco Mota Amaral.

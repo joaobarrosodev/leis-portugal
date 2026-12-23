@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '1519'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-077-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2009-077-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/84-2009-31617419
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/84-2009-31617419
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-077-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 59f1fa1f439b8286659e4c32ca01e59d8ade469c8940615fedf39558903bdd3a
+  source_sha256: fdf9dbb5956b8f7d3f7977810b87cc60cc6c075104c740075eadca12bf275d87
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:09Z'
+  checked_at: '2026-12-23T01:23:27Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 84/2009
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2009-077-S0.pdf)
+
+Considerando que através da Resolução do Conselho de Governo n.º 24/2008, de 20 de Fevereiro, foi declarada a utilidade pública da expropriação do prédio urbano identificado no mapa anexo à referida resolução, por ser necessário para a constituição de um loteamento habitacional na freguesia da Maia, concelho de Ribeira Grande.
+
+Considerando que, pela mesma Resolução, foram delegados no Director Regional de Habitação, com a faculdade de subdelegar, os poderes necessários para, em nome e em
+
+representação da Região Autónoma dos Açores, intervir no processo de expropriação em causa.
+
+Considerando que através do Despacho Conjunto n.º 1270/2008, de 15 de Dezembro de 2008, do Presidente do Governo Regional dos Açores e da Secretária Regional do Trabalho e Solidariedade Social, foi nomeado Carlos Manuel Redondo Faias, em regime de comissão de serviço, e por um período de três anos, para o exercício de funções de Director Regional da Habitação.
+
+Considerando que se torna urgente promover a satisfação das necessidades habitacionais da população da freguesia da Maia;
+
+Assim, nos termos das alíneas a) e d), no n.º 1, do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, do artigo 35.º e seguintes do Código do Procedimento Administrativo, aprovado pelo Decreto-Lei n.º 442/91, de 15 de Novembro, na redacção dada pelo Decreto-Lei n.º 6/96, de 31 de Janeiro, e do n.º 1 do artigo 90.º do Código das Expropriações, aprovado pelo Decreto-Lei n.º 168/99, de 18 de Setembro, com a redacção conferida pela Lei n.º 56/2008, de 4 de Setembro, o Conselho do Governo resolve:
+
+1. Delegar no Director Regional de Habitação, Carlos Manuel Redondo Faias, com a faculdade de subdelegar, os poderes necessários para, em nome e em representação da Região Autónoma dos Açores, praticar todos os actos administrativos e contratos no âmbito do processo de expropriação em causa.
+
+2. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, na Madalena – Pico, em 6 de Maio de 2009. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

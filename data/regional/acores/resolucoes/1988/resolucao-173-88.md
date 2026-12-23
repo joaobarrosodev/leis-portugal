@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '668'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-035-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1988-035-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/173-1988-30938466
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/173-1988-30938466
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-035-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 837c52059f19dfcf19f7320f2ddd173d552dfeaa9f9de7b93463e9d2d4f3f615
+  source_sha256: 96fb1c22410e3ac8f4148920cd5c9c624b02f68af3d86e97fd46e5149c929f25
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:15Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 173/88
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1988-035-S0.pdf)
+
+O objectivo do desenvolvimento industrial dos Açores - que é fundamental para que o desafio da integração na Comunidade seja vencido - para lograr sucesso importa que seja fortemente apoiado por auxílios públicos às empresas.
+
+Neste sentido estão em curso diversos programas: uns em vias de concretização, outros já em pleno funcionamento.
+
+Exemplo deste último caso é o do Sistema de Incentivos de Base Regional (SIBR) no âmbito do qual já foi seleccionado o primeiro grupo de projectos.
+
+Acontece que as finalidades pretendidas com a atribuição dos benefícios financeiros só serão plenamente atingidas se as empresas tiverem à sua disposição um processo célere de pagamentos, que evite penalizá-las, em boa verdade desnecessariamente, com demoras no processamento dos montantes dos incentivos, isto é, à medida que o investimento vai sendo concretizado, a correspondente compensação deverá ser paga com prontidão. Assim:
+
+O Governo resolve:
+
+1 - Os estímulos a conceder no âmbito do Sistema de Incentivos de Base Regional, criado pelo Decreto--Lei nº. 15-A/88, de 18 de Janeiro, e aplicado na Região pelo Decreto Legislativo Regional nº.
+
+31/88/A, de 23 de Julho, serão agos através do Fundo Regional de Abastecimento (FRA).
+
+2 - Para efeitos do disposto no nº. anterior e no exercício da competência de acompanhamento e fiscalização prevista no artigo 72. do Decreto Legislativo Regional nº. 31/88/A, a Direcção Regional da Indústria fornecerá ao FRA os elementos necessários ao processamento dos pagamentos.
+
+3 - No orçamento do FRA deverão ser efectuadas as transferências de verbas necessárias à execução do disposto no nº. 1.
+
+Aprovada em Conselho, Ponta Deigada, 11 de Agosto de 1988. O Presidente do Governo, Jodo Bosco Mota Amaral.

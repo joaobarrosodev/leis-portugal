@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '962'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-048-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2001-048-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/158-2001-31073511
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/158-2001-31073511
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-048-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 58a3451cc806ffbb7ee710480e20110a7a1c7a04fed7b4e43a3bdaa64cfd5516
+  source_sha256: f56ad80e90ff450c689041e32c4c98645fe593498684c1bacb5ebcc14d301464
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:04Z'
+  checked_at: '2026-12-23T01:23:18Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 158/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-048-S0.pdf)
+
+Considerando que, pela Resolução n.º 140/97, de 31 de Julho, foi concedido à Soturim - Sociedade Turística Imobiliária, Lda., um apoio financeiro ao abrigo do disposto na alínea a) do n.º 1 do artigo 8.º do Decreto Legislativo Regional n.º 8/96//A, de 14 de Junho, no montante de 216 192 000$, destinado à ampliação, remodelação e reequipamento do hotel Vinha d’Areia;
+
+Considerando que o prazo de execução fixado por aquela resolução foi alargado até 30 de Junho de 2000, pela Resolução n.º 124/99 de 22 de Julho e, posteriormente, até 31 de Março de 2001, pela Resolução n.º 171/2000, de 12 de Outubro;
+
+Considerando que o mais recente documento de despesa relativa ao projecto aprovado data de 18 de Abril de 2001;
+
+Considerando que da vistoria ao empreendimento, realizada por um engenheiro civil, se conclui que as obras se encontram concluídas e que o hotel se encontra equipado e a funcionar, de acordo com o mapa de investimento;
+
+Assim, no uso das competências conferidas pelas alíneas
+
+a) e b) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e ao abrigo da alínea a) do n.º 1 do artigo 8.º do Decreto Legislativo Regional n.º 8/96/A, de 14 de Junho, com as alterações introduzidas pelo Decreto Legislativo Regional n.º 6/2000/A, de 17 de Abril, o Governo resolve o seguinte:
+
+1. Considerar como data da conclusão do projecto de investimento destinado à ampliação, remodelação e reequipamento do hotel Vinha d’Areia, e de encerramento do respectivo processo, a data do mais recente documento de despesa relacionada como projecto aprovado;
+
+2. Autorizar o alargamento do prazo de conclusão do referido projecto até 18 de Abril de 2001.
+
+3. A presente resolução produz efeitos imediatos.
+
+Aprovada em Conselho do Governo, Vila do Porto – Santa Maria, 5 de Novembro de 2001. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

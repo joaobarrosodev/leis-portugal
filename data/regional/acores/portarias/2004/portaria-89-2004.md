@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '1458'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-048-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2004-048-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/89-2004-31223918
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/89-2004-31223918
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-048-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 312da9a0baa6dd9e04b7036156a70dc1dee6553c47f0180a6bf234fd2dcd9455
+  source_sha256: 8fdc715a120d408a1239c1adbf07cf6ae64c6688593f8aa6b99edb04a4107fd2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,57 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:59Z'
+  checked_at: '2026-12-23T01:23:22Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 89/2004
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2004-048-S0.pdf)
+
+Considerando que o estado das rodovias da Ilha das Flores tende a provocar um excepcional desgaste nos veículos que nelas circulam, pela Portaria n.º 18/2003, de 27 de Março, foi estabelecida, para vigorar no ano de 2003, uma redução do tarifário previsto para as inspecções e reinspecções obrigatórias de veículos, quando estas se realizassem naquela Ilha;
+
+Considerando que, no ano de 2004, se mantém os pressupostos que determinaram a redução do referido tarifário.
+
+Assim, ao abrigo da alínea g) do n.º 1 do artigo 227.º da Constituição, e das alíneas a) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, conjugados com a alínea c) do artigo 10.º e a alínea g) do artigo 12.º, ambos do Decreto Regulamentar Regional n.º 33/2000/A, de 11 de Novembro, manda o Governo da Região Autónoma dos Açores, pelos Secretários Regionais da Habitação e Equipamentos e da Economia, o seguinte:
+
+1 - Pelas inspecções e reinspecções obrigatórias de veículos que se realizem na Ilha das Flores no ano 2004, a entidade autorizada a exercer actividade de inspecção de veículos nessa ilha cobrará apenas 50% do valor das tarifas em vigor na Região
+
+Autónoma dos Açores.
+
+2 - O diferencial de valor resultante da redução a que alude o número anterior será pago pelo Fundo
+
+Regional dos Transportes à entidade autorizada a exercer actividade de inspecção de veículos, mediante apresentação de nota de débito ou factura, acompanhada dos documentos comprovativos das
+
+inspecções realizadas.
+
+3 - A presente portaria reporta os seus efeitos a 1 de Janeiro de 2004.
+
+Secretaria Regionais da Habitação e Equipamentos e da Economia.
+
+Assinada em 28 de Outubro de 2004.
+
+O Secretário Regional da Habitação e Equipamentos, José António Vieira da Silva Contente. - O Secretário Regional da Economia, Duarte José Botelho da Ponte.
+
+ASSINATURAS
+
+I série ................................................................ 37,00 € II série ............................................................... 37,00 € III série .............................................................. 31,00 € IV série ............................................................. 31,00 € I e II séries ......................................................... 67,00 € I, II, III e IV séries ................................................. 123,50 € Preço por página .............................................. 0,50 € Preço por linha ................................................. 1,50 € Os preços indicados incluem IVA à sua taxa legal.
+
+O preço dos anúncios é de (1,50 euros) por cada linha, dependendo a sua publicação do pagamento antecipado, a efectuar no Gabinete de Edição do Jornal Oficial, Palácio da Conceição, 9504-509 Ponta Delgada (Açores).
+
+A conta do Jornal Oficial da Região Autónoma
+
+dos Açores no Banco Comercial dos Açores tem o n.º 001200009876989430130.
+
+O endereço electrónico do Jornal Oficial da Região Autónoma dos Açores é jornaloficial@azores.gov.pt.
+
+O endereço do site na internet do Jornal Oficial da Região Autónoma dos Açores é http://jo.azores.gov.pt.

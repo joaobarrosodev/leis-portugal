@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '363'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-031-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1978-031-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/85-1978-31008955
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/85-1978-31008955
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-031-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:16:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0e718d07579a7f7cccd3ecbaaaec877ace3fe6c77ae5b123c815facc3af1b948
+  source_sha256: f8f3f410162cc8328a6483cfdd71b92fd62196e33d0a41aa7310e9664ae7e500
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,83 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:16:28Z'
+  checked_at: '2026-12-23T01:22:44Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 85/78
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1978-031-S0.pdf)
+
+o abrigo da Resolução n.º 65/78 do Governo do Orçamento da Secretaria Regional do Equipamento Regional dos Açores, de 10 de Outubro de 1978 e nos Social om vigor: ii MP
+
+termos do art.º 3.º do Decreto Regulamentar Regional
+
+GABINETE DO SECRETÁRIO
+
+REGIONAL, DIRECÇÃO REGIO-
+
+NAL DE OBRAS PÚBLICAS E
+
+EQUIPAMENTO E
+
+DIRECÇÃO REGIONAL
+
+DE HABITAÇÃO, URBANISMO
+
+E AMBIENTE
+
+Despesas correntes
+
+Remunerações certas e permanentes:
+
+Salários do pessoal eventual 160 000$00 Remunerações do pessoal diverso 160 000$00 Bens não duradouros — Matérias primas e subsidiárias 30 000800
+
+Bens não duradouros — Combusti- . veis e lubrificantes
+
+Bens não duradouros — Outros
+
+700 000$00
+
+650 000$00
+
+Aquisição de serviços — Não especi ficados 1.680 000800
+
+Outras despesas correntes:
+
+Seguros de material
+
+DIRECÇÃO DE OBRAS PÚBLICAS.
+
+DE PONTA DELGADA
+
+Despesas correntes
+
+Remunerações certas e permanentes:
+
+Salários do pessoal dos quadros 800 000$00 Remunerações do pessoal diverso 800 000$00 Investimentos do Plano .
+
+Saneamento Básico
+
+Despesas correntes
+
+Transferências — Sector público
+
+Despesas de capital
+
+Transferências — Sector público 1.000 000800 Material de Transporte
+
+Despesas de capital
+
+Transferências — Sector público 2 000 000800 Outras despesas de capital 2 000 000800 TOTAL 5 640 000800 5 640 000800
+
+Secretarias Regionais das Finanças e do Equipamento Social, 10 de Outubro 'de 1978. — O Secretário Regional das Finanças, Raúl Gomes dos Santos. — O Secretário Regional do Equipamento Social, João Bernardo Pacheco Rodrigues.

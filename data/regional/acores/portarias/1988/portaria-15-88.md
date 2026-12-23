@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '113'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-009-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1988-009-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/15-1988-30934343
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/15-1988-30934343
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-009-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 1eaad0fe8d016c30dc2f53444c0d298dd0395d84339d94a83e844092532a9f52
+  source_sha256: 3ec38908fca0d5f4d08df936ad47e831d50f0b28e2fd307da63500962a342084
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:12Z'
+  checked_at: '2026-12-23T01:22:54Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 15/88
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1988-009-S0.pdf)
+
+A Portaria nº. 72/85, de 12 de Novembro, que estabeleceu o regime de comparticipação dos medicamentos pelo Serviço Regional de Saúde, não inclui as vacinas hipossensibilizantes. No entanto tais vacinas são destinadas ao combate de doenças crónicas graves que obrigam a uma terapêutica prolongada, por vezes ad vitam, implicando um esforço financeiro considerável da parte do doente.
+
+Assim, usando das faculdades conferidas pelo Estatuto da Região Autónoma dos Açores-Lei nº. 9/87, de 26 de Março;
+
+Manda o Governo da Região Autónoma dos Açores, pelos Secretários Regionais das Finanças e dos Assuntos Sociais o seguinte:
+
+Artigo 1º. - As vacinas hipossensibilizantes, desde ue prescritas por médico alergologistX, são comparticipadas pelo Governo da
+
+Região, através de reembolso, em 80%
+
+do preço da venda ao público.
+
+Artigo 2º. - É revogada a Portaria nº. 72/85, de 12 de Novembro.
+
+27 de Janeiro de 1988. O Secretário Regional das Finanças, Raul (Gomes dos Santos. O Secretário Regional dos Assuntos Sociais, Carlos Henrique da Costa Neves.

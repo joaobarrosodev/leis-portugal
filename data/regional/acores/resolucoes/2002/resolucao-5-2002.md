@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '32'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-002-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2002-002-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/5-2002-31075688
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/5-2002-31075688
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-002-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a671b7506ab4353be32e2694438709fa42cbc845226a26765cf15571aedbd328
+  source_sha256: 84dcce2ec50a5b1a54b2a8b74bd4cebe01f50f2a3eaa891324df70f043a80a00
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:07Z'
+  checked_at: '2026-12-23T01:23:18Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 5/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-002-S0.pdf)
+
+Considerando que a Resolução n.º 23/97, de 6 de Fevereiro, veio fixar a banda de variação automática das taxas do imposto sobre os produtos petrolíferos (ISP) em consequência de variações do Preço Europa sem Taxas (PE), na unidade monetária escudos;
+
+Considerando que em 1 de Janeiro de 2002 entra em circulação o Euro fiduciário, data a partir da qual os cidadãos, as empresas e a Administração Pública só poderão efectuar as suas transações em Euros;
+
+Considerando que o n.º 7 da Resolução n.º 172/2000, de 7 de Dezembro, determina que todos os actos legislativos ou regulamentares da competência do Governo Regional que envolvam a fixação de montantes monetários devem ser elaborados necessariamente na unidade euro;
+
+Assim, nos termos das alíneas a) e dd) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1. As bandas de variação automática das taxas de impostos sobre os produtos petrolíferos (ISP) em consequência das variações do Preço Europa sem Taxas (PE), constantes dos n.ºs 6 e 9 da Resolução n.º 225/96, de 26 de Setembro, com a redacção dada pela Resolução n.º 23/97, de 6 de Fevereiro, passam a ser as seguintes:
+
+“6 – Os valores das taxas unitárias de ISP, fixados nos termos dos n.ºs anteriores, variam automaticamente, para mais ou para menos, até ao limite de 24.939,00 por 1.000 litros, por força das variações do Preço Europa sem taxas (PE), sem prejuízo dos limites fixados no n.º 1 do artigo
+
+75.º do Decreto-Lei n.º 566/99, de 22 de
+
+Dezembro, com a redacção dada pelo n.º 3 do artigo 40.º da Lei n.º 30-C/2000, de 29 de Dezembro.”
+
+“9 – Os preços máximos de venda ao público dos óleos minerais são alterados sempre que se registe uma variação positiva ou negativa do PE superior a 24.939,00 por 1000 litros.”
+
+2. A presente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho do Governo, Ponta Delgada , 19 de Dezembro de 2001. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '2241'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-110-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2010-110-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/103-2010-31761206
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/103-2010-31761206
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-110-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 614209c8bbb0abb21f5de50a4d4b668e8329bc3d3bd7c914dc444787d786b0dc
+  source_sha256: 522e4abe2d7ad36ec7dbd1f91bd02eb740f0dbe57fa62f98c3254a564539f8d6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:27Z'
+  checked_at: '2026-12-23T01:23:29Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 103/2010
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2010-110-S0.pdf)
+
+Considerando que a Região Autónoma dos Açores é proprietária de dois prédios rústicos com as áreas de 968 m2 e 1.936 m2, sitos à Canada do Frederico à Canada da Igreja, freguesia das Doze Ribeiras, concelho de Angra do Heroísmo;
+
+Considerando que Câmara Municipal de Angra do Heroísmo pretende construir um Pavilhão Multiusos naqueles terrenos.
+
+Assim, no uso das competências que lhe são atribuídas pela alínea e) do nº 1 do artigo 90º. do Estatuto Político - Administrativo da Região Autónoma dos Açores e dos artigos 6º, 7º, 8º e
+
+9º do Decreto Legislativo Regional nº. 11/2008/A, de 19 de Maio, o Conselho do Governo Regional resolve:
+
+1 - Autorizar a cedência, a título definitivo e gratuito, ao Município de Angra do Heroísmo, sob o regime do Decreto Legislativo Regional nº. 11/2008/A, de 19 de Maio, de dois prédios rústicos, um com a área de 968 m2 e o outro com a área de 1.936 m2, sitos à Canada do Frederico à Canada da Igreja, freguesia das Doze Ribeiras, concelho de Angra do Heroísmo, respectivamente inscritos na matriz predial nos artigos 532º. e 533º., descritos na Conservatória do Registo Predial de Angra do Heroísmo sob os nºs. 2.107/20090508 e
+
+2.157/20090909, e inscritos a favor da R.A.A. pela inscrição G2;
+
+2 – A cedência dos prédios acima identificados destina-se à construção de um Pavilhão Multiusos, cuja construção deverá iniciar-se no prazo de dois anos, a contar da data da assinatura do respectivo auto de cessão;
+
+3 – O auto de cessão será elaborado pela Direcção de Serviços do Património, e constitui título bastante para efeitos de registo.
+
+Aprovada em Conselho do Governo Regional, na Madalena - Pico, em, 29 de Junho de 2010.
+
+- O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.
