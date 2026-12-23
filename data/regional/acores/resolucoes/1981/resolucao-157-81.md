@@ -131,7 +131,7 @@ a ANAAOMAANANMINARA? ATARANAA
 
 TIE.
 
-\* FZEA MANUEL ALEXANDRE MADRUGA... 308500 mg.
+\* FZEA [nome]... 308500 mg.
 
 AÇORTUR
 
@@ -141,7 +141,7 @@ ME sóÃo Recro.
 
 133500 ma.
 
-\+ AE DOMGOS FRANCISCO ÉVORA 9250 ma
+\+ AE [nome] 9250 ma
 
 — 4p.00 ma
 

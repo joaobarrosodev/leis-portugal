@@ -90,7 +90,7 @@ validation:
 
 > Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1990-045-S0.pdf)
 
-Considerando que, no cumprimento da Resolução n.º 179 /83, de 2 de Novembro, que declarou a utilidade pública urgente das parcelas necessárias à construção do “Conjunto habitacional na freguesia de Relva, concelho de Ponta Delgada”, foi ocupada uma gleba de terreno que fazia parte do artigo 82º da secção S da freguesia da Relva, a qual se encontrava arrendada a Escolástica de Medeiros, constituindo parte do logradouro e quintal da sua moradia;
+Considerando que, no cumprimento da Resolução n.º 179 /83, de 2 de Novembro, que declarou a utilidade pública urgente das parcelas necessárias à construção do “Conjunto habitacional na freguesia de Relva, concelho de Ponta Delgada”, foi ocupada uma gleba de terreno que fazia parte do artigo [número] da freguesia da Relva, a qual se encontrava arrendada a [nome], constituindo parte do logradouro e quintal da sua moradia;
 
 Considerando, por outro lado, que a arrendatária da referida gleba declarou pretender, a título de indemnização pela caducidade do arrendamento, a cedência de uma parcela confinante com a sua moradia.
 
@@ -98,11 +98,11 @@ Assim, ao abrigo do n.º 7 da Resolução n.º 54/81, de 9 de Junho, e no uso da
 
 h), do Estatuto Político-Administrativo da Região, o Govemo resolve:
 
-1 - Ceder, gratuitamente, em regime de propriedade plena, a Escolástica de Medeiros uma gleba de terreno com a área
+1 - Ceder, gratuitamente, em regime de propriedade plena, a [nome] uma gleba de terreno com a área
 
 IMT]lTT.lh—— mm mm em
 
-de 111,0 metros quadrados, dos quais 50 se destinarão a ampliação da sua moradia e os restantes a jardim, a desanexar do prédio omisso na respectiva Matriz Predial, por se destinar a construção urbana, e descrito na Conservatória do Registo Predial de Ponta Delgada, sob o número 806/Relva.
+de 111,0 metros quadrados, dos quais 50 se destinarão a ampliação da sua moradia e os restantes a jardim, a desanexar do prédio omisso na respectiva Matriz Predial, por se destinar a construção urbana, e descrito na Conservatória do Registo Predial de Ponta Delgada, sob o número [número].
 
 2 - Autorizar a Secretaria Regional da Habitação e Obras Públicas a representar a Região Autónoma dos Açores na outorga da respectiva cedência.
 

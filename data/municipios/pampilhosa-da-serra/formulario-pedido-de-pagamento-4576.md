@@ -1,0 +1,279 @@
+---
+schema_version: '1.0'
+id: pt:camara:pampilhosa-da-serra:document/4576
+title: Formulário Pedido de Pagamento
+short_title: null
+summary: null
+jurisdiction: municipal
+territory: null
+document_type: documento-municipal
+document_type_label: Documento municipal
+issuing_authority:
+- Município de Pampilhosa da Serra
+proposing_entity: null
+official_number: null
+official_date: null
+publication_date: null
+publication: null
+entry_into_force_dates: []
+end_of_validity_date: null
+legal_status: unknown
+notes:
+- 'O site da câmara nem sempre diz se o documento está em vigor: confirma na câmara.'
+- 'Pasta no site: Regulamento de Apoio ao Empreendedorismo'
+language: por
+version:
+  kind: original
+  label: Texto do documento publicado no site da câmara municipal
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: null
+  eli: null
+  oj: null
+  dre: null
+  dre_path: null
+  internal: pt:camara:pampilhosa-da-serra:document/4576
+source:
+  id: camaras-municipais
+  name: Município de Pampilhosa da Serra (site da câmara municipal)
+  official_url: https://www.cm-pampilhosadaserra.pt/cmpampilhosadaserra/uploads/document/file/4576/formulario_pedido_de_pagamento.pdf
+  metadata_url: https://www.cm-pampilhosadaserra.pt/balcao-virtual/regulamentos
+  content_url: https://www.cm-pampilhosadaserra.pt/cmpampilhosadaserra/uploads/document/file/4576/formulario_pedido_de_pagamento.pdf
+  consolidated_url: null
+  retrieved_at: '2026-12-23T16:54:16Z'
+  retrieval_method: Página de regulamentos do site da câmara e descarga de cada ficheiro; não é uma API
+  source_modified_at: null
+integrity:
+  source_sha256: 69bd5dfd5ba0732b2c40f8bc15dfcaa438fa5d4df0f36e2efc5dd70ed1605a5e
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal câmaras
+  collector_version: 0.1.0
+  generated_by: scripts/publicar_camaras.py
+  generated_at: '2026-12-23T16:54:16Z'
+  notes: null
+reuse:
+  status: unresolved
+  attribution: Município de Pampilhosa da Serra
+  reference: https://www.cm-pampilhosadaserra.pt/balcao-virtual/regulamentos
+  notes: Nas páginas lidas a 23/12/2026 não se encontrou nada contra a recolha; a câmara não deu autorização expressa. Faz
+    fé o documento publicado pela câmara.
+subjects: []
+relationships: []
+article_structure: null
+derived_material:
+  machine_generated: true
+  notes: Texto extraído automaticamente; o conteúdo-fonte é o ficheiro da câmara (URL e SHA-256).
+validation:
+  status: validated
+  checked_at: '2026-12-23T16:54:16Z'
+  warnings:
+  - Texto tirado do ficheiro publicado pela câmara; os quadros podem estar desformatados.
+  errors: []
+---
+
+# Formulário Pedido de Pagamento
+
+> Texto tirado do ficheiro publicado pela câmara, com os dados de particulares cortados por regra. Faz fé o documento original. [Ver o documento](https://www.cm-pampilhosadaserra.pt/cmpampilhosadaserra/uploads/document/file/4576/formulario_pedido_de_pagamento.pdf)
+
+Página1
+
+1. IDENTIFICAÇÃO DA CANDIDATURA E PEDIDO PAGAMENTO
+
+FREGUESIA LOCALIDADE Nº ORDEM
+
+TOTAL 1ª TRANCHE 2ª TRANCHE APOIO CRIAÇÃO PRÓPRIO EMPREGO
+APOIO RENDA MUDANÇA SEDE MUDANÇA RESIDÊNCIA MAJORAÇÃO POSTOS DE TRABALHO
+
+1. IDENTIFICAÇÃO DO REQUERENTE
+
+1.1. EMPRESÁRIO EM NOME INDIVIDUAL
+
+NOME
+MORADA
+NIF B.I. / C.C. VÁLIDO ATÉ
+TELEFONE TELEMÓVEL FAX
+EMAIL
+NA QUALIDADE DE: EMPRESÁRIO EM NOME INDIVIDUAL
+
+1.2. SOCIEDADE COMERCIAL
+
+FIRMA
+NATUREZA JURÍDICA NIF/NIPC
+SEDE
+OBJETO SOCIAL
+CÓDIGO DE ACESSO À CERTIDÃO PERMANENTE COMERCIAL
+NOME DO LEGAL REPRESENTANTE DA SOCIEDADE (SUBSCRITOR)
+NIF TELEFONE TELEMÓVEL
+EMAIL
+NA QUALIDADE DE SÓCIO GERENTE GERENTE OUTRO
+
+2. IDENTIFICAÇÃO DO ESTABELECIMENTO
+
+DESIGNAÇÃO DO ESTABELECIMENTO
+MORADA DO ESTABELECIMENTO
+FREGUESIA CÓDIGO POSTAL
+SETOR DE ATIVIDADE
+CÓDIGO SERV. FINANÇAS CAE
+CONTABILIDADE ORGANIZADA SIM NÃO
+INÍCIO DE ATIVIDADE
+REGIME DE IVA
+Exmo. Sr. Presidente da Câmara
+Municipal de Pampilhosa da Serra
+Regulamento de Apoio
+ao Empreendedorismo
+Formulário de Pedido de
+Pagamento
+
+Página2
+3. DADOS BANCÁRIOS
+
+IDENTIFICAÇÃO DO IBAN PARA TRANSFERÊNCIA DO APOIO
+
+4. IDENTIFICAÇÃO DOS DOCUMENTOS DE PAGAMENTO
+
+4.1. INVESTIMENTO DIVERSO
+
+4.1.1. IDENTIFICAÇÃO DOS DOCUMENTOS DE PAGAMENTO
+
+N.º DO
+DOCUMENTO
+FORNECEDOR VALOR (€)
+(com IVA incluído)
+DATA
+(dd/mm/aaaa) NIF NOME
+
+TOTAL
+
+4.1.2. DOCUMENTOS INSTRUTÓRIOS ANEXOS
+
+CÓPIA DAS FATURAS IMPUTADAS AO PEDIDO DE PAGAMENTO
+CÓPIA DOS RECIBOS RESPEITANTES ÀS FATURAS IMPUTADAS
+
+LICENCIAMENTO
+COMPROVATIVO DE COMUNICAÇÃO PRÉVIA DAS OBRAS EXECUTADAS
+COMPROVATIVO DE EMISSÃO DE LICENÇA / AUTORIZAÇÃO DE UTILIZAÇÃO
+COMPROVATIVO DE ISENÇÃO DE CONTROLO PRÉVIO DAS OBRAS EXECUTADAS
+COMPROVATIVO DE LICENCIAMENTO DA ATIVIDADE
+REGISTO FOTOGRÁFICO QUE COMPROVE AS INTERVENÇÕES REALIZADAS
+CERTIDÃO COMPROVATIVA DE NÃO DÍVIDA À AUTORIDADE TRIBUTÁRIA
+CERTIDÃO COMPROVATIVA DE NÃO DÍVIDA À SEGURANÇA SOCIAL
+RELATÓRIO FINAL DO PROJETO DE INVESTIMENTO
+
+Página3
+4.2. APOIO À RENDA
+4.2.1. IDENTIFICAÇÃO DOS DOCUMENTOS DE PAGAMENTO
+N.º DO
+DOCUMENTO
+FORNECEDOR VALOR (€)
+(com IVA incluído)
+DATA
+(dd/mm/aaaa) NIF NOME
+TOTAL
+4.2.2. DOCUMENTOS INSTRUTÓRIOS ANEXOS
+CÓPIA DAS FATURAS IMPUTADAS AO PEDIDO DE PAGAMENTO (COMPROVATIVO PAGAMENTO DA RENDA)
+CÓPIA DOS RECIBOS RESPEITANTES ÀS FATURAS IMPUTADAS
+CERTIDÃO COMPROVATIVA DE NÃO DÍVIDA À AUTORIDADE TRIBUTÁRIA
+CERTIDÃO COMPROVATIVA DE NÃO DÍVIDA À SEGURANÇA SOCIAL
+CÓPIA DO CONTRATO DE ARRENDAMENTO
+4.3. APOIO À CRIAÇÃO DO PRÓPRIO EMPREGO
+4.3.1. IDENTIFICAÇÃO DOS DOCUMENTOS DE PAGAMENTO
+N.º DO
+DOCUMENTO
+FORNECEDOR VALOR (€)
+(com IVA incluído)
+DATA
+(dd/mm/aaaa) NIF NOME
+
+Página4
+TOTAL
+4.3.2. DOCUMENTOS INSTRUTÓRIOS ANEXOS
+CÓPIA DAS FATURAS IMPUTADAS AO PEDIDO DE PAGAMENTO (PAGAMENTO DO VENCIMENTO)
+CÓPIA DOS RECIBOS RESPEITANTES ÀS FATURAS IMPUTADAS
+CERTIDÃO COMPROVATIVA DE NÃO DÍVIDA À AUTORIDADE TRIBUTÁRIA
+CERTIDÃO COMPROVATIVA DE NÃO DÍVIDA À SEGURANÇA SOCIAL
+DECLARAÇÃO MENSAL DE REMUNERAÇÕES
+4.4. APOIO À MUDANÇA DA SEDE / RESIDÊNCIA FISCAL
+4.4.1. IDENTIFICAÇÃO DOS DOCUMENTOS DE PAGAMENTO
+NÃO HÁ LUGAR Á APRESENTAÇÃO DE QUALQUER DOCUMENTO DE PAGAMENTO, TRATANDO-SE DE UM INCENTIVO DE
+MONTANTE DE 5.000,00 € (CINCO MIL EUROS), FINDADO O PERÍODO DE 3 ANOS DE EXECUÇÃO DO PROJETO DE
+INVESTIMENTO, E COMPROVADA A ALTERAÇÃO DA SEDE SOCIAL, ESTABELECIMENTO COMERCIAL OU DOMICÍLIO FISCAL PARA
+O CONCELHO DE PAMPILHOSA DA SERRA, DURANTE ESSE PERÍODO DE EXECUÇÃO.
+4.4.2. DOCUMENTOS INSTRUTÓRIOS ANEXOS
+DOCUMENTOS COMPROVATIVOS DA ANTERIOR LOCALIZAÇÃO DA SEDE SOCIAL, ESTABELECIMENTO COMERCIAL OU
+DOMICÍLIO FISCAL E DA SUPERVENIENTE E ATUAL ALTERAÇÃO PARA O CONCELHO DE PAMPILHOSA DA SERRA
+RELATÓRIO FINAL DO PROJETO DE INVESTIMENTO
+CERTIDÃO COMPROVATIVA DE NÃO DÍVIDA À AUTORIDADE TRIBUTÁRIA
+CERTIDÃO COMPROVATIVA DE NÃO DÍVIDA À SEGURANÇA SOCIAL
+4.5. MAJORAÇÃO CRIAÇÃO LÍQUIDA POSTOS DE TRABALHO
+4.5.1. IDENTIFICAÇÃO DOS DOCUMENTOS DE PAGAMENTO
+NÃO HÁ LUGAR Á APRESENTAÇÃO DE QUALQUER DOCUMENTO DE PAGAMENTO, TRATANDO-SE DE UM INCENTIVO DE
+MAJORAÇÃO DO MONTANTE DE APOIO FINANCEIRO DELIBERADO PARA A EXECUÇÃO DO PROJETO DE INVESTIMENTO
+4.5.2. DOCUMENTOS INSTRUTÓRIOS ANEXOS
+DOCUMENTOS COMPROVATIVOS DA CRIAÇÃO LÍQUIDA DE POSTOS DE TRABALHO ( MAPA DE PESSOAL ATUALIZADO E
+DECLARAÇÕES MENSAIS DE REMUNERAÇÕES DO PERÍODO E DO PERÍODO ANTERIOR )
+RELATÓRIO FINAL DO PROJETO DE INVESTIMENTO
+CERTIDÃO COMPROVATIVA DE NÃO DÍVIDA À AUTORIDADE TRIBUTÁRIA
+
+Página5
+CERTIDÃO COMPROVATIVA DE NÃO DÍVIDA À SEGURANÇA SOCIAL
+5. CERTIFICAÇÃO DO REQUERENTE (OBRIGATÓRIO)
+DECLARO QUE AS DECLARAÇÕES PRESTADAS CORRESPONDEM À VERDADE E NÃO OMITEM QUALQUER INFORMAÇÃO
+RELEVANTE.
+COMPROMETO-ME A APRESENTAR OUTROS MEIOS DE PROVA QUE FOREM CONSIDERADOS NECESSÁRIOS AO PAGAMENTO
+DO APOIO ATRIBUÍDO.
+AUTORIZO O ACESSO, TRATAMENTO E TRANSMISSÃO DOS MEUS DADOS PESSOAIS, NO CONTEXTO DE PEDIDO DE
+PAGAMENTO NO ÂMBITO DO DISPOSTO NO PRESENTE REGULAMENTO MUNICIPAL E DEMAIS NORMAS LEGAIS ASSOCIADAS,
+SENDO QUE ESSA AUTORIZAÇÃO PODE SER RETIRADA A QUALQUER MOMENTO, MEDIANTE COMUNICAÇÃO EXPRESSA.
+DATA
+(dd/mm/aaaa)
+ASSINATURA
+(conforme documento de
+identificação válido)
+6. DECLARAÇÃO DE EXISTÊNCIA DE OUTROS APOIOS (SE APLICÁVEL)
+DECLARO QUE RELATIVAMENTE AO PROJETO EM APREÇO, EXISTEM OUTROS APOIOS E QUE O CÚMULO DOS MESMOS NÃO
+EXCEDE A TOTALIDADE DO VALOR DO INVESTIMENTO DO PROJETO.
+DATA
+(dd/mm/aaaa)
+ASSINATURA
+(conforme documento de
+identificação válido)
+7. DECLARAÇÃO DE INEXISTÊNCIA DE OUTROS APOIOS (SE APLICÁVEL)
+DECLARO QUE RELATIVAMENTE AO PROJETO EM APREÇO, NÃO EXISTEM OUTROS APOIOS.
+DATA
+(dd/mm/aaaa)
+ASSINATURA
+(conforme documento de
+identificação válido)
+8. DECLARAÇÃO DE AFETAÇÃO DE APOIO (OBRIGATÓRIO)
+OS VALORES DO PEDIDO DE PAGAMENTO RESPEITAM O MONTANTE APROVADO PELA CÂMARA MUNICIPAL E DESTINAM-SE
+ÚNICA E EXCLUSIVAMENTE AOS FINS PREVISTOS NO REGULAMENTO Nº 287/2026 DE 24 DE MARÇO.
+DATA
+(dd/mm/aaaa)
+ASSINATURA
+(conforme documento de
+identificação válido)
+9. DECLARAÇÃO DE APRESENTAÇÃO DE ELEMENTOS
+DECLARO PARA OS DEVIDOS EFEITOS QUE ME COMPROMETO A CUMPRIR COM O DISPOSTO NO ARTIGO 22º DO
+REGULAMENTO DE APOIO AO EMPREENDEDORISMO DO MUNICÍPIO DE PAMPILHOSA DA SERRA E DEMAIS OBRIGAÇÕES
+CONTRATUAIS.
+DATA
+(dd/mm/aaaa)
+ASSINATURA
+(conforme documento de
+identificação válido)
+10. RECEÇÃO DO PEDIDO DE APOIO
+RECEBIDO
+NA CÂMARA
+MUNICIPAL
+DE:
+Pampilhosa da
+Serra POR: DATA (dd/mm/aaaa)
+O FORMULÁRIO
+APRESENTADO É
+CONSTITUÍDO POR:
+(indicar n.º de páginas escritas)
+OS ANEXOS AO PRESENTE FORMULÁRIO
+SÃO CONSTITUÍDOS POR:
+(indicar n.º de páginas escritas)

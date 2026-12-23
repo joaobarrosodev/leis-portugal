@@ -49,8 +49,12 @@ _EU_DIRECTORIES = {"regulation": "regulations", "directive": "directives", "deci
 ENTITIES_SCOPE = "entidades"
 CASE_LAW_SCOPE = "jurisprudencia"
 PARLIAMENT_SCOPE = "parlamento"
-DECISION_SCOPES = (ENTITIES_SCOPE, CASE_LAW_SCOPE, PARLIAMENT_SCOPE)
-DECISION_SOURCES = frozenset({"cnpd", "tribunal-constitucional", "parlamento"})
+# Documentos dos sites das câmaras municipais (`services/camaras_registos.py`).
+MUNICIPAL_SCOPE = "municipios"
+MUNICIPAL_SOURCE = "camaras-municipais"
+DECISION_SCOPES = (ENTITIES_SCOPE, CASE_LAW_SCOPE, PARLIAMENT_SCOPE, MUNICIPAL_SCOPE)
+TCONTAS_SOURCE = "tribunal-contas"
+DECISION_SOURCES = frozenset({"cnpd", "tribunal-constitucional", "parlamento", MUNICIPAL_SOURCE, TCONTAS_SOURCE})
 # Tipo da iniciativa (document_type sem o sufixo "-ar") -> pasta em `data/parlamento/iniciativas/<legislatura>/`.
 PARLIAMENT_DIRECTORIES = {
     "proposta-de-lei": "propostas-de-lei",
@@ -172,9 +176,10 @@ class Acervo:
         return base / document_type.path / year / f"{stem}.md"
 
     def _decision_path(self, record: LegalRecord, *, disambiguate: bool) -> Path:
-        """Decisões fora da legislação: `data/entidades/cnpd/<tipo>/<ano>/` e
+        """Decisões fora da legislação: `data/entidades/cnpd/<tipo>/<ano>/`,
+        `data/jurisprudencia/tribunal-contas/<coleção>/<ano>/` e
         `data/jurisprudencia/tribunal-constitucional/<ano>/` (as decisões sumárias em
-        `decisoes-sumarias/<ano>/`) e `data/parlamento/iniciativas/<legislatura>/<tipo>/`."""
+        `decisoes-sumarias/<ano>/`), `data/parlamento/iniciativas/<legislatura>/<tipo>/` e `data/municipios/<câmara>/`."""
         number = record.official_number or ""
         if record.source.id == "parlamento":
             kind = record.document_type.removesuffix("-ar")
@@ -184,6 +189,18 @@ class Acervo:
             if disambiguate:
                 stem = f"{stem}-{record.id.rsplit(':', 1)[-1]}"
             return directory / f"{stem}.md"
+        if record.source.id == TCONTAS_SOURCE:
+            # `pt:tcontas:<coleção>:<item>`: o item é único em cada coleção do site; o número oficial repete-se entre secções.
+            _, _, collection, item = record.id.split(":", 3)
+            year = (record.official_date or "0000")[:4]
+            kind = record.document_type.removesuffix("-tribunal-contas")
+            stem = slugify(f"{kind} {record.official_number} {item}") if record.official_number else f"{kind}-{item}"
+            return self.data / CASE_LAW_SCOPE / "tribunal-contas" / collection / year / f"{stem}.md"
+        if record.source.id == MUNICIPAL_SOURCE:
+            # `pt:camara:<câmara>:<document|writer_file>/<n>`: o número é único em cada câmara e tipo de ficheiro.
+            _, _, council, document = record.id.split(":", 3)
+            suffix = document.replace("writer_file/", "w").replace("document/", "")
+            return self.data / MUNICIPAL_SCOPE / council / f"{slugify(record.title, max_length=70)}-{suffix}.md"
         year = number.split("/")[-1] if "/" in number else (record.official_date or "0000")[:4]
         local_id = record.id.rsplit(":", 1)[-1]
         if record.source.id == "cnpd":

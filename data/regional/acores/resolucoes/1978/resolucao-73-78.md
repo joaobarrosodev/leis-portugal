@@ -103,13 +103,11 @@ Presidência do Governo Regional, 11 de Outubro de 1978. — O Presidente do Gov
 
 Nome do
 
-Filomena
+[nome]
 
 proprietário
 
-de Oliveira
-
-ER Neres
+[nome] [nome]
 
 E.
 

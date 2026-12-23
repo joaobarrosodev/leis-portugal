@@ -172,6 +172,12 @@ jurisdictions:
       label_pt: Acórdão do Tribunal de Contas
       path: acordaos-tribunal-contas
       eli: [actcont]
+    sentenca-tribunal-contas:
+      label_pt: Sentença do Tribunal de Contas
+      path: sentencas-tribunal-contas
+    decisao-tribunal-contas:
+      label_pt: Decisão do Tribunal de Contas
+      path: decisoes-tribunal-contas
     acordao-doutrinario:
       label_pt: Acórdão Doutrinário
       path: acordaos-doutrinarios
