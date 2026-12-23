@@ -4,10 +4,11 @@ from __future__ import annotations
 
 import json
 from datetime import date
+from types import SimpleNamespace
 
 import pytest
 
-from leis_portugal.errors import FetchError
+from leis_portugal.errors import FetchError, NoSourceText
 from leis_portugal.sources.dre import serie2
 from leis_portugal.sources.dre.client import DreApiError, DreClient
 from leis_portugal.sources.recolha_local import JsonlStore
@@ -145,3 +146,37 @@ def test_indice_para_quando_a_fonte_fica_lenta(tmp_path):
     days = list(serie2.publication_days(date(2026, 1, 1), date(2026, 6, 1)))
     summary = serie2.collect_index(FakeClient(), JsonlStore(tmp_path, key="dia"), days, clock=lambda: next(ticks))
     assert "lento" in summary.stopped and summary.saved == serie2.SLOW_WINDOW
+
+
+class FakeRecord:
+    def to_dict(self):
+        return {"title": "Aviso n.º 1"}
+
+
+class FakeSource:
+    def __init__(self, without_text=(), failing=()):
+        self.without_text, self.failing = set(without_text), set(failing)
+        self.asked: list[str] = []
+
+    def collect(self, ref, *, with_relations, with_subjects):
+        assert not with_relations and not with_subjects
+        self.asked.append(ref)
+        if ref in self.failing:
+            raise FetchError("HTTP 503")
+        document = SimpleNamespace(record=FakeRecord(), body="# Aviso n.º 1")
+        if ref in self.without_text:
+            raise NoSourceText("sem texto", document=document)
+        return document
+
+
+def test_textos_por_classe_com_retoma_e_atos_sem_texto(tmp_path):
+    store = JsonlStore(tmp_path, key="id")
+    acts = [{"id": str(n), "ref": f"/dr/detalhe/aviso/{n}", "classe": serie2.RULES, "dia": "2026-12-09"} for n in (1, 2, 3)]
+    source = FakeSource(without_text={"/dr/detalhe/aviso/2"}, failing={"/dr/detalhe/aviso/3"})
+    first = serie2.collect_texts(source, store, acts)
+    assert (first.saved, first.without_text, first.failed) == (2, 1, 1)
+    rows = [json.loads(line) for line in store.path("textos-regras-2026").read_text(encoding="utf-8").splitlines()]
+    assert rows[0]["registo"] == {"title": "Aviso n.º 1"} and rows[0]["corpo"].startswith("# Aviso")
+    again = FakeSource()
+    second = serie2.collect_texts(again, store, acts)
+    assert again.asked == ["/dr/detalhe/aviso/3"] and (second.saved, second.skipped) == (1, 2)
