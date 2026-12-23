@@ -1,0 +1,125 @@
+---
+schema_version: '1.0'
+id: eu:celex:31991R3138:por
+title: Regulamento (CEE) nº 3138/91 da Comissão, de 28 de Outubro de 1991
+short_title: null
+summary: Regulamento (CEE) nº 3138/91 da Comissão, de 28 de Outubro de 1991, que suprime o direito de compensação na importação
+  de maçãs originárias da Austrália
+jurisdiction: european_union
+territory: null
+document_type: regulation
+document_type_label: Regulamento
+issuing_authority:
+- Comissão Europeia
+proposing_entity: null
+official_number: 1991/3138
+official_date: null
+publication_date: '1991-10-29'
+publication:
+  gazette: Jornal Oficial da União Europeia
+  reference: JO L 297 de 29.10.1991
+  number: '297'
+  series: L
+  supplement: null
+  pages: null
+  pdf_url: http://publications.europa.eu/resource/cellar/0a708fde-21b2-4fe4-869e-6d2c40200d51.0009.01/DOC_1
+entry_into_force_dates: []
+end_of_validity_date: null
+legal_status: not_in_force
+notes:
+- O CELLAR não indica a vigência. O ato está marcado na fonte como de duração limitada (EPH), e por isso é dado como já não
+  estando em vigor.
+language: por
+version:
+  kind: original
+  label: Texto original publicado no Jornal Oficial
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: 31991R3138
+  eli: http://data.europa.eu/eli/reg/1991/3138/oj
+  oj: oj:JOL_1991_297_R_0018_025
+  dre: null
+  dre_path: null
+  internal: eu:celex:31991R3138:por
+source:
+  id: eurlex-cellar
+  name: EUR-Lex / CELLAR
+  official_url: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A31991R3138
+  metadata_url: http://publications.europa.eu/resource/cellar/0a708fde-21b2-4fe4-869e-6d2c40200d51.0009
+  content_url: http://publications.europa.eu/resource/cellar/0a708fde-21b2-4fe4-869e-6d2c40200d51.0009.01/DOC_1
+  consolidated_url: null
+  retrieved_at: '2026-12-23T13:48:53Z'
+  retrieval_method: CELLAR RDF + SPARQL + negociação de conteúdo XHTML
+  source_modified_at: '2014-04-14T13:41:46.171+02:00'
+integrity:
+  source_sha256: 7189f602fcf6f1f5a15cef0d3d19136cf365a90bdb86b0043e87d45007681147
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal EUR-Lex/CELLAR
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect eurlex
+  generated_at: '2026-12-23T13:48:53Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: União Europeia, EUR-Lex / Publicações da União Europeia
+  reference: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+  notes: Verificar o aviso jurídico aplicável; só o texto publicado no Jornal Oficial faz fé (as consolidações são instrumentos
+    de documentação).
+subjects: []
+relationships: []
+article_structure:
+  article_count: 2
+  section_count: 0
+  extraction_method: Linhas do PDF do Jornal Oficial, com o reconhecimento de texto da fonte
+derived_material:
+  machine_generated: true
+  notes: O Markdown é uma conversão derivada do XHTML do CELLAR; o conteúdo-fonte é identificado pelo URL e SHA-256.
+validation:
+  status: validated
+  checked_at: '2026-12-23T13:48:53Z'
+  warnings:
+  - Texto tirado do PDF oficial, com o reconhecimento feito pela fonte; pode ter erros de leitura.
+  errors: []
+---
+
+# Regulamento (CEE) nº 3138/91 da Comissão, de 28 de Outubro de 1991
+
+> Texto tirado do PDF oficial, que faz fé e pode ter diferenças: [ver documento original](http://publications.europa.eu/resource/cellar/0a708fde-21b2-4fe4-869e-6d2c40200d51.0009.01/DOC_1).
+
+REGULAMENTO (CEE) N.º 3138/91 DA COMISSÃO de 28 de Outubro de 1991 que suprime o direito de compensação na importação de maçãs originárias da Austrália
+
+A COMISSÃO DAS COMUNIDADES EUROPEIAS,
+
+Tendo em conta o Tratado que institui a Comunidade Económica Europeia,
+
+Tendo em conta o Acto de Adesão de Espanha e de Portugal,
+
+Tendo em conta o Regulamento (CEE) n.º 1035/72 do Conselho, de 18 de Maio de 1972, que estabelece a organização comum de mercados no sector das frutas e produtos hortícolas ('), com a última redacção que lhe foi dada pelo Regulamento n.º 1623/91 (2), e, nomeádamente, o n.º 2 segundo parágrafo do artigo 27?,
+
+Considerando que o Regulamento (CEE) n.º 2947/91 da Comissão (3) instituiu um direito de compensação na importação de maçãs originárias da Austrália ;
+
+Considerando que, em relação a esses produtos originários da Austrália, não houve cotações durante 6 dias úteis sucessivos ; que, por isso, estão preenchidas as condições previstas no n.º 1 do artigo 26? do Regulamento (CEE) n.º 1035/72, relativamente à revogação do direito de compensação na importação de maçãs originárias da Austrália ;
+
+ADOPTOU O PRESENTE REGULAMENTO :
+
+###### Artigo 1.º
+
+O Regulamento (CEE) n.º 2947/91 é revogado.
+
+###### Artigo 2.º
+
+O presente regulamento entra em vigor ém 29 de Outubro de 1991 .
+
+O presente regulamento é obrigatório em todos os seus elementos e directamente aplicavel em todos os Estados-membros.
+
+Feito em Bruxelas, em 28 de Outubro de 1991 .
+
+(') JO n.º L 118 de 20. 5. 1972, p. 1 .
+
+(2) JO n.º L 150 de 15. 6. 1991 , p. 8.
+
+O JO n.º L 280 de 8. 10. 1991 , p. 26.
+
+Pela Comissão Ray MAC SHARRY Membro da Comissão

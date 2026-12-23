@@ -221,6 +221,26 @@ relationships:
   label: null
   source: null
 - type: cited_by
+  target: pt:dre:114698754:por
+  label: null
+  source: null
+- type: cited_by
+  target: pt:dre:122216584:por
+  label: null
+  source: null
+- type: cited_by
+  target: pt:dre:134676816:por
+  label: null
+  source: null
+- type: cited_by
+  target: pt:dre:144246135:por
+  label: null
+  source: null
+- type: cited_by
+  target: pt:dre:157780402:por
+  label: null
+  source: null
+- type: cited_by
   target: pt:dre:183640696:por
   label: null
   source: null

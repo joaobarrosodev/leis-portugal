@@ -1,0 +1,122 @@
+---
+schema_version: '1.0'
+id: eu:celex:32010R0447:por
+title: Regulamento (UE) n. ° 447/2010 da Comissão, de 21 de Maio de 2010
+short_title: null
+summary: Regulamento (UE) n. ° 447/2010 da Comissão, de 21 de Maio de 2010 , relativo à abertura da venda de leite em pó desnatado
+  mediante concurso
+jurisdiction: european_union
+territory: null
+document_type: regulation
+document_type_label: Regulamento
+issuing_authority:
+- Comissão Europeia
+proposing_entity: null
+official_number: 2010/447
+official_date: null
+publication_date: '2010-05-22'
+publication:
+  gazette: Jornal Oficial da União Europeia
+  reference: JO L 126 de 22.5.2010
+  number: '126'
+  series: L
+  supplement: null
+  pages: null
+  pdf_url: http://publications.europa.eu/resource/cellar/42e9393b-3893-4c54-8a8b-255754e9a769.0018.01/DOC_1
+entry_into_force_dates:
+- '2010-05-25'
+end_of_validity_date: '2011-06-10'
+legal_status: repealed
+notes: []
+language: por
+version:
+  kind: consolidated
+  label: Versão consolidada (EUR-Lex), sem valor jurídico
+  language: por
+  consolidation_date: '2011-06-11'
+identifiers:
+  celex: 32010R0447
+  eli: http://data.europa.eu/eli/reg/2010/447/oj
+  oj: oj:JOL_2010_126_R_0019_01
+  dre: null
+  dre_path: null
+  internal: eu:celex:32010R0447:por
+source:
+  id: eurlex-cellar
+  name: EUR-Lex / CELLAR
+  official_url: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A32010R0447
+  metadata_url: http://publications.europa.eu/resource/cellar/42e9393b-3893-4c54-8a8b-255754e9a769.0018
+  content_url: http://publications.europa.eu/resource/cellar/bceb5d79-c6c4-4fa2-be34-6d78d21b0072.0014.03/DOC_1
+  consolidated_url: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A02010R0447-20110611
+  retrieved_at: '2026-12-23T13:50:50Z'
+  retrieval_method: CELLAR RDF + SPARQL + negociação de conteúdo XHTML
+  source_modified_at: '2025-09-07T19:46:07.905+02:00'
+integrity:
+  source_sha256: 73a1b21beda29a4b27d383d76e53a236d1e55c02b0b489712bc85c63a23278b5
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal EUR-Lex/CELLAR
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect eurlex
+  generated_at: '2026-12-23T13:50:50Z'
+  notes: Texto consolidado 02010R0447-20110611.
+reuse:
+  status: permitted_with_conditions
+  attribution: União Europeia, EUR-Lex / Publicações da União Europeia
+  reference: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+  notes: Verificar o aviso jurídico aplicável; só o texto publicado no Jornal Oficial faz fé (as consolidações são instrumentos
+    de documentação).
+subjects:
+- compra de intervenção
+- concurso público
+- existências de intervenção
+- leite em pó desnatado
+- organização comum de mercado
+relationships:
+- type: amended_by
+  target: celex:32011R0054
+  label: null
+  source: http://publications.europa.eu/resource/cellar/0c9f0f0a-f9f9-432e-9caf-c390c725a4ea
+  date: '2011-01-25'
+- type: amended_by
+  target: celex:32011R0356
+  label: null
+  source: http://publications.europa.eu/resource/cellar/f11ee5a6-8fa9-44b3-ad6e-338364ce8235
+  date: '2011-04-13'
+- type: based_on
+  target: celex:32007R1234
+  label: null
+  source: http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e
+  date: '2007-11-16'
+- type: repealed_by
+  target: celex:32011R0561
+  label: null
+  source: http://publications.europa.eu/resource/cellar/38800b80-922e-4841-9a3e-cf7336212421
+  date: '2011-06-14'
+article_structure:
+  article_count: 0
+  section_count: 0
+  extraction_method: Classes XHTML do CELLAR (oj-ti-art / title-article-norm)
+derived_material:
+  machine_generated: true
+  notes: O Markdown é uma conversão derivada do XHTML do CELLAR; o conteúdo-fonte é identificado pelo URL e SHA-256.
+validation:
+  status: validated
+  checked_at: '2026-12-23T13:50:50Z'
+  warnings:
+  - Não foram detetados artigos com as classes XHTML esperadas.
+  - Não foi detetado o título principal no XHTML.
+  errors: []
+---
+
+# Regulamento (UE) n. ° 447/2010 da Comissão, de 21 de Maio de 2010
+
+> 2010R0447 — PT — 11.06.2011 — 003.001
+
+> Este documento constitui um instrumento de documentação e não vincula as instituições
+
+[►B](http://publications.europa.eu/resource/celex/32010R0447) [REGULAMENTO (UE) N.º 447/2010 DA COMISSÃO](http://publications.europa.eu/resource/celex/32010R0447) [de 21 de Maio de 2010](http://publications.europa.eu/resource/celex/32010R0447) [relativo à abertura da venda de leite em pó desnatado mediante concurso](http://publications.europa.eu/resource/celex/32010R0447) (JO L 126, 22.5.2010, p.19)
+
+**revogado por:**
+
+- [Regulamento de Execução (UE) n.o 561/2011 da Comissão de 10 Junho 2011](http://publications.europa.eu/resource/celex/32011R0561) — L 152 — 23 — 11.6.2011

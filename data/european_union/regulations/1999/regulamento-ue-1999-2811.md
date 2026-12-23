@@ -1,0 +1,189 @@
+---
+schema_version: '1.0'
+id: eu:celex:31999R2811:por
+title: Regulamento (CE) n.° 2811/1999 da Comissão, de 29 de Dezembro de 1999
+short_title: null
+summary: Regulamento (CE) n.° 2811/1999 da Comissão, de 29 de Dezembro de 1999, que altera o Regulamento (CE) n.° 1760/98
+  e eleva a 3 010 000 toneladas o concurso permanente para a exportação de cevada detido pelo organismo de intervenção francês
+jurisdiction: european_union
+territory: null
+document_type: regulation
+document_type_label: Regulamento
+issuing_authority:
+- Comissão Europeia
+proposing_entity: null
+official_number: 1999/2811
+official_date: null
+publication_date: '1999-12-31'
+publication:
+  gazette: Jornal Oficial da União Europeia
+  reference: JO L 340 de 31.12.1999
+  number: '340'
+  series: L
+  supplement: null
+  pages: null
+  pdf_url: http://publications.europa.eu/resource/cellar/d7b59a57-a79e-46ca-8133-409dfee5d085.0002.01/DOC_1
+entry_into_force_dates:
+- '1999-12-31'
+end_of_validity_date: null
+legal_status: unknown
+notes: []
+language: por
+version:
+  kind: original
+  label: Texto original publicado no Jornal Oficial
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: 31999R2811
+  eli: http://data.europa.eu/eli/reg/1999/2811/oj
+  oj: oj:JOL_1999_340_R_0085_014
+  dre: null
+  dre_path: null
+  internal: eu:celex:31999R2811:por
+source:
+  id: eurlex-cellar
+  name: EUR-Lex / CELLAR
+  official_url: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A31999R2811
+  metadata_url: http://publications.europa.eu/resource/cellar/d7b59a57-a79e-46ca-8133-409dfee5d085.0002
+  content_url: http://publications.europa.eu/resource/cellar/d7b59a57-a79e-46ca-8133-409dfee5d085.0002.01/DOC_1
+  consolidated_url: null
+  retrieved_at: '2026-12-23T13:49:34Z'
+  retrieval_method: CELLAR RDF + SPARQL + negociação de conteúdo XHTML
+  source_modified_at: '2014-04-03T09:36:12.792+02:00'
+integrity:
+  source_sha256: c492a82707ff66a9ee7cc7ef9c91f92464ba0531d18d1f7132fff6967870f689
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal EUR-Lex/CELLAR
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect eurlex
+  generated_at: '2026-12-23T13:49:34Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: União Europeia, EUR-Lex / Publicações da União Europeia
+  reference: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+  notes: Verificar o aviso jurídico aplicável; só o texto publicado no Jornal Oficial faz fé (as consolidações são instrumentos
+    de documentação).
+subjects:
+- França
+- adjudicação por contrato
+- cevada
+- exportação
+- organismo de intervenção
+relationships:
+- type: amends
+  target: celex:31998R1760
+  label: null
+  source: http://publications.europa.eu/resource/cellar/f052ad3a-61c4-4975-8eed-f521435995d3
+  date: '1998-08-12'
+- type: based_on
+  target: celex:31992R1766
+  label: null
+  source: http://publications.europa.eu/resource/cellar/c81c8de9-03ec-4db6-bf30-7cd8758c85cd
+  date: '1992-07-01'
+- type: cites
+  target: celex:31993R2131
+  label: null
+  source: http://publications.europa.eu/resource/cellar/4c65c2db-79de-4a48-a8d7-cf17ae75b04b
+article_structure:
+  article_count: 2
+  section_count: 0
+  extraction_method: Linhas do PDF do Jornal Oficial, com o reconhecimento de texto da fonte
+derived_material:
+  machine_generated: true
+  notes: O Markdown é uma conversão derivada do XHTML do CELLAR; o conteúdo-fonte é identificado pelo URL e SHA-256.
+validation:
+  status: validated
+  checked_at: '2026-12-23T13:49:34Z'
+  warnings:
+  - Texto tirado do PDF oficial, com o reconhecimento feito pela fonte; pode ter erros de leitura.
+  errors: []
+---
+
+# Regulamento (CE) n.° 2811/1999 da Comissão, de 29 de Dezembro de 1999
+
+> Texto tirado do PDF oficial, que faz fé e pode ter diferenças: [ver documento original](http://publications.europa.eu/resource/cellar/d7b59a57-a79e-46ca-8133-409dfee5d085.0002.01/DOC_1).
+
+REGULAMENTO (CE) N. o 2811/1999 DA COMISSÃO de 29 de Dezembro de 1999
+
+que altera o Regulamento (CE) n. 1760/98 e eleva a 3 010 000 toneladas o concurso permanente | o
+
+para a exportação de cevada detido pelo organismo de intervenção francês
+
+A COMISSÃO DAS COMUNIDADES EUROPEIAS,
+
+Tendo em conta o Tratado que institui a Comunidade Europeia, ente, por isso, nomeadamente, alterar o anexo I do Regulamento (CE) n. o 1760/98;
+
+Tendo em conta o Regulamento (CEE) n. o 1766/92 do | (4) | As medidas previstas no presente regulamento estão em
+
+Conselho, de 30 de Junho de 1992, que estabelece a organi- zação comum de mercado no sector dos cereais ( 1 ), com a última redacção que lhe foi dada pelo Regulamento (CE) n. o 1253/1999 ( 2 ), e, nomeadamente, o seu artigo 5. o ,
+
+ADOPTOU O PRESENTE REGULAMENTO:
+
+Considerando o seguinte:
+
+O Regulamento (CEE) n. o 2131/93 da Comissão ( 3 ), com
+
+(1) a última redacção que lhe foi dada pelo Regulamento
+
+(CE) n. o 39/1999 ( 4 ), fixa os processos e as condições de O Regulamento (CE) n. o 1760/98 é alterado do seguinte modo:
+
+colocação à venda dos cereais detidos pelos organismos
+
+1. O artigo 2. o passa a ter a seguinte redacção:
+
+de intervenção;
+
+conformidade com o parecer do Comité de Gestão dos Cereais,
+
+###### Artigo 1.º
+
+| (2) | O Regulamento (CE) n. o 1760/98 da Comissão ( 5 ), com a | «Artigo 2. o |
+| --- | --- | --- |
+| última redacção que lhe foi dada pelo Regulamento (CE) | 1. | O concurso refere-se a uma quantidade máxima de |
+
+n. o 2050/1999 ( 6 ) abriu um concurso permanente para a exportação de 2 838 000 toneladas de cevada detido
+
+pelo organismo de intervenção francês; a França informou a Comissão da intenção do seu organismo de 3 010 000 toneladas de cevada a exportar para todos os países terceiros, à excepção dos Estados Unidos da América, do Canadá e do México.
+
+intervenção de proceder a um aumento de 172 000 | 2. | As regiões nas quais as 3 010 000 toneladas de cevada
+
+toneladas da quantidade posta a concurso com vista à exportação; é conveniente elevar a 3 010 000 toneladas
+
+2. O anexo I é substituído pelo anexo do presente regula- a quantidade global posta em concurso permanente para a exportação de cevada detido pelo organismo de inter- venção francês;
+
+Tendo em conta o aumento das quantidades postas em
+
+(3) concurso, se tornou necessário fazer modificações na
+
+O presente regulamento entra em vigor na data da sua publi- lista das regiões e das quantidades em stock; é conveni- cação no Jornal Oficial das Comunidades Europeias.
+
+estão armazenadas são as mencionadas no anexo I.».
+
+mento.
+
+###### Artigo 2.º
+
+O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-Membros.
+
+Feito em Bruxelas, em 29 de Dezembro de 1999.
+
+( 1 ) JO L 181 de 1.7.1992, p. 21.
+
+( 2 ) JO L 160 de 26.6.1999, p. 18.
+
+( 3 ) JO L 191 de 31.7.1993, p. 76.
+
+( 4 ) JO L 5 de 9.1.1999, p. 64.
+
+( 5 ) JO L 221 de 8.8.1998, p. 13.
+
+( 6 ) JO L 255 de 30.9.1999, p. 13.
+
+Pela Comissão Margot WALLSTRÖM Membro da Comissão
+
+ANEXO
+
+«ANEXO I Local de armazenagem Amiens Châlons Clermont Dijon Lille Nantes Nancy Orléans Paris Poitiers Rouen Toulouse (em toneladas) Quantidades 159 000 323 600 10 000 217 000 607 000 37 000 72 000 555 000 152 000 232 000 644 000 1 400»

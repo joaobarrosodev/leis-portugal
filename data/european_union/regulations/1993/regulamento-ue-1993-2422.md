@@ -1,0 +1,190 @@
+---
+schema_version: '1.0'
+id: eu:celex:31993R2422:por
+title: Regulamento (CEE) nº 2422/93 da Comissão, de 31 de Agosto de 1993
+short_title: null
+summary: Regulamento (CEE) nº 2422/93 da Comissão, de 31 de Agosto de 1993, que fixa as taxas de conversão agrícolas
+jurisdiction: european_union
+territory: null
+document_type: regulation
+document_type_label: Regulamento
+issuing_authority:
+- Comissão Europeia
+proposing_entity: null
+official_number: 1993/2422
+official_date: null
+publication_date: '1993-09-01'
+publication:
+  gazette: Jornal Oficial da União Europeia
+  reference: JO L 222 de 1.9.1993
+  number: '222'
+  series: L
+  supplement: null
+  pages: null
+  pdf_url: http://publications.europa.eu/resource/cellar/ffbd1ab6-4bde-4885-bde5-93968a94521d.0009.01/DOC_1
+entry_into_force_dates: []
+end_of_validity_date: null
+legal_status: not_in_force
+notes:
+- O CELLAR não indica a vigência. O ato está marcado na fonte como de duração limitada (EPH), e por isso é dado como já não
+  estando em vigor.
+language: por
+version:
+  kind: original
+  label: Texto original publicado no Jornal Oficial
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: 31993R2422
+  eli: http://data.europa.eu/eli/reg/1993/2422/oj
+  oj: oj:JOL_1993_222_R_0040_042
+  dre: null
+  dre_path: null
+  internal: eu:celex:31993R2422:por
+source:
+  id: eurlex-cellar
+  name: EUR-Lex / CELLAR
+  official_url: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A31993R2422
+  metadata_url: http://publications.europa.eu/resource/cellar/ffbd1ab6-4bde-4885-bde5-93968a94521d.0009
+  content_url: http://publications.europa.eu/resource/cellar/ffbd1ab6-4bde-4885-bde5-93968a94521d.0009.01/DOC_1
+  consolidated_url: null
+  retrieved_at: '2026-12-23T13:48:54Z'
+  retrieval_method: CELLAR RDF + SPARQL + negociação de conteúdo XHTML
+  source_modified_at: '2014-04-09T14:49:27.821+02:00'
+integrity:
+  source_sha256: 47ff4e1bdbbe93fc91d4f048c6141fd80a7cb0b3a78cf6a6a03f7057617bb46d
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal EUR-Lex/CELLAR
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect eurlex
+  generated_at: '2026-12-23T13:48:54Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: União Europeia, EUR-Lex / Publicações da União Europeia
+  reference: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+  notes: Verificar o aviso jurídico aplicável; só o texto publicado no Jornal Oficial faz fé (as consolidações são instrumentos
+    de documentação).
+subjects: []
+relationships: []
+article_structure:
+  article_count: 3
+  section_count: 0
+  extraction_method: Linhas do PDF do Jornal Oficial, com o reconhecimento de texto da fonte
+derived_material:
+  machine_generated: true
+  notes: O Markdown é uma conversão derivada do XHTML do CELLAR; o conteúdo-fonte é identificado pelo URL e SHA-256.
+validation:
+  status: validated
+  checked_at: '2026-12-23T13:48:54Z'
+  warnings:
+  - Texto tirado do PDF oficial, com o reconhecimento feito pela fonte; pode ter erros de leitura.
+  errors: []
+---
+
+# Regulamento (CEE) nº 2422/93 da Comissão, de 31 de Agosto de 1993
+
+> Texto tirado do PDF oficial, que faz fé e pode ter diferenças: [ver documento original](http://publications.europa.eu/resource/cellar/ffbd1ab6-4bde-4885-bde5-93968a94521d.0009.01/DOC_1).
+
+REGULAMENTO (CEE) N.º 2422/93 DA COMISSÃO de 31 de Agosto de 1993 que fixa as taxas de conversão agrícolas
+
+A COMISSÃO DAS COMUNIDADES EUROPEIAS,
+
+Tendo em conta o Tratado que institui a Comunidade Económica Europeia,
+
+Tendo em conta o Regulamento (CEE) n.º 3813/92 do Conselho, de 28 de Dezembro de 1992, relativo à unidade de conta e às taxas de conversão a aplicar no âmbito da política agrícola comum ('), e, nomeadamente, o n.º 1 do seu artigo 3?,
+
+Considerando que as taxas de conversão agrícolas foram fixadas pelo Regulamento (CEE) n.º 2332/93 da Comissão (2) ;
+
+,
+
+Considerando que o n.º 1 do artigo 4? do Regulamento
+
+(CEE) n.º 3813/92 prevê que a taxa de conversão agrícola de uma moeda flutuante seja modificada quando o desvio monetário relativo ao último período de referência de um determinado mês exceder dois pontos ; que, nesse caso, será fixada uma nova taxa de conversão agrícola em função da redução para metade do referido desvio monetário ;
+
+Considerando que as taxas representativas de mercado são determinadas com base em períodos de referência estabelecidos em conformidade com o disposto no Regulamento
+
+(CEE) n.º 1068/93 da Comissão, de 30 de Abril de 1993 que estabelece regras para a determinação e aplicação das taxas de conversão no sector agrícola (•') ;
+
+Considerando que, atendendo à decisão dos ministros das Finanças, de 2 de Agosto de 1993, todas as moedas dos
+
+Considerando que o n.º 3 do artigo 15? do Regulamento
+
+(CEE) n.º 1068/93 prevê que a taxa de conversão agrícola fixada antecipadamente será ajustada no caso de o seu desvio em relação à taxa de conversão agrícola em vigor no momento do facto gerador aplicável em relação ao montante em causa exceder quatro pontos ; que, neste caso, a taxa de conversão agrícola fixada antecipadamente será aproximada da taxa em vigor até ao nível correspondente a um devio de quatro pontos ; que é conveniente especificar a taxa pela qual é substituída a taxa de conversão agrícola fixada antecipadamente,
+
+ADOPTOU O PRESENTE REGULAMENTO :
+
+###### Artigo 1.º
+
+As taxas de conversão agrícolas são fixadas no anexo I.
+
+###### Artigo 2.º
+
+No caso referido no n.º 3 do artigo 15? do Regulamento
+
+(CEE) n.º 1068/93, a taxa de conversão agrícola fixada antecipadamente é substituída pela taxa do ecu relativa à moeda em causa que figura no anexo II :
+
+— quadro A, no caso desta última taxa ser superior à taxa fixada antecipadamente, ou
+
+— quadro B, no caso desta última taxa ser inferior à taxa fixada antecipadamente.
+
+Estaidos-membros | devem | ser | consideradas | moedas | Artigo 3 ?
+
+flutuantes, em conformidade com a alínea b) do artigo 1 ? do Regulamento (CEE) n.º 3813/92 ;
+
+Considerando que, devido às taxas de câmbio verificadas ao longo do período de referência de 21 a 31 de Agosto de 1993, é necessário fixar uma nova taxa de conversão agrícola relativa à dracma grega ;
+
+É revogado o Regulamento (CEE) n.º 2332/93.
+
+###### Artigo 4.º
+
+O presente regulamento entra em vigor em 1 de Setembro de 1993 .
+
+O presente regulamento e obrigatorio em todos os seus elementos e directamente aplicavel em todos os Estados-membros.
+
+Feito em Bruxelas, em 31 de Agosto de 1993 .
+
+(') JO n.º L 387 de 31 . 12. 1992, p. 1 .
+
+(2) JO n.º L 210 de 21 . 8. 1993, p. 13.
+
+O JO n.º L 108 de 1 . 5. 1993, p. 106.
+
+Pela Comissão René STEICHEN Membro da Comissão
+
+ANEXO I Taxas de conversão agrícolas
+
+1 ecu = | 48,5563 | francos belgas e
+
+francos luxemburgueses
+
+| 9,34812 | coroas dinamarquesas |
+| --- | --- |
+| 2,35418 | marcos alemães |
+| 322,728 | dracmas gregas |
+| 190,382 x | pesetas espanholas |
+| 7,98191 | francos franceses |
+| 0,976426 | libra irlandesa |
+| 2 166,58 | liras italianas |
+| 2,65256 | florins neerlandeses |
+| 236,933 | escudos portugueses |
+| 0,920969 | libra esterlina |
+
+ANEXO II Taxas de conversão agrícolas fixadas antecipadamente e ajustadas Quadro A Quadro B
+
+1 ecu = | 46,6888 | francos belgas e | 1 ecu = | 50,5795 | francos belgas e
+
+francos luxemburgueses francos luxemburgueses
+
+| 8,98858 | coroas dinamarquesas | 9,73763 | coroas dinamarquesas |
+| --- | --- | --- | --- |
+| 2,26363 | marcos alemães | 2,45227 | marcos alerpães |
+| 310,315 | dracmas gregas | 336,175 | dracmas gregas |
+| 183,060 | pesetas espanholas | 198,315 | pesetas espanholas |
+| 7,67491 | francos franceses | 8,31449 | francos franceses |
+| 0,938871 | libra irlandesa | 1,01711 | libra irlandesa |
+| 2 083,25 | liras italianas | 2 256,85 | liras italianas |
+| 2,55054 florins neerlandeses | 2,76308 | florins neerlandeses |  |
+| 227,820 | escudos portugueses | 246,805 | escudos portugueses |
+| 0,885547 libra esterlina | 0,959343 | libra esterlina |  |

@@ -417,7 +417,7 @@ def _verificar_fundida(final: dict, registo: dict, original: list[str]) -> list[
     return problemas
 
 
-def passagem(ids: list[str], trabalho: Path, max_chars: int, inline: int) -> None:
+def passagem(ids: list[str], trabalho: Path, max_chars: int, inline: int, modelo: str = lc.MODELO) -> None:
     selecao = _carregar()
     trabalho.mkdir(parents=True, exist_ok=True)
     (trabalho / "REGRAS.md").write_text(lc.SISTEMA + lc.FORMATO + REGRAS_EXTRA, encoding="utf-8")
@@ -449,7 +449,7 @@ def passagem(ids: list[str], trabalho: Path, max_chars: int, inline: int) -> Non
             final = {"id": i, "substituicoes": subst, "insercoes": ins,
                      "nao_aplicavel": " | ".join(f"passagem {k}: {r['nao_aplicavel']}" for k, r in enumerate(respostas, 1) if r.get("nao_aplicavel")) or None,
                      "instrucoes": [x for r in respostas for x in r.get("instrucoes") or []],
-                     "modelo": "claude-opus-5-5", "pedido": "corrido", "passagens": passagens}
+                     "modelo": next((r["modelo"] for r in respostas if r.get("modelo")), modelo), "pedido": "corrido", "passagens": passagens}
             # A verificação letra a letra que conta é a de cada passagem: cada parágrafo novo vem de um
             # alterador, do original ou do texto que as passagens anteriores deixaram (já verificado).
             # Sobre a resposta fundida, um parágrafo mudado por dois alteradores já não se parece com
@@ -711,6 +711,7 @@ def main() -> int:
     p.add_argument("trabalho", type=Path)
     p.add_argument("--max-chars", type=int, default=230_000)
     p.add_argument("--inline", type=int, default=90_000)
+    p.add_argument("--modelo", default=lc.MODELO, help="O modelo das respostas que não o trazem escrito (as antigas são do claude-opus-5-5).")
     j = sub.add_parser("juntar")
     j.add_argument("ids", type=Path)
     e = sub.add_parser("entrada")
@@ -727,7 +728,7 @@ def main() -> int:
     args = parser.parse_args()
     ler_ids = lambda f: f.read_text(encoding="utf-8").split()
     if args.comando == "passagem":
-        passagem(ler_ids(args.ids), args.trabalho, args.max_chars, args.inline)
+        passagem(ler_ids(args.ids), args.trabalho, args.max_chars, args.inline, args.modelo)
     elif args.comando == "juntar":
         juntar(ler_ids(args.ids))
     elif args.comando == "entrada":

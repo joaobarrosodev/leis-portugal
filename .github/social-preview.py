@@ -167,10 +167,10 @@ def main():
     cor_peq = tuple(int(c * 0.62 + v * 0.38) for c, v in zip(PAPEL, VERDE))
     nx = x
     for grande, pequeno in [
-        ("461 mil", "diplomas e atos"),
+        ("530 mil", "diplomas e atos"),
         ("1833", "até hoje"),
         ("29 mil", "acórdãos do TC"),
-        ("55 mil", "atos da UE"),
+        ("120 mil", "atos da UE"),
     ]:
         d.text((nx, s(512)), grande, font=serif(44), fill=PAPEL)
         d.text((nx, s(560)), pequeno, font=sans_medio(15), fill=cor_peq)

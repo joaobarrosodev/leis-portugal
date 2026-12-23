@@ -155,7 +155,7 @@ def register(commands) -> None:
         help="Gravar no acervo as traduções PT-PT (.cache/ue-traduzir/<CELEX>.pt.md) dos atos da UE sem versão portuguesa.",
     )
     translation.add_argument(
-        "--tradutor", required=True, help="Quem traduziu, para a nota do registo (p. ex. 'Claude (claude-sonnet-5-5)')."
+        "--tradutor", required=True, help="Quem traduziu, para a nota do registo (p. ex. 'Claude (claude-sonnet-5-6)')."
     )
     translation.set_defaults(handler=collect_eurlex_translation)
 
