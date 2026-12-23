@@ -934,6 +934,24 @@ Pergunta a pergunta:
 **Decisão: fica 8.** A regra combinada era mudar para 16 só se as reais não piorassem mais do que 1 em 100. Pioraram 2 (de 2 para 4 não certas), e a fiabilidade baixa de 98% para 96%. A diferença está dentro do que uma corrida só pode dar, mas o número que se mediu não passa a regra. Ganha-se nas compostas (+7 certas) e perde-se fiabilidade nas reais, com o dobro do custo por pergunta.
 
 
+## Respostas escritas com o Opus 5.6, contra o Opus 5.5 (23/12/2026)
+
+120 das 514 perguntas do `teste-reescrito` que chegam ao LLM (12 dos 52 lotes, ao acaso, semente 56). O 5.6 viu os mesmos 8 artigos e as mesmas instruções que o 5.5 em novembro, em sessões que só leram os seus lotes. As duas respostas a cada pergunta foram julgadas de novo, sem se saber de quem eram e por ordem baralhada, por três juízes (dois rigorosos e um cético). Certa só se os três a dão como correta e fundamentada. Resumo em `rag/resultados/opus56-120.json`.
+
+| Tipo | n | 5.5: certas / não certas / «não sei» | 5.6: certas / não certas / «não sei» |
+|---|--:|--:|--:|
+| Reais | 60 | 50 / 5 / 5 | 49 / 4 / 7 |
+| Compostas | 20 | 14 / 2 / 4 | 15 / 0 / 5 |
+| Premissa errada | 10 | 10 / 0 / 0 | 10 / 0 / 0 |
+| Texto alterado | 20 | 0 / 0 / 20 | 0 / 0 / 20 |
+| **Total com fonte** | **110** | **74 / 7 / 29** | **74 / 4 / 32** |
+| Sem resposta (respondidas) | 10 | 1 | 0 |
+
+- **O 5.6 não ficou pior:** as mesmas 74 certas, com 4 ganhos e 4 perdas, e 4 não certas em vez de 7. Quando responde, acerta em 74 de 78 (95 %, limite inferior 88 %); o 5.5, em 74 de 81 (91 %, limite inferior 83 %). Diferenças deste tamanho cabem no ruído de uma corrida.
+- **Diz mais vezes que falta uma norma:** em 5 das reais, contra nenhuma do 5.5, e o modo estrito transforma isso em «não sei». Duas dessas (real-002 e real-302) eram certas no 5.5.
+- **Ressalvas:** uma corrida só; os juízes são o próprio Opus 5.6 e viram as duas respostas lado a lado; ninguém da área do direito reviu; foi feito com sessões e não pela API, por isso o esforço pode não ser o da aplicação; os números não se comparam com os de novembro, que tiveram outros juízes. As perguntas de texto alterado não separam os modelos, porque com os artigos de novembro o modo estrito recusa todas.
+- **Consumo:** cerca de 3,3 milhões de tokens em 18 sessões (6 a responder, 12 a julgar).
+
 ## Candidatos ao reranker e pesquisa semântica (19/11/2026)
 
 As 1.298 perguntas no índice de 17/11, com `--reranker cruzado --limiar 3`, sem LLM. Resumos em `rag/resultados/max15-1711.json`, `max30-1711.json`, `max50-1711.json`, `sem1711-com.json` e `sem1711-sem.json`.

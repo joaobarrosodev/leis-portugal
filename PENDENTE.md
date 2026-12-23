@@ -13,7 +13,7 @@ Só o que está em aberto. O que já foi feito saiu daqui a 7/12/2026: fica no h
 
 Revisto a 23/12 contra o guia de migração da Anthropic. O Opus 5.5 **não está obsoleto**: continua ativo pelo menos até 22/9/2027. O código já aceita o 5.6, e as sessões e os pedidos novos da consolidação ficam registados com ele.
 - **A aplicação fica com o Opus 5.5 por omissão,** porque os resultados publicados são dele. O 5.6 e o Sonnet 5.6 podem escolher-se e levam o aviso de «não medido».
-- **Para mudar:** medir antes as respostas escritas com o 5.6, nas mesmas perguntas e às cegas.
+- **Medido a 23/12** (n = 110 com fonte e 10 sem resposta, três juízes às cegas): 74 certas nos dois; não certas, 7 no 5.5 e 4 no 5.6. O 5.6 não ficou pior. As ressalvas estão no `rag/README.md`. Falta o João decidir.
 - **Retenção:** o 5.6 exige que a conta aceite guardar os pedidos 30 dias; o 5.5 não.
 
 ## OCR das leis do DRE só com PDF: escrito no `data/` a 7/12 e a 18/12
