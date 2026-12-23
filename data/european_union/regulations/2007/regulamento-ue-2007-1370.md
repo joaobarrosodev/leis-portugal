@@ -365,6 +365,10 @@ relationships:
   label: null
   source: null
 - type: cited_by
+  target: pt:dre:172738178:por
+  label: null
+  source: null
+- type: cited_by
   target: pt:dre:173035672:por
   label: null
   source: null
