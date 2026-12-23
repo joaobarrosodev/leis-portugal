@@ -98,7 +98,7 @@ Nos 791, leram-se os nomes completos sem cargo público à vista e os apelidos i
 
 Uma procura seguinte, só em endereços de email, achou nomes de funcionários que as regras não viam porque o OCR leu mal o `@`: em 7 documentos já publicados, corrigidos no mesmo dia, e nalguns dos 791, corrigidos antes de publicar. Achou-se também um particular num quadro de lotes já publicado.
 
-Antes de publicar os últimos 29, apareceu o nome de um trabalhador num aviso de outra câmara, com um nome próprio raro que as listas não tinham. Recortaram-se dois documentos para ficar só o regulamento da própria câmara. Procuraram-se depois, nos 4.520, nomes completos pelo apelido (cerca de 180 apelidos comuns) e leram-se os que sobraram dos filtros, perto de 220: eram lugares, figuras públicas e titulares de cargos, mais uma técnica que assinava um aviso já publicado, cujo nome se cortou.
+Antes de publicar os últimos 29, apareceu o nome de um trabalhador num aviso de outra câmara, com um nome próprio raro que as listas não tinham. Recortaram-se dois documentos para ficar só o regulamento da própria câmara. Procuraram-se depois, nos 4.520, nomes completos pelo apelido (151 apelidos comuns) e leram-se os que sobraram dos filtros, perto de 220: eram lugares, figuras públicas e titulares de cargos, mais uma técnica que assinava um aviso já publicado, cujo nome se cortou.
 
 Nos que estavam mal lidos, releu-se cada página de quatro formas e ficou a melhor. As páginas em que menos de 65 % das palavras são conhecidas não se publicam: levam uma nota a remeter para o original. Tirou-se por inteiro o que só identificava pessoas, como um quadro de trabalhadores e um organograma com nomes.
 
