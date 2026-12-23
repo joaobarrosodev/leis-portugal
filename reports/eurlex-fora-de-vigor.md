@@ -19,6 +19,8 @@ Faltam **131.853**: 114.878 regulamentos, 16.754 decisões e 221 diretivas. Cont
 - Os 15.214 sem português nem inglês estão em francês, menos um, que só tem alemão. São quase todos anteriores à entrada do Reino Unido e da Irlanda (1973).
 - Em português, 37.289 têm HTML e 34.787 só têm PDF. Em inglês, 9.591 e 34.890. Em francês, 81 e 15.132.
 
+- **Conferência do total:** com os 55.483 que o acervo já tinha, dá 187.336. A contagem feita por outra consulta, a 22/12, dera 187.310. Os formatos e as línguas vêm quase todos de uma só passagem, e o CELLAR às vezes responde incompleto: o coletor volta a perguntar em que línguas há ficheiro antes de descarregar cada ato.
+
 ## O português traz o texto integral?
 
 Amostras ao acaso dos atos em falta, a 23/12/2026:
