@@ -10,7 +10,7 @@ from __future__ import annotations
 import argparse
 import sys
 from collections import Counter
-from functools import partial
+from functools import cache, partial
 from multiprocessing import Pool
 from pathlib import Path
 
@@ -23,10 +23,16 @@ from leis_portugal.services import atos_com_pessoas  # noqa: E402
 from leis_portugal.services.limpeza_serie2 import clean_history, clean_record, is_series2  # noqa: E402
 
 
+@cache
+def _repository(root: Path) -> Acervo:
+    """Um por processo: as listas de nomes leem-se uma só vez."""
+    atos_com_pessoas.load_lists(root)
+    return Acervo(root)
+
+
 def clean_file(path: Path, *, root: Path, write: bool) -> tuple[str, str]:
     """O que aconteceu ao ato («limpo», «cortado», «por limpar», «outra série») e o identificador dele."""
-    atos_com_pessoas.load_lists(root)
-    repository = Acervo(root)
+    repository = _repository(root)
     record, body = repository.read(path)
     if not is_series2(record):
         return "outra série", record.id

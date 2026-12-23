@@ -17,6 +17,7 @@ from __future__ import annotations
 import re
 import unicodedata
 from collections.abc import Iterable
+from functools import lru_cache
 from pathlib import Path
 from typing import NamedTuple
 
@@ -434,6 +435,19 @@ def _mask_municipality(match: re.Match[str]) -> str:
     return "x" * len(match.group(0))
 
 
+# Expressões com palavras que também são nomes («Cão de Companhia», nas tabelas de taxas) e, nas listas de aposentados, as escolas e os
+# serviços abreviados em maiúsculas («AGRUP ESC ANA COSTA»).
+_NOT_PEOPLE = re.compile(
+    r"\b(?:C(?:ão|ães|ANÍDEOS?|ÃO|ÃES)(?:[ \t]+(?:d[eao]s?|DE)\b)?(?:[ \t]+(?:Companhia|Caça|Guia|Guarda|Perigos[oa]s?|Potencialmente|COMPANHIA|CAÇA|GUIA|PERIGOSOS?|POTENCIALMENTE))+|"
+    r"[Dd]omingos(?:,| e)(?: dias)? [Ff]eriados|(?:Natal(?: e)?(?: dos)? )?[Ss]antos [Pp]opulares(?: e(?: de| do)? Natal)?|Times New Roman|IVA(?: e)?(?: Imposto(?: de)? Selo| Incluído)|"
+    r"Médio Ave|Ria Formosa|Marcos? Geodésicos?|Pit Bull(?: Terrier)?|Bela Vista|Infante D\. Henrique|Motas? de Água|Creche Feliz|Late Bottled Vintage|Reserva Ruby|Joia de Inscrição|Abu Dhabi|"
+    r"Águas(?: e(?: Drenagem de)? Águas)? Residuais|Região Autónoma d[ao]s? \w+|REGIÃO AUTÓNOMA D[AO]S? \w+|ESTADO-MAIOR D[AO] \w+|Terminale Bac \w+|Código Postal|Bac(?:calauréat)? Technologique)\b"
+)
+_SHORT_SCHOOL = re.compile(
+    r"(?<![\w.])(?:AGRUP|AG VERT|AG ESC|ESC|SEC|SECUND|BÁS|BAS|EXT|EXTERNATO|COL|COLÉGIO|INST|FAC|GAB|SERV INTERM|SERV MUNIC|EMP|AGERE|ES|EB|EBI|JI|HOSP|CENT)[ \t]+[A-ZÀ-Þ][A-ZÀ-Þ. ’'-]*[A-ZÀ-Þ.](?!\w)"
+)
+
+
 def _masked(markdown: str) -> str:
     """O texto como se lê, sem a marcação e **com o mesmo comprimento**, para um achado valer na mesma posição do original."""
 
@@ -445,6 +459,8 @@ def _masked(markdown: str) -> str:
     text = re.sub(r"[\u00a0\u2009\u202f\[\]\\]", " ", text)
     text = re.sub(r"<br\s*/?>", blank, text)
     text = _INSTITUTION.sub(lambda match: "x" * len(match.group(0)), text)
+    for pattern in (_NOT_PEOPLE, _SHORT_SCHOOL):
+        text = pattern.sub(lambda match: "x" * len(match.group(0)), text)
     text = _MUNICIPALITY.sub(_mask_municipality, text)
     text = _mask_listed_places(text)
     for pattern in (_SAINT, _EPONYM):
@@ -537,6 +553,12 @@ def _header_kind(cell: str) -> str:
     return "nome" if _NAME_HEADER.match(cell) else "numero" if _NUMBER_HEADER.match(cell) else "dado" if _BIRTH_HEADER.match(cell) else ""
 
 
+def _is_label(value: str) -> bool:
+    """«Código Postal», «Validade do CC:»: num formulário, o que está por baixo de «Nome» é outro campo."""
+    words = [word.strip(".,;()/").capitalize() for word in value.split() if not re.fullmatch(_LINK, word)]
+    return value.endswith(":") or bool(words) and all(word in _WORDS or not (_may_be_surname(word) or _is_rare(word)) for word in words if len(word) > 2)
+
+
 def _table_cells(text: str) -> Iterable[tuple[int, int, str]]:
     """As células das colunas de nomes e de números de pessoas, conheça-se ou não o nome."""
     for table in re.finditer(r"(?m)(?:^[ \t]*\|.*\|[ \t]*(?:\n|$))+", text):
@@ -553,7 +575,7 @@ def _table_cells(text: str) -> Iterable[tuple[int, int, str]]:
             else:
                 for index, (start, cell) in enumerate(cells):
                     value = cell.strip()
-                    if columns.get(index) == "nome" and re.search(rf"{_CAP}|{_UP}", value) or columns.get(index) == "numero" and re.search(r"\d{4}", value) or columns.get(index) == "dado" and re.search(r"\w{2}", value) and not value.endswith(":"):
+                    if columns.get(index) == "nome" and re.search(rf"{_CAP}|{_UP}", value) and not _is_label(value) or columns.get(index) == "numero" and re.search(r"\d{4}", value) or columns.get(index) == "dado" and re.search(r"\w{2}", value) and not value.endswith(":"):
                         begin = offset + start + cell.index(value)
                         yield begin, begin + len(value), columns[index]
             offset += len(line)
@@ -813,6 +835,7 @@ def _merged(cuts: list[Cut]) -> list[Cut]:
     return merged
 
 
+@lru_cache(maxsize=8)  # `leftovers` volta a perguntar pelo texto em que `clean` acabou
 def _pending(text: str) -> list[Cut]:
     masked = _without_signatures(_masked(text))
     return [cut for cut in _cuts(masked) if re.search(r"\w", masked[cut.start : cut.end])]

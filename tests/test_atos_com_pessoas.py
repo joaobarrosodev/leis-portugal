@@ -267,3 +267,16 @@ def test_lugares_expressoes_e_titulares_de_cargos_ficam(text):
 )
 def test_quem_nao_exerce_o_cargo_sai(text, expected):
     assert atos_com_pessoas.clean(text)[0] == expected
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        "| Cão de Companhia | 5,00 € |\n| Cão Potencialmente Perigoso | 10,00 € |",
+        "| Sábados, Domingos e Feriados | 7,00 € |",
+        "| Nome | |\n| --- | --- |\n| Código Postal | |\n| Validade do CC: | |",
+        "| ASSISTENTE TÉCNICA | AGRUP ESC BELMIRO QUINTELA | 900,00 € |",
+    ],
+)
+def test_expressoes_de_tabelas_que_parecem_nomes_ficam(text: str) -> None:
+    assert atos_com_pessoas.clean(text)[0] == text
