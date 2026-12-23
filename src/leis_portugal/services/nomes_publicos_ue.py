@@ -38,8 +38,26 @@ _FOREIGN_WORD = re.compile(
     r"rechtbank|commissie|regeling|verordening|voorziening|verzekering|domstol|styrelsen|loven|lagen|laki|asetus|oikeus|törvény|bíróság)"
 )
 _AFTER_INITIAL = re.compile(rf"(?<!\w)[{base._U}]\.\.\.{base._GAP}$")
-_AFTER_TWO_INITIALS = re.compile(rf"(?:^|[,;(\n]{base._GAP}?|\be{base._GAP})[{base._U}]\.{base._GAP}?[{base._U}]\.{base._GAP}$")
-_AFTER_TITLE = re.compile(rf"\b(?:[SD]r(?:\.ª|\.as|a\.|as\.|s\.|\.)|Prof\.)\s+(?:{base._PART}\s+)*$")
+# Duas iniciais, uma só numa enumeração de nomes, ou «M.» («Monsieur»). As alíneas («A. Tapetes») não contam.
+_AFTER_INITIALS = re.compile(
+    rf"(?:(?:^|[,;(\n]{base._GAP}?|\be{base._GAP})[{base._U}]\.{base._GAP}?[{base._U}]\.|(?:,|\b(?:e|et|and|Dr\.)){base._GAP}(?![IVX]\.)[{base._U}]\.|(?<![\w.])M\.){base._GAP}$"
+)
+_AFTER_TITLE = re.compile(
+    rf"\b(?:[SD]r(?:\.ª|\.as|a\.|as\.|s\.|\.)|Prof\.|[Ss]enhora?|[Pp]rofessora?|[Vv]iúva|[Tt]estemunha|Barão|Baronesa|Monsieur|Madame|M(?:lle|me|rs?|iss|s)\.?|Herrn?|Frau|Sir|Lady)\s+"
+    rf"(?:{base._PART}\s+)*$"
+)
+# «o gerente Fulano Beltrano», mesmo que Beltrano também seja uma firma.
+_ROLE = re.compile(
+    rf"\b(?:gerente|diretora?|administradora?|sóci[oa]|empregad[oa]|funcionári[oa]|agente|perito|inspetora?|engenheir[oa]|mandatári[oa]|proprietári[oa]|médic[oa]|trabalhadora?)\s+({base._ANY})\s+$"
+)
+_TRADE = re.compile(r"\b(?:grossista|retalhista|comerciante|revendedora?|agricultora?)(?: \w+ad[oa])?\s+$")
+_HOME_AFTER_CUT = re.compile(r"\b(?:residentes?|domiciliad[oa]s?) (?:em|no|na) \.\.\., $")
+_SURNAME_PART = re.compile(rf"{base._GAP}(?:d[aei]l(?:la|lo)?|v[ao]n|de la){base._GAP}")
+# O nome de um processo citado: «Fulano v Beltrano», «processo 12/75, Fulano», «Fulano/Hauptzollamt».
+_CASE_BEFORE = re.compile(
+    rf"(?:\sv\s+|\b(?:[Pp]rocessos?|[Aa]córdãos?|[Dd]espachos?)\s+|\b[Pp]rocessos?\s(?:[^\n.;()«»/]{{0,20}}\s)?(?:[CTF][-‑])?\d{{1,4}}/\d\d(?:\d\d)?\s?(?:P\s?)?[,(:]\s?)(?:{base._PART}\s+)*$"
+)
+_CASE_AFTER = re.compile(r",?\sv\s+[A-Z]|/(?:Hauptzollamt|Finanzamt|Bundes|Landes|Inspecteur|Minist|Procureur|Hoofdproduktschap|Produktschap)")
 _OFFICE = re.compile(r"(?i:ju[ií]z|advogad[oa][-‑]geral|president|relator|secretári|escrivã|chanceler)")
 _INITIAL = re.compile(rf"(?<!\w)([{base._U}])[{base._L}]{{0,2}}\.(?:[ \-‑]?[{base._U}][{base._L}]{{0,2}}\.)*{base._GAP}?(?:{base._PART}{base._GAP})*$")
 # «as conclusões do advogado-geral Kokottin», e o cabeçalho das conclusões, com o nome na linha a seguir.
@@ -84,7 +102,9 @@ class PublicNames:
         plain = word.capitalize() if word.isupper() else word
         if plain in base._COUNTRIES or plain in base._CITIES or re.match(rf"{base._STATES}\w*$", plain):
             return "país"
-        if self.lexicon.common(plain) or self.lowercase.get(plain.lower(), 0) >= 2:
+        # Uma palavra pouco usada que também é apelido só passa por comum se estiver na lista revista.
+        rare_surname = base.key(plain) in self.surnames and self.lowercase.get(plain.lower(), 0) < 100
+        if not rare_surname and (self.lexicon.common(plain) or self.lowercase.get(plain.lower(), 0) >= 2):
             return "comum"
         if base.key(plain) in self.officers:
             return "membro"
@@ -164,10 +184,23 @@ class PublicNames:
                 continue
             proof = self.proof(word)
             # Depois de uma inicial cortada («A... Schule»), uma palavra que também é apelido não se prova pela lista.
-            follows = proof not in ("", "revisto", "país", "instituição") and (
-                self.is_surname(word) and bool(_AFTER_INITIAL.search(text[max(0, match.start() - 6) : match.start()]))
-                or proof == "comum" and self.lowercase.get(word.lower(), 0) < 100 and base.key(word) not in self.officers and bool(_AFTER_TWO_INITIALS.search(text[max(0, match.start() - 12) : match.start()]))
-                or self.lowercase.get(word.lower(), 0) < 100 and bool(_AFTER_TITLE.search(text[max(0, match.start() - 25) : match.start()]))
+            before = text[max(0, match.start() - 60) : match.start()]
+            rare = self.lowercase.get(word.lower(), 0) < 100
+            role = _ROLE.search(before)
+            # Mesmo uma palavra da lista revista é apelido depois de uma inicial cortada, e «Luxemburgo-Vilalonga» é uma morada.
+            follows = (
+                proof == "revisto" and self.is_surname(word) and rare and not word.isupper() and bool(_AFTER_INITIAL.search(before))
+                or role is not None and self.is_surname(word)
+                or proof == "composta" and bool(_HOME_AFTER_CUT.search(before))
+                or proof not in ("", "país", "instituição") and rare and bool(weak) and weak[-1][1] and _SURNAME_PART.fullmatch(text[weak[-1][0].end() : match.start()]) is not None
+            ) or proof not in ("", "revisto", "país", "instituição") and (
+                self.is_surname(word) and bool(_AFTER_INITIAL.search(before))
+                or proof == "comum" and rare and base.key(word) not in self.officers and bool(_AFTER_INITIALS.search(before[-12:]))
+                or rare and bool(_AFTER_TITLE.search(before[-25:]))
+                or proof != "firma" and rare and bool(_TRADE.search(before))
+                or proof in ("comum", "terra")
+                and rare
+                and bool(_CASE_BEFORE.search(before) or _CASE_AFTER.match(text, match.end()))
                 or bool(weak) and re.fullmatch(base._GAP, text[weak[-1][0].end() : match.start()]) is not None and self.lexicon.is_first(weak[-1][0].group(0))
             )
             if proof == "membro":

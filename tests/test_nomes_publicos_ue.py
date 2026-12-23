@@ -19,7 +19,8 @@ def public() -> publicos.PublicNames:
     lexicon = limpeza.Lexicon({word: 5000 for word in WORDS}, {"Maria", "Otokar"})
     lexicon.add_officers({("lenaertsen", "K"): 9, ("kokottin", "J"): 9, ("mengozzo", "P"): 9})
     lexicon.add_person("61990CJ0010", "Hans Zoetervlam")
-    return publicos.PublicNames(lexicon, {"Euratom", "Jean Monnet"}, {"Vilalonga", "Pontalva", "Ribamar"}, {word: 50 for word in ("campo", "dado", "zoetervlam", *WORDS)})
+    lexicon.add_person("61990CJ0011", "Hans Lagoverde")
+    return publicos.PublicNames(lexicon, {"Euratom", "Jean Monnet", "Lagoverde"}, {"Vilalonga", "Pontalva", "Ribamar"}, {word: 50 for word in ("campo", "dado", "zoetervlam", *WORDS)})
 
 
 @pytest.mark.parametrize(
@@ -33,6 +34,18 @@ def public() -> publicos.PublicNames:
         ("(despacho de 22 de junho, Kokottin/Comissão, C-1/03)", "Kokottin"),  # apelido de um juiz a dar nome a um processo
         ("o recorrente Kokottin, residente", "Kokottin"),
         ("sob a presidência do Sr. Campo, então diretor", "Campo"),  # idem, depois de um tratamento
+        ("o senhor Campo está disposto", "Campo"),
+        ("a testemunha Campo afirmou", "Campo"),
+        ("o grossista aprovado Campo, em Pontalva", "Campo"),
+        ("no processo principal, M. Dado, agente", "Dado"),
+        ("o caso Zoetervlam não foi provado", "Zoetervlam"),  # apelido raro como palavra: só passa se estiver na lista revista
+        ("no processo 12/75, Campo, o Tribunal", "Campo"),  # o nome de um processo citado
+        ("(processo C‑12/95 P, Campo, já referido)", "Campo"),
+        ("em Campo v Quintavella [1964] A. C. 40", "Campo"),
+        ("no acórdão Dado o Tribunal decidiu", "Dado"),
+        ("a demandante A... Lagoverde, residente", "Lagoverde"),  # apelido que está na lista revista, depois de uma inicial cortada
+        ("o gerente Otokar Lagoverde nomeou", "Lagoverde"),  # e depois de um cargo e de um nome próprio
+        ("a demandante A... Lagoverde del Campo, residente", "Campo"),
         ("ouvido o advogado-geral, Quintavella alegou", "Quintavella"),
     ],
 )
@@ -59,6 +72,9 @@ def test_o_que_nao_se_prova_sai(public, text, gone):
         "o município de Quintavella",
         "as aglomerações Vilalonga, Pontalva, Quintavella, Ribamar",
         "a República Francesa e a Comissão",
+        "«A. Campo cultivado; B. Dado estatístico»",  # alíneas, e não iniciais
+        "no processo 12/75, Campo GmbH contra Comissão",
+        "a Lagoverde alega que",
     ],
 )
 def test_o_que_e_publico_fica(public, text):

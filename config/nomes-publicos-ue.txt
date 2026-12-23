@@ -1,5 +1,5 @@
 # Nomes que ficam nas traduções dos tribunais da UE (um por linha), para `leis-portugal anonimizar-tjue --traducoes`: terras, instituições, firmas, marcas, leis, espécies e palavras estrangeiras.
-# Lidos um a um a 23/12/2026, com uma frase de contexto, entre as palavras que nenhuma outra regra provava. O que é ou pode ser uma pessoa não entra; os nomes com espaços só ficam na expressão inteira.
+# Lidos a 23/12/2026, com uma frase de contexto, entre as palavras que nenhuma outra regra provava. O que é ou pode ser uma pessoa não entra; os nomes com espaços só ficam na expressão inteira.
 (Burgos)
 (León)
 (Zamora)
@@ -10,6 +10,7 @@ ASSIDER
 Aachen
 Aachen-Nord
 Aachen-Süd
+Aalborg
 Aanbesteden
 Aardappelenbewaarplaats
 Aartselaar
@@ -33,19 +34,26 @@ Act
 Activates
 Addtek
 Adendro
+Administration
+Adriatica
 Aduneiras
+Advocaten
 Advokatraadet
 Aegypius
 Afantou
 Afbetalingsstelsel
 Agaricus
+Age
 Agentzia
 Agia Eleni
 Agia Paraskevi
 Agia Sofia
 Agiasos
+Agricole
 Agrumari
+Agrupación
 Agrégé
+Aguas
 Aianteio
 Aidipsou
 Aigina
@@ -62,9 +70,12 @@ Alborão
 Albstadt-Ebingen
 Alcamo
 Alcedo
+Alcon
 Alexandria
 Alexandroupoli
 Alfamicro
+Algemeen
+Algemene
 Alianța
 Aliartos
 Aliminusa
@@ -73,18 +84,26 @@ Alken-Maes
 Alkoholgehalt
 Alleestrasse
 Alleur
+Alliance
 Alpa
+Alpina
 Alsaciennes
 Alsácia
+Alta
 Altino
+Altmark
 Alumix
 Amaltheia
 Amandastrasse
 Ambachten
 Amck
+America
+American
 American Brands
 Amfikleia
 Amfissa
+Amia
+Amministrazione
 Ampelakia
 Ampelonas
 Amtsskatteinspektorat
@@ -102,6 +121,7 @@ Anglian
 Anheuser-Busch
 Anheuser‑Busch
 Animex
+Anion
 Ankersmidplein
 Anklagemindigheden
 Anlegern
@@ -124,6 +144,7 @@ Aproximei-m
 Apteromantis
 Aragão
 Aragón
+Arbeidshof
 Arbeidskrachten
 Arbeidsongeschiktheidsversekering
 Arbeiterrentenversicherungs-Neuregelungsgesetz
@@ -147,6 +168,7 @@ Arnaia
 Arrantza
 Arts et Métiers
 Asahi Pentax
+Ascensão
 Asemfo
 Asempre
 Asfaliseon
@@ -154,22 +176,29 @@ Asgrow
 Asopos
 Assen
 Assider
+Association
 Assos
 Assubel
+Assunção
 Astakos
 Astros
 Astúrias
 Aszu
+Atalanta
 Atalanti
 Atenas Alexandra
 Athinon-Peiraios
 Attikon
 Attorneys
 Auchan
+Audi
+Audiencia
 Audiogram
+Auditeur
 Auflage
 Aufschlagspitze
 Augstākā
+Augusta
 Ausbildungs
 Ausfallzeit
 Ausfallzeiten
@@ -182,11 +211,14 @@ Außenhandelsstelle
 Außensenate
 Außenwirtschaftsdienst
 Avebe
+Avez
 Avgorou
 Avlidas
 Avlonas
 Avèze
 Aythya
+Açores
+Aéroports
 Añaza
 BCNUDH
 BESTUY
@@ -212,6 +244,7 @@ BasicNet
 Basinghall
 Bauprodukten
 Bayrisches
+Baía
 Beambtenfonds
 Beamtenstatut
 Bearbeitungsgebuhr
@@ -234,6 +267,7 @@ Berna
 Beruházó
 Besancon
 Beschikkingstellen
+Beste
 Bestuurswetenschappen
 Betania
 Betriebsberater
@@ -241,11 +275,13 @@ Betriebsberaters
 Betriebswirtschaftliches
 Bial-Portela
 Biegi
+Bier
 Biljane
 Billere
 Binnenschiffahrt
 Bioblanca
 Biodiversa
+Biologische
 Biotopes
 Biowet
 Birmânia
@@ -257,6 +293,8 @@ Blanzy
 Bleiindustrie
 Bloembollen
 Bloembollensurplusfonds
+Board
+Bobie
 Bobinagem
 Bodenhilfsstoffen
 Bofferding
@@ -268,6 +306,8 @@ Booth's
 Bormata
 Bornata
 Borsenbrucke
+Bosch
+Boter
 Botsuana
 Bouches-du-Rhone
 Boulonnais
@@ -275,6 +315,7 @@ Bouzemont
 Bovec
 Brabante
 Braine-l'Alleud
+Branco
 Branntwein
 Branntweinaufschlag
 Branntweinaufschlagspitze
@@ -285,6 +326,7 @@ Brasseries Funck-Bricher
 Breda
 Bree
 Breedband
+Brennero
 Brennwein
 Brennweine
 Bretton Woods
@@ -292,21 +334,26 @@ Brexit
 Briey
 Brockhaus
 Bronica
+Brookfield
 Broughton Astley
 Bruggemans
 Brugmann
 Brussel
 Bruylant
 Bucchianico
+Budapeste-Norte
 Buildyet
 Buitoni
 Bukovžlak
+Bulb
 Bulder
 Bullay’s Hill
 Bunreacht
+Bureau
 Burntwood
 Burundi
 BusinessEurope
+Buy
 Bye-Laws
 Báltico
 Bäckereien
@@ -318,24 +365,35 @@ COMPANYLINE
 CSNCRA
 CXXVII
 Cadeaustelsel
+Cahier
 Caimão
+Calais-Dover
 Callebaut Bros
 Calábria
 Cambrai
+Campo
 Camporeale
 Campsider
+Campus
 Campânia
+Canadian
+Canal
 Cancale
+Canon
 Cantábria
 Canárias
 Caoimh
 Capellanías
+Capitaine
 Caprimulgus
 Carc
+Cargill
 Cariplo
 Caríbdis
 Casablanca
 Casație
+Cascades
+Cassis
 Casteels-France
 Castela
 Castela e Leão
@@ -357,18 +415,23 @@ Cementhandelaren
 Cenelec
 Centro Wagner
 Centrotex
+Centrotherm
 Cerambyx
 Ceramie-Unie
+Ces
 Cetehor
 Cetma
 Chalkidikis
 Chalkidona
 Chalkoutsi
 Chalon
+Chambre
+Champagne
 Chancery
 Charbons
 Charentes
 Chartreuse
+Chasse
 Chasselas
 Chateaurenard
 Chauny
@@ -378,6 +441,7 @@ Cheirourgiko
 Chenin
 Cherokee
 Chester-le-Street
+Chief
 Children's
 Chorio-Nisou
 Chotča
@@ -390,15 +454,18 @@ Cicer
 Cila
 Cilfit
 Ciliate
+Cinzano
 Cinúria
 Cipralex
 Cipramil
 Circaetus
 Civilný
 Claas
+Clabecq
 Clairac
 Clairacais
 Claude da Anthropic
+Clay
 Clayton Act
 Clemessy
 Clermont-l'Hérault
@@ -416,49 +483,85 @@ Cochlearia
 Coditel Brabant
 Cogis
 Cointreau
+Colet
+Coletânea
 Colónia-Braunsfeld
+Comet
 Comext
 Comissã
 Commentario
+Commerce
+Commercial
+Commission
 Commissionaires
+Commissione
+Commissionnaires
 Commons
 Communità
 Companie
+Compte
 Comptoirs
+Comunidades
 Concilio
 Conde-sur-Vire
 Confebask
+Confederación
 Coni
+Conseil
 Consejera
 Conselh
+Conselho
 Consob
+Consten
 Construction
 Consumptiemelk
 Contestațiilor
+Continental
 Contingentering
+Control
 Conzorzio
 Cookstown
+Cooperatives
+Coopératives
 Corditrans
 Coreia
 Corg
 Cornigliano
 Corporación
+Corsi
+Corsica
+Corso
+Cortes
+Corus
 Corão
+Cosmetics
+Costa
 Costimex
 Cote-d'Eich
 Couchant
+Council
+Cour
+Courcelles-lès-Lens
+Court
 Court-Saint-Etienne
 CovidCheck
 CovidScan
 Cremona
+Cresco
 Creta
 Crimeia
 Crosshaven
+Cruz
 Cruz Vermelha
 Cruz-Valles
 Créatis
 Cujávia-Pomerânia
+Cura
 Curaçau
+Curia
+Customs
+Câmara
+Câmaras
 Céltico
 Cépagne
 Cévennes
@@ -475,20 +578,26 @@ DIACAT
 Dakem
 Dalloz
 Dalloz-Sirey
+Dalmine
 Damas
 Damas de Maria
 Danone
 Darul
 Davignon
+Dealers
 Deka
 Demolitions
 Denrees
+Deputado
 Dermatológicas
 Derrybrien
 Deryneia
 Despertadas
 Dessalga
 Destillat
+Deus
+Development
+Devices
 Diakopto
 Diamantarbeiders
 Diapontias
@@ -504,10 +613,14 @@ Dimple
 Dinamiki
 Diploma-Kaufmann
 Diputaciones
+Direct
+Directeur
 Diretiva Bolkestein
 Discoglossus
 Discophile
 Disem-Andries
+Distilleries
+Distillers
 District of California
 Disziplinarmaßnahmen
 Divatkereskedelmi
@@ -531,8 +644,10 @@ Duplicateurs
 Durchfuhr
 Durchhandeln
 Durmus
+Dynamic
 Dáil
 Dâmocles
+Développement
 Düngemitteln
 Düngen
 ESTBUY
@@ -540,9 +655,11 @@ EURATOM
 EUROFORGEN
 Eaglesham
 East
+Ecologistas
 Ecologiste
 Edessa
 Editeurs
+Editions
 Editis
 Eel Grass
 Egeu
@@ -561,6 +678,7 @@ El Marco
 El Rosario
 Elassonas
 Elcogás
+Elenca
 Elettromeccaniche
 Elissonas
 Ellados
@@ -569,6 +687,7 @@ Elna
 Elpis
 Elten-Lobith
 Elémentaire
+Embaixada
 Embayment
 Embor
 Emesa
@@ -579,6 +698,7 @@ Emátia
 Emília-Romanha
 Encyclopedia
 Enna
+Ente
 Entrei
 Environmental
 Eparchiako
@@ -587,6 +707,7 @@ Episkopi
 Eprom
 Eqtsad
 Equidae
+Erba
 Ereikoussa
 Eretria
 Erklärungsirrtum
@@ -602,6 +723,7 @@ Espetrofoto
 Espetrofotometria
 Esplanade
 Essen
+Estado-Membro
 Estatut
 Estei
 Estibadores
@@ -616,6 +738,7 @@ Etiópia
 Etrangers
 Euratom
 Eure-et-Loir
+Euro
 Euroalliages
 Eurocontrol
 Eurocoton
@@ -632,26 +755,33 @@ Excelências
 Excetua-se
 Excetuaram
 Expertisecentrum
+Export
+Exportation
 Extraterritoriality
 Eyjafjallajökull
 FEACVT
 FEADER
 FILIDF
 FORTRAN
+Fabricants
 Fachzeitschrift
 Factofrance
 Fagligt
 Falco
 Falstaff
 Fanari
+Faria
+Farinhas
 Fazenda
 Feader
 Fedechar
+Federal
 Federgrossisti
 Fediol
 Feinbrand
 Feram
 Ferrero
+Ferriera
 Ferromatik
 Ferroníquel
 Fetdke
@@ -669,6 +799,9 @@ Finchaa
 Finetuning
 Finistère
 Finsider
+Firma
+Firme
+First
 Fischer-Lexikon
 Fives-Lille-Cail
 Flandre
@@ -679,19 +812,29 @@ Fleischwaren
 Fleischwarenfabrik
 Flensburg
 Flocken
+Flor
+Floral
 Fnac
 Fokaia
 Folgenbeseitigungsanspruch
 Folketing
+Fonderie
+Fonderies
 Fonior
 Fontvieille
+Foot-Ball
+Football
 Forbund
+Ford
 Fordoo
 Fordow
 Forligsinstitution
+Format
+Fornaci
 Forsten
 Fortissimo
 Fortran
+Fortuna
 Frachten
 Frachtenprüfungsstelle
 Frachtprüfungsstelle
@@ -713,6 +856,7 @@ Fromagerie
 Frubo
 Frísias
 Ftiótida
+Fuji
 Fulmen
 Funktionäre
 Furdenheim
@@ -746,11 +890,16 @@ Gelderland
 Gemeinschaftskommentar
 Gemeinschaftszollkontingents
 Gemengde
+Gend
 Geneesmidelen-Voorziening
+General
+Generali
 Generalizo
 Gent
 Gentbrugge
+Georgsmarienhütte
 Gepäck
+Gerechtshof
 Gergweis
 Gerichtsstand
 Gerlingen-Schillerhohe
@@ -780,20 +929,27 @@ Goethe Universität
 Goethestrasse
 Goldener
 Gondrand
+Google
 Google’s
 Gorcy
 Gordon's
+Governo
 Grampian
 Grand Marnier
 Grand'rue
 Grande-Duchesse
+Grands
 Granja de Rocamora
 Granosalus
 Grauwpoort
 Gray's
+Green
+Greenwich
 Groentenimporthandel
 Grondwetsbepaling
 Grondwettelijk
+Groningen
+Grosso
 Grotex
 Großmarkte
 Grundfragen
@@ -807,6 +963,7 @@ Grã‑Bretanha
 Grønlands
 Guadalete-Barbate
 Guadalupe
+Guerra
 Gueuze
 Gueuze-Lambic
 Guild
@@ -817,6 +974,7 @@ Gyps
 Gärungsgewerbe
 Güímar
 HOOFDPRODUKTSCHAP
+Haecht
 Hainaut
 Hainaut-Sambre
 Halbwaisenrente
@@ -838,6 +996,7 @@ Hanseático
 Harteklausel
 Harzburg
 Haute-Savoie
+Hauts
 Haye
 Hebammen
 Hedley Lomas
@@ -867,12 +1026,17 @@ Hieraaetus
 Hilchenbach
 Hispasat
 Hochsch
+Hoechst
 Hoehe
 Hoensbroek
+Hof
 Hoffmann-La Roche
+Hoge
 Hogeschool
 Hohndorf
+Holanda
 Holzimport
+Homem
 Hong Kong Trade Development Council
 Honourable
 Hoofdproduktschap
@@ -882,6 +1046,7 @@ Horecawet
 Horsens
 Houillières
 Houillères
+House
 Hudinja
 Huisartsenerkenning
 Huizingen
@@ -896,8 +1061,10 @@ Iaundé
 Iberia
 Iberica
 Icária
+Ideal
 Idrotermica
 Igav
+Igreja
 Ilektrikoi
 Ilektrismou
 Ille-et-Vilaine
@@ -907,14 +1074,21 @@ Immanuel Kant
 Immature
 Impala
 Import
+Import-Export
+Impresa
 Inasti
 Incentivariam
 Indiamex
 Indonésia
 Indosuez
+Industria
+Industrie
+Industries
+Indėlių
 Infrastructurii
 Ingenieure
 Inglaterra
+Inland
 Inpesca
 Inraexpreß
 Inrafrüh
@@ -922,8 +1096,10 @@ Inrasil
 Inraspät
 Inraweiß
 Inreaexpreß
+Inspecteur
 Intelektualne
 Intendant
+Inter-Huiles
 Inter-Regies
 Interagra
 Interalloys
@@ -945,10 +1121,13 @@ Investopedia
 Investorworld
 Inšpektorat
 Irakleia
+Iria
 Isidro-Litoral
 Islamitische
+Isle
 Islão
 Isocap
+Isoglucose
 Isotis
 Israel
 Istat
@@ -959,6 +1138,7 @@ Jagielońskiego
 Jahrbuch
 Jakordenstrasse
 Jamaica
+Jato
 Jean Monnet
 Jobbing
 Johann-Wolfgang-Goethe-Universität
@@ -1002,6 +1182,7 @@ Katerini
 Katholieke
 Katochi
 Kautionen
+Kawasaki
 Kazakh
 Kefalos
 Keimkraft
@@ -1057,6 +1238,7 @@ Korgialeneio
 Koropi
 Kortgene
 Kos
+Koyo
 Košický
 Krajský
 Kranea
@@ -1088,6 +1270,8 @@ La Boëtie
 Laboratoires
 Laboratoires Fournier
 Lacerta
+Lage
+Lago
 Lagonisi
 Lagyna
 Lambic
@@ -1095,6 +1279,7 @@ Laminati
 Laminatoi
 Lamis
 Lamitref
+Land
 Landboforeninger
 Landbouwheffingen
 Landbouwkwaliteitsbeschikking
@@ -1114,7 +1299,9 @@ Larentia
 Lassiefabrieken
 LatRailNet
 Latvija
+Laufen
 Laval
+Law
 Le Creusot
 Lebensmitteltechnologie
 Lebon, p.
@@ -1130,19 +1317,25 @@ Leidschendam
 Leime
 Leipzig-Halle
 Leitrim
+Lemos
+Lentes
 Leonhard-Tietz-Strasse
 Leonidio
 Lerchenstrasse
 Lereis
 Leros
+Les
 Lesoochranárske
+Let
 Letnik
 Levidi
 Levnedsmiddelinstitut
 Lexikon
 Lexxion
+Ley
 Lezíria
 Liechtenstein
+Liege
 Likörwein
 Limagold
 Limagrain
@@ -1152,10 +1345,12 @@ Lincoln
 Lincoln's
 Linde
 Lindy
+Lines
 Lingiua
 Linklaters
 Linnaeus
 Linóleos
+Lion
 Liopetri
 Lippe
 Lisrestal
@@ -1167,6 +1362,8 @@ Llyn
 Lodi
 Loffingen
 Loiret
+Loja
+Lord
 Lordes
 Lorena
 Lorsqu'il
@@ -1193,6 +1390,7 @@ Lympia
 Lynx
 Lácio
 Lígua
+Lögstör
 Lüneburg
 METASYMBOL
 MIRECO
@@ -1205,6 +1403,7 @@ Madagascar
 Madagáscar
 Madeir
 Madrileño
+Mag
 Magoou
 Magrebe
 Mahnantrag
@@ -1220,13 +1419,20 @@ Malletier
 Malpartida
 Malásia
 Mamiya
+Mangimi
 Manila
 Mannesmannufer
+Manpower
 Mansholt
+Manuel
 Marboue
 Marboué
 Marche
+Marché
+Marco
 Marimex
+Marina
+Marinho
 Markopoulo
 Marktorganisationen
 Marmande
@@ -1237,10 +1443,13 @@ Massnahmen
 Mathildenhutte
 Mathraki
 Matsuo
+Maubeuge
 Mauremys
 Mausegatt
 Max-Planck-Institut
 Maximilianshütte
+May
+Maître
 Maïseries
 Meconsult
 Medio Rural y Marino
@@ -1252,6 +1461,12 @@ Meisenheim
 Melbourne, Victoria
 Melilha
 Melsbroek
+Menina
+Mercante
+Mercantile
+Mercato
+Merck
+Meridionale
 Merisider-Industria
 Meritíssimos
 Merkur-Aussenhandel
@@ -1259,15 +1474,19 @@ Merlau
 Mesodinium
 Messieurs
 Mestdagh-Huyghebaert
+Meta
 Metaalindustrie
 Metaalnijverheid
 Metaxa
+Metro
 Metro-Goldwyn-Mayer
+Metropolitan
 Meurthe-et-Moselle
 Meyers-Enzyklopädisches
 MiFi
 Mianmar
 Michaelis
+Michelin
 Mickey
 Microlecteurs
 Microtus
@@ -1277,15 +1496,26 @@ Mikroprozessor-Entwicklungssystem
 Milchkontor
 Milchvieh
 Mimbreras
+Minas
+Mineiro
+Mines
 Miniere
 Miniopterus
+Ministerial
+Ministre
+Ministres
+Ministère
+Ministério
 Mintel
 Miranda de Ebro
 Mireco
+Miss
 Missbilligende
 Mitteldeutscher
+Mme
 Modena
 Modjahedines
+Moi
 Moires
 Mol
 Molitoria
@@ -1321,6 +1551,9 @@ Moygashel
 Muenchen-Landsbergerstrasse
 Mullus
 MunichFinancialServices
+Município
+Musique
+Mutualités
 Märkische
 Médic
 Mégara
@@ -1332,11 +1565,14 @@ München-Schwanthalerstraße
 Münster
 NAVEWA-ANSEAU
 NIMEXE
+Nachi
 Nacktgetreide
 Nahrungsmittelindustrie
 Naltov
 Nantua
 Napoleónico
+Napoli
+Natal
 Natexis
 Naturalists
 Natuurmonumenten
@@ -1353,22 +1589,31 @@ Nekton
 Neochori
 Neochorio
 Neptun
+Neptune
 Nerio-Tamaricetea
 Netbook
+Networks
 Neues Fischer Lexikon
 Neupre
 Neuss
+New
+Nicolet
 Niederdreisbach
+Niedersachsen
+Nieuwe
 Nigrita
 Nigéria
 Nikaia
 Nimexe
 Nivelles
+Nona
 Noordelijke
 Noordzee
+Nord
 Norddeutscher
 Nordzee
 Normanton
+Norte
 Norte-Vestefália
 Nortgetreide
 North-East
@@ -1376,8 +1621,10 @@ Notarisambt
 Novissimo
 Noé
 Nucleaire
+Nuova
 Nutremia
 Nyheder
+Nápoles-Barra
 O'Kennedy
 ONCOTRACK
 ONIVIT
@@ -1393,6 +1640,8 @@ Obstgemeinschaftsbrennereien
 Občiansky
 Odolese
 Oestre
+Office
+Officer
 Officier van Justitie
 Ogullari
 Ohanez
@@ -1413,6 +1662,7 @@ Oniflhor
 Ontwikkelingsmaatschappij
 Oogst
 Opale
+Open
 Opf
 Opportunität
 Opsporingsdienst
@@ -1420,6 +1670,7 @@ Optiarc
 Orchomenos
 Ordenança
 Ordo
+Organisation
 Ori Martin
 Orkem
 Orléans
@@ -1432,6 +1683,7 @@ Osteuropa
 Othoni
 Otomotiv
 Otrate
+Ottica
 Overheidsbeschikkingen
 Overheidssector
 Overseas
@@ -1442,20 +1694,27 @@ Palamas
 Palermo
 Paliometocho
 Pallini
+Palma
 Pampus
 Panaitolio
 Panarcádico
 Panzetta
 Panónia
+Papiers
 Papua-Nova
 Paralia
 Parallelhafen
 Paramythia
+Parc
 Pardubice
 Parekklisia
+Parfums
 Parikia
 Parker Hannifin
 Parker-Hannifin
+Parlamento
+Paroxetina
+Partner
 Parádou
 Pasicrisie
 Pastrengo
@@ -1466,6 +1725,7 @@ País Vasco
 Peitoris
 Pelayos
 Pelecanus
+Pelham
 Pella
 Peloponeso
 Penneys
@@ -1474,6 +1734,7 @@ Pensioendienst
 Pentax
 Pentecostes
 PepsiCo
+Pera
 Perequaçã
 Persisto
 Personalrat
@@ -1481,11 +1742,13 @@ Pervolia
 Perúgia
 Petit Robert
 Peulvruchten
+Peço
 Pfg
 Pflanzenbau
 Pflanzenhilfsmitteln
 Phalacrocorax
 Philharmonique
+Philips
 Phototrophic
 Phénix
 Phœnix-Rheinrohr
@@ -1498,13 +1761,17 @@ Pieria
 Pigs
 Pimix
 Pinochet
+Pioneer
 Piper Cherokee
 Pirenéus
+Pittsburgh
 Piéria
 Plaka
+Plant
 Plantatorów
 Plantenziektenkundigedienst
 Plasmaphysik
+Plc
 Plouescat
 Plouhinec
 Ploujean
@@ -1512,6 +1779,7 @@ Pluimvee
 Pluimveehandel
 Pláne
 Podiceps
+Poeiras
 Pohl-Boskamp
 Polemidia
 Polichnitos
@@ -1523,26 +1791,36 @@ Polygyros
 Pont-Saint-Martin
 Pont-a-Mousson
 Pont-à-Mousson
+Pontes
 Pontevedra-Marín-Poio-Bueu
 Pontlieue
+Pool
+Popular
 Poros-Galatas
 Poros‑Galatas
+Porta-Leasing
 Potos
 Poupava
 Považský
+Power-One
 Powerback
 Pozuelo de Alarcón
 Praesident
 Preisspitze
 Prentice Hall
+President
+Pretura
 Pretura di Padova
 Prešove
+Price
 Prijzenbeschikking
 Primeur
 Primeurs
 Principal) Emmerich
+Privater
 Probing
 Procambarus
+Procureur
 Prodexport
 Prodintorg
 Profisa
@@ -1551,10 +1829,12 @@ Prokurist
 Promusicae
 Pronunciastes-vos
 Prorrogo
+Providence
 Provolone
 Prozesse
 Przewalski
 Prädikat
+Président
 Psachna
 Pulverbehälter
 Puttgarden
@@ -1565,6 +1845,7 @@ Pályakapacitás‑elosztó
 Páscoa
 Pérsico
 Pétroles
+Público
 Qom
 Qu'il
 Quadrature
@@ -1574,6 +1855,7 @@ Quart-Benager
 Quellflocken
 Quellstärke
 Quimitécnica
+Quinta
 Quiribáti
 Quénia
 RENV‑RX
@@ -1585,7 +1867,9 @@ Ragusa
 Raia Mutomboki
 Rastignano
 Rauchfangkehrer
+Reapreciação
 Rebocalis
+Rec
 Rec. Lebon
 Rechtsanwaelte
 Rechtsbeschwerde
@@ -1596,16 +1880,21 @@ Rechtsstreites
 Rechtstaatsprinzip
 Rechtswörterbuch
 Reconheceis
+Recueil
 Recueil Lebon
 Recusais
 Reddit
 Reeser
 Referenzmenge
+Reg
 Regelende
+Regeling
 Reggio Emilia
+Regina
 Regioparco
 Registergeneesmiddelen
 Registeringsafgift
+Rei
 Reichsgesetzblatt
 Reichsgrundsätze
 Reichskraftwagentarif
@@ -1617,11 +1906,14 @@ Relendo
 Reluto
 Remonts
 Renewables
+Renewal
 Renânia
 Renânia-Palatinado
 Republique
 Residubeschikking
+Restrictive
 Retegal
+Revenue
 Rheinbach
 Rheingau
 Rheingau-Taunus
@@ -1630,6 +1922,7 @@ Rheinmuehlen-Duesseldorf
 Rheinprovinz
 Rhenania
 Rhinolophus
+Rhode-Saint-Genèse
 Rhonalpenergie
 Rhone
 Rhone-Alpes
@@ -1649,6 +1942,7 @@ Rivendite
 Roanne
 Robinson-Patman
 Roblox
+Roca
 Rodbyhavn
 Rodolivos
 Rodopoli
@@ -1665,7 +1959,9 @@ Roscommon
 Rose Vision
 Rostec
 Roterdão-Emmerich
+Roubaix
 Rowenta
+Royal
 Ruanda
 Ruanda-Urundi
 Ruhr
@@ -1694,6 +1990,8 @@ Sacilor
 Sack
 Safim
 Sagap
+Sail
+Saint
 Saint Raphael
 Saint Rémy
 Saint-Christophe-Sur-Guiers
@@ -1711,13 +2009,17 @@ Saint-Méloir-des-Ondes
 Saint-Nazaire
 Saint-Pol-de-Leon
 Saint-Pol-de-Léon
+Saint-Servais
 Salamaghji
 Salciccia
+Sales
 Salgoil
 Saltzgitter
 Salumi
+Salzgitter
 Sambava
 Sammlungsstücke
+San
 San Donato
 San Juan
 San Marco
@@ -1738,6 +2040,7 @@ Sarrelouis
 Sassenheim
 SatCen
 Sauerbraten
+Save
 Savinja
 Savonneries
 Savoyards
@@ -1765,23 +2068,30 @@ Schwaben-Nudel-Werke
 Schwarzwaldmilch
 Scolopax
 Scrum
+Sea
 Seacid
 Seagrass
 Seagrasses
 Securinegion
+Segi
 Seine-Saint-Denis
 Sejm
 Semoulerie
+Senhores
 Senhorias
 Senāts
 Seraing
+Sermide
 Sess
 Sevath
+Seven
 Sfageika
 Shakespeare
+Shanghai
 Shavuot
 Shelf-Dalniy
 Shoplink
+Showa
 Showmen's
 Sicafel
 Sichtvermerk
@@ -1805,13 +2115,20 @@ Smithsonian
 Smithsoniano
 Snc
 Snupat
+Societe
+Society
+Società
+Société
 Socoprim
+Soda
 Soehne
 Soest
 Sofiyski
 Solanum
+Solar
 Solelec
 Solvay
+Soma
 Somalilândia
 Sonderlasten
 Sonderopfer
@@ -1829,6 +2146,7 @@ Sotiria
 Spaba
 Spartina
 Spathoek
+Speciale
 Specializuotas
 Spectrographic
 Speikern
@@ -1839,6 +2157,7 @@ Spinnerei
 Spinnfasern
 Spiritusbeskatningen
 Społecznych
+Spéciale
 Sra
 Sras
 St-Raphael
@@ -1850,11 +2169,13 @@ Stamata
 Starobinsky
 Statiegeld
 Statsadvokat
+Statul
 Stavros, Syvota
 Stb
 Stcrt
 Stefaniaplein
 Stein-Heurty
+Sterling
 Steubenstrasse
 Steueraufschub
 Steuerpflicht
@@ -1878,7 +2199,12 @@ Successie
 Sudetas
 Sudetendeutsche
 Sugalidal
+Sugar
 Sultanato
+Sunlight
+Suno
+Supreme
+Supremo
 Surahammars
 Suriname
 Sutol
@@ -1899,6 +2225,7 @@ Syvota
 Szamorodni
 Szombathelyi
 São Paulo
+Sécurité
 Sénat
 Síochána
 Sófia
@@ -1920,25 +2247,36 @@ Tarifstelle
 Taschenspielertricks
 Tasigna
 Taubertal
+Team
+Technique
+Technische
 Tegelen
 Teharje
 Teilstücke
 Teknologisk
 Telecinco
 Telefunken-Markenwaren
+Telefónica
 Telekom
 Terminei
+Terrain
+Terrapin
+Terre
 Terschellinger
 Tervező
 Tesoro
+Tessili
+Thames
 Thelen Technopark
 Themis
 Thermalhotel Fontana
 Thermie
 Thespies
 Thessalonikis
+Thomson
 Thorikou
 Thrakis
+ThyssenKrupp
 Thémis
 Tibre
 Tihange-Lez-Huy
@@ -1949,8 +2287,13 @@ Tiocompostos
 Tobago
 Toco
 Tokamak
+Toma
+Tome
 Tong
+Torre
 Torus
+Toscana
+Tous
 Town
 Tox
 TrCoeffx
@@ -1961,6 +2304,7 @@ Tragsatec
 Transadriático
 Transanatoliano
 Transuranianos
+Trata-se
 Trebiano
 Trenčíne
 Triantafylleio
@@ -1970,13 +2314,16 @@ Trihalometanos
 Trinidad
 Triskalia
 Troebel
+Trustees
 Trybunał
 Trácia
 Tréfileries
 Tubingen
 Tugendhat
+Tuna
 Tunbridge Wells
 Tuncovec‑Steklarna
+Tunnel
 Turino
 Tuvalu
 Twente
@@ -2007,32 +2354,40 @@ Unaproa
 Unedic
 Ungira
 Ungua
+Unidas
 Unipost
 United Brands
+Universidade
 Uniwersytetu
 Unmittelbarkeitsprinzip
 Unterfranken
 Unternehmensverbaende
 Uptevia
 Uraren
+Urban
 Urheberrechten
 Uruguai
 Usha Martin
+Usines
 Usinor-Valencienne
 Ust-Luga
 Utilities
+Utrecht
 Vaatchirurgie
+Valeria
 Valle Guerra
 Valle d'Aosta
 Valle de
 Valle del
 Valle d’Aosta
 Valnerina
+Valuation
 Valónia
 Vangstbeperking
 Vanløse
 Varda
 Varese
+Vari
 Varkens
 Varnhalt
 Vasilika
@@ -2062,6 +2417,7 @@ Verordeningenblad
 Verordnungsblatt
 Verpflichtungsscheine
 Verplaatsingsproblematiek
+Versalis
 Verschlusskleinbrennereien
 Verschlußbrennereien
 Verschlußkleinbrennereien
@@ -2084,10 +2440,14 @@ Viegener
 Vietname
 Vila do Conde
 Villa
+Villeroy
+Vinal
+Vinha
 Viomichanikis
 Visprodukten
 Vissenaken-Kumtich
 Vistes
+Viva
 Vlora
 Vogelbeschermingsvereniging
 Voglajna
@@ -2104,6 +2464,7 @@ Voroklini
 Vorratstelle
 Vorzugslasten
 Voss of Norway
+Vossas
 Vouvaleio
 Vredeling
 Vreemdelingencirculaire
@@ -2111,6 +2472,7 @@ Vrontonero
 Vurtemberga
 Vyriausioji
 Véneto
+Vós
 Vēstnesis
 WGELECTRA
 Wacholder
@@ -2122,6 +2484,7 @@ Waddenvereniging
 Wakefulness
 Wales
 Waltershof
+Wandsworth
 Wannsee-Seniorenheimstatt
 Warendorf
 Warenverkehr
@@ -2130,7 +2493,9 @@ Warszawa
 Warszawie
 Washington
 Wassenaarseweg
+Waste
 Watch
+Water
 Wateringen
 Watermael-Boitsfort
 Weduwen
@@ -2141,6 +2506,7 @@ Weinbrände
 Weindestillat
 Weingrosskellerei
 Weizenkorn
+Welding
 Wellington
 Wereld
 Werhahn Hansamuhle
@@ -2161,6 +2527,7 @@ Wilsele
 Wingas
 Winsen
 Winsen-Luhe
+Winthrop
 Wirtschaftsrechts
 Wochenschrift
 Wohnungen
@@ -2185,6 +2552,7 @@ Yamal
 Yasar
 Ydra
 Yonne
+Yoshida
 Ypsonas
 Ytcenter
 ZANU-PF
@@ -2202,6 +2570,7 @@ Ziektekoste
 Ziektewet
 Zipcar
 Zonen
+Zoo
 Zrzeszenie
 Zug
 Zuivel
@@ -2234,7 +2603,9 @@ visconde Davignon
 África
 Ártico
 Ática
+Éditions
 Éireann
+État
 Østre
 Šefčovič
 Ефир

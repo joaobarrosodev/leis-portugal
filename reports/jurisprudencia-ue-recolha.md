@@ -129,6 +129,18 @@ Das 100 guardadas, três já tinham servido para afinar as regras, em inglês, e
 
 Depois da leitura, passou a cortar-se também a palavra pouco comum que vem a seguir a «Sr.» ou «Dr.». Tirou mais 15 nomes das conclusões e 7 dos acórdãos, quase todos de pessoas, e fecha um dos cinco casos. Não foi medido numa amostra nova.
 
+#### Acórdãos e conclusões, segunda volta
+
+Ainda a 23/12/2026, o João viu os quatro casos das conclusões com uma terra e entendeu que não identificam ninguém. Uma terra dita de passagem (onde alguém votou, foi ao médico ou estava segurado) deixa de contar como fuga. As moradas e o que vem a seguir a «residente em» continuam a sair.
+
+Apertaram-se depois os apelidos. Sai a palavra pouco comum a seguir a «senhor», «testemunha» ou «grossista», a que dá nome a um processo citado, e o apelido que também é palavra, salvo se estiver na lista revista. A lista cresceu cerca de 370 palavras.
+
+Guardaram-se antes 100 traduções ao acaso (semente 5521; 37 conclusões e 63 acórdãos), entre as que nunca tinham sido lidas por inteiro. Algumas palavras soltas destas podiam já ter sido vistas ao fazer a lista. Em 3 ficou um apelido de um particular (intervalo de confiança de 95 %: entre cerca de 1 % e 9 %): um gerente com o mesmo apelido da firma, uma parte numa lista de nomes e um processo citado pelo nome da parte. A versão anterior deixava 2 nas mesmas 100, porque o apelido da lista voltou a aparecer por ter entrado na lista de palavras revistas. **Nesta amostra as regras novas não baixaram o número.** O que se sabe que fizeram está fora dela: por exemplo, tiraram o comerciante das conclusões e do acórdão 107/82.
+
+Depois da leitura corrigiram-se os dois primeiros casos e uma morada («residente em ..., Luxemburgo-…»). O processo citado continua a passar, porque há uma firma com o mesmo nome. Isto não foi medido numa amostra nova.
+
+Duas execuções seguidas sobre os acórdãos deram textos diferentes em 23 dos 2.829. Nos 12 que se viram, quase todas as diferenças eram firmas e instituições cortadas numa e não na outra. A causa não foi procurada.
+
 ## O que falta
 
 - Baixar o que escapa na limpeza de nomes: pelo critério do projeto só pode ficar um primeiro nome solto, e ainda ficam apelidos. Falta limpar as traduções do Tribunal Geral, da Função Pública e dos despachos, quando estiverem feitas. Nada se publica antes disso e do sim do João.
