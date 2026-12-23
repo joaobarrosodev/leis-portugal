@@ -58,6 +58,21 @@ def test_decisions_carry_the_number_below_the_title():
     assert not cut_act(lines, year=1973, number=500).start_found
 
 
+def test_old_acts_are_found_by_the_words_of_the_title():
+    body = [f"linha {number} do texto" for number in range(15)]
+    lines = ["RÈGLEMENT N0 51 DU CONSEIL", "portant fixation des prélèvements pour le porc vivant", *body,
+             "RÈGLEMENT | N0 52 | DU CONSEIL", "portant fixation des prélèvements pour le porc vivant", *body, "RÈGLEMENT N0 53 DU CONSEIL", "autre"]  # fmt: skip
+    title = "Règlement n° 52 du Conseil portant fixation des prélèvements pour le porc vivant"
+    cut = cut_act(lines, year=1962, number=52, title=title)
+    assert (cut.start_found, cut.next_act_cut, len(cut.lines)) == (True, True, 17) and "52" in cut.lines[0]
+    # Uma citação no início de uma linha não é o título do ato seguinte.
+    lines = ["COMMISSION REGULATION | EEC | No 907/82", "of 21 April 1982", "fixing the levies for eggs", *body, "Regulation (EEC) No 2771/75 must be", "fixed quarterly"]
+    assert not cut_act(lines, year=1982, number=907, title="Commission Regulation (EEC) No 907/82 of 21 April 1982 fixing the levies for eggs").next_act_cut
+    # A mesma decisão duas vezes, para dois destinatários: não se adivinha.
+    twice = ["DÉCISION DE LA COMMISSION", "du 11 juin 1963", "autorisant la perception de taxes", *body] * 2
+    assert not cut_act(twice, year=1963, number=384, title="Décision de la Commission, du 11 juin 1963, autorisant la perception de taxes").start_found
+
+
 def test_replay_gives_a_record_with_the_text_and_the_reading_warning():
     def entry(number: int) -> dict:
         celex = f"31990R{number}"

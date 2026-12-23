@@ -8,6 +8,7 @@ pela fonte e tem erros; não se corrige, a não ser «n?» por «n.º», que é 
 from __future__ import annotations
 
 import re
+import unicodedata
 from dataclasses import dataclass
 from typing import Any
 
@@ -89,14 +90,60 @@ def _number_patterns(year: int, number: int) -> tuple[re.Pattern[str], re.Patter
     return re.compile(rf"(?<!\d)0*{number}/{years}(?!\d)"), re.compile(rf"(?<!\d){years}/0*{number}(?!\d)")
 
 
-def cut_act(lines: list[str], *, year: int, number: int) -> CutText:
+_TITLE_START = re.compile(rf"^\W*(?:(?:COMMISSION|COUNCIL)\s)?{_KIND}\b", re.I)
+_TITLE_NUMBER = re.compile(r"^\D{0,60}?\bn\W{0,3}[o0]?\W{0,2}(\d+)", re.I)
+_WORD = re.compile(r"\d+|[^\W\d_]{4,}")
+
+
+def _is_heading(line: str) -> bool:
+    return bool(_HEADING.match(_NUMBER_WORD.sub("N", line)))
+
+
+def _words(text: str) -> set[str]:
+    plain = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode().lower()
+    return set(_WORD.findall(plain))
+
+
+def _cut_by_title(lines: list[str], title: str) -> CutText:
+    """O ato cujo título, no PDF, tem as palavras do título oficial. Serve os atos mais antigos, que não trazem o
+    número como os outros («RÈGLEMENT N0 52», «DÉCISION N° 18-57», «DECISION | DE | LA | COMMISSION»)."""
+    flat = [line.replace(" | ", " ") for line in lines]
+    wanted = _words(title)
+    number = _TITLE_NUMBER.match(title)
+    scores: list[tuple[float, int]] = []
+    for index, line in enumerate(flat):
+        # Um título começa por maiúscula; «décision de la Commission du 9 octobre» é uma citação.
+        if not _TITLE_START.match(line) or line.lstrip()[:1].islower() or _FORMULA.search(line):
+            continue
+        if number and not re.search(rf"(?<!\d)0*{number.group(1)}(?!\d)", " ".join(flat[index : index + 2])):
+            continue
+        scores.append((len(wanted & _words(" ".join(flat[index : index + 10]))) / max(len(wanted), 1), index))
+    scores.sort(key=lambda item: (-item[0], item[1]))
+    # Dois títulos quase iguais no mesmo PDF (a mesma decisão para dois países): não se adivinha.
+    if len(wanted) < 4 or not scores or scores[0][0] < 0.7 or (len(scores) > 1 and scores[0][0] - scores[1][0] < 0.1):
+        return CutText(lines, False, False)
+    start = scores[0][1]
+    capitals = _is_heading(flat[start])
+    end = next(
+        (
+            index
+            for index in range(start + 13, len(flat))
+            if not _FORMULA.search(flat[index])
+            and (_is_heading(flat[index]) or (not capitals and _TITLE_START.match(flat[index]) and flat[index].lstrip()[:1].isupper()))
+        ),
+        None,
+    )
+    return CutText(lines[start:end], True, end is not None)
+
+
+def cut_act(lines: list[str], *, year: int, number: int, title: str = "") -> CutText:
     """O ato `number` do ano `year`: do seu título até ao título do ato seguinte."""
     patterns = _number_patterns(year, number)
 
     def mentions(index: int, span: int) -> bool:
         return any(pattern.search(_digits(line)) for line in lines[index : index + span] for pattern in patterns)
 
-    headings = [index for index, line in enumerate(lines) if _HEADING.match(_NUMBER_WORD.sub("N", line)) and not _FORMULA.search(line)]
+    headings = [index for index, line in enumerate(lines) if _is_heading(line) and not _FORMULA.search(line)]
     # Os regulamentos trazem o número no título; as decisões, entre parênteses, até umas linhas abaixo.
     start = next((index for index in headings if mentions(index, 2)), None)
     if start is None:
@@ -108,7 +155,7 @@ def cut_act(lines: list[str], *, year: int, number: int) -> CutText:
     if start is None and len(headings) == 1:
         start = headings[0]
     if start is None:
-        return CutText(lines, False, False)
+        return _cut_by_title(lines, title)
     # O ato seguinte só começa depois de haver texto deste (um título em várias linhas não conta).
     end = next((index for index in headings if index > start + 12 and not mentions(index, 2)), None)
     return CutText(lines[start:end], True, end is not None)
@@ -117,9 +164,9 @@ def cut_act(lines: list[str], *, year: int, number: int) -> CutText:
 _NUMBER_SIGN = re.compile(r"\b([nN])\s?[?!](?=\s?[\dL])")
 
 
-def act_text(pages: list[dict[str, Any]], *, year: int, number: int) -> CutText:
+def act_text(pages: list[dict[str, Any]], *, year: int, number: int, title: str = "") -> CutText:
     lines = [_NUMBER_SIGN.sub(r"\1.º", line) for page in pages for line in page_text(page)]
-    return cut_act(lines, year=year, number=number)
+    return cut_act(lines, year=year, number=number, title=title)
 
 
 # ------------------------------------------------------------------------------- Markdown

@@ -255,7 +255,9 @@ class ReplayCellarClient(CellarClient):
         # Os bytes não se guardam (são centenas de KB por ato): ficam o SHA-256 e o texto. Sem o título do ato no
         # texto, não se sabe onde começa, e o registo liga só ao PDF.
         parts = parse_celex(self.entry["celex"])
-        cut = act_text(stored["pages"], year=parts.year, number=parts.number)
+        rows = [row for group in self.entry["expressions"].values() for row in group]
+        title = next((row["title"] for row in rows if row.get("title") and row.get("item") == url), "")
+        cut = act_text(stored["pages"], year=parts.year, number=parts.number, title=title)
         markdown, articles = to_markdown(cut.lines) if cut.start_found else (None, 0)
         return SourceContent(
             url=url, content=b"", media_type="application/pdf", sha256=stored["sha256"], pdf_markdown=markdown, pdf_articles=articles
