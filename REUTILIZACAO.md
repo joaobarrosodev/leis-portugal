@@ -43,7 +43,7 @@ reuse:
 
 ### Diário da República Eletrónico (DRE)
 
-Inclui o catálogo do Jornal Oficial dos Açores que o DRE guarda.
+Inclui o catálogo do Jornal Oficial dos Açores que o DRE guarda. Onde o DRE não tem o texto, este vem dos números completos em `jo.azores.gov.pt`, e o registo di-lo; a edição do jornal é «um serviço público, de acesso universal e gratuito» (artigo 16.º do Decreto Legislativo Regional n.º 25/2003/A).
 
 - **Base:** acesso universal e gratuito ao Diário da República ([artigo 3.º do Decreto-Lei n.º 83/2016](http://data.dre.pt/eli/dec-lei/83/2016/p/dr/pt/html)) e regime de dados abertos ([Lei n.º 68/2021](https://diariodarepublica.pt/dr/detalhe/lei/68-2021-170221042)).
 - **Atribuição:** "Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda".

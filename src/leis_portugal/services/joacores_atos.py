@@ -18,6 +18,7 @@ import csv
 import io
 import re
 import unicodedata
+from collections import Counter
 from collections.abc import Iterable
 from dataclasses import dataclass
 from difflib import SequenceMatcher
@@ -31,7 +32,7 @@ _KINDS = (
     ("declaracao-retificacao", r"declara[cç][aã]o\s+de\s+rec?tifica[cç][aã]o|rec?tifica[cç][aã]o"),
     ("despacho-normativo", r"despacho\s+normativo"),
     ("resolucao", r"resolu[cç][aã]o"),
-    ("portaria", r"portaria"),
+    ("portaria", r"portarias?\s+de\s+extens[aã]o|portaria"),
     ("declaracao", r"declara[cç][aã]o"),
     ("despacho", r"despacho(?:\s+conjunto)?"),
     ("regulamento", r"regulamento"),
@@ -44,7 +45,7 @@ _MONTH = r"(?:janeiro|fevereiro|mar[cç]o|abril|maio|junho|julho|agosto|setembro
 _TITLE = re.compile(
     r"^\W{0,3}(?P<tipo>" + "|".join(f"(?:{pattern})" for _, pattern in _KINDS) + r")"
     r"(?P<orgao>\s+(?:do|da|conjunt[oa])\b[^\d:;,]{0,60}?)?"
-    r"\s+n\W{0,3}[º°o0ªe.\"'*?]{0,3}\W{0,3}(?P<numero>\d+(?:\s*-\s*[A-Z]{1,2}\d?)?)\s*/\s*(?P<ano>(?:19|20)?\d{2})(?P<sufixo>\s*[/%7.,]{1,2}\s*A)?"
+    r"\s*n\W{0,3}(?:[º°o0ªe.\"'*?]{0,3}|(?<=[.,])[gsq9])\W{0,3}(?P<numero>\d+(?:\s*-\s*[A-Z]{1,2}\d?)?)\s*/\s*(?P<ano>(?:19|20)?\d{2})(?P<sufixo>\s*[/%7.,]{1,2}\s*A)?"
     r"(?:(?P<data>\s+de\s+\d{1,2}[º°.]?\s+de\s+"
     + _MONTH
     + r"\s+de\s+\d{4})|\s*,?\s*(?:de\s+)?\d{1,2}[º°.]?\s+de\s+"
@@ -58,6 +59,8 @@ _FURNITURE = re.compile(
     r"|JORNAL\s+OFICIAL|REGI[ÃA]O\s+AUT[ÓO]NOMA\s+DOS\s+A[ÇC]ORES|P[áa]gina\s+\d+|\d{1,2}/\d{1,2}/\d{4}|\d{1,5}(?:\s*-?\s*\(\d+\))?"
     r"|I{1,2}\s+S[ÉE]RIE|N\.?[º°]\s*\d{1,3}|N[ÚU]MERO\s+\d{1,3}|[ÍI]NDICE:?"
     r"|PRESID[ÊE]NCIA\s+DO\s+GOVERNO\s+REGIONAL\s+DOS\s+A[ÇC]ORES(?:\s+GABINETE\s+DE\s+EDI.*)?|GABINETE\s+DE\s+EDI[ÇC][ÃA]O\s+DO\s+JORNAL\s+OFICIAL"
+    r"|(?:\d{1,5}\s*(?:[-:]?\s*\(\d+\))?\s*)?[I1l|\[]{1,2}\s*S[ÉE]RIE\b.{0,25}"
+    r"|\d{1,2}\s*(?:-\s*\d{1,2}\s*-\s*\d{4}|DE\s+(?-i:[A-ZÇ]{4,9})\s+DE\s+\d{4})(?:\s+\d{1,5}\s*[-:]?\s*(?:\(\d+\))?)?"
     r"|Endere[çc]o\s+ele[c]?tr[óo]nico:.*|Correio\s+ele[c]?tr[óo]nico:.*|http://jo\.azores\.gov\.pt"
     r"|(?:SEGUNDA|TER[ÇC]A|QUARTA|QUINTA|SEXTA)\s*-?\s*FEIRA\s*,.*|S[ÁA]BADO\s*,.*|(?:\d\.?[º°]?\s*)?SUPLEMENTO"
     r")\W*$",
@@ -115,8 +118,20 @@ def without_colophon(text: str) -> str:
     return text[: match.start()] if match else text
 
 
+def interrupted_by_colophon(text: str) -> bool:
+    """A ficha está a meio da última página e o último ato continua depois dela: o corte perdia-lhe o fim."""
+    text = text.rstrip()
+    rest = text[len(without_colophon(text)) :]
+    return bool(
+        re.search(r"^\W{0,3}(?:[a-z]\)|\d{1,2}\s*[-–—.]\s*[A-ZÀ-Ü][a-zà-ÿ]+\s+[a-zà-ÿ]+)", rest, re.M)
+        or _SIGNATURE.search(re.sub(r"-?\s*\n\s*", " ", rest))
+    )
+
+
 def clean_lines(text: str) -> list[str]:
     text = without_colophon(text.rstrip())
+    # O nome do jornal, em itálico, sai do PDF na linha a seguir: «II Série do , declara-se / Jornal Oficial».
+    text = re.sub(r"\bdo (,[^\n]*)\n(Jornal Oficial)(?=\n)", r"do \2\1", text)
     lines = [re.sub(r"[ \t\u00a0]+", " ", line).strip() for line in text.replace("\f", "\n").splitlines()]
     return [line for line in lines if not (line and _FURNITURE.match(line))]
 
@@ -170,6 +185,10 @@ def titles(lines: list[str], year: int, expected: Iterable[Expected] = ()) -> li
         if not line:
             continue
         match = _TITLE.match(line)
+        if not match and line.endswith(",") and position + 1 < len(lines) and re.match(r"de \d{1,2}[º°]? de ", lines[position + 1]):
+            match = _TITLE.match(line.rstrip(","))  # «Despacho Normativo n.º 48/2005,» e a data na linha seguinte
+            if match and (_kind(match["tipo"]), normalize_number(f"{match['numero']}/{match['ano']}")) not in wanted:
+                match = None
         if match and int(match.group("ano")) % 100 in {year % 100, (year - 1) % 100}:
             kind, number = _kind(match.group("tipo")), normalize_number(f"{match.group('numero')}/{match.group('ano')}")
             trusted = (
@@ -204,7 +223,7 @@ _ANY_TITLE = re.compile(
 
 def _kind_of_damaged(line: str) -> tuple[str, str] | None:
     """O tipo e os algarismos de uma linha com ar de título («Resolução n.” 53 84»), sem confiar no número."""
-    match = _ANY_TITLE.match(line) if len(line) <= 45 and not line.rstrip().endswith((":", ",")) else None
+    match = _ANY_TITLE.match(line) if len(line) <= 45 and not line.rstrip().endswith(",") else None
     if not match or not line[:1].isupper() and not line[1:3].strip()[:1].isupper():
         return None
     compact = _compact(match["tipo"])
@@ -212,39 +231,56 @@ def _kind_of_damaged(line: str) -> tuple[str, str] | None:
     return (kind, re.sub(r"\D", "", match["numero"])) if kind else None
 
 
+def summary_end(lines: list[str], found: list[Title]) -> int | None:
+    """A última linha do sumário com um título: antes do primeiro que se repete, ou o último com dois pontos antes do
+    corpo. None se não se consegue separar o sumário do corpo."""
+    repeated = body_start(found)
+    colon = [line for line, text in enumerate(lines) if text.rstrip(" .").endswith(":") and _kind_of_damaged(text)]
+    first = next((title.line for title in found if not colon or title.line > colon[0]), len(lines))
+    ends = [line for line in colon if line < max(first, repeated)]
+    if repeated:
+        ends += [title.line for title in found if title.line < repeated]
+    return max(ends, default=None)
+
+
 def recover_titles(lines: list[str], found: list[Title], expected: list[Expected]) -> list[Title]:
     """Junta os títulos do corpo cujo número o OCR trocou («Resolução n.º 127/19», «53 84» por «53/80»).
 
     Os números de cada tipo seguem-se no jornal: entre os títulos do anterior e do seguinte, uma única linha com ar de
-    título do mesmo tipo só pode ser a do que falta. Sem os dois vizinhos, exige-se que o número ou o ano esteja certo."""
-    read = {title.line for title in found}
-    lost = [(line, *item) for line, text in enumerate(lines) if line not in read and (item := _kind_of_damaged(text))]
+    título do mesmo tipo só pode ser a do que falta. Sem os dois vizinhos, exige-se que o número esteja certo."""
+    summary = summary_end(lines, found)
+    if summary is None:
+        return found
+    read = {title.line for title in found if title.line > summary}
+    lost = [(line, *item) for line, text in enumerate(lines) if line > summary and line not in read and (item := _kind_of_damaged(text))]
     recovered = list(found)
     keys = [(item.kind, normalize_number(item.number)) for item in expected]
     for kind in {item.kind for item in expected}:
         numbers = sorted(
             {key[1] for key in keys if key[0] == kind and re.match(r"\d+/", key[1])}, key=lambda value: int(value.split("/")[0])
         )
-        places = {number: [title.line for title in found if (title.kind, title.number) == (kind, number)] for number in numbers}
-        # O sumário e o corpo trazem ambos os títulos: só falta o do corpo se houver menos de dois.
-        for index, number in enumerate(numbers):
-            if len(places[number]) >= 2:
+        places = {
+            number: [title.line for title in found if title.line > summary and (title.kind, title.number) == (kind, number)]
+            for number in numbers
+        }
+        for number in numbers:
+            if places[number]:
                 continue
-            before = places[numbers[index - 1]] if index else []
-            after = places[numbers[index + 1]] if index + 1 < len(numbers) else []
-            low = before[-1] if len(before) >= 2 else None
-            high = after[-1] if len(after) >= 2 else None
-            digits, year = number.split("/")
+            value = int(re.match(r"\d+", number).group())
+            # Só os vizinhos de número seguido: o catálogo pode não ter o ato que está pelo meio.
+            before = places.get(f"{value - 1}/{number.split('/')[1]}", [])
+            after = places.get(f"{value + 1}/{number.split('/')[1]}", [])
+            low, high = before[-1] if before else None, after[-1] if after else None
+            digits = number.split("/")[0]
             options = [
                 line
                 for line, lost_kind, value in lost
                 if lost_kind == kind
-                and line > max(places[number], default=-1)
                 and (low is None or line > low)
                 and (high is None or line < high)
                 and ((low is not None and high is not None) or value.startswith(digits) and len(value) <= len(digits) + 4)
             ]
-            if len(options) == 1 and (low is not None or high is not None):
+            if len(options) == 1 and (low is not None or high is not None or len(digits) > 1):
                 recovered.append(Title(options[0], kind, number, True))
                 places[number].append(options[0])
     return sorted(recovered, key=lambda title: title.line)
@@ -284,20 +320,62 @@ def body_start(found: list[Title]) -> int:
     return 0
 
 
-def cut_issue(text: str, year: int, expected: list[Expected]) -> list[Cut]:
+_TITLE_PREFIX = re.compile(
+    r"^\W{0,3}(?P<tipo>resolu[cç][aã]o|portaria|despacho\s+normativo)\s+(?-i:N)?n?\W{0,3}[º°oª]?\W{0,3}(?P<numero>\d{1,3}\s*/\s*\d{2,4})\b",
+    re.I | re.M,
+)
+
+
+def _starts_another(text: str, others: set[tuple[str, str]]) -> bool:
+    """Uma linha a meio que começa pelo título de outro ato deste número, colado ao texto da outra coluna."""
+    return any(
+        (_kind(match["tipo"]), normalize_number(match["numero"])) in others for match in _TITLE_PREFIX.finditer(text.partition("\n")[2])
+    )
+
+
+_SIGNATURE = re.compile(
+    r"(?:19|20)?[\dlIO]{2}\s*[.,]?\s*[-–—.]{0,3}\s*[OA]s?\s+(?:Vice-?\s*)?(?:Presid|Secret|Chefe|Direc?tor|Subsecret|Coordenad)"
+)
+
+
+def is_single_act(text: str) -> bool:
+    """Uma só assinatura datada, e no fim: não há outro ato colado («…1980. — O Secretário Regional, …»)."""
+    joined = re.sub(r"-?\s*\n\s*", " ", text)
+    signatures = [match.start() for match in _SIGNATURE.finditer(joined)]
+    return len(signatures) == 1 and len(joined) - signatures[0] <= 350
+
+
+def cut_issue(text: str, year: int, expected: list[Expected], *, second_series: bool = False) -> list[Cut]:
     """O corte de cada ato esperado, pela mesma ordem."""
     lines = clean_lines(text)
     found = recover_titles(lines, titles(lines, year, expected), expected)
     numbered, found = found, unnumbered_titles(lines, found, expected)
     guessed = {(title.kind, title.number) for title in found} - {(title.kind, title.number) for title in numbered}
-    cuts = [cut(lines, found, item.kind, item.number) for item in expected]
+    numbers = {(item.kind, normalize_number(item.number)) for item in expected}
+    cuts = [cut(lines, found, item.kind, item.number, second_series=second_series) for item in expected]
+    cuts = [
+        Cut(None, "pode_ter_outro_ato")
+        if result.text and _starts_another(result.text, numbers - {(item.kind, normalize_number(item.number))})
+        else result
+        for item, result in zip(expected, cuts, strict=True)
+    ]
+    if second_series:
+        cuts = [Cut(None, "pode_ter_outro_ato") if result.text and has_loose_acts(result.text) else result for result in cuts]
+    if interrupted_by_colophon(text):
+        last = max((title for title in found if title.trusted), key=lambda title: title.line, default=None)
+        cuts = [
+            Cut(None, "fim_duvidoso")
+            if last and result.text and (item.kind, normalize_number(item.number)) == (last.kind, last.number)
+            else result
+            for item, result in zip(expected, cuts, strict=True)
+        ]
     absent = [item.page for item, result in zip(expected, cuts, strict=True) if result.problem == "titulo_nao_encontrado"]
     pages = sorted({item.page for item, result in zip(expected, cuts, strict=True) if result.text and item.page is not None})
     checked = []
     for item, result in zip(expected, cuts, strict=True):
         if result.text and (item.kind, normalize_number(item.number)) in guessed and not _mentions(item.summary, result.text):
             result = Cut(None, "titulo_duvidoso")
-        if result.text and absent:
+        if result.text and absent and not is_single_act(result.text):
             # Falta o título de outro ato: se pode começar entre este e o seguinte, está talvez colado a este.
             following = next((page for page in pages if item.page is not None and page > item.page), None)
             if item.page is None or any(
@@ -308,7 +386,35 @@ def cut_issue(text: str, year: int, expected: list[Expected]) -> list[Cut]:
     return checked
 
 
-def cut(lines: list[str], found: list[Title], kind: str, number: str) -> Cut:
+# Na II Série há atos que o catálogo não conhece (extratos, contratos, anúncios), com o título e a data numa linha.
+_OTHER_ACT = re.compile(
+    r"^(?:Extrac?to|An[úu]ncio|Contrato|Despacho|Aditamento|Aviso|Acordo|Conven[çc][ãa]o|[ÉE]dito|Edital|Protocolo|Adenda|Listagem|"
+    r"Anula[çc][ãa]o|Louvor|Estatutos|Parecer|Constitui[çc][ãa]o|Convocat[óo]ria|Portaria|Regulamento|Delibera[çc][ãa]o|Rec?tifica[çc][ãa]o|"
+    r"Declara[çc][ãa]o|Resolu[çc][ãa]o|Regimento|Comiss(?:ão|ões))\b[^.;:,]{0,80}\sn\.?[º°]\s*[\w-]+/\d{4}(?:/A)? de \d{1,2} de "
+    + _MONTH
+    + r" de \d{4}$",
+    re.I,
+)
+# Os que não têm número só fazem desconfiar.
+_LOOSE_ACT = re.compile(r"^(?:Em\s+(?:despacho|portaria)\s+de\s+\d.*|Extrac?to\s+de\s+despachos?|Avisos?:?)$", re.I | re.M)
+_DATED_SIGNATURE = re.compile(r"\b\d{1,2}\s+de\s+[A-Za-zç]+\s+(?:de\s+)?\d{4}\.?\s?[-–—]+\s?[AO]\s")
+
+
+def _next_act(lines: list[str]) -> int:
+    """A linha onde começa outro ato com título e data por extenso (que pode passar para a linha seguinte)."""
+    for index in range(1, len(lines)):
+        following = lines[index + 1] if index + 1 < len(lines) else ""
+        if lines[index][:1].isupper() and (_OTHER_ACT.match(lines[index]) or _OTHER_ACT.match(f"{lines[index]} {following}")):
+            return index
+    return len(lines)
+
+
+def has_loose_acts(text: str) -> bool:
+    """Um ato da II Série com mais de uma assinatura datada, ou com o começo de um extrato, pode trazer outros colados."""
+    return bool(_LOOSE_ACT.search(text)) or len(_DATED_SIGNATURE.findall(text)) > 1
+
+
+def cut(lines: list[str], found: list[Title], kind: str, number: str, *, second_series: bool = False) -> Cut:
     """O texto do ato, do título ao título seguinte, ou o motivo por que não se cortou."""
     number = normalize_number(number)
     same = [title for title in found if title.number == number and title.kind == kind]
@@ -323,7 +429,8 @@ def cut(lines: list[str], found: list[Title], kind: str, number: str) -> Cut:
     candidates = []
     for title in trusted:
         end = next((other.line for other in found if other.line > title.line and other.trusted), len(lines))
-        body = _trim(lines[title.line : end])
+        body = lines[title.line : end]
+        body = _trim(body[: _next_act(body)] if second_series else body)
         if len(re.sub(r"\W", "", "".join(body[1:]))) >= MIN_BODY:
             candidates.append(body)
     if not candidates:
@@ -333,7 +440,7 @@ def cut(lines: list[str], found: list[Title], kind: str, number: str) -> Cut:
     last = candidates[-1]
     if any(len(body) > len(last) for body in candidates[:-1]):
         return Cut(None, "titulo_repetido")
-    if any(_LOST_TITLE.match(line) for line in last[1:]):
+    if any(_LOST_TITLE.match(line) or line.rstrip(" .").endswith(":") and _kind_of_damaged(line) for line in last[1:]):
         return Cut(None, "pode_ter_outro_ato")
     return Cut("\n".join(last).strip())
 
@@ -408,3 +515,35 @@ def words(text: str) -> list[str]:
     text = re.sub(r"-\s*\n\s*", "", text)
     text = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode().lower()
     return re.findall(r"[a-z0-9]+", text)
+
+
+def other_subject(acts: list[tuple[str, str | None]], *, minimum: float = 0.35) -> set[int]:
+    """Os atos cujo texto não tem as palavras do sumário do catálogo: ou o corte lhes deu o texto de outro, ou o
+    catálogo trocou o sumário. Só contam as palavras que não são de muitos sumários, e só se houver três."""
+
+    def stems(text: str) -> set[str]:
+        return {word[:7] for word in words(text) if len(word) >= 5}
+
+    summaries = [stems(summary) for summary, _ in acts]
+    common = Counter(stem for summary in summaries for stem in summary)
+    limit = max(5, 0.05 * len(acts))
+    found = set()
+    for position, (summary, (_, text)) in enumerate(zip(summaries, acts, strict=True)):
+        rare = {stem for stem in summary if common[stem] < limit}
+        if text and len(rare) >= 3 and len(rare & stems(text)) / len(rare) < minimum:
+            found.add(position)
+    return found
+
+
+_SIGNER = re.compile(
+    r"(?:\d{2}\W{0,6}|[-–—.,;:]\W{0,3})[O0A]?s?\s*(?:Pel'?\s*[OA]\s*)?(?:Vice\W{0,2})?"
+    r"(?:Pr[eê]s\w{3,}|S[eé]?cr\w{4,}|Subs\w{5,}|Chefe|Adjunto|Direc?tora?)"
+)
+
+
+def is_signed(text: str) -> bool:
+    """Há, depois do título, um cargo a seguir a uma data ou a um travessão, com os erros habituais do OCR?
+
+    Nos digitalizados, a falta da assinatura quer quase sempre dizer que se perdeu o fim do ato."""
+    text = re.sub(r"\s+", " ", re.sub(r"(?<=\w)-\s*\n\s*", "", text))
+    return bool(_SIGNER.search(text[60:]))

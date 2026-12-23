@@ -20,7 +20,7 @@ from typing import Any
 from leis_portugal.domain.document_types import DocumentTypeRegistry
 from leis_portugal.domain.history import FRAGMENT_BLOCK_BYTES, FRAGMENT_BLOCK_SCHEMA, HISTORY_MAX_BYTES, fragment_sizes, split_fragments
 from leis_portugal.domain.identifiers import parse_celex, slugify
-from leis_portugal.domain.record import LegalRecord, Relationship, merge_relationships
+from leis_portugal.domain.record import SOURCE_GAP_PREFIX, LegalRecord, Relationship, merge_relationships
 from leis_portugal.errors import InvalidRecord, StorageError
 from leis_portugal.infrastructure.config import load_document_types
 from leis_portugal.infrastructure.manual_texts import ManualText, apply_manual_text, load_manual_texts
@@ -35,6 +35,10 @@ PORTUGUESE_SCOPES = ("portugal", "regional")
 OCR_NOTE_PREFIX = "Texto obtido por OCR do PDF oficial"
 OCR_WARNING = "Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento."
 _PDF_ONLY_WARNING = "o registo liga apenas ao PDF oficial"
+# Texto tirado do número completo do Jornal Oficial dos Açores (`leis-portugal collect joacores --aplicar`).
+ISSUE_NOTE_PREFIX = "Texto tirado do PDF do número completo"
+ISSUE_WARNING = "Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados."
+NO_TEXT_WARNING = "Sem texto e sem PDF no DRE"
 EU_SCOPE = "european_union"
 _EU_DIRECTORIES = {"regulation": "regulations", "directive": "directives", "decision": "decisions", "treaty": "treaties"}
 # Coleções separadas da legislação (fora de `paths()` por omissão): decisões de entidades
@@ -398,18 +402,21 @@ def _rename_key(data: dict[str, Any], old: str, new: str, value: Any) -> dict[st
 
 
 def keep_ocr_text(new: LegalRecord, body: str, existing: LegalRecord, existing_body: str) -> str:
-    """Quando a fonte volta a trazer só a ligação ao PDF e o registo já tem o texto do OCR, fica o texto
-    do OCR, com a nota, o aviso e o conteúdo-fonte (o PDF) que o acompanham."""
-    if not any(_PDF_ONLY_WARNING in warning for warning in new.validation.warnings):
+    """Quando a fonte volta a trazer só a ligação ao PDF, ou nada, e o registo já tem o texto do PDF oficial (por OCR ou
+    do número completo do jornal), fica esse texto, com a nota, o aviso e o conteúdo-fonte (o PDF) que o acompanham."""
+    gaps, prefixes = (_PDF_ONLY_WARNING, NO_TEXT_WARNING), (OCR_NOTE_PREFIX, ISSUE_NOTE_PREFIX)
+    if not any(gap in warning for warning in new.validation.warnings for gap in gaps):
         return body
-    if not any(note.startswith(OCR_NOTE_PREFIX) for note in existing.notes):
+    kept = [note for note in existing.notes if note.startswith(prefixes)]
+    if not kept:
         return body
-    new.notes = [note for note in new.notes if not note.startswith(OCR_NOTE_PREFIX)] + [
-        note for note in existing.notes if note.startswith(OCR_NOTE_PREFIX)
-    ]
-    new.validation.warnings = [warning for warning in new.validation.warnings if _PDF_ONLY_WARNING not in warning]
-    if OCR_WARNING not in new.validation.warnings:
-        new.validation.warnings.append(OCR_WARNING)
+    new.notes = [note for note in new.notes if not note.startswith((*prefixes, SOURCE_GAP_PREFIX))] + kept
+    new.validation.warnings = [warning for warning in new.validation.warnings if not any(gap in warning for gap in gaps)]
+    warning = OCR_WARNING if kept[0].startswith(OCR_NOTE_PREFIX) else ISSUE_WARNING
+    if warning not in new.validation.warnings:
+        new.validation.warnings.append(warning)
+    if new.publication and existing.publication and not new.publication.pdf_url:
+        new.publication.pdf_url = existing.publication.pdf_url
     new.integrity = existing.integrity
     new.source.content_url = existing.source.content_url
     new.derived_material = existing.derived_material

@@ -12,7 +12,7 @@ from leis_portugal.domain.identifiers import pt_record_id
 from leis_portugal.errors import NoSourceText
 from leis_portugal.infrastructure.repository import ENTITIES_SCOPE, PARLIAMENT_SCOPE
 from leis_portugal.infrastructure.sitemap_cache import CachedSitemapClient
-from leis_portugal.services import dre_ocr, eu_translation
+from leis_portugal.services import dre_ocr, eu_translation, joacores_registos
 from leis_portugal.services.common import carry_failures, confirmed_gap, failures_to_treat, within_access_grace, within_source_grace
 from leis_portugal.services.coverage import TypeCoverage, sitemap_coverage, write_coverage
 from leis_portugal.services.decisions import CnpdIngestion, DecisionRunSummary, ParlamentoIngestion, TcIngestion, ids_without_text
@@ -351,6 +351,13 @@ def register(commands) -> None:
         help=f"Segundos entre pedidos (por omissão {joacores.MIN_INTERVAL:g}; não se recomenda menos).",
     )
     joacores_parser.add_argument("--contar", action="store_true", help="Só mostrar quantos números e atos faltam em cada ano.")
+    joacores_parser.add_argument(
+        "--aplicar",
+        type=Path,
+        default=None,
+        metavar="FICHEIRO",
+        help="Não descarrega nada: põe nos registos sem texto os textos desta lista (scripts/joacores_preparar.py). Escreve no data/.",
+    )
     joacores_parser.set_defaults(handler=collect_joacores)
 
 
@@ -940,6 +947,11 @@ def collect_joacores(args) -> int:
     from leis_portugal.infrastructure.http import HttpClient
     from leis_portugal.sources.recolha_local import JsonlStore
 
+    if args.aplicar:
+        entries = joacores_registos.load_entries(args.aplicar)
+        outcome = joacores_registos.apply_entries(acervo(args), entries, today=date.today().isoformat())
+        print(f"Jornal Oficial dos Açores: {len(entries)} textos na lista; " + "; ".join(f"{name}: {n}" for name, n in sorted(outcome.items())))
+        return 1 if outcome["sem registo"] or outcome["id diferente"] else 0
     issues, unread = joacores.missing_issues(Path(args.root) / "data" / "regional" / "acores")
     years = set(_years(args.anos, sorted({issue.year for issue in issues})))
     issues = {issue: ids for issue, ids in issues.items() if issue.year in years}

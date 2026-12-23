@@ -38,6 +38,7 @@ from leis_portugal.sources.recolha_local import JsonlStore
 
 SITE_URL = "https://jo.azores.gov.pt"
 GAZETTE = "Jornal Oficial dos Açores"
+FIRST_YEAR = 1976
 MIN_INTERVAL = 2.0
 COLLECTION = "numeros"
 NO_TEXT = "Sem texto e sem PDF"
@@ -81,6 +82,8 @@ def parse_reference(reference: str | None) -> Issue | None:
     digits, year = number.group(), match.group("ano")
     if len(digits) > 4 and digits.endswith(year):
         digits = digits[: -len(year)]  # «Nº 1202019, de 2019-…»: o número colado ao ano
+    if int(year) < FIRST_YEAR:
+        year = int(year) + 100  # dois registos dizem 1914 por 2014
     return Issue(int(year), {"1": "I", "2": "II"}[match.group("serie")], int(digits), supplement)
 
 
