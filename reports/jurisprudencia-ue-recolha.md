@@ -172,7 +172,22 @@ As amostras cobrem só o texto principal. Os títulos e os 481 documentos com re
 
 Quase tudo o que restava estava em processos citados pelo apelido de uma parte que também é nome de firma, de terra ou de juiz, e que por isso passava por público. Estes cortes dos textos em português fizeram-se com listas de nomes reais, fora do git: `anonimizar-tjue` sozinho não os repete.
 
+#### Leitura dos textos em português do Tribunal Geral, da Função Pública e dos despachos
+
+A 23/12/2026 aplicaram-se as mesmas listas aos 7.008 textos em português que faltavam (4.383 acórdãos do Tribunal Geral, 243 da Função Pública e 2.382 despachos dos três tribunais) e leram-se as que são só deles: 4.124 palavras novas, 1.617 nomes de processos citados, 94 nomes completos, os nomes com inicial e as linhas das partes. Mudaram 737 documentos.
+
+| Amostra ao acaso | n | Com nome de um particular | Com terra de residência ou morada |
+|---|--:|--:|--:|
+| Semente 4519, depois das leituras | 100 | 3 | 1 |
+
+O intervalo de confiança de 95 % de 3 em 100 é de cerca de 1 % a 9 %. Os casos encontrados foram cortados depois, sem nova medição. Valem as ressalvas de cima, e a amostra cobre só o texto principal.
+
+Dois achados que a leitura por palavras não via:
+
+- **Letras separadas por espaços.** Em 26 textos de 2010 e 2011, quase todos da Função Pública, o próprio ficheiro do tribunal traz as palavras partidas («d ecisão da C omissão»), e os apelidos também. Um dos três casos da amostra era deste tipo. Cortaram-se com uma procura que ignora os espaços. Estes textos continuam partidos: corrigi-los é um trabalho à parte.
+- **Listas de sanções.** Transcrevem passaportes, números de identificação, datas de nascimento e moradas de pessoas. Cortaram-se em 15 documentos, três deles do Tribunal de Justiça. As datas de nascimento ditas no meio do texto ficam, porque nalguns processos são a própria questão.
+
 ## O que falta
 
-- Baixar o que escapa na limpeza de nomes: pelo critério do projeto só pode ficar um primeiro nome solto, e ainda pode ficar algum apelido. Falta ler da mesma forma os textos em português do Tribunal Geral, da Função Pública e dos despachos (7.008), e as traduções deles quando estiverem feitas. Nada se publica antes disso e do sim do João.
+- Baixar o que escapa na limpeza de nomes: pelo critério do projeto só pode ficar um primeiro nome solto, e ainda pode ficar algum apelido. Falta limpar e ler da mesma forma as traduções do Tribunal Geral, da Função Pública e dos despachos, quando estiverem feitas. Nada se publica antes disso e do sim do João.
 - A tradução, que o João decidiu a 23/12/2026 avançar já, como passo separado: guarda-se sempre o original, e a tradução fica marcada como automática e não oficial.
