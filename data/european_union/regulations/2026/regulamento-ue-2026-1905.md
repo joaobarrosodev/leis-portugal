@@ -89,6 +89,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/91b120e8-5636-11ec-91ac-01aa75ed71a1
   date: '2021-12-06'
+- type: cited_by
+  target: pt:dre:1197211275:por
+  label: null
+  source: null
 - type: cites
   target: celex:32013R0228
   label: null
