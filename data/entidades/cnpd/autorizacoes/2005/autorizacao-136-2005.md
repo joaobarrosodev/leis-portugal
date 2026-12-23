@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:7677
 title: Autorização da CNPD n.º 136/2005
 short_title: null
-summary: CIDÁLIO FERREIRA DA COSTA E CALDO — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CIDÁLIO FERREIRA DA COSTA E CALDO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.º 290/05
 AUTORIZAÇÃO N.°13%/2005
-I.1. Cidálio Ferreira da Costa e Ca Ldª veio notificar a esta CNPD o tratamento de videovigilância destinado a colocar nas suas instalações nos termos que identifica nos autos - nas entradas e saídas do edifício e no corredor de acesso ao armazém -, esclarecendo que inexiste comissão de trabalhadores.
+[nome] veio notificar a esta CNPD o tratamento de videovigilância destinado a colocar nas suas instalações nos termos que identifica nos autos - nas entradas e saídas do edifício e no corredor de acesso ao armazém -, esclarecendo que inexiste comissão de trabalhadores.
 II - Apreciando e Decidindo:
 1. Através da Deliberação n.º 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios gerais e o enquadramento legal sobre o tratamento de dados de videovigilância, tendo aí definido os parâmetros gerais a que o mesmo deve obedecer.
 Destarte, qualquer apreciação jurídica sobre tal matéria deve ter necessariamente em conta o entendimento vertido nessa Deliberação, restando aferir in concreto os pressupostos aludidos na citada Deliberação da CNPD.

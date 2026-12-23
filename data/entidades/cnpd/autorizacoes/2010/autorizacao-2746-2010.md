@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:23670
 title: Autorização da CNPD n.º 2746/2010
 short_title: null
-summary: FRANCISCO DE FARIA PACHECO — Videovigilância - Propriedade particular
+summary: '[nome] — Videovigilância - Propriedade particular'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: FRANCISCO DE FARIA PACHECO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,11 +80,11 @@ DE PROTECÇÃO DE DADOS
 Proc. n° 4660/09
 AUTORIZAÇÃO N.°2 746/2010
 I. Pedido
-Francisco de Faria Pacheco veio notificar o tratamento de videovigilância em funcionamento na sua propriedade sita na Rua Monte da Luz, 47/47A, no Porto.
+[nome] veio notificar o tratamento de videovigilância em funcionamento na sua propriedade sita na [morada], no Porto.
 O sistema é constituído por 2 câmaras que abrangem os acessos à habitação (porta principal e porta lateral).
 O responsável pelo tratamento declarou que uma das câmaras "cobre o acesso pela porta principal que é feito directamente da rua, a qual é estreita sem passeio e de fraca iluminação, ou seja, via pública. E a outra câmara cobre a entrada lateral a qual é feita por uma passagem de serventia ainda mais estreita".
 Consta do processo o consentimento dado pela vizinha do requerente, residente na
-Rua Monte da Luz, 51, no Porto, para a instalação do sistema de videovigilância na área da serventia que lhes é comum.
+[morada], no Porto, para a instalação do sistema de videovigilância na área da serventia que lhes é comum.
 Na sequência desse pedido, a Comissão Nacional de Protecção de Dados (CNPD)
 elaborou o projecto de autorização de 19 de Abril, no sentido de não autorizar a recolha de imagens na via pública, tendo sido a entidade requerente notificada do referido projecto, através do ofício n.º 4653, de 19 de Abril de 2010, nos termos e para os efeitos do disposto no artigo 100.º do Código do Procedimento
 Administrativo.
@@ -130,7 +130,7 @@ LINHA PRIVACIDADE
 Dias úteis das 10 às 13 h 3 duvidas@cnpd.pt
 
 COMISSÃO NACIONAL
-DE PROTECÇAO DE DADOS 1. Responsável pelo tratamento - Francisco de Faria Pacheco 2. Finalidade - Protecção de pessoas e bens.
+DE PROTECÇAO DE DADOS 1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciara a competente as imagens recolhidas.
 4. Visualização da imagens pelos responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98.
 5. Direito de Informação - Deverá ser afixado, em local bem visível, um aviso que informe as pessoas sobre a recolha de imagem com os seguintes dizeres:

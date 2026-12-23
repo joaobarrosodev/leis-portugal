@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:17008
 title: Autorização da CNPD n.º 2461/2009
 short_title: null
-summary: ANABELA MADALENO GOMES PONTE — Videovigilância - Instalações
+summary: '[nome] — Videovigilância - Instalações'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANABELA MADALENO GOMES PONTE'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Proc. n° 4430/07
 AUTORIZAÇÃO N° 5461/2009
 O Pedido
-Anabela Madaleno Gomes Ponte que se dedica ao comércio a retalho de artigos de papelaria, veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Rua Santa Margarida, n.º62B, em Arrabal ("Sempre Bella").
+[nome] que se dedica ao comércio a retalho de artigos de papelaria, veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada]).
 A responsável pelo tratamento declara que não existe comissão de trabalhadores.
 Pretende-se colocar 3 câmaras que abrangem as seguintes áreas: interior da loja e escritório.
 II. Análise
@@ -113,7 +113,7 @@ Dias úteis das 10 às 13h 2 duvidas@cnpd.pt
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Considera-se, por isso, legitimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.º 2 e 28 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Anabela Madaleno Gomes Ponte 2. Finalidade - Protecção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98.
 5. Direito de Informação - Deverá ser afixado, em local bem visível, avisos que informem as pessoas sobre a recolha de imagem com os seguintes dizeres «Para sua protecção, este lugar encontra-se sob vigilância de um circuito fechado de televisão, procedendo-se à gravação de imagem» (Art.º13.º n.º3 do

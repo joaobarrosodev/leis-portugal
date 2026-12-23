@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:19388
 title: Autorização da CNPD n.º 4514/2009
 short_title: null
-summary: MARIA JOÃO FIGUEIRA MARTINS — Estudo de Doutoramento
+summary: '[nome] — Estudo de Doutoramento'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA JOÃO FIGUEIRA MARTINS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.º 6330/2009
 AUTORIZAÇÃO N.° 4ÍI 12009
-Maria João Figueira Martins, no âmbito do seu projecto de doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo não interventivo, que avalie a formação de professores - sistemas de formação, intitulado "Auto-eficácia e qualidade de ensino em Professores-estagiários de educação física e desporto escolar".
+[nome], no âmbito do seu projecto de doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo não interventivo, que avalie a formação de professores - sistemas de formação, intitulado "Auto-eficácia e qualidade de ensino em Professores-estagiários de educação física e desporto escolar".
 Neste estudo serão utilizados quatro questionários, dois aplicados aos alunos e outros dois aos
 Professores-estagiários, bem como filmagens de aulas de Educação Física
 Nos questionários propostos aos alunos não há qualquer elemento que identifique directa ou indirectamente o do titular. Todavia, como também são recolhidas imagens, há recolha de dados pessoais, que têm a natureza de sensíveis.
@@ -96,7 +96,7 @@ A informação tratada é recolhida de forma lícita (art.° 5°, n.º1 al. a) d
 O fundamento de legitimidade será o consentimento expresso do titular dos dados. Porque haverá recolha de dados de menores, terá de haver consentimento a prestar pelos legais representantes. Impoe-se, ainda, que a criança seja ouvida e em função da idade, nos termos da lei, ela própria preste a sua anuência à recolha de dados pessoais para participação no estudo. O estudo deve ter em conta o superior interesse da criança. O Parecer 2/2009 elaborado pelo Grupo de Comissários Europeus, previsto no art. 29° da Directiva 95/46/CE para a protecção dos dados, já se pronunciou sobre a protecção dos dados pessoais das crianças no contexto escolar, em particular no que concerne às filmagens, como espelha o seguinte excerto:" As escolas podem desempenhar um papel crucial na elaboração de medidas de prevenção relativamente (...) a gravações de áudio e vídeo quando estejam envolvidos dados pessoais de terceiros sem que as pessoas em causa estejam conscientes disso."
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28°, n.º1, alínea a) e 30º da Lei n.° 67/98, de 26 de Outubro, e as condições e limites fixados na referida
 Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Maria João Figueira Martins
+Responsável pelo tratamento: [nome]
 Finalidade: estudo não interventivo, que avalie a formação de professores - sistemas de formação, intitulado "Auto-eficácia e qualidade de ensino em Professores-estagiários de educação física e desporto escolar".
 Categoria de Dados pessoais tratados: imagens recolhidas nas aulas de Educação Física, nomes dos Professores-estagiários, anos que leccionam, escolas de formação inicial, experiência anterior de leccionação.
 Entidades a quem podem ser comunicados: Não há.

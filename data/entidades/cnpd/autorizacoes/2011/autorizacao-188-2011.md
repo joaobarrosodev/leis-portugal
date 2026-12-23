@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:26890
 title: Autorização da CNPD n.º 188/2011
 short_title: null
-summary: TEOTÓNIO AUGUSTO SANTOS DA SILVA E CASTRO — Gestão de processos clinicos
+summary: '[nome] — Gestão de processos clinicos'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: TEOTÓNIO AUGUSTO SANTOS DA SILVA E CASTRO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,8 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc 9341/10 188
 AUTORIZAÇÃO N.º /2011
-Teotónio Augusto Santos da Silva e Castro, médico, com endereço na Rua
-António Cândido, n° 118, 4820-166 FAFE, veio notificar o tratamento relativo à gestão de processo clínico de utentes do seu consultório, organizado segundo duas vertentes distintas: recolha de dados identificativos do utente facultados voluntariamente pelo próprio para efeitos de registo de contacto; e recolha e tratamento de dados clínicos do Utente.
+[nome], médico, com endereço [morada] o tratamento relativo à gestão de processo clínico de utentes do seu consultório, organizado segundo duas vertentes distintas: recolha de dados identificativos do utente facultados voluntariamente pelo próprio para efeitos de registo de contacto; e recolha e tratamento de dados clínicos do Utente.
 1. Os dados contidos em cada registo são dados de identificação, dados de contacto e dados clínicos, referentes ao histórico da saúde.
 2. De acordo com a informação constante do quadro 11 afigura-se que foram adoptadas cautelas em matéria de medidas de segurança. Os dados de saúde deverão estar separados logicamente dos dados de identificação, nos termos do artigo 15°, n° 3, da Lei n° 67/98.
 3. Os titulares dos dados dão o seu consentimento informado, em campo próprio do formulário de recolha de dados, nos termos do artigo 7.°, n.º 2, da
@@ -96,7 +95,7 @@ LINHA PRIVACIDADE
 Dias úteis das 10 às 13 h duvidas@cnpd.pt
 
 COMISSÃO NACIONAL
-DE PROTECÇAO DE DADOS 1.Responsável: Teotónio Augusto Santos da Silva e Castro 2. Categorias de dados pessoais tratados: identificação do doente, dados clínicos.
+DE PROTECÇAO DE DADOS 1.Responsável: [nome] 2. Categorias de dados pessoais tratados: identificação do doente, dados clínicos.
 3. Finalidade: gestão de processo de utentes do consultório clínico.
 5. Forma de exercício do direito de acesso e rectificação: Por solicitação verbal ou escrita do utente junto do responsável.
 6. Eventuais interconexões : Não há.

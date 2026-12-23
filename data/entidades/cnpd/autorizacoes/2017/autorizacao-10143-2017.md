@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:109944
 title: Autorização da CNPD n.º 10143/2017
 short_title: null
-summary: Maria Conceicao Aguiar Pizarro d Orey — Prescrição medicamentosa através de receita electrónica Gestão de consultas
+summary: '[nome] — Prescrição medicamentosa através de receita electrónica Gestão de consultas'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria Conceicao Aguiar Pizarro d Orey'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processo n.° 8532/2011 | 1 /
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 10 14 3 /2017
-Maria Conceição Aguiar Pizarro d'Orey notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de gestão de processos clínicos e prescrição eletrónica de medicamentos.
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de gestão de processos clínicos e prescrição eletrónica de medicamentos.
 Os dados pessoais objeto de registo são os seguintes: Dados de identificação e dados de saúde do utente.
 Os dados são recolhidos de forma direta e presencialmente.
 Aos titulares dos dados é assegurado o direito de conhecer e corrigir os dados que lhes respeitem.
@@ -138,7 +138,7 @@ artigo 7.° n.º 4 da LPDP).
 Independentemente das medidas de segurança adotadas pela entidade responsável pelo tratamento é a esta que cabe assegurar o resultado de efetiva segurança da informação e dos dados tratados.
 III - Conclusão
 Nestes termos e ao abrigo do disposto nos artigos 7.º n.º 4 e 30.° da Lei n.º 67/98, de 26 de outubro, alterada pela Lei n.° 103/2015, de 24 de agosto, a Comissão Nacional de Protecção de Dados autoriza o tratamento notificado, consignando o seguinte:
-Responsável: Maria Conceição Aguiar Pizarro d'Orey
+Responsável: [nome]
 Finalidade: gestão de processos clínicos e prescrição eletrónica de medicamentos;
 Categorias de dados pessoais tratados: dados enunciados no artigo 9.°, n.° 1 da Portaria e dados clínicos (anamnese, história clínica, exame físico, diagnóstico, prognóstico, MCD, terapêutica, dados sobre os medicamentos prescritos, número da Ordem dos Médicos do prescritor, código do local de prescrição e dados da receita - número da receita, data da prescrição, tipo de receita renovável/ não renovável, notas e avaliação de enfermagem, alta, pareceres médicos, processo cirúrgico).
 
@@ -146,8 +146,7 @@ Processo n.° 8532/2011 | 3
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Comunicação de dados: à ACSS, I.P.;
-Forma de exercício do direito de acesso e retificação: por escrito junto da responsável na Rua
-Professor Jaime Rios de Sousa, n.° 23 sala 22, 4050-309 Porto;
+Forma de exercício do direito de acesso e retificação: por escrito junto da responsável na [morada];
 Interconexão de dados: com o Registo Nacional de Utentes e com a Base de Dados Nacional de Prescrições;
 Transferência de dados para países terceiros: não há;
 Conservação dos dados:

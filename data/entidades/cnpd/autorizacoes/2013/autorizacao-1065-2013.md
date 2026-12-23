@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:51311
 title: Autorização da CNPD n.º 1065/2013
 short_title: null
-summary: samuel dinis da silva pereira — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: samuel dinis da silva pereira'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -75,8 +75,7 @@ validation:
 # Autorização da CNPD n.º 1065/2013
 
 Processo n.º 1391/ 2013
-AUTORIZAÇÃO N.º 1065/ 2013 samuel dinis da silva pereira, com a atividade de “restauração e bebidas”, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação AmaCaffe e endereço Av Dr Arlindo Vicente
-Nº49 Loja A, Arrentela 2840-403 Seixal
+AUTORIZAÇÃO N.º 1065/ 2013 [nome], com a atividade de “restauração e bebidas”, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação AmaCaffe e endereço [morada]
 O sistema é composto por 4 câmaras, colocadas nos seguintes locais:
 Zonas de exposição de produtos/ Zonas da caixa/
 Há visualização das imagens em tempo real.
@@ -97,12 +96,11 @@ O tratamento em análise, com as limitações referidas, é adequado, pertinente
 O tratamento de dados pessoais efetuado no âmbito da videovigilância enquadra-se no conceito de vida privada, previsto no n.º 2 do artigo 7º da Lei n.º 67/98, de 26 de Outubro. O artigo 13.º do
 Decreto-Lei n.º 35/2004, de 21 de Fevereiro, constitui o fundamento que legitima a instalação destes sistemas.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, al. a), 29.º e 30.º, n.º 1.º da Lei 67/98, de 26 de Outubro, nos seguintes termos:
-Responsável samuel dinis da silva pereira
+Responsável [nome]
 Finalidade Proteção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso
-Por solicitação Presencial/ ao responsável no seguinte endereço/contacto: Av Dr Arlindo Vicente Nº49 Loja A,
-Arrentela 2840-403 Seixal
+Por solicitação Presencial/ ao responsável no seguinte endereço/contacto: [morada]
 Comunicação das imagens
 As imagens só podem ser transmitidas no termos da lei processual penal.
 Detectada a eventual infração penal, o responsável deverá, juntamente com a participação, enviar à autoridade judiciária ou ao órgão de polícia criminal competentes as imagens recolhidas.

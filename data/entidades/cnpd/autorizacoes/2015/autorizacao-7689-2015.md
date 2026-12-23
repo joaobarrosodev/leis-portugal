@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:80522
 title: Autorização da CNPD n.º 7689/2015
 short_title: null
-summary: 'Luís Miguel Caldeira Simões — Estudo "A excelência académica no ensino básico: A relev^ncia da neurocognição, motivação
-  e da esperança em alunos de quadros de mérito"…'
+summary: '[nome] — Estudo "A excelência académica no ensino básico: A relev^ncia da neurocognição, motivação e da esperança
+  em alunos de quadros de mérito"…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Luís Miguel Caldeira Simões'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 7689 12015
 I. Pedido
-Luís Miguel Caldeira Simões, no âmbito de Doutoramento na especialidade de
+[nome], no âmbito de Doutoramento na especialidade de
 Psicologia da educação, pela Faculdade de Psicologia e Ciências da Educação da
 Universidade de Coimbra, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais para realização de um estudo intitulado A excelência académica no ensino básico: A relevância da neurocognição, motivação e da esperança em alunos de quadros de mérito".
 Com esta investigação o responsável pretende compreender de um modo mais exaustivo as características cognitivas e de personalidade de alunos dos 2.° e 3.° ciclos de escolaridade com rendimento académico excelente e que fazem parte dos quadros de mérito escolares.
@@ -133,7 +133,7 @@ A informação tratada é recolhida de forma lícita (artigo 5.°, n.º1 alínea
 O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.° 2 do artigo 7.°, da alínea a) do n.° 1 do artigo 28.° e do n.º 1 do artigo 30.° da LPD, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com as condições acima fixadas, consignando-se o seguinte:
-Responsável pelo tratamento: Luís Miguel Caldeira Simões;
+Responsável pelo tratamento: [nome];
 Finalidade: realização de um estudo intitulado "A excelência académica no ensino básico: A relevância da neurocognição, motivação e da esperança em alunos de quadros de mérito";
 Categoria de Dados pessoais tratados: sexo, idade, ano de escolaridade, avaliação do desenvolvimento intelectual; Características neuropsicológicas, nomeadamente as relacionadas com a linguagem, a atenção e as funções executivas; Conceções pessoais de inteligência; Níveis de motivação para a realização; Índice de otimismo.
 Entidades a quem podem ser comunicados: Não há.

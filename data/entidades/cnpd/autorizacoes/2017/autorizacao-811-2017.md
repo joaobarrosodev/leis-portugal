@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:100541
 title: Autorização da CNPD n.º 811/2017
 short_title: null
-summary: Carla Maria Pereira Gamito Gonçalves Chainho — Estudo
+summary: '[nome] — Estudo'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Carla Maria Pereira Gamito Gonçalves Chainho'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 811 12017
 I. Pedido
-Carla Maria Pereira Gamito Gonçalves Chainho, no âmbito de Doutoramento em
+[nome], no âmbito de Doutoramento em
 Sociologia notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo intitulado iAvaliação de Escolas: perspetivas sociológicas sobre mecanismos de regulação e lógicas de ação dos atores escolares".
 Os objetivos principais do estudo consistem em recolher opiniões e compreender as lógicas de ação dos vários "intervenientes" na comunidade educativa, de modo a conhecer o seu grau de apropriação dos processos de autoavaliação e antecipar os "futuros possíveis" para o processo de autoavaliação do agrupamento de escolas.
 A população alvo do estudo será constituída de docentes, representantes dos pais/encarregados de educação, alunos/delegados de turma, diretores de turma, coordenadores de departamento, responsáveis de estruturas de coordenação educativa e supervisão pedagógica, assistentes técnicos e operacionais, pessoas da comunidade local.
@@ -117,7 +117,7 @@ LPD), para finalidades determinadas, explícitas e legítimas (cf. alínea b) do
 As gravações deverão ser guardadas de modo a que seja garantida a segurança dos dados, em local de acesso reservado.
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.° 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Carla Maria Pereira Gamito Gonçalves Chainho;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "Avaliação de Escolas: perspetivas sociológicas sobre mecanismos de regulação e lógicas de ação dos atores escolares";
 Categoria de Dados pessoais tratados: voz; questões e opiniões sobre autoavaliação.
 Entidades a quem podem ser comunicados: Não há.

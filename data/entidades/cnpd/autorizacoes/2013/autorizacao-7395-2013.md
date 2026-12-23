@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:57932
 title: Autorização da CNPD n.º 7395/2013
 short_title: null
-summary: Ana Margarida Alves Antunes Saraiva de Menezes — Estudo observacional sobre as vantagens do uso do teste rápido na
-  prescrição antibiótica da amigdalofaringite estreptocócica na população pediátrica em cuidados de saúde primários…
+summary: '[nome] — Estudo observacional sobre as vantagens do uso do teste rápido na prescrição antibiótica da amigdalofaringite
+  estreptocócica na população pediátrica em cuidados de saúde primários…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Margarida Alves Antunes Saraiva de Menezes'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º 7395 12013
 I. Do Pedido
-Ana Margarida Alves Antunes Saraiva de Menezes notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre as vantagens do uso do teste rápido na prescrição antibiótica da amigdalofaringite estreptocócica na população pediátrica em cuidados de saúde primários.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre as vantagens do uso do teste rápido na prescrição antibiótica da amigdalofaringite estreptocócica na população pediátrica em cuidados de saúde primários.
 Serão incluídos no estudo os utentes entre os três e os dezassete anos, com queixas de odinofagia ou que apresentem ao exame objetivo sinais de inflamação faringoamigdalina e que recorram aos serviços de saúde de uma das unidades de saúde familiar participantes.
 A participação no estudo consiste na recolha de variáveis sociodemográficas, clínicas, laboratoriais e terapêuticas do processo clínico da criança, pelo médico assistente, e na realização de uma ou duas colheitas de raspado amigdalino.
 O médico assistente, investigador no estudo, solicitará o consentimento informado dos participantes no estudo, que será conservado pelo investigador principal de cada
@@ -119,7 +119,7 @@ Proc. N.º: 9599/2013 | 3
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Termos do tratamento:
-Responsável pelo tratamento: Ana Margarida Alves Antunes Saraiva de Menezes
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre as vantagens do uso do teste rápido na prescrição antibiótica da amigdalofaringite estreptocócica na população pediátrica em cuidados de saúde primários.
 Categoria de Dados pessoais tratados: código de participante, dados demográficos (idade, género), score clínico Mclsaac, resultado do teste rápido de streptococos, resultado da cultura, administração de antibiótico e princípio ativo.
 Entidades a quem podem ser comunicados: Não há.

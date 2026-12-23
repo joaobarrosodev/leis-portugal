@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:14888
 title: Autorização da CNPD n.º 979/2009
 short_title: null
-summary: LUÍS CARVALHO — ENSAIO CLINICO - PROTOCOLO V10604
+summary: '[nome] — ENSAIO CLINICO - PROTOCOLO V10604'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: LUÍS CARVALHO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:

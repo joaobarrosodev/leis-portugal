@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:115613
 title: Autorização da CNPD n.º 1236/2018
 short_title: null
-summary: Sofia Isabel Andrade Graça — Estudo de doutoramento em Didática da Matemática
+summary: '[nome] — Estudo de doutoramento em Didática da Matemática'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Sofia Isabel Andrade Graça'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processo n° 17518/2017 1
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º 1236/2018 1 - Pedido
-Sofia Isabel Andrade Graça, doutoranda no Instituto de Educação da Universidade de
+[nome], doutoranda no Instituto de Educação da Universidade de
 Lisboa, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo de investigação com a designação "Desenvolver a compreensão dos números racionais: uma experiência de ensino no 5.° ano de escolaridade".
 O estudo tem como objetivo identificar estratégias e procedimentos de investigação com vista a compreender as estratégias e erros dos alunos relativamente à resolução de tarefas envolvendo números racionais positivos de cálculo.
 A amostra é constituída por participantes que frequentem o 5.° ano de escolaridade do
@@ -126,7 +126,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 Processo n° 17518/2017 2v.
 3 - Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.º 1 do artigo 30.° da LPDP, consignando-se o seguinte:
-Responsável pelo tratamento: Sofia Isabel Andrade Graça
+Responsável pelo tratamento: [nome]
 Finalidade: estudo de investigação com a designação "Desenvolver a compreensão dos números racionais: uma experiência de ensino no 5.° ano de escolaridade";
 Categoria de Dados pessoais tratados: código de participante, gravações de áudio e video dos alunos;
 Entidades a quem podem ser comunicados: Não há.

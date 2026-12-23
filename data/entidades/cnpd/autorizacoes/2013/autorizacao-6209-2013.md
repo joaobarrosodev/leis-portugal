@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:56759
 title: Autorização da CNPD n.º 6209/2013
 short_title: null
-summary: IRENE MOREIRA BARROS — Video
+summary: '[nome] — Video'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: IRENE MOREIRA BARROS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇÃO DE DADOS
 Proc. n.º 6764/10
 AUTORIZAÇÃO N.º 620 9 2013
 I. O Pedido
-Irene Moreira Barros veio notificar o tratamento de videovigilância a realizar no seu estabelecimento sito na Rua Ponte de Parada, n.º399 em Águas Santas.
+[nome] veio notificar o tratamento de videovigilância a realizar no seu estabelecimento sito na [morada].
 Não existe comissão de trabalhadores.
 O sistema é constituído por 3 câmaras que abrangem a área de atendimento ao público.
 II. Análise
@@ -106,7 +106,7 @@ Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática
 O Código do Trabalho estatui que o empregador não pode utilizar os meios de videovigilância à distância no local de trabalho com a finalidade de controlar o desempenho profissional dos trabalhadores, de acordo com o disposto no artigo 20° do Código do Trabalho (2).
 III. Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigos 7.°, n.° 2 e 28.°, n.° 1, alínea a), da LPD) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Irene Moreira Barros.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização das imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens gravadas quando - não havendo qualquer infração penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da LPD.

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:62211
 title: Autorização da CNPD n.º 1965/2014
 short_title: null
-summary: LCCA - MANUEL PEREIRA LEITE, PEDRO DO NASCIMENTO CABRAL, RICARDO DO NASCIMENTO C — Videovigilância - Instalações
-  - Rua Manuel da Ponte - Ponta Delgada
+summary: '[nome] — Videovigilância - Instalações - [morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: LCCA - MANUEL PEREIRA LEITE, PEDRO DO NASCIMENTO CABRAL, RICARDO DO NASCIMENTO C'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,8 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 1965
 /2014
-LCCA - Manuel Pereira Leite, Pedro do Nascimento Cabral, Ricardo do Nascimento
-Cabral, Nuno Goulart Almeida & Associados - Sociedade de Advogados notificou um tratamento de videovigilância a realizar nas suas instalações (Rua Manuel da Ponte, 51, 9500-085 Ponta Delgada).
+[nome], [nome], Nuno Goulart Almeida & Associados - Sociedade de Advogados notificou um tratamento de videovigilância a realizar nas suas instalações ([morada]).
 A empresa declara que não existe comissão de trabalhadores.
 Pretende a responsável a colocação de 1 câmara que abrange a entrada do escritório (escadas) e sala de espera.
 Foi elaborado o Projeto de Autorização n.° 512/2013, no qual se comunicou que se pretende autorizar parcialmente o tratamento, com o limite da recolha de imagens no interior da sala de espera.
@@ -100,8 +98,7 @@ Dias úteis das 10 às 13 h
 
 Proc. n.º 4670/2008 2
 COMISSÃO NACIONAL
-DE PROTECÇÃO DE DADOS 1.Responsável pelo tratamento - LCCA - Manuel Pereira leite, Pedro do Nascimento
-Cabral, Ricardo do Nascimento Cabral, Nuno Goulart Almeida & Associados -
+DE PROTECÇÃO DE DADOS 1.Responsável pelo tratamento - [nome], Nuno Goulart Almeida & Associados -
 Sociedade de Advogados.
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.

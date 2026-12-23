@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:21864
 title: Autorização da CNPD n.º 903/2010
 short_title: null
-summary: ANTÓNIO JOSÉ LOPES GOMES (CABELEIREIRO) — Videovigilância - Instalações
+summary: '[nome] (CABELEIREIRO) — Videovigilância - Instalações'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANTÓNIO JOSÉ LOPES GOMES (CABELEIREIRO)'
+- 'Entidade: [nome] (CABELEIREIRO)'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Proc. n° 1735/08
 AUTORIZAÇÃO N° 903/2010
 O Pedido
-António José Lopes Gomes veio notificar o tratamento de videovigilância a realizar nas instalações do seu Cabeleireiro sitas na Rua da Firmeza n° 104, no
+[nome] veio notificar o tratamento de videovigilância a realizar nas instalações do seu Cabeleireiro sitas na [morada], no
 Porto.
 A empresa declara que não existe comissão de trabalhadores.
 Pretende-se colocar 1 câmara que abrange a zona de clientes no interior do estabelecimento.
@@ -132,7 +132,7 @@ DE PROTECÇAO DE DADOS
 III. Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.º n.º 2 e 28 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
 1. Responsável pelo tratamento- Palavra de Honra, Lda.
-2. Finalidade - António José Lopes Gomes.
+2. Finalidade - [nome].
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98.
 5. Direito de Informação - Deverão ser afixados, em locais bem visíveis, avisos que informem as pessoas sobre a recolha de imagem e som com os seguintes dizeres «Para sua protecção, este lugar encontra-se sob vigilância de um circuito fechado de televisão, procedendo-se à gravação de imagem e som»

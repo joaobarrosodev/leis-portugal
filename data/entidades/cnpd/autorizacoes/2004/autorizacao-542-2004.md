@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:9019
 title: Autorização da CNPD n.º 542/2004
 short_title: null
-summary: JOAQUIM ROVISCO — Videovigilância, gasolineira
+summary: '[nome] — Videovigilância, gasolineira'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOAQUIM ROVISCO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.° 1521/2003
-AUTORIZAÇÃO N.° 542 /2004 1. Joaquim Rovisco veio notificar o tratamento de videovigilância instalado nas linhas de abastecimento de combustível e lojas de conveniência.
+AUTORIZAÇÃO N.° 542 /2004 1. [nome] veio notificar o tratamento de videovigilância instalado nas linhas de abastecimento de combustível e lojas de conveniência.
 Através da deliberação n.º 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
 Na apreciação das condições de tratamento de videovigilância pela entidade responsável importa dar especial atenção aos aspectos relativos à pertinência e ao princípio da proporcionalidade (artigo 5.º n.º 1 al. c) da Lei 67/98, de 26 de Outubro), condições de legitimidade (artigos 7.° e 8.° n.º 2 da Lei 67/98), bem como às formas de acesso aos dados recolhidos pelos sistemas de videovigilância.
 2. Verifica-se que a utilização do sistema agora notificado se destina a assegurar a «protecção de pessoas e bens».

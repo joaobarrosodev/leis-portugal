@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:48709
 title: Autorização da CNPD n.º 8552/2012
 short_title: null
-summary: MANUEL MARQUES DE OLIVEIRA — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MANUEL MARQUES DE OLIVEIRA'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,7 +76,7 @@ validation:
 
 Processo n.º 11257/ 2012
 AUTORIZAÇÃO N.º 8552/ 2012
-MANUEL MARQUES DE OLIVEIRA, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação MANUEL MARQUES e endereço RUA DO COVÃO FRACÇÃO B 3750-802 valongo do vouga
+[nome], notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação [nome] e endereço [morada]
 O sistema é composto por 4 câmaras, colocadas nos seguintes locais:
 Zonas internas de circulação/ Recepção/ Pontos de acesso a partir do exterior/ Armazém/ Parque de estacionamento/
 Há visualização das imagens em tempo real.
@@ -94,7 +94,7 @@ desenvolvida.
 O tratamento de dados pessoais efetuado no âmbito da videovigilância enquadra-se no conceito de vida privada, previsto no n.º 2 do artigo 7º da Lei n.º 67/98, de 26 de Outubro. O artigo 13.º do
 Decreto-Lei n.º 35/2004, de 21 de Fevereiro, constitui o fundamento que legitima a instalação destes sistemas.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, al. a), 29.º e 30.º, n.º 1.º da Lei 67/98, de 26 de Outubro, nos seguintes termos:
-Responsável MANUEL MARQUES DE OLIVEIRA
+Responsável [nome]
 Finalidade Proteção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso

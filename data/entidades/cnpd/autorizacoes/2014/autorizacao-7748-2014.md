@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:68071
 title: Autorização da CNPD n.º 7748/2014
 short_title: null
-summary: Ricardo Jorge Marcos Pinto — Finalidade Estudos clinicos observacionais (não intervent) Estudo da Modulação do receptor
-  das Célu…
+summary: '[nome] — Finalidade Estudos clinicos observacionais (não intervent) Estudo da Modulação do receptor das Célu…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ricardo Jorge Marcos Pinto'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 7748/2014
 I. Pedido
-Ricardo Jorge Marcos Pinto notificou à Comissão Nacional de Proteção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um Estudo da
+[nome] notificou à Comissão Nacional de Proteção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um Estudo da
 Modulação do Receptor das Células T (TCR) pela Nacetilglucosaminiltransferase V na
 Doença Inflamatória Intestinal".
 O objectivo do estudo consiste em identificar um novo mecanismo molecular/biomarcador na doença inflamatória intestinal (DII), contribuindo para uma correta estratificação dos pacientes para uma terapia adequada e desta forma melhorar o curso clínico da doença.
@@ -143,7 +142,7 @@ O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.
 ° 1 do artigo 30.° da LPD, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, consignando-se o seguinte:
-Responsável pelo tratamento: Ricardo Jorge Marcos Pinto;
+Responsável pelo tratamento: [nome];
 Finalidade: "Estudo da Modulação do Receptor das Células T (TCR) pela
 Nacetilglucosaminiltransferase V na Doença Inflamatória Intestinal";
 Categoria de Dados pessoais tratados: código do doente; género; idade; tipo de DII;

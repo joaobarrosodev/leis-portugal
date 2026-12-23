@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:51040
 title: Autorização da CNPD n.º 796/2013
 short_title: null
-summary: 'Ana Marta de Abreu Pereira — Estudo Observacional sobre " Prevenção e controlo da Diabetes Mellitus Tipo 2 em Lisboa:
-  Usabilidade da análise espacial em Sistemas de Informação Geográfica (SIG)…'
+summary: '[nome] — Estudo Observacional sobre " Prevenção e controlo da Diabetes Mellitus Tipo 2 em Lisboa: Usabilidade da
+  análise espacial em Sistemas de Informação Geográfica (SIG)…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Marta de Abreu Pereira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ Proc. N.º: 53/2013 1
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 DELIBERAÇÃO N.º \ 4O / 2013
-Ana Marta de Abreu Pereira, no âmbito da sua Dissertação de Mestrado, notificou à
+[nome], no âmbito da sua Dissertação de Mestrado, notificou à
 CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre Prevenção e controlo da Diabetes Mellitus Tipo 2 em Lisboa:
 usabilidade da análise espacial em Sistemas de Informação Geográfica (SIG)".
 O objetivo principal da investigação será estudar a prevalência da diabetes no município de Lisboa e avaliar a sua relação com fatores como o indice de pobreza, índice de massa corporal e nível de escolaridade, pretendendo-se demonstrar as vantagens resultantes do uso da análise espacial em sistemas de informação geográfica como método efetivo na identificação de áreas prioritárias de intervenção.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:81102
 title: Autorização da CNPD n.º 8168/2015
 short_title: null
-summary: Marie Isabelle Cremers Tavares — Estudo clínico
+summary: '[nome] — Estudo clínico'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Marie Isabelle Cremers Tavares'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON: 8168 12015
 I. Do Pedido
-Maria Isabel Cremers Tavares notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para analisar o "Tratamento do de Helicobacter pylori - Situação atual".
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para analisar o "Tratamento do de Helicobacter pylori - Situação atual".
 A amostra do estudo será constituída pelos doentes submetidos a endoscopia digestiva alta no serviço de gastroenterologia do Hospital de São Bernardo, que tenham indicação clínica para pesquisa de Helicobacter pylori.
 A participação no estudo consiste na resposta a um questionário pelos doentes e na consulta de dados médicos do processo clínico.
 O médico assistente, investigador no estudo, solicitará consentimento informado, cuja declaração será conservada em local de acesso reservado no hospital.
@@ -106,7 +106,7 @@ LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) d
 Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, do n.º 1 do artigo 27.°, da alínea a) do n.º 1 do artigo 28.° e do artigo 30.° da LPD, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Maria Isabel Cremers Tavares
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para analisar o "Tratamento do de Helicobacter pylori
 - Situação atual"
 Categoria de Dados pessoais tratados: código de participante, dados demográficos (género), informação sobre a referenciação, diagnóstico inicial, motivo para o despiste do Helicobacter pylori, esquema de erradicação, existência de estudo de sensibilidade, tipo de tratamento, duração do tratamento, teste de controlo de erradicação, previsão de reobservação e dados histológicos.

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:49927
 title: Autorização da CNPD n.º 9767/2012
 short_title: null
-summary: Israel João de Jesus Macedo — estudo observacional sobre o efeito de dos tipos de suplementação proteica do leite
-  humano fortificado na composição corporal e neurodesenvolvimento de crianças nascidoas muito prematuras.
+summary: '[nome] — estudo observacional sobre o efeito de dos tipos de suplementação proteica do leite humano fortificado
+  na composição corporal e neurodesenvolvimento de crianças nascidoas muito prematuras.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Israel João de Jesus Macedo'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃON.° 976712012
 I. Do Pedido
-Israel João de Jesus Macedo, no âmbito da sua Tese de Doutoramento, notificou à
+[nome], no âmbito da sua Tese de Doutoramento, notificou à
 CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre o efeito de dois tipos de suplementação proteica do leite humano fortificado na composição corporal e neurodesenvolvimento de crianças nascidas muito prematuras.
 Serão incluídos no estudo aproximadamente setenta e cindo recém-nascidos com idade gestacional ao nascer igual ou inferior a trinta e duas semanas, admitidos consecutivamente na Unidade Neonatal da Maternidade Dr. Alfredo da Costa.
 A participação no estudo consiste na medição da composição corporal dos participantes - que receberão um de dois tipos de suplementação proteica (a quantidade mínima e a quantidade máxima recomendada de proteínas) - por pletismografia de deslocação de ar às quarenta semanas de idade corrigida, a ter lugar no Laboratório de Nutrição do Hospital de D. Estefânia, e na avaliação do desenvolvimento cognitivo e psicomotor aos doze e dezoito meses.
@@ -118,7 +118,7 @@ Proc. N.9: 12235/2012 | 3
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Termos do tratamento:
-Responsável pelo tratamento: Israel João de Jesus Macedo
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre o efeito de dois tipos de suplementação proteica do leite humano fortificado na composição corporal e neurodesenvolvimento de crianças nascidas muito prematuras.
 Categoria de Dados pessoais tratados:
 - do recém nascido: código do participante, dados da gravidez, peso, perímetro cefálico e comprimento ao nascer, n.° de recém-nascidos e ordem de nascimento, índice Apgar, idade gestacional, temperatura na admissão, reanimação, entubação traqueal, dados relativos à morbilidade neonatal com impacto no prognóstico, DPB ligeira, dados clínicos, terapêuticas, cirurgias, sépsis, peso, perímetro cefálico e comprimento na data da alta, tempo de internamento, tipo de suplementação administrado, medição da composição corporal dos participantes por pletismografia, avaliação do desenvolvimento cognitivo e psicomotor aos doze e dezoito meses.

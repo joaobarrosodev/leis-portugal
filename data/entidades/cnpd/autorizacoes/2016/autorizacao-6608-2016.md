@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:92693
 title: Autorização da CNPD n.º 6608/2016
 short_title: null
-summary: José Maria Santos Areias — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: José Maria Santos Areias'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,8 +76,8 @@ validation:
 
 Processo n.º 9796/ 2016
 AUTORIZAÇÃO N.º 6608/ 2016
-José Maria Santos Areias, proprietária de ourivesaria/joalharia/leiloeira, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação Ourivesaria e Relojoaria Areias e endereço
-Centro Comercial O Pescador Rua Ramalho Ortigão, Loja 3 4490-678 Póvoa de Varzim
+[nome], proprietária de ourivesaria/joalharia/leiloeira, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação Ourivesaria e Relojoaria [nome] e endereço
+[morada]
 O sistema é composto por 4 câmaras, colocadas nos seguintes locais:
 Pontos de acesso a partir do exterior/ Locais de atendimento ao público/ Balcão/ Zonas de exposição de artigos/ Montras/ Zonas da caixa/
 Há visualização das imagens em tempo real.
@@ -94,12 +94,11 @@ O tratamento de dados pessoais efetuado no âmbito da videovigilância enquadra-
 
 vida privada, previsto no artigo 7º, n.º 2, da LPD. O artigo 8.º, n.º3 e o artigo 31.º da Lei n.º 34/2013, de 16 de maio, constituem o fundamento que legitima a instalação destes sistemas.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, alínea a), 29.º e 30.º, n.º 1.º da LPD, nos seguintes termos:
-Responsável José Maria Santos Areias
+Responsável [nome]
 Finalidade Proteção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso
-Por solicitação Presencial/ ao responsável no seguinte endereço/contacto: Centro Comercial O Pescador Rua
-Ramalho Ortigão, Loja 3 4490-678 Póvoa de Varzim
+Por solicitação Presencial/ ao responsável no seguinte endereço/contacto: [morada]
 Comunicação das imagens
 As imagens só podem ser transmitidas no termos da lei processual penal.
 Detetada a eventual infração penal, o responsável deverá, juntamente com a participação, enviar à autoridade judiciária ou ao órgão de polícia criminal competentes as imagens recolhidas.

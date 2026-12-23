@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:32476
 title: Autorização da CNPD n.º 5685/2011
 short_title: null
-summary: MICHAEL JOHN ROCHE — Videovigilância - Instalaçõrs - Largo Jerónimo Osório nº 10 - Silves
+summary: '[nome] — Videovigilância - Instalaçõrs - Largo Jerónimo Osório nº 10 - Silves'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MICHAEL JOHN ROCHE'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Proc. n.º 4945/09
 AUTORIZAÇÃO N.°5685 12011
 I. O Pedido
-Michael John Roche veio notificar o tratamento de videovigilância a realizar nas suas instalações no Largo Jerónimo Osório, n.º10 em Silves.
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações no [morada].
 A empresa declara que não existe comissão de trabalhadores.
 Pretende-se colocar 3 câmaras que abrangem ao balcão de atendimento e na zona de mesas.
 11. Análise
@@ -114,7 +114,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 III. Conclusões
 Considera-se, por isso, legitimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.º n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Michael John Roche 2. Finalidade - Protecção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.º da Lei 67/98.
 5. Direito de Informação - Deverão ser afixados, em locais bem visíveis, avisos que informem as pessoas sobre a recolha de imagem com os seguintes dizeres: «Para sua protecção, este lugar encontra-se sob vigilância de um circuito fechado de televisão, procedendo-se à gravação de imagem» (Art.º13.º n.º3 do Decreto-Lei n.°35/2004, de 21 de Fevereiro).

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:17576
 title: Autorização da CNPD n.º 2916/2009
 short_title: null
-summary: MÁRIO MANUEL DE MELO VALADÃO — Videovigilância - Loja
+summary: '[nome] — Videovigilância - Loja'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MÁRIO MANUEL DE MELO VALADÃO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.° 4432/07
-AUTORIZAÇÃO N.º 2916 12009 1. A empresa Mário Manuel de Melo Valadão veio notificar os tratamentos de videovigilância. (Padaria do Juncal - Praia da Vitória, Ilha Terceira - Açores)
+AUTORIZAÇÃO N.º 2916 12009 1. A empresa [nome] veio notificar os tratamentos de videovigilância. (Padaria do Juncal - Praia da Vitória, Ilha Terceira - Açores)
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 4 câmaras no balcão vendas, entrada e saída de armazém, área de tabuleiro, masseira, tanque de água e pesadora.
 A entidade requerente esclarece que as câmaras apenas estarão ligadas fora do horário normal de funcionamento do estabelecimento comercial.
@@ -100,7 +100,7 @@ DE PROTECÇAO DE DADOS responsável. No entanto, o tratamento de imagens deve ob
 Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequado, pertinente e não excessivo em relação à finalidade (artigo 5.° n.º 1 al. c) da Lei 67/98).
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a actividade laboral segundo o artigo 20.° do Código do Trabalho (').
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Mário Manuel de Melo Valadão.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.º da Lei 67/98.

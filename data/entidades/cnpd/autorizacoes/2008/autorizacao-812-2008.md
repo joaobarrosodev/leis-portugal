@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:3666
 title: Autorização da CNPD n.º 812/2008
 short_title: null
-summary: JOSÉ MANUEL DA COSTA MARTINS — estudo epidemiológico observacional
+summary: '[nome] — estudo epidemiológico observacional'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ MANUEL DA COSTA MARTINS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.º 3155/08
 AUTORIZAÇÃO N.° 812 12008 1. O Pedido
-José Manuel da Costa Martins notificou à CNPD um tratamento de dados pessoais, no âmbito da sua tese de mestrado, com a finalidade de elaborar um estudo epidemiológico, observacional, designado por "Dor no Parto. Os ritmos, a vinculação e as representações".
+[nome] notificou à CNPD um tratamento de dados pessoais, no âmbito da sua tese de mestrado, com a finalidade de elaborar um estudo epidemiológico, observacional, designado por "Dor no Parto. Os ritmos, a vinculação e as representações".
 O estudo decorrerá nos centros de saúde da área da Maternidade Alfredo da Costa, durante o período de 12 semanas, em duas fases, entre a 26ª e a 29ª semana de gravidez e no momento do parto, estimando-se a participação de cerca de 30 grávidas.
 Os requisitos de participação serão: ser primípara, ter entre 20 e 30 anos e ter uma gravidez seguida regularmente e uma avaliação obstétrica que exclua doença materna ou fetal.
 Os Centros de Saúde aderentes contactarão as grávidas em condições de serem incluídas no estudo, dando-lhe conhecimento do mesmo e convidando-as a estarem presentes no Centro de Saúde, num dia determinado. No dia acordado, o investigador, ou alguém da sua equipa, dará uma explicação detalhada do objectivo do estudo e recolherá o consentimento informado das grávidas que acedam participar.
@@ -117,7 +117,7 @@ O fundamento de legitimidade será o consentimento do titular dos dados.
 O texto informativo constante da declaração de consentimento informado não está em conformidade com o artigo 10° da Lei de Protecção de Dados, devendo ser alterado.
 3. A Decisão
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28°, n.º1, alínea a) e 30° da Lei n.º 67/98, de 26 de Outubro, e as condições e limites fixados na referida Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: José Manuel da Costa Martins
+Responsável pelo tratamento: [nome]
 Finalidade: estudo epidemiológico, observacional, designado por "Dor no Parto. Os ritmos, a vinculação e as representações".
 Categoria de Dados pessoais tratados: Nome, telefone, profissão, companheiro (s/n), idade, índice obstétrico, semanas de gestação, índice de massa corporal pré-gravidez, aumento de peso da gravidez (Kg/mês), dismenorreia (moderada/intensa), lombalgias pré gravidez (coincidentes/não coincidentes com menstruação), resultados dos níveis de cortisol, respostas à escala de vinculação do adulto, gravação áudio das
 Rua de São Bento, 148 - 3.° — 1200-821 LISBOA — Telefone: 213 928 400 - Fax: 213 976 832

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:22810
 title: Autorização da CNPD n.º 1615/2010
 short_title: null
-summary: SÍLVIA MARIA DOS SANTOS ALVES GOMES — Tese de Mestrado em Intervenção Sócio- Organizacional da Saúde
+summary: '[nome] — Tese de Mestrado em Intervenção Sócio- Organizacional da Saúde'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: SÍLVIA MARIA DOS SANTOS ALVES GOMES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.º 632/2010
 AUTORIZAÇÃON° (6/5 12010
-Sílvia Maria dos Santos Alves Gomes, no âmbito da sua tese de mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo para analisar a pertinência da osteopatia na prevenção de lesões músculo-esqueléticas ligadas ao trabalho.
+[nome], no âmbito da sua tese de mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo para analisar a pertinência da osteopatia na prevenção de lesões músculo-esqueléticas ligadas ao trabalho.
 Serão incluídos no estudo os trabalhadores do Laboratório Janssen-Cilag em Portugal, que responderão a um questionário e serão posteriormente acompanhados pela investigadora.
 Os dados serão recolhidos num caderno de recolha de dados em formato papel.
 Os dados serão recolhidos num caderno de recolha de dados, do qual não consta a identificação nominal do titular, sendo aposto um código de participante. A chave desta codificação só pode ser conhecida da investigadora.
@@ -94,7 +94,7 @@ Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão
 
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
-Responsável pelo tratamento: Sílvia Maria dos Santos Alves Gomes
+Responsável pelo tratamento: [nome]
 Finalidade: estudo para analisar a pertinência da osteopatia na prevenção de lesões músculo-esqueléticas ligadas ao trabalho.
 Categoria de Dados pessoais tratados: código do participante, género, ano de nascimento, peso, altura, há quanto tempo é funcionário da empresa, média de horas de trabalho por semana, tipo de horário, actividades fora da empresa, pratica exercício físico, hábitos tabágicos e consumo de álcool e de café, doenças de que padece, toma medicamentos regularmente, recebe tratamento de reabilitação, sente melhoras em relação ao seu estado inicial, caracterização da sintomatologia ligada ao trabalho, caracterização da actividade de trabalho e relação com os sintomas.
 Entidades a quem podem ser comunicados: Não há.

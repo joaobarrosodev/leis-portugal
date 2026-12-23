@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:1728
 title: Autorização da CNPD n.º 483/2008
 short_title: null
-summary: INÊS MORAIS LAVADINHO MOURATO RODRIGUES — Tese de Doutoramento; sucesso escolar
+summary: '[nome] — Tese de Doutoramento; sucesso escolar'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: INÊS MORAIS LAVADINHO MOURATO RODRIGUES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 7 de 7 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Processo 5394/07
 AUTORIZAÇÃO N° 483 /2008
 I RELATÓRIO
-A Lic. INÊS MORAIS LAVADINHO MOURATO RODRIGUES veio notificar um tratamento de dados pessoais respeitante à tese de doutoramento em "Jogo de Actividade Física e Aprendizagens Escolares:
+A Lic. [nome] veio notificar um tratamento de dados pessoais respeitante à tese de doutoramento em "Jogo de Actividade Física e Aprendizagens Escolares:
 estudo das relações entre «recess» e o sucesso escolar entre crianças do 1° ciclo" que está a preparar no âmbito da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa;
 Esse estudo consiste em analisar "
 ...a medida em que o dispêndio energético das crianças durante o tempo de recreio, a par do repertório motor de que fazem uso no decorrer do mesmo, influencia a sua concentração nas aulas e, consequentemente, a sua performance académica";
@@ -161,7 +161,7 @@ De todo o modo, tem sentido adoptar ainda outras duas, a saber:
 III) DECISÃO
 A CNPD nos termos dos normativos combinados dos arts° 4°/n°s 1 e 3 al.a),
 °, 7/nº2, 28° e 30° da Lei nº67/98 de 26 de Outubro AUTORIZA o tratamento de dados declarado, nas seguintes condições:
-Responsável: Inês Morais Lavadinho Mourato Rodrigues;
+Responsável: [nome];
 Finalidade: Trabalho de investigação, destinado a tese de doutoramento, em Jogo de Actividade Física e Aprendizagens Escolares: estudo das relações entre «recess» e o sucesso escolar entre crianças do 1° ciclo;
 Categorias de dados pessoais tratados: Filmagem dos alunos, essencialmente o comportamento motor daqueles durante o período de intervalo escolar e o comportamento na sala de aula nos momentos que antecedem e sucedem o intervalo;
 Comunicação, Interconexão e Fluxos Transfronteiriços de Dados:

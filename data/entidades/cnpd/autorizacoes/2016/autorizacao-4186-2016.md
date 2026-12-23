@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:90413
 title: Autorização da CNPD n.º 4186/2016
 short_title: null
-summary: Marisa Alexandra Fernandes das Neves — Estudo intitulado "Influência das lipoproteínas de alta densidade (HDL) na
-  ativação de linfócitos T e B e regulação da resposta imune"…
+summary: '[nome] — Estudo intitulado "Influência das lipoproteínas de alta densidade (HDL) na ativação de linfócitos T e B
+  e regulação da resposta imune"…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Marisa Alexandra Fernandes das Neves'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º 4186 12016
 I. Pedido
-Marisa Alexandra Fernandes das Neves notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado "Influência das lipoproteínas de alta densidade (HDL) na ativação de linfócitos T e B e regulação da resposta imune".
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado "Influência das lipoproteínas de alta densidade (HDL) na ativação de linfócitos T e B e regulação da resposta imune".
 Trata-se de um estudo cujo objetivo consiste em perceber de que forma as gorduras do sangue na forma de colesterol influenciam o sistema imunitário, ou seja, as defesas do organismo.
 O estudo compreende duas partes: na 1ª parte o projeto dedicar-se-á ao estudo de mecanismos normais, através da utilização de componentes do sangue (soro e células) de diversos dadores saudáveis; a 2.ª parte do estudo dedicar-se-á à procura de mecanismos que possam estar alterados na doença. As doenças alvo do estudo serão Lúpus Eritematoso Sistémico e a Diabetes Mellitus tipo 2.
 Os participantes no estudo serão, portanto, pessoas com as doenças referidas e dadores saudáveis.
@@ -108,7 +108,7 @@ Os titulares dos dados, previamente ao consentimento (que deve ser informado, li
 III. Decisão
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28.°, n.º1, alínea a), e 30.° da LPDP, e as condições e limites fixados na referida
 Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Marisa Alexandra Fernandes das Neves;
+Responsável pelo tratamento: [nome];
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213 976 832 www.cnpd.pt 21 393 00 39

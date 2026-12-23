@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:78805
 title: Autorização da CNPD n.º 6015/2015
 short_title: null
-summary: 'Bárbara Domingues Rodrigues — Estudo intitulado "Processos de orientação escolar no final do ensino básico: um estudo
-  de caso".'
+summary: '[nome] — Estudo intitulado "Processos de orientação escolar no final do ensino básico: um estudo de caso".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Bárbara Domingues Rodrigues'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 0/5 12015
 I. Pedido
-Bárbara Domingues Rodrigues, no âmbito da sua tese de Mestrado em Educação e
+[nome], no âmbito da sua tese de Mestrado em Educação e
 Sociedade pelo ISCTE - Instituto Universitário de Lisboa, notificou à Comissão
 Nacional de Protecção de Dados (CNPD), um tratamento de dados pessoais com a finalidade de realização de um estudo intitulado "Processos de orientação escolar no final do ensino básico: um estudo de caso"
 Os objetivos do estudo consistem em aferir do papel da orientação escolar na definição dos trajetos escolares, conhecer os mecanismos de orientação escolar e mapear as relações entre os diversos atores (alunos, professores, encarregados de educação e técnicos) no momento da orientação escolar.
@@ -118,7 +117,7 @@ A informação tratada é recolhida de forma lícita (cfr. alínea a) do n.° 1 
 LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) do mesmo artigo).
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.° 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Bárbara Domingues Rodrigues;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "Processos de orientação escolar no final do ensino básico: um estudo de caso";
 Categoria de Dados pessoais tratados: código de participante; voz;
 Docentes: Idade; Sexo; Naturalidade; Área de residência; Formação; Instituição de ensino; Anos de experiência enquanto docente; Anos de experiência enquanto docente na escola estudada; Vínculo laboral; Anos de experiência enquanto diretor de turma; Outros cargos/funções na escola;

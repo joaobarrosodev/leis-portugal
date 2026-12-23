@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:21762
 title: Autorização da CNPD n.º 783/2010
 short_title: null
-summary: SARA LESTRE — Estudo clinico "Impacto dos antagonistas do TNF- a no perfil lipidico em doentes com psoríase em placas
-  moderada a grave"…
+summary: '[nome] — Estudo clinico "Impacto dos antagonistas do TNF- a no perfil lipidico em doentes com psoríase em placas
+  moderada a grave"…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: SARA LESTRE'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.° 246/2010
 AUTORIZAÇÃO N.º +83 12010
-Sara Lestre notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional retrospectivo para avaliar o impacto de etanercept (anti-TNF-a) em doentes com psoriase em placas moderada a grave.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional retrospectivo para avaliar o impacto de etanercept (anti-TNF-a) em doentes com psoriase em placas moderada a grave.
 A entidade encarregue pelo tratamento da informação é a Eurotrials, Consultores Científicos,
 S.A.
 Os dados serão recolhidos num caderno de recolha de dados em formato papel.
@@ -97,7 +97,7 @@ Rua de São Bento. 148-3° • 1200-821 LISBOA 21 303 00 30
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Sara Lestre
+Responsável pelo tratamento: [nome]
 Finalidade: estudo observacional retrospectivo para avaliar o impacto de etanercept (anti-TNF-a) em doentes com psoríase em placas moderada a grave.
 Categoria de Dados pessoais tratados: código de doente, variáveis demográficas (idade e sexo), hábitos tabágicos e alcoólicos, história médica relevante sobre a psoríase e outras patologias associadas, comorbilidades, resultados de exames laboratoriais anteriores, terapêuticas anteriores e actuais.
 Entidades a quem podem ser comunicados: Não há.

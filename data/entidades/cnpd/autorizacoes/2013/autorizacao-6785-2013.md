@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:57312
 title: Autorização da CNPD n.º 6785/2013
 short_title: null
-summary: João Miguel Quintino Guerreiro — Estudo observacional transfronteiriço sobre a inclusão de pessoas com lesão medular
-  em atividades físicas.
+summary: '[nome] — Estudo observacional transfronteiriço sobre a inclusão de pessoas com lesão medular em atividades físicas.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: João Miguel Quintino Guerreiro'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +79,7 @@ Proc. N.9: 7523/2013 | 1
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 6785 12013 1. Do Pedido
-João Miguel Quintino Guerreiro, no âmbito da sua Tese de Doutoramento, notificou à
+[nome], no âmbito da sua Tese de Doutoramento, notificou à
 CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional transfronteiriço sobre a inclusão de pessoas com lesão medular em atividades físicas.
 O estudo será realizado em Portugal e em Espanha (Huelva, Sevilha e Cádis), em pessoas com paraplegia e diferentes níveis de atividade física.
 Serão incluídos no estudo indivíduos que apresentem lesão medular há mais de dois anos, que sejam maiores de idade e sem limitações na compreensão da língua portuguesa para os inquiridos em Portugal, ou do castelhano para os inquiridos em
@@ -118,7 +117,7 @@ Proc. N.º: 7523/2013 | 3
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: João Miguel Quintino Guerreiro
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional transfronteiriço sobre a inclusão de pessoas com lesão medular em atividades físicas.
 Categoria de Dados pessoais tratados: idade, género, nacionalidade, estado civil, habilitações literárias, atividade profissional, tipo de incapacidade física, há quanto tempo tem a lesão, questionário de qualidade de vida, prática de atividade física, medições antropométricas, análise e avaliação da cadeira de rodas.
 Entidades a quem podem ser comunicados: Não há.

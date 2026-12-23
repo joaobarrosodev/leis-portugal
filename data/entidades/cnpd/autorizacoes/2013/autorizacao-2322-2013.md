@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:52575
 title: Autorização da CNPD n.º 2322/2013
 short_title: null
-summary: Prof Heike A. Bischoff-Ferrari, MD DrPh — Ensaios clinícos (intervencionais)
+summary: Prof [nome] — Ensaios clinícos (intervencionais)
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Prof Heike A. Bischoff-Ferrari, MD DrPh'
+- 'Entidade: Prof [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ proc. n.91106/13|1 /s
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 2322/2013
-Prof. Heike A. Bischoff-Ferrari, MD DrPh (Centre on Aging and Mobility, University of
+[nome] (Centre on Aging and Mobility, University of
 Zurich and City HospitalWaid), representado em Portugal por José António Pereira da
 Silva (Clínica Universitária de Reumatologia - Faculdade de Medicina da Universidade de Coimbra) veio notificar a esta CNPD um tratamento de dados pessoais com a finalidade de gestão de ensaio clínico. Pretende avaliar a eficácia da vitamina D, ácidos gordos ómega3 e um programa de exercício simples na prevenção de doenças crónicas em idade avançada. (Protocolo KEK-ZH-2012-0249).
 Trata-se de um ensaio clínico que se destina «...a estabelecer a eficácia da vitamina
@@ -127,7 +127,7 @@ Deliberação.
 A informação tratada é recolhida de forma lícita (artigo 5.°, n.º1, alínea a) da Lei n.° 67/98, de 26 de outubro - LPD, para finalidades determinadas, explícitas e legítimas (cf. alínea b) do mesmo artigo) e a informação recolhida não é excessiva.
 O fundamento de legitimidade é o consentimento expresso e escrito do titular, previsto no n.º 2 do artigo 7.° da LPD.
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28.°, n.º1, alínea a), e 30.° da LPD, e as condições e limites fixados na referida Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Prof. Heike A. Bischoff-Ferrari, MD DrPh (Centre on
+Responsável pelo tratamento: [nome] (Centre on
 Aging and Mobility, University of Zurich and City HospitalWaid), representado em
 Portugal por José António Pereira da Silva (Clínica Universitária de Reumatologia -
 Faculdade de Medicina da Universidade de Coimbra).

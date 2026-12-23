@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:cnpd:52286
 title: Autorização da CNPD n.º 2031/2013
 short_title: null
-summary: Ana Paula de Jesus Mateus Pombo de Sousa — Trabalho de investigação no âmbito do Curso de Doutoramento em Educação-Especialidade
-  Comunicação e Educação Inclusivas-, com a tese intitulada A didáctica do Sistema Braille e o desempenho literácito de alunos
-  com deficiência visual .
+summary: '[nome] — Trabalho de investigação no âmbito do Curso de Doutoramento em Educação-Especialidade Comunicação e Educação
+  Inclusivas-, com a tese intitulada A didáctica do Sistema Braille e o desempenho literácito de alunos com deficiência visual
+  .'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -21,7 +21,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Paula de Jesus Mateus Pombo de Sousa'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ Proc. N.9: 1491/2013 | 1
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 2031 12013 1. Do Pedido
-Ana Paula de Jesus Mateus Pombo de Sousa, no âmbito da sua Tese de
+[nome], no âmbito da sua Tese de
 Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre o tema "Comunicar e educar para a real inclusão e dignificação humana - A didática profícua do sistema Braille e o desempenho académico de alunos com deficiência visual, na disciplina de lingua portuguesa, nas escolas de referência, nos níveis de ensino do 2.° e 3.° ciclos do básico e do secundário".
 O estudo pretende incluir alunos com deficiência visual, que frequentem o 5.°, 6.° e 9.° anos de escolaridade básica e o ensino secundário, assim como os seus professores de educação especial, junto das dezasseis escolas com mais alunos a utilizarem o sistema Braille.
 A participação no estudo consiste na realização de uma entrevista aos alunos e aos seus professores de educação especial, a ter lugar em contexto escolar.
@@ -116,7 +116,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 III. Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.º 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Ana Paula de Jesus Mateus Pombo de Sousa
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre o tema "Comunicar e educar para a real inclusão e dignificação humana - A didática profícua do sistema braille e o desempenho académico de alunos com deficiência visual, na disciplina de língua portuguesa, nas escolas de referência, nos níveis de ensino do 2.° ciclo básico e do secundário".
 Categoria de Dados pessoais tratados:
 - dos educandos: idade, sexo, ano de escolaridade, informações sobre a deficiência visual, percurso escolar, aprendizagem de Braille, recurso a suportes em

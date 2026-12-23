@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:53272
 title: Autorização da CNPD n.º 2851/2013
 short_title: null
-summary: Joaquim Da Silva Araujo — Videovigilância - Instalações -SPA - Visual - Rua José Sarmento nº 3 - S. Victor
+summary: '[nome] — Videovigilância - Instalações -SPA - Visual - Rua José Sarmento nº 3 - S. Victor'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Joaquim Da Silva Araujo'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇÃO DE DADOS
 Proc. n.° 9659/12
 AUTORIZAÇÃO N° 2 8 51/2013
 O Pedido
-Joaquim da Silva Araújo veio notificar o tratamento de videovigilância a realizar no sue estabelecimento «SPA - Visual», sito na Rua Jose Sarmento, n.°3 em S.
+[nome] veio notificar o tratamento de videovigilância a realizar no sue estabelecimento «SPA - Visual», sito na [morada]
 Victor.
 O responsável pelo tratamento declara que não existe comissão de trabalhadores.
 Pretendia-se colocar 3 câmaras que abrangem a área comercial.
@@ -118,7 +118,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Conclusões
 Considera-se, por isso, legitimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 7.° n.º 2 e 28.°, n.° 1, alínea a) da LPD) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Joaquim da Silva Araújo.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98.

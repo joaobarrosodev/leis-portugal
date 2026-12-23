@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:1638
 title: Autorização da CNPD n.º 1635/2007
 short_title: null
-summary: JOSÉ PAULO SOARES RIBEIRO (IMPORTADOR/ARMAZENISTA) — Videovigilância
+summary: '[nome] (IMPORTADOR/ARMAZENISTA) — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ PAULO SOARES RIBEIRO (IMPORTADOR/ARMAZENISTA)'
+- 'Entidade: [nome] (IMPORTADOR/ARMAZENISTA)'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Processo n.º 1795/2005 1635
 AUTORIZAÇÃO N.º /2007
 I. Pedido
-José Paulo Soares Ribeiro veio notificar junto da Comissão Nacional de Protecção de
+[nome] veio notificar junto da Comissão Nacional de Protecção de
 Dados (CNPD) um tratamento de videovigilância em funcionamento nas suas instalações, sitas no Vale - Verde, na Guia, em Albufeira.
 2. Segundo informações fornecidas, o sistema é composto por 25 câmaras fixas, que procedem à captação e gravação de imagem, e que estão colocadas no interior do estabelecimento comercial de dois pisos.
 3. Não existe Comissão de Trabalhadores.
@@ -114,7 +114,7 @@ Internet: http://www.cnpd.pt 2
 
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
-A. Responsável pelo tratamento - José Paulo Soares Ribeiro.
+A. Responsável pelo tratamento - [nome].
 B. Finalidade - Protecção de pessoas e bens.
 C. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 D. Visualização de imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.º da Lei n.º 67/98.

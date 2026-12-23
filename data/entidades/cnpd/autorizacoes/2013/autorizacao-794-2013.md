@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:51038
 title: Autorização da CNPD n.º 794/2013
 short_title: null
-summary: Raquel Alexandra Gonçalves Costa — estudo observacional para avaliação de "O papel da interação genótipo-ambiente
-  ao nível da resiliência e vulnerabilidade para problemas desenvolvimentais e de saúde mental no primeiros dezoito meses
-  de vida…
+summary: '[nome] — estudo observacional para avaliação de "O papel da interação genótipo-ambiente ao nível da resiliência
+  e vulnerabilidade para problemas desenvolvimentais e de saúde mental no primeiros dezoito meses de vida…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -21,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Raquel Alexandra Gonçalves Costa'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -82,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃON.º 794 12013
 I. Do Pedido
-Raquel Alexandra Gonçalves Costa notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliação de ¿O papel da interação genotipo-ambiente ao nível da resiliência e vulnerabilidade para problemas desenvolvimentais e de saúde mental nos primeiros dezoito meses de vida".
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliação de ¿O papel da interação genotipo-ambiente ao nível da resiliência e vulnerabilidade para problemas desenvolvimentais e de saúde mental nos primeiros dezoito meses de vida".
 O estudo pretende incluir quatrocentos casais, recrutados no 3.° trimestre de gravidez, bem como os seus filhos, a receber acompanhamento medico na consulta de vigilância da gravidez dos agrupamentos de Centros de Saúde do Grande Porto.
 A participação no estudo consiste na gravação áudio e vídeo de interações entre pais e filhos em três momentos (às seis semanas, aos seis e dezoito meses), no registo de medidas fisiológicas (batimento cardíaco, arritmia sinusal respiratória e condutância da pele) no contexto do Centro de Saúde, na recolha de informações demográficas e de saúde dos progenitores, bem como do desenvolvimento da criança através do processo clínico e na recolha de uma amostra de saliva da criança para o estudo de fatores genéticos.
 O médico/enfermeiro assistente solicitará consentimento informado, cuja declaração será recolhida por uma investigadora no estudo e arquivada em lugar de acesso reservado pela investigadora principal.
@@ -125,7 +124,7 @@ Porque haverá recolha de dados de menores, terá de haver consentimento a prest
 III. Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.º da LPD, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Raquel Alexandra Gonçalves Costa
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliação de "O papel da interação genótipo-ambiente ao nível da resiliência e vulnerabilidade para problemas desenvolvimentais e de saúde mental nos primeiros dezoito meses de vida".
 Categoria de Dados pessoais tratados: dados demográficos (nome, telefone, e-mail, idade, nacionalidade, raça, estado civil, composição do agregado familiar, n.° de filhos biológicos, escolaridade, situação profissional, profissão, sector em que trabalha, n.º de empregados - se trabalhador por conta própria - escalão de rendimento mensal líquido familiar), dados antropométricos (peso e altura), dados da gravidez atual e anteriores (com quantas semanas teve a 1.ª consulta de acompanhamento da gravidez, data prevista do parto, peso antes de engravidar, n.º de abortamentos, morte da criança no parto ou pós-parto, parto prematura, cesariana), problemas de saúde física e mental, medicação, hábitos tabágicos, consumo de outras drogas, consumo de álcool, sintomatologia e diagnóstico psicopatológico, gravação áudio e vídeo de
 Rua de São Bento, 148-3° • 1200-821 LISBOA

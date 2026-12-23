@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:7281
 title: Autorização da CNPD n.º 1643/2008
 short_title: null
-summary: ANTÓNIO FRANCISCO LOBO PARREIRA — Videovigilância - Armeiro
+summary: '[nome] — Videovigilância - Armeiro'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANTÓNIO FRANCISCO LOBO PARREIRA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,9 +80,9 @@ DE PROTECÇÃO DE DADOS
 Processo n.º 3200/07
 AUTORIZAÇÃO N.º1648 /2008
 I - Pedido 1.
-António Francisco Lobo Parreira veio notificar junto da Comissão Nacional de
-Protecção de Dados (CNPD) o tratamento de videovigilância a realizar nas suas instalações, sitas Rua Brás Gonçalves n.º14, 7830 - 402 Serpa (Espingardaria
-Parreira).
+[nome] veio notificar junto da Comissão Nacional de
+Protecção de Dados (CNPD) o tratamento de videovigilância a realizar nas suas instalações, sitas [morada]
+[nome]).
 2.
 Segundo informações fornecidas pelo requerente, o sistema é composto por uma câmara fixa, que procede à captação e gravação de imagem, a qual irá captar imagens da entrada e interior da loja.
 O requerente declara que não existe comissão de trabalhadores.
@@ -112,7 +112,7 @@ COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 III - Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigos 48.°, n.º 6 e 117.°, n.º 2, alínea a), da Lei n.º 5/2006, de 23 de Fevereiro e artigo 12.°, n.º 8, da Portaria n.º 933/2006, de 8 de Setembro e, ainda, artigos 8.°, n.° 2, e 28.°, n.º 1, alínea a), da Lei n.º 67/98) - devendo ser observadas, ainda, as seguintes condições:
-A. Responsável pelo tratamento - António Francisco Lobo Parreira
+A. Responsável pelo tratamento - [nome]
 B. Finalidade - Protecção de pessoas e bens.
 C. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 D. Visualização de imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei n.º 67/98.
@@ -129,9 +129,9 @@ G. Prazo de conservação - Os dados recolhidos são conservados pelo prazo de 3
 H. A recolha de imagens deve confinar-se ao perímetro da propriedade e não podem envolver a recolha de imagens nas zonas limítrofes ou na via pública.
 I. As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras incidir sobre estes durante a actividade laboral (cf. artigo 20.° do Código do Trabalho).
 Lisboa, 1t Julho 2008
-Carlos Campos Lobo
+Carlos Campos [nome]
 Eduardo MU ampos (relator)
-Helena Delgado António
+Helena Delgado [nome]
 Luís Barroso
 Vasco Almeida
 Luís Lingnau da Silveira (Presidente)

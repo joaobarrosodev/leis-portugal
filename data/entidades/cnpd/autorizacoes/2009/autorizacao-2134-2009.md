@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:16190
 title: Autorização da CNPD n.º 2134/2009
 short_title: null
-summary: JOSÉ MIGUEL LEAL DA SILVA — TESE DE MESTRADO SOBRE " A CORRIDA À RIQUEZA NO "RUSH" MINEIRO; O CASO DE AROUCA"
+summary: '[nome] — TESE DE MESTRADO SOBRE " A CORRIDA À RIQUEZA NO "RUSH" MINEIRO; O CASO DE AROUCA"'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ MIGUEL LEAL DA SILVA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Processo N.° 1749/2009 2134
 AUTORIZAÇÃO n.° /2009
 PEDIDO
-José Miguel Leal da Silva solicitou à Comissão Nacional de Protecção de
+[nome] solicitou à Comissão Nacional de Protecção de
 Dados (CNPD) autorização para utilização de dados pessoais constantes na
 Conservatória do Registo Civil de Arouca com a finalidade de elaborar uma tese de mestrado sobre "A corrida à riqueza no "rush" mineiro; o caso de
 Arouca". Tal tese insere-se no Mestrado em Antropologia da Faculdade de
@@ -106,7 +106,7 @@ Este exame deve assentar em especial em duas verificações, a saber; se a nova 
 Temos assim que o requerente tem um interesse legítimo naquela consulta e a condição de legitimidade do tratamento é a prevista no artigo 6.° e) da Lei 67/98, de 26 de Outubro).
 Os dados a tratar são adequados, pertinentes e não excessivos para a nova finalidade (cf. artigo 5.° - n.º 1 - b) e c) da Lei 67/98, de 26 de Outubro).
 Tudo ponderado, autoriza-se o tratamento notificado, consignando-se, nos termos do artigo 27.° - 1, do artigo 28.° - 1 - a) e do artigo 30.° - 1, todos da Lei n.º 67/98, de 26 de Outubro, o seguinte:
-1. Responsável: José Miguel Leal da Silva 2. Categorias de dados pessoais tratados: Nome, Data do óbito, Localidade do óbito, Profissão, Causa da morte, Idade e Naturalidade.
+1. Responsável: [nome] 2. Categorias de dados pessoais tratados: Nome, Data do óbito, Localidade do óbito, Profissão, Causa da morte, Idade e Naturalidade.
 3. Finalidade: Elaborar uma tese de mestrado sobre "A corrida à riqueza no "rush" mineiro; o caso de Arouca".
 4. Entidades a quem podem ser transmitidos: Não há.
 5. Forma de exercício do direito de acesso e rectificação: Não se aplica.

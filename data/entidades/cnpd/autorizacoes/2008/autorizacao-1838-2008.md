@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:8064
 title: Autorização da CNPD n.º 1838/2008
 short_title: null
-summary: BERNARDO ANTÓNIO VERÍSSIMO CAMPOS — Videovigilância - Loja
+summary: '[nome] — Videovigilância - Loja'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: BERNARDO ANTÓNIO VERÍSSIMO CAMPOS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.° 2011/07
 AUTORIZAÇÃO N.º 1838 /2008
-Bernardo António Veríssimo Campos veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Rua Rio Tejo, n.º 47C, Boa Água 1, na Quinta do
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada]
 Conde ("Snack-Bar Guadiana").
 O Responsável pelo tratamento declara que não existe Comissão de Trabalhadores.
 Solicitado a indicar a finalidade concreta pretendida com a instalação de uma câmara na copa, o responsável pelo tratamento esclareceu que * a mesma foi removida" não existindo "qualquer câmara na copa".
@@ -99,7 +99,7 @@ Verifica-se que a utilização do sistema agora notificado se destina a assegura
 Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequado, pertinente e não excessivo em relação à finalidade (artigo 5.° n.º 1 al. c) da Lei 67/98).
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas sobre estes durante a actividade laboral segundo o artigo 20.° do Código do Trabalho ().
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Bernardo António Veríssimo Campos 2. Finalidade.- Protecção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade.- Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148 - 3.° - 1200-821 LISBOA — Telefone: 213 928 400 - Fax: 213 976 832
@@ -127,7 +127,7 @@ cartetoso
 Helena Delgado António
 Vasco Almeida
 Luís Barroso
-Eduardo Campos
+Eduardo [nome]
 Luís Lingnau da Silveira (Presidente)
 Rua de São Bento, 148 - 3.° — 1200-821 LISBOA — Telefone: 213 928 400 - Fax: 213 976 832
 E-mail: geral@cnpd.pt

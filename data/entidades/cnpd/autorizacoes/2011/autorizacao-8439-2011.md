@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:35157
 title: Autorização da CNPD n.º 8439/2011
 short_title: null
-summary: Amadeu Augusto Rodrigues — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Amadeu Augusto Rodrigues'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,9 +76,7 @@ validation:
 
 Processo n.º 11509/ 2011
 AUTORIZAÇÃO N.º 8439/ 2011
-Amadeu Augusto Rodrigues, proprietária de farmácia/parafarmácia, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de protecção de pessoas e bens, a realizar no seu estabelecimento com a designação Farmácia S. Cosme e endereço Avenida de
-Tibães, nº 925
-V. N. de Famalicão 4770-582 VALE S. COSME
+[nome], proprietária de farmácia/parafarmácia, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de protecção de pessoas e bens, a realizar no seu estabelecimento com a designação Farmácia S. Cosme e endereço [morada]
 O sistema é composto por 14 câmaras, colocadas nos seguintes locais:
 Balcão/ Área pagamento/ Área de venda/ Zona de exposição de produtos/ Pontos de acesso a partir do exterior/ Atendimento ao público nocturno/
 Há visualização das imagens em tempo real.
@@ -96,7 +94,7 @@ desenvolvida.
 O tratamento de dados pessoais efectuado no âmbito da videovigilância enquadra-se no conceito de vida privada, previsto no n.º 2 do artigo 7º da Lei n.º 67/98, de 26 de Outubro. O artigo 13.º do
 Decreto-Lei n.º 35/2004, de 21 de Fevereiro, constitui o fundamento que legitima a instalação destes sistemas.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, al. a), 29.º e 30.º, n.º 1.º da Lei 67/98, de 26 de Outubro, nos seguintes termos:
-Responsável Amadeu Augusto Rodrigues
+Responsável [nome]
 Finalidade Protecção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso

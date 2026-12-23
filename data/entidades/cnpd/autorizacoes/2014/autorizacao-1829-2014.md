@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:62071
 title: Autorização da CNPD n.º 1829/2014
 short_title: null
-summary: CRISTINA ANDREA MARQUES FELIZARDO VIDAL GONÇALVES (FARMÁCIA LEZÍRIA) — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] (FARMÁCIA LEZÍRIA) — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CRISTINA ANDREA MARQUES FELIZARDO VIDAL GONÇALVES (FARMÁCIA LEZÍRIA)'
+- 'Entidade: [nome] (FARMÁCIA LEZÍRIA)'
 language: por
 version:
   kind: original
@@ -76,8 +76,7 @@ validation:
 
 Processo n.º 2461/ 2014
 AUTORIZAÇÃO N.º 1829/ 2014
-CRISTINA ANDREA MARQUES FELIZARDO VIDAL GONÇALVES (FARMÁCIA LEZÍRIA), proprietária de farmácia/parafarmácia, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação Farmácia Lezíria e endereço R. Alberto Araújo da Silva, nº 3 R/C Dto. 2600-686
-Castanheira do Ribatejo
+[nome] (FARMÁCIA LEZÍRIA), proprietária de farmácia/parafarmácia, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação Farmácia Lezíria e endereço [morada]
 O sistema é composto por 8 câmaras, colocadas nos seguintes locais:
 Balcão/ Área de venda/ Área de conferência/
 Há visualização das imagens em tempo real.
@@ -94,12 +93,11 @@ O tratamento em análise, com as limitações referidas, é adequado, pertinente
 
 O tratamento de dados pessoais efetuado no âmbito da videovigilância enquadra-se no conceito de vida privada, previsto no n.º 2 do artigo 7º da LPD. O artigo 8.º. n.º 4 e o artigo 31.º da Lei n.º 34/2013, de 16 de maio, constituem o fundamento que legitima a instalação destes sistemas.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, alínea a), 29.º e 30.º, n.º 1.º da LPD, nos seguintes termos:
-Responsável CRISTINA ANDREA MARQUES FELIZARDO VIDAL GONÇALVES (FARMÁCIA LEZÍRIA)
+Responsável [nome] (FARMÁCIA LEZÍRIA)
 Finalidade Proteção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso
-Por solicitação escrita/ ao responsável no seguinte endereço/contacto: R. Alberto Araújo da Silva, nº 3 R/C Dto.
-2600-686 Castanheira do Ribatejo
+Por solicitação escrita/ ao responsável no seguinte endereço/contacto: [morada]
 Comunicação das imagens
 As imagens só podem ser transmitidas no termos da lei processual penal.
 Detetada a eventual infração penal, o responsável deverá, juntamente com a participação, enviar à autoridade judiciária ou ao órgão de polícia criminal competentes as imagens recolhidas.

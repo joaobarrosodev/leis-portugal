@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:34093
 title: Autorização da CNPD n.º 7615/2011
 short_title: null
-summary: AQUARIANA de Isabel M. S.S. Andrade — Videovigilância - Protecção de Pessoas e bens
+summary: AQUARIANA de [nome] — Videovigilância - Protecção de Pessoas e bens
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: AQUARIANA de Isabel M. S.S. Andrade'
+- 'Entidade: AQUARIANA de [nome]'
 language: por
 version:
   kind: original
@@ -76,9 +76,7 @@ validation:
 
 Processo n.º 10303/ 2011
 AUTORIZAÇÃO N.º 7615/ 2011
-AQUARIANA de Isabel M. S.S. Andrade, proprietária de estabelecimento de venda ao público, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de protecção de pessoas e bens, a realizar no seu estabelecimento com a designação Aquariana e endereço Rua Saraiva de Carvalho, 244 R/C Esq
-Campo Ourique
-Lisboa 1350-302 Lisboa
+[nome], proprietária de estabelecimento de venda ao público, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de protecção de pessoas e bens, a realizar no seu estabelecimento com a designação Aquariana e endereço [morada]
 O sistema é composto por 2 câmaras, colocadas nos seguintes locais:
 Área de venda/ Zonas das caixas registadoras/
 Há visualização das imagens em tempo real.
@@ -96,7 +94,7 @@ O tratamento em análise, com as limitações referidas, é adequado, pertinente
 O tratamento de dados pessoais efectuado no âmbito da videovigilância enquadra-se no conceito de vida privada, previsto no n.º 2 do artigo 7º da Lei n.º 67/98, de 26 de Outubro. O artigo 13.º do
 Decreto-Lei n.º 35/2004, de 21 de Fevereiro, constitui o fundamento que legitima a instalação destes sistemas.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, al. a), 29.º e 30.º, n.º 1.º da Lei 67/98, de 26 de Outubro, nos seguintes termos:
-Responsável AQUARIANA de Isabel M. S.S. Andrade
+Responsável AQUARIANA de [nome]
 Finalidade Protecção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso
@@ -119,6 +117,6 @@ O responsável deve adoptar as medidas de segurança previstas nos artigos 14º 
 O responsável pelo tratamento deve, também, manter sempre actualizadas a data e hora das gravações.
 Lisboa, 18-07-2011
 Ana Roque, Luís Barroso, Helena Delgado António, Carlos Campos Lobo, Vasco Almeida, Luís
-Paiva de Andrade.
+Paiva de [nome].
 Luís Lingnau da Silveira (Presidente)
 ￼

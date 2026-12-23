@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:4686
 title: Autorização da CNPD n.º 1200/2008
 short_title: null
-summary: Teresa Maria Coutinho Lopes Moreira - Cartório Notarial — Videovigilância - Cartório
+summary: '[nome] - Cartório Notarial — Videovigilância - Cartório'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Teresa Maria Coutinho Lopes Moreira - Cartório Notarial'
+- 'Entidade: [nome] - Cartório Notarial'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTEÇÃO DE DADOS
 Proc. n° 573/07
-AUTORIZAÇÃO N.° 1ZOO /2008 1. O Cartório Notarial de Teresa Lopes Moreira veio notificar o tratamento de videovigilância a realizar nas suas instalações.
+AUTORIZAÇÃO N.° 1ZOO /2008 1. O Cartório Notarial de [nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações.
 A empresa declara que não existe comissão de trabalhadores.
 Pretende-se colocar câmaras na entrada e recepção do cartório, gabinete com arquivo de livros de escrituras e documentação, hall, sala de actos, gabinete da notária e gabinete com duas secretárias.
 Através da deliberação n° 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -101,7 +101,7 @@ As imagens não podem servir para controlo do desempenho profissional dos trabal
 Contudo, ressalva-se a possibilidade de captação de imagens nas zonas referidas desde que as câmaras captem apenas os acessos aos locais e não o seu interior.
 A CNPD admite, ainda, a captação de imagens no interior dos locais acima mencionados após o período normal de funcionamento do cartório, isto é, no horário nocturno.
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Cartório Notarial de Teresa Lopes Moreira.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148 - 3.° — 1200-821 LISBOA — Telefone: 213 928 400 - Fax: 213 976 832

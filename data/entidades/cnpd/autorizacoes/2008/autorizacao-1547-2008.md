@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:6564
 title: Autorização da CNPD n.º 1547/2008
 short_title: null
-summary: MIGUEL MARIA RIBEIRO SOARES RODRIGUES — ESTUDO CLÍNICO ACTION - ATEROSCLEROSE E ESPESSURA DA ÍNTIMA-MÉDIA EM INDIVIDUOS
-  OBESSOS E COM EXCESSO DE PESO - INVESTIGAÇÃO CLÍNICA DE BASE POPULACIONAL…
+summary: '[nome] — ESTUDO CLÍNICO ACTION - ATEROSCLEROSE E ESPESSURA DA ÍNTIMA-MÉDIA EM INDIVIDUOS OBESSOS E COM EXCESSO DE
+  PESO - INVESTIGAÇÃO CLÍNICA DE BASE POPULACIONAL…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MIGUEL MARIA RIBEIRO SOARES RODRIGUES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.° 3900/07
 AUTORIZAÇÃO N.º |5Y72008
-Miguel Maria Ribeiro Soares Rodrigues notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional, de avaliação da iaterosclerose e espessura intima-média da carótida em indivíduos obesos e com excesso de peso".
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional, de avaliação da iaterosclerose e espessura intima-média da carótida em indivíduos obesos e com excesso de peso".
 Aos doentes nas condições de inclusão será solicitado o consentimento para a sua participação no estudo.
 O Centro de Saúde Setúbal, em colaboração com o investigador, contactará uma amostra de 2200 utentes daquele Centro de Saúde, informando-os da existência do estudo e convidando-os a visitar o centro de investigação em dia e hora determinadas, sendo nesse momento garantido o direito de informação e recolhido o consentimento expresso.
 As declarações de consentimento são guardadas pelo médico investigador.
@@ -104,7 +104,7 @@ Rua de São Bento, 148 - 3.° — 1200-821 LISBOA — Telefone: 213 928 400 - Fa
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28°, n.º1, alínea a) e 30° da Lei n.º 67/98, de 26 de Outubro, e as condições e limites fixados na referida Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Miguel Maria Ribeiro Soares Rodrigues
+Responsável pelo tratamento: [nome]
 Finalidade: estudo observacional, de avaliação da "aterosclerose e espessura íntima-média da carótida em indivíduos obesos e com excesso de peso".
 Categoria de Dados pessoais tratados: código do doente, iniciais do doente, data de nascimento, data de preenchimento do formulário, antecedentes cardiovasculares, valores de colesterol e glicemia, dados antropomórficos, medicação, factores de risco vasculares, electrocardiograma, indice braço/tornozelo, espessura do complexo intima-média da parede da carótida, distensibilidade da artéria carótida, presença e caracterização de placas ateroscleróticas e estenose da artéria carótida interna.
 Entidades a quem podem ser comunicados: Não há.

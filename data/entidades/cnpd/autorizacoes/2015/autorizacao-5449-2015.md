@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:78176
 title: Autorização da CNPD n.º 5449/2015
 short_title: null
-summary: Catarina Moura Oliveira Marques — Estudo intitulado "Procriação Medicamente Assistida e Crescimento Fetal".
+summary: '[nome] — Estudo intitulado "Procriação Medicamente Assistida e Crescimento Fetal".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Catarina Moura Oliveira Marques'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processo N.º 2353/2015 1
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 5449 12015 1. Pedido
-Catarina Moura Oliveira Marques notificou à Comissão Nacional de Protecção de
+[nome] notificou à Comissão Nacional de Protecção de
 Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado "Procriação Medicamente Assistida e Crescimento Fetal".
 O objetivo principal do estudo consiste em avaliar a relação entre o comprimento crânio-caudal na ecografia entre as 11-13 semanas + 6 dias e o peso ao nascer nas gestações unifetais conseguidas por técnicas de procriação medicamente assistida (Fecundação in vitro e Intracytoplasmatic Sperm Injection).
 O estudo tem a duração prevista de um ano e decorrerá na Maternidade Dr. Alfredo da
@@ -121,7 +121,7 @@ A informação tratada é recolhida de forma lícita (artigo 5.°, n.º1 alínea
 O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da Lei de Proteção de Dados, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Catarina Moura Oliveira Marques;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado *Procriação Medicamente Assistida e Crescimento Fetal";
 Categoria de Dados pessoais tratados: código do participante; idade materna;
 antecedentes pessoais; paridade; consumo de tabaco e álcool; duração e etiologia da infertilidade; n° embriões transferidos e dia de desenvolvimento no dia da

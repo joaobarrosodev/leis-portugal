@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:50176
 title: Autorização da CNPD n.º 9883/2012
 short_title: null
-summary: AGNELO FERNANDES DOS SANTOS — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: AGNELO FERNANDES DOS SANTOS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,8 +80,8 @@ COMISSAO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 9883 /2012
 I - Pedido 1.
-Agnelo Fernandes dos Santos veio notificar junto da Comissão Nacional de
-Proteção de Dados (CNPD) o tratamento de videovigilância a realizar nas suas instalações sitas na Rua Professor António Caleiro, n°105, 2870 Montijo.
+[nome] veio notificar junto da Comissão Nacional de
+Proteção de Dados (CNPD) o tratamento de videovigilância a realizar nas suas instalações sitas na [morada]
 2. Pretende-se a colocação de 2 câmara na zona de acesso à loja, montra e cofre.
 3. A entidade declara que não existe comissão de trabalhadores.
 II - Análise 4. A CNPD, através da Deliberação n° 61/2004, de 19 de Abril (1), estabeleceu os princípios sobre tratamento de dados de videovigilância.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:20468
 title: Autorização da CNPD n.º 5369/2009
 short_title: null
-summary: MANUEL LUÍS PARENTE MORAIS — Videovigilância - Loja
+summary: '[nome] — Videovigilância - Loja'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MANUEL LUÍS PARENTE MORAIS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 6 de 6 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n° 1238/08
-AUTORIZAÇÃO N° 5 369 12009 1 - O Pedido 1. Manuel Luís Parente Morais veio notificar o tratamento de videovigilância a realizar nas instalações. (Rua do Poço Pescador n° 32 - Meadela - Viana do
+AUTORIZAÇÃO N° 5 369 12009 1 [nome] veio notificar o tratamento de videovigilância a realizar nas instalações. (Rua do Poço Pescador n° 32 - Meadela - Viana do
 Castelo)
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 5 câmaras na esplanada, balcão do restaurante, hall de acesso aos quartos e entrada da residencial.
@@ -134,7 +134,7 @@ E quanto ao acesso ao quarto a CNPD mantém a posição adoptada no projecto de 
 Quanto às restantes câmaras a CNPD autoriza a sua instalação sem restrições e nos ternos notificados pela entidade requerente.
 II - Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.° 2 e 28 n.° 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Manuel Luís Parente Morais.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de policia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelos responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98.
@@ -162,8 +162,8 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Lisboa, 23 Novembro 0g
 Ana Roque, Carlos Lobo, Helena Delgado António, Vasco Almeida (Relator), Luís
-Barroso, Luís Paiva de Andrade
-Luis Lingnau da Silveira (Presidente).
+Barroso, [nome] Paiva de Andrade
+[nome] Lingnau da Silveira (Presidente).
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213976832 geral@cnpd.pt www.cnpd.pt 21 393 00 39

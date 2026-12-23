@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:21739
 title: Autorização da CNPD n.º 731/2010
 short_title: null
-summary: MARIA TERESA CORREIA SANTOS BRANDÃO LOPES DA COSTA (FARMÁCIA) — Videovigilância - Loja
+summary: '[nome] (FARMÁCIA) — Videovigilância - Loja'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA TERESA CORREIA SANTOS BRANDÃO LOPES DA COSTA (FARMÁCIA)'
+- 'Entidade: [nome] (FARMÁCIA)'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Proc. n.° 8896/08
 AUTORIZAÇÃO N.º 731 12010
 I. O Pedido
-Maria Teresa Correia Santos Brandão Lopes da Costa veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Rua Conde Santiago de Lobão, 136, em Oliveira de Azeméis (Farmácia Moderna).
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada]).
 A entidade declara que não existe comissão de trabalhadores.
 O sistema é constituído por 9 câmaras que abrangem as seguintes áreas: área de atendimento ao público, armazém, zona da porta de entrada dos funcionários e colaboradores e corredor entre zona de atendimento e armazém.
 II. Análise
@@ -105,8 +105,7 @@ O Código do Trabalho estatui que o empregador não pode utilizar os meios de vi
 Código do Trabalho ().
 III. Conclusões
 Considera-se, por isso, legitimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Maria Teresa Correia Santos Brandão Lopes da
-Costa (*) No mesmo sentido ver Acórdão do STJ Processo n.° 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
+1. Responsável pelo tratamento - [nome] (*) No mesmo sentido ver Acórdão do STJ Processo n.° 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213976832 geral@cnpd.pt www.cnpd.pt 21 393 00 39

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:7892
 title: Autorização da CNPD n.º 1342/2004
 short_title: null
-summary: JOÃO MANUEL CRUZ BERNADINO — Associação, comunicação de dados, nomes e moradas de sócios, eleições corpos sociais
+summary: '[nome] — Associação, comunicação de dados, nomes e moradas de sócios, eleições corpos sociais'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOÃO MANUEL CRUZ BERNADINO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 12 de 12 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ Proc. n.° 1905/04
 AUTORIZAÇÃO N - 1342/04 1. Os factos
 A Presidente da Mesa da Assembleia Geral da Associação de Moradores de Santo
 António dos Cavaleiros (AMSAC) solicitou o parecer desta Comissão Nacional de
-Protecção de Dados (CNPD) para facultar ao associado João Manuel Cruz Bernardino, mandatário da "Lista B" às eleições para os corpos sociais que terão lugar em 18 de
+Protecção de Dados (CNPD) para facultar ao associado [nome] Bernardino, mandatário da "Lista B" às eleições para os corpos sociais que terão lugar em 18 de
 Dezembro de 2004, o acesso à listagem dos nomes e moradas de todos os sócios da
 AMSAC.
 Considera-se que na solicitação à CNPD se pode considerar implícito o pedido de autorização para utilização de dados pessoais para fins não determinantes da recolha, desde que legalmente viável.

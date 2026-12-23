@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:51592
 title: Autorização da CNPD n.º 1181/2013
 short_title: null
-summary: CELESTE CONCEIÇÃO MARQUES OLIVEIRA (FARMÁCIA ARNOSO) — Videovigilância
+summary: '[nome] (FARMÁCIA ARNOSO) — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CELESTE CONCEIÇÃO MARQUES OLIVEIRA (FARMÁCIA ARNOSO)'
+- 'Entidade: [nome] (FARMÁCIA ARNOSO)'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇAO DE DADOS
 Proc. n.° 1924/09
 AUTORIZAÇÃO N.° / / 8) /2013
 I. O Pedido
-Celeste Conceição Marques Oliveira veio notificar o tratamento de videovigilância a realizar no sue estabelecimento sito na Av. Joaquim Azevedo, 110, R/C Esq. Arnoso
+[nome] veio notificar o tratamento de videovigilância a realizar no sue estabelecimento sito na [morada]. Arnoso
 Santa Maria (Farmácia Arnoso).
 Não existe comissão de trabalhadores.
 O sistema é constituído por 2 câmaras que abrangem a zona de atendimento e porta de entrada.
@@ -106,7 +106,7 @@ Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática
 O Código do Trabalho estatui que o empregador não pode utilizar os meios de videovigilância à distância no local de trabalho com a finalidade de controlar o desempenho profissional dos trabalhadores, de acordo com o disposto no artigo 20° do Código do Trabalho (2).
 III. Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigos 7.°, n.º 2 e 28.°, n.° 1, alínea a), da LPD) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Celeste Conceição Marques Oliveira 2. Finalidade - Proteção de pessoas e bens 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Proteção de pessoas e bens 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 (*) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

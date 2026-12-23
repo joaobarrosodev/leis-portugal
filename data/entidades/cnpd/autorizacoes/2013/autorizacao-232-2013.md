@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:50526
 title: Autorização da CNPD n.º 232/2013
 short_title: null
-summary: JOSÉ FARIA — Videovigilância - Instalações - Lugar de Baldeões - Alto da Serra - Baguim do Monte
+summary: '[nome] — Videovigilância - Instalações - [morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ FARIA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,8 +79,7 @@ Processo n° 5320/08 1 p
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.° 232 12013
-José Faria veio notificar o tratamento de videovigilância. (Lugar de Baldeões - Alto da
-Serra, 4435-601 Baguim do Monte)
+[nome] veio notificar o tratamento de videovigilância. ([morada])
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 1 câmara no parque de estacionamento e entrada do estabelecimento.
 Através da deliberação n.° 61/2004, de 19 de abril('), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -103,7 +102,7 @@ LPD).
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a atividade laboral segundo o artigo 20.° do Código do Trabalho (2).
 Não se autoriza a captação de imagens nas salas de refeições (zona de mesas), já que tal permite ao responsável uma intromissão desproporcional na liberdade de movimentos e mesmo na privacidade dos clientes que acedem aqueles locais.
 Considera-se, por isso, legitimo o tratamento - autorizando-se a recolha de dados (artigo 7.°, n.° 2 e 28.°, n.° 1, al. a), da LPD) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - José Faria.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização das imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da LPD.

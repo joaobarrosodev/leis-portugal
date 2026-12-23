@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:21611
 title: Autorização da CNPD n.º 633/2010
 short_title: null
-summary: CARLOS MANUEL ALMEIDA TAVARES — Videovigilância - Instalações
+summary: '[nome] — Videovigilância - Instalações'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CARLOS MANUEL ALMEIDA TAVARES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,8 +80,8 @@ DE PROTECÇÃO DE DADOS
 Processo n.° 7357/08
 AUTORIZAÇÃO N.% 33 /2010
 I - Pedido 1.
-Carlos Manuel Almeida Tavares, veio notificar junto da Comissão Nacional de
-Protecção de Dados (CNPD) o tratamento de videovigilância a realizar nas suas instalações, sitas na Estrada Municipal dos Galegos, Lote 9, em Guarda.
+[nome], veio notificar junto da Comissão Nacional de
+Protecção de Dados (CNPD) o tratamento de videovigilância a realizar nas suas instalações, sitas na [morada]
 2.
 Segundo informações fornecidas pelo requerente, o sistema é composto por uma câmara, que abrange o interior da oficina.
 II - Análise 3. A CNPD, através da Deliberação n° 61/2004, de 19 de Abril (), estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -115,7 +115,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 
 COMISSAO NACIONAL
 DE PROTECÇÃO DE DADOS 12.", n.° 8, da Portaria n.º 933/2006, de 8 de Setembro e, ainda, artigos 8., n.º 2, e 28.°, n.º 1, alínea a), da Lei n.º 67/98) - devendo ser observadas, ainda, as seguintes condições:
-A. Responsável pelo tratamento - Carlos Manuel Almeida Tavares
+A. Responsável pelo tratamento - [nome]
 B. Finalidade - Protecção de pessoas e bens.
 C. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 D. Visualização de imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei n.º 67/98.
@@ -134,7 +134,7 @@ H. A recolha de imagens deve confinar-se ao perímetro da propriedade e não pod
 1. As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras incidir regularmente sobre estes durante a actividade laboral (cf. artigo 20.° do Código do Trabalho).
 Lisboa, 22 FeveReiRo 2010
 Ana Roque, Carlos Campos Lobo, Luís Paiva de Andrade, Helena Delgado
-António, Luís Barroso, Vasco Almeida
+António, Luís Barroso, Vasco [nome]
 Luís Lingnau da Silveira (Presidente), que relatou.
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

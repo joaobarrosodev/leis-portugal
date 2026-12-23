@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:33274
 title: Autorização da CNPD n.º 6611/2011
 short_title: null
-summary: DILMA DA CONCEIÇÃO SOBRINHO PEREIRA — Tese de Mestrado
+summary: '[nome] — Tese de Mestrado'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: DILMA DA CONCEIÇÃO SOBRINHO PEREIRA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ Processo n.º 8010/2011
 AUTORIZAÇÃON: 0611
 /2011
 Do Pedido
-Dilma da Conceição Sobrinho Pereira, no âmbito da sua Tese de Mestrado, notificou à
+[nome], no âmbito da sua Tese de Mestrado, notificou à
 CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre a adequação e pertinência do formulário de avaliação inicial do prestador de cuidados utilizado na Unidade de Cuidados na Comunidade da Senhora da Hora.
 Serão incluídos no estudo os idosos dependentes da área de influência da Unidade de
 Cuidados na Comunidade da Senhora da Hora e os seus prestadores de cuidados, no período compreendido entre Janeiro e Dezembro de 2010. A investigadora no estudo, enfermeira na
@@ -108,7 +108,7 @@ O fundamento de legitimidade é o consentimento expresso do titular dos dados. D
 Da Conclusão
 Assim, de acordo com as disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: Dilma da Conceição Sobrinho Pereira
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional observacional sobre a adequação e pertinência do formulário de avaliação inicial do prestador de cuidados utilizado na Unidade de Cuidados na
 Comunidade da Senhora da Hora.
 Categoria de Dados pessoais tratados:

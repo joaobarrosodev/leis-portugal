@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:78175
 title: Autorização da CNPD n.º 5448/2015
 short_title: null
-summary: Sara Alexandra Pinto Nogueira — Estudo que pretende analisar o regime integrado de frequência do ensino especializado
-  da música, consistindo num estudo de caso no Conservatório de Música do Porto.
+summary: '[nome] — Estudo que pretende analisar o regime integrado de frequência do ensino especializado da música, consistindo
+  num estudo de caso no Conservatório de Música do Porto.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Sara Alexandra Pinto Nogueira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 5448 12015
 I. Pedido
-Sara Alexandra Pinto Nogueira, no âmbito de Mestrado em Ciências da Educação da
+[nome], no âmbito de Mestrado em Ciências da Educação da
 Faculdade de Psicologia e Ciências da Educação da Universidade do Porto, notificou à
 Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo que pretende analisar o regime integrado de frequência do ensino especializado da música, consistindo num estudo de caso no
 Conservatório de Música do Porto.
@@ -124,7 +124,7 @@ LPD), para finalidades determinadas, explícitas e legítimas (cf. alínea b) do
 O fundamento de legitimidade é o consentimento dos titulares.
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.° 2 do artigo 7.°, da alínea a) do n.° 1 do artigo 28.° e do n.° 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Sara Alexandra Pinto Nogueira;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo que pretende analisar o regime integrado de frequência do ensino especializado da música, consistindo num estudo de caso no Conservatório de Música do Porto;
 Categoria de Dados pessoais tratados: código de participante; motivações para frequência de ensino especializado; intenções quanto ao prosseguimento de estudos musicais; voz, imagem.
 Entidades a quem podem ser comunicados: Não há.

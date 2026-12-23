@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:10559
 title: Autorização da CNPD n.º 2637/2008
 short_title: null
-summary: MARIA IRENE MARTINS MENDES (HOSPITAL GARCIA DA ORTA - SERV. DE NEUROLOGIA) — estudo da prevalência da doença de fabry
-  em doentes com AVC Criptogénicos.
+summary: '[nome] (HOSPITAL GARCIA DA ORTA - SERV. DE NEUROLOGIA) — estudo da prevalência da doença de fabry em doentes com
+  AVC Criptogénicos.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA IRENE MARTINS MENDES (HOSPITAL GARCIA DA ORTA - SERV. DE NEUROLOGIA)'
+- 'Entidade: [nome] (HOSPITAL GARCIA DA ORTA - SERV. DE NEUROLOGIA)'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇAO DE DADOS
 Processo n.° 2123/08 2637
 AUTORIZAÇÃO N.º
 /2008
-Maria Irene Martins Mendes, médica, veio notificar um tratamento de dados pessoais com a finalidade de elaborar um estudo da prevalência da doença de Fabry em doentes com Acidentes Vasculares Cerebrais Criptogénicos
+[nome], médica, veio notificar um tratamento de dados pessoais com a finalidade de elaborar um estudo da prevalência da doença de Fabry em doentes com Acidentes Vasculares Cerebrais Criptogénicos
 Serão incluídos no estudo os doentes que tiveram AVC isquémico, com menos de 55 anos, que consintam em participar no estudo. Os participantes serão recrutados nas consultas dos hospitais aderentes.
 Serão recolhidos os seguintes dados: Hospital, iniciais do doente, sexo, data de nascimento, data de preenchimento do formulário, patologias existentes, tipificação dos AVCs, diagnóstico da doença de Fabry e resultados laboratoriais.
 Não há identificação nominal do titular, sendo aposto um código de doente. (iniciais). A chave desta codificação é apenas conhecida do médico.
@@ -101,7 +101,7 @@ DE PROTECÇAO DE DADOS
 O texto informativo deve ser alterado de forma a cumprir o disposto no art.° 10 da
 LPD.
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28°, n.º1, alínea a) e 30° da Lei n.º 67/98, de 26 de Outubro, e as condições e limites fixados na referida Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Maria Irene Martins Mendes
+Responsável pelo tratamento: [nome]
 Finalidade: estudo da prevalência da doença de Fabry em doentes com Acidentes
 Vasculares Cerebrais Criptogénicos
 Categoria de Dados pessoais tratados: Hospital, iniciais do doente, sexo, data de nascimento, data de preenchimento do formulário, patologias existentes, tipificação dos AVCs, diagnóstico da doença de Fabry e resultados laboratoriais

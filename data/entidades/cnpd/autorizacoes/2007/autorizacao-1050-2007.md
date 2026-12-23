@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:2338
 title: Autorização da CNPD n.º 1050/2007
 short_title: null
-summary: SARA MARIA DA SILVA R. LOPES — Investigação, Tese de Mestrado, utilização indevida dos serviços de urgência
+summary: '[nome] — Investigação, Tese de Mestrado, utilização indevida dos serviços de urgência'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: SARA MARIA DA SILVA R. LOPES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n° 2782/06
-AUTORIZAÇÃO N° 1050/07 1 - Sara Maria da Silva Ribeiro Lopes, enfermeira directora do Hospital de Cândido
+AUTORIZAÇÃO N° 1050/07 1 [nome], enfermeira directora do Hospital de Cândido
 Figueiredo, Tondela, vem notificar à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais que se propõe levar a efeito no âmbito de um mestrado em Gestão de Serviços de Saúde promovido pelo ISCTE de Lisboa, com a finalidade de realizar uma investigação na área da saúde subordinada ao tema
 Utilização indevida dos serviços de urgência hospitalar dos utentes do Serviço
 Nacional de Saúde".
@@ -106,7 +106,7 @@ Por esta razão é necessário, no caso em apreço, o «consentimento expresso d
 Nos termos do artigo 10° da Lei n.º 67/98, a declaração de consentimento tem de conter a identificação do responsável pelo tratamento e a finalidade do tratamento, devendo ainda conter informação explicativa sobre o estudo a realizar, designadamente objectivos e metodologia.
 No caso em apreço a declaração é omissa em relação a estas informações, pelo que carece de ser complementada.
 3 - Pelo exposto, a Comissão Nacional de Protecção de Dados autoriza a realização do tratamento de dados notificado, desde que preenchidas as condições supra referidas, designadamente no que à obtenção do consentimento diz respeito, consignando-se, nos termos dos artigos 28° e 29° da Lei 67/98, de 26.10, o seguinte:
-1. Responsável pelo tratamento: Sara Maria da Silva Ribeiro Lopes
+1. Responsável pelo tratamento: [nome]
 Rua de São Bento, 148 - 3.° - 1200-821 LISBOA - Telefone: 213 928 400 - Fax: 213 976 832
 E-mail: geral@cnpd.pt
 Internet: http://www.cnpd.pt

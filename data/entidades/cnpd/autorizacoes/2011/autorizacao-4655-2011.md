@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:31351
 title: Autorização da CNPD n.º 4655/2011
 short_title: null
-summary: Dr. Duarte Pignatelli — Estudo observacional para determinar a frequência das alterações dos biomarcadores relacionados
-  com a angiogénese em doentes diabéricos…
+summary: Dr. [nome] — Estudo observacional para determinar a frequência das alterações dos biomarcadores relacionados com
+  a angiogénese em doentes diabéricos…
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Dr. Duarte Pignatelli'
+- 'Entidade: Dr. [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.º 3261/2011
 AUTORIZAÇÃO N.º 46SS 12011
-Duarte Pignatelli notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para determinar a frequência das alterações dos biomarcadores relacionados com a angiogénese em doentes diabéticos.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para determinar a frequência das alterações dos biomarcadores relacionados com a angiogénese em doentes diabéticos.
 A entidade encarregue do processamento da informação é KeyPoint Consultoria
 Científica, Lda, com a qual deve o responsável pelo tratamento celebrar o contrato previsto no artigo 14.° da Lei n.° 67/98, de 26 de Outubro.
 Serão incluídos no estudo 120 indivíduos entre os 40 e os 70 anos, diagnosticados com Diabetes Mellitus tipo 2, com mais de dez anos de evolução não controlada, que se dirijam a uma consulta nos Centros de Saúde participantes. O médico assistente, investigador no estudo, solicitará consentimento informado, cuja declaração deverá ser arquivada em pastas específicas no centro de saúde participante.
@@ -100,7 +100,7 @@ Deliberação.
 A informação tratada é recolhida de forma lícita (art.° 5°, n.º1 al. a) da Lei 67/98), para finalidades determinadas, explícitas e legítimas (cf. al. b) do mesmo artigo) e não é excessiva.
 O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 Assim, de acordo com as disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a) do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: Duarte Pignatelli
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para determinar a frequência das alterações dos biomarcadores relacionados com a angiogénese em doentes diabéticos.
 Categoria de Dados pessoais tratados: código do doente, dados demográficos (ano de nascimento, sexo, peso, altura e perímetro abdominal), história clínica, dados clínicos, marcadores de angiogénese aumentados, sumário da medicação actual e resultados de análises laboratoriais.
 Entidades a quem podem ser comunicados: Não há.

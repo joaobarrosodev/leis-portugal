@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:101579
 title: Autorização da CNPD n.º 1826/2017
 short_title: null
-summary: Susana Filipa Correia Vilhena — Estudo - Compreendendo sanções em assistência social na Noruega e em Portugal.
+summary: '[nome] — Estudo - Compreendendo sanções em assistência social na Noruega e em Portugal.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Susana Filipa Correia Vilhena'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.° 1826 12017
 I. Pedido
-Susana Filipa Correia Vilhena, no âmbito de Doutoramento em Sociologia das profissões na
+[nome], no âmbito de Doutoramento em Sociologia das profissões na
 Oslo and Akershus University College, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais para realização de um estudo intitulado "Compreendendo sanções em assistência social na Noruega e em Portugal".
 Trata-se de estudo comparativo entre dois países, Portugal e Noruega, cujo principal objetivo consiste em entender as estratégias e desafios que os profissionais responsáveis pelo
 Rendimento Social de Inserção (RSI) enfrentam no seu dia-a-dia profissional, nomeadamente como gerem o incumprimento de atividades em RSI e o modo como este se reflete nas suas relações com o utente.
@@ -114,7 +114,7 @@ A informação tratada é recolhida de forma lícita (cf. alínea a) do n.º 1 d
 Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.º 1 do artigo 30.° da
 LPDP, consignando-se o seguinte:
-Responsável pelo tratamento: Susana Filipa Correia Vilhena;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "Compreendendo sanções em assistência social na Noruega e em Portugal*;
 Categoria de Dados pessoais tratados: voz; sexo; idade; profissão; nível de educação; tipo de educação, experiência de trabalho; funções de trabalho; local de trabalho (tipo de organização e região); nome e contacto (número de telefone ou endereço de email).
 Dos utentes: idade e tipo de atividades desenvolvidas em RSI.
@@ -133,4 +133,4 @@ Prazo de conservação dos dados: a chave de codificação dos dados, as gravaç
 Dos termos e condições fixados na presente Autorização decorrem obrigações que o responsável deve cumprir. Deve igualmente dar conhecimento dessas condições a todos os intervenientes no circuito de informação.
 Lisboa, 14 de fevereiro de 2017
 Fil
-Filipa Calvão (Presidente)
+[nome] Calvão (Presidente)

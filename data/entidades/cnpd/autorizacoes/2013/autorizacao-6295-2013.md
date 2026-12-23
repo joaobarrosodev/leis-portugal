@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:56823
 title: Autorização da CNPD n.º 6295/2013
 short_title: null
-summary: FRANCISCO NEVES — Video- Portimão- está na pasta do 774/2011
+summary: '[nome] — Video- Portimão- está na pasta do 774/2011'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: FRANCISCO NEVES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processo n° 776/11
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N° 6295 12013
-Francisco Neves veio notificar o tratamento de videovigilância a realizar no seu estabelecimento. (Centro Comercial Continente, Loja 103 Piso 0, 8500 Portimão).
+[nome] veio notificar o tratamento de videovigilância a realizar no seu estabelecimento. (Centro Comercial Continente, Loja 103 Piso 0, 8500 Portimão).
 A entidade declara que não há comissão de trabalhadores.
 Pretende-se a colocação de 4 câmaras na receção, rampa lavagem, zona técnica e zona de corte.
 Verifica-se que a utilização do sistema agora notificado se destina a assegurar a «proteção de pessoas e bens». Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de atos ilícitos.
@@ -87,7 +87,7 @@ Em face da finalidade, afigura-se-nos que o tratamento se apresenta como parcial
 Todavia como, as imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a atividade laboral segundo o artigo 20.° do Código do
 Trabalho (1), não se autoriza a recolha de imagens no interior da rampa lavagem, zona técnica e zona de corte.
 Considera-se, por isso, parcialmente legítimo o tratamento - (artigo 7.°, n.° 2 e 28.°, n.° 1 alínea a) da LPD) - que se autoriza nas seguintes condições:
-1. Responsável pelo tratamento - Francisco Neves.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA

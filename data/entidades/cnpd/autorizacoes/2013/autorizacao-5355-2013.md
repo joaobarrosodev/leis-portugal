@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:55775
 title: Autorização da CNPD n.º 5355/2013
 short_title: null
-summary: YE JIANJUN — Video- Chaves
+summary: '[nome] — Video- Chaves'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: YE JIANJUN'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇÃO DE DADOS
 Proc. n° 7096/10
 AUTORIZAÇÃO N° S'3S''/2013
 O Pedido
-Ye Jianjun veio notificar o tratamento de videovigilância a realizar no nas suas instalações sitas na Av. heróis de Chaves, s/n em Chaves.
+[nome] veio notificar o tratamento de videovigilância a realizar no nas suas instalações sitas na [morada].
 Não existe comissão de trabalhadores.
 Pretende-se colocar 9 câmaras que abrangem as seguintes áreas: fundo da loja, interior da loja e corredores/zonas de exposição de produtos e entrada.
 Análise
@@ -106,7 +106,7 @@ Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a atividade laboral segundo o artigo 20.° do Código do Trabalho (2).
 Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 7.°, n.º 2 e 28.°, n.° 1, alínea a), da LPD) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Ye Jianjun.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da LPD.

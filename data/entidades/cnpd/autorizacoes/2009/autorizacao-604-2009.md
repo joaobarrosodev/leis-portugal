@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:14357
 title: Autorização da CNPD n.º 604/2009
 short_title: null
-summary: ALEXANDRE AMARAL E SILVA (CENTRO DE NEUROLOGIA, CENTRO HOSPITALAR DE LISBOA) — ESTUDO - DOENÇA DE FABRY EM DOENTES
-  COM ACIDENTES VASCULARES CEREBRAIS
+summary: '[nome] (CENTRO DE NEUROLOGIA, CENTRO HOSPITALAR DE LISBOA) — ESTUDO - DOENÇA DE FABRY EM DOENTES COM ACIDENTES VASCULARES
+  CEREBRAIS'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ALEXANDRE AMARAL E SILVA (CENTRO DE NEUROLOGIA, CENTRO HOSPITALAR DE LISBOA)'
+- 'Entidade: [nome] (CENTRO DE NEUROLOGIA, CENTRO HOSPITALAR DE LISBOA)'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n. ° 881/09
 AUTORIZAÇÃO N.º60 (12009
-Alexandre Amaral e Silva, médico, veio notificar um tratamento de dados pessoais com a finalidade de elaborar um estudo da prevalência da doença de Fabry em doentes com Acidentes Vasculares Cerebrais
+[nome], médico, veio notificar um tratamento de dados pessoais com a finalidade de elaborar um estudo da prevalência da doença de Fabry em doentes com Acidentes Vasculares Cerebrais
 Serão incluídos no estudo os doentes com diagnóstico cerebrovascular de qualquer etiologia, com idades compreendidas entre os 18 e os 55 anos, que consintam em participar no estudo. Os participantes serão recrutados nas consultas dos hospitais aderentes.
 Serão recolhidos os seguintes dados: Hospital, iniciais do doente, sexo, data de nascimento, data de preenchimento do formulário, patologias existentes, tipificação dos AVCs, diagnóstico da doença de Fabry e resultados laboratoriais.
 Não há identificação nominal do titular, sendo aposto um código de doente. (iniciais). A chave desta codificação é apenas conhecida do médico.
@@ -100,7 +100,7 @@ DE PROTECÇAO DE DADOS
 O texto informativo deve ser alterado de forma a cumprir o disposto no art.° 10 da
 LPD.
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28°, n.º1, alínea a) e 30° da Lei n.º 67/98, de 26 de Outubro, e as condições e limites fixados na referida Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Alexandre Amaral e Silva
+Responsável pelo tratamento: [nome]
 Finalidade: estudo da prevalência da doença de Fabry em doentes com Acidentes
 Vasculares Cerebrais.
 Categoria de Dados pessoais tratados: Hospital, iniciais do doente, sexo, data de nascimento, data de preenchimento do formulário, patologias existentes, tipificação dos AVCs, diagnóstico da doença de Fabry e resultados laboratoriais

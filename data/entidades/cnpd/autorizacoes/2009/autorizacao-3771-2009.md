@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:18618
 title: Autorização da CNPD n.º 3771/2009
 short_title: null
-summary: MARIA DA CONCEIÇÃO O. B. REIS FIGUEIRA — Videovigilância - Instalações
+summary: '[nome] — Videovigilância - Instalações'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA DA CONCEIÇÃO O. B. REIS FIGUEIRA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.° 1171/08
 AUTORIZAÇÃO N.º 3771 /2009 1. O Pedido
-Maria da Conceição O. B. Reis Figueira veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Av. 5 de Outubro, 57, em
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada]
 Valongo ('Farmácia Central').
 A entidade declara que não existe comissão de trabalhadores.
 O sistema é constituído por 7 câmaras que abrangem as seguintes áreas: área de balcão de atendimento, entradas, zona de fornecimento ao público, armazéns e garagem privativa.
@@ -105,7 +105,7 @@ O Código do Trabalho estatui que o empregador não pode utilizar os meios de vi
 Código do Trabalho ().
 III. Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 8.º n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Maria da Conceição O. B. Reis Figueira 2. Finalidade - Protecção de pessoas e bens (†) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisoes/sindicato.pdt
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens (†) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisoes/sindicato.pdt
 Rua de São Bento, 148-3
 • 1200-821 LISBOA
 Tel: 213 928 400

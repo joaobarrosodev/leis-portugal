@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:66072
 title: Deliberação da CNPD n.º 1019/2014
 short_title: null
-summary: Adriano de Barros — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: deliberacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Adriano de Barros'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,7 +76,7 @@ validation:
 
 Processo n.º 8426/ 2014
 DELIBERAÇÃO N.º 1019/ 2014
-Adriano de Barros, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar na sua moradia sita no endereço Estrada Nova do Castelejo nº100 9325-050 Estreito de Câmara de Lobos.
+[nome], notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar na sua moradia sita no endereço [morada]
 O sistema é composto por 4 câmaras, colocadas nos seguintes locais:
 Não capta imagens da via pública/ Não capta imagens de trabalhadores/ Não existe captação de imagens de propriedades de terceiros.
 Solicitado a esclarecer se as câmaras instaladas na sua propriedade captam imagens de residências vizinhas, trabalhadores ou via pública, o responsável pelo tratamento respondeu negativamente.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:111065
 title: Autorização da CNPD n.º 11285/2017
 short_title: null
-summary: Reciclaçores de Hildeberto Leal de Medeiros — Videovigilância - Protecção de Pessoas e bens
+summary: Reciclaçores de [nome] — Videovigilância - Protecção de Pessoas e bens
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Reciclaçores de Hildeberto Leal de Medeiros'
+- 'Entidade: Reciclaçores de [nome]'
 language: por
 version:
   kind: original
@@ -76,8 +76,7 @@ validation:
 
 Processo n.º 16531/ 2017
 AUTORIZAÇÃO N.º 11285/ 2017
-Reciclaçores de Hildeberto Leal de Medeiros, com a atividade de armazenamento, tratamento ou valorização de metais não preciosos1, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação Reciclaçores de Hildeberto Leal de Medeiros e endereço Parque Industrial da
-Ribeira Grande, lote 1, 3 e 4 9600-960 Ribeira Grande
+[nome], com a atividade de armazenamento, tratamento ou valorização de metais não preciosos1, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação Reciclaçores de [nome] e endereço [morada]
 O sistema é composto por 8 câmaras, colocadas nos seguintes locais:
 Receção/Pontos de acesso a partir do exterior/Armazém/Zona de Balança-Báscula/
 Há visualização das imagens em tempo real.
@@ -95,7 +94,7 @@ O tratamento em análise, com as limitações referidas, é adequado, pertinente
 pela Lei n.º103/2015, de 24 de agosto - LPD) e à atividade desenvolvida.
 O tratamento de dados pessoais efetuado no âmbito da videovigilância enquadra-se no conceito de vida privada, previsto no n.º 2 do artigo 7º da LPD. O n.º1 do artigo 2.º da Lei n.º54/2012 de 6 de setembro e o artigo 31.º da Lei n.º 34/2013, de 16 de maio, constituem o fundamento que legitima a instalação destes sistemas.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, alínea a), 29.º e 30.º, n.º 1.º da LPD, nos seguintes termos:
-Responsável Reciclaçores de Hildeberto Leal de Medeiros
+Responsável Reciclaçores de [nome]
 Finalidade Proteção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso

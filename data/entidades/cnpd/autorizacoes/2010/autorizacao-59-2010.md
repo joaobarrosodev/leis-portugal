@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:21008
 title: Autorização da CNPD n.º 59/2010
 short_title: null
-summary: HENRIQUE ARTUR ZAGALO PAZ — Videovigilância - Residência
+summary: '[nome] — Videovigilância - Residência'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: HENRIQUE ARTUR ZAGALO PAZ'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,8 +79,8 @@ COMISSAO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.º 304/07
 DELIBERAÇÃO N.° 59 /2010
-I - Pedido 1. Henrique Artur Zagalo Paz veio notificar junto da Comissão Nacional de Protecção de
-Dados (CNPD) um tratamento de videovigilância em funcionamento nas suas instalações sitas na Rua Dr. Manuel de Arriaga, 2, 8.°B, em Oeiras.
+I - Pedido [nome] veio notificar junto da Comissão Nacional de Protecção de
+Dados (CNPD) um tratamento de videovigilância em funcionamento nas suas instalações sitas na [morada]
 2. Na sequência do ofício n.º 802, de 8 de Fevereiro de 2008, enviado pela CNPD, a entidade requerente não veio prestar as informações solicitadas, sendo posteriormente enviado novo ofício (n.º 12438 de 20 de Outubro de 2009), no qual a CNPD advertia a entidade requerente que, caso não obtivesse qualquer resposta à solicitação anteriormente referida, o processo iria ser arquivado, com a consequente não concessão de autorização.
 II - Análise 3. Através da Deliberação n.º 61/2004, de 19 de Abril (), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
 Na apreciação das condições de tratamento de videovigilância pela entidade responsável importa dar especial atenção aos aspectos relativos à pertinência e ao princípio da proporcionalidade (artigo 5.°, n.° 1, alínea c), da Lei n.º 67/98, de 26 de Outubro), condições de legitimidade (artigos 7.° e 8.°, n.º 2, do citado diploma), bem como às formas de acesso aos dados recolhidos pelos sistemas de videovigilância.

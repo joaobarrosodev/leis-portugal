@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:35381
 title: Autorização da CNPD n.º 8678/2011
 short_title: null
-summary: VITOR MANUEL MONTEIRO CUNHA LAVAJO — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: VITOR MANUEL MONTEIRO CUNHA LAVAJO'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,8 +76,7 @@ validation:
 
 Processo n.º 11168/ 2011
 AUTORIZAÇÃO N.º 8678/ 2011
-VITOR MANUEL MONTEIRO CUNHA LAVAJO, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de protecção de pessoas e bens, a realizar no seu estabelecimento com a designação Vitor Lavajo - ADVOGADO e endereço Rua Dr. Manuel de
-Arriaga, Nº1 , 2º F 6300-701 Guarda
+[nome], notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de protecção de pessoas e bens, a realizar no seu estabelecimento com a designação [nome] - ADVOGADO e endereço [morada]
 O sistema é composto por 2 câmaras, colocadas nos seguintes locais:
 Recepção/ Pontos de acesso a partir do exterior/
 Há visualização das imagens em tempo real.
@@ -95,7 +94,7 @@ O tratamento em análise, com as limitações referidas, é adequado, pertinente
 O tratamento de dados pessoais efectuado no âmbito da videovigilância enquadra-se no conceito de vida privada, previsto no n.º 2 do artigo 7º da Lei n.º 67/98, de 26 de Outubro. O artigo 13.º do
 Decreto-Lei n.º 35/2004, de 21 de Fevereiro, constitui o fundamento que legitima a instalação destes sistemas.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, al. a), 29.º e 30.º, n.º 1.º da Lei 67/98, de 26 de Outubro, nos seguintes termos:
-Responsável VITOR MANUEL MONTEIRO CUNHA LAVAJO
+Responsável [nome]
 Finalidade Protecção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso

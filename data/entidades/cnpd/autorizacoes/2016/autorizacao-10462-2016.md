@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:96548
 title: Autorização da CNPD n.º 10462/2016
 short_title: null
-summary: Lysi Marques Freitas — Gestão administrativa de utentes
+summary: '[nome] — Gestão administrativa de utentes'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Lysi Marques Freitas'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 10462/ 2016
 I - O Pedido
-Lysi Marques Freitas notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de gestão de processos clínicos.
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de gestão de processos clínicos.
 Os dados objeto de registo são os seguintes: Nome, sexo, data de nascimento, morada, n.º de telefone e de telemóvel, email, estado civil, profissão, n.º de utente, NIF, n.º utente, n.°
 SNS e subsistemas, seguro de saúde, dados clínicos, dados sobre medicação prescrita, dados da receita, dados de faturação.
 Os dados são recolhidos de forma direta e presencial.
@@ -139,7 +139,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 III - Conclusão
 Nestes termos e ao abrigo do disposto nos artigos 7.° n.º 4 e 30.º da Lei n.º 67/98, de 26 de outubro, alterada pela Lei n.º 103/2015, de 24 de agosto, a Comissão Nacional de Protecção de Dados autoriza o tratamento notificado, consignando o seguinte:
-Responsável: Lysi Marques Freitas
+Responsável: [nome]
 Finalidade: gestão de processos clínicos e prescrição eletrónica de medicamentos
 Categorias de dados pessoais tratados: nome, sexo, data de nascimento, morada, n.º de telefone e de telemóvel, email, estado civil, profissão, n.° de utente, NIF, n.º utente, n.° SNS e subsistemas, seguro de saúde, dados clínicos, dados dobre medicação prescrita, dados da receita, dados de faturação e os demais dados enunciados no artigo 9.° n.º 1 da Portaria n.° 224/2015, de 27 de julho, alterada pela Portaria n.° 417/2015, de 4 de dezembro, e pela
 Portaria n.° 138/2016, de 13 de maio.

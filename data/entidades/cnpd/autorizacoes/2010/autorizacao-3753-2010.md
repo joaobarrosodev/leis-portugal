@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:24842
 title: Autorização da CNPD n.º 3753/2010
 short_title: null
-summary: ANA PAULA NUNES QUEIRÓS OLIVEIRA — Videovigilância - C. Coimercial GaiaShopping
+summary: '[nome] — Videovigilância - C. Coimercial GaiaShopping'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANA PAULA NUNES QUEIRÓS OLIVEIRA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.° 10048/08
 AUTORIZAÇÃO N.° 3 753/2010
-Ana Paula Nunes Queirós Oliveira veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas no Centro Comercial Gaiashoping, Av. dos
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas no Centro Comercial Gaiashoping, Av. dos
 Descobrimentos, loja 246, n.º549, Vila Nova de Gaia ('Gayajoias').
 Os trabalhadores declaram ter conhecimento da instalação de câmaras de videovigilância no local de trabalho.
 Pretende-se colocar 2 câmaras que abrangem o balcão de atendimento e a entrada do estabelecimento.
@@ -109,7 +109,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 COMISSAO NACIONAL
 DE PROTECÇÃO DE DADOS
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo Tratamento - Ana Paula Nunes Queirós Oliveira 2. Finalidade - Protecção de pessoas e bens.
+1. Responsável pelo Tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98.
 5. Direito de Informação - Deverão ser afixados, em locais bem visíveis, avisos que informem as pessoas sobre a recolha de imagem com os seguintes dizeres:

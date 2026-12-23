@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:11914
 title: Autorização da CNPD n.º 5/1995
 short_title: null
-summary: ANA MARIA AFONSO ESPERANÇA — Consultório, base de dados, gestão de doentes
+summary: '[nome] — Consultório, base de dados, gestão de doentes'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANA MARIA AFONSO ESPERANÇA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -82,7 +82,7 @@ PESSOAIS
 INFORMATIZADOS
 Proc. N.° 108/95/
 AUTORIZAÇÃO N.S /95
-ANA MARIA AFONSO ESPERANÇA, médica estomatologista, residente na [morada], formula um PEDIDO DE
+[nome], médica estomatologista, residente na [morada], formula um PEDIDO DE
 AUTORIZAÇÃO para tratamento informático destinado à manutenção das contas correntes dos pacientes e elaboração das notas de honorários aos sub-sistemas de saúde responsáveis pelo pagamento, total ou parcial, dos actos clínicos, agendamento de marcações e ao processamento dos honorários devidos aos médicos assistentes e outros colaboradores.
 Porque, de entre os dados pessoais a registar constam dados relativos ao estado de saúde dos pacientes, limitado embora ao foro estomatológico, o pedido de autorização formulado encontra fundamento no consentimento, prestado por escrito, conforme documento junto aos autos.
 Mostrando-se verificados todos os requisitos legais, nomeadamente os previstos no Art.º 17.° n.º 2 da Lei 10/91, na redacção dada pela Lei 28/94 de 29/08,
@@ -95,7 +95,7 @@ DE PROTECÇÃO
 DE DADOS
 PESSOAIS
 INFORMATIZADOS
-Responsável - Ana Maria Afonso Esperança
+Responsável - [nome]
 Rua de Alcântara, 53, 1.° - 1300 Lisboa
 Tel. - 3638100
 Fax - 3623306 ;

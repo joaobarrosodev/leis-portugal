@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:7911
 title: Autorização da CNPD n.º 1318/2004
 short_title: null
-summary: ANA PAULA SEQUEIRA GENTIL PINHO REBECA BENTO — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANA PAULA SEQUEIRA GENTIL PINHO REBECA BENTO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n° 1467/2004
-AUTORIZAÇÃO N° 318/2004 1. A Ana Paula Sequeira Gentil Pinho Rebeca Bento veio notificar o tratamento de videovigilância em funcionamento nas instalações, informando, a propósito, que na empresa não existe comissão de trabalhadores.
+AUTORIZAÇÃO N° 318/2004 1. A [nome] veio notificar o tratamento de videovigilância em funcionamento nas instalações, informando, a propósito, que na empresa não existe comissão de trabalhadores.
 Através da deliberação n° 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
 Na apreciação das condições de tratamento de videovigilância pela entidade responsável importa das especial atenção aos aspectos relativos à pertinência e ao princípio da proporcionalidade (artigo 5.° n°. 1 al. c) da Lei 67/98, de 26 de
 Outubro), condições de legitimidade (artigos 7.° e 8.° n.º 2 da Lei 67/98), bem como às formas de acesso aos dados recolhidos pelos sistemas de videovigilância.
@@ -103,7 +103,7 @@ Considera-se, por isso, legitimo o tratamento - autorizando-se a recolha de dado
 1. Finalidade - Protecção de pessoas e bens.
 2. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciara a competente as imagens recolhidas.
 3. Visualização da imagens pelos responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -() O artigo 8.° n.º 2 obriga, como condições a ponderar pela CNPD, a que «não prevaleçam os direitos, liberdades e garantias dos titulares dos dados». Em termos de investigação criminal, o êxito das diligências de observação e vigilância está dependente da ignorância por parte do visado do facto de que está a ser objecto de escutas, de gravação de som e imagem.
-Rua de São Bento, 148 - 3.° — 1200-821 LISBOA — Telefone: 213 928 400 - Fax: 213 976 832
+Rua de São [nome], 148 - 3.° — 1200-821 LISBOA — Telefone: 213 928 400 - Fax: 213 976 832
 E-mail: geral@cnpd.pt
 Internet: http://www.cnpd.pt 2
 
@@ -130,6 +130,6 @@ Eduardo Campos
 Dee
 Ana Luísa Geraldes
 Luís Lingnau da Silveira (Presidente) (Relator)
-Rua de São Bento, 148 - 3.° - 1200-821 LISBOA — Telefone: 213 928 400 - Fax: 213 976 832
+Rua de São [nome], 148 - 3.° - 1200-821 LISBOA — Telefone: 213 928 400 - Fax: 213 976 832
 E-mail: geral@cnpd.pt
 Internet: http://www.cnpd.pt 4

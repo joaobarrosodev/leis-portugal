@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:89449
 title: Autorização da CNPD n.º 3423/2016
 short_title: null
-summary: AMÉRICO DE SÁ — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: AMÉRICO DE SÁ'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,9 +76,7 @@ validation:
 
 Processo n.º 5013/ 2016
 AUTORIZAÇÃO N.º 3423/ 2016
-AMÉRICO DE SÁ, proprietária de posto de abastecimento de combustíveis POSTO AMÉRICO DE
-SÁ, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar na instalação com o endereço RUA DO LAR CAHRNECA
-DO ALVORGE 3240-407 ALVORGE
+[nome], proprietária de posto de abastecimento de combustíveis POSTO [nome], notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar na instalação com o endereço [morada]
 O sistema é composto por 11 câmaras, colocadas nos seguintes locais:
 Área comercial da loja/ Locais de pagamento/ Armazéns/ Zonas internas de circulação/ Ilhas de abastecimento/
 Há visualização das imagens em tempo real.
@@ -95,12 +93,11 @@ O tratamento de dados pessoais efetuado no âmbito da videovigilância enquadra-
 
 vida privada, previsto no n.º 2 do artigo 7º da LPD. O n.º4 do artigo 8.º e o artigo 31.º da Lei n.º 34/2013, de 16 de maio, constituem o fundamento que legitima a instalação destes sistemas.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, alínea a), 29.º e 30.º, n.º 1.º da LPD, nos seguintes termos:
-Responsável AMÉRICO DE SÁ
+Responsável [nome]
 Finalidade Proteção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso
-Por solicitação escrita/ ao responsável no seguinte endereço/contacto: RUA DO LAR CAHRNECA DO
-ALVORGE 3240-407 ALVORGE
+Por solicitação escrita/ ao responsável no seguinte endereço/contacto: [morada]
 Comunicação das imagens
 As imagens só podem ser transmitidas no termos da lei processual penal.
 Detetada a eventual infração penal, o responsável deverá, juntamente com a participação, enviar à autoridade judiciária ou ao órgão de polícia criminal competentes as imagens recolhidas.

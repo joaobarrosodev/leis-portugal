@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:10813
 title: Autorização da CNPD n.º 2725/2008
 short_title: null
-summary: JOÃO PEDRO GUERREIRO COSTA VILHENA — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOÃO PEDRO GUERREIRO COSTA VILHENA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Processo n.° 2688/07
 AUTORIZAÇÃO N.° 2725 /2008
 I - Pedido
-João Pedro Guerreiro Costa Vilhena veio notificar junto da Comissão Nacional de Protecção de Dados (CNPD) o tratamento de videovigilância a realizar nas suas instalações, sitas na Rua das Oficinas, em Amoreiras Gare.
+[nome] veio notificar junto da Comissão Nacional de Protecção de Dados (CNPD) o tratamento de videovigilância a realizar nas suas instalações, sitas na [morada]
 2.
 Segundo informações fornecidas pelo requerente, o sistema é composto por duas câmaras fixas, que procedem à captação e gravação de imagem na zona de armas e cofre e na zona de máquinas.
 3.
@@ -111,7 +111,7 @@ COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 III - Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigos 48.°, n.° 6 e 117.°, n.º 2, alínea a), da Lei n.º 5/2006, de 23 de Fevereiro e artigo 12.°, n.° 8, da Portaria n.º 933/2006, de 8 de Setembro e, ainda, artigos 8.°, n.º 2, e 28.°, n.º1, alínea a), da Lei n.º 67/98) - devendo ser observadas, ainda, as seguintes condições:
-A. Responsável pelo tratamento - João Pedro Guerreiro Costa Vilhena
+A. Responsável pelo tratamento - [nome]
 B. Finalidade - Protecção de pessoas e bens.
 C. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 D. Visualização de imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei n.º 67/98.

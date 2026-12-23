@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:61724
 title: Autorização da CNPD n.º 1031/2014
 short_title: null
-summary: Ana Cristina Camacho Ribeiro Simões Arez — Tese de Doutoramento
+summary: '[nome] — Tese de Doutoramento'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Cristina Camacho Ribeiro Simões Arez'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 6 de 6 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.° (0}1 12014
 I.
 Do Pedido
-Ana Cristina Camacho Simões Arez notificou um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre a utilização do espaço na perspetiva do comportamento motor e da atividade física da criança na cidade.
+[nome] notificou um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre a utilização do espaço na perspetiva do comportamento motor e da atividade física da criança na cidade.
 Este estudo visa contribuir, por um lado, para uma melhoria da qualidade de vida dos indivíduos do grupo etário alvo, no que respeita à adequação do espaço urbano ao seu dia a dia, permitindo-lhes adotar estilos de vida mais ativos e autónomos e, por outro lado, para um maior conhecimento da relação entre a independência da mobilidade e a atividade física.
 O estudo pretende incluir aproximadamente sessenta crianças e jovens, aleatoriamente selecionados, a frequentar o 5°, 6° e 7° anos de escolaridade na
 Escola EB 2,3 Dr. Garcia Domingues, em Silves.
@@ -150,7 +150,7 @@ DE PROTECÇAO DE DADOS pleno conhecimento de todo o processo e expressar o seu c
 O mesmo tem aplicação quanto às gravações das entrevistas, que devem ser imediatamente destruídas após a sua transcrição.
 IV. Da Conclusão
 Em face do exposto, a CNPD pretende autorizar o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7°, da alínea a) do n.º 1 do artigo 28° e do n.° 1 do artigo 30° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Ana Cristina Camacho Ribeiro Simões Arez.
+Responsável pelo tratamento: [nome].
 Finalidade: Estudo observacional sobre a utilização do espaço na perspetiva do comportamento motor e da atividade física da criança na cidade.
 Categorias de dados pessoais tratados:
 1. Do participante: código, nome, idade, género, data de nascimento, peso, altura, morada, ano/turma, atividades extracurriculares, se tem horas para chegar a casa ou a outro local quando sai da escola, identificação do destino após a saída da escola, identificação dos locais de paragem e permanência durante o percurso após a saída da escola, quantificação do tipo e nível de atividade física, descrição das atividades durante três dias, dados biométricos da atividade física durante três dias.

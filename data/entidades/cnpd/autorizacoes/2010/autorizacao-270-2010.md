@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:21208
 title: Autorização da CNPD n.º 270/2010
 short_title: null
-summary: PAULO JOSÉ ANTUNES MATIAS COSTA — Projecto de tese com vista à avaliação neuropsicológica da perturbação de hiperactividade
-  e défice de atenção (PHDA) diferenças no domínio das funções executivas, atenção, memória e linguagem em crianças e adolescentes.
+summary: '[nome] — Projecto de tese com vista à avaliação neuropsicológica da perturbação de hiperactividade e défice de atenção
+  (PHDA) diferenças no domínio das funções executivas, atenção, memória e linguagem em crianças e adolescentes.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: PAULO JOSÉ ANTUNES MATIAS COSTA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.º 9625/2009
 AUTORIZAÇÃO N.° 270 12010
-Paulo José Antunes Matias Costa, no âmbito do seu projecto de doutoramento, notificou à
+[nome], no âmbito do seu projecto de doutoramento, notificou à
 CNPD um tratamento de dados pessoais com a finalidade de elaborar um projecto de Tese com vista à avaliação neuropsicológica da perturbação de hiperactividade e défice de atenção (PHDA): diferenças no domínio das funções executivas, atenção, memória e linguagem em crianças e adolescentes.
 Serão incluídas no estudo 200 crianças entre os 7 e os 12 anos de idade, 100 das quais diagnosticadas com a patologia e a frequentar a consulta de Psicologia Clínica do Serviço de
 Pediatria do Hospital de Santo André, em Leiria. O investigador no estudo, solicitará consentimento informado, cuja declaração deverá ser arquivada no processo clínico do doente.
@@ -102,7 +102,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 O fundamento de legitimidade é o consentimento expresso do titular dos dados. Porque haverá recolha de dados de menores, terá de haver consentimento a prestar pelos legais representantes. Impõe-se, ainda, que a criança seja ouvida e em função da idade, nos termos da lei, ela própria preste a sua anuência à recolha de dados pessoais para participação no estudo. O estudo deve ter em conta o superior interesse da criança.
 Assim, nos termos da alínea d) do n.º1 do artigo 28° da Lei 67/98, com as condições e limites fixados aqui referidos, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Paulo José Antunes Matias Costa
+Responsável pelo tratamento: [nome]
 Finalidade: projecto de Tese com vista à avaliação neuropsicológica da perturbação de hiperactividade e défice de atenção (PHDA): diferenças no domínio das funções executivas, atenção, memória e linguagem em crianças e adolescentes.
 Categoria de Dados pessoais tratados: código do participante, variáveis sócio-demográficas (género, idade, nível de escolaridade, área de residência e estatuto sócio-económico) e variáveis psicométricas (testes).
 Entidades a quem podem ser comunicados: Não há.

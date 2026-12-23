@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:9721
 title: Autorização da CNPD n.º 133/2002
 short_title: null
-summary: LUÍS Mª DA SILVA R. G. MARÇAL - (MÉDICO ADESÃO AO NETMED) — NETSAÚDE - Prestação de serviços de saúde via Internet
+summary: '[nome] - (MÉDICO ADESÃO AO NETMED) — NETSAÚDE - Prestação de serviços de saúde via Internet'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: LUÍS Mª DA SILVA R. G. MARÇAL - (MÉDICO ADESÃO AO NETMED)'
+- 'Entidade: [nome] - (MÉDICO ADESÃO AO NETMED)'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSAO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. 416/02
 AUTORIZAÇÃO N.(33/2002 1. A NETSAÚDE - Gestão e Prestação de Serviços na Área da Saúde Via INTERNET,
-SA e o Dr. Luis Maria da Silva Ribeiro Geada Marçal vieram notificar o tratamento designado por «netmédico» e cujas condições gerais foram apreciadas pela Deliberação da CNPD n.° 158/2001, de 23 de Outubro.
+SA e o Dr. [nome] vieram notificar o tratamento designado por «netmédico» e cujas condições gerais foram apreciadas pela Deliberação da CNPD n.° 158/2001, de 23 de Outubro.
 A NetSaúde pretende proporcionar aos seus clientes (médicos) uma "plataforma aplicacional capaz de responder às necessidades profissionais de natureza médica e posterior gestão técnica do armazenamento das bases de dados por eles criadas". A
 NetSaúde permite aos médicos subscrever um serviço que consiste no fornecimento de ferramenta e gestão de todos os suportes técnicos que permitem ao médico introduzir os dados pessoais (administrativos e ficha clínica) dos seus doentes.
 Cada médico - através da Internet - preenche as fichas dos seus doentes, podendo aceder às respectivas fichas mediante autenticação com certificado digital.
@@ -124,7 +124,7 @@ Catarineumentelestio
 Catarina Sarmento e Castro
 Alentes Kt
 Alexandre Pinheiro
-Luís Lingnau da Silveira (Presidente)
+[nome] Lingnau da Silveira (Presidente)
 Rua de São Bento, 148 - 3.° - 1200 - 821 LISBOA — Telefone: 213 928 400 - Fax: 213 976 832
 E-mail: geral@cnpd.pt
 Internet: http://www.cnpd.pt

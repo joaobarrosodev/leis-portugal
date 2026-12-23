@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:23746
 title: Autorização da CNPD n.º 2914/2010
 short_title: null
-summary: JOÃO MANUEL ESTRELA COELHO — Videovigilância - Instalações - Urb Santa Cruz Albergaria-a-Velha
+summary: '[nome] — Videovigilância - Instalações - Urb Santa Cruz Albergaria-a-Velha'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOÃO MANUEL ESTRELA COELHO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n° 9389/08
-AUTORIZAÇÃO N° 2914 /2010 1. A Zona Fogo - Sistemas Contra Incêndios de João Manuel Estrela Coelho veio notificar o tratamento de videovigilância a realizar nas suas instalações.
+AUTORIZAÇÃO N° 2914 /2010 1. A [nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações.
 (Urbanização Santa Cruz, Lt.13 - Loja B- Albergaria-a-Velha))
 A empresa declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 4 câmaras na zona de atendimento ao público e exposição.
@@ -102,7 +102,7 @@ Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a actividade laboral segundo o artigo 20.° do Código do Trabalho (?).
 Considera-se, por isso, legitimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
 1. Responsável pelo tratamento - Zona Fogo - Sistemas Contra Incêndios de
-João Manuel Estrela Coelho.
+[nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf

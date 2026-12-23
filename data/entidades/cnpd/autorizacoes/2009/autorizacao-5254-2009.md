@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:20282
 title: Autorização da CNPD n.º 5254/2009
 short_title: null
-summary: ANA MARTINS DA SILVA (HOSPITAL GERAL DE SANTO ANTÓNIO) — estudo em doentes com esclerose múltipla na população portuguesa
+summary: '[nome] (HOSPITAL GERAL DE SANTO ANTÓNIO) — estudo em doentes com esclerose múltipla na população portuguesa'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANA MARTINS DA SILVA (HOSPITAL GERAL DE SANTO ANTÓNIO)'
+- 'Entidade: [nome] (HOSPITAL GERAL DE SANTO ANTÓNIO)'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.º 8230/2009
 AUTORIZAÇÃO N.° SY 12009
-A Dra. Ana Martins da Silva notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo para caracterizar o funcionamento cognitivo numa população de doentes com Esclerose Múltipla e identificar as funções cognitivas mais susceptíveis à disfunção.
+A Dra. [nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo para caracterizar o funcionamento cognitivo numa população de doentes com Esclerose Múltipla e identificar as funções cognitivas mais susceptíveis à disfunção.
 As entidades encarregues do processamento de informação são o Serviço de Neurologia do
 Hospital Geral de Santo António e o Laboratório de Imunogenética UMIB - Instituto de Ciências
 Biomédicas Abel Salazar.
@@ -97,7 +97,7 @@ A informação tratada é recolhida de forma lícita (art.º 5º, n.º1 al. a) d
 O fundamento de legitimidade será o consentimento expresso do titular dos dados.
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28°, n.º1, alínea a) e 30º da Lei n.º 67/98, de 26 de Outubro, e as condições e limites fixados na referida
 Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Dra. Ana Martins da Silva
+Responsável pelo tratamento: [nome]
 Finalidade: estudo para caracterizar o funcionamento cognitivo numa população de doentes com Esclerose Múltipla e identificar as funções cognitivas mais susceptíveis à disfunção.
 Categoria de Dados pessoais tratados: código do doente, idade, avaliações clínicas neurológicas, exames imagiológicos, dados neuropsicológicos e dados genéticos.
 Entidades a quem podem ser comunicados: Não há.

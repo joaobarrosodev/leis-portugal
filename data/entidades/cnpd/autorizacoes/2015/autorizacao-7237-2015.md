@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:80054
 title: Autorização da CNPD n.º 7237/2015
 short_title: null
-summary: Jose Miguel de Araujo Martins — Prescrição medicamentosa electrónica
+summary: '[nome] — Prescrição medicamentosa electrónica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Jose Miguel de Araujo Martins'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 7237 2015
 I - O Pedido
-José Miguel Araújo Martins, com domicílio profissional em Rua Prof. Veiga Beirão, n° 12. 5-A
+[nome], com domicílio profissional em [morada]. Veiga Beirão, n° 12. 5-A
 - Lisboa, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de prescrição eletrónica de medicamentos.
 O Requerente presta serviços de medicina..
 Como dados pessoais registados apenas vêm referidos dados pessoais, dados clínicos e medicação, os quais são recolhidos de forma direta e presencial.
@@ -143,7 +143,7 @@ Portaria n.º 157/2014, de 19 de agosto. Quanto aos dados de faturação, o praz
 Comercial (cf. artigo 40.° do Código Comercial).
 III - Conclusão
 Nestes termos e ao abrigo do disposto nos artigos 7.° n.º 4 e 30.° da Lei n.º 67/98, de 26 de outubro, a Comissão Nacional de Protecção de Dados autoriza o tratamento notificado, consignando o seguinte:
-Responsável: José Miguel de Araújo Martins.
+Responsável: [nome].
 Finalidade: Prescrição eletrónica de medicamentos.
 Categorias de dados pessoais tratados: Dados enunciados no artigo 9.°, nº1 da Portaria n° 137-A/2012, de 11 de maio, alterada pela Portaria n° 224-A/2013, de 9 de julho.
 O dado profissão é de recolha facultativa.

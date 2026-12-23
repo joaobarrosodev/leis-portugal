@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:76502
 title: Autorização da CNPD n.º 3786/2015
 short_title: null
-summary: Isabel Cristina de Oliveira Gomes — Estudo intitulado " Os Jovens e os Novos Media - Representação e Identidade".
+summary: '[nome] — Estudo intitulado " Os Jovens e os Novos Media - Representação e Identidade".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Isabel Cristina de Oliveira Gomes'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 3186 12015
 I. Pedido
-Isabel Cristina de Oliveira Gomes, no âmbito de Doutoramento em Estudos Culturais pela Universidade de Aveiro, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo intitulado "Os Jovens e os Novos Media - Representação e Identidade".
+[nome], no âmbito de Doutoramento em Estudos Culturais pela Universidade de Aveiro, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo intitulado "Os Jovens e os Novos Media - Representação e Identidade".
 O estudo pretende contribuir para o conhecimento sobre as representações culturais adquiridas pelos jovens dos 15 aos 17 anos através dos novos media e o impacto que a interação com aqueles tem na construção da identidade.
 A participação no estudo consistirá no preenchimento por alunos de escolas do concelho de São João da Madeira, em contexto escolar, de questionários disponibilizado online e na realização de entrevista no âmbito de focus group, que será objeto de gravação em formato áudio.
 Os questionários serão anónimos e as entrevistas (transcrição) serão objeto de codificação.
@@ -116,7 +116,7 @@ A informação tratada é recolhida de forma lícita (cf. alínea a) do n.° 1 d
 LPD), para finalidades determinadas, explícitas e legítimas (cf. alínea b) do mesmo artigo).
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.º 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Isabel Cristina de Oliveira Gomes;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "Os Jovens e os Novos Media - Representação e
 Identidade";
 Categoria de Dados pessoais tratados: código de participante; género; idade; curso;

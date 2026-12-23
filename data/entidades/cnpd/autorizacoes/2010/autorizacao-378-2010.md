@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:21346
 title: Autorização da CNPD n.º 378/2010
 short_title: null
-summary: AMÍLCAR DOS SANTOS FIRMINO FILIPE — Videovigilância - Instalações
+summary: '[nome] — Videovigilância - Instalações'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: AMÍLCAR DOS SANTOS FIRMINO FILIPE'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 7 de 7 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ Proc. n° 2281/08
 AUTORIZAÇÃO N° 318/2010
 L.
 O Pedido
-Amílcar dos Santos Firmino Filipe que se dedica à produção e embalamento de produtos alimentares, veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Estrada Nacional 247, Barril, na Encarnação.
+[nome] que se dedica à produção e embalamento de produtos alimentares, veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada].
 O responsável pelo tratamento declara que não existe comissão de trabalhadores.
 Pretende-se colocar 16 câmaras que abrangem as seguintes áreas: entradas, recepção, portas de emergência, armazém, parque exterior de cargas e descargas, sala de empacotamento e zona de fabrico.
 Na sequência desse pedido, a Comissão Nacional de Protecção de Dados (CNPD)
@@ -149,7 +149,7 @@ Por outro lado, a colocação de câmaras direccionadas apenas para a entrada e 
 Nestes termos, a CNPD continua a entender que a recolha de imagens na zona de fabrico e na sala de empacotamento se apresenta como excessiva e desproporcionada, pelo que se mantém o texto do projecto de autorização n.º 545/09, de 16 de Novembro de 2009. As câmaras colocadas na zona de fabrico e na sala de empacotamento devem ser direccionadas apenas para as zonas de acesso (porta e janelas), sem captar o seu interior.
 III. Conclusões
 Considera-se, por isso, legitimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.º n.º 2 e 28 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Amilcar dos Santos Firmino Filipe 2. Finalidade - Protecção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -
 Rua de São Bento, 148-3° • 1200-821 LISBOA 21 393 00 39

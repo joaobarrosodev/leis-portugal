@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:27965
 title: Autorização da CNPD n.º 1267/2011
 short_title: null
-summary: VÍTOR MANUEL SILVA GONÇALVES DE CARVALHO — Videovigilância - Loja - Rua Furriel Fernando Nunes Duarte - Quiaios
+summary: '[nome] — Videovigilância - Loja - Rua Furriel Fernando Nunes Duarte - Quiaios'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: VÍTOR MANUEL SILVA GONÇALVES DE CARVALHO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Proc. n° 7286/09
 AUTORIZAÇÃO N° 1267 /2011
 Pedido
-Vítor Manuel Silva Gonçalves de Carvalho veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Rua Furriel Fernando Nunes
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada]
 Duarte, n.°4 Quiaios.
 O responsável pelo tratamento declara que não existe comissão de trabalhadores.
 O sistema é constituído por 4 câmaras que abrangem as seguintes áreas: zona comercial, balcão/bancada de trabalho e caixa.
@@ -114,7 +114,7 @@ Dias úteis das 10 às 13 h 2 duvidas@cnpd.pt
 COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 Considera-se, por isso, legitimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.º 2 e 28 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Vitor Manuel Silva Gonçalves de Carvalho 2. Finalidade - Protecção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98.
 5. Direito de Informação - Deverão ser afixados, em locais bem visíveis, avisos que informem as pessoas sobre a recolha de imagem com os seguintes dizeres «Para sua protecção, este lugar encontra-se sob vigilância de um circuito fechado de televisão, procedendo-se à gravação de imagem» (Art.º13.° n.º3 do

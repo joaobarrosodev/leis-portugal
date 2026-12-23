@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:39243
 title: Autorização da CNPD n.º 12444/2011
 short_title: null
-summary: Maria Fernanda Abreu Nogueiro Estevinho — estudo observacional para avaliar o défice cognitivo em doentes com carcinoma
-  da mama e do colo de útero a realizar quimioterapia.
+summary: '[nome] — estudo observacional para avaliar o défice cognitivo em doentes com carcinoma da mama e do colo de útero
+  a realizar quimioterapia.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria Fernanda Abreu Nogueiro Estevinho'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇAO DE DADOS
 Processo n.º 14731/2011
 AUTORIZAÇÃO N.°/ 2 4 44 12011
 I. Do Pedido
-Maria Fernanda Abreu Nogueiro Estevinho notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar o défice cognitivo em doentes com carcinoma da mama e do colo do útero a realizar quimioterapia.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar o défice cognitivo em doentes com carcinoma da mama e do colo do útero a realizar quimioterapia.
 Serão incluídas no estudo 110 doentes com diagnóstico de carcinoma da mama ou do colo do útero, propostas para realização de quimioterapia e de quimiorradioterapia no IPO do Porto, sem antecedentes de psicopatologia de relevo ou défice cognitivo.
 O estudo será composto por um questionário de auto-preenchimento, uma entrevista com o profissional de saúde, rastreio de risco nutricional, aplicação do teste cognitivo MoCa© a realizar no 1.°,
 , 2.3.° e 6.° ciclos de quimioterapia, assim como uma colheita de sangue no 3.° e 6.° ciclos, para o estudo de polimorfismos genéticos.
@@ -109,7 +109,7 @@ Da Conclusão
 Assim, nos termos conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a) do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, com as condições e limites fixados na referida
 Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o acesso aos dados pessoais dos doentes, constantes dos processos clínicos, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Maria Fernanda Abreu Nogueiro Estevinho
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliar o défice cognitivo em doentes com carcinoma da mama e do colo do útero a realizar quimioterapia.
 Categoria de Dados pessoais tratados: código do doente, perfil sócio-demográfico (data de nascimento, sexo, peso, altura, estado civil, n.º de co-habitantes, nível sócio-económico, habilitações literárias e situação profissional), dados de diagnóstico de diabetes, comorbilidades, tabagismo, consumo de bebidas alcoólicas, medicação, queixas cognitivas, emése, alterações auditivas, neuropatia, dor, capacidade funcional, doença aguda, dados analíticos, realização de testes cognitivos, tratamento de quimioterapia, amostra de sangue.
 Rua de São Bento, 148-3° • 1200-821 LISBOA 21 393 00 39

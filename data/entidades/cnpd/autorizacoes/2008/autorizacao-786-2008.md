@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:3606
 title: Autorização da CNPD n.º 786/2008
 short_title: null
-summary: Valter Manuel Mendonça Barreira — Videovigilância - Lojas
+summary: '[nome] — Videovigilância - Lojas'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Valter Manuel Mendonça Barreira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ Proc. n° 552/07
 AUTORIZAÇÃO N.° 786/2008
 L.
 Pedido
-Valter Manuel Mendonça Barreira veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Estrada dos Pinheiros, Rua
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada]
 Casal Cego, n.º 85, Covinhas, em Marrazes (Barreiras's Car).
 O responsável pelo tratamento declara que não existe comissão de trabalhadores.
 Pretende-se colocar câmaras nas seguintes áreas: entrada, escritório (recepção) e oficina.
@@ -106,7 +106,7 @@ Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas sobre estes durante a actividade laboral segundo o artigo 20.° do Código do Trabalho (), pelo que, não se autoriza a recolha de imagens na zona de trabalho (oficina). Contudo, ressalva-se a possibilidade de captação de imagens através da referida câmara, fora do horário normal de trabalho da empresa (horário nocturno), quando não se encontram trabalhadores na citada área.
 III. Conclusões
 Considera-se, por isso, legitimo o tratamento - autorizando-se parcialmente a recolha de dados (artigo 8.° n.º 2 e 28 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Valter Manuel Mendonça Barreira (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
+1. Responsável pelo tratamento - [nome] (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148 - 3.° — 1200-821 LISBOA — Telefone: 213 928 400 - Fax: 213 976 832
 E-mail: geral@cnpd.pt
 Internet: http://www.cnpd.ph2

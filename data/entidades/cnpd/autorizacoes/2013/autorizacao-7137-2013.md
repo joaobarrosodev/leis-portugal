@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:57678
 title: Autorização da CNPD n.º 7137/2013
 short_title: null
-summary: Ricardo Jorge Gomes de Sousa — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ricardo Jorge Gomes de Sousa'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.° 7137 12013
 I. Do Pedido
-Ricardo Jorge Gomes de Sousa, no âmbito da sua Tese de Doutoramento, notificou à
+[nome], no âmbito da sua Tese de Doutoramento, notificou à
 CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo intervencional sobre a profilaxia, diagnóstico e tratamento de infeções protésicas.
 A amostra do estudo será constituída por doentes submetidos a prótese primária da anca ou do joelho, por doentes submetidos a cirurgia de revisão de prótese da anca ou do joelho e por doentes sob tratamento de infeção de prótese no Serviço de Ortopedia do Centro Hospitalar do Porto.
 A participação no estudo consiste na compilação de dados de saúde do processo clínico e na recolha de amostras biológicas, para a realização de análises bioquímicas.
@@ -108,7 +108,7 @@ LPD), para finalidades determinadas, explícitas e legitimas (cfr. alínea b) do
 Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.º da LPD, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Ricardo Jorge Gomes de Sousa
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo intervencional sobre a profilaxia, diagnóstico e tratamento de infeções protésicas.
 Categoria de Dados pessoais tratados: código de participante, dados demográficos (mês e ano de nascimento, género), diagnóstico que conduz à cirurgia de revisão, resultados de meios complementares de diagnóstico, tratamentos, dados das cirurgias de prótese primária ou de cirurgia de revisão de prótese da anca ou do joelho, acompanhamento do doente após o tratamento.
 Rua de São Bento, 148-3° • 1200-821 LISBOA

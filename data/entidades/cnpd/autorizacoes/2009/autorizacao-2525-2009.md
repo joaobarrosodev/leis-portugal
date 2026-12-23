@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:17028
 title: Autorização da CNPD n.º 2525/2009
 short_title: null
-summary: BAR O POETA - HORÁCIO MIGUEL ALBINO — Videovigilância - Instalações
+summary: BAR O POETA - [nome] — Videovigilância - Instalações
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: BAR O POETA - HORÁCIO MIGUEL ALBINO'
+- 'Entidade: BAR O POETA - [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.º 4454/07
-AUTORIZAÇÃO N.° 2525 /2009 1. A empresa Bar O Poeta - Horácio Miguel Albino veio notificar os tratamentos de videovigilância. (R. Regimento 19 Infantaria - Cascais)
+AUTORIZAÇÃO N.° 2525 /2009 1. A empresa [nome] veio notificar os tratamentos de videovigilância. (R. Regimento 19 Infantaria - Cascais)
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 4 câmaras na área balcão de gelados, balcão e mesas e zona de confecção.
 Através da deliberação n.º 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -97,7 +97,7 @@ Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequad
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a actividade laboral segundo o artigo 20.º do Código do Trabalho (), pelo que, não se autoriza a recolha de imagens no interior da zona de confecção.
 Contudo, a CNPD ressalva a possibilidade de captação de imagens nos acessos à zona de confecção. Contempla-se, ainda, a possibilidade de captação de imagens no interior da zona supra referida fora do horário normal de funcionamento do estabelecimento.
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Bar O Poeta - Horácio Miguel Albino.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.º da Lei 67/98.

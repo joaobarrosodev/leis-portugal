@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:69311
 title: Autorização da CNPD n.º 8968/2014
 short_title: null
-summary: MARIA MANUELA SANTOS COUTINHO LANHOSO PINTO LARANGEIRA — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA MANUELA SANTOS COUTINHO LANHOSO PINTO LARANGEIRA'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,7 +76,7 @@ validation:
 
 Processo n.º 13152/ 2014
 AUTORIZAÇÃO N.º 8968/ 2014
-MARIA MANUELA SANTOS COUTINHO LANHOSO PINTO LARANGEIRA, proprietária de farmácia/parafarmácia, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação FARMÁCIA VITAL e endereço RUA 25 DE ABRIL N100 4480-722 VILA DO CONDE
+[nome], proprietária de farmácia/parafarmácia, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação FARMÁCIA VITAL e endereço [morada]
 O sistema é composto por 1 câmara, colocadas nos seguintes locais:
 Balcão/ Área pagamento/ Área de venda/ Zona de exposição de produtos/ Atendimento ao público nocturno/
 Há visualização das imagens em tempo real.
@@ -93,8 +93,7 @@ O tratamento em análise, com as limitações referidas, é adequado, pertinente
 
 O tratamento de dados pessoais efetuado no âmbito da videovigilância enquadra-se no conceito de vida privada, previsto no n.º 2 do artigo 7º da LPD. O artigo 8.º. n.º 4 e o artigo 31.º da Lei n.º 34/2013, de 16 de maio, constituem o fundamento que legitima a instalação destes sistemas.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, alínea a), 29.º e 30.º, n.º 1.º da LPD, nos seguintes termos:
-Responsável MARIA MANUELA SANTOS COUTINHO LANHOSO PINTO
-LARANGEIRA
+Responsável [nome]
 Finalidade Proteção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso

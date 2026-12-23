@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:7383
 title: Autorização da CNPD n.º 317/2005
 short_title: null
-summary: MANUEL ALVES RODRIGUES — Projecto de investigação
+summary: '[nome] — Projecto de investigação'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MANUEL ALVES RODRIGUES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. 450/05
 AUTORIZAÇÃO N.º 317/05 1 - Dos factos
-Manuel Alves Rodrigues, professor coordenador da unidade de investigação da Escola
+[nome], professor coordenador da unidade de investigação da Escola
 Superior de Enfermagem Dr. Angelo da Fonseca, solicita autorização para efectuar um projecto de investigação subordinado ao tema "Percepções de Saúde e Estratégias
 Criativas de Educação para a Saúde da Criança em Idade Escolar".
 Os dados pessoais recolhidos estão relacionados com jogos e brincadeiras, actividade física, auto estima, família, ajuda, dentes, satisfação com a vida, dores, sono, alimentação, estudo, humor, saúde.
@@ -110,7 +110,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Deve o requerente, no prazo 10 dias, enviar à CNPD o modelo de declaração de consentimento em falta.
 Nos termos do artigo 29° da Lei n.° 67/98, de 26 de Outubro, consigna-se o seguinte:
-1. Responsável pelo tratamento: Manuel Alves Rodrigues.
+1. Responsável pelo tratamento: [nome].
 2. Finalidade do tratamento: elaboração de um projecto de investigação.
 3. Categoria de Dados: os acima indicados.
 4. Comunicação de dados: não há.

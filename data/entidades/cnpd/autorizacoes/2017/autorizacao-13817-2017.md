@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:113620
 title: Autorização da CNPD n.º 13817/2017
 short_title: null
-summary: 'Vítor Albuquerque Freire Silva — Finalidade : Estudo académico - Tese de Doutoramento em História da Arte,'
+summary: '[nome] — Finalidade : Estudo académico - Tese de Doutoramento em História da Arte,'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Vítor Albuquerque Freire Silva'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º 13817/2017
 I. Pedido
-Vítor Albuquerque Freire Silva, historiador, notificou à Comissão Nacional de Protecção de dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo académico, no âmbito da sua tese de doutoramento em História de Arte, subordinada ao tema
+[nome], historiador, notificou à Comissão Nacional de Protecção de dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo académico, no âmbito da sua tese de doutoramento em História de Arte, subordinada ao tema
 Arquitetura e Arte Outsider - Arte de Doentes no Hospital Miguel Bombarda.
 Para tal, pretende recolher dados dos processos clínicos e administrativos dos artistas no
 Centro Hospitalar Psiquiátrico de Lisboa para compreensão e estudo das respetivas obras.
@@ -101,13 +101,13 @@ Importa ainda considerar que, no caso concreto, os dados pessoais dizem respeito
 Só nessa medida se poderão ter os dados pretendidos como adequados à prossecução da finalidade visada, bem como necessários e proporcionais a para esse fim (cf. alínea c) do artigo 5.° da LPD). A informação tratada é recolhida de forma lícita (cf. alínea a) do n.º 1 do artigo 5.° da LPD), para finalidades determinadas, explícitas e legítimas (cf. alínea b) do mesmo artigo).
 Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da LPD, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo. Termos do tratamento
-Responsável pelo tratamento: Vitor Albuquerque Freire Silva;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo académico subordinado ao tema Arquitetura e Arte Outsider - Arte de
 Doentes no Hospital Miguel Bombarda;
 Categoria de Dados pessoais tratados: Dados dos processos clínicos e administrativos do
 Hospital Miguel Bombarda relativo aos artistas em estudo;
 Entidades a quem podem ser comunicados: Não há;
-Formas de exercício do direito de acesso e retificação: Por pedido escrito ao responsável, no endereço postal sito na Rua Prof. Vieira de Almeida, n.° 5-3.°F, 1600-664 Lisboa e por correio eletrónico em victor.alsi@hotmail.com
+Formas de exercício do direito de acesso e retificação: Por pedido escrito ao responsável, no endereço postal sito na [morada] e por correio eletrónico em victor.alsi@hotmail.com
 Interconexões de tratamentos: Não há;
 Transferências de dados para países terceiros: Não há;
 Prazo de conservação: 3 anos após o fim do estudo

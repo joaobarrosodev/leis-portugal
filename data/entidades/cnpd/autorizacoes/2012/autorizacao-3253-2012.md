@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:43445
 title: Autorização da CNPD n.º 3253/2012
 short_title: null
-summary: DRA. ISALTINA MARTINS NICOLAU — Cartão Sifarma - Gestão de utentes da farmácia
+summary: DRA. [nome] — Cartão Sifarma - Gestão de utentes da farmácia
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: DRA. ISALTINA MARTINS NICOLAU'
+- 'Entidade: DRA. [nome]'
 language: por
 version:
   kind: original
@@ -76,8 +76,7 @@ validation:
 
 1
 Proc. n.º 4268/ 2012
-AUTORIZAÇÃO N.º 3253/ 2012 1. A Associação Nacional das Farmácias e a entidade Farmácia Nicolau de Isaltina
-Martins Nicolau vieram solicitar autorização para o tratamento de dados no âmbito do
+AUTORIZAÇÃO N.º 3253/ 2012 1. A Associação Nacional das Farmácias e a entidade Farmácia [nome] vieram solicitar autorização para o tratamento de dados no âmbito do
 SIFARMA. Na Deliberação n.º 19/2002, de 5 de Fevereiro, a CNPD delimitou as condições em que podem ser tratados os dados pessoais no âmbito do SIFARMA.
 2. Através da Autorização n.º 169/2002, de 7 de Outubro, aprovou a CNPD uma «Autorização Geral» que servirá de enquadramento ao tratamento realizado pela ANF e pelas respectivas farmácias, enquanto responsáveis conjuntos pelo tratamento, nos termos do artigo 3.º alínea d) da Lei 67/98, de 26 de Outubro.
 O «Módulo Central» – da responsabilidade da ANF – não permite a esta entidade ter acesso a dados nominativos, tendo apenas acesso ao «código de barras» em poder dos utentes, sem que seja possível a sua identificação.
@@ -101,7 +100,7 @@ Nos termos do artigo 23.º n.º 1 al. f) da Lei 67/98, de 26 de Outubro, compete
 a) Em relação aos dados de identificação – Caso o titular dos dados não tenha exercido uma oposição expressa ao tratamento, o prazo de conservação de deverá ser de 10 anos sobre o último contacto ou logo que haja conhecimento da morte do titular;
 b) Em relação ao histórico de medicamentos – Entende-se que não deverá ser acessível – de forma individualizada – a informação sobre histórico de medicamentos por período superior a 2 anos.
 Em face do exposto a CNPD autoriza o tratamento de dados no âmbito do Sifarma consignando-se, nos termos dos artigos 7.º n.º 2, 28.º n.º 1 al. a), 29.º e 30.º da Lei 67/98, de 26 de Outubro, o seguinte:
-1. Responsáveis: Farmácia Nicolau de Isaltina Martins Nicolau.
+1. Responsáveis: Farmácia [nome].
 2. Categorias de dados pessoais tratados: nome, código de barras (produzido automaticamente), morada, telefones de contacto, e-mail, n.º de contribuinte, n.º de BI ou passaporte, data de nascimento, sexo, histórico de consumos e perfil farmacoterapêutico (alergias, condição particular – patologia – reacção adversa).
 3. Finalidade: Gestão de utentes da farmácia, de aviamento de medicamentos e respectivo histórico, registo e controlo dos testes analíticos do utente. Os dados são centralizados na ANF de forma não nominativa para permitir a partilha da informação sobre histórico de medicamentos pelas farmácias aderentes ao sistema quando tenha sido dado o consentimento pelo utente.
 4. Entidades a quem podem ser transmitidos: Os dados são transmitidos pelas farmácias à ANF, não sendo possível à ANF ter acesso à identificação dos titulares dos dados.

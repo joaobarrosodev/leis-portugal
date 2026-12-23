@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:26892
 title: Autorização da CNPD n.º 190/2011
 short_title: null
-summary: ABÍLIO REIS - COORDENADOR NACIONAL DO RIETE — estudo observacional para avaliar o diagnóstico, tratamento e prevenção
-  do tromboembolismo venoso na prática corrente (estudo RIETE)…
+summary: '[nome] - COORDENADOR NACIONAL DO RIETE — estudo observacional para avaliar o diagnóstico, tratamento e prevenção
+  do tromboembolismo venoso na prática corrente (estudo RIETE)…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ABÍLIO REIS - COORDENADOR NACIONAL DO RIETE'
+- 'Entidade: [nome] - COORDENADOR NACIONAL DO RIETE'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇAO DE DADOS
 Processo n.º 9569/2010
 AUTORIZAÇÃO N.º 90
 /2011
-Abílio Reis notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar o diagnóstico, tratamento e prevenção do tromboembolismo venoso na prática clínica corrente (Estudo RIETE).
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar o diagnóstico, tratamento e prevenção do tromboembolismo venoso na prática clínica corrente (Estudo RIETE).
 Serão incluídos no estudo os doentes com a patologia, seguidos nos centros participantes. O médico assistente, investigador no estudo, solicitará consentimento informado, cuja declaração deverá ser arquivada no processo clínico do doente.
 Os dados serão recolhidos num caderno de recolha de dados em formato electrónico.
 No "caderno de recolha de dados" não há identificação nominal dos titulares, sendo aposto um código de doente. A chave desta codificação só pode ser conhecida do médico assistente.
@@ -100,7 +100,7 @@ Dias úteis das 10 às 13 h 1
 
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
-Responsável pelo tratamento: Abílio Reis
+Responsável pelo tratamento: [nome]
 Finalidade: estudo observacional para avaliar o diagnóstico, tratamento e prevenção do tromboembolismo venoso na prática clínica corrente (Estudo RIETE).
 Categoria de Dados pessoais tratados: código do doente, código do médico investigador, dados demográficos (peso, altura, idade e sexo), sinais vitais, diagnóstico, sintomas, factores de risco, resultados de análises laboratoriais, tratamento, seguimento médico e eventos adversos.
 Entidades a quem podem ser comunicados: Não há.

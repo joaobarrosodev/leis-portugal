@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:6573
 title: Autorização da CNPD n.º 1623/2008
 short_title: null
-summary: GUSTAVO MARCONDES DUARTE ROCHA — Avaliação da Associação entre Displasia Broncopulmunar e Haplótipos HLA do Sistema
-  Maior de Histocompatibilidade - Estudo Clínico…
+summary: '[nome] — Avaliação da Associação entre Displasia Broncopulmunar e Haplótipos HLA do Sistema Maior de Histocompatibilidade
+  - Estudo Clínico…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: GUSTAVO MARCONDES DUARTE ROCHA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.° 339/08
 AUTORIZAÇÃO N.° | 023/2008
-Gustavo Marcondes Duarte Rocha veio notificar à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo epidemiológico, prospectivo, em recém-nascidos com idade gestacional inferior a 30 semanas, com o objectivo de determinar os haplótipos mais frequentes nos doentes com diplasia broncopulmunar (DBP) .
+[nome] veio notificar à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo epidemiológico, prospectivo, em recém-nascidos com idade gestacional inferior a 30 semanas, com o objectivo de determinar os haplótipos mais frequentes nos doentes com diplasia broncopulmunar (DBP) .
 O estudo será efectuado nos serviços de neonatologia do Hospital de S. João e da
 Maternidade Júlio Dinis. Será solicitado, pelo médico assistente e que tem, simultaneamente, a qualidade de investigador, o consentimento dos pais para a participação dos recém-nascidos em condições de inclusão no estudo.
 As declarações de consentimento são guardadas pelos médicos investigadores.
@@ -96,7 +96,7 @@ Deliberação.
 A informação tratada é recolhida de forma lícita (art.° 5°, n.º1 al. a) da Lei 67/98), para finalidades determinadas, explícitas e legítimas (cf. al. b) do mesmo artigo) e a informação recolhida não é excessiva.
 O fundamento de legitimidade será o consentimento dos representantes legais do recém-nascido.
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28°, n.º1, alínea a) e 30° da Lei n.º 67/98, de 26 de Outubro, e as condições e limites fixados na referida Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Gustavo Marcondes Duarte Rocha
+Responsável pelo tratamento: [nome]
 Finalidade: estudo epidemiológico, prospectivo, em recém-nascidos com idade gestacional inferior a 30 semanas, com o objectivo de determinar os haplótipos mais frequentes nos doentes com diplasia broncopulmunar (DBP) .
 Categoria de Dados pessoais tratados: código do doente, data de nascimento, idade gestacional, sexo, peso ao nascer, atraso de crescimento intra-uterino, gestação vigiada, corticóides antenatal, parto, indice Apgar, haplótipo, cargas hidricas/nutrição, dia de peso mínimo, perda de peso, morbilidade neonatal, óbito, relatório da autópsia, e história materna (doenças crónicas, patologias da gravidez)....
 Entidades a quem podem ser comunicados: Não há.

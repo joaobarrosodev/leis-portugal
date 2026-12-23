@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:57851
 title: Autorização da CNPD n.º 7330/2013
 short_title: null
-summary: 'Gualter Francisco Duarte Brazuna Cândido — Finalidade Instalado em: Formulário de Notificação Geral: Notificação
-  Geral'
+summary: '[nome] — Finalidade Instalado em: Formulário de Notificação Geral: Notificação Geral'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Gualter Francisco Duarte Brazuna Cândido'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N° 7 330 / 2013
 I. Pedido de autorização
-Gualter Francisco Duarte Brazuna Cândido notificou à CNPD um tratamento de dados pessoais decorrente do registo da informação no processo clínico eletrónico de toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes ações em todos os setores e etapas de atendimento do utente, nas quais se incluem:
+[nome] notificou à CNPD um tratamento de dados pessoais decorrente do registo da informação no processo clínico eletrónico de toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes ações em todos os setores e etapas de atendimento do utente, nas quais se incluem:
 a) Registo clínico;
 b) Prescrição medicamentosa através de receita eletrónica;
 c) Gestão de consultas;
@@ -141,7 +140,7 @@ Quanto à segurança da informação, deve o responsável pelo tratamento adotar
 III. Decisão
 Deste modo, a CNPD autoriza o tratamento de dados - cf. n.º 2 e n.° 4 do artigo 7.°, alínea a) do n.º 1 do artigo 28.°, alínea b) do n.º° 1 do artigo 23.° e artigo 30.° da LPD -com as condições acima referidas.
 Termos do tratamento:
-1. Responsável: Gualter Francisco Duarte Brazuna Cândido 2. Categorias de dados pessoais tratados: n.º de processo, nome, sexo, data de nascimento, morada, estado civil, profissão, filiação, habilitações literárias, n.° de
+1. Responsável: [nome] 2. Categorias de dados pessoais tratados: n.º de processo, nome, sexo, data de nascimento, morada, estado civil, profissão, filiação, habilitações literárias, n.° de
 BI/Passaporte/Carta de Condução, NIF, n.º de utente, subsistema de saúde, seguro de saúde, regime de comparticipação medicamentosa/isenção, dados clínicos (anamnese, história clínica, exame físico, diagnóstico, prognóstico, MCD, terapêutica, dados sobre os medicamentos prescrito, número da Ordem dos Médicos do prescritor, código do local de prescrição e dados da receita - número da receita, data da prescrição, tipo de receita - renovável/ não renovável - notas e avaliação de enfermagem, alta, pareceres médicos, processo cirúrgico). São ainda registados os dados de marcação de consultas e de faturação.
 3. Finalidade: Gestão do processo clínico e prescrição medicamentosa eletrónica.
 4. Entidades a quem podem ser transmitidos:

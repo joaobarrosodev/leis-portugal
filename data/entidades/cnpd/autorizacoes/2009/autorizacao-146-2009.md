@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:13867
 title: Autorização da CNPD n.º 146/2009
 short_title: null
-summary: SÓNIA CRISTINA CORREIA — Estudo científico para tese de mestrado "Anomalias congénitas através de técincas de procriação
-  medicamente assistida"…
+summary: '[nome] — Estudo científico para tese de mestrado "Anomalias congénitas através de técincas de procriação medicamente
+  assistida"…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: SÓNIA CRISTINA CORREIA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.° 6894/08
 AUTORIZAÇÃO N.° 1Y//2009
-Sónia Cristina Correia, embriologista clínica da Unidade de Medicina de Reprodução da Maternidade Dr. Alfredo da Costa, notificou à CNPD um tratamento de dados pessoais, com a finalidade de elaborar um estudo retrospectivo sobre a Anomalias
+[nome], embriologista clínica da Unidade de Medicina de Reprodução da Maternidade Dr. Alfredo da Costa, notificou à CNPD um tratamento de dados pessoais, com a finalidade de elaborar um estudo retrospectivo sobre a Anomalias
 Congénitas e Procriação Medicamente Assistida
 O projecto de investigação será desenvolvido na Unidade de Medicina de Reprodução da Maternidade Dr. Alfredo da Costa (UMR-MAC) e numa Clínica de Procriação
 Medicamente Assistida - Cemare - Centro Medico de Assistência à Reprodução.
@@ -107,7 +107,7 @@ Rua de São Bento, 148-3° • 1200-821 LISBOA 21 393 00 39
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28°, n.º1, alínea a) e 30° da Lei n.º 67/98, de 26 de Outubro, e as condições e limites fixados na referida Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Sónia Cristina Correia
+Responsável pelo tratamento: [nome]
 Finalidade: estudo retrospectivo sobre a Anomalias Congénitas e Procriação
 Medicamente Assistida
 Categoria de Dados pessoais tratados: código do doente, idade da mãe, causa e anos de infertilidade, técnica de PMA, gravidez única ou gemelar, peso do recém-nascido, idade gestacional e anomalias congénitas nos bebés.

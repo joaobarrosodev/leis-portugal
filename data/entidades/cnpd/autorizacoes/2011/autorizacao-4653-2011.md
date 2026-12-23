@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:31537
 title: Autorização da CNPD n.º 4653/2011
 short_title: null
-summary: Dr. Duarte Pignatelli — Estudos clinicos observacionais (não intervent)
+summary: Dr. [nome] — Estudos clinicos observacionais (não intervent)
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Dr. Duarte Pignatelli'
+- 'Entidade: Dr. [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Processo n.º 3260/2011
 AUTORIZAÇÃO N.° 4653
 /2011
-Duarte Pignatelli notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para determinar a frequência dos factores de risco associados ao Síndrome Metabólico.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para determinar a frequência dos factores de risco associados ao Síndrome Metabólico.
 A entidade encarregue do processamento da informação é a KeyPoint Consultoria
 Científica, Lda, com a qual deve o responsável pelo tratamento celebrar o contrato previsto no artigo 14.° da Lei n.° 67/98, de 26 de Outubro.
 O estudo será composto por duas fases, sendo a primeira retrospectiva - com vista a caracterizar os doentes com a patologia - e a segunda constituída por uma análise genética, identificando-se as alterações genéticas mediante uma análise sanguínea do participante no estudo e de um familiar com grau de consanguinidade.
@@ -105,7 +105,7 @@ Deliberação.
 A informação tratada é recolhida de forma lícita (art.° 5°, n.º1 al. a) da Lei 67/98), para finalidades determinadas, explícitas e legítimas (cf. al. b) do mesmo artigo) e não é excessiva.
 O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 Assim, de acordo com as disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a) do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: Duarte Pignatelli
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para determinar a frequência dos factores de risco associados ao Síndrome Metabólico.
 Categoria de Dados pessoais tratados: código do doente, dados demográficos (ano de nascimento, sexo, peso, altura e perímetro abdominal), história clínica, patologias
 Rua de São Bento, 148-3° • 1200-821 LISBOA 21 393 00 39

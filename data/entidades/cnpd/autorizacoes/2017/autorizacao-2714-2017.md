@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:102584
 title: Autorização da CNPD n.º 2714/2017
 short_title: null
-summary: Maria João de Sousa Seixas — Investigação científica (Projeto de investigação científica do doutoramento em Criminologia
-  da Faculdade de Direito da Universidade do Porto)…
+summary: '[nome] — Investigação científica (Projeto de investigação científica do doutoramento em Criminologia da Faculdade
+  de Direito da Universidade do Porto)…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria João de Sousa Seixas'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 2714 12017
 I. Pedido
-Maria João de Sousa Seixas, no âmbito de Doutoramento em Criminologia da Faculdade de
+[nome], no âmbito de Doutoramento em Criminologia da Faculdade de
 Direito da Universidade do Porto, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais para realização de um estudo intitulado "Precursores dos traços psicopáticos na infância e pré-adolescência: trajetórias de desenvolvimento e implicações para o comportamento antissocial".
 Trata-se de projeto de investigação com dois objetivos principais: desenvolver e validar uma medida dos traços interpessoais precursores da boldness (características do domínio interpessoal da psicopatia) em crianças e pré-adolescentes e estudar a relação entre os traços psicopáticos e o comportamento antissocial e agressivo na infância e pré-adolescência.
 O estudo terá como participantes aproximadamente 1000 crianças entre os 8 e 12 anos, a frequentar o 4.° ao 6.° ano de escolaridade em escolas públicas dos 1.° e 2.° ciclos do ensino
@@ -115,7 +115,7 @@ A informação tratada é recolhida de forma lícita (artigo 5.°, n.º1 alínea
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.º 1 do artigo 30.° da
 LPDP, consignando-se o seguinte:
-Responsável pelo tratamento: Maria João de Sousa Seixas;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "Precursores dos traços psicopáticos na infância e pré-adolescência: trajetórias de desenvolvimento e implicações para o comportamento antissocial";
 Categoria de Dados pessoais tratados: código de participação; dados sociodemográficos dos alunos e dos pais/encarregados de educação (idade, data de nascimento, sexo, estado civil, nacionalidade, língua de origem, país e localidade onde reside, país onde cresceu, ano de escolaridade completado e que frequenta, situação familiar, profissão, número, rendimento mensal e composição de agregado familiar); Comportamentos antissociais e agressivos;
 Traços de personalidade; Estado emocional nas últimas semanas.

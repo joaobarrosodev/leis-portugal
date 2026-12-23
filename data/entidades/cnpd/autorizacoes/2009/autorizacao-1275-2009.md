@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:15146
 title: Autorização da CNPD n.º 1275/2009
 short_title: null
-summary: JERÓNIMA ISABEL CARVALHO CORREIA RAPOSO — ESTUDO EPIDEMIOLÓGICO PARA IDENTIFICAR OS FACTORES ASSOCIADOS À VARIAÇÃO
-  DE PESO NOS DOENTES COM DEPRESSÃO…
+summary: '[nome] — ESTUDO EPIDEMIOLÓGICO PARA IDENTIFICAR OS FACTORES ASSOCIADOS À VARIAÇÃO DE PESO NOS DOENTES COM DEPRESSÃO…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JERÓNIMA ISABEL CARVALHO CORREIA RAPOSO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -82,7 +81,7 @@ Processo n.º 15/19/09
 I275
 /2009
 AUTORIZAÇÃO N.°
-Jerónima Isabel Carvalho Correia Raposo, dietista, no âmbito da sua tese de mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo epidemiológico para identificar os factores associados à variação de peso nos doentes com depressão.
+[nome], dietista, no âmbito da sua tese de mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo epidemiológico para identificar os factores associados à variação de peso nos doentes com depressão.
 Serão incluídos no estudo os doentes, de ambos os sexos, com idade igual ou superior a 18 anos, com diagnóstico de depressão, que frequentam a consulta de psiquiatria no Hospital do
 Barreiro, que dêem o seu consentimento informado escrito. A declaração de consentimento deverá ser arquivada no processo clínico do doente.
 Os dados serão recolhidos através do acesso ao processo clínico e resposta a questionário.
@@ -103,7 +102,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28°, n.º1, alinea a) e 30° da Lei n.º 67/98, de 26 de Outubro, e as condições e limites fixados na referida
 Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Jerónima Isabel Carvalho Correia Raposo
+Responsável pelo tratamento: [nome]
 Finalidade: estudo epidemiológico para identificar os factores associados à variação de peso nos doentes com depressão
 Categoria de Dados pessoais tratados: código do doente, idade, sexo, altura, peso e suas variações, indice de massa corporal, perímetro abdominal, massa gorda, tipo de depressão, hábitos alimentares, actividade física e fármacos.
 Entidades a quem podem ser comunicados: Não há.

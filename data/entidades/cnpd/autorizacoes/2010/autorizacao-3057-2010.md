@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:23988
 title: Autorização da CNPD n.º 3057/2010
 short_title: null
-summary: ANTÓNIO CANAVEIRA PAULA DE CAMPOS/Farmacia Silmar — Videovigilância - Instalações - Farmácia - Rua S. Lázaro - Lisboa
+summary: '[nome]/Farmacia Silmar — Videovigilância - Instalações - Farmácia - [morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANTÓNIO CANAVEIRA PAULA DE CAMPOS/Farmacia Silmar'
+- 'Entidade: [nome]/Farmacia Silmar'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.º 3374/08
-AUTORIZAÇÃO N.º 3OS) /2010 1. António Canaveira Paula de Campos veio notificar o tratamento de videovigilância a realizar na Farmácia Silmar sita na Rua de S. Lázaro 128 -
+AUTORIZAÇÃO N.º 3OS) /2010 1. [nome] veio notificar o tratamento de videovigilância a realizar na Farmácia Silmar sita na [morada]
 Lisboa.
 A empresa declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 3 câmaras na sala de atendimento ao púbico e porta de entrada (junto de máquina ATM).
@@ -99,7 +99,7 @@ Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequad
 Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de actos ilícitos - tarefa que é desempenhada na prossecução do interesse público, em complementaridade e subsidiariedade face às competências das forças e serviços de segurança - podendo a informação recolhida vir a ser utilizada como prova da infracção.
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a actividade laboral segundo o artigo 20.° do Código do Trabalho (?).
 Considera-se, por isso, legitimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - António Canaveira Paula de Campos/ Farmácia
+1. Responsável pelo tratamento - [nome]
 Sılmar.
 2. Finalidade - Protecção de pessoas e bens 3. Destinatário dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98.

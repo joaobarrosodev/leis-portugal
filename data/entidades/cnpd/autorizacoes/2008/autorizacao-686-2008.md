@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:3396
 title: Autorização da CNPD n.º 686/2008
 short_title: null
-summary: ANA ESTER FREITAS MACIEL — Trabalho de fim de curso
+summary: '[nome] — Trabalho de fim de curso'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANA ESTER FREITAS MACIEL'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSAO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n° 1898/08
 AUTORIZAÇÃO N° 686/08 1. O Pedido
-Ana Ester Freitas Maciel vem notificar a Comissão Nacional de Protecção de Dados (CNPD) de um tratamento de dados pessoais de alunos, professores e encarregados de educação da Escola EB 2,3/S de Valença, que tem por finalidade conhecer a "realidade dos alunos dos cursos de educação e formação", no âmbito do trabalho final do Curso de Especialização em Educação Especial da Universidade Lusíada do Porto.
+[nome] vem notificar a Comissão Nacional de Protecção de Dados (CNPD) de um tratamento de dados pessoais de alunos, professores e encarregados de educação da Escola EB 2,3/S de Valença, que tem por finalidade conhecer a "realidade dos alunos dos cursos de educação e formação", no âmbito do trabalho final do Curso de Especialização em Educação Especial da Universidade Lusíada do Porto.
 2. Metodologia
 A 15 alunos do 8º ano de escolaridade de cursos de educação/formação e ao mesmo número de alunos do 8º ano de currículo normal será solicitado o preenchimento das
 Escalas de Achenbach (questionários juntos aos autos). Os alunos têm idades compreendidas entre os 15 e os 19 anos. Questionários idênticos sobre os educandos serão preenchidos pelos encarregados de educação e pelos professores - cf. Manual apenso.
@@ -111,7 +111,7 @@ DE PROTECÇÃO DE DADOS afigura-se pertinente, adequada e estritamente necessár
 A Comissão Nacional de Protecção de Dados considera existir legitimidade para o tratamento dos dados desde que pelos titulares seja dado consentimento livre, específico e informado (artigos 3° alínea h) e 7° n°2 da Lei 67/98, de 26.10).
 IV. Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados autoriza o tratamento de dados pessoais supra apreciado, nos termos dos artigos 27.° nº1, 28 nº1 alínea a) e 30.º n°1 da Lei n.º 67/98, de 26 de Outubro, consignando-se o seguinte:
-1 - Responsável do tratamento: Ana Ester Freitas Maciel 2 - Categorias de dados pessoais tratados:
+1 - Responsável do tratamento: [nome] 2 - Categorias de dados pessoais tratados:
 Dados referentes ao aluno - Código de identificação do aluno, idade, sexo, ano de escolaridade, profissão do pai e da mãe e respostas aos questionários.
 Dados referentes aos professores - Idade, escola, ano de escolaridade e data da avaliação.
 Dados referentes aos encarregados de educação - pai/mãe/outro - idade, sexo, data de avaliação, ano de escolaridade e profissão do pai e da mãe.

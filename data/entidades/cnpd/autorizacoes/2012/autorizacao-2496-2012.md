@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:42734
 title: Autorização da CNPD n.º 2496/2012
 short_title: null
-summary: Isabel Maria Costa Soares — Estudo Clínico
+summary: '[nome] — Estudo Clínico'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Isabel Maria Costa Soares'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.° 978/2012
 AUTORIZAÇÃO N.° 2496 12012 1. Do Pedido
-Isabel Maria Costa Soares notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para "Avaliação de comportamentos perturbados de vinculação e psicopatologia no período pré-escolar: prevalência, acordo inter-informadores e validade das medidas".
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para "Avaliação de comportamentos perturbados de vinculação e psicopatologia no período pré-escolar: prevalência, acordo inter-informadores e validade das medidas".
 Serão incluídos no estudo 135 crianças entre os três e os cinco anos, que frequentem jardins de-infância da zona Norte de Portugal (Porto, Braga, Viana do Castelo, Vila Real e Bragança), e 135 crianças da mesma idade, referenciadas para o atendimento de Serviços de
 Psicologia/Psiquiatria/Pedopsiquiatria, e as respectivas mães.
 Aos participantes no estudo será solicitado que participem em duas situações de interacção que serão filmadas, assim como será pedido às mães que preencham cinco questionários relativos a si mesmas e aos seus filhos, que colaborem em duas entrevistas gravadas em formato áudio e que o educador-de-infância responda também a dois questionários e a uma entrevista gravada em formato áudio. Simultaneamente, será colhida uma amostra da saliva da criança.
@@ -125,7 +125,7 @@ Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.º 1 do artigo 28º e art. 30° da Lei de Protecção de Dados, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Isabel Maria Costa Soares
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para "Avaliação de comportamentos perturbados de vinculação e psicopatologia no período pré-escolar: prevalência, acordo inter-informadores e validade das medidas".
 Categoria de Dados pessoais tratados:
 - dos pais: código do participante, dados sócio-demográficos (idade, escolaridade, profissão, situação profissional, estado civil), n.º de filhos, n.º de filhos com NEE ou com algum tipo de medida de protecção, n.º de pessoas do agregado familiar e membros que o compõe, tipo de estrutura familiar, habitação própria/arrendada, localização urbana/rural, condições económicas, condições de habitabilidade, história familiar de maus tratos/abandono/abuso sexual/conduta violenta/doença mental/comportamentos aditivos/doença física incapacitante, qualidade das relações familiares, redes de apoio, práticas educativas parentais, gravação da voz e filmagens de interacção com a criança;

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:75529
 title: Autorização da CNPD n.º 2895/2015
 short_title: null
-summary: Sandra Passos Osório Arteiro Moreira — Gravação sonora de aulas.
+summary: '[nome] — Gravação sonora de aulas.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Sandra Passos Osório Arteiro Moreira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 2895 12015
 I. Pedido
-Sandra Passos Osório Arteiro Moreira, no âmbito da sua tese de Mestrado em
+[nome], no âmbito da sua tese de Mestrado em
 Educação Especial pela Universidade Fernando Pessoa, notificou à Comissão
 Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais que consiste na gravação sonora de aulas.
 Serão gravadas aulas de uma turma do Curso Profissional de Técnico Auxiliar de saúde - 11.° ano, da qual a responsável é professora de duas disciplinas. O objetivo da gravação será o de analisar a interação da sala de aula.
@@ -118,7 +118,7 @@ As gravações deverão ser guardadas de modo a que seja garantida a segurança 
 Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.
 ° 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Sandra Passos Osório Arteiro Moreira;
+Responsável pelo tratamento: [nome];
 Finalidade: gravação sonora de aulas no âmbito de tese de Mestrado em Educação
 Especial pela Universidade Fernando Pessoa;
 Categoria de Dados pessoais tratados: voz;

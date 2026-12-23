@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:22809
 title: Autorização da CNPD n.º 1616/2010
 short_title: null
-summary: JOÃO NUNO GONÇALVES RIBEIRO — Tese de Mestrado na area do Desenvolvimento da Criança
+summary: '[nome] — Tese de Mestrado na area do Desenvolvimento da Criança'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOÃO NUNO GONÇALVES RIBEIRO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.º 1828/2010
 AUTORIZAÇÃO N.° (6/612010
-João Nuno Gonçalves Ribeiro, no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de realizar um estudo para avaliar o perfil psicomotor de crianças e o seu relacionamento com o seu desempenho escolar.
+[nome], no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de realizar um estudo para avaliar o perfil psicomotor de crianças e o seu relacionamento com o seu desempenho escolar.
 Serão incluídos no estudo os alunos do Agrupamento de Escolas Pêro da Covilhã, que realizarão uma bateria psicomotora de testes com duração aproximadamente de duas horas.
 A recolha de dados nominativos prende-se com a necessidade de posterior comparação do desempenho psicomotor com o aproveitamento escolar.
 Os destinatários serão ainda informados sobre a natureza facultativa da sua participação e garantida a confidencialidade e anonimato no tratamento.
@@ -93,7 +93,7 @@ O fundamento de legitimidade é o consentimento expresso dos titulares dos dados
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS da lei, interpretada à luz da Convenção Internacional dos Direitos da Criança, ela própria preste a sua anuência à recolha de dados pessoais para participação no estudo.
 Assim, nos termos da alínea d) do n.º1 do artigo 28° da Lei 67/98, com as condições e limites aqui fixados, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: João Nuno Gonçalves Ribeiro
+Responsável pelo tratamento: [nome]
 Finalidade: estudo para avaliar o perfil psicomotor de crianças e o seu relacionamento com o seu desempenho escolar.
 Categoria de Dados pessoais tratados: nome, sexo, data de nascimento, data da observação, bateria psicomotora (tonicidade, equilibração, lateralização, noção do corpo, estruturação espácio-temporal, praxia global e praxia fina) e aproveitamento escolar.
 Entidades a quem podem ser comunicados: Não há.

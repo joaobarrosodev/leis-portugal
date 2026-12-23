@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:8181
 title: Autorização da CNPD n.º 1089/2004
 short_title: null
-summary: IRMÃS PASSOS MACIEL - L.D.A. — Videovigilância
+summary: '[nome] - L.D.A. — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: IRMÃS PASSOS MACIEL - L.D.A.'
+- 'Entidade: [nome] - L.D.A.'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n° 201/04
 AUTORIZAÇÃO N° O9
-/2004 1.1. Irmãs Passos Maciel, Lda veio notificar a esta CNPD o tratamento de videovigilância destinado a colocar na sua loja nos termos que identifica nos autos.
+/2004 [nome], Lda veio notificar a esta CNPD o tratamento de videovigilância destinado a colocar na sua loja nos termos que identifica nos autos.
 II. - Apreciando e Decidindo:
 1. Através da Deliberação 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios gerais e o enquadramento legal sobre o tratamento de dados de videovigilância, tendo aí definido os parâmetros gerais a que o mesmo deve obedecer.
 Assim, qualquer apreciação jurídica sobre tal matéria deve ter necessariamente em conta o entendimento vertido nessa Deliberação restando aferir in concreto os pressupostos aludidos na citada Deliberação da CNPD.

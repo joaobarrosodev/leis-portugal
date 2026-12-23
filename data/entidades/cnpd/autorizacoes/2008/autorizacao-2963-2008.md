@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:11129
 title: Autorização da CNPD n.º 2963/2008
 short_title: null
-summary: ANA ISABEL ALMEIDA MARQUES — Acesso a dados clinicos
+summary: '[nome] — Acesso a dados clinicos'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANA ISABEL ALMEIDA MARQUES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -133,7 +133,7 @@ Parece acautelada a questão da separação lógica entre os dados relativos à 
 O prazo de conservação tendo em atenção a realidade em presença parece ser razoável.
 IV.DECISÃO
 Em presença do exposto, decide-se considerar como legítimo, o tratamento notificado e consequentemente se autoriza o mesmo, de acordo com o plasmado nos normativos combinados dos art°s 7°/n°2, 23/n°1 al.b), 28° e 30° da Lei n°67/98 de 26 de Out e nas seguintes condições:
-1.Responsável: ANA ISABEL ALMEIDA MARQUES com domicílio profissional em Centro Comercial Brasil - Loja 1 Ava do Brasil n°43 - Lisboa;
+1.Responsável: [nome] com domicílio profissional em Centro Comercial Brasil - Loja 1 Ava do Brasil n°43 - Lisboa;
 2.Finalidade: Gestão administrativa e de consultas de reeducação alimentar dos clientes;
 3. Categorias dos dados:
 a)Dados de identificação - nome, morada, contactos telefónicos, data de nascimento, naturalidade, estado civil e ainda a profissão;

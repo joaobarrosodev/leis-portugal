@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:55675
 title: Autorização da CNPD n.º 5301/2013
 short_title: null
-summary: Leopoldo José Leonardo Gonçalves Leitão — Estudo Observacional
+summary: '[nome] — Estudo Observacional'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Leopoldo José Leonardo Gonçalves Leitão'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Proc. N.9: 4995/2013 | 1
 COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N° S3 01 12013 1. Do Pedido
-Leopoldo José Leonardo Gonçalves Leitão, no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional para a avaliar a eficácia da intervenção Touchpoints pré e pós-natal (ITPPN) nos seguintes domínios: perceção materna acerca do comportamento do bebe, capacidade materna para cuidar do bebé, perceção materna acerca do comportamento regulatório do bebé, investimento materno, vinculação materna pós-natal e respostas de cortisol salivar do bebé.
+[nome], no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional para a avaliar a eficácia da intervenção Touchpoints pré e pós-natal (ITPPN) nos seguintes domínios: perceção materna acerca do comportamento do bebe, capacidade materna para cuidar do bebé, perceção materna acerca do comportamento regulatório do bebé, investimento materno, vinculação materna pós-natal e respostas de cortisol salivar do bebé.
 Esta investigação estrutura-se em três momentos distintos, a saber, numa entrevista pré-natal (35-36 semanas de gestação), numa entrevista pós-natal (0-72 horas de vida do bebé) e numa visita domiciliária três meses após o parto para avaliar a qualidade da interação mãe-bebé, a vinculação materna pós-natal, o investimento parental na criança e as respostas de cortisol salivar do bebé face a uma situação moderadamente stressante (rotina do banho), em três momentos diferentes (antes do banho, 25 minutos depois do banho e 40 minutos depois do banho).
 Serão incluídas no estudo aproximadamente cem mulheres grávidas, nulíparas e saudáveis; no final do terceiro trimestre, com feto único e com gravidez vigiada, sem consumo de álcool ou drogas ilícitas, de nacionalidade portuguesa, com idade compreendida entre vinte e trinta e quatro anos e que recorram ao Serviço de
 Ginecologia-Obstetrícia do Hospital Beatriz Angelo. As participantes serão divididas em grupo experimental, sujeito a uma intervenção de uma hora sobre o imaginário parental, e grupo de controlo.
@@ -130,7 +130,7 @@ DE PROTECÇÃO DE DADOS
 Atente-se que havendo absoluta necessidade de se usarem amostras identificadas ou identificáveis, estas devem ser codificadas, ficando os códigos armazenados separadamente, mas sempre em instituições públicas (cfr. n.º 11 do artigo 19.° da Lei n.º 12/2005, de 26 de janeiro).
 III. Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º1 do artigo 28.° e do n.º 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Leopoldo José Leonardo Gonçalves Leitão
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para a avaliar a eficácia da intervenção Touchpoints pré e pós-natal (ITPPN) nos seguintes domínios: perceção materna acerca do comportamento do bebé, capacidade materna para cuidar do bebé, perceção materna acerca do comportamento regulatório do bebé, investimento materno, vinculação materna pós-natal e respostas de cortisol salivar do bebé.
 Categoria de Dados pessoais tratados: código de participante, grupo de estudo, dados demográficos (género e data de nascimento, nacionalidade, estatuto conjugal, com quem vive, profissão, estatuto laboral, escolaridade, nível sócio económico), dados do companheiro (nacionalidade, profissão, estatuto laboral, escolaridade), domínio da lingua portuguesa, expectativas sobre o uso da licença de maternidade e amamentação, ocorrências clínicas durante a gravidez, preparação para o parto, dados do parto, questionário mother and baby scales, questionário NBAS, Interacção mãe-filho(a) de acordo com os procedimentos da situação laboratorial, Escala de
 Investimento Parental na Criança, escala de vinculação materna pós-natal, recolha da saliva do bebé e gravações áudio e vídeo da interação mãe-bebé.

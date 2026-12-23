@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:60725
 title: Autorização da CNPD n.º 237/2014
 short_title: null
-summary: HERDEIROS DE BENVINDO JOSÉ DA SILVA — Videovigilância
+summary: HERDEIROS DE [nome] — Videovigilância
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: HERDEIROS DE BENVINDO JOSÉ DA SILVA'
+- 'Entidade: HERDEIROS DE [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processos n° 10077/08 1
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.° 23 7 12014
-Herdeiros de Benvindo José da Silva, Lda. veio notificar um tratamento de dados de videovigilância a efetuar nas suas instalações sitas na Rua dos Pescadores, n.º9 na
+[nome], Lda. veio notificar um tratamento de dados de videovigilância a efetuar nas suas instalações sitas na [morada]
 Costa da Caparica.
 Não há comissão de trabalhadores.
 Pretende-se a colocação de 14 câmaras que abrangem as seguintes áreas: interior -hall de entrada, porta de entrada do edifício, portas de entrada do bar; exterior -fachadas frontais e laterais portões, porta da lavandaria, vedação, entradas dos quartos e janelas.
@@ -99,7 +99,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Mais se acrescenta que as imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a atividade laboral segundo o artigo 20.° do Código do Trabalho (').
 Considera-se, por isso, parcialmente legítimo o tratamento - (artigo 7.°, n.° 2, e 28., n.° 1, alínea a), da LPD) - que se autoriza nas seguintes condições:
-1. Responsável pelo tratamento - Herdeiros de Benvindo José da Silva, Lda.
+1. Responsável pelo tratamento - Herdeiros de [nome], Lda.
 2. Finalidade - Proteção de pessoas e bens.
 3. Comunicação de dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da LPD.

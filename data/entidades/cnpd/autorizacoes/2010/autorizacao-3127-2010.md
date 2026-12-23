@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:24221
 title: Autorização da CNPD n.º 3127/2010
 short_title: null
-summary: CÁTIA CARINA VIEIRA TEIXEIRA — estudo observacional no âmbito da tese de doutoramento
+summary: '[nome] — estudo observacional no âmbito da tese de doutoramento'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CÁTIA CARINA VIEIRA TEIXEIRA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.º 5012/2010
 AUTORIZAÇÃO N.º 3127 12010
-Cátia Carina Vieira Teixeira, no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar o impacto de 3 programas de reabilitação profissional (formação profissional, emprego protegido e reabilitação psicossocial) e de um programa de reabilitação residencial no funcionamento global, social e ocupacional, bem como na auto-estima, auto-conceito e qualidade de vida e sintomatologia de participantes com diagnóstico de esquizofrenia.
+[nome], no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar o impacto de 3 programas de reabilitação profissional (formação profissional, emprego protegido e reabilitação psicossocial) e de um programa de reabilitação residencial no funcionamento global, social e ocupacional, bem como na auto-estima, auto-conceito e qualidade de vida e sintomatologia de participantes com diagnóstico de esquizofrenia.
 Serão incluídos no estudo doentes com a patologia que frequentem a consulta externa do
 Centro Hospitalar Psiquiátrico de Coimbra. O médico assistente, investigador no estudo, solicitará consentimento informado, cuja declaração deverá ser arquivada no processo clínico do doente.
 Os dados serão recolhidos num caderno de recolha de dados em formato papel.
@@ -100,7 +100,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 O fundamento de legitimidade é o consentimento expresso do titular dos dados. Atenta a natureza da patologia, a obtenção do consentimento deverá revestir-se de especiais cuidados.
 Assim, nos termos do nº2 do artigo 7° e da alínea a) do n° 1 do artigo 28° da LPD, com as condições e limites fixados na referida Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o acesso aos dados pessoais dos doentes, constantes dos processos clínicos, para a elaboração do presente estudo.
-Responsável pelo tratamento: Cátia Carina Vieira Teixeira
+Responsável pelo tratamento: [nome]
 Finalidade: estudo observacional para avaliar o impacto de 3 programas de reabilitação profissional (formação profissional, emprego protegido e reabilitação psicossocial) e de um programa de reabilitação residencial no funcionamento global, social e ocupacional, bem como na auto-estima, auto-conceito e qualidade de vida e sintomatologia de participantes com diagnóstico de esquizofrenia.
 Categoria de Dados pessoais tratados: código do doente, dados demográficos (data de nascimento, sexo, escolaridade, freguesia, concelho, distrito e estado civil), diagnóstico clínico, nível de sintomatologia, dados relativos à actividade profissional, dados relativos aos parâmetros clínicos em estudo (qualidade de vida, auto-estima, auto-conceito, funcionamento global, social e ocupacional).
 Entidades a quem podem ser comunicados: Não há.

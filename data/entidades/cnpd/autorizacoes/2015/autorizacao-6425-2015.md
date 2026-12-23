@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:79179
 title: Autorização da CNPD n.º 6425/2015
 short_title: null
-summary: 'Miguel Albino Silva Fernandes do Gago — Estudo "Factores Preditivos de queda: abordagem clínica, cinética e neuroimagiológia".'
+summary: '[nome] — Estudo "Factores Preditivos de queda: abordagem clínica, cinética e neuroimagiológia".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Miguel Albino Silva Fernandes do Gago'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N. 642Í 12015
 I. Pedido
-Miguel Albino Silva Fernandes do Gago notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a inalidade de alaborar o estudo "Factores Preditivos de queda: abordagem clínica, cinética e neuroimagiológica".
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a inalidade de alaborar o estudo "Factores Preditivos de queda: abordagem clínica, cinética e neuroimagiológica".
 O objetivo principal do estudo consiste em avaliar os fatores preditivos de queda no idoso e no doente com doença neurológica, pretendendo-se que os resultados obtidos tenham uma repercussão prática no diagnóstico precoce e prevenção dessas quedas.
 A participação no estudo consiste na recolha de dados clínicos, cinéticos e neuroimagiológicos, no âmbito do acompanhamento clínico da doença.
 Serão realizadas provas neurológicas destinadas a avaliar a estabilidade postural, equilibrio e marcha durante as quais serão acoplados aos pulsos, tronco, coxas e tornozelos pequenos módulos eletrónicos portáteis de registo cinético. Durante a execução destas provas será efetuado registo em vídeo, de acesso apenas ao médico assistente.
@@ -118,7 +118,7 @@ A informação tratada é recolhida de forma lícita (artigo 5.°, n.º1 alínea
 O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 III. Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27., alínea a) do n.º 1 do artigo 28.° e artigo 30.° da Lei de Proteção de Dados, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Miguel Albino Silva Fernandes do Gago;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo "Factores Preditivos de queda: abordagem clínica, cinética e neuroimagiológica'**;
 Categoria de Dados pessoais tratados: Número codificado, Diagnóstico (Doença de
 Alzheimer, Doença de Parkinson, Doença Vascular Cerebral); Início da doença; Dados

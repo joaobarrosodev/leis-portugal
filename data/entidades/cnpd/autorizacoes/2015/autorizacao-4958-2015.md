@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:77660
 title: Autorização da CNPD n.º 4958/2015
 short_title: null
-summary: cristiane torraaca guimaraes — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: cristiane torraaca guimaraes'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -75,7 +75,7 @@ validation:
 # Autorização da CNPD n.º 4958/2015
 
 Processo n.º 7325/ 2015
-AUTORIZAÇÃO N.º 4958/ 2015 cristiane torraaca guimaraes, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação e endereço edif. alves bloco 8 rclj02 4950-854 monçao
+AUTORIZAÇÃO N.º 4958/ 2015 [nome], notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação e endereço [morada]
 O sistema é composto por 1 câmara, colocadas nos seguintes locais:
 Recepção/
 Há visualização das imagens em tempo real.
@@ -92,7 +92,7 @@ O tratamento de dados pessoais efetuado no âmbito da videovigilância enquadra-
 
 vida privada, previsto no n.º 2 do artigo 7º da LPD. O artigo 31.º da Lei n.º 34/2013, de 16 de maio, constitui o fundamento que legitima a instalação destes sistemas.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, alínea a), 29.º e 30.º, n.º 1.º da LPD, nos seguintes termos:
-Responsável cristiane torraaca guimaraes
+Responsável [nome]
 Finalidade Proteção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso

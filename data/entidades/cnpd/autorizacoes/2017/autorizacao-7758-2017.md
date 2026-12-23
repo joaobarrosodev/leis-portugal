@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:107636
 title: Autorização da CNPD n.º 7758/2017
 short_title: null
-summary: Alda Maria de Matos Amaral — Gestão administrativa de doentes, gestão de processos clínicos, prescrição medicamentosa
-  electrónica.
+summary: '[nome] — Gestão administrativa de doentes, gestão de processos clínicos, prescrição medicamentosa electrónica.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Alda Maria de Matos Amaral'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +79,7 @@ Processo n. 17192/2016 | 1 /
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 1158 12017
-Alda Maria de Matos Amaral com o NIPC 196865573, notificou à Comissão Nacional de
+[nome] com o NIPC 196865573, notificou à Comissão Nacional de
 Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de gestão de processos clínicos e prescrição eletrónica de medicamentos.
 Os dados pessoais objeto de registo são os seguintes: Dados de identificação e dados de saúde do utente e profissão.
 Os dados são recolhidos de forma direta e presencialmente.
@@ -138,7 +137,7 @@ artigo 7.° n.º 4 da LPDP).
 Independentemente das medidas de segurança adotadas pela entidade responsável pelo tratamento é a esta que cabe assegurar o resultado de efetiva segurança da informação e dos dados tratados.
 III - Conclusão
 Nestes termos e ao abrigo do disposto nos artigos 7.° n.º 4 e 30.° da Lei n.º 67/98, de 26 de outubro, alterada pela Lei n.° 103/2015, de 24 de agosto, a Comissão Nacional de Protecção de Dados autoriza o tratamento notificado, consignando o seguinte:
-Responsável: Alda Maria de Matos Amaral
+Responsável: [nome]
 Finalidade: gestão de processos clínicos e prescrição eletrónica de medicamentos;
 Categorias de dados pessoais tratados: dados enunciados no artigo 9.°, n.° 1 da Portaria e dados clínicos (anamnese, história clínica, exame físico, diagnóstico, prognóstico, MCD, terapêutica, dados sobre os medicamentos prescritos, número da Ordem dos Médicos do prescritor, código do local de prescrição e dados da receita - número da receita, data da
 

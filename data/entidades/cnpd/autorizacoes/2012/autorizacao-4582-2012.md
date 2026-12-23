@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:45003
 title: Autorização da CNPD n.º 4582/2012
 short_title: null
-summary: Rafael José Magalhães da Rocha Pinto — Videovigilância - Instalações - Rua das Lages - Penafiel
+summary: '[nome] — Videovigilância - Instalações - [morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Rafael José Magalhães da Rocha Pinto'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Processo n.° 4990/12
 AUTORIZAÇÃO N.° 4582/2012
 I - Pedido
-Rafael José Magalhães da Rocha Pinto veio notificar um tratamento de videovigilância nas suas instalações sitas na Rua das Lages, 224, 3° Dto., 4560-231
+[nome] veio notificar um tratamento de videovigilância nas suas instalações sitas na [morada]
 Milhundos - Penafiel, com a finalidade de "protecção de pessoas e bens".
 Pretende-se a colocação de 1 câmara no lugar de estacionamento da garagem do requerente.
 O requerente juntou declaração de consentimento dos restantes condóminos para a instalação da câmara na sua garagem.
@@ -119,7 +119,7 @@ Em relação a novos arrendatários o proprietário terá que informar da exist�
 III - Conclusões
 Face ao exposto, a CNPD autoriza, parcialmente, a recolha de imagens e na condição de todos arrendatários prestarem o seu consentimento relativamente às restantes câmaras (artigos 4.°, n.° 4, 27., 28.°, n.° 1, alínea a) e 30.°, todos da Lei n.° 67/98)
 - devendo ser observadas as seguintes condições:
-1. Responsável pelo tratamento - Rafael José Magalhães da Rocha Pinto.
+1. Responsável pelo tratamento - [nome].
 Finalidade - Protecção de pessoas e bens.
 3.
 Categoria de dados pessoais tratados: imagens.

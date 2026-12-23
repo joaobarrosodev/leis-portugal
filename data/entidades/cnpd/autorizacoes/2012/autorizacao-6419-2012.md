@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:46603
 title: Autorização da CNPD n.º 6419/2012
 short_title: null
-summary: Hugo Alexandre Teixeira Duarte Ferreira — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Hugo Alexandre Teixeira Duarte Ferreira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 6419 12012
 Do Pedido
-Hugo Alexandre Teixeira Duarte Ferreira notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para "Avaliação multi-paramétrica da conetividade do sistema límbico em doentes com epilepsia pós-traumática".
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para "Avaliação multi-paramétrica da conetividade do sistema límbico em doentes com epilepsia pós-traumática".
 Serão incluídos no estudo cerca de oitenta participantes, dos quais vinte sejam doentes com epilepsia pós-traumática, vinte apresentem traumatismo crânio-encefálico lesional, vinte doentes com diagnóstico de traumatismo crânio-encefálico não lesional e vinte indivíduos saudáveis enquanto grupo de controlo, referenciados pelos Serviços de Neurocirurgia e Neurologia do Hospital dos Lusíadas para realização de exame de ressonância magnética.
 A participação no estudo consiste na recolha de informações do processo clínico pelo médico assistente e na realização de um prolongamento adicional da ressonância magnética de vinte e cinco minutos, usando técnicas avançadas de Imagiologia.
 O médico assistente solicitará consentimento informado, cuja declaração será arquivada no processo clínico dos doentes.
@@ -106,7 +106,7 @@ O consentimento informado deverá indicar que os participantes poderão exercer 
 III. Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.9, n.º1 do artigo 27°, al. a) do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Hugo Alexandre Teixeira Duarte Ferreira
+Responsável pelo tratamento: [nome]
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213976832 geral@cnpd.pt www.cnpd.pt 21 393 00 39

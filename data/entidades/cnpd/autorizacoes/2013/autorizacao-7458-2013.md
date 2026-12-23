@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:58261
 title: Autorização da CNPD n.º 7458/2013
 short_title: null
-summary: Maria de La Salete Carvalho Costa Cruz — Estudo
+summary: '[nome] — Estudo'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria de La Salete Carvalho Costa Cruz'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Pro. N. 9: 9386/2013|1 p
 COMISSAO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON.º 7458 12013 1. Do Pedido
-Maria de La Salete Carvalho Cruz Costa, no âmbito da sua Dissertação de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre a incontinência urinária pós-parto e a atividade sexual da mulher.
+[nome], no âmbito da sua Dissertação de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre a incontinência urinária pós-parto e a atividade sexual da mulher.
 A amostra do estudo será constituída por utentes da Unidade de Saúde Familiar do
 ACES Cávado III, que pariram em 2010, 2011 e 2012 e frequentam as consultas de planeamento familiar no seu médico de família. A seleção das participantes será realizada por funcionários da unidade de saúde, contactando as mulheres que foram mães em 2010, 2011 e 2012 e explicando que a unidade de saúde realizará este estudo. As mulheres que se mostrem interessadas em participar serão contactadas pela investigadora, que verificará se estão observados os critérios de inclusão no estudo. Estima-se a participação de aproximadamente dez mulheres, às quais a investigadora solicitará consentimento informado, cuja declaração conservará em local de acesso reservado.
 A participação no estudo consiste na realização de uma entrevista pela investigadora principal às participantes.
@@ -106,7 +106,7 @@ Alerta-se a investigadora para a necessidade de indicar, no texto da declaraçã
 III. Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da LPD, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Maria de La Salete Carvalho Cruz Costa
+Responsável pelo tratamento: [nome]
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213 976 832 geral@cnpd.pt www.cnpd.pt 21 393 00 39

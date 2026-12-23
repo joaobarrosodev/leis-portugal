@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:15518
 title: Autorização da CNPD n.º 1594/2009
 short_title: null
-summary: ANTÓNIO MANUEL DIOGO DE PAIVA — ensaio clinico - Protocolo MRZ92579/TI/3001
+summary: '[nome] — ensaio clinico - Protocolo MRZ92579/TI/3001'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANTÓNIO MANUEL DIOGO DE PAIVA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. 7351/2008
 AUTORIZAÇÃO N.°/ 554 2005
-Prof. Dr. António Manuel Diogo de Paiva, em representação do Promotor Merz Pharmaceuticals GmbH notificou à CNPD um tratamento de dados pessoais com a finalidade de gestão do ensaio clínico com medicamentos de uso humano no tratamento em doentes com zumbidos subjectivos (Protocolo
+[nome], em representação do Promotor Merz Pharmaceuticals GmbH notificou à CNPD um tratamento de dados pessoais com a finalidade de gestão do ensaio clínico com medicamentos de uso humano no tratamento em doentes com zumbidos subjectivos (Protocolo
 MRZ92579/TI/3001). Associado a este ensaio está um estudo de investigação genética e a criação de um biobanco.
 Trata-se de um «ensaio clínico aleatorizado, em dupla ocultação, controlado por placebo sobre a eficácia, segurança e tolerabilidade de neramexano em doentes com zumbidos subjectivos».
 As categorias de dados recolhidos são as seguintes: N.° específico do estudo, iniciais do nome, género, data de nascimento, raça, medicação concomitante, hábitos tabágicos, sinais vitais, exame físico, história médica,
@@ -115,7 +115,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 COMISSAO NACIONAL
 DE PROTECÇÃO DE DADOS determinadas, explícitas e legítimas (cf. Al. b) do mesmo artigo) e a informação recolhida não é excessiva.
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28.°, n.º1, alínea a) e 30.' da Lei n.º67/98, de 26 de Outubro, e as condições e limites fixados na referida Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento:Prof. Dr. António Manuel Diogo de Paiva, em representação do Promotor Merz Pharmaceuticals
+Responsável pelo tratamento:Prof. Dr. [nome], em representação do Promotor Merz Pharmaceuticals
 GmbH.
 Finalidade: gestão do ensaio clínico com medicamentos de uso humano no tratamento em doentes com zumbidos subjectivos (Protocolo MRZ92579/TI/3001). Associado a este ensaio está um estudo de investigação genética e a criação de um biobanco.
 Categoria de Dados Pessoais tratados: N.° específico do estudo, iniciais do nome, género, data de nascimento, raça, medicação concomitante, hábitos tabágicos, sinais vitais, exame físico, história médica, E.C.G., questionários, testes laboratoriais, teste de gravidez nome do investigador.

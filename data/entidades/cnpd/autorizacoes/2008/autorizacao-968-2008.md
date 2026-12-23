@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:4420
 title: Autorização da CNPD n.º 968/2008
 short_title: null
-summary: Carla Maria Gerardo Henriques da Cunha Marques — Trabalho de investigação
+summary: '[nome] — Trabalho de investigação'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Carla Maria Gerardo Henriques da Cunha Marques'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n° 2226/08
-AUTORIZAÇÃON° 968/08 1 - Carla Maria Gerardo Henriques da Cunha Marques vem notificar à Comissão
+AUTORIZAÇÃON° 968/08 1 [nome] vem notificar à Comissão
 Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais que se propõe levar a efeito com a finalidade de realizar um trabalho de investigação conducente à elaboração de uma dissertação de doutoramento em Linguística aplicada ao Ensino do Português que verse as produções orais de alunos do ensino secundário.
 As informações a utilizar são textos orais recolhidos junto dos alunos pela investigadora, em ambiente formal de sala de aula ou em ambiente informal (em espaço escolar) e posteriormente sujeitos a transcrição.
 As temáticas abordadas estão relacionadas com os conteúdos previstos pelo programa de Português para o ensino secundário e poderão, ocasionalmente, envolver informações sobre a vida privada e convicções filosóficas ou de natureza política que enquadram as opiniões do aluno enquanto indivíduo e cidadão.
@@ -104,7 +104,7 @@ Todavia, a declaração deverá ser assinada pelo próprio titular dos dados qua
 A Comissão Nacional de Protecção de Dados considera, assim, existir legitimidade para o tratamento dos dados que a requerente se propõe realizar (artigos 3° alínea h) e 7° nº2 da Lei 67/98, de 26.10).
 A informação tratada é recolhida de forma lícita (artigo 5°, n.º1 alínea a) da Lei 67/98), para finalidades determinadas, explícitas e legítimas (cf. alínea b) do mesmo artigo) e a informação recolhida não é excessiva.
 3 - Pelo exposto, a Comissão Nacional de Protecção de Dados autoriza a realização do tratamento de dados notificado, consignando-se, nos termos dos artigos 28° e 29° da Lei 67/98, de 26.10, o seguinte:
-Responsável pelo tratamento: Carla Maria Gerardo Henriques da Cunha Marques
+Responsável pelo tratamento: [nome]
 Finalidade do tratamento: trabalho de investigação conducente à elaboração de uma dissertação de doutoramento em Linguística aplicada ao Ensino do Português que verse as produções orais de alunos do ensino secundário
 Categoria de Dados: som da voz do aluno, código de identificação e, ocasionalmente, informações sobre a vida privada e convicções filosóficas ou de natureza política
 Comunicação de dados: não há

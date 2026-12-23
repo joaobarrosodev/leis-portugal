@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:39727
 title: Autorização da CNPD n.º 12465/2011
 short_title: null
-summary: Bela Vista - Centro de Educação Integrada — Gestão de utentes
+summary: '[nome] - Centro de Educação Integrada — Gestão de utentes'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Bela Vista - Centro de Educação Integrada'
+- 'Entidade: [nome] - Centro de Educação Integrada'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Processo n.º 14756/2011
 AUTORIZAÇÃON° 12465 12011
 I. Do Pedido
-A Bela Vista - Centro de Educação Integrada notificou à CNPD um tratamento de dados pessoais com a finalidade de gestão de utentes.
+A [nome] - Centro de Educação Integrada notificou à CNPD um tratamento de dados pessoais com a finalidade de gestão de utentes.
 O responsável pelo tratamento de dados presta valências em diversas áreas sociais, designadamente, enquanto Creche, Jardim de Infância e CATL.
 Os dados pessoais objecto de recolha são os seguintes:
 1. Dados dos utentes_- nome, nome pelo qual é tratado, data de nascimento, idade, morada, contactos telefónicos, n.º de Cartão do Cidadão/Boletim de nascimento, n.° de contribuinte, n.º de beneficiário da Segurança Social, n.° de utente, filiação, habilitações literárias, profissão, morada, contactos telefónicos e e-mail, encarregado de educação, boletim de vacinas, irmãos a frequentar o estabelecimento, necessidades especiais, horário previsto de entrada e de saída;
@@ -116,7 +116,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 III. Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do nº2 do artigo 7°, da alínea a) do n°1 do art. 28.° e do n.° 1 do art. 30.° da Lei n.° 67/98, de 26.10, consignando-se o seguinte:
-Responsável pelo tratamento: Bela Vista - Centro de Educação Integrada
+Responsável pelo tratamento: [nome] - Centro de Educação Integrada
 Finalidade: Gestão de utentes.
 Categoria de Dados pessoais tratados:
 1. Dados dos utentes - nome, nome pelo qual é tratado, data de nascimento, idade, morada, contactos telefónicos, n.° de Cartão do Cidadão/Boletim de nascimento, n.° de contribuinte, n.º de beneficiário da Segurança Social, n.° de utente, filiação, habilitações literárias (facultativo), profissão, morada, contactos telefónicos e e-mail, encarregado de educação, boletim de vacinas, irmaos a frequentar o estabelecimento, necessidades especiais, horário previsto de entrada e de saída;

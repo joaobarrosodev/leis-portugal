@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:10596
 title: Autorização da CNPD n.º 5/1998
 short_title: null
-summary: RUI MANUEL RODRIGUES MORAIS RIBEIRO ( REGIMED) — MEDIVITAL, base de dados, doentes
+summary: '[nome] ( REGIMED) — MEDIVITAL, base de dados, doentes'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: RUI MANUEL RODRIGUES MORAIS RIBEIRO ( REGIMED)'
+- 'Entidade: [nome] ( REGIMED)'
 - 'Texto obtido por OCR em 6 de 6 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -82,12 +82,12 @@ PESSOAIS
 INFORMATIZADOS
 Tes: 11198
 AUTORIZAÇÃO N° 5 / 98
-O Dr. Rui Manuel Rodrigues de Morais, médico, veio requerer à Comissão
+O Dr. [nome], médico, veio requerer à Comissão
 Nacional de Protecção de Dados Pessoais Informatizados autorização para o funcionamento do tratamento automatizado relativo a dados de saúde dos seus doentes.
 O tratamento automatizado em causa é gerido através da aplicação MEDIVITAL, sobre o qual a Comissão se pronunciou através da Deliberação 15/97, que definiu os contornos comuns da finalidade e condições de tratamento de dados pessoais.
 Nestes termos, de acordo com o n° 1 alínea b) do art° 8° da lei n° 10/91 de 29 de Abril, a Comissão autoriza o tratamento em causa, nas seguintes condições
 D
-Responsável do ficheiro: Dr. Rui Manuel Rodrigues de Morais
+Responsável do ficheiro: Dr. [nome]
 Av. Infante Santo, 76 - 1° 1 350 Lisboa
 Condições gerais
 O programa Medivital permite a informatização do registo de informações do acto médico e o interface com o Cartão Vital( já alvo das autorizações desta Comissão n°s 15/96, 92/96 e 113/96).
@@ -151,7 +151,7 @@ II) A inserção de dados relativos ao estado de saúde depende de consentimento
 Lisboa, em de Janeiro de 1998
 João Alfredo M. Labescat da Silva (Relator )
 Mário Manuel Varges Gomes
-Amadeu Francisco Ribeiro Guerra
+Amadeu Francisco [nome] Guerra
 Rua de São Bento, n." 148, 3." - 1200 LISBOA — Telefones: (01) 396 62 28 - 396 61 90 - Fax: (01) 397 68 32
 
 COMISSÃO NACIONAL
@@ -161,6 +161,6 @@ PESSOAIS
 INFORMATIZADOS
 Joaquim Seabra Lopes ran
 Luís José Durão Barroso acusar
-Nuno Albuquerque Morais Sarmento
+Nuno Albuquerque [nome] Sarmento
 'Augusto Victor Coelho (Presidente)
 Rua de São Bento, n." 148, 3." - 1200 LISBOA — Telefones: (01) 396 62 28 - 396 61 90 - Fax: (01) 397 68 32

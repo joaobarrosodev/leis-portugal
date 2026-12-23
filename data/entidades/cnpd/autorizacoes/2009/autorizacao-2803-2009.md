@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:17364
 title: Autorização da CNPD n.º 2803/2009
 short_title: null
-summary: FERNANDO JOSÉ GOMES COELHO — Videovigilância - Instalações
+summary: '[nome] — Videovigilância - Instalações'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: FERNANDO JOSÉ GOMES COELHO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Proc. n.° 165/08
 AUTORIZAÇÃO N.° 2803 12009
 I. O pedido
-Fernando José Gomes Coelho veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Rua do Alvide, 343 C/B, nas Fontainhas, em Cascais ("O
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada]
 Caniço").
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se colocar 4 câmaras que abrangem as seguintes áreas: balcão, registadora, sala, cozinha e montra.
@@ -103,7 +103,7 @@ Assim, considera a CNPD que a colocação de câmaras na cozinha se apresenta co
 A dissuasão que se pretende fazer através do tratamento de imagens não deve sobrepor-se aos direitos dos trabalhadores, pelo que, deve a câmara ser colocada de forma a apenas captar o acesso a esta área sem captar o seu interior.
 III. Conclusões
 Considera-se, por isso, legitimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Fernando José Gomes Coelho 2. Finalidade - Protecção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

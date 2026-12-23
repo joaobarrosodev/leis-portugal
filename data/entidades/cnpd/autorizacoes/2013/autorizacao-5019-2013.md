@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:55383
 title: Autorização da CNPD n.º 5019/2013
 short_title: null
-summary: JOSÉ MANUEL MOURA FLAMINO CARVALHAL COELHO — Videovigilância - Rua do Comércio nº 7 - Évora
+summary: '[nome] — Videovigilância - Rua do Comércio nº 7 - Évora'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ MANUEL MOURA FLAMINO CARVALHAL COELHO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,8 +79,7 @@ Processos n° 10348/08 1
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º 50| 9 12013
-José Manuel Moura Flamino Carvalhal Coelho veio notificar um tratamento de dados de videovigilância no seu estabelecimento comercial. (Rua do 4 de outubro, n.º37, 1.°
-Bairro dos Canaviais, 7005-279 Evora)
+[nome] veio notificar um tratamento de dados de videovigilância no seu estabelecimento comercial. ([morada])
 Não há comissão de trabalhadores.
 Pretende-se a colocação de 4 câmaras no hall de entrada, porta de entrada e zonas de mesas.
 Através da deliberação n.º 61/2004, de 19 de abril('), a CNPD estabeleceu os principios sobre tratamento de dados de videovigilância.
@@ -102,7 +101,7 @@ Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequad
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a atividade laboral segundo o artigo 20.° do Código do Trabalho (2).
 Não se autoriza a recolha de imagens nas zonas de mesas, já que tal permite a recolha uma intromissão desproporcionada na liberdade de movimentos e mesmo na privacidade de quem acede aqueles locais.
 Considera-se, por isso, legítimo o tratamento - autoriza, parcialmente, a recolha de dados (artigo 7.°, n.° 2 e 28.°, n.° 1, alínea a), da LPD) - devendo ser observadas, ainda, as seguintes condições:
-1.Responsável pelo tratamento - José Manuel Moura Flamino Carvalhal Coelho.
+1.Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da LPD.

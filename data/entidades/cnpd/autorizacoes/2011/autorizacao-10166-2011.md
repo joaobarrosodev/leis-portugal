@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:36881
 title: Autorização da CNPD n.º 10166/2011
 short_title: null
-summary: sandro ivo carvalho conceição — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: sandro ivo carvalho conceição'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -75,7 +75,7 @@ validation:
 # Autorização da CNPD n.º 10166/2011
 
 Processo n.º 13792/ 2011
-AUTORIZAÇÃO N.º 10166/ 2011 sandro ivo carvalho conceição, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de protecção de pessoas e bens, a realizar no endereço rua das aveleiras lote 1287 - boa água 1 2975-163 quinta do conde
+AUTORIZAÇÃO N.º 10166/ 2011 [nome], notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de protecção de pessoas e bens, a realizar no endereço [morada]
 O sistema é composto por 2 câmaras, colocadas nos seguintes locais:
 Áreas comuns/ Pontos de acesso a partir do exterior/
 Não há visualização das imagens em tempo real.
@@ -91,11 +91,11 @@ Decreto-Lei n.º 35/2004, de 21 de Fevereiro, constitui o fundamento que legitim
 1 Disponível em www.cnpd.pt/bin/orientacoes/principiosvideo.htm
 
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, al. a), 29.º e 30.º, n.º 1.º da Lei 67/98, de 26 de Outubro, nos seguintes termos:
-Responsável sandro ivo carvalho conceição
+Responsável [nome]
 Finalidade Protecção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso
-Por solicitação Presencial/ ao responsável no seguinte endereço/contacto: rua das aveleiras lote 1287 2º esq.- boa água 1 2975-163 quinta do conde
+Por solicitação Presencial/ ao responsável no seguinte endereço/contacto: [morada]
 Comunicação das imagens
 As imagens só podem ser transmitidas no termos da lei processual penal.
 Detectada a eventual infracção penal, o responsável deverá, juntamente com a participação, enviar à autoridade judiciária ou ao órgão de polícia criminal competentes as imagens recolhidas.

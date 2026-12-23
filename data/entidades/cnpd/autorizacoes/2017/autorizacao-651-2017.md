@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:100380
 title: Autorização da CNPD n.º 651/2017
 short_title: null
-summary: ricardo fernandes teias — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ricardo fernandes teias'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -75,7 +75,7 @@ validation:
 # Autorização da CNPD n.º 651/2017
 
 Processo n.º 961/ 2017
-AUTORIZAÇÃO N.º 651/ 2017 ricardo fernandes teias, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no endereço rua professor vitorino nemesio n11, 4 esquerdo 2765-362 estoril
+AUTORIZAÇÃO N.º 651/ 2017 [nome], notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no endereço [morada]
 O sistema é composto por 4 câmaras, colocadas nos seguintes locais:
 Pontos de acesso interiores/
 Há visualização das imagens em tempo real.
@@ -90,7 +90,7 @@ O tratamento de dados pessoais efetuado no âmbito da videovigilância enquadra-
 1 Disponível em www.cnpd.pt/bin/orientacoes/principiosvideo.htm
 
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, alínea a), 29.º e 30.º, n.º 1.º da LPD, nos seguintes termos:
-Responsável ricardo fernandes teias
+Responsável [nome]
 Finalidade Proteção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso

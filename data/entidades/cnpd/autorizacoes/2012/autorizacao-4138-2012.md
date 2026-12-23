@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:44545
 title: Autorização da CNPD n.º 4138/2012
 short_title: null
-summary: PAULO PEREIRA GREGÓRIO — Videovigilância - Instalações - Avª D José Alves Correia da Silva - Fátima
+summary: '[nome] — Videovigilância - Instalações - [morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: PAULO PEREIRA GREGÓRIO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ pe
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.º 8891/08
-AUTORIZAÇÃO N.º 4 138 /2012 1. Paulo Pereira Gregório veio notificar os tratamentos de videovigilância. (Av. D.
+AUTORIZAÇÃO N.º 4 138 /2012 1. [nome] veio notificar os tratamentos de videovigilância. (Av. D.
 José Alves Correia da Silva Edifício Fátima2455-402 Fátima)
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 4 câmaras na sala de refeições e balcão.
@@ -100,7 +100,7 @@ Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequad
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a actividade laboral segundo o artigo 20.º do Código do Trabalho (?).
 Não se autoriza a recolha de imagens na sala de refeições (zona de mesas), já que tal permite ao responsável uma intromissão desproporcionada na liberdade de movimentos e mesmo na privacidade de quem acede àqueles locais, pelo que as câmaras aí instaladas devem ser retiradas.
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 7.º n.º 2 e 28.º n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Paulo Pereira Gregório.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.º da Lei 67/98.

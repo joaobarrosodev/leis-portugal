@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:8899
 title: Autorização da CNPD n.º 654/2004
 short_title: null
-summary: JOSÉ PEREIRA FERNANDES — Videovigilância, supermercados
+summary: '[nome] — Videovigilância, supermercados'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ PEREIRA FERNANDES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ g
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.° 1.793/03
-AUTORIZAÇÃO N.°654/04 1. José Pereira Fernandes veio notificar a CNPD da recolha de imagens com vista à segurança das suas instalações e protecção de pessoas e bens.
+AUTORIZAÇÃO N.°654/04 1. [nome] veio notificar a CNPD da recolha de imagens com vista à segurança das suas instalações e protecção de pessoas e bens.
 2. As imagens são recolhidas por uma câmara colocada na área de venda dos bens que comercializa no seu supermercado, nos termos que identifica nos autos.
 II - Apreciando e Decidindo:
 1. Através da Deliberação n.º 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios gerais e o enquadramento legal sobre o tratamento de dados de videovigilância, tendo aí definido os parâmetros gerais a que o mesmo deve obedecer.

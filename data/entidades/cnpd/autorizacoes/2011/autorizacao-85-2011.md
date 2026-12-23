@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:26772
 title: Autorização da CNPD n.º 85/2011
 short_title: null
-summary: LUÍS FERNANDO DE MAGALHÃES FERREIRA — MedicineOne
+summary: '[nome] — MedicineOne'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: LUÍS FERNANDO DE MAGALHÃES FERREIRA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n. 10753/2008
 AUTORIZAÇÃO Nº8S / 201 |
-I. O pedido 1. Luís Fernando de Magalhães Ferreira no âmbito do software MedicineOne, que possibilita o registo e interligação de toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes acções em todos os sectores e etapas de atendimento do utente, notificou um tratamento de dados pessoais, com a finalidade de gestão do processo clínico.
+I. O pedido [nome] MedicineOne, que possibilita o registo e interligação de toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes acções em todos os sectores e etapas de atendimento do utente, notificou um tratamento de dados pessoais, com a finalidade de gestão do processo clínico.
 O software MedicineOne é composto de vários módulos que permitem as seguintes operações:
 1. Registo dos dados administrativos do utente;
 2. Registo da actividade clínica relacionada com cada episódio;
@@ -144,7 +144,7 @@ Ainda quanto à segurança da informação, deve o responsável pelo tratamento 
 Alerta-se o responsável que independentemente das medidas de segurança adoptadas, é si que cabe assegurar o resultado da efectiva segurança da informação e dos dados tratados.
 III. Decisão
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 27°, n.ºs1 e 4, 28° alínea a) e 30° da Lei n.º 67/98, de 26 de Outubro, e as condições e limites supra fixados regista-se o tratamento de dados pessoais nos seguintes termos:
-1. Responsável: Luís Fernando de Magalhães Ferreira 2. Categorias de dados pessoais tratados: Nome, n.º do processo, n.º de utente, subsistema de saúde, médico assistente, contactos, naturalidade, filiação, BI, sexo, data de nascimento, estrutura familiar, parentesco, data de inscrição, regime de isenção, marcações de consultas, episódios, dados antropométricos, história clínica,
+1. Responsável: [nome] 2. Categorias de dados pessoais tratados: Nome, n.º do processo, n.º de utente, subsistema de saúde, médico assistente, contactos, naturalidade, filiação, BI, sexo, data de nascimento, estrutura familiar, parentesco, data de inscrição, regime de isenção, marcações de consultas, episódios, dados antropométricos, história clínica,
 Rua de São Bento, 148-3° • 1200-821 LISBOA 21 393 00 39
 Tel: 213 928 400
 Fax: 213 976832
@@ -160,9 +160,9 @@ Facturas de Medicamentos;
 6. Eventuais interconexões: Não há 7. Transferências de dados para países terceiros: Não há.
 8. Tempo de conservação: a) Dados de saúde - Nos termos do anexo da Portaria n.º 247/2000, de 8 de Maio;b) Dados biométricos - Eliminados no momento da transferência do trabalhador ou no caso de cessação de funções.
 Lisboa, | 0 Janeiro de 2011
-Luís Barroso, Helena Delgado António, Ana Roque (Relatora), Luís Paiva de Andrade,
+[nome] Barroso, Helena Delgado António, Ana Roque (Relatora), Luís Paiva de Andrade,
 Carlos Campos Lobo, Vasco Almeida
-Luís Lingnau da Silveira (Presidente)
+[nome] Lingnau da Silveira (Presidente)
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213 976832 geral@cnpd.pt www.cnpd.pt 21 393 00 39

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:2556
 title: Autorização da CNPD n.º 871/2007
 short_title: null
-summary: ISABEL PAVÃO MARTINS (FACULDADE DE MEDICINA DE LISBOA) — Estudo, capacidades cognitivas, testes neuropsicológicos
+summary: '[nome] (FACULDADE DE MEDICINA DE LISBOA) — Estudo, capacidades cognitivas, testes neuropsicológicos'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ISABEL PAVÃO MARTINS (FACULDADE DE MEDICINA DE LISBOA)'
+- 'Entidade: [nome] (FACULDADE DE MEDICINA DE LISBOA)'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:

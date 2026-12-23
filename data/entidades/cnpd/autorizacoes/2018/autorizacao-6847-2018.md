@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:121174
 title: Autorização da CNPD n.º 6847/2018
 short_title: null
-summary: Maria da Assunção Morais e Cunha Vaz Patto — Investigação clínica
+summary: '[nome] — Investigação clínica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria da Assunção Morais e Cunha Vaz Patto'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,7 +76,7 @@ validation:
 
 Proc. n.º 9239/ 2018 1
 Autorização n.º 6847/ 2018
-Maria da Assunção Morais e Cunha Vaz Patto notificou à Comissão Nacional de
+[nome] notificou à Comissão Nacional de
 Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realizar um Estudo Clínico de Dispositivo Médico, denominado Estudo neurofisiologico de individuos com e sem compromisso das vias aferentes do sistema nervoso .
 O participante é identificado por um código especificamente criado para este estudo, constituído de modo a não permitir a imediata identificação do titular dos dados;
 designadamente, não são utilizados códigos que coincidam com os números de identificação, iniciais do nome, data de nascimento, número de telefone, ou resultem de uma composição simples desse tipo de dados. A chave da codificação só é conhecida do(s) investigador(es).
@@ -92,7 +92,7 @@ A informação tratada é recolhida de forma lícita, para finalidade determinad
 
 Proc. n.º 9239/ 2018 2
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.º, da alínea a) do n.º 1 do artigo 28.º e do artigo 30.º da LPD, bem como do n.º 3 do artigo 1.º e do n.º 9 do artigo 16.º ambos da Lei de Investigação Clínica, com as condições e limites explicitados na Deliberação da CNPD n.º 1704/2015, que aqui se dão por reproduzidos, autoriza-se o presente tratamento de dados pessoais nos seguintes termos:
-Responsável – Maria da Assunção Morais e Cunha Vaz Patto
+Responsável – [nome]
 Finalidade – Estudo Clínico de Dispositivo Médico, denominado Estudo neurofisiologico de individuos com e sem compromisso das vias aferentes do sistema nervoso
 Categoria de dados pessoais tratados – Código do participante; idade/data de nascimento; género; dados antropométricos; sinais vitais; dados da história clínica;
 dados dados de exame físico; dados de meios complementares de diagnóstico;

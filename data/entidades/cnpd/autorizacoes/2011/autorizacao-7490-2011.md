@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:34356
 title: Autorização da CNPD n.º 7490/2011
 short_title: null
-summary: Albino Alberto Rodrigues da Costa — Gestão de Prescrição Eletrónica
+summary: '[nome] — Gestão de Prescrição Eletrónica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Albino Alberto Rodrigues da Costa'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -78,7 +78,7 @@ validation:
 Proc. n. 9760/2011
 AUTORIZAÇÃO Nº 7490/ 2011
 I. O pedido
-Albino Alberto Rodrigues da Costa notificou à CNPD um tratamento de dados pessoais decorrente do registo da informação no processo clínico electrónico, utilizando a aplicação da
+[nome] notificou à CNPD um tratamento de dados pessoais decorrente do registo da informação no processo clínico electrónico, utilizando a aplicação da
 MedicineOne®, de toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes acções em todos os sectores e etapas de atendimento do utente, nas quais se incluem:
 1. Registo dos dados administrativos do utente;
 2. Registo da actividade clínica relacionada com cada episódio;
@@ -136,7 +136,7 @@ A CNPD determina, ao abrigo do n.º 4 do artigo 15º da LPD, que a circulação 
 Independentemente das medidas de segurança adoptadas pela entidade responsável pelo tratamento, é a esta que cabe assegurar o resultado da efectiva segurança da informação e dos dados tratados.
 III. Decisão
 Assim, tendo em atenção o disposto nas disposições combinadas dos n.ºs 1 e 4 do art. 27.º, alínea a) do art. 28.º e 30.º da Lei n.º 67/98, de 26 de Outubro, e as condições e limites supra fixados, regista-se o tratamento de dados pessoais nos seguintes termos:
-1. Responsável: Albino Alberto Rodrigues da Costa 2. Categorias de dados pessoais tratados: Nome, n.º do processo, n.º de utente, subsistema de saúde, médico assistente, contactos, naturalidade, filiação, BI, sexo, data de nascimento, estrutura familiar, parentesco, data de inscrição, regime de isenção, marcações de consultas, episódios, dados antropométricos, história clínica, diagnóstico, prognóstico, referenciação a especialidades, baixas, actos de enfermagem, dados dos MCDT’s, dados sobre os
+1. Responsável: [nome] 2. Categorias de dados pessoais tratados: Nome, n.º do processo, n.º de utente, subsistema de saúde, médico assistente, contactos, naturalidade, filiação, BI, sexo, data de nascimento, estrutura familiar, parentesco, data de inscrição, regime de isenção, marcações de consultas, episódios, dados antropométricos, história clínica, diagnóstico, prognóstico, referenciação a especialidades, baixas, actos de enfermagem, dados dos MCDT’s, dados sobre os
 
 6 medicamentos prescritos, identificação do prescritor, código do local de prescrição e dados da receita (número da receita, data da prescrição, tipo de receita – renovável/ não renovável) – regime especial de comparticipação, plano vacinal, e acções de educação e ensino em saúde 3. Finalidade: Gestão do processo clínico e prescrição medicamentosa electrónica.
 4. Entidades a quem podem ser transmitidos:

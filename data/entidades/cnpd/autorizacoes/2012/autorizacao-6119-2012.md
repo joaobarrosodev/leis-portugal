@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:46303
 title: Autorização da CNPD n.º 6119/2012
 short_title: null
-summary: Lara Tatiana da Fonseca Pais Pinto — Investigação Científica
+summary: '[nome] — Investigação Científica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Lara Tatiana da Fonseca Pais Pinto'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Proc. N.°: 5054/2012
 AUTORIZAÇÃON: 60119 12012
 I. Do Pedido
-Lara Tatiana da Fonseca Pais Pinto, no âmbito da sua Tese de Doutoramento, notificou à
+[nome], no âmbito da sua Tese de Doutoramento, notificou à
 CNPD um tratamento de dados pessoais com a finalidade de realizar um estudo observacional sobre a "Relação entre as perceções e conhecimento do professor sobre a Agenda Social dos
 Alunos (ASA), o seu Sentimento de Auto-Eficácia (SAE) na gestão da Agenda Social dos
 Alunos e a qualidade do seu ensino, nas aulas de Educação Física (EF)".
@@ -120,7 +120,7 @@ DE PROTECÇÃO DE DADOS
 Independentemente das medidas de segurança adotadas pela responsável pelo tratamento, é a esta que cabe garantir o resultado da efetiva segurança da informação.
 III. Da Conclusão
 Assim, de acordo com as disposições conjugadas do n° 2 do artigo 7°, da alínea a) do n°1 do art. 28.° e do n.º 1 do art. 30.º ° da Lei de Protecção de Dados, autoriza-se o tratamento, nos seguintes termos e com as seguintes condições:
-Responsável pelo tratamento: Lara Tatiana da Fonseca Pais Pinto
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre a "Relação entre as perceções e conhecimento do professor sobre a Agenda Social dos Alunos (ASA), o seu Sentimento de Auto-Eficácia (SAE)
 na gestão da Agenda Social dos Alunos e a qualidade do seu ensino, nas aulas de Educação
 Física (EF)".

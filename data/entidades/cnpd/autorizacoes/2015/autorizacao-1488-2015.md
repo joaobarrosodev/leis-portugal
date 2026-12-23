@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:74072
 title: Autorização da CNPD n.º 1488/2015
 short_title: null
-summary: Joaquim Manuel Silva Oliveira — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Joaquim Manuel Silva Oliveira'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,8 +76,8 @@ validation:
 
 Processo n.º 2278/ 2015
 AUTORIZAÇÃO N.º 1488/ 2015
-Joaquim Manuel Silva Oliveira, proprietário de estabelecimento de restauração ou de bebidas com salas ou espaço destinados a dança com lotação entre 101 a 1000 lugares1
-, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens. O estabelecimento, com a designação Seven Club e lotação de 300 lugares, localiza-se no seguinte endereço Rua Albino José Domingues, Nº383 Fracção R 4470-034 Maia
+[nome], proprietário de estabelecimento de restauração ou de bebidas com salas ou espaço destinados a dança com lotação entre 101 a 1000 lugares1
+, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens. O estabelecimento, com a designação Seven Club e lotação de 300 lugares, localiza-se no seguinte endereço [morada]
 O sistema é composto por 6 câmaras, colocadas nos seguintes locais:
 Pontos de acesso a partir do exterior/ Locais de pagamento/
 Há visualização das imagens em tempo real.
@@ -93,12 +93,11 @@ O tratamento em análise, com as limitações referidas, é adequado, pertinente
 
 O tratamento de dados pessoais efetuado no âmbito da videovigilância enquadra-se no conceito de vida privada, previsto no artigo 7º, n.º 2, da LPD. O artigo 9.º, n.º1, artigo 31.º da Lei n.º 34/2013, de 16 de maio e artigo 1.º, alínea b), do Decreto-Lei n.º 101/2008, de 16 de junho, constituem o fundamento que legitima a instalação deste sistema.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, alínea a), 29.º e 30.º, n.º 1.º da LPD, nos seguintes termos:
-Responsável Joaquim Manuel Silva Oliveira
+Responsável [nome]
 Finalidade Proteção de pessoas e bens
 Categoria de dados pessoais tratados Imagens e som captados pelo sistema.
 Forma de exercício do direito de acesso
-Por solicitação Presencial/ ao responsável no seguinte endereço/contacto:Rua Albino José Domingues, Nº383
-Fracção R 4470-034 Maia
+Por solicitação Presencial/ ao responsável no seguinte endereço/contacto:[morada]
 Comunicação das gravações
 As gravações só podem ser transmitidas no termos da lei processual penal.
 Detetada a eventual infração penal, o responsável deverá, juntamente com a participação, enviar à autoridade judiciária ou ao órgão de polícia criminal competentes as gravações efetuadas.

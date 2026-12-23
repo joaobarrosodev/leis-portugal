@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:7954
 title: Autorização da CNPD n.º 1283/2004
 short_title: null
-summary: JOÃO MATEUS LOPES - (BP) — Videovigilância, gasolineira
+summary: '[nome] - (BP) — Videovigilância, gasolineira'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOÃO MATEUS LOPES - (BP)'
+- 'Entidade: [nome] - (BP)'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.° 514/2004
-AUTORIZAÇÃO N.° 1283 /2004 1. João Mateus Lopes (Posto BP) veio notificar o tratamento de videovigilância nas bombas de abastecimento de combustível e respectiva loja (na Av. Almirante Gago
+AUTORIZAÇÃO N.° 1283 /2004 1. [nome] (Posto BP) veio notificar o tratamento de videovigilância nas bombas de abastecimento de combustível e respectiva loja (na Av. Almirante Gago
 Coutinho em Lisboa).
 Através da deliberação n.º 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
 Na apreciação das condições de tratamento de videovigilância pela entidade responsável importa dar especial atenção aos aspectos relativos à pertinência e ao princípio da proporcionalidade (artigo 5.° n.º 1 al. c) da Lei 67/98, de 26 de Outubro), condições de legitimidade (artigos 7° e 8.º n.° 2 da Lei 67/98), bem como às formas de acesso aos dados recolhidos pelos sistemas de videovigilância.

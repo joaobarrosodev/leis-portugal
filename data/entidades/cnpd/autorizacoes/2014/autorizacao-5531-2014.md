@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:65818
 title: Autorização da CNPD n.º 5531/2014
 short_title: null
-summary: 'Nadia Diogo Ferreira — Estudo observacional denominado "Os Números Racionais na Formação de Futuros Professores
-  do 2º Ciclo: Relacionando Conhecimento e Práticas…'
+summary: '[nome] — Estudo observacional denominado "Os Números Racionais na Formação de Futuros Professores do 2º Ciclo: Relacionando
+  Conhecimento e Práticas…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Nadia Diogo Ferreira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 5S31 12014
 I. Pedido
-Nádia Diogo Ferreira notificou à Comissão Nacional de Protecção de Dados (CNPD)
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD)
 um tratamento de dados pessoais com a finalidade de realização de um estudo observacional denominado Os Números Racionais na Formação de Futuros
 Professores do 2.° Ciclo.: Relacionando Conhecimento e Práticas.
 Através deste estudo pretende-se compreender o conhecimento que futuros professores detêm e mobilizam em prática lectiva sobre o ensino e aprendizagem de números racionais.
@@ -119,7 +119,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.° 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Nádia Diogo Ferreira.
+Responsável pelo tratamento: [nome].
 Finalidade: Estudo observacional sobre Os Números Racionais na Formação de
 Futuros Professores do 2.° Ciclo.: Relacionando Conhecimento e Práticas.
 Categoria de Dados pessoais tratados: imagem.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:59448
 title: Autorização da CNPD n.º 8890/2013
 short_title: null
-summary: BRUNO JOÃO FERREIRA MATIAS — Video- Instalações - Estrada do Seara - Chaves
+summary: '[nome] — Video- Instalações - [morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: BRUNO JOÃO FERREIRA MATIAS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 8890/2013
 O Pedido
-Bruno João Ferreira Matias veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Estrada do Seara, 27 em Chaves.
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada].
 Não existe comissão de trabalhadores.
 Pretende-se colocar 4 câmaras que abrangem as seguintes áreas: parque de estacionamento e oficina.
 Análise
@@ -100,7 +100,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS forma, proteger os direitos dos trabalhadores, dissuadindo, no entanto, da prática de atos ilícitos por terceiros estranhos às instalações. Deste modo, as câmaras deverão ser recolocadas de modo a apenas incidir nos acessos à citada área.
 Conclusões
 A CNPD considera, por isso, parcialmente legítimo o tratamento (artigos 7.°, n.° 2 e 28.°, n.° 1, alinea a), da LPD) - que se autoriza nos seguintes termos:
-1. Responsável pelo tratamento - Bruno João Ferreira Matias 2. Finalidade - Proteção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Proteção de pessoas e bens.
 3. Comunicação de dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da LPD.
 5. Direito de Informação - Deverão ser afixados, em locais bem visíveis, avisos que informem as pessoas sobre a recolha de imagem nos termos do disposto no artigo 31.°, n.º5, da Lei n.º 34/2013, de 16 de maio.

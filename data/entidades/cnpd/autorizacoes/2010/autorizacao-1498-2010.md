@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:22624
 title: Autorização da CNPD n.º 1498/2010
 short_title: null
-summary: JOÃO MIGUEL PARRA GRADES — Videovigilância - armeiro
+summary: '[nome] — Videovigilância - armeiro'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOÃO MIGUEL PARRA GRADES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n..° 1913/08
-AUTORIZAÇÃO N.° 1498/2010 1 - Pedido 1. João Miguel Parra Grades, armeiro, veio notificar junto da Comissão Nacional de Protecção de Dados (CNPD) o tratamento de videovigilância a realizar nas suas instalações. (Traseiras da Rua Luis Pathé, n°16 - Cv - Portalegre)
+AUTORIZAÇÃO N.° 1498/2010 1 [nome], armeiro, veio notificar junto da Comissão Nacional de Protecção de Dados (CNPD) o tratamento de videovigilância a realizar nas suas instalações. (Traseiras da Rua Luis Pathé, n°16 - Cv - Portalegre)
 2. Pretende-se a colocação de 1 câmara no interior da oficina de reparação de armas e armazém.
 3-
 A entidade declara que não existe comissão de trabalhadores.
@@ -114,7 +114,7 @@ DE PROTECÇAO DE DADOS
 Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de actos ilícitos - tarefa que é desempenhada na prossecução do interesse público, em complementaridade e subsidiariedade face às competências das forças e serviços de segurança - podendo a informação recolhida vir a ser utilizada como prova da infracção.
 III - Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigos 48.°, n.° 6 e 117.°, n.º 2, alínea a), da Lei n.º 5/2006, de 23 de Fevereiro e artigo 12.°, n.° 8, da Portaria n.º 933/2006, de 8 de Setembro e, ainda, artigos 8.°, n.° 2, e 28.°, n.º 1, alinea a), da Lei n.º 67/98) - devendo ser observadas, ainda, as seguintes condições:
-A. Responsável pelo tratamento - João Miguel Parra Grades.
+A. Responsável pelo tratamento - [nome].
 B. Finalidade - Protecção de pessoas e bens.
 C. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 D. Visualização de imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei n.° 67/98.

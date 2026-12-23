@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:92611
 title: Autorização da CNPD n.º 6535/2016
 short_title: null
-summary: Ana Rita Leal Ferreira — Estudos clínicos observacionais (não intervent)
+summary: '[nome] — Estudos clínicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Rita Leal Ferreira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 6535 12016
 I. Pedido
-Ana Rita Leal Ferreira, psicóloga, no âmbito de Doutoramento em Investigação Clínica e em Serviços de Saúde da Faculdade de Medicina da Universidade do Porto, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo intitulado "Necessidades e sintomas comportamentais e psicológicos em idosos: validação de instrumentos e avaliação de outcomes".
+[nome], psicóloga, no âmbito de Doutoramento em Investigação Clínica e em Serviços de Saúde da Faculdade de Medicina da Universidade do Porto, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo intitulado "Necessidades e sintomas comportamentais e psicológicos em idosos: validação de instrumentos e avaliação de outcomes".
 Os objetivos do estudo consistem em:
 - Validar de instrumentos de avaliação de sintomas e necessidades em indivíduos com idade superior a 60 anos;
 - Caracterizar estas necessidades e as manifestações de sintomas comportamentais e psicológicos (SCPD);
@@ -133,7 +133,7 @@ do mesmo artigo) e não é excessiva.
 III. Conclusão
 Em face do exposto, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da Lei de Proteção de
 Dados Pessoais, que se dão aqui por reproduzidos e que fundamentam esta decisão, a CNPD autoriza o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Ana Rita Leal Ferreira;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "Necessidades e sintomas comportamentais e psicológicos em idosos: validação de instrumentos e avaliação de outcomes";
 Categoria de dados pessoais tratados: código de participação; dados de saúde; dados de identificação (género, data de nascimento, idade, estado civil, nível de escolaridade, atividade profissional, situação residencial atual, dados relativos a institucionalização (instituição codificada numericamente, data de admissão, número de anos em instituição, proveniência, motivo genérico; informação clínica atual (presença de doenças crónicas, diagnósticos psiquiátricos, tipo de acompanhamento, medicação atual, outro tipo de tratamentos, alterações sensoriais, alterações motoras, ajudas técnicas); antecedentes clínicos (problemas de saúde anteriores;
 hospitalizações/intervenções cirúrgicas prévias, consultas prévias de psiquiatria/neurologia/psicologia); dados relativos à avaliação neuropsicológica (estado

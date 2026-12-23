@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:45180
 title: Autorização da CNPD n.º 4982/2012
 short_title: null
-summary: Miguel Laranjeira Rodrigues de Areia — Estudo observacional para avaliar a qualidade de vida em doentes submetidos
-  a endoscopia digestiva alta…
+summary: '[nome] — Estudo observacional para avaliar a qualidade de vida em doentes submetidos a endoscopia digestiva alta…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Miguel Laranjeira Rodrigues de Areia'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Processo n.° 5347/2012
 AUTORIZAÇÃO N.° US82 12012
 I. Do Pedido
-Miguel Laranjeira Rodrigues de Areia notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar a qualidade de vida em doentes submetidos a endoscopia digestiva alta.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar a qualidade de vida em doentes submetidos a endoscopia digestiva alta.
 Serão incluídos no estudo os pacientes, maiores de idade, submetidos a um exame de endoscopia digestiva alta em Serviços de Gastrenterologia nacionais durante três meses.
 A participação no estudo consiste na recolha de dados do processo clínico pelo médico assistente e na resposta a um questionário sobre a sua qualidade de vida pelo próprio doente.
 O médico assistente solicitará consentimento informado, cuja declaração será arquivada no processo clínico dos doentes.
@@ -109,7 +108,7 @@ Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Miguel Laranjeira Rodrigues de Areia
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliar a qualidade de vida em doentes submetidos a endoscopia digestiva alta.
 Categoria de Dados pessoais tratados: código de participante, dados demográficos (sexo e idade), hospital de origem, diagnóstico da patologia digestiva que tenha condicionado a execução da endoscopia, dados de qualidade de vida em cinco dimensões predefinidas pelo inquerito EQ-5D (mobilidade, cuidados pessoais, atividades habituais, dor/mal-estar e ansiedade/depressão), quantificação do estado de saúde no dia do exame.
 Entidades a quem podem ser comunicados: Não há.

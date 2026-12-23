@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:119067
 title: Autorização da CNPD n.º 4569/2018
 short_title: null
-summary: ADRIANA PADILHA DA ROSA RAMOS — Investigação científica
+summary: '[nome] — Investigação científica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ADRIANA PADILHA DA ROSA RAMOS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 4569/2018
 Pedido
-Adriana Padilha da Rosa Ramos, no âmbito de Doutoramento em Ciências da Educação, especialidade de Comunicação e Linguagem da IFILNOVA (ArgLab-Estudos da
+[nome], no âmbito de Doutoramento em Ciências da Educação, especialidade de Comunicação e Linguagem da IFILNOVA (ArgLab-Estudos da
 Argumentação) da faculdade de Ciências Sociais e Humanas (FCSH) da Universidade Nova de Lisboa, notificou à Comissão Nacional de Protecção de dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo sobre a comunicação argumentativa da criança que tem o Português como Língua Adicional (PLA) no 1.° ciclo de escolaridade portuguesa, em Lisboa.
 A amostra será constituída pelas classes do 1.° ciclo de três escolas públicas do distrito de
 Lisboa. Os participantes serão cerca de 20 crianças com idades compreendidas entre os 8 e os e 10 anos, matriculadas no 1.° ciclo.
@@ -112,7 +112,7 @@ Processo N.° 20250/2017 3
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Pessoais, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda da condição acima estabelecida, a CNPD autoriza o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Adriana Padilha da Rosa Ramos, no âmbito de Doutoramento em Ciências da Educação, especialidade de Comunicação e Linguagem da IFILNOVA (ArgLab-Estudos da Argumentação) da faculdade de Ciências Sociais e Humanas (FCSH)
+Responsável pelo tratamento: [nome], no âmbito de Doutoramento em Ciências da Educação, especialidade de Comunicação e Linguagem da IFILNOVA (ArgLab-Estudos da Argumentação) da faculdade de Ciências Sociais e Humanas (FCSH)
 da Universidade Nova de Lisboa;
 Finalidade: estudo sobre a comunicação argumentativa da criança que tem o Português como Língua Adicional (PLA) no 1.° ciclo de escolaridade portuguesa, em Lisboa;
 Categoria de dados pessoais tratados: voz e imagem;

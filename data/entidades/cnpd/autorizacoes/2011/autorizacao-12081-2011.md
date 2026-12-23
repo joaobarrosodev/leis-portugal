@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:38909
 title: Autorização da CNPD n.º 12081/2011
 short_title: null
-summary: Paulo Sérgio de Aguiar Venâncio — estudo observacional para avaliar a glicemia neonatal em recém-nascidos de termo
-  com e sem trabalho de parto.
+summary: '[nome] — estudo observacional para avaliar a glicemia neonatal em recém-nascidos de termo com e sem trabalho de
+  parto.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Paulo Sérgio de Aguiar Venâncio'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇÃO DE DADOS
 Processo n.º 11443/2011
 AUTORIZAÇÃON°/ 208/ 12011
 I. Do Pedido
-Paulo Sérgio de Aguiar Venâncio notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar a glicemia neonatal em recém-nascidos de termo com e sem trabalho de parto.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar a glicemia neonatal em recém-nascidos de termo com e sem trabalho de parto.
 Serão incluídos no estudo os recém-nascidos na altura esperada e aparentemente sem risco sem trabalho de parto (cesariana programada) ou de parto normal/cesariana após início de trabalho de parto, na Maternidade Dr. Alfredo da Costa.
 Antes do nascimento, no âmbito do tratamento habitual, será colhida uma amostra de sangue à mãe para verificar o seu valor de açúcar no sangue. Logo após o nascimento, será colhida uma amostra de sangue do cordão e, duas horas depois, uma gota de sangue do calcanhar do recém-nascido.
 O médico assistente, investigador no estudo, solicitará consentimento informado à mãe ou a ambos os progenitores, cuja declaração deverá ser arquivada no processo clínico do doente.
@@ -104,7 +104,7 @@ O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 I||. Da Conclusão
 Assim, de acordo com as disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: Paulo Sérgio de Aguiar Venâncio
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliar a glicemia neonatal em recém-nascidos de termo com e sem trabalho de parto.
 Categoria de Dados pessoais tratados: código do doente, dados demográficos (índice
 Apgar, peso ao nascer, hora de nascimento, data de nascimento, data de alta), medicação materna crónica, gravidez vigiada, idade gestacional, paridade, aportes EV maternos pariparto, tipo de parto, RBA, valor da glicemia materna, do cordão umbilical e duas horas após o nascimento, alimentação entérica, nutrição EV e morbilidades neonatais.

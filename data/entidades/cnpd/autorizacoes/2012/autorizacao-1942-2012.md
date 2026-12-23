@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:42191
 title: Autorização da CNPD n.º 1942/2012
 short_title: null
-summary: Roberto Adriano Do Carmo Ventura — Videovigilância -Restauração - Sítio das Sesmarias de Baixo - Portimão
+summary: '[nome] — Videovigilância -Restauração - Sítio das Sesmarias de Baixo - Portimão'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Roberto Adriano Do Carmo Ventura'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.º 17907/11
-AUTORIZAÇÃO N.º 1942/2012 1. Roberto Adriano do Carmo Ventura veio notificar os tratamentos de videovigilância. (Sítio das Sesmarias de Baixo, Lote C 19 R/C, 8500 Portimão)
+AUTORIZAÇÃO N.º 1942/2012 1. [nome] veio notificar os tratamentos de videovigilância. (Sítio das Sesmarias de Baixo, Lote C 19 R/C, 8500 Portimão)
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 4 câmaras no balcão, interior da cozinha, sala (cafetaria) e sala do restaurante.
 Através da deliberação n.º 61/2004, de 19 de Abril(*), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -98,7 +98,7 @@ Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequad
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a actividade laboral segundo o artigo 20.º do Código do Trabalho (}), pelo que não se autoriza a recolha de imagens no interior da cozinha.
 De igual modo não se autoriza a recolha de imagens nas zona de cafetaria nem na sala do restaurante, já que tal permite ao responsável uma intromissão desproporcionada na liberdade de movimentos e mesmo na privacidade de quem acede àqueles locais, pelo que as câmaras devem ser retiradas.
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 7.º n.º 2 e 28.º n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Roberto Adriano do Carmo Ventura.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf

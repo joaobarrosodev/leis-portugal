@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:57938
 title: Autorização da CNPD n.º 7317/2013
 short_title: null
-summary: 'MARIA DO CÉU LAGES FERNANDES ALMEIDA — Finalidade Protecção de Pessoas e Bens Instalado em: Cacia Formulário de
-  Video Genérica Processo VideoVigilância - criado electrónicamente pelos formulários…'
+summary: '[nome] — Finalidade Protecção de Pessoas e Bens Instalado em: Cacia Formulário de Video Genérica Processo VideoVigilância
+  - criado electrónicamente pelos formulários…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA DO CÉU LAGES FERNANDES ALMEIDA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ Proc. 1117/11 1 p
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 3/ 7/2013
-Maria do Céu Lages Fernandes Almeida veio notificar o tratamento de videovigilância a realizar nas suas instalações (stand de automóveis "Emigrauto") sitas no Lugar do Padrão, EN109 em Cacia.
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações (stand de automóveis "Emigrauto") sitas no [morada].
 Não existe Comissão de Trabalhadores.
 Pretende-se colocar 1 câmara que abrange o parque de exposição de viaturas, contentar para serviço do comercial e zona de entrada do parque.
 Há visualização de imagens em tempo real.
@@ -88,7 +88,7 @@ Não há transmissão de imagens para o exterior do local da instalação do sis
 Verifica-se que a utilização do sistema agora notificado se destina a assegurar a «proteção de pessoas e bens». Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de atos ilícitos.
 Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequado, pertinente e não excessivo em relação à finalidade (artigo 5.°, n.° 1, alínea c), da Lei n.° 67/98, de 26 de outubro - LPD).
 Considera-se, por isso, legítimo o tratamento (artigo 7.°, n.° 2 e 28.°, n.° 1, alínea a), da LPD), que se autoriza nos seguintes termos:
-1. Responsável pelo tratamento - Maria do Céu Lages Fernandes Almeida.
+1. Responsável pelo tratamento - [nome].
 Finalidade - Proteção de pessoas e bens.
 2. Comunicação de dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 3. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal -

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:4575
 title: Autorização da CNPD n.º 1156/2008
 short_title: null
-summary: ANA CATARINA MESTRINHO COSTA DOS SANTOS PEREIRA — Tese de Mestrado
+summary: '[nome] — Tese de Mestrado'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANA CATARINA MESTRINHO COSTA DOS SANTOS PEREIRA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. 4066/ 2008
 AUTORIzAçÃO Nº |15% / 2008
-Ana Catarina Mestrinho Costa dos Santos Pereira veio notificar um tratamento de dados pessoais, no âmbito do desenvolvimento da sua tese de mestrado em Medicina, cujo tema é a "Abordagem da criança com faringo-amigdalite".
+[nome] veio notificar um tratamento de dados pessoais, no âmbito do desenvolvimento da sua tese de mestrado em Medicina, cujo tema é a "Abordagem da criança com faringo-amigdalite".
 1. O Pedido
 Para a elaboração do seu estudo, pretende a requerente ter acesso aos dados clínicos das crianças menores de 15 anos que recorreram, durante o mês de Dezembro de 2007, ao Serviço de Urgência Pediátrica do Centro Hospitalar da Cova da Beira, e que foram submetidas ao teste rápido antigénico.
 A requerente pretende, em particular, conhecer os sinais e sintomas que acompanham a faringo-amigdalite e a terapêutica prescrita para todas as crianças que realizaram o teste antigénico.
@@ -114,7 +114,7 @@ Rua de São Bento, 148 - 3.° — 1200-821 LISBOA — Telefone: 213 928 400 - Fa
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS 3. Decisão
 Assim, tendo em atenção o disposto disposições combinadas dos artigos 28º, n.º1, alínea a) e 30º da Lei n.º 67/98, de 26 de Outubro, e as condições e limites fixados na referida Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo Tratamento: Ana Catarina Mestrinho Costa dos Santos Pereira
+Responsável pelo Tratamento: [nome]
 Finalidade: elaboração de um estudo retrospectivo, no âmbito do desenvolvimento da sua tese de mestrado em Medicina, cujo tema é a "Abordagem da criança com faringo-amigdalite".
 Categorias de dados pessoais tratados: idade, sexo, duração da doença, sinais e sintomas, exames diagnósticos e terapêutica, em crianças com faringo-amigdalite.
 Entidades a quem podem ser comunicados: Não há.

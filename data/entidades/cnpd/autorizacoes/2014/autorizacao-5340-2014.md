@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:65629
 title: Autorização da CNPD n.º 5340/2014
 short_title: null
-summary: Paulo Borges — Tese de mestrado em Educação Especial.
+summary: '[nome] — Tese de mestrado em Educação Especial.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Paulo Borges'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 Processo n° 5897/2014 | 1
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
-AUTORIZAÇÃO N.° 5340/2014 1 - Paulo Borges, professor de educação especial, vem notificar à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais que se propõe levar a efeito com a finalidade de elaborar uma tese de mestrado na área da Educação
+AUTORIZAÇÃO N.° 5340/2014 1 [nome], professor de educação especial, vem notificar à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais que se propõe levar a efeito com a finalidade de elaborar uma tese de mestrado na área da Educação
 Especial sobre o tema "Respostas educativas dos alunos com necessidades educativas especiais no secundário".
 A informação a utilizar para a elaboração da tese é recolhida com a colaboração da direção do agrupamento de escolas de Mira Sintra e alunos com necessidades educativas especiais no secundário que frequentam a Escola Matias Aires do mesmo agrupamento, e implica a consulta dos processos individuais desses alunos, cerca de 14 alunos.
 Assim, os dados pessoais objeto de tratamento são os seguintes: sexo, idade, respostas educativas dos alunos com necessidades educativas especiais no secundário, informação médica e diagnóstico médico constante do processo individual dos alunos que permitem a elegibilidade destes para efeitos de respostas educativas especiais no âmbito do Decreto-Lei n° 3/2008, de 7 de janeiro.
@@ -117,7 +117,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Os dados pessoais apenas podem ser conservados durante o período necessário para prossecução das finalidades da recolha ou do tratamento posterior. Deste modo, o responsável deve eliminar os dados logo que efetuado o estudo.
 3 - Pelo exposto, a Comissão Nacional de Protecção de Dados autoriza a realização do tratamento de dados notificado, com as especificidades acima referidas, consignando-se, nos termos dos artigos 7° n°2, 28° nº1, alínea a), e 30° da Lei n° 67/98, de 26 de outubro, o seguinte:
-Responsável pelo tratamento: Paulo Borges
+Responsável pelo tratamento: [nome]
 Finalidade do tratamento: elaboração de tese de mestrado na área da Educação
 Especial sobre o tema "Respostas educativas dos alunos com necessidades educativas especiais no secundário"
 Categoria de Dados: sexo, idade, respostas educativas dos alunos com necessidades educativas especiais no secundário, informação médica e diagnóstico médico constante do processo individual dos alunos

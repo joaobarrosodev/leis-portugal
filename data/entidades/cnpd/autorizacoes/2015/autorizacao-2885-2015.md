@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:75520
 title: Autorização da CNPD n.º 2885/2015
 short_title: null
-summary: Laura Maria Monteiro Viegas — Estudo para avaliar a efetividade de uma invetigação de enfermagem no domicílio sobre
-  o bem-estar do cuidador familiar da pessoa idosa com dependência.
+summary: '[nome] — Estudo para avaliar a efetividade de uma invetigação de enfermagem no domicílio sobre o bem-estar do cuidador
+  familiar da pessoa idosa com dependência.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Laura Maria Monteiro Viegas'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃONO 2885 12015
 I. Pedido
-Laura Maria Monteiro Viegas, no âmbito de Doutoramento em Enfermagem na
+[nome], no âmbito de Doutoramento em Enfermagem na
 Universidade de Lisboa, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo com o qual pretende avaliar a efetividade de uma intervenção de enfermagem no domicílio sobre o bem-estar do cuidador familiar da pessoa idosa com dependência.
 A amostra será composta de participantes referenciados pelos enfermeiros dos centros de saúde do Agrupamento de Lisboa Ocidental e Oeiras que apresentam o estudo aos familiares de utentes. Caso estes acedam a participar, a investigadora desloca-se e, na consulta seguinte, apresenta o estudo, a declaração de consentimento informado e o questionário para auto-preenchimento ou resposta por por entrevista, caso o participante prefira.
 Os questionários não contêm qualquer elemento identificador dos titulares dos dados, sendo codificados para relacionamento das respostas dadas em três momentos temporais distintos. A chave desta codificação só pode ser conhecida da investigadora.
@@ -118,7 +118,7 @@ A informação tratada é recolhida de forma lícita (cfr. alínea a) do n.° 1 
 LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) do mesmo artigo) e nao e excessiva.
 III. Conclusão
 Assim, de acordo com as disposições conjugadas do n.° 2 do artigo 7.°, n.º1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da LPD, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais, consignando-se o seguinte:
-Responsável pelo tratamento: Laura Maria Monteiro Viegas;
+Responsável pelo tratamento: [nome];
 Finalidade: Estudo no âmbito de tese de Doutoramento para avaliar a efetividade de uma intervenção de enfermagem no domicílio sobre o bem-estar do cuidador familiar da pessoa idosa com dependência.
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

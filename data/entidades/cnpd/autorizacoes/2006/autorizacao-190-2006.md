@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:6345
 title: Autorização da CNPD n.º 190/2006
 short_title: null
-summary: ALVARO FERREIRA CAL — Acesso a dados, recenseamento eleitoral
+summary: '[nome] — Acesso a dados, recenseamento eleitoral'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ALVARO FERREIRA CAL'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc 1976/2005
 Autorização n° 190 /2006 1) O Pedido
-Álvaro Ferreira Cal, residente em Portoferreiro (Freguesia de Pinheiro de Lafões,
+[nome], residente em Portoferreiro (Freguesia de Pinheiro de Lafões,
 Conc. de Oliveira de Frades) pretende conhecer a data de inscrição no recenseamento na Freguesia de Pinheiro de Lafões do cidadão Jaime Gilvaz
 Catarino.
 O objectivo dessa pretensão é o de saber se este cidadão tinha capacidade eleitoral passiva para as eleições que tiveram lugar para os órgãos dirigentes da Associação de Caça Desportiva de Pinheiro, e às quais só podiam candidatar-se sócios residentes na mencionada Freguesia - facto a comprovar através da inscrição nos cadernos eleitorais.

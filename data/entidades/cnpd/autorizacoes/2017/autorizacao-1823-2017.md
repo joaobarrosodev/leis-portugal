@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:101576
 title: Autorização da CNPD n.º 1823/2017
 short_title: null
-summary: Leia de Andrade — Gestão de Alunos
+summary: '[nome] — Gestão de Alunos'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Leia de Andrade'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.° 1823 12017
 I. Pedido
-Leia de Andrade notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais para realização de estudo intituladoiPromoção do Bem-estar social e alfabetização cartográfica de pessoas com deficiência visual: uma proposta metodológica nos 1.° e 2.° Ciclos do Ensino Básico".
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais para realização de estudo intituladoiPromoção do Bem-estar social e alfabetização cartográfica de pessoas com deficiência visual: uma proposta metodológica nos 1.° e 2.° Ciclos do Ensino Básico".
 Trata-se de investigação que pretende caracterizar o impacto no desenvolvimento de conceitos sobre o espaço e a linguagem cartográfica de uma metodologia de alfabetização com utilização de materiais pedagógicos táteis básicos, em crianças com baixa visão ou cegas nos primeiros anos da educação básica.
 O estudo consistirá na realização de entrevistas semiestruturadas a professores do 1.° ciclo, 2.° ciclo de História e Geografia e a professores do Ensino Especial, com questões sobre a elaboração de conceitos espaciais em alunos com baixa visão e cegos; e ainda na observação dos alunos nas turmas em que estão integrados e em atividades do ensino especial para caracterizar a adaptação dos materiais em função do contexto escolar em que estão inseridos.
 O estudo decorrerá em dois Agrupamentos de Escolas de referência para crianças cegas e com baixa visão.
@@ -112,7 +112,7 @@ Os titulares dos dados, de acordo com a declaração de consentimento informado 
 A informação tratada é recolhida de forma lícita (artigo 5.°, n.º1 alínea a) da Lei n.° 67/98), para finalidades determinadas, explícitas e legítimas (cf. alínea b) do mesmo artigo) e não é excessiva.
 Conclusão
 Assim, nos termos das disposições conjugadas do n.° 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da Lei de Proteção de Dados, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Leia de Andrade;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "Promoção do Bem-estar social e alfabetização cartográfica de pessoas com deficiência visual: uma proposta metodológica nos 1.° e 2.° Ciclos do Ensino
 Básico";
 Categorias de Dados pessoais tratados: código de participante; código postal do agrupamento de escolas/ escola; número de alunos com deficiência visual do agrupamento de escolas/ escola; Níveis em que ensina alfabetização cartográfica e espacial; sexo; Idade; habilitação e formação académica dos professores; número de anos de experiência profissional; questões sobre a metodologia de ensino; notas de observação dos alunos.

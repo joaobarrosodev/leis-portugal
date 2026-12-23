@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:62013
 title: Autorização da CNPD n.º 1767/2014
 short_title: null
-summary: 'Maria Inês Alves Fonseca Bastos — Estudo de Investigação no âmbito da elaboração de trabalho de mestrado, intitulado
-  "Efeitos da educação em sexualidade orientada para a ação na promoção da saúde: um estudo com adolescentes grávidas numa
-  Unidade de Saúde Familiar".'
+summary: '[nome] — Estudo de Investigação no âmbito da elaboração de trabalho de mestrado, intitulado "Efeitos da educação
+  em sexualidade orientada para a ação na promoção da saúde: um estudo com adolescentes grávidas numa Unidade de Saúde Familiar".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -21,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria Inês Alves Fonseca Bastos'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -83,7 +82,7 @@ DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º | 167 12014
 I.
 Do Pedido
-Maria Inês Alves Fonseca Bastos notificou um tratamento de dados pessoais com a finalidade de realização de um estudo de investigação no âmbito da elaboração de trabalho de mestrado, intitulado " Efeitos da educação em sexualidade orientada para a ação na promoção da saúde sexual: um estudo com adolescentes grávidas numa
+[nome] notificou um tratamento de dados pessoais com a finalidade de realização de um estudo de investigação no âmbito da elaboração de trabalho de mestrado, intitulado " Efeitos da educação em sexualidade orientada para a ação na promoção da saúde sexual: um estudo com adolescentes grávidas numa
 Unidade de Saúde Familiar".
 Este estudo será efetuado na Unidade de Saúde Familiar no Agrupamento de Centros de Saúde do Cávado | (Braga), privilegiando uma investigação qualitativa.
 O estudo pretende incluir, pelo menos, doze participantes.
@@ -149,7 +148,7 @@ A conservação dos dados pelo período de dois anos afigura-se-nos excessiva, n
 II.
 Da Conclusão
 Em face do exposto, a CNPD pretende autorizar o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7°, da alínea a) do n.º 1 do artigo 28° e do n.º 1 do artigo 30° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Maria Inês Alves Fonseca Bastos.
+Responsável pelo tratamento: [nome].
 Finalidade: Estudo de investigação intitulado "Efeitos da educação em sexualidade orientada para a ação na promoção da saúde sexual: um estudo com adolescentes grávidas numa Unidade de Saúde Familiar".
 Categorias de dados pessoais tratados:
 1. Da participante: idade, morada, estado civil, profissão, habilitações literárias, composição do agregado familiar, dados de saúde - processo de gravidez, alterações biofisiológicas e emocionais, contraceção.
@@ -172,7 +171,7 @@ Prazo máximo de conservação dos dados: Os dados pessoais devem ser destruído
 Da presente Autorização decorrem obrigações que a responsável deve cumprir. Deve, igualmente, dar conhecimento dessas condições a todos os intervenientes no circuito de informação.
 Lisboa, 11 de fevereiro de 2014
 Luís Paiva de Andrade (Relator), Luís Barroso, Ana Roque, Carlos de Campos Lobo,
-Maria Cândida Guedes de Oliveira.
+[nome] Cândida Guedes de Oliveira.
 Filipa Calvão (Presidente).
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:31124
 title: Autorização da CNPD n.º 4458/2011
 short_title: null
-summary: JOSÉ MIGUEL LAPA ANTUNES — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ MIGUEL LAPA ANTUNES'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,8 +76,8 @@ validation:
 
 Processo n.º 5970/ 2011
 AUTORIZAÇÃO N.º 4458/ 2011
-JOSÉ MIGUEL LAPA ANTUNES, com a actividade de armeiro1
-, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de protecção de pessoas e bens, a realizar no seu estabelecimento com a designação José Miguel Lapa Antunes e endereço rua 1 - cave direita 7430-131 Crato
+[nome], com a actividade de armeiro1
+, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de protecção de pessoas e bens, a realizar no seu estabelecimento com a designação [nome] e endereço [morada]
 O sistema é composto por 2 câmaras, colocadas nos seguintes locais:
 Área de vendas/Cofres/
 Há visualização das imagens em tempo real.
@@ -97,11 +97,11 @@ O tratamento de dados pessoais efectuado no âmbito da videovigilância enquadra
 Decreto-Lei n.º 35/2004, de 21 de Fevereiro, constitui o fundamento que legitima a instalação destes sistemas. A Lei n.º 5/2006, 23 de Fevereiro, e o Regulamento de Segurança aprovado pela
 Portaria n.º 933/2006, de 8 de Setembro, vêm condicionar a actividade de armeiro à existência de um sistema de videovigilância permanente no interior das instalações.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, al. a), 29.º e 30.º, n.º 1.º da Lei 67/98, de 26 de Outubro, nos seguintes termos:
-Responsável JOSÉ MIGUEL LAPA ANTUNES
+Responsável [nome]
 Finalidade Protecção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso
-Por solicitação via internet ao responsável no seguinte endereço/contacto: rua 1- r/c frente-Crato 7430-131 Crato
+Por solicitação via internet ao responsável no seguinte endereço/contacto: [morada]
 Comunicação das imagens
 As imagens só podem ser transmitidas no termos da lei processual penal.
 Detectada a eventual infracção penal, o responsável deverá, juntamente com a participação, enviar à autoridade judiciária ou ao órgão de polícia criminal competentes as imagens recolhidas.

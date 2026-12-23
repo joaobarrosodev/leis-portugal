@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:9627
 title: Autorização da CNPD n.º 2263/2008
 short_title: null
-summary: PAULO PACHECO DA FONTOURA - MÉDICO NEUROLOGISTA — estudo clinico -
+summary: '[nome] - MÉDICO NEUROLOGISTA — estudo clinico -'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: PAULO PACHECO DA FONTOURA - MÉDICO NEUROLOGISTA'
+- 'Entidade: [nome] - MÉDICO NEUROLOGISTA'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. 1503/08
 AUTORIZAÇÃO N°2 263/2008
-Paulo Pacheco da Fontoura, médico neurologista, investigador do Departamento
+[nome], médico neurologista, investigador do Departamento
 Universitário de Imunologia da Faculdade de Ciências Médicas da Universidade Nova de Lisboa notificou à CNPD um tratamento de dados pessoais com a finalidade de realizar um estudo observacional de identificação de respostas linfocitárias T contra o inibidor do recrescimento axonal associado à Mielina, Nogo-A, em doentes com esclerose múltipla e outras doenças da substância branca cerebral.
 Aos doentes, nas condições de inclusão, das unidades de saúde aderentes ao estudo, indicadas no processo, será solicitado, pelo seu médico assistente e que tem, simultaneamente, a qualidade de investigador, o consentimento para a sua participação no estudo.
 As declarações de consentimento são guardadas pelo médico investigador.
@@ -99,7 +99,7 @@ A informação tratada é recolhida de forma lícita (art.° 5°, n.º1 al. a) d
 No que respeita ao dado raça, o responsável justifica a sua recolha com a necessidade de conferir a existência de diferenças de frequência genética entre raças.
 O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28°, n.º1, alínea a) e 30° da Lei n.º 67/98, de 26 de Outubro, e as condições e limites fixados na referida Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Paulo Pacheco da Fontoura
+Responsável pelo tratamento: [nome]
 Finalidade: estudo observacional de identificação de respostas linfocitárias T contra o inibidor do recrescimento axonal associado à Mielina, Nogo-A, em doentes com esclerose múltipla e outras doenças da substância branca cerebral
 Categoria de Dados pessoais tratados: código do doente, iniciais do doente, dados demográficos (naturalidade, raça, peso e altura), história médica, história familiar, antecedentes neurológicos, diagnóstico neurológico, terapêutica e amostra de sangue colhido por punção venosa.
 Entidades a quem podem ser comunicados: Não há.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:92635
 title: Autorização da CNPD n.º 6548/2016
 short_title: null
-summary: António Pedro NUnes de Sousa Machado — Estudos clínicos observacionais (não intervent)
+summary: '[nome] — Estudos clínicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: António Pedro NUnes de Sousa Machado'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 7 de 7 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,13 +79,13 @@ Processo N.º 12022/2015 1
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º6548 12016
-António Pedro Nunes de Sousa Machado notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização do "Projecto Panorama".
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização do "Projecto Panorama".
 Analisado o processo, foi proferido o Projeto de Autorização n.º 43/2016, de 17 de maio de 2016, que determinava que o dado relativo ao número de utente dos participantes não poderia ser recolhido e que sugeria a adoção de um mecanismo informático de encriptação desse dado, permitindo que o mesmo doente não fosse objeto de registo mais de uma vez.
 Notificado para exercer o direito de audição que lhe assistia, nos termos do Código do
 Procedimento Administrativo, o responsável pelo tratamento veio pronunciar-se declarando que concordava com os termos do Projeto.
 Deste modo, a CNPD vem converter em Autorização o Projeto supra mencionado.
 I. Pedido
-António Pedro Nunes de Sousa Machado notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização do "Projecto Panorama".
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização do "Projecto Panorama".
 A entidade encarregue do processamento da informação será a QUERIE - Consultoria
 Informática, Lda., com a qual o responsável pelo tratamento celebrará o contrato previsto no artigo 14.° da Lei n.° 67/98, de 26 de outubro, alterada pela Lei n.° 103/2015, de 24 de agosto (Lei da Proteção de Dados Pessoais- LPDP).
 Rua de São Bento, 148-3° • 1200-821 LISBOA
@@ -172,7 +172,7 @@ A informação tratada é recolhida de forma lícita (artigo 5.°, n.º1 alínea
 III. Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da Lei de Proteção de Dados
 Pessoais, com as condições e limites fixados na referida Deliberação n.º 1704/2015, que se dão aqui por reproduzidos e que fundamentam esta decisão, a CNPD autoriza o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: António Pedro Nunes de Sousa Machado;
+Responsável pelo tratamento: [nome];
 Finalidade: "Projecto Panorama";
 Categoria de Dados pessoais tratados: idade, género, peso e altura, o grau de autonomia nas atividades da vida diária, se fuma ou consome álcool, se tem insuficiência renal, resultados de algumas análises de rotina e de exames complementares de diagnóstico específicos (espirometria, ecocardiograma, exames as veias e artérias dos membros inferiores), os critérios de diagnóstico utilizados no diagnóstico das doenças, o tempo de duração e a gravidade de cada uma delas, a existência de outras doenças associadas como a doença cerebrovascular (AVC), doença das artérias do coração (angina de peito, enfarte do miocárdio), de disfunção erectil (no caso dos homens, por ser um marcador de risco de acidentes cardiovasculares, como o enfarte do miocárdio), arritmias, e também os tratamentos em curso e a existência de internamentos no último ano e seguimento em consultas hospitalares.
 Entidades a quem podem ser comunicados: Não há.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:7403
 title: Autorização da CNPD n.º 298/2005
 short_title: null
-summary: JOSÉ MARIA CORREIA FERRONHA — Estudo, Pedopsiqiatria
+summary: '[nome] — Estudo, Pedopsiqiatria'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ MARIA CORREIA FERRONHA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Proc. 747/05
 AUTORIZAÇÃO N.° 29€ 105
 I - Dos factos
-José Maria Correia Ferronha, médico especialista em psiquiatria infantil e adolescência, aposentado do Departamento de Pedopsiquiatria do Hospital de Crianças
+[nome], médico especialista em psiquiatria infantil e adolescência, aposentado do Departamento de Pedopsiquiatria do Hospital de Crianças
 Maria Pia no ano de 2003, solicita autorização para efectuar um "estudo da vinculação em adolescentes, não asiáticos, bem como dos seus pais, para complemento de investigação em tese de doutoramento".
 Os dados pessoais recolhidos estão relacionados com "Escala de vinculação do adulto", onde são colocadas questões sobre a facilidade com que o inquirido estabelece relações com as pessoas, da opinião destas em relação à sua pessoa, dos seus sentimentos quando interage com outras pessoas etc.... De igual modo é recolhido em relação ao filho menor "Inventário sobre a vinculação na adolescência".
 O prazo de conservação declarado "é de cinco anos".
@@ -111,7 +111,7 @@ DE PROTECÇAO DE DADOS
 Nacional de Protecção de Dados autoriza a realização do tratamento de dados notificados, desde que preenchidas as condições supra referidas, designadamente no que à obtenção do consentimento diz respeito.
 Deve o requerente, no prazo 10 dias, enviar à CNPD o modelo de declaração de consentimento em falta.
 Nos termos do artigo 29° da Lei n.º 67/98, de 26 de Outubro, consigna-se o seguinte:
-1. Responsável pelo tratamento: José Maria Correia Ferronha 2. Finalidade do tratamento: elaboração de um estudo de vinculação em adolescentes, não asiáticos, bem como dos seus pais, para complemento de investigação em tese de doutoramento".
+1. Responsável pelo tratamento: [nome] 2. Finalidade do tratamento: elaboração de um estudo de vinculação em adolescentes, não asiáticos, bem como dos seus pais, para complemento de investigação em tese de doutoramento".
 3. Categoria de Dados: os acima indicados.
 4. Comunicação de dados: não há.
 5. Entidade encarregue do processamento: a responsável.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:6667
 title: Autorização da CNPD n.º 789/2005
 short_title: null
-summary: ANA PAULA RAMOS FRANCO — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANA PAULA RAMOS FRANCO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.° 1.822/05
 AUTORIZAÇÃO N.° 789/2005
-I. Ana Paula Ramos Franco veio notificar a esta CNPD o tratamento de videovigilância destinado a colocar na sua moradia situada no concelho de Torres Vedras nos termos que identifica nos autos.
+[nome] veio notificar a esta CNPD o tratamento de videovigilância destinado a colocar na sua moradia situada no concelho de Torres Vedras nos termos que identifica nos autos.
 II - Apreciando e Decidindo:
 1. Através da Deliberação n.º 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios gerais e o enquadramento legal sobre o tratamento de dados de videovigilância, tendo aí definido os parâmetros gerais a que o mesmo deve obedecer.
 Destarte, qualquer apreciação jurídica sobre tal matéria deve ter necessariamente em conta o entendimento vertido nessa Deliberação, restando aferir in concreto os pressupostos aludidos na citada Deliberação da CNPD.

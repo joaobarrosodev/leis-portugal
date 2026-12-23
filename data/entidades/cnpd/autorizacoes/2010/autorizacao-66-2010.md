@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:21013
 title: Autorização da CNPD n.º 66/2010
 short_title: null
-summary: JOSÉ CARLOS AFONSO MEIRA — Videovigilância - Loja e zona de fabrico
+summary: '[nome] — Videovigilância - Loja e zona de fabrico'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ CARLOS AFONSO MEIRA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.º 4654/08
 AUTORIZAÇÃO N.° 66 12010
-José Carlos Afonso Meira veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Urb. Nossa Senhora dos Aflitos, lote 6, r/c, em Viana do
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Urb. Nossa Senhora dos Aflitos, lote 6, r/c, em Viana do
 Castelo.
 O responsável pelo tratamento declara que não existe comissão de trabalhadores.
 Pretende-se colocar 4 câmaras que abrangem as seguintes áreas: sala do estabelecimento, balcão de atendimento e zona de fabrico.
@@ -101,7 +101,7 @@ Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequad
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a actividade laboral segundo o artigo 20.° do Código do Trabalho (*). Neste sentido, a
 CNPD considera, que as câmaras colocadas na zona de fabrico devem ser recolocadas apenas na direcção entrada/saída, sem captar o interior da referida zona. Pretende-se desta forma, proteger os trabalhadores, dissuadindo, no entanto, da prática de actos ilícitos por terceiros estranhos às instalações. Caso tal não seja possível, devem ser retiradas.
 Considera-se, por isso, legitimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.° 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - José Carlos Afonso Meira 2. Finalidade - Protecção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA

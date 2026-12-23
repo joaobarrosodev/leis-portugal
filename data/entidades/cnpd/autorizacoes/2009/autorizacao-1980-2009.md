@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:15944
 title: Autorização da CNPD n.º 1980/2009
 short_title: null
-summary: CONCEIÇÃO MARIA COCO MARTINS (CENTRO HOSPITALAR LISBOA CENTRAL S. JOSÉ - (SERV. — estudo observacional, multicêntrico,
-  se seguimento retrospectivo e prospectivo de doentes com doença de gaucher, designado por gaucher registry…
+summary: '[nome] (CENTRO HOSPITALAR LISBOA CENTRAL S. JOSÉ - (SERV. — estudo observacional, multicêntrico, se seguimento retrospectivo
+  e prospectivo de doentes com doença de gaucher, designado por gaucher registry…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CONCEIÇÃO MARIA COCO MARTINS (CENTRO HOSPITALAR LISBOA CENTRAL S. JOSÉ - (SERV.'
+- 'Entidade: [nome] (CENTRO HOSPITALAR LISBOA CENTRAL S. JOSÉ - (SERV.'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇAO DE DADOS
 Processo n.º 2475/09 980
 AUTORIZAÇÃO N.°
 /2009
-Conceição Maria Coco Martins, na qualidade de representante do responsável Genzyme
+[nome], na qualidade de representante do responsável Genzyme
 Corporation, com sede nos EUA, veio notificar à CNPD um tratamento de dados pessoais relativo a um estudo observacional, multicêntrico, de seguimento retrospectivo e prospectivo de doentes com Doença de Gaucher, designado por Gaucher Registry.
 A Etrials Worldwide, Inc, organização de investigação clínica, com sede nos EUA, é a entidade subcontratada para assegurar o arquivo, gestão e estrutura informática do Gaucher Registry.
 O estudo consiste no registo genético observacional obtido em consultas de rotina e, em casos seleccionados, o preenchimento de questionários de qualidade de vida e/ou avaliação de dor.
@@ -107,7 +107,7 @@ Verifica-se que a declaração de consentimento junta aos autos não cumpre os r
 Deve o responsável alterar a referida declaração de forma a garantir a obtenção do consentimento nos termos descritos na Deliberação n.º 227 /2007
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28°, n.º1, alínea a) e 30° da Lei n.º 67/98, de 26 de Outubro, e as condições e limites fixados na referida
 Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Conceição Maria Coco Martins, na qualidade de representante do responsável Genzyme Corporation,
+Responsável pelo tratamento: [nome], na qualidade de representante do responsável Genzyme Corporation,
 Finalidade: estudo observacional, multicêntrico, de seguimento retrospectivo e prospectivo de doentes com Doença de Gaucher, designado por Gaucher Registry.
 Categoria de Dados pessoais tratados: número de identificação no registo, três iniciais do nome, data da obtenção do consentimento, data de nascimento, género, etnia, número de familiares com a doença diagnosticada, data do diagnóstico, genotipo, existência e
 Rua de São Bento, 148 - 3.° — 1200-821 LISBOA — Telefone: 213 928 400 - Fax: 213 976 832

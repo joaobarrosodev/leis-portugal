@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:92393
 title: Autorização da CNPD n.º 6318/2016
 short_title: null
-summary: Carla Marisa Candeias Colaço — Gestão de Processos Clínicos
+summary: '[nome] — Gestão de Processos Clínicos'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Carla Marisa Candeias Colaço'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processo N.º: 8107/2016 | 1
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON° 6318 12016 1. Pedido
-Carla Marisa Candeias Colaço, no âmbito de Doutoramento em Psicologia da educação no ISCTE-IUL, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo intitulado iA importância e desenvolvimento da brincadeira ativa no contexto dos Grupos Aprender, Brincar, Crescer (GABC)".
+[nome], no âmbito de Doutoramento em Psicologia da educação no ISCTE-IUL, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo intitulado iA importância e desenvolvimento da brincadeira ativa no contexto dos Grupos Aprender, Brincar, Crescer (GABC)".
 O objetivo principal do tratamento consiste em analisar em que medida a integração e participação dos cuidadores e crianças nos GABC contribui para aumentar o seu nível de "playfulness", por comparação com famílias não participantes.
 A participação no estudo consistirá na recolha de alguns dados demográficos, na realização de uma entrevista para aplicação de escalas e na observação de uma situação de brincadeira em contexto familiar. A entrevista será baseada na medida de autorrelato SMAP - "Short Measure for Adult Playfulness".
 Os participantes no estudo serão famílias participantes no projeto GABC, dos grupos sujeitos a intervenção e grupo controlo.
@@ -115,7 +115,7 @@ A informação tratada é recolhida de forma lícita (cf. alínea a) do n.° 1 d
 LPDP), para finalidades determinadas, explícitas e legítimas (cf. alínea b) do mesmo artigo).
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.º 1 do artigo 30.° da LPDP, consignando-se o seguinte:
-Responsável pelo tratamento: Carla Marisa Candeias Colaço;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "A importância e desenvolvimento da brincadeira ativa no contexto dos Grupos Aprender, Brincar, Crescer (GABC)";
 Categoria de Dados pessoais tratados: código de participação; nível de escolaridade;
 situação profissional; ocupação profissional da figura paterna e materna; situação económica familiar; existência de necessidades educativas especiais.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:54911
 title: Autorização da CNPD n.º 4546/2013
 short_title: null
-summary: LI XIAN FEN — Videovigilância - Instalações - Avª 24 nº 803 - Espinho
+summary: '[nome] — Videovigilância - Instalações - [morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: LI XIAN FEN'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇÃO DE DADOS
 Proc. n° 9020/10
 AUTORIZAÇÃO N° 454612013
 O Pedido
-Li Xian Fen veio notificar o tratamento de videovigilância a realizar no seu estabelecimento sito na Av. 24, n.° 803 em Espinho.
+[nome] veio notificar o tratamento de videovigilância a realizar no seu estabelecimento sito na [morada].
 Não existe comissão de trabalhadores.
 Pretende-se colocar 6 câmaras que abrangem o interior da loja (zonas de expositores).
 Análise
@@ -104,7 +104,7 @@ Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a atividade laboral segundo o artigo 20.° do Código do Trabalho (2).
 Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 7.°, n.° 2 e 28.°, n.° 1, alínea a), da LPD) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Li Xian Fen.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento (2) No mesmo sentido ver Acórdão do STJ Processo n.° 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA

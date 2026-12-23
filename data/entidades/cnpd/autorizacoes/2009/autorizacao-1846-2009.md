@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:15815
 title: Autorização da CNPD n.º 1846/2009
 short_title: null
-summary: PAULO ANDRÉ RAPOSO ASSUNÇÃO FERNANDES (UNIVERSIDADE CATÓLICA PORTUGUESA) — Estudo sobre as infecções associadas aos
-  cuidados de saúde
+summary: '[nome] (UNIVERSIDADE CATÓLICA PORTUGUESA) — Estudo sobre as infecções associadas aos cuidados de saúde'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: PAULO ANDRÉ RAPOSO ASSUNÇÃO FERNANDES (UNIVERSIDADE CATÓLICA PORTUGUESA)'
+- 'Entidade: [nome] (UNIVERSIDADE CATÓLICA PORTUGUESA)'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.º 2424/09
 AUTORIZAÇÃO N.° 1846/2009
-Paulo André Raposo Assunção Fernandes, no âmbito da elaboração da sua tese de mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo relativo à avaliação da "aplicação de um conjunto de medidas preventivas na redução de incidência de pneumonia e traqueobronquite associadas ao ventilador".
+[nome], no âmbito da elaboração da sua tese de mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo relativo à avaliação da "aplicação de um conjunto de medidas preventivas na redução de incidência de pneumonia e traqueobronquite associadas ao ventilador".
 A amostra é constituída pelos doentes, internados nas Unidades de Cuidados Intensivos submetidos a ventilação mecânica invasiva num período de seis meses. Os doentes submetidos à mesma intervenção no período homólogo do ano anterior constituirão o grupo de controlo histórico.
 Aos doentes, das Unidades de Cuidados Intensivos dos Hospitais de Nossa Senhora do
 Rosário (Barreiro) e de S. Bernardo (Setúbal), que reúnam os critérios de inclusão no estudo, será solicitado, pelo seu médico assistente, o consentimento para a sua participação no estudo e consequente acesso ao seu processo clínico para esta finalidade.

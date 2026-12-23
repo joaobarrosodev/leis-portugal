@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:48943
 title: Autorização da CNPD n.º 8822/2012
 short_title: null
-summary: Celina Mendes Moura Lopes Arroz — Estudo no âmbito das Ciências da Educação - competências sociais e autodisciplina
-  na sala de aula
+summary: '[nome] — Estudo no âmbito das Ciências da Educação - competências sociais e autodisciplina na sala de aula'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Celina Mendes Moura Lopes Arroz'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃONO 8822 12012
 I. Do Pedido
-Celina Mendes Moura Lopes Arroz notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre a
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre a
 Autodisciplina na sala de aula: alunos mais envolvidos e professores mais confiantes?".
 O estudo pretende observar aproximadamente quinhentos alunos do 5.° e do 6.° ano de escolaridade das Escolas de Grândola e de Santo André, bem como os seus professores de Língua Portuguesa.
 Os professores da Escola de Grândola serão sujeitos a um programa de formação específico em clima de sala de aula e auto-disciplina, sendo as turmas da Escola de
@@ -119,7 +118,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 III. Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do nº2 do artigo 7°, da alínea a) do nº1 do art. 28.° e do n.º 1 do art. 30.º da Lei n.º 67/98, de 26.10, consignando-se o seguinte:
-Responsável pelo tratamento: Celina Mendes Moura Lopes Arroz
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre a "Autodisciplina na sala de aula: alunos mais envolvidos e professores mais confiantes?".
 Categoria de Dados pessoais tratados: código de participante, género, idade, questionários sobre o clima na sala de aula, comportamentos nas aulas e envolvimento nas atividades das aulas e filmagens.
 Entidades a quem podem ser comunicados: Não há.

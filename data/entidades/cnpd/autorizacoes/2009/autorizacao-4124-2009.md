@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:18948
 title: Autorização da CNPD n.º 4124/2009
 short_title: null
-summary: LUÍS MANUEL RABAÇA PIRES COUTINHO DE MIRANDA — Estudo para tese de mestrado sobre a taxa de Injcidência da Infecção
-  do Local Cirúrgico no Serviço de Cirurgia Cardiotorácica do Hospital Stª Maria…
+summary: '[nome] — Estudo para tese de mestrado sobre a taxa de Injcidência da Infecção do Local Cirúrgico no Serviço de Cirurgia
+  Cardiotorácica do Hospital Stª Maria…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: LUÍS MANUEL RABAÇA PIRES COUTINHO DE MIRANDA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.º 6852/2009
 AUTORIZAÇÃO N.º4124/2009
-Luís Manuel Rabaça Pires Coutinho de Miranda notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo longitudinal, observacional, analítico sobre a taxa de incidência e os factores condicionantes da infecção do local cirúrgico no serviço de cirurgia cardiotorácica do Hospital de Santa Marta.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo longitudinal, observacional, analítico sobre a taxa de incidência e os factores condicionantes da infecção do local cirúrgico no serviço de cirurgia cardiotorácica do Hospital de Santa Marta.
 Serão incluídos no estudo os doentes submetidos a uma intervenção cirúrgica no Serviço de
 Cirurgia Cardiotorácica do Hospital de Santa Marta. O médico assistente, investigador no estudo, solicitará consentimento informado, cuja declaração deverá ser arquivada no processo clínico do doente.
 Os dados serão recolhidos num caderno de recolha de dados, em suporte electrónico, através de um portal Web.
@@ -95,7 +95,7 @@ Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Luís Manuel Rabaça Pires Coutinho de Miranda
+Responsável pelo tratamento: [nome]
 Finalidade: estudo longitudinal, observacional, analítico sobre a taxa de incidência e os factores condicionantes da infecção do local cirúrgico no serviço de cirurgia cardiotorácica do
 Hospital de Santa Marta.
 Categoria de Dados pessoais tratados: código do doente, critérios de inclusão, dados demográficos (idade, sexo e raça), dados antropométricos (peso, altura), hábitos tabágicos, dados clínicos e cirúrgicos.
@@ -107,7 +107,5 @@ Prazo de conservação: o código do titular deve ser destruído um mês após o
 Dos termos e condições fixados na Deliberação n.º 2271 2007 e na presente Autorização decorrem obrigações que o responsável deve cumprir. Deve, igualmente, dar conhecimento dessas condições a todos os intervenientes no circuito de informação.
 Lisboa, 28 de Setembro de 2009
 Ana Roque, Luís Paiva de Andrade, Vasco Almeida, Helena Delgado António, Carlos Campos
-Lobo (Relator), Luís Barroso
-Horas Sele
-Luís Lingnau da Silveira (Presidente)
+Lobo (Relator), [nome] Lingnau da Silveira (Presidente)
 Rua de São Ranto 118.20 • 1900.821 1 1CR01

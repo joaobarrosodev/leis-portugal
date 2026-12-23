@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:54903
 title: Autorização da CNPD n.º 4554/2013
 short_title: null
-summary: JOAQUIM ANTÓNIO LOPES GATO, HERDEIROS — Videovigilância -Instalações - APraça da Liberdade, 18/1-A - Reguengos de
-  Monsaraz
+summary: '[nome], HERDEIROS — Videovigilância -Instalações - APraça da Liberdade, 18/1-A - Reguengos de Monsaraz'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOAQUIM ANTÓNIO LOPES GATO, HERDEIROS'
+- 'Entidade: [nome], HERDEIROS'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +79,7 @@ Processos n° 178/09 | /
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.° (, SS4 12013
-Joaquim António Lopes Gato, Herdeiros veio notificar um tratamento de dados de videovigilância. (Praça da Liberdade, 18/1-A, 7200-270 Reguengos de Monsaraz)
+[nome], Herdeiros veio notificar um tratamento de dados de videovigilância. ([morada])
 Não há comissão de trabalhadores.
 Pretende-se a colocação de 1 câmara na entrada da pastelaria.
 Através da deliberação n.º 61/2004, de 19 de abril('), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -102,7 +101,7 @@ DE PROTECÇAO DE DADOS
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a atividade laboral segundo o artigo 20.° do Código do Trabalho (2).
 Não se autoriza a recolha de imagens nas zonas de mesas, já que tal permite ao responsável uma intromissão desproporcionada na liberdade de movimentos e mesmo na privacidade de quem acede àqueles locais, pelo que a recolha de imagens deve confinar-se à zona de entrada.
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 7.°, n.° 2 e 28.°, n.° 1, alínea a), da LPD) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Joaquim António Lopes Gato, Herdeiros.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da LPD.

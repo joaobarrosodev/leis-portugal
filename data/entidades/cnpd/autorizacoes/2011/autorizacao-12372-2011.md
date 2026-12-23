@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:39212
 title: Autorização da CNPD n.º 12372/2011
 short_title: null
-summary: João Almeida Lopes Fonseca — estudo observacional para determinação da prevalência da asma a nível nacional e por
-  regiões, assim como conhecer a proporção de indivíduos com asma e renite, que não têm a sua doença controlada…
+summary: '[nome] — estudo observacional para determinação da prevalência da asma a nível nacional e por regiões, assim como
+  conhecer a proporção de indivíduos com asma e renite, que não têm a sua doença controlada…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: João Almeida Lopes Fonseca'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇÃO DE DADOS
 Processo n.º 13755/2011
 AUTORIZAÇÃO N.° / 23 72 12011
 Do Pedido
-João Almeida Lopes Fonseca notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para determinação da prevalência da asma a nível nacional e por regiões, assim como conhecer a proporção de indivíduos com asma e rinite, que não têm a sua doença controlada.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para determinação da prevalência da asma a nível nacional e por regiões, assim como conhecer a proporção de indivíduos com asma e rinite, que não têm a sua doença controlada.
 A entidade encarregue do processamento da informação é a GBN - Estudos de Mercado, Lda., com a qual deve o responsável pelo tratamento celebrar o contrato previsto no art. 14.° da Lei
 N.° 67/98, de 26 de Outubro.
 O estudo está dividido em três fases: dois inquéritos telefónicos [Inquérito Nacional de
@@ -122,7 +122,7 @@ II.
 Da Conclusão
 Assim, de acordo com as disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: João Almeida Lopes Fonseca
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para determinação da prevalência da asma a nível nacional e por regiões, assim como conhecer a proporção de indivíduos com asma e rinite, que não têm a sua doença controlada.
 Categoria de Dados pessoais tratados: código de participante, iniciais do nome, dados sócio-demográficos (idade, sexo, peso, altura e raça), limitações na actividade diária, dados de saúde (utilização dos serviços de saúde, medicação e sintomas).
 Entidades a quem podem ser comunicados: Não há.
@@ -140,7 +140,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Dos termos e condições fixados na Deliberação n.º 227/2007 e na presente Autorização decorrem obrigações que o responsável deve cumprir. Deve, igualmente, dar conhecimento dessas condições a todos os intervenientes no circuito de informação.
 Lisboa 21 de Novembro de 2011
-Ana Roque, Luís Paiva de Andrade, Vasco Almeida, Helena Delgado António (Relatora), Carlos
+Ana Roque, Luís Paiva de Andrade, Vasco [nome], Helena Delgado António (Relatora), Carlos
 Campos Lobo, Luís Barroso len
 Salien uís Lingnau da Silveira (Presidente
 Rua de São Bento, 148-3° • 1200-821 LISBOA

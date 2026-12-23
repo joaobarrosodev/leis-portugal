@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:94542
 title: Autorização da CNPD n.º 8468/2016
 short_title: null
-summary: carlos silveira do canto brum — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: carlos silveira do canto brum'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -75,7 +75,7 @@ validation:
 # Autorização da CNPD n.º 8468/2016
 
 Processo n.º 12671/ 2016
-AUTORIZAÇÃO N.º 8468/ 2016 carlos silveira do canto brum, proprietária de farmácia/parafarmácia, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação farmacia graciosa e endereço av. mouzinho albuquerque n 46 a. b c 9880-320 sta cruz graciosa 9880-988 Santa cruz . Graciosa
+AUTORIZAÇÃO N.º 8468/ 2016 [nome], proprietária de farmácia/parafarmácia, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação farmacia graciosa e endereço [morada]
 O sistema é composto por 3 câmaras, colocadas nos seguintes locais:
 Balcão/ Área pagamento/ Área de venda/ Zona de exposição de produtos/ Área de conferência/
 Há visualização das imagens em tempo real.
@@ -92,7 +92,7 @@ O tratamento de dados pessoais efetuado no âmbito da videovigilância enquadra-
 
 vida privada, previsto no n.º 2 do artigo 7º da LPD. O artigo 8.º. n.º 4 e o artigo 31.º da Lei n.º 34/2013, de 16 de maio, constituem o fundamento que legitima a instalação destes sistemas.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, alínea a), 29.º e 30.º, n.º 1.º da LPD, nos seguintes termos:
-Responsável carlos silveira do canto brum
+Responsável [nome]
 Finalidade Proteção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso

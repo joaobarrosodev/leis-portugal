@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:8449
 title: Autorização da CNPD n.º 839/2004
 short_title: null
-summary: MARIA RUI DE VILAR CORREIA — Som e imagem, salas de aula, tese de doutoramento
+summary: '[nome] — Som e imagem, salas de aula, tese de doutoramento'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA RUI DE VILAR CORREIA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 7 de 7 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.° 1039/04
 AUTORIZAÇÃO N.°8304
-I - 1. Maria Rui de Vilar Correia veio requerer autorização para proceder ao levantamento de dados tendente à realização de um estudo de dissertação para a sua tese de Doutoramento.
+[nome] veio requerer autorização para proceder ao levantamento de dados tendente à realização de um estudo de dissertação para a sua tese de Doutoramento.
 Alegou para o efeito, e em síntese, que:
 - É docente do ensino superior e encontra-se actualmente a efectuar o doutoramento em Didáctica, versando, concretamente, o tema "Formação
 Inicial de Professores de Biologia", na vertente de avaliação do impacto de uma estratégia de formação em didáctica nas práticas profissionais dos professores, muito particularmente a nível da sala de aula;
@@ -165,7 +165,7 @@ Lei n.º 67/98. E a assegurar a respectiva confidencialidade dos mesmos.
 5. Em Conclusão:
 - A CNPD delibera autorizar o tratamento requerido, devendo, para o efeito, a Requerente colher, previamente, o consentimento expresso dos titulares desses dados tendo em vista o fim específico pretendido.
 - A autorização obedece aos seguintes termos:
-1. Responsável: Maria Rui de Vilar Correia;
+1. Responsável: [nome];
 2. Categoria de dados pessoais tratados: os relativos ao som das vozes e imagens dos alunos e professores trabalhando em salas de aulas, nas escolas onde esses professores estão colocados;
 3. Finalidade: investigação; tese de Doutoramento em Didáctica -
 Formação Inicial de Professores;

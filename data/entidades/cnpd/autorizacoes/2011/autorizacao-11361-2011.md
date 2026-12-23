@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:38196
 title: Autorização da CNPD n.º 11361/2011
 short_title: null
-summary: CARLOS DE OLIVEIRA SANTOS (FARMÁCIA SANTOS) — Videovigilância - Rua João Rodrigues - Oliveira do Hospital (Farmácia
-  Santos)
+summary: '[nome] (FARMÁCIA [nome]) — Videovigilância - Rua João Rodrigues - Oliveira do Hospital (Farmácia [nome])'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CARLOS DE OLIVEIRA SANTOS (FARMÁCIA SANTOS)'
+- 'Entidade: [nome] (FARMÁCIA [nome])'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Proc. n.° 2445/09
 AUTORIZAÇÃO N.º 1136/ /2011
 I. O Pedido
-Carlos de Oliveira Santos veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Rua João Rodrigues Lagos, 3C em Oliveira do Hospital (Farmácia Santos).
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada]).
 A entidade declara que não existe comissão de trabalhadores.
 O sistema é constituído por 5 câmaras interiores que abrangem as seguintes áreas: zona de atendimento e recepção de encomendas.
 II. Análise
@@ -106,7 +105,7 @@ O Código do Trabalho estatui que o empregador não pode utilizar os meios de vi
 Código do Trabalho ().
 III. Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 7.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Carlos de Oliveira Santos 2. Finalidade - Protecção de pessoas e bens () No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decistes 148-300 1
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens () No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decistes 148-300 1
 Rua de São Bento, 148-3° 1200-821 LISBOA 21 393 00 39
 Tel: 213 928 400
 Fax: 213 976 832
@@ -134,7 +133,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS 10. Prazo de conservação - Os dados recolhidos são conservados pelo prazo de 30 dias.
 11. A recolha de imagens deve confinar-se ao perímetro da propriedade e não podem envolver a recolha de imagens nas zonas limítrofes ou na via pública.
 Lisboa, 1t Outubro 2011
-Ana Roque, Carlos Lobo, Helena Delgado António, Luís Barroso (Relator), Luís Paiva de Andrade, Vasco Almeida
+Ana Roque, [nome] Lobo, Helena Delgado António, Luís Barroso (Relator), Luís Paiva de Andrade, Vasco Almeida
 Salgara
 Luís Lingnau da Silveira (Presidente)
 Rua de São Bento, 148-3° • 1200-821 LISBOA

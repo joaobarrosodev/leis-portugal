@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:22070
 title: Autorização da CNPD n.º 1066/2010
 short_title: null
-summary: JOSÉ MIGUEL DA ROCHA COSTA FREITAS — Videovigilância - Clínica Dentária
+summary: '[nome] — Videovigilância - Clínica Dentária'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ MIGUEL DA ROCHA COSTA FREITAS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 6 de 6 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Proc. n.° 3896/07
 AUTORIZAÇÃO N.° 1066 12010
 O pedido
-José Miguel da Rocha Costa Freitas veio notificar o tratamento de videovigilância a realizar na sua Clínica de Medicina Dentária sita na Rua Álvares
+[nome] veio notificar o tratamento de videovigilância a realizar na sua Clínica de Medicina Dentária sita na [morada]
 Cabral, 125, 1.ºDto, em Vila Nova de Gaia.
 O responsável pelo tratamento declara que não existe comissão de trabalhadores.
 Pretende-se colocar 1 câmara que abrange a recepção/sala de espera.
@@ -149,7 +149,7 @@ LINHA PRIVACIDADE
 Dias úteis das 10 às 13 h 4 duvidas@cnpd.pt
 
 COMISSAO NACIONAL
-DE PROTECÇAO DE DADOS 1. Responsável pelo tratamento - José Miguel da Rocha Costa Freitas 2. Finalidade - Protecção de pessoas e bens.
+DE PROTECÇAO DE DADOS 1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98.
 5. Direito de Informação - Deverá ser afixado, em local bem visivel, um aviso que informe as pessoas sobre a recolha de som e imagem com os seguintes dizeres «Para sua protecção, este lugar encontra-se sob vigilância de um circuito fechado de televisão, procedendo-se à gravação de imagem»

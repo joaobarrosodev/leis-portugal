@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:40477
 title: Autorização da CNPD n.º 332/2012
 short_title: null
-summary: Mariana Henriques da Silva Kaiseler — Estudo observacional para avaliar o stress e coping em polícias portugueses
-  (Projecto SCOPE)
+summary: '[nome] — Estudo observacional para avaliar o stress e coping em polícias portugueses (Projecto SCOPE)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Mariana Henriques da Silva Kaiseler'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Proc. N.°: 17295/2011
 AUTORIZAÇÃO N.° 332/2012
 I. Do Pedido
-Mariana Henriques da Silva Kaiseler notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional para avaliar o stress e coping em polícias portugueses (Projecto SCOPE).
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional para avaliar o stress e coping em polícias portugueses (Projecto SCOPE).
 O estudo pretende realizar a caracterização dos candidatos admitidos à Escola Prática de
 Polícia em 2010/2011 e segui-los durante quatro anos, quer no decurso do ano escolar, quer durante o policiamento no terreno.
 Os objectivos do estudo implicam:
@@ -124,7 +123,7 @@ Da Conclusão
 Assim, nos termos conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a) do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, com as condições e limites fixados na referida
 Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Mariana Henriques da Silva Kaiseler
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliar o stress e coping em polícias portugueses (Projecto SCOPE).
 Categoria de Dados pessoais tratados: código do participante, dados sócio-demográficos (idade, sexo, habilitações literárias e média final do curso), traços de personalidade, natureza dos factores de stress, preferências de coping e percepção de eficácia durante os primeiros dois anos, variáveis psicofisiológicas (frequência cardíaca, resposta galvânica da pele) e a análise do impacto de uma intervenção conduzida por psicólogos.
 Entidades a quem podem ser comunicados: Não há.

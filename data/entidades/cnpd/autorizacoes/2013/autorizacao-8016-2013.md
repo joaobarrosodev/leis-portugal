@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:58561
 title: Autorização da CNPD n.º 8016/2013
 short_title: null
-summary: Daniel Santos Rebordão Pereira Trabulo — Estudo clinico
+summary: '[nome] — Estudo clinico'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Daniel Santos Rebordão Pereira Trabulo'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Proc. N. 9: 9956/2013/1 p
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON.º 8016 12013 1. Do Pedido
-Daniel Santos Rebordão Pereira Trabulo notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional prospetivo para avaliação da associação entre a síndrome metabólica e adenomas colorretais.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional prospetivo para avaliação da associação entre a síndrome metabólica e adenomas colorretais.
 A amostra do estudo será constituída por todos os doentes submetidos a colonoscopia total no Centro Hospitalar de Setúbal durante um ano, estimando-se a participação de mil doentes.
 A participação no estudo consiste na compilação de dados de saúde do processo clínico pelo médico assistente e na avaliação laboratorial.
 O médico assistente, investigador no estudo, solicitará consentimento informado, cuja declaração será conservada em local de acesso reservado pelo investigador principal, na respetiva unidade de saúde.
@@ -105,7 +105,7 @@ LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) d
 III. Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da LPD, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Daniel Santos Rebordão Pereira Trabulo
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional prospetivo para avaliação da associação entre a síndrome metabólica e adenomas colorretais.
 Categoria de Dados pessoais tratados: código de participante, dados sociodemográficos (idade, género), hábitos tabágicos e de consumo de álcool, IMC, história familiar de cancrocolorretal sintomas, patologias associadas, medicação, obesidade central, perímetro abdominal, resultados de análises laboratoriais e dados da colonoscopia.
 Entidades a quem podem ser comunicados: Não há.
