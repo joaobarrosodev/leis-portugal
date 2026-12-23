@@ -4,7 +4,7 @@ id: pt:dre:440360:por
 title: Decreto do Presidente da República n.º 30-T/96
 short_title: null
 summary: Reduz, por indulto, em três anos e seis meses de prisão, por razões humanitárias, a pena residual de prisão aplicada
-  a Abacar Selemane
+  a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 20 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Abacar Selemane, de 33 anos de idade, no processo n.º 15/94 da 1.ª Secção da 2.ª Vara do Tribunal Criminal de Lisboa é reduzida, por indulto, em três anos e seis meses de prisão, por razões humanitárias.
+A pena residual de prisão aplicada a [nome], de 33 anos de idade, no processo n.º [número] da 1.ª Secção da 2.ª Vara do Tribunal Criminal de Lisboa é reduzida, por indulto, em três anos e seis meses de prisão, por razões humanitárias.
 
 Assinado em 20 de Dezembro de 1996.
 

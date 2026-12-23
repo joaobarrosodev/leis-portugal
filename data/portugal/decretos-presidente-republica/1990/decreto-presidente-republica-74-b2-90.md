@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:237844:por
 title: Decreto do Presidente da República n.º 74-B2/90
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão aplicada a Giovanni Londini
+summary: Revoga, por indulto, a pena acessória de expulsão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Giovanni Londini, de 36 anos de idade, no processo n.º 2591/86 da 2.ª Secção do 3.º Juízo do Tribunal Judicial da Comarca de Viana do Castelo é revogada por indulto.
+A pena acessória de expulsão do País aplicada a [nome], de 36 anos de idade, no processo n.º [número] da 2.ª Secção do 3.º Juízo do Tribunal Judicial da Comarca de Viana do Castelo é revogada por indulto.
 
 Assinado em 22 de Dezembro de 1990.
 

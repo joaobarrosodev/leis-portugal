@@ -82,6 +82,6 @@ validation:
 
 # Edital n.º 491/2003 (2.ª série)
 
-Edital n.º 491/2003 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por acórdão proferido pelo conselho de deontologia de Coimbra, em 24 de Janeiro de 2003, no processo disciplinar n.º 73/D/2001, foi aplicada ao Dr. Daniel Ferreira Dinis, que também usa Daniel Dinis, titular da cédula profissional n.º 1468-C, a pena disciplinar de 18 meses de suspensão da inscrição e na sanção acessória de restituição ao participante da quantia de Euro 1496,39, por violação do disposto nos artigos 76.º, n.os 1 e 3, 78.º, alínea a), 79.º, alíneas a) e c), 83.º, alíneas d), g), h) e j), todos do Estatuto da Ordem dos Advogados. O cumprimento desta pena teve início em 25 de Fevereiro de 2003.
+Edital n.º 491/2003 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por acórdão proferido pelo conselho de deontologia de Coimbra, em 24 de Janeiro de 2003, no processo disciplinar n.º [número], foi aplicada ao Dr. [nome], que também usa [nome], titular da cédula profissional n.º [número], a pena disciplinar de 18 meses de suspensão da inscrição e na sanção acessória de restituição ao participante da quantia de Euro 1496,39, por violação do disposto nos artigos 76.º, n.os 1 e 3, 78.º, alínea a), 79.º, alíneas a) e c), 83.º, alíneas d), g), h) e j), todos do Estatuto da Ordem dos Advogados. O cumprimento desta pena teve início em 25 de Fevereiro de 2003.
 
 24 de Março de 2003. - O Bastonário, José Miguel Júdice.

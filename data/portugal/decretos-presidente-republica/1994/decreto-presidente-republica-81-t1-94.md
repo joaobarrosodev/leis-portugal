@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:478816:por
 title: Decreto do Presidente da República n.º 81-T1/94
 short_title: null
-summary: Indulta, na parte não cumprida, a pena de prisão aplicada a Daniel Horácio Martins Tavares no processo n.º 407/90
-  da 2.ª Secção do 2.º Juízo Criminal do Tribunal Criminal da Comarca de Lisboa
+summary: Indulta, na parte não cumprida, a pena de prisão aplicada a [nome] no processo n.º [número] da 2.ª Secção do 2.º
+  Juízo Criminal do Tribunal Criminal da Comarca de Lisboa
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea f), da Constituição, o seguinte:
 
-É indultada, na parte não cumprida, a pena de prisão aplicada a Daniel Horácio Martins Tavares, de 40 anos de idade, no processo n.º 407/90 da 2.ª Secção do 2.º Juízo Criminal do Tribunal Criminal da Comarca de Lisboa.
+É indultada, na parte não cumprida, a pena de prisão aplicada a [nome], de 40 anos de idade, no processo n.º [número] da 2.ª Secção do 2.º Juízo Criminal do Tribunal Criminal da Comarca de Lisboa.
 
 Assinado em 22 de Dezembro de 1994.
 

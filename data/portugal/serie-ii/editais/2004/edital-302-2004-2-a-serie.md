@@ -82,6 +82,6 @@ validation:
 
 # Edital n.º 302/2004 (2.ª série)
 
-Edital n.º 302/2004 (2.ª série). - Para os devidos efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 9 de Outubro de 2003, é dado sem efeito a suspensão da inscrição do Dr. João Paulo Pais de Lima (cédula profissional n.º 15 846-L), que consta no edital n.º 229/97 (2.ª série), publicado no Diário da República, 2.ª série, n.º 149, de 1 de Julho de 1997, tendo sido nesta data efectuados todos os averbamentos e comunicações.
+Edital n.º 302/2004 (2.ª série). - Para os devidos efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 9 de Outubro de 2003, é dado sem efeito a suspensão da inscrição do Dr. [nome] (cédula profissional n.º [número]), que consta no edital n.º 229/97 (2.ª série), publicado no Diário da República, 2.ª série, n.º 149, de 1 de Julho de 1997, tendo sido nesta data efectuados todos os averbamentos e comunicações.
 
 5 de Fevereiro de 2004. - O Bastonário, José Miguel Júdice.

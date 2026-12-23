@@ -82,7 +82,7 @@ validation:
 
 # Edital n.º 549/2003 (2.ª série)
 
-Edital n.º 549/2003 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por acórdão proferido pelo conselho de deontologia de Coimbra em 24 de Janeiro de 2003, nos autos de processo disciplinar n.º 46/02, foi aplicada ao Dr. José Manuel Lucas de Oliveira Santos, que também usa Oliveira Santos, titular da cédula profissional n.º 7935-L, a pena disciplinar de suspensão da inscrição, pelo período de um ano, e nas sanções acessórias de restituição da quantia de Euro 4628,84 e dos documentos e na perda de honorários, por infracção do disposto nos artigos 76.º, 79.º, alíneas a) e c), 84.º, n.º 1, e 89.º, n.º 1, alíneas d), g) e j), todos do Estatuto da Ordem dos Advogados.
+Edital n.º 549/2003 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por acórdão proferido pelo conselho de deontologia de Coimbra em 24 de Janeiro de 2003, nos autos de processo disciplinar n.º [número], foi aplicada ao Dr. [nome], que também usa [nome], titular da cédula profissional n.º [número], a pena disciplinar de suspensão da inscrição, pelo período de um ano, e nas sanções acessórias de restituição da quantia de Euro 4628,84 e dos documentos e na perda de honorários, por infracção do disposto nos artigos 76.º, 79.º, alíneas a) e c), 84.º, n.º 1, e 89.º, n.º 1, alíneas d), g) e j), todos do Estatuto da Ordem dos Advogados.
 
 O cumprimento desta pena terá início no dia seguinte ao levantamento da suspensão da inscrição, situação em que actualmente se encontra.
 

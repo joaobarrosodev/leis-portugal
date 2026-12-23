@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:159148:por
 title: Decreto do Presidente da República n.º 59-A/92
 short_title: null
-summary: Comuta para a pena de aposentação compulsiva a pena acessória de demissão da função pública aplicada a Ilton José
-  Gomes de Carvalho no processo n.º 110/90 da 3.ª Secção do Tribunal de Círculo de Lamego
+summary: Comuta para a pena de aposentação compulsiva a pena acessória de demissão da função pública aplicada a Ilton [nome]
+  no processo n.º [número] da 3.ª Secção do Tribunal de Círculo de Lamego
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -89,7 +89,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de demissão da função pública aplicada a Ilton José Gomes de Carvalho, de 43 anos de idade, no processo n.º 110/90 da 3.ª Secção do Tribunal de Círculo de Lamego é comutada para a pena de aposentação compulsiva.
+A pena acessória de demissão da função pública aplicada a Ilton [nome], de 43 anos de idade, no processo n.º [número] da 3.ª Secção do Tribunal de Círculo de Lamego é comutada para a pena de aposentação compulsiva.
 
 Assinado em 22 de Dezembro de 1992.
 

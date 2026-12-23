@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:668374:por
 title: Decreto do Presidente da República n.º 54-Q/2002
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a João Ricarder Augusto Pereira
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a João Ricarder Augusto Pereira, de 26 anos de idade, no processo n.º 15/01 da 3.ª Secção da 4.ª Vara do Tribunal Criminal de Lisboa é revogada, por indulto.
+A pena acessória de expulsão do País aplicada a [nome], de 26 anos de idade, no processo n.º [número] da 3.ª Secção da 4.ª Vara do Tribunal Criminal de Lisboa é revogada, por indulto.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

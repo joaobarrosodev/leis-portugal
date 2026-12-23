@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:283726:por
 title: Decreto do Presidente da República n.º 28-N/83
 short_title: null
-summary: Reduz, por indulto, a pena residual de prisão aplicada a Francisco Xavier Faria
+summary: Reduz, por indulto, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -92,7 +92,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, n.º 1, alínea e), da Constituição, o seguinte:
 
-A pena residual de 13 anos, 11 meses e 12 dias de prisão aplicada a Francisco Xavier Faria no processo n.º 92-FA/81 do 3.º Tribunal Militar Territorial de Lisboa é reduzida, por indulto, em 6 anos de prisão.
+A pena residual de 13 anos, 11 meses e 12 dias de prisão aplicada a [nome] no processo n.º [número] do 3.º Tribunal Militar Territorial de Lisboa é reduzida, por indulto, em 6 anos de prisão.
 
 Assinado em 22 de Dezembro de 1983.
 

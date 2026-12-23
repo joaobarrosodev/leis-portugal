@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:209861:por
 title: Decreto do Presidente da República n.º 80/85
 short_title: null
-summary: Converte, por indulto, em igual tempo de multa, a pena residual de prisão aplicada a Maria Emília Figueira Parente
-  Fidalgo
+summary: Converte, por indulto, em igual tempo de multa, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -93,7 +92,7 @@ de 26 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea e), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Maria Emília Figueira Parente Fidalgo, no processo n.º 142/83 da 2.ª Secção do 4.º Juízo Criminal da Comarca de Lisboa, é convertida, por indulto, em igual tempo de multa à razão de 500$00 por cada dia.
+A pena residual de prisão aplicada a [nome], no processo n.º [número] da 2.ª Secção do 4.º Juízo Criminal da Comarca de Lisboa, é convertida, por indulto, em igual tempo de multa à razão de 500$00 por cada dia.
 
 Assinado em 21 de Dezembro de 1985.
 

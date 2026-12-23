@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:599520:por
 title: Decreto do Presidente da República n.º 19/87
 short_title: null
-summary: Reduz, por indulto, em catorze meses e treze dias de prisão a pena residual de prisão aplicada a Florinda Maria no
-  processo n.º 622/77 da 1.ª Secção do 1.º Juízo do Tribunal Judicial da Comarca da Lourinhã
+summary: Reduz, por indulto, em catorze meses e treze dias de prisão a pena residual de prisão aplicada a [nome] no processo
+  n.º [número] da 1.ª Secção do 1.º Juízo do Tribunal Judicial da Comarca da Lourinhã
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -93,7 +93,7 @@ de 9 de Janeiro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea e), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Florinda Maria, de 71 anos de idade, no processo n.º 622/77 da 1.ª Secção do 1.º Juízo do Tribunal Judicial da Comarca da Lourinhã é reduzida, por indulto, em catorze meses e treze dias de prisão.
+A pena residual de prisão aplicada a [nome], de 71 anos de idade, no processo n.º [número] da 1.ª Secção do 1.º Juízo do Tribunal Judicial da Comarca da Lourinhã é reduzida, por indulto, em catorze meses e treze dias de prisão.
 
 Assinado em 22 de Dezembro de 1986.
 

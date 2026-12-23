@@ -4,7 +4,7 @@ id: pt:dre:374039:por
 title: Decreto do Presidente da República n.º 62-H/2001
 short_title: null
 summary: Indulta, em um ano e seis meses de prisão, pelo esforço desenvolvido na sua reinserção social por via da recuperação
-  da toxicodependência, a pena residual de prisão aplicada a Cidália Maria Lemos Mira
+  da toxicodependência, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 21 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Cidália Maria Lemos Mira, de 32 anos de idade, no processo n.º 91/98.2PACSC do 4.º Juízo Criminal do Tribunal Judicial de Cascais é reduzida, por indulto, em um ano e seis meses de prisão, pelo esforço desenvolvido na sua resinserção social por via da recuperação da toxicodependência.
+A pena residual de prisão aplicada a [nome], de 32 anos de idade, no processo n.º [número] do 4.º Juízo Criminal do Tribunal Judicial de Cascais é reduzida, por indulto, em um ano e seis meses de prisão, pelo esforço desenvolvido na sua resinserção social por via da recuperação da toxicodependência.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

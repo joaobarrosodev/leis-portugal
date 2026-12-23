@@ -82,7 +82,7 @@ validation:
 
 # Edital n.º 360/2001 (2.ª série)
 
-Edital n.º 360/2001 (2.ª série). - Fernando Fragoso Marques, presidente do Conselho Distrital de Lisboa da Ordem dos Advogados, faz saber, de harmonia com o n.º 1 do artigo 107.º do Estatuto da Ordem dos Advogados, que, por acórdão proferido pela 3.ª Secção deste Conselho Distrital no processo disciplinar n.º 455/D/1997, transitado em julgado, foi aplicada ao Dr. Frederico Augusto Nunes Borges Neto, que usa o nome abreviado de Frederico Borges Neto, a pena disciplinar de cinco anos de suspensão, pela prática das condutas violadoras dos artigos 83.º, n.º 1, alíneas d), h) e j), e 84.º, todos do Estatuto da Ordem dos Advogados.
+Edital n.º 360/2001 (2.ª série). - Fernando Fragoso Marques, presidente do Conselho Distrital de Lisboa da Ordem dos Advogados, faz saber, de harmonia com o n.º 1 do artigo 107.º do Estatuto da Ordem dos Advogados, que, por acórdão proferido pela 3.ª Secção deste Conselho Distrital no processo disciplinar n.º [número], transitado em julgado, foi aplicada ao Dr. [nome], que usa o nome abreviado de [nome], a pena disciplinar de cinco anos de suspensão, pela prática das condutas violadoras dos artigos 83.º, n.º 1, alíneas d), h) e j), e 84.º, todos do Estatuto da Ordem dos Advogados.
 
 O cumprimento da pena aplicada iniciar-se-á a partir do dia imediato àquele em que tiver lugar o levantamento da suspensão da sua inscrição.
 

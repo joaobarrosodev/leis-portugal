@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:493558:por
 title: Decreto do Presidente da República n.º 16/99
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Valdo Emanuel
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 6 de Janeiro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Valdo Emanuel, de 23 anos de idade, no processo n.º 380/95 da 3.ª Secção da 10.ª Vara Criminal e Lisboa é revogada, por indulto.
+A pena acessória de expulsão do País aplicada a [nome], de 23 anos de idade, no processo n.º [número] da 3.ª Secção da 10.ª Vara Criminal e Lisboa é revogada, por indulto.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

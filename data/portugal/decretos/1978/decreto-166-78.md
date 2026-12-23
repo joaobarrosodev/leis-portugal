@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:554421:por
 title: Decreto n.º 166/78
 short_title: null
-summary: Comuta a pena de prisão maior imposta a Virgílio Seisdedos Velasco
+summary: Comuta a pena de prisão maior imposta a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -87,7 +87,7 @@ de 29 de Dezembro
 
 O Presidente da República decreta, nos termos da alínea e) do n.º 1 do artigo 137.º da Constituição, o seguinte:
 
-É comutada a pena de dois anos de prisão maior imposta a Virgílio Seisdedos Velasco pelo 2.º Juízo Criminal do Porto no processo n.º 179/76, substituindo o tempo que lhe falta cumprir por prisão e, ainda esta, por multa, à razão de 100$00 por dia.
+É comutada a pena de dois anos de prisão maior imposta a [nome] pelo 2.º Juízo Criminal do Porto no processo n.º [número], substituindo o tempo que lhe falta cumprir por prisão e, ainda esta, por multa, à razão de 100$00 por dia.
 
 Assinado em 22 de Dezembro de 1978.
 

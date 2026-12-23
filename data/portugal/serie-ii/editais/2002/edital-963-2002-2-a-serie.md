@@ -82,6 +82,6 @@ validation:
 
 # Edital n.º 963/2002 (2.ª série)
 
-Edital n.º 963/2002 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por despacho do presidente do Conselho de Deontologia de Lisboa, foi levantada a suspensão da inscrição do advogado Dr. Soares Parente, com efeitos a partir de 5 de Julho, por ter cumprido a pena aplicada no processo disciplinar n.º 47/D/95.
+Edital n.º 963/2002 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por despacho do presidente do Conselho de Deontologia de Lisboa, foi levantada a suspensão da inscrição do advogado Dr. [nome], com efeitos a partir de 5 de Julho, por ter cumprido a pena aplicada no processo disciplinar n.º [número].
 
 22 de Julho de 2002. - O Bastonário, José Miguel Júdice.

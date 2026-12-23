@@ -82,6 +82,6 @@ validation:
 
 # Edital n.º 484/2002 (2.ª série)
 
-Edital n.º 484/2002 (2.ª série). - Para os devidos e legais efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 27 de Dezembro de 2001, é dada sem efeito a suspensão da Dr.ª Anabela Dias, publicada no Diário da República, 2.ª série, n.º 20, de 24 de Janeiro de 2002, edital n.º 349/2002, tendo sido, nesta data, feitos todos os averbamentos e comunicações.
+Edital n.º 484/2002 (2.ª série). - Para os devidos e legais efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 27 de Dezembro de 2001, é dada sem efeito a suspensão da Dr.ª [nome], publicada no Diário da República, 2.ª série, n.º 20, de 24 de Janeiro de 2002, edital n.º 349/2002, tendo sido, nesta data, feitos todos os averbamentos e comunicações.
 
 25 de Janeiro de 2002. - O Bastonário, José Miguel Júdice.

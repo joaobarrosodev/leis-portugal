@@ -82,7 +82,7 @@ validation:
 
 # Edital n.º 449/2000 (2.ª série)
 
-Edital n.º 449/2000 (2.ª série). - António Pires de Lima, bastonário da Ordem dos Advogados, faz saber que, por deliberação do conselho geral de 10 de Novembro de 1995, foi suspensa a inscrição do Dr. Carlos Alberto Correia de Matos, que usa o nome abreviado de Carlos Correia de Matos, portador da cédula profissional n.º 3613 P, nos termos do artigo 10.º, n.º 1, alínea b) do Regulamento de Inscrição de Advogados e Advogados Estagiários, por exercer funções de revisor oficial de contas.
+Edital n.º 449/2000 (2.ª série). - António Pires de Lima, bastonário da Ordem dos Advogados, faz saber que, por deliberação do conselho geral de 10 de Novembro de 1995, foi suspensa a inscrição do Dr. [nome], que usa o nome abreviado de [nome], portador da cédula profissional n.º [número], nos termos do artigo 10.º, n.º 1, alínea b) do Regulamento de Inscrição de Advogados e Advogados Estagiários, por exercer funções de revisor oficial de contas.
 
 A contagem da pena tem início a 10 de Novembro de 1995.
 

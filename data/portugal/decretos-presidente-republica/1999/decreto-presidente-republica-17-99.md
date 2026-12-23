@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:493542:por
 title: Decreto do Presidente da República n.º 17/99
 short_title: null
-summary: Indulta, na parte não cumprida, a pena de prisão aplicada a José Guilherme Ramalho
+summary: Indulta, na parte não cumprida, a pena de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 6 de Janeiro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-É indultada, na parte não cumprida, a pena de prisão aplicada a José Guilherme Ramalho, de 52 anos de idade, no processo n.º 136/94 do Tribunal de Círculo do Barreiro.
+É indultada, na parte não cumprida, a pena de prisão aplicada a [nome], de 52 anos de idade, no processo n.º [número] do Tribunal de Círculo do Barreiro.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

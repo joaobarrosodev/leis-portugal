@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:597513:por
 title: Decreto do Presidente da República n.º 71-AB/2005
 short_title: null
-summary: Reduz, por indulto, a pena residual de prisão aplicada a António Manuel Ferreira Pinto
+summary: Reduz, por indulto, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a António Manuel Ferreira Pinto, de 41 anos de idade, no processo n.º 109/00, da 1.ª Vara Mista do Tribunal Judicial de Vila Nova de Gaia, é reduzida, por indulto, em 1 ano de prisão, por razões de socialização e humanitárias.
+A pena residual de prisão aplicada a [nome], de 41 anos de idade, no processo n.º [número], da 1.ª Vara Mista do Tribunal Judicial de Vila Nova de Gaia, é reduzida, por indulto, em 1 ano de prisão, por razões de socialização e humanitárias.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

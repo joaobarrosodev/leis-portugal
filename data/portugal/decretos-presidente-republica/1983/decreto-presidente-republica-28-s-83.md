@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:283731:por
 title: Decreto do Presidente da República n.º 28-S/83
 short_title: null
-summary: Reduz, por indulto, a pena de prisão aplicada a Aurora da Conceição Vaz
+summary: Reduz, por indulto, a pena de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, n.º 1, alínea e), da Constituição, o seguinte:
 
-A pena de prisão aplicada a Aurora da Conceição Vaz no processo n.º 2588/82 da 6.ª Secção do 3.º Juízo do Tribunal Judicial da Comarca de Braga é reduzida, por indulto, em 1 ano de prisão.
+A pena de prisão aplicada a [nome] no processo n.º [número] da 6.ª Secção do 3.º Juízo do Tribunal Judicial da Comarca de Braga é reduzida, por indulto, em 1 ano de prisão.
 
 Assinado em 22 de Dezembro de 1983.
 

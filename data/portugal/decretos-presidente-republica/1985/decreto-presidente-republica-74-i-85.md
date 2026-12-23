@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:226253:por
 title: Decreto do Presidente da República n.º 74-I/85
 short_title: null
-summary: Reduz, por indulto, a pena residual de prisão aplicada a Zulmira Teixeira
+summary: Reduz, por indulto, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea e), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Zulmira Teixeira, de 58 anos de idade, no processo n.º 485/80 do Tribunal Judicial da Comarca de Vila Pouca de Aguiar, é reduzida, por indulto, em 18 meses de prisão.
+A pena residual de prisão aplicada a [nome], de 58 anos de idade, no processo n.º [número] do Tribunal Judicial da Comarca de Vila Pouca de Aguiar, é reduzida, por indulto, em 18 meses de prisão.
 
 Assinado em 21 de Dezembro de 1985.
 

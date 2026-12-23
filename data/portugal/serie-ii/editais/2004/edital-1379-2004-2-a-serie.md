@@ -82,6 +82,6 @@ validation:
 
 # Edital n.º 1379/2004 (2.ª série)
 
-Edital n.º 1379/2004 (2.ª série). - Para os devidos efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 25 de Junho de 2004, é dada sem efeito a suspensão da inscrição do Dr. António Pais de Sousa (cédula profissional n.º 2942-I) que consta no edital n.º 797/2004, publicado no Diário da República, 2.ª série, n.º 160, de 9 de Julho de 2004, tendo sido, nesta data, efectuados todos os averbamentos e comunicações.
+Edital n.º 1379/2004 (2.ª série). - Para os devidos efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 25 de Junho de 2004, é dada sem efeito a suspensão da inscrição do Dr. [nome] (cédula profissional n.º [número]) que consta no edital n.º 797/2004, publicado no Diário da República, 2.ª série, n.º 160, de 9 de Julho de 2004, tendo sido, nesta data, efectuados todos os averbamentos e comunicações.
 
 14 de Julho de 2004. - O Bastonário, José Miguel Júdice.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:283724:por
 title: Decreto do Presidente da República n.º 28-L/83
 short_title: null
-summary: Reduz, por indulto, a pena residual de prisão maior aplicada a Gaspar Amorim do Monte
+summary: Reduz, por indulto, a pena residual de prisão maior aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, n.º 1, alínea e), da Constituição, o seguinte:
 
-A pena residual de 13 anos de prisão maior aplicada no processo n.º 1967/80 do 2.º Juízo do Tribunal Judicial de Vila do Conde a Gaspar Amorim do Monte é reduzida, por indulto, para a pena de 8 anos e 8 meses de prisão.
+A pena residual de 13 anos de prisão maior aplicada no processo n.º [número] do 2.º Juízo do Tribunal Judicial de Vila do Conde a [nome] é reduzida, por indulto, para a pena de 8 anos e 8 meses de prisão.
 
 Assinado em 22 de Dezembro de 1983.
 

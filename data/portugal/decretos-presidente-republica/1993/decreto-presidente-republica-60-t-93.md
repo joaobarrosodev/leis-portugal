@@ -4,7 +4,7 @@ id: pt:dre:426525:por
 title: Decreto do Presidente da República n.º 60-T/93
 short_title: null
 summary: Comuta na pena acessória de expulsão do País por 5 anos a pena acessória de expulsão do País por 20 anos aplicada
-  a Alberto Gomes nos processos n.os 121/83 da 1.ª Secção do 2.º Juízo e 287/85 da 2.ª Secção do 2.º Juízo do Tribunal Criminal
+  a [nome] nos processos n.os [número] da 1.ª Secção do 2.º Juízo e 287/85 da 2.ª Secção do 2.º Juízo do Tribunal Criminal
   da Comarca de Lisboa
 jurisdiction: portugal
 territory: null
@@ -89,7 +89,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País por 20 anos aplicada a Alberto Gomes, de 48 anos de idade, nos processos n.os 121/83 da 1.ª Secção do 2.º Juízo, e 287/85 da 2.ª Secção do 2.º Juízo do Tribunal Criminal da Comarca de Lisboa é comutada na pena acessória de expulsão do País por 5 anos.
+A pena acessória de expulsão do País por 20 anos aplicada a [nome], de 48 anos de idade, nos processos n.os [número] da 1.ª Secção do 2.º Juízo, e 287/85 da 2.ª Secção do 2.º Juízo do Tribunal Criminal da Comarca de Lisboa é comutada na pena acessória de expulsão do País por 5 anos.
 
 Assinado em 22 de Dezembro de 1993.
 

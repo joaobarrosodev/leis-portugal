@@ -4,7 +4,7 @@ id: pt:dre:143728:por
 title: Decreto do Presidente da República n.º 11/85
 short_title: null
 summary: Reduz, por indulto, a pena residual que, após o benefício do perdão concedido pela Lei n.º 17/82, de 2 de Julho,
-  se encontra fixada para João Pereira
+  se encontra fixada para [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -92,7 +92,7 @@ de 10 de Janeiro
 
 Ouvido o Governo, o Presidente da República decreta, nos termos da alínea e) do artigo 137.º da Constituição, o seguinte:
 
-A pena residual que, após o benefício do perdão concedido pela [Lei n.º 17/82](https://diariodarepublica.pt/dr/detalhe/lei/17-1982-394696), de 2 de Julho, se encontra fixada para João Pereira, de 61 anos de idade, no processo n.º 240/82 da 2.ª Secção do Tribunal Judicial da Comarca de Castelo Branco, é reduzida, por indulto, em 2 anos e 3 meses de prisão.
+A pena residual que, após o benefício do perdão concedido pela [Lei n.º 17/82](https://diariodarepublica.pt/dr/detalhe/lei/17-1982-394696), de 2 de Julho, se encontra fixada para [nome], de 61 anos de idade, no processo n.º [número] da 2.ª Secção do Tribunal Judicial da Comarca de Castelo Branco, é reduzida, por indulto, em 2 anos e 3 meses de prisão.
 
 Assinado em 22 de Dezembro de 1984.
 

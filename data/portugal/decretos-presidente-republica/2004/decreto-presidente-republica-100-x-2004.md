@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:292724:por
 title: Decreto do Presidente da República n.º 100-X/2004
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Pedro João Leal da Conceição Virgílio
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Pedro João Leal da Conceição Virgílio, de 22 anos de idade, no processo n.º 44/01.5GCSNT, da 2.ª Vara, Varas de Competência Mista de Lisboa, é revogada, por indulto.
+A pena acessória de expulsão do País aplicada a [nome], de 22 anos de idade, no processo n.º [número], da 2.ª Vara, Varas de Competência Mista de Lisboa, é revogada, por indulto.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

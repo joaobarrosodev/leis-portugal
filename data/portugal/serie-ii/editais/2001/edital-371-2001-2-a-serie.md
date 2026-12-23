@@ -86,6 +86,6 @@ validation:
 
 # Edital n.º 371/2001 (2.ª série)
 
-Edital n.º 371/2001 (2.ª série). - Para os devidos e legais efeitos, torna-se público que, por despacho do bastonário da Ordem dos Advogados de 7 de Maio do corrente e com efeitos a partir da mesma data e ao abrigo do artigo 37.º, alínea d), do Estatuto da Ordem dos Advogados, aprovado pelo [Decreto-Lei n.º 84/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-1984-661945), de 16 de Março, e do artigo 11.º, n.º 1, alínea d), do Regulamento de Inscrição de Advogados e Advogados Estagiários, aprovado em sessão do Conselho Geral de 7 de Julho de 1989, foi levantada a suspensão da inscrição do Dr. Antunes Almeida (célula profissional n.º 2647 C), tendo sido, nesta data, feitos todos os averbamentos e comunicações.
+Edital n.º 371/2001 (2.ª série). - Para os devidos e legais efeitos, torna-se público que, por despacho do bastonário da Ordem dos Advogados de 7 de Maio do corrente e com efeitos a partir da mesma data e ao abrigo do artigo 37.º, alínea d), do Estatuto da Ordem dos Advogados, aprovado pelo [Decreto-Lei n.º 84/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-1984-661945), de 16 de Março, e do artigo 11.º, n.º 1, alínea d), do Regulamento de Inscrição de Advogados e Advogados Estagiários, aprovado em sessão do Conselho Geral de 7 de Julho de 1989, foi levantada a suspensão da inscrição do Dr. [nome] (célula profissional n.º [número]), tendo sido, nesta data, feitos todos os averbamentos e comunicações.
 
 9 de Maio de 2001. - O Bastonário, António Pires de Lima.

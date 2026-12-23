@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:157005:por
 title: Decreto n.º 151/79
 short_title: null
-summary: Comuta a pena de dezasseis anos de prisão maior imposta a Joaquim de Almeida da Nunes Botica
+summary: Comuta a pena de dezasseis anos de prisão maior imposta a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -88,7 +88,7 @@ de 29 de Dezembro
 
 O Presidente da República decreta, nos termos do artigo 137.º, n.º 1, alínea e), da Constituição, o seguinte:
 
-É comutada a pena de dezasseis anos de prisão maior imposta a Joaquim de Almeida Nunes Botica por Acórdão do 1.º Juízo do Tribunal da Comarca de Sintra de 14 de Janeiro de 1976 (processo n.º 823/75), que é reduzida para doze anos de prisão maior.
+É comutada a pena de dezasseis anos de prisão maior imposta a [nome] por Acórdão do 1.º Juízo do Tribunal da Comarca de Sintra de 14 de Janeiro de 1976 (processo n.º [número], que é reduzida para doze anos de prisão maior.
 
 Assinado em 22 de Dezembro de 1979.
 

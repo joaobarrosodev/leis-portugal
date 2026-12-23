@@ -4,7 +4,7 @@ id: pt:dre:326952:por
 title: Decreto do Presidente da República n.º 34/85
 short_title: null
 summary: Reduz, por indulto, a pena residual que, após o benefício do perdão concedido pela Lei n.º 17/82, de 2 de Julho,
-  se encontra fixada para Maria do Céu Alves Martins
+  se encontra fixada para [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -92,7 +92,7 @@ de 22 de Março
 
 O Presidente da República decreta, nos termos da alínea e) do artigo 137.º da Constituição, o seguinte:
 
-A pena residual que, após o benefício do perdão concedido pela [Lei n.º 17/82](https://diariodarepublica.pt/dr/detalhe/lei/17-1982-394696), de 2 de Julho, se encontra fixada para Maria do Céu Alves Martins, de 30 anos de idade, no processo n.º 286/81 da 3.ª Secção do 2.º Juízo do Tribunal Judicial da Comarca de Matosinhos, é reduzida, por indulto, em 1 ano de prisão.
+A pena residual que, após o benefício do perdão concedido pela [Lei n.º 17/82](https://diariodarepublica.pt/dr/detalhe/lei/17-1982-394696), de 2 de Julho, se encontra fixada para [nome], de 30 anos de idade, no processo n.º [número] da 3.ª Secção do 2.º Juízo do Tribunal Judicial da Comarca de Matosinhos, é reduzida, por indulto, em 1 ano de prisão.
 
 Assinado em 22 de Fevereiro de 1985.
 

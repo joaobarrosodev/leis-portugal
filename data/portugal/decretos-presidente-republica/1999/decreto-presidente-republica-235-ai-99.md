@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:380573:por
 title: Decreto do Presidente da República n.º 235-AI/99
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Aleixo Miranda de Pina
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Aleixo Miranda de Pina, de 33 anos de idade, no processo n.º 229/94 do 3.º Juízo Criminal de Cascais é revogada, por indulto.
+A pena acessória de expulsão do País aplicada a [nome], de 33 anos de idade, no processo n.º [número] do 3.º Juízo Criminal de Cascais é revogada, por indulto.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

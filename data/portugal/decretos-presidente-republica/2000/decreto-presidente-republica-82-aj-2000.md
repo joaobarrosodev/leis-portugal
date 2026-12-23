@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:516945:por
 title: Decreto do Presidente da República n.º 82-AJ/2000
 short_title: null
-summary: Reduz, por indulto, em dois anos de prisão, por razões humanitárias, a pena residual de prisão aplicada a Domingos
-  Gomes Sanches
+summary: Reduz, por indulto, em dois anos de prisão, por razões humanitárias, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Domingos Gomes Sanches, de 33 de anos de idade, no processo n.º 431/95 do 2.º Juízo Criminal do Tribunal Judicial da Comarca de Oeiras é reduzida, por indulto, em dois anos de prisão, por razões humanitárias.
+A pena residual de prisão aplicada a [nome], de 33 de anos de idade, no processo n.º [número] do 2.º Juízo Criminal do Tribunal Judicial da Comarca de Oeiras é reduzida, por indulto, em dois anos de prisão, por razões humanitárias.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

@@ -86,7 +86,7 @@ validation:
 
 # Edital n.º 1047/2002 (2.ª série)
 
-Edital n.º 1047/2002 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que por acórdão proferido pela 3.ª Secção do Conselho Distrital do Porto em 1 de Junho de 2001, no processo disciplinar n.º 29/99 e apensos, e confirmado por Acórdão do Conselho Superior da Ordem dos Advogados Portugueses de 1 de Fevereiro de 2002, foi aplicada ao Dr. Jorge Abrantes Passos Gonçalves, que também usa o nome Jorge Passos, titular da cédula profissional n.º 1830 P, a pena de seis meses de suspensão do exercício da advocacia, por violação do disposto no artigo 53.º, n.º 1, do Estatuto da Ordem dos Advogados, com referência ao artigo 79.º, alínea f), ambos na redacção anterior à [Lei n.º 80/2001](https://diariodarepublica.pt/dr/detalhe/lei/80-2001-392841), de 20 de Julho.
+Edital n.º 1047/2002 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que por acórdão proferido pela 3.ª Secção do Conselho Distrital do Porto em 1 de Junho de 2001, no processo disciplinar n.º [número] e apensos, e confirmado por Acórdão do Conselho Superior da Ordem dos Advogados Portugueses de 1 de Fevereiro de 2002, foi aplicada ao Dr. [nome], que também usa o nome [nome], titular da cédula profissional n.º [número], a pena de seis meses de suspensão do exercício da advocacia, por violação do disposto no artigo 53.º, n.º 1, do Estatuto da Ordem dos Advogados, com referência ao artigo 79.º, alínea f), ambos na redacção anterior à [Lei n.º 80/2001](https://diariodarepublica.pt/dr/detalhe/lei/80-2001-392841), de 20 de Julho.
 
 O cumprimento da presente pena teve início em 2 de Agosto de 2002.
 

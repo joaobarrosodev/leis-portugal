@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:176412626:por
 title: Decreto do Presidente da República n.º 104-D/2021
 short_title: null
-summary: É indultado do remanescente da pena de 1 ano e 2 meses de prisão, aplicada a José Alfredo Gomes Pereira no proc.º
-  n.º 1451/93.0TBMTS, por razões humanitárias
+summary: É indultado do remanescente da pena de 1 ano e 2 meses de prisão, aplicada a [nome] no proc.º n.º [número], por razões
+  humanitárias
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 22 de dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-É indultado do remanescente da pena de 1 ano e 2 meses de prisão, aplicada a José Alfredo Gomes Pereira no proc.º n.º 1451/93.0TBMTS, por razões humanitárias.
+É indultado do remanescente da pena de 1 ano e 2 meses de prisão, aplicada a [nome] no proc.º n.º [número], por razões humanitárias.
 
 Assinado em 22 de dezembro de 2021.
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:117471268:por
 title: Decreto do Presidente da República n.º 96-AE/2018
 short_title: null
-summary: É indultada, parcialmente, na medida de três anos de prisão na pena aplicada a Maria Dias Coelho no Proc.º n.º 72/09.2GDCTX
-  (revogação da suspensão da pena), por razões humanitárias
+summary: É indultada, parcialmente, na medida de três anos de prisão na pena aplicada a [nome] no Proc.º n.º [número] (revogação
+  da suspensão da pena), por razões humanitárias
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 20 de dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-É indultada, parcialmente, na medida de três anos de prisão na pena aplicada a Maria Dias Coelho no Proc.º n.º 72/09.2GDCTX (revogação da suspensão da pena), por razões humanitárias.
+É indultada, parcialmente, na medida de três anos de prisão na pena aplicada a [nome] no Proc.º n.º [número] (revogação da suspensão da pena), por razões humanitárias.
 
 Assinado em 20 de dezembro de 2018.
 

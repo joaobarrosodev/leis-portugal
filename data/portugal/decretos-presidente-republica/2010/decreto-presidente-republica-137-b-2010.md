@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:666076:por
 title: Decreto do Presidente da República n.º 137-B/2010
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a José Domingos Rocha Moreira
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a José Domingos Rocha Moreira, de 34 anos de idade, no processo n.º 25/06.2PESTB, da Vara de Competência Mista do Tribunal Judicial de Setúbal, é revogada, por indulto, por razões humanitárias.
+A pena acessória de expulsão do País aplicada a [nome], de 34 anos de idade, no processo n.º [número], da Vara de Competência Mista do Tribunal Judicial de Setúbal, é revogada, por indulto, por razões humanitárias.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

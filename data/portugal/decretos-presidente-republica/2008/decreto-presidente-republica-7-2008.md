@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:386854:por
 title: Decreto do Presidente da República n.º 7/2008
 short_title: null
-summary: Reduz, por indulto, a pena residual de prisão aplicada a Ricardo Nelson Pereira Brás
+summary: Reduz, por indulto, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 9 de Janeiro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Ricardo Nelson Pereira Brás, de 28 anos de idade, no processo n.º 631/03.7PCGDM, do 1.º Juízo de Competência Criminal do Tribunal da Comarca de Gondomar, é reduzida, por indulto, em 1 ano de prisão, pelo esforço desenvolvido na recuperação da toxicodependência.
+A pena residual de prisão aplicada a [nome], de 28 anos de idade, no processo n.º [número], do 1.º Juízo de Competência Criminal do Tribunal da Comarca de Gondomar, é reduzida, por indulto, em 1 ano de prisão, pelo esforço desenvolvido na recuperação da toxicodependência.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

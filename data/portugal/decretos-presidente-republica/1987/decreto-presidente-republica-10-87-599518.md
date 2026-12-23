@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:599518:por
 title: Decreto do Presidente da República n.º 10/87
 short_title: null
-summary: Reduz, por indulto, em um ano de prisão a pena residual de prisão aplicada a Carina Pereira da Costa Gomes no processo
-  n.º 282/84 do Tribunal Judicial da Comarca de Alcácer do Sal
+summary: Reduz, por indulto, em um ano de prisão a pena residual de prisão aplicada a [nome] no processo n.º [número] do Tribunal
+  Judicial da Comarca de Alcácer do Sal
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -93,7 +93,7 @@ de 9 de Janeiro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea e), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Carina Pereira da Costa Gomes, de 66 anos de idade, no processo n.º 282/84 do Tribunal Judicial da Comarca de Alcácer do Sal é reduzida, por indulto, em um ano de prisão.
+A pena residual de prisão aplicada a [nome], de 66 anos de idade, no processo n.º [número] do Tribunal Judicial da Comarca de Alcácer do Sal é reduzida, por indulto, em um ano de prisão.
 
 Assinado em 22 de Dezembro de 1986.
 

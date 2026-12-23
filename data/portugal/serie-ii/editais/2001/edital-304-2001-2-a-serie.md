@@ -80,12 +80,13 @@ derived_material:
 validation:
   status: validated
   checked_at: '2026-11-12T22:28:29Z'
-  warnings: []
+  warnings:
+  - 'A fonte mudou o texto e os cortes de dados de particulares não encaixam nele: ficou o texto anterior.'
   errors: []
 ---
 
 # Edital n.º 304/2001 (2.ª série)
 
-Edital n.º 304/2001 (2.ª série). - Ficam notificados os Drs. Aguiar Carvalho (C. P. 1243 P), Alfredo Oliveira (C. P. 3730 P), Anabela Ramalhão Kingwell (C. P. 2524 P), Beatriz de Sousa Magalhães (C. P. 3180 P), Carlos Pinto Gonçalves (C. P. 6705 P), Celeste Dias (C. P. 5651 P), Cristina de Carvalho Mendes (C. P. 5384 P), Elisa Sousa (C. P. 6891 P), Fernando Torres (C. P. 6791 P), Gabriel Ferreira da Silva (C. P. 6495 P), João Miranda (C. P. 1548 P), José Luís Pinto Leite (C. P. 1857 P), Manuela Vieira de Sousa (C. P. 5133 P), Maria Helena Fontes (C. P. 5102 P), Maria Isabel Pinto da Silva (C. P. 5537 P), Miguel Coelho (C. P. 6587 P), Rosário Marques (C. P. 5354 P), Victor Paulos (C. P. 2910 P) e Vítor Silva Santos (C. P. 3465 P), advogados na comarca do Porto, de que, por despacho de 14 de Março de 2001 do bastonário da Ordem dos Advogados e ao abrigo do disposto no artigo 37.º, alínea d), do Estatuto da Ordem dos Advogados, aprovado pelo [Decreto-Lei n.º 84/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-1984-661945), de 16 de Março, e no artigo 10.º, n.º 1, alínea d), do Regulamento de Inscrição de Advogados e Advogados Estagiários, aprovado em sessão do conselho geral de 7 de Julho de 1989, ficam suspensos do exercício da advocacia, tendo sido, nesta data, feitos todos os averbamentos e comunicações.
+Edital n.º 304/2001 (2.ª série). - Ficam notificados os [nome] (C. P. [número]), [nome] (C. P. [número]), [nome] (C. P. [número]), [nome] (C. P. [número]), [nome] (C. P. [número]), [nome] (C. P. [número]), [nome] (C. P. [número]), [nome] (C. P. [número]), [nome] (C. P. [número]), [nome] (C. P. [número]), [nome] (C. P. [número]), [nome] (C. P. [número]), [nome] (C. P. [número]), [nome] (C. P. [número]), [nome] (C. P. [número]), [nome] (C. P. [número]), [nome] (C. P. [número]), [nome] (C. P. [número]) e [nome] (C. P. [número]), advogados na comarca do Porto, de que, por despacho de 14 de Março de 2001 do bastonário da Ordem dos Advogados e ao abrigo do disposto no artigo 37.º, alínea d), do Estatuto da Ordem dos Advogados, aprovado pelo [Decreto-Lei n.º 84/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-1984-661945), de 16 de Março, e no artigo 10.º, n.º 1, alínea d), do Regulamento de Inscrição de Advogados e Advogados Estagiários, aprovado em sessão do conselho geral de 7 de Julho de 1989, ficam suspensos do exercício da advocacia, tendo sido, nesta data, feitos todos os averbamentos e comunicações.
 
 17 de Abril de 2001. - O Bastonário, António Pires de Lima.

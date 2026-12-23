@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:597560:por
 title: Decreto do Presidente da República n.º 71-R/2005
 short_title: null
-summary: Indulta a pena de prisão aplicada a Paulo Miguel Silva Faustino
+summary: Indulta a pena de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-É indultada a pena de prisão aplicada a Paulo Miguel Silva Faustino, de 31 anos de idade, no processo n.º 1/97.4PBMAI, da 4.ª Vara Criminal do Porto, pelo esforço desenvolvido na sua reinserção social por via do estudo e da recuperação da toxicodependência.
+É indultada a pena de prisão aplicada a [nome], de 31 anos de idade, no processo n.º [número], da 4.ª Vara Criminal do Porto, pelo esforço desenvolvido na sua reinserção social por via do estudo e da recuperação da toxicodependência.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

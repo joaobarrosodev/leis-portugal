@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:305436:por
 title: Decreto do Presidente da República n.º 74/87
 short_title: null
-summary: Reduz, por indulto, em dezoito meses de prisão a pena residual de prisão aplicada a Juan Antonio Gonzalez Sandoval
-  no processo n.º 492/83 da 2.ª Secção do 4.º Juízo Criminal do Tribunal Criminal da Comarca de Lisboa
+summary: Reduz, por indulto, em dezoito meses de prisão a pena residual de prisão aplicada a [nome] no processo n.º [número]
+  da 2.ª Secção do 4.º Juízo Criminal do Tribunal Criminal da Comarca de Lisboa
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 23 de Dezembro
 
 O Presidente da República ouvido o Governo, decreta, nos termos do artigo 137.º, alínea e), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Juan Antonio Gonzalez Sandoval, de 34 anos de idade, no processo n.º 492/83 da 2.ª Secção do 4.º Juízo Criminal do Tribunal Criminal da Comarca de Lisboa é reduzida, por indulto, em dezoito meses de prisão.
+A pena residual de prisão aplicada a [nome], de 34 anos de idade, no processo n.º [número] da 2.ª Secção do 4.º Juízo Criminal do Tribunal Criminal da Comarca de Lisboa é reduzida, por indulto, em dezoito meses de prisão.
 
 Assinado em 22 de Dezembro de 1987.
 

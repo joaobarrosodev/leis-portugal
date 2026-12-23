@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:638353:por
 title: Decreto do Presidente da República n.º 62-V/2003
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Paulino Gonçalves de Pina
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Paulino Gonçalves de Pina, de 32 anos de idade, no processo n.º 330/99.2SRLSB, da 1.ª Secção da 7.ª Vara Criminal de Lisboa, é revogada, por indulto.
+A pena acessória de expulsão do País aplicada a [nome], de 32 anos de idade, no processo n.º [número], da 1.ª Secção da 7.ª Vara Criminal de Lisboa, é revogada, por indulto.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

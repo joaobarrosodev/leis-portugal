@@ -82,6 +82,6 @@ validation:
 
 # Edital n.º 554/2004 (2.ª série)
 
-Edital n.º 554/2004 (2.ª série). - Para os devidos efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 4 de Abril de 2004, é dada sem efeito a suspensão da inscrição do Dr. António Graça Moura (cédula profissional n.º 4109-C), que consta no edital n.º 86/2004, publicado no Diário da República, 2.ª série, n.º 34, de 10 de Fevereiro de 2004, tendo sido, nesta data, efectuados todos os averbamentos e comunicações.
+Edital n.º 554/2004 (2.ª série). - Para os devidos efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 4 de Abril de 2004, é dada sem efeito a suspensão da inscrição do Dr. [nome] (cédula profissional n.º [número]), que consta no edital n.º 86/2004, publicado no Diário da República, 2.ª série, n.º 34, de 10 de Fevereiro de 2004, tendo sido, nesta data, efectuados todos os averbamentos e comunicações.
 
 16 de Abril de 2004. - O Bastonário, José Miguel Júdice.

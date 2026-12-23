@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:380694:por
 title: Decreto do Presidente da República n.º 235-H/99
 short_title: null
-summary: Revoga, por indulto, a pena de suspensão do direito à pensão pelo período de quatro anos aplicada a Abílio Pereira
-  Domingos
+summary: Revoga, por indulto, a pena de suspensão do direito à pensão pelo período de quatro anos aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena de suspensão do direito à pensão pelo período de quatro anos aplicada a Abílio Pereira Domingos, de 65 anos de idade, na parte ainda não cumprida, é revogada, por indulto.
+A pena de suspensão do direito à pensão pelo período de quatro anos aplicada a [nome], de 65 anos de idade, na parte ainda não cumprida, é revogada, por indulto.
 
 Assinado em 15 de Dezembro de 1999.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:493536:por
 title: Decreto do Presidente da República n.º 8/99
 short_title: null
-summary: Reduz, por indulto, em um ano de prisão, a pena residual de prisão aplicada a Bernardo Costa Sousa Macedo
+summary: Reduz, por indulto, em um ano de prisão, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 6 de Janeiro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Bernardo Costa Sousa Macedo, de 29 anos de idade, no processo n.º 17/95 do Tribunal Judicial de Melgaço é reduzida, por indulto, em um ano de prisão.
+A pena residual de prisão aplicada a [nome], de 29 anos de idade, no processo n.º [número] do Tribunal Judicial de Melgaço é reduzida, por indulto, em um ano de prisão.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

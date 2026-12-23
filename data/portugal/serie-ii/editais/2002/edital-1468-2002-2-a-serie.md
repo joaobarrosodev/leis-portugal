@@ -86,7 +86,7 @@ validation:
 
 # Edital n.º 1468/2002 (2.ª série)
 
-Edital n.º 1468/2002 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por acórdão proferido pela 2.ª Secção do Conselho Distrital do Porto em 13 de Julho de 2001, no processo disciplinar n.º 38/2000, foi aplicada ao Dr. Domingos Guimarães Marques, que também usa Domingos Marques, titular da cédula profissional n.º 1625 P, a pena disciplinar de dois anos de suspensão do exercício da advocacia, cumulativamente com a obrigação de restituir ao participante a importância de Euro 32 421,86, por violação do disposto nos artigos 76.º, n.º 1, e 83.º, n.º 1, alíneas g) e h), do Estatuto da Ordem dos Advogados, ambos na redacção anterior à [Lei n.º 80/2001](https://diariodarepublica.pt/dr/detalhe/lei/80-2001-392841), de 20 de Julho.
+Edital n.º 1468/2002 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por acórdão proferido pela 2.ª Secção do Conselho Distrital do Porto em 13 de Julho de 2001, no processo disciplinar n.º [número], foi aplicada ao Dr. [nome], que também usa [nome], titular da cédula profissional n.º [número], a pena disciplinar de dois anos de suspensão do exercício da advocacia, cumulativamente com a obrigação de restituir ao participante a importância de Euro 32 421,86, por violação do disposto nos artigos 76.º, n.º 1, e 83.º, n.º 1, alíneas g) e h), do Estatuto da Ordem dos Advogados, ambos na redacção anterior à [Lei n.º 80/2001](https://diariodarepublica.pt/dr/detalhe/lei/80-2001-392841), de 20 de Julho.
 
 O cumprimento da presente pena teve início em 27 de Julho de 2001.
 

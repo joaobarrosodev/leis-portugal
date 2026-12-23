@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:570367:por
 title: Decreto n.º 8/81
 short_title: null
-summary: Comuta a pena de catorze anos de prisão maior imposta a Manuel Viveiros
+summary: Comuta a pena de catorze anos de prisão maior imposta a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -88,7 +88,7 @@ de 9 de Janeiro
 
 O Presidente da República decreta, nos termos do artigo 137.º, n.º 1, alínea e), da Constituição, o seguinte:
 
-É comutada a pena de catorze anos de prisão maior imposta a Manuel Viveiros pelo Acórdão de 14 de Novembro de 1978 do Tribunal de Ponta Delgada (processo n.º 1175/78) para a pena de sete anos de prisão maior.
+É comutada a pena de catorze anos de prisão maior imposta a [nome] pelo Acórdão de 14 de Novembro de 1978 do Tribunal de Ponta Delgada (processo n.º [número] para a pena de sete anos de prisão maior.
 
 Assinado em 22 de Dezembro de 1980.
 

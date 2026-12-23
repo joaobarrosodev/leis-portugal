@@ -82,6 +82,6 @@ validation:
 
 # Edital n.º 398/2005 (2.ª série)
 
-Edital n.º 398/2005 (2.ª série). - Para os devidos efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 25 de Janeiro de 2005, é dada sem efeito a suspensão da inscrição da Dr.ª Rita Santos Marques (cédula profissional n.º 4840-C), publicada no Diário da República, 2.ª série, n.º 18, de 26 de Janeiro de 2005, através do edital n.º 215/2005, tendo sido, nesta data, efectuados todos os averbamentos e comunicações.
+Edital n.º 398/2005 (2.ª série). - Para os devidos efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 25 de Janeiro de 2005, é dada sem efeito a suspensão da inscrição da Dr.ª [nome] (cédula profissional n.º [número]), publicada no Diário da República, 2.ª série, n.º 18, de 26 de Janeiro de 2005, através do edital n.º 215/2005, tendo sido, nesta data, efectuados todos os averbamentos e comunicações.
 
 11 de Fevereiro de 2005. - O Bastonário, Rogério Alves.

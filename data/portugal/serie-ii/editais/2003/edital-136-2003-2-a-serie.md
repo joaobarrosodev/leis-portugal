@@ -82,7 +82,7 @@ validation:
 
 # Edital n.º 136/2003 (2.ª série)
 
-Edital n.º 136/2003 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por acórdão proferido pelo Pleno do Conselho de Deontologia de Lisboa em 19 de Abril de 2002, no processo disciplinar n.º 120/D/2000 e apenso n.º 121/D/2000, foi aplicada ao Dr. Frederico Augusto Nunes Borges Neto, que também usa Frederico Borges Neto, titular da cédula profissional n.º 6572-L, a pena disciplinar de 10 anos de suspensão da inscrição, por violação do disposto nos artigos 83.º, alíneas c), d), j), e h), 76.º, n.os 1 e 2, e 79.º, alínea a), todos do Estatuto da Ordem dos Advogados.
+Edital n.º 136/2003 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por acórdão proferido pelo Pleno do Conselho de Deontologia de Lisboa em 19 de Abril de 2002, no processo disciplinar n.º [número] e apenso n.º [número], foi aplicada ao Dr. [nome], que também usa [nome], titular da cédula profissional n.º [número], a pena disciplinar de 10 anos de suspensão da inscrição, por violação do disposto nos artigos 83.º, alíneas c), d), j), e h), 76.º, n.os 1 e 2, e 79.º, alínea a), todos do Estatuto da Ordem dos Advogados.
 
 Nos termos do artigo 143.º, n.º 1, do Estatuto da Ordem dos Advogados, na actual redacção, tem de considerar-se que o cumprimento da presente pena teve o seu início em 10 de Julho de 2002, que foi o dia seguinte ao da notificação da decisão ao advogado arguido, efectuada por edital.
 

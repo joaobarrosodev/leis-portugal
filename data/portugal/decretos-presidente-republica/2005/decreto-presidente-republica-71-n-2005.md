@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:597556:por
 title: Decreto do Presidente da República n.º 71-N/2005
 short_title: null
-summary: Indulta, na parte não cumprida, a pena de prisão aplicada a Mário Filipe da Silva Mendes
+summary: Indulta, na parte não cumprida, a pena de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-É indultada, na parte não cumprida, a pena de prisão aplicada a Mário Filipe da Silva Mendes, de 41 anos de idade, no processo n.º 343/00.3S5LSB, da 2.ª Secção do 2.º Juízo Criminal de Lisboa, por razões humanitárias.
+É indultada, na parte não cumprida, a pena de prisão aplicada a [nome], de 41 anos de idade, no processo n.º [número], da 2.ª Secção do 2.º Juízo Criminal de Lisboa, por razões humanitárias.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 
