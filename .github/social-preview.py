@@ -170,7 +170,7 @@ def main():
         ("530 mil", "diplomas e atos"),
         ("1833", "até hoje"),
         ("29 mil", "acórdãos do TC"),
-        ("120 mil", "atos da UE"),
+        ("127 mil", "atos da UE"),
     ]:
         d.text((nx, s(512)), grande, font=serif(44), fill=PAPEL)
         d.text((nx, s(560)), pequeno, font=sans_medio(15), fill=cor_peq)

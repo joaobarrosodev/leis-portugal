@@ -1,0 +1,139 @@
+---
+schema_version: '1.0'
+id: eu:celex:32008D0309:por
+title: '2008/309/CE: Decisão do Conselho, de 7 de Abril de 2008'
+short_title: null
+summary: '2008/309/CE: Decisão do Conselho, de 7 de Abril de 2008 , que nomeia um membro belga para o Comité das Regiões'
+jurisdiction: european_union
+territory: null
+document_type: decision
+document_type_label: Decisão
+issuing_authority:
+- Conselho da União Europeia
+proposing_entity: null
+official_number: 2008/309
+official_date: null
+publication_date: '2008-04-17'
+publication:
+  gazette: Jornal Oficial da União Europeia
+  reference: JO L 107 de 17.4.2008
+  number: '107'
+  series: L
+  supplement: null
+  pages: null
+  pdf_url: http://publications.europa.eu/resource/cellar/5d3370f8-f15a-419a-8f53-b901c5f042a7.0018.01/DOC_1
+entry_into_force_dates:
+- '2008-04-07'
+end_of_validity_date: '2010-01-25'
+legal_status: not_in_force
+notes:
+- Os dados de particulares foram cortados do texto e trocados por marcas, como [nome].
+language: por
+version:
+  kind: original
+  label: Texto original publicado no Jornal Oficial
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: 32008D0309
+  eli: http://data.europa.eu/eli/dec/2008/309/oj
+  oj: oj:JOL_2008_107_R_0029_01
+  dre: null
+  dre_path: null
+  internal: eu:celex:32008D0309:por
+source:
+  id: eurlex-cellar
+  name: EUR-Lex / CELLAR
+  official_url: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A32008D0309
+  metadata_url: http://publications.europa.eu/resource/cellar/5d3370f8-f15a-419a-8f53-b901c5f042a7.0018
+  content_url: http://publications.europa.eu/resource/cellar/5d3370f8-f15a-419a-8f53-b901c5f042a7.0018.02/DOC_1
+  consolidated_url: null
+  retrieved_at: '2026-12-23T15:25:07Z'
+  retrieval_method: CELLAR RDF + SPARQL + negociação de conteúdo XHTML
+  source_modified_at: '2025-10-29T16:06:48.993+01:00'
+integrity:
+  source_sha256: c6ba7ec1c5c2b6692fad8a25c9413e8c2eb297c4af58732888b564447b5b7413
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal EUR-Lex/CELLAR
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect eurlex
+  generated_at: '2026-12-23T15:25:07Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: União Europeia, EUR-Lex / Publicações da União Europeia
+  reference: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+  notes: Verificar o aviso jurídico aplicável; só o texto publicado no Jornal Oficial faz fé (as consolidações são instrumentos
+    de documentação).
+subjects:
+- Bélgica
+- Comité das Regiões Europeu
+- nomeação do pessoal
+relationships:
+- type: based_on
+  target: celex:12006E263
+  label: null
+  source: http://publications.europa.eu/resource/cellar/034826d9-2708-408e-a765-97f4599e7b79
+  date: '2007-01-31'
+- type: cites
+  target: celex:32006D0116
+  label: null
+  source: http://publications.europa.eu/resource/cellar/3741c769-96ed-47c4-9525-47dfa620e970
+article_structure:
+  article_count: 2
+  section_count: 0
+  extraction_method: Classes XHTML do CELLAR (oj-ti-art / title-article-norm)
+derived_material:
+  machine_generated: true
+  notes: O Markdown é uma conversão derivada do XHTML do CELLAR; o conteúdo-fonte é identificado pelo URL e SHA-256.
+validation:
+  status: validated
+  checked_at: '2026-12-23T15:25:07Z'
+  warnings: []
+  errors: []
+---
+
+# DECISÃO DO CONSELHO
+
+de 7 de Abril de 2008
+
+que nomeia um membro belga para o Comité das Regiões
+
+(2008/309/CE)
+
+O CONSELHO DA UNIÃO EUROPEIA,
+
+Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente o artigo 263.º,
+
+Tendo em conta a proposta do Governo belga,
+
+Considerando o seguinte:
+
+(1) Em 24 de Janeiro de 2006, o Conselho aprovou a Decisão 2006/116/CE, que nomeia membros e suplentes do Comité das Regiões para o período compreendido entre 26 de Janeiro de 2006 e 25 de Janeiro de 2010 [([^1])](http://publications.europa.eu/resource/cellar/5d3370f8-f15a-419a-8f53-b901c5f042a7.0018.02/DOC_1#ntr1-L_2008107PT.01002901-E0001).
+
+(2) Vagou um lugar de membro do Comité das Regiões na sequência da demissão de [nome],
+
+DECIDE:
+
+###### Artigo 1.º
+
+[nome], Ministro Flamengo das Finanças, do Orçamento e do Ordenamento do Território, é nomeado membro do Comité das Regiões pelo período remanescente do mandato de [nome], ou seja, até 25 de Janeiro de 2010.
+
+###### Artigo 2.º
+
+A presente decisão produz efeitos a partir da data da sua aprovação.
+
+Feito no Luxemburgo, em 7 de Abril de 2008.
+
+***Pelo Conselho***
+
+***O Presidente***
+
+**R. ŽERJAV**
+
+---
+
+## Notas
+
+> [(^1^)](http://publications.europa.eu/resource/cellar/5d3370f8-f15a-419a-8f53-b901c5f042a7.0018.02/DOC_1#ntc1-L_2008107PT.01002901-E0001) [JO L 56 de 25.2.2006, p. 75](http://publications.europa.eu/resource/oj/JOL_2006_056_R_TOC).

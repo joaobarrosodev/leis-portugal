@@ -203,15 +203,16 @@ O relatório está em `rag/resultados/lexifina-2026-12-01.md` (medido em local, 
 - **2.ª Série na atualização diária:** as portarias, resoluções, despachos normativos e declarações de retificação passam a entrar todos os dias, com os dados de particulares cortados (`reports/filtro-serie-ii-diaria.md`). O catálogo dos Açores só entra com `collect dre --missing`. Falta aplicar o mesmo corte aos atos destes tipos que já estão no acervo e aos 104 que ficaram de fora a 23/12 por terem nomes (`reports/dre-2serie-com-nomes.jsonl`). Os outros tipos da 2.ª Série que a atualização diária e a recolha semanal trazem (deliberações, editais, regulamentos, avisos, despachos) passam pelo mesmo corte, incluindo os históricos dos consolidados. Os que já estão no acervo só mudam quando forem limpos à parte ou recolhidos de novo, e 333 dos 485 históricos da 2.ª Série têm dados a cortar.
 - **Texto mudado por causa de dados pessoais (23/12):** o nome do recorrente no Acórdão n.º 405/2004 passou a iniciais, e saiu o endereço de correio de um trabalhador em avisos de Pombal. Cada registo di-lo em `notes`. Recolher outra vez estes registos repõe o original.
 
-## Atos da UE já fora de vigor: 64.926 gravados, o resto fora do repositório (23/12)
+## Atos da UE já fora de vigor: 71.880 gravados, o resto fora do repositório (23/12)
 
-Descarregaram-se 131.748 atos (`reports/eurlex-fora-de-vigor.md`): 72.053 em português, 44.481 em inglês, 15.213 em francês e um em alemão. Entraram no `data/` 64.926 em português; os outros textos estão fora do repositório.
+Descarregaram-se 131.748 atos (`reports/eurlex-fora-de-vigor.md`): 72.053 em português, 44.481 em inglês, 15.213 em francês e um em alemão. Entraram no `data/` 71.880 em português, em duas vezes (64.926 e 6.954); os outros textos estão fora do repositório.
 
 - **Regra do João (23/12):** português quando existe; senão, a versão inglesa, traduzida depois. Os que nem inglês têm ficaram em francês, à espera da palavra dele.
-- **Nomes:** a primeira procura (4.325 atos retidos) deixou passar nomeações e particulares. Uma segunda, mais larga, só nos textos em português, reteve mais 3.579. Estão retidos 7.904 e gravaram-se 64.926. Falta repeti-la nos 59.695 sem português.
+- **Nomes:** a primeira procura (4.325 atos retidos) deixou passar nomeações e particulares. Uma segunda, mais larga, só nos textos em português, reteve mais 3.579. Ficaram retidos 7.904 e gravaram-se 64.926. Falta repeti-la nos 59.695 sem português.
 - **Decisão do João (23/12):** publicar os 64.926. Sabe que podem ter escapado alguns nomes, até cerca de 0,6 % dos atos, e que ficam no histórico.
-- **Falta:** tratar os retidos e acabar a tradução, que corre à parte.
-- **Imagem de partilha:** o `.github/social-preview.py` já tem os números novos (530 mil e 120 mil), mas o PNG só se gera no Mac, por causa das fontes. Falta correr o script lá.
+- **Os retidos (23/12):** dos 7.904, só 7.056 têm versão em português; os outros 848 seguem com a tradução. Cortaram-se os nomes e gravaram-se 6.954, com o sim do João no cartão. Ficam de fora 102: listas longas de pessoas, listas de sanções, moradas ou datas de nascimento e textos estragados. O que se mediu está em `reports/eurlex-fora-de-vigor.md`.
+- **Falta:** decidir o que fazer aos 102 e acabar a tradução, que corre à parte.
+- **Imagem de partilha:** o `.github/social-preview.py` já tem os números novos (530 mil e 127 mil), mas o PNG só se gera no Mac, por causa das fontes. Falta correr o script lá.
 
 ## 2.ª Série do DR: faltam mais atos do que os sitemaps dizem (23/12)
 

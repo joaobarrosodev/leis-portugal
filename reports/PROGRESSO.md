@@ -9,11 +9,11 @@ Relatório gerado em 2026-12-23.
 | Estrutura do pacote Python | Implementado | `src/leis_portugal/` |
 | Registo de fontes | Implementado | `config/sources.yml` validado por esquema |
 | Esquemas de metadados | Implementado | `schemas/` |
-| Conector EUR-Lex/CELLAR (por data, por CELEX e atos referidos) | Operacional | 120437 ato(s) da UE no acervo |
+| Conector EUR-Lex/CELLAR (por data, por CELEX e atos referidos) | Operacional | 127391 ato(s) da UE no acervo |
 | Conector DRE (por data, por caminho, consolidados, em falta e referidos) | Operacional | 410762 documento(s) do DRE |
 | Verificação pelos sitemaps do DRE | Implementado | `collect dre --missing` (`reports/dre_sitemap_coverage.json`) |
 | Catálogo do Jornal Oficial dos Açores | Implementado | registos regionais em `data/regional/acores/` |
-| Recolha direta (vs. importação inicial) | Concluída | 531198 recolhidos diretamente; 1 ainda com o texto da importação inicial |
+| Recolha direta (vs. importação inicial) | Concluída | 538152 recolhidos diretamente; 1 ainda com o texto da importação inicial |
 | Relações entre diplomas | Implementado | DRE e CELLAR (alterações, revogações, retificações); citações e transposições detetadas no texto; ligações inversas nos atos da UE; referências por ELI resolvidas para ids do acervo (`link`) |
 | Índice de relações e exportação | Implementado | `leis-portugal export` (JSONL, SQLite, Parquet em `exports/`) |
 | Relatórios derivados dos dados | Implementado | `reports/` |
@@ -24,7 +24,7 @@ Relatório gerado em 2026-12-23.
 
 | Fonte | Estado | Última verificação | Documentos |
 |---|---|---|---:|
-| eurlex-cellar | operational | 2026-10-26 | 120437 |
+| eurlex-cellar | operational | 2026-10-26 | 127391 |
 | dre | operational | 2026-10-26 | 410762 |
 | parlamento | operational | 2026-12-01 | 0 |
 | anacom | investigated_not_operational | 2026-12-01 | 0 |
