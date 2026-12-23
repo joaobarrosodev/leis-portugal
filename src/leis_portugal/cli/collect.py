@@ -1,4 +1,4 @@
-"""collect dre | eurlex | eurlex-lista | eurlex-lote | eurlex-lote-gravar | eurlex-sem-pt | eurlex-traducao | dre-consolidated | dre-ocr | cnpd | tc | parlamento | dgsi | tcontas | joram | joacores | dre-serie2 | dre-serie2-diaria"""
+"""collect dre | eurlex | eurlex-lista | eurlex-lote | eurlex-lote-gravar | eurlex-sem-pt | eurlex-traducao | dre-consolidated | dre-ocr | cnpd | tc | parlamento | dgsi | tcontas | joram | joacores | camaras | dre-serie2 | dre-serie2-diaria"""
 
 from __future__ import annotations
 
@@ -21,7 +21,7 @@ from leis_portugal.services.eu_versions import collect_eu_versions
 from leis_portugal.services.eurlex import EurLexIngestion
 from leis_portugal.services.referenced import missing_references, referenced_refs
 from leis_portugal.services.versions import collect_versions, entries_for_urls, merge_failures
-from leis_portugal.sources import cnpd, dgsi, joacores, joram, parlamento, tc, tcontas
+from leis_portugal.sources import camaras, cnpd, dgsi, joacores, joram, parlamento, tc, tcontas
 from leis_portugal.sources.dre import serie2 as dre_serie2
 from leis_portugal.sources.dre.client import DreApiError, DreClient, DreEmptyRecord, dre_id_from_ref, split_sitemap_ref
 from leis_portugal.sources.dre.consolidated import parse_sitemap
@@ -338,6 +338,25 @@ def register(commands) -> None:
     )
     tcontas_parser.add_argument("--contar", action="store_true", help="Só mostrar quantos documentos tem cada coleção.")
     tcontas_parser.set_defaults(handler=collect_tcontas)
+
+    camaras_parser = sources.add_parser(
+        "camaras",
+        help="Recolher os regulamentos dos sites das câmaras municipais para uma pasta local fora do git; não escreve no data/.",
+    )
+    camaras_parser.add_argument(
+        "--municipios", default="todos",
+        help=f"Câmaras, separadas por vírgulas, ou «todos» (válidas: {','.join(camaras.SITES)}).",
+    )
+    camaras_parser.add_argument("--limit", type=int, default=None, help="Recolher no máximo N documentos por câmara nesta corrida.")
+    camaras_parser.add_argument(
+        "--saida", type=Path, default=None,
+        help="Pasta dos ficheiros JSONL (por omissão: recolhas/camaras na raiz do repositório, que o git ignora).",
+    )
+    camaras_parser.add_argument(
+        "--intervalo", type=float, default=camaras.MIN_INTERVAL,
+        help=f"Segundos entre pedidos (por omissão {camaras.MIN_INTERVAL:g}; não se recomenda menos).",
+    )
+    camaras_parser.set_defaults(handler=collect_camaras)
 
     joram_parser = sources.add_parser(
         "joram",
@@ -997,6 +1016,31 @@ def collect_tcontas(args) -> int:
     print(
         f"Tribunal de Contas: {summary.listed} na listagem; já gravados: {summary.skipped}; gravados: {summary.saved} "
         f"(com texto: {summary.with_text}; com alertas de dados pessoais: {summary.with_alerts}); "
+        f"falhas: {summary.failed} (em {folder})"
+    )
+    return 1 if summary.failed and not summary.saved else 0
+
+
+def collect_camaras(args) -> int:
+    from leis_portugal.infrastructure.http import HttpClient
+    from leis_portugal.sources.recolha_local import JsonlStore
+
+    if args.municipios.strip().lower() in ("todos", "todas"):
+        slugs = list(camaras.SITES)
+    else:
+        slugs = [item.strip().lower() for item in args.municipios.split(",") if item.strip()]
+    unknown = [item for item in slugs if item not in camaras.SITES]
+    if unknown:
+        raise ValueError(f"Câmaras desconhecidas: {', '.join(unknown)} (válidas: {', '.join(camaras.SITES)})")
+    if not extractor_available():
+        progress("Aviso: sem extrator de PDF (pypdf ou LEIS_PORTUGAL_PDFTEXT): os documentos ficam só com os metadados.")
+    _quiet_pdf_warnings()
+    client = camaras.CamarasClient(HttpClient(min_interval=max(args.intervalo, 1.0)))
+    folder = args.saida or Path(args.root) / "recolhas" / "camaras"
+    summary = camaras.collect(client, JsonlStore(folder, key="doc_id"), slugs, limit=args.limit, progress=progress)
+    print(
+        f"Câmaras: {summary.listed} na listagem; já gravados: {summary.skipped}; gravados: {summary.saved} "
+        f"(com texto: {summary.with_text}; páginas do DR: {summary.from_gazette}; projetos: {summary.drafts}); "
         f"falhas: {summary.failed} (em {folder})"
     )
     return 1 if summary.failed and not summary.saved else 0
