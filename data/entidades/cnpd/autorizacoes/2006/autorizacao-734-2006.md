@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:5279
 title: Autorização da CNPD n.º 734/2006
 short_title: null
-summary: ANA MARIA ORTIZ GUERREIRO GALLA GOUCHA JORGE (FARMÁCIA TOJAL) — Videovigilância
+summary: '[nome] (FARMÁCIA TOJAL) — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANA MARIA ORTIZ GUERREIRO GALLA GOUCHA JORGE (FARMÁCIA TOJAL)'
+- 'Entidade: [nome] (FARMÁCIA TOJAL)'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.° 1978/05
-AUTORIZAÇÃO N.° 734 12006 1. Ana Maria Ortiz Guerreiro Galla Goucha Jorge (Farmácia TOJAL) veio notificar o tratamento de videovigilância a realizar na sua farmácia sita na Praceta de St°
+AUTORIZAÇÃO N.° 734 12006 1. [nome] (Farmácia TOJAL) veio notificar o tratamento de videovigilância a realizar na sua farmácia sita na [morada]
 António, Lote 1 - R/C em Antão do Tojal.
 Segundo as informações fornecidas e constantes do respectivo processo, o sistema de videovigilância é composto por 2 câmaras fixas que procedem à captação e gravação de imagem, visando a protecção de pessoas e bens .
 Através da deliberação n.° 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -97,7 +97,7 @@ Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática
 O Código do Trabalho estatui que o empregador não pode utilizar os meios de videovigilância à distância no local de trabalho com a finalidade de controlar o desempenho profissional dos trabalhadores, de acordo com o disposto no artigo 20° do
 Código do Trabalho('). Por conseguinte, apenas se admite a colocação de câmaras nas zonas de atendimento ao público (caixa registadora e balcão) e despensa, uma vez que o responsável pelo tratamento refere querer registar ocorrências nas instalações para efeitos de prova junto das autoridades competentes.
 Considera-se, por isso, legitimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Ana Maria Ortiz Guerreiro Galla Goucha Jorge (Farmácia TOJAL)
+1. Responsável pelo tratamento - [nome] (Farmácia TOJAL)
 2. Características do tratamento - Sistema de circuito fechado CCTV composto por 2 câmaras de vídeo fixas e a cores que procedem à captação e gravação de imagem.
 3. Finalidade - Protecção de pessoas e bens () No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148 - 3.° — 1200-821 LISBOA - Telefone: 213 928 400 - Fax: 213 976 832

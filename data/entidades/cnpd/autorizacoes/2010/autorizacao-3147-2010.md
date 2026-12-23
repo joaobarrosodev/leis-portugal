@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:24253
 title: Autorização da CNPD n.º 3147/2010
 short_title: null
-summary: MARCOS ALEXANDRE FREITAS MARAFONA — estudo para avaliar a validade da fotografia como instrumento de monotorização
-  de feridas
+summary: '[nome] — estudo para avaliar a validade da fotografia como instrumento de monotorização de feridas'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARCOS ALEXANDRE FREITAS MARAFONA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.° 6719/2010
 AUTORIZAÇÃO N.° 3147 12010
-Marco Alexandre Freitas Marafona, no âmbito do seu projecto de mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo para avaliar a validade da fotografia como instrumento de monitorização de feridas.
+[nome], no âmbito do seu projecto de mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo para avaliar a validade da fotografia como instrumento de monitorização de feridas.
 Serão incluídos no estudo doentes com úlceras de pressão, que se encontrem no Centro
 Hospitalar de Póvoa de Varzim / Vila do Conde, aos quais será feito um registo fotográfico das feridas. O médico assistente ou enfermeiro, investigadores no estudo, solicitarão consentimento informado para a participação no estudo, cuja declaração deverá ser arquivada no processo clínico do doente.
 Não haverá associação das fotografias aos doentes por código, nem por outra referência.
@@ -104,7 +103,7 @@ A informação tratada é recolhida de forma lícita (art.° 5°, n.º1 al. a) d
 O fundamento de legitimidade é o consentimento expresso do titular dos dados, ou do seu representante legal.
 Quanto à recolha de consentimento para utilização das fotografias em futuros estudos, nada obsta a que seja recolhido consentimento para que o titular autorize futuros contactos para esse fim. Esta possibilidade não prejudica a obrigação de notificação à CNPD de eventuais futuros estudos e a obtenção de consentimento expresso do titular para tais tratamentos.
 Assim, nos termos da alínea a) do n.º1 do artigo 28° da Lei 67/98, com as condições e limites fixados aqui referidos, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Marcos Alexandre Freitas Marafona
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo para avaliar a validade da fotografia como instrumento de monitorização de feridas.
 Categoria de Dados pessoais tratados: Fotografias de úlceras de pressão.
 Entidades a quem podem ser comunicados: Não há.

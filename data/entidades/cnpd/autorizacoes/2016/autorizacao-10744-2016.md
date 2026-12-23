@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:96832
 title: Autorização da CNPD n.º 10744/2016
 short_title: null
-summary: Daniela Clara Silva França — Sistema de Apoio à prática de Enfermagem
+summary: '[nome] — Sistema de Apoio à prática de Enfermagem'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Daniela Clara Silva França'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON° 10144 12016
 I. Pedido
-Daniela Clara Silva França, no âmbito de Doutoramento em Enfermagem no Instituto de
+[nome], no âmbito de Doutoramento em Enfermagem no Instituto de
 Ciências Biomédicas Abel Salazar, Universidade do Porto, notificou à Comissão
 Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado "Familiares Cuidadores: da Documentação à Adequação das Práticas em Enfermagem".
 Os objetivos desta investigação consistem em compreender a conceção de cuidados de enfermagem em relação ao familiar cuidador, e de acordo com os resultados delinear com a equipa de enfermagem estratégias que conduzam à mudança e ainda redefinir a conceção de cuidados de enfermagem centrada no familiar cuidador de forma inovadora, implementando um programa de intervenção e avaliar os resultados da mesma.
@@ -137,7 +137,7 @@ A informação tratada é recolhida de forma lícita (cfr. alínea a) do n.° 1 
 LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) do mesmo artigo) e não é excessiva.
 Conclusão
 Assim, de acordo com as disposições conjugadas do n.° 2 do artigo 7.°, n.º1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.º da LPD, com as condições e limites fixados na referida Deliberação n.° 1704/2015, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nas condições acima descritas, consignando-se o seguinte:
-Responsável pelo tratamento: Daniela Clara Silva França;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "Familiares Cuidadores: da Documentação à Adequação das Práticas em Enfermagem";
 Categoria de Dados pessoais tratados: código de participação; dados de registo de enfermagem relativos ao foco, diagnósticos e intervenções de enfermagem;
 Dos enfermeiros: sexo; grau académico; categoria profissional; tempo de exercício profissional (em anos completos); tempo de exercício profissional em cuidados de saúde primários (em anos completos);

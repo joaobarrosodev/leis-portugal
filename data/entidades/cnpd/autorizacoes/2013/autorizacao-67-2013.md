@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:cnpd:50318
 title: Autorização da CNPD n.º 67/2013
 short_title: null
-summary: Carlos Manuel Barbas do Rosário — Recolha de informação sobre hábitos de leitura e de uso das bibliotecas de uma
-  amostragem de alunos do ensino Secundário nas sete escolas do distrito de Portalegre com este nível de ensino. A informação
-  é recolhida no âmbito de trabalho de investigação pa…
+summary: '[nome] — Recolha de informação sobre hábitos de leitura e de uso das bibliotecas de uma amostragem de alunos do
+  ensino Secundário nas sete escolas do distrito de Portalegre com este nível de ensino. A informação é recolhida no âmbito
+  de trabalho de investigação pa…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -21,7 +21,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Carlos Manuel Barbas do Rosário'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -82,7 +82,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 67 12013
 I. Do Pedido
-Carlos Manuel Barbas do Rosário, no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional com o tema "O lugar da leitura de livros nas práticas culturais dos alunos do ensino secundário e o papel das bibliotecas escolares".
+[nome], no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional com o tema "O lugar da leitura de livros nas práticas culturais dos alunos do ensino secundário e o papel das bibliotecas escolares".
 O estudo consiste na recolha dos hábitos e práticas de leitura dos alunos do Ensino
 Secundário de escolas do distrito de Portalegre, assim como o nível, modalidades e funções na frequência das bibliotecas escolares.
 A participação no estudo consiste na aplicação de um questionário aos alunos, bem como na realização de uma entrevista a alguns desses alunos.
@@ -118,7 +118,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 III. Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do nº2 do artigo 7.°, da alínea a) do nº1 do art. 28.° e do n.º 1 do art. 30.º da Lei n.º 67/98, de 26 de Outubro, consignando-se o seguinte:
-Responsável pelo tratamento: Carlos Manuel Barbas do Rosário
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional com o tema ''O lugar da leitura de livros nas práticas culturais dos alunos do ensino secundário e o papel das bibliotecas escolares".
 Categoria de Dados pessoais tratados: nome, género, idade, ano de escolaridade, curso, notas dos últimos dois anos, hábitos de leitura, hábitos de consumo audiovisual, utilização da biblioteca, ocupação de tempos livres, gravação das entrevistas em formato áudio, habilitações e profissão dos pais, tipologia da área de residência, biblioteca em casa e hábitos de leitura dos pais.
 Entidades a quem podem ser comunicados: Não há.

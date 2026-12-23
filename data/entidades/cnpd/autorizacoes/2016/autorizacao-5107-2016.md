@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:91238
 title: Autorização da CNPD n.º 5107/2016
 short_title: null
-summary: 'João António Monteiro Feijão — Estudo intitulado "Entre a sala de aula e os gabinetes de mediação: a gestão socioeducativa
-  de um mundo escolar turbulento"…'
+summary: '[nome] — Estudo intitulado "Entre a sala de aula e os gabinetes de mediação: a gestão socioeducativa de um mundo
+  escolar turbulento"…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: João António Monteiro Feijão'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 5/07/2016
 I. Pedido
-João António Monteiro Feijão, no âmbito de Tese de Doutoramento em Sociologia pela
+[nome], no âmbito de Tese de Doutoramento em Sociologia pela
 Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo intitulado iEntre a sala de aula e os gabinetes de mediação: a gestão socioeducativa de um mundo escolar turbulento".
 O objetivo principal do estudo consiste na compreensão da forma como diferentes profissionais educativos, professores e profissionais não docentes, gerem no seu quotidiano as situações turbulentas (perturbadoras do quotidiano escolar, da relação pedagógica...) que ocorrem dentro e fora da sala de aula.
 A população alvo do estudo será constituída de Professores/as do 3.° ciclo do Ensino
@@ -137,7 +137,7 @@ A informação tratada é recolhida de forma lícita (cf. alínea a) do n.° 1 d
 LPD), para finalidades determinadas, explícitas e legítimas (cf. alínea b) do mesmo artigo).
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.° 1 do artigo 28.° e do n.° 1 do artigo 30.° da LPDP, consignando-se o seguinte:
-Responsável pelo tratamento: João António Monteiro Feijão;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado Entre a sala de aula e os gabinetes de mediação: a gestão socioeducativa de um mundo escolar turbulento";
 Categoria de Dados pessoais tratados: voz, sexo, idade, profissão e categoria profissional, tempo de trabalho na profissão, agrupamento (categorização do investigador), questões sobre a profissão e quotidianos de trabalho (desafios e constrangimentos), questões sobre o trabalho de gestão socioeducativa das turmas e das suas turbulências, questões sobre o diagnóstico e acompanhamento de situações de turbulência escolar.
 Entidades a quem podem ser comunicados: Não há.

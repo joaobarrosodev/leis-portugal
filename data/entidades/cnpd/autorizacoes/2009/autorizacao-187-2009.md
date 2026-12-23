@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:13914
 title: Autorização da CNPD n.º 187/2009
 short_title: null
-summary: ARTUR MIGUEL CORTEZ CAETANO BERNARDO DOS SANTOS — Videovigilância - Instalações
+summary: '[nome] — Videovigilância - Instalações'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ARTUR MIGUEL CORTEZ CAETANO BERNARDO DOS SANTOS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,8 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n° 484/07
 AUTORIZAÇÃO N° 187 12008
-A Artur Miguel Cortez Caetano Bernardo dos Santos veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Rua
-Marquesa de Alorna, 26B, em Lisboa.
+A [nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada].
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se colocar 4 câmaras que abrangem: a zona de atendimento ao público, porta de entrada e montras.
 Solicitado a esclarecer se as câmaras exteriores captavam imagens da via pública, o responsável pelo tratamento informou que "as câmaras estão posicionadas de forma a captar imagens da porta e montra do estabelecimento. Estas câmaras não captam efectivamente imagens da via pública".
@@ -102,8 +101,7 @@ da Lei 67/98).
 Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de actos ilícitos - tarefa que é desempenhada na prossecução do interesse público, em complementaridade e subsidiariedade face às competências das forças e serviços de segurança - podendo a informação recolhida vir a ser utilizada como prova da infracção.
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas sobre estes durante a actividade laboral segundo o artigo 20.° do Código do Trabalho ().
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28 n.° 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Artur Miguel Cortez Caetano Bernardo dos
-Santos 2. Finalidade - Protecção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148 - 3.° — 1200-821 LISBOA — Telefone: 213 928 400 - Fax: 213 976 832
 E-mail: geral@cnpd.pt

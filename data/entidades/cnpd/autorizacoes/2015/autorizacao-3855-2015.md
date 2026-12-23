@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:76515
 title: Autorização da CNPD n.º 3855/2015
 short_title: null
-summary: Aida Emília Pereira Borges — Gestão de processos clínicos.
+summary: '[nome] — Gestão de processos clínicos.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Aida Emília Pereira Borges'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processo n° 1201/2015 | 1
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 3805/2015 1 - O Pedido
-Aida Emília Pereira Borges notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade "Saúde", tendo sido apurado que, de facto, se pretendia visar a gestão de processos clínicos.
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade "Saúde", tendo sido apurado que, de facto, se pretendia visar a gestão de processos clínicos.
 A requerente dedica-se à atividade de consultas de psicologia/psicoterapia.
 Foram pedidos esclarecimentos, os quais foram oportunamente prestados.
 Os dados pessoais objeto de registo são os seguintes: nome, morada, contacto telefónico e eletrónico, data de nascimento, NIF e dados clínicos.
@@ -125,7 +125,7 @@ c) Devem ser adotadas medidas de segurança que impeçam o acesso à informaçã
 Independentemente das medidas de segurança adotadas pela responsável pelo tratamento é a esta que cabe assegurar o resultado de efetiva segurança da informação e dos dados tratados.
 III - Conclusão
 Nestes termos e ao abrigo do disposto do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.º 1 do artigo 30.° da LPD, a CNPD autoriza o tratamento notificado, consignando o seguinte:
-Responsável: Aida Emília Pereira Borges;
+Responsável: [nome];
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213 976 832 www.cnpd.pt 21 393 00 39

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:21753
 title: Autorização da CNPD n.º 774/2010
 short_title: null
-summary: ANA ISABEL ALVES SILVA ALMEIDA — Estudo - "Eficácia do treino de tapete rolante c/ suspensão do peso Corporal na
-  Marcha em doentes com esclerose múltipla"…
+summary: '[nome] — Estudo - "Eficácia do treino de tapete rolante c/ suspensão do peso Corporal na Marcha em doentes com esclerose
+  múltipla"…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANA ISABEL ALVES SILVA ALMEIDA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.º 875/2010
 AUTORIZAÇÃO N.º 774 12010
-Ana Isabel Alves Silva de Almeida, no âmbito do seu projecto de mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um projecto de Tese com vista a avaliar a eficácia do treino de tapete rolante com suspensão do peso corporal na marcha em doentes com esclerose múltipla (EM).
+[nome], no âmbito do seu projecto de mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um projecto de Tese com vista a avaliar a eficácia do treino de tapete rolante com suspensão do peso corporal na marcha em doentes com esclerose múltipla (EM).
 Serão incluídas no estudo 30 doentes com EM, que frequentem a consulta de Esclerose do
 Centro Hospitalar de Setúbal, seleccionados aleatoriamente através de relatórios clínicos. O médico assistente, investigador no estudo, solicitará consentimento informado, cuja declaração deverá ser arquivada no processo clínico do doente.
 O estudo será realizado na Clínica Saúdis, onde os participantes terão de se deslocar para realizar um programa de treino em tapete rolante de dois períodos com duração até 30 minutos, 3 vezes por semana, durante 4 semanas.
@@ -103,7 +103,7 @@ Portuguesa. Esta opção deve-se ao facto de que a utilização de escalas/ inst
 População Portuguesa, desta forma o estudo poderá ser considerado válido e fidedigno".
 O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 Assim, nos termos da alínea d) do n.º1 do artigo 28° da Lei 67/98, com as condições e limites fixados aqui referidos, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Ana Isabel Alves Silva de Almeida
+Responsável pelo tratamento: [nome]
 Finalidade: um projecto de Tese com vista a avaliar a eficácia do treino de tapete rolante com suspensão do peso corporal na marcha em doentes com esclerose múltipla.
 Categoria de Dados pessoais tratados: código do participante, variáveis sócio-demográficas (género, data de nascimento, peso, altura, nacionalidade, habilitações literárias, profissão, situação profissional, condições sócio-familiares, condições habitacionais), história clínica, antecedentes neurológicos, descrição do estado clínico, avaliação da severidade da doença, avaliação da marcha e terapêutica.
 Entidades a quem podem ser comunicados: Não há.

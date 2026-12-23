@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:13799
 title: Autorização da CNPD n.º 134/2009
 short_title: null
-summary: TERESA MARGARIDA TORCATO DA CONCEIÇÃO PROENÇA DE ALMEIDA — ENSAIO CLINICO - PROTOCOLO SOLTI 0702
+summary: '[nome] — ENSAIO CLINICO - PROTOCOLO SOLTI 0702'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: TERESA MARGARIDA TORCATO DA CONCEIÇÃO PROENÇA DE ALMEIDA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 13 de 13 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. 9827/2008
 AUTORIZAÇÃO N.° /34/2005
-Teresa Margarida Torcato da Conceição Proença de Almeida, em representação do Promotor Grupo Español de Estudio,
+[nome], em representação do Promotor Grupo Español de Estudio,
 Tratamiento y otras estratégias experimentales en tumores sólidos (SOLTI) veio notificar um tratamento com a finalidade de gestão ensaios clínicos com o objectivo de avaliar a eficácia de medicamentos de uso humano em doentes com cancro da mama(Protocolo SOLTI0702).
 Trata-se de um «ensaio clínico multicêntrico, aberto, de fase II..» que tem como objectivo «avaliar se o uso da medicação em estudo (doxorrubicina lipossomal peguilada) é eficaz e segura em doentes diagnosticadas com cancro da mama primário invasivo, e para além disto, que tenham antecedentes de doença cardíaca ou sejam de idade avançada».
 As categorias de dados recolhidos são as seguintes: n.º do participante no estudo, iniciais do doente, sexo, data de nascimento, teste de gravidez, história clínica, Histologia do cancro e receptores estrogénicos, E.C.G., questionário cardíaco, exames físicos, testes laboratoriais e nome do investigador.
@@ -109,8 +109,7 @@ COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 Assim, tendo em atenção
 O disposto nas disposições combinadas dos artigos 28.º, n.º1, alínea a) e 30.° da Lei n.º67/98, de 26 de Outubro, e as condições e limites fixados na referida Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Teresa Margarida Torcato da
-Conceição Proença de Almeida, em representação do Promotor
+Responsável pelo tratamento: [nome], em representação do Promotor
 Grupo Español de Estudio, Tratamiento y otras estratégias experimentales en tumores sólidos (SOLTI).
 Finalidade: gestão ensaios clínicos com o objectivo de avaliar a eficácia de medicamentos de uso humano em doentes com cancro da mama (Protocolo SOLTI0702).
 Categoria de Dados Pessoais tratados: n.° do participante no estudo, iniciais do doente, sexo, data de nascimento, teste de gravidez, história clínica, Histologia do cancro e receptores estrogénicos, E.C.G., questionário cardíaco, exames físicos, testes laboratoriais e nome do investigador.
@@ -130,7 +129,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS conhecimento dessas condições a todos os intervenientes no circuito de informação.
 isboa, 09 do yorcino do acos
-Vasco Almeida (Relator), Luís Barroso, Helena Delgado
+Vasco [nome] (Relator), Luís Barroso, Helena Delgado
 António, Ana Roque, Carlos Campos Lobo
 Jeansdre
 Luís Lingnau da Silveira (Presidente)

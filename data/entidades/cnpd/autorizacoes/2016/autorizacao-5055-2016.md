@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:91187
 title: Autorização da CNPD n.º 5055/2016
 short_title: null
-summary: Lúcia Maria Amaral Domingues — Avaliar os beneficios que os utentes com dor cervical crónica têm quando realizam
-  fisioterapia
+summary: '[nome] — Avaliar os beneficios que os utentes com dor cervical crónica têm quando realizam fisioterapia'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Lúcia Maria Amaral Domingues'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 5055 12016
 I. Pedido
-Lúcia Maria Amaral Domingues notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar o estudo sobre o "Modelo preditivo para os resultados de sucesso com um programa combinado de terapia manual e exercício em indivíduos com dor cervical crónica de origem não específica".
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar o estudo sobre o "Modelo preditivo para os resultados de sucesso com um programa combinado de terapia manual e exercício em indivíduos com dor cervical crónica de origem não específica".
 O estudo tem como objetivo «avaliar os benefícios que os utentes com dor cervical crónica têm quando realizam fisioterapia. Para tal, irá realizar-se uma comparação entre utentes que realizam um programa de tratamento multimodal, estando associado à prática clínica comum que envolve a realização de várias técnicas/meios de intervenção, com utentes que realizam um programa específico que envolve técnicas manuais e exercício».
 Os dados serão recolhidos num "caderno de recolha de dados" no qual não há identificação nominal do titular, sendo aposto um código. A chave desta codificação só pode ser conhecida da equipa de investigação.
 As categorias de dados pessoais tratados são as seguintes: N.º de participante, idade;
@@ -109,7 +108,7 @@ Os titulares dos dados, previamente ao consentimento (que deve ser informado, li
 III. Decisão
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28.°, n.º1, alínea a), e 30.º da LPDP, e as condições e limites fixados na referida
 Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Lúcia Maria Amaral Domingues;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo sobre o modelo preditivo para os resultados de sucesso com um programa combinado de terapia manual e exercício em indivíduos com dor cervical crónica de origem não específica;
 Categoria de Dados pessoais tratados: N.º de participante, idade; género; estado civil;
 habilitações literárias; situação profissional; duração da dor; intensidade da dor;

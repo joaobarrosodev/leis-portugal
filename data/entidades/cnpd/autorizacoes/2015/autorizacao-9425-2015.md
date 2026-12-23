@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:82453
 title: Autorização da CNPD n.º 9425/2015
 short_title: null
-summary: ANTÓNIO JOSÉ MALÔTO VALENTE — Legalização de tratamento de dados pessoais resultante de videovigilância.
+summary: '[nome] — Legalização de tratamento de dados pessoais resultante de videovigilância.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANTÓNIO JOSÉ MALÔTO VALENTE'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,15 +80,14 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º 9425 12015
 Pedido
-António José Malôto Valente veio notificar o tratamento de videovigilância a realizar no estabelecimento com a designação - "Café Pastelaria Estrela" sitas na
-Rua Óscar Monteiro Torres 12ª, 2635-382 Rio de Mouro.
+[nome] veio notificar o tratamento de videovigilância a realizar no estabelecimento com a designação - "Café Pastelaria Estrela" sitas na
+[morada].
 Declara não existir comissão de trabalhadores.
 Pretende a colocação de 3 câmaras fixas e um gravador digital de quatro canais.
 As câmaras incidem sobre: o balcão de atendimento e a cozinha, a zona das mesas e o acesso às instalações sanitárias.
 Verifica-se que a utilização do sistema agora notificado se destina a assegurar a "proteção de pessoas e bens". Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de atos ilícitos.
 Direito de Audição
-A Comissão Nacional de Proteção de Dados (doravante CNPD) elaborou, em 17 de dezembro de 2013, projeto de autorização, tendo o requerente António José
-Malôto Valente, sido notificado para se pronunciar nos termos e para os efeitos do artigo 100.° do Código do Procedimento Administrativo, aprovado pelo Decreto-Lei n.º 442/91, de 15 de novembro, alterado pelo Decreto-lei n.° 6/96, de 31 de janeiro.
+A Comissão Nacional de Proteção de Dados (doravante CNPD) elaborou, em 17 de dezembro de 2013, projeto de autorização, tendo o requerente [nome], sido notificado para se pronunciar nos termos e para os efeitos do artigo 100.° do Código do Procedimento Administrativo, aprovado pelo Decreto-Lei n.º 442/91, de 15 de novembro, alterado pelo Decreto-lei n.° 6/96, de 31 de janeiro.
 Nada tendo dito, mantem-se o sentido do projeto de autorização, com o n.° 552/2013.
 Apreciação
 Em face da finalidade, afigura-se-nos que o tratamento se apresenta parcialmente adequado, pertinente e não excessivo conforme artigo 5.°, n.º1, alínea c), da Lei n.° 67/98, de 26 de outubro Lei da Proteção de Dados Pessoais (doravante LPD).
@@ -108,7 +107,7 @@ Deste modo, apenas se autoriza a captação de imagens no balcão de atendimento
 IV.
 Decisão
 Considera-se, por isso, parcialmente legítimo o tratamento - (artigo 7.°, n. °2 e 28.°, n.° 1, alínea a) da LPD) - que se autoriza nas seguintes condições:
-1. Responsável pelo tratamento - António José Malôto Valente.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável- Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal - os titulares dos dados tenham solicitado o "direito de acesso", nos termos do artigo 11.° da LPD.

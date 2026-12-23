@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:42699
 title: Autorização da CNPD n.º 2413/2012
 short_title: null
-summary: MARIA ORLANDA DIAS DA FONSECA GUEDES COSTA — Videovigilância - Farmácia Fonseca - Estrada Principal de Fátima - Fátima
+summary: '[nome] — Videovigilância - Farmácia [nome] - Estrada Principal de Fátima - Fátima'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA ORLANDA DIAS DA FONSECA GUEDES COSTA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,8 +80,8 @@ DE PROTECÇÃO DE DADOS
 Proc. n.° 5606/10
 AUTORIZAÇÃO N° 24/3/2012
 I. O Pedido
-Maria Orlanda Dias da Fonseca Guedes Costa veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Estrada Principal de Fátima, n.°29
-B em Fátima (Farmácia Fonseca)
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada]
+B em Fátima (Farmácia [nome])
 A entidade declara que não existe comissão de trabalhadores.
 O sistema é constituído por 4 câmaras que abrangem as zonas de atendimento no interior do estabelecimento e entrada.
 II. Análise
@@ -106,7 +106,7 @@ O Código do Trabalho estatui que o empregador não pode utilizar os meios de vi
 Código do Trabalho ().
 III. Conclusões
 Considera-se, por isso, legitimo o tratamento - autorizando-se a recolha de dados (artigo 7.° n.° 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Maria Orlanda Dias da Fonseca Guedes Costa 2. Finalidade — Protecção de pessoas e bens () No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
+1. Responsável pelo tratamento - [nome] 2. Finalidade — Protecção de pessoas e bens () No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213976832 geral@cnpd.pt www.cnpd.pt 21 393 00 39

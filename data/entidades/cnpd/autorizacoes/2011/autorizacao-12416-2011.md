@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:39264
 title: Autorização da CNPD n.º 12416/2011
 short_title: null
-summary: MARIA LOURDES CASTANHEIRA SILVA DOMINGOS (FARMÁCIA SILVA DOMINGOS) — Videovigilância
+summary: '[nome] (FARMÁCIA [nome]) — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA LOURDES CASTANHEIRA SILVA DOMINGOS (FARMÁCIA SILVA DOMINGOS)'
+- 'Entidade: [nome] (FARMÁCIA [nome])'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,8 +80,8 @@ DE PROTECÇÃO DE DADOS
 Proc. n.° 913/09
 AUTORIZAÇÃO N.° 12416/2011
 I. O Pedido
-Maria Lourdes Castanheira Silva Domingos veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Rua Dr. Eduardo Castro, Lote 1,
-Vila de Rei (Farmácia Silva Domingos).
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada]
+Vila de Rei (Farmácia [nome]).
 Não existe comissão de trabalhadores, no entanto, a entidade informou os trabalhadores da existência do sistema de videovigilância.
 O sistema é constituído por 3 câmaras que abrangem as seguintes áreas: zonas de atendimento e porta de entrada (exterior).
 Na sequência desse pedido, a Comissão Nacional de Protecção de Dados (CNPD)
@@ -118,7 +118,7 @@ O Código do Trabalho estatui que o empregador não pode utilizar os meios de vi
 Código do Trabalho ().
 III. Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 7.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Maria Lourdes Castanheira Silva Domingos 2. Finalidade - Protecção de pessoas e bens 3. Destinatário dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens 3. Destinatário dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98.
 5. Direito de Informação - Deverão ser afixados, em locais bem visíveis, avisos que informem as pessoas sobre a recolha de imagem com os seguintes dizeres:
 «Para sua protecção, este lugar encontra-se sob vigilância de um circuito fechado de televisão, procedendo-se à gravação de imagem».

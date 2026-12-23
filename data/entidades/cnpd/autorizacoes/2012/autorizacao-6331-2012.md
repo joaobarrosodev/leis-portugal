@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:46516
 title: Autorização da CNPD n.º 6331/2012
 short_title: null
-summary: David Pires Barreira — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: David Pires Barreira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Processo n.° 17380/2011
 AUTORIZAÇÃONO 6331 12012
 I. Do Pedido
-David Pires Barreira notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para caracterização biopsicológica da depressão na Hepatite
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para caracterização biopsicológica da depressão na Hepatite
 C.
 A entidade encarregue do processamento da informação é a Eurotrials, Scientifc Consultants,
 Lda., com a qual deve o responsável pelo tratamento celebrar o contrato previsto no art. 14.° da
@@ -121,7 +121,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
-Responsável pelo tratamento: David Pires Barreira
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para caracterização biopsicológica da depressão na Hepatite
 Categoria de Dados pessoais tratados: código do participante, dados sociodemográficos (idade, sexo, naturalidade, estado civil, escolaridade, situação profissional e local de residência
 - aldeia, vila, meio suburbano, cidade), patologias, antecedentes psiquiátricos, medicação psicoativa, mini mental state examination, escala de Hamilton para a Depressão e para a

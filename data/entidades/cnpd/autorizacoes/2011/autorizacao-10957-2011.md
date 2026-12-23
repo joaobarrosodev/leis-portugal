@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:37617
 title: Autorização da CNPD n.º 10957/2011
 short_title: null
-summary: MARIA DE JESUS FARIA DA SILVA PITA DA COSTA — Videovigilância - Rua Mouzinho de Albuquerque - Guimarães - Farmácia
-  Salgueiral
+summary: '[nome] — Videovigilância - Rua Mouzinho de Albuquerque - Guimarães - Farmácia Salgueiral'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA DE JESUS FARIA DA SILVA PITA DA COSTA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Proc. n.° 3927/10
 AUTORIZAÇÃO N.º 16952/2011
 I. O Pedido
-Maria de Jesus Faria da Silva Pita da Costa veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Rua Mouzinho de Albuquerque, n.º50 em Guimarães (Farmácia Salgueiral).
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada]).
 A entidade declara que não existe comissão de trabalhadores.
 O sistema é constituído por 2 câmaras que abrangem a zona de atendimento ao público e a entrada da farmácia.
 II. Análise
@@ -106,7 +105,7 @@ O Código do Trabalho estatui que o empregador não pode utilizar os meios de vi
 Código do Trabalho (').
 III. Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Maria de Jesus Faria da Silva Pita da Costa 2. Finalidade - Protecção de pessoas e bens (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213976832 geral@cnpd.pt www.cnpd.pt 21 393 00 39

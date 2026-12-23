@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:62258
 title: Autorização da CNPD n.º 2014/2014
 short_title: null
-summary: MARIA DE FÁTIMA COSTA PINTO — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA DE FÁTIMA COSTA PINTO'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,8 +76,8 @@ validation:
 
 Processo n.º 2801/ 2014
 AUTORIZAÇÃO N.º 2014/ 2014
-MARIA DE FÁTIMA COSTA PINTO, com a atividade de “restauração e bebidas”, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação KOPPUS CAFÉ e endereço
-RUA DO PAÇO, Nº 159 4770-612 VALE S. MARTINHO
+[nome], com a atividade de “restauração e bebidas”, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação KOPPUS CAFÉ e endereço
+[morada]
 O sistema é composto por 4 câmaras, colocadas nos seguintes locais:
 Zonas de exposição de produtos/
 Não há visualização das imagens em tempo real.
@@ -97,11 +97,11 @@ O tratamento em análise, com as limitações referidas, é adequado, pertinente
 à finalidade declarada (cf. artigo 5.º, n.º1, alínea b), da Lei n.º 67/98, de 26 de outubro - LPD) e à atividade desenvolvida.
 O tratamento de dados pessoais efetuado no âmbito da videovigilância enquadra-se no conceito de vida privada, previsto no artigo 7º, n.º 2, da LPD. O artigo 31.º da Lei n.º 34/2013, de 16 de maio, constitui o fundamento que legitima a instalação destes sistemas.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, alínea a), 29.º e 30.º, n.º 1.º da LPD, nos seguintes termos:
-Responsável MARIA DE FÁTIMA COSTA PINTO
+Responsável [nome]
 Finalidade Proteção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso
-Por solicitação Presencial/ escrita/ ao responsável no seguinte endereço/contacto: RUA DO PAÇO, Nº 159 4770-612 VALE S. MARTINHO
+Por solicitação Presencial/ escrita/ ao responsável no seguinte endereço/contacto: [morada]
 Comunicação das imagens
 As imagens só podem ser transmitidas no termos da lei processual penal.
 Detetada a eventual infração penal, o responsável deverá, juntamente com a participação, enviar à autoridade judiciária ou ao órgão de polícia criminal competentes as imagens recolhidas.

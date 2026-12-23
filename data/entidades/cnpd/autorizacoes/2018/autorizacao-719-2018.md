@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:114956
 title: Autorização da CNPD n.º 719/2018
 short_title: null
-summary: RICARDO DIAS DE OLIVEIRA — Autorização RICARDO DIAS DE OLIVEIRA
+summary: '[nome] — Autorização [nome]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: RICARDO DIAS DE OLIVEIRA'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,7 +76,7 @@ validation:
 
 Processo n.º 1010/ 2018
 AUTORIZAÇÃO N.º 719/ 2018
-RICARDO DIAS DE OLIVEIRA notificou um tratamento de dados pessoais decorrente do controlo de utilização para fins privados das tecnologias de informação e comunicação, com a finalidade de
+[nome] notificou um tratamento de dados pessoais decorrente do controlo de utilização para fins privados das tecnologias de informação e comunicação, com a finalidade de
 Gestão dos meios da empresa/Gestão da produtividade dos trabalhadores dos trabalhadores.
 Foi declarado:
  Ser objeto de controlo o telefone fixo/telemóvel/correio eletrónico/acesso à Internet ;
@@ -102,7 +102,7 @@ Internet
 1 Disponível em http://www.cnpd.pt/bin/orientacoes/Delib_controlo_comunic.pdf
 
 Assim, com os limites fixados e com os fundamentos constantes na Deliberação n.º 1638/2013, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, alínea a), 29.º e 30.º, n.º 1.º da LPD, nos seguintes termos:
-Responsável RICARDO DIAS DE OLIVEIRA
+Responsável [nome]
 Finalidade Gestão dos meios da empresa/Gestão da produtividade dos trabalhadoresdos trabalhadores
 Categoria de dados pessoais tratados
 - Identificação do utilizador;
@@ -118,8 +118,7 @@ Categoria de dados pessoais tratados
 - Tipos de ficheiros anexados;
 - Data e hora de início e fim da conexão;
 Forma de exercício do direito de acesso
-Por solicitação Presencial/ escrita/ ao responsável no seguinte endereço/contacto:Praceta padre sena Freitas 160 5f 4700-239
-Braga
+Por solicitação Presencial/ escrita/ ao responsável no seguinte endereço/contacto:[morada]
 Comunicação de Dados Não há
 Interconexões Não há
 Fluxo transfronteiriço para países terceiros Não há

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:55430
 title: Autorização da CNPD n.º 5068/2013
 short_title: null
-summary: Inês Mafalda Almeida Barbosa — Investigação
+summary: '[nome] — Investigação'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Inês Mafalda Almeida Barbosa'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃONO 5068 12013
 I. Do Pedido
-Inês Mafalda Almeida Barbosa, no âmbito da sua Dissertação de Mestrado, notificou à
+[nome], no âmbito da sua Dissertação de Mestrado, notificou à
 CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre o tema "A aceitação-rejeição em pais/mães com sintomatologia depressiva e a associação com o desenvolvimento das competências sociais da criança".
 O estudo pretende incluir pais e mães com sintomatologia depressiva e com filhos entre os oito e os doze anos, que recorram aos cuidados médicos do Agrupamento do
 Centro de Saúde Grande Porto III - Maia/Valongo ou da Unidade de Saúde Familiar
@@ -118,7 +118,7 @@ A informação tratada é recolhida de forma lícita (cfr. alínea a) do n.º 1 
 LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) do mesmo artigo).
 III. Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.º 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Inês Mafalda Almeida Barbosa
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre o tema "A aceitação-rejeição em pais/mães com sintomatologia depressiva e a associação com o desenvolvimento das competências sociais da criança".
 Categoria de Dados pessoais tratados:
 - dos pais/mães: idade, sexo, estado civil, habilitações literárias e profissão do próprio e do cônjuge/unido de facto, zona de residência (rural ou urbano), história de depressão, história de depressão familiar, número de filhos, classificação da relação com o filho, inventário de depressão de Beck, questionário de aceitação-rejeição parental e questionário de estratégias de coping;
@@ -140,7 +140,7 @@ DE PROTECÇAO DE DADOS
 Dos termos e condições fixados na presente Autorização decorrem obrigações que o responsável deve cumprir. Deve, igualmente, dar conhecimento dessas condições a todos os intervenientes no circuito de informação.
 Lisboa, 09 de julho de 2013
 Ana Roque (Relatora), Luís Barroso, Carlos Campos Lobo, Helena Delgado António,
-Vasco Almeida, Luís Paiva de Andrade
+Vasco [nome], Luís Paiva de Andrade
 Filipa Calvão (Presidente)
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

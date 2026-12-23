@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:5548
 title: Autorização da CNPD n.º 491/2006
 short_title: null
-summary: MARIA DA CONCEIÇÃO RIBEIRO DE ALMEIDA (S. PEDRO DO SUL) — Videovigilância
+summary: '[nome] (S. PEDRO DO SUL) — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA DA CONCEIÇÃO RIBEIRO DE ALMEIDA (S. PEDRO DO SUL)'
+- 'Entidade: [nome] (S. PEDRO DO SUL)'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Proc 1273/06
 Autorização n° 91/2006
 A) O pedido
-Maria da Conceição Ribeiro de Almeida, proprietária de estabelecimento comercial de estética e perfumaria, sito na Rua de Serpa Pinto, n° 990, 3660-512 S. Pedro do Sul, vem notificar um tratamento de videovigilância realizado nas suas instalações, na área de atendimento ao público (exposição de perfumes). O sistema é constituído por 2 câmaras fixas, destinadas à captação e gravação de imagem. Como finalidade do tratamento aponta-se a protecção de pessoas e bens. Afirma-se que não haverá interconexões de dados (o que terá de entender-se, de acordo com a própria finalidade do tratamento, sem prejuízo das eventuais comunicações que poderão ocorrer nos termos da legislação de processo penal), nem fluxos transfronteiras de quaisquer dados pessoais.
+[nome], proprietária de estabelecimento comercial de estética e perfumaria, sito na [morada] vem notificar um tratamento de videovigilância realizado nas suas instalações, na área de atendimento ao público (exposição de perfumes). O sistema é constituído por 2 câmaras fixas, destinadas à captação e gravação de imagem. Como finalidade do tratamento aponta-se a protecção de pessoas e bens. Afirma-se que não haverá interconexões de dados (o que terá de entender-se, de acordo com a própria finalidade do tratamento, sem prejuízo das eventuais comunicações que poderão ocorrer nos termos da legislação de processo penal), nem fluxos transfronteiras de quaisquer dados pessoais.
 Não existe comissão de trabalhadores. A segurança das informações é assegurada por acesso restrito ao responsável pelo tratamento.
 B) Apreciação
 Através da deliberação n° 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.

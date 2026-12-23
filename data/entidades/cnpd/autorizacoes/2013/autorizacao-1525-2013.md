@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:51804
 title: Autorização da CNPD n.º 1525/2013
 short_title: null
-summary: Carlos Miguel Cheganças Capela — SAÚDE
+summary: '[nome] — SAÚDE'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Carlos Miguel Cheganças Capela'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.° 1525
 /2013
 I. Do Pedido
-Carlos Miguel Cheganças Capela notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre a Neuromielite ótica em
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre a Neuromielite ótica em
 Portugal (Estudo NeMiPort).
 Este estudo pretende descrever as características demográficas, clínicas, imagiológicas, neurofisiológicas, serológicas e imunológicas de um grupo de doentes com Neuromielite ótica.
 Serão incluídos no estudo aproximadamente 520 indivíduos diagnosticados com a patologia, maiores de idade, que recebam acompanhamento médico num dos centros participantes.
@@ -138,7 +138,7 @@ Proc. N.9:9932/2012 4
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Carlos Miguel Cheganças Capela
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre a Neuromielite ótica em Portugal (Estudo
 NeMiPort).
 Categoria de Dados pessoais tratados: código do participante, dados sociodemográficos (idade, sexo, raça e naturalidade), dados clínicos (início da doença, clínica inicial, incapacidade inicial segundo a escala de EDSS, padrão de evolução, intervalo oticoespinhal e entre surtos, taxa de surtos ao primeiro ano, follow-up, tempo de evolução aos 3, 6, 8 e 10 meses, causa de morte, doenças concomitantes, resultados de análises laboratoriais, imagiologia e tratamentos.

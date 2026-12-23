@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:100466
 title: Autorização da CNPD n.º 736/2017
 short_title: null
-summary: Joana Pimenta Oliveira — Investigação clínica
+summary: '[nome] — Investigação clínica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Joana Pimenta Oliveira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 736 12017
 I. Pedido
-Joana Pimenta Oliveira, no âmbito de Mestrado em saúde Pública, notificou à
+[nome], no âmbito de Mestrado em saúde Pública, notificou à
 Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo intitulado "Influência do Comportamento
 Alimentar de Alunos do 2.° Ciclo do Ensino Básico no Desperdício Alimentar durante o
 Almoço Escolar".
@@ -119,7 +119,7 @@ A informação tratada é recolhida de forma lícita (cf. alínea a) do n.° 1 d
 LPDP), para finalidades determinadas, explícitas e legítimas (cf, alínea b) do mesmo artigo).
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.º 1 do artigo 30.° da LPDP, consignando-se o seguinte:
-Responsável pelo tratamento: Joana Oliveira Pimenta;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "Influência do Comportamento Alimentar de Alunos do 2.°
 Ciclo do Ensino Básico no Desperdício Alimentar durante o Almoço Escolar";
 Categoria de Dados pessoais tratados: código de participante, idade, sexo, número de elementos e composição do agregado familiar (grau de parentesco, idade, sexo, escolaridade, profissão); dados sobre a ingestão alimentar (avaliação do consumo alimentar através de um questionário às 24 horas anteriores referente ao dia da quantificação do desperdício no almoço escolar; horário e local de realização das refeições; pessoa responsável pela preparação das refeições; escalão de ação social escolar; satisfação geral com as características sensoriais do almoço escolar (sabor, cheiro, aspeto visual e temperatura); registo dos pratos preferidos e preteridos da criança na escola; parâmetros antropométricos (peso e altura).

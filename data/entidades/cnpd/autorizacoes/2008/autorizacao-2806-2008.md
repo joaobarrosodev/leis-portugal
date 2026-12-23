@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:10903
 title: Autorização da CNPD n.º 2806/2008
 short_title: null
-summary: PATRÍCIA SUSANA RAMOS DE CARVALHO — ESTUDO RETROSPECTIVO SOBRE A PRESEVAÇÃO DA FERTILIDADE MASCULINA EM DOENÇAS ONCOLÓGICAS
+summary: '[nome] — ESTUDO RETROSPECTIVO SOBRE A PRESEVAÇÃO DA FERTILIDADE MASCULINA EM DOENÇAS ONCOLÓGICAS'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: PATRÍCIA SUSANA RAMOS DE CARVALHO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.° 6909/08
 AUTORIZAÇÃO N.° 806 12008
-Patrícia Susana Ramos de Carvalho, embriologista clínica da Unidade de Medicina de
+[nome], embriologista clínica da Unidade de Medicina de
 Reprodução da Maternidade Dr. Alfredo da Costa, notificou à CNPD um tratamento de dados pessoais, com a finalidade de elaborar um estudo retrospectivo sobre a
 Preservação da Fertilidade Masculina em Doentes Oncológicos.
 O projecto de investigação será desenvolvido na Unidade de Medicina de Reprodução da Maternidade Dr. Alfredo da Costa (UMR-MAC) em colaboração com os serviços de
@@ -117,7 +117,7 @@ Dias úteis das 10 às 13 h2 duvidas@cnpd.pt
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28°, n.º1, alínea a) e 30° da Lei n.° 67/98, de 26 de Outubro, e as condições e limites fixados na referida Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Patrícia Susana Ramos de Carvalho
+Responsável pelo tratamento: [nome]
 Finalidade: estudo retrospectivo sobre a Preservação da Fertilidade Masculina em
 Doentes Oncológicos
 Categoria de Dados pessoais tratados: código do doente, idade, parâmetros do espermograma (volume, concentração, mobilidade, morfologia), tipo de tumor e estadio de desenvolvimento e tipo e duração do tratamento (quimio/radioterapia/cirurgia).

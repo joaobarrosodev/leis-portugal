@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:54356
 title: Autorização da CNPD n.º 4008/2013
 short_title: null
-summary: ANTÓNIO RIBEIRO DUARTE — Videovigilância - Instalações -Praceta do Cubo, Lote 3, fração F nº 59 - Baltazar - Póvoa
-  do Varzim…
+summary: '[nome] — Videovigilância - Instalações -[morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANTÓNIO RIBEIRO DUARTE'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.º 1515/13
 AUTORIZAÇÃO N° 4008 12013
-António Ribeiro Duarte veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Praceta do Cubo, lote 3, fração F, n.º59 em Balazar - Póvoa do Varzim.
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada].
 A empresa declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 3 câmaras que abrangem as seguintes áreas: portão de entrada de veículos, zona da balança, entrada do escritório e portão de exterior.
 Há visualização de imagens em tempo real.
@@ -104,7 +103,7 @@ Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequad
 Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de atos ilícitos - tarefa que é desempenhada na prossecução do interesse público, em complementaridade e subsidiariedade face às competências das forças e serviços de segurança - podendo a informação recolhida vir a ser utilizada como prova da infração.
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a atividade laboral segundo o artigo 20.° do Código do Trabalho (2).
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigos 7.°, n.° 2, e 28, n.° 1, alínea a), da LPD) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - António Ribeiro Duarte.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Categorias de dados pessoais tratados - Imagens captadas pelo sistema.
 4. Forma de exercício do direito de acesso - Por solicitação escrita ao responsável no seguinte endereço: Praceta do Cubo, lote 3, fração F, n.º59 em Balazar - Póvoa do Varzim.
@@ -139,7 +138,7 @@ Processo n° 1515/13 4
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Ana Roque, Luís Paiva de Andrade, Carlos Lobo, Vasco Almeida (Relator), Luis
-Barroso, Helena António
+Barroso, Helena [nome]
 Filipa Calvão (Presidente).
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

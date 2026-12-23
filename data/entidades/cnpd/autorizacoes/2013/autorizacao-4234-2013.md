@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:54594
 title: Autorização da CNPD n.º 4234/2013
 short_title: null
-summary: ROGÉRIO MANUEL BARROSO MARTINS — video
+summary: '[nome] — video'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ROGÉRIO MANUEL BARROSO MARTINS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.° 1629/10
 AUTORIZAÇÃO N.° 42 3 4 12013 1. O Pedido
-Rogério Manuel Barroso Martins veio notificar o tratamento de videovigilância a realizar no seu estabelecimento sito na Av. Lopes de Oliveira, n. 30 C, em Pedras
+[nome] veio notificar o tratamento de videovigilância a realizar no seu estabelecimento sito na [morada]
 Salgadas.
 Não existe comissão de trabalhadores.
 O sistema é constituído por 3 câmaras que abrangem o interior do estabelecimento.
@@ -107,7 +107,7 @@ Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática
 O Código do Trabalho estatui que o empregador não pode utilizar os meios de videovigilância à distância no local de trabalho com a finalidade de controlar o desempenho profissional dos trabalhadores, de acordo com o disposto no artigo 20° do Código do Trabalho (½).
 III. Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigos 7.°, n.° 2 e 28.°, n.° 1, alínea a), da LPD) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Rogério Manuel Barroso Martins 2. Finalidade - Proteção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização das imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens gravadas quando - não havendo qualquer infração () No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA

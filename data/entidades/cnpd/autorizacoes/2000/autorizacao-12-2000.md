@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:10405
 title: Autorização da CNPD n.º 12/2000
 short_title: null
-summary: MARIA NILZA VIEIRA MAGALHÃES PINHOL — Investigação científica, acesso a dados de saúde
+summary: '[nome] — Investigação científica, acesso a dados de saúde'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA NILZA VIEIRA MAGALHÃES PINHOL'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 6 de 6 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ Proc. 483/99
 AUTORIZAÇÃO N.ºI2/2000
 É solicitada autorização junto desta Comissão para aceder ao ficheiro de dados do
 Centro de Diagnóstico Pneumológico (CDP) da Administração Regional de Saúde
-Norte - Sub-região de Saúde do Porto na sequência de um pedido formulado pela médica Maria Nilza Vieira Magalhães Pinhol relativo «à obtenção de uma listagem dos doentes inscritos no CDP em 1997 a fim de recolher uma amostra aleatória para consulta de ficheiros e avaliação da evolução económica individual e colectiva tendo em vista a realização de um trabalho de investigação académica e científica».
+Norte - Sub-região de Saúde do Porto na sequência de um pedido formulado pela médica [nome] relativo «à obtenção de uma listagem dos doentes inscritos no CDP em 1997 a fim de recolher uma amostra aleatória para consulta de ficheiros e avaliação da evolução económica individual e colectiva tendo em vista a realização de um trabalho de investigação académica e científica».
 Posteriormente, em aditamento ao pedido de autorização acima mencionado, veio a requerente precisar as condições em que pretendia efectuar o acesso:
 «1 - Que os dados fornecidos sejam anonimizados; embora ordenados por código de processo, iniciais do doente ou outro método escolhido pelo Centro de Diagnóstico
 Pneumológico (CDP), de forma a ser possível elaborar uma amostra aleatória cientificamente correcta.

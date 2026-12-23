@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:74237
 title: Autorização da CNPD n.º 1634/2015
 short_title: null
-summary: Nuno Eduardo Moura dos Santos da Costa Taveira — Estudo sobre o "Papel dos reservatórios virais na resposta à terapêutica
-  anti-retrovírica em indivíduos infetados com VIH-2".
+summary: '[nome] — Estudo sobre o "Papel dos reservatórios virais na resposta à terapêutica anti-retrovírica em indivíduos
+  infetados com VIH-2".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Nuno Eduardo Moura dos Santos da Costa Taveira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 1634 12015
 I. Pedido
-Nuno Eduardo Moura dos Santos da Costa Taveira notificou à Comissão Nacional de
+[nome] notificou à Comissão Nacional de
 Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo sobre o iPapel dos Reservatórios Virais na Resposta à
 Terapêutica Anti-Retrovírica em Indivíduos Infetados por VIH-2"
 O objetivo principal do estudo consiste em tentar compreender de que forma os reservatórios de virus, potencialmente resistentes, influenciam a eficácia da terapêutica anti-retrovírica, a médio e a longo prazo.
@@ -120,7 +120,7 @@ A informação tratada é recolhida de forma lícita (artigo 5.°, n.º1 alínea
 O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 III. Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da Lei de Proteção de Dados, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Nuno Eduardo Moura dos Santos da Costa Taveiro;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo sobre o "Papel dos Reservatórios Virais na Resposta à Terapêutica
 Anti-Retrovirica em Indivíduos Infetados por VIH-2";
 Categoria de Dados pessoais tratados: código do participante; género; data de nascimento; história clínica, dados clínicos sobre a doença; regime terapêutico;

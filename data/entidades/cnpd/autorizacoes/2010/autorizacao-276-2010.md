@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:21298
 title: Autorização da CNPD n.º 276/2010
 short_title: null
-summary: ALEXANDRE FERREIRA DE ALMEIDA - FARMÁCIA MELO — Videovigilância - Loja - Zona de atendimento
+summary: '[nome] - FARMÁCIA MELO — Videovigilância - Loja - Zona de atendimento'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ALEXANDRE FERREIRA DE ALMEIDA - FARMÁCIA MELO'
+- 'Entidade: [nome] - FARMÁCIA MELO'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.° 3016/09
-AUTORIZAÇÃON.° C76 /2010 1. Alexandre Ferreira de Almeida - Farmácia Melo veio notificar o tratamento de videovigilância a realizar na sua farmácia sita na Praça D. João I n°9B -
+AUTORIZAÇÃON.° C76 /2010 1. [nome] - Farmácia Melo veio notificar o tratamento de videovigilância a realizar na sua farmácia sita na [morada]
 Amadora.
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 3 câmaras no local de atendimento a clientes.
@@ -99,7 +99,7 @@ Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequad
 Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de actos ilícitos - tarefa que é desempenhada na prossecução do interesse público, em complementaridade e subsidiariedade face às competências das forças e serviços de segurança - podendo a informação recolhida vir a ser utilizada como prova da infracção.
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a actividade laboral segundo o artigo 20.° do Código do Trabalho (?).
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Alexandre Ferreira de Almeida - Farmácia Melo.
+1. Responsável pelo tratamento - [nome] - Farmácia Melo.
 2. Finalidade - Protecção de pessoas e bens 3. Destinatário dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.º da Lei 67/98.
 (2) No mesmo sentido ver Acórdão do STJ Processo n.° 3139/05 disponivel in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:44554
 title: Autorização da CNPD n.º 4397/2012
 short_title: null
-summary: Fátima Susana Jesus Almeida — estudo observacional para avaliar a prevalência e alguns determinantes da violência
-  na gravidez
+summary: '[nome] — estudo observacional para avaliar a prevalência e alguns determinantes da violência na gravidez'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Fátima Susana Jesus Almeida'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Processo n.° 1819/2012
 AUTORIZAÇÃO N.º Q397 12012
 I. Do Pedido
-Fatima Susana Jesus Almeida, no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar a prevalência e alguns determinantes da violência na gravidez.
+[nome], no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar a prevalência e alguns determinantes da violência na gravidez.
 O estudo, de natureza quantitativa, descritiva e correlacional, pretende determinar a prevalência de violência doméstica na gravidez (física, psicológica e sexual) e relacioná-la com as variáveis de natureza sócio-demográficas, obstétricas e vigilância da gravidez.
 Serão incluídas no estudo puérperas internadas nos serviços de puerpério da Maternidade do
 Centro Hospitalar Tondela-Viseu e da Maternidade Dr. Alfredo da Costa, com início 24 horas após o parto.
@@ -124,7 +123,7 @@ Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Fátima Susana Jesus Almeida
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliar a prevalência e alguns determinantes da violência na gravidez.
 Categoria de Dados pessoais tratados:
 - das puerperas: dados demográficos (idade, sexo, nacionalidade, raça e estado civil), profissão, situação de empregabilidade, habilitações literárias, área de residência, rendimento mensal do agregado familiar (por escalões), dados antropométricos (peso, altura e aumento de peso durante a gravidez), dados sobre a gravidez e sobre o parto, n.° de filhos, caracterização ginecológica, estilos de vida (hábitos tabágicos, consumo de álcool e prática de exercício físico)

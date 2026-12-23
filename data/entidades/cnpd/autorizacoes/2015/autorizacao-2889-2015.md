@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:75523
 title: Autorização da CNPD n.º 2889/2015
 short_title: null
-summary: 'Nadine Correia Santos — Estudo observacional intitulado "Sleep, Stress and Cognition: an fMRI Approach".'
+summary: '[nome] — Estudo observacional intitulado "Sleep, Stress and Cognition: an fMRI Approach".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Nadine Correia Santos'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON: 2889 12015
 I. Pedido
-Nadine Correia Santos notificou à Comissão Nacional de Protecção de Dados (CNPD)
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD)
 um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional intitulado "Sleep, Stress and Cognition: an fMRI Approach".
 Trata-se de estudo sobre a qualidade e quantidade de sono no stress e cognição, cujo objetivo principal é obter sinais (e/ou sintomas) de cada indivíduo no seu ambiente natural (por exemplo no domicilio e/ou local de trabalho), por forma a obter testes preditivos, optimizar critérios de diagnóstico e intervenções para promover a saúde e monitorizar estados de doença aguda ou crónica e deste modo melhorar os cuidados de saúde e a manutenção da qualidade de vida.
 A amostra do estudo, constituída por conveniência, será composta por aproximadamente 400 participantes, recrutados na Escola de Ciências da Saúde do
@@ -119,7 +119,7 @@ A informação tratada é recolhida de forma lícita (art.° 5.°, n.º1 alínea
 O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 III. Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º° 1 do artigo 28.° e artigo 30.° da Lei de Proteção de Dados, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Nadine Correia Santos;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo "Sleep, Stress and Cognition: an fMRI Approach",
 Categoria de Dados pessoais tratados: código de participante, dados sociodemográficos (mês e ano de nascimento, género, naturalidade, estado civil, composição do agregado familiar), dominância, língua materna, nível de escolaridade, resultados da utilização de um actígrafo durante 7 dias, registo do diário
 Rua de São Bento, 148-3° • 1200-821 LISBOA

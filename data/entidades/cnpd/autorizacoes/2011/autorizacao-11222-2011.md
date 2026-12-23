@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:37936
 title: Autorização da CNPD n.º 11222/2011
 short_title: null
-summary: Maria João Furtado Raminhas Carapinha — estudo observacional para avaliação a dose de exposição a radiações ionizantes
-  em trabalhadores profissionalmente expostos e a membros do público expostos ao iodo-131, proveniente de pacientes que ralizaram
-  a terapêutica com 131I.
+summary: '[nome] — estudo observacional para avaliação a dose de exposição a radiações ionizantes em trabalhadores profissionalmente
+  expostos e a membros do público expostos ao iodo-131, proveniente de pacientes que ralizaram a terapêutica com 131I.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -21,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria João Furtado Raminhas Carapinha'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -82,7 +81,7 @@ DE PROTECÇAO DE DADOS
 Processo n.º 9183/2011
 AUTORIZAÇÃON: /1222 12011
 I. Do Pedido
-Maria João Furtado Raminhas Carapinha, no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliação a dose de exposição a radiações ionizantes em trabalhadores profissionalmente expostos e a membros do público expostos ao iodo-131, proveniente de pacientes que realizaram a terapêutica com 1311.
+[nome], no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliação a dose de exposição a radiações ionizantes em trabalhadores profissionalmente expostos e a membros do público expostos ao iodo-131, proveniente de pacientes que realizaram a terapêutica com 1311.
 Serão incluídos no estudo dados de profissionais com risco de exposição a radiações ionizantes, cujas leituras de dosimetria constem do Registo Central de Doses (RCD) do
 Instituto Tecnológico e Nuclear (ITN), sem acesso a dados nominativos ou a elementos identificativos.
 Serão também incluídos no estudo indivíduos que co-habitem com pacientes expostos a radiações. Neste caso, o médico/enfermeiro assistente, informará os acompanhantes dos seus pacientes sobre as condições do estudo, e caso estes pretendam participar no estudo, serão encaminhados para a investigadora, que solicitara consentimento informado.
@@ -106,7 +105,7 @@ O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 Da Conclusão
 Assim, de acordo com as disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: Maria João Furtado Raminhas Carapinha
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliação a dose de exposição a radiações ionizantes em trabalhadores profissionalmente expostos e a membros do público expostos ao iodo-131, proveniente de pacientes que realizaram a terapêutica com 131I.
 Categoria de Dados pessoais tratados: código do participante, dados demográficos (idade, sexo), função, prática, categoria A/B e medições do débito de dose.
 Entidades a quem podem ser comunicados: Não há.

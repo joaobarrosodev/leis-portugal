@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:21751
 title: Autorização da CNPD n.º 771/2010
 short_title: null
-summary: CLAUDIA SOFIA MARÇAL CARDOSO — estudo observacional para avaliar a infecção oculta pelo vírs da hepatite B em doentes
-  com doença hepática crónica a vírus da hepatite C - a sua prevalência e significado clínico…
+summary: '[nome] — estudo observacional para avaliar a infecção oculta pelo vírs da hepatite B em doentes com doença hepática
+  crónica a vírus da hepatite C - a sua prevalência e significado clínico…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CLAUDIA SOFIA MARÇAL CARDOSO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.° 603/2010
 AUTORIZAÇÃO N.° - 7\/2010
-Cláudia Sofia Marçal Cardoso notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar a "Infecção oculta pelo vírus da hepatite B em doentes com doença hepática crónica a vírus da hepatite C - A sua prevalência e significado clínico".
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar a "Infecção oculta pelo vírus da hepatite B em doentes com doença hepática crónica a vírus da hepatite C - A sua prevalência e significado clínico".
 Serão incluídos no estudo os doentes com a patologia que frequentam a consulta externa ou estejam nos serviços de internamento nos centros participantes. O médico assistente, investigador no estudo, solicitará consentimento informado, cuja declaração deverá ser arquivada no processo clínico do doente.
 O estudo traduz-se na realização adicional de testes laboratoriais efectuados aquando da colheita das análises de "rotina".
 Os dados serão recolhidos num caderno de recolha de dados em formato papel.
@@ -101,7 +101,7 @@ DE PROTECÇAO DE DADOS
 O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 Assim, nos termos do artigo 28°, n.º1, alínea d), com as condições e limites fixados na referida
 Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o acesso aos dados pessoais dos doentes, constantes dos processos clínicos, para a elaboração do presente estudo.
-Responsável pelo tratamento: Cláudia Sofia Marçal Cardoso
+Responsável pelo tratamento: [nome]
 Finalidade: estudo observacional para avaliar a "Infecção oculta pelo vírus da hepatite B em doentes com doença hepática crónica a vírus da hepatite C - A sua prevalência e significado clínico".
 Categoria de Dados pessoais tratados: código do doente, idade, sexo, etiologia da doença hepática e valores analíticos relativos à infecção.
 Entidades a quem podem ser comunicados: Não há.

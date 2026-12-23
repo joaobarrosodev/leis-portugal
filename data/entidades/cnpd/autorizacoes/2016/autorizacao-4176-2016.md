@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:90403
 title: Autorização da CNPD n.º 4176/2016
 short_title: null
-summary: Paula Maria Broeiro Gonçalves — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Paula Maria Broeiro Gonçalves'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 4176 12016
 I. Pedido
-Paula Maria Broeiro Gonçalves, no âmbito de Doutoramento em saúde Pública pela escola Nacional de Saúde Pública - Ramo de Epidemiologia, notificou à Comissão
+[nome], no âmbito de Doutoramento em saúde Pública pela escola Nacional de Saúde Pública - Ramo de Epidemiologia, notificou à Comissão
 Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo designadoiMultimorbilidade em idosos dependentes e sua relação com o cuidador: causas de dependência e sobrecarga do cuidar no domicílio".
 O estudo tem como objetivos caracterizar a carga de doença, multimorbilidade e verificar se existe associação entre problemas, entre problemas e tempo e grau de dependência e entre problemas, tempo e grau de dependência e sobrecarga do cuidador. Adicionalmente o estudo pretende caracterizar os cuidadores e as suas necessidades.
 Os participantes serão idosos dependentes com idade superior a 75 anos e integrados em Equipa de Cuidados Continuados Integrados (ECCI) da Rede Nacional de
@@ -123,7 +123,7 @@ O acesso aos dados identificados dos participantes deve ser feito no estrito cum
 A informação tratada é recolhida de forma lícita (artigo 5.°, n.º1 alínea a) da LPDP), para finalidades determinadas, explícitas e legítimas (cf. alínea b) do mesmo artigo) e não é excessiva.
 III. Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da Lei de Proteção de Dados, com as condições e limites fixados na referida Deliberação n.º 1704/2015, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Paula Maria Broeiro Gonçalves;
+Responsável pelo tratamento: [nome];
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213 976 832 www.cnpd.pt 21 393 00 39

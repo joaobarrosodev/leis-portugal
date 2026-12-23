@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:49593
 title: Autorização da CNPD n.º 9465/2012
 short_title: null
-summary: 'Paulo Alexandre Ferreira da Silva Mergulhão — Estudo observacional com o tema "a energia solar e a sustentabilidade
-  na terra: proposta de inetrevenção no 1º ciclo do ensino básico".'
+summary: '[nome] — Estudo observacional com o tema "a energia solar e a sustentabilidade na terra: proposta de inetrevenção
+  no 1º ciclo do ensino básico".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Paulo Alexandre Ferreira da Silva Mergulhão'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ Proc. N.º: 10971/2012 | 1
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N° 9465 12012 1. Do Pedido
-Paulo Alexandre Ferreira da Silva Mergulhão, no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional com o tema "A Energia Solar e a Sustentabilidade na Terra:
+[nome], no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional com o tema "A Energia Solar e a Sustentabilidade na Terra:
 Proposta de Intervenção no 1.° Ciclo do Ensino Básico".
 O estudo consiste na sensibilização dos alunos da turma do 3.°-A da Escola Básica
 N.° 3 de Viseu - Massorim para as questões ambientais e na promoção de mudanças sociais, que culminará na realização de um trabalho prático de investigação, no qual os alunos colaborarão em equipa durante varias aulas.
@@ -117,7 +117,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 III. Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do nº2 do artigo 7°, da alínea a) do n°1 do art. 28.° e do n.° 1 do art. 30.° da Lei n.º 67/98, de 26.10, consignando-se o seguinte:
-Responsável pelo tratamento: Paulo Alexandre Ferreira da Silva Mergulhão
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional com o tema "A Energia Solar e a Sustentabilidade na
 Terra: Proposta de Intervenção no 1.° Ciclo do Ensino Básico".
 Categoria de Dados pessoais tratados: código de participante, dados demográficos (idade, género, n.º de irmãos, profissão e habilitações académicas dos pais), disciplina favorita, disciplina a que sente mais dificuldade, relação com a escola, conhecimentos sobre energia, valores e atitudes face à sustentabilidade do planeta, gravações em formato vídeo e áudio.

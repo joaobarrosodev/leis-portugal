@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:6507
 title: Autorização da CNPD n.º 18/2006
 short_title: null
-summary: ROGÉRIO PINTO DE OLIVEIRA — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ROGÉRIO PINTO DE OLIVEIRA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.° 2272/05
 AUTORIZAÇÃO N.°|8 /2006
-Rogério Pinto de Oliveira veio notificar a esta CNPD o tratamento de videovigilância
+[nome] veio notificar a esta CNPD o tratamento de videovigilância
 - 1 câmara fixa que apenas recolhe imagem - destinado à protecção da sua propriedade (portão de entrada, muro frente ao jardim e parte da frente da habitação).
 Apreciação Jurídica 1. Através da Deliberação n.º 61/2004, de 19 de Abril('), a CNPD estabeleceu os princípios gerais e o enquadramento legal sobre o tratamento de dados de videovigilância, tendo aí definido os parâmetros gerais a que o mesmo deve obedecer.
 Qualquer apreciação jurídica sobre tal matéria deve ter em conta o entendimento vertido nessa Deliberação, restando aferir, in concreto, os pressupostos aludidos na citada

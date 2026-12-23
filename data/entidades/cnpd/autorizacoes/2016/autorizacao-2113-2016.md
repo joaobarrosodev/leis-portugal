@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:88110
 title: Autorização da CNPD n.º 2113/2016
 short_title: null
-summary: Ana José de Almeida Feteiro — Estudos clínicos observacionais (não intervent)
+summary: '[nome] — Estudos clínicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana José de Almeida Feteiro'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 2 113
 /2016
 I. Pedido
-Ana José de Almeida Feteiro, no âmbito de Licenciatura em Dietética e Estágio
+[nome], no âmbito de Licenciatura em Dietética e Estágio
 Profissional de Acesso à Ordem dos Nutricionistas, notificou à Comissão Nacional de
 Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo para avaliação dos conhecimentos sobre alimentação, hábitos alimentares e estado nutricional de alunos das Escolas Básicas do Primeiro
 Ciclo do Município de Porto de Mós.
@@ -122,7 +122,7 @@ A informação tratada é recolhida de forma lícita (cfr. alínea a) do n.º 1 
 LPDP), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) do mesmo artigo).
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.° 1 do artigo 30.° da LPDP, consignando-se o seguinte:
-Responsável pelo tratamento: Ana José de Almeida Feteiro;
+Responsável pelo tratamento: [nome];
 Finalidade: realização de um estudo para avaliação dos conhecimentos sobre alimentação, hábitos alimentares e estado nutricional de alunos das Escolas Básicas do Primeiro Ciclo do Município de Porto de Mós.
 Categoria de Dados pessoais tratados: código de participante; idade; peso; altura;
 escola; ano e turma; imagem.

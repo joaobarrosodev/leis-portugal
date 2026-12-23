@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:45807
 title: Autorização da CNPD n.º 5472/2012
 short_title: null
-summary: ROSALIA MARIA MARQUES MONTEIRO — Videovigilância - Instalações -Avª Mousinho de Albuquerque - Póvoa de Varzim
+summary: '[nome] — Videovigilância - Instalações -[morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ROSALIA MARIA MARQUES MONTEIRO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,9 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n° 17093/11
-AUTORIZAÇÃO Nº 5472 /2012 1. Rosália Maria Marques Monteiro veio notificar o tratamento de videovigilância a realizar nas suas instalações. (Av. Mousinho de
-Alburqueque Edifício Estrela Mar, 5ª Fase, 85, Loja 2, 4490-409 Póvoa de
-Varzim)
+AUTORIZAÇÃO Nº 5472 /2012 1. [nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações. ([morada])
 A empresa declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 4 câmaras no salão (sala de massagens e zona de lavagens de cabelo), entrada e zona de caixa.
 Através da deliberação n° 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -113,7 +111,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.º 2 e 28 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Rosália Maria Marques Monteiro.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98.

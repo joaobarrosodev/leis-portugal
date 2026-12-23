@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:cnpd:101570
 title: Autorização da CNPD n.º 1817/2017
 short_title: null
-summary: Brenda Marina de Sousa da Silva — Projecto de doutoramento em Psicologia do Instituto de Psicologia da Universidade
-  de Leiden (Holanda), e tem por objectivo investigar em que medida as crianças com Surdez ou Deficiência Auditiva participam
-  no brincar com os seus pares; e como i…
+summary: '[nome] — Projecto de doutoramento em Psicologia do Instituto de Psicologia da Universidade de Leiden (Holanda),
+  e tem por objectivo investigar em que medida as crianças com Surdez ou Deficiência Auditiva participam no brincar com os
+  seus pares; e como i…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -21,7 +21,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Brenda Marina de Sousa da Silva'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 6 de 6 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ Processo n: 18512/2016| 1 p
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.° 1817 12017 1. Pedido
-Brenda Marina de Sousa da Silva, no âmbito de Doutoramento em Psicologia pelo Instituto de
+[nome], no âmbito de Doutoramento em Psicologia pelo Instituto de
 Psicologia da Universidade de Leiden (Holanda), notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo intitulado Being Deaf at the Playground: The effect of a hearing loss on children's social participation".
 Trata-se de investigação que tem por objetivo apurar em que medida as crianças com Surdez ou Deficiência Auditiva (com idades entre os 3 e os 10 anos) participam no brincar com os seus pares (ouvintes e não ouvintes); e como isto se relaciona com o seu desenvolvimento emocional e social.
 O desenho do estudo será transversal e em termos metodológicos consistirá em examinar o brincar, as interações sociais e as competências emocionais, sociais e motoras de crianças com Surdez ou Deficiência Auditiva e dos seus pares ouvintes, por forma a que ambos os grupos possam ser comparados. O estudo terá a duração total de 5 anos.
@@ -141,7 +141,7 @@ Quanto ao mais, a informação tratada é recolhida de forma lícita (artigo 5.�
 Lei n.° 67/98), para finalidades determinadas, explícitas e legitimas (cf. alinea b) do mesmo artigo) e não é excessiva.
 Conclusão
 Em face do exposto, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.° 1 do artigo 28.° e artigo 30.° da Lei de Proteção de Dados Pessoais, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda da condição acima estabelecida, a CNPD autoriza o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Brenda Marina de Sousa da Silva;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "Being Deaf at the Playground: The effect of a hearing loss on children's social participation",
 Categoria de dados pessoais tratados: código do participante; dados sociodemográficos (mês e ano de nascimento, sexo, composição do agregado familiar, idade; escolaridade da criança e dos encarregados de educação; tipo de estabelecimento de ensino frequentado; terapias;
 origem, grau e idade de diagnóstico da surdez/deficiência auditiva das crianças e dos pais

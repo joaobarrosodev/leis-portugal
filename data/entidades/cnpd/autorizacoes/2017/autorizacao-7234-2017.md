@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:107137
 title: Autorização da CNPD n.º 7234/2017
 short_title: null
-summary: Maria Cristina Milheiro de Mira Galvão — Finalidade Projeto de investigação no âmbito do doutoramento na universidade
-  de Lancaster.
+summary: '[nome] — Finalidade Projeto de investigação no âmbito do doutoramento na universidade de Lancaster.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria Cristina Milheiro de Mira Galvão'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.° 7234 12017
 I. Pedido
-Maria Cristina Milheiro de Mira Galvão, no âmbito de projeto Doutoramento em Cuidados
+[nome], no âmbito de projeto Doutoramento em Cuidados
 Paliativos na Universidade de Lancaster, Inglaterra, notificou à Comissão Nacional de
 Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo subordinado ao tema "Desenvolver os cuidados em fim de vida num lar em
 Portugal através de uma metodologia de investigação-ação".
@@ -115,7 +114,7 @@ DE PROTECÇAO DE DADOS
 Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.° 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.º 1 do artigo 30.° da
 LPDP, e ainda da condição acima referida, consignando-se o seguinte:
-Responsável pelo tratamento: Maria Cristina Milheiro de Mira Galvão;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo subordinado ao tema "Desenvolver os cuidados em fim de vida num lar em
 Portugal através de uma metodologia de investigação-ação";
 Categoria de Dados pessoais tratados: género, idade, profissão, número de anos a trabalhar na instituição, questões relacionadas com a profissão, voz, pseudónimo.

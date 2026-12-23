@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:58967
 title: Autorização da CNPD n.º 8407/2013
 short_title: null
-summary: CHEN XIANFENG — videovigilância - Avª dos Bons Amigos - Agualva Cacém - Tem em anexo o 6505/10
+summary: '[nome] — videovigilância - Avª dos Bons Amigos - Agualva Cacém - Tem em anexo o 6505/10'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CHEN XIANFENG'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processo n° 1986/09 | 1
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 8407 12013
-Chen Xian Feng, Lda. veio notificar o tratamento de videovigilância a realizar no seu estabelecimento. (Av. dos Bons Amigos, 67 esq., 2735-079 Agualva -
+[nome], Lda. veio notificar o tratamento de videovigilância a realizar no seu estabelecimento. ([morada] -
 Cacém).
 A requerente declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 8 câmaras na área comercial.

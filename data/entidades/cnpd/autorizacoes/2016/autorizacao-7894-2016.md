@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:93969
 title: Autorização da CNPD n.º 7894/2016
 short_title: null
-summary: FERNANDO JORGE DOS ANJOS RODRIGUES — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: FERNANDO JORGE DOS ANJOS RODRIGUES'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,8 +76,8 @@ validation:
 
 Processo n.º 11859/ 2016
 AUTORIZAÇÃO N.º 7894/ 2016
-FERNANDO JORGE DOS ANJOS RODRIGUES, proprietária de ourivesaria/joalharia/leiloeira, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação Trade Brothers -
-Fernando Rodrigues e endereço Rua Vasco da Gama, 119 3830-225 Ilhavo
+[nome], proprietária de ourivesaria/joalharia/leiloeira, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação Trade Brothers -
+[nome] e endereço [morada]
 O sistema é composto por 4 câmaras, colocadas nos seguintes locais:
 Locais de atendimento ao público/
 Não há visualização das imagens em tempo real.
@@ -95,12 +95,11 @@ O tratamento de dados pessoais efetuado no âmbito da videovigilância enquadra-
 
 de 16 de maio, constituem o fundamento que legitima a instalação destes sistemas.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, alínea a), 29.º e 30.º, n.º 1.º da LPD, nos seguintes termos:
-Responsável FERNANDO JORGE DOS ANJOS RODRIGUES
+Responsável [nome]
 Finalidade Proteção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso
-Por solicitação escrita/ ao responsável no seguinte endereço/contacto: RUA VASCO DA GAMA, 119 3830-225
-ILHAVO
+Por solicitação escrita/ ao responsável no seguinte endereço/contacto: [morada]
 Comunicação das imagens
 As imagens só podem ser transmitidas no termos da lei processual penal.
 Detetada a eventual infração penal, o responsável deverá, juntamente com a participação, enviar à autoridade judiciária ou ao órgão de polícia criminal competentes as imagens recolhidas.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:7399
 title: Autorização da CNPD n.º 302/2005
 short_title: null
-summary: MARIA ISABEL PEREIRA DOS SANTOS — Projecto de investigação
+summary: '[nome] — Projecto de investigação'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA ISABEL PEREIRA DOS SANTOS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Proc. 1223/04
 AUTORIZAÇÃO N.º 30 2|0S
 I - Dos factos
-Maria Isabel Pereira dos Santos, médica do Departamento de Clínica Geral da
+[nome], médica do Departamento de Clínica Geral da
 Faculdade de Ciências Médicas, solicita à Comissão Nacional de Protecção de Dados autorização para efeitos de realização de um projecto de investigação, pretendendo dispor, para tanto, da "informação que qualquer um de nós detêm sobre os seus pacientes só que informação não se destina à prestação de cuidados directos mas sim de investigação".
 Esclarece que "os dados, depois de lançados em computador, não são susceptíveis de serem ligados ao seu titular. No entanto existe uma fase prévia, de recolha em suporte de papel, onde existe forma de se fazer essa ligação (mediante número de processo individual".
 Os dados recolhidos são: "nome do utente (iniciais), n.º processo individual, n.° processo familiar, sexo, raça/etnia, ano do nascimento, escolaridade, estado civil, tipo de família, funcionalidade familiar, condições de habitação, problemas de saúde crónicos em estudo, problemas de saúde crónicos não associados (com os seguintes subcampos: Geral e inespecifico, olho, ouvido, sangue, S.Hemopoiético e imune, aparelho gastrointestinal, sistema neurológico, sistema musculo-esquelético, aparelho circulatório, psicológico, aparelho respiratório, aparelho genital masculino,
@@ -114,7 +114,7 @@ Nesta conformidade a manterem-se os pressupostos com base nos quais a Comissão 
 Nacional de Protecção de Dados autoriza a realização do tratamento de dados notificados, desde que preenchidas as condições supra referidas, designadamente no que à obtenção do consentimento diz respeito.
 Deve a requerente, no prazo 10 dias, enviar à CNPD o modelo de declaração de consentimento.
 Nos termos do artigo 29° da Lei n.° 67/98, de 26 de Outubro, consigna-se o seguinte:
-1. Responsável pelo tratamento: Maria Isabel Pereira dos Santos.
+1. Responsável pelo tratamento: [nome].
 2. Finalidade do tratamento: elaboração de um projecto de investigação.
 3. Categoria de Dados: os acima indicados.
 4. Comunicação de dados: não há.

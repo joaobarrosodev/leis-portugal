@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:1492
 title: Autorização da CNPD n.º 429/2008
 short_title: null
-summary: FARMÁCIA SOUSA COELHO - ALIETE M. ALELUIA DE SOUSA COELHO — Videovigilância - Farmácias
+summary: FARMÁCIA [nome] - [nome] — Videovigilância - Farmácias
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: FARMÁCIA SOUSA COELHO - ALIETE M. ALELUIA DE SOUSA COELHO'
+- 'Entidade: FARMÁCIA [nome] - [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.° 3438/2006
 AUTORIZAÇÃO N.º429 /2008
-I - Pedido 1. A Farmácia Sousa Coelho veio notificar junto da Comissão Nacional de Protecção de Dados (CNPD) um tratamento de videovigilância em funcionamento nas suas instalações, sitas no Edifício Armador, na Rua D. João II, em Armação de Pêra.
+[nome] veio notificar junto da Comissão Nacional de Protecção de Dados (CNPD) um tratamento de videovigilância em funcionamento nas suas instalações, sitas no [morada]
 2. Segundo o responsável pelo tratamento, o sistema de videovigilância é composto por 3 câmaras fixas, as quais procedem à captação e gravação de imagem. Pretende instalar as pretendidas câmaras na sala principal, na montra, portas e janelas e no armazém.
 3. A CPDN foi informada que não existe Comissão de Trabalhadores.
 4. Solicitado ao responsável pelo tratamento se as câmaras exteriores captam a via pública, o mesmo veio esclarecer em 2 de Julho de 2007 (') que a câmara exterior se destina exclusivamente a visionar as duas entradas da Farmácia assim como o atendedor nocturno da mesma.
@@ -112,7 +112,7 @@ Acontece que o Decreto-Lei n.º 35/2004, de 21 de Fevereiro, designadamente no a
 8. Finalmente, importa referir que a recolha de imagens deve confinar-se ao perímetro da propriedade e não pode envolver a recolha de imagens nas zonas limítrofes ou na via pública
 III - Conclusões
 Face ao que antecede, considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados - devendo ser observadas, ainda, as seguintes condições:
-A. Responsável pelo tratamento - Farmácia Sousa Coelho.
+A. Responsável pelo tratamento - [nome].
 B. Finalidade - Protecção de pessoas e bens.
 C. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 D.

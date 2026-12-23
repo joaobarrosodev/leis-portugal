@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:33263
 title: Autorização da CNPD n.º 6621/2011
 short_title: null
-summary: Carolina Maria Ferreira dos Santos Mosca — estudo observacional
+summary: '[nome] — estudo observacional'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Carolina Maria Ferreira dos Santos Mosca'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Processo n.° 4657/2011
 AUTORIZAÇÃO N.° 062| 12011
 I. Do Pedido
-Carolina Maria Ferreira dos Santos Mosca, no âmbito da sua Tese de Mestrado, notificou à
+[nome], no âmbito da sua Tese de Mestrado, notificou à
 CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar o impacto da intervenção do farmacêutico na adesão à terapêutica em doentes idosos.
 Serão incluídos no estudo 54 doentes, com mais 65 anos, sujeitos a terapêutica para dislipidemia, hipertensão e/ou diabetes com pelo menos três medicamentos, que vivem de forma autónoma, dos quais 44 constituirão o grupo com intervenção, que implica a distribuição semanal da terapêutica, orientações sobre o tratamento farmacológico para as respectivas patologias, utilização de estratégias de memória para recordar a administração dos medicamentos e distribuição de folhetos informativos. Os restantes dez doentes constituirão o grupo de controlo.
 A ambos os grupos serão realizadas determinações mensais de parâmetros fisiológicos e bioquímicos, assim como a determinação do respectivo risco cardiovascular.
@@ -103,7 +103,7 @@ O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 Da Conclusão
 Assim, de acordo com as disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: Carolina Maria Ferreira dos Santos Mosca
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliar o impacto da intervenção do farmacêutico na adesão à terapêutica em doentes idosos.
 Categoria de Dados pessoais tratados: código do doente, dados sócio-demográficos (sexo, data de nascimento, naturalidade, freguesia, concelho, distrito, situação laboral (activo/reformado/outro), actividade actual, estado civil, com quem vive, escolaridade, os rendimentos permitem adquirir todos os medicamento de que necessita e como adquire os medicamentos), doenças, acuidade, visual, acuidade auditiva, comportamento alimentar e hábitos de vida, auto-percepção da sua saúde, perfil farmacoterapêutico, escala de avaliação para autonomia de actividades diárias, escala de auto-relato da adesão, questionário de memória prospectiva para a toma de medicamentos, protocolo de acompanhamento farmacêutico e tabela de medicamentos e orientações gerais.
 Entidades a quem podem ser comunicados: Não há.

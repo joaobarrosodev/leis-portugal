@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:46700
 title: Autorização da CNPD n.º 6514/2012
 short_title: null
-summary: Valdemar Emmanuel Marques Gomes — Ensaios clinícos (intervencionais)
+summary: '[nome] — Ensaios clinícos (intervencionais)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Valdemar Emmanuel Marques Gomes'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Proc. N.: 6704/2012 1
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON: 6519 12012 1. Do Pedido
-Valdemar Emmanuel Marques Gomes, no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar a eficácia da miectomia septal na substituição valvular aórtica.
+[nome], no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar a eficácia da miectomia septal na substituição valvular aórtica.
 Serão incluídos no estudo aproximadamente 136 doentes com diagnóstico de estenose valvular aórtica, maiores, residentes em Portugal, internados no Serviço de
 Cirurgia Cardiotorácica do Hospital de Santa Marta para substituição da válvula aórtica isolada, de Setembro de 2012 a Dezembro de 2013. Os participantes serão divididos aleatoriamente em dois grupos, sendo um grupo submetido a substituição valvular aórtica por prótese e o outro será submetido adicionalmente a miectomia septal.
 A participação no estudo consiste na recolha de informações do processo clínico pelo investigador até ao ano seguinte ao da intervenção cirúrgica, na resposta a questionários pré e pós-operatório pelos participantes, bem como na recolha de uma amostra biológica de fragmentos musculares retirados na miectomia septal.
@@ -118,7 +118,7 @@ DE PROTECÇÃO DE DADOS separadamente, mas sempre em instituições públicas (C
 Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a) do n.º 1 do artigo 28° e art. 30° da Lei de Proteção de Dados, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Valdemar Emmanuel Marques Gomes
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliar a eficácia da miectomia septal na substituição valvular aórtica.
 Categoria de Dados pessoais tratados: código do participante, dados demográficos (idade, sexo, peso e altura), diagnóstico, comorbilidades, dados ecocardiográficos sobre a doença, dados sobre a cirurgia realizada, questionário sobre a qualidade de vida, dados clínicos do doente, morbilidade e mortalidade até um ano após a operação e amostra biológica de fragmentos musculares.
 Entidades a quem podem ser comunicados: Não há.

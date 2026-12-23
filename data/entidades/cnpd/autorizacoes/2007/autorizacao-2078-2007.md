@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:42
 title: Autorização da CNPD n.º 2078/2007
 short_title: null
-summary: Francisco José Pimentel Alves Soares — Videovigilância, fábricas e armazéns
+summary: '[nome] — Videovigilância, fábricas e armazéns'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Francisco José Pimentel Alves Soares'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:25996
 title: Autorização da CNPD n.º 4688/2010
 short_title: null
-summary: GISELA TEODORO LOPES MARCELINO — Elaboração de um artigo que caracteriza o burnout em médicos da especialidade de
-  Medicina Geral e Familiar…
+summary: '[nome] — Elaboração de um artigo que caracteriza o burnout em médicos da especialidade de Medicina Geral e Familiar…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: GISELA TEODORO LOPES MARCELINO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.º 8476/2010
 AUTORIZAÇÃO N.º 468810 12010
-Gisela Teodoro Lopes Marcelino, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo para a caracterização de burnout em médicos de Medicina
+[nome], notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo para a caracterização de burnout em médicos de Medicina
 Geral e Familiar do Serviço Nacional de Saúde português.
 Este estudo será composto por um questionário aplicado uma única vez a médicos da especialidade de Medicina Geral e Familiar do Serviço Nacional de Saúde de Portugal
 Continental e das Ilhas.
@@ -91,7 +90,7 @@ Os destinatários deverão ser ainda informados sobre a natureza facultativa da 
 A informação tratada é recolhida de forma lícita (art.º 5°, n.º1 al. a) da Lei 67/98), para finalidades determinadas, explícitas e legítimas (cf. al. b) do mesmo artigo) e não é excessiva.
 O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 Assim, nos termos do n.º 2 do artigo 7.° e da alínea a) do n.º 1 do 28° da LPD, com a condição aqui fixada, autoriza-se o tratamento de dados pessoais para a elaboração do presente estudo, nos seguintes termos:
-Responsável pelo tratamento: Gisela Teodoro Lopes Marcelino
+Responsável pelo tratamento: [nome]
 Finalidade: estudo para a caracterização de burnout em médicos de Medicina Geral e Familiar do Serviço Nacional de Saúde português.
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

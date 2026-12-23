@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:1393
 title: Autorização da CNPD n.º 1767/2007
 short_title: null
-summary: MIGUEL MARIA RIBEIRO SOARES RODRIGUES — Estudo epidemiológico
+summary: '[nome] — Estudo epidemiológico'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MIGUEL MARIA RIBEIRO SOARES RODRIGUES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.° 3263/07
 AUTORIZAÇÃO N.º/7672007
-Miguel Maria Ribeiro Soares Rodrigues, médico, veio notificar à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo epidemiológico, observacional, para investigar a presença da Doença de Fabry em doentes com menos de 55 anos que tiveram um acidente vascular cerebral.
+[nome], médico, veio notificar à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo epidemiológico, observacional, para investigar a presença da Doença de Fabry em doentes com menos de 55 anos que tiveram um acidente vascular cerebral.
 O estudo decorrerá no Serviço de Neurologia do Centro Hospitalar de Setúbal. O investigador, obterá o consentimento expresso dos doentes que reúnam os critérios de inclusão e aceitem participar no estudo.
 As declarações de consentimento são guardadas pelo investigador.
 A recolha dos dados clínicos será efectuada, pelos médicos assistentes participantes no estudo, por acesso ao processo clínico do doente, por exames laboratoriais e por exame às artérias carótidas (ecodoppler).
@@ -97,7 +97,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 O fundamento de legitimidade será o consentimento expresso do titular dos dados.
 Assim, tendo em atenção o disposto disposições combinadas dos artigos 28°, n.º1, alínea a) e 30° da Lei n.º 67/98, de 26 de Outubro, e as condições e limites fixados na referida Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Miguel Maria Ribeiro Soares Rodrigues,
+Responsável pelo tratamento: [nome]
 Finalidade: estudo epidemiológico, observacional, para investigar a presença da
 Doença de Fabry em doentes com menos de 55 anos que tiveram um acidente vascular cerebral.
 Categoria de Dados pessoais tratados: : iniciais do nome, código do doente, data de nascimento, data do preenchimento do formulário, patologias existentes, género, classificação do AVC, alterações dos exames de imagem, diagnóstico da doença de

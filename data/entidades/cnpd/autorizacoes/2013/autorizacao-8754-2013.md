@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:59263
 title: Autorização da CNPD n.º 8754/2013
 short_title: null
-summary: Sílvia Rute dos Santos Barroso Grilo Freira — Estudo interventivo para avaliar o efeito da entrevista motivacional
-  sobre a adesão dos adolescentes com excesso de peso a um plano terapêutico para perda ponderal…
+summary: '[nome] — Estudo interventivo para avaliar o efeito da entrevista motivacional sobre a adesão dos adolescentes com
+  excesso de peso a um plano terapêutico para perda ponderal…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Sílvia Rute dos Santos Barroso Grilo Freira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N° 8754 12013
 I. Do Pedido
-Sílvia Rute dos Santos Barroso Grilo Freira, no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo intervencional para avaliar o efeito da entrevista motivacional sobre a adesão dos adolescentes com excesso de peso a um plano terapêutico para perda ponderal.
+[nome], no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo intervencional para avaliar o efeito da entrevista motivacional sobre a adesão dos adolescentes com excesso de peso a um plano terapêutico para perda ponderal.
 O estudo pretende incluir oitenta adolescentes, entre os dezasseis e os dezoito anos, estudantes de uma escola secundária da área da grande Lisboa. Metade dos participantes no estudo serão submetidos a uma intervenção motivacional e a outra parte a uma intervenção convencional (grupo de controlo), pese embora ambos os grupos sejam convidados a cumprir um plano terapêutico com recomendações dietéticas e de atividade física.
 A participação no estudo consistirá na resposta a questionários e na realização de um exame objetivo pela enfermeira da escola e, ainda, na realização de quatro sessões que serão gravadas em formato áudio, para o grupo intervencional, ao longo de dezoito meses.
 As professoras solicitarão o consentimento informado aos representantes legais dos participantes e aos próprios participantes, cuja declaração será conservada pela investigadora, em local de acesso reservado.
@@ -120,7 +120,7 @@ A informação tratada é recolhida de forma lícita (cfr. alínea a) do n.º 1 
 LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) do mesmo artigo).
 III. Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.º 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Sílvia Rute dos Santos Barroso Grilo Freira
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo intervencional para avaliar o efeito da entrevista motivacional sobre a adesão dos adolescentes com excesso de peso a um plano terapêutico para perda ponderal.
 Categoria de Dados pessoais tratados: código de participante, questionários de auto-regulação e escala de competência percebida para iniciar ou manter uma dieta
 Rua de São Bento, 148-3° • 1200-821 LISBOA
@@ -140,7 +140,7 @@ Prazo de conservação dos dados: A chave da codificação dos dados deve ser de
 Lisboa, 03 de dezembro de 2013
 Luís Paiva de Andrade (Relator), Ana Roque, Carlos Campos Lobo, Helena Delgado
 António, Vasco Almeida
-Luís Barroso (o Vogal em substituição da Presidente)
+Luís [nome] (o Vogal em substituição da Presidente)
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213 976 832 geral@cnpd.pt.

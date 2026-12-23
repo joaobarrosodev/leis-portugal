@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:98752
 title: Autorização da CNPD n.º 12632/2016
 short_title: null
-summary: Francisca da Conceição Duarte — Estudo observacional sobre a influência de fatores cognitivo-motivacionais, contextuais
-  e vocacionais durante os processos da adaptabilidade de carreira e da temporalidade, durante o ensino secundário, regular
-  versus profissional…
+summary: '[nome] — Estudo observacional sobre a influência de fatores cognitivo-motivacionais, contextuais e vocacionais durante
+  os processos da adaptabilidade de carreira e da temporalidade, durante o ensino secundário, regular versus profissional…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -21,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Francisca da Conceição Duarte'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -82,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 12632 12016
 I. Pedido
-Francisca da Conceição Duarte notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais no âmbito de projeto de investigação de
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais no âmbito de projeto de investigação de
 Doutoramento intitulado "Adaptabilidade de Carreira e Temporalidade no Ensino
 Secundário: um Estudo com Alunos das Vias Regular e Profissional".
 Trata-se de estudo longitudinal centrado no exame compreensivo dos fatores familiares e dimensões psicológicas nos processos de adaptabilidade de carreira e temporalidade dos alunos de ensino secundário nas vias regular e profissional.
@@ -122,7 +121,7 @@ A informação tratada é recolhida de forma lícita (cf. alínea a) do n.° 1 d
 LPD), para finalidades determinadas, explícitas e legítimas (cf. alínea b) do mesmo artigo).
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.º 1 do artigo 30.° da LPD, e ainda da condição acima referida, consignando-se o seguinte:
-Responsável pelo tratamento: Francisca da Conceição Duarte;
+Responsável pelo tratamento: [nome];
 Finalidade: projeto de investigação de Doutoramento intitulado "Adaptabilidade de
 Carreira e Temporalidade no Ensino Secundário: um Estudo com Alunos das Vias
 Regular e Profissional";

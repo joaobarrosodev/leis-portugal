@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:10676
 title: Autorização da CNPD n.º 2683/2008
 short_title: null
-summary: João Manuel Sousa Botelho — Videovigilância - Restaurante
+summary: '[nome] — Videovigilância - Restaurante'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: João Manuel Sousa Botelho'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.º 2427/07
-AUTORIZAÇÃO N. 2683 /2008 1. João Manuel Sousa Botelho veio notificar os tratamentos de videovigilância no
+AUTORIZAÇÃO N. 2683 /2008 1. [nome] veio notificar os tratamentos de videovigilância no
 Restaurante e Cervejaria Casa Marisca.
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 8 câmaras no restaurante e nas entradas do armazém.
@@ -98,7 +98,7 @@ DE PROTECÇÃO DE DADOS
 Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequado, pertinente e não excessivo em relação à finalidade (artigo 5.° n.° 1 al. c) da Lei 67/98).
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas sobre estes durante a actividade laboral segundo o artigo 20.° do Código do Trabalho (?).
 Considera-se, por isso, legitimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - João Manuel Sousa Botelho.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98.

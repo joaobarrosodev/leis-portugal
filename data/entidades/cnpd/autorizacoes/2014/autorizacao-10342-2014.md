@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:70695
 title: Autorização da CNPD n.º 10342/2014
 short_title: null
-summary: MARIA FRANCISCA BOTELHO GUSMÃO MORAES BRITO FONTES — Estudo no âmbito do Registo Europeu de Doentes com Esclerose
-  Sistémica.
+summary: '[nome] — Estudo no âmbito do Registo Europeu de Doentes com Esclerose Sistémica.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA FRANCISCA BOTELHO GUSMÃO MORAES BRITO FONTES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON° /03Y2 12014
 I. Pedido
-Maria Francisca Botelho de Gusmão de Moraes de Brito Fontes notificou à Comissão
+[nome] notificou à Comissão
 Nacional de Protecção de Dados (CNPD) um tratamento de dados com a finalidade de elaborar um estudo no âmbito do Registo Europeu de Doentes com Esclerose
 Sistémica.
 Trata-se de registo feito pelo Scleroderma Trials and Research Group (EUSTAR), o grupo de investigação da doença na Liga Europeia Contra o Reumatismo (EULAR), entidade responsável pelo processamento da informação e que a responsável declarou como entidade subcontratada, e com a qual celebrará o contrato previsto no artigo 14.° da Lei n.º 67/98, de 26 de Outubro (Lei de Proteção de Dados - LPD).
@@ -140,8 +139,7 @@ LPD, para finalidades determinadas, explícitas e legítimas (cf. alínea b) do 
 m.
 Conclusão
 Nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.° 1 do artigo 28.° e artigo 30.° da LPD, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Maria Francisca Botelho de Gusmão de Moraes de Brito
-Fontes;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo no âmbito do Registo Europeu de Doentes com Esclerose
 Sistémica;
 Categoria de Dados pessoais tratados: data de nascimento, sexo, peso, altura, raça, sintomas (Raynaud, esclerose cutânea, úlceras cutâneas, fibrose pulmonar, hipertensão pulmonar, envolvimento gastrointestinal, renal e cardiológico, tratamentos efetuados, exame físico: score cutâneo de Rodnan, úlceras digitais, esclerose cutânea, contraturas, atrofia e fraqueza muscular, resultado de exames laboratoriais:

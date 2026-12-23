@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:18586
 title: Autorização da CNPD n.º 3833/2009
 short_title: null
-summary: ANTÓNIO FERNANDO RIBEIRO — Videovigilância - Instalações
+summary: '[nome] — Videovigilância - Instalações'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANTÓNIO FERNANDO RIBEIRO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Proc. n.° 3123/08
 AUTORIZAÇÃO N.° 3833
 /2009
-António Fernando Ribeiro veio notificar o tratamento de videovigilância a realizar nas suas instalações na Praceta 1 de Janeiro, 13 B, Loja 6, em Queluz de Baixo.
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações na [morada].
 O responsável pelo tratamento declara que não existe comissão de trabalhadores.
 Pretende-se colocar 1 câmara que abrange o interior do estabelecimento, balcão de atendimento, montras e a zona da entrada.
 Através da deliberação n.° 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -101,7 +101,7 @@ Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequad
 Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de actos ilícitos - tarefa que é desempenhada na prossecução do interesse público, em complementaridade e subsidiariedade face às competências das forças e serviços de segurança - podendo a informação recolhida vir a ser utilizada como prova da infracção. O que está em causa na utilização destes meios é assegurar a dissuasão, sempre com o conhecimento das pessoas e com protecção dos seus direitos fundamentais (), bem como registar e documentar a eventual prática de infracções. O tratamento de som ou imagem e a finalidade delincada pelo responsável, porque assume objectivos primordialmente preventivos e dissuasores, não tem que situar-se, necessariamente, a montante de qualquer actividade delituosa" ou pressupor a existência de suspeitas concretas sobre a generalidade das pessoas em relação às quais são captadas as imagens.
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a actividade laboral segundo o artigo 20.° do Código do Trabalho (').
 Considera-se, por isso, legitimo o tratamento - autorizando-se a recolha de dados (urtigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo Tratamento - António Fernando Ribeiro () O artigo 8.° n.º 2 obriga, como condição a ponderar pela CNPD, a que ‹não prevaleçam os direitos, liberdades e garantias dos titulares dos dados». Em termos de investigação criminal, o êxito das diligências de observação e vigilância está dependente da ignorância por parte do visado do facto de que está a ser objecto de escutas, de gravação de som e imagem.
+1. Responsável pelo Tratamento - [nome] () O artigo 8.° n.º 2 obriga, como condição a ponderar pela CNPD, a que ‹não prevaleçam os direitos, liberdades e garantias dos titulares dos dados». Em termos de investigação criminal, o êxito das diligências de observação e vigilância está dependente da ignorância por parte do visado do facto de que está a ser objecto de escutas, de gravação de som e imagem.
 (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponivel in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
@@ -127,7 +127,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Lisboa, 14 SetembRo 2009
-Ana Roque, Carlos Lobo, Helena Delgado António, Vasco Almeida, Luís Barroso (Relator), Luís Paiva de Andrade
+Ana Roque, Carlos Lobo, Helena Delgado [nome], Vasco Almeida, Luís Barroso (Relator), Luís Paiva de Andrade
 Luís Lingnau da Silveira (Presidente).
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

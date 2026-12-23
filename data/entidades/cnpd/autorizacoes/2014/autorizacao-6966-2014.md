@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:67280
 title: Autorização da CNPD n.º 6966/2014
 short_title: null
-summary: Álvaro Filipe Ribeiro dos Santos Oliveira Mendes — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Álvaro Filipe Ribeiro dos Santos Oliveira Mendes'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSAO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃONO 6966
 /2014 1. Pedido
-Alvaro Filipe Ribeiro dos Santos Oliveira Mendes, notificou à Comissão Nacional de
+[nome], notificou à Comissão Nacional de
 Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo denominado Communication of Information about Genetic
 Risk within the Family: Using Evidence to Develop Family-centred Services in Genetic
 Counselling.
@@ -119,7 +119,7 @@ DE PROTECÇÃO DE DADOS
 Nestes termos, considera-se que a informação tratada é recolhida de forma lícita (artigo 5.°, n.º1 al. a) da Lei n.º 67/98), para finalidades determinadas, explícitas e legitimas (cf. alinea b) do mesmo artigo) e não e excessiva.
 III. Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.º 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Álvaro Filipe Ribeiro dos Santos Oliveira Mendes;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo denominado Communication of Information about Genetic Risk within the Family: Using Evidence to Develop Family-centred Services in Genetic
 Counselling;
 Categoria de Dados pessoais tratados: dados sociodemográficos (idade, género, habilitações académicas, profissão); experiência individual e familiar na comunicação de informação sobre o risco genético na família; voz.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:48444
 title: Autorização da CNPD n.º 8117/2012
 short_title: null
-summary: WANG WEIGANG — Videovigilância - Instalações - Estrada Ponte da Oliveira - Caniço
+summary: '[nome] — Videovigilância - Instalações - [morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: WANG WEIGANG'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 Processo n° 10862/08 | 1
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
-AUTORIZAÇÃO N° 8117 12012 1. Wang Weingang veio notificar o tratamento de videovigilância a realizar nas suas instalações (Estrada Ponte da Oliveira - Centro Comercial Caniço
+AUTORIZAÇÃO N° 8117 12012 1. [nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações (Estrada Ponte da Oliveira - Centro Comercial Caniço
 Golden, 9125 Caniço)
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 1 câmara na entrada da loja e caixa.
@@ -102,7 +102,7 @@ c) da Lei 67/98).
 Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de atos ilícitos - tarefa que é desempenhada na prossecução do interesse público, em complementaridade e subsidiariedade face às competências das forças e serviços de segurança - podendo a informação recolhida vir a ser utilizada como prova da infração.
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as camaras estar dirigidas regularmente sobre estes durante a atividade laboral segundo o artigo 20.° do Código do Trabalho (2).
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 7.° n.° 2 e 28 n.° 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Wang Weingang.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98.

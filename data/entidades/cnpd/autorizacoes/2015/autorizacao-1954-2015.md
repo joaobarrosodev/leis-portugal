@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:74567
 title: Autorização da CNPD n.º 1954/2015
 short_title: null
-summary: Ana Graça Xavier Velon Fernandes — Estudo observacional do Parkinsonismo Vascular - ObserVaPark.
+summary: '[nome] — Estudo observacional do Parkinsonismo Vascular - ObserVaPark.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Graça Xavier Velon Fernandes'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.°19J 12015
 I. Pedido
-Ana Graça Xavier Velon Fernandes notificou à Comissão Nacional de Protecção de
+[nome] notificou à Comissão Nacional de Protecção de
 Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um "Estudo Observacional do Parkinsonismo Vascular - ObserVaPark".
 A entidade encarregue do processamento da informação é a PPD Global PM, com a qual a responsável pelo tratamento celebrará o contrato previsto no artigo 14.° da Lei n.º 67/98, de 26 de Outubro (Lei de Proteção de Dados - LPD).
 O objetivo principal do estudo consiste em recolher e analisar dados clínicos sobre o
@@ -121,7 +121,7 @@ A informação tratada é recolhida de forma lícita (artigo 5.°, n.º1 alínea
 O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 III. Conclusão
 Assim, nos termos das disposições conjugadas do n.° 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da Lei de Proteção de Dados, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Ana Graça Xavier Velon Fernandes;
+Responsável pelo tratamento: [nome];
 Finalidade: "Estudo Observacional do Parkinsonismo Vascular - ObserVaPark";
 Categoria de Dados pessoais tratados: código do participante; género; data de nascimento; altura; peso; história clinica e dados clínicos recolhidos ao longo do seguimento; tratamento; escolaridade, ocupação profissional; residência; medicação,
 Rua de São Bento, 148-3° • 1200-821 LISBOA

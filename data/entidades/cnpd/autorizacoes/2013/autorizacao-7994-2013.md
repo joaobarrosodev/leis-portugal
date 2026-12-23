@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:58541
 title: Autorização da CNPD n.º 7994/2013
 short_title: null
-summary: Daniel Santos Rebordão Pereira Trabulo — Estudo Observacional para avaliação da utilidade de biopsias seriadas do
-  cólon para estudo da diarreia crónica em doentes com colonoscopia normal…
+summary: '[nome] — Estudo Observacional para avaliação da utilidade de biopsias seriadas do cólon para estudo da diarreia
+  crónica em doentes com colonoscopia normal…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Daniel Santos Rebordão Pereira Trabulo'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ Proc. N.: 9955/2013 1 P
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º 7994 12013 1. Do Pedido
-Daniel Santos Rebordão Pereira Trabulo notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliação da utilidade de biopsias seriadas do cólon para estudo da diarreia crónica em doentes com colonoscopia normal.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliação da utilidade de biopsias seriadas do cólon para estudo da diarreia crónica em doentes com colonoscopia normal.
 A amostra do estudo será constituída por todos os doentes com diarreia crónica submetidos a colonoscopia total no Centro Hospitalar de Setúbal durante um ano.
 estimando-se a participação de duzentos doentes.
 A participação no estudo consiste na compilação de dados de saúde do processo clínico pelo médico assistente ou pelo investigador principal e na avaliação laboratorial.
@@ -107,7 +107,7 @@ LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) d
 III. Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.º da LPD, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Daniel Santos Rebordão Pereira Trabulo
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliação da utilidade de biopsias seriadas do cólon para estudo da diarreia crónica em doentes com colonoscopia normal.
 Categoria de Dados pessoais tratados: código de participante, dados sociodemográficos (idade, género), hábitos tabágicos e de consumo de álcool, história pessoal de pólipos colorretais, doenças concomitantes, IMC, história familiar de
 Rua de São Bento, 148-3° • 1200-821 LISBOA

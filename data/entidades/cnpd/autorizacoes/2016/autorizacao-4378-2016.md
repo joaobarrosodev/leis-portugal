@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:90429
 title: Autorização da CNPD n.º 4378/2016
 short_title: null
-summary: Nuno Miguel Resende de Vasconcelos Berga — Licenciamento de armas
+summary: '[nome] — Licenciamento de armas'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Nuno Miguel Resende de Vasconcelos Berga'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 4378
 /2016 1. O Pedido
-Nuno Miguel Resende de Vasconcelos Berga, vem notificar à Comissão Nacional de
+[nome], vem notificar à Comissão Nacional de
 Protecção de Dados (CNPD), um tratamento de dados pessoais com a finalidade de licenciamento de armas.
 Do pedido de autorização verifica-se que:
 a) O requerente dedica-se à atividade de armeiro;
@@ -126,7 +126,7 @@ DE PROTECÇÃO DE DADOS das medidas de segurança adotadas pela entidade respons
 3. Conclusão
 Assim, nos termos das disposições conjugadas do artigo 6.° alínea a), e artigo 30.° da
 LPDP, autoriza-se o tratamento de dados supra referido nos seguintes termos:
-Responsável: Nuno Miguel Resende de Vasconcelos Berga
+Responsável: [nome]
 Categoria de dados tratados: nome, morada, Código Postal, NIF, N.° de licenças de porte e federativas;
 Finalidade: gestão de clientes;
 Comunicação de dados a terceiros: à PSP

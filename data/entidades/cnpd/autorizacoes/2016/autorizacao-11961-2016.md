@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:98061
 title: Autorização da CNPD n.º 11961/2016
 short_title: null
-summary: MARTA DORA FREITAS ORNELAS — Investigação clínica
+summary: '[nome] — Investigação clínica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARTA DORA FREITAS ORNELAS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.° 11961 12016
 I. Pedido
-Marta Dora Freitas Ornelas notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo para avaliar a cultura de segurança dos doentes e dos eventos adversos nos cuidados de saúde primários.
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo para avaliar a cultura de segurança dos doentes e dos eventos adversos nos cuidados de saúde primários.
 Trata-se de um «estudo transversal, analítico e observacional» com análise de processos clínicos de utentes que tiveram consultas de medicina Geral e Familiar nos
 Centros de Saúde da Região Autónoma da Madeira; Unidades de Saúde Familiar e
 Unidades de Cuidados de Saúde Personalizados de Portugal Continental.
@@ -109,7 +109,7 @@ No caso presente, o responsável pelo tratamento declarou que não há interesse
 Alerta-se que o presente tratamento é autorizado no pressuposto de que será obtido o consentimento nos termos descritos.
 III. Decisão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do artigo 30.° da LPD, bem como do n.º 3 do artigo 1.° e do n.° 9 do artigo 16.° ambos da Lei de Investigação Clínica, com as condições e limites explicitados na Deliberação da CNPD n.º 1704/2015, que aqui se dão por reproduzidos, autoriza-se o presente tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Marta Dora Freitas Ornelas;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo para avaliar a cultura de segurança dos doentes e dos eventos adversos nos cuidados de saúde primários;
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

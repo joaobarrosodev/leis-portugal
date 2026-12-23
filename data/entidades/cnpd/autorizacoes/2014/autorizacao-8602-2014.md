@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:68931
 title: Autorização da CNPD n.º 8602/2014
 short_title: null
-summary: 'Marisa Martinho Guerreiro — Estudo sobre "Prevenção da Sintomatologia das Lesões Musculosqueléticas Ligadas ao Trabalho
-  na Indústria automóvel: Avaliação de três Programas de Intervenção.'
+summary: '[nome] — Estudo sobre "Prevenção da Sintomatologia das Lesões Musculosqueléticas Ligadas ao Trabalho na Indústria
+  automóvel: Avaliação de três Programas de Intervenção.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Marisa Martinho Guerreiro'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 8602 12014
 I. Pedido
-Marisa Martinho Guerreiro notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo no âmbito da sua tese de doutoramento denominado "Prevenção da
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo no âmbito da sua tese de doutoramento denominado "Prevenção da
 Sintomatologia das Lesões Musculosqueléticas Ligadas ao Trabalho na Indústria
 Automóvel: Avaliação de Três Programas de Intervenção."
 O objectivo principal do estudo consiste em analisar diferentes tipos de intervenções (preventivas de lesões musculosqueléticas do membro superior ligadas ao trabalho
@@ -116,7 +116,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.° 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Marisa Martinho Guerreiro;
+Responsável pelo tratamento: [nome];
 Finalidade: Estudo sobre
 Prevenção da Sintomatologia das Lesões
 Musculosqueléticas Ligadas ao Trabalho na Indústria Automóvel: Avaliação de Três

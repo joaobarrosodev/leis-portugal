@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:69776
 title: Autorização da CNPD n.º 9427/2014
 short_title: null
-summary: 'Ana Maria da Encarnação Correia de Campos — Estudo denominado "Predição Precoce de Pré-eclâmpsia na Doença Vascular:
-  o Papel dos Marcadores Angiogénicos".'
+summary: '[nome] — Estudo denominado "Predição Precoce de Pré-eclâmpsia na Doença Vascular: o Papel dos Marcadores Angiogénicos".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Maria da Encarnação Correia de Campos'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃON. 9427 12014
 I. Pedido
-Ana Maria da Encarnação Correia de Campos notificou à Comissão Nacional de
+[nome] notificou à Comissão Nacional de
 Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo denominado Predição Precoce de Pré-eclâmpsia na Doença
 Vascular: o Papel dos Marcadores Angiogénicos.
 Trata-se de um estudo prospetivo longitudinal caso-controle em gravidezes únicas com hipertensão crónica, diabetes mellitus ou gestacional, para a determinação do papel dos marcadores PAPP-A, PIGF como biomarcadores e preditores de complicações hipertensivas em gravidez de alto risco (pré-eclâmpsia precoce e tardia).
@@ -136,7 +135,7 @@ Dias úteis das 10 às 13 h
 Proc.° N.°: 11313/2013 | 4
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, consignando-se o seguinte:
-Responsável pelo tratamento: Ana Maria da Encarnação Correia de Campos;
+Responsável pelo tratamento: [nome];
 Finalidade: Estudo denominado "Predição Precoce de Pré-eclâmpsia na Doença
 Vascular: o Papel dos Marcadores Angiogénicos";
 Categoria de Dados pessoais tratados: código de participante; idade; raça;

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:91660
 title: Autorização da CNPD n.º 5423/2016
 short_title: null
-summary: Pedro Leonel Pedrosa de Sousa e Silva — Gestão de processos clínicos e prescrição eletrónica de medicamentos e meios
-  complementares de diagnóstico, faturação…
+summary: '[nome] — Gestão de processos clínicos e prescrição eletrónica de medicamentos e meios complementares de diagnóstico,
+  faturação…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Pedro Leonel Pedrosa de Sousa e Silva'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 5423/16
 I - O Pedido
-Pedro Leonel Pedrosa de Sousa e Silva notificou à Comissão Nacional de Protecção de
+[nome] notificou à Comissão Nacional de Protecção de
 Dados (CNPD) um tratamento de dados pessoais com a finalidade de gestão de processos clínicos e prescrição eletrónica de medicamentos e meios complementares de diagnóstico, faturação.
 Como dados pessoais registados vêm referidos dados de saúde, identificação do paciente, marcação de consultas e faturação, tais como: fotografia, nome completo, data de nascimento, morada completa, nacionalidade, género, estado civil, filiação, número do SNS, subsistemas de saúde, seguros de saúde, número do Cartão de Cidadão/Bilhete de
 Identidade/Passaporte, NIF, contacto de telemóvel, /telefone, email, profissão, local de profissão, habilitações literárias e formação, regime de comparticipação medicamentosa/isenção, dados clínicos (anamnese com todos os dados fornecidos pelo utente, história clínica, exame físico, diagnóstico, prognóstico, MCD, terapêutica, alergias, dados biométricos e vitais, dados sobre os medicamentos prescritos, dados da receita, número da receita, data da prescrição, tipo de receita: renovável,/não renovável, notas e avaliação de enfermagem, pareceres médicos, atos médicos, processo cirúrgico). São ainda registados os dados de marcação de consulta e faturação.
@@ -143,7 +143,7 @@ Código do IRC (cf. artigo 123.°, n.º 4).
 III - Conclusão
 Nestes termos e ao abrigo do disposto nos artigos 7.° n.º 4 e 30.° da LPDP, a Comissão
 Nacional de Protecção de Dados autoriza o tratamento notificado, consignando o seguinte:
-Responsável: Pedro Leonel Pedrosa de Sousa e Silva.
+Responsável: [nome].
 Finalidade: Gestão de processo clínico, prescrição eletrónica de medicamentos e meios complementares de diagnóstico, faturação.
 Categorias de dados pessoais tratados: dados de saúde, identificação do paciente, marcação de consultas e faturação, tais como: fotografia, nome completo, data de nascimento, morada completa, nacionalidade, género, estado civil, filiação, número do SNS, subsistemas de saúde, seguros de saúde, número do Cartão de Cidadão/Bilhete de
 Identidade/Passaporte, NIF, contacto de telemóvel, /telefone, email, profissão, local de profissão, habilitações literárias formação, regime de comparticipação

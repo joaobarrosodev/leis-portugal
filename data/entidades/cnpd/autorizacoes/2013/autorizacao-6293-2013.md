@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:56821
 title: Autorização da CNPD n.º 6293/2013
 short_title: null
-summary: FRANCISCO NEVES — Video- Olhão-
+summary: '[nome] — Video- Olhão-'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: FRANCISCO NEVES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSAO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n° 774/11 1
 AUTORIZAÇÃO N° 629 3 12013
-Francisco Neves veio notificar o tratamento de videovigilância a realizar no seu estabelecimento. (Ria Shopping - Estrada Nacional 125, Loja 0.07 Piso 0, 8700
+[nome] veio notificar o tratamento de videovigilância a realizar no seu estabelecimento. (Ria Shopping - Estrada Nacional 125, Loja 0.07 Piso 0, 8700
 Olhão).
 A entidade declara que não há comissão de trabalhadores.
 Pretende-se a colocação de 4 câmaras na receção, rampa lavagem, zona técnica e zona de corte.
@@ -89,7 +89,7 @@ Em face da finalidade, afigura-se-nos que o tratamento se apresenta como parcial
 Todavia como as imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a atividade laboral segundo o artigo 20.° do Código do
 Trabalho (1), não se autoriza a recolha de imagens no interior da rampa lavagem, zona técnica e zona de corte.
 Considera-se, por isso, parcialmente legítimo o tratamento - (artigo 7.°, n.° 2 e 28.°, n.° 1 alínea a) da LPD) - que se autoriza nos seguintes termos:
-1. Responsável pelo tratamento - Francisco Neves.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez (2) No mesmo sentido ver Acórdão do STJ Processo n.° 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA

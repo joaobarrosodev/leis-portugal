@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:56797
 title: Autorização da CNPD n.º 6246/2013
 short_title: null
-summary: XUELI ZHOU — Videovigilância - Feijó
+summary: '[nome] — Videovigilância - Feijó'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: XUELI ZHOU'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇAO DE DADOS
 Proc. n° 6370/10
 AUTORIZAÇÃO N°6246/2013
 O Pedido
-Xueli Zhou veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Rua Dr. António Elvas, n.°128A no Feijó.
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada].
 Não existe comissão de trabalhadores.
 Pretende-se colocar 4 câmaras que abrangem as seguintes áreas: caixa/balcão de atendimento e loja/zona de expositores.
 Análise
@@ -105,7 +105,7 @@ Pretende-se com este tratamento assegurar a prevenção e dissuasão da pratica 
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a atividade laboral segundo o artigo 20.° do Código do Trabalho (2).
 Conclusões
 Considera-se, por isso, legitimo o tratamento - autorizando-se a recolha de dados (artigo 7.°, n.º 2 e 28.°, n.° 1, alínea a), da LPD) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Xueli Zhou.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA

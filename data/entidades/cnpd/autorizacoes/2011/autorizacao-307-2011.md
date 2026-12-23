@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:27041
 title: Autorização da CNPD n.º 307/2011
 short_title: null
-summary: MARGARIDA AGUIAR VIEIRA — Videovigilância - Bar - Praceta Padre Abel Varzim - Bobadela
+summary: '[nome] — Videovigilância - Bar - Praceta Padre Abel Varzim - Bobadela'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARGARIDA AGUIAR VIEIRA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.º 4988/10
-AUTORIZAÇÃO N.° 307 12011 1. Margarida Aguiar Vieira veio notificar os tratamentos de videovigilância. (Bar
+AUTORIZAÇÃO N.° 307 12011 1. [nome] veio notificar os tratamentos de videovigilância. (Bar
 House - Praceta padre Abel Varzim . Lote 5 Cv. Dta. Bobadela)
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 5 câmaras na entrada do estabelecimento, zona de caixa e balcões e salão (zona de mesas).
@@ -101,7 +101,7 @@ Não se autoriza a recolha de imagens no interior do salão (zona de mesas), já
 Contudo a CNPD ressalva a possibilidade de captação de imagens nos acessos ao salão (zona de mesas) bem como sobre os locais de pagamento existentes nesses locais.
 Possibilita-se, ainda, a captação de imagens no interior do salão (zona de mesas) fora do horário normal de funcionamento.
 Considera-se, por isso, legitimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.º 2 e 28.° n.° 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento -. Margarida Aguiar Vieira.
+1. Responsável pelo tratamento -. [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 (2) No mesmo sentido ver Acórdão do STJ Processo n.° 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf

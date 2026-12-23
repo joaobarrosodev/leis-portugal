@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:115028
 title: Autorização da CNPD n.º 546/2018
 short_title: null
-summary: Jeanette Lucidia Fernandes Ornelas — Finalidade Gestão de Processos Clínicos
+summary: '[nome] — Finalidade Gestão de Processos Clínicos'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Jeanette Lucidia Fernandes Ornelas'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,14 +80,13 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 546/2018
 I - Pedido
-Jeanette Lucidia Fernandes Ornelas notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade gestão de processo clínicos.
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade gestão de processo clínicos.
 Os dados pessoais objeto de registo são os seguintes: dados pessoais: nome completo, data de nascimento, local de nascimento, morada, tipo sanguíneo, NIF, estado civil, email, telemóvel, telefone; avaliação física: peso, medida, gordura, de água, classificação de peso, de massa gorda segmental, e peso em massa magra segmental, altura, medida da cintura e anca, IMC, tensão arterial, última analítica e exames médicos, temperatura corporal, sintomas gerais, diagnósticos gerais, observações da zona de avaliação facial, sinal de avaliação facial, hábitos alimentares, histórico alimentar, sintomas gerais, hábitos gerais, dores e sintomas, patologias dolorosas, distúrbios motores ou de equilíbrio, sintomas e/ou patologias do aparelho digestivo, sintomas e/ou patologias dérmicas, sintomas e/ou patologias circulatórias, sintomas e/ou patologias otorrinolaringológicas, sintomas e/ou patologias renais e ginecológicas, sintomas e/ou patologias alérgicas e respiratórias, antecedentes familiares, antecedentes pessoais, cirurgias, medicação e/ou suplementação que toma, tratamento prescrito, receituário, prescrição suplementação, gestão de conflito emocional, dados emocionais, avaliação auriculoterapia, listagem de marcações.
 Os dados são recolhidos de forma direta, presencialmente, pelo telefone, por impresso, por email, messenger, SMS, e outros meio eletrónicos.
 Não existe comunicação de dados a terceiros.
 Não existe interconexão de tratamentos.
 Não existem fluxos internacionais de dados para países terceiros.
-Aos titulares dos dados é assegurado o direito de conhecer e corrigir os dados que lhes respeitem, por escrito e presencialmente, na morada: Estrada Eng. Abel Vieira, Edifício
-Prestige I, r/c B, 9125 - 096 Caniço.
+Aos titulares dos dados é assegurado o direito de conhecer e corrigir os dados que lhes respeitem, por escrito e presencialmente, na morada: [morada].
 São apenas indicadas medidas de segurança lógica.
 Pretende-se a conservação dos dados sem limite, visto ser uma área de saúde.
 Rua de São Bento, 148-3° • 1200-821 LISBOA
@@ -129,7 +128,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 Processo n.° 20073/2017 | 2v.
 III - Decisão
 Nestes termos e ao abrigo do disposto nos artigos 7.° n.º 4 e 30.°, ambos da LPDP, a CNPD autoriza o tratamento notificado, consignando o seguinte:
-Responsável: Jeanette Lucidia Fernandes Ornelas;
+Responsável: [nome];
 Finalidade: gestão de processos clínicos;
 Categorias de dados pessoais tratados: dados pessoais: nome completo, data de nascimento, local de nascimento (facultativo), morada, tipo sanguíneo, NIF, estado civil (facultativo), email, telemóvel, telefone; avaliação física: peso, medida, gordura, de água, classificação de peso, de massa gorda segmental, e peso em massa magra segmental, altura, medida da cintura e anca, IMC, tensão arterial, última analítica e exames médicos, temperatura corporal, sintomas gerais, diagnosticos gerais, observações da zona de avaliação facial, sinal de avaliação facial, hábitos alimentares, histórico alimentar, sintomas gerais, hábitos gerais, dores e sintomas, patologias dolorosas, distúrbios motores ou de equilíbrio, sintomas e/ou patologias do aparelho digestivo, sintomas e/ou patologias dérmicas, sintomas e/ou patologias circulatórias, sintomas e/ou patologias otorrinolaringológicas, sintomas e/ou patologias renais e ginecológicas, sintomas e/ou patologias alérgicas e respiratórias, antecedentes familiares, antecedentes pessoais, cirurgias, medicação e/ou suplementação que toma, tratamento prescrito, receituário, prescrição suplementação, gestão de conflito emocional, dados emocionais, avaliação auriculoterapia, listagem de marcações;
 Comunicação de dados: não há;

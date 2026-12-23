@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:48844
 title: Autorização da CNPD n.º 8681/2012
 short_title: null
-summary: Ricardo Santos Morla — estudo observacional para " Averiguação do impacto da utilização da Internet sem fios no desempenho
-  escolar universitário…
+summary: '[nome] — estudo observacional para " Averiguação do impacto da utilização da Internet sem fios no desempenho escolar
+  universitário…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ricardo Santos Morla'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ Proc. N.º: 303/2012 | 1
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 868( 12012 1. Do Pedido
-Ricardo Santos Morla notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional para "Averiguação do impacto da utilização da Internet sem fios no desempenho escolar universitário".
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional para "Averiguação do impacto da utilização da Internet sem fios no desempenho escolar universitário".
 O estudo pretende analisar os padrões de utilização da Internet na rede Eduroam, os resultados académicos e o contexto socioeconómico dos alunos.
 Para a recolha de dados da utilização da Internet sem fios no espaço universitário, o investigador pretende aceder aos dados de autenticação dos utilizadores no servidor
 RADIUS. O RADIUS autentica cada sessão entre o computador do utilizador e um ponto de acesso sem fios e, como consequência, regista o tempo de início e fim da sessão e o número de bytes e pacotes enviados e recebidos pelo computador do utilizador para essa sessão. O relacionamento com o aluno é imediato, uma vez que os utilizadores precisam de se identificar no servidor RADIUS, fornecendo o seu nome de utilizador e password de aluno para verificação.
@@ -134,7 +134,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 III. Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do n° 2 do artigo 7°, da alínea a) do n° 1 do art. 28.° e do n.° 1 do art. 30.° da Lei n.º 67/98, de 26 de Outubro, consignando-se o seguinte:
-Responsável pelo tratamento: Ricardo Santos Morla
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para "Averiguação do impacto da utilização da
 Internet sem fios no desempenho escolar universitário".
 Categoria de Dados pessoais tratados: tempo de início e fim da sessão de utilização de Internet sem fios no espaço universitário, o número de bytes e pacotes enviados e recebidos pelo computador, constituição do agregado familiar, nível de escolaridade dos pais, casa própria/arrendada, regime habitacional durante o período letivo, meio de deslocação para o estabelecimento de ensino, tempo de deslocação para o estabelecimento de ensino, exerce atividade remunerada permanente, quem financia os custos do ensino, tipo de bolsa de que usufrui, rendimento mensal ilíquido do agregado familiar (por escalões), n.º de titulares de rendimento e resultados académicos.

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:7208
 title: Autorização da CNPD n.º 1657/2008
 short_title: null
-summary: IVONE MARIA TOVAR ALMEIDA SALVADOR CHAVES (FARMÁCIA TOVAR CHAVES) — Biometria - Control ode Assiduidade - Impressão
-  digital
+summary: '[nome] (FARMÁCIA [nome]) — Biometria - Control ode Assiduidade - Impressão digital'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: IVONE MARIA TOVAR ALMEIDA SALVADOR CHAVES (FARMÁCIA TOVAR CHAVES)'
+- 'Entidade: [nome] (FARMÁCIA [nome])'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Proc. n.° 1560/08 1657
 AUTORIZAÇÃO N.°
 /2008
-Ivone Maria Tovar Almeida Salvador Chaves - Herdeiros veio notificar à CNPD um tratamento de dados biométricos (impressão digital) que tem como finalidade a gestão de assiduidade dos trabalhadores..
+[nome] - Herdeiros veio notificar à CNPD um tratamento de dados biométricos (impressão digital) que tem como finalidade a gestão de assiduidade dos trabalhadores..
 O tratamento notificado processa os seguintes dados: nome, template da impressão digital, resultante de interpretação algorítmica de pontos fisiométricos dos dedos, sem possibilidade de reconstrução da mesma, e data e hora de entrada e saída.
 Apreciação jurídica do tratamento de dados biométricos
 A CNPD já se pronunciou sobre os princípios aplicáveis aos tratamentos de dados biométricos para controlo de acessos e assiduidade dos trabalhadores' bem como sobre o enquadramento legal, os fundamentos de legitimidade e as medidas a tomar para o correcto cumprimento da Lei de Protecção de Dados. Esses fundamentos são seguidos nesta Autorização.
@@ -122,7 +121,7 @@ Internet: http://www.cnpd.pt 3
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS entradas e saídas.
 Termos do tratamento:
-1. Responsável: Ivone Maria Tovar Almeida Salvador Chaves - Herdeiros 2. Categorias de dados pessoais tratados: nome, template da impressão digital, resultante de interpretação algorítmica de pontos fisiométricos dos dedos, sem possibilidade de reconstrução da mesma, e data e hora de entrada e saída 3. Finalidade: gestão de assiduidade dos trabalhadores.
+1. Responsável: [nome] - Herdeiros 2. Categorias de dados pessoais tratados: nome, template da impressão digital, resultante de interpretação algorítmica de pontos fisiométricos dos dedos, sem possibilidade de reconstrução da mesma, e data e hora de entrada e saída 3. Finalidade: gestão de assiduidade dos trabalhadores.
 4. Entidades a quem podem ser transmitidos: Não há comunicação de dados a terceiros.
 5. Forma de exercício do direito de acesso e rectificação: Por solicitação junto do responsável pelo sistema.
 6. Eventuais interconexões: Não há.

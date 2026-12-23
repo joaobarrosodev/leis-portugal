@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:55388
 title: Autorização da CNPD n.º 5028/2013
 short_title: null
-summary: Farmácia Confiança de Luís Miguel Narciso da Silva Cardoso — Videovigilância - Instalações Farmácia Confiança - Rua
-  José Augusto Vaz - Atouguia da Baleia
+summary: Farmácia Confiança de [nome] — Videovigilância - Instalações Farmácia Confiança - Rua José Augusto Vaz - Atouguia
+  da Baleia
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Farmácia Confiança de Luís Miguel Narciso da Silva Cardoso'
+- 'Entidade: Farmácia Confiança de [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.° 10285/09
 AUTORIZAÇÃO N.º 502.8 12013 1. O Pedido
-Luis Miguel Narciso Silva Cardoso veio notificar o tratamento de videovigilância a realizar no seu estabelecimento sito na Rua José Augusto Vaz, n.º5 em Atouguia da
+[nome] veio notificar o tratamento de videovigilância a realizar no seu estabelecimento sito na [morada]
 Baleia (Farmácia Confiança).
 Não existe comissão de trabalhadores.
 O sistema é constituído por 4 câmaras que abrangem as seguintes áreas: zona de atendimento ao público e zona de exposição de produtos.
@@ -107,7 +107,7 @@ Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática
 O Código do Trabalho estatui que o empregador não pode utilizar os meios de videovigilância à distância no local de trabalho com a finalidade de controlar o desempenho profissional dos trabalhadores, de acordo com o disposto no artigo 20° do Código do Trabalho (2).
 III. Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigos 7.°, n.º 2 e 28.°, n.° 1, alínea a), da LPD) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Luis Miguel Narciso Silva Cardoso.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com (*) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA
@@ -129,7 +129,7 @@ LPD (prevenção ou investigação criminal), razão pela qual os pedidos de ace
 10. Prazo de conservação - Os dados recolhidos são conservados pelo prazo de 30 dias.
 Lisboa, 2 de jllo de 2013
 Vasco Almeida (Relator), Carlos Lobo, Luis Barroso, Ana Roque, Helena António,
-Luis Paiva de Andrade
+[nome] Paiva de Andrade
 Filipa Calvão (Presidente)
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

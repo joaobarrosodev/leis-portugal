@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:15657
 title: Autorização da CNPD n.º 1676/2009
 short_title: null
-summary: JOSÉ FILIPE DA PURIFICAÇÃO MONTEIRO — Estudo Clínico - Envestigação Clínica - Intervenção terapêutica na Insuficiência
-  Respiratória em Estádios Terminais…
+summary: '[nome] — Estudo Clínico - Envestigação Clínica - Intervenção terapêutica na Insuficiência Respiratória em Estádios
+  Terminais…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ FILIPE DA PURIFICAÇÃO MONTEIRO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.º 6110/08
 AUTORIZAÇÃO N.º 167012009
-José Filipe da Purificação Monteiro, médico, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional designado "Intervenção terapêutica na insuficiência respiratória em estádios terminais".
+[nome], médico, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional designado "Intervenção terapêutica na insuficiência respiratória em estádios terminais".
 O investigador indica como objectivo do estudo a avaliação das: "Expectativas e limites terapêuticos manifestados pelos doentes com patologia respiratória em estádios avançados; Ajuizamento que os doentes internados em cuidados intensivos respiratórios fazem dos tratamentos e dos cuidados a que foram submetidos durante o seu internamento; Qualidade de cuidados prestados e as expectativas dos familiares dos doentes com patologia respiratória em estádios avançados com necessidade de ventilação mecânica invasiva ou não invasiva, internados na Unidade de Cuidados
 Intensivos Respiratórios do Hospital de Santa Maria".
 Aos doentes, em condições de inclusão, que recorram à unidade de saúde aderente ao estudo, será solicitado, pelo seu médico assistente e que tem, simultaneamente a qualidade de investigador do estudo, o consentimento para a sua participação no estudo e consequente tratamento de dados pessoais.
@@ -108,7 +108,7 @@ Assim, não tendo sido apresentada uma justificação sustentada, que fundamente
 Constituição da República Portuguesa, não se autoriza a sua recolha.
 O fundamento de legitimidade será o consentimento expresso do titular dos dados.
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28°, n.º1, alínea a) e 30° da Lei n.º 67/98, de 26 de Outubro, e as condições e limites fixados na referida Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: José Filipe da Purificação Monteiro
+Responsável pelo tratamento: [nome]
 
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS

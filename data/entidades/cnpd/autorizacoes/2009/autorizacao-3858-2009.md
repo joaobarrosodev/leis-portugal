@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:18661
 title: Autorização da CNPD n.º 3858/2009
 short_title: null
-summary: ANTÓNIO PEDRO DA SILVA PINTO GOMES — estudo- pressão arterial
+summary: '[nome] — estudo- pressão arterial'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANTÓNIO PEDRO DA SILVA PINTO GOMES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.º 4143/2009
 AUTORIZAÇÃO N.º 385/2009
-António Pedro da Silva Pinto Gomes notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional retrosprospectivo designado "Avaliação indirecta da pressão arterial no adulto idoso e muito idoso: estudo comparativo - Um novo enfoque à resposta hemodinâmica postural".
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional retrosprospectivo designado "Avaliação indirecta da pressão arterial no adulto idoso e muito idoso: estudo comparativo - Um novo enfoque à resposta hemodinâmica postural".
 Os dados serão recolhidos através do acesso ao processo clínico do doente.
 Aos doentes que reúnam os critérios de inclusão no estudo, será solicitado, pelo seu médico assistente participante, no âmbito da consulta, o consentimento para a sua participação no estudo e consequente recolha de dados pessoais.
 As declarações de consentimento são guardadas pelo médico assistente.
@@ -98,7 +98,7 @@ A informação tratada é recolhida de forma lícita (art.° 5°, n.º1 al. a) d
 O fundamento de legitimidade será o consentimento expresso do titular dos dados.
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28°, n.º1, alínea a) e 30° da Lei n.º 67/98, de 26 de Outubro, as condições e limites fixados na referida
 Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: António Pedro da Silva Pinto Gomes
+Responsável pelo tratamento: [nome]
 Finalidade: estudo observacional prospectivo designado "A complexidade do tratamento da dor oncológica: a intensidade da dor como factor preditivo".
 Categoria de Dados pessoais tratados: estudo observacional retrosprospectivo designado "Avaliação indirecta da pressão arterial no adulto idoso e muito idoso: estudo comparativo -
 Um novo enfoque à resposta hemodinâmica postural".

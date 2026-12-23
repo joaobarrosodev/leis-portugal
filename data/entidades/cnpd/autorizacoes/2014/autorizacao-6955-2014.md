@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:67288
 title: Autorização da CNPD n.º 6955/2014
 short_title: null
-summary: Gonçalo Maria Morão Neto d Almeida — Estudo observacional.
+summary: '[nome] — Estudo observacional.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Gonçalo Maria Morão Neto d Almeida'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Proc. N.9: 11748/2013 1
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃON° 6955 12014 1. Do Pedido
-Gonçalo Maria Morão Neto d'Almeida notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional denominado "Contribuição da Unidade de Otoneurocirurgia e Neurorrinologia do Hospital de Egas
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional denominado "Contribuição da Unidade de Otoneurocirurgia e Neurorrinologia do Hospital de Egas
 Moniz para o Tratamento da Patologia da Base do Crânio".
 A amostra do estudo será constituída por indivíduos operados a tumores do ângulo ponto-cerebeloso entre 1990 e 2011 no Hospital de Egas Moniz, que tenham consentido na participação do estudo.
 O investigador solicitará o consentimento informado. Contudo, verifica-se que para a escolha da amostra necessita de aceder a informação pré-existente no Serviço de
@@ -116,7 +116,7 @@ Dias úteis das 10 às 13 h
 Proc. N.º: 11748/2013
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
-Responsável pelo tratamento: Gonçalo Maria Morão Neto d'Almeida
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional denominado "Contribuição da Unidade de
 Otoneurocirurgia e Neurorrinologia do Hospital de Egas Moniz para o Tratamento da
 Patologia da Base do Crânioi

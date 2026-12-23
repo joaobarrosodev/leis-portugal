@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:78172
 title: Autorização da CNPD n.º 5446/2015
 short_title: null
-summary: 'Serafim Miguel de Sousa Barreto Guimarães — Estudo intitulado "O Balanced Scorecard Clínico: uma grelha de avaliação
-  do acompanhamento clínico de doentes. O exemplo da Doença renal Crónica".'
+summary: '[nome] — Estudo intitulado "O Balanced Scorecard Clínico: uma grelha de avaliação do acompanhamento clínico de doentes.
+  O exemplo da Doença renal Crónica".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Serafim Miguel de Sousa Barreto Guimarães'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON: 5446 12015
 I. Pedido
-Serafim Miguel de Sousa Barreto Guimarães, no âmbito de Doutoramento em Ciências e Tecnologias da Saúde - Ramo Decisão Médica, da Universidade de Aveiro, notificou à Comissão Nacional de Proteção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado O Balanced Scorecard
+[nome], no âmbito de Doutoramento em Ciências e Tecnologias da Saúde - Ramo Decisão Médica, da Universidade de Aveiro, notificou à Comissão Nacional de Proteção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado O Balanced Scorecard
 Clínico: uma grelha de avaliação do acompanhamento clínico de doentes. O exemplo da Doença renal Crónica."
 O objetivo do estudo consiste em elaborar uma escala prognóstica da doença renal crónica, analisando fatores de risco para a sua evolução, bem como a sua expressão a nível clínico e analítico.
 O estudo conterá dados dos doentes renais crónicos seguidos em consulta externa de
@@ -135,7 +135,7 @@ Cabe ao Investigador assegurar a confidencialidade dos dados pessoais e da infor
 A informação tratada é recolhida de forma lícita (artigo 5.°, n.º1 alínea a) da Lei n.º 67/98), para finalidades determinadas, explícitas e legítimas (cf. alínea b) do mesmo artigo) e não é excessiva.
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.° 2 do artigo 7.°, da alínea a) do n.° 1 do artigo 28.° e do n.º 1 do artigo 30.° da LPD, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, consignando-se o seguinte:
-Responsável pelo tratamento: Serafim Miguel de Sousa Barreto Guimarães;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo "O Balanced Scorecard Clínico: uma grelha de avaliação do acompanhamento clínico de doentes. O exemplo da Doença renal Crónicai
 Categoria de Dados pessoais tratados: código do doente; data do diagnóstico; sexo;
 idade; história clínica; história familiar de doença renal; datas de consultas hospitalares; altura; peso; pressão arterial; frequência cardiaca; resultados analiticos;

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:42314
 title: Autorização da CNPD n.º 2069/2012
 short_title: null
-summary: LÚCIA MARIA CASTANHEIRA FONTES ROCHA — Videovigilância - Farmácia - Estrada Nacional 249 - Bloco Comercial - S. Domingos
-  de Rana
+summary: '[nome] — Videovigilância - Farmácia - [morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: LÚCIA MARIA CASTANHEIRA FONTES ROCHA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.º 8686/08
-AUTORIZAÇÃO N.º 2069/2012 1. Lúcia Maria Castanheira Fontes Rocha veio notificar o tratamento de videovigilância a realizar na sua farmácia sita na E.N. 249-4 Bloco Comercial, 2785-043 S. Domingos de
+AUTORIZAÇÃO N.º 2069/2012 1. [nome] veio notificar o tratamento de videovigilância a realizar na sua farmácia sita na [morada]
 Rana.
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 4 câmaras nos expositores, balcões de atendimento e montras (interiores).
@@ -101,7 +100,7 @@ Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequad
 Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de actos ilícitos - tarefa que é desempenhada na prossecução do interesse público, em complementaridade e subsidiariedade face às competências das forças e serviços de segurança - podendo a informação recolhida vir a ser utilizada como prova da infracção.
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a actividade laboral segundo o artigo 20.º do Código do Trabalho (*).
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 7.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Lúcia Maria Castanheira Fontes Rocha.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens 3. Destinatário dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 (2) No mesmo sentido ver Acórdão do STJ Processo n.° 3139/05 disponível in http:/www. cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA

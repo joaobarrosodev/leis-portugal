@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:77895
 title: Autorização da CNPD n.º 5178/2015
 short_title: null
-summary: Sara Lince Valadares Onofre — Estudo intitulado " Instabilidade genómica nos tumores da mama triplo negativos".
+summary: '[nome] — Estudo intitulado " Instabilidade genómica nos tumores da mama triplo negativos".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Sara Lince Valadares Onofre'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º 57 78/2015
 I. Pedido
-Sara Lince Valadares Onofre notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado "Instabilidade genómica nos tumores da mama triplo negativos".
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado "Instabilidade genómica nos tumores da mama triplo negativos".
 O estudo terá como participantes 110 pacientes seguidas na Maternidade Alfredo da
 Costa - Centro Hospitalar de Lisboa Central, E.P.E. Serão recolhidos dados e realizadas análises de imuno-histoquímica e genéticas combinadas serão realizadas no tecido tumoral e tecido mamário normal. Sempre que possível serão também testadas amostras de tecidos metastáticos, por forma a ajudar a identificar fatores que podem influenciar a progressão da doença.
 O objetivo principal consiste, então, em estabelecer uma correlação entre os achados e características clinicas e patológicas do tumor e sobrevivência.
@@ -134,7 +134,7 @@ A informação tratada é recolhida de forma lícita (artigo 5.°, n.º1 alínea
 O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 III. Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da Lei de Proteção de Dados, com limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que tundamentam esta decisão, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Sara Lince Valadares Onofre;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "Instabilidade genómica nos tumores da mama triplo negativos";
 Categoria de Dados pessoais tratados: código do participante; idade, história familiar, tipo de cirurgia, tratamentos adjuvantes, diagnóstico histológico da cirurgia, avaliação imuno-histoquímica e genética do tecido tumoral, menopausa, estadiamento do tumor, recidiva, tempo de recidiva, morte.
 Entidades a quem podem ser comunicados: Não há.

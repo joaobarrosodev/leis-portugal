@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:1059
 title: Registo da CNPD n.º 23/2008
 short_title: null
-summary: Maria João Ferreira Mendes — Gestão de aderentes a Petição
+summary: '[nome] — Gestão de aderentes a Petição'
 jurisdiction: regulator
 territory: null
 document_type: registo-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria João Ferreira Mendes'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc.n.° 294/07
 Registo n.º 23 /08
-Maria João Ferreira Mendes notificou um tratamento de dados pessoais com a finalidade gestão dos aderentes à petição relativa à colocação de docentes pela
+[nome] notificou um tratamento de dados pessoais com a finalidade gestão dos aderentes à petição relativa à colocação de docentes pela
 DGRHE.
 Declaram as seguintes categorias de dados pessoais: Nome, BI, e-mail e localidade.
 Os dados são recolhidos directamente na Internet.
@@ -87,7 +87,7 @@ Os dados recolhidos são pertinentes, adequados e não excessivos face à finali
 Os dados são conservados pelo prazo máximo de um mês após a entrega da petição.
 O fundamento de legitimidade para o tratamento é, nos termos da do corpo do artigo 6° da LPD, o consentimento do titular.
 Assim, regista-se, nos termos dos artigos 27° n.º 1 e 30° n.º 1 da Lei n.°67/98, de 26 de Outubro, o tratamento, nos seguintes termos:
-Responsável - Maria João Ferreira Mendes
+Responsável - [nome]
 Categoria de dados pessoais tratados - Nome, BI, e-mail e localidade.
 Os dados são recolhidos directamente na Internet.
 Finalidade - petição relativa à colocação de docentes pela DGRHE.

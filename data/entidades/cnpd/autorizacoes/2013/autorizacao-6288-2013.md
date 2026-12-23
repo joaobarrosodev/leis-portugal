@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:56834
 title: Autorização da CNPD n.º 6288/2013
 short_title: null
-summary: JOSÉ MONTEIRO DUARTE — videovigilância
+summary: '[nome] — videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ MONTEIRO DUARTE'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,8 +80,8 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 6288 12013
 I - Pedido
-José Monteiro Duarte veio notificar junto da Comissão Nacional de Proteção de
-Dados (CNPD) o tratamento de videovigilância a realizar nas suas instalações sitas na Av. 5 de outubro, 30, 5100-065 Lamego.
+[nome] veio notificar junto da Comissão Nacional de Proteção de
+Dados (CNPD) o tratamento de videovigilância a realizar nas suas instalações sitas na [morada].
 Pretende-se a colocação de 2 câmaras na porta de entrada, balcão de atendimento, montra e cofre de guarda de armas.
 A entidade declara que não existe comissão de trabalhadores.
 II - Análise
@@ -101,7 +101,7 @@ DE PROTECÇÃO DE DADOS
 Processo n° 1368/09 2
 Considera-se, por isso, legítimo o tratamento - (artigos 48.°, n.º 6 e 117.°, n.º 2, alínea a), da Lei n.º 5/2006, de 23 de fevereiro e artigo 12.°, n.º 8, da Portaria n.° 933/2006, de 8 de setembro e, ainda, artigos 7.°, n.º 2, e 28.°, n.º 1, alínea a), da
 LPD) - que se autoriza nos seguintes termos:
-A. Responsável pelo tratamento - José Monteiro Duarte.
+A. Responsável pelo tratamento - [nome].
 B. Finalidade - Proteção de pessoas e bens.
 C. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 D. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei n.° 67/98.

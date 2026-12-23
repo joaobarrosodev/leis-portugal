@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:46520
 title: Autorização da CNPD n.º 6335/2012
 short_title: null
-summary: Luis Filipe Custódio Prazeres Pinto Eusébio — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Luis Filipe Custódio Prazeres Pinto Eusébio'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ Processo n.º 6463/2012
 AUTORIZAÇÃON° 633J
 /2012
 Do Pedido
-Luís Filipe Custódio Prazeres Pinto Eusébio notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliação e seguimento de doentes com diabetes tipo 2 não controlada (Estudo TULIPA).
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliação e seguimento de doentes com diabetes tipo 2 não controlada (Estudo TULIPA).
 A entidade encarregue do processamento da informação é a Eurotrials, Consultores
 Científicos, S.A., com a qual deve a responsável pelo tratamento celebrar o contrato previsto no art. 14.° da Lei n.° 67/98, de 26 de Outubro (LPD).
 O estudo terá a duração de um ano e nele serão incluídos aproximadamente duzentos indivíduos diagnosticados com a patologia em Portugal, a receber acompanhamento médico na
@@ -110,7 +110,7 @@ Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7., n.º1 do artigo 27°, al. a)
 do n.º 1 do artigo 28° e art. 30º da Lei de Protecção de Dados, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Luís Filipe Custódio Prazeres Pinto Eusébio
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliação e seguimento de doentes com diabetes tipo 2 não controlada (Estudo TULIPA).
 Categoria de Dados pessoais tratados: código do participante, dados sociodemográficos (idade, sexo, peso, altura e escolaridade), hábitos tabágicos, prática de exercício físico, comorbilidades, sinais ou sintomas de pé diabético, história clínica, terapêutica, n.° de episódios de hipoglicemia, valores de glicemia, ações para controlo da diabetes e avaliações subsequentes durante um ano.
 Entidades a quem podem ser comunicados: Não há.

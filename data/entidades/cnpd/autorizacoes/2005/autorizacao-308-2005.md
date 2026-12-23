@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:7392
 title: Autorização da CNPD n.º 308/2005
 short_title: null
-summary: ILDA DOS ANJOS FERNANDES — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ILDA DOS ANJOS FERNANDES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.° 1.140/05
 AUTORIZAÇÃO N.º 302005
-I.1. Ilda dos Anjos Fernandes veio notificar a esta CNPD o tratamento de videovigilância destinado a colocar na sua moradia, de que é proprietária, situada na Rua António Aleixo, n° 15, Broega - Moita.
+[nome] veio notificar a esta CNPD o tratamento de videovigilância destinado a colocar na sua moradia, de que é proprietária, situada na [morada].
 II - Apreciando e Decidindo:
 1. Através da Deliberação n.º 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios gerais e o enquadramento legal sobre o tratamento de dados de videovigilância, tendo aí definido os parâmetros gerais a que o mesmo deve obedecer.
 Destarte, qualquer apreciação jurídica sobre tal matéria deve ter necessariamente em conta o entendimento vertido nessa Deliberação, restando aferir in concreto os pressupostos aludidos na citada Deliberação da CNPD.

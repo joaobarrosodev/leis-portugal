@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:8999
 title: Autorização da CNPD n.º 563/2004
 short_title: null
-summary: FLORBELA SANTOS DA VITÓRIA — Testes de raciocínio indutivo, quetionário, dissertação de doutoramento
+summary: '[nome] — Testes de raciocínio indutivo, quetionário, dissertação de doutoramento'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: FLORBELA SANTOS DA VITÓRIA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. 694/04
-AUTORIZAÇÃO N.° S63 /2004 1. Florbela Santos da Vitória veio notificar o tratamento que serve de suporte à sua dissertação de doutoramento.
+AUTORIZAÇÃO N.° S63 /2004 1. [nome] veio notificar o tratamento que serve de suporte à sua dissertação de doutoramento.
 Os inquéritos - recolha de dados por aplicação de um teste de raciocínio indutivo e de um pequeno questionário (Anexo) - são feitos em instituições do ensino superior. A colaboração é feita na base de voluntariado.
 Os dados recolhidos são anónimos, apenas podendo haver identificação do estudante se este desejar conhecer o seu resultado no teste de raciocínio indutivo. Nesse caso preenche os seus dados num cupão - que é destacado do inquérito e reconhecido através de um código.
 2. Nos termos da Lei 67/98, de 26 de Outubro, a recolha de dados deve ser feita de forma transparente e com respeito pela reserva da vida privada (artigo 2.°), de forma lícita (artigo 5.° n.º 1 al. b) e com observância do direito de informação (artigo 10.°).

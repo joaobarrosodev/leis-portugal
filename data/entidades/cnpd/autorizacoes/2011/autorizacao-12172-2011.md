@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:38959
 title: Autorização da CNPD n.º 12172/2011
 short_title: null
-summary: Pedro Nuno Martins Pires Coelho — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Pedro Nuno Martins Pires Coelho'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Processo n.º 11852/2011
 AUTORIZAÇÃON.° 2172 12011
 I. Do Pedido
-Pedro Nuno Martins Pires Coelho, no âmbito da sua Tese de Doutoramento, notificou à
+[nome], no âmbito da sua Tese de Doutoramento, notificou à
 CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para análise do custo-benefício da cirurgia cardíaca em doentes com mais de 65 anos.
 Serão incluídos no estudo aproximadamente 500 doentes submetidos a cirurgia de revascularização do miocárdio isolada, valvular isolada ou valvular e de revascularização coronária no serviço de Cirurgia Cardiotorácica do Hospital de Santa Marta.
 O médico assistente ou o investigador principal solicitarão consentimento informado, cuja declaração deverá ser arquivada no processo clínico do doente.
@@ -104,7 +104,7 @@ O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 III. Da Conclusão
 Assim, de acordo com as disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.° 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: Pedro Nuno Martins Pires Coelho
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para análise do custo-benefício da cirurgia cardíaca em doentes com mais de 65 anos.
 Categoria de Dados pessoais tratados: código do doente, dados demográficos (sexo, idade, peso, altura, grau de instrução, situação laboral, rendimento mensal do agregado por escalões), história pregressa e co-mobilidades, avaliação da dor, alimentação, tabagismo, terapeutica, apoio sócio-familiar, encaminhamento, meios complementares de diagnóstico, dados de internamento e da operação.
 Entidades a quem podem ser comunicados: Não há.

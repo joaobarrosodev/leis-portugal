@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:9590
 title: Autorização da CNPD n.º 11/2003
 short_title: null
-summary: MARIA TERESA SARMENTO GOMES MOTA — Resultados campanha educacional para o controlo da hipertensão arterial
+summary: '[nome] — Resultados campanha educacional para o controlo da hipertensão arterial'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA TERESA SARMENTO GOMES MOTA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 11 de 11 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. 641/02
 AUTORIZAÇÃO N° 11/03
-A Dr. Maria Teresa Sarmento Gomes Mota, médica cardiologista do Hospital
+A Dr. [nome], médica cardiologista do Hospital
 Pulido Valente veio notificar a CNPD de um tratamento cujo, numa primeira fase, teria como finalidade avaliar "os resultados de uma campanha educacional para o controlo da hipertensão arterial", adiante designada de "CERTA" e, ainda, "o envio de materiais da campanha (mailings)" e numa segunda fase, após anonimização dos dados a realização de "um estudo científico da população hipertensa".
 I - Do tratamento dos dados no âmbito da campanha
 A recolha de dados é feita tendo por base dois inquéritos, os quais servem para avaliar a eficácia da campanha. Designam-se de "inquérito inicial" e "inquérito final". De acordo com estes são recolhidos os seguintes:
@@ -121,8 +121,7 @@ Internet: http://www.cnpd.pt
 
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS fechado à chave. Aqui encontram-se guardadas, ainda por processar automaticamente, a informação relativa aos segundos inquéritos cujas respostas já foram recebidas.
-De acordo com a declaração de "consentimento esclarecido", entregue cerca de 5 (cinco) meses após o início do tratamento, o acesso e a rectificação dos dados pelos titulares é feito através de carta para o Apartado 22-2765 Estoril ou na Avenida de
-Nice, 68, 2765-259 Estoril, telefone 21-4680016.
+De acordo com a declaração de "consentimento esclarecido", entregue cerca de 5 (cinco) meses após o início do tratamento, o acesso e a rectificação dos dados pelos titulares é feito através de carta para o Apartado 22-2765 Estoril ou na [morada], telefone 21-4680016.
 Na aplicação informática "CERTA" existem duas tabelas: "Centros" e "Mailings".
 Na primeira das tabelas existem dois campos: "Centro I" e "Centro 2" onde se encontram registados os nomes dos Centros de Saúde. Na tabela de mailings existem, entre outros, os seguintes campos: Nome, morada, localidade, código postal, número de mailing, nome do médico, centro de saúde, data, enviado novartis, mês.
 O campo "enviado Novartis (ves/No)" encontra-se validado até 01-07-2002, data a partir da qual deixou de o ser.
@@ -134,8 +133,7 @@ Internet: http://www.cnpd.pt
 
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS presente nas duas bases de dados a que se teve acesso), para um ficheiro "quest 1.xls" a ser criado em "c: \CERTA" (Cfr. fls. 26 a 37).
-A empresa "Novartis Farma S.A", sita na Rua do Centro Empresarial - Edifício 8,
-Quinta da Beloura, 2710-444 Sintra, com base num protocolo de colaboração estabelecido entre aquela empresa e a Dr.ª Maria Teresa Sarmento Gomes Mota, coordenadora da campanha, apoia logística e financeiramente a campanha "CERTA", disponibilizando os meios materiais e humanos necessários à sua implementação, designadamente procedendo, sob a orientação e direcção da Dr.
+A empresa "Novartis Farma S.A", sita na [morada], com base num protocolo de colaboração estabelecido entre aquela empresa e a Dr.ª [nome], coordenadora da campanha, apoia logística e financeiramente a campanha "CERTA", disponibilizando os meios materiais e humanos necessários à sua implementação, designadamente procedendo, sob a orientação e direcção da Dr.
 Teresa Mota, à elaboração dos ditos materiais, bem como procedendo à divulgação daquela junto da classe médica, suportando os custos decorrentes da mesma.
 Os resultados da campanha e do estudo que a Dr.ª Teresa Mota pretende desenvolver são de reconhecido interesse científico pela referida empresa farmacêutica, que, entre outras, se dedica à investigação e comercialização de terapêuticas para a saúde humana, designadamente na área cardiovascular.
 A Dr. Teresa Mota, no termos do aludido protocolo, desenvolveu a campanha "CERTA" nos termos e condições acima referidas tendo-se comprometido a proceder ao levantamento estatístico das informações recolhidas, durante, pelo menos um ano e facultar à empresa farmacêutica "Novartis" a possibilidade de divulgação das conclusões do estudo junto da classe médica, sem prejuízo dos interesses de divulgação de outras informações relacionadas com o seu doutoramento.
@@ -194,7 +192,7 @@ Em relação à possibilidade que actualmente existe em relacionar os dados pess
 Face a todo o expendido, a CNPD autoriza o tratamento notificado, devendo a
 Dr Teresa Mota cumprir, no prazo máximo de 15 dias, notificando a CNPD em conformidade, todas as condições estabelecidas na presente autorização, consignando-se, nos termos e para os efeitos do disposto nos artigos 27º, 28° n.º 1 al. a) e artigo 30°, todos da Lei n.º 67/98, que:
 a)
-Responsável: Dr.ª Maria Teresa Sarmento Gomes Mota;
+Responsável: Dr.ª [nome];
 Categoria dos dados tratados: Todos os indicados nos formulários à excepção dos dados seguintes dados pessoais constantes da tabela de mailings da base de dados CERTA: nome do médico, centro de saúde, data, enviado novartis, mês;
 Rua de São Bento, 148 - 3.° - 1200 - 821 LISBOA - Telefone: 213 928 400 - Fax: 213 976 832
 E-mail: geral@cnpd.pt
@@ -211,7 +209,7 @@ Entidade encarregue do processamento da informação: a colaboradora; Susana Fra
 Forma e condição do exercício do direito de acesso e rectificação: a responsável pelo tratamento deve providenciar pela adopção de mecanismos que permitam o titular dos dados exercer tais direitos, por escrito ou pessoalmente, junto de si ou da sua colaboradora;
 g)
 Prazo de conservação: em relação aos dados de identificação pelo período de um mês após o envio do último mailing; quanto aos restantes dados, findo o apuramento dos resultados da campanha. Findo os períodos referidos, os dados devem ser eliminados.
-Notificada a Dr.ª Maria Teresa Sarmento Gomes, nos termos do art. 100° do
+Notificada a Dr.ª [nome] Gomes, nos termos do art. 100° do
 Código do Procedimento Administrativo, não se pronunciou acerca do projecto que lhe foi remetido em 19 de Dezembro de 2002, pelo ofício n.º 3762, pelo que se delibera converter o projecto na presente autorização.
 Nesta conformidade, proceda-se à sua notificação.
 Rua de São Bento, 148 - 3.° - 1200 - 821 LISBOA - Telefone: 213 928 400 - Fax: 213 976 832
@@ -222,7 +220,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Lisboa | 8 /02/2003
 Catainfaumentelastos
-Catarina Sarmento e Castro (relatora)
+Catarina [nome] e Castro (relatora)
 Varges Gomes aden
 Amadeu Guerra craz
 Luís Barroso

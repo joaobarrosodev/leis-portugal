@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:46709
 title: Autorização da CNPD n.º 6523/2012
 short_title: null
-summary: Inês Castelão Dias Ferreira — Tese de mestrado sobre obesidade infantil
+summary: '[nome] — Tese de mestrado sobre obesidade infantil'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Inês Castelão Dias Ferreira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 6523 12012
 I. Do Pedido
-Inês Castelão Dias Ferreira, no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre "A Influência dos Comportamentos Alimentares e do Estatuto Socioeconómico na Prevalência da Obesidade numa População Infantil".
+[nome], no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre "A Influência dos Comportamentos Alimentares e do Estatuto Socioeconómico na Prevalência da Obesidade numa População Infantil".
 Serão incluídos no estudo alunos do 1.º Ciclo do Ensino Básico das escolas do concelho da Covilhã.
 A participação no estudo consiste na resposta a dois inquéritos pelos encarregados de educação, bem como na medição do peso e altura dos alunos, a realizar em contexto escolar.
 Os dados pessoais que a investigadora pretende recolher junto dos pais/encarregados de educação são:
@@ -121,7 +121,7 @@ Porque haverá recolha de dados de menores, terá de haver consentimento a prest
 III. Da Conclusão
 Assim, nos termos das disposições conjugadas do n.° 2 do artigo 7.°, n.º1 do artigo 27°, al. a) do n.º 1 do artigo 28° e art. 30º da Lei de Proteção de Dados, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Inês Castelão Dias Ferreira
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre "A Influência dos Comportamentos
 Alimentares e do Estatuto Socioeconómico na Prevalência da Obesidade numa
 População Infantil".

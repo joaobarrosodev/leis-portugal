@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:75270
 title: Autorização da CNPD n.º 2424/2015
 short_title: null
-summary: Boban Thomas — Estudo "ISCHEMIA - estudo Internacional Comparativo de Eficiência em Saúde dos Abordagens Medicamentosa
-  e Invasiva".
+summary: '[nome] — Estudo "ISCHEMIA - estudo Internacional Comparativo de Eficiência em Saúde dos Abordagens Medicamentosa
+  e Invasiva".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Boban Thomas'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ Processo N.º 6918/2014
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON° 2424 12015 1. Pedido
-Boban Thomas notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar o estudo "ISCHEMIA -
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar o estudo "ISCHEMIA -
 Estudo Internacional Comparativo de Eficiência em Saúde das Abordagens
 Medicamentosa e Invasiva".
 O estudo tem como finalidade obter mais conhecimentos sobre o tratamento de pessoas com isquémia, ou seja, que têm as artérias coronárias entupidas, impedindo uma parte do coração de receber sangue suficiente para poder funcionar normalmente. Para tal serão comparados dois tratamentos padrão: a utilização de medicamentos aliadas a mudanças no estilo de vida e a utilização de um procedimento que abre as artérias obstruídas com um balão e um stent ou cirurgia de bypass.
@@ -136,7 +136,7 @@ A informação tratada é recolhida de forma lícita (artigo 5.°, n.º1 alínea
 O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.° 1 do artigo 30.° da LPD, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, consignando-se o seguinte:
-Responsável pelo tratamento: Boban Thomas;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo "ISCHEMIA - Estudo Internacional Comparativo de Eficiência em
 Saúde das Abordagens Medicamentosa e Invasiva";
 Categoria de Dados pessoais tratados: código do doente; data de nascimento; sexo;

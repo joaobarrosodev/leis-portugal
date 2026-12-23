@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:cnpd:102081
 title: Autorização da CNPD n.º 2219/2017
 short_title: null
-summary: Ana Bagagem Henriques — Comparar a influência da interrupção letiva da Páscoa nos níveis de desempenho da coordenação
-  motora (avaliada por via da bateria de testes KTK) e da força (avaliada por via do dinamómetro) em crianças do 1.º CEB,
-  tendo em conta os níveis de at…
+summary: '[nome] — Comparar a influência da interrupção letiva da Páscoa nos níveis de desempenho da coordenação motora (avaliada
+  por via da bateria de testes KTK) e da força (avaliada por via do dinamómetro) em crianças do 1.º CEB, tendo em conta os
+  níveis de at…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -21,7 +21,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Bagagem Henriques'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -82,7 +82,7 @@ COMISSAO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 2219 12017
 I. Pedido
-Ana Bagagem Henriques, no âmbito de Mestrado em Desporto e Saúde para Crianças e
+[nome], no âmbito de Mestrado em Desporto e Saúde para Crianças e
 Jovens na Escola Superior de Educação e Ciências Sociais do Instituto Politécnico de Leiria, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo intitulado "Efeitos da Interrupção Letiva na Coordenação Motora e Força de Preensão manual em Crianças do 1.° CEB".
 Através deste estudo a responsável pretende verificar se a interrupção letiva da Páscoa influencia a coordenação motora e a força de preensão manual das crianças e comparar estes valores entre sexos, idades e nível de atividade física.
 O estudo terá como participantes os alunos de duas turmas de 2.° ano e de duas turmas de 4.° ano do Agrupamento de Escolas da Batalha. Será solicitado aos encarregados de educação que assinem declaração de consentimento informado.
@@ -115,7 +115,7 @@ As declarações de consentimento informado devem ser mantidas no processo indiv
 Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.º 1 do artigo 30.° da
 LPDP e ainda da condição acima referida, consignando-se o seguinte:
-Responsável pelo tratamento: Ana Bagagem Henriques;
+Responsável pelo tratamento: [nome];
 Finalidade: iEfeitos da Interrupção Letiva na Coordenação Motora e Força de Preensão manual em Crianças do 1.° CEB";
 Categoria de Dados pessoais tratados: código de participação; idade; mês e ano de nascimento; estatura; massa corporal; ano escolar; horas diárias passadas na escola; se frequenta o ATL; se pratica algum desporto extracurricular; testes KTK; força de preensão manual; respostas Questionário IPAQ;
 Entidades a quem podem ser comunicados: Não há.

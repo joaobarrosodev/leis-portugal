@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:101479
 title: Autorização da CNPD n.º 988/2017
 short_title: null
-summary: 'Ana Carina Batista Ascenção — Finalidade Protecção de Pessoas e Bens Instalado em: Tavira'
+summary: '[nome] — Finalidade Protecção de Pessoas e Bens Instalado em: Tavira'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Carina Batista Ascenção'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,8 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Autorização n.º 988/2017
 Pedido
-Ana Carina Batista Ascenção notificou à CNPD um tratamento de dados resultante de videovigilância, com a finalidade de proteção de pessoas e bens, na Rua Poeta Emiliano da
-Costa, n.º 76, 8800-357 Tavira.
+[nome] notificou à CNPD um tratamento de dados resultante de videovigilância, com a finalidade de proteção de pessoas e bens, na [morada].
 Foi proferido o Projeto de Autorização n.º 81/2016, de 29 de novembro de 2016, que, como sentido provável de decisão final, determinava que a CNPD pretende autorizar o tratamento de dados decorrente da utilização de um sistema de videovigilância nos termos descritos na notificação.
 Notificado para se pronunciar, no âmbito do exercício do direito de audiência prévia, nos termos dos artigos 100.° e 101.° do Código do Procedimento Administrativo aprovado pelo
 Decreto-Lei n.º 442/91, de 15 de novembro e revisto pelo Decreto-Lei n.º 6/96, de 31 de janeiro, o responsável nada disse.
@@ -108,7 +107,7 @@ O tratamento de dados pessoais efetuado no âmbito da videovigilância enquadra-
 Deverão ser afixados, em locais bem visíveis, avisos informativos de modo a garantir o direito de informação consagrado no artigo 10.° da LPD.
 Conclusão
 Assim, com os limites fixados e as exceções assinalados, a CNPD pretende autorizar o tratamento notificado ao abrigo do disposto nos artigos 7.°, n.° 2, 28.°, n.º 1, alínea a) e 30.°, n.º 1, da LPD, nos seguintes termos:
-Responsável: Ana Carina Batista Ascenção
+Responsável: [nome]
 Finalidade: Proteção de pessoas e bens
 Categoria de dados pessoais tratados: imagens captadas pelo sistema de videovigilância
 Forma do exercício do direito de acesso: por solicitação presencial ao responsável na sua sede

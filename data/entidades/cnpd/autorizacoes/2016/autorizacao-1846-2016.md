@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:87800
 title: Autorização da CNPD n.º 1846/2016
 short_title: null
-summary: Duarte Maria Abecassis Burnay — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Duarte Maria Abecassis Burnay'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,8 +76,7 @@ validation:
 
 Processo n.º 2622/ 2016
 AUTORIZAÇÃO N.º 1846/ 2016
-Duarte Maria Abecassis Burnay, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no endereço Av da
-Boavista, 2066 a 2072 4100-117 PORTO
+[nome], notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no endereço [morada]
 O sistema é composto por 13 câmaras, colocadas nos seguintes locais:
 Áreas comuns/ Acesso a elevadores/ Pontos de acesso a partir do exterior/ Pontos de acesso interiores/ Garagens/ Zonas internas de circulação.
 Há visualização das imagens em tempo real.
@@ -92,12 +91,11 @@ O tratamento de dados pessoais efetuado no âmbito da videovigilância enquadra-
 1 Disponível em www.cnpd.pt/bin/orientacoes/principiosvideo.htm
 
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, alínea a), 29.º e 30.º, n.º 1.º da LPD, nos seguintes termos:
-Responsável Duarte Maria Abecassis Burnay
+Responsável [nome]
 Finalidade Proteção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso
-Por solicitação escrita/ ao responsável no seguinte endereço/contacto: Av da Boavista, 2066 a 2072 4100-117
-PORTO
+Por solicitação escrita/ ao responsável no seguinte endereço/contacto: [morada]
 Comunicação das imagens
 As imagens só podem ser transmitidas no termos da lei processual penal.
 Detetada a eventual infração penal, o responsável deverá, juntamente com a participação, enviar à autoridade judiciária ou ao órgão de polícia criminal competentes as imagens recolhidas.

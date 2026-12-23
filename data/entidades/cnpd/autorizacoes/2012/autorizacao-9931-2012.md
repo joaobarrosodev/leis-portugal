@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:50049
 title: Autorização da CNPD n.º 9931/2012
 short_title: null
-summary: Raquel Filipa Marques dos Santos — Gravação de aulas
+summary: '[nome] — Gravação de aulas'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Raquel Filipa Marques dos Santos'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON° 993I 12012.
 I. Do Pedido
-Raquel Filipa Marques dos Santos, no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre "O conhecimento da Estatística e da sua didática de futuros professores e educadores de infância".
+[nome], no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre "O conhecimento da Estatística e da sua didática de futuros professores e educadores de infância".
 Serão incluídos no estudo os alunos aprovados na unidade curricular Tópicos de
 Matemática Discreta, Estatística e Probabilidades na modalidade de avaliação contínua no ano 2010/2011 na Escola Superior de Educação de Santarém.
 A participação no estudo consiste na resposta a um conjunto de questionários de autopreenchimento pelos alunos do 3.° ano de Licenciatura, assim como na gravação de entrevistas a alguns alunos do 1.° ano de Mestrado e gravação áudio e vídeo das suas aulas, no local de estágio das unidades curriculares de Prática Pedagógica ou
@@ -120,7 +120,7 @@ Porque haverá recolha de dados de menores, terá de haver consentimento a prest
 Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27.°, al. a) do n.º 1 do artigo 28.° e art. 30.º da Lei de Proteção de Dados, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Raquel Filipa Marques dos Santos
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre iO conhecimento da Estatística e da sua didática de futuros professores e educadores de infância".
 Categoria de Dados pessoais tratados: nome, questionários sobre conhecimentos de estatística e registo áudio e vídeo das aulas onde se aborda a Estatística.
 Entidades a quem podem ser comunicados: Não ha.
@@ -141,7 +141,7 @@ Dos termos e condições fixados na Deliberação n.º 227/ 2007 e na presente
 Autorização decorrem obrigações que o responsável deve cumprir. Deve, igualmente, dar conhecimento dessas condições a todos os intervenientes no circuito de informação.
 Lisboa, 18 de Dezembro de 2012
 Ana Roque, Helena Delgado António, Carlos Campos Lobo, Luís Barroso, Luís Paiva de Andrade (Relator), Vasco Almeida
-Filipa Calvão (Presidente)
+[nome] Calvão (Presidente)
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213 976832 geral@cnpd.pt www.cnpd.pt 21 393 00 39

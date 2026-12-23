@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:6537
 title: Autorização da CNPD n.º 845/2005
 short_title: null
-summary: NUNO MIGUEL NOVAIS SOARES DA SILVA DIAS — Criação de website de convivio entre as pessoas
+summary: '[nome] — Criação de website de convivio entre as pessoas'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: NUNO MIGUEL NOVAIS SOARES DA SILVA DIAS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Proc.° n.º 8963/573/03 845
 Autorização n°
 /05
-Nuno Miguel Novais Soares da Silva Dias vem notificar à CNPD um tratamento de dados com a finalidade de criar um site com o objectivo de estimular o convívio entre as pessoas.
+[nome] vem notificar à CNPD um tratamento de dados com a finalidade de criar um site com o objectivo de estimular o convívio entre as pessoas.
 Os dados em causa são: nome, sexo, data de nascimento, país, distrito, estado civil, habilitações literárias, tipo de corpo, cor dos olhos, cor dos cabelos, raça, número de filhos, hábitos de bebida, hábito de fumador. Dados facultativos são: fotografias e a resposta a questionários.
 A segurança das informações inseridas na base de dados é feita através de medidas que integram a utilização de password de acesso, com cópias de backup dos dados, garantindo-se, também, o acesso restrito a instalações. Existe, também, informação cifrada e sistemas de alarme e resposta.
 Os dados serão recolhidos e actualizados através da Internet.
@@ -96,7 +96,7 @@ Internet: http://www.cnpd.pt
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Em face do exposto e tendo em atenção o disposto nas disposições combinadas dos artigos 28.° e 30.º da Lei 67/98, de 26 de Outubro, autoriza-se o tratamento de dados pessoais notificado, nos seguintes termos:
-Responsável: Nuno Miguel Novais Soares da Silva Dias.
+Responsável: [nome].
 Categorias de dados pessoais tratados: Nome, sexo, data de nascimento, país, distrito, estado civil, habilitações literárias, tipo de corpo, cor dos olhos, cor dos cabelos, raça, número de filhos, hábitos de bebida, hábito de fumador. São dados facultativos são -fotografias e a resposta a questionários.
 Finalidade: Criar um site com o objectivo de estimular o convívio entre as pessoas.
 Interconexões: não se verificam;

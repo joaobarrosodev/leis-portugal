@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:21379
 title: Autorização da CNPD n.º 399/2010
 short_title: null
-summary: ILDA MARIA BAPTISTA REAL RIBEIRO — Estudo/ Projecto de Investigação no âmbito de Tese de Doutoramento em Género,
-  Saúde e Migrações.
+summary: '[nome] — Estudo/ Projecto de Investigação no âmbito de Tese de Doutoramento em Género, Saúde e Migrações.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ILDA MARIA BAPTISTA REAL RIBEIRO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.º 9050/2009
 AUTORIZAÇÃO N.º 399/2010
-Ilda Maria Baptista Real Ribeiro, no âmbito do seu projecto de doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo sobre o género, saúde e migrações.
+[nome], no âmbito do seu projecto de doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo sobre o género, saúde e migrações.
 Este estudo será dividido em duas fases. A primeira fase será composta por um questionário, que será preenchido por um profissional de enfermagem do Centro de Saúde e aplicado uma única vez aos cidadãos migrantes que recorram ao centro de saúde. A segunda consubstancia-se numa entrevista, que será gravada.
 Os questionários são anónimos e deles não consta qualquer elemento que identifique directa ou indirectamente o titular. Todos os indivíduos que aceitem participar no estudo responderão ao questionário, sendo ainda recolhida a assinatura dos participantes, constante da declaração de consentimento informado, que não fica associada às respostas.
 Já na segunda fase do estudo, a entrevista semi-estruturada para aprofundamento de elementos significativos decorrentes dos questionários - que não sejam possíveis de recolher através deste instrumento" - será gravada, havendo por isso recolha do dado voz, apesar de não ser recolhido o nome do participante. Esta fase do estudo será aplicada a um conjunto de indivíduos diferente daquele a que será submetida a primeira fase, uma vez que a primeira será realizada em Lisboa e a segunda em Évora.
@@ -98,7 +97,7 @@ A informação tratada é recolhida de forma lícita (art.° 5°, n.º1 al. a) d
 O fundamento de legitimidade será o consentimento expresso do titular dos dados. A investigadora, na qualidade de responsável pelo tratamento, deverá indicar um contacto aquando da prestação das informações do art. 10° da LPD.
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28°, n.º1, alínea a) e 30° da Lei n.º 67/98, de 26 de Outubro, e as condições e limites fixados na referida
 Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Ilda Maria Baptista Real Ribeiro
+Responsável pelo tratamento: [nome]
 Finalidade: estudo sobre o género, saúde e migrações.
 Categoria de Dados pessoais tratados: idade, sexo, zona onde vive, Centro de Saúde que frequenta, país de origem, ano de chegada a Portugal, motivo da imigração, dificuldades de adaptação, situação profissional, escolaridade, apoio familiar, opinião sobre o atendimento hospitalar, acompanhamento da gravidez em Portugal e voz.
 Entidades a quem podem ser comunicados: Não há.

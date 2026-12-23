@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:51190
 title: Autorização da CNPD n.º 896/2013
 short_title: null
-summary: JOÃO MANUEL VIEIRA CARRIÇO — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOÃO MANUEL VIEIRA CARRIÇO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,8 +80,8 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO n.º 8 96 /2013
 I - Pedido
-João Manuel Vieira Carriço veio notificar, junto da Comissão Nacional de
-Protecção de Dados (CNPD), o tratamento de dados de videovigilância a colocar no seu estabelecimento sito na Rua Lagar de Azinheira, 2490-066 Casal Novo -
+[nome] veio notificar, junto da Comissão Nacional de
+Protecção de Dados (CNPD), o tratamento de dados de videovigilância a colocar no seu estabelecimento sito na [morada]
 Autoguia.
 Pretende-se a colocação de 1 câmara na entrada das instalações.
 Não há Comissão de Trabalhadores.
@@ -137,7 +137,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 III. Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigos 7.°, n.° 2, e 28.°, n.° 1, alínea a), da LPD e Decreto-Lei n.° 101/2008, de 16 de junho) - devendo ser observadas as seguintes condições:
-A. Responsável pelo tratamento - João Manuel Vieira Carriço.
+A. Responsável pelo tratamento - [nome].
 B. Finalidade - Proteção de pessoas e bens.
 C. Categoria de dados pessoais tratados: imagens.
 D. Transmissão de dados pessoais: Os dados só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação -enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.

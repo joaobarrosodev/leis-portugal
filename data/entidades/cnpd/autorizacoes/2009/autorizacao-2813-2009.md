@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:17437
 title: Autorização da CNPD n.º 2813/2009
 short_title: null
-summary: ALÍPIO PAIS BATISTA — Videovigilância - Loja
+summary: '[nome] — Videovigilância - Loja'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ALÍPIO PAIS BATISTA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSAO NACIONAL
 DE PROTECÇÃO DE DADOS
 Pro. n.° 4641/09
 AUTORIZAÇÃO N.° Z813/2009
-Alípio Pais Baptista veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas Rua António Aleixo, n.º32 A, em Massamá.
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas [morada].
 O responsável pelo tratamento declara que não existe comissão de trabalhadores.
 Pretende-se colocar 2 câmaras que abrangem as seguintes áreas: balcão de atendimento, caixa registadora e panorâmica da sala.
 Através da deliberação n.° 61/2004, de 19 de Abril('), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -97,7 +97,7 @@ Verifica-se que a utilização do sistema agora notificado se destina a assegura
 Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequado, pertinente e não excessivo em relação à finalidade (artigo 5.° n.° 1 al. c) da Lei 67/98).
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a actividade laboral segundo o artigo 20.° do Código do Trabalho (*).
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 8." n." 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Alípio Pais Baptista 2. Finalidade - Protecção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11. da Lei 67/98.
 5. Direito de Informação - Deverão ser afixados, em locais bem visíveis, avisos que informem as pessoas sobre a recolha de imagem com os seguintes dizeres: «Para sua protecção, este lugar encontra-se sob vigilância de um circuito fechado de televisão, procedendo-se à gravação de imagens» (Art.º13.º n.º3 do Decreto-Lei n."35/2004, de 21 de Fevereiro).

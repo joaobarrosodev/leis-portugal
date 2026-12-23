@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:17751
 title: Autorização da CNPD n.º 3018/2009
 short_title: null
-summary: CARLOS MIGUEL SALAS GONÇALVES BATISTA — Videovigilância - Residência
+summary: '[nome] — Videovigilância - Residência'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CARLOS MIGUEL SALAS GONÇALVES BATISTA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n° 10170/08
-AUTORIZAÇÃO N° 010/2009 1. Carlos Miguel Salas Gonçalves Batista veio notificar o tratamento de videovigilância na sua propriedade. (Rua Ferreira Castro 22 Moita)
+AUTORIZAÇÃO N° 010/2009 1. [nome] veio notificar o tratamento de videovigilância na sua propriedade. (Rua Ferreira Castro 22 Moita)
 Pretende-se a colocação de 3 câmaras nas zonas exteriores da casa (focando a via pública).
 Através da deliberação n° 61/2004, de 19 de Abril (), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
 Na apreciação das condições de tratamento de videovigilância pela entidade responsável importa dar especial atenção aos aspectos relativos à pertinência e ao princípio da proporcionalidade (artigo 5.° n°. 1 al. c) da Lei 67/98, de 26 de
@@ -102,7 +102,7 @@ Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática
 Não se autoriza a recolha de imagens na via pública, já que tal permite aos responsáveis uma intromissão desproporcionada na liberdade de movimentos e mesmo na privacidade de transeuntes e terceiros.
 Contudo a CNPD admite a recolocação das câmaras desde que não se capte a via pública ou propriedade de terceiros.
 Considera-se, por isso, legitimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.º 2 e 28 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda as seguintes condições:
-1. Responsável pelo tratamento - Carlos Miguel Salas Gonçalves Batista.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciara a competente as imagens recolhidas.
 4. Visualização da imagens pelos responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98.
@@ -132,7 +132,7 @@ Dias úteis das 10 às 13 h 3 duvidas@cnpd.pt
 
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
-Ana Roque, Carlos Lobo, Helena Delgado António, Vasco Almeida (Relator), Luís
+Ana Roque, [nome] Lobo, Helena Delgado António, Vasco Almeida (Relator), Luís
 Barroso, Luís Paiva de Andrade
 Luís Lingnau da Silveira (Presidente).
 Rua de São Bento, 148-3° • 1200-821 LISBOA

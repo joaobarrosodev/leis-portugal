@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:57560
 title: Autorização da CNPD n.º 6999/2013
 short_title: null
-summary: HU JUN MING — video
+summary: '[nome] — video'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: HU JUN MING'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,13 +80,13 @@ COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS 6999
 AUTORIZAÇÃO N°
 /2013
-Hu Jun Ming veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Av. João 23, 21/27 em Paços de Ferreira.
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada].
 Não existe Comissão de Trabalhadores.
 Pretende-se colocar 32 câmaras que abrangem os corredores de exposição de produtos e caixa.
 Verifica-se que a utilização do sistema agora notificado se destina a assegurar a «proteção de pessoas e bens». Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de atos ilícitos.
 Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequado, pertinente e não excessivo em relação à finalidade (artigo 5.°, n.° 1, alínea c), da Lei n.° 67/98, de 26 de outubro - LPD).
 Considera-se, por isso, legítimo o tratamento (artigo 7.°, n.º 2 e 28.°, n.° 1, alínea a), da LPD), que se autoriza nos seguintes termos:
-1. Responsável pelo tratamento - Hu Jun Ming 2. Finalidade - Proteção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Proteção de pessoas e bens.
 3. Comunicação de dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da LPD.
 5. Direito de Informação - Deverão ser afixados, em locais bem visíveis, avisos que informem as pessoas sobre a recolha de imagem nos termos do disposto no artigo 31.°, n.º5, da Lei n.º 34/2013, de 16 de maio.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:19974
 title: Autorização da CNPD n.º 4853/2009
 short_title: null
-summary: Ricardo Manuel Faria da Rocha — Videovigilância - Instalações
+summary: '[nome] — Videovigilância - Instalações'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ricardo Manuel Faria da Rocha'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSAO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.° 4525/07
 AUTORIZAÇÃO N.° 4853/2009
-Ricardo Manuel Faria da Rocha veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas no Caminho da Esperança, n.º 134, Porto Judeu em
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas no [morada]
 Angra do Heroismo.
 O responsável pelo tratamento declara que não existe comissão de trabalhadores.
 Pretende-se colocar 8 câmaras que abrangem as seguintes áreas: interior das salas do restaurante, cozinha, hall/circulação, passagem de serviço, copa e entrada.
@@ -101,7 +101,7 @@ Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequad
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a actividade laboral segundo o artigo 20.º do Código do Trabalho (). Neste sentido, a
 CNPD considera, que as câmaras colocadas na cozinha e na copa devem ser recolocadas apenas na direcção entrada/saída, sem captar o interior das referidas zonas. Pretende-se desta forma, proteger os trabalhadores, dissuadindo, no entanto, da prática de actos ilícitos por terceiros estranhos às instalações.
 Considera-se, por isso, legitimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Ricardo Manuel Faria da Rocha 2. Finalidade - Protecção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98.
 (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf

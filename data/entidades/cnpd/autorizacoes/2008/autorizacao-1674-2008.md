@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:7375
 title: Autorização da CNPD n.º 1674/2008
 short_title: null
-summary: SANDRA CARLA FONSECA NUNES — Estudo epidemiológico, observacional, - osteoartrose esta Au. é a ratificar
+summary: '[nome] — Estudo epidemiológico, observacional, - osteoartrose esta Au. é a ratificar'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: SANDRA CARLA FONSECA NUNES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.° 5975/08
 AUTORIZAÇÃO N.º1674/2008
-Sandra Carla Fonseca Nunes notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo epidemiológico, observacional, com o objectivo de contribuir para o processo de adaptação e validação cultural e linguística de escalas de medida da osteoartrose.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo epidemiológico, observacional, com o objectivo de contribuir para o processo de adaptação e validação cultural e linguística de escalas de medida da osteoartrose.
 O estudo decorrerá nas instituições de saúde (centrais, distritais e concelhias) que aderirem ao estudo. Será obtido o consentimento expresso dos doentes que reúnam os critérios de inclusão e aceitem participar no estudo.
 A escolha da amostra será efectuada pelos profissionais de saúde assistentes. As declarações de consentimento deverão ser guardadas por esses profissionais de saúde junto do respectivo processo.
 Aos titulares que aceitem participar serão aplicados dois questionários de auto-preenchimento ou por entrevista pessoal ou telefónica, o primeiro no início do tratamento e o segundo após quatro semanas.
@@ -96,7 +96,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 O fundamento de legitimidade será o consentimento expresso do titular dos dados.
 Assim, tendo em atenção o disposto disposições combinadas dos artigos 28°, n.º1, alínea a) e 30° da Lei n.º 67/98, de 26 de Outubro, e as condições e limites fixados na referida Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Sandra Carla Fonseca Nunes
+Responsável pelo tratamento: [nome]
 Finalidade: estudo epidemiológico, observacional, com o objectivo de contribuir para o processo de adaptação e validação cultural e linguística de escalas de medida da osteoartrose.
 Categoria de Dados pessoais tratados: Código da instituição, n.º de processo, sexo, idade, dados antropométricos, profissão, situação profissional, habilitações literárias, situação familiar, sintomas, dor, actividades da vida diária, actividades desportivas e de lazer, qualidade de vida, escalas de avaliação dos factores.
 Entidades a quem podem ser comunicados: Não há comunicação.

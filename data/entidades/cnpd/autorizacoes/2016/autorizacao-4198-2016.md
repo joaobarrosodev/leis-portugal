@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:90427
 title: Autorização da CNPD n.º 4198/2016
 short_title: null
-summary: Sónia Maria Marques Rodrigues — Formação profissionall
+summary: '[nome] — Formação profissionall'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Sónia Maria Marques Rodrigues'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N° 4198 12016
 I. Pedido
-Sónia Maria Marques Rodrigues, no âmbito de Doutoramento em Ciências da
+[nome], no âmbito de Doutoramento em Ciências da
 Educação, especialidade de Formação de Professores, pela Faculdade de Psicologia e Ciências da Educação da Universidade de Coimbra notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um projeto de investigação intitulado "Perfil ético dos professores na sociedade do conhecimento".
 Trata-se de estudo cujo objetivo consiste em conhecer e refletir criticamente o perfil ético dos professores na sociedade do conhecimento. Para tanto a responsável pretende abordar a perspetiva dos professores, dos alunos e dos formadores de professores.
 O estudo é qualitativo, sendo utilizadas metodologias qualitativas para recolha de dados, designadamente entrevistas semiestruturadas (professores e formadores de professores) e questionários abertos (alunos). As entrevistas serão objeto de gravação em formato áudio.
@@ -117,7 +117,7 @@ A informação tratada é recolhida de forma lícita (cf. alínea a) do n.º 1 d
 LPD), para finalidades determinadas, explícitas e legítimas (cf. alínea b) do mesmo artigo).
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.° 2 do artigo 7.°, da alínea a) do n.° 1 do artigo 28.° e do n.° 1 do artigo 30.° da LPDP, consignando-se o seguinte:
-Responsável pelo tratamento: Sónia Maria Marques Rodrigues;
+Responsável pelo tratamento: [nome];
 Finalidade: projeto de investigação intitulado "Perfil ético dos professores na sociedade do conhecimento";
 Categoria de Dados pessoais tratados: código de participação; género; idade; situação profissional/escolar; instituição de formação inicial frequentada; grupo de docência;
 questões sobre ética docente; opiniões sobre a formação ética dos professores, seus deveres e direitos; relato de incidentes; voz.

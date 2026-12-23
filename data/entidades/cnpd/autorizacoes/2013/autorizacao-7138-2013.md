@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:57679
 title: Autorização da CNPD n.º 7138/2013
 short_title: null
-summary: Sara Maria Pauperio Ribeirinho Machado — Tese de doutoramento
+summary: '[nome] — Tese de doutoramento'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Sara Maria Pauperio Ribeirinho Machado'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 1 de 1 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Proc. N.: 7028/2013 1
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 DELIBERAÇÃON.° 7138 / 2013
-Sara Maria Paupério Ribeirinho Machado, no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre os efeitos de curto e longo prazo de um incentivo específico (isenção do pagamento de taxas moderadoras na utilização de serviços de urgência) na motivação dos portugueses para a dádiva de sangue.
+[nome], no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre os efeitos de curto e longo prazo de um incentivo específico (isenção do pagamento de taxas moderadoras na utilização de serviços de urgência) na motivação dos portugueses para a dádiva de sangue.
 O estudo terá como amostra os utentes que, entre 2003 e 2012, se deslocaram aos serviços de urgência do Serviço Nacional de Saúde.
 Os dados que se pretendem recolher são: data de nascimento, sexo, estatuto de dador de sangue, validade do estatuto, código postal, data das deslocações às urgências entre 2003 e 2012 e código de triagem de Manchester.
 Será solicitada a colaboração da Administração Central do Sistemas da Saúde (ACSS)

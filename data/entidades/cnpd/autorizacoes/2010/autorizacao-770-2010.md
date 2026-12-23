@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:21749
 title: Autorização da CNPD n.º 770/2010
 short_title: null
-summary: ÂNGELA ROSA PINHO DA COSTA MAIA — estudo observacional para identificar as necessiadades psicossociais e respostas
-  sociais existentes entre os doentes infectados pelo VIH/Sida…
+summary: '[nome] — estudo observacional para identificar as necessiadades psicossociais e respostas sociais existentes entre
+  os doentes infectados pelo VIH/Sida…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ÂNGELA ROSA PINHO DA COSTA MAIA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.º 371/2010
 AUTORIZAÇÃO N.º770/2010
-Ângela Rosa Pinho da Costa Maia notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para identificar as necessidades psicossociais e respostas sociais existentes entre os doentes infectados pelo VIH/SIDA na região norte de
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para identificar as necessidades psicossociais e respostas sociais existentes entre os doentes infectados pelo VIH/SIDA na região norte de
 Portugal.
 O estudo visa explorar e descrever variáveis demográficas e sociais de doentes infectados por
 VIH/SIDA, tendo em vista a aquisição de um melhor conhecimento da realidade social dos participantes e contribuir para a melhoria dos cuidados prestados.
@@ -104,7 +104,7 @@ No que concerne à recolha e tratamento do dado estado civil, a responsável pel
 O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 Assim, nos termos do artigo 28°, n.º1, alínea d), com as condições e limites fixados na referida
 Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o acesso aos dados pessoais dos doentes, constantes dos processos clínicos, para a elaboração do presente estudo.
-Responsável pelo tratamento: Ângela Rosa Pinho da Costa Maia
+Responsável pelo tratamento: [nome]
 Finalidade: estudo observacional para identificar as necessidades psicossociais e respostas sociais existentes entre os doentes infectados pelo VIH/SIDA na região norte de Portugal.
 Categoria de Dados pessoais tratados: código do doente, variáveis demográficas (sexo, data de nascimento, naturalidade, nacionalidade, habilitações literárias e estado civil) e variáveis psicossociais (situação profissional, fonte de rendimento económico, redes de apoio e sociabilidades, condições/situação de saúde, condições de habitabilidade, equipamentos e serviços de apoio, respostas sociais existentes nos concelhos da zona norte, estado de Humor actual, história de adversidade).
 Entidades a quem podem ser comunicados: Não há.

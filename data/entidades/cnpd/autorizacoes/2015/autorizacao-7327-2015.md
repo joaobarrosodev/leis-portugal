@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:80147
 title: Autorização da CNPD n.º 7327/2015
 short_title: null
-summary: Maria Teresa Correia da Silva — Gestão de Processos Clínicos
+summary: '[nome] — Gestão de Processos Clínicos'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria Teresa Correia da Silva'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 7327/20 15
 I - O Pedido
-Maria Teresa Correia da Silva notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de gestão de processos clínicos.
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de gestão de processos clínicos.
 A requerente desenvolve a atividade de medicina dentária.
 Os dados pessoais objeto de registo são os seguintes: Nome, data de nascimento, estado civil, NIF, morada, n° de telefone, profissão, história clínica, odontograma, histórico dos tratamentos, sistema de saúde.
 Os dados são recolhidos de forma direta, presencialmente.
@@ -117,7 +117,7 @@ DE PROTECÇÃO DE DADOS
 III - Conclusão
 Nestes termos e ao abrigo do disposto nos artigos 7.º n.º 4 e 30.º da LPD, a Comissão
 Nacional de Protecção de Dados autoriza o tratamento notificado, consignando-se o seguinte:
-Responsável: Maria Teresa Correia da Silva
+Responsável: [nome]
 Finalidade: gestão de processos clínicos
 Categorias de dados pessoais tratados: nome, data de nascimento, estado civil, NIF, morada, n° de telefone, profissão, história clínica, odontograma, histórico dos tratamentos, sistema de saúde
 Comunicação de dados: não há

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:48998
 title: Autorização da CNPD n.º 8777/2012
 short_title: null
-summary: GAOQING XIANG — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: GAOQING XIANG'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -77,7 +77,7 @@ validation:
 Processo n° 10112/0811 r
 COMISSÃO NACIONAL
 DEPROTECÇÃO DE DADOS
-AUTORIZAÇÃO N° g:f- J1- 12012 1. Gaoqing Xiang, Lda. veio notificar o tratamento de videovigilância a realizar nas suas instalações. (Estrada Benfica, nO729, A-B, 1500-029 Lisboa)
+AUTORIZAÇÃO N° g:f- J1- 12012 1. [nome], Lda. veio notificar o tratamento de videovigilância a realizar nas suas instalações. ([morada])
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se acolocação de 8 câmaras nas áreas comerciais.
 Através da deliberação nO61/2004, de 19 de Abril(1), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -101,7 +101,7 @@ c) da Lei 67/98).
 Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de atos Ilícitos - tarefa que é desempenhada na prossecução do interesse público, em complementaridade e subsidiariedade face às competências das forças e serviços de segurança - podendo a informação recolhida vir a ser utilizada como prova da infração.
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a atividade laboral segundo o artigo 20.0 do Código do Trabalho (2).
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 1.o n.o 2 e 28 n.o 1aI. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Gaoqing Xiang, Lda.
+1. Responsável pelo tratamento - [nome], Lda.
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal-os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:16999
 title: Autorização da CNPD n.º 2482/2009
 short_title: null
-summary: João António Ricardo — Videovigilância - Instalações
+summary: '[nome] — Videovigilância - Instalações'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: João António Ricardo'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Proc. n.° 5002/07
 AUTORIZAÇÃO N.° 2482 12009
 I. O pedido
-João António Ricardo veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Rua Fonte Vila, n.º8, Leça da Palmeira em Matosinhos.
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada].
 O responsável pelo tratamento declara que não existe comissão de trabalhadores.
 Pretende-se colocar 4 câmaras que abrangem as seguintes áreas: cozinha, sala de jantar, e balcão.
 II. Análise
@@ -102,7 +102,7 @@ Assim, considera a CNPD que a colocação de câmaras no interior da cozinha se 
 A dissuasão que se pretende fazer através do tratamento de imagens não deve sobrepor-se aos direitos dos trabalhadores, pelo que, deve a câmara ser colocada de forma a apenas captar o acesso à cozinha sem captar o seu interior.
 III. Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.º 2 e 28.° n.° 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - João António Ricardo 2. Finalidade - Protecção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

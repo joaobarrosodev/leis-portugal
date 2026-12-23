@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:57305
 title: Autorização da CNPD n.º 6778/2013
 short_title: null
-summary: José Luís de Almeida Cabral — Estudo observacional para avaliação dos mediadores inflamatórios, comparando os efeitos
-  do poliacrilato super absorvente com o penso com prata em queimaduras…
+summary: '[nome] — Estudo observacional para avaliação dos mediadores inflamatórios, comparando os efeitos do poliacrilato
+  super absorvente com o penso com prata em queimaduras…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: José Luís de Almeida Cabral'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 6778 12013
 I. Do Pedido
-José Luís de Almeida Cabral notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliação dos mediadores inflamatórios, comparando os efeitos do poliacrilato super absorvente com o penso com prata em queimaduras.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliação dos mediadores inflamatórios, comparando os efeitos do poliacrilato super absorvente com o penso com prata em queimaduras.
 O estudo pretende comparar os resultados de dois pensos (TenderWet® e Acticoat®)
 no tratamento de queimaduras.
 Serão incluídos no estudo aproximadamente vinte indivíduos, com idades compreendidas entre os dezoito e os oitenta anos, que sofram de uma queimadura em segundo grau, a receber acompanhamento médico no Centro Hospitalar e
@@ -110,7 +110,7 @@ LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) d
 III. Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da LPD, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, a CNPD autoriza o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: José Luís de Almeida Cabral
+Responsável pelo tratamento: [nome]
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213 976 832 geral@cnpd.pt www.cnpd.pt 21 393 00 39
@@ -130,7 +130,7 @@ Prazo de conservação: A chave de codificação dos dados do titular deve ser d
 Dos termos e condições fixados na Deliberação n.º 227/ 2007 e na presente
 Autorização decorrem obrigações que o responsável deve cumprir. Deve, igualmente, dar conhecimento dessas condições a todos os intervenientes no circuito de informação.
 Lisboa, 01 de outubro de 2013
-Luís Paiva de Andrade (Relator), Carlos Campos Lobo, Vasco Almeida
+[nome] Paiva de Andrade (Relator), Carlos Campos Lobo, Vasco Almeida
 Ana Roque (Vogal em substituição da Presidente)
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

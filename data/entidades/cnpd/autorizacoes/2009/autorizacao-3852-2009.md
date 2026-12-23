@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:18660
 title: Autorização da CNPD n.º 3852/2009
 short_title: null
-summary: ANA MARTINS DA SILVA (HOSPITAL GERAL DE SANTO ANTÓNIO) — ESTUDO GENÉTICO EM DOENTES COM ESCLEROSE MÚLTIPLA
+summary: '[nome] (HOSPITAL GERAL DE SANTO ANTÓNIO) — ESTUDO GENÉTICO EM DOENTES COM ESCLEROSE MÚLTIPLA'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANA MARTINS DA SILVA (HOSPITAL GERAL DE SANTO ANTÓNIO)'
+- 'Entidade: [nome] (HOSPITAL GERAL DE SANTO ANTÓNIO)'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.° 4874/2009 3852
 AUTORIZAÇÃO N.° 12009
-Ana Martins da Silva notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para identificar os "genótipos dos receptores KIRs e os seus ligandos - HLA-Cw em doentes com Esclerose Múltipla".
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para identificar os "genótipos dos receptores KIRs e os seus ligandos - HLA-Cw em doentes com Esclerose Múltipla".
 O Laboratório de Imonugenética UMIB e o Serviço de Neurologia do Hospital Geral de Santo
 António são entidades encarregues do processamento da informação.
 Serão recolhidos dados através do acesso ao processo clínico do doente.
@@ -98,7 +98,7 @@ DE PROTECÇÃO DE DADOS
 O fundamento de legitimidade será o consentimento expresso do titular dos dados.
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28°, n.º1, alínea a) e 30° da Lei n.º 67/98, de 26 de Outubro, as condições e limites fixados na referida
 Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Ana Martins da Silva
+Responsável pelo tratamento: [nome]
 Finalidade: estudo observacional para identificar os "genótipos dos receptores KIRs e os seus ligandos - HLA-Cw em doentes com Esclerose Múltipla
 Categoria de Dados pessoais tratados: código do doente, dados demográficos (idade, sexo), situação clínica relacionada com a patologia, avaliações clínicas neurológicas, exames neuropsicológicos e amostra de sangue.
 Entidades a quem podem ser comunicados: Não há.

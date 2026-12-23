@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:11064
 title: Autorização da CNPD n.º 12/1997
 short_title: null
-summary: ANÍBAL FERNANDO VEIGA HENRIQUES — Consultório, Base de dados, doentes
+summary: '[nome] — Consultório, Base de dados, doentes'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANÍBAL FERNANDO VEIGA HENRIQUES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -82,7 +82,7 @@ DE DADOS
 PESSOAIS
 INFORMATIZADOS
 AUTORIZAÇÃO N.72/97
-Aníbal Fernando Veiga Henriques, médico, solicita autorização para manutenção do seu tratamento informático relativo ao registo de consultas dos seus doentes.
+[nome], médico, solicita autorização para manutenção do seu tratamento informático relativo ao registo de consultas dos seus doentes.
 1- Estando perante um tratamento de dados sensíveis, relativos ao estado de saúde das pessoas em causa, a autorizaçãorequerida deverá respeitar o disposto no Art.º 17.° n.º 2 do Art.º 17.° da Lei 10/91, de 29/04, na redacção dada pela
 Lei 28/94, de 29/08.
 Assim sendo, para além de deverem ser asseguradas garantias de não discriminação dos respectivos doentes, o consentimento dos mesmos para tal tratamento informático deverá ser expresso, devendo também e, previamente, ser dado conhecimento da existência de tal tratamento e das suas finalidades.
@@ -97,7 +97,7 @@ DE DADOS
 PESSOAIS
 INFORMATIZADOS
 Assim sendo e nestas condições, DELIBERA esta CNPDPI autorizar o tratamento informático referido, nos seguintes termos :
-Responsável - Aníbal Fernando Veiga Henriques, médico, residente na Rua da
+Responsável - [nome]
 Madressilva, n.° 2-B, c/v, Dt.°, 2725 Mem Martins Tel. e Fax- 9216790 ;
 Finalidade - Registo de consultas ;
 Caracter. - Computador pessoal isolado - gestão de base de dados e linguagem de programação ;

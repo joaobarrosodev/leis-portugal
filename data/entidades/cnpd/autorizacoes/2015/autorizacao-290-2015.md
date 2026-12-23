@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:72844
 title: Autorização da CNPD n.º 290/2015
 short_title: null
-summary: Jacqueline Frances Austin — Autorização Jacqueline Frances Austin
+summary: '[nome] — Autorização [nome]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Jacqueline Frances Austin'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,7 +76,7 @@ validation:
 
 Processo n.º 452/ 2015
 AUTORIZAÇÃO N.º 290/ 2015
-Jacqueline Frances Austin notificou um tratamento de dados pessoais decorrente do controlo de utilização para fins privados das tecnologias de informação e comunicação, com a finalidade de
+[nome] notificou um tratamento de dados pessoais decorrente do controlo de utilização para fins privados das tecnologias de informação e comunicação, com a finalidade de
 Gestão dos meios da empresa.
 Foi declarado:
  Ser objeto de controlo o correio eletrónico/acesso à Internet ;
@@ -100,13 +100,13 @@ Internet
 Assim, com os limites fixados e com os fundamentos constantes na Deliberação n.º 1638/2013, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, alínea a), 29.º e 30.º, n.º 1.º da LPD, nos seguintes termos:
 1 Disponível em http://www.cnpd.pt/bin/orientacoes/Delib_controlo_comunic.pdf
 
-Responsável Jacqueline Frances Austin
+Responsável [nome]
 Finalidade Gestão dos meios da empresados trabalhadores
 Categoria de dados pessoais tratados
 - Identificação do utilizador;
 - Endereço do remetente;
 Forma de exercício do direito de acesso
-Por solicitação escrita/ ao responsável no seguinte endereço/contacto:Largo Alberto Leitao 4, Penacova 3360-341
+Por solicitação escrita/ ao responsável no seguinte endereço/contacto:[morada]
 Comunicação de Dados Não há
 Interconexões Não há
 Fluxo transfronteiriço para países terceiros Não há

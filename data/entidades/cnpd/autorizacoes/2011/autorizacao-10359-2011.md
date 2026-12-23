@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:37077
 title: Autorização da CNPD n.º 10359/2011
 short_title: null
-summary: Ana Maria dos Santos Rodrigues de Mendonça Costa — estudo clinico
+summary: '[nome] — estudo clinico'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Maria dos Santos Rodrigues de Mendonça Costa'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Processo n.° 1839/2011
 AUTORIZAÇÃON.º 0359 12011
 Do Pedido
-Ana Maria dos Santos Rodrigues de Mendonça Costa, médica, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar o impacto da intervenção familiar no controlo metabólico, qualidade de vida e conhecimentos sobre diabetes em doentes diabéticos tipo 2.
+[nome], médica, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar o impacto da intervenção familiar no controlo metabólico, qualidade de vida e conhecimentos sobre diabetes em doentes diabéticos tipo 2.
 O estudo será aplicado a doentes com a patologia, que apresentem mau controlo metabólico (HbA1c de 8,0% ou superior), inscritos na USF de Villa Longa, seguidos no programa de Saúde do Diabético da referida instituição, e seus familiares.
 Os doentes seleccionados nomearão um familiar para conjuntamente participar no estudo.
 Serão criados dois grupos (controlo e de intervenção) por onde serão distribuídos, de forma aleatória, os participantes. No grupo controlo, os doentes manterão as consultas de vigilância com o seu médico de família, terão acompanhamento nutricional e participarão em sessões de educação. No grupo de intervenção, os doentes manterão o programa de vigilância proposto pelo seu médico de família, serão acompanhados em consulta de Nutrição e participarão nas sessões de educação juntamente com os seus familiares. Os participantes deste grupo serão, ainda, avaliados e acompanhados por um psicólogo.
@@ -107,7 +107,7 @@ II.
 Da Conclusão
 Assim, de acordo com as disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.° 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: Ana Maria dos Santos Rodrigues de Mendonça Costa
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliar o impacto da intervenção familiar no controlo metabolico, qualidade de vida e conhecimentos sobre diabetes em doentes diabéticos tipo 2.
 Categoria de Dados pessoais tratados: código do doente, dados sócio-demográficos (sexo, idade, peso, altura, estado civil e escolaridade), hemoglobina, anos de evolução da Diabetes
 Mellitus, presença de complicações, medicação efectuada, nível de conhecimentos sobre a doença por parte do doente e dos seus familiares mais próximos, satisfação com o tratamento, questionário de auto-percepção da qualidade de vida e preocupações com a doença

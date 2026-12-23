@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:22952
 title: Autorização da CNPD n.º 1730/2010
 short_title: null
-summary: ANTÓNIO JOAQUIM PESSANHA DE FIGUEIREDO DE CARVALHO E MELO — FICHEIRO MÉDICO
+summary: '[nome] — FICHEIRO MÉDICO'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANTÓNIO JOAQUIM PESSANHA DE FIGUEIREDO DE CARVALHO E MELO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc 5074/09
 AUTORIZAÇÃO N.º 17392010
-António Joaquim Pessanha de Figueiredo de Carvalho e Melo, médico com especialidade em medicina do trabalho, com endereço em Casa de Vilarinho de São Romão, 5060-630 Vilarinho de São Romão, veio notificar o tratamento relativo à gestão de processo clínico de utentes do seu consultório, organizado segundo duas vertentes distintas: recolha de dados identificativos do utente facultados voluntariamente pelo próprio para efeitos de registo de contacto; e recolha e tratamento de dados clínicos do Utente.
+[nome], médico com especialidade em medicina do trabalho, com endereço [morada] o tratamento relativo à gestão de processo clínico de utentes do seu consultório, organizado segundo duas vertentes distintas: recolha de dados identificativos do utente facultados voluntariamente pelo próprio para efeitos de registo de contacto; e recolha e tratamento de dados clínicos do Utente.
 1. Os dados contidos em cada registo são dados de identificação, dados de contacto e dados clínicos, referentes ao histórico da saúde.
 2. De acordo com a informaçao constante do quadro 11 afigura-se que foram adoptadas cautelas em matéria de medidas de segurança. Os dados de saúde deverão estar separados logicamente dos dados de identificação, nos termos do artigo 15°, n° 3, da Lei n° 67/98.
 3. Os titulares dos dados dão o seu consentimento informado, em campo próprio do formulário de recolha de dados, nos termos do artigo 7.9, n.º 2, da
@@ -91,8 +91,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Em face do exposto, autoriza-se o tratamento de dados por parte do
 Requerente (cf. artigo 27.° e 28.° da Lei 67/98) consignando-se, nos termos do artigo 30.°, o seguinte:
-1. Responsável: António Joaquim Pessanha de Figueiredo de
-Carvalho e Melo 2. Categorias de dados pessoais tratados: identificação do doente, dados clínicos.
+1. Responsável: [nome] 2. Categorias de dados pessoais tratados: identificação do doente, dados clínicos.
 3. Finalidade: gestão de processo de utentes do consultório clínico.
 5. Forma de exercício do direito de acesso e rectificação: Por solicitação verbal ou escrita do utente junto do responsável.
 6. Eventuais interconexões : Não há.
@@ -100,5 +99,5 @@ Carvalho e Melo 2. Categorias de dados pessoais tratados: identificação do doe
 8. Conservação: Os dados podem ser conservados por 5 anos, contados após a última actualização.
 Lisboa, 3 Maio de 2010.
 Ana Roque (relatora), Carlos Campos Lobo, Luís Barroso, Helena Delgado
-António, Luís Paiva de Andrade, Vasco Almeida
+[nome], Luís Paiva de Andrade, Vasco Almeida
 Luis Lingnau da Silveira (Presidente)

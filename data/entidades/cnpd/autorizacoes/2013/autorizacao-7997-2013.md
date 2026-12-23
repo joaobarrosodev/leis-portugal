@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:58544
 title: Autorização da CNPD n.º 7997/2013
 short_title: null
-summary: Andreia Filipa Sequeira Eiras — Estudo Observacional sobre "Polimedicação e prescrição de fármacos potencialmente
-  inapropriados em pessoas com mais de 65 anos numa área urbana do Porto".
+summary: '[nome] — Estudo Observacional sobre "Polimedicação e prescrição de fármacos potencialmente inapropriados em pessoas
+  com mais de 65 anos numa área urbana do Porto".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Andreia Filipa Sequeira Eiras'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N. 799.7 12013
 I. Do Pedido
-Andreia Filipa Sequeira Eiras, médica, Interna do 3.° ano de formação específica de
+[nome], médica, Interna do 3.° ano de formação específica de
 Medicina Geral e Familiar da Unidade de Saúde Familiar Rainha D. Amélia, notificou à
 CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre a "Polimedicação e prescrição de fármacos potencialmente inapropriados em pessoas com mais de 65 anos numa área urbana do Porto".
 A amostra do estudo será constituída por aproximadamente oitocentos utentes da
@@ -111,7 +111,7 @@ LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) d
 III. Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da LPD, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Andreia Filipa Sequeira Eiras
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre a "Polimedicação e prescrição de fármacos potencialmente inapropriados em pessoas com mais de 65 anos numa área urbana do
 Porto".
 Categoria de Dados pessoais tratados: código de participante, dados sociodemográficos (idade, género, vive só/acompanhado); n.° de consultas presenciais e não presenciais com o médico de família, n.° de consultas na enfermaria, toma de medicação, medicação e diagnóstico, recurso a especialidades hospitalares, n.° de consultas de especialidade hospitalar, internamentos, n.º de
@@ -132,7 +132,7 @@ Prazo de conservação: A chave de codificação dos dados deve ser destruída u
 Dos termos e condições fixados na presente Autorização decorrem obrigações que o responsável deve cumprir. Deve, igualmente, dar conhecimento dessas condições a todos os intervenientes no circuito de informação.
 Lisboa, 12 de novembro de 2013
 Luís Barroso (Relator), Ana Roque, Carlos Campos Lobo, Vasco Almeida, Luís Paiva de Andrade
-Filipa Calvão (Presidente)
+[nome] Calvão (Presidente)
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213 976 832 geral@cnpd.pt www.cnpd.pt 21 393 00 39

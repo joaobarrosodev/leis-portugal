@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:5600
 title: Autorização da CNPD n.º 1378/2008
 short_title: null
-summary: JOSÉ EMANUEL NUNES VITAL — ESTUDO DE INVESTIGAÇÃO PARA DETERMINAR O EFEITO DE UM PROGRAMA DE FORTALECIMENTO MUSCULAR
-  DO TRONCO EM JOVENS ADOLESCENTES…
+summary: '[nome] — ESTUDO DE INVESTIGAÇÃO PARA DETERMINAR O EFEITO DE UM PROGRAMA DE FORTALECIMENTO MUSCULAR DO TRONCO EM
+  JOVENS ADOLESCENTES…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ EMANUEL NUNES VITAL'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.° 3612/07
-AUTORIZAÇÃO N° 1378/08 1 - José Emanuel Nunes Vital vem notificar à Comissão Nacional de Protecção de
+AUTORIZAÇÃO N° 1378/08 1 [nome] vem notificar à Comissão Nacional de Protecção de
 Dados (CNPD) um tratamento de dados pessoais com a finalidade de efectuar um estudo de investigação para determinar o efeito de um programa de fortalecimento muscular do tronco em jovens com idades compreendidas entre os 10 e os 16 anos.
 O estudo, denominado "Escola e Saúde - Raquialgias nos Adolescentes: estudos dos factores condicionantes", autorizado pelo coordenador da Sub-Região de Saúde de
 Leiria, incidirá sobre uma população alvo de alunos do 5º ano de escolaridade que frequentam escolas que adiram ao projecto e será desenvolvido por uma equipa multidisciplinar de fisioterapeutas e professores de educação fisica, coordenados pelo requerente.
@@ -105,7 +105,7 @@ DE PROTECÇÃO DE DADOS
 A declaração de consentimento deverá ser guardada pelo responsável pelo projecto de investigação. O conhecimento do número de código deve ser limitado, também, ao responsável pelo tratamento.
 As medidas de segurança adoptadas parecem ajustadas e é garantida a confidencialidade dos resultados do estudo.
 3 - Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28°, n.º1, alínea a) e 30° da Lei n.º 67/98, de 26 de Outubro, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: José Emanuel Nunes Vital
+Responsável pelo tratamento: [nome]
 Finalidade: estudo para determinar o efeito de um programa de fortalecimento muscular do tronco em jovens com idades compreendidas entre os 10 e os 16 anos
 Categoria de dados pessoais tratados: dados de identificação - nome, data de nascimento e sexo -, dados sobre hábitos de actividade física e de vida, dados de saúde e resultado de exame físico, referidos no questionário, anexo ao formulário de notificação
 Entidades a quem podem ser comunicados: não há.

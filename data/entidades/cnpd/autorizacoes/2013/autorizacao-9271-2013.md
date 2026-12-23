@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:59912
 title: Autorização da CNPD n.º 9271/2013
 short_title: null
-summary: LAURA LEITÃO FERNANDES DE CARVALHO — video
+summary: '[nome] — video'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: LAURA LEITÃO FERNANDES DE CARVALHO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,14 +79,14 @@ Proc.5257/10 1
 COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º 9279 12013
-Laura Leitão Fernandes de Carvalho veio notificar o tratamento de videovigilância a realizar no seu estabelecimento sito na Av. Nuno Álvares Pereira, n.º15 - A, na
+[nome] veio notificar o tratamento de videovigilância a realizar no seu estabelecimento sito na [morada]
 Amadora (Farmácia Confiança).
 Não existe comissão de trabalhadores.
 O sistema é constituído por 5 câmaras que abrangem as seguintes áreas: entrada, zona de atendimento ao público, zona de circulação da farmácia e páteo (logradouro fechado e privativo).
 Verifica-se que a utilização do sistema agora notificado se destina a assegurar a «proteção de pessoas e bens». Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de atos ilícitos.
 Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequado, pertinente e não excessivo em relação à finalidade (artigo 5.°, n.° 1, alínea c), da Lei n.° 67/98, de 26 de outubro - LPD).
 Considera-se, por isso, legítimo o tratamento (artigo 7.°, n.º 2 e 28.°, n.° 1, alínea a), da LPD) - que se autoriza nos seguintes termos:
-1. Responsável pelo tratamento - Laura Leitão Fernandes de Carvalho.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Categorias de dados pessoais tratados - Imagens captadas pelo sistema.
 4. Comunicação de imagens - As imagens só podem ser tratadas nos termos da lei processual penal. Detetada a eventual infração penal, o responsável, juntamente com a participação, enviar à autoridade judiciária ou ao órgão da polícia criminal competentes as imagens recolhidas. Noutras situações em que as autoridades solicitem acesso às imagens, tal só poderá ocorrer, no âmbito de processo judicial devidamente identificado, em cumprimento do despacho fundamentado da autoridade judiciária competente. Fora destas condições não pode o responsável comunicar as imagens.

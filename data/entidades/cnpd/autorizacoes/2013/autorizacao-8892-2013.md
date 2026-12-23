@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:59446
 title: Autorização da CNPD n.º 8892/2013
 short_title: null
-summary: HUGO MARTIM OURO CANTEIRO — video - Rua Amareira, Bloco 4 - Aveiras de Cima
+summary: '[nome] — video - Rua Amareira, Bloco 4 - Aveiras de Cima'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: HUGO MARTIM OURO CANTEIRO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,15 +79,15 @@ Processos 1° 1738/09 1
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.° 8892 12013
-Hugo Martim Ouro Canteiro veio notificar um tratamento de dados de videovigilância.
-(Rua Amareira, Bloco 4, n.º27, 2050-084 Aveiras Cima)
+[nome] veio notificar um tratamento de dados de videovigilância.
+([morada])
 Não há comissão de trabalhadores.
 Pretende-se a colocação de 4 câmaras na porta de entrada, acesso ao escritório, zona de caixa e zona de mesas.
 Verifica-se que a utilização do sistema agora notificado se destina a assegurar a «proteção de pessoas e bens». Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de atos ilícitos.
 Em face da finalidade, afigura-se-nos que o tratamento se apresenta como parcialmente adequado, pertinente e não excessivo em relação à finalidade (artigo 5.°, n.° 1, alínea c), da Lei n.º 67/98, de 26 de outubro - LPD).
 Todavia, não se autoriza a recolha de imagens na zona de mesas, já que tal permite a recolha uma intromissão desproporcionada na liberdade de movimentos e mesmo na privacidade de quem acede àqueles locais, o que envolve uma restrição ao direito à reserva da intimidade da vida privada nos termos do artigo 26.° da CRP.
 Considera-se, por isso, parcialmente legítimo o tratamento - (artigo 7.°, n.° 2 e 28.°, n.° 1, alínea a), da LPD) - que se autoriza nos seguintes termos:
-1. Responsável pelo tratamento - Hugo Martim Ouro Canteiro.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 Rua de São Bento, 148-3° • 1200-821 LISBOA

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:44752
 title: Autorização da CNPD n.º 4596/2012
 short_title: null
-summary: Mónica Pereira Gomes — estudo observacional
+summary: '[nome] — estudo observacional'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Mónica Pereira Gomes'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ Proc. N.°: 2839/2012
 AUTORIZAÇÃO N.° L0S96 12012
 L.
 Do Pedido
-Mónica Pereira Gomes, no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de realizar um estudo observacional sobre a aprendizagem de uma língua estrangeira (Inglês) por uma criança com Síndrome de Down.
+[nome], no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de realizar um estudo observacional sobre a aprendizagem de uma língua estrangeira (Inglês) por uma criança com Síndrome de Down.
 O estudo pretende verificar a memória a curto e a longo prazo do reconhecimento de vocabulário na lingua inglesa aprendido na aula, utilizando para o efeito exercícios de compreensão e expressão orais. A investigadora pretende ainda comparar o progresso da aprendizagem da língua Inglesa de uma criança com Trissomia 21, relativamente aos objectivos exigidos a uma criança da mesma idade e sem a patologia.
 Será incluída no estudo uma criança com Trissomia 21, aluna da investigadora e responsável pelo tratamento.
 O estudo, que terá a duração de um ano letivo, consiste no acompanhamento da aluna no ensino de Inglês e na recolha de dados dos relatórios de psicologia, terapia da fala e de ensino especial.
@@ -116,7 +116,7 @@ DE PROTECÇÃO DE DADOS
 Independentemente das medidas de segurança adotadas pelo responsável pelo tratamento, é a este que cabe garantir o resultado da efetiva segurança da informação.
 Da Conclusão
 Assim, de acordo com as disposições conjugadas do n° 2 do artigo 7°, da alínea a) do nº1 do art. 28.° e do n.° 1 do art. 30.° ° da Lei de Protecção de Dados, autoriza-se o tratamento, nos seguintes termos e com as seguintes condições:
-Responsável pelo tratamento: Mónica Pereira Gomes
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre a aprendizagem de uma língua estrangeira (Inglês)
 por uma criança com Síndrome de Down.
 Categoria de Dados pessoais tratados: dados sócio-demográficos (género, idade, ano de escolaridade) compreensão oral (identifica a palavra ouvida, associa palavras ouvidas a imagens e objetos reais, associa imagens e objetos reais a palavras ouvidas), expressão oral (profere palavras, constrói frases, responde a perguntas), memória (memoriza a longo prazo, memoriza a curto prazo), objetivos comportamentais (mostra entusiasmo e interesse, tem bom comportamento, é participativa, cumpre as regras, é empenhada, segue rotinas), comparação com os relatórios de psicologia, terapia da fala e de ensino especial.

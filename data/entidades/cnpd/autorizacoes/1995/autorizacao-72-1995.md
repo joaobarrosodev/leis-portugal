@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:11859
 title: Autorização da CNPD n.º 72/1995
 short_title: null
-summary: MUNDICONTA DE MARIA CONCEIÇÃO C. F. S. SILVA — Base de dados, gestão de clientes, contabilidade
+summary: MUNDICONTA DE [nome] — Base de dados, gestão de clientes, contabilidade
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MUNDICONTA DE MARIA CONCEIÇÃO C. F. S. SILVA'
+- 'Entidade: MUNDICONTA DE [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,8 +78,7 @@ validation:
 Pouto A1
 Afrivada 24.10.95
 PRoc: 92/1994
-AUTORIZAÇÃO N°72 /95 "MUNDICONTA". empresa em nome individual de Maria da
-Conceicão Fonseca Sousa Silva. com sede na Rua do Arneiro. n° 4. Loja A.
+AUTORIZAÇÃO N°72 /95 "MUNDICONTA". empresa em nome individual de [nome]. com sede na [morada]. n° 4. Loja A.
 em Mem Martins. solicita autorização para o tratamento informático destinado à elaboração da contabilidade dos seus clientes.
 Tem o mesmo sempre por fundamento a celebração de um contrato de serviços entre aquela e estes e destina-se à elaboração da respectiva contabilidade. comercial ou não. para efeitos de processamento de salários e respectivos descontos legais. bem como e sobretudo, para efeitos fiscais. v.g. de
 IRS, IRC e IVA.
@@ -87,8 +86,8 @@ De entre os dados pessoais das pessoas em causa. objecto de tratamento.
 ressalta. deste modo, a "situação patrimonial e financeira". de todo necessária para as finalidades referidas.
 Verificados que se mostram os requisitos legais. sobretudo aqueles objecto do Art.° 17° n.º 2 da Lei 10/91. nada obsta a que seja deferida a solicitada autorização.
 Assim e face ao exposto. DELIBERA-SE autorizar a manutenção do tratamento informático em causa. nos seguintes termos :
-Responsável - "Mundiconta" de Maria da Conceição Correia Fonseca Silva.
-com sede na Rua do Arneiro. n.º 4. Loja A. 2725 Mem Martins
+Responsável - [nome].
+com sede na [morada]. n.º 4. Loja A. 2725 Mem Martins
 Tel. - 9209406
 Fax - 9208297
 
@@ -110,15 +109,14 @@ Dt.º Acesso e correcção - A pedido do respectivo titular.
 O Relator (Mário M. Varges Gomes)
 Os Vogais (Amadeu F. Ribeiro Guerra)
 
-AUTORIZAÇÃO N.° /95 "MUNDICONTA", empresa em nome individual de Maria da
-Conceição Fonseca Sousa Silva, com sede na Rua do Arneiro, n° 4, Loja A, em
+AUTORIZAÇÃO N.° /95 "MUNDICONTA", empresa em nome individual de [nome], com sede na [morada]
 Mem Martins, solicita autorização para o tratamento informático destinado à elaboração da contabilidade dos seus clientes.
 Tem o mesmo sempre por fundamento a celebração de um contrato de serviços entre aquela e estes e destina-se à elaboração da respectiva contabilidade, comercial ou não, para efeitos de processamento de salários e respectivos descontos legais, bem como e sobretudo, para efeitos fiscais, v.g. de
 IRS, IRC e IVA.
 De entre os dados pessoais das pessoas em causa, objecto de tratamento, ressalta, deste modo, a "situação patrimonial e financeira", de todo necessária para as finalidades referidas.
 Verificados que se mostram os requisitos legais, sobretudo aqueles objecto do Art.º 17.° n.º 2 da Lei 10/91, nada obsta a que seja deferida a solicitada autorização.
 Assim e face ao exposto, DELIBERA-SE autorizar a manutenção do tratamento informático em causa, nos seguintes termos :
-Responsável - "Mundiconta" de Maria da Conceição Correia Fonseca Silva, com sede na Rua do Arneiro, n.° 4, Loja A, 2725 Mem Martins
+Responsável - "Mundiconta" de [nome], com sede na [morada]
 Tel. - 9209406
 Fax - 9208297
 

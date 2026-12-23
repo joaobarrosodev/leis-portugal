@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:99312
 title: Autorização da CNPD n.º 13190/2016
 short_title: null
-summary: Diana Raquel Andrade dos Santos Fernandes — Investigação clínica
+summary: '[nome] — Investigação clínica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Diana Raquel Andrade dos Santos Fernandes'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processo N.° 19037/2016
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 13190 12016 1. Pedido
-Diana Raquel Andrade dos Santos Fernandes notificou à Comissão Nacional de
+[nome] notificou à Comissão Nacional de
 Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realizar um estudo clínico com intervenção intitulado 'Exercício Físico em Doentes com
 Neuropatia Diabética - Que Vantagens".
 A responsável declarou que os participantes não serão identificados por um código criado especialmente para este estudo, mas pelo número do processo clínico.
@@ -135,7 +135,7 @@ Cabe ao Investigador assegurar a confidencialidade dos dados pessoais e da infor
 III. Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.
 °, alínea a) do n.º 1 do artigo 28.° e artigo 30.º da Lei de Proteção de Dados, com as condições e limites fixados na referida Deliberação n.° 1704/2015, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda da condição acima referida, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Diana Raquel Andrade dos Santos Fernandes;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo clínico com intervenção intitulado 'Exercício Físico em Doentes com
 Neuropatia Diabética - Que Vantagens.
 Categoria de Dados pessoais tratados: código de participante; idade; género; dados antropométricos; dados da história clínica; dados de exame físico; dados de exames complementares de diagnóstico; dados de medicamentação prévia e concomitante;

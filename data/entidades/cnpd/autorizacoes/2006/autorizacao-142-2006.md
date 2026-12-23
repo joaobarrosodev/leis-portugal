@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:6393
 title: Autorização da CNPD n.º 142/2006
 short_title: null
-summary: ANA LÚCIA SILVA PEREIRA — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANA LÚCIA SILVA PEREIRA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.° 14143/700/05
-AUTORIZAÇÃO N.° 42 /2006 1. Ana Lúcia da Silva Pereira, veio notificar os tratamentos de videovigilância que inclui quatro câmaras nas seguintes zonas: zona de balcão, sala, zona de mesas e zona exterior, de controlo da porta principal. A requerente esclareceu existir um dispositivo de videovigilância dissimulado.
+AUTORIZAÇÃO N.° 42 /2006 1. [nome], veio notificar os tratamentos de videovigilância que inclui quatro câmaras nas seguintes zonas: zona de balcão, sala, zona de mesas e zona exterior, de controlo da porta principal. A requerente esclareceu existir um dispositivo de videovigilância dissimulado.
 Através da deliberação n.º 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
 Na apreciação das condições de tratamento de videovigilância pela entidade responsável importa dar especial atenção aos aspectos relativos à pertinência e ao princípio da proporcionalidade (artigo 5.° n.º 1 al. c) da Lei 67/98, de 26 de Outubro), condições de legitimidade (artigos 7.° e 8.° n.º 2 da Lei 67/98), bem como às formas de acesso aos dados recolhidos pelos sistemas de videovigilância.
 Efectivamente, justifica-se que sejam utilizados estes meios de prevenção, porque as câmaras são um factor de dissuasão, sendo admissível a sua colocação no âmbito da protecção de pessoas e bens.
@@ -94,7 +94,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de actos ilícitos - tarefa que é desempenhada na prossecução do interesse público, em complementaridade e subsidiariedade face às competências das forças e serviços de segurança - podendo a informação recolhida vir a ser utilizada como prova da infracção. O que está em causa na utilização destes meios é assegurar a dissuasão, sempre com o conhecimento das pessoas e com protecção dos seus direitos fundamentais(), bem como registar e documentar a eventual prática de infracções. O tratamento de som ou imagem e a finalidade delineada pelo responsável, porque assume objectivos primordialmente preventivos e dissuasores, não tem que situar-se, necessariamente, a montante de qualquer actividade delituosa" ou pressupor a existência de suspeitas concretas sobre a generalidade das pessoas em relação às quais são captadas as imagens.
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Ana Lúcia da Silva Pereira.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 A CNPD sublinha que as imagens captadas não podem ser utilizadas infringindo o artigo 20.°, n.º 1 do Código do Trabalho, que prevê que o empregador não pode utilizar meios de vigilância no local de trabalho, mediante o emprego de equipamento tecnológico, com a finalidade de controlar o desempenho profissional do trabalhador.
 Na linha de decisões anteriores, a CNPD não autoriza a captação de imagens da via pública.

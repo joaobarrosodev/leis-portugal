@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:66527
 title: Autorização da CNPD n.º 6215/2014
 short_title: null
-summary: MARIA DE FÁTIMA MIGUEL RODRIGUES — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA DE FÁTIMA MIGUEL RODRIGUES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON: 6215 12014
 I. Pedido
-Maria de Fátima Miguel Rodrigues notificou à Comissão Nacional de Proteção de
+[nome] notificou à Comissão Nacional de Proteção de
 Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um "estudo da Morbilidade e Funcionalidade em Doentes com Doença Pulmonar
 Obstrutiva Crónica (DPOC)".
 O objectivo do estudo consiste em perceber o compromisso funcional e a sua percepção associados a sintomatologia respiratória em indivíduos com DPOC clinicamente estável, para o que estes serão caracterizados nas vertentes sociodemográfica, morbilidade associada à DPOC, co-morbilidade, função respiratória, tolerância ao esforço padronizado e percepção da DPOC, vertentes cuja associação será analisada.
@@ -119,7 +119,7 @@ Os titulares dos dados, de acordo com a declaração de consentimento informado 
 A informação tratada é recolhida de forma lícita (artigo 5.°, n.º1 alínea a) da Lei n.° 67/98), para finalidades determinadas, explícitas e legítimas (cf. alínea b) do mesmo artigo) e não é excessiva.
 III. Da Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.º 1 do artigo 30.° da LPD, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, consignando-se o seguinte:
-Responsável pelo tratamento: Maria de Fátima Miguel Rodrigues;
+Responsável pelo tratamento: [nome];
 Finalidade: Estudo da Morbilidade e Funcionalidade em Doentes com DPOC;
 Categoria de Dados pessoais tratados: código do participante; dados sociodemográficos (idade, género, escolaridade, estado civil, agregado familiar; tipo de habitação/condições e profissão); sintomas físicos e emocionais; antecedentes pessoais; hábitos tabágicos e toxicológicos; actividade física; impacto da doença nas tarefas diárias; exame da função respiratória e prova de marcha.
 Entidades a quem podem ser comunicados: Não há.

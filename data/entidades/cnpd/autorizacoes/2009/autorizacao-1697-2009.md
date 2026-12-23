@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:15622
 title: Autorização da CNPD n.º 1697/2009
 short_title: null
-summary: ANTÓNIO DOS SANTOS MIRANDA (RESTUARANTE NIKITA) — Videovigilância - Instalações
+summary: '[nome] (RESTUARANTE NIKITA) — Videovigilância - Instalações'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANTÓNIO DOS SANTOS MIRANDA (RESTUARANTE NIKITA)'
+- 'Entidade: [nome] (RESTUARANTE NIKITA)'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Proc. n.° 10693/08
 AUTORIZAÇÃO N.° 1697 12009
 I. O pedido
-António dos Santos Miranda veio notificar a alteração ao tratamento de videovigilância a realizar nas suas instalações sitas no Sitio das Formas, Quinta da
+[nome] veio notificar a alteração ao tratamento de videovigilância a realizar nas suas instalações sitas no [morada]
 Vitória, na Quinta do Anjo (Restaurante Nikita).
 A entidade declara que não existe comissão de trabalhadores.
 O sistema é agora constituído por 13 câmaras que abrangem as seguintes áreas: parque de estacionamento particular, parede lateral (janelas e acessos), área exterior reservada, jardim, casa das máquinas e parque de estacionamento particular, café, salas de jantares ("Sala da Cozinha" e "Sala do Parque"), salas de refeições, sala de lazer, portão de acesso ao interior, "Salão do jardim" (destinado à recepção de eventos), "Salão de
@@ -113,7 +113,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.º n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - António dos Santos Miranda 2. Finalidade - Protecção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11. da Lei 67/98.
 5. Direito de Informação - Deverá ser afixado, em local bem visível, um aviso que informe as pessoas sobre a recolha de som e imagem com os seguintes dizeres: iPara sua protecção, este lugar encontra-se sob vigilância de um circuito fechado de televisão, procedendo-se à gravação de imagem» (Art.º13.º n.º3 do Decreto-Lei n.º35/2004, de 21 de Fevereiro).
@@ -132,7 +132,7 @@ DE PROTECÇÃO DE DADOS 8. As imagens não podem servir para controlo do desempe
 Contudo, ressalva-se a possibilidade de colocação da câmara direccionada para o acesso ao espaço, sem captar o seu interior.
 Notificada, a entidade responsável para se pronunciar nos termos dos artigos 100.° e 101.º do CPA, e a mesma tendo aceite as condições impostas pela CNPD, determina-se converter o projecto de autorização de 16 de Março de 2009, na presente autorização.
 Lisboa, 20 AbRil 2o0g
-Ana Roque, Carlos Lobo, Helena Delgado António (Relatora), Vasco Almeida,
+Ana Roque, Carlos Lobo, Helena Delgado [nome] (Relatora), Vasco Almeida,
 Luís Barroso, Luís Paiva de Andrade
 Luís Lingnau da Silveira (Presidente).
 Rua de São Bento, 148-3° • 1200-821 LISBOA

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:33
 title: Autorização da CNPD n.º 2535/2007
 short_title: null
-summary: EDUARDO MANUEL S.P. DUARTE / BAR-PUB WHALE — Videovigilância, Bar
+summary: '[nome] / BAR-PUB WHALE — Videovigilância, Bar'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: EDUARDO MANUEL S.P. DUARTE / BAR-PUB WHALE'
+- 'Entidade: [nome] / BAR-PUB WHALE'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.º 3448/06
-AUTORIZAÇÃO N.° ZS35 /2007 1. Eduardo Manuel S.P. Duarte veio notificar os tratamentos de videovigilância no Bar/Pub Blue Whale.
+AUTORIZAÇÃO N.° ZS35 /2007 1. [nome] veio notificar os tratamentos de videovigilância no Bar/Pub Blue Whale.
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de câmaras no acesso à porta de entrada das instalações.
 Através da deliberação n.° 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -106,7 +106,7 @@ Internet: http://www.cnpd.pt
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Luís Barroso hon
-Eduardo Campos
+[nome] Campos
 Luís Lingnau da Silveira (Presidente).
 Rua de São Bento, 148 - 3.° — 1200-821 LISBOA -- Telefone: 213 928 400 - Fax: 213 976 832
 E-mail: geral@cnpd.pt

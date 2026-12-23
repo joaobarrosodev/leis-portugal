@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:103415
 title: Autorização da CNPD n.º 3540/2017
 short_title: null
-summary: Sandra Isabel Alves Morais — Investigação clínica
+summary: '[nome] — Investigação clínica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Sandra Isabel Alves Morais'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 3540 12017
 I. Pedido
-Sandra Isabel Alves Morais notificou à Comissão Nacional de Protecção de Dados (CNPD)
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD)
 um tratamento de dados pessoais com a finalidade de elaborar um estudo relativo a
 Cardiopatias dilatadas - caracterização de uma população e determinação de fatores de prognóstico da doença
 Trata-se de um «estudo retrospetivo de corte observacional» com análise de processos clínicos de utentes que estiveram internados no Hospital Pedro Hispano entre janeiro de 2011 e dezembro de 2015.
@@ -103,7 +103,7 @@ O fundamento de legitimidade é o interesse público importante indispensável a
 Alerta-se que não está coberta pela presente autorização a transferência de dados pessoais para qualquer pais terceiro. Deste modo, o investigador deve garantir que não é transmitida informação que permita identificar o titular dos dados.
 III. Decisão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do artigo 30.º da LPD, bem como do n.º 3 do artigo 1.° e do n.° 9 do artigo 16.° ambos da Lei de Investigação Clínica, com as condições e limites explicitados na Deliberação da CNPD n.° 1704/2015, que aqui se dão por reproduzidos, pretende autorizar-se o presente tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Sandra Isabel Alves Morais
+Responsável pelo tratamento: [nome]
 Finalidade: elaborar um estudo relativo a Cardiopatias dilatadas - caracterização de uma população e determinação de fatores de prognóstico da doença.
 
 Processo n.° 9164/2016 | 2

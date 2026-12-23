@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:22663
 title: Autorização da CNPD n.º 1520/2010
 short_title: null
-summary: ANA MARIA DA CONCEIÇÃO FERREIRA — Estudo clinico- avaliar os parametros médios de análise do ar ambiente e da função
-  respiratória
+summary: '[nome] — Estudo clinico- avaliar os parametros médios de análise do ar ambiente e da função respiratória'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANA MARIA DA CONCEIÇÃO FERREIRA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.° 2442/2010
 Deliberação n° 15 20 12010
-Ana Maria da Conceição Ferreira notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar os parâmetros médios de análise do ar ambiente e da função respiratória, tendo em vista conhecer o mapa de poluição atmosférica do concelho de Coimbra e a sua repercussão nas doenças respiratórias.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar os parâmetros médios de análise do ar ambiente e da função respiratória, tendo em vista conhecer o mapa de poluição atmosférica do concelho de Coimbra e a sua repercussão nas doenças respiratórias.
 Este estudo será composto por um questionário aplicado uma única vez a cada pai/encarregado de educação das crianças que frequentem as escolas que aderirem ao projecto, sendo que o mesmo será entregue através do professor titular da turma em envelope fechado.
 Às crianças serão entregues um questionário e um envelope fechado para que após o preenchimento do primeiro os pais/encarregados de educação coloquem o questionário no envelope e o fechem.
 As turmas serão escolhidas aleatoriamente. Os destinatários deverão ser ainda informados sobre a natureza facultativa da sua participação e garantida confidencialidade no tratamento.

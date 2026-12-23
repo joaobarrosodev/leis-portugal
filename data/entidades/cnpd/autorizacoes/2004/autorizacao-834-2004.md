@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:8452
 title: Autorização da CNPD n.º 834/2004
 short_title: null
-summary: LUÍSA MANUELA DA COSTA DE CARVALHO — Investigação, alunos, questionários
+summary: '[nome] — Investigação, alunos, questionários'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: LUÍSA MANUELA DA COSTA DE CARVALHO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. 1032/04
-AUTORIZAÇÃO N.° 834 12004 1. Luísa Manuela da Costa Ramos de Carvalho veio notificar o tratamento que serve de suporte à realização de uma investigação sobre o impacto das ideias das mães pertencentes a uma minoria étnica (população oriunda de Cabo Verde) sobre a adaptação e desenvolvimento escolar dos filhos.
+AUTORIZAÇÃO N.° 834 12004 1. [nome] veio notificar o tratamento que serve de suporte à realização de uma investigação sobre o impacto das ideias das mães pertencentes a uma minoria étnica (população oriunda de Cabo Verde) sobre a adaptação e desenvolvimento escolar dos filhos.
 É realizado inquérito a crianças do 3.º ou 4º ano de escolaridade, no ensino público português, desde que tenha nascido em Portugal e a sua mãe seja cabo-verdiana.
 Os procedimentos do inquérito constam do ponto 3 do formulário de notificação e passam, nomeadamente, pela escolha dos alunos a quem é entregue um documento de autorização de participação no estudo (da mãe e do filho) que será subscrito pela mãe.
 Uma vez obtida a autorização é aplicado o questionário às crianças, ao professor e à mãe. A mãe é contactada telefonicamente para a entrevista. A autorização é entregue na escola para ser integrada no processo individual do aluno.
@@ -95,7 +95,7 @@ Internet: http://www.cnpd.pt
 COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 Assim, nos termos do artigo 28.° n.º 1 al. a) da Lei 67/98, de 26 de Outubro, a CNPD autoriza o tratamento agora notificado, consignando-se para os fins do artigo 30.° da Lei 67/98 o seguinte:
-1. Responsável: Luísa Manuela da Costa Ramos de Carvalho.
+1. Responsável: [nome].
 2. Categorias de dados pessoais tratados: Os indicados no anexo ao quadro 5 do formulário.
 3. Finalidade: realização de uma investigação sobre o impacto das ideias das mães pertencentes a uma minoria étnica (população oriunda de Cabo Verde) sobre a adaptação e desenvolvimento escolar dos filhos.
 4. Entidades a quem podem ser transmitidos: Não há comunicação de dados.

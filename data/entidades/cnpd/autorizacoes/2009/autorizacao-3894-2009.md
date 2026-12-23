@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:18735
 title: Autorização da CNPD n.º 3894/2009
 short_title: null
-summary: PAULO PACHECO DA FONTOURA - MÉDICO NEUROLOGISTA — Estudo de Frequências Alélicas HLA em doentes com Esclerose Múltipla
+summary: '[nome] - MÉDICO NEUROLOGISTA — Estudo de Frequências Alélicas HLA em doentes com Esclerose Múltipla'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: PAULO PACHECO DA FONTOURA - MÉDICO NEUROLOGISTA'
+- 'Entidade: [nome] - MÉDICO NEUROLOGISTA'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.º 1504/08
 AUTORIZAÇÃO N.°389/ 12009
-Paulo Pacheco da Fontoura, médico neurologista, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional designado por "Estudo de Frequências Alélicas HLA em Doentes com Esclerose Múltipla".
+[nome], médico neurologista, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional designado por "Estudo de Frequências Alélicas HLA em Doentes com Esclerose Múltipla".
 O Departamento de Imunologia da Faculdade de Ciências Médicas é a entidade subcontratada para o processamento da informação.
 Aos doentes nas condições de inclusão das unidades de saúde aderentes ao estudo, será solicitado, pelo seu médico assistente e que tem, simultaneamente, a qualidade de investigador do estudo, o consentimento para a sua participação no estudo.
 As declarações de consentimento são guardadas pelo médico investigador.
@@ -97,7 +97,7 @@ A informação tratada é recolhida de forma lícita (art.º 5°, n.º1 al. a) d
 No que respeita ao tratamento do dado raça o responsável apresentou a seguinte justificação: "...dado que existem diferenças populacionais nas frequências HLA em diferentes raças/etnias, será importante para poder fazer a comparação dos resultados dos doentes com o da sua etnia de referência. De outra forma, poderá ser difícil tirar conclusões para etnias de menor representação numérica".
 O fundamento de legitimidade será o consentimento do titular dos dados.
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28°, n.º1, alínea a) e 30° da Lei n.º 67/98, de 26 de Outubro, e as condições e limites fixados na referida Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Paulo Pacheco da Fontoura
+Responsável pelo tratamento: [nome]
 Finalidade: "Estudo de Frequências Alélicas HLA em Doentes com Esclerose
 Múltipla".
 Categoria de Dados pessoais tratados: código do doente, naturalidade, raça, peso, altura, n.º do estudo, data da colheita, antecedentes clínicos, história familiar, antecedentes e diagnóstico neurológicos, terapêutica e resultado dos exames laboratoriais.

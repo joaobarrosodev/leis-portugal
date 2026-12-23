@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:60143
 title: Autorização da CNPD n.º 9567/2013
 short_title: null
-summary: CARLA MARIA SILVA LAGOA — videovig
+summary: '[nome] — videovig'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CARLA MARIA SILVA LAGOA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processos n° 1566/09 1
 COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º 95'6 7 /2013
-Carla Maria Silva Lagoa veio notificar um tratamento de dados de videovigilância.
+[nome] veio notificar um tratamento de dados de videovigilância.
 (Estrada do Rosário - Solar da Freira, 2860 Moita)
 Não há comissão de trabalhadores.
 Pretende-se a colocação de 5 câmaras nas salas de jantar (zonas de mesas) e porta de acesso à dispensa e cozinha.
@@ -87,7 +87,7 @@ Verifica-se que a utilização do sistema agora notificado se destina a assegura
 Em face da finalidade, afigura-se-nos que o tratamento se apresenta parcialmente como adequado, pertinente e não excessivo em relação à finalidade (artigo 5.°, n.º 1, alínea c), da Lei n.º 67/98, de 26 de outubro - LPD).
 Todavia, não se autoriza a recolha de imagens nas salas de jantar (zonas de mesas), já que tal permite a recolha uma intromissão desproporcionada na liberdade de movimentos e na privacidade de quem acede àqueles locais, o que envolve uma restrição ao direito da reserva da intimidade da vida privada nos termos do artigo 26.° da CRP.
 Considera-se, por isso, parcialmente legítimo o tratamento - (artigo 7.°, n.° 2 e 28.°, n.° 1, alinea a), da LPD) - que se autoriza nas seguintes condições:
-1.Responsável pelo tratamento - Carla Maria Silva Lagoa.
+1.Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 Rua de São Bento, 148-3° • 1200-821 LISBOA

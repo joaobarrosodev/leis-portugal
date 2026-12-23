@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:24523
 title: Autorização da CNPD n.º 3538/2010
 short_title: null
-summary: ANTÓNIO JOSÉ PACHECO FERREIRA — Software MedicineOne- Gestão do processo clinico
+summary: '[nome] — Software MedicineOne- Gestão do processo clinico'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANTÓNIO JOSÉ PACHECO FERREIRA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Processo n° 6453/2010
 AUTORIZAÇÃON° 3538 201)
 I. O pedido
-António José Pacheco Ferreira, médico, no âmbito do software MedicineOne, que possibilita o registo e interligação de toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes acções em todos os sectores e etapas de atendimento do utente, notificou um tratamento de dados pessoais, com a finalidade de gestão do processo clínico dos utentes do seu consultório.
+[nome], médico, no âmbito do software MedicineOne, que possibilita o registo e interligação de toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes acções em todos os sectores e etapas de atendimento do utente, notificou um tratamento de dados pessoais, com a finalidade de gestão do processo clínico dos utentes do seu consultório.
 O software MedicineOne é composto de vários módulos que permitem as seguintes operações:
 1. Registo dos dados administrativos do utente;
 2. Registo da actividade clínica relacionada com cada episódio;
@@ -136,7 +136,7 @@ DE PROTECÇAO DE DADOS c) Devem ser adoptadas medidas de segurança que impeçam
 Alerta-se o responsável que independentemente das medidas de segurança adoptadas, é si que cabe assegurar o resultado da efectiva segurança da informação e dos dados tratados.
 III. Conclusão
 Nestes termos, e ao abrigo do disposto nos artigos 7º n.º 4 e 30.º da Lei n° 67/98, de 26.10, e com as especificidades acima referidas, a CNPD autoriza o tratamento automatizado, consignando o seguinte:
-Responsável: António José Pacheco Ferreira
+Responsável: [nome]
 Finalidade: gestão do processo clínico
 Categorias de dados pessoais tratados: nome, n.º do processo, n.º de utente, subsistema de saúde, médico assistente, contactos, naturalidade, filiação, BI, sexo, data de nascimento, estrutura familiar, parentesco, data de inscrição, regime de isenção, marcações de consultas, episódios, dados antropométricos, história clínica, diagnóstico, prognóstico, referenciação a especialidades, baixas, actos de enfermagem, dados dos
 MCDT's, dados sobre os medicamentos prescritos, identificação do prescritor, código do local de prescrição e dados da receita (número da receita, data da prescrição, tipo de receita - renovável/ não renovável) - regime especial de comparticipação, plano vacinal, e acções de educação e ensino em saúde
@@ -158,7 +158,7 @@ Conservação dos dados:
 a) Dados de saúde - pelo prazo previsto na Portaria n° 247/2000, de 8 de Maio;
 b) Dados para facturação - 10 anos.
 Lisboa, 18 de Outubro de 2010
-Luís Barroso, Ana Roque, Carlos Campos Lobo, Helena Delgado António (relatora),
+Luís Barroso, Ana Roque, Carlos Campos Lobo, Helena Delgado [nome] (relatora),
 Vasco Almeida, Luís Paiva de Andrade
 Meus irene
 Luis Lingnau da Silveira (Presidente)

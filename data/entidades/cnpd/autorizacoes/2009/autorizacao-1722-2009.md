@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:15647
 title: Autorização da CNPD n.º 1722/2009
 short_title: null
-summary: CIDÁLIA RICARDINA LOPES ABREU PINTO LISBOA — estudo retrospectivo da população dos utentes do Centro Hospitalar do
-  Alto Ave infectados por VIH
+summary: '[nome] — estudo retrospectivo da população dos utentes do Centro Hospitalar do Alto Ave infectados por VIH'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CIDÁLIA RICARDINA LOPES ABREU PINTO LISBOA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.º 1163/09
 AUTORIZAÇÃO N. $ 722/2009
-Cidália Ricardina Lopes Abreu Pinto Lisboa, farmacêutica, notificou à CNPD um tratamento de dados pessoais, com a finalidade de elaborar um estudo retrospectivo da população dos utentes do Centro Hospitalar do Alto Ave infectados por VIH.
+[nome], farmacêutica, notificou à CNPD um tratamento de dados pessoais, com a finalidade de elaborar um estudo retrospectivo da população dos utentes do Centro Hospitalar do Alto Ave infectados por VIH.
 O projecto de investigação será desenvolvido no Centro Hospitalar e tem por objectivoi avaliar a carga viral e a contagem dos linfócitos, relacionando com a terapia instituída. Avaliar a adesão à terapêutica anti-retrovírica, o desenvolvimento de resistências em pacientes aderentes e a falência do tratamento e, ainda, estudar os subtipos do HIV I prevalentes na população local".
 Serão incluídos no estudo os doentes com a patologia inscritos na consulta de infecto-contagiosas e ambulatório dos serviços farmacêuticos do Centro Hospitalar.
 Os dados utilizados serão recolhidos dos processos clínicos após autorização do doente, obtida pelo médico assistente, no âmbito da consulta.
@@ -102,7 +101,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28°, n.º1, alínea a) e 30° da Lei n.º 67/98, de 26 de Outubro, e as condições e limites fixados na referida
 Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Cidália Ricardina Lopes Abreu Pinto Lisboa Finalidade:
+Responsável pelo tratamento: [nome]
 estudo retrospectivo da população dos utentes do Centro Hospitalar do Alto Ave infectados por
 VIH.
 Categoria de Dados pessoais tratados: código do doente, diagnóstico, medicação prescrita, controlo de cargas virais e linfócitos, resistências e alteração de terapêutica.
@@ -112,7 +111,7 @@ Interconexões de tratamentos: Não há
 Transferências de dados para países terceiros: Não há
 Prazo de conservação: o código de doente deve ser destruído um mês após o fim do estudo.
 Dos termos e condições fixados na Deliberação n.° 227/ 2007 e na presente Autorização decorrem obrigações que o responsável deve cumprir. Deve, igualmente, dar conhecimento dessas condições a todos os intervenientes no circuito de informação.
-Lisboa, 20 de Abril de 09
+[nome], 20 de Abril de 09
 Ana Roque, Carlos Campos Lobo (Relator), Luís Paiva de Andrade, Helena Delgado António,
 Luís Barroso, Vasco Almeida
 SN

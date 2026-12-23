@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:37613
 title: Autorização da CNPD n.º 10950/2011
 short_title: null
-summary: Marlene Patrícia Sousa Morais — estudo observacional sobre práticas parentais e delinquência juvenil
+summary: '[nome] — estudo observacional sobre práticas parentais e delinquência juvenil'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Marlene Patrícia Sousa Morais'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 1 de 1 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.º 10087/2011
 Deliberação n.° 0950 / 2011
-Marlene Patrícia Sousa Morais, no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre práticas parentais e delinquência juvenil.
+[nome], no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre práticas parentais e delinquência juvenil.
 Serão incluídos no estudo 60 jovens com idades compreendidas entre os 13 e os 16 anos, trinta dos quais a cumprir medida de internamento em centro educativo, e 30 a frequentar o ensino regular e sem antecedentes de problemas com a justiça, como grupo de controlo.
 Aos participantes no estudo requer-se que respondam a quatro questionários anónimos em papel.
 Os dados tratados são: idade, estado civil, ano escolar que frequenta, com quem mora, nacionalidade, nacionalidade e profissão dos pais/cuidadores, n.º de irmãos, repostas ao inventário clínico para adolescentes de Millon, inventário de estilos parentais e questionários de comportamentos auto-relatados.

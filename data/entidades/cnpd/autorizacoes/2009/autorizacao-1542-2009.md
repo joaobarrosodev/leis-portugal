@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:15473
 title: Autorização da CNPD n.º 1542/2009
 short_title: null
-summary: Columbino António Pimenta da Silva — Videovigilância - Espingardaria
+summary: '[nome] — Videovigilância - Espingardaria'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Columbino António Pimenta da Silva'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,8 +80,8 @@ DE PROTECÇAO DE DADOS
 Processo n.º 4863/07
 AUTORIZAÇÃO N.° 154 2 12009
 I - Pedido 1.
-Columbino António Pimenta da Silva, veio notificar junto da Comissão
-Nacional de Protecção de Dados (CNPD) o tratamento de videovigilância a realizar nas suas instalações, sitas na Rua da Malva, n.º 8, em Cano, em Sousel ("Espingardaria Silva").
+[nome], veio notificar junto da Comissão
+Nacional de Protecção de Dados (CNPD) o tratamento de videovigilância a realizar nas suas instalações, sitas na [morada]).
 Segundo informações fornecidas pela requerente, o sistema é composto por uma câmara fixa, que procede à captação e gravação de imagem do interior de todo o estabelecimento.
 3. O responsável pelo tratamento declara que não existe comissão de trabalhadores.
 II - Análise 4. A CNPD, através da Deliberação n° 61/2004, de 19 de Abril (), estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -113,7 +113,7 @@ DE PROTECÇAO DE DADOS
 II - Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigos 48.°, n.º 6 e 117°, n.º 2, alínea a), da Lei n.º 5/2006, de 23 de Fevereiro e artigo 12.°, n.º 8, da Portaria n.º 933/2006, de 8 de Setembro e, ainda, artigos 8.°,
 °, n.º 2, e 28.°, n.º 1, alínea a), da Lei n.º 67/98) - devendo ser observadas, ainda, as seguintes condições:
-A. Responsável pelo tratamento - Columbino António Pimenta da Silva
+A. Responsável pelo tratamento - [nome]
 B. Finalidade - Protecção de pessoas e bens.
 C. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 D. Visualização de imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal — os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei n.° 67/98.
@@ -133,7 +133,7 @@ H. A recolha de imagens deve confinar-se ao perímetro da propriedade e não pod
 I. As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras incidir regularmente sobre estes durante a actividade laboral (cf. artigo 20.º do Código do Trabalho).
 Lisboa, 14 Abril 2009
 Ana Roque, Carlos Campos Lobo, Luís Paiva de Andrade, Helena Delgado
-António, Luís Barroso, Vasco Almeida (Relator)
+[nome], Luís Barroso, Vasco Almeida (Relator)
 Gens Flui
 Luís Lingnau da Silveira (Presidente)
 Rua de São Bento, 148-3° • 1200-821 LISBOA

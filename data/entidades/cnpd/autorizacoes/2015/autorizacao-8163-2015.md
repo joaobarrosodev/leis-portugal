@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:81105
 title: Autorização da CNPD n.º 8163/2015
 short_title: null
-summary: Ana Filipa dos Reis Baltazar Vicente — Estudo clinico
+summary: '[nome] — Estudo clinico'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Filipa dos Reis Baltazar Vicente'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Autorizaçãon.° 8163 12015
 I. Do Pedido
-Ana Filipa dos Reis Baltazar Vicente notificou à Comissão Nacional de Protecção de
+[nome] notificou à Comissão Nacional de Protecção de
 Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre "Ingestão de cacau, atividade física e estado de saúde em estudantes universitários".
 O estudo pretende avaliar a ingestão de cacau, distinguindo a contribuição das variadas fontes na alimentação, e correlacionar a ingestão com indicadores de estado de saúde do indivíduo e do seu estilo de vida.
 Declarou registar o nome, data de nascimento, e-mail e telefone para convocar os participantes no estudo. Estes serão aleatoriamente escolhidos de entre os estudantes universitários da Cooperativa Egas Moniz.
@@ -120,7 +120,7 @@ A informação tratada é recolhida de forma lícita (cfr. alínea a) do n.° 1 
 LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) do mesmo artigo), salvo a localização exata no mapa dos lugares onde os menores circulam e habitam.
 II. Da Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n. 2 do artigo 7.°, da alínea a) do n.º1 do artigo 28.° e do n.º 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Ana Filipa dos Reis Baltazar Vicente
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre "Ingestão de cacau, atividade física e estado de saúde em estudantes universitários"
 Categoria de Dados pessoais tratados: Nome, contactos, código de participante, dados gerais e sociodemográficos (sexo, ano de nascimento, lugar de nascimento, estado civil, com quem vive, nível de ensino que frequenta, se é trabalhador estudante e, em caso afirmativo, quantas horas trabalha e qual o horário), dados sobre a dieta e consumo de cacau, dados sobre a atividade física e dados de saúde
 Entidades a quem podem ser comunicados: Não há.
@@ -138,7 +138,7 @@ Interconexões de tratamentos: Não há.
 Transferências de dados para países terceiros: Não há.
 Prazo de conservação dos dados: Os dados de identificação e de contacto devem ser destruídos um mês após o fim do estudo.
 Lisboa, 1 de setembro de 2015
-Filipa Calvão (Presidente)
+[nome] Calvão (Presidente)
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213 976832 geral@cnpd.pt www.cnpd.pt 21 393 00 30

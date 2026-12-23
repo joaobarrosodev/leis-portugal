@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:33004
 title: Autorização da CNPD n.º 6291/2011
 short_title: null
-summary: Maria Raquel Osório Santos de Albergaria Castro — Tese de Mestrado
+summary: '[nome] — Tese de Mestrado'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria Raquel Osório Santos de Albergaria Castro'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Processo n.º 1114/2011
 AUTORIZAÇÃON: 6891 12011
 I. Do Pedido
-Maria Raquel Osório Santos de Albergaria Castro, no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliação das "Práticas inseridas nas rotinas e baseadas em evidências nos contextos inclusivos - o contributo do CONNECT nas práticas das educadoras com crianças com incapacidadesi
+[nome], no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliação das "Práticas inseridas nas rotinas e baseadas em evidências nos contextos inclusivos - o contributo do CONNECT nas práticas das educadoras com crianças com incapacidadesi
 O estudo pretende verificar o impacto de uma acção de formação de desenvolvimento profissional, baseada no primeiro módulo do projecto CONNECT, no que respeita às competências e capacidades das educadoras que trabalham com crianças com incapacidades.
 Serão incluídas no estudo turmas de dez Educadoras de Infância de Agrupamentos de Escolas de Caldas da Rainha e Lisboa, seleccionadas aleatoriamente da página electrónica da
 Direcção Geral de Inovação e Desenvolvimento Curricular (DGIDC), que tenham pelo menos uma criança com incapacidade, entre os três e os cinco anos de idade.
@@ -105,7 +105,7 @@ O fundamento de legitimidade será o consentimento expresso dos titulares dos da
 Da Conclusão
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28°, n.º1, alínea a) e 30º da Lei n.° 67/98, de 26 de Outubro, e as condições e limites fixados na referida
 Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Maria Raquel Osório Santos de Albergaria Castro
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliação das Práticas inseridas nas rotinas e baseadas em evidências nos contextos inclusivos - o contributo do CONNECT nas práticas das educadoras com crianças com incapacidades".
 Categoria de Dados pessoais tratados:
 - dados das crianças: código de participante, idade, sexo, grau de incapacidade e

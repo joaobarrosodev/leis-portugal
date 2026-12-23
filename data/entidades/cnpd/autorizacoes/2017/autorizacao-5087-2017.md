@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:104973
 title: Autorização da CNPD n.º 5087/2017
 short_title: null
-summary: 'Maria Celeste Matias Rodrigues — Estudo - EFFE-On: Escrita e variação linguística'
+summary: '[nome] — Estudo - EFFE-On: Escrita e variação linguística'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria Celeste Matias Rodrigues'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processon. 7122/2017| 1 /
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 5087 12017 1. Pedido
-Maria Celeste Matias Rodrigues, investigadora do Centro de Linguística da Universidade de
+[nome], investigadora do Centro de Linguística da Universidade de
 Lisboa, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo intitulado "EFFE-On: Escrita e variação linguística".
 O estudo tem como objetivos:
 - Investigar formas ortográficas não-convencionais na escrita de crianças nos quatro primeiros anos de escolaridade do Ensino Básico, nomeadamente para o exame de correspondências entre a forma sonora e a forma escrita:
@@ -133,7 +133,7 @@ A informação tratada é recolhida de forma lícita (cf. alínea a) do n.° 1 d
 Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.° 1 do artigo 30.° da
 LPDP, e ainda da condição acima referida, consignando-se o seguinte:
-Responsável pelo tratamento: Maria Celeste Matias Rodrigues;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "EFFE-On: Escrita e variação linguística";
 
 Processo n.º 7122/2017 3

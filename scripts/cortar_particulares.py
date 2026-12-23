@@ -45,7 +45,7 @@ def main() -> int:
         for path in [args.root / folder] if folder.suffix == ".md" else sorted((args.root / folder).rglob("*.md")):
             record, body = repository.read(path)
             kind = tipo_de_ato(record, body) or "identificadores"
-            clean, result = limpar_registo(record, body, repository.first_names())
+            clean, result = limpar_registo(record, body, repository.first_names(), repository.surnames())
             if result is None:
                 continue
             outcome[f"{kind}: vistos"] += 1

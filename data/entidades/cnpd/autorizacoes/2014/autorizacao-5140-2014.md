@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:65470
 title: Autorização da CNPD n.º 5140/2014
 short_title: null
-summary: Sónia Cherpe — Estudos clinicos observacionais (não intervent).
+summary: '[nome] — Estudos clinicos observacionais (não intervent).'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Sónia Cherpe'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º 5/YO
 /2014
 I. Do Pedido
-Sónia Cherpe notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional com a designação de Prevenção da depressão em adolescentes portugueses estudo de mecanismos protetores e mecanismos de risco de sintomas depressivos.
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional com a designação de Prevenção da depressão em adolescentes portugueses estudo de mecanismos protetores e mecanismos de risco de sintomas depressivos.
 A CNPD já se pronunciou sobre dois tratamentos de dados pessoais, legalizados pelas Autorizações n.° 11097/2011 e 1557/2012, da responsabilidade da Universidade de Coimbra, relacionados o estudo agora notificado, o qual, de acordo com o declarado, continua o estudo da amostra já recolhida no âmbito das autorizações prévias.
 Afirma a investigadora que no decorrer da investigação (que contemplava a recolha de uma amostra de 2000 adolescentes), houve a necessidade e o interesse de continuar o estudo com uma parte da amostra e acrescentar a estes cerca de mais 400 novos adolescentes. É mais especificamente sobre o estudo destes novos 400 alunos que o
 Proc. N° 3601/2014 foi submetido.
@@ -121,7 +121,7 @@ Porque haverá recolha de dados de menores, terá de haver consentimento a prest
 No que toca à informação relativa aos contactos para comunicar a sinalização de existência de doença mental aos encarregados de educação/legais representantes que o tenham solicitado, deve a investigadora conservar esta informação com separação física e lógica da restante informação.
 Da Conclusão
 Assim, de acordo com as disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a) do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, e as condições e limites fixados na referida Deliberação - que se dão aqui por reproduzidos e que fundamentam esta decisão - autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: Sónia Cherpe.
+Responsável pelo tratamento: [nome].
 Finalidade: Estudo observacional com a designação de Prevenção da depressão em adolescentes portugueses estudo de mecanismos protetores e mecanismos de risco de sintomas depressivos.
 Categoria de Dados pessoais tratados: código do participante, dados sócio-demográficos (sexo, idade, local de residência, reprovações, habilitações e profissão e estado civil dos pais), dados relativos à saúde mental, outras potologias, rendimento escolar e respostas aos questionários sobre qualidade das relações, ansiedade,
 Rua de São Bento, 148-3° • 1200-821 LISBOA

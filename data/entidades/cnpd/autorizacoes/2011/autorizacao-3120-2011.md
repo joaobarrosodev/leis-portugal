@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:29811
 title: Autorização da CNPD n.º 3120/2011
 short_title: null
-summary: Maria Ernestina Azevedo Moreira dos Santos — Estudo observacional para definir coortes de doentes e determinar as
-  características clinicas para cada subgrupo de Miastenia gravis (MG)…
+summary: '[nome] — Estudo observacional para definir coortes de doentes e determinar as características clinicas para cada
+  subgrupo de Miastenia gravis (MG)…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria Ernestina Azevedo Moreira dos Santos'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.° 3429/2011
 AUTORIZAÇÃO N.º 3120 12011
-Maria Ernestina Azevedo Moreira dos Santos notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para definir coortes de doentes e determinar as características clínicas para cada subgrupo de Miastenia gravis (MG).
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para definir coortes de doentes e determinar as características clínicas para cada subgrupo de Miastenia gravis (MG).
 Serão incluídos no estudo os indivíduos com a patologia a receber tratamento em qualquer um dos centros participantes. O médico assistente, investigador no estudo, solicitará consentimento informado, cuja declaração deverá ser arquivada no processo clínico do doente.
 Os dados serão recolhidos num caderno de recolha de dados em formato electrónico.
 No "caderno de recolha de dados" não há identificação nominal dos titulares, sendo aposto um código de doente. A chave desta codificação só pode ser conhecida do médico assistente ou do investigador principal.
@@ -102,7 +102,7 @@ O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 Salienta-se, que havendo absoluta necessidade de se usarem amostras identificadas ou identificáveis, estas devem ser codificadas, ficando os códigos armazenados separadamente, mas sempre em instituições públicas (Cfr. 19.°, n.º11 da Lei 12/2005, de 26 de Janeiro).
 Assim, de acordo com as disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: Maria Ernestina Azevedo Moreira dos Santos
+Responsável pelo tratamento: [nome]
 Finalidade: estudo observacional para definir coortes de doentes e determinar as características clínicas para cada subgrupo de Miastenia gravis (MG).
 Categoria de Dados pessoais tratados: código do doente, código do hospital, dados demográficos (idade e sexo), história da doença, história médica, história médica familiar, sintomas e sinais da doença, resultados de testes analíticos, neurofisiológicos e de imagem de tomografia, terapêuticas efectuadas e resultados.
 Entidades a quem podem ser comunicados: Não há.

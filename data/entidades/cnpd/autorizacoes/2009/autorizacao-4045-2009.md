@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:18853
 title: Autorização da CNPD n.º 4045/2009
 short_title: null
-summary: MARIA EDUARDA DA ROCHA PEREIRA DIAS MOITA — Videovigilância - Instalações
+summary: '[nome] — Videovigilância - Instalações'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA EDUARDA DA ROCHA PEREIRA DIAS MOITA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.º 5211/08
 AUTORIZAÇÃO N.° 4045/2009 1. O Pedido
-Maria Eduarda da Rocha Pereira Dias Moita veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Rua Conselheiro Miguel Dantas, em Paredes de Coura.
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada].
 Não existe comissão de trabalhadores no entanto, todos os trabalhadores tomaram conhecimento da instalação do sistema de videovigilância.
 O sistema é constituído por 4 câmaras que abrangem toda a área de atendimento ao público e armazéns.
 II. Análise
@@ -104,7 +104,7 @@ O Código do Trabalho estatui que o empregador não pode utilizar os meios de vi
 Código do Trabalho (*).
 III. Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 8.º n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Maria Eduarda da Rocha Pereira Dias Moita 2. Finalidade - Protecção de pessoas e bens () No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ e Rua de São Bento, 148-90d
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens () No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ e Rua de São Bento, 148-90d
 • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213 976 832 geral(@cnpd.pt www.cnpd.pt 21 393 00 39

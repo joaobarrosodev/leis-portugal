@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:91654
 title: Autorização da CNPD n.º 5429/2016
 short_title: null
-summary: Davide António da Silva Moreira — Prescrição medicamentosa eletrónica
+summary: '[nome] — Prescrição medicamentosa eletrónica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Davide António da Silva Moreira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 542916
 I - O Pedido
-Davide António da Silva Moreira, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de prescrição eletrónica de medicamentos.
+[nome], notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de prescrição eletrónica de medicamentos.
 Como dados pessoais registados vêm referidos dados de saúde, concernentes aos registos de relevo para a elaboração de história clínica e realização de prescrição eletrónica medicamentosa.
 Os dados são recolhidos de forma direta, presencialmente.
 É indicado tratamento da informação externo pela MedicineOne.
@@ -141,7 +141,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 III - Conclusão
 Nestes termos e ao abrigo do disposto nos artigos 7.° n.º 4 e 30.º da Lei n.º 67/98, de 26 de outubro, alterada pela Lei n.º 103/2015 de 24 de agosto, a Comissão Nacional de Protecção de Dados autoriza o tratamento notificado, consignando o seguinte:
-Responsável: Davide António da Silva Moreira.
+Responsável: [nome].
 Finalidade: prescrição eletrónica de medicamentos.
 Categorias de dados pessoais tratados: os dados enunciados no artigo 9.°, n.º 1 da Portaria
 Forma de exercício do direito de acesso e retificação: No momento da recolha de dados deve ser assegurado o direito de informação nos termos dos artigos 10.° da LPDP. Deve ainda ser assegurado o direito de acesso nos termos do artigo 11.° da LPDP. Quanto ao direito de acesso aos dados de saúde deve o mesmo ser assegurado através de «médico escolhido pelo titular dos dados» nos termos do artigo 11.°, n.º 5, da mesma Lei.

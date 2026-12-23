@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:21225
 title: Autorização da CNPD n.º 159/2010
 short_title: null
-summary: FILIPA MARIA TERESA CORTEZ AFONSO FARIA — Dissertação de natureza académica, determinar a prevalência e incidência
-  de excesso de peso
+summary: '[nome] — Dissertação de natureza académica, determinar a prevalência e incidência de excesso de peso'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: FILIPA MARIA TERESA CORTEZ AFONSO FARIA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.º 4842/2008 autorizAçÃO N° |59 12010
-Filipa Maria Teresa Cortez Afonso Faria, no âmbito da sua tese de mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo sobre a "prevalência e incidência do excesso de peso e obesidade nos alunos do Externato João Alberto Faria e a sua relação com os hábitos alimentares, de actividade física, o tempo usado a ver televisão pelos alunos e as crenças/atitudes dos alunos e dos pais acerca do peso e da alimentação saudável".
+[nome], no âmbito da sua tese de mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo sobre a "prevalência e incidência do excesso de peso e obesidade nos alunos do Externato João Alberto Faria e a sua relação com os hábitos alimentares, de actividade física, o tempo usado a ver televisão pelos alunos e as crenças/atitudes dos alunos e dos pais acerca do peso e da alimentação saudável".
 Serão incluídos no estudo os alunos do ensino diurno do 5° ao 12° ano, com idades compreendidas entre os 9 e os 18 anos, que responderão a um questionário. A investigadora no estudo solicitará consentimento informado aos alunos e seus representantes legais.
 Os dados serão recolhidos num caderno de recolha de dados em formato papel.
 No "caderno de recolha de dados" não há identificação nominal do titular, sendo aposto um código de aluno composto pelas iniciais.
@@ -90,7 +89,7 @@ Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28
 
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
-Responsável pelo tratamento: Filipa Maria Teresa Cortez Afonso Faria
+Responsável pelo tratamento: [nome]
 Finalidade: estudo sobre a "prevalência e incidência do excesso de peso e obesidade nos alunos do Externato João Alberto Faria e a sua relação com os hábitos alimentares, de actividade física, o tempo usado a ver televisão pelos alunos e as crenças/atitudes dos alunos e dos pais acerca do peso e da alimentação saudável".
 Categoria de Dados pessoais tratados: código de doente, dados demográficos (idade e sexo), ano curricular em que está matriculado, relação entre actividade física e tempo gasto a ver televisão/jogar computador, hábitos alimentares, avaliação dos conhecimentos sobre a alimentação saudável, como considera o seu peso, como se sente com o seu corpo.
 Entidades a quem podem ser comunicados: Não há.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:17564
 title: Autorização da CNPD n.º 2927/2009
 short_title: null
-summary: LUÍS ANTUNES GONÇALVES — Videovigilância - Loja
+summary: '[nome] — Videovigilância - Loja'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: LUÍS ANTUNES GONÇALVES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Processo n.º 2040/08
 AUTORIZAÇÃO N.° 2927/2009
 I - Pedido
-Luís Antunes Gonçalves veio notificar junto da Comissão Nacional de Protecção de Dados (CNPD) o tratamento de videovigilância a realizar nas suas instalações, sitas na Av. General Humberto Delgado, 26 - A, em Castelo Branco (Espingardaria Lince).
+[nome] veio notificar junto da Comissão Nacional de Protecção de Dados (CNPD) o tratamento de videovigilância a realizar nas suas instalações, sitas na [morada]).
 Segundo informações fornecidas pelo requerente, o sistema é composto por uma câmara fixa, que procede à captação e gravação de imagem do interior do estabelecimento.
 3. O responsável pelo tratamento declara que não existe comissão de trabalhadores.
 II - Análise 4. A CNPD, através da Deliberação n° 61/2004, de 19 de Abril (), estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -112,7 +112,7 @@ COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 III - Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigos 48.°, n.º 6 e 117.°, n.º 2, alínea a), da Lei n.º 5/2006, de 23 de Fevereiro e artigo 12.°, n.º 8, da Portaria n.º 933/2006, de 8 de Setembro e, ainda, artigos 8., n.º 2, e 28., n.º 1, alínea a), da Lei n.º 67/98) - devendo ser observadas, ainda, as seguintes condições:
-A. Responsável pelo tratamento - Luís Antunes Gonçalves
+A. Responsável pelo tratamento - [nome]
 B. Finalidade - Protecção de pessoas e bens.
 C. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 D. Visualização de imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei n.º 67/98.
@@ -130,8 +130,8 @@ G. Prazo de conservação - Os dados recolhidos são conservados pelo prazo de 3
 H. As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras incidir regularmente sobre estes durante a actividade laboral (cf. artigo 20.° do Código do Trabalho).
 Lisboa, 13 Julho 2009
 Ana Roque, Carlos Campos Lobo, Luís Paiva de Andrade, Helena Delgado
-António, Luís Barroso, Vasco Almeida silverá
-Luís Lingnau da Silveira (Presidente), que relatou.
+António, [nome] Barroso, Vasco Almeida silverá
+[nome] Lingnau da Silveira (Presidente), que relatou.
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213976832 geral@cnpd.pt www.cnpd.pt 21 393 00 39

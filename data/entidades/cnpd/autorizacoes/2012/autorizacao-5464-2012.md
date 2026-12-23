@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:45801
 title: Autorização da CNPD n.º 5464/2012
 short_title: null
-summary: HELENA MARIA DOS SANTOS GOMES — Videovigilância - Instalações - Rua dos Clérigos, 36 - Porto
+summary: '[nome] — Videovigilância - Instalações - [morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: HELENA MARIA DOS SANTOS GOMES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Proc. n.º 9740/08
 AUTORIZAÇÃO N.º 5464 /2012 1 -O Pedido
 Farmácia dos Clérigos, S.A. veio notificar o tratamento de videovigilância a realizar na
-Farmácia dos Clérigos sita na Rua dos Clérigos, 36, 4050-204 Porto.
+Farmácia dos Clérigos sita na [morada].
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 3 câmaras na zona de entrada, área de atendimento e zona de lazer.
 Na sequência desse pedido, a Comissão Nacional de Protecção de Dados (CNPD)
@@ -148,7 +148,7 @@ DE PROTECÇÃO DE DADOS 8. As câmaras não devem estar direccionadas para os te
 9. Prazo de conservação - Os dados recolhidos são conservados pelo prazo de 30 dias.
 10. As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras incidir regularmente sobre estes durante a actividade laboral (cf. artigo 20.º do Código do Trabalho).
 Lisboa, 25 de Junho de 2012
-Ana Roque, Carlos Lobo, Helena Delgado António, Vasco Almeida, Luís Barroso (Relator), Luís Paiva de Andrade
+Ana Roque, Carlos Lobo, [nome] Delgado António, Vasco Almeida, Luís Barroso (Relator), Luís Paiva de Andrade
 Filipa Calvão (Presidente).
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

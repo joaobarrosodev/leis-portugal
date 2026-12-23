@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:1609
 title: Autorização da CNPD n.º 1665/2007
 short_title: null
-summary: MANUEL AUGUSTO DE LEMOS COUTO AZEVEDO — Estudo epidemiológico
+summary: '[nome] — Estudo epidemiológico'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MANUEL AUGUSTO DE LEMOS COUTO AZEVEDO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.° 2359/06
 AUTORIZAÇÃO N.º|665/2007
-Manuel Augusto de Lemos Couto Azevedo, médico, veio notificar à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo epidemiológico, observacional, para a avaliação das causas mais frequentes da luxação nas próteses totais da anca.
+[nome], médico, veio notificar à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo epidemiológico, observacional, para a avaliação das causas mais frequentes da luxação nas próteses totais da anca.
 O estudo decorrerá no Serviço de Ortopedia do Hospital de S. João de Deus, EPE. O investigador, obterá o consentimento expresso dos doentes que reúnam os critérios de inclusão e aceitem participar no estudo.
 As declarações de consentimento são guardadas pelo investigador.
 A recolha dos dados clínicos será efectuada, pelos médicos assistentes participantes no estudo, por acesso ao processo clínico do doente.
@@ -97,7 +97,7 @@ Internet: http://www.cnpd.pt
 COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 Assim, tendo em atenção o disposto disposições combinadas dos artigos 28°, n.º1, alínea a) e 30° da Lei n.º 67/98, de 26 de Outubro, e as condições e limites fixados na referida Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Manuel Augusto de Lemos Couto Azevedo
+Responsável pelo tratamento: [nome]
 Finalidade: elaborar um estudo epidemiológico, observacional, para a avaliação das causas mais frequentes da luxação nas próteses totais da anca.
 Categoria de Dados pessoais tratados: nome, idade, género, morada, naturalidade, local de ocorrência do evento, profissão, motivo da cirurgia, doenças associadas, medicação de rotina, material protésico utilizado, fisiatria, destino do doente pós alta,
 RX pré e pós operatório, história clínica.

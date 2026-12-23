@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:33745
 title: Autorização da CNPD n.º 6978/2011
 short_title: null
-summary: António José Rede Ferreira — Prescrição eletrónica
+summary: '[nome] — Prescrição eletrónica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: António José Rede Ferreira'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -78,7 +78,7 @@ validation:
 Proc. n.º 8759/2011
 AUTORIZAÇÃO Nº 6978/ 2011
 I. Pedido de autorização
-António José Rede Ferreira notificou à CNPD um tratamento de dados pessoais decorrente do registo da informação no processo clínico electrónico de toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes acções em todos os sectores e etapas de atendimento do utente, nas quais se incluem:
+[nome] notificou à CNPD um tratamento de dados pessoais decorrente do registo da informação no processo clínico electrónico de toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes acções em todos os sectores e etapas de atendimento do utente, nas quais se incluem:
 a) Registo clínico;
 b) Prescrição medicamentosa através de receita electrónica;
 c) Gestão de consultas;
@@ -98,7 +98,7 @@ A receita é impressa e entregue ao utente ou, se em ambiente hospitalar, enviad
 Quanto aos dados automatizados, o sistema deve garantir uma separação lógica entre os dados referentes à saúde e os restantes dados pessoais, de natureza administrativa (art. 15.º n.º3 da Lei 67/98). Nesse sentido, o sistema informatizado deve estar estruturado, de modo a permitir o acesso à informação de acordo com os diferentes perfis de utilizador, com níveis de acesso e privilégios de manuseamento da informação distintos. Deverão ser atribuídas palavras-passe que disciplinem as autorizações de acesso.
 O acesso à informação para avaliação do funcionamento da consulta, quer na vertente clínica, quer na vertente financeira é efectuado de forma agregada, sem acesso a dados de identificação do doente.
 Cada acto de prescrição é enviado à ACSS, através da rede privada multimédia do Ministério da Saúde, em ficheiro XML, para integração no Sistema de Conferência de Facturas de
-Medicamentos através de acesso ao sítio da ACSS, via RIS (Rede Interna da Saúde), em protocolo HTTPS. A autenticação na aplicação faz-se por login e password fornecidos pela
+Medicamentos através de acesso ao sítio da ACSS, via RIS ([nome] Interna da Saúde), em protocolo HTTPS. A autenticação na aplicação faz-se por login e password fornecidos pela
 ACSS.
 São comunicados os seguintes dados: Dados do utente (sexo, data de nascimento, localidade);
 Dados sobre o medicamento (n.º de registo, quantidade, tipo de medicamento, produtos abrangidos pelo protocolo da Diabetes, descrição do manipulado, autorização para fornecimento de genérico); Dados do médico prescritor (n.º de prescritor atribuído pela Ordem dos Médicos); Local de prescrição e dados sobre a receita (n.º, data, tipo de receita, regime especial de comparticipação).
@@ -115,7 +115,7 @@ III. Decisão
 Deste modo, a CNPD autoriza o tratamento de dados – cf. artigos 7.º n.º 2, e n.º4, 28.º n.º 1 al.
 a), 23.º n.º 1 al. b) e 30º da Lei n.º 67/98 – com as condições acima referidas.
 Termos do tratamento:
-1. Responsável: António José Rede Ferreira 2. Categorias de dados pessoais tratados: n.º de processo, nome, sexo, data de nascimento, morada, estado civil, profissão, filiação, habilitações literárias, n.º de
+1. Responsável: [nome] 2. Categorias de dados pessoais tratados: n.º de processo, nome, sexo, data de nascimento, morada, estado civil, profissão, filiação, habilitações literárias, n.º de
 
 4
 BI/Passaporte/Carta de Condução, NIF, n.º de utente, subsistema de saúde, seguro de saúde, regime de comparticipação medicamentosa/isenção, dados clínicos (anamnese, história clínica, exame físico, diagnóstico, prognóstico, MCD, terapêutica, dados sobre os medicamentos prescrito, número da Ordem dos Médicos do prescritor, código do local de prescrição e dados da receita - número da receita, data da prescrição, tipo de receita – renovável/ não renovável – notas e avaliação de enfermagem, alta, pareceres médicos, processo cirúrgico). São ainda registados os dados de marcação de consultas e de facturação.

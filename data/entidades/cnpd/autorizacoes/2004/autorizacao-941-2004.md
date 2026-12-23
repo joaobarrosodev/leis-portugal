@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:8350
 title: Autorização da CNPD n.º 941/2004
 short_title: null
-summary: LAURINDA RIBEIRO GASPAR DIAS DE MACEDO — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: LAURINDA RIBEIRO GASPAR DIAS DE MACEDO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc.° n.º 10419/1999/03
-AUTORIZAÇÃO N. 94| /2004 1. Laurinda Ribeiro Gaspar Dias de Macedo, proprietária de estabelecimento comercial (papelaria) na Urbanização Pimenta e Rendeiro, lote 37, 3-A vem notificar a
+AUTORIZAÇÃO N. 94| /2004 1. [nome], proprietária de estabelecimento comercial (papelaria) na Urbanização Pimenta e Rendeiro, lote 37, 3-A vem notificar a
 CNPD da recolha de imagens com vista à segurança das suas instalações e protecção de pessoas e bens.
 2. As imagens são recolhidas por um circuito fechado de televisão com uma câmara, no interior do espaço comercial.
 I - Apreciando e Decidindo:
@@ -118,7 +118,7 @@ Internet: http://www.cnpd.pt
 COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS 2. Em Conclusão:
 Face ao que antecede, decide-se considerar como legítimo o tratamento, autorizando-se, por consequência, a recolha de dados (art's 8°, n° 2 e 28°, n° 1, al a), da Lei 67/98), devendo ser observadas, ainda, as seguintes condições:
-1. Responsável: Laurinda Ribeiro Gaspar Dias de Macedo.
+1. Responsável: [nome].
 2. Finalidade: Protecção de pessoas e bens. (i) não é permitida a captação de som e imagem de espaços exteriores à loja; (ii) as imagens captadas não podem ser utilizadas infringindo o artigo 20.°, n.º 1 do Código do Trabalho, que prevê que o empregador não pode utilizar meios de vigilância no local de trabalho, mediante o emprego de equipamento tecnológico, com a finalidade de controlar o desempenho profissional do trabalhador.
 3. Destinatários dos dados: Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável: Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -titulares dos dados tenham solicitado o «direito de acesso», nos termos do

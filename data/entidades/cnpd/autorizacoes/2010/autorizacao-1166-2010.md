@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:22152
 title: Autorização da CNPD n.º 1166/2010
 short_title: null
-summary: ANTÓNIO MARIA PROTÁZIO — Videovigilância - Restauração
+summary: '[nome] — Videovigilância - Restauração'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANTÓNIO MARIA PROTÁZIO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.° 7143/08
 AUTORIZAÇÃO N.º 1166 /2010
-António Maria Potázio "Restaurante o António" veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas Praia de Porto de Móz, em Lagos.
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas Praia de Porto de Móz, em Lagos.
 O responsável pelo tratamento declara que não existe comissão de trabalhadores.
 O sistema é constituído por 4 câmaras que abrangem as seguintes áreas: balcões de atendimento/caixas, acesso de mercadoria e copa.
 As câmaras apenas funcionam fora do horário normal de funcionamento do estabelecimento, ou seja, durante a noite.
@@ -100,7 +100,7 @@ Verifica-se que a utilização do sistema agora notificado se destina a assegura
 Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequado, pertinente e não excessivo em relação à finalidade (artigo 5.° n.º 1 al. c) da Lei 67/98).
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a actividade laboral segundo o artigo 20.° do Código do Trabalho (').
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - António Maria Potázio "Restaurante o António" 2. Finalidade - Protecção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98.
 5. Direito de Informação - Deverão ser afixados, em locais bem visíveis, avisos que informem as pessoas sobre a recolha de imagem com os seguintes dizeres: ạPara sua (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
@@ -118,7 +118,7 @@ DE PROTECÇÃO DE DADOS protecção, este lugar encontra-se sob vigilância de u
 9. A recolha de imagens deve confinar-se ao perímetro da propriedade e não podem envolver a recolha de imagens nas zonas limítrofes ou na via pública.
 10. As câmaras não devem estar direccionadas para os terminais de pagamento (POS), sendo proibida a captação de imagens relativas à digitação dos "códigos" associados aos cartões de débito.
 Lisboa, 22 MORCO 2010
-Ana Roque, Carlos Lobo, Helena Delgado António, Vasco Almeida, Luís Barroso (Relator), Luís Paiva de Andrade.
+Ana Roque, Carlos Lobo, Helena Delgado [nome], Vasco Almeida, Luís Barroso (Relator), Luís Paiva de Andrade.
 Luís Lingnau da Silveira (Presidente)
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

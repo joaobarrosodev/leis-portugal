@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:30153
 title: Autorização da CNPD n.º 3453/2011
 short_title: null
-summary: Filipe Miguel da Glória e Silva — estudo para analisar oa hábitos de sono nas crianças com idades compreendidas entre
-  os 2 e os 10 anos…
+summary: '[nome] — estudo para analisar oa hábitos de sono nas crianças com idades compreendidas entre os 2 e os 10 anos…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Filipe Miguel da Glória e Silva'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +79,7 @@ COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.° 1205/2011
 AUTORIZAÇÃO N.3S3/2011
-Filipe Miguel da Glória e Silva, no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo para analisar os hábitos de sono nas crianças com idades compreendidas entre os 2 e os 10 anos.
+[nome], no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo para analisar os hábitos de sono nas crianças com idades compreendidas entre os 2 e os 10 anos.
 O estudo pretende validar a versão portuguesa do Children's Sleep Habits Questionnaire (CSHQ) pelas suas propriedades psicométricas, por estar organizado em oito subescalas com base na Classificação Internacional das Perturbações do Sono.
 Serão incluídas no estudo aproximadamente 2000 crianças entre os 2 e os 10 anos de idade recrutadas em consultas de vigilância de Pediatria e de Saúde Infantil de uma clínica pediátrica e de dois Centros de Saúde, cujo consentimento dos representantes legais será solicitado por profissionais de saúde dos mesmos estabelecimentos, assim como em escolas na Grande
 Área de Lisboa, sendo, neste caso, o consentimento recolhido pelo educador/professor da turma que a criança frequenta e entregue ao investigador.
@@ -102,7 +101,7 @@ DE PROTECÇAO DE DADOS
 O fundamento de legitimidade é o consentimento expresso dos legais representantes dos titulares dos dados.
 Assim, nos termos dos n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a) do n.º 1 do artigo 28° e art.
 30º da Lei de Protecção de Dados autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: Filipe Miguel da Glória e Silva
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo para analisar os hábitos de sono nas crianças com idades compreendidas entre os 2 e os 10 anos.
 Categoria de Dados pessoais tratados: código de participante, dados demográficos (data de nascimento, sexo, concelho e freguesia de residência), hora de deitar, comportamento durante o sono, hora de acordar, sonolência, aproveitamento escolar no período passado, prática de actividades desportivas, média de horas que vê televisão ou joga videojogos por dia, doenças, medicação, horários de deitar e acordar da família, idade dos pais, naturalidade, escolaridade e profissão.
 Entidades a quem podem ser comunicados: Não há.

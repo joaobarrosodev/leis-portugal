@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:23093
 title: Autorização da CNPD n.º 1805/2010
 short_title: null
-summary: Manuel Sousa Palma — Videovigilância - Supermercado
+summary: '[nome] — Videovigilância - Supermercado'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Manuel Sousa Palma'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 6 de 6 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Proc. n.° 10771/08
 AUTORIZAÇÃO N.° 180S/2010
 I. O Pedido
-Manuel Sousa Palma veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Av. N. Sra. Assunção, 1142, na Malveira da Serra.
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada]. Assunção, 1142, na Malveira da Serra.
 O responsável pelo tratamento declara que não existe comissão de trabalhadores.
 Pretende-se colocar 5 câmaras que abrangem as seguintes áreas: zona de exposição de produtos do supermercado, porta de acesso à mercearia (entrada pela sala de jogos do café), sala de jogos, área de mesas do café, portão de acesso à garagem.
 Na sequência desse pedido, a Comissão Nacional de Protecção de Dados (CNPD)
@@ -140,7 +140,7 @@ LINHA PRIVACIDADE
 Dias úteis das 10 às 13 h duvidas@cnpd.pt
 
 COMISSÃO NACIONAL
-DE PROTECÇÃO DE DADOS 1. Responsável pelo tratamento - Manuel Sousa Palma 2. Finalidade - Protecção de pessoas e bens.
+DE PROTECÇÃO DE DADOS 1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.º da Lei 67/98.
 5. Direito de Informação - Deverão ser afixados, em locais bem visíveis, avisos que informem as pessoas sobre a recolha de imagem com os seguintes dizeres: «Para sua protecção, este lugar encontra-se sob vigilância de um circuito fechado de televisão, procedendo-se à gravação de imagem» (Art.º13.º n.º3 do Decreto-Lei n."35/2004, de 21 de Fevereiro).

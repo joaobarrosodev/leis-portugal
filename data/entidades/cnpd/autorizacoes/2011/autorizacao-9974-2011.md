@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:36683
 title: Autorização da CNPD n.º 9974/2011
 short_title: null
-summary: Maria Jesus Paula Pacheco — Gestão de processo clínico e prescrição medicamentosa electrónica
+summary: '[nome] — Gestão de processo clínico e prescrição medicamentosa electrónica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria Jesus Paula Pacheco'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Proc. n.° 12693/2011
 AUTORIZAÇÃO N° 9974 / 2011
 I. Pedido de autorização
-Maria Jesus Paula Pacheco notificou à CNPD um tratamento de dados pessoais decorrente do registo da informação no processo clínico electrónico de toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes acções em todos os sectores e etapas de atendimento do utente, nas quais se incluem:
+[nome] notificou à CNPD um tratamento de dados pessoais decorrente do registo da informação no processo clínico electrónico de toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes acções em todos os sectores e etapas de atendimento do utente, nas quais se incluem:
 a) Registo clinico;
 b) Prescrição medicamentosa através de receita electrónica;
 c) Gestão de consultas;
@@ -128,7 +128,7 @@ Quanto à segurança da informação, deve o responsável pelo tratamento adopta
 III. Decisão
 Deste modo, a CNPD autoriza o tratamento de dados - cf. artigos 7.° n.º 2, e n.º4, 28.° n.º 1 al.
 a), 23.° n.° 1 al. b) e 30° da Lei n.° 67/98 - com as condições acima referidas. Termos do tratamento:
-1. Responsável: Maria Jesus Paula Pacheco 2. Categorias de dados pessoais tratados: n.º de processo, nome, sexo, data de nascimento, morada, estado civil, profissão, filiação, habilitações literárias, n.º de
+1. Responsável: [nome] 2. Categorias de dados pessoais tratados: n.º de processo, nome, sexo, data de nascimento, morada, estado civil, profissão, filiação, habilitações literárias, n.º de
 BI/Passaporte/Carta de Condução, NIF, n.° de utente, subsistema de saúde, seguro de saúde, regime de comparticipação medicamentosa/isenção, dados clínicos (anamnese, história clínica, exame físico, diagnóstico, prognóstico, MCD, terapêutica, dados sobre os medicamentos prescrito, número da Ordem dos Médicos do prescritor, código do local de prescrição e dados
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928400

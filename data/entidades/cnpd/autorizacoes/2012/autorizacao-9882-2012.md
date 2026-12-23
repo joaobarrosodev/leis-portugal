@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:50175
 title: Autorização da CNPD n.º 9882/2012
 short_title: null
-summary: CIDÁLIA MARIA SILVESTRE PIÇARRA LEOTE — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CIDÁLIA MARIA SILVESTRE PIÇARRA LEOTE'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processo n° 6998/09
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.° 9 882 12012
-Cidália Maria Silvestre Piçarra Leote veio notificar o tratamento de videovigilância.
+[nome] veio notificar o tratamento de videovigilância.
 (Vale Parra, 309 A, Guia, 8200 Albufeira)
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 3 câmaras no balcão de atendimento.
@@ -102,7 +102,7 @@ Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequad
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a atividade laboral segundo o artigo 20.° do Código do Trabalho (2).
 Não se autoriza a captação de imagens nas salas de refeições (zona de mesas), já que tal permite ao responsável uma intromissão desproporcional na liberdade de movimentos e mesmo na privacidade dos clientes que acedem àqueles locais.
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 7.° n.° 2 e 28.° n.° 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Cidália Maria Silvestre Piçarra Leote.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização das imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98.

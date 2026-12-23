@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:50805
 title: Autorização da CNPD n.º 582/2013
 short_title: null
-summary: Isabel Maria Eufrásio Correia — estudo obsercavional para clarificação e aprofundamento do perfil de competências
-  profissionais do Coordenador de grupo de Educação Espevial…
+summary: '[nome] — estudo obsercavional para clarificação e aprofundamento do perfil de competências profissionais do Coordenador
+  de grupo de Educação Espevial…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Isabel Maria Eufrásio Correia'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -82,7 +82,7 @@ DE PROTECÇAO DE DADOS
 Proc.N.:11821/2012 1 f
 AUTORIZAÇÃO N.º S82 /2013
 Do Pedido
-Isabel Maria Eufrásio Correia, no âmbito da sua Tese de Doutoramento, notificou à
+[nome], no âmbito da sua Tese de Doutoramento, notificou à
 CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para clarificação e aprofundamento do perfil de competências profissionais do Coordenador do grupo de Educação Especial.
 O estudo está dividido em duas fases. Na primeira fase, serão incluídos no estudo todos os docentes e coordenadores de Educação Especial, assim como diretores de agrupamentos/escolas não agrupadas pertencentes à Direção Regional de Educação do Centro.
 A participação no estudo consiste na resposta a um inquérito on-line sobre o perfil de competências profissionais que um Coordenador do grupo de Educação Especial deve possuir, em particular sobre as suas funções supervisoras.
@@ -122,7 +122,7 @@ O fundamento de legitimidade é o consentimento expresso dos titulares dos dados
 III. Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27.°, al. a) do n.º 1 do artigo 28.° e artigo 30.º da Lei de Protecção de Dados, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Isabel Maria Eufrásio Correia
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para clarificação e aprofundamento do perfil de competências profissionais do Coordenador do grupo de Educação Especial.
 Categoria de Dados pessoais tratados: voz e considerações pessoais sobre o perfil ideal do coordenador de Educação Especial.
 Entidades a quem podem ser comunicados: Não há.

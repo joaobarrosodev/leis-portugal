@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:81533
 title: Autorização da CNPD n.º 8585/2015
 short_title: null
-summary: 'Nuno Silva Marques — Estudo TIC TAK: trabalho de Investigação multicêntrico da Cardiomiopatia de TAKotsubo.'
+summary: '[nome] — Estudo TIC TAK: trabalho de Investigação multicêntrico da Cardiomiopatia de TAKotsubo.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Nuno Silva Marques'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 9585 12015
 I. Pedido
-Nuno Silva Marques notificou à Comissão Nacional de Protecção de Dados (CNPD)
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD)
 um tratamento de dados pessoais com a finalidade de elaborar o "Estudo TIC TAK:
 trabalho de Investigação multicêntrico da Cardiomiopatia de TAKotsubo".
 O objetivo deste estudo consiste em avaliar retrospetivamente as características epidemiológicas, avaliação diagnóstica, características clínicas e a evolução da miocardiopatia de Takotsubo (MT) durante o período de seguimento desde o diagnóstico até à inclusão no estudo.
@@ -139,7 +139,7 @@ A informação tratada é recolhida de forma lícita (artigo 5.°, n.º1 alínea
 O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 III. Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da Lei de Proteção de Dados, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição acima fixada, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Nuno Silva Marques;
+Responsável pelo tratamento: [nome];
 Finalidade:iEstudo TIC TAK: trabalho de Investigação multicêntrico da Cardiomiopatia de TAKotsubo";
 Categoria de Dados pessoais tratados: código do participante, dados demográficos (género, data de nascimento) fatores de risco para a doença; antecedentes pessoais, data de admissão hospitalar; apresentação da doença; diagnóstico; Tipo de
 Takotsubo; resultados de exames imagiológicos; evolução no internamento; resultado intra-hospitalar; follow-up.

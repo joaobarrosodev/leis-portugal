@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:25496
 title: Autorização da CNPD n.º 4294/2010
 short_title: null
-summary: ABÍLIO ÓSCAR DA SILVA REIS — Estudo Epidimiológico nacional de hipertenção arterial pulmonar
+summary: '[nome] — Estudo Epidimiológico nacional de hipertenção arterial pulmonar'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ABÍLIO ÓSCAR DA SILVA REIS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Processo n.º 8254/2010
 AUTORIZAÇÃO N.° 4294
 /2010
-Abílio Óscar da Silva Reis notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo epidemiológico nacional de hipertensão arterial pulmonar.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo epidemiológico nacional de hipertensão arterial pulmonar.
 A entidade encarregue do processamento da informação é o Departamento de Ciências da
 Saúde da Universidade de Aveiro.
 O estudo pretende colher dados epidemiológicos e clínicos para uma melhor caracterização da população portuguesa com hipertensão arterial pulmonar.
@@ -102,7 +102,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 O fundamento de legitimidade é o consentimento expresso do titular dos dados. Porque haverá recolha de dados de menores, terá de haver consentimento a prestar pelos legais representantes. Impõe-se, ainda, que a criança seja ouvida e em função da idade, nos termos da lei, ela própria preste a sua anuência à recolha de dados pessoais para participação no estudo. O estudo deve ter em conta o superior interesse da criança
 Assim, nos termos do nº2 do artigo 7° e da alínea a) do n° 1 do artigo 28° da LPD, com as condições e limites fixados na referida Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o acesso aos dados pessoais dos doentes, constantes dos processos clínicos, para a elaboração do presente estudo.
-Responsável pelo tratamento: Abílio Óscar da Silva Reis
+Responsável pelo tratamento: [nome]
 Finalidade: estudo epidemiológico nacional de hipertensão arterial pulmonar.
 Categoria de Dados pessoais tratados: código do doente, idade, sexo e dados clínicos.
 Entidades a quem podem ser comunicados: Não há.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:7697
 title: Autorização da CNPD n.º 115/2005
 short_title: null
-summary: MARIA JOSÉ DA SILVA HENRIQUES DANTAS — Seguradoras, acesso a dados de saúde, seguros de vida
+summary: '[nome] — Seguradoras, acesso a dados de saúde, seguros de vida'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA JOSÉ DA SILVA HENRIQUES DANTAS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Proc 2425/2003
 Autorização n° 115 /2005
 I) O pedido 1. A Companhia de Seguros Crédito Agrícola Vida vem, representada por um advogado, solicitar autorização para acesso aos dados de saúde do seu segurado
-Manuel Sousa Dantas existentes no Centro Hospitalar de Alto Minho, SA, onde faleceu. Do atestado de óbito do segurado consta que ele faleceu devido a "pneumonia adquirida na comunidade", "devida ou consecutiva a cirrose
+[nome] existentes no Centro Hospitalar de Alto Minho, SA, onde faleceu. Do atestado de óbito do segurado consta que ele faleceu devido a "pneumonia adquirida na comunidade", "devida ou consecutiva a cirrose
 O segurado celebrou com a companhia de seguros em causa um contrato de "seguro de vida - protecção crédito à habitação" para garantia de um empréstimo contraído junto da Caixa de Crédito Agrícola Mútuo de Alto Minho - Viana do castelo, CRL., com cobertura dos riscos de morte e invalidez.
 A companhia de seguros pretende obter os elementos solicitados para poder decidir acerca do pagamento de indemnização aos beneficiários.
 2. Nas Condições Gerais da Apólice do seguro em causa pode ler-se:
@@ -127,7 +127,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 III) Conclusão
 Autoriza-se, pois, o Centro Hospitalar de Alto Minho, SA, a fornecer à Companhia de
-Seguros Crédito Agrícola Vida o dossiê clínico relativo ao período em que, antes de falecer, Manuel Sousa Dantas esteve nesse estabelecimento hospitalar.
+Seguros Crédito Agrícola Vida o dossiê clínico relativo ao período em que, antes de falecer, [nome] esteve nesse estabelecimento hospitalar.
 Essas informações só podem ser entregues a médico ou médicos ao serviço da
 Companhia de Seguros.
 E não poderão ser utilizadas senão para ajuizar da situação de saúde do falecido à data da celebração do contrato de seguro.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:17184
 title: Autorização da CNPD n.º 2711/2009
 short_title: null
-summary: ROSA RODRIGUES COUTINHO — Videovigilância - Loja
+summary: '[nome] — Videovigilância - Loja'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ROSA RODRIGUES COUTINHO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Proc. n° 110/09
 AUTORIZAÇÃO N.°C711/2009
 O Pedido
-Rosa Rodrigues Coutinho veio notificar o tratamento de videovigilância em funcionamento na sua propriedade sita na Rua Central, n.º 56, Casais Campo, em
+[nome] veio notificar o tratamento de videovigilância em funcionamento na sua propriedade sita na [morada]
 Coimbra.
 A responsável pelo tratamento declarou que a câmara «a instalar capta imagens da via pública, e acessos a outras habitações», com o objectivo de focalizar a entrada da sua residência, «só acessoriamente e porque não é possível, de todo, desviar a captação dos outros locais».
 Na sequência desse pedido, a Comissão Nacional de Protecção de Dados (CNPD)
@@ -118,7 +118,7 @@ Face ao exposto, a responsável pelo tratamento veios aos autos, referir que, as
 Ora, sabendo que a referida área é propriedade da responsável pelo tratamento e que não há captação de imagens da via pública, a CNPD autoriza a câmara em apreço, nos termos expostos, desde que seja cumprido o direito de informação, com a afixação de avisos informativos sobre a gravação de imagem.
 III. Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se, a recolha de dados (artigo 8.° n.º 2 e 28 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda as seguintes condições:
-1. Responsável pelo tratamento - Rosa Rodrigues Coutinho 2. Finalidade - Protecção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciara a competente as imagens recolhidas.
 4. Visualização da imagens pelos responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -
 Rua de São Bento, 148-3° • 1200-821 LISBOA

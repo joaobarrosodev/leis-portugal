@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:51993
 title: Autorização da CNPD n.º 1738/2013
 short_title: null
-summary: Ana Paula Diogo de Sousa — Estudo Observacional sobre esclerose múltipla pediátrica em portugal
+summary: '[nome] — Estudo Observacional sobre esclerose múltipla pediátrica em portugal'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Paula Diogo de Sousa'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON.° / 738 12013
 . Do Pedido
-Ana Paula Diogo de Sousa notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre esclerose múltipla pediátrica em
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre esclerose múltipla pediátrica em
 Portugal.
 Serão incluídos no estudo aproximadamente setenta doentes com diagnóstico de esclerose múltipla clinicamente definida, de acordo com os critérios IPMS, com início antes dos dezoito anos de idade e que recebam acompanhamento médico num dos centros hospitalares participantes.
 A participação no estudo consiste na recolha de informação do processo clínico dos participantes sobre caraterísticas demográficas, clínicas, analíticas e imagiológicas.
@@ -118,7 +118,7 @@ Proc. N.º: 1629/2013
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Ana Paula Diogo de Sousa
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre esclerose múltipla pediátrica em Portugal.
 Categoria de Dados pessoais tratados: código do participante, dados demográficos (idade, sexo e raça), elementos clínicos da EM (data do primeiro surto, tipo de história familiar da doença, história médica), resultados de análises laboratoriais e imagiológicas, terapêutica e dados sobre o seguimento clínico da doença durante o estudo.
 Entidades a quem podem ser comunicados: Não há.

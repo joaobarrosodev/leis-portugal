@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:25842
 title: Autorização da CNPD n.º 4678/2010
 short_title: null
-summary: ANTÓNIO RODRIGUES RIBEIRO — Videovigilância - Restauração - Rua do Pregal
+summary: '[nome] — Videovigilância - Restauração - Rua do Pregal'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANTÓNIO RODRIGUES RIBEIRO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.° 9262/09
-AUTORIZAÇÃO N.° 46 78 12010 1. António Rodrigues Ribeiro veio notificar os tratamentos de videovigilância.
+AUTORIZAÇÃO N.° 46 78 12010 1. [nome] veio notificar os tratamentos de videovigilância.
 (Rua do Pregal, n°8 R/C)
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 3 câmaras no balcão de atendimento, zona de caixa e salão (zona de mesas).
@@ -101,7 +101,7 @@ Não se autoriza a recolha de imagens no salão (zona de mesas), já que tal per
 Porém a CNPD ressalva a possibilidade de captação de imagens nos acessos no salão (zona de mesas) bem como sobre os locais de pagamento existentes nesses locais.
 Possibilita-se, ainda, a captação de imagens no interior do salão (zona de mesas) fora do horário normal de funcionamento.
 Considera-se, por isso, legitimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - António Rodrigues Ribeiro.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a

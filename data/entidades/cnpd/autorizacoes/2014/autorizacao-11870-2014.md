@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:72244
 title: Autorização da CNPD n.º 11870/2014
 short_title: null
-summary: Etelvina Paula Ferreira — Autorização Etelvina Paula Ferreira
+summary: '[nome] — Autorização [nome]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Etelvina Paula Ferreira'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,7 +76,7 @@ validation:
 
 Processo n.º 17444/ 2014
 AUTORIZAÇÃO N.º 11870/ 2014
-Etelvina Paula Ferreira notificou um tratamento de dados pessoais decorrente do controlo de utilização para fins privados das tecnologias de informação e comunicação, com a finalidade de
+[nome] notificou um tratamento de dados pessoais decorrente do controlo de utilização para fins privados das tecnologias de informação e comunicação, com a finalidade de
 Gestão da produtividade dos trabalhadores.
 Foi declarado:
  Ser objeto de controlo o acesso à Internet ;
@@ -95,15 +95,14 @@ Internet
 - Não se permite o controlo dos sítios visitados;
 - É proibido o acesso ao perfil pessoal dos trabalhadores em redes sociais.
 Assim, com os limites fixados e com os fundamentos constantes na Deliberação n.º 1638/2013, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, alínea a), 29.º e 30.º, n.º 1.º da LPD, nos seguintes termos:
-Responsável Etelvina Paula Ferreira
+Responsável [nome]
 Finalidade Gestão da produtividade dos trabalhadoresdos trabalhadores 1 Disponível em http://www.cnpd.pt/bin/orientacoes/Delib_controlo_comunic.pdf
 
 Categoria de dados pessoais tratados
 - Identificação do utilizador;
 - Data e hora de início e fim da conexão;
 Forma de exercício do direito de acesso
-Por solicitação escrita/ registo dos sites visitados durante a hora laboral ao responsável no seguinte endereço/contacto:PRAÇA
-LUIS DE CAMÕES, 51 E 53-1º ESQUERDO 2840-488 SEIXAL
+Por solicitação escrita/ registo dos sites visitados durante a hora laboral ao responsável no seguinte endereço/contacto:[morada]
 Comunicação de Dados Não há
 Interconexões Não há
 Fluxo transfronteiriço para países terceiros Não há

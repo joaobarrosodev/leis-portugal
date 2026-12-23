@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:30876
 title: Autorização da CNPD n.º 4239/2011
 short_title: null
-summary: ANTÓNIO MARINHO — ESTUDO OBSERVACIONAL para avaliar a segurança e eficácia da medicação ocular com conservantes e
-  sem conservantes nos sinais e sintoimas do síndrome do olho seco, após a cirurgia LASIK Femtosecond…
+summary: '[nome] — ESTUDO OBSERVACIONAL para avaliar a segurança e eficácia da medicação ocular com conservantes e sem conservantes
+  nos sinais e sintoimas do síndrome do olho seco, após a cirurgia LASIK Femtosecond…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANTÓNIO MARINHO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.º 4334/2011
 AUTORIZAÇÃO N.° U 23 9 12011
-António Marinho notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar a segurança e eficácia da medicação ocular com conservantes e sem conservantes nos sinais e sintomas do síndrome do olho seco, após a cirurgia LASIK Femtosecond (Estudo MOSARS).
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar a segurança e eficácia da medicação ocular com conservantes e sem conservantes nos sinais e sintomas do síndrome do olho seco, após a cirurgia LASIK Femtosecond (Estudo MOSARS).
 A entidade encarregue do processamento da informação é a X2 Science Solutions, com a qual deve o responsável pelo tratamento celebrar o contrato previsto no artigo 14.° da Lei n.º 67/98, de 26 de Outubro.
 Serão incluídos no estudo 89 indivíduos diagnosticados com o Síndrome de Olho Seco no
 Hospital da Arrábida. O médico assistente, investigador no estudo, solicitará consentimento informado, cuja declaração deverá ser arquivada no processo clínico do doente.
@@ -102,7 +102,7 @@ DE PROTECÇAO DE DADOS
 O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 Assim, de acordo com as disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: António Marinho
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliar a segurança e eficácia da medicação ocular com conservantes e sem conservantes nos sinais e sintomas do síndrome do olho seco, após a cirurgia LASIK Femtosecond.
 Categoria de Dados pessoais tratados: código do doente, dados demográficos (data de nascimento e sexo), história da doença, história clínica, data das consultas e exames.
 Entidades a quem podem ser comunicados: Não há.
@@ -112,7 +112,7 @@ Transferências de dados para países terceiros: Não há.
 Prazo de conservação: O código do titular deve ser destruído um mês após o fim do estudo.
 Dos termos e condições fixados na Deliberação n.° 227/2007 e na presente Autorização decorrem obrigações que o responsável deve cumprir. Deve, igualmente, dar conhecimento dessas condições a todos os intervenientes no circuito de informação.
 Lisboa,2 7 de Abril de 2011
-Ana Roque, Luís Paiva de Andrade, Vasco Almeida, Helena Delgado António (Relatora), Carlos
+Ana Roque, Luís Paiva de Andrade, Vasco Almeida, Helena Delgado [nome] (Relatora), Carlos
 Campos Lobo, Luís Barroso
 Luís Lingnau da Silveira (Presidente)
 Rua de São Bento, 148-3° • 1200-821 LISBOA
