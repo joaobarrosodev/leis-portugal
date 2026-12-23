@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:2600
 title: Autorização da CNPD n.º 844/2007
 short_title: null
-summary: JOÃO MIGUEL FRANCO MARTINS — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOÃO MIGUEL FRANCO MARTINS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Ips
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.° 1922/05
-AUTORIZAÇÃO N.° 84Y 12006 1. João Miguel Franco Martins veio notificar os tratamentos de videovigilância nas suas instalações no Café Hamburguerix, em Torres Vedras.
+AUTORIZAÇÃO N.° 84Y 12006 1. [nome] veio notificar os tratamentos de videovigilância nas suas instalações no Café Hamburguerix, em Torres Vedras.
 A entidade declara que não existe comissão de trabalhadores.
 Através da deliberação n.° 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
 Na apreciação das condições de tratamento de videovigilância pela entidade responsável importa dar especial atenção aos aspectos relativos à pertinência e ao princípio da proporcionalidade (artigo 5.° n.° 1 al. c) da Lei 67/98, de 26 de Outubro), condições de legitimidade (artigos 7° e 8.° n.º 2 da Lei 67/98), bem como às formas de acesso aos dados recolhidos pelos sistemas de videovigilância.
@@ -96,7 +96,7 @@ DE PROTECÇAO DE DADOS
 Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequado, pertinente e não excessivo em relação à finalidade (artigo 5.° n.º 1 al. c) da Lei 67/98).
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas sobre estes durante a actividade laboral segundo o artigo 20.º do Código do Trabalho (').
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - João Miguel Franco Martins.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.º da Lei 67/98.

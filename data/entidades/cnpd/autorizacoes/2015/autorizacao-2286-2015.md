@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:74907
 title: Autorização da CNPD n.º 2286/2015
 short_title: null
-summary: José Manuel Mendes de Almeida — Prescrição medicamentosa electrónica.
+summary: '[nome] — Prescrição medicamentosa electrónica.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: José Manuel Mendes de Almeida'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N. J286/2015
 I - O Pedido
-José Manuel Mendes de Almeida, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de prescrição eletrónica de medicamentos.
+[nome], notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de prescrição eletrónica de medicamentos.
 Indica que não são tratados quaisquer dados pessoais, mas apensa se procede à inserção dos mesmos em programa específico de prescrição eletrónica de medicamentos.
 Aos titulares dos dados é assegurado o direito de conhecer e corrigir os dados que lhes respeitem.
 Não refere quaisquer interconexões ou comunicações, contudo indica no campo "Prazo máximos de conservação de dados" que «os dados são acedidos ao Registo Nacional de
@@ -135,7 +135,7 @@ DE PROTECÇÃO DE DADOS
 Quanto à conservação dos dados, devem os processos clínicos e demais documentos de suporte a dados de saúde ser conservados pelos períodos previstos na Portaria n° 247/2000, de 8 de maio, alterada pela Portaria n.º 157/2014, de 19 de agosto. Quanto aos dados de faturação, o prazo de conservação deve coincidir com a obrigação de conservação documental prevista no Código Comercial (cf. artigo 40.° do Código Comercial).
 III - Conclusão
 Nestes termos e ao abrigo do disposto nos artigos 7.° n.° 4 e 30.° da Lei n° 67/98, de 26 de outubro, a Comissão Nacional de Protecção de Dados autoriza o tratamento notificado, consignando o seguinte:
-Responsável: José Manuel Mendes de Almeida.
+Responsável: [nome].
 Finalidade: prescrição eletrónica de medicamentos
 Categorias de dados pessoais tratados: dados enunciados no artigo 7° da Portaria n° 198/2011, de 18 de maio, alterada pela Portaria n.º 46/2012, de 13 de fevereiro.
 Comunicação de dados: à ACSS, I.P.

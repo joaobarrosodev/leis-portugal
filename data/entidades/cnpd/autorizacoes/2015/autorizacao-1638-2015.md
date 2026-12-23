@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:74241
 title: Autorização da CNPD n.º 1638/2015
 short_title: null
-summary: 'António Manuel Ferreira Araújo — Estudo do Transcriptoma de Linhas Celulares Linfoblastóides Humanas (LCL''s) na
-  Resposta Terapêutica em Cancro do Pulmão: Definição de um Perfil Farmacogenómico.'
+summary: '[nome] — Estudo do Transcriptoma de Linhas Celulares Linfoblastóides Humanas (LCL''s) na Resposta Terapêutica em
+  Cancro do Pulmão: Definição de um Perfil Farmacogenómico.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: António Manuel Ferreira Araújo'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 1638 12015
 I. Pedido
-António Manuel Ferreira Araújo notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um "Estudo do
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um "Estudo do
 Transcriptoma de Linhas Celulares Linfoblastóides Humanas (LCL's) na Resposta
 Terapêutica em Cancro do Pulmão: Definição de um Perfil Farmacogenómico.
 O objetivo principal do estudo consiste em definir um modelo preditivo integrado de resposta à terapia, em doentes com cancro do pulmão de não pequenas celulas (CPNPC), submetidos a diferentes esquemas terapêuticos, utilizando as linhas LCL's para procura de marcadores genéticos de sensibilidade a fármacos.
@@ -141,7 +141,7 @@ LPD), para finalidades determinadas, explícitas e legítimas (cf. alínea b) do
 O fundamento de legitimidade do tratamento é o consentimento expresso dos titulares.
 Conclusão
 Assim, nos termos das disposições conjugadas do n.° 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da LPD, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: António Manuel Ferreira Araújo.;
+Responsável pelo tratamento: [nome];
 Finalidade: Estudo do Transcriptoma de Linhas Celulares Linfoblastóides Humanas (LCL's) na Resposta Terapêutica em Cancro do Pulmão: Definição de um Perfil
 Farmacogenómico;
 Categoria de Dados pessoais tratados: código do participante; género; data de nascimento; idade; hábitos tabágicos; tipo histológico do tumos; estadiamento;

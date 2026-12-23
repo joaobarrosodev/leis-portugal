@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:6575
 title: Autorização da CNPD n.º 1622/2008
 short_title: null
-summary: MANUEL GUILHERME GONÇALVES MACEDO — Estudo Clínico - Investigação em Doentes com Diarreia Crónica/Sindrome de Cólon
-  Irritável
+summary: '[nome] — Estudo Clínico - Investigação em Doentes com Diarreia Crónica/Sindrome de Cólon Irritável'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MANUEL GUILHERME GONÇALVES MACEDO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.° 1489/08
 AUTORIZAÇÃO N.° (6)/2008
-Miguel Guilherme Gonçalves Macedo veio notificar um tratamento de dados pessoais com a finalidade de elaborar um estudo da repercussão da Doença de Fabry a nível gastrointestinal, com rastreio em doentes com diarreia crónica/síndrome de cólon irritável.
+[nome] veio notificar um tratamento de dados pessoais com a finalidade de elaborar um estudo da repercussão da Doença de Fabry a nível gastrointestinal, com rastreio em doentes com diarreia crónica/síndrome de cólon irritável.
 Serão incluídos no estudo os doentes com a patologia, que consintam em participar no estudo. Os participantes serão recrutados nas consultas dos hospitais aderentes.
 Serão recolhidos os seguintes dados: Hospital, iniciais do doente, sexo, data de nascimento, data de preenchimento do formulário, patologias existentes, diagnóstico de diarreia crónica/síndrome de cólon irritável, diagnóstico da doença de Fabry, resultados laboratoriais.
 Não há identificação nominal do titular, sendo aposto um código de doente. (iniciais). A chave desta codificação é apenas conhecida do médico.
@@ -96,7 +95,7 @@ DE PROTECÇÃO DE DADOS
 O texto informativo deve ser alterado de forma a cumprir o disposto no art.° 10 da
 LPD.
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28°, n.º1, alínea a) e 30° da Lei n.º 67/98, de 26 de Outubro, e as condições e limites fixados na referida Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Miguel Guilherme Gonçalves Macedo
+Responsável pelo tratamento: [nome]
 Finalidade: estudo da repercussão da Doença de Fabry a nível gastrointestinal, com rastreio em doentes com diarreia crónica/síndrome de cólon irritável.
 Categoria de Dados pessoais tratados: Hospital, iniciais do doente, sexo, data de nascimento, data de preenchimento do formulário, patologias existentes, diagnóstico de diarreia crónica/síndrome de cólon irritável, diagnóstico da doença de Fabry, resultados laboratoriais.
 Entidades a quem podem ser comunicados: Não há.

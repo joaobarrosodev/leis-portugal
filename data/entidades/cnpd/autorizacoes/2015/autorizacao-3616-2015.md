@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:76267
 title: Autorização da CNPD n.º 3616/2015
 short_title: null
-summary: Celia Francisca Iglésias Batista Neves — Estudo intitulado "Criopreservação embrionária e neurodesenvolvimento infantil".
+summary: '[nome] — Estudo intitulado "Criopreservação embrionária e neurodesenvolvimento infantil".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Celia Francisca Iglésias Batista Neves'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processo N. 13843/2014 1
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 36/6 12015 1. Pedido
-Célia Francisca Iglésias Batista Neves, no âmbito da sua Tese de Doutoramento em
+[nome], no âmbito da sua Tese de Doutoramento em
 Bioética pela Universidade Católica Portuguesa, notificou à Comissão Nacional de
 Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado i Criopreservação Embrionária e Neurodesenvolvimento
 Infantil".
@@ -131,7 +131,7 @@ Processo N.º 13846/2014 4
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.º da Lei de Proteção de Dados, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Célia Francisca Iglésias Batista Neves;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo "Criopreservação Embrionária e Neurodesenvolvimento Infantil;
 Categoria de Dados pessoais tratados: código do participante; género; história clínica;
 características da PMA; tempo de gestação; tipo de parto; patologia perinatal; doenças infantis; problemas de desenvolvimento; terapêuticas em curso; Escalas de

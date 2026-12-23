@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:92993
 title: Registo da CNPD n.º 47/2016
 short_title: null
-summary: Miguel Patrício — Envio de newsletter e marketing
+summary: '[nome] — Envio de newsletter e marketing'
 jurisdiction: regulator
 territory: null
 document_type: registo-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Miguel Patrício'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processo n.º 1084/2016 | 1
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 REGISTON.º 47 12016
-Miguel Patrício notificou esta Comissão, em cumprimento do artigo 27.° da Lei n.º 67/98, de 26 de outubro, alterada pela Lei n.º 103/2015, de 24 de agosto - Lei de Protecção de
+[nome] notificou esta Comissão, em cumprimento do artigo 27.° da Lei n.º 67/98, de 26 de outubro, alterada pela Lei n.º 103/2015, de 24 de agosto - Lei de Protecção de
 Dados Pessoais (LPD) -, um tratamento de dados pessoais com a finalidade de envio de newsletter e marketing.
 A recolha de dados é feita diretamente, no sítio da internet http://poupaeganha.pt/
 A legitimidade para o tratamento dos dados pessoais reside no consentimento do titular, de acordo com o proémio do artigo 6.° da LPD.
@@ -89,7 +89,7 @@ No momento da recolha, bem como do envio de cada news/etter, tem o responsável 
 O prazo de conservação dos dados proposto, de 5 anos, afigura-se excessivo e desproporcionado face às finalidades do tratamento, cf. dispõe a alínea e) do n.º 1 do artigo 5.° da LPD.
 Assim, em conformidade com o n.º 1 do artigo 27° e do n.º1 do artigo 30.° da Lei n.° 67/98, de 26 de Outubro, regista-se o tratamento nos seguintes termos:
 Responsável
-Miguel Patrício
+[nome]
 Finalidade
 Envio de newsletter e marketing.
 Rua de São Bento, 148-3° • 1200-821 LISBOA

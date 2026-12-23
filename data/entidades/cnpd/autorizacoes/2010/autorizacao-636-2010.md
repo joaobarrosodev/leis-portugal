@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:21610
 title: Autorização da CNPD n.º 636/2010
 short_title: null
-summary: ALFEU AUGUSTO GONÇALVES — Biometria - Impressão Digital - Controlo de Assiduidade
+summary: '[nome] — Biometria - Impressão Digital - Controlo de Assiduidade'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ALFEU AUGUSTO GONÇALVES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. 8144/2009
 AUTORIZAÇÃO N.°626/2010
-Alfeu Augusto Gonçalves notificou à CNPD um tratamento de dados biométricos (impressão digital) que tem como finalidade o controlo de assiduidade dos funcionários.
+[nome] notificou à CNPD um tratamento de dados biométricos (impressão digital) que tem como finalidade o controlo de assiduidade dos funcionários.
 O tratamento notificado processa os seguintes dados: número de funcionário, template da impressão digital, resultante de interpretação algorítmica de pontos fisiométricos dos dedos, sem possibilidade de reconstrução da mesma e data e hora de entrada e saída.
 Apreciação jurídica do tratamento de dados biométricos
 A CNPD já se pronunciou sobre os princípios aplicáveis aos tratamentos de dados biométricos para controlo de acessos e assiduidade dos trabalhadores' bem como sobre o enquadramento legal, os fundamentos de legitimidade e as medidas a tomar para o correcto cumprimento da Lei de Protecção de Dados. Esses fundamentos são seguidos nesta
@@ -128,7 +128,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS e saidas.
 Termos do tratamento:
-1. Responsável: Alfeu Augusto Gonçalves.
+1. Responsável: [nome].
 2. Categorias de dados pessoais tratados: número de funcionário, template da impressão digital, resultante de interpretação algorítmica de pontos fisiométricos dos dedos, sem possibilidade de reconstrução da mesma e data e hora de entrada e saída.
 3. Finalidade: controlo de assiduidade dos funcionários.
 4. Entidades a quem podem ser transmitidos: Não há comunicação de dados a terceiros.

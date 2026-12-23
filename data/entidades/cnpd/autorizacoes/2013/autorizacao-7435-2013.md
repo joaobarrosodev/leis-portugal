@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:57974
 title: Autorização da CNPD n.º 7435/2013
 short_title: null
-summary: PAULA SUSANA AFONSO GUERREIRO — video - Avª da Liberdade nº 27 - S. Brás de Alportel
+summary: '[nome] — video - Avª da Liberdade nº 27 - S. Brás de Alportel'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: PAULA SUSANA AFONSO GUERREIRO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,14 +79,14 @@ Processo n° 1650/09 1
 COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N° 7435 12013
-Paula Susana Afonso Guerreiro veio notificar o tratamento de videovigilância a realizar no seu estabelecimento. (Av. da Liberdade n.°27, 8150-101 S. Brás de
+[nome] veio notificar o tratamento de videovigilância a realizar no seu estabelecimento. ([morada]. Brás de
 Alportel).
 A requerente declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 4 câmaras na porta e zona de caixa.
 Verifica-se que a utilização do sistema agora notificado se destina a assegurar a «proteção de pessoas e bens». Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de atos ilicitos.
 Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequado, pertinente e não excessivo em relação à finalidade (artigo 5.°, n.º 1, alínea c), da Lei n.° 67/98 de 26 de outubro - LPD).
 Considera-se, por isso, legítimo o tratamento - (artigo 7.°, n.° 2 e 28.°, n.° 1, alínea a), da LPD) - que se autoriza nos seguintes termos:
-1. Responsável pelo tratamento - Paula Susana Afonso Guerreiro.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da LPD.

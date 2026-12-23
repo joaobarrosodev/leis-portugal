@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:16340
 title: Autorização da CNPD n.º 2239/2009
 short_title: null
-summary: ELIZABETH MARTINS VALENTE MARTINS (FARMÁCIA LIZ) — Videovigilância - Loja
+summary: '[nome] (FARMÁCIA LIZ) — Videovigilância - Loja'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ELIZABETH MARTINS VALENTE MARTINS (FARMÁCIA LIZ)'
+- 'Entidade: [nome] (FARMÁCIA LIZ)'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Proc. n.° 7928/08
 AUTORIZAÇÃO N.° 2Z39/2009
 I. O Pedido
-Elizabeth Martins Valente Martins veio notificar o tratamento de videovigilância a realizar na sua farmácia ("Farmácia Liz") sita na Estrada de Alfarim, Lote 3, Alfarim, em Sesimbra.
+[nome] veio notificar o tratamento de videovigilância a realizar na sua farmácia ("Farmácia Liz") sita na [morada].
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 4 câmaras que abrangem as seguintes áreas: entrada interior da farmácia, zona de atendimento, interior do estabelecimento e janelas, espaço de laboratório e verificação de medicamentos, janela traseira, porta externa e zona de armazenamento de medicamentos.
 Na sequência desse pedido, a Comissão Nacional de Protecção de Dados (CNPD)
@@ -118,7 +118,7 @@ Face ao exposto, veio a entidade requerente, expor em síntese que, aquela "zona
 Face aos argumentos invocados, a CNPD autoriza a instalação da câmara na zona acima indicada, nos termos expostos.
 III. Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se, a recolha de dados (artigo 8.° n.º 2 e 28.° n.° 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Elizabeth Martins Valente Martins 2. Finalidade - Protecção de pessoas e bens () No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens () No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213976832 geral@cnpd.pt www.cnpd.pt 21 393 00 39

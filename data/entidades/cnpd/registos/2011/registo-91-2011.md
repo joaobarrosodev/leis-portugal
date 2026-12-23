@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:38030
 title: Registo da CNPD n.º 91/2011
 short_title: null
-summary: PAULO ALEXANDRE DA COSTA RIBEIRO — Gestão de marketing.
+summary: '[nome] — Gestão de marketing.'
 jurisdiction: regulator
 territory: null
 document_type: registo-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: PAULO ALEXANDRE DA COSTA RIBEIRO'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,12 +76,12 @@ validation:
 
 Processo n.º 6167/2010
 REGISTO N.º 91 / 2011
-Paulo Alexandre da Costa Ribeiro notificou à CNPD um tratamento de dados pessoais com a finalidade de gestão de marketing.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de gestão de marketing.
 Os dados são recolhidos directamente pela Internet.
 Os dados recolhidos são pertinentes, adequados e não excessivos face à finalidade declarada (Cf. al. b) do artº 5º da Lei 67/98).
 O fundamento de legitimidade indicado para o tratamento é, nos termos do corpo do artigo 6º da LPD, o consentimento inequívoco dos titulares.
 Assim, de acordo com as disposições conjugadas dos artigos 27º n.º 1 e 30º n.º 1 da Lei n.º67/98, de 26 de Outubro, regista-se o tratamento nos seguintes termos:
-Responsável Paulo Alexandre da Costa Ribeiro
+Responsável [nome]
 Finalidade Gestão de marketing.
 Categoria de dados pessoais tratados
 Nome, e-mail e password (encriptada).

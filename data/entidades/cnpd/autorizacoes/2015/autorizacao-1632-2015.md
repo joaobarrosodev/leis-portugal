@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:74235
 title: Autorização da CNPD n.º 1632/2015
 short_title: null
-summary: José Carlos Magalhães Silva Cardoso — Ensaios clínicos (Protocolo FLAIR).
+summary: '[nome] — Ensaios clínicos (Protocolo FLAIR).'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: José Carlos Magalhães Silva Cardoso'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:

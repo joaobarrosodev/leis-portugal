@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:24568
 title: Autorização da CNPD n.º 3453/2010
 short_title: null
-summary: ANA BELA RODRIGUES DA SILVA RIBEIRO — Videovigilância - Loja - Avª do Roque Urbanização de Fitares - Rinchoa - Sintra
+summary: '[nome] — Videovigilância - Loja - Avª do Roque Urbanização de Fitares - Rinchoa - Sintra'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANA BELA RODRIGUES DA SILVA RIBEIRO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n° 454/10
-AUTORIZAÇÃO N° 3453/2010 1. Ana Bela Rodrigues da Silva Ribeiro veio notificar uma ampliação do tratamento de videovigilância a realizar nas suas instalações. (Av. do Roque n°88 Loja 4 - Urbanização de Fitares - Rinchoa - Sintra)
+AUTORIZAÇÃO N° 3453/2010 1. [nome] veio notificar uma ampliação do tratamento de videovigilância a realizar nas suas instalações. (Av. do Roque n°88 Loja 4 - Urbanização de Fitares - Rinchoa - Sintra)
 A requerente declara que não existe comissão de trabalhadores.
 Pretende-se a colocação 3 câmaras no interior do salão, recepção e arrecadação.
 Através da deliberação n° 61/2004, de 19 de Abril('), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -102,7 +102,7 @@ Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas com carácter de permanência sobre estes durante a actividade laboral segundo o artigo 20.° do Código do Trabalho (?), pelo que, não se autoriza a recolha de imagens no interior do salão (incluindo zonas de corte e lavagem).
 Contudo a CNPD ressalva a possibilidade de captação de imagens no interior do salão fora do horário normal de funcionamento do estabelecimento comercial, isto é, em princípio em horário nocturno.
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.º 2 e 28 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Ana Bela Rodrigues da Silva Ribeiro.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -(2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA

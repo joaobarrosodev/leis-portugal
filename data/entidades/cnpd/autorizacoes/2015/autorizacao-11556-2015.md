@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:84707
 title: Autorização da CNPD n.º 11556/2015
 short_title: null
-summary: 'Florinda Laura Ferreira Rodrigues Galinha de Sá — Estudo intitulado: " Desocultando o Cuidado de Enfermagem à Família
-  da Pessoa em situação crítica: a Experiência Vivida do Enfermeiro".'
+summary: '[nome] — Estudo intitulado: " Desocultando o Cuidado de Enfermagem à Família da Pessoa em situação crítica: a Experiência
+  Vivida do Enfermeiro".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Florinda Laura Ferreira Rodrigues Galinha de Sá'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º |/5.5 6 12015
 I. Pedido
-Florinda Laura Ferreira Rodrigues Galinha de Sá, no âmbito de Tese de Doutoramento em Enfermagem pela Universidade de Lisboa, notificou à Comissão Nacional de
+[nome], no âmbito de Tese de Doutoramento em Enfermagem pela Universidade de Lisboa, notificou à Comissão Nacional de
 Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado "Desocultando o Cuidado de Enfermagem à Família da
 Pessoa em situação crítica: a Experiência Vivida do Enfermeiro".
 O estudo tem como finalidade contribuir para a disciplina de enfermagem, através da compreensão da experiência dos enfermeiros.
@@ -118,7 +118,7 @@ LPD), para finalidades determinadas, explícitas e legítimas (cf. alínea b) do
 O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.° 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.° 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Florinda Laura Ferreira Rodrigues Galinha de Sá;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "Desocultando o Cuidado de Enfermagem à Família da
 Pessoa em situação crítica: a Experiência Vivida do Enfermeiro";
 Categoria de Dados pessoais tratados: dados sociodemográficos (sexo; idade; estado civil, filhos, formação académica, tempo de exercício profissional, carga horária semanal); descrição da experiência pessoal no lidar com familiares de pessoas em situação crítica, voz;

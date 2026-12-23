@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:60717
 title: Autorização da CNPD n.º 239/2014
 short_title: null
-summary: INÁCIA ROSA AMADOR PEREIRA DE ALMEIDA — video
+summary: '[nome] — video'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: INÁCIA ROSA AMADOR PEREIRA DE ALMEIDA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,14 +79,14 @@ Processo n° 2011/09
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.° 239 12014
-Inácia Rosa Amador Pereira de Almeida veio notificar o tratamento de videovigilância a realizar nas suas instalações. (Praça da Liberdade, Lote 79, 2870-114 Montijo).
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações. ([morada]).
 A empresa declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 2 câmaras na zona de atendimento e área de mesas.
 Verifica-se que a utilização do sistema agora notificado se destina a assegurar a «proteção de pessoas e bens». Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de atos ilicitos.
 Em face da finalidade, afigura-se-nos que o tratamento se apresenta parcialmente adequado, pertinente e não excessivo em relação à finalidade (artigo 5.°, n.º 1, alínea c), da Lei n.° 67/98, de 26 de outubro - LPD).
 Todavia, não se autoriza a recolha de imagens no interior da área de mesas, já que tal permite uma intromissão desproporcionada na liberdade de movimentos e na privacidade de quem acede àqueles locais, envolvendo uma restrição do direito à reserva da intimidade da vida privada nos termos do artigo 26.° da CRP.
 Considera-se, por isso, parcialmente legítimo o tratamento - (artigo 7.°, n.° 2 e 28.°, n.° 1, alínea a), da LPD) - que se autoriza nas seguintes condições:
-1. Responsável pelo tratamento - Inácia Rosa Amador Pereira de Almeida.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 Rua de São Bento, 148-3° • 1200-821 LISBOA
@@ -118,7 +118,7 @@ DE PROTECÇÃO DE DADOS de recolha de imagens que incidam sobre os pontos de ace
 Notificada a entidade responsável para se pronunciar nos termos dos artigos 100.° e 101.° do CPA, e a mesma tendo concordado com as condições impostas pela CNPD, determina-se converter o projeto de autorização de 19 de novembro de 2013 na presente autorização.
 Lisboa, T de janeiro de 2014
 Luís Paiva de Andrade (Relator), Luís Barroso, Ana Roque, Carlos Lobo, Helena
-António e Vasco Almeida
+António e Vasco [nome]
 Filipa Calvão (Presidente).
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

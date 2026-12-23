@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:79533
 title: Autorização da CNPD n.º 6738/2015
 short_title: null
-summary: Rosa Liliana Abreu Ferreira — Estudo intitulado "Drenagem biliar pré-operatória com neoplasia bilio-pancreática potencialmente
-  ressecável".
+summary: '[nome] — Estudo intitulado "Drenagem biliar pré-operatória com neoplasia bilio-pancreática potencialmente ressecável".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Rosa Liliana Abreu Ferreira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.O 6738 12015
 I. Pedido
-Rosa Liliana Abreu Ferreira notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado Drenagem biliar pré-operatória com neoplasia bilio-pancreática potencialmente ressecável".
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado Drenagem biliar pré-operatória com neoplasia bilio-pancreática potencialmente ressecável".
 Trata-se de estudo prospetivo, observacional e multicêntrico para avaliação do outcome dos doentes submetidos a drenagem pré-operatória, quando comparados com o outcome dos doentes operados sem drenagem pré-operatória, no que respeita à avaliação das complicações, morbilidade peri-operatória, dificuldades na técnica cirúrgica relacionadas com a drenagem, tempo de internamento e mortalidade.
 O estudo decorrerá no Hospital Beatriz Ângelo, Centro Hospitalar de Setúbal, Hospital do Espírito Santo de Évora; Centro Hospitalar do Alto Ave, Centro hospitalar Tondela-
 Viseu, Hospital do Divino espírito Santo e Centro Hospitalar Barreiro-Montijo.
@@ -134,7 +133,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 III. Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.° 1 do artigo 28.° e artigo 30.° da Lei de Proteção de Dados, com limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição acima fixada, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Rosa Liliana Abreu Ferreira;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "Drenagem biliar pré-operatória com neoplasia bilio-pancreática potencialmente ressecável*;
 Categoria de Dados pessoais tratados: código do participante; idade; sexo; sintoma principal, duração do sintoma, análises, resultado da ecografia abdominal, da TC abdominal, da RMN abdominal e/ou da eco-endoscopia, do tipo de drenagem pré-operatória (se realizada), resultado da cirurgia, complicações associadas ao procedimento endoscópico ou à cirurgia;
 Entidades a quem podem ser comunicados: Não há.

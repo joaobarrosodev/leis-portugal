@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:17002
 title: Autorização da CNPD n.º 2436/2009
 short_title: null
-summary: GINASIUM de Fátima Paula Felix Rodrigues Pires — Videovigilância - Instalações
+summary: GINASIUM de [nome] — Videovigilância - Instalações
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: GINASIUM de Fátima Paula Felix Rodrigues Pires'
+- 'Entidade: GINASIUM de [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSAO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n° 5238/07
 AUTORIZAÇÃO N° 2436 12009
-Fátima Paula Felix Rodrigues Pires veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Rua Cidade de Hartford, 62, em Mangualde ("Ginasium").
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada]).
 A responsável pelo tratamento declara que não existe comissão de trabalhadores.
 Pretende-se colocar 4 câmaras que abrangem a sala de musculação e o parque de estacionamento privado.
 Através da deliberação n° 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -106,7 +106,7 @@ Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a
 1.
 2.
 3.
-Responsável pelo tratamento - Fátima Paula Felix Rodrigues Pires
+Responsável pelo tratamento - [nome]
 Finalidade - Protecção de pessoas e bens.
 Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:82920
 title: Autorização da CNPD n.º 9885/2015
 short_title: null
-summary: 'JOYCE DA COSTA SILVEIRA DE CAMARGO — Estudo intitulado "O contexto do parto na água em Portugal: experiências de
-  mulheres e cuidadores".'
+summary: '[nome] — Estudo intitulado "O contexto do parto na água em Portugal: experiências de mulheres e cuidadores".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOYCE DA COSTA SILVEIRA DE CAMARGO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 9585 /2015
 I. Pedido
-Joyce da Costa Silveira de Camargo notificou à Comissão Nacional de Protecção de
+[nome] notificou à Comissão Nacional de Protecção de
 Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado "O contexto do parto na água em Portugal: experiências de mulheres e cuidadores".
 O estudo tem como objetivos conhecer o contexto do parto na água em Portugal através do relato de experiências das mulheres e profissionais de saúde; compreender as escolhas das mulheres em ter seu bebé através do parto na água, a prática do parto na água através das experiências e vivências dos profissionais de saúde que assistem o nascimento na agua, compreender a experiência do contacto pele a pele, bem como o modo como se dá o aleitamento materno nos primeiros momentos de vida do bebé, logo após o nascimento na água.
 A participação no estudo consistirá na realização de entrevistas de perguntas abertas às mães e aos profissionais envolvidos em partos na água no Hospital de São
@@ -134,7 +133,7 @@ A informação tratada é recolhida de forma lícita (artigo 5.°, n.º1 alínea
 O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 III. Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da Lei de Proteção de Dados, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição imposta, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Joyce da Costa Silveira de Camargo;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "O contexto do parto na água em Portugal: experiências de mulheres e cuidadores";
 Categoria de Dados pessoais tratados:
 das parturientes: número de partos anteriores, dados relativos a esses partos;

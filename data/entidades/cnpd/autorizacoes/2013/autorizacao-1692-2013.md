@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:51970
 title: Autorização da CNPD n.º 1692/2013
 short_title: null
-summary: Raquel Alexandra Gonçalves Costa — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Raquel Alexandra Gonçalves Costa'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Proc. N.: 13134/2012 1
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃON: 1692 12013 1. Do Pedido
-Raquel Alexandra Gonçalves Costa notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliação dos contributos dos processos psicofisiológicos durante interações diádicas pais-criança para o desenvolvimento da criança.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliação dos contributos dos processos psicofisiológicos durante interações diádicas pais-criança para o desenvolvimento da criança.
 O estudo pretende incluir quatrocentos casais, participantes no estudo "O papel da interação genótipo-ambiente ao nível da resiliência e vulnerabilidade para problemas desenvolvimentais e de saúde mental nos primeiros dezoito meses de vida", e os respetivos filhos.
 A participação no estudo consiste na gravação áudio e vídeo de interações entre pais e filhos às seis semanas e aos seis meses, no registo de medidas fisiológicas (batimento cardíaco, arritmia sinusal respiratória e condutância da pele) no contexto do
 Centro de Saúde.
@@ -106,7 +106,7 @@ Porque haverá recolha de dados de menores, terá de haver consentimento a prest
 III. Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.º da LPD, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Raquel Alexandra Gonçalves Costa
+Responsável pelo tratamento: [nome]
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213 976 832 geral@cnpd.pt www.cnpd.pt 21 393 00 39

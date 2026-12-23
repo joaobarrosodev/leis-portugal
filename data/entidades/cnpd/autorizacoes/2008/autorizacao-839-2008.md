@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:3664
 title: Autorização da CNPD n.º 839/2008
 short_title: null
-summary: António da Cruz Parracho — Videovigilância - Pastelaria
+summary: '[nome] — Videovigilância - Pastelaria'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: António da Cruz Parracho'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.° 557/07
-AUTORIZAÇÃO N.° 839 /2008 1. António da Cruz Parracho proprietário da Pastelaria «A Palmeira» veio notificar os tratamentos de videovigilância nas instalações da pastelaria supra citada.
+AUTORIZAÇÃO N.° 839 /2008 1. [nome] proprietário da Pastelaria «A Palmeira» veio notificar os tratamentos de videovigilância nas instalações da pastelaria supra citada.
 A entidade declara que não se encontra constituída comissão de trabalhadores.
 Pretende-se a colocação de câmaras nas portas e janelas do estabelecimento comercial.
 Através da deliberação n.º 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -95,7 +95,7 @@ DE PROTECÇAO DE DADOS 2. Verifica-se que a utilização do sistema agora notifi
 Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequado, pertinente e não excessivo em relação à finalidade (artigo 5.° n.º 1 al. c) da Lei 67/98).
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas sobre estes durante a actividade laboral segundo o artigo 20.º do Código do Trabalho ().
 Considera-se, por isso, legitimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - António da Cruz Parracho.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11. da Lei 67/98.

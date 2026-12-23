@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:41926
 title: Autorização da CNPD n.º 1711/2012
 short_title: null
-summary: Guida Filipa Veiga Moutinho — Desenvolvimento de projeto de Doutoramento
+summary: '[nome] — Desenvolvimento de projeto de Doutoramento'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Guida Filipa Veiga Moutinho'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. N.°: 434/2012
 AUTORIZAÇÃON: |7ll 12012 1. Do Pedido
-Guida Filipa Veiga Moutinho, no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de realizar um estudo observacional sobre a "O brincar e o desenvolvimento das crianças".
+[nome], no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de realizar um estudo observacional sobre a "O brincar e o desenvolvimento das crianças".
 O projecto encontra-se dividido em três fases:
 1) estudo transversal sobre as relações entre o brincar e as competências emocionais;
 2) estudo longitudinal de Setembro de 2012 a Junho de 2013 sobre o impacto de um programa de intervenção pelo brincar nas competências emocionais de crianças do pré-escolar; e 3) estudo transversal sobre as relações entre o brincar, o lazer e as competências emocionais.
@@ -118,7 +118,7 @@ Devem, pois, ser adoptadas medidas de segurança que impeçam o acesso à inform
 Independentemente das medidas de segurança adoptadas pelo responsável pelo tratamento, é a este que cabe garantir o resultado da efectiva segurança da informação.
 Da Conclusão
 Assim, de acordo com as disposições conjugadas do n° 2 do artigo 7º, da alínea a) do nº1 do art. 28.° e do n.º 1 do art. 30.° ° da Lei de Protecção de Dados, autoriza-se o tratamento, nos seguintes termos e com as seguintes condições:
-Responsável pelo tratamento: Guida Filipa Veiga Moutinho
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre a "Adaptação familiar nas condições crónicas de saúde pediátricas: a perspectiva dos pais".
 Categoria de Dados pessoais tratados: código de participante, dados sócio-demográficos (mês e ano de nascimento, sexo, composição do agregado familiar, idade, nacionalidade, profissão e escolaridade, tipo de habitação, condições de espaço para a criança na habitação), hábitos de brincar, reacções emocionais típicas da criança nos últimos dois meses, resultados de testes de dextralidade manual e de equilíbrio, compreensão verbal, resultados das observações dos examinadores, observações dos comportamentos de jogo, avaliação da linguagem, respostas dos inquéritos dos professores e filmagens das brincadeiras no recreio.
 Entidades a quem podem ser comunicados: Não há.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:55294
 title: Autorização da CNPD n.º 4928/2013
 short_title: null
-summary: Helena Paula Beça — Estudo Observacional sobre "A morte na USF de Espinho em 2012, vivências pessoais e familiares".
+summary: '[nome] — Estudo Observacional sobre "A morte na USF de Espinho em 2012, vivências pessoais e familiares".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Helena Paula Beça'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º 928 12013
 I. Do Pedido
-Helena Paula Beça, no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre "A morte na USF de Espinho em 2012, vivências pessoais e familiares".
+[nome], no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre "A morte na USF de Espinho em 2012, vivências pessoais e familiares".
 O objetivo do estudo é conhecer melhor as causas de morte em Espinho e compreender os fatores que determinam que ela ocorra em casa ou em ambiente hospitalar.
 Para esse efeito, serão recolhidos dados pessoais constantes do processo clínico e através de entrevistas com os respetivos médicos de família e com os familiares.
 Serão incluídos no estudo todos os indivíduos que faleceram durante o ano de 2012.
@@ -103,7 +103,7 @@ No caso em apreço, a notificação enquadra-se no âmbito tipificado por aquela
 Deliberação.
 A responsável pelo tratamento solicitou a dispensa do consentimento informado das participantes no estudo.
 O entendimento desta CNPD no que respeita à dispensa do consentimento dos titulares tem dois pressupostos: a declaração de interesse público e a impossibilidade de obtenção do consentimento.
-Nesse sentido, foi junta declaração de interesse público emitida pelo Diretor Executivo do ACES Espinho Dr. José Carlos Leitão, tendo sido afirmado que «É do conhecimento deste ACeS (Diretor Executivo e Conselho Clínico e da Saúde) da pretensão de realização do estudo "A morte na USF de Espinho em 2012 - vivências pessoais e familiaresi pela Dra. Helena Beça, Assistente de Medicina Geral e Familiar na USF Espinho, unidade de saúde do ACeS Espinho/Gaia e mestranda em Cuidados
+Nesse sentido, foi junta declaração de interesse público emitida pelo Diretor Executivo do ACES Espinho Dr. José Carlos Leitão, tendo sido afirmado que «É do conhecimento deste ACeS (Diretor Executivo e Conselho Clínico e da Saúde) da pretensão de realização do estudo "A morte na USF de Espinho em 2012 - vivências pessoais e familiaresi pela Dra. [nome], Assistente de Medicina Geral e Familiar na USF Espinho, unidade de saúde do ACeS Espinho/Gaia e mestranda em Cuidados
 Paliativos. Trata-se de um projeto de interesse público e por isso relevante para esta
 Instituição.».
 Já no que concerne à impossibilidade de obtenção do consentimento, terá de ser demonstrada a verificação de uma situação especial, que não um caso de maior conveniência, vantagem ou facilidade, e que é evidente no caso dos doentes falecidos.
@@ -135,7 +135,7 @@ Proc. N.s: 427/2013 4
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, pretende autorizar-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Helena Paula Beça
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre "A morte na USF de Espinho em 2012, vivências pessoais e familiares".
 Categoria de Dados pessoais tratados: código de participante, dados demográficos (género, idade, escolaridade, estado civil, tipo de família, nível sócio-económico de acordo com o indice de Graffar), história médica (doenças, anos de doença, controlo de sintomas, estado funcional), preferência pelo local da morte do próprio e da família, existência de cuidador, apoio domiciliário, envolvimento do médico de família, nome do médico de família, local da morte.
 Entidades a quem podem ser comunicados: Não há.
@@ -144,7 +144,7 @@ Interconexões de tratamentos: Não há.
 Transferências de dados para países terceiros: Não há.
 Prazo de conservação: a chave de codificação dos dados e os dados pessoais devem ser destruídos um mês após a defesa da Tese.
 Lisboa, 02 de julho de 2013
-Helena Delgado António (Relatora), Luís Barroso, Ana Roque, Carlos Campos Lobo,
+[nome] Delgado António (Relatora), Luís Barroso, Ana Roque, Carlos Campos Lobo,
 Vasco Almeida, Luís Paiva de Andrade
 Lthile
 Filipa Calvão (Presidente)

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:23777
 title: Autorização da CNPD n.º 2893/2010
 short_title: null
-summary: DUARTE MANUEL PIRES PERLEQUES — Videovigilância - Instalações
+summary: '[nome] — Videovigilância - Instalações'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: DUARTE MANUEL PIRES PERLEQUES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ Proc. n° 1219/09
 AUTORIZAÇÃO N° 2893 12010
 L.
 O Pedido
-Duarte Manuel Pires Perleques que se dedica ao comércio a retalho de artigos de desporto de campismo e lazer, veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Rua Guilherme Gomes Fernandes, n.º33, em
+[nome] que se dedica ao comércio a retalho de artigos de desporto de campismo e lazer, veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada]
 Portalegre.
 O responsável pelo tratamento declara que não existe comissão de trabalhadores.
 O sistema de videovigilância é constituído por 2 câmaras que abrangem o interior do estabelecimento comercial.
@@ -107,7 +107,7 @@ Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a actividade laboral segundo o artigo 20.° do Código do Trabalho ().
 III. Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Duarte Manuel Pires Perleques 2. Finalidade - Protecção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

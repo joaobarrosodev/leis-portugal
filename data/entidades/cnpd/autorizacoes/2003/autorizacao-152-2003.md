@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:9388
 title: Autorização da CNPD n.º 152/2003
 short_title: null
-summary: CARLOS GONÇALVES (MÉDICO-ADESÃO AO NETMÉDICO) — NETSAÚDE - Prestação de serviços de saúde via Internet
+summary: '[nome] (MÉDICO-ADESÃO AO NETMÉDICO) — NETSAÚDE - Prestação de serviços de saúde via Internet'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CARLOS GONÇALVES (MÉDICO-ADESÃO AO NETMÉDICO)'
+- 'Entidade: [nome] (MÉDICO-ADESÃO AO NETMÉDICO)'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:

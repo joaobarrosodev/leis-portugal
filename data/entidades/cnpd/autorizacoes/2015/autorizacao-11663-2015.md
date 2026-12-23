@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:84814
 title: Autorização da CNPD n.º 11663/2015
 short_title: null
-summary: Filomena Maria Esteves Da Costa Salvação — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Filomena Maria Esteves Da Costa Salvação'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,8 +76,7 @@ validation:
 
 Processo n.º 17432/ 2015
 AUTORIZAÇÃO N.º 11663/ 2015
-Filomena Maria Esteves Da Costa Salvação, proprietário de estabelecimento de restauração ou de bebidas que dispõe de espaço ou salas destinados a dança, ou onde habitualmente se dança, com lotação igual ou superior a 200 lugares, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens. O estabelecimento, com a designação HK KLUB e lotação de 1000 lugares, localiza-se no seguinte endereço ESTRADA
-JOÃO BACHAREL QUINTA DE SANTA TERESINHA 2845-001 AMORA-SEIXAL
+[nome], proprietário de estabelecimento de restauração ou de bebidas que dispõe de espaço ou salas destinados a dança, ou onde habitualmente se dança, com lotação igual ou superior a 200 lugares, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens. O estabelecimento, com a designação HK KLUB e lotação de 1000 lugares, localiza-se no seguinte endereço [morada]
 O sistema é composto por 18 câmaras, colocadas nos seguintes locais:
 Pontos de acesso a partir do exterior/ Locais de pagamento/ Áreas comuns/ Balcões de atendimento/ Pistas de dança/ Bengaleiro.
 Não há visualização das imagens em tempo real.
@@ -96,12 +95,11 @@ Assim, a alínea a) do n.º 1 do artigo 4.º do Decreto-Lei n.º 135/2014, de 8 
 O tratamento em análise, com as limitações referidas, é adequado, pertinente e não excessivo face à finalidade declarada (cf. alínea b) do n.º1 do artigo 5.º da Lei 67/98, de 26 de outubro - LPD) e à atividade desenvolvida.
 Deste modo, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto no n.º 2 do artigo 7.º, na alínea a) do n.º 1 do artigo 28.º e no n.º 1 do artigo 30.º da
 LPD nos seguintes termos:
-Responsável Filomena Maria Esteves Da Costa Salvação
+Responsável [nome]
 Finalidade Proteção de pessoas e bens.
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso
-Por solicitação escrita/ ao responsável no seguinte endereço/contacto: ESTRADA JOÃO BACHAREL QUINTA
-DE SANTA TERESINHA 2845-001 AMORA-SEIXAL
+Por solicitação escrita/ ao responsável no seguinte endereço/contacto: [morada]
 Comunicação das gravações
 As gravações só podem ser transmitidas no termos da lei processual penal.
 Detetada a eventual infração penal, o responsável deverá, juntamente com a participação, enviar à autoridade judiciária ou ao órgão de polícia criminal competentes as gravações efetuadas.

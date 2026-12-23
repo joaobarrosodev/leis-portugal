@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:8630
 title: Autorização da CNPD n.º 2038/2008
 short_title: null
-summary: ISRAEL JOÃO DE JESUS MACEDO (MÉDICO MAC) — ESTUDO OBSERVACIONAL DE CARACTERIZAÇÃO DE UMA COORTE DE RECÉM-NASCIDOS
-  DE EXTREMO BAIXO PESO AO ATINGIR A IDADE ESCOLAR (6 ANOS)…
+summary: '[nome] (MÉDICO MAC) — ESTUDO OBSERVACIONAL DE CARACTERIZAÇÃO DE UMA COORTE DE RECÉM-NASCIDOS DE EXTREMO BAIXO PESO
+  AO ATINGIR A IDADE ESCOLAR (6 ANOS)…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ISRAEL JOÃO DE JESUS MACEDO (MÉDICO MAC)'
+- 'Entidade: [nome] (MÉDICO MAC)'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.º 6473/2008
 AUTORIZAÇÃO N.° 2030/2008
-Israel João de Jesus Macedo notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional de caracterização de uma coorte de recém-nascidos de extremo baixo peso ao atingir a idade escolar (6 anos).
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional de caracterização de uma coorte de recém-nascidos de extremo baixo peso ao atingir a idade escolar (6 anos).
 O objectivo do estudo é avaliar, relativamente às crianças que nasceram com extremo baixo peso, a sobrevivência, estado de saúde, morbilidades, limitações, dependências e utilização de cuidados de saúde ao atingir a idade escolar.
 O estudo realizar-se-á através da selecção de uma amostra retirada do tratamento de dados pessoais da Unidade de Cuidados intensivos da Maternidade Alfredo da Costa (Sonho). Aos utentes em situação de inclusão no estudo, será enviada uma carta convite para a sua participação e a declaração de consentimento informado, que deverá ser devolvida, em envelope pré-pago.
 Relativamente aos titulares que consentirem na participação do estudo será aplicado um questionário, junto aos autos, por contacto telefónico ou pessoal, e serão recolhidos os dados neonatais por consulta ao processo clínico.
@@ -108,7 +108,7 @@ Internet: http://www.cnpd.pt 2
 
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS fixados na referida Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Israel João de Jesus Macedo
+Responsável pelo tratamento: [nome]
 Finalidade: estudo observacional de caracterização de uma coorte de recém-nascidos de extremo baixo peso ao atingir a idade escolar (6 anos).
 Categoria de Dados pessoais tratados: nome da mãe n.º do processo clínico, morada, telefone, dados pré. natais, tipo de parto, índice Apgar, reanimação (s/n), sexo, peso no nascimento, idade gestacional, terapêuticas e intervenções no internamento, patologias e complicações, alta hospitalar, sobrevivência actual (em caso negativo idade e causa do óbito), peso, situação escolar, necessidade de medidas compensatórias, periodicidade de utilização de serviços de saúde e limitações funcionais.
 Entidades a quem podem ser comunicados: Não há.

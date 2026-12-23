@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:37991
 title: Autorização da CNPD n.º 11188/2011
 short_title: null
-summary: MARIA ISABEL FERRO PELICA — SIFARMA 2000
+summary: '[nome] — SIFARMA 2000'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA ISABEL FERRO PELICA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,8 +78,7 @@ validation:
 COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.° 11631/2011
-AUTORIZAÇÃO N.º 11188 /2011 1. A Associação Nacional das Farmácias e a Farmácia Fonseca de «Maria Isabel Ferro
-Pelica» vieram solicitar autorização para o tratamento de dados no âmbito do
+AUTORIZAÇÃO N.º 11188 /2011 1. A Associação Nacional das Farmácias e a Farmácia Fonseca de «[nome]» vieram solicitar autorização para o tratamento de dados no âmbito do
 SIFARMA. Na Deliberação n.º 19/2002, de 5 de Fevereiro, a CNPD delimitou as condições em que podem ser tratados os dados pessoais no âmbito do SIFARMA.
 2. Através da Autorização n.º 169/2002, de 7 de Outubro, aprovou a CNPD uma «Autorização Geral» que servirá de enquadramento ao tratamento realizado pela ANF e pelas respectivas farmácias, enquanto responsáveis conjuntos pelo tratamento, nos termos do artigo 3. alínea d) da Lei 67/98, de 26 de Outubro.
 O «Módulo Central» - da responsabilidade da ANF - não permite a esta entidade ter acesso a dados nominativos, tendo apenas acesso ao «código de barras» em poder dos utentes, sem que seja possível a sua identificação.
@@ -117,8 +116,7 @@ DE PROTECÇAO DE DADOS devem ser observadas as seguintes condições:
 a) Em relação aos dados de identificação - Caso o titular dos dados não tenha exercido uma oposição expressa ao tratamento, o prazo de conservação de deverá ser de 10 anos sobre o último contacto ou logo que haja conhecimento da morte do titular;
 b) Em relação ao histórico de medicamentos - Entende-se que não deverá ser acessível - de forma individualizada - a informação sobre histórico de medicamentos por período superior a 2 anos.
 Em face do exposto a CNPD autoriza o tratamento de dados no âmbito do Sifarma consignando-se, nos termos dos artigos 7° n.º 2, 28.° n.º 1 al. a), 29? e 30.º da Lei 67/98, de 26 de Outubro, o seguinte:
-1. Responsáveis: Associação Nacional das Farmácias e a Farmácia Fonseca de «Maria
-Isabel Ferro Pelica».
+1. Responsáveis: Associação Nacional das Farmácias e a Farmácia Fonseca de «[nome]».
 2. Categorias de dados pessoais tratados: nome, código de barras (produzido automaticamente), morada, telefones de contacto, e-mail, n.º de contribuinte, n.° de BI ou passaporte, data de nascimento, sexo, histórico de consumos e perfil farmacoterapêutico (alergias, condição particular - patologia - reacção adversa).
 3. Finalidade: Gestão de utentes da farmácia, de aviamento de medicamentos e respectivo histórico, registo e controlo dos testes analíticos do utente. Os dados são centralizados na ANF de forma não nominativa para permitir a partilha da informação sobre histórico de medicamentos pelas farmácias aderentes ao sistema quando tenha sido dado o consentimento pelo utente.
 4. Entidades a quem podem ser transmitidos: Os dados são transmitidos pelas farmácias à ANF, não sendo possível à ANF ter acesso à identificação dos titulares dos dados.

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:37631
 title: Autorização da CNPD n.º 10965/2011
 short_title: null
-summary: CARLA MANUELA MENDONÇA MARTINS REMELHE — Videovigilância - Instalações - Avª D João I - Águas Santas - Farmácia Noca
-  de Ardegães
+summary: '[nome] — Videovigilância - Instalações - [morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CARLA MANUELA MENDONÇA MARTINS REMELHE'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Proc. n.° 3383/10
 AUTORIZAÇÃO N.° 10965/2011
 I. O Pedido
-Carla Manuela Mendonça Martins Remelhe veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Av. D. João I, 180, Ardegães em
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada]
 Águas Santas - Maia (Farmácia Nova de Ardegães).
 A entidade declara que não existe comissão de trabalhadores.
 O sistema é constituído por 4 câmaras interiores que abrangem as seguintes áreas: zona interior de acesso, hall de acesso à cave e porta da entrada da farmácia (exterior localizada em pátio privado).
@@ -107,7 +106,7 @@ O Código do Trabalho estatui que o empregador não pode utilizar os meios de vi
 Código do Trabalho ().
 II. Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Carla Manuela Mendonça Martins Remelhe.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens () No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

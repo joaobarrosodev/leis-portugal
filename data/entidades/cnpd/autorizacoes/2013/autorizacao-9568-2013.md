@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:60144
 title: Autorização da CNPD n.º 9568/2013
 short_title: null
-summary: MANUEL DOS SANTOS GOMES — Video
+summary: '[nome] — Video'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MANUEL DOS SANTOS GOMES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,13 +79,13 @@ Processo n° 3260/09
 COMISSAO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 9 5% 8 /2013
-Manuel dos Santos Gomes veio notificar o tratamento de videovigilância a realizar no seu estabelecimento. (Estrada Nacional 11/1, n.º80, 2835-172 Baixa da Banheira).
+[nome] veio notificar o tratamento de videovigilância a realizar no seu estabelecimento. ([morada]).
 A requerente declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 2 câmaras na porta de entrada e área comercial.
 Verifica-se que a utilização do sistema agora notificado se destina a assegurar a «proteção de pessoas e bens». Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de atos ilícitos.
 Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequado, pertinente e não excessivo em relação à finalidade (artigo 5.°, n.° 1, alínea c), da Lei n.° 67/98 de 26 de outubro - LPD).
 Considera-se, por isso, legítimo o tratamento - (artigo 7.°, n.° 2 e 28.°, n.° 1, alínea a), da LPD) - que se autoriza nos seguintes termos:
-1. Responsável pelo tratamento - Manuel dos Santos Gomes.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da LPD.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:42250
 title: Autorização da CNPD n.º 2033/2012
 short_title: null
-summary: MARIA MANUELA DOS REIS LOBATO — Videovigilância - Estabelecimento Comercial - Rua da Gafanha - Lagos
+summary: '[nome] — Videovigilância - Estabelecimento Comercial - Rua da Gafanha - Lagos'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA MANUELA DOS REIS LOBATO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.º 8618/08
-AUTORIZAÇÃO N.º 2033/2012 1. Maria Manuela dos Reis Lobato veio notificar os tratamentos de videovigilância no seu estabelecimento comercial. (Rua da Gafanha, Lote 11,
+AUTORIZAÇÃO N.º 2033/2012 1. [nome] veio notificar os tratamentos de videovigilância no seu estabelecimento comercial. (Rua da Gafanha, Lote 11,
 Letra O - Lagos)
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 4 câmaras na área comercial do estabelecimento.
@@ -98,7 +98,7 @@ DE PROTECÇAO DE DADOS reconhecida ao responsável. No entanto, o tratamento de 
 Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequado, pertinente e não excessivo em relação à finalidade (artigo 5.º n.º 1 al. c) da Lei 67/98).
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a actividade laboral segundo o artigo 20.º do Código do Trabalho (7).
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 7.º n.º 2 e 28.9 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Maria Manuela dos Reis Lobato.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.9 da Lei 67/98.

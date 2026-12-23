@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:10888
 title: Autorização da CNPD n.º 2852/2008
 short_title: null
-summary: JOSÉ EDUARDO MEDEIROS MELO — Videovigilância - fábrica
+summary: '[nome] — Videovigilância - fábrica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ EDUARDO MEDEIROS MELO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n° 1658/08
-AUTORIZAÇÃO N° 285Z 12008 1. José Eduardo Medeiros Melo veio notificar o tratamento de videovigilância a realizar na sua carpintaria.
+AUTORIZAÇÃO N° 285Z 12008 1. [nome] veio notificar o tratamento de videovigilância a realizar na sua carpintaria.
 A empresa declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 3 câmaras nas entradas das oficinas.
 Através da deliberação n° 61/2004, de 19 de Abril('), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -99,7 +99,7 @@ da Lei 67/98).
 Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de actos ilícitos - tarefa que é desempenhada na prossecução do interesse público, em complementaridade e subsidiariedade face às competências das forças e serviços de segurança - podendo a informação recolhida vir a ser utilizada como prova da infracção.
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a actividade laboral segundo o artigo 20.° do Código do Trabalho (?).
 Considera-se, por isso, legitimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.° 2 e 28 n.° 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes' condições:
-1. Responsável pelo tratamento - José Eduardo Medeiros Melo.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98.
@@ -120,7 +120,7 @@ DE PROTECÇÃO DE DADOS 5. Direito de Informação - Deverá ser afixado, em loc
 9. A recolha de imagens deve confinar-se ao perimetro da propriedade e não podem envolver a recolha de imagens nas zonas limítrofes ou na via pública.
 Lisboa, 04 - 11-08
 Ana Roque (Relatora), Carlos Lobo, Helena Delgado António, Vasco Almeida,
-Luís Barroso, Eduardo Campos
+Luís Barroso, [nome] Campos
 Luís Lingnau da Silveira (Presidente).
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

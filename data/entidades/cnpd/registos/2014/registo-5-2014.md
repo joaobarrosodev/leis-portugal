@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:60786
 title: Registo da CNPD n.º 5/2014
 short_title: null
-summary: MARIA DE FÁTIMA GOULART FURTADO DA LUZ — Gestão de clientes e marketing
+summary: '[nome] — Gestão de clientes e marketing'
 jurisdiction: regulator
 territory: null
 document_type: registo-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA DE FÁTIMA GOULART FURTADO DA LUZ'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processo n.º 8123/2010 | 1
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 REGISTO N.ºOS 12014
-MARIA DE FÁTIMA LUZ, terapeuta, notificou um tratamento de dados pessoais com a finalidade de gestão de clientes e marketing.
+[nome] LUZ, terapeuta, notificou um tratamento de dados pessoais com a finalidade de gestão de clientes e marketing.
 A entidade encarregada do processamento da informação é a Novo Céu.
 Os dados tratados são: nome, endereço postal, endereço eletrónico, data de nascimento, profissão.
 Os dados pessoais recolhidos são pertinentes e não excessivos face às finalidades declaradas, conforme o disposto na alínea c) do n.º 1 do artigo 5.° da Lei n.º 67/98, de 26 de outubro - Lei de
@@ -87,7 +87,7 @@ Proteção de Dados (LPD).
 O fundamento de legitimidade para o tratamento de dados relativo à gestão de clientes é, nos termos da alínea a) do artigo 6° da LPD, a execução de contrato. Para fins de marketing, o fundamento de legitimidade assenta no consentimento dos titulares dos dados, em conformidade com o disposto no corpo do artigo 6.° da LPD.
 Assim, em conformidade com o n.º 1 do artigo 27° e do n.º1 do artigo 30.° da Lei n.° 67/98, de 26 de Outubro, regista-se o tratamento nos seguintes termos:
 Responsável
-MARIA DE FÁTIMA LUZ
+[nome] LUZ
 Finalidade
 Gestão de clientes e marketing.
 Categoria de dados pessoais tratados

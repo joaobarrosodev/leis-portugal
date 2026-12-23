@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:93134
 title: Autorização da CNPD n.º 6990/2016
 short_title: null
-summary: Bart Limburg — Gestão de Processos Clínicos
+summary: '[nome] — Gestão de Processos Clínicos'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Bart Limburg'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processo n° 8312/2016| 1 j
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 6990/2016 1 - O Pedido
-Bart Limburg, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de gestão de processos clínicos.
+[nome], notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de gestão de processos clínicos.
 Os dados pessoais objeto de registo são os seguintes: Nome, Morada, data de nascimento, estado civil, n.º de contacto, profissão, local de trabalho, seguro de saúde, complicações de saúde dentária, medicação e qual a que toma, questionário de saúde.
 Os dados são recolhidos de forma direta, presencialmente.
 Não se verifica comunicação de dados a terceiros.
@@ -117,7 +117,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 Processo n° 8312/2016 | 3
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
-Responsável: Bart Limburg;
+Responsável: [nome];
 Finalidade: gestão de processos clínicos;
 Categorias de dados pessoais tratados: Nome, Morada, data de nascimento, estado civil, n.º de contacto, profissão, local de trabalho, seguro de saúde, complicações de saúde dentária, medicação e qual a que toma, questionário de saúde.
 Comunicação de dados: não se verifica;

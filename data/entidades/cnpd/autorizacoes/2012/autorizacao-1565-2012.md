@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:41760
 title: Autorização da CNPD n.º 1565/2012
 short_title: null
-summary: Catherine Ropert — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Catherine Ropert'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Processo n.º 198/2012
 AUTORIZAÇÃON° 1565
 /2012 1. Do Pedido
-Catherine Ropert notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre o papel de HMGB1 na desregulação da resposta inflamatória em pacientes com malária.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre o papel de HMGB1 na desregulação da resposta inflamatória em pacientes com malária.
 Serão incluídos no estudo todos os indivíduos com história clínica e laboratorial de malária, atendidos na Unidade de Ensino e Investigação de Clínica Tropical.
 A participação no estudo consiste no preenchimento de um questionário, um exame físico efectuado por um médico e na colheita de sangue para avaliação laboratorial da doença e realização de estudos genéticos.
 O médico assistente, investigador no estudo, solicitará consentimento informado, cuja declaração será conservada no processo clínico do doente.
@@ -107,7 +107,7 @@ Da Conciusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Catherine Ropert
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo sobre o papel de HMGB1 na desregulação da resposta inflamatória em pacientes com malária.
 Categoria de Dados pessoais tratados: código do participante, dados demográficos (ano de nascimento, sexo, país de origem), estadia em pais tropical, profilaxia ou tratamento com
 Rua de São Bento, 148-3° • 1200-821 LISBOA

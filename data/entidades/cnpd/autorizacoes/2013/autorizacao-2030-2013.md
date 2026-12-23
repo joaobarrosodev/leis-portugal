@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:52285
 title: Autorização da CNPD n.º 2030/2013
 short_title: null
-summary: Prof. Doutor Armando Sena — Estudo Observacional para analisar os " Recetores ativos pelos proliferadores dos proxisomas
+summary: Prof. Doutor [nome] — Estudo Observacional para analisar os " Recetores ativos pelos proliferadores dos proxisomas
   (PPARS) nos linfócitos circulantes de doentes com Esclerose Múltipla e a influência do interferão beta-1a intramuscular
   - Estudo IMPPAR…
 jurisdiction: regulator
@@ -21,7 +21,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Prof. Doutor Armando Sena'
+- 'Entidade: Prof. Doutor [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -82,7 +82,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 2030 12013
 I. Do Pedido
-Armando Sena notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para analisar os "Recetores ativados pelos proliferadores dos peroxisomas (PPARS) nos linfócitos circulantes de doentes com
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para analisar os "Recetores ativados pelos proliferadores dos peroxisomas (PPARS) nos linfócitos circulantes de doentes com
 Esclerose Múltipla e a influência do interferão beta-1a intramuscular" (Estudo
 IMPPAR).
 Serão incluídas no estudo quinze doentes do sexo feminino, maiores de idade, diagnosticadas com Esclerose Múltipla Surto-Remissão, quinze doentes do sexo feminino, maiores, com diagnóstico de Síndrome Clínico Isolado, em ambos os casos com indicação para iniciar tratamento com interferão beta-1a intramuscular e dez individuos saudáveis, enquanto grupo de controlo, seguidos na prática clínica na consulta de Neurologia dos centros participantes.
@@ -123,7 +123,7 @@ DE PROTECÇÃO DE DADOS
 III. Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.º da LPD, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Armando Sena
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional "Recetores ativados pelos proliferadores dos peroxisomas (PPARS) nos linfócitos circulantes de doentes com Esclerose Múltipla e a influência do interferão beta-1a intramuscular" (Estudo IMPPAR).
 Categoria de Dados pessoais tratados: código de participante, dados sociodemográficos (mês e ano de nascimento, sexo), história clínica, n.º de surtos e sua caracterização antes no início do tratamento com interferão beta-1a, contraceção, hábitos tabágicos, medicação concomitante, resultados de análises laboratoriais e dados imagiologicos e avaliação de resposta ao tratamento seis, doze e vinte e quatro meses após o início do mesmo.
 Entidades a quem podem ser comunicados: Não há.

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:58251
 title: Autorização da CNPD n.º 7666/2013
 short_title: null
-summary: 'carla maria azevedo gomes frade gorricha rascao — Finalidade Protecção de Pessoas e Bens Instalado em: LISBOA Formulário
-  de Video Genérica Processo VideoVigilância - criado electrónicamente pelos formulários…'
+summary: '[nome] — Finalidade Protecção de Pessoas e Bens Instalado em: LISBOA Formulário de Video Genérica Processo VideoVigilância
+  - criado electrónicamente pelos formulários…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: carla maria azevedo gomes frade gorricha rascao'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO Nº 666 12013
 O Pedido
-Carla Maria Azevedo Gomes Frade Gorricha Rascão veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Rua Dr. Gama Barros, n.º2B/2C em Lisboa (Stetika Inc - Instituto de Beleza).
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada]).
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se colocar 3 câmaras que abrangem as seguintes áreas: receção, corredores e sala de espera.
 Não há visualização de imagens em tempo real.
@@ -103,8 +103,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Conclusões
 Considera-se, por isso, parcialmente legítimo o tratamento - (artigo 7.° n.° 2 e 28 n.° 1 alínea a) da LPD) - que se autoriza nos seguintes termos:
-1. Responsável pelo tratamento - Carla Maria Azevedo Gomes Frade Gorricha
-Rascão.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Comunicação de dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da LPD.

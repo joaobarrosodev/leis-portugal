@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:75794
 title: Autorização da CNPD n.º 3156/2015
 short_title: null
-summary: Mário Rui de Almeida Branco — Gestão de processos clínico com prescrição medicamentosa electrónica
+summary: '[nome] — Gestão de processos clínico com prescrição medicamentosa electrónica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Mário Rui de Almeida Branco'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 6 de 6 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processo 10260/2011 | 1 /
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃON° 3158/2015 1 - O Pedido
-Mário Rui de Almeida Branco, com domicílio em [morada]
+[nome], com domicílio em [morada]
 Serrado - Albergaria-a-Velha notificou à Comissão Nacional de Protecção de Dados (CNPD)
 um tratamento de dados pessoais com a finalidade de gestão de processos clínicos e prescrição eletrónica de medicamentos.
 O requerente presta serviços médicos.
@@ -153,7 +153,7 @@ Processo 10260/2011 | 5
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Nestes termos e ao abrigo do disposto nos artigos 7.° n.º 4 e 30.° da Lei n° 67/98, de 26 de outubro, a Comissão Nacional de Protecção de Dados autoriza o tratamento notificado, consignando o seguinte:
-Responsável: Mário Rui de Almeida Branco.
+Responsável: [nome].
 Finalidade: gestão de processos clínicos e prescrição eletrónica de medicamentos.
 Categorias de dados pessoais tratados: dados requeridos, com a especificação de que os relativos a: fotografia, estado civil, profissão, local de profissão, habilitações literárias e formação e dados biométricos apenas podem ser recolhidos facultativamente. Acrescem os dados enunciados no artigo 7° da Portaria n° 198/2011, de 18 de maio, alterada pela
 Portaria n.° 46/2012, de 13 de fevereiro.

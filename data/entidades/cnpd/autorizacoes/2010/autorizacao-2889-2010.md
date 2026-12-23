@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:23740
 title: Autorização da CNPD n.º 2889/2010
 short_title: null
-summary: Manuel António Reis de Carvalho - Rua Capitão Manuel Carvalho — Videovigilância - Loja - Rua Capitão Manuel Carvalho
-  - Vila Nova de Famalicão
+summary: '[nome] - Rua Capitão [nome] — Videovigilância - Loja - Rua Capitão [nome] - Vila Nova de Famalicão'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Manuel António Reis de Carvalho - Rua Capitão Manuel Carvalho'
+- 'Entidade: [nome] - Rua Capitão [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Proc. n.° 1426/07
 AUTORIZAÇÃO N.° 2889 /2010
 I. O Pedido
-Manuel António Reis de Carvalho que se dedica ao comércio de alimentos para animais e animais, veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Rua Capitão Manuel Carvalho, n.º23, Antas, em Vila Nova de
+[nome] que se dedica ao comércio de alimentos para animais e animais, veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada]
 Famalicão.
 O responsável pelo tratamento declara que não existe comissão de trabalhadores.
 Pretende-se colocar 4 câmaras que abrangem o interior do estabelecimento.
@@ -114,7 +113,7 @@ LINHA PRIVACIDADE
 Dias úteis das 10 às 13 h duvidas@cnpd.pt
 
 COMISSAO NACIONAL
-DE PROTECÇAO DE DADOS 1. Responsável pelo tratamento - Manuel António Reis de Carvalho 2. Finalidade - Protecção de pessoas e bens.
+DE PROTECÇAO DE DADOS 1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.º da Lei 67/98.
 5. Direito de Informação - Deverão ser afixados, em locais bem visíveis, avisos que informem as pessoas sobre a recolha de imagem com os seguintes dizeres: ạPara sua protecção, este lugar encontra-se sob vigilância de um circuito fechado de televisão, procedendo-se à gravação de imagem» (Art.º13.º n.º3 do Decreto-Lei n.º35/2004, de 21 de Fevereiro).

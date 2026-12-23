@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:6437
 title: Autorização da CNPD n.º 93/2006
 short_title: null
-summary: ANTÓNIO JULIÃO DA SILVA - HERDEIROS — Videovigilância
+summary: '[nome] - HERDEIROS — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANTÓNIO JULIÃO DA SILVA - HERDEIROS'
+- 'Entidade: [nome] - HERDEIROS'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Proc. 2545/05
 Autorização n°93/2006
 A) O pedido
-António Julião da Silva, proprietário do estabelecimento comercial denominado
+[nome], proprietário do estabelecimento comercial denominado
 Farmácia Medeiros, vem notificar um tratamento de videovigilância constituído por 2 câmaras destinadas à captação e gravação de imagem, colocadas na área comercial, na zona onde se move o público.
 Como finalidade do tratamento aponta-se a protecção de pessoas e bens.
 Afirma-se que não haverá interconexões de dados (o que terá de entender-se, de acordo com a própria finalidade do tratamento, sem prejuízo das eventuais comunicações que poderão ocorrer nos termos da legislação de processo penal), nem fluxos transfronteiras de quaisquer dados pessoais.

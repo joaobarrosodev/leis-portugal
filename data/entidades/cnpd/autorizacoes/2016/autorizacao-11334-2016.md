@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:97424
 title: Autorização da CNPD n.º 11334/2016
 short_title: null
-summary: Andreia Sofia dos Santos Loureiro — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Andreia Sofia dos Santos Loureiro'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,7 +76,7 @@ validation:
 
 Processo n.º 16781/ 2016
 AUTORIZAÇÃO N.º 11334/ 2016
-Andreia Sofia dos Santos Loureiro, proprietário de estabelecimento de restauração ou de bebidas que dispõe de espaço ou salas destinados a dança, ou onde habitualmente se dança, com lotação inferior a 200 lugares, abrangido pelo Decreto-Lei n.º 135/2014, de 8 de setembro, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens. O estabelecimento, com a designação Katedral da Noite e lotação de 97 lugares, localiza-se no seguinte endereço Estrada Nacional 16 S/N Fagilde 3530-071 Fornos Maceira Dão
+[nome], proprietário de estabelecimento de restauração ou de bebidas que dispõe de espaço ou salas destinados a dança, ou onde habitualmente se dança, com lotação inferior a 200 lugares, abrangido pelo Decreto-Lei n.º 135/2014, de 8 de setembro, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens. O estabelecimento, com a designação Katedral da Noite e lotação de 97 lugares, localiza-se no seguinte endereço [morada]
 O sistema é composto por 4 câmaras, colocadas nos seguintes locais:
 Pontos de acesso a partir do exterior/ Locais de pagamento.
 Não há visualização das imagens em tempo real.
@@ -96,7 +96,7 @@ O tratamento em análise, com as limitações referidas, é adequado, pertinente
 Lei n.º103/2015, de 24 de agosto - LPD) e à atividade desenvolvida.
 Deste modo, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto no n.º 2 do artigo 7.º, na alínea a) do n.º 1 do artigo 28.º e no n.º 1 do artigo 30.º da
 LPD nos seguintes termos:
-Responsável Andreia Sofia dos Santos Loureiro
+Responsável [nome]
 Finalidade Proteção de pessoas e bens.
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso

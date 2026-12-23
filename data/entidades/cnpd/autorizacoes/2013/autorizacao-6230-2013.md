@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:56806
 title: Autorização da CNPD n.º 6230/2013
 short_title: null
-summary: CÉLIA CASTANHAS SIMÕES JANEIRO - FARMÁCIA ALDEIA — Video- Coruche
+summary: '[nome] - FARMÁCIA ALDEIA — Video- Coruche'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CÉLIA CASTANHAS SIMÕES JANEIRO - FARMÁCIA ALDEIA'
+- 'Entidade: [nome] - FARMÁCIA ALDEIA'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc.8131/10 1
 AUTORIZAÇÃO N.° 62 30 /2013
-Célia Castanhas Simões Janeiro - Farmácia da Aldeia veio notificar o tratamento de videovigilância a realizar no seu estabelecimento sito na Estrada Principal, Branca em
+[nome] - Farmácia da Aldeia veio notificar o tratamento de videovigilância a realizar no seu estabelecimento sito na [morada]
 Coruche.
 Não existe comissão de trabalhadores.
 O sistema é constituído por 3 câmaras que abrangem a área de atendimento ao público, entrada e armazém.
@@ -89,7 +89,7 @@ Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequad
 Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de atos ilícitos - tarefa que é desempenhada na prossecução do interesse público, em complementaridade e subsidiariedade face às competências das forças e serviços de segurança - podendo a informação recolhida vir a ser utilizada como prova da infração.
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a atividade laboral segundo o artigo 20.° do Código do Trabalho (1).
 Considera-se, por isso, legítimo o tratamento - autorizando-se o tratamento (artigo 7.°, n.° 2 e 28.°, n.° 1, alínea a), da LPD) - devendo ser observadas, ainda, os seguintes termos:
-1. Responsável pelo tratamento - Célia Castanhas Simões Janeiro - Farmácia da
+1. Responsável pelo tratamento - [nome] - Farmácia da
 Aldeia.
 (2) No mesmo sentido ver Acórdão do STJ Processo n.° 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:57761
 title: Autorização da CNPD n.º 7175/2013
 short_title: null
-summary: 'Manuel António Da Palma — Finalidade Protecção de Pessoas e Bens Instalado em: Faro Formulário de Video Genérica
-  Processo VideoVigilância - criado electrónicamente pelos formulários…'
+summary: '[nome] — Finalidade Protecção de Pessoas e Bens Instalado em: Faro Formulário de Video Genérica Processo VideoVigilância
+  - criado electrónicamente pelos formulários…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Manuel António Da Palma'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -82,7 +82,7 @@ DE PROTECÇAO DE DADOS
 Proc. n° 3451/11
 AUTORIZAÇÃO N° 7175 12013
 I. O Pedido
-Manuel António da Palma veio notificar o tratamento de videovigilância a realizar nas suas instalações "Ginásio Centro do Ferro" sitas na Rua Engenheiro Adelino
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações "Ginásio Centro do Ferro" sitas na [morada]
 Amaro da Costa, lote 20 A, cave em Faro.
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se colocar 9 câmaras que abrangem as seguintes áreas: entrada, portas e janelas.
@@ -103,7 +103,7 @@ DE PROTECÇÃO DE DADOS
 Conclusões
 A CNPD considera, por isso, parcialmente legítimo o tratamento (artigo 7.°, n.º 2 e 28.°, n.º 1, alínea a), da LPD), que se autoriza com as seguintes condições:
 1.
-Responsável pelo tratamento - Manuel António da Palma.
+Responsável pelo tratamento - [nome].
 2.
 Finalidade - Proteção de pessoas e bens.
 3.

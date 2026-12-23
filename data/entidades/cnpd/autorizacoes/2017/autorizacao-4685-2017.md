@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:104565
 title: Autorização da CNPD n.º 4685/2017
 short_title: null
-summary: Maria Carolina Vieira Júlio Paulino — Investigação clínica - Estudo Multicêntrico Internacional Sobre Delirium Subsindromático
-  em Cuidados Intensivos (SubSynDSubsyndromatic delirium in ICU).
+summary: '[nome] — Investigação clínica - Estudo Multicêntrico Internacional Sobre Delirium Subsindromático em Cuidados Intensivos
+  (SubSynDSubsyndromatic delirium in ICU).'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria Carolina Vieira Júlio Paulino'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.° 4685 12017
 I. Pedido
-Maria Carolina Vieira Júlio Paulino notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realizar um estudo clínico sem intervenção intitulado 'Estudo Multicêntrico Internacional sobre Delirium Subsindromático em
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realizar um estudo clínico sem intervenção intitulado 'Estudo Multicêntrico Internacional sobre Delirium Subsindromático em
 Cuidados Intensivos (SubSynD-Subsyndromatic delirium in ICU)".
 A responsável declarou que os participantes serão identificados por um código criado especialmente para este estudo, mas uma vez que o estudo implica o seguimento dos participantes por contacto telefónico aos 90 dias e aos 6 meses, terão de ser registados o nome e contacto telefónico dos doentes.
 As categorias de dados que a responsável pretende recolher são as seguintes: dados da história clínica; dados de exame físico; dados de qualidade de vida/efeitos psicológicos.
@@ -130,7 +130,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 
 Processo n.º 5748/2017 | 2v.
 e limites fixados na referida Deliberação n.º 1704/2015, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda da condição acima referida, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Maria Carolina Vieira Júlio Paulino;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo clínico sem intervenção intitulado 'Estudo Multicêntrico Internacional sobre
 Delirium Subsindromático em Cuidados Intensivos (SubSynD-Subsyndromatic delirium in
 ICU":

@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:cnpd:104181
 title: Autorização da CNPD n.º 4305/2017
 short_title: null
-summary: 'Maria Luísa Alves Bravo de Almeida e Silva Lamas — Investigação de Doutoramento em Educação, da Faculdade de Ciências
-  da Educação da Universidade de Santiago de Compostela, Espanha, subordinada ao tema: A Educação para a Cidadania em Portugal
-  - Incidência das políticas educativas nas práticas e…'
+summary: '[nome] — Investigação de Doutoramento em Educação, da Faculdade de Ciências da Educação da Universidade de Santiago
+  de Compostela, Espanha, subordinada ao tema: A Educação para a Cidadania em Portugal - Incidência das políticas educativas
+  nas práticas e…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -21,7 +21,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria Luísa Alves Bravo de Almeida e Silva Lamas'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -82,14 +82,14 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 4305 12017
 I. Pedido
-Maria Luisa Alves Bravo de Almeida e Silva Lamas, no âmbito de Doutoramento em Educação pela faculdade de Ciências da Educação da Universidade de Santiago de Compostela,
+[nome], no âmbito de Doutoramento em Educação pela faculdade de Ciências da Educação da Universidade de Santiago de Compostela,
 Espanha, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo subordinado ao tema "A
 Educação para a Cidadania em Portugal - Incidência das Políticas Educativas nas Práticas
 Escolares do concelho de Vila Nova de Gaia".
 Trata-se de estudo que tem como finalidade contribuir para repensar a situação da educação para a cidadania no contexto português, tendo como objetivos conhecer o conceito de cidadania que os alunos do ensino secundário, construiram ao longo do seu percurso escolar e analisar a aplicação prática das políticas educativas implementadas no âmbito de uma educação para a cidadania.
 O estudo terá como participantes 375 alunos (3 turmas por escola) de escolas do Concelho de Vila Nova de Gaia (Escola Secundária Inês de Castro, Escola Secundária Almeida Garrett,
 Escola Secundária António Sergio, Escola Secundária Oliveira do Douro e Escola Secundária
-Dr. Joaquim Gomes Ferreira Alves), aos quais será aplicado um questionário. Serão ainda realizados 2 focus groups, com 7 alunos cada um, voluntários de entre os alunos que tenham respondido ao inquérito.
+Dr. Joaquim Gomes Ferreira [nome]), aos quais será aplicado um questionário. Serão ainda realizados 2 focus groups, com 7 alunos cada um, voluntários de entre os alunos que tenham respondido ao inquérito.
 A investigadora pretende recolher dados quanto à idade, sexo, naturalidade, ano de escolaridade, escola e curso frequentado, bem como perceções sobre a escola e cidadania.
 Os questionários serão anónimos, não sendo recolhidos dados que possam identificar os participantes, nem sendo aposto qualquer código de participação. Dos alunos que participem nos focus groups a responsável pretende recolher ainda a voz.
 Será pedida autorização prévia às Direções das Escolas, que indicarão as turmas a participar.
@@ -119,7 +119,7 @@ A informação tratada é recolhida de forma lícita (cf. alínea a) do n.º 1 d
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.° 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.º 1 do artigo 30.° da
 LPDP, e ainda da condição acima referida, consignando-se o seguinte:
-Responsável pelo tratamento: Maria Luísa Alves Bravo de Almeida e Silva Lamas;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo subordinado ao tema "A Educação para a Cidadania em Portugal -
 Incidência das Políticas Educativas nas Práticas Escolares do concelho de Vila Nova de Gaia";
 Categoria de Dados pessoais tratados: voz; questões para aferição das perceções sobre cidadania, escola, democracia.

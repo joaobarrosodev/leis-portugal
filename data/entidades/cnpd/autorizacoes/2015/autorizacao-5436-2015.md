@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:78152
 title: Autorização da CNPD n.º 5436/2015
 short_title: null
-summary: Carlos Rui Lima de Carvalho — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Carlos Rui Lima de Carvalho'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,7 +76,7 @@ validation:
 
 Processo n.º 8086/ 2015
 AUTORIZAÇÃO N.º 5436/ 2015
-Carlos Rui Lima de Carvalho, proprietária de ourivesaria/joalharia, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação e endereço Rua Augusto Nogueira da Silva , 659 4475-679 Castelo da Maia
+[nome], proprietária de ourivesaria/joalharia, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação e endereço [morada]
 O sistema é composto por 3 câmaras, colocadas nos seguintes locais:
 Locais de atendimento ao público/ Balcão/ Zonas de exposição de artigos/
 Há visualização das imagens em tempo real.
@@ -93,11 +93,11 @@ O tratamento de dados pessoais efetuado no âmbito da videovigilância enquadra-
 
 de 16 de maio, constituem o fundamento que legitima a instalação destes sistemas.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, alínea a), 29.º e 30.º, n.º 1.º da LPD, nos seguintes termos:
-Responsável Carlos Rui Lima de Carvalho
+Responsável [nome]
 Finalidade Proteção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso
-Por solicitação Presencial/ ao responsável no seguinte endereço/contacto: Rua Augusto Nogueira da Silva nº659 4475-679 Castelo da Maia
+Por solicitação Presencial/ ao responsável no seguinte endereço/contacto: [morada]
 Comunicação das imagens
 As imagens só podem ser transmitidas no termos da lei processual penal.
 Detetada a eventual infração penal, o responsável deverá, juntamente com a participação, enviar à autoridade judiciária ou ao órgão de polícia criminal competentes as imagens recolhidas.

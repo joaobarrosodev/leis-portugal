@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:40268
 title: Autorização da CNPD n.º 124/2012
 short_title: null
-summary: Mariana Teixeira Lopes Veloso Martins — ESTUDO OBSERVACIONAL PARA AVALIAR AS IMPLICAÇÕES E EFEITOS PSICOLÓGICOS NA
-  VIVÊNCIA DE BARREIRAS À FERTELIDADE.
+summary: '[nome] — ESTUDO OBSERVACIONAL PARA AVALIAR AS IMPLICAÇÕES E EFEITOS PSICOLÓGICOS NA VIVÊNCIA DE BARREIRAS À FERTELIDADE.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Mariana Teixeira Lopes Veloso Martins'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Proc. N.º: 17565/2011
 AUTORIZAÇÃON: 24 12012
 I. Do Pedido
-Mariana Teixeira Lopes Veloso Martins notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional para avaliar as "Implicações e efeitos psicológicos na vivência de barreiras à fertilidade".
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional para avaliar as "Implicações e efeitos psicológicos na vivência de barreiras à fertilidade".
 O estudo pretende relacionar a informação constante da base de dados de variáveis psicossociais já apreciada pela CNPD na Autorização N.° 3917/2009, de 21 de Setembro de 2009, com a informação presente no banco de produtos biológicos pertencente ao Laboratório de Procriação Medicamente Assistida do Centro Hospitalar do Porto, onde a recolha de ambas as bases de dados foi efectuada.
 A associação das variáveis de ambos os bancos será possível pela codificação utilizada em ambas as bases de dados, composta pelas iniciais do primeiro, penúltimo e último nomes dos participantes, ainda que não se conheça quem é o titular dos dados.
 Através da associação estatística entre os dados psicossociais e biológicos inerentes a estas duas bases de dados, propõe-se examinar a relação entre as variáveis psicossociais nas respostas ováricas e seminais.
@@ -129,7 +128,7 @@ Da Conclusão
 Assim, nos termos conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a) do n.º 1 do artigo 28º e art. 30° da Lei de Protecção de Dados, com as condições e limites fixados na referida
 Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Mariana Teixeira Lopes Veloso Martins
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliar as "Implicações e efeitos psicológicos na vivência de barreiras à fertilidade".
 Categoria de Dados pessoais tratados: código e iniciais do participante, dados demográficos (ano de nascimento e sexo), dados antropométricos (peso e altura), hábitos tabágicos, parâmetros ováricos, parâmetros seminais e dados psicológicos.
 Entidades a quem podem ser comunicados: Não há.

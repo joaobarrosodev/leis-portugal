@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:69554
 title: Autorização da CNPD n.º 9154/2014
 short_title: null
-summary: Susana M. S. Vaz Carreiro Palma Féria — Gestão de processos clínicos e prescrição.
+summary: '[nome] — Gestão de processos clínicos e prescrição.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Susana M. S. Vaz Carreiro Palma Féria'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processo 6302/2014 | 1
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 9/54/2014 1 - O Pedido
-Susana M.S. Vaz Carreiro Palma Féria, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de gestão de processos clínicos e prescrição eletrónica de medicamentos a clientes.
+[nome], notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de gestão de processos clínicos e prescrição eletrónica de medicamentos a clientes.
 A requerente é médica da especialidade de psiquiatria.
 Declarou tratar os seguintes dados pessoais: dados pessoais (nome, data de nascimento, morada, estado civil, profissão, habilitações literárias, número de documento de identificação, NIF, número de utente), dados clínicos, medicação.
 Os dados são recolhidos de forma direta, presencialmente.
@@ -139,7 +139,7 @@ A CNPD determina, ao abrigo do n.º 4 do artigo 15.° da LPD, que a circulação
 Independentemente das medidas de segurança adotadas pela entidade responsável pelo tratamento, é a esta que cabe assegurar o resultado da efetiva segurança da informação e dos dados tratados.
 III - Conclusão
 Nestes termos e ao abrigo do disposto nos artigos 7.° n.º 4 e 30.° da Lei n° 67/98, de 26 de outubro, a CNPD autoriza o tratamento notificado, consignando o seguinte:
-Responsável: Susana M.S. Vaz Carreiro Palma Féria.
+Responsável: [nome].
 Finalidade: Gestão de processos clínicos e prescrição eletrónica.
 Categorias de dados pessoais tratados: Dados do utente (nome, sexo, data de nascimento, morada, localidade, BI/CC, NISS, número SNS, subsistema de saúde -profissão e habilitações literárias de recolha facultativa); Dados sobre o medicamento (n.º de registo, quantidade, tipo de medicamento, produtos abrangidos pelo protocolo da Diabetes, descrição do manipulado, autorização para fornecimento de genérico);
 Dados do médico prescritor (n.° de prescritor atribuído pela Ordem dos Médicos);

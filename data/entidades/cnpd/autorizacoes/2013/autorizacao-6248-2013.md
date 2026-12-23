@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:56796
 title: Autorização da CNPD n.º 6248/2013
 short_title: null
-summary: CHEN SUGUO — Video- CANEÇAS
+summary: '[nome] — Video- CANEÇAS'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CHEN SUGUO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -82,7 +82,7 @@ Proc. n° 8703/10
 Proc. 8703/10 1
 AUTORIZAÇÃO Nº6248 /2013
 O Pedido
-Chen Suguo veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Rua Fonte Castanheiros, n.º12, em Caneças.
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada].
 Não existe comissão de trabalhadores.
 Pretende-se colocar 15 câmaras que abrangem o interior da loja (zonas de expositores de produtos).
 Análise
@@ -107,7 +107,7 @@ As imagens não podem servir para controlo do desempenho profissional dos trabal
 II.
 Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 7.°, n.° 2 e 28.°, n.° 1, alínea a), da LPD) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Chen Suguo 2. Finalidade - Proteção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

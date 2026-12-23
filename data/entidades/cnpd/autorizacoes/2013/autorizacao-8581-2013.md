@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:59297
 title: Autorização da CNPD n.º 8581/2013
 short_title: null
-summary: JOSÉ ÁLVARO ANTUNES GONÇALVES SILVEIRA — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ ÁLVARO ANTUNES GONÇALVES SILVEIRA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,14 +80,13 @@ D
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N° 8 S'89 12013
-José Álvaro Antunes Gonçalves Silveira veio notificar o tratamento de videovigilância a realizar no seu estabelecimento. (Rua Joaquim Pedro Assunção
-Rasteiro, 25, 2925-535 Lisboa).
+[nome] veio notificar o tratamento de videovigilância a realizar no seu estabelecimento. ([morada]).
 A requerente declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 5 câmaras nos corredores de circulação.
 Verifica-se que a utilização do sistema agora notificado se destina a assegurar a «proteção de pessoas e bens». Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de atos ilícitos.
 Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequado, pertinente e não excessivo em relação à finalidade (artigo 5.°, n.° 1, alínea c), da Lei n.° 67/98 de 26 de outubro - LPD).
 Considera-se, por isso, legítimo o tratamento - (artigo 7.°, n.° 2 e 28.°, n.° 1, alínea a), da LPD) - que se autoriza nos seguintes termos:
-1. Responsável pelo tratamento - José Álvaro Antunes Gonçalves Silveira.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da LPD.

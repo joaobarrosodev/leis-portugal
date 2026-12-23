@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:46417
 title: Autorização da CNPD n.º 6140/2012
 short_title: null
-summary: Mãe de Deus, Associação de Solidariedade Social — Biometria - Instalações - Controlo de Assiduidade
+summary: '[nome], Associação de Solidariedade Social — Biometria - Instalações - Controlo de Assiduidade'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Mãe de Deus, Associação de Solidariedade Social'
+- 'Entidade: [nome], Associação de Solidariedade Social'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. 2473/2012
 AUTORIZAÇÃO N. 1492012
-A Mãe de Deus, Associação de Solidariedade Social, notificou à CNPD um tratamento de dados biométricos (impressão digital) que tem como finalidade o controlo de assiduidade dos funcionários nas suas instalações.
+A [nome], Associação de Solidariedade Social, notificou à CNPD um tratamento de dados biométricos (impressão digital) que tem como finalidade o controlo de assiduidade dos funcionários nas suas instalações.
 O tratamento notificado processa os seguintes dados: nome, número de funcionário, , horário de trabalho, categoria, departamento, template da impressão digital, resultante de interpretação algorítmica de pontos fisiométricos dos dedos, sem possibilidade de reconstrução da mesma e data e hora de entrada e saída.
 Apreciação jurídica do tratamento de dados biométricos
 A CNPD já se pronunciou sobre os princípios aplicáveis aos tratamentos de dados biométricos para controlo de acessos e assiduidade dos trabalhadores' bem como sobre o enquadramento legal, os fundamentos de legitimidade e as medidas a tomar para o correcto cumprimento da Lei de Protecção de Dados. Esses fundamentos são seguidos nesta
@@ -128,7 +128,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 CNPD autoriza o tratamento notificado, consignando, em especial, que a informação biométrica não pode ser utilizada para outra finalidade que não seja o controlo de entradas e saídas.
 Termos do tratamento:
-1. Responsável: Mãe de Deus, Associação de Solidariedade Social 2. Categorias de dados pessoais tratados: nome, número de funcionário, horário de trabalho, categoria, departamento, template da impressão digital, resultante de interpretação algoritmica de pontos fisiométricos dos dedos, sem possibilidade de reconstrução da mesma e data e hora de entrada e saída.
+1. Responsável: [nome], Associação de Solidariedade Social 2. Categorias de dados pessoais tratados: nome, número de funcionário, horário de trabalho, categoria, departamento, template da impressão digital, resultante de interpretação algoritmica de pontos fisiométricos dos dedos, sem possibilidade de reconstrução da mesma e data e hora de entrada e saída.
 4. Entidades a quem podem ser transmitidos: Não há comunicação de dados a terceiros.
 5. Forma de exercício do direito de acesso e rectificação: Por solicitação ao responsável pelo tratamento 6. Eventuais interconexões: Não há.
 7. Transferências de dados para países terceiros: Não há.

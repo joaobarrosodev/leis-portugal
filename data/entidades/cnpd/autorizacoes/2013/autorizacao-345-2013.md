@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:50560
 title: Autorização da CNPD n.º 345/2013
 short_title: null
-summary: Susana Maria de sousa Almeida Sobrinho Simões — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Susana Maria de sousa Almeida Sobrinho Simões'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇAO DE DADOS
 AUTORIZAÇÃONO 345
 /2013
 I. Do Pedido
-Susana Maria de Sousa Almeida Sobrinho Simões notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional e intervencional para avaliação do impacto emocional e comportamental da doença oncológica, as suas implicações no sistema imunitário e os fatores de resiliência e vulnerabilidade genética para a depressão em doentes com Linfoma Não-Hodgkin.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional e intervencional para avaliação do impacto emocional e comportamental da doença oncológica, as suas implicações no sistema imunitário e os fatores de resiliência e vulnerabilidade genética para a depressão em doentes com Linfoma Não-Hodgkin.
 Serão incluídos no estudo duzentos pacientes com a patologia, entre os dezoito e os cinquenta anos de idade, a receber acompanhamento médico no Instituto Português de Oncologia do Porto.
 A participação no estudo implica a resposta a questionários após o diagnóstico, após o inicio dos tratamento e seis meses após o tratamento, bem como a colheita de uma amostra adicional de sangue para a realização de análises genéticas e numa intervenção psico-oncológica que se adeque às suas necessidades.
 As amostras de sangue serão imediatamente destruídas após a sua análise laboratorial, pelo que não será constituído um biobanco.
@@ -107,7 +107,7 @@ O fundamento de legitimidade é o consentimento expresso dos titulares dos dados
 III. Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a) do n.º 1 do artigo 28.° e art. 30.º da LPD, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Susana Maria de Sousa Almeida Sobrinho Simões
+Responsável pelo tratamento: [nome]
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213 976 832 geral@cnpd.pt www.cnpd.pt 21 393 00 39
@@ -128,7 +128,7 @@ Dos termos e condições fixados na Deliberação n.º 227/2007 e na presente
 Autorização decorrem obrigações que o responsável deve cumprir. Deve, igualmente, dar conhecimento dessas condições a todos os intervenientes no circuito de informação.
 Lisboa, 15 de janeiro de 2013
 Ana Roque, Helena Delgado António, Carlos Campo Lobo (Relator), Luís Barroso,
-Luís Paiva de Andrade, Vasco Almeida
+Luís Paiva de Andrade, Vasco [nome]
 Filipa Calvão (a Presidente da CNPD)
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:15404
 title: Autorização da CNPD n.º 1355/2009
 short_title: null
-summary: VITOR MANUEL PINHEIRO SILVA — Realização de Consultas de Reeducação Alimentar
+summary: '[nome] — Realização de Consultas de Reeducação Alimentar'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: VITOR MANUEL PINHEIRO SILVA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n° 1116/08
-AUTORIZAÇÃO N° 1355/09 1 - Vitor Manuel Pinheiro Silva vem notificar a Comissão Nacional de Protecção de Dados (CNPD) de um tratamento de dados pessoais com a finalidade declarada de realização de consultas de reeducação alimentar complementadas pelo aconselhamento de suplementos alimentares.
+AUTORIZAÇÃO N° 1355/09 1 [nome] vem notificar a Comissão Nacional de Protecção de Dados (CNPD) de um tratamento de dados pessoais com a finalidade declarada de realização de consultas de reeducação alimentar complementadas pelo aconselhamento de suplementos alimentares.
 Com o formulário de notificação foi junto um documento explicativo do programa informático utilizado, denominado "Naturhouse".
 Os dados pessoais objecto de recolha são os seguintes: nome, data de nascimento, sexo, morada, telefone/telemóvel e profissão, bem como dados de saúde, hábitos alimentares, hábitos de vida, dados antropométricos, níveis de actividade física e informações psicológicas descritos no ponto 5 do formulário de notificação.
 Os dados são recolhidos directamente junto do respectivo titular.
@@ -101,7 +101,7 @@ Rua de São Bento, 148-3° • 1200-821 LISBOA 21 393 00 39
 3
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
-Responsável pelo tratamento: Vitor Manuel Pinheiro Silva
+Responsável pelo tratamento: [nome]
 Finalidade: realização de consultas de reeducação alimentar complementadas pelo aconselhamento de suplementos alimentares
 Categoria de Dados pessoais tratados: nome, data de nascimento, sexo, morada, telefone/telemóvel e profissão, bem como dados de saúde, hábitos alimentares, hábitos de vida, dados antropométricos, níveis de actividade física e informações psicológicas descritos no ponto 5 do formulário de notificação
 Entidades a quem podem ser comunicados: não há

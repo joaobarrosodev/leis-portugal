@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:15664
 title: Autorização da CNPD n.º 1724/2009
 short_title: null
-summary: ISABEL MARIA COSTA GONÇALVES — Estudo clinico da avaliação da eficácia do Videofeedback intervention to Promote Positive
-  Parenting and Sensitive Discipline com mâes de crianças com riscos de problemas em comportamento…
+summary: '[nome] — Estudo clinico da avaliação da eficácia do Videofeedback intervention to Promote Positive Parenting and
+  Sensitive Discipline com mâes de crianças com riscos de problemas em comportamento…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ISABEL MARIA COSTA GONÇALVES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n° 1268/09
 AUTORIZAÇÃO N° 172/2009 1. O Pedido
-Isabel Maria Costa Gonçalves, investigadora, notificou à CNPD de um tratamento de dados pessoais realizado no âmbito de um projecto de investigação, que tem por finalidade estudaria eficácia da
+[nome], investigadora, notificou à CNPD de um tratamento de dados pessoais realizado no âmbito de um projecto de investigação, que tem por finalidade estudaria eficácia da
 Intervenção Vídeo-guiada na Promoção da Parentalidade Positiva e Disciplina Sensível com mães de crianças entre um e três anos de idade".
 2. Metodologia
 Serão efectuados procedimentos de avaliação do desenvolvimento neurobiológico, psicológico e social, a terem lugar no laboratório e na residência das famílias, no momento anterior e posterior ao desenvolvimento do programa de intervenção. Estes procedimentos envolvem: a) a recolha de informação junto das mães, atrvés de entrevistas e questionários; b) realização de actividades lúdicas mãe-criança, que serão filmadas, e durante uma das será monitorizada a actividade cardíaca da criança através de eléctrodos colocados na pele; c) a recolha de saliva.
@@ -103,7 +103,7 @@ LPD, nos termos descritos na Deliberação 227/07.
 IV. Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados autoriza o tratamento de dados pessoais supra apreciado, nos termos dos artigos 27.° nº1, 28 nº1 alínea a) e 30.º nº1 da Lei n.º 67/98, de 26 de
 Outubro, consignando-se o seguinte:
-1 - Responsável do tratamento: Isabel Maria Costa Gonçalves 2 - Categorias de dados pessoais tratados:
+1 - Responsável do tratamento: [nome] 2 - Categorias de dados pessoais tratados:
 Código de identificação, data de nascimento, sexo, grupo, filiação, fratria, dados sócio-económicos,
 Rua de São Bento, 148-3° • 1200-821 LISBOA 21 393 00 39
 

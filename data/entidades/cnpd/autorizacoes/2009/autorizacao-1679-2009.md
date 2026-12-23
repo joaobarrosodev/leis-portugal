@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:15660
 title: Autorização da CNPD n.º 1679/2009
 short_title: null
-summary: FERNANDO MARTINS AREAL — Gestão de informação administrativa e clínica dos utentes do Centro de Atendimento de Jovens
+summary: '[nome] — Gestão de informação administrativa e clínica dos utentes do Centro de Atendimento de Jovens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: FERNANDO MARTINS AREAL'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Processo N.º 10378/2008
 AUTORIZAÇÃO N° 1679/2009
 PEDIDO
-Fernando Martins Areal, Médico Psiquiatra, notificou à Comissão Nacional de protecção de
+[nome], Médico Psiquiatra, notificou à Comissão Nacional de protecção de
 Dados (CNPD) um tratamento de dados pessoais com a finalidade de "Gestão dos registos clinicos dos seus doentes".
 Declara as seguintes categorias de dados pessoais: Nome, Morada, Data do nascimento,
 Sexo, Telefone, E-Mail, Dados de saúde.
@@ -88,7 +88,7 @@ ANÁLISE
 Analisado o processo verifica-se que:
 O tratamento processa informação sobre identificação e dados de saúde para efeitos de diagnóstico médico e de prestação de cuidados de saúde.
 Embora seja proibido o tratamento de dados pessoais relativos à saúde (cf. artigo 7. - 1 da Lei 67/98, de 26 de Outubro), admite-se o seu tratamento quando ele for necessário para efeitos de medicina preventiva, diagnóstico médico, prestação de cuidados ou tratamentos médicos ou de gestão dos serviços de saúde, desde que o tratamento desses dados seja efectuado por profissional de saúde obrigado a sigilo ou por outra pessoa sujeita igualmente a segredo profissional de saúde e sejam garantidas medidas adequadas de segurança da informação (cf.
-artigo 7° - 4 da Lei n.º 67/98, de 26 de Outubro). O Dr. Fernando Martins Areal é médico de profissão pelo que tem legitimidade para efectuar este tratamento de dados pessoais.
+artigo 7° - 4 da Lei n.º 67/98, de 26 de Outubro). O Dr. [nome] é médico de profissão pelo que tem legitimidade para efectuar este tratamento de dados pessoais.
 A informação tratada é recolhida de forma lícita, para finalidades determinadas, explícitas e legítimas e adequados, pertinentes e não excessivos para a finalidade (cf. artigo 5.°, n.º1 - a), b)
 e c) da Lei 67/98, de 26 de Outubro).
 Não existe comunicação, interconexão nem fluxo transfronteiriço de dados.
@@ -99,7 +99,7 @@ Devem ser adoptadas medidas de segurança do sistema informático; password de a
 Outubro).
 Tudo ponderado, autoriza-se o tratamento notificado, consignando-se, nos termos do artigo 27.°
 - 1, do artigo 28.° - 1 - a) e do artigo 30.° - 1, todos da Lei n.º 67/98, de 26 de Outubro, o seguinte:
-1. Responsável: Dr. Fernando Martins Areal.
+1. Responsável: Dr. [nome].
 2. Categorias de dados pessoais tratados: Nome, Morada, Data do nascimento, Sexo,
 Telefone, E-Mail, Dados de Saúde.
 3. Finalidade: Gestão dos registos clínicos dos doentes. Tratados pelo e sob a autoridade do responsável pelo tratamento.

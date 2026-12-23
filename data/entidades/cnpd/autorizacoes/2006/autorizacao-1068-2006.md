@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:4897
 title: Autorização da CNPD n.º 1068/2006
 short_title: null
-summary: ANTÓNIO LANÇA - CONCESSIONÁRIO POSTO GALP - AZAMBUJA — Videovigilância, gasolineira
+summary: '[nome] - CONCESSIONÁRIO POSTO GALP - AZAMBUJA — Videovigilância, gasolineira'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANTÓNIO LANÇA - CONCESSIONÁRIO POSTO GALP - AZAMBUJA'
+- 'Entidade: [nome] - CONCESSIONÁRIO POSTO GALP - AZAMBUJA'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.° 1301/06
-AUTORIZAÇÃO N.° 1068 /2006 1. A António Lança, Lda. - Concessionário Posto Galp veio notificar o tratamento de videovigilância nas suas instalações em Azambuja.
+AUTORIZAÇÃO N.° 1068 /2006 1. A [nome], Lda. - Concessionário Posto Galp veio notificar o tratamento de videovigilância nas suas instalações em Azambuja.
 As câmaras serão instaladas nos postos de abastecimento, na cafetaria, na zona do gás, na zona de lavagem e no acesso à oficina.
 A entidade declara que não existe comissão de trabalhadores.
 Através da deliberação n.º 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -94,7 +94,7 @@ Internet: http://www.cnpd.pt
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - António Lança, Lda.
+1. Responsável pelo tratamento - [nome], Lda.
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.º da Lei 67/98.

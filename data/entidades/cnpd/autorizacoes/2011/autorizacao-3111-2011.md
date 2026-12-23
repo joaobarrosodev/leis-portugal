@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:29807
 title: Autorização da CNPD n.º 3111/2011
 short_title: null
-summary: Israel João de Jesus Macedo — Estudo observacional para comaparar dois modos de ventilação não invasiva ( nCPAP E
-  Bilevel nCPAP) no suporte respiratório a recem-nascidos prematuros…
+summary: '[nome] — Estudo observacional para comaparar dois modos de ventilação não invasiva ( nCPAP E Bilevel nCPAP) no suporte
+  respiratório a recem-nascidos prematuros…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Israel João de Jesus Macedo'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.º 2353/2011
 AUTORIZAÇÃO N.°311 1 12011
-Israel João de Jesus Macedo notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para comparar dois modos de ventilação não invasiva (nCPAP e Bilevel nCPAP) no suporte respiratório a recém-nascidos prematuros.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para comparar dois modos de ventilação não invasiva (nCPAP e Bilevel nCPAP) no suporte respiratório a recém-nascidos prematuros.
 Serão incluídos no estudo 224 recém nascidos prematuramente (com idade gestacional compreendida entre as 26 semanas e 6 dias e as 33 semanas). O médico/enfermeiro assistente, investigador no estudo, solicitará consentimento informado, cuja declaração deverá ser arquivada no processo clínico do doente.
 O estudo terá uma duração aproximada de dois anos, 20 meses para a recolha de dados e quatro meses para a análise estatística e elaboração do trabalho escrito.
 Os dados serão recolhidos num caderno de recolha de dados em formato papel.
@@ -102,7 +102,7 @@ DE PROTECÇAO DE DADOS
 O fundamento de legitimidade é o consentimento expresso da titular dos dados e dos representantes legais do menor.
 Assim, nos termos dos n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a) do n.º 1 do artigo 28° e art.
 30º da Lei de Protecção de Dados autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: Israel João de Jesus Macedo
+Responsável pelo tratamento: [nome]
 Finalidade: estudo observacional para comparar dois modos de ventilação não invasiva (nCPAP e Bilevel nCPAP) no suporte respiratório a recém-nascidos prematuros.
 Categoria de Dados pessoais tratados: código do doente, código do hospital, dados demográficos (idade materna), nCPAP ou Bilevel CPAP e sua monitorização, hipertensão induzida pela gravidez, diabetes gestacional, corioamnionite, pesquisa de Streptococcus do grupo B no exsudado vaginal, antibióticos pré-natal, corticoterapia pré-natal, tipo de parto, idade gestacional, sexo, peso ao nascer e percentil, índice Apgar, índice de oxigenação, idade aquando da administração de surfactante e número de doses, parâmetros ventilatórios máximos e duração total de ventilação, necessidade de ventilação mecânica, duração de suplemento de oxigénio, doença pulmonar crónica, hemorragia intraventricular, duração do internamento, idade gestacional corrigida à data da alta e peso à data da alta.
 Entidades a quem podem ser comunicados: Não há.

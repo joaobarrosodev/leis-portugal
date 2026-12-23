@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:16947
 title: Autorização da CNPD n.º 2449/2009
 short_title: null
-summary: ADÉRITO DOMINGOS SARDINHA — Videovigilância - Instalações
+summary: '[nome] — Videovigilância - Instalações'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ADÉRITO DOMINGOS SARDINHA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n° 230/08
-AUTORIZAÇÃO N°Z449/2009 1. Adérito Domingos Sardinha veio notificar o tratamento de videovigilância em funcionamento na sua propriedade sita na Travessa de Sub. Ribas, n.º99, no Porto.
+AUTORIZAÇÃO N°Z449/2009 1. [nome] veio notificar o tratamento de videovigilância em funcionamento na sua propriedade sita na [morada]. Ribas, n.º99, no Porto.
 Pretende-se colocar 3 câmaras exteriores, que captam as seguintes áreas: porta da frente da moradia, lateral e traseiras.
 Solicitado a esclarecer se as câmaras captavam imagens da via pública ou de outras residências, o responsável pelo tratamento esclareceu que as câmaras "vão filmar uma parte mínima do vizinho", nomeadamente o "terreno de cultivo".
 Através da deliberação n° 61/2004, de 19 de Abril (), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -102,7 +102,7 @@ da Lei 67/98).
 Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de actos ilícitos - tarefa que é desempenhada na prossecução do interesse público, em complementaridade e subsidiariedade face às competências das forças e serviços de segurança - podendo a informação recolhida vir a ser utilizada como prova da infracção.
 No entanto, considera a CNPD, que a recolha de imagens deve confinar-se ao perímetro da propriedade e não pode envolver a recolha de imagens nas zonas limitrofes ou em propriedades alheias, pelo que, devem as câmaras ser direccionadas apenas para o interior da propriedade sem captar de forma alguma o terreno de cultivo do vizinho.
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.º 2 e 28 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda as seguintes condições:
-1. Responsável pelo tratamento - Adérito Domingos Sardinha 2. Finalidade - Protecção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciara a competente as imagens recolhidas.
 Rua de São Bento, 148-3° • 1200-821 LISBOA 21 393 00 39
 Tel: 213 928 400

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:8732
 title: Autorização da CNPD n.º 788/2004
 short_title: null
-summary: ARMINDO PEREIRA BARROS - BP PORTUGAL — Videovigilância, gasolineira
+summary: '[nome] - BP PORTUGAL — Videovigilância, gasolineira'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ARMINDO PEREIRA BARROS - BP PORTUGAL'
+- 'Entidade: [nome] - BP PORTUGAL'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.° 104/2004
-AUTORIZAÇÃO N.° 788 12004 1. O Sr. Armindo Pereira Barros veio notificar o tratamento de videovigilância nas bombas de abastecimento de combustível e respectiva loja (em Loulé).
+AUTORIZAÇÃO N.° 788 12004 1. O Sr. [nome] veio notificar o tratamento de videovigilância nas bombas de abastecimento de combustível e respectiva loja (em Loulé).
 Através da deliberação n.º 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
 Na apreciação das condições de tratamento de videovigilância pela entidade responsável importa dar especial atenção aos aspectos relativos à pertinência e ao princípio da proporcionalidade (artigo 5.° n.º 1 al. c) da Lei 67/98, de 26 de Outubro), condições de legitimidade (artigos 7° e 8.° n.º 2 da Lei 67/98), bem como às formas de acesso aos dados recolhidos pelos sistemas de videovigilância.
 2. Verifica-se que a utilização do sistema agora notificado se destina a assegurar a «protecção de pessoas e bens».

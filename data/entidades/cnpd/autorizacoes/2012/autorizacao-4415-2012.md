@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:44647
 title: Autorização da CNPD n.º 4415/2012
 short_title: null
-summary: JOSÉ ANTÓNIO CERDEIRA LOPES — Videovigigilância - Instalações - Rua Teresa Saldanha - Lisboa
+summary: '[nome] — Videovigigilância - Instalações - [morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ ANTÓNIO CERDEIRA LOPES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,8 +78,8 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.º 8793/08
-AUTORIZAÇÃO N.º 4,4/5/2012 1. José António Cerdeira Lopes veio notificar os tratamentos de videovigilância.
-(Rua Teresa Saldanha, Lote 28, Loja B, 1740-289 Lisboa)
+AUTORIZAÇÃO N.º 4,4/5/2012 1. [nome] veio notificar os tratamentos de videovigilância.
+([morada])
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 6 câmaras na zona de entrada, zona de mesas, balcão, entrada da sala, snooker e mesas, entrada interior e mesas.
 Através da deliberação n.º 61/2004, de 19 de Abril(*), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -99,7 +99,7 @@ Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequad
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a actividade laboral segundo o artigo 20.º do Código do Trabalho (7).
 Não se autoriza a recolha de imagens nas zonas de mesas nem na zona de snooker, já que tal permite ao responsável uma intromissão desproporcionada na liberdade de movimentos e mesmo na privacidade de quem acede àqueles locais, pelo que as câmaras aí instaladas devem ser retiradas.
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 7.º n.º 2 e 28.º n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - José António Cerdeira Lopes.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:53234
 title: Autorização da CNPD n.º 2862/2013
 short_title: null
-summary: JOSÉ ANTÓNIO DA SILVA CATUNA — Videovigilância - Instalações - Restaurante os Salgados - Praia dos Salgados - Albufeira
+summary: '[nome] — Videovigilância - Instalações - Restaurante os Salgados - Praia dos Salgados - Albufeira'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ ANTÓNIO DA SILVA CATUNA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processos n° 7977108
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 2862/2013
-José António da Silva Catuna veio notificar um tratamento de dados de videovigilância.
+[nome] veio notificar um tratamento de dados de videovigilância.
 (Restaurante Os Salgados - Praia dos Salgados, 8200 Albufeira)
 Não há comissão de trabalhadores.
 Pretende-se a colocação de 4 câmaras no terraço, sala principal, cozinha e zona do bar.
@@ -103,7 +103,7 @@ As imagens não podem servir para controlo do desempenho profissional dos trabal
 De igual modo, não se autoriza a recolha de imagens no terraço nem na sala principal (zona de mesas), já que tal permite ao responsável uma intromissão desproporcionada na liberdade de movimentos e mesmo na privacidade de quem acede àqueles locais.
 No que diz respeito ao bar as câmaras devem ser colocadas de forma a captar apenas o balcão de atendimento e a zona de caixa sem que se capte nunca zonas de estar dos clientes.
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 7.°, n.° 2 e 28.°, n.° 1, alínea a), da LPD) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - José António da Silva Catuna.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da LPD.

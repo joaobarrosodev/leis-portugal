@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:14908
 title: Autorização da CNPD n.º 1057/2009
 short_title: null
-summary: HERMENEGILDO JOSÉ ROSA LOPO — Videovigilância - Instalações
+summary: '[nome] — Videovigilância - Instalações'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: HERMENEGILDO JOSÉ ROSA LOPO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n° 3210/07
 AUTORIZAÇÃO N° 1057/2009
-Hermenegildo José Rosa Lopo veio notificar o tratamento de videovigilância a realizar nas suas instalações de comércio de automóveis.
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações de comércio de automóveis.
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 3 câmaras no interior do gabinete de trabalho, fachada do prédio e fachada esquerda do prédio.
 Através da deliberação n° 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -112,7 +112,7 @@ LINHA PRIVACIDADE
 Dias úteis das 10 às 13 h duvidas@cnpd.pt
 
 COMISSÃO NACIONAL
-DE PROTECÇAO DE DADOS 1. Responsável pelo tratamento - Hermenegildo José Rosa Lopo.
+DE PROTECÇAO DE DADOS 1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98.

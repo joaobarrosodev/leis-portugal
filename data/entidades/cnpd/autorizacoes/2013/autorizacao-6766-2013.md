@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:57294
 title: Autorização da CNPD n.º 6766/2013
 short_title: null
-summary: Rui Manuel Vieira Soares — Gestão de Alunos
+summary: '[nome] — Gestão de Alunos'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Rui Manuel Vieira Soares'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON: 6766 12013
 I. Do Pedido
-Rui Manuel Vieira Soares, no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de realizar um estudo observacional para avaliar a aplicação da plataforma PBworks® no ensino e aprendizagem de Biologia e Geologia.
+[nome], no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de realizar um estudo observacional para avaliar a aplicação da plataforma PBworks® no ensino e aprendizagem de Biologia e Geologia.
 O estudo pretende recolher informações de uma turma do 10.° ano, que utilizou a plataforma no passado ano letivo, através de dois inquéritos e de uma entrevista semi-estruturada.
 Os inquéritos serão anónimos e serão aplicados, em ambiente escolar, a todos os alunos da turma que utilizou a plataforma PBworks®. Apenas serão entrevistados aproximadamente seis alunos selecionados de modo aleatório, também em ambiente escolar, que serão gravadas em formato áudio.
 O investigador, professor dessa turma, recolherá o consentimento informado dos participantes e dos representantes legais, que o conservará em local de acesso reservado.
@@ -115,7 +115,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 III. Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º1 do artigo 28.° e do n.º 1 do artigo 30.º da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Rui Manuel Vieira Soares
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliar a aplicação da plataforma PBworks® no ensino e aprendizagem de Biologia e Geologia.
 Categorias de dados pessoais tratados: ano de escolaridade, perceção dos alunos sobre a utilização da plataforma Wiki - PBworks®, avaliação formativa das aprendizagens dos alunos e voz.
 Entidades a quem podem ser comunicados: Não há.

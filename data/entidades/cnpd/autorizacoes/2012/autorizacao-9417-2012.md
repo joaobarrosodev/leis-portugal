@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:49608
 title: Autorização da CNPD n.º 9417/2012
 short_title: null
-summary: Maria Manuela de Jesus Teixeira Pimenta — Prescrição eletrónica
+summary: '[nome] — Prescrição eletrónica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria Manuela de Jesus Teixeira Pimenta'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -79,7 +79,7 @@ COMISSA-ONAOONAL
 DEPROTECÇÃO DEDADOS
 AUTORIZAÇÃO N° 01t/1/2012
 I. Pedido deautorização
-Maria Manuela de Jesus Teixeira Pimenta notificou à CNPD um tratamento de dados pessoais decorrente do registo da informação no processo clínico eletrónico de toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes ações emtodos os sectores eetapas deatendimento do utente, nasquais se incluem:
+[nome] notificou à CNPD um tratamento de dados pessoais decorrente do registo da informação no processo clínico eletrónico de toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes ações emtodos os sectores eetapas deatendimento do utente, nasquais se incluem:
 a) Registo clínico;
 b) Prescrição medicamentosa através de receita eletrónica;
 c) Gestão deconsultas;
@@ -137,7 +137,7 @@ III. Decisão
 Deste modo, a CNPD autoriza o tratamento de dados - cf. n.o 2, e n.04 do artigo 7.°, aI.
 a) do n.o 1 do 28.°, aI. b) do n.o 1 do 23.° e art. 30° da Lei n.o67/98, de 26 de Outubro-com as condições acima referidas.
 Termos do tratamento:
-1. Responsável: Maria Manuela de Jesus Teixeira Pimenta 2. Categorias de dados pessoais tratados: n.o de processo, nome, sexo, data de nascimento, morada, estado civil, profissão, filiação, habilitações literárias, n.o de
+1. Responsável: [nome] 2. Categorias de dados pessoais tratados: n.o de processo, nome, sexo, data de nascimento, morada, estado civil, profissão, filiação, habilitações literárias, n.o de
 SI/Passaporte/Carta de Condução, NIF, n.Ode utente, subsistema de saúde, seguro de saúde, regime de comparticipação medicamentosa/isenção, dados clínicos (anamnese, história clínica, exame físico, diagnóstico, prognóstico, MCD, terapêutica, dados sobre os medicamentos prescrito, número da Ordem dos Médicos do prescritor, código do local de prescrição e dados da receita - número da receita, data da prescrição, tipo de receita - renovável/ não renovável - notas e avaliação de enfermagem, alta, pareceres médicos, processo cirúrgico). São ainda registados os dados de marcação de consultas e de faturação.
 3. Finalidade: Gestão do processo clínico e prescrição medicamentosa eletrónica.
 4. Entidades a quem podem ser transmitidos:

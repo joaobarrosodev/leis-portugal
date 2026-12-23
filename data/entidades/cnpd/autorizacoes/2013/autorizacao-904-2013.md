@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:51203
 title: Autorização da CNPD n.º 904/2013
 short_title: null
-summary: LUÍS FILIPE CAMBÃO VALENTE — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: LUÍS FILIPE CAMBÃO VALENTE'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º 90 4 12013
 I - O Pedido
-Luís Filipe Cambão Valente veio notificar um tratamento de dados de videovigilância na Pastelaria Champagne sita na Rua José Maciel - o carteiro n°31-52, 4935-239
+[nome] veio notificar um tratamento de dados de videovigilância na Pastelaria Champagne sita na [morada]
 Darque.
 Não existe comissão de trabalhadores.
 Pretende-se a colocação de 4 câmaras na cozinha, zona de fabrico e balcões de atendimento ao público.
@@ -122,7 +122,7 @@ Ante o supra exposto, a CNPD salienta que embora a câmara instalada no interior
 No que diz respeito à câmara colocada na zona de fabrico, e uma vez que a requerente veio esclarecer que a mesma capta apenas a porta de entrada e a zona de carga e descarga a CNPD autoriza a recolha de imagens através daquela câmara.
 III - Conclusões
 Considera-se, por isso, legitimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 7.°, n.º 2 e 28.°, n.° 1, al. a), da LPD - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Luís Filipe Cambão Valente.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da LPD.
@@ -145,7 +145,7 @@ DE PROTECÇAO DE DADOS procedendo-se à gravação de imagem». (Art.º13.°, n.
 11. Não é autorizada a recolha de imagens no interior da cozinha, pois essa captação de imagens mostra-se desnecessária e excessiva para os direitos dos titulares, face à finalidade prosseguida pelo presente tratamento, pelo que as câmaras, aí instaladas, devem ser retiradas.
 Lisboa, 22 Janeiro de 2013
 Ana Roque, Carlos Lobo, Helena Delgado António, (Relatora) Vasco Almeida, Luís
-Paiva de Andrade, Luís Barroso,
+Paiva de Andrade, [nome] Barroso,
 Filipa Calvão (Presidente).
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

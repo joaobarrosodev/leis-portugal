@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:57929
 title: Autorização da CNPD n.º 7393/2013
 short_title: null
-summary: JOSÉ MANUEL PEREIRA DIAS CASTRO LOPES — estudo observacional para avaliação da eficácia de um programa psicoeducativo
-  para pessoas com dor crónica…
+summary: '[nome] — estudo observacional para avaliação da eficácia de um programa psicoeducativo para pessoas com dor crónica…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ MANUEL PEREIRA DIAS CASTRO LOPES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 7393 12013
 Do Pedido
-José Manuel Pereira Dias Castro Lopes notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo intervencional para avaliação da eficácia de um programa psicoeducativo para pessoas com dor crónica.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo intervencional para avaliação da eficácia de um programa psicoeducativo para pessoas com dor crónica.
 Serão incluídos no estudo doentes com dor crónica de etiologia não oncológica, maiores de idade e a receber acompanhamento médico numa das unidades da dor das unidades de saude participantes.
 A participação no estudo implica a frequência de seis sessões do programa psicoeducativo, a resposta a questionários sobre informação sociodemográfica, sobre dados clínicos e sobre a avaliação do programa.
 O médico assistente, investigador no estudo, solicitará o consentimento informado dos participantes no estudo, que serão conservados pelo investigador principal em lugar de acesso reservado.
@@ -107,7 +106,7 @@ LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) d
 Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.°º da Lei de Protecção de Dados, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: José Manuel Pereira Dias Castro Lopes
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo intervencional para avaliação da eficácia de um programa psicoeducativo para pessoas com dor crónica.
 Categoria de Dados pessoais tratados: código de participante, dados demográficos (idade, género, habilitações literárias, profissão e situação profissional), dados clínicos
 Rua de São Bento, 148-3° • 1200-821 LISBOA

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:6343
 title: Autorização da CNPD n.º 192/2006
 short_title: null
-summary: ANA PAULA SINTRA SALVO PAIVA — Dissertação de mestrado
+summary: '[nome] — Dissertação de mestrado'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANA PAULA SINTRA SALVO PAIVA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 ProDÉ PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 192/06
-I - Dos Factos 1- Ana Paula Paiva, investigadora, solicita autorização para realizar um trabalho de investigação, subordinado ao tema «Aprendizagem da disciplina Física-Química com a utilização de tecnologias de informação e comunicação por alunos-surdos-mudos», no âmbito de dissertação de Mestrado em Ciências da Educação/Informática Educacional, na Universidade Católica Portuguesa.
+[nome], investigadora, solicita autorização para realizar um trabalho de investigação, subordinado ao tema «Aprendizagem da disciplina Física-Química com a utilização de tecnologias de informação e comunicação por alunos-surdos-mudos», no âmbito de dissertação de Mestrado em Ciências da Educação/Informática Educacional, na Universidade Católica Portuguesa.
 2 - Os dados pessoais recolhidos são «dados que permitem efectuar a contextualização sócio-educativa dos alunos intervenientes na investigação, para estudo relativo aos seus processos de aprendizagem».
 Em esclarecimentos complementares juntou documentos a utilizar na recolha de dados, a saber:
 - ficha de dados sobre o percurso escolar, por disciplinas e n.º de repetências, relativas aos anos anteriores a 1995 e entre este ano e o ano de 2006, bem como a existência de apoio extra escola;
@@ -122,7 +122,7 @@ Nesta conformidade a manterem-se os pressupostos com base nos quais a Comissão 
 Nacional de Protecção de Dados autoriza a realização do tratamento de dados notificados, desde que preenchidas as condições supra referidas, designadamente no que à obtenção do consentimento diz respeito.
 Deve a requerente, no prazo 10 dias, enviar à CNPD o modelo de declaração de consentimento devidamente rectificado.
 Nos termos do artigo 29° da Lei n.° 67/98, de 26 de Outubro, consigna-se o seguinte:
-1. Responsável pelo tratamento: Ana Paula Paiva 2. Finalidade do tratamento: elaboração de um trabalho de investigação.
+1. Responsável pelo tratamento: [nome] 2. Finalidade do tratamento: elaboração de um trabalho de investigação.
 3. Categoria de Dados: os indicados no ponto 2.
 4. Comunicação de dados: não há.
 5. Entidade encarregue do processamento: o responsável.

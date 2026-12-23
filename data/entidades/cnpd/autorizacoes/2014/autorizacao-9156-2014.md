@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:69552
 title: Autorização da CNPD n.º 9156/2014
 short_title: null
-summary: Luis Saboga Nunes — Estudo "estilos de vida e literacia para a saúde nas crianças e adolescentes".
+summary: '[nome] — Estudo "estilos de vida e literacia para a saúde nas crianças e adolescentes".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Luis Saboga Nunes'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N° 9156 12014
 I. Pedido
-Luís Saboga Nunes notificou à Comissão Nacional de Proteção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo sobre "Estilos de Vida e Literacia para Saúde nas Crianças e Adolescentes".
+[nome] notificou à Comissão Nacional de Proteção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo sobre "Estilos de Vida e Literacia para Saúde nas Crianças e Adolescentes".
 O estudo enquadra-se no Projeto de Investigação CrAdLiSa - Incrementando nas
 Crianças e Adolescentes a Literacia para a Saúde - e tem como objetivos avaliar níveis de literacia para a saúde e analisar o seu efeito nos estilos de vida e como promovê-los no sentido da promoção da saúde.
 O número previsto de participantes é de 1500 alunos de escolas de Portugal
@@ -117,7 +117,7 @@ A informação tratada é recolhida de forma lícita (cfr. alínea a) do n.° 1 
 LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) do mesmo artigo).
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.° 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Luís Saboga Nunes;
+Responsável pelo tratamento: [nome];
 Finalidade: Estudo sobre "Estilos de Vida e Literacia para Saúde nas Crianças e
 Adolescentes";
 Categoria de Dados pessoais tratados: código de participante; género; data de nascimento; Questionário sobre Saúde e Bem-estar em Tempos de Crise;
@@ -127,7 +127,7 @@ Interconexões de tratamentos: Não há.
 Transferência de dados para países terceiros: Não há.
 Prazo de conservação dos dados: A chave da codificação deve ser destruída um mês após o fim do estudo.
 Lisboa, 7 de outubro de 2014
-Luis Barroso (o Vogal, em substituição da Presidente)
+[nome] Barroso (o Vogal, em substituição da Presidente)
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213976832 www.cnpa.pt 21 393 00 39

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:52008
 title: Autorização da CNPD n.º 1709/2013
 short_title: null
-summary: MARIA MARGARIDA BARROS NOBRE MOREIRA — Videovigilância - Instalações -Av Combatentes Grande Guerra, 689 - Porto
+summary: '[nome] — Videovigilância - Instalações -Av Combatentes Grande Guerra, 689 - Porto'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA MARGARIDA BARROS NOBRE MOREIRA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,8 +79,7 @@ Processo n° 8934/08 1
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.° 1709 12013
-Maria Margarida Barros Nobre Moreira veio notificar o tratamento de videovigilância a realizar no seu estabelecimento comercial (Av. Combatentes Grande Guerra, 689.
-4200-190 Porto).
+[nome] veio notificar o tratamento de videovigilância a realizar no seu estabelecimento comercial ([morada]).
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 4 câmaras na frente da farmácia, traseira armazém e zona comercial.
 Através da deliberação n.º 61/2004, de 19 de abril(1), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -103,7 +102,7 @@ Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequad
 Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de atos ilícitos - tarefa que é desempenhada na prossecução do interesse público, em complementaridade e subsidiariedade face às competências das forças e serviços de segurança - podendo a informação recolhida vir a ser utilizada como prova da infração.
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a atividade laboral segundo o artigo 20.° do Código do Trabalho (2).
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 7.° n.° 2, e 28.° n.° 1, alínea a), da LPD) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Maria Margarida Barros Nobre Moreira.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatário dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.°, da LPD.

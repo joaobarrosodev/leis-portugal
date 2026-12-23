@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:110825
 title: Autorização da CNPD n.º 11046/2017
 short_title: null
-summary: jorge tiago rodrigues da costa lamelas — Investigação clínica
+summary: '[nome] — Investigação clínica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: jorge tiago rodrigues da costa lamelas'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -75,7 +75,7 @@ validation:
 # Autorização da CNPD n.º 11046/2017
 
 Proc. n.º 16224/ 2017 1
-Autorização n.º 11046/ 2017 jorge tiago rodrigues da costa lamelas notificou à Comissão Nacional de Protecção de
+Autorização n.º 11046/ 2017 [nome] notificou à Comissão Nacional de Protecção de
 Dados (CNPD) um tratamento de dados pessoais com a finalidade de realizar um
 Estudo Clínico de Dispositivo Médico, denominado Standart of care versus a new collagen and polietilenglicol hemostatic/sealente patch (Hemopatch) during liver resection. A multicentre, non-inferiority prospective randomized study (IBERLIVER-study) , com o Protocolo n.º iberliver.
 A investigação é multicêntrica, decorrendo, em Portugal, nos centros de investigação identificados na notificação.
@@ -93,7 +93,7 @@ Proc. n.º 16224/ 2017 2
 O fundamento de legitimidade é o consentimento do titular.
 A informação tratada é recolhida de forma lícita, para finalidade determinada, explícita e legitima e não é excessiva – cf. alíneas a), b) e c) do n.º 1 do artigo 5.º da LPD.
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.º, da alínea a) do n.º 1 do artigo 28.º e do artigo 30.º da LPD, bem como do n.º 3 do artigo 1.º e do n.º 9 do artigo 16.º ambos da Lei de Investigação Clínica, com as condições e limites explicitados na Deliberação da CNPD n.º 1704/2015, que aqui se dão por reproduzidos, autoriza-se o presente tratamento de dados pessoais nos seguintes termos:
-Responsável – jorge tiago rodrigues da costa lamelas
+Responsável – [nome]
 Finalidade – Estudo Clínico de Dispositivo Médico, denominado Standart of care versus a new collagen and polietilenglicol hemostatic/sealente patch (Hemopatch)
 during liver resection. A multicentre, non-inferiority prospective randomized study (IBERLIVER-study) , com o Protocolo n.º iberliver
 Categoria de dados pessoais tratados – Código do participante; idade/data de nascimento; género; sinais vitais; dados da história clínica; dados de meios complementares de diagnóstico; medicação prévia concomitante; farmacocinética;

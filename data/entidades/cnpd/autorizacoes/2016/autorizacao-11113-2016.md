@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:97203
 title: Autorização da CNPD n.º 11113/2016
 short_title: null
-summary: Marta Alexandra Marques Pereira — Investigação clínica
+summary: '[nome] — Investigação clínica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Marta Alexandra Marques Pereira'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,7 +76,7 @@ validation:
 
 Proc. n.º 16319/ 2016 1
 Autorização n.º 11113/ 2016
-Marta Alexandra Marques Pereira notificou à Comissão Nacional de Protecção de
+[nome] notificou à Comissão Nacional de Protecção de
 Dados (CNPD) um tratamento de dados pessoais com a finalidade de realizar um
 Ensaio Clínico, denominado Impacto clínico, emocional, cognitivo e neuropsicológico de um aroma hedónico em mulheres com cancro da mama a realizar quimioterapia:
 Implicações na Qualidade de Vida .
@@ -95,7 +95,7 @@ Proc. n.º 16319/ 2016 2
 O fundamento de legitimidade é o consentimento do titular.
 A informação tratada é recolhida de forma lícita, para finalidade determinada, explícita e legitima e não é excessiva – cf. alíneas a), b) e c) do n.º 1 do artigo 5.º da LPD.
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.º, da alínea a) do n.º 1 do artigo 28.º e do artigo 30.º da LPD, bem como do n.º 3 do artigo 1.º e do n.º 9 do artigo 16.º ambos da Lei de Investigação Clínica, com as condições e limites explicitados na Deliberação da CNPD n.º 1704/2015, que aqui se dão por reproduzidos, autoriza-se o presente tratamento de dados pessoais nos seguintes termos:
-Responsável – Marta Alexandra Marques Pereira
+Responsável – [nome]
 Finalidade – Ensaio Clínico, denominado Impacto clínico, emocional, cognitivo e neuropsicológico de um aroma hedónico em mulheres com cancro da mama a realizar quimioterapia: Implicações na Qualidade de Vida
 Categoria de dados pessoais tratados – Código do participante; idade/data de nascimento; género; composição do agregado familiar sem identificação dos membros; dados da história clínica; dados de qualidade de vida/efeitos psicológicos
 Exercício do direito de acesso – Através dos investigadores, presencialmente

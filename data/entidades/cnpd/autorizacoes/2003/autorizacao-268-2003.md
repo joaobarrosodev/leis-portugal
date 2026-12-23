@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:9249
 title: Autorização da CNPD n.º 268/2003
 short_title: null
-summary: TIAGO MARTINS - (MÉDICO-ADESÃO AO NETSAÚDE) — NETSAÚDE - Prestação de serviços de saúde via Internet
+summary: '[nome] - (MÉDICO-ADESÃO AO NETSAÚDE) — NETSAÚDE - Prestação de serviços de saúde via Internet'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: TIAGO MARTINS - (MÉDICO-ADESÃO AO NETSAÚDE)'
+- 'Entidade: [nome] - (MÉDICO-ADESÃO AO NETSAÚDE)'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. 2010/2002
 AUTORIZAÇÃO N.° 268 /2003 1. A NETSAÚDE - Gestão e Prestação de Serviços na Área da Saúde Via INTERNET,
-SA e o Dr. Manuel Tiago Moreira Martins vieram notificar o tratamento designado por «etmédico» e cujas condições gerais foram apreciadas pela Deliberação da CNPD n.º 158/2001, de 23 de Outubro.
+SA e o Dr. [nome] vieram notificar o tratamento designado por «etmédico» e cujas condições gerais foram apreciadas pela Deliberação da CNPD n.º 158/2001, de 23 de Outubro.
 A NetSaúde pretende proporcionar aos seus clientes (médicos) uma plataforma aplicacional capaz de responder às necessidades profissionais de natureza médica e posterior gestão técnica do armazenamento das bases de dados por eles criadas". A
 NetSaúde permite aos médicos subscrever um serviço que consiste no fornecimento de ferramenta e gestão de todos os suportes técnicos que permitem ao médico introduzir os dados pessoais (administrativos e ficha clínica) dos seus doentes.
 Cada médico - através da Internet - preenche as fichas dos seus doentes, podendo aceder às respectivas fichas mediante autenticação com certificado digital.

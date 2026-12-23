@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:100465
 title: Autorização da CNPD n.º 735/2017
 short_title: null
-summary: Maria Inês Pádua Correia dos Santos Silva — Investigação educativa centrada nos conhecimentos e práticas dos profissionais
-  dos setores da educação e restauração antes e depois de frequentarem um curso sobre alergia alimentar.
+summary: '[nome] — Investigação educativa centrada nos conhecimentos e práticas dos profissionais dos setores da educação
+  e restauração antes e depois de frequentarem um curso sobre alergia alimentar.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria Inês Pádua Correia dos Santos Silva'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 735 12017
 I. Pedido
-Maria Inês Pádua Correia dos Santos Silva notificou à Comissão Nacional de
+[nome] notificou à Comissão Nacional de
 Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo designado "Gestão da Alergia Alimentar na Comunidade:
 Conhecimentos e Práticas em Escolas e Restaurantes (Programa FAC: Alergia
 Alimentar na Comunidade".
@@ -144,7 +144,7 @@ A informação tratada é recolhida de forma lícita (cf. alínea a) do n.° 1 d
 LPDP), para finalidades determinadas, explícitas e legítimas (cf. alínea b) do mesmo artigo).
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.º 1 do artigo 30.° da LPDP, consignando-se o seguinte:
-Responsável pelo tratamento: Maria Inês Pádua Correia dos Santos Silva;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo designado iGestão da Alergia Alimentar na Comunidade:
 Conhecimentos e Práticas em Escolas e Restaurantes (Programa FAC: Alergia
 Alimentar na Comunidade";

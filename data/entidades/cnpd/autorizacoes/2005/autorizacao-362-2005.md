@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:7328
 title: Autorização da CNPD n.º 362/2005
 short_title: null
-summary: TÂNIA MARIA VILELA ALVES — Projecto de investigação
+summary: '[nome] — Projecto de investigação'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: TÂNIA MARIA VILELA ALVES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. 1218/05
 AUTORIZAÇÃO N.° 362/2005 1 - Dos factos
-Tânia Maria Vilela Alves, médica dentista, solicitou à Comissão Nacional de
+[nome], médica dentista, solicitou à Comissão Nacional de
 Protecção de Dados autorização para consultar as fichas individuais de jovens que tenham sido alvo de maus tratos, as quais se encontrem na posse do Núcleo de Apoio à
 Criança e à Família.
 Esclareceu que "(...) para a recolha dos dados usaria uma ficha própria onde não consta a identificação da criança, sendo que a idade e data da consulta contará apenas em termos de semanas".
@@ -111,7 +111,7 @@ III - Da decisão
 Nesta conformidade a manterem-se os pressupostos com base nos quais a Comissão apreciou o pedido (os declarados pela responsável e supra indicados) a Comissão
 Nacional de Protecção de Dados autoriza a realização do tratamento de dados notificado, desde que preenchidas as condições supra referidas.
 Nos termos do artigo 29° da Lei n.º 67/98, de 26 de Outubro, consigna-se o seguinte:
-1. Responsável pelo tratamento: Tânia Maria Vilela Alves 2. Finalidade do tratamento: elaboração de um projecto de investigação.
+1. Responsável pelo tratamento: [nome] 2. Finalidade do tratamento: elaboração de um projecto de investigação.
 3. Categoria de Dados: os acima indicados.
 4. Comunicação de dados: não há.
 5. Entidade encarregue do processamento: o responsável.

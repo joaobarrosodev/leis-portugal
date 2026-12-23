@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:107977
 title: Autorização da CNPD n.º 8040/2017
 short_title: null
-summary: Marta Ramírez Cores — Investigação académica no ámbito da Educação Infantil.
+summary: '[nome] — Investigação académica no ámbito da Educação Infantil.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Marta Ramírez Cores'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.° 8040 12017
 I. Pedido
-Marta Ramirez Cores, no âmbito de Tese de Doutoramento subordinada ao tema "Desenvolvimento sensorial da criança através dos elementos plásticos do álbum ilustrado infantil" pela Universidade do País Basco, notificou à Comissão Nacional de Protecção de
+[nome], no âmbito de Tese de Doutoramento subordinada ao tema "Desenvolvimento sensorial da criança através dos elementos plásticos do álbum ilustrado infantil" pela Universidade do País Basco, notificou à Comissão Nacional de Protecção de
 Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo designado "Exploradores do mundo".
 Trata-se de investigação que pretende estudar a primeira infância no contexto educativo, centrando-se na observação e compreensão da livre exploração infantil baseada nas propostas multidisciplinares, especialmente relacionadas com o estimulo sensorial, a criatividade e a natureza.
 O estudo decorrerá no Jardim de Infância Tomás Ribeiro pertencente ao Agrupamento de
@@ -113,7 +113,7 @@ A informação tratada é recolhida de forma lícita (cf. alínea a) do n.º 1 d
 Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.° 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.° 1 do artigo 30.° da
 LPDP, consignando-se o seguinte:
-Responsável pelo tratamento: Marta Ramírez Cores;
+Responsável pelo tratamento: [nome];
 Finalidade: realização de estudo designado "Exploradores do Mundo";
 Categoria de Dados pessoais tratados: voz; imagem; idade das crianças; escola; turma;
 Entidades a quem podem ser comunicados: Não há;

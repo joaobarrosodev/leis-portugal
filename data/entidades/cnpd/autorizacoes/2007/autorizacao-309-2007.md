@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:3286
 title: Autorização da CNPD n.º 309/2007
 short_title: null
-summary: CRISTINA BAPTISTA/FERNANDO ALMEIDA (MÉDICOS DENTISTAS) — Videovigilância
+summary: '[nome]/FERNANDO ALMEIDA (MÉDICOS DENTISTAS) — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CRISTINA BAPTISTA/FERNANDO ALMEIDA (MÉDICOS DENTISTAS)'
+- 'Entidade: [nome]/FERNANDO ALMEIDA (MÉDICOS DENTISTAS)'
 - 'Texto obtido por OCR em 6 de 6 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.º 2180/05
-AUTORIZAÇÃO N.° 309 /2007 1 - Pedido 1. Cristina Baptista e Fernando Almeida - Médicos Dentistas, Lda. veio notificar o tratamento de videovigilância a realizar nas suas instalações.
+AUTORIZAÇÃO N.° 309 /2007 1 [nome] - Médicos Dentistas, Lda. veio notificar o tratamento de videovigilância a realizar nas suas instalações.
 A entidade declara que não existe comissão de trabalhadores.
 2.
 Na sequência desse pedido, a Comissão Nacional de Protecção de Dados (CNPD)
@@ -124,7 +124,7 @@ DE PROTECÇÃO DE DADOS quando confrontados com outros bens ou valores em confli
 12. Por último, dir-se-á que, quanto à sala de esterilização, a captação de imagens é desnecessária, uma vez que a entidade requerente poderá colocar uma porta naquele local, limitando, se assim entender, a entrada das pessoas que utilizam a referida sala.
 III - Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 8.°, n.º 2, e 28.°, n.º 1, alínea a), da Lei n.º 67/98) - devendo ser observadas, ainda, as seguintes condições:
-A. Responsável pelo tratamento - Cristina Baptista e Fernando Almeida -
+A. Responsável pelo tratamento - [nome] -
 Médicos Dentistas, Lda.
 B. Finalidade - Protecção de pessoas e bens.
 () Veja-se, para maior desenvolvimento e no mesmo sentido, o Parecer da PGR n.º 95/2003, loc. cit. pág.

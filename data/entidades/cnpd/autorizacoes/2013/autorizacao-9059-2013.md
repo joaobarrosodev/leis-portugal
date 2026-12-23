@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:59608
 title: Autorização da CNPD n.º 9059/2013
 short_title: null
-summary: Ana Almeida — estudo observacional sobre copmportamentos de bullying em meio escolar e a sua ralação com a identidade
-  de género e a origem etnica dos alunos…
+summary: '[nome] — estudo observacional sobre copmportamentos de bullying em meio escolar e a sua ralação com a identidade
+  de género e a origem etnica dos alunos…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Almeida'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ Proc. N.9: 10791/2013 | 1
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N° 9059 12013 1. Do Pedido
-Ana Maria Tomás de Almeida notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre comportamentos de bullying em meio escolar e a sua relação com a identidade de género e a origem étnica dos alunos.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre comportamentos de bullying em meio escolar e a sua relação com a identidade de género e a origem étnica dos alunos.
 Este estudo será desenvolvido em parceria com a Universidade do Minho e a
 Universidade de Vigo.
 Serão incluídos no estudo adolescentes que frequentem o 9.° e o 10.° anos de escolaridade de uma amostragem aleatória de estabelecimentos escolares da rede pública dos distritos de Braga e Viana do Castelo.
@@ -133,7 +133,7 @@ DE PROTECÇAO DE DADOS
 No que respeita à conservação dos consentimentos informados, devem os mesmos ser guardados na respetiva escola, em local de acesso reservado.
 Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º1 do artigo 28.° e do n.º 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Ana Maria Tomás de Almeida
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre comportamentos de bullying em meio escolar e a sua relação com a identidade de género e a origem étnica dos alunos.
 Categoria de Dados pessoais tratados: código de participação, escola, turma e ano de escolaridade, sexo, idade, país de nascimento do titular e dos pais, raça/etnia, escolaridade dos pais, situação profissional e profissão dos pais, opinião sobre o recreio, quantos amigos tem na turma, se já aconteceu não ter amigos para brincar no recreio, comportamentos de bulling na escola, qual o comportamento adotado, opinião sobre as diferenças de género/raça-etnia/nacionalidade/orientação sexual.
 Entidades a quem podem ser comunicados: Não há.
@@ -143,7 +143,7 @@ Transferências de dados para países terceiros: Não há.
 Prazo de conservação dos dados: Os consentimentos informados e os códigos de participante deverão ser destruídos um mês após o fim do estudo.
 Lisboa, 10 de dezembro de 2013
 Helena Delgado António (Relatora), Luís Barroso, Ana Roque, Carlos Campos Lobo,
-Vasco Almeida, Luís Paiva de Andrade
+Vasco [nome], Luís Paiva de Andrade
 Filipa Calvão (Presidente)
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

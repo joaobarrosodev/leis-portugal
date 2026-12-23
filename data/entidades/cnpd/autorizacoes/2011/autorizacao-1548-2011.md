@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:33012
 title: Autorização da CNPD n.º 1548/2011
 short_title: null
-summary: OLGA PEREIRA — Gestão de processos Clínicos
+summary: '[nome] — Gestão de processos Clínicos'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: OLGA PEREIRA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Proc. n.° 409/2011
 AUTORIZAÇÃO N° 1548 / 2011
 I. Pedido de autorização
-Olga Pereira notificou à CNPD um tratamento de dados pessoais decorrente do registo da informação no processo clínico electrónico, utilizando a aplicação ICARE-EHR, de toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes acções em todos os sectores e etapas de atendimento do utente, nas quais se incluem:
+[nome] notificou à CNPD um tratamento de dados pessoais decorrente do registo da informação no processo clínico electrónico, utilizando a aplicação ICARE-EHR, de toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes acções em todos os sectores e etapas de atendimento do utente, nas quais se incluem:
 a) Registo clínico;
 b) Prescrição medicamentosa através de receita electrónica;
 c) Gestão de consultas;

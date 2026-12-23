@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:22731
 title: Autorização da CNPD n.º 1590/2010
 short_title: null
-summary: MANUEL ANTÓNIO TEIXEIRA — Videovigilância - Instalações
+summary: '[nome] — Videovigilância - Instalações'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MANUEL ANTÓNIO TEIXEIRA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,8 +80,8 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.° 6604/08
 AUTORIZAÇÃO N.º 1590/2010 1 - Pedido 1.
-Manuel António Teixeira veio notificar junto da Comissão Nacional de
-Protecção de Dados (CNPD) o tratamento de videovigilância a realizar nas suas instalações sitas na Rua Alexandre Herculano, n.º 6, em Tavira.
+[nome] veio notificar junto da Comissão Nacional de
+Protecção de Dados (CNPD) o tratamento de videovigilância a realizar nas suas instalações sitas na [morada]
 2. Segundo informações fornecidas pelo requerente, o sistema é composto por uma câmara fixa, que abrange o interior do estabelecimento.
 3. O responsável pelo tratamento declara que não existe comissão de trabalhadores.
 II - Análise 4. A CNPD, através da Deliberação n° 61/2004, de 19 de Abril ('), estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -115,7 +115,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 III - Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigos 48.°, n.° 6 e 117°, n.º 2, alínea a), da Lei n.º 5/2006, de 23 de Fevereiro e artigo 12.°, n.º 8, da Portaria n.º 933/2006, de 8 de Setembro e, ainda, artigos 8.°, n.° 2, e 28.°, n.º 1, alínea a), da Lei n.º 67/98) - devendo ser observadas, ainda, as seguintes condições:
-A. Responsável pelo tratamento - Manuel António Teixeira
+A. Responsável pelo tratamento - [nome]
 B. Finalidade - Protecção de pessoas e bens.
 C. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 D. Visualização de imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei n.° 67/98.
@@ -135,7 +135,7 @@ I. As imagens não podem servir para controlo do desempenho profissional dos tra
 J. As câmaras não devem estar direccionadas para os terminais de pagamento (POS), sendo proibida a captação de imagens relativas à digitação dos "códigos" associados aos cartões de débito.
 Lisboa, 26 Abril 2010
 Ana Roque, Carlos Campos Lobo, Luís Paiva de Andrade, Helena Delgado
-António, Luís Barroso, Vasco Almeida fazn
+[nome], Luís Barroso, Vasco Almeida fazn
 S
 Luís Lingnau da Silveira (Presidente), que relatou.
 Rua de São Bento, 148-3° • 1200-821 LISBOA

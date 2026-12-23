@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:57623
 title: Autorização da CNPD n.º 6478/2013
 short_title: null
-summary: CHENG HUAPING — videovigilancia R. Miguel Bombarda nº14/ tem anexo 1487/09
+summary: '[nome] — videovigilancia R. Miguel Bombarda nº14/ tem anexo 1487/09'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CHENG HUAPING'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ D
 COMISSAO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 6478 12013
-Cheng Huaping veio notificar o tratamento de videovigilância a realizar no seu estabelecimento. (Rua Miguel Bombarda n.º14, 2830-355 Barreiro).
+[nome] veio notificar o tratamento de videovigilância a realizar no seu estabelecimento. ([morada]).
 A requerente declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 18 câmaras na área comercial.
 Verifica-se que a utilização do sistema agora notificado se destina a assegurar a «proteção de pessoas e bens».
@@ -88,7 +88,7 @@ Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequad
 Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de atos ilícitos.
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a atividade laboral segundo o artigo 20.° do Código do Trabalho (').
 Considera-se, por isso, legítimo o tratamento - (artigo 7.°, n.º 2 e 28.°, n.° 1, alínea a), da LPD) - que se autoriza nos seguintes termos:
-1. Responsável pelo tratamento - Cheng Huaping.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal -(2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf

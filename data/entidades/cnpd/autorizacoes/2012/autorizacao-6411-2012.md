@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:46595
 title: Autorização da CNPD n.º 6411/2012
 short_title: null
-summary: Tânia Marisa Pelarigo Temudo — Tese de Mestrado em Educação Especial
+summary: '[nome] — Tese de Mestrado em Educação Especial'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Tânia Marisa Pelarigo Temudo'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃONO 6411
 /2012
 I. Do Pedido
-Tânia Marisa Pelarigo Temudo, no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo sobre a utilização de Tecnologias de Apoio à Comunicação (TAC) em multideficiência.
+[nome], no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo sobre a utilização de Tecnologias de Apoio à Comunicação (TAC) em multideficiência.
 Serão incluídas no estudo as crianças e jovens com multideficiência sem linguagem oral expressiva que frequentem unidades de apoio especializado (UAM) e os seus professores titulares, professores de educação especial e terapeutas da fala de dois estabelecimentos de educação do 1° ciclo do ensino básico da região de Santarém.
 A investigadora pretende realizar observações em contexto escolar, pelo que recorrera a filmagens dos participantes no estudo enquanto utilizam Tecnologias de Apoio à
 Comunicação na Unidade de Apoio Especializado para a Educação. Para a participação no estudo serão ainda recolhidas informações do processo individual do aluno, bem como através de entrevistas semi-estruturadas aos seus professores titulares, professores de educação especial e terapeutas da fala.
@@ -115,7 +115,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 III. Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do n° 2 do artigo 7°, da alínea a) do n° 1 do art. 28.° e do n.º 1 do art. 30.° da Lei n.° 67/98, de 26.10, consignando-se o seguinte:
-Responsável pelo tratamento: Tânia Marisa Pelarigo Temudo
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo sobre a utilização de Tecnologias de Apoio à Comunicação (TAC)
 em multideficiência.
 Categoria de Dados pessoais tratados: idade, escolaridade, localidade da escola, patologia, quais são as tecnologias de apoio à comunicação existentes nas unidades de apoio à educação de crianças e jovens com multideficiência sem linguagem oral, quais são as mais usadas, como se caraterizam as práticas dos professores quando promovem a utilização das TAC junto dos alunos com multideficiência, quais as motivações e/ou dificuldades sentidas pelos professores ao utilizarem as TAC com estas crianças e jovens, como é que as crianças e jovens com multideficiência sem linguagem oral reagem à utilização dessas tecnologias de apoio, saber se no programa educativo individual está contemplada a planificação da utilização das TAC, com que objetivos os professores utilizam as TAC, em que contextos são utilizadas as

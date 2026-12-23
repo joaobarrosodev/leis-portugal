@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:26893
 title: Autorização da CNPD n.º 191/2011
 short_title: null
-summary: EMÍLIA DE CARVALHO COUTINHO — estudo observacional para comparar as vivências de puérperas imigrantes e portuguesas
-  sobre os cuidados de saúde na gravidez e trabalho de parto em Portugal…
+summary: '[nome] — estudo observacional para comparar as vivências de puérperas imigrantes e portuguesas sobre os cuidados
+  de saúde na gravidez e trabalho de parto em Portugal…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: EMÍLIA DE CARVALHO COUTINHO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ MISA NACIONA
 E PROTECÇAO DE DADO
 Processo n.º 85/2011
 AUTORIZAÇÃON° / 91 12011
-Emilia de Carvalho Coutinho, no âmbito da sua tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para comparar as vivências de puérperas imigrantes e portuguesas sobre os cuidados de saúde na gravidez e trabalho de parto em Portugal.
+[nome], no âmbito da sua tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para comparar as vivências de puérperas imigrantes e portuguesas sobre os cuidados de saúde na gravidez e trabalho de parto em Portugal.
 Serão incluídas no estudo as mães que estejam internadas após o parto num dos centros participantes. O médico ou enfermeiro assistente, investigadores no estudo, solicitarão consentimento informado, cuja declaração deverá ser arquivada no processo clinico das participantes.
 A responsável pelo tratamento de dados, investigadora principal, irá realizar entrevistas às participantes no estudo que sejam seguidas nos Agrupamento de Centros de Saúde Dão
 Lafões e do Baixo Vouga Sul.
@@ -99,7 +99,7 @@ Dias úteis das 10 às 13 h 1 duvidas@cnpd.pt
 
 COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS dados pessoais dos doentes, constantes dos processos clínicos, para a elaboração do presente estudo.
-Responsável pelo tratamento: Emília de Carvalho Coutinho
+Responsável pelo tratamento: [nome]
 Finalidade: estudo observacional para comparar as vivências de puérperas imigrantes e portuguesas sobre os cuidados de saúde na gravidez e trabalho de parto em Portugal.
 Categoria de Dados pessoais tratados: dados demográficos (idade, estado civil, crença religiosa, habilitações literárias, formação profissional, profissão, situação profissional do companheiro, condições e tipologia da casa, rendimento mensal do agregado familiar - por escalões - possui viatura própria, há quantos anos imigrou para Portugal), vigilância da gravidez, hábitos tabágicos, dados de saúde, história familiar, variáveis obstétricas, escala de percepção de cuidados culturais e vivências da maternidade.
 Entidades a quem podem ser comunicados: Não há.

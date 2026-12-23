@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:28742
 title: Autorização da CNPD n.º 2036/2011
 short_title: null
-summary: JOAQUIM MANUEL DE ALMEIDA RIBEIRO — CIMPLECARE
+summary: '[nome] — CIMPLECARE'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOAQUIM MANUEL DE ALMEIDA RIBEIRO'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -78,7 +78,7 @@ validation:
 Proc. n.º 889/2011
 AUTORIZAÇÃO Nº 2036/ 2011
 I. Pedido de autorização
-Joaquim Manuel de Almeida Ribeiro notificou à CNPD um tratamento de dados pessoais decorrente do registo da informação no processo clínico electrónico, utilizando a aplicação
+[nome] notificou à CNPD um tratamento de dados pessoais decorrente do registo da informação no processo clínico electrónico, utilizando a aplicação
 ICARE-EHR, de toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes acções em todos os sectores e etapas de atendimento do utente, nas quais se incluem:
 a) Registo clínico;
 b) Prescrição medicamentosa através de receita electrónica;
@@ -131,7 +131,7 @@ a), 23.º n.º 1 al. b) e 30º da Lei n.º 67/98 – com as condições acima re
 
 5
 Termos do tratamento:
-1. Responsável: Joaquim Manuel de Almeida Ribeiro 2. Categorias de dados pessoais tratados: n.º de processo, nome, sexo, data de nascimento, morada, estado civil, profissão, filiação, habilitações literárias, n.º de
+1. Responsável: [nome] 2. Categorias de dados pessoais tratados: n.º de processo, nome, sexo, data de nascimento, morada, estado civil, profissão, filiação, habilitações literárias, n.º de
 BI/Passaporte/Carta de Condução, NIF, n.º de utente, subsistema de saúde, seguro de saúde, regime de comparticipação medicamentosa/isenção, fotografia do utente, dados clínicos (anamnese, história clínica, exame físico, diagnóstico, prognóstico, MCD, terapêutica, dados sobre os medicamentos prescrito, número da Ordem dos Médicos do prescritor, código do local de prescrição e dados da receita - número da receita, data da prescrição, tipo de receita – renovável/ não renovável – notas e avaliação de enfermagem, alta, pareceres médicos, processo cirúrgico). São ainda registados os dados de marcação de consultas e de facturação.
 3. Finalidade: Gestão do processo clínico e prescrição medicamentosa electrónica.
 4. Entidades a quem podem ser transmitidos: ACSS, no âmbito do Sistema de Conferência de Facturas de Medicamentos, sem transmissão de dados pessoais dos utentes;
@@ -145,5 +145,5 @@ b) Dados de facturação – 10 anos
 Deve ser dado conhecimento da presente autorização a todos os intervenientes no circuito da informação, designadamente aos utilizadores do sistema e ao subcontratado.
 Lisboa, 14 de Março de 2011
 Ana Roque, Luís Barroso, Carlos Campos Lobo, Helena Delgado António, Luís Paiva de
-Andrade, Vasco Almeida
+Andrade, Vasco [nome]
 Luís Lingnau da Silveira (Presidente)

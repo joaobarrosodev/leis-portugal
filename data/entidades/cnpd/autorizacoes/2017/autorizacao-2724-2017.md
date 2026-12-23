@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:102595
 title: Autorização da CNPD n.º 2724/2017
 short_title: null
-summary: Susana Cristina Mendes Dinis Tavares Azevedo — Estudo de Investigação para obtenção do grau de Doutor
+summary: '[nome] — Estudo de Investigação para obtenção do grau de Doutor'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Susana Cristina Mendes Dinis Tavares Azevedo'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processo n: 7617/2016| 1 /
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 2124 12017 1 - Pedido
-Susana Cristina Mendes Dinis Tavares Azevedo, doutoranda no Instituto de Ciências da saúde da Universidade Católica portuguesa de Lisboa, notificou à Comissão Nacional de
+[nome], doutoranda no Instituto de Ciências da saúde da Universidade Católica portuguesa de Lisboa, notificou à Comissão Nacional de
 Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo de investigação acerca da "Influência da Educação Musical nas Competências
 Matemáticas".
 O estudo tem como objetivo realizar a relação entre a formação musical e as competências de cálculo.
@@ -114,7 +114,7 @@ DE PROTECÇAO DE DADOS pelo tratamento, é a esta que cabe assegurar o resultado
 3 - Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.º 1 do artigo 30.° da
 LPDP, consignando-se o seguinte:
-Responsável pelo tratamento: Susana Cristina Mendes Dinis Tavares Azevedo;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo de investigação acerca da "Influência da Educação Musical nas
 Competências Matemáticas";
 Categoria de Dados pessoais tratados: código de participante, data de nascimento, genero, nacionalidade/língua materna, habilitações profissionais dos pais, retenções, dados e resultados académicos em geral (número de anos de estudo da música, instrumento musical tocado, tempo de estudo médio diário, resultados finais das disciplinas no geral, incluindo as disciplinas do ensino articulado do curso básico de música), atividades extracurriculares;

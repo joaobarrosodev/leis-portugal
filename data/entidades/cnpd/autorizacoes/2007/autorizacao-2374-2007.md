@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:192
 title: Autorização da CNPD n.º 2374/2007
 short_title: null
-summary: HENRIQUE MANUEL NUNES DE ALMEIDA — Estudo epidemiológico
+summary: '[nome] — Estudo epidemiológico'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: HENRIQUE MANUEL NUNES DE ALMEIDA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.º 4441/07
 AUTORIZAÇÃO N.º2374/2007
-Henrique Manuel Nunes de Almeida, médico, veio notificar à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo epidemiológico, prospectivo, sobre Influências biológicas e ambientais na saúde de nonagenários e centenários.
+[nome], médico, veio notificar à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo epidemiológico, prospectivo, sobre Influências biológicas e ambientais na saúde de nonagenários e centenários.
 O estudo decorrerá no Centro de Saúde de S. João da Faculdade de Medicina do
 Porto.
 O estudo terá cerca de 160 participantes.
@@ -99,7 +99,7 @@ COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS descendentes. Para a recolha destes dados é necessário o seu consentimento expresso. Por outro lado não é justificada a necessidade e pertinência da identificação dos descendentes.
 O fundamento de legitimidade será o consentimento expresso do titular dos dados.
 Assim, tendo em atenção o disposto disposições combinadas dos artigos 28°, n.º1, alínea a) e 30° da Lei n.° 67/98, de 26 de Outubro, e as condições e limites fixados na referida Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Henrique Manuel Nunes de Almeida
+Responsável pelo tratamento: [nome]
 Finalidade: estudo epidemiológico, prospectivo, sobre Influências biológicas e ambientais na saúde de nonagenários e centenários.
 Categoria de Dados pessoais tratados: código do doente, dados demográficos, história clínica, resultados de exame laboratorial e de exame físico, quantificação da força muscular, indices de Barthel, história clínica familiar e estado de saúde dos descendentes
 Entidades a quem podem ser comunicados: Não há comunicação.
@@ -123,7 +123,7 @@ Eduardo Campos precedess
 Helena Delgado António om
 Luís Bartoso ( RelatoR
 Vascotemeio
-Vasco Almeida
+Vasco [nome]
 Luís Lingnau da Silveira (Presidente)
 Rua de São Bento, 148 - 3.° - 1200-821 LISBOA - Telefone: 213 928 400 - Fax: 213 976 832
 E-mail: geral@cnpd.pt

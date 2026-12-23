@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:4395
 title: Autorização da CNPD n.º 1395/2006
 short_title: null
-summary: Ana Maria Maia Taborda — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Maria Maia Taborda'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Proc 1513/06
 Autorização n° 139/06
 A) O pedido
-Ana Maria Maia Taborda, notária do Cartório Notarial de Queluz, vem notificar um tratamento de videovigilância constituído por 7 câmaras fixas, destinadas à captação de imagem com gravação (sistema CFTV), nas instalações do cartório. As câmaras vão abranger a zona de atendimento ao público, de escritório e de arquivo.
+[nome], notária do Cartório Notarial de Queluz, vem notificar um tratamento de videovigilância constituído por 7 câmaras fixas, destinadas à captação de imagem com gravação (sistema CFTV), nas instalações do cartório. As câmaras vão abranger a zona de atendimento ao público, de escritório e de arquivo.
 Como finalidade do tratamento é indicada a protecção de pessoas e bens.
 Afirma-se que não haverá comunicação nem interconexões de dados (o que terá de entender-se, de acordo com a própria finalidade do tratamento, sem prejuízo das eventuais comunicações que poderão ocorrer nos termos da legislação de processo penal), nem fluxos transfronteiras de quaisquer dados pessoais.
 B) Apreciação

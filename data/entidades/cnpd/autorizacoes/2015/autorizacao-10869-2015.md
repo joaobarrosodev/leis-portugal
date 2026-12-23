@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:84018
 title: Autorização da CNPD n.º 10869/2015
 short_title: null
-summary: Lúcia de Jesus Marques Gonçalves — Estudo intitulado "Delirium pós-operatório em doentes idosos submetidos a cirurgia
-  electiva para prótese toral da anca".
+summary: '[nome] — Estudo intitulado "Delirium pós-operatório em doentes idosos submetidos a cirurgia electiva para prótese
+  toral da anca".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Lúcia de Jesus Marques Gonçalves'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º (0869 12015
 I. Pedido
-Lúcia de Jesus Marques Gonçalves notificou à Comissão Nacional de Protecção de
+[nome] notificou à Comissão Nacional de Protecção de
 Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado "Delirium pós-operatório em doentes idosos submetidos a cirurgia electiva para prótese toral da anca".
 O objetivo do estudo consiste em determinar a incidência de delirium pós-operatório (DOP) até 2 dias após cirurgia da prótese total da anca, bem como avaliar a disfunção cognitiva pós-operatória e a sua relação com o desenvolvimento de DPO.
 Trata-se de estudo observacional prospetivo que recrutará aproximadamente 217 participantes, doentes internados no Centro Hospitalar de Leiria, propostos para cirurgia eletiva de prótese total da anca, com idade igual ou superior a 65 anos.
@@ -143,7 +143,7 @@ A informação tratada é recolhida de forma lícita (artigo 5.°, n.º1 alínea
 O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 III. Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da Lei de Proteção de Dados, com as condições e limites fixados na referida Deliberação n.º 1704/2015, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Lúcia de Jesus Marques Gonçalves;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado i Delirium pós-operatório em doentes idosos submetidos a cirurgia electiva para prótese toral da anca";
 Categoria de Dados pessoais tratados: data de nascimento; sexo; escolaridade completa; estado civil; altura; peso; sinais vitais (pressão arterial média; frequência cardíaca; temperatura corporal; saturação de oxigénio); consumo regular de álcool;
 consumo de tabaco; história médica (outras doenças de que o doente possa padecer e data de início); história médica de delirium (se existe; n.º de episódios diagnosticados;

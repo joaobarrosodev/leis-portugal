@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:51280
 title: Autorização da CNPD n.º 1034/2013
 short_title: null
-summary: José Eduardo Santos Pinheiro — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: José Eduardo Santos Pinheiro'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,9 +76,7 @@ validation:
 
 Processo n.º 1266/ 2013
 AUTORIZAÇÃO N.º 1034/ 2013
-José Eduardo Santos Pinheiro, proprietária de estabelecimento de venda ao público, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação José Eduardo Santos
-Pinheiro e endereço Av. Bons Amigos nº 47 (centro comercial dos Bons Amigos) Loja 1 2735-078
-Agualva
+[nome], proprietária de estabelecimento de venda ao público, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação [nome] e endereço [morada]
 O sistema é composto por 1 câmara, colocadas nos seguintes locais:
 Área de venda/
 Não há visualização das imagens em tempo real.
@@ -96,11 +94,11 @@ desenvolvida.
 O tratamento de dados pessoais efetuado no âmbito da videovigilância enquadra-se no conceito de vida privada, previsto no n.º 2 do artigo 7º da Lei n.º 67/98, de 26 de Outubro. O artigo 13.º do
 Decreto-Lei n.º 35/2004, de 21 de Fevereiro, constitui o fundamento que legitima a instalação destes sistemas.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, al. a), 29.º e 30.º, n.º 1.º da Lei 67/98, de 26 de Outubro, nos seguintes termos:
-Responsável José Eduardo Santos Pinheiro
+Responsável [nome]
 Finalidade Proteção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso
-Por solicitação Presencial/ o acesso será sempre feito pelo proprietário ao responsável no seguinte endereço/contacto:Av. Bons Amigos nº 47 (centro comercial dos Bons Amigos) Loja 1 2735-078 Agualva
+Por solicitação Presencial/ o acesso será sempre feito pelo proprietário ao responsável no seguinte endereço/contacto:[morada]
 Comunicação das imagens
 As imagens só podem ser transmitidas no termos da lei processual penal.
 Detectada a eventual infração penal, o responsável deverá, juntamente com a participação, enviar à autoridade judiciária ou ao órgão de polícia criminal competentes as imagens recolhidas.

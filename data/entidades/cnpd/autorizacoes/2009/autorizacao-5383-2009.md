@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:20667
 title: Autorização da CNPD n.º 5383/2009
 short_title: null
-summary: João Alves de Araújo — Videovigilância - Instalações
+summary: '[nome] — Videovigilância - Instalações'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: João Alves de Araújo'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. N.º 5063/07
 AUTORIZAÇÃO N.º5383/2009
-João Alves de Araújo veio notificar o tratamento de videovigilância a realizar nas instalações sitas na Rua João R. Morais, em ponte de Lima.
+[nome] veio notificar o tratamento de videovigilância a realizar nas instalações sitas na [morada].
 A empresa declara que não existe comissão de trabalhadores.
 Pretende-se colocar 4 câmaras que abrangem as seguintes áreas: entrada exterior e sala do restaurante.
 Através da deliberação n.º 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -100,7 +100,7 @@ Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequad
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a actividade laboral segundo o artigo 20.° do Código do Trabalho ().
 Contudo, a CNPD considera que, a recolha de imagens deve confinar-se aos espaços interiores do estabelecimento e não pode envolver a recolha de imagens na via pública ou espaços exteriores ao perimetro do restaurante. Nestes termos, a câmara exterior deve ser direccionada apenas para a porta de entrada do restaurante, sem captar os transeuntes que circulam na via pública.
 Considera-se, por isso, legitimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.º n.º 2 e 28.º n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - João Alves de Araújo 2. Finalidade - Protecção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA

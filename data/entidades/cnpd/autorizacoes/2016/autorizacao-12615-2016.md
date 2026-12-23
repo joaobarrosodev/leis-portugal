@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:98734
 title: Autorização da CNPD n.º 12615/2016
 short_title: null
-summary: Gina Cláudia Enguiça Marques Pereira de Lemos — Investigação científica no domínio educativo
+summary: '[nome] — Investigação científica no domínio educativo'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Gina Cláudia Enguiça Marques Pereira de Lemos'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 12615 12016
 I. Pedido
-Gina Cláudia Enguiça Marques Pereira de Lemos, no âmbito de Pós-Doutoramento na especialidade de Psicologia da Educação pela Universidade do Minho notificou à
+[nome], no âmbito de Pós-Doutoramento na especialidade de Psicologia da Educação pela Universidade do Minho notificou à
 Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo intitulado Contextos de aprendizagem, diferenciação cognitiva e rendimento académico em adolescentes portugueses".
 Os objetivos deste estudo consistem na análise e explicação do rendimento académico do estudante e do seu perfil de habilidades cognitivas por referência a variáveis cognitivas (inteligência geral e aptidões especificas mais representativas do desempenho cognitivo individual, a saber as aptidões verbal, numérica e espacial), não cognitivas (e.g. aspirações e expectativas académicas, background académico, autoconceito académico, 'grit) e contextuais (habilitações escolares e situação profissional da mãe/figura materna de referência e do pai/figura paterna de referência, e envolvimento parental), ao longo da adolescência e em todos os anos escolares entre o 6.° e o 12.° ano, numa dimensão nacional, nos cursos científico-humanísticos gerais e cursos profissionais
 Os participantes no estudo serão estudantes de 7.°, 8.° e 10.° e 11.° anos dos cursos regulares, em Portugal Continental e, complementarmente 6.°, 9.° e 12.° anos nos arquipélagos Madeira e Açores; 10.°, 11.° e 12.° anos de cursos artísticos especializados em artes visuais e audiovisuais, e cursos profissionais de índole social-humanistica, económica-administrativa, e eletrónico-mecânica.
@@ -121,7 +121,7 @@ A informação tratada é recolhida de forma lícita (cfr. alínea a) do n.° 1 
 LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) do mesmo artigo).
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.º 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Gina Cláudia Enguiça Marques Pereira de Lemos;
+Responsável pelo tratamento: [nome];
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213 976 832 www.cnpd.pt 21 393 00 39

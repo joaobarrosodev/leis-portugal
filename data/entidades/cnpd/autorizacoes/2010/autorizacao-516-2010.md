@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:21468
 title: Autorização da CNPD n.º 516/2010
 short_title: null
-summary: FRANCISCO ANTÓNIO DOS REIS - HERDEIROS — Videovigilância - Espingardaria
+summary: '[nome] - HERDEIROS — Videovigilância - Espingardaria'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: FRANCISCO ANTÓNIO DOS REIS - HERDEIROS'
+- 'Entidade: [nome] - HERDEIROS'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n° 1715/08
 AUTORIZAÇÃO N° SIG 12009
-A sociedade Francisco António dos Reis - Herdeiros veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas no Largo de D. João II, em Miranda do Douro.
+A sociedade [nome] - Herdeiros veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas no [morada].
 A empresa declara que não existe comissão de trabalhadores.
 Pretende-se colocar 2 câmaras que abrangem a zona de venda ao público e o armazém.
 Através da deliberação n° 61/2004, de 19 de Abril('), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -100,7 +100,7 @@ Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequad
 Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de actos ilícitos - tarefa que é desempenhada na prossecução do interesse público, em complementaridade e subsidiariedade face às competências das forças e serviços de segurança - podendo a informação recolhida vir a ser utilizada como prova da infracção.
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a actividade laboral segundo o artigo 20.° do Código do Trabalho (*).
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Francisco António dos Reis - Herdeiros.
+1. Responsável pelo tratamento - [nome] - Herdeiros.
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11." da Lei 67/98.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:18712
 title: Autorização da CNPD n.º 3917/2009
 short_title: null
-summary: MARIANA VELOSO MARTINS — Estudo Clínico - Implicações e Efeitos Psicossociais na Vivência de Barreiras à Fertilidade
+summary: '[nome] — Estudo Clínico - Implicações e Efeitos Psicossociais na Vivência de Barreiras à Fertilidade'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIANA VELOSO MARTINS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n° 6101/09
 AUTORIZAÇÃO N°S 1712009
-Mariana Teixeira Lopes Veloso Martins, bolseira de investigação, notificou a CNPD de um tratamento de dados pessoais realizado no âmbito do estudo "Implicações e efeitos psicossociais na vivência de barreiras à fertilidade".
+[nome], bolseira de investigação, notificou a CNPD de um tratamento de dados pessoais realizado no âmbito do estudo "Implicações e efeitos psicossociais na vivência de barreiras à fertilidade".
 Trata-se de um projecto de investigação, não interventivo, retrospectivo e prospectivo que tem por finalidade estudar o modo como os factores psicossociais adversos e as condições ambientais de stress podem contribuir para o insucesso reprodutivo.
 O estudo em causa tem uma componente retrospectiva e uma prospectiva, dependendo a segunda dos dados fornecidos pela primeira.
 Serão incluídos no estudo os doentes com a patologia que frequentam a consulta dos centros participantes. O médico assistente, investigador no estudo, solicitará consentimento informado, cuja declaração deverá ser arquivada no processo clínico do doente.
@@ -100,7 +100,7 @@ A informação tratada é recolhida de forma lícita (art.° 5°, n.º1 al. a) d
 O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 Assim, nos termos do artigo 28°, n.º1, alínea d), com as condições e limites fixados na referida
 Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o acesso aos dados pessoais dos doentes, constantes dos processos clínicos, para a elaboração do presente estudo.
-Responsável pelo tratamento: Mariana Teixeira Lopes Veloso Martins
+Responsável pelo tratamento: [nome]
 Finalidade: estudo "Implicações e efeitos psicossociais na vivência de barreiras à fertilidade".
 Categoria de Dados pessoais tratados: código do doente, dados sócio-demográficos (data de nascimento, sexo, hábitos tabágicos), dados antropométricos (altura, peso), dados clinicos (tipos de tratamento de fertilidade, parâmetros biológicos, ováricos e seminais).
 Entidades a quem podem ser comunicados: Não há.

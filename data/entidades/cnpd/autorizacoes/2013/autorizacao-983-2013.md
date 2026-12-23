@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:51229
 title: Autorização da CNPD n.º 983/2013
 short_title: null
-summary: TERESA LUÍSA PINHEIRO LOMELONO VELOSA — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: TERESA LUÍSA PINHEIRO LOMELONO VELOSA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃON.º 983 12013
 I. Do Pedido
-Teresa Luísa Pinheiro Lomelino Velosa notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional denominado "Rastreio da doença renal crónica grau 3 a 5 numa população diabética tipo 2 com mais de sessenta anos".
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional denominado "Rastreio da doença renal crónica grau 3 a 5 numa população diabética tipo 2 com mais de sessenta anos".
 Serão incluídos no estudo todos os doentes diabéticos do tipo 2, com idade superior a sessenta anos, com seguimento médico na Unidade de Saúde Familiar (USF) Lígios.
 Os participantes no estudo serão convocados para uma consulta médica e de enfermagem na USF, sem prejuízo de a recolha de dados para o estudo ter lugar durante uma consulta previamente marcada.
 A participação no estudo consiste na recolha de informação demográfica, dados antropométricos, informação médica, informação com relevância clínica (hábitos tabágicos, etílicos e de exercício físico), medicação, bem como num exame médico, na realização de análises laboratoriais ao sangue e à urina e, eventualmente, de uma ecografia renal.
@@ -117,7 +117,7 @@ Proc. N.9: 648/2013 | 3
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Teresa Luísa Pinheiro Lomelino Velosa
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional denominado "Rastreio da doença renal crónica grau 3 a 5 numa população diabética tipo 2 com mais de sessenta anos".
 Categoria de Dados pessoais tratados: código de participante, dados sociodemográficos (idade, sexo e escolaridade), dados antropométricos (peso, altura,
 IMC e tensão arterial), hábitos (álcool, tabaco e de exercício físico), comorbilidades, medicação habitual, função renal, estudo laboratorial, estudo imagiológico, revisão terapêutica e referenciação a Nefrologia.

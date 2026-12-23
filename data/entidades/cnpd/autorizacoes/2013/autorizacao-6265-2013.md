@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:56789
 title: Autorização da CNPD n.º 6265/2013
 short_title: null
-summary: JOSÉ MANUEL PEREIRA DIAS CASTRO LOPES — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ MANUEL PEREIRA DIAS CASTRO LOPES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON: 6265 12013
 I. Do Pedido
-José Manuel Pereira Dias Castro Lopes notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar os resultados clínicos e efetividade das intervenções em unidades multidisciplinares para o tratamento de dor em Portugal.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar os resultados clínicos e efetividade das intervenções em unidades multidisciplinares para o tratamento de dor em Portugal.
 A amostra do estudo será constituída por aproximadamente oitocentos indivíduos maiores de idade, a receber acompanhamento médico numa das unidades de dor crónica participantes no estudo.
 A participação no estudo consiste na recolha de informação demográfica, avaliação da dor e resultados dos tratamentos, na recolha de dados do processo clínico e na realização periódica de entrevistas telefónicas durante dois anos. As entrevistas serão realizadas por profissionais de saúde, obrigados a sigilo profissional.
 O médico assistente, investigador no estudo, solicitará consentimento informado, cuja declaração será conservada em local de acesso reservado no hospital.
@@ -117,7 +117,7 @@ Proc. N.9: 6722/2013 3
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: José Manuel Pereira Dias Castro Lopes
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliar os resultados clínicos e efetividade das intervenções em unidades multidisciplinares para o tratamento de dor em Portugal.
 Categoria de Dados pessoais tratados: código de participante, dados sociodemográficos (mês e ano de nascimento, género, com quem vive, profissão, quem realiza o acompanhamento do doente), impacto da doença nas relações pessoais e na vida profissional, avaliação das características clínicas da dor, modalidades de tratamento, sintomas de ansiedade e depressão, estratégias de coping associadas à dor crónica, avaliação da dor e da efetividade do tratamento, medicação, adesão à terapêutica, reações adversas, períodos de internamento, avaliação da segurança das intervenções terapêuticas, utilização inapropriada de opióides, avaliação da obstipação induzida pelos opióides, utilização dos serviços de saúde e avaliações de seguimento.
 Entidades a quem podem ser comunicados: Não há.

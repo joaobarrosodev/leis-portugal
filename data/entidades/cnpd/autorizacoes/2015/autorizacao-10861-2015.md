@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:84026
 title: Autorização da CNPD n.º 10861/2015
 short_title: null
-summary: Fernando Corrêa Henriques de Macedo Chaves — Estudo intitulado "Estudo da Proteómica do Lavado Broncoalveolar (LBA)
-  na evolução para Doença pulmonar crónica da prematuridade (DBP)".
+summary: '[nome] — Estudo intitulado "Estudo da Proteómica do Lavado Broncoalveolar (LBA) na evolução para Doença pulmonar
+  crónica da prematuridade (DBP)".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Fernando Corrêa Henriques de Macedo Chaves'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º /036 | /2015
 I. Pedido
-Fernando Corrêa Henriques de Macedo Chaves, no âmbito de Tese de Doutoramento em Medicina da Faculdade de Ciências Médicas da Universidade Nova, notificou à
+[nome], no âmbito de Tese de Doutoramento em Medicina da Faculdade de Ciências Médicas da Universidade Nova, notificou à
 Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado "Estudo da Proteómica do Lavado
 Broncoalveolar (LBA) na evolução para a Doença pulmonar crónica da prematuridade (DBP)".
 O objetivo do estudo consiste em determinar se existe um padrão específico no LBA dos recém-nascidos pré-termo com evolução para displasia boncopulmonar, ou seja, se existem diferenças na composição desse líquido entre os recém-nascidos (RN) que estiveram ventilados pouco tempo e são de termo e os RN que nasceram antes de tempo e tiveram que ser ventilados por isso ficaram com necessidade de oxigénio para lá da idade gestacional com que deviam ter nascido.
@@ -151,7 +151,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 Processo N.º 11514/2015 5
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
-Responsável pelo tratamento: Fernando Corrêa Henriques de Macedo Chaves;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "Estudo da Proteómica do Lavado Broncoalveolar (LBA)
 na evolução para a Doença pulmonar crónica da prematuridade (DBP)";
 Categoria de Dados pessoais tratados: código de participante; idade gestacional; peso ao nascer; sexo; dias de vida; tipo de parto; Apgar; medicação; dados clínicos (parâmetros ventilatórios e infecciosos); Lavado Broncoalveolar;

@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:cnpd:98750
 title: Autorização da CNPD n.º 12630/2016
 short_title: null
-summary: 'Raquel Maria Navais de Carvalho Matos — Projeto PROMISE: PROMoting youth Involvement and Social Engagement Opportunities
-  and challenges for conflicted young people across Europe (Promover o envolvimento e o compromisso social dos jovens: Oportunidades
-  e desafios para os jovens em c…'
+summary: '[nome] — Projeto PROMISE: PROMoting youth Involvement and Social Engagement Opportunities and challenges for conflicted
+  young people across Europe (Promover o envolvimento e o compromisso social dos jovens: Oportunidades e desafios para os
+  jovens em c…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -21,7 +21,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Raquel Maria Navais de Carvalho Matos'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -82,7 +82,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 12630 12016
 I. Pedido
-Raquel Maria Navais de Carvalho de Matos notificou à Comissão Nacional de
+[nome] notificou à Comissão Nacional de
 Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de estudo no âmbito do Projeto "PROMISE - Promover o envolvimento e o compromisso social dos jovens. Oportunidades e desafios para os jovens "em conflito" na Europa.
 Trata-se de projeto europeu a ser desenvolvido, em Portugal, na Faculdade de
 Educação e Psicologia da Universidade Católica Portuguesa (FEP-UCP), com financiamento da União Europeia (Horizonte 2020 Programa-Quadro Comunitário de
@@ -139,7 +139,7 @@ A informação tratada é recolhida de forma lícita (cf. alínea a) do n.º 1 d
 LPD), para finalidades determinadas, explícitas e legítimas (cf. alínea b) do mesmo artigo).
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.° 1 do artigo 30.° da LPDP, consignando-se o seguinte:
-Responsável pelo tratamento: Raquel Maria Navais de Carvalho Matos;
+Responsável pelo tratamento: [nome];
 Finalidade: Projeto PROMISE - Promover o envolvimento e o compromisso social dos jovens. Oportunidades e desafios para os jovens "em conflito" na Europa;
 Categoria de Dados pessoais tratados: código de participante; voz; representações sobre juventude, conflito e participação social; perceção do jovem relativamente ao local onde vive (enfoque nas representações sobre o local e não na identificação do local; composição do agregado familiar (enfoque na estrutura do grupo doméstico e não na identificação dos indivíduos); ocupação (se estuda/ trabalha); e tempos livres;
 representações dos participantes sobre formas, oportunidades e dificuldades de participação social dos jovens.

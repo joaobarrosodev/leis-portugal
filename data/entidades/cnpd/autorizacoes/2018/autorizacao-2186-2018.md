@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:116473
 title: Autorização da CNPD n.º 2186/2018
 short_title: null
-summary: Paula Cristina Leitão Nicolau — Finalidade. Tese de Doutoramento - investigação a nível educacional
+summary: '[nome] — Finalidade. Tese de Doutoramento - investigação a nível educacional'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Paula Cristina Leitão Nicolau'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º 2186/2018
 I. Pedido
-Paula Cristina Leitão Nicolau, no âmbito de Doutoramento em Educação, especialidade de Formação de Professores, tema Educação especial, do Instituto de Educação da
+[nome], no âmbito de Doutoramento em Educação, especialidade de Formação de Professores, tema Educação especial, do Instituto de Educação da
 Universidade de Lisboa, notificou à Comissão Nacional de Protecção de Dados (CNPD)
 um tratamento de dados pessoais com a finalidade de realização de um estudo intitulado "Desafios da educação Inclusiva nas práticas avaliativas no ensino secundário:
 implicações para formação de professores".
@@ -114,7 +114,7 @@ LPDP), para finalidades determinadas, explícitas e legítimas (cf. alínea b) d
 III. Conclusão
 Em face do exposto, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.º e artigo 30.º da Lei de Proteção de
 Dados Pessoais, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda da condição acima estabelecida, a CNPD autoriza o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Paula Cristina Leitão Nicolau;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "Desafios da educação Inclusiva nas práticas avaliativas no ensino secundário: implicações para formação de professores";
 Categoria de dados pessoais tratados: voz;
 Entidades a quem podem ser comunicados: Não há;

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:7622
 title: Autorização da CNPD n.º 189/2005
 short_title: null
-summary: MARIA FERNANDA MENDES L. ANTÓNIO — Acesso à base de dados do STAPE
+summary: '[nome] — Acesso à base de dados do STAPE'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA FERNANDA MENDES L. ANTÓNIO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc.° n° 160/04
 Autorização n°\ & 9/2005
-Veio Maria Fernanda Mendes L. António, I. Solicitadora de Execução, requerer autorização para obter através do STAPE - Secretariado Técnico Assuntos Processo
+[nome], I. Solicitadora de Execução, requerer autorização para obter através do STAPE - Secretariado Técnico Assuntos Processo
 Eleitoral, inúmeros de bilhete de identidade e respectivo local e data de emissão de cidadãos e entidades constantes de processos executivos emanados dos diversos tribunais e a si dirigidos".
 O seu pedido foi feito ao abrigo do n° 1 do artigo 833° do Código de Processo Civil.
 Presumindo que a requerente pretende obter dados pessoais de cidadãos a partir da Base de Dados do Recenseamento Eleitoral (BDRE) sob controlo do STAPE, de facto, nos termos da alínea a) do n° 2 do artigo 16° da Lei 13/99 de 22 de Março, o acesso à BDRE carece de autorização (prévia) da CNPD.

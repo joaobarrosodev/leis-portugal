@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:23611
 title: Autorização da CNPD n.º 2744/2010
 short_title: null
-summary: FILOMENA DIOUF NUNES CORREIA — Videovigilância - Instalações
+summary: '[nome] — Videovigilância - Instalações'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: FILOMENA DIOUF NUNES CORREIA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.° 2423/08
-AUTORIZAÇÃO N.º 2744 12010 1. Filomena Diouf Nunes Correia veio notificar os tratamentos de videovigilância. (Rua Bordalo Pinheiro Loja 14 e 15 - Vale de Amoreira -
+AUTORIZAÇÃO N.º 2744 12010 1. [nome] veio notificar os tratamentos de videovigilância. (Rua Bordalo Pinheiro Loja 14 e 15 - Vale de Amoreira -
 Moita)
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 4 câmaras no balcão, serviços de mesa (zonas de mesas) e zona de entrada.
@@ -100,7 +100,7 @@ As imagens não podem servir para controlo do desempenho profissional dos trabal
 Não se autoriza a recolha de imagens na zona de serviço de mesas (zonas de mesas) já que tal permite ao responsável uma intromissão desproporcionada na liberdade de movimentos e mesmo na privacidade de quem acede àqueles locais.
 Contudo a CNPD ressalva a possibilidade de captação sobre os locais de pagamento existentes nesses locais. Possibilita-se, ainda, a captação de imagens no interior da zona de serviço de mesas (zona de mesas) fora do horário normal de funcionamento.
 Considera-se, por isso, legitimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.º 2 e 28.° n.° 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Filomena Diouf Nunes Correia.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares (2) No mesmo sentido ver Acórdão do STJ Processo n.° 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf

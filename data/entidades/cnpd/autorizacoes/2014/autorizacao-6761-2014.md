@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:67101
 title: Autorização da CNPD n.º 6761/2014
 short_title: null
-summary: Paulo Jorge Marcelino Serrano Alegria — Estudos clinicos observacionais (não intervent).
+summary: '[nome] — Estudos clinicos observacionais (não intervent).'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Paulo Jorge Marcelino Serrano Alegria'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Proc. N.: 528/2014 1 p
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON: 6761 12014 1. Do Pedido
-Paulo Jorge Marcelino Serrano Alegria notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional designado por PORT-
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional designado por PORT-
 EM (base de dados portuguesa de Esclerose Múltipla).
 O objetivo do presente projecto, o qual corresponde a um inquérito nacional, é para descrição das características clínicas e demográficas básicas dos doentes com aquela patologia.
 Os participantes, cerca de 5 000, com esclerose múltipla, serão recrutados na consulta de neurologia dos centros que adiram ao estudo, de entre os hospitais e clínicas, do sector público e privado, em que neurologistas acompanhem doentes com esclerose múltipla. Prevê-se a participação de 50 centros.
@@ -106,7 +106,7 @@ LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) d
 Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da LPD, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Paulo Jorge Marcelino Serrano Alegria
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional designado por PORT-EM (base de dados portuguesa de Esclerose Múltipla)
 Categoria de Dados pessoais tratados: código de participante, data de nascimento, local de nascimento, sexo, data dos primeiros sintomas, local de residência à data dos primeiros sintomas, data do diagnóstico, local de residência à data do diagnóstico, tipo inicial de Esclerose Múltipla, data de início da forma secundariamente progressiva,
 Rua de São Bento, 148-3° • 1200-821 LISBOA

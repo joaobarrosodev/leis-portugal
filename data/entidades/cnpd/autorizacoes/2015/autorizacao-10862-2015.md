@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:84025
 title: Autorização da CNPD n.º 10862/2015
 short_title: null
-summary: Marta Filipa Afonso Silva — Estudo intitulado "Efeitos adversos auto-reportados e qualidade de vida de doentes com
-  VIH em tratamento antirretrovírico".
+summary: '[nome] — Estudo intitulado "Efeitos adversos auto-reportados e qualidade de vida de doentes com VIH em tratamento
+  antirretrovírico".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Marta Filipa Afonso Silva'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 0862 12015
 I. Pedido
-Marta Filipa Afonso Silva, no âmbito do Mestrado em Epidemiologia da Faculdade de
+[nome], no âmbito do Mestrado em Epidemiologia da Faculdade de
 Medicina da Universidade de Lisboa, notificou à Comissão Nacional de Protecção de
 Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado Efeitos adversos auto-reportados e qualidade de vida de doentes com VIH em tratamento antirretrovírico".
 Trata-se de estudo sem intervenção, realizado num único centro - o Hospital Garcia de Orta -, que pretende avaliar os efeitos adversos e a qualidade de vida relacionada com a saúde por reportados pelos doentes infetados pelo VIH em tratamento com diferentes regimes terapêuticos. Adicionalmente, o estudo pretende também avaliar a adesão à terapêutica antirretroviral.
@@ -133,7 +133,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 Processo N.° 11586/2015 4
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS as condições e limites fixados na referida Deliberação n.º 1704/2015, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Marta Filipa Afonso Silva;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "Efeitos adversos auto-reportados e qualidade de vida de doentes com VIH em tratamento antirretrovírico";
 Categoria de Dados pessoais tratados: código de participante; data preenchimento questionário; características sociodemográficas (data de nascimento, sexo, peso, altura, escolaridade completa); historial da doença (data de diagnóstico);
 caracterização terapêutica (data de início da primeira terapêutica antirretrovírica, regime antirretrovírico atual, posologia do regime antirretrovírico atual; data de início do regime antirretrovírico atual, linha do regime antirretrovírico atual); adesão à terapêutica (datas de levantamento da medicação); Instrumentos de avaliação:
@@ -146,7 +146,7 @@ Prazo de conservação: A chave de codificação dos dados do titular deve ser d
 Dos termos e condições fixados na Deliberação n.° 1704/ 2015 e na presente
 Autorização decorrem obrigações que o responsável deve cumprir. Deve, igualmente, dar conhecimento dessas condições a todos os intervenientes no circuito de informação.
 Lisboa, 3 de novembro de 2015
-Filipa Calvão (Presidente)
+[nome] Calvão (Presidente)
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213 976832 www.cnpd.pt 21 393 00 39

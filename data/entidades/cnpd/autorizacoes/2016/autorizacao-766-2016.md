@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:86664
 title: Autorização da CNPD n.º 766/2016
 short_title: null
-summary: ANDRE FILIPE VALADARES PEREIRA — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANDRE FILIPE VALADARES PEREIRA'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,7 +76,7 @@ validation:
 
 Processo n.º 1041/ 2016
 AUTORIZAÇÃO N.º 766/ 2016
-ANDRE FILIPE VALADARES PEREIRA, proprietário de estabelecimento de restauração ou de bebidas que dispõe de espaço ou salas destinados a dança, ou onde habitualmente se dança, com lotação inferior a 200 lugares, abrangido pelo Decreto-Lei n.º 135/2014, de 8 de setembro, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens. O estabelecimento, com a designação VINTAGE CLUB e lotação de 199 lugares, localiza-se no seguinte endereço Rua 9 n87 4500-673 Espinho
+[nome], proprietário de estabelecimento de restauração ou de bebidas que dispõe de espaço ou salas destinados a dança, ou onde habitualmente se dança, com lotação inferior a 200 lugares, abrangido pelo Decreto-Lei n.º 135/2014, de 8 de setembro, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens. O estabelecimento, com a designação VINTAGE CLUB e lotação de 199 lugares, localiza-se no seguinte endereço [morada]
 O sistema é composto por 1 câmara, colocadas nos seguintes locais:
 Pontos de acesso a partir do exterior/
 Há visualização das imagens em tempo real.
@@ -95,11 +95,11 @@ Assim, a alínea a) do n.º 1 do artigo 4.º do Decreto-Lei n.º 135/2014, de 8 
 O tratamento em análise, com as limitações referidas, é adequado, pertinente e não excessivo face à finalidade declarada (cf. artigo 5.º, n.º1, alínea b), da Lei n.º 67/98, de 26 de outubro - LPD) e à atividade desenvolvida..
 Deste modo, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto no n.º 2 do artigo 7.º, na alínea a) do n.º 1 do artigo 28.º e no n.º 1 do artigo 30.º da
 LPD nos seguintes termos:
-Responsável ANDRE FILIPE VALADARES PEREIRA
+Responsável [nome]
 Finalidade Proteção de pessoas e bens.
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso
-Por solicitação ao responsável no seguinte endereço/contacto:Rua 9 n87 4500-673 Espinho
+Por solicitação ao responsável no seguinte endereço/contacto:[morada]
 Comunicação das gravações
 As gravações só podem ser transmitidas no termos da lei processual penal.
 Detetada a eventual infração penal, o responsável deverá, juntamente com a participação, enviar à autoridade judiciária ou ao órgão de polícia criminal competentes as gravações efetuadas.

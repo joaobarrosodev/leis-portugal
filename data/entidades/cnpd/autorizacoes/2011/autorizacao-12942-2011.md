@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:39757
 title: Autorização da CNPD n.º 12942/2011
 short_title: null
-summary: Carla Mendes Pereira — Estudo observacional para percepção da perspectiva dos utentes, respectivos cuidadores informais
-  e profissionais de saúde acerca dos desafios da recuperação ao longo dos primeiros seis meses após um acidente vascular
-  cerebral.
+summary: '[nome] — Estudo observacional para percepção da perspectiva dos utentes, respectivos cuidadores informais e profissionais
+  de saúde acerca dos desafios da recuperação ao longo dos primeiros seis meses após um acidente vascular cerebral.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -21,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Carla Mendes Pereira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -82,7 +81,7 @@ DE PROTECÇÃO DE DADOS
 Processo n.° 15727/2011
 AUTORIZAÇÃO N: / 294 212011
 I. Do Pedido
-Carla Mendes Pereira notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para percepção da perspectiva dos utentes, respectivos cuidadores informais e profissionais de saúde acerca dos desafios da recuperação ao longo dos primeiros seis meses após um acidente vascular cerebral (AVC).
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para percepção da perspectiva dos utentes, respectivos cuidadores informais e profissionais de saúde acerca dos desafios da recuperação ao longo dos primeiros seis meses após um acidente vascular cerebral (AVC).
 O estudo será composto por entrevistas com cada um dos participantes no estudo um, três e seis meses após a alta.
 Serão incluídos no estudo aproximadamente treze indivíduos com a patologia, seus cuidadores e profissionais de saúde, recrutados a partir de instituições de saúde da Região de Lisboa e
 Vale do Tejo e Alentejo, incluindo o Serviço de Medicina Física e de Reabilitação do Hospital de S. Bernardo - Centro Hospitalar de Setúbal e a Unidade de Convalescença do Hospital
@@ -110,7 +109,7 @@ Da Conclusão
 Assim, nos termos conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a) do n.º 1 do artigo 28º e art. 30° da Lei de Protecção de Dados, com as condições e limites fixados na referida
 Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o acesso aos dados pessoais dos doentes, constantes dos processos clinicos, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Carla Mendes Pereira
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para percepção da perspectiva dos utentes, respectivos cuidadores informais e profissionais de saúde acerca dos desafios da recuperação ao longo dos primeiros seis meses após um acidente vascular cerebral (AVC).
 Categoria de Dados pessoais tratados: código do doente, dados demográficos (mês e ano de nascimento e sexo), diagnóstico de AVC e respostas a entrevistas sobre a adaptação ao contexto domiciliário após o AVC.
 Entidades a quem podem ser comunicados: Não há.

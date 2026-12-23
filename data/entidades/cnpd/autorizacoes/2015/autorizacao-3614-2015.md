@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:76265
 title: Autorização da CNPD n.º 3614/2015
 short_title: null
-summary: 'MARTA DORA FREITAS ORNELAS — Estudo denominado "Avaliação da Cultura de Segurança nos Cuidados de Saúde Primários:
-  um Estudo Pioneiro em Portugal".'
+summary: '[nome] — Estudo denominado "Avaliação da Cultura de Segurança nos Cuidados de Saúde Primários: um Estudo Pioneiro
+  em Portugal".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARTA DORA FREITAS ORNELAS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ PrOCESSO N. 12805/2014 | 1 f
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 DELIBERAÇÃO N.º 36/4 12015
-Marta Dora Freitas Ornelas notificou à Comissão Nacional de Protecção de Dados (CNPD), no âmbito de Doutoramento, um tratamento de dados pessoais com a finalidade de elaborar um estudo denominadoiAvaliação da Cultura de Segurança nos
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD), no âmbito de Doutoramento, um tratamento de dados pessoais com a finalidade de elaborar um estudo denominadoiAvaliação da Cultura de Segurança nos
 Cuidados de Saúde Primários: um Estudo Pioneiro em Portugal".
 O estudo tem como objetivo geral a avaliação da cultura de segurança dos doentes nos cuidados de saúde primários na Região Autónoma da Madeira, e consistirá na resposta a um questionário anónimo, enviado por correio eletrónico a todos os profissionais de saúde de cada Agrupamento de Centros de Saúde contactados previamente pela investigadora. Será cada centro de saúde que enviará aos potenciais participantes contendo um sumário do estudo em execução e um link para o questionário online. A investigadora não terá acesso aos endereços de email dos participantes ou à sua identificação.
 O questionário é auto - preenchido e as respostas são dadas numa escala de Likert.

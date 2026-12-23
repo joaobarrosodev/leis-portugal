@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:107148
 title: Autorização da CNPD n.º 7245/2017
 short_title: null
-summary: Rita Cristina Alves Louro Miguel — Investigação clínica
+summary: '[nome] — Investigação clínica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Rita Cristina Alves Louro Miguel'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.° 7245 12017
 I. Pedido
-Rita Cristina Alves Louro Miguel notificou à Comissão Nacional de Protecção de
+[nome] notificou à Comissão Nacional de Protecção de
 Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo clínico sem intervenção intitulado "Patologia do sono não REM na perturbação do comportamento do sono REM".
 O objetivo principal do estudo consiste em demonstrar, por evidência neurofisiológica, que na perturbação do sono REM (RBD) as alterações patológicas envolvem também o sono não REM, através da análise de microdespertares, incluindo o: (i) cálculo do índice de microdespertares/ despertares (MD/D) espontâneos em sono não REM e
 REM; (ii) análise do padrão de ativação cortical pré-MD/D.
@@ -122,7 +122,7 @@ O acesso aos dados identificados dos participantes deve ser feito no estrito cum
 A informação tratada é recolhida de forma lícita (artigo 5.°, n.º1 alinea a) da LPDP), para finalidades determinadas, explícitas e legitimas (cf. alinea b) do mesmo artigo) e não é excessiva.
 III. Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.° 1 do artigo 28.° e artigo 30.° da Lei de Proteção de Dados, com as condições e limites fixados na referida Deliberação n.º 1704/2015, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Rita Cristina Alves Louro Miguel;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo clínico sem intervenção intitulado "Patologia do sono não REM na perturbação do comportamento do sono REM";
 Categoria de Dados pessoais tratados: código do doente; idade; género; data de nascimento; motivo de realização da polissonografia; medicação; diagnóstico RBD;
 ausência de RBD; data de início e duração dos sintomas; Estadiamento, análise da fragmentação e instabilidade do sono.

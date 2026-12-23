@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:27060
 title: Autorização da CNPD n.º 312/2011
 short_title: null
-summary: FILIPE MIGUEL DE SOUSA RODRIGUES — Videovigilância - Loja - Travessa Bartolomeu Dias - Peniche
+summary: '[nome] — Videovigilância - Loja - Travessa Bartolomeu Dias - Peniche'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: FILIPE MIGUEL DE SOUSA RODRIGUES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.° 8331/10
-AUTORIZAÇÃO N.° 312 12011 1. Filipe Miguel de Sousa Rodrigues veio notificar os tratamentos de videovigilância. (Travessa Bartolomeu Dias n° 2 1° D - Peniche)
+AUTORIZAÇÃO N.° 312 12011 1. [nome] veio notificar os tratamentos de videovigilância. (Travessa Bartolomeu Dias n° 2 1° D - Peniche)
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 3 câmaras nas entradas, portas de instalações sanitárias, balcão e zona de mesas.
 Através da deliberação n.º 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -100,7 +100,7 @@ Não se autoriza a recolha de imagens na zona de mesas nem no acesso às instala
 Contudo ressalva a possibilidade de captação de imagens nos acessos à zona de mesas
 Contempla-se ainda a possibilidade de captação de imagens na zona de mesas e acesso às instalações sanitárias fora do horário normal de funcionamento da empresa.
 Considera-se, por isso, legitimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Filipe Miguel de Sousa Rodrigues.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.º da Lei 67/98.

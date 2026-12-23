@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:8464
 title: Autorização da CNPD n.º 1899/2008
 short_title: null
-summary: SILVESTRE DA SILVA FERNANDES PINTO — Videovigilância - Instalações
+summary: '[nome] — Videovigilância - Instalações'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: SILVESTRE DA SILVA FERNANDES PINTO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,8 +81,8 @@ Processo n.° 7756/2008 1899
 AUTORIZAÇÃO N.°
 /2008
 I - Pedido 1.
-Silvestre da Silva Fernandes Pinto vem notificar junto da Comissão Nacional de
-Protecção de Dados (CNPD) o tratamento de videovigilância a realizar nas suas instalações, sitas na Rua 1.º de Maio, n.º 5, em Portalegre.
+[nome] vem notificar junto da Comissão Nacional de
+Protecção de Dados (CNPD) o tratamento de videovigilância a realizar nas suas instalações, sitas na [morada]
 2. Segundo informações fornecidas pelo requerente, o sistema é composto por uma câmara que procede à gravação de imagem.
 3. Não existe Comissão de Trabalhadores.
 II - Análise 4. Através da Deliberação n.º 61/2004, de 19 de Abril (), estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -109,7 +109,7 @@ Internet: http://www.cnpd.pt 2
 
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS 12., n.º 8, da Portaria n.º 933/2006, de 8 de Setembro e, ainda, artigos 8.°, n.° 2, e 28.°, n.º 1, alínea a), da Lei n.º 67/98) - devendo ser observadas, ainda, as seguintes condições:
-A. Responsável pelo tratamento - Silvestre da Silva Fernandes Pinto.
+A. Responsável pelo tratamento - [nome].
 B. Finalidade - Protecção de pessoas e bens.
 C. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 D. Visualização de imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei n.º 67/98.

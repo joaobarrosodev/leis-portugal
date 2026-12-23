@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:54590
 title: Autorização da CNPD n.º 4241/2013
 short_title: null
-summary: Francisco Javier Duran Martinez — estudo observacional para avaliar a eficácia analgésica do bloqueio peitoral em
-  cirurgia mamária a axilar.
+summary: '[nome] — estudo observacional para avaliar a eficácia analgésica do bloqueio peitoral em cirurgia mamária a axilar.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Francisco Javier Duran Martinez'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 424| 12013
 I. Do Pedido
-Francisco Javier Duran Martinez notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar a eficácia analgésica do bloqueio peitoral em cirurgia mamária e axilar.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar a eficácia analgésica do bloqueio peitoral em cirurgia mamária e axilar.
 A amostra do estudo será constituída aproximadamente por dezasseis mulheres, entre os vinte e os setenta anos de idade, propostas para cirurgia mamária conservadora unilateral associada a dissecção axilar e operadas no Hospital Garcia de Orta. Esta amostra será dividida segundo uma aleatorização estratificada em função da idade e da presença de depressão ou ansiedade, sendo que metade receberá um bloqueio peitoral, enquanto a outra parte receberá um placebo.
 Este estudo é realizado com dupla ocultação, pelo que nem as doentes, nem o executor do bloqueio, nem o avaliador da dor no período pós-operatório saberão qual o produto administrado.
 O médico assistente solicitará consentimento informado às potenciais participantes, que será conservado no respetivo processo clínico.
@@ -107,7 +106,7 @@ Pese embora seja recolhido o número de utente para definição do anestésico l
 Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.º da LPD, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Francisco Javier Duran Martinez
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliar a eficácia analgésica do bloqueio peitoral em cirurgia mamária e axilar.
 Categoria de Dados pessoais tratados: código de participante, grupo de aleatorização, idade, peso, altura, história clínica, medicação domiciliar, grau de dor ante e depois da
 Rua de São Bento, 148-3° • 1200-821 LISBOA

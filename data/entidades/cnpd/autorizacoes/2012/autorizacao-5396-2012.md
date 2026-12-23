@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:45563
 title: Autorização da CNPD n.º 5396/2012
 short_title: null
-summary: António Manuel Martins de Morais — estudo observacional
+summary: '[nome] — estudo observacional'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: António Manuel Martins de Morais'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ Processo n.° 1873/2012
 AUTORIZAÇÃO N.° 5396 12012
 I.
 Do Pedido
-António Manuel Martins de Morais notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para comparar a concentração de biomarcadores de doentes em diferentes estádios de gravidade de Fibrose Pulmonar Idiopática (FPI).
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para comparar a concentração de biomarcadores de doentes em diferentes estádios de gravidade de Fibrose Pulmonar Idiopática (FPI).
 Serão incluídos no estudo doentes diagnosticados com a patologia e a receber tratamento no
 Serviço de Pneumologia do Hospital de São João.
 A participação no estudo consiste na recolha, de dados da história clínica dos doentes, terapêutica, caracterização do estado de desenvolvimento da doença no momento de inclusão e a sua evolução ao longo do estudo e resultados de exames complementares de diagnóstico, bem como na recolha de amostras de sangue.
@@ -107,7 +107,7 @@ O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a), do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: António Manuel Martins de Morais
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para comparar a concentração de biomarcadores de doentes em diferentes estádios de gravidade de Fibrose Pulmonar Idiopática (FPI).
 Categoria de Dados pessoais tratados: código do participante, código do centro participante, dados demográficos (idade e sexo), história clínica, resultados de meios complementares de diagnóstico, terapêutica, caracterização do estado de desenvolvimento da doença no momento de inclusão e a sua evolução ao longo do estudo.
 Entidades a quem podem ser comunicados: Não há.
@@ -125,7 +125,7 @@ DE PROTECÇAO DE DADOS
 Prazo de conservação: A chave de codificação dos dados do titular deve ser destruída um mês após o fim do estudo.
 Dos termos e condições fixados na Deliberação n.° 227/ 2007 e na presente Autorização decorrem obrigações que o responsável deve cumprir. Deve, igualmente, dar conhecimento dessas condições a todos os intervenientes no circuito de informação.
 Lisboa, 25 de Junho de 2012
-Ana Roque, Luís Paiva de Andrade, Vasco Almeida, Helena Delgado António (Relatora), Carlos
+Ana Roque, Luís Paiva de Andrade, Vasco Almeida, Helena Delgado [nome] (Relatora), Carlos
 Campos Lobo, Luís Barroso hile
 Filipa Calvão (Presidente)
 Rua de São Bento, 148-3° • 1200-821 LISBOA

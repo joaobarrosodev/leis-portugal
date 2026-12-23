@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:44460
 title: Autorização da CNPD n.º 4315/2012
 short_title: null
-summary: Renato Sotto-Mayor — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Renato Sotto-Mayor'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Processo n.º 3292/2012
 AUTORIZAÇÃO N.° Y3 15
 /2012 1. Do Pedido
-Renato Sotto Mayor notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar os dados demográficos e clínicos de doentes com cancro do pulmão num contexto Pan-Europeu (Estudo EuLuCA).
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar os dados demográficos e clínicos de doentes com cancro do pulmão num contexto Pan-Europeu (Estudo EuLuCA).
 Serão incluídos no estudo novos diagnósticos de cancro do pulmão efetuados no mês de Maio, na Unidade de Cancro do Pulmão dos centros participantes.
 A participação no estudo consiste na recolha de dados do processo clínico pelos investigadores, designadamente o data do diagnóstico, idade do doente na data do diagnóstico, sexo, subtipo histológico, estado físico, estádio da doença e tratamento previsto.
 O médico assistente, investigador no estudo, solicitará consentimento informado, cuja declaração será arquivada no processo clínico dos doentes.
@@ -105,7 +105,7 @@ Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º° 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Renato Sotto Mayor
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliar os dados demográficos e clínicos de doentes com cancro do pulmão num contexto Pan-Europeu (Estudo EuLucCA).
 Categoria de Dados pessoais tratados: código do participante, data do diagnóstico, idade do doente na data do diagnóstico, sexo, subtipo histológico, estado fisico, estádio da doença e tratamento previsto.
 Entidades a quem podem ser comunicados: Não há.

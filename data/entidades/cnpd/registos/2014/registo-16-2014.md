@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:61072
 title: Registo da CNPD n.º 16/2014
 short_title: null
-summary: AJUDA DE MÃE - ASSOCIAÇÃO DE SOLIDARIEDADE SOCIAL — Gestão de dados de associados
+summary: '[nome] - ASSOCIAÇÃO DE SOLIDARIEDADE SOCIAL — Gestão de dados de associados'
 jurisdiction: regulator
 territory: null
 document_type: registo-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: AJUDA DE MÃE - ASSOCIAÇÃO DE SOLIDARIEDADE SOCIAL'
+- 'Entidade: [nome] - ASSOCIAÇÃO DE SOLIDARIEDADE SOCIAL'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Proc. n.º 8252/2010 | 1
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 REGISTO N.º || 12014
-AJUDA DE MÃE - Associação de Solidariedade Social notificou um tratamento de dados pessoais com a finalidade de gestão de associados.
+[nome] - Associação de Solidariedade Social notificou um tratamento de dados pessoais com a finalidade de gestão de associados.
 Os dados tratados são: nome, morada, data de nascimento, número de identificação civil, NIF, profissão, telefone, correio eletrónico, data de inscrição de sócio, modalidade de pagamento das quotas anuais.
 Os dados são recolhidos diretamente junto do titular através do preenchimento de um impresso.
 Os dados pessoais recolhidos são pertinentes e não excessivos face à finalidade declarada, conforme o disposto na alínea c) do n.º 1 do artigo 5.° da Lei n.º 67/98, de 26 de outubro - Lei de
@@ -87,7 +87,7 @@ Proteção de Dados (LPD).
 O fundamento de legitimidade para o tratamento é, nos termos do corpo do artigo 6° da LPD, o consentimento dos titulares dos dados.
 Assim, em conformidade com o n.º 1 do artigo 27° e do n.º1 do artigo 30.º da Lei n.° 67/98, de 26 de Outubro, regista-se o tratamento nos seguintes termos:
 Responsável
-AJUDA DE MÃE - Associação de Solidariedade Social
+[nome] - Associação de Solidariedade Social
 Finalidade
 Gestão de associados
 Categoria de dados pessoais tratados

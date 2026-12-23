@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:57736
 title: Autorização da CNPD n.º 7210/2013
 short_title: null
-summary: Mariana Ferreira dos Santos Lucas — Estudo Clinico
+summary: '[nome] — Estudo Clinico'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Mariana Ferreira dos Santos Lucas'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃON° 7210 12013
 I. Do Pedido
-Mariana Ferreira dos Santos Lucas notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional do processamento executivo e comportamento repetitivo e estereotipado nas perturbações do espectro do autismo.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional do processamento executivo e comportamento repetitivo e estereotipado nas perturbações do espectro do autismo.
 A amostra do estudo será constituída por dez indivíduos diagnosticados com perturbação do espectro do autismo, a receber cuidados de saúde na Unidade de
 Neurodesenvolvimento e Comportamento da Criança e do Adolescente do Hospital da
 Luz, e dez indivíduos com desenvolvimento normal, enquanto grupo de controlo.
@@ -109,7 +109,7 @@ LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) d
 Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.º da LPD, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Mariana Ferreira dos Santos Lucas
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional do processamento executivo e comportamento repetitivo e estereotipado nas perturbações do espectro do autismo.
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

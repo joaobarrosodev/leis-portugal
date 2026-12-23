@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:19804
 title: Autorização da CNPD n.º 4796/2009
 short_title: null
-summary: JOSÉ DOS SANTOS FERREIRA - FARTECNICA AGRÍCOLA — Videovigilância - Loja
+summary: '[nome] - FARTECNICA AGRÍCOLA — Videovigilância - Loja'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ DOS SANTOS FERREIRA - FARTECNICA AGRÍCOLA'
+- 'Entidade: [nome] - FARTECNICA AGRÍCOLA'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Proc. n.° 3062/08
 AUTORIZAÇÃO N.° 4796 12009
 I. O Pedido
-José dos Santos Ferreira veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Rua Santa Clara, 133, em Monte Real (Fartécnica Agrícola
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada]
 Espiga D'Ouro).
 O responsável pelo tratamento declara que não existe comissão de trabalhadores.
 O sistema é constituído por 1 câmara que abrange o interior do estabelecimento, balcão de atendimento e entrada.
@@ -105,7 +105,7 @@ O Código do Trabalho estatui que o empregador não pode utilizar os meios de vi
 Código do Trabalho ().
 III. Conclusões
 Considera-se, por isso, legitimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.° 2 e 28.° n.° 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - José dos Santos Ferreira 2. Finalidade - Protecção de pessoas e bens (*) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens (*) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213 976832 geral@cnpd.pt www.cnpd.pt 21 393 00 39

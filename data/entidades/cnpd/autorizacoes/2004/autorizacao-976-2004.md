@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:8303
 title: Autorização da CNPD n.º 976/2004
 short_title: null
-summary: SUSANA MARIA GONÇALVES COIMBRA — Estudo, doutoramento, piscologia, adolescentes e jovens, escolas,
+summary: '[nome] — Estudo, doutoramento, piscologia, adolescentes e jovens, escolas,'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: SUSANA MARIA GONÇALVES COIMBRA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 6 de 6 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. 989/04
 AUTORIZAÇÃO N.° 976/04
-Susana Maria Gonçalves Coimbra solicitou à Comissão Nacional de Protecção de
+[nome] solicitou à Comissão Nacional de Protecção de
 Dados autorização para a realização de um "estudo com adolescentes e jovens, com idades compreendidas entre os 16 e os 25 anos de idade, com o objectivo de proceder a um levantamento dos acontecimentos de vida mais importantes nestas faixas etárias, das estratégias utilizadas para lidar com os mesmos e a sua relação com as percepções de confiança pessoal, capacidade de ultrapassar obstáculos, relacionamentos interpessoais, satisfação com a vida e projectos para o futuro".
 Este estudo deverá ser efectuado com a colaboração de escolas secundárias do ensino público e outras instituições que ministram cursos de ensino profissional ou equivalente (não universitário) dirigido às referidas faixas etárias.
 O documento através do qual os pais e/ou representantes legais dos alunos menores prestam o seu consentimento, constante dos autos em Anexo ao ponto 6., deve ser enviado para a posse destes através dos mesmos menores, abstendo-se a requerente de obter os dados pessoais dos representantes legais através dos serviços administrativos das escolas ou através dos próprios alunos menores.
@@ -140,7 +140,7 @@ Internet: http://www.cnpd.pt 4
 
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
-Responsável: Susana Maria Gonçalves Coimbra;
+Responsável: [nome];
 2.
 Categorias de dados pessoais tratados: nome, data de nascimento, pessoas com quem reside e demais dados pessoais constantes do formulário e dos esclarecimentos complementares.
 3.

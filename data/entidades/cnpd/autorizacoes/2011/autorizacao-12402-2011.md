@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:39223
 title: Autorização da CNPD n.º 12402/2011
 short_title: null
-summary: Patrícia Fernandes Dias de Madureira Rodrigues — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Patrícia Fernandes Dias de Madureira Rodrigues'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Processo n.° 12878/2011
 AUTORIZAÇÃON.° |2402 12011
 I. Do Pedido
-Patrícia Fernandes Dias de Madureira Rodrigues notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre activação pró-inflamatória na insuficiência cardíaca pelos microRNAs e sua relação com o estado nutricional.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre activação pró-inflamatória na insuficiência cardíaca pelos microRNAs e sua relação com o estado nutricional.
 Serão incluídos no estudo dois grupos de doentes com insuficiência cardíaca - doentes clinicamente estáveis, seguidos em consulta no Hospital de Santo António, e doentes internados com insuficiência cardíaca descompensada - , bem como um grupo de controlo sem a patologia, composto por cônjuges ou acompanhantes dos doentes à consultas.
 Os dados serão recolhidos no momento de inclusão no estudo, assim como seis e doze meses após essa data. Num primeiro momento, a recolha de dados será realizada presencialmente, sendo as seguintes efectuadas por contacto telefónico e consulta do processo clínico pela investigadora.
 O médico assistente ou a investigadora principal no estudo solicitarão consentimento informado, cuja declaração será arquivada no processo clínico do doente.
@@ -105,7 +105,7 @@ m.
 Da Conclusão
 Assim, de acordo com as disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: Patrícia Fernandes Dias de Madureira Rodrigues
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre activação pró-inflamatória na insuficiência cardíaca pelos microRNAs e sua relação com o estado nutricional.
 Categoria de Dados pessoais tratados: código do doente, dados sócio-demográficos (idade, sexo, peso e altura), grupo a que pertence, classe funcional NYHA, admissão, etiologia da IC, parâmetros ecocardiográficos, ECG, co-morbilidades, medicação habitual, estado nutricional, resultados de análises laboratoriais, quantificação de microRNAs circulantes envolvidos na resposta inflamatória.
 Entidades a quem podem ser comunicados: Não há.

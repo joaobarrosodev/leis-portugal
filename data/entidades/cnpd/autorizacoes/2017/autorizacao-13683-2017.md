@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:113476
 title: Autorização da CNPD n.º 13683/2017
 short_title: null
-summary: Maria do Céu Reis Martins — Gestão de Processos Clínicos
+summary: '[nome] — Gestão de Processos Clínicos'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria do Céu Reis Martins'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,14 +80,14 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 13683 /2017
 I - Pedido
-Maria do Céu Reis Martins, titular do NIF [número], notificou à Comissão Nacional de
+[nome], titular do NIF [número], notificou à Comissão Nacional de
 Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade gestão de processo clinicos.
 Os dados pessoais objeto de registo são os seguintes: nome, idade, sexo, etnia, orientação religiosa, antecedentes pessoais de doenças e hábitos toxicófilos e farmacológicos, colheita e registo de história e problemas de natureza clínica.
 Os dados são recolhidos de forma direta, presencialmente.
 Não há comunicação de dados a terceiros;
 Não há intercomunicações;
 Não há fluxos internacionais de dados para países terceiros.
-Aos titulares dos dados é assegurado o direito de conhecer e corrigir os dados que lhes respeitem, presencialmente, para a morada: Rua Dr. Jerónimo Pereira Leite, n.° 345, loja 104580 - 352 Cristelo Paredes, 4580 - 352 Cristelo - Paredes.
+Aos titulares dos dados é assegurado o direito de conhecer e corrigir os dados que lhes respeitem, presencialmente, para a morada: [morada].
 São apenas indicadas medidas de segurança físicas.
 Pretende-se a conservação dos dados pessoais pelo prazo de 10 (dez) anos, após o último contacto médico, após o qual serão destruídos.
 II - Apreciação
@@ -124,7 +124,7 @@ artigo 7.° n.° 4 da LPDP).
 Independentemente das medidas de segurança adotadas pela entidade responsável pelo tratamento é a esta que cabe assegurar o resultado de efetiva segurança da informação e dos dados tratados.
 III - Decisão
 Nestes termos e ao abrigo do disposto nos artigos 7.° n.º 4 e 30.°, ambos da LPDP, a CNPD autoriza o tratamento notificado, consignando o seguinte:
-Responsável: Maria do Céu Reis Martins;
+Responsável: [nome];
 Finalidade: gestão de processos clínicos;
 Categorias de dados pessoais tratados: nome, idade, sexo, antecedentes pessoais de doenças e hábitos toxicófilos e farmacológicos, colheita e registo de história e problemas de natureza clínica;
 Comunicação de dados: não há;
@@ -135,7 +135,7 @@ LINHA PRIVACIDADE
 Dias úteis das 10 às 13 h duvidas@cnpo.pt
 
 Processo n.° 11570/2016 | 2v.
-Forma de exercício do direito de acesso e retificação: Rua Dr. Jerónimo Pereira Leite, n.º 345, loja 104580 - 352 Cristelo Paredes, 4580 - 352 Cristelo - Paredes;
+Forma de exercício do direito de acesso e retificação: [morada] - Paredes;
 Interconexão de dados: não há;
 Transferência de dados para países terceiros: não há;
 Conservação dos dados: Dados de saúde - pelo prazo previsto na Portaria n.° 247/2000, de 8 de maio com as alterações introduzidas pela Portaria n.º 157/2014, de 19 de agosto;

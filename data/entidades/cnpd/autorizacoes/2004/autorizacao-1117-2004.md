@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:8151
 title: Autorização da CNPD n.º 1117/2004
 short_title: null
-summary: ANTÓNIO MANUEL LOPES VIEIRA — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANTÓNIO MANUEL LOPES VIEIRA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.° 1.466/04 1117
 AUTORIZAÇÃO N.° /04
-I.1. António Manuel Lopes Vieira veio notificar a esta CNPD o tratamento de videovigilância destinado a colocar na sua residência nos termos que identifica nos autos.
+I.1. [nome] veio notificar a esta CNPD o tratamento de videovigilância destinado a colocar na sua residência nos termos que identifica nos autos.
 II - Apreciando e Decidindo:
 1. Através da Deliberação n.º 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios gerais e o enquadramento legal sobre o tratamento de dados de videovigilância, tendo aí definido os parâmetros gerais a que o mesmo deve obedecer.
 Destarte, qualquer apreciação jurídica sobre tal matéria deve ter necessariamente em conta o entendimento vertido nessa Deliberação, restando aferir in concreto os pressupostos aludidos na citada Deliberação da CNPD.

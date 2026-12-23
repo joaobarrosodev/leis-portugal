@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:111520
 title: Autorização da CNPD n.º 11353/2017
 short_title: null
-summary: CICERA KARLA DEDES LINS — Tese de doutoramento
+summary: '[nome] — Tese de doutoramento'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CICERA KARLA DEDES LINS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 11353/2017
 I. Pedido
-Cícera Karla Dedes Lins, no âmbito de Doutoramento em Ciências da Educação pela
+[nome], no âmbito de Doutoramento em Ciências da Educação pela
 Universidade do Minho notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo intitulado "As
 Redes Sociais na Aprendizagem do Inglês no 3.° Ciclo do Ensino Básico".
 Trata-se de investigação inserida no campo da Educação em Línguas Estrangeiras com recurso às Tecnologias de Informação e Comunicação (TIC) no âmbito das redes sociais e pretende observar e apurar como um uso criterioso das TIC pode constituir um poderoso recurso para o desenvolvimento do processo de ensino/aprendizagem do Inglês em sala de aula.
@@ -141,7 +141,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.º 1 do artigo 30.° da
 LPDP, e ainda das condições acima estabelecidas, consignando-se o seguinte:
-Responsável pelo tratamento: Cícera Karla Dedes Lins;
+Responsável pelo tratamento: [nome];
 Finalidade: um estudo intitulado "As Redes Sociais na Aprendizagem do Inglês no 3.° Ciclo do Ensino Básico";
 Categoria de Dados pessoais tratados:
 Dos professores: código de participação; voz; imagem; tempo de experiência docente;

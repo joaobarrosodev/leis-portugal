@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:41748
 title: Autorização da CNPD n.º 1553/2012
 short_title: null
-summary: Sara de Almeida Ferreira — Estudo no âmbito do Doutoramento em Linguística com elaboração de base de dados demográficos
-  (sexo, idade, escolaridade, profissão, etc) para output estatístico a cruzar com informação linguística, mantendo-se o anonimato
-  dos participantes.
+summary: '[nome] — Estudo no âmbito do Doutoramento em Linguística com elaboração de base de dados demográficos (sexo, idade,
+  escolaridade, profissão, etc) para output estatístico a cruzar com informação linguística, mantendo-se o anonimato dos participantes.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -21,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Sara de Almeida Ferreira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -83,7 +82,7 @@ Proc. N.°: 17837/2011
 AUTORIZAÇÃO N.º 1553/2012
 L.
 Do Pedido
-Sara de Almeida Ferreira, no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de realizar um estudo observacional sobre a "Intervenção em consciência fonológica: um contributo para colmatar a fractura entre o Pré-
+[nome], no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de realizar um estudo observacional sobre a "Intervenção em consciência fonológica: um contributo para colmatar a fractura entre o Pré-
 Escolar e o Primeiro Ciclo".
 O estudo terá uma duração de dois anos, uma vez que pretende acompanhar a transição do último ano do Pré-Escolar para o Primeiro Ciclo.
 Serão incluídos no estudo alunos dos Jardins-de-Infância do Agrupamento de Escolas Grão
@@ -123,7 +122,7 @@ da informação, as quais deverão ser mantidas em local apenas acessível ao ad
 Independentemente das medidas de segurança adoptadas pelo responsável pelo tratamento, é a este que cabe garantir o resultado da efectiva segurança da informação.
 Da Conclusão
 Assim, de acordo com as disposições conjugadas do n° 2 do artigo 7°, da alínea a) do nº1 do art. 28.° e do n.º 1 do art. 30.° ° da Lei de Protecção de Dados, autoriza-se o tratamento, nos seguintes termos e com as seguintes condições:
-Responsável pelo tratamento: Sara de Almeida Ferreira
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre a "Intervenção em consciência fonológica: um contributo para colmatar a fractura entre o Pré-Escolar e o Primeiro Ciclo".
 Categoria de Dados pessoais tratados: código de participante, dados sócio-demográficos (mês e ano de nascimento, idade, sexo), escolaridade, profissão e língua materna dos progenitores, avaliação da consciência fonológica, aplicação de um programa de estimulação da mesma, avaliação das competências de leitura e escrita.
 Entidades a quem podem ser comunicados: Não há.

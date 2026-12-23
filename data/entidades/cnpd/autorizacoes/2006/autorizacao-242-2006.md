@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:6294
 title: Autorização da CNPD n.º 242/2006
 short_title: null
-summary: ARMINDO PEREIRA BARROS - BP PORTUGAL — Videovigilância, ourivesaria
+summary: '[nome] - BP PORTUGAL — Videovigilância, ourivesaria'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ARMINDO PEREIRA BARROS - BP PORTUGAL'
+- 'Entidade: [nome] - BP PORTUGAL'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:

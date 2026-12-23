@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:6295
 title: Autorização da CNPD n.º 240/2006
 short_title: null
-summary: MARIA IVONE ASCENÇÃO LEITÃO RAMALHO — Videovigilância, farmácia
+summary: '[nome] — Videovigilância, farmácia'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA IVONE ASCENÇÃO LEITÃO RAMALHO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.º 16481/2475/05
-AUTORIZAÇÃO N.° 2YO 12006 1. Maria Ivone Ascenção Leitão Ramalho (Farmácia Santana) veio notificar o tratamento de videovigilância instalado na sua farmácia, em Leça do Balio.
+AUTORIZAÇÃO N.° 2YO 12006 1. [nome] (Farmácia Santana) veio notificar o tratamento de videovigilância instalado na sua farmácia, em Leça do Balio.
 Segundo as informações fornecidas e constantes do respectivo processo, o sistema de videovigilância é composto por 3 câmaras fixas que procedem à captação e gravação de imagem, visando a protecção de pessoas e bens.
 Através da deliberação n.º 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
 Na apreciação das condições de tratamento de videovigilância pela entidade responsável importa dar especial atenção aos aspectos relativos à pertinência e ao princípio da proporcionalidade (artigo 5.° n.º 1 al. c) da Lei 67/98, de 26 de Outubro), condições de legitimidade (artigos 7° e 8.° n.º 2 da Lei 67/98), bem como às formas de acesso aos dados recolhidos pelos sistemas de videovigilância.
@@ -98,7 +98,7 @@ Nestas circunstâncias, e em termos gerais, não se afigura que devam prevalecer
 O Código do Trabalho estatui que o empregador não pode utilizar os meios de videovigilância à distância no local de trabalho com finalidade de controlar o desempenho profissional dos trabalhadores, de acordo com o disposto no artigo 20° da
 Lei 99/2003, de 27 de Agosto(').
 Considera-se, por isso, legitimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Maria Ivone Ascenção Leitão Ramalho () O artigo 8.º n.º 2 obriga, como condição a ponderar pela CNPD, a que «não prevaleçam os direitos, liberdades e garantias dos titulares dos dados». Em termos de investigação criminal, o êxito das diligências de observação e vigilância está dependente da ignorância por parte do visado do facto de que está a ser objecto de escutas, de gravação de som e imagem.
+1. Responsável pelo tratamento - [nome] () O artigo 8.º n.º 2 obriga, como condição a ponderar pela CNPD, a que «não prevaleçam os direitos, liberdades e garantias dos titulares dos dados». Em termos de investigação criminal, o êxito das diligências de observação e vigilância está dependente da ignorância por parte do visado do facto de que está a ser objecto de escutas, de gravação de som e imagem.
 () No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148 - 3.° — 1200-821 LISBOA — Telefone: 213 928 400 - Fax: 213 976 832
 E-mail: geral@cnpd.pt

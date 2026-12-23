@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:96544
 title: Autorização da CNPD n.º 10466/2016
 short_title: null
-summary: Daniel Blanc Rocha — Gestão de processos clínicos e prescrição eletrónica de medicamentos e/ou exames e gestão administrativa
-  de utentes…
+summary: '[nome] — Gestão de processos clínicos e prescrição eletrónica de medicamentos e/ou exames e gestão administrativa
+  de utentes…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Daniel Blanc Rocha'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N. 10466/ 2016
 I - O Pedido
-Dr. Daniel Blanc Rocha notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de gestão de processos clínicos e prescrição eletrónica de medicamentos e/ou exames e gestão administrativa de utentes.
+Dr. [nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de gestão de processos clínicos e prescrição eletrónica de medicamentos e/ou exames e gestão administrativa de utentes.
 Como dados pessoais registados apenas são indicados dados de identificação e dados de saúde.
 Os dados são recolhidos de forma direta.
 Aos titulares dos dados é assegurado o direito de conhecer e corrigir os dados que lhes respeitem.
@@ -140,7 +140,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS de 8 de maio, alterada pela Portaria n.º 157/2014, de 19 de agosto. Quanto à conservação dos dados de prescrição deve o requerente respeitar o prazo máximo de 30 dias ou 6 meses, consoante se aplique o n.º 1, 2 ou 3 do art.° 13.° da Portaria.
 III - Conclusão
 Nestes termos e ao abrigo do disposto nos artigos 7.° n.º 4 e 30.° da Lei n.° 67/98, de 26 de outubro, alterada pela Lei n.º 103/2015, de 24 de agosto, a Comissão Nacional de Protecção de Dados autoriza o tratamento notificado, consignando o seguinte:
-Responsável: Dr. Daniel Blanc Rocha
+Responsável: Dr. [nome]
 Finalidade: gestão de processos clínicos e prescrição eletrónica de medicamentos e/ou exames e gestão administrativa de utentes
 Categorias de dados pessoais tratados: dados de identificação e dados de saúde e os demais dados enunciados no artigo 9.° n.º 1 da Portaria n.° 224/2015, de 27 de julho, alterada pela Portaria n.º 417/2015, de 4 de dezembro, e pela Portaria n.° 138/2016, de 13 de maio
 Comunicação de dados: aos SPMS - Serviços Partilhados do Ministério da Saúde e à ACSS

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:27585
 title: Autorização da CNPD n.º 857/2011
 short_title: null
-summary: MANUEL ENÉSCIO DE ALMEIDA GAMA — ALERT
+summary: '[nome] — ALERT'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MANUEL ENÉSCIO DE ALMEIDA GAMA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 6 de 6 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.° 10836/2008
 AUTORIZAÇÃO N° 857 / 2011
-I. Pedido de autorização 1. Manuel Enéscio de Almeida Gama notificou à CNPD um tratamento de dados pessoais decorrente do registo da informação no processo clínico electrónico, utilizando a aplicação
+[nome] notificou à CNPD um tratamento de dados pessoais decorrente do registo da informação no processo clínico electrónico, utilizando a aplicação
 ALERT®PRIVATE PRACTICE ONLINE, de toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes acções em todos os sectores e etapas de atendimento do utente, nas quais se incluem:
 a) Registo da actividade clínica relacionado com cada episódio de consulta;
 b) Prescrição medicamentosa através de receita electrónica;
@@ -165,7 +165,7 @@ III. Decisão
 Deste modo, a CNPD autoriza o tratamento de dados - cf. artigos 7.° n.° 2, e n.º4, 28.° n.º 1 al.
 a), 23.º n.º 1 al. b) e 30° da Lei n.º 67/98 - com as condições acima referidas.
 Termos do tratamento:
-1. Responsável: Manuel Enéscio de Almeida Gama
+1. Responsável: [nome]
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213976832 geral@cnpd.pt www.cnpd.pt 21 393 00 39
@@ -188,7 +188,7 @@ c) Dados de facturação - 10 anos
 Deve ser dado conhecimento da presente autorização a todos os intervenientes no circuito da informação, designadamente aos utilizadores do sistema e ao subcontratado.
 Lisboa 21 fevereiRo 2011
 Ana Roque, Luís Barroso, Carlos Campos Lobo, Helena Delgado António (Relatora), Luís
-Paiva de Andrade, Vasco Almeida e Luís Lingnau da Silveira (Presidente)
+Paiva de Andrade, Vasco [nome] e Luís Lingnau da Silveira (Presidente)
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213976832 geral@cnpd.pt www.cnpd.pt 21 393 00 39

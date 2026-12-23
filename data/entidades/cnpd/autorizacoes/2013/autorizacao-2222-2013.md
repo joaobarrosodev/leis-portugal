@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:52717
 title: Autorização da CNPD n.º 2222/2013
 short_title: null
-summary: ESTÊVÃO JOSÉ ANDRADE DE JESUS — Videovigilância - Instalação - Rua da Alameda nº 15 R/C - Faro
+summary: '[nome] — Videovigilância - Instalação - Rua da Alameda nº 15 R/C - Faro'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ESTÊVÃO JOSÉ ANDRADE DE JESUS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processos n° 11326/08
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° ZZZZ /2013
-Estevão José Andrade de Jesus veio notificar um tratamento de dados de videovigilância. (Rua da Alameda n°15 R/C, 8000-263 Faro)
+[nome] veio notificar um tratamento de dados de videovigilância. ([morada])
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 2 câmaras no balcão de atendimento e zona de mesas.
 Através da deliberação n.º 61/2004, de 19 de abril('), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -102,7 +102,7 @@ Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequad
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a atividade laboral segundo o artigo 20.° do Código do Trabalho (2).
 Não se autoriza a recolha de imagens na zona de mesas, já que tal permite ao responsável uma intromissão desproporcionada na liberdade de movimentos e mesmo na privacidade dos clientes que acedem aqueles locais.
 Considera-se, por isso, legitimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 7.°, n.º 2 e 28.°, n.° 1, alínea a), da LPD) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Estevão José Andrade de Jesus.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da LPD.
@@ -135,7 +135,7 @@ Processos n° 11326/08 4
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Ana Roque (Relatora), Carlos Lobo, Helena António, Vasco Almeida, Luís Paiva de
-Andrade, Luís Barroso,
+[nome], Luís Barroso,
 Filipa Calvão (Presidente).
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

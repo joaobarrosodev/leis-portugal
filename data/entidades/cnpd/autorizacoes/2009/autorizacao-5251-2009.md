@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:20279
 title: Autorização da CNPD n.º 5251/2009
 short_title: null
-summary: JOSÉ MANUEL DA COSTA MARTINS — Estudo Clinico- A expessão dolorosa do parto e seu tratamento
+summary: '[nome] — Estudo Clinico- A expessão dolorosa do parto e seu tratamento'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ MANUEL DA COSTA MARTINS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.° 8748/2009
 AUTORIZAÇÃO N.º 1251 12009
-José Manuel da Costa Martins, no âmbito do seu projecto de investigação para a dissertação de Doutoramento em Medicina, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo para analisar a expressão dolorosa no parto e o seu tratamento - dimensão psicobiológica na abordagem anestesiológica.
+[nome], no âmbito do seu projecto de investigação para a dissertação de Doutoramento em Medicina, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo para analisar a expressão dolorosa no parto e o seu tratamento - dimensão psicobiológica na abordagem anestesiológica.
 Serão incluídas no estudo as parturientes que frequentam a consulta dos centros participantes.
 O médico assistente, investigador no estudo, solicitará consentimento informado, cuja declaração deverá ser arquivada no processo clínico do doente.
 Os dados serão recolhidos num caderno de recolha de dados em formato papel.
@@ -94,7 +94,7 @@ Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão
 
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
-Responsável pelo tratamento: José Manuel da Costa Martins
+Responsável pelo tratamento: [nome]
 Finalidade: estudo para analisar a expressão dolorosa no parto e o seu tratamento - dimensão psicobiológica na abordagem anestesiológica.
 Categoria de Dados pessoais tratados: código do doente, idade, contactos, profissão, tipo de relação, avaliações da história clínica, avaliação psicológica (escala de vinculação), amostras de saliva.
 Entidades a quem podem ser comunicados: Não há.

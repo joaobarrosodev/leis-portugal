@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:461
 title: Autorização da CNPD n.º 176/2008
 short_title: null
-summary: ARLINDO CARLOS JORGE FERREIRO — Videovigilância, Bar
+summary: '[nome] — Videovigilância, Bar'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ARLINDO CARLOS JORGE FERREIRO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.° 3093/07
 AUTORIZAÇÃO N.° 176/2008
-Arlindo Carlos Jorge Ferreira, veio notificar os tratamentos de videovigilância, a realizar no Bar Donde, sito na Estrada Salvador Allende, n.°2 c/v, na Amadora.
+[nome], veio notificar os tratamentos de videovigilância, a realizar no Bar Donde, sito na [morada].
 O responsável pelo tratamento, declara que não existe comissão de trabalhadores.
 Pretende-se colocar câmaras nas seguintes áreas: zona da sala e bar, hall de entrada e porta da rua vista do lado de dentro, e porta da rua vista do exterior.
 Através da deliberação n.º 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -98,7 +98,7 @@ Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequad
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas sobre estes durante a actividade laboral segundo o artigo 20.° do Código do Trabalho.
 A captação de imagens deve confinar-se ao perímetro da propriedade e não podem envolver a recolha de imagens nas zonas limítrofes ou na via pública, pelo que, não se autoriza a instalação de uma câmara no exterior do estabelecimento. A câmara colocada na rua deve ser retirada.
 Considera-se, por isso, legítimo o tratamento - autorizando-se parcialmente a recolha de dados (artigo 8.° n.º 2 e 28.º n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Arlindo Carlos Jorge Ferreira 2. Finalidade - Protecção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11. da Lei 67/98.
 5. Direito de Informação - Deverá ser afixado, em local bem visível, um aviso que informe as pessoas sobre a recolha de som e imagem com os seguintes dizeres Para sua protecção, este lugar encontra-se sob vigilância de um circuito fechado de

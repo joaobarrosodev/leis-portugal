@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:82926
 title: Autorização da CNPD n.º 9891/2015
 short_title: null
-summary: 'Sónia Cristina Marques Moreira — Estudo intitulado "Atividades Curriculares Pós-laborais em MGF: Quanto Tempo a
-  Mais?".'
+summary: '[nome] — Estudo intitulado "Atividades Curriculares Pós-laborais em MGF: Quanto Tempo a Mais?".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Sónia Cristina Marques Moreira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 989| 12015
 I. Pedido
-Sónia Cristina Marques Moreira notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo intitulado i Atividades Curriculares Pós-láborais em MGF: Quanto Tempo a
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo intitulado i Atividades Curriculares Pós-láborais em MGF: Quanto Tempo a
 Mais?".
 O regime de trabalho durante o internato de Medicina Geral e Familiar (MGF) implica a prestação de 40 horas por semana, mas esta carga pode ser ultrapassada com a realização de atividades de valorização curricular. Uma vez que não existem dados relativos a essa realidade, a responsável pretende através deste estudo determinar a carga horária semanal média despendida em atividades curriculares no período pós-laboral, pelos internos de formação específica de MGF da Zona Norte, e pesquisar a associação com variáveis sociodemográficas e a estimativa dessa carga horária pelos internos.
 O estudo pretende incluir 122 participantes, recrutados sequencialmente, de entre os internos de MGF da zona Norte que tenham endereço de correio eletrónico disponivel na Coordenação de Internato de Medicina Geral e Familiar da Zona Norte (CIMGFZN), entidade que enviará o convite para participação voluntária no estudo aos internos.
@@ -133,7 +132,7 @@ DE PROTECÇÃO DE DADOS
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.
 • 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Sónia Cristina Marques Moreira;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado " Atividades Curriculares Pós-laborais em MGF: Quanto
 Tempo a Mais?";
 Categoria de Dados pessoais tratados: código de participante; dados sociodemográficos - género, idade, estado civil, número de descendentes a cargo,

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:889
 title: Autorização da CNPD n.º 294/2008
 short_title: null
-summary: Prof Doutor João Eduardo Marques Teixeira — Ensaio Clínico
+summary: Prof Doutor [nome] — Ensaio Clínico
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Prof Doutor João Eduardo Marques Teixeira'
+- 'Entidade: Prof Doutor [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSAO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. 4978/2007
 AUTORIZAÇÃO N.º 294/08
-O Prof. Doutor João Eduardo Marques Teixeira da Unidade de Investigação em Saúde
+O Prof. Doutor [nome] da Unidade de Investigação em Saúde
 Mental e Psiquiatria (UISMEP), sedeada no Centro Hospitalar Conde de Ferreira (CHCF) notificou à CNPD um tratamento de dados pessoais com a finalidade de gestão do ensaio clínico com medicamentos de uso humano para avaliar a sua eficácia em doentes com diagnóstico duplo de esquizofrenia e abuso de substâncias ilícitas (Protocolo D1443C00013).
 Trata-se de um ensaio «...de fase IIIb, aleatorizado, aberto, que terá a duração aberto, que terá a duração de seis meses de tratamento, e que permitirá avaliar a eficácia de dois antipsicóticos atípicos e os efeitos por ele exercidos sobre diferentes domínios cognitivos, em doentes (internados ou de ambulatório) com diagnóstico duplo de esquizofrenia e abuso de substâncias ilícitas».
 O estudo terá a participação de 40 doentes doentes e será realizado no Centro Hospitalar
@@ -111,7 +111,7 @@ Internet: http://www.cnpd.pt
 3
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS referida Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Prof. Doutor João Eduardo Marques Teixeira
+Responsável pelo tratamento: [nome]
 Finalidade: gestão do ensaio clínico com medicamentos de uso humano para avaliar a sua eficácia em doentes com diagnóstico duplo de esquizofrenia e abuso de substâncias ilícitas (Protocolo D1443C00013).
 Categoria de Dados Pessoais tratados: Iniciais do doente, n.º específico do estudo, data de nascimento, sexo, habilitações literárias, situação profissional, dados de saúde e nome do investigador.
 Entidades a quem podem ser comunicados: não há
@@ -122,7 +122,7 @@ Prazo de Conservação: O código de doente, porque permite tornar os dados iden
 Dos termos e condições fixados na Deliberação n.º333/2007 e na presente
 Autorização decorrem obrigações que o responsável deve cumprir. Deve, igualmente, dar conhecimento dessas condições a todos os intervenientes no circuito de informação.
 Lisboa 1ª Fevereiro de 2008
-Eduardo Campos (Relator)
+[nome] Campos (Relator)
 (el delona de voti)
 Luís Barroso 20
 Ana Roque

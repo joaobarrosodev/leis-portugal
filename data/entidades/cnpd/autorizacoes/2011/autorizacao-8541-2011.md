@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:35243
 title: Autorização da CNPD n.º 8541/2011
 short_title: null
-summary: Delberto Constantino Araújo de Aguiar — Gestão de processo clínico e prescrição medicamentosa electrónica
+summary: '[nome] — Gestão de processo clínico e prescrição medicamentosa electrónica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Delberto Constantino Araújo de Aguiar'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 6 de 6 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇÃO DE DADOS
 Proc. n.° 11433/2011
 AUTORIZAÇÃO N° 8541 / 2011
 I. Pedido de autorização
-Delberto Constantino Araújo de Aguiar notificou à CNPD um tratamento de dados pessoais decorrente do registo da informação no processo clínico electrónico, utilizando a aplicação
+[nome] notificou à CNPD um tratamento de dados pessoais decorrente do registo da informação no processo clínico electrónico, utilizando a aplicação
 EVO-Saúde, de toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes acções em todos os sectores e etapas de atendimento do utente, nas quais se incluem:
 a) Registo clínico;
 b) Prescrição medicamentosa através de receita electrónica;
@@ -159,7 +159,7 @@ III. Decisão
 Deste modo, a CNPD autoriza o tratamento de dados - cf. artigos 7.° n.º 2, e n.º4, 28.° n.º 1 al.
 a), 23.° n.º 1 al. b) e 30° da Lei n.° 67/98 - com as condições acima referidas.
 Termos do tratamento:
-1. Responsável: Delberto Constantino Araújo de Aguiar 2. Categorias de dados pessoais tratados: n.º de processo, nome, sexo, data de nascimento, morada, estado civil, profissão,
+1. Responsável: [nome] 2. Categorias de dados pessoais tratados: n.º de processo, nome, sexo, data de nascimento, morada, estado civil, profissão,
 BI/Passaporte/Carta de Condução, NIF, n.º de utente, subsistema de saúde, seguro de saúde, regime de comparticipação medicamentosa/isenção, fotografia do utente, dados clinicos (anamnese, história clínica, exame físico, diagnóstico, prognóstico, MCD, terapêutica, dados sobre os medicamentos prescrito, número da Ordem dos Médicos do prescritor, código do local de prescrição e dados da receita - número da receita, data da prescrição, tipo de receita -renovável/ não renovável - notas e avaliação de enfermagem, alta, pareceres médicos, processo cirúrgico). São ainda registados os dados de marcação de consultas.
 3. Finalidade: Gestão do processo clínico e prescrição medicamentosa electrónica.
 4. Entidades a quem podem ser transmitidos: ACSS, no âmbito do Sistema de Conferência de Facturas de Medicamentos, sem transmissão de dados pessoais dos utentes.

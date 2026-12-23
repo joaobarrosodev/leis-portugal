@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:33146
 title: Autorização da CNPD n.º 6493/2011
 short_title: null
-summary: CARLA CRISTINA ESTEVES MARTINS — estudo obsevacional
+summary: '[nome] — estudo obsevacional'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CARLA CRISTINA ESTEVES MARTINS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.º 327/2011
 AUTORIZAÇÃO N° 003/2011 1. Do Pedido
-Carla Cristina Esteves Martins notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre Prontidão escolar socio-emocional-cognitiva: Uma abordagem longitudinal ao seu curso desenvolvimental durante a idade pré-escolar".
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre Prontidão escolar socio-emocional-cognitiva: Uma abordagem longitudinal ao seu curso desenvolvimental durante a idade pré-escolar".
 O estudo pretende recolher dados de 120 crianças, dos seus progenitores e da relação estabelecida entre eles, ao longo de três anos. A amostra será recrutada em estabelecimentos de ensino privados e públicos da área metropolitana do Porto.
 As investigadoras no estudo solicitarão o consentimento informado aos participantes no estudo.
 Deste modo, os dados pessoais serão recolhidos em dois momentos: quando as crianças completam quatro anos e meio de idade, contemplando a metodologia do estudo observações da interacção da criança com os pais, avaliações psicológicas da criança e questionários administrados aos pais; e quatro meses antes da entrada para o 1.° Ano do 1.° Ciclo, sendo recolhidos novamente os mesmos dados que na primeira fase, acrescidos de questionários aplicados aos educadores de ensino pré-escolar.
@@ -111,7 +111,7 @@ DE PROTECÇAO DE DADOS
 Deverão ser adoptadas as medidas de segurança adequadas, atenta a natureza sensível dos dados objecto de tratamento, e no que respeita aos dados de saúde o responsável deve adoptar medidas técnicas e organizativas adequadas a proteger os dados pessoais, as quais devem atestar um nível de segurança adequado em relação aos riscos que o tratamento apresenta e à natureza dos dados a proteger.
 3. Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do nº4 do art. 7°, alínea a) do n.° 1 do art. 28° e nº1 do art. 30.° da Lei n.º 67/98, de 26 de Outubro, consignando-se o seguinte:
-Responsável pelo tratamento: Carla Cristina Esteves Martins
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre "Prontidão escolar socio-emocional-cognitiva: Uma abordagem longitudinal ao seu curso desenvolvimental durante a idade pré-escolar".
 Categoria de Dados pessoais tratados:
 - das crianças: Código de participante, dados sócio demográficos (idade, sexo), filmagens das interacções entre a criança e os pais e avaliações psicológicas (Teoria da Mente e Regulação

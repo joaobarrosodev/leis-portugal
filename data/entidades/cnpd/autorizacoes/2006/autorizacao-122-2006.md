@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:6412
 title: Autorização da CNPD n.º 122/2006
 short_title: null
-summary: ISABEL MARIA LOPES RAIMUNDO — Estudo académico
+summary: '[nome] — Estudo académico'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ISABEL MARIA LOPES RAIMUNDO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc.° n.° 15605/1813/05
-Autorização n.°|22/2006 1-Isabel Maria Lopes Raimundo solicita à CNPD autorização para a elaboração de um trabalho de dissertação de mestrado em Ciências da Educação, a apresentar na
+Autorização n.°|22/2006 1-[nome] solicita à CNPD autorização para a elaboração de um trabalho de dissertação de mestrado em Ciências da Educação, a apresentar na
 Faculdade de Psicologia e Ciências da Educação da Universidade de Coimbra com a finalidade de realizar um estudo académico.
 Os dados respeitam à identificação de crianças, avaliação dos níveis de literacia à entrada do 1.° ano do 1.° ciclo e hábitos familiares no domínio da literacia.
 Os dados são conservados até à conclusão do trabalho académico a que se destinam.

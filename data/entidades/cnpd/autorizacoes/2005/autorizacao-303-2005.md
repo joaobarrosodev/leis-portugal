@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:7398
 title: Autorização da CNPD n.º 303/2005
 short_title: null
-summary: VITOR PIRES LOPES — Projecto de investigação
+summary: '[nome] — Projecto de investigação'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: VITOR PIRES LOPES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇAO DE DADOS
 Proc. 1771/04
 AUTORIZAÇÃO N.º 30310S
 I - Dos factos
-Vítor Pires Lopes, professor investigador da Escola Superior de Educação de
+[nome], professor investigador da Escola Superior de Educação de
 Bragança, solicita autorização para efectuar um projecto de investigação subordinado ao tema "Investigação - Agregação familiar na actividade física, composição corporal, aptidão física e somático".
 Os dados pessoais recolhidos estão relacionados com hábitos de actividade física diária, antropométricos (peso, estatura, pregas de adiposidade), avaliação da aptidão física.
 O prazo de conservação da informação é de 12 meses.
@@ -113,7 +113,7 @@ DE PROTECÇÃO DE DADOS
 Nacional de Protecção de Dados autoriza a realização do tratamento de dados notificados, desde que preenchidas as condições supra referidas, designadamente no que à obtenção do consentimento diz respeito.
 Deve o requerente, no prazo 10 dias, enviar à CNPD o modelo de declaração de consentimento devidamente rectificado.
 Nos termos do artigo 29° da Lei n.º 67/98, de 26 de Outubro, consigna-se o seguinte:
-1. Responsável pelo tratamento: Vitor Pires Lopes 2. Finalidade do tratamento: elaboração de um projecto de investigação.
+1. Responsável pelo tratamento: [nome] 2. Finalidade do tratamento: elaboração de um projecto de investigação.
 3. Categoria de Dados: os acima indicados.
 4. Comunicação de dados: não há.
 5. Entidade encarregue do processamento: o responsável.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:62945
 title: Autorização da CNPD n.º 2682/2014
 short_title: null
-summary: ANA PAULA DE OLIVEIRA FERREIRA PEREIRA — video
+summary: '[nome] — video'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANA PAULA DE OLIVEIRA FERREIRA PEREIRA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,8 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.° 2682
 /2014
-Ana Paula de Oliveira Ferreira Pereira notificou um tratamento de videovigilância a realizar nas suas instalações (Travessa dos Combatentes N.º 5-C, 7370-075 Campo
-Maior).
+[nome] notificou um tratamento de videovigilância a realizar nas suas instalações ([morada]).
 A empresa declara que não existe comissão de trabalhadores.
 Pretende a responsável a colocação de 1 câmara que abrange a entrada e gradeamento exterior (que capta via pública).
 Foi elaborado o Projeto de Autorização n.° 557/2013, no qual se comunicou que se pretende autorizar parcialmente o tratamento, com o limite da recolha de imagens na via pública.
@@ -100,7 +99,7 @@ Proc. n.º 3391/2009 2
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Considera-se, por isso, parcialmente legítimo o tratamento - (artigo 7.°, n.° 2 e 28.°, n.° 1, alínea a), da LPD) - que se autoriza nas seguintes condições:
-1. Responsável pelo tratamento - Ana Paula de Oliveira Ferreira Pereira.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da LPD.

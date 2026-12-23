@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:90082
 title: Autorização da CNPD n.º 4033/2016
 short_title: null
-summary: Lucinda dos Santos Sousa — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Lucinda dos Santos Sousa'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,8 +76,7 @@ validation:
 
 Processo n.º 6061/ 2016
 AUTORIZAÇÃO N.º 4033/ 2016
-Lucinda dos Santos Sousa, proprietária de ourivesaria/joalharia/leiloeira, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação Lucindouro e endereço Praça Luís de Camoes -
-Galerias CARFF 2 - Loja 14 - 1º Andar 5000-626 VILA REAL
+[nome], proprietária de ourivesaria/joalharia/leiloeira, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação Lucindouro e endereço [morada]
 O sistema é composto por 2 câmaras, colocadas nos seguintes locais:
 Pontos de acesso a partir do exterior/ Locais de atendimento ao público/
 Há visualização das imagens em tempo real.
@@ -94,11 +93,11 @@ O tratamento de dados pessoais efetuado no âmbito da videovigilância enquadra-
 
 de 16 de maio, constituem o fundamento que legitima a instalação destes sistemas.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, alínea a), 29.º e 30.º, n.º 1.º da LPD, nos seguintes termos:
-Responsável Lucinda dos Santos Sousa
+Responsável [nome]
 Finalidade Proteção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso
-Por solicitação Presencial/ ao responsável no seguinte endereço/contacto: Praça Luís de Camoes - Galerias CARFF 2 - Loja 14 - 1º Andar 5000-626 VILA REAL
+Por solicitação Presencial/ ao responsável no seguinte endereço/contacto: [morada]
 Comunicação das imagens
 As imagens só podem ser transmitidas no termos da lei processual penal.
 Detetada a eventual infração penal, o responsável deverá, juntamente com a participação, enviar à autoridade judiciária ou ao órgão de polícia criminal competentes as imagens recolhidas.

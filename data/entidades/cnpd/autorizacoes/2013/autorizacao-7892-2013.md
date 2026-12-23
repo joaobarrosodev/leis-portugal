@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:58441
 title: Autorização da CNPD n.º 7892/2013
 short_title: null
-summary: Garagem Soares - de Maria Filinta Martins — Videovigilância - Protecção de Pessoas e bens
+summary: Garagem Soares - [nome] — Videovigilância - Protecção de Pessoas e bens
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Garagem Soares - de Maria Filinta Martins'
+- 'Entidade: Garagem Soares - [nome]'
 language: por
 version:
   kind: original
@@ -76,8 +76,7 @@ validation:
 
 Processo n.º 11353/ 2013
 AUTORIZAÇÃO N.º 7892/ 2013
-Garagem Soares - de Maria Filinta Martins, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estacionamento com a designação Garagem Soares e endereço Rua de Camões 793 4000-149
-Porto
+[nome], notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estacionamento com a designação Garagem Soares e endereço [morada]
 O sistema é composto por 4 câmaras, colocadas nos seguintes locais:
 Zonas da caixa/ Zonas internas de circulação.
 Não há visualização das imagens em tempo real.
@@ -94,11 +93,11 @@ O tratamento de dados pessoais efetuado no âmbito da videovigilância enquadra-
 
 constitui o fundamento que legitima a instalação destes sistemas.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, alínea a), 29.º e 30.º, n.º 1.º da LPD, nos seguintes termos:
-Responsável Garagem Soares - de Maria Filinta Martins
+Responsável Garagem Soares - [nome]
 Finalidade Proteção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso
-Por solicitação Presencial/ ao responsável no seguinte endereço/contacto: Rua de Camões 793 4000-149 Porto
+Por solicitação Presencial/ ao responsável no seguinte endereço/contacto: [morada]
 Comunicação das imagens
 As imagens só podem ser transmitidas no termos da lei processual penal.
 Detetada a eventual infração penal, o responsável deverá, juntamente com a participação, enviar à autoridade judiciária ou ao órgão de polícia criminal competentes as imagens recolhidas.

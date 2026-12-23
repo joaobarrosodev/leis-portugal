@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:75272
 title: Autorização da CNPD n.º 2426/2015
 short_title: null
-summary: Liliana Carina Pereira Baptista — Estudo sobre o consumo de medicamentos, exercício físico e qualidade de vida em
-  idosos.
+summary: '[nome] — Estudo sobre o consumo de medicamentos, exercício físico e qualidade de vida em idosos.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Liliana Carina Pereira Baptista'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 6 de 6 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +79,7 @@ Processo N. 11407/2014
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS 2426
 AUTORIZAÇÃO N.º /2015
-Liliana Carina Pereira Baptista notificou à Comissão Nacional de Protecção de Dados (CNPD), no âmbito da sua tese de doutoramento em Ciências do Desporto pela
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD), no âmbito da sua tese de doutoramento em Ciências do Desporto pela
 Universidade de Coimbra, notificou um tratamento de dados pessoais com a finalidade de elaborar um estudo sobre o Consumo de medicamentos, Exercício Físico e
 Qualidade de Vida em Idosos.
 Analisado o processo, foi proferido o Projeto de Autorização n.º 1/2015, de 13 de janeiro de 2015, pelo qual se entendeu que, embora se previsse o consentimento dos titulares dos dados para que os respetivos médicos assistentes fornecessem os resultados das suas análises de sangue à investigadora, tal procedimento se revelava inadequado e desproporcionado, pois o acesso a essa categoria de dados poderia ser feito por recolha direta junto dos titulares, não se vislumbrando a necessidade de recurso a terceiros para recolha indireta o que, além do mais, representaria um desvio da finalidade para a qual os dados foram recolhidos (seguimento médico no âmbito de consulta).
@@ -114,7 +113,7 @@ DE PROTECÇÃO DE DADOS
 Por outro lado, considera-se que a recolha direta dos dados junto dos participantes não afetará o bom desenrolar do estudo, não havendo qualquer diminuição da sua relevância e interesse para o Município de Santa Maria da Feira.
 Assim, a CNPD mantem a posição veiculada no projeto de autorização referido e não autoriza a recolha indireta dos dados das análises através do médico assistente.
 I. Pedido
-Liliana Carina Pereira Baptista notificou à Comissão Nacional de Protecção de Dados (CNPD), no âmbito da sua tese de doutoramento em Ciências do Desporto pela
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD), no âmbito da sua tese de doutoramento em Ciências do Desporto pela
 Universidade de Coimbra, notificou um tratamento de dados pessoais com a finalidade de elaborar um estudo sobre o Consumo de medicamentos, Exercício Físico e
 Qualidade de Vida em Idosos.
 Com esta investigação a responsável pretende caracterizar a relação entre o consumo de medicamentos, o exercício físico, a aptidão física funcional e a qualidade de vida de pessoas idosas.
@@ -166,7 +165,7 @@ PICCEO N° 114072014 5
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.º 1 do artigo 30.° da LPD, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, consignando-se o seguinte:
-Responsável pelo tratamento: Liliana Carina Pereira Baptista;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo "Consumo com Medicamentos, Exercício Físico e Qualidade de
 Vida em Idosos";
 Categoria de Dados pessoais tratados: código do doente; idade; sexo; habilitações literárias; estados de humor; parâmetros antropométricos; parâmetros hemodinamicos;

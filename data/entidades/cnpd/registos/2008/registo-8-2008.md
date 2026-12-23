@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:1074
 title: Registo da CNPD n.º 8/2008
 short_title: null
-summary: JÚLIO MANUEL DE CARVALHO ESPADA OLIVARES — Gestão de utilizadores; Sites internet
+summary: '[nome] — Gestão de utilizadores; Sites internet'
 jurisdiction: regulator
 territory: null
 document_type: registo-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JÚLIO MANUEL DE CARVALHO ESPADA OLIVARES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 1 de 1 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,12 +79,12 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. 31/07
 Registo & /08
-Júlio Manuel Carvalho Espada Olivares notificou um tratamento de dados que tem por finalidade a gestão dos utilizadores registados em sítios do responsável (www.tugamail.com; www.tugamail.pt; www.prendinhas.com).
+[nome] notificou um tratamento de dados que tem por finalidade a gestão dos utilizadores registados em sítios do responsável (www.tugamail.com; www.tugamail.pt; www.prendinhas.com).
 São recolhidos os seguintes dados: e-mail, nome morada, telefone, fax, data de nascimento, código de acesso.
 Os dados recolhidos são pertinentes, adequados e não excessivos face à finalidade declarada (cf. al. b) do art° 5° da Lei 67/98).
 O tundamento de legitimidade para o tratamento é, nos termos do corpo do artigo 6° da LPD, o consentimento inequívoco do titular.
 Assim, regista-se, nos termos dos artigos 27° n.º 1 e 30° n.° 1 da Lei n.º67/98, de 26 de Outubro, o tratamento, nos seguintes termos:
-Responsável - Júlio Manuel Carvalho Espada Olivares
+Responsável - [nome]
 Categoria de dados pessoais tratados - e-mail, nome morada, telefone, fax, data de nascimento, código de acesso.
 Finalidade - gestão dos utilizadores registados em sítios do responsável.
 Forma de exercício do direito de acesso e rectificação - Directamente nos sítios ou por solicitação ao responsável.

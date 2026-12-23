@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:47888
 title: Autorização da CNPD n.º 7452/2012
 short_title: null
-summary: Cristina Maria Bicho Alpalhão Caixeiro — Ttratamento estatístico de tese de doutoramento em Ciências da Educação
+summary: '[nome] — Ttratamento estatístico de tese de doutoramento em Ciências da Educação'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Cristina Maria Bicho Alpalhão Caixeiro'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Processo n.º 8652/2012
 AUTORIZAÇÃO N° 7452 12012
 I. Do Pedido
-Cristina Maria Bicho Alpalhão Caixeiro, no âmbito da sua Tese de Doutoramento, notificou à
+[nome], no âmbito da sua Tese de Doutoramento, notificou à
 CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre liderança e culturas organizacionais.
 A amostra será constituída pelos Diretores de dois agrupamentos de escolas e de duas escolas não agrupadas com avaliação externa por parte da Inspeção-Geral de Educação e Ciência de "Muito Bom" no domínio da "Liderança" do distrito de Évora e por todos os seus professores.
 A recolha dos dados junto dos diretores será realizada por uma entrevista, gravada em suporte audio, que será transcrita in loco pela investigadora segundo a vontade do entrevistado. No que respeita aos restantes professores, será solicitado que preencham um questionário de auto-preenchimento, anónimo, em papel, que será posteriormente recolhido pelo coordenador do departamento e posteriormente entregue à investigadora.
@@ -106,7 +106,7 @@ III. Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.° 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Cristina Maria Bicho Alpalhão Caixeiro
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre liderança e culturas organizacionais.
 Categoria de Dados pessoais tratados:
 - dos professores: idade, sexo, habilitações académicas, nível de ensino, departamento curricular, situação profissional, anos de serviço (por escalões), anos de serviço no agrupamento (por escalões), local de trabalho, membro de órgãos de gestão e supervisão pedagógica, resposta a questionários sobre a motivação, satisfação profissional, avaliação da ação do diretor da escola, do seu compromisso com a organização escolar, do ambiente escolar;

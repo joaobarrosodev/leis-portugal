@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:21861
 title: Autorização da CNPD n.º 889/2010
 short_title: null
-summary: ANTÓNIO FRANCISCO DOS SANTOS LOUREIRO (CHELAS) — Videovigilância - Restaurante
+summary: '[nome] (CHELAS) — Videovigilância - Restaurante'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANTÓNIO FRANCISCO DOS SANTOS LOUREIRO (CHELAS)'
+- 'Entidade: [nome] (CHELAS)'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.° 1422/08
-AUTORIZAÇÃO N.° 889 /2010 1. A empresa António Francisco dos Santos dos Santos Loureiro veio notificar os tratamentos de videovigilância. (Av. François Mitterand, 6 Loja - 2ª Cave
+AUTORIZAÇÃO N.° 889 /2010 1. A empresa [nome] veio notificar os tratamentos de videovigilância. (Av. François Mitterand, 6 Loja - 2ª Cave
 Dto. - Bairro do Armador - Chelas)
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 2 câmaras na sala do restaurante.
@@ -100,7 +100,7 @@ As imagens não podem servir para controlo do desempenho profissional dos trabal
 Não se autoriza a recolha de imagens na sala do restaurante, já que tal permite ao responsável uma intromissão desproporcionada na liberdade de movimentos e mesmo na privacidade de quem acede àqueles locais.
 Porém a CNPD ressalva a possibilidade de captação de imagens nos acessos à sala do restaurante bem como sobre os locais de pagamento existentes nesse local. Possibilita-se, ainda, a captação de imagens no interior da sala do restaurante fora do horário normal de funcionamento do estabelecimento de restauração.
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo &.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - António Francisco dos Santos dos Santos Loureiro.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf

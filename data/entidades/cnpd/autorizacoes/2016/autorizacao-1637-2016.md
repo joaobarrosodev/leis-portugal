@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:88035
 title: Autorização da CNPD n.º 1637/2016
 short_title: null
-summary: Haúla Faruk Haider — Estudos clínicos observacionais (não intervent)
+summary: '[nome] — Estudos clínicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Haúla Faruk Haider'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 7 de 7 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º 1637/2016
 I. Pedido
-Haúla Faruk Haider, no âmbito de Doutoramento pela Universidade Nova de Lisboa, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado "Presbiacusia, acufenos e qualidade de vida ".
+[nome], no âmbito de Doutoramento pela Universidade Nova de Lisboa, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado "Presbiacusia, acufenos e qualidade de vida ".
 O estudo tem por objetivo analisar alguns dos mecanismos fisiopatológicos implicados na presbiacusia - que se define como surdez neurosensorial, simétrica, de início insidioso e progressiva ao longo da idade -, e por outro lado compreender porque uma parte destes indivíduos tem simultaneamente acufenos (perceção de um som ou ruído num ouvido ou em ambos ou generalizado a toda a cabeça, na ausência de estimulo sonoro externo).
 Os participantes no estudo serão todos os indivíduos com idade compreendida entre os 55 e os 75 anos que recorram à consulta de otorrinolaringologia do Hospital CUF
 Infante Santo, até ser obtida uma amostra de pelo menos 140 doentes.
@@ -171,7 +171,7 @@ O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da Lei de Proteção de Dados
 Pessoais, com as condições e limites fixados na referida Deliberação n.° 1704/2015, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Haúla Faruk Haider;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "Presbiacusia, acufenos e qualidade de vida ";
 Categoria de Dados pessoais tratados: código de participante; género, idade, etnia, história pregressa e atual de doenças (otológicas ou não), consumo de fármacos, hábitos toxicofílicos (tabaco, álcool ou outros), exposição a ruído. Exames de audiologia (audiograma tonal de altas frequência, estudo dos acufenos, potenciais evocados auditivos e otoemissões acústicas). observação ORL completa (otoscopia, rinoscopia anterior, observação da orofaringe e avaliação da cabeça e pescoço, com auscultação se o acufeno for pulsátil); Tinnitus Handicap Inventory (THI) - somente os
 Rua de São Bento, 148-3° • 1200-821 LISBOA

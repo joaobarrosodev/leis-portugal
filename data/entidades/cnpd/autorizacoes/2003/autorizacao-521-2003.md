@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:9187
 title: Autorização da CNPD n.º 521/2003
 short_title: null
-summary: MARIA MARGARIDA PAIS MATIAS MIMOSO RUIZ — Acesso a dados de saúde, processo judicial, competências da CNPD
+summary: '[nome] — Acesso a dados de saúde, processo judicial, competências da CNPD'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA MARGARIDA PAIS MATIAS MIMOSO RUIZ'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc1876/2003
 Autorização n° 521 /2003
-I - Os factos 1. O Advogado Dr. Nuno Ruiz vem, em representação da sua constituinte Dra Maria Margarida Pais Matias Mimoso Ruiz, solicitar autorização para o acesso aos dados clínicos relativos aos tratamentos (de estomatologia) que esta médica efectuou em Susana
+I - Os factos 1. O Advogado Dr. Nuno Ruiz vem, em representação da sua constituinte Dra [nome], solicitar autorização para o acesso aos dados clínicos relativos aos tratamentos (de estomatologia) que esta médica efectuou em Susana
 Patrício António Valente Mira, arquivados nos Serviços de
 Assistência na Doença aos Militares da Armada.
 Tratar-se-á, essencialmente, de dados recolhidos pela própria médica citada, e de correspondência por ela trocada com os mencionados
@@ -90,7 +90,7 @@ Medicina Legal, de exame à referida Susana Mira, e solicitado pelo 2° Juízo C
 Seixal, no âmbito do Processo n° 902/2001.
 Lê-se, com efeito, nesse Relatório:
 A conclusão do relatório pericial fica dependente da remessa de documentos clínicos a seguir solicitados:
-a) Relatório circunstanciado da Dra Margarida Ruiz no qual conste de modo inequívoco as diferentes datas na qual terão sido implantados os novos aparelhos, a explicação para a mudança, datas, descrição pormenorizada de todos os tratamentos efectuados, e a razão destes."
+a) Relatório circunstanciado da Dra [nome] no qual conste de modo inequívoco as diferentes datas na qual terão sido implantados os novos aparelhos, a explicação para a mudança, datas, descrição pormenorizada de todos os tratamentos efectuados, e a razão destes."
 Rua de São Bento, 148 - 3.° - 1200 - 821 LISBOA — Telefone: 213 928 400 - Fax: 213 976 832
 E-mail: geral@cnpd.pt
 Internet: http://www.cnpd.pt
@@ -98,7 +98,7 @@ Internet: http://www.cnpd.pt
 2
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
-A médica Dr Maria Margarida Ruiz, ré no processo indicado, foi, no seguimento da decisão judicial de 3 de Julho de 2003, notificada para apresentar a documentação em causa, com a advertência prevista no artigo 519°, n° 2, do Código de Processo Civil.
+A médica Dr [nome], ré no processo indicado, foi, no seguimento da decisão judicial de 3 de Julho de 2003, notificada para apresentar a documentação em causa, com a advertência prevista no artigo 519°, n° 2, do Código de Processo Civil.
 II - O Direito 1. Na sua Deliberação n° 51/2001, de 3 de Julho de 2001, esta Comissão teve já oportunidade de se pronunciar, em geral, sobre o tema do acesso a dados clínicos, nas suas várias vertentes.
 Com respeito à comunicação de dados clínicos solicitados pelos tribunais, em processos de natureza cível, consta, designadamente, dessa Deliberação:
 "«Aos tribunais, "em nome do povo", compete administrar a justiça, assegurando "a defesa dos direitos e interesses legalmente protegidos dos cidadãos", dirimindo "os conflitos de interesses públicos e privados" - cf.
@@ -133,7 +133,7 @@ a) Violação da integridade fisica ou moral das pessoas;
 b) Intromissão na vida privada ou familiar, no domicílio, na correspondência ou nas telecomunicações;
 c) Violação do sigilo profissional ou de funcionários públicos, ou do segredo de Estado, sem prejuízo do disposto no n° 4.
 4 - Deduzida escusa com fundamento na al. c) do número anterior, é aplicável, com as adaptações impostas pela natureza dos interesses em causa, o disposto no processo penal acerca da verificação da legitimidade da escusa e da dispensa do dever de sigilo invocadoạ 3. Em termos de protecção de dados, o responsável pelos elementos de informação pretendidos pelo Tribunal são, presentemente, os Serviços de Assistência na Doença aos Militares da Armada - já que a médica
-Dra Maria Margarida Ruiz afirma não os possuir.
+Dra [nome] afirma não os possuir.
 4. Cabe-lhe, pois, informar o Tribunal de que não dispõe dessas informações e documentos - para que aquele possa então solicitá-los aos mencionados Serviços, nos termos do art° 519º do Código de
 Processo Civil.
 5. Se os aludidos Serviços, ora responsáveis pelo tratamento de dados em causa, entenderem dever invocar sigilo profissional poderão fazê-lo, ao abrigo desse mesmo art° 519º, seguindo-se depois, se for caso disso, a tramitação geral legalmente prevista para essa eventualidade.
@@ -143,7 +143,7 @@ Internet: http://www.cnpd.pt
 
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS 6. Assim sendo, não cabe, à Comissão Nacional de Protecção de Dados, face à lei, tomar qualquer posição acerca da questão posta pelo Dr.
-Nuno Ruiz, em representação da Dra Maria Margarida Mimoso Ruiz.
+Nuno Ruiz, em representação da Dra [nome].
 Lisboa, 16 de Outubro de 2003
 Galve
 Luís Lingnau da Silveira (Relator)

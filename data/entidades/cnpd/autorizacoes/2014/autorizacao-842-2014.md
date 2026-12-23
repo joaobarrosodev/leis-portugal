@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:61152
 title: Autorização da CNPD n.º 842/2014
 short_title: null
-summary: Agostinho Manuel Correia Nunes Santos — Prescrição medicamentosa electrónica
+summary: '[nome] — Prescrição medicamentosa electrónica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Agostinho Manuel Correia Nunes Santos'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇÃO DE DADOS
 Proc. n.º 34/2014 | 1
 AUTORIZAÇÃO N° 842 12014
 Pedido de autorização
-Agostinho Manuel Correia Nunes Santos notificou um tratamento de dados pessoais com a finalidade de prescrição eletrónica de medicamentos.
+[nome] notificou um tratamento de dados pessoais com a finalidade de prescrição eletrónica de medicamentos.
 No quadro da prescrição eletrónica há comunicação de dados para a ACSS, no âmbito do Sistema de Conferência de Faturas de Medicamentos.
 Os dados pessoais registados são: n.º de processo, nome, sexo, data de nascimento, morada, n.º de utente, subsistema de saúde, seguro de saúde, regime de comparticipação medicamentosa/isenção (descrição do regime, motivo de isenção, data de início e de fim), número da Ordem dos Médicos do prescritor, código do local de prescrição e dados da receita - número da receita, data da prescrição, tipo de receita - renovável/não renovável).
 A informação de prescrição fica associada ao tratamento relativo aos episódios de consulta.
@@ -129,7 +129,7 @@ Informática Brava, Engenharia de Sistemas, Lda.) terá de existir um contrato o
 Decisão
 Deste modo, a CNPD autoriza o tratamento de dados - cf. n.º 2 e n.º 4 do artigo 7°, alínea a) do n.º 1 do artigo 23° e artigo 30° das LPD - com as condições acima referidas.
 Termos do tratamento:
-1. Responsável: Agostinho Manuel Correia Nunes Santos.
+1. Responsável: [nome].
 2. Categorias de dados pessoais tratados: n.º de processo, nome, sexo, data de nascimento, morada, n.º de utente, subsistema de saúde, seguro de saúde, regime de comparticipação medicamentosa/isenção (descrição do regime, motivo de isenção, data de início e de fim), número da Ordem dos Médicos do prescritor, código do local de prescrição e dados da receita - número da receita, data da prescrição, tipo de receita - renovável/não renovável).
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
@@ -143,7 +143,7 @@ DE PROTECÇÃO DE DADOS 3. Finalidade: Gestão do processo clínico e prescriç�
 4. Entidades a quem podem ser transmitidos:
 - ACSS, no âmbito do Sistema de Conferência de Faturas de Medicamentos, sem transmissão de dados pessoais dos utentes;
 - Subsistemas de saúde, no âmbito da faturação.
-5. Forma de exercício do direito de acesso e retificação: Por solicitação escrita ou pessoal no seguinte endereço: Edifício Brava Golden, Rua 1° Julho, N.° 1, 9350-206 Ribeira Brava. A informação de saúde é revelada por «intermediação médica» (cf. n.° 5 do artigo 11° da LPD).
+5. Forma de exercício do direito de acesso e retificação: Por solicitação escrita ou pessoal no seguinte endereço: [morada]. A informação de saúde é revelada por «intermediação médica» (cf. n.° 5 do artigo 11° da LPD).
 6. Interconexões: Não há.
 7. Fluxos de dados para países terceiros: Não há.
 8. Tempo de conservação:

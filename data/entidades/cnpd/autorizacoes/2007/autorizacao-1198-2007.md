@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:2116
 title: Autorização da CNPD n.º 1198/2007
 short_title: null
-summary: JOSÉ MANUEL REIS SANTOS — Estudo epidemiológico
+summary: '[nome] — Estudo epidemiológico'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ MANUEL REIS SANTOS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.° 1945/06
 Autorização N.º 1198/2007
-José Manuel Reis Santos, médico urologista, notificou um tratamento de dados pessoais com a finalidade de elaborar um estudo epidemiológico, aberto, nacional, sobre a prevalência da incontinência urinária da população portuguesa utente de centros de saúde para caracterizar a doença e analisar a relação entre a prevalência e a qualidade de vida dos doentes.
+[nome], médico urologista, notificou um tratamento de dados pessoais com a finalidade de elaborar um estudo epidemiológico, aberto, nacional, sobre a prevalência da incontinência urinária da população portuguesa utente de centros de saúde para caracterizar a doença e analisar a relação entre a prevalência e a qualidade de vida dos doentes.
 A Eurotrials, Consultores Científicos, SA, Lda. é a entidade subcontratada para elaborar, coordenar e implementar o estudo.
 Os resultados do estudo serão propriedade do responsável pelo tratamento. No fim dos estudos a base de dados com os elementos do estudo serão entregues ao responsável do tratamento.
 Serão incluídos no estudo os doentes com a patologia indicada que sejam utentes dos centros de saúde que adiram ao estudo, a partir das consultas efectuadas.
@@ -101,7 +101,7 @@ Lei n.° 67/98 e que o consentimento seja, ainda, livre, específico expresso e 
 Deve o responsável alterar a referida declaração de forma a garantir a obtenção do consentimento nos termos descritos na Deliberação n.° 227/2007
 O documento de consentimento informado deve ficar com o médico assistente.
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28°, n.º1, alínea a) e 30° da Lei n.º 67/98, de 26 de Outubro, e as condições e limites fixados na referida Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: José Manuel Reis Santos
+Responsável pelo tratamento: [nome]
 Finalidade: elaborar um estudo epidemiológico, aberto, nacional, sobre a prevalência da incontinência urinária da população portuguesa utente de centros de saúde para caracterizar a doença e analisar a relação entre a prevalência e a qualidade de vida dos doentes.
 Categoria de dados pessoais tratados: n.º de identificação do centro de saúde, código de identificação do médico, ano de especialização em clínica geral, idade,
 Rua de São Bento, 148 - 3.° — 1200-821 LISBOA — Telefone: 213 928 400 - Fax: 213 976 832

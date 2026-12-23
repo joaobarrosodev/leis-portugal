@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:65625
 title: Autorização da CNPD n.º 5344/2014
 short_title: null
-summary: Sandra Cristina Cunha Costa — Estudos clinicos observacionais (não intervent).
+summary: '[nome] — Estudos clinicos observacionais (não intervent).'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Sandra Cristina Cunha Costa'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Proc. N.9: 2187/2014 1
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 5344 12014 1. Pedido
-Sandra Cristina Cunha Costa notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo observacional utilizando a robótica social como promotora do desenvolvimento socio-emocional em crianças com Perturbações do Espectro do Autismo (PEA), promovendo o reconhecimento de expressões faciais e as emoções correspondentes, fomentando interacções sociais e de comunicação.
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo observacional utilizando a robótica social como promotora do desenvolvimento socio-emocional em crianças com Perturbações do Espectro do Autismo (PEA), promovendo o reconhecimento de expressões faciais e as emoções correspondentes, fomentando interacções sociais e de comunicação.
 A ferramenta utilizada na investigação consiste num robo humanóide denominado "ZECA" (Zeno Engaging Children with Autism), que agirá em contexto individual com as crianças.
 O estudo pretende incluir aproximadamente 45 crianças com PEA de alto tuncionamento, com idades compreendidas entre os 6 e os 10 anos e que estejam incluídas em contexto escolar: escolas do primeiro ciclo do Ensino Básico com unidades de ensino estruturado para alunos com PEA, centros de desenvolvimento e instituições que prestam apoio a estes alunos.
 A amostra será dividida em 3 grupos: Grupo Experimental (G1), Grupo de Controlo 1 (G2) e Grupo de Controlo 2 (G3).
@@ -131,7 +131,7 @@ LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) d
 A eventual utilização das gravações das sessões em evento fora do escopo do estudo ora notificado constitui novo tratamento de dados pessoais, pelo que estará sujeita a nova autorização desta Comissão.
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.° 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Sandra Cristina Cunha Costa.
+Responsável pelo tratamento: [nome].
 Finalidade: Estudo observacional utilizando a robótica social como promotora do desenvolvimento socio-emocional em crianças com Perturbações do Espectro do
 Autismo, promovendo o reconhecimento de expressões faciais e as emoções correspondentes, fomentando interacções sociais e de comunicação
 Categoria de Dados pessoais tratados: código de participante; mês e ano de nascimento; escola; caracterização da PEA; avaliação subjectiva do comportamento;

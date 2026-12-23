@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:76262
 title: Autorização da CNPD n.º 3611/2015
 short_title: null
-summary: 'Rogério Paiva Cardoso Teixeira — Estudo intitulado "Ultrassonographic vascular mechanics: Feasibility, usefulness
-  and clinical applications".'
+summary: '[nome] — Estudo intitulado "Ultrassonographic vascular mechanics: Feasibility, usefulness and clinical applications".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Rogério Paiva Cardoso Teixeira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -82,7 +81,7 @@ DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 36/|
 /2015
 I. Pedido
-Rogério Paiva Cardoso Teixeira, no âmbito de Doutoramento em Medicina pela
+[nome], no âmbito de Doutoramento em Medicina pela
 Universidade de Coimbra, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado "Ultrassonographic vascular mechanics: Feasibility, usefulness and clinical applications".
 O estudo tem como principal objetivo a identificação de alterações na artéria aorta, que poderão ser mais evidentes em doentes com antecedentes de hipertensão arterial, enfarte do miocárdio e doença das válvulas do coração.
 O estudo decorrerá nos serviços de Cardiologia do Centro Hospitalar Universitário de
@@ -122,7 +121,7 @@ A informação tratada é recolhida de forma lícita (artigo 5.°, n.º1 alínea
 O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 Conclusão
 Assim, nos termos das disposições conjugadas do n.° 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da Lei de Proteção de Dados, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Rogério Paiva Cardoso Teixeira;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo "Ultrassonographic vascular mechanics: Feasibility, usefulness and clinical applications";
 Categoria de Dados pessoais tratados: código do participante; Idade, género, peso, altura, tensão arterial, frequência cardíaca, doenças cardiovasculares prévias,
 Rua de São Bento, 148-3° • 1200-821 LISBOA

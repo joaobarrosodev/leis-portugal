@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:22169
 title: Autorização da CNPD n.º 1184/2010
 short_title: null
-summary: JOSÉ MANUEL PEREIRA DIAS CASTRO LOPES — Estudo Clinico- avaliação de dor pós-operatória no Serviço Nacional de Saúde
+summary: '[nome] — Estudo Clinico- avaliação de dor pós-operatória no Serviço Nacional de Saúde'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ MANUEL PEREIRA DIAS CASTRO LOPES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.º 237/2010
 AUTORIZAÇÃO N.º / 184 12010
-José Manuel Pereira Dias Castro Lopes notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliação da incidência e caracterização da dor aguda pós-operatória e avaliação da incidência e determinantes da dor crónica pós operatória em Hospitais do Sistema Nacional de Saúde (SNS).
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliação da incidência e caracterização da dor aguda pós-operatória e avaliação da incidência e determinantes da dor crónica pós operatória em Hospitais do Sistema Nacional de Saúde (SNS).
 O estudo é composto por três entrevistas: após a intervenção cirúrgica, 6 e 12 meses após a mesma. Os questionários para avaliar a evolução da dor 6 e 12 meses após a cirurgia serão feitos por telefone por investigadores no estudo, enquanto a primeira entrevista é feita presencialmente no hospital de internamento.
 Serão incluídos no estudo os doentes adultos que tenham sido submetidos a intervenções cirúrgicas nos hospitais do SNS, que implique internamento hospitalar por um período de 48 horas. O médico assistente, investigador no estudo, solicitará consentimento informado, cuja declaração deverá ser arquivada no processo clínico do doente.
 Os dados serão recolhidos num caderno de recolha de dados em formato papel.
@@ -99,7 +99,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28°, n.º1, alínea a) e 30° da Lei n.° 67/98, de 26 de Outubro, e as condições e limites fixados na referida
 Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: José Manuel Pereira Dias Castro Lopes
+Responsável pelo tratamento: [nome]
 Finalidade: estudo observacional para avaliação da incidência e caracterização da dor aguda pós-operatória e avaliação da incidência e determinantes da dor crónica pós operatória em
 Hospitais do Sistema Nacional de Saúde.
 Categoria de Dados pessoais tratados: código do doente, hospital, serviço, data, sexo, diagnóstico, intervenção cirúrgica, classificação do estado físico, tipo de anestesia, registo da intensidade da dor, analgésicos, caracterização da dor crónica pós-operatória (intensidade, localização, rastreio de dor neuropática, seguimento e tratamento, incapacidade, estado emocional), avaliação da qualidade de vida, estado civil e escolaridade.

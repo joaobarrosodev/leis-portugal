@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:47661
 title: Autorização da CNPD n.º 7473/2012
 short_title: null
-summary: Diana Alexandra de Castro Gama — Prescrição eletrónica
+summary: '[nome] — Prescrição eletrónica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Diana Alexandra de Castro Gama'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -79,7 +79,7 @@ COMlssAo NAaONAL
 DEPROTECçAo DEDADOS
 AUTORIZAÇÃO N° 1-ir :t-3 /2012
 I. Pedido de autorização
-Diana Alexandra de Castro Gama notificou à CNPD um tratamento de dados pessoais decorrente do registo da informação no processo clínico eletrónico com toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes ações em todos os sectores e etapas de atendimento do utente, nas quais se incluem:
+[nome] notificou à CNPD um tratamento de dados pessoais decorrente do registo da informação no processo clínico eletrónico com toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes ações em todos os sectores e etapas de atendimento do utente, nas quais se incluem:
 a) Registo clínico;
 b) Prescrição medicamentosa através de receita eletrónica;
 c) Gestão de consultas d) Faturação.
@@ -154,7 +154,7 @@ COMIssAo NACIONAL
 DEPROTECçAo DEDADOS
 Deste modo, a CNPD autoriza o tratamento de dados - d. n.04 do artigo 7.°, aI. a) do n.o 1do art. 28.°, aI. b) do n.o 1do 23.° e art. 30° da Lei n.o67/98 - com as condições acima referidas.
 Termos do tratamento:
-1. Responsável: Diana Alexandra de Castro Gama 2. Categorias de dados pessoais tratados: n.o de processo, nome, sexo, data de nascimento, morada, estado civil, profissão, filiação, habilitações literárias, n.o de
+1. Responsável: [nome] 2. Categorias de dados pessoais tratados: n.o de processo, nome, sexo, data de nascimento, morada, estado civil, profissão, filiação, habilitações literárias, n.o de
 SI/Passaporte/Carta de Condução, NIF, n.ode utente, subsistema de saúde, seguro de saúde, regime de comparticipação medicamentosa/isenção, fotografia do utente, dados clínicos (anamnese, história clínica, exame físico, diagnóstico, prognóstico,
 MCD, terapêutica, dados sobre os medicamentos prescrito, número da Ordem dos
 Médicos do prescritor, código do local de prescrição e dados da receita - número da receita, data da prescrição, tipo de receita - renovável/ não renovável - notas e avaliação de enfermagem, alta, pareceres médicos, processo cirúrgico). São ainda registados os dados de marcação de consultas e de faturação.

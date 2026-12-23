@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:26824
 title: Autorização da CNPD n.º 107/2011
 short_title: null
-summary: CARLOS MANUEL FERREIRA DE CARVALHO — Medicina Preventiva
+summary: '[nome] — Medicina Preventiva'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CARLOS MANUEL FERREIRA DE CARVALHO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n° 132/2009
-AUTORIZAÇÃO N° 107/11 1 - Carlos Manuel Ferreira de Carvalho, médico otorrinolaringologista, vem notificar a Comissão Nacional de Protecção de Dados (CNPD) de um tratamento que tem como finalidade a gestão do processo clínico de utentes.
+AUTORIZAÇÃO N° 107/11 1 [nome], médico otorrinolaringologista, vem notificar a Comissão Nacional de Protecção de Dados (CNPD) de um tratamento que tem como finalidade a gestão do processo clínico de utentes.
 Os dados pessoais objecto de tratamento são os seguintes - Nome, sexo, data de nascimento, morada, contactos, número de beneficiário SNS, NIF, NISS, profissão, nacionalidade, naturalidade, estado civil, filiação, dados académicos, dados sobre a condição social, dados de saúde e fotografia.
 Os dados são recolhidos e actualizados de forma directa, mediante contacto pessoal e são actualizados pela mesma forma.
 Está assegurado o acesso, rectificação e eliminação dos dados.
@@ -114,7 +114,7 @@ a) O direito de informação e acesso aos titulares dos dados, nos termos dos ar
 b) A separação lógica entre dados administrativos e dados de saúde (cf. artigo 15° nº3 da Lei n° 67/98);
 c) Devem ser adoptadas medidas de segurança que impeçam o acesso à informação a pessoas não autorizadas. A informação de saúde deverá ser de acesso restrito aos médicos ou, sob a sua direcção e controlo, a outros profissionais de saúde obrigados a segredo profissional (cf. artigo 7° n°4 da Lei n° 67/98).
 4 - Nestes termos, e ao abrigo do disposto nos artigos 7.º n.º 4 e 30.º da Lei n° 67/98, de 26.10, a CNPD autoriza o tratamento notificado, com as especificidades acima referidas, consignando o seguinte:
-Responsável: Carlos Manuel Ferreira de Carvalho
+Responsável: [nome]
 Finalidade: gestão de processo clínico de utentes
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
@@ -134,7 +134,7 @@ Conservação dos dados:
 Dados de saúde - Nos termos do anexo à Portaria n.º 247/2000, de 8 de Maio;
 Dados para facturação - 10 anos.
 Lisboa,
-Luís Barroso, Ana Roque, Carlos Campos Lobo, Helena Delgado António (relatora),
+Luís Barroso, Ana Roque, [nome] Campos Lobo, Helena Delgado António (relatora),
 Vasco Almeida, Luís Paiva de Andrade
 Luís Lingnau da Silveira (Presidente)
 Rua de São Bento, 148-3° • 1200-821 LISBOA

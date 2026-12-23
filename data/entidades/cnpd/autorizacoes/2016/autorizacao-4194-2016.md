@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:90421
 title: Autorização da CNPD n.º 4194/2016
 short_title: null
-summary: Carla Susana Gonçalves Reis — Estudos clínicos observacionais (não intervent)
+summary: '[nome] — Estudos clínicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Carla Susana Gonçalves Reis'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON.º 4194 12016
 I. Pedido
-Carla Susana Gonçalves Reis notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo da prevalência urinária feminina no ACES ALTO AVE.
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo da prevalência urinária feminina no ACES ALTO AVE.
 Trata-se de um estudo observacional que pretende estimar a prevalência da incontinência urinária e o seu impacto na qualidade de vida na população de mulheres com idade igual ou superior a 18 anos.
 As participantes no estudo serão mulheres, maiores de 18 anos, seguidas nas
 Unidades de Saúde do ACeS Alto Ave.
@@ -108,7 +108,7 @@ Os titulares dos dados, previamente ao consentimento (que deve ser informado, li
 Decisão
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28.°, n.º1, alínea a), e 30.° da LPDP, e as condições e limites fixados na referida
 Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Carla Susana Gonçalves Reis;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo da prevalência urinária feminina no ACES ALTO AVE;
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:86569
 title: Registo da CNPD n.º 8/2016
 short_title: null
-summary: ISABEL DUARTE DE OLIVEIRA — Cartão Farminveste - Gestão do módulo local do Programa Farmácias Portuguesas
+summary: '[nome] — Cartão Farminveste - Gestão do módulo local do Programa Farmácias Portuguesas'
 jurisdiction: regulator
 territory: null
 document_type: registo-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ISABEL DUARTE DE OLIVEIRA'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,8 +76,7 @@ validation:
 
 Proc.n.º 930/ 2016
 Registo n.º 8/ 2016
-ISABEL DUARTE DE OLIVEIRA notificou um tratamento de dados pessoais com a finalidade de adesão do Programa Farmácias Portuguesas (Módulo local) na farmácia Rua da
-Misericórdia, 28, 4560-484 PenafielIsabel Duarte de Oliveira, Lda .
+[nome] notificou um tratamento de dados pessoais com a finalidade de adesão do Programa Farmácias Portuguesas (Módulo local) na farmácia [morada] [nome], Lda .
 O Programa Farmácias Portuguesas é um projecto de fidelização de clientes às farmácias aderentes, associadas da ANF.
 Pretende-se com o Programa conferir vantagens aos clientes das farmácias aderentes, no âmbito dos contratos celebrados ou a celebrar entre a Farminveste e cada uma das farmácias aderentes, com o objectivo de aumentar o seu universo de clientes divulgando os seus produtos junto dos clientes das farmácias.
 A CNPD já legalizou o tratamento de dados pessoais da responsabilidade da Farminveste através do Registo n.º 123/2011, de 17 de Outubro.
@@ -126,7 +125,7 @@ Quanto ao direito de informação, deve o responsável garantir, no momento da r
 O titular dos dados tem acesso à informação por consulta ao sítio do Programa, na parte reservada a cada titular, por contacto com o call center, e por pedido directo ao responsável.
 De igual modo pode exercer os direitos de rectificação e eliminação.
 Assim, regista-se, nos termos dos artigos 27º n.º 1 e 30º n.º 1 da Lei n.º67/98, de 26 de Outubro, o tratamento, nos seguintes termos:
-Responsável – ISABEL DUARTE DE OLIVEIRA
+Responsável – [nome]
 Morada -
 Categoria de dados pessoais tratados – Nome, n.º de pessoas do agregado familiar, endereço de e-mail, nome a gravar no cartão, data de nascimento, sexo, n.º de documento de identificação (BI/Autorização de Residência/Passaporte), morada, telefone, telemóvel, farmácia preferida, data, hora, valor da venda, produtos adquiridos, preço, pontos atribuídos, pontos rebatidos, saldo e pontos a caducar.
 Finalidade – Gestão do módulo local do Programa Farmácias Portuguesas

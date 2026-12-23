@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:8173
 title: Autorização da CNPD n.º 1097/2004
 short_title: null
-summary: MARIA ALICE JESUS VIEIRA LOURENÇO - (GALERIAS SALDANHA — Videovigilância, loja, centro comercial
+summary: '[nome] - (GALERIAS SALDANHA — Videovigilância, loja, centro comercial'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA ALICE JESUS VIEIRA LOURENÇO - (GALERIAS SALDANHA'
+- 'Entidade: [nome] - (GALERIAS SALDANHA'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n° 934/04
 AUTORIZAÇÃO N° 972004
-I.1. Maria Alice Jesus Vieira Lourenço veio notificar a esta CNPD to tratamento de videovigilância destinado a colocar em três lojas (Palácio Sotto
+[nome] veio notificar a esta CNPD to tratamento de videovigilância destinado a colocar em três lojas (Palácio Sotto
 Mayor Loja 2.16, Centro Comercial Monumental Loja 20 e Galerias Saldanha
 Residence Loja 1.38) nos termos que identifica nos autos.
 II. - Apreciando e Decidindo:

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:26837
 title: Autorização da CNPD n.º 152/2011
 short_title: null
-summary: IVO JOSÉ GOMES ROCHA BORGES (GASOIIL BAR) — Videovigilância - Estabelecimentos de Diversão Noturna - Rua Manuel Teixeira
-  Gomes - Lisboa
+summary: '[nome] (GASOIIL BAR) — Videovigilância - Estabelecimentos de Diversão Noturna - Rua Manuel Teixeira Gomes - Lisboa'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: IVO JOSÉ GOMES ROCHA BORGES (GASOIIL BAR)'
+- 'Entidade: [nome] (GASOIIL BAR)'
 - 'Texto obtido por OCR em 7 de 7 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,9 +78,9 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.° 2045/09
-AUTORIZAÇÃO n.° 152/2011 1 - Pedido 1. Ivo José Gomes Rocha Borges (Gasoil Bar), Lda. veio notificar, junto da
+AUTORIZAÇÃO n.° 152/2011 1 [nome] (Gasoil Bar), Lda. veio notificar, junto da
 Comissão Nacional de Protecção de Dados (CNPD), o tratamento de dados de videovigilância a colocar no seu estabelecimento comercial. (Rua
-Manuel Teixeira Gomes - R/C - Lisboa)
+Manuel Teixeira [nome] - R/C - Lisboa)
 2. Pretende-se a colocação de 4 câmaras ma zona de entradas/ saídas, bar, palco e sala de fumadores.
 3. Não existe Comissão de Trabalhadores.
 4. Declarou o responsável pelo tratamento que o estabelecimento tem capacidade de 125 lugares.
@@ -142,7 +141,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS a), da Lei n.° 67/98 e Decreto-Lei n.° 101/2008, de 16 de Junho) - devendo ser observadas as seguintes condições:
-A. Responsável pelo tratamento - Ivo José Gomes Rocha Borges (Gasoil
+A. Responsável pelo tratamento - [nome] (Gasoil
 Bar), Lda.
 B. Finalidade - Protecção de pessoas e bens.
 C. Categoria de dados pessoais tratados: imagens e som.

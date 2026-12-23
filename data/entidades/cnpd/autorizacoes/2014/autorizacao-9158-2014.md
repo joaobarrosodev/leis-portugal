@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:69550
 title: Autorização da CNPD n.º 9158/2014
 short_title: null
-summary: Tiago Filipe Pereira dos Santos — Estudo "Integração das minorias étnicas no mercado de trabalho".
+summary: '[nome] — Estudo "Integração das minorias étnicas no mercado de trabalho".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Tiago Filipe Pereira dos Santos'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON° 9158 / 2014
 I. Pedido
-Tiago Filipe Pereira dos Santos notificou à Comissão Nacional de Proteção de Dados (CNPD) um tratamento de dados pessoais no âmbito da sua tese de Doutoramento com a finalidade de elaborar um estudo sobre a "Integração das Minorias Étnicas no
+[nome] notificou à Comissão Nacional de Proteção de Dados (CNPD) um tratamento de dados pessoais no âmbito da sua tese de Doutoramento com a finalidade de elaborar um estudo sobre a "Integração das Minorias Étnicas no
 Mercado de Trabalhoi.
 O estudo pretende melhorar a análise e monitorização da extensão e expressão da discriminação em Portugal.
 A metodologia consistirá em enviar curricula vitae em resposta a um anúncio para oportunidade de trabalho em pares, um candidato proveniente de um grupo maioritário e um candidato de um grupo minoritário.
@@ -117,7 +117,7 @@ A informação tratada é recolhida de forma lícita (cfr. alínea a) do n.° 1 
 LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) do mesmo artigo).
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.° 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.° 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Tiago Filipe Pereira dos Santos;
+Responsável pelo tratamento: [nome];
 Finalidade: "Integração das Minorias Étnicas no Mercado de Trabalho";
 Categoria de Dados pessoais tratados: código de participante; auto-identificação étnica; género; idade; escolaridade; nome; número de telemóvel;
 Formas de exercício do direito de acesso e retificação: Junto do responsável pelo tratamento dos dados.

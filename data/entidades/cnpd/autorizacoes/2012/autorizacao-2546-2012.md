@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:42945
 title: Autorização da CNPD n.º 2546/2012
 short_title: null
-summary: Maria Eugénia Monteiro Garcia Silva Martins — Videovigilância - Instalações -Alameda dos Oceanos - Lisboa
+summary: '[nome] — Videovigilância - Instalações -[morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria Eugénia Monteiro Garcia Silva Martins'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Proc. n.° 874/09
 AUTORIZAÇÃO N.° 2546 12012
 I. O Pedido
-Farmácia EXPOSUL veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Alameda dos oceanos, Lote 2.06.05, loja H, em Lisboa.
+Farmácia EXPOSUL veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada].
 A entidade declara que não existe Comissão de Trabalhadores.
 O sistema é constituído por 8 câmaras que abrangem as seguintes áreas: zona de atendimento, porta de entrada (exterior) e acesso a zona administrativa e recepção de encomendas.
 II. Análise

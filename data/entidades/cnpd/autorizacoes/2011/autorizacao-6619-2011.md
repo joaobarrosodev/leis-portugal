@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:33273
 title: Autorização da CNPD n.º 6619/2011
 short_title: null
-summary: Ana Carina Martins Pereira — Estudo Clínico
+summary: '[nome] — Estudo Clínico'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Carina Martins Pereira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ Processo n.º 8008/2011
 AUTORIZAÇÃON: 6619
 /2011
 Do Pedido
-Ana Carina Martins Pereira notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para definir um modelo de risco para rastreio e quimioprevenção de cancro colo-rectal baseado no estudo de polimorfismos em genes da via
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para definir um modelo de risco para rastreio e quimioprevenção de cancro colo-rectal baseado no estudo de polimorfismos em genes da via
 PGE2.
 Pretende-se desenvolver um estudo caso-controlo de base hospitalar envolvendo doentes diagnosticados com lesões colo-rectais (adenomas ou cancro do colo-rectal) e indivíduos saudáveis da região Norte de Portugal, caucasianos, com idades compreendidas entre os 50 e os 75 anos para determinar o papel dos polimorfismos nos genes COX-2/15-PGDH no risco para o desenvolvimento de lesões colo-rectais, sua repercussão funcional na expressão proteica e níveis de PGE2 na urina.
 O médico assistente, investigador no estudo, solicitará consentimento informado, cuja declaração deverá ser arquivada no processo clínico dos doentes.
@@ -120,7 +120,7 @@ Da Conclusão
 Assim, de acordo com as disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°,
 , al. a)
 do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: Ana Carina Martins Pereira
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para definir um modelo de risco para rastreio e quimioprevenção de cancro colo-rectal baseado no estudo de polimorfismos em genes da via
 PGEZ.
 Categoria de Dados pessoais tratados: código do doente, dados demográficos (sexo, idade e raça), hábitos tabágicos, história familiar de adenomas ou Cancro do colo-rectal, consumo habitual de anti-inflamatórios não esteróides, data dos exames endoscópicos realizados, características clínico-patológicas dos tumores, dados genotípicos dos polimorfismos e duas amostras de sangue, urina e biopsias da mucosa colo-rectal.

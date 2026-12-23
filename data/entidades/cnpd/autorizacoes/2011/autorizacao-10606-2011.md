@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:37296
 title: Autorização da CNPD n.º 10606/2011
 short_title: null
-summary: Jorge Alexandre Soledade Marques , E.I.R.L. — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] , E.I.R.L. — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Jorge Alexandre Soledade Marques , E.I.R.L.'
+- 'Entidade: [nome] , E.I.R.L.'
 language: por
 version:
   kind: original
@@ -76,7 +76,7 @@ validation:
 
 Processo n.º 14219/ 2011
 AUTORIZAÇÃO N.º 10606/ 2011
-Jorge Alexandre Soledade Marques , E.I.R.L., notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de protecção de pessoas e bens, a realizar no seu estabelecimento com a designação e endereço Rua Professor José Oliveira e Costa, nº11 3420-336 Tábua
+[nome] , E.I.R.L., notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de protecção de pessoas e bens, a realizar no seu estabelecimento com a designação e endereço [morada]
 O sistema é composto por 6 câmaras, colocadas nos seguintes locais:
 Zonas internas de circulação/
 Há visualização das imagens em tempo real.
@@ -94,7 +94,7 @@ O tratamento em análise, com as limitações referidas, é adequado, pertinente
 O tratamento de dados pessoais efectuado no âmbito da videovigilância enquadra-se no conceito de vida privada, previsto no n.º 2 do artigo 7º da Lei n.º 67/98, de 26 de Outubro. O artigo 13.º do
 Decreto-Lei n.º 35/2004, de 21 de Fevereiro, constitui o fundamento que legitima a instalação destes sistemas.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, al. a), 29.º e 30.º, n.º 1.º da Lei 67/98, de 26 de Outubro, nos seguintes termos:
-Responsável Jorge Alexandre Soledade Marques , E.I.R.L.
+Responsável [nome] , E.I.R.L.
 Finalidade Protecção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso

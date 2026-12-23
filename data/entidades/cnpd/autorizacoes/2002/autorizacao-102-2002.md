@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:9754
 title: Autorização da CNPD n.º 102/2002
 short_title: null
-summary: JOSÉ MANUEL AGOSTINHO DE CAMPOS PINHEIRO ( MÉDICO - ADESÃO AO NETMÉDICO) — NETSAÚDE - Prestação de serviços de saúde
-  via Internet
+summary: '[nome] ( MÉDICO - ADESÃO AO NETMÉDICO) — NETSAÚDE - Prestação de serviços de saúde via Internet'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ MANUEL AGOSTINHO DE CAMPOS PINHEIRO ( MÉDICO - ADESÃO AO NETMÉDICO)'
+- 'Entidade: [nome] ( MÉDICO - ADESÃO AO NETMÉDICO)'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. 267/02
 AUTORIZAÇÃO N.° 1022002 1. A NETSAÚDE - Gestão e Prestação de Serviços na Área da Saúde Via INTERNET,
-SA e o Dr. José Manuel Agostinho de Campos Pinheiro vieram notificar o tratamento designado por «netmédico» e cujas condições gerais foram apreciadas pela
+SA e o Dr. [nome] vieram notificar o tratamento designado por «netmédico» e cujas condições gerais foram apreciadas pela
 Deliberação da CNPD n.º 158/2001, de 23 de Outubro.
 A NetSaúde pretende proporcionar aos seus clientes (médicos) uma plataforma aplicacional capaz de responder às necessidades profissionais de natureza médica e posterior gestão técnica do armazenamento das bases de dados por eles criadas". A
 NetSaúde permite aos médicos subscrever um serviço que consiste no fornecimento de ferramenta e gestão de todos os suportes técnicos que permitem ao médico introduzir os dados pessoais (administrativos e ficha clínica) dos seus doentes.
@@ -112,7 +111,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Assim, consigna-se, nos termos e para os efeitos do artigo 27.° e 30.º da Lei 67/98, o seguinte:
 1. Responsável: NetSaúde - Gestão e Prestação de Serviços na Área da Saúde Via
-INTERNET, SA e o Dr. José Manuel Agostinho de Campos Pinheiro 2. Categorias de dados pessoais tratados: Os indicados em anexo ao formulário.
+INTERNET, SA e o Dr. [nome] 2. Categorias de dados pessoais tratados: Os indicados em anexo ao formulário.
 3. Finalidade: prevenção, diagnóstico, prestação de cuidados de saúde e gestão dos serviços de saúde.
 4. Entidades a quem podem ser transmitidos: Não há transmissão de dados 5. Forma de exercício do direito de acesso e rectificação: Por solicitação ao médico responsável.
 6. Eventuais interconexões: Não há.
@@ -127,7 +126,7 @@ Amadeu Guerra
 Catainefarmentelastos
 Catarina Sarmento e Castro
 Aleconde Sonsafint
-Alexandre Pinheiro
+Alexandre [nome]
 Luís Lingnau da Silveira (Presidente)
 Rua de São Bento, 148 - 3.° - 1200 - 821 LISBOA — Telefone: 213 928 400 - Fax: 213 976 832
 E-mail: geral@cnpd.pt

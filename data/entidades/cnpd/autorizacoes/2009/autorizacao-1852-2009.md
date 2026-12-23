@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:15823
 title: Autorização da CNPD n.º 1852/2009
 short_title: null
-summary: ELISABETE RUTE DOS SANTOS — avaliação dos resultados e do impacto de projectos de prevenção das toxicodepências
+summary: '[nome] — avaliação dos resultados e do impacto de projectos de prevenção das toxicodepências'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ELISABETE RUTE DOS SANTOS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n° 9405/08 1852
 AUTORIZAÇÃO N° 109
-Elizabete Rute dos Santos, no âmbito da elaboração da sua tese de doutoramento, notificou à Comissão
+Elizabete [nome], no âmbito da elaboração da sua tese de doutoramento, notificou à Comissão
 Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais, de jovens de idade compreendidas entre os 12 e os 18 anos, relativo à Avaliação dos resultados e do impacto de projectos de prevenção das toxicodependências"
 Aos alunos de escolas seleccionadas dos 2º e 3° ciclos do ensino básico e do ensino secundário serão aplicados inquéritos de auto-avaliação.
 Os inquéritos são aplicados em cinco momentos, ao longo de 36 meses.
@@ -109,7 +109,7 @@ A Comissão Nacional de Protecção de Dados considera existir legitimidade para
 IV. Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados autoriza o tratamento de dados pessoais supra apreciado, nos termos dos artigos 27° nº1, 28 nº1 alínea a) e 30.º nº1 da Lei n.º 67/98, de 26 de
 Outubro, consignando-se o seguinte:
-1 - Responsável do tratamento: Elizabete Rute dos Santos 2 - Categorias de dados pessoais tratados:
+1 - Responsável do tratamento: [nome] 2 - Categorias de dados pessoais tratados:
 Código alfanumérico, dados demográficos (género, idade, ano de frequência escolar, nacionalidade, nacionalidade dos pais, escolaridade dos pais, e coabitação), respostas aos questionários relativas a consumo de substâncias psicoactivas (tabaco, álcool, haxixe, ecstasy, cocaína e outras drogas) e à qualidade de vida (saúde e actividade física, sentimentos, humor, auto-conceito, tempos livres, ambiente familiar, nível económico, relação com pares, ambiente escolar e bullying).
 3 - Finalidade: Avaliação dos resultados e do impacto de projectos de prevenção das toxicodependências".
 4 - Forma de exercício do direito de acesso e rectificação: a solicitação dos titulares, ou dos encarregados de educação nos termos supra estabelecidos, junto da investigadora.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:14256
 title: Autorização da CNPD n.º 531/2009
 short_title: null
-summary: PAULO JORGE NETO GONÇALVES — gestão de informação acerca de oportunidades de emprego para candidatura dos clientes
+summary: '[nome] — gestão de informação acerca de oportunidades de emprego para candidatura dos clientes'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: PAULO JORGE NETO GONÇALVES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,11 +79,11 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc.n.º 1297/08
 Autorização n.º53 V09
-Paulo Jorge Neto Gonçalves, empresário em nome individual, titular do NIF [número], solicitou junto da CNPD autorização para um tratamento de dados pessoais, com a finalidade de proceder à gestão de informação acerca de oportunidades de emprego para candidatura dos seus clientes. São recolhidas as seguintes categorias de dados pessoais relativas aos candidatos a emprego: Nome, morada, telefone, e-mail, sexo, filiação, data de nascimento, habilitações e experiência profissional, reunidas sob a forma de curriculum vitae.
+[nome], empresário em nome individual, titular do NIF [número], solicitou junto da CNPD autorização para um tratamento de dados pessoais, com a finalidade de proceder à gestão de informação acerca de oportunidades de emprego para candidatura dos seus clientes. São recolhidas as seguintes categorias de dados pessoais relativas aos candidatos a emprego: Nome, morada, telefone, e-mail, sexo, filiação, data de nascimento, habilitações e experiência profissional, reunidas sob a forma de curriculum vitae.
 Os dados recolhidos são pertinentes, adequados e não excessivos face à finalidade declarada (Cf. al. b) do art° 5° da Lei 67/98).
 O fundamento de legitimidade para o tratamento é, nos termos do artigo 7°, n° 2, da LPD, o consentimento do titular. Em face do exposto, a CNPD autoriza o tratamento relativo à gestão dos registos dos curricula dos candidatos a oportunidades de emprego, nos termos do artigo 30.° da Lei 67/98, de 26 de
 Outubro, nos seguintes termos:
-Responsável: Paulo Jorge Neto Gonçalves
+Responsável: [nome]
 Categoria de dados pessoais tratados: Nome, morada, telefone, e-mail, sexo, data de nascimento, habilitações e experiência profissional
 Finalidade - resposta a oportunidades de emprego para os seus clientes
 Forma de exercício do direito de acesso e rectificação - Por acesso solicitação ao responsável;

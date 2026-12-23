@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:41867
 title: Autorização da CNPD n.º 1280/2012
 short_title: null
-summary: MARIA DA PIEDADE ARVANA ALVES PAULOS — Videovigilância - Instalações - Largo da República - Vila Loçosa
+summary: '[nome] — Videovigilância - Instalações - [morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA DA PIEDADE ARVANA ALVES PAULOS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.º 7610/08
-AUTORIZAÇÃO N.º | 2v80/2012 1. Maria da Piedade Arvana Alves Paulos veio notificar os tratamentos de videovigilância no seu estabelecimento comercial. (Largo da República, 16-B, 7100 Vila Viçosa)
+AUTORIZAÇÃO N.º | 2v80/2012 1. [nome] veio notificar os tratamentos de videovigilância no seu estabelecimento comercial. (Largo da República, 16-B, 7100 Vila Viçosa)
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 1 câmara no balcão e zona de caixa registadora.
 Através da deliberação n.º 61/2004, de 19 de Abril(*), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -98,7 +98,7 @@ DE PROTECÇAO DE DADOS reconhecida ao responsável. No entanto, o tratamento de 
 Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequado, pertinente e não excessivo em relação à finalidade (artigo 5.9 n.º 1 al. c) da Lei 67/98).
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a actividade laboral segundo o artigo 20.º do Código do Trabalho (?).
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 8.9 n.º 2 e 28.9 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Maria da Piedade Arvana Alves Paulos.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.º da Lei 67/98.

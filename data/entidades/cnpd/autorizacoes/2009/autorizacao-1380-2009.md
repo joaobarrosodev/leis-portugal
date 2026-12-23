@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:15225
 title: Autorização da CNPD n.º 1380/2009
 short_title: null
-summary: MARIA DA CONCEIÇÃO ALVES DA SILVA — Videovigilância - Loja
+summary: '[nome] — Videovigilância - Loja'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA DA CONCEIÇÃO ALVES DA SILVA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:

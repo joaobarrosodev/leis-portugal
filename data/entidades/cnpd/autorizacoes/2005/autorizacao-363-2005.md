@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:7327
 title: Autorização da CNPD n.º 363/2005
 short_title: null
-summary: HELENA LUÍSA NUNES PIRES — Mestrado, Registos Biográficos
+summary: '[nome] — Mestrado, Registos Biográficos'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: HELENA LUÍSA NUNES PIRES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Proc. 915/05
 AUTORIZAÇÃON.º 363/05
 I - Dos factos
-Helena Luísa Nunes Pires, actualmente a frequentar o Curso de Mestrado de Ciências da Educação da Universidade Lusófona de Humanidades e Novas Tecnologias, solicita autorização para no âmbito da sua tese de mestrado retirar os seguintes dados do
+[nome], actualmente a frequentar o Curso de Mestrado de Ciências da Educação da Universidade Lusófona de Humanidades e Novas Tecnologias, solicita autorização para no âmbito da sua tese de mestrado retirar os seguintes dados do
 Registo Biográficos (alunos matriculados entre 1952-1960), arquivados na Escola
 Secundária Dr. Solano de Abreu, sita em Abrantes: Idade, sexo, origem geográfica do aluno, residência do aluno enquanto estudava, profissão dos pais, percurso escolar dos alunos, curso que frequentava".
 O referido trabalho tem como objectivo analisar algumas das transformações do ensino técnico em Portugal, com especial incidência na Reforma realizada em 1947/1948 neste tipo de ensino". Pretende-se, ainda, "investigar a forma como o ensino técnico, por intermédio da criação de uma escola industrial e comercial em Abrantes, contribuiu para o desenvolvimento económico e social do concelho de Abrantes".
@@ -121,7 +121,7 @@ COMISSAO NACIONAL
 DE PROTECÇÃO DE DADOS
 Deve a requerente, no prazo 10 dias, enviar à CNPD o modelo de declaração de consentimento em falta.
 Nos termos do artigo 29° da Lei n.º 67/98, de 26 de Outubro, consigna-se o seguinte:
-1. Responsável pelo tratamento: Helena Luísa Nunes Pires 2. Finalidade do tratamento: elaboração de uma tese de mestrado.
+1. Responsável pelo tratamento: [nome] 2. Finalidade do tratamento: elaboração de uma tese de mestrado.
 3. Categoria de Dados: os acima indicados.
 4. Comunicação de dados: não há.
 5. Entidade encarregue do processamento: o responsável.
@@ -133,7 +133,7 @@ Nos termos do artigo 29° da Lei n.º 67/98, de 26 de Outubro, consigna-se o seg
 Notifique-se a requerente em conformidade.
 Lisboa, k
 • de Julho de 2005
-Ana Luísa Geraldes (relatora)
+Ana [nome] Geraldes (relatora)
 Rua de São Bento, 148 - 3.° — 1200-821 LISBOA — Telefone: 213 928 400 - Fax: 213 976 832
 E-mail: geral@cnpd.pt
 Internet: http://www.cnpd.pt

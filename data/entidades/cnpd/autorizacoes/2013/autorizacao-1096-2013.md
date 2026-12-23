@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:51407
 title: Autorização da CNPD n.º 1096/2013
 short_title: null
-summary: JOSÉ MANUEL VENTURA GATO — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ MANUEL VENTURA GATO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processos n° 177/09 1
 AUTORIZAÇÃO N.° / 096 12013
-José Manuel Ventura Gato veio notificar um tratamento de dados de videovigilância no restaurante e residencial «O Gato» sito na Praça da Liberdade, 13 7200-.370
+[nome] veio notificar um tratamento de dados de videovigilância no restaurante e residencial «O [nome]» sito na [morada]
 Reguengos de Monsaraz.
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 3 câmaras no restaurante, área de café e entrada da residencial.
@@ -106,7 +106,7 @@ Não se autoriza a recolha de imagens na zona de mesas do restaurante nem na zon
 Contudo a CNPD ressalva a possibilidade de recolocação das câmaras para que se capte apenas o balcão de atendimento (área café) e entradas (área café e restaurante)
 sem que se capte nunca as zonas de mesas dos locais supra enunciados.
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 7.°, n.º 2 e 28.°, n.° 1, alínea a), da LPD) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - José Manuel Ventura Gato.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da LPD.

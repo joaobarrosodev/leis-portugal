@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:54904
 title: Autorização da CNPD n.º 4553/2013
 short_title: null
-summary: ANTÓNIO NUNES GOMES — Videovigilância -Instalações -Rua 25 de Abril nº 12 - Celorico da Beira
+summary: '[nome] — Videovigilância -Instalações -[morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANTÓNIO NUNES GOMES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.° 1804/10
 AUTORIZAÇÃO N.º 4553 12013
-António Nunes Gomes veio notificar o tratamento de videovigilância a realizar no seu estabelecimento sito na Rua 25 de Abril, n.º12 - B em Celorico da Beira.
+[nome] veio notificar o tratamento de videovigilância a realizar no seu estabelecimento sito na [morada].
 A empresa declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 2 câmaras que abrangem as seguintes áreas: balcão de atendimento e interior da loja.
 Através da deliberação n.º 61/2004, de 19 de abril('), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -102,7 +102,7 @@ Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequad
 Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de atos ilícitos - tarefa que é desempenhada na prossecução do interesse público, em complementaridade e subsidiariedade face às competências das forças e serviços de segurança - podendo a informação recolhida vir a ser utilizada como prova da infração. O que está em causa na utilização destes meios é assegurar a dissuasão, sempre com o conhecimento das pessoas e com proteção dos seus direitos fundamentais, bem como registar e documentar a eventual prática de infrações.
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a atividade laboral segundo o artigo 20.° do Código do Trabalho (2).
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 7.° n.º 2 e 28.°, n.° 1 alínea a) da LPD) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo Tratamento - António Nunes Gomes.
+1. Responsável pelo Tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da LPD.

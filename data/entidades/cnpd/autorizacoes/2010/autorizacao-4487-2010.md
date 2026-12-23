@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:25694
 title: Autorização da CNPD n.º 4487/2010
 short_title: null
-summary: JOÃO MARIA BASILIO (JMB CAFÉS) — Videovigilância - Loja - Gare do Oriente - Loja 301-G
+summary: '[nome] (JMB CAFÉS) — Videovigilância - Loja - Gare do Oriente - Loja 301-G'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOÃO MARIA BASILIO (JMB CAFÉS)'
+- 'Entidade: [nome] (JMB CAFÉS)'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSAO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.° 629/09
-AUTORIZAÇÃO N.º 448|/2010 1. A João Maria Basílio (J.M.B. Cafés) veio notificar os tratamentos de videovigilância. (Gare do Oriente - Loja 301- G)
+AUTORIZAÇÃO N.º 448|/2010 1. A [nome] (J.M.B. Cafés) veio notificar os tratamentos de videovigilância. (Gare do Oriente - Loja 301- G)
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 4 câmaras na cozinha (direccionadas para o forno e porta de acesso) e na área frontal do café.
 Através da deliberação n.° 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -99,7 +99,7 @@ As imagens não podem servir para controlo do desempenho profissional dos trabal
 Contudo ressalva-se a possibilidade de recolocação das câmaras para que se capte apenas o forno e os acessos ao exterior sem que se captem os trabalhadores no exercício da sua actividade profissional e neste caso apenas se autoriza a recolha de imagem e não a recolha de som.
 Contempla-se ainda a possibilidade de captação de imagens no interior da cozinha fora do horário normal de funcionamento do estabelecimento comercial, isto é, em princípio, no horário nocturno.
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - João Maria Basílio (J.M.B. Cafés).
+1. Responsável pelo tratamento - [nome] (J.M.B. Cafés).
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:6350
 title: Autorização da CNPD n.º 185/2006
 short_title: null
-summary: CLÁUDIA MANUELA NUNES ALEIXO (FARMÁCIA MARTINS) — Videovigilância, farmácia
+summary: '[nome] (FARMÁCIA MARTINS) — Videovigilância, farmácia'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CLÁUDIA MANUELA NUNES ALEIXO (FARMÁCIA MARTINS)'
+- 'Entidade: [nome] (FARMÁCIA MARTINS)'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.° 2150/2005
-AUTORIZAÇÃON.° (85 12006 1. Cláudia Nunes Aleixo (Farmácia Martins) veio notificar o tratamento de videovigilância instalado na sua farmácia sita na Calçada da Estrela, 167, 1200-662, em
+AUTORIZAÇÃON.° (85 12006 1. [nome] (Farmácia Martins) veio notificar o tratamento de videovigilância instalado na sua farmácia sita na [morada]
 Lisboa.
 Segundo as informações fornecidas e constantes do respectivo processo, o sistema de videovigilância é composto por 4 câmaras fixas que procedem à captação e gravação de imagem, visando a protecção de pessoas e bens (cfr. Folhas 1 a 4 do processo).
 Através da deliberação n.º 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -106,7 +106,7 @@ Internet: http://www.cnpd.pt
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Cláudia Manuela Nunes Aleixo (Farmácia Martins).
+1. Responsável pelo tratamento - [nome] (Farmácia Martins).
 2. Características do tratamento - Sistema de circuito fechado CCTV composto por 4 câmaras de vídeo fixas e a cores que procedem à captação e gravação de imagem.
 3. Finalidade - Protecção de pessoas e bens 4. Destinatário dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 5. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98.

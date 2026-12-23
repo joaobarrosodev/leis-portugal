@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:32357
 title: Autorização da CNPD n.º 5680/2011
 short_title: null
-summary: AUGUSTO MOITA FERREIRA (CHARRUA BAR) — Videovigilância - Bar - Rua do Rossio - Aguada de Baixo
+summary: '[nome] (CHARRUA BAR) — Videovigilância - Bar - Rua do Rossio - Aguada de Baixo'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: AUGUSTO MOITA FERREIRA (CHARRUA BAR)'
+- 'Entidade: [nome] (CHARRUA BAR)'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.° 2386/09
-AUTORIZAÇÃO N.º 5680 /2011 1. Augusto Moita Ferreira - Charrua Bar. veio notificar os tratamentos de videovigilância. (Rua do Rossio n°133 - Aguada de Baixo)
+AUTORIZAÇÃO N.º 5680 /2011 1. [nome] - Charrua Bar. veio notificar os tratamentos de videovigilância. (Rua do Rossio n°133 - Aguada de Baixo)
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 4 câmaras na zona de entrada, balcão e salão (incluindo zona de mesas).
 Através da deliberação n.° 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -101,7 +101,7 @@ Porém a CNPD ressalva a possibilidade de captação de imagens nos acessos ao s
 Possibilita-se, ainda, a captação de imagens no interior do salão (zona de mesas) fora do horário normal de funcionamento.
 De igual modo não se autoriza a recolha de imagens sobre a via pública pelo que as câmaras devem ser redireccionadas de forma a captar apenas a propriedade e acessos à propriedade da entidade sem que se capte nunca a via pública.
 Considera-se, por isso, legitimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.º 2 e 28.º n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Augusto Moita Ferreira - Charrua Bar.
+1. Responsável pelo tratamento - [nome] - Charrua Bar.
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 (2) No mesmo sentido ver Acórdão do STJ Processo n.° 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:67093
 title: Autorização da CNPD n.º 6753/2014
 short_title: null
-summary: António Bernardo Albuquerque Pereira Oliveira Faria — Estudos clinicos observacionais (não intervent).
+summary: '[nome] — Estudos clinicos observacionais (não intervent).'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: António Bernardo Albuquerque Pereira Oliveira Faria'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 6733/2014
 I. Do Pedido
-António Bernardo Albuquerque Pereira Oliveira Faria notificou um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional relativo a histopatologia renal de pacientes com nefropatia por IgA.
+[nome] notificou um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional relativo a histopatologia renal de pacientes com nefropatia por IgA.
 Esclareceu que o presente estudo se insere no contexto de uma bolsa de investigação da Sociedade Europeia de Nefrologia e se desenvolve em dois centros: Unidade de
 Investigação e Desenvolvimento em Nefrologia da Faculdade de Medicina do Porto e na Division of Nephrology da University Medical Center Groningen.
 O objetivo do estudo consiste na análise do valor do diagnóstico e prognóstico de proteínas em amostras biológicas (soro, urina, fluido peritoneal) relativamente a doenças renais determinadas.
@@ -106,7 +106,7 @@ LPD), para finalidades determinadas, explícitas e legítimas (cf. alínea b) do
 Da Conclusão
 Assim, nos termos das disposições conjugadas do n.° 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da LPD, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento António Bernardo Albuquerque Pereira Oliveira Faria
+Responsável pelo tratamento [nome]
 Finalidade: Estudo observacional relativo a histopatologia renal de pacientes com nefropatia por IgA.
 Categoria de Dados pessoais tratados: código de participante, dados relativos à patologia, tratamento, história médica, terapêutica e resultados das análises das amostras biológicas.
 Entidades a quem podem ser comunicados: Não há.

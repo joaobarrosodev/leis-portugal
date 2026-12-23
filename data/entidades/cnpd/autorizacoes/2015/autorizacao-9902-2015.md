@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:82937
 title: Autorização da CNPD n.º 9902/2015
 short_title: null
-summary: TERESA MARIA ARAÚJO DA CUNHA — Gestão de Processos Clínicos
+summary: '[nome] — Gestão de Processos Clínicos'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: TERESA MARIA ARAÚJO DA CUNHA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON: 9902/2015
 I - O Pedido
-TERESA MARIA ARAÚJO DA CUNHA, Av. José Ferreira da Cruz, Ed. S. Luís, 4580-561 Vilela PRD, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de gestão de processos clínicos.
+[nome], [morada], notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de gestão de processos clínicos.
 Os dados pessoais objeto de registo são os seguintes: nome, data de nascimento, telefone, número de utente, morada, tratamentos efetuados.
 Os dados são recolhidos de forma direta, presencialmente.
 Não se verifica comunicação de dados a terceiros.
@@ -118,7 +118,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 Processo n° 12577/2015 | 3
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
-Responsável: TERESA MARIA ARAUJO DA CUNHA;
+Responsável: [nome];
 Finalidade: gestão de processos clínicos;
 Categorias de dados pessoais tratados: nome, data de nascimento, telefone, número de utente, morada, tratamentos efetuados.
 Comunicação de dados: não se verifica;

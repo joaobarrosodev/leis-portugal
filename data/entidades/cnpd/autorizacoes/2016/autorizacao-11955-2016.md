@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:98055
 title: Autorização da CNPD n.º 11955/2016
 short_title: null
-summary: 'Bruno Victoria de Faria Braz — Finalidade: Investigação para obtenção do grau de Doutoramento em Psicologia Clinica
-  - Psicologia da…'
+summary: '[nome] — Finalidade: Investigação para obtenção do grau de Doutoramento em Psicologia Clinica - Psicologia da…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Bruno Victoria de Faria Braz'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 11955 12016
 I. Pedido
-Bruno Victoria de Faria Braz, no âmbito de Doutoramento Inter-Universitário em
+[nome], no âmbito de Doutoramento Inter-Universitário em
 Psicologia Clínica - Psicologia da Família e Intervenção Sistémica das Universidade de Coimbra e de Lisboa, notificou à Comissão Nacional de Protecção de Dados (CNPD), um tratamento de dados pessoais com a finalidade de realização de um estudo intitulado "Ser Pais".
 Trata-se de investigação que pretende avaliar a eficácia de um programa de educação parental, o Programa Parenting Wisely - Urban Teens (PW - UT).
 Os participantes no estudo serão pais de alunos, diretores de turma e os alunos de 3.° ciclo de escolas de seis agrupamentos de escolas dos concelhos de Caldas da
@@ -124,7 +123,7 @@ A informação tratada é recolhida de forma lícita (cf. alínea a) do n.° 1 d
 LPD), para finalidades determinadas, explícitas e legítimas (cf. alínea b) do mesmo artigo).
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra -apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.° 1 do artigo 30.° da LPDP consignando-se o seguinte:
-Responsável pelo tratamento: Bruno Victoria de Faria Braz;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo "Ser Pais"";
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

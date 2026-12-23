@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:57921
 title: Autorização da CNPD n.º 7326/2013
 short_title: null
-summary: 'YUNJIE XU — Finalidade Protecção de Pessoas e Bens Instalado em: LISBOA Formulário de Video Genérica Processo VideoVigilância
+summary: '[nome] — Finalidade Protecção de Pessoas e Bens Instalado em: LISBOA Formulário de Video Genérica Processo VideoVigilância
   - criado electrónicamente pelos formulários…'
 jurisdiction: regulator
 territory: null
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: YUNJIE XU'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ Proc.6669/11 1
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N° 3 26/2013
-Yunjie Xu veio notificar o tratamento de videovigilância a realizar no seu estabelecimento comercial sito no Largo 5 de Outubro, n.º17 em Lisboa.
+[nome] veio notificar o tratamento de videovigilância a realizar no seu estabelecimento comercial sito no [morada].
 Não existe Comissão de Trabalhadores.
 Pretende-se colocar 8 câmaras que abrangem toda a área do estabelecimento.
 Não há visualização de imagens em tempo real.
@@ -88,7 +88,7 @@ Não há transmissão de imagens para o exterior do local da instalação do sis
 Verifica-se que a utilização do sistema agora notificado se destina a assegurar a «proteção de pessoas e bens». Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de atos ilícitos.
 Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequado, pertinente e não excessivo em relação à finalidade (artigo 5.°, n.° 1, alínea c), da Lei n.º 67/98, de 26 de outubro - LPD).
 Considera-se, por isso, legítimo o tratamento (artigo 7.°, n.° 2 e 28.°, n.° 1, alinea a), da LPD), que se autoriza nos seguintes termos:
-1. Responsável pelo tratamento - Yunjie Xu.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Comunicação de dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da LPD.

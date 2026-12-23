@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:49024
 title: Autorização da CNPD n.º 8851/2012
 short_title: null
-summary: Hugo Medina Corte Real — Prescrição eletrónica
+summary: '[nome] — Prescrição eletrónica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Hugo Medina Corte Real'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -79,7 +79,7 @@ COMISSÃONAaONAL
 DEPROTECÇÃO DEDADOS
 AUTORIZAÇÃO N° 83sr) /2012
 I. Pedido de autorização
-Hugo Medina Corte Real notificou à CNPD um tratamento de dados pessoais decorrente do registo da informação no processo clínico eletrónico de toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes ações em todos os sectores e etapas de atendimento do utente, nas quais se incluem:
+[nome] notificou à CNPD um tratamento de dados pessoais decorrente do registo da informação no processo clínico eletrónico de toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes ações em todos os sectores e etapas de atendimento do utente, nas quais se incluem:
 a) Registo clínico;
 b) Prescrição medicamentosa através de receita eletrónica;
 c) Gestão de consultas;
@@ -139,7 +139,7 @@ III. Decisão
 Deste modo, aCNPD autoriza otratamento de dados- cf. n.o2,e n.04doartigo 7.°,aI.
 a) do n.o1do 28.°, aI.b)do n.o1do23.° eart.30° da Lein.o67/98, de 26 deOutubro-com ascondições acima referidas.
 Termos dotratamento:
-1.Responsável: Hugo Medina Corte Real 2. Categorias de dados pessoais tratados: n.Ode processo, nome, sexo, data de nascimento, morada, estado civil, profissão, filiação, habilitações literárias, n.Ode
+1.Responsável: [nome] 2. Categorias de dados pessoais tratados: n.Ode processo, nome, sexo, data de nascimento, morada, estado civil, profissão, filiação, habilitações literárias, n.Ode
 SI/Passaporte/Carta deCondução, NIF,n.ode utente, subsistema de saúde, seguro de saúde, regime de comparticipação medicamentosa/isenção, dados clínicos (anamnese, história clínica, exame físico, diagnóstico, prognóstico, MCD, terapêutica, dados sobre os medicamentos prescrito, número da Ordem dos Médicos do prescritor, código do local de prescrição e dados da receita - número da receita, data da prescrição, tipo de receita - renovável/ não renovável - notas e avaliação de enfermagem, alta, pareceres médicos, processo cirúrgico). São ainda registados os dados demarcação deconsultas edefaturação.
 3. Finalidade: Gestão do processo clínico eprescrição medicamentosa eletrónica.
 4. Entidades aquem podem sertransmitidos:

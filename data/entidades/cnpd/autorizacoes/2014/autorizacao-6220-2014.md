@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:66525
 title: Autorização da CNPD n.º 6220/2014
 short_title: null
-summary: Tiago Gil Rodrigues Oliveira — Estudo sobre o Sindrome Antifosfolípido (SAF) - determinação de novos "autoanticorpos
-  diretamente dirigidos a fosfolípidos…
+summary: '[nome] — Estudo sobre o Sindrome Antifosfolípido (SAF) - determinação de novos "autoanticorpos diretamente dirigidos
+  a fosfolípidos…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Tiago Gil Rodrigues Oliveira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 6220 /2014
 I. Pedido
-Tiago Gil Rodrigues Oliveira, notificou à Comissão Nacional de Proteção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo sobre o Síndrome Antifosfolípido (SAF) - determinação de novos "autoanticorpos diretamente dirigidos a fosfolípidos".
+[nome], notificou à Comissão Nacional de Proteção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo sobre o Síndrome Antifosfolípido (SAF) - determinação de novos "autoanticorpos diretamente dirigidos a fosfolípidos".
 O objectivo do estudo consiste em determinar através de testes laboratoriais diferentes dos usados nos laboratórios de análises clínicas se existem anticorpos específicos contra determinados tipos de fosfolípidos.
 O estudo irá conter dados de aproximadamente 30 adultos (idade superior a 18 anos)
 com diagnóstico de Síndrome Antifosfolípido ou Lúpus Eritmatoso Sistémico, acompanhados em consulta ou observados no internamento, que sejam pacientes do
@@ -119,7 +119,7 @@ A informação tratada é recolhida de forma lícita (art.° 5.°, n.º1 alínea
 O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.º 1 do artigo 30.° da LPD, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, consignando-se o seguinte:
-Responsável pelo tratamento: Tiago Gil Rodrigues Oliveira;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo sobre o Síndrome Antifosfolípido (SAF) - determinação de novos "autoanticorpos diretamente dirigidos a fosfolípidos";
 Categoria de Dados pessoais tratados: código do doente; data do diagnóstico; sexo;
 idade; história clínica; dados antropométricos e tensão arterial; antecedentes clínicos prévios ao diagnóstico de SAF; manifestações de SAF; amostra de sangue; estudo de auto-anticorpos; outras doenças auto-imunes; terapêutica habitual; resultados laboratoriais;

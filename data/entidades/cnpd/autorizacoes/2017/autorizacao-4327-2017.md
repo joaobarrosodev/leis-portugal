@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:104205
 title: Autorização da CNPD n.º 4327/2017
 short_title: null
-summary: Sara Teixeira Teixeira — Tese de Mestrado
+summary: '[nome] — Tese de Mestrado'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Sara Teixeira Teixeira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processo n. 4825/2017 | 1 /
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 4327 12017 1. Pedido
-Sara Teixeira Teixeira, no âmbito de Mestrado Integrado em Ciências da Educação -
+[nome], no âmbito de Mestrado Integrado em Ciências da Educação -
 Educação Especial na Universidade Fernando Pessoa notificou à Comissão Nacional de
 Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo subordinado ao tema "Inclusão da criança com doença oncológica: perceção de pais e professores".
 O objetivo principal do estudo consiste em perceber e descrever o contributo da escola e dos seus intervenientes no desenvolvimento global da criança com doença oncológica, através de entrevistas a professores e encarregados de educação.
@@ -112,7 +112,7 @@ A informação tratada é recolhida de forma lícita (cf. alínea a) do n.° 1 d
 Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.º 1 do artigo 30.° da
 LPDP, e ainda da condição acima referida, consignando-se o seguinte:
-Responsável pelo tratamento: Sara Teixeira Teixeira;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo subordinado ao tema "Inclusão da criança com doença oncológica:
 perceção de pais e professores";
 Categoria de Dados pessoais tratados: voz;

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:79010
 title: Autorização da CNPD n.º 6081/2015
 short_title: null
-summary: Dr. João Maia Silva — Estudo do efeito da aplicação tópica de fotoliase na prevenção e tratamento do campo de cancerização
+summary: Dr. [nome] — Estudo do efeito da aplicação tópica de fotoliase na prevenção e tratamento do campo de cancerização
   induzido pela radiação ultreavioleta na pele - Estudo ERYFOTONA.
 jurisdiction: regulator
 territory: null
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Dr. João Maia Silva'
+- 'Entidade: Dr. [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 60S1 12015
 I. Pedido
-João Maia Silva notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um "Estudo do efeito da aplicação tópica de fotoliase na prevenção e tratamento do campo de cancerização induzido pela radiação ultravioleta na pele - Estudo ERYFOTONA".
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um "Estudo do efeito da aplicação tópica de fotoliase na prevenção e tratamento do campo de cancerização induzido pela radiação ultravioleta na pele - Estudo ERYFOTONA".
 A entidade encarregue do processamento da informação é a KeyPoint, Consultoria
 Científica, com a qual deve a responsável celebrar o contrato previsto no artigo 14.° da
 Lei n.° 67/98, de 26 de Outubro (Lei de Proteção de Dados - LPD).
@@ -123,7 +123,7 @@ O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 Uma vez conhecidos os centros onde o estudo vai decorrer, deve o responsável informar a CNPD dos mesmos.
 III. Conclusão
 Assim, nos termos das disposições conjugadas do n.° 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.º da Lei de Proteção de Dados, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: João Maia Silva;
+Responsável pelo tratamento: [nome];
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213 976832 www.cnpd.pt 21 393 00 39

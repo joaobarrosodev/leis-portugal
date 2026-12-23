@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:37939
 title: Autorização da CNPD n.º 11225/2011
 short_title: null
-summary: Dra. Mercedes Fernandez Gacio — estudo observacional para avaliação de dor pós-operatória em doentes submetidas a
-  cirurgia major de mama com utilização de bloqueio paravertebral e anestesia geral ou anestesia geral.
+summary: Dra. [nome] — estudo observacional para avaliação de dor pós-operatória em doentes submetidas a cirurgia major de
+  mama com utilização de bloqueio paravertebral e anestesia geral ou anestesia geral.
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Dra. Mercedes Fernandez Gacio'
+- 'Entidade: Dra. [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇÃO DE DADOS
 Processo n.º 8357/2011
 AUTORIZAÇÃON: / 1225 12011
 I. Do Pedido
-Mercedes Fernandez Gacio notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliação de dor pós-operatória em doentes submetidas a cirurgia major de mama com utilização de bloqueio paravertebral e anestesia geral ou anestesia geral.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliação de dor pós-operatória em doentes submetidas a cirurgia major de mama com utilização de bloqueio paravertebral e anestesia geral ou anestesia geral.
 A entidade encarregue do processamento da informação é a KeyPoint Consultoria Científica,
 Lda., com a qual deve a responsável celebrar o contrato previsto no artigo 14.° da Lei n.º 67/98, de 26 de Outubro.
 Serão incluídas no estudo as doentes com cancro da mama, submetidas a cirurgia de ressecção major, com idades compreendidas entre os 18 e os 65 anos e com uma classificação de risco anestético I-II.
@@ -108,7 +108,7 @@ O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 Da Conclusão
 Assim, de acordo com as disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: Mercedes Fernandez Gacio
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliação de dor pós-operatória em doentes submetidas a cirurgia major de mama com utilização de bloqueio paravertebral e anestesia geral ou anestesia geral.
 Categoria de Dados pessoais tratados: código do doente, dados demográficos (idade, sexo, peso, altura IMC), diagnóstico, ASA, PAM, escala de ansiedade/depressão, avaliação operatória e avaliações pós-operatórias.
 Entidades a quem podem ser comunicados: Não há.

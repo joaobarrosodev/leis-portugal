@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:71219
 title: Autorização da CNPD n.º 10856/2014
 short_title: null
-summary: Cecília Georgina Domingues Gonçalves Barros — Estudo observacional denominado "Alunos com perturbação do espetro
-  do autismo (PEA) e bullying em contexto escolar".
+summary: '[nome] — Estudo observacional denominado "Alunos com perturbação do espetro do autismo (PEA) e bullying em contexto
+  escolar".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Cecília Georgina Domingues Gonçalves Barros'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N° /0956 12014
 I. Pedido
-Cecília Georgina Domingues Gonçalves Barros, no âmbito do seu Mestrado em
+[nome], no âmbito do seu Mestrado em
 Ciências da Educação, notificou à Comissão Nacional de Protecção de Dados (CNPD)
 um tratamento de dados pessoais com a finalidade de realização de um estudo observacional denominado "Alunos com Perturbação do Espetro do Autismo (PEA) e
 Bullying em Contexto Escolar*.
@@ -120,7 +120,7 @@ LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) d
 As gravações deverão ser guardadas de modo a que seja garantida a segurança dos dados, em local de acesso reservado.
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n. ° 1 do artigo 28. ° e do n.° 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Cecília Georgina Domingues Gonçalves Barros;
+Responsável pelo tratamento: [nome];
 Finalidade: Estudo observacional sobre Alunos com Perturbação do Espetro do
 Autismo (PEA) e Bullying em Contexto Escolar";
 Categoria de Dados pessoais tratados: voz; sexo; idade; habilitações académicas; ano de escolaridade (para os alunos);profissão; função desempenhada; convicções filosóficas; vida privada; dados de saúde; vida profissional; experiências profissionais;

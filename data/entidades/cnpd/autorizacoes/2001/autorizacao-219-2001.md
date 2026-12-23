@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:9899
 title: Autorização da CNPD n.º 219/2001
 short_title: null
-summary: ANA ISABEL GARCIA RODRIGUES HORTA — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANA ISABEL GARCIA RODRIGUES HORTA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,14 +79,14 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.º 926/2001
 AUTORIZAÇÃO N.º 219/2001
-Ana Isabel Garcia Rodrigues Horta, empresária em nome individual, vem notificar a CNPD da recolha de imagens com vista a garantir a segurança das instalações do estabelecimento comercial "Bazar", sito à Rua da Barquinha, lote 4, Vila Nova da
+[nome], empresária em nome individual, vem notificar a CNPD da recolha de imagens com vista a garantir a segurança das instalações do estabelecimento comercial "Bazar", sito à [morada]
 Barquinha, assegurando a protecção de pessoas e bens.
 As imagens são recolhidas por quatro câmaras, sendo feita a gravação pelo período de sete dias e sem que haja qualquer tratamento posterior. As imagens só poderão ser utilizadas nos termos previstos na lei, não se procedendo a qualquer outro tipo de comunicação (n°. 7 da Declaração).
 A recolha e tratamento de dados faz-se nos termos da lei (DL 231/98, de 22 de Julho), sendo necessário assegurar o direito de informação, nos termos estabelecidos no artigo 12.º n.º 3 do referido diploma, através da inclusão de um texto - em local bem visível - com os seguintes dizeres: «Para sua protecção este local encontra-se sob vigilância de um circuito fechado de televisão».
 A notificante informa que tem estes avisos afixados (n.° 12 da Declaração).
 A CNPD conhece da notificação do tratamento (cf. art. 4.° n.º 4, 27.° n.º 1 e 29.° da
 Lei 67/98, de 26 de Outubro), estabelecendo o seguinte:
-1. Responsável: Ana Isabel Garcia Rodrigues Horta.
+1. Responsável: [nome].
 2. Categorias de dados pessoais tratados: Gravação de imagem nos locais indicados no n°. 3 da Declaração, nas instalações do estabelecimento supra citado.
 3. Finalidade: Segurança das instalações e protecção de pessoas e bens (n. 12 da
 Declaração).

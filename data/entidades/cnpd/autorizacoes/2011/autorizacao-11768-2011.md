@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:38594
 title: Autorização da CNPD n.º 11768/2011
 short_title: null
-summary: Manuel Serafim Rodrigues Barbosa Moreira — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Manuel Serafim Rodrigues Barbosa Moreira'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,8 +76,7 @@ validation:
 
 Processo n.º 15629/ 2011
 AUTORIZAÇÃO N.º 11768/ 2011
-Manuel Serafim Rodrigues Barbosa Moreira, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de protecção de pessoas e bens, a realizar no endereço Av. Dr
-Fernando Aroso nº 901 4450-666 Leça da Palmeira
+[nome], notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de protecção de pessoas e bens, a realizar no endereço [morada]
 O sistema é composto por 4 câmaras, colocadas nos seguintes locais:
 Áreas comuns/ Acesso a elevadores/ Garagens/
 Não há visualização das imagens em tempo real.
@@ -93,12 +92,11 @@ Decreto-Lei n.º 35/2004, de 21 de Fevereiro, constitui o fundamento que legitim
 1 Disponível em www.cnpd.pt/bin/orientacoes/principiosvideo.htm
 
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, al. a), 29.º e 30.º, n.º 1.º da Lei 67/98, de 26 de Outubro, nos seguintes termos:
-Responsável Manuel Serafim Rodrigues Barbosa Moreira
+Responsável [nome]
 Finalidade Protecção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso
-Por solicitação Presencial/ ao responsável no seguinte endereço/contacto: Av. Dr Fernando Aroso nº 901 4450-666
-Leça da Palmeira
+Por solicitação Presencial/ ao responsável no seguinte endereço/contacto: [morada]
 Comunicação das imagens
 As imagens só podem ser transmitidas no termos da lei processual penal.
 Detectada a eventual infracção penal, o responsável deverá, juntamente com a participação, enviar à autoridade judiciária ou ao órgão de polícia criminal competentes as imagens recolhidas.

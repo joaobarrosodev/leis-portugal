@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:44243
 title: Autorização da CNPD n.º 4066/2012
 short_title: null
-summary: Augusto Manuel da Costa Faustino — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Augusto Manuel da Costa Faustino'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Processo n.º 2004/2012
 AUTORIZAÇÃO N.° 4066 12012
 I. Do Pedido
-Augusto Manuel da Costa Faustino notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um "Estudo observacional da prevalência e impacto clínico de anemia e diminuição da hemoglobina com a utilização de Anti-inflamatórios não esteroides (AINES) em contexto clínico".
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um "Estudo observacional da prevalência e impacto clínico de anemia e diminuição da hemoglobina com a utilização de Anti-inflamatórios não esteroides (AINES) em contexto clínico".
 Serão incluídos no estudo aproximadamente 750 indivíduos de ambos os sexos, diagnosticados com osteoartrose, seguidos na Clínica de Reumatologia de Lisboa.
 O estudo implica a recolha de dados do processo clínico pelo médico assistente.
 O médico assistente, investigador no estudo, solicitará consentimento informado, cuja declaração será arquivada no processo clínico dos doentes.
@@ -105,7 +105,7 @@ III. Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Augusto Manuel da Costa Faustino
+Responsável pelo tratamento: [nome]
 Finalidade: "Estudo observacional da prevalência e impacto clínico de anemia e diminuição da hemoglobina com a utilização de Anti-inflamatórios não esteroides (AINES) em contexto clínico".
 Categoria de Dados pessoais tratados: código do participante, dados demográficos (idade, sexo, estado profissional ativo/inativo/reformado pela doença reumática), diagnóstico reumatológico, localização da osteoporose, duração da doença, sintomas de Gi, terapêutica com AINES, outras terapêuticas, efeitos adversos, resultados de análises laboratoriais, registo de dias de baixa pela doença e outros registos de qualidade de vida.
 Entidades a quem podem ser comunicados: Não há.

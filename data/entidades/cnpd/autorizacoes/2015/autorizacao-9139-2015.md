@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:82279
 title: Autorização da CNPD n.º 9139/2015
 short_title: null
-summary: Sara Morgadinho Lopes — Estudo sobre a linguagem dos rececionistas em Portugal.
+summary: '[nome] — Estudo sobre a linguagem dos rececionistas em Portugal.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Sara Morgadinho Lopes'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 9/39 12015
 I. Pedido
-Sara Morgadinho Lopes, no âmbito de tese de Doutoramento em Linguística pela
+[nome], no âmbito de tese de Doutoramento em Linguística pela
 Universidade do Porto e Universidade de Aix-Marseille, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais para realização de um estudo sobre a linguagem dos rececionistas em Portugal.
 Através desta investigação a responsável pretende criar um programa de ensino do português da hotelaria dirigido a estrangeiros que queiram trabalhar em turismo nos seus países de origem, de modo a que possam receber os clientes lusófonos em língua portuguesa.
 A participação no estudo consistirá na realização de uma entrevista a 5 rececionistas e a 5 outros profissionais de hotelaria, observação de 10 diálogos entre rececionista e cliente e aplicação de inquéritos a 30 rececionistas. A responsável pretende proceder a gravação em formato audio.
@@ -120,7 +120,7 @@ As entrevistas devem ser realizadas de modo a não identificarem o entrevistado,
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.° 1 do artigo 28.° e do n.
 ° 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Sara Morgadinho Lopes;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo sobre a linguagem dos rececionistas em Portugal com gravação sonora de entrevistas;
 Categoria de Dados pessoais tratados: voz; idade; profissão; formação; local onde trabalha.
 Entidades a quem podem ser comunicados: Não há.

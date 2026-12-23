@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:9823
 title: Autorização da CNPD n.º 57/2002
 short_title: null
-summary: MANUEL ANTÓNIO RODRIGUES MORAIS — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MANUEL ANTÓNIO RODRIGUES MORAIS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,14 +79,13 @@ COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.° 931/2001
 AUTORIZAÇÃO N.°S7/2002
-Manuel António Rodrigues Morais vem notificar a CNPD da recolha de imagens com vista à segurança das instalações e protecção de pessoas e bens.
+[nome] vem notificar a CNPD da recolha de imagens com vista à segurança das instalações e protecção de pessoas e bens.
 As imagens são recolhidas por4 câmaras (fixas), sendo feita a gravação pelo período de 7 dias e sem que haja qualquer tratamento posterior. As imagens só poderão ser utilizadas nos termos previstos na lei.
 A recolha e tratamento de dados faz-se nos termos da lei (DL 231/98, de 22 de Julho), sendo necessário assegurar o direito de informação, nos termos estabelecidos no artigo 12.° n.º 3 do referido diploma, através da inclusão de um texto - em local bem visível -com os seguintes dizeres: «Para sua protecção este local encontra-se sob vigilância de um circuito fechado de televisão».
-Manuel António Rodrigues Morais informa que tem estes avisos afixados.
+[nome] informa que tem estes avisos afixados.
 A CNPD autoriza o tratamento (cf. art. 4.° n.º 4, 27.º n.° 1, 28.° n.º 1 alínea a) e 29.° da
 Lei 67/98, de 26 de Outubro), consignando-se o seguinte:
-1. Responsável: Manuel António Rodrigues Morais 2. Categorias de dados pessoais tratados: Gravação de imagem nos locais indicados no quadro 3 do formulário e respectivo anexo com a planta do estabelecimento -secção da montra (máquinas), secção ferramentas, secção da caixa (pagamentos) e secção de electrodomésticos.. na casa Morais, na Praça 5 de Outubro, em Vila
-Verde. CP 4730-731.
+1. Responsável: [nome] 2. Categorias de dados pessoais tratados: Gravação de imagem nos locais indicados no quadro 3 do formulário e respectivo anexo com a planta do estabelecimento -secção da montra (máquinas), secção ferramentas, secção da caixa (pagamentos) e secção de electrodomésticos.. na [morada].
 3. Finalidade: Segurança das instalações e protecção de pessoas e bens.
 4. Entidades a quem podem ser transmitidos: Não há transmissão de dados. Os
 Rua de São Bento, 148 - 3.° - 1200 - 821 LISBOA — Telefone: 213 928 400 - Fax: 213 976 832
