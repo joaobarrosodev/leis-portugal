@@ -96,7 +96,7 @@ def test_estado_sem_chave_pede_o_assistente(servico):
     estado, corpo = pedir(servico, "GET", "/api/estado")
     assert estado == 200 and corpo["configurado"] is False and corpo["com_chave"] is False
     assert set(corpo["provedores"]) == {"claude", "openai", "gemini"}
-    assert corpo["medido"] == {"provedor": "claude", "modelo": "claude-opus-5-5"}
+    assert corpo["medido"] == {"provedor": "claude", "modelo": "claude-opus-5-6", "modelos": ["claude-opus-5-5", "claude-opus-5-6"]}
 
 
 def test_perguntar_sem_ia_da_o_artigo_e_a_avaliacao_fica_gravada(servico):

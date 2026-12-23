@@ -9,12 +9,13 @@ Só o que está em aberto. O que já foi feito saiu daqui a 7/12/2026: fica no h
 - **Nada vai a um advogado, nem os casos, enquanto o produto não responder bem**, mesmo quando o advogado escreve de forma simples.
 - **Ordem a seguir:** fechar a auditoria, depois reconstruir o índice e depois publicá-lo.
 
-## Opus 5.6: por decidir se passa a ser o modelo da aplicação (João)
+## Opus 5.6: passa a ser o modelo da aplicação (decisão do João, 23/12)
 
-Revisto a 23/12 contra o guia de migração da Anthropic. O Opus 5.5 **não está obsoleto**: continua ativo pelo menos até 22/9/2027. O código já aceita o 5.6, e as sessões e os pedidos novos da consolidação ficam registados com ele.
-- **A aplicação fica com o Opus 5.5 por omissão,** porque os resultados publicados são dele. O 5.6 e o Sonnet 5.6 podem escolher-se e levam o aviso de «não medido».
-- **Para mudar:** medir antes as respostas escritas com o 5.6, nas mesmas perguntas e às cegas.
-- **Retenção:** o 5.6 exige que a conta aceite guardar os pedidos 30 dias; o 5.5 não.
+- **Decidido depois de medido** (n = 110 com fonte e 10 sem resposta, três juízes às cegas): 74 certas nos dois; não certas, 7 no 5.5 e 4 no 5.6. O 5.6 não ficou pior. As ressalvas estão no `rag/README.md`.
+- **O Fable 5.2 também foi medido** nas mesmas perguntas, com os três modelos julgados de novo (n = 110 com fonte): certas / não certas, 70 / 7, contra 74 / 4 do 5.6 e 73 / 8 do 5.5. Custa o dobro por token. O João fica com o 5.6 para já (23/12).
+- **Só chega às pessoas na próxima versão da aplicação.** Quem já gravou o modelo nas Definições fica com o que escolheu.
+- **Os resultados publicados (cerca de 95%) continuam a ser do Opus 5.5** e dizem-no; não foram refeitos com o 5.6.
+- **Retenção:** o 5.6 exige que a conta aceite guardar os pedidos 30 dias. Quem não aceita escolhe o 5.5, que continua ativo pelo menos até 22/9/2027.
 
 ## OCR das leis do DRE só com PDF: escrito no `data/` a 7/12 e a 18/12
 

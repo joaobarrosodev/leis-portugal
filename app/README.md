@@ -4,7 +4,7 @@ A página de perguntas (`rag/web.py` e `rag/pagina/`) numa janela própria, empa
 
 1. **Passo a passo da primeira vez:**
    - boas-vindas, com o aviso de sigilo;
-   - escolher a IA: Claude (o único modelo medido, Claude Opus 5.5), OpenAI ou Gemini;
+   - escolher a IA: Claude (o único medido; por omissão, o Claude Opus 5.6), OpenAI ou Gemini;
    - criar a chave na conta dessa IA;
    - colar a chave. A aplicação testa-a sem gastar créditos e guarda-a no cofre do sistema (`rag/definicoes.py`, `rag/provedores.py`).
 2. **Descarregar os dados:** o índice pronto (`rag/dados.py`), com barra de progresso e retoma, e os modelos de pesquisa da primeira vez. As atualizações fazem-se nas Definições.

@@ -27,8 +27,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - 'Texto obtido por OCR do PDF oficial (6 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
-  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
-  ao título seguinte; pode ter erros. Faz fé o PDF.'
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -76,11 +77,11 @@ article_structure:
 derived_material:
   machine_generated: true
   notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
-    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
-    pelo URL e SHA-256.
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-12-23T14:47:31Z'
+  checked_at: '2026-12-23T16:39:15Z'
   warnings:
   - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
@@ -88,7 +89,7 @@ validation:
 
 # Decreto n.º 6176
 
-> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/10/21600/21672172.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/10/21600/21672172.pdf)
 
 Atendendo ao que requereu a sociedade anónima Salins du Cap Vert, legalmente constituída em França e com sede em Bordéus, pedindo a aprovação dos seus estatutos, para poder legitimamente exercer a sua indústria e comércio na província de Cabo Verde: hei por bem, sob proposta do Ministro das Colónias, e nos termos e para os efeitos do artigo 2.º e seu § único do decreto de 23 de Dezembro de 1899, decretar o seguinte:
 
@@ -416,7 +417,7 @@ Dos lucros retiram-se:
 
 Do que restar: .
 
-1.º 10 por cento ao administrador delegado, emquanto êste fôr o Sr. Casteincau; quando o Sr. Casteincau cessar as suas funções, esta percentagem ficará à disposição do Conselho de Administração, que fará dela o emprêgo que julgar conveniente;
+1.º 10 por cento ao administrador delegado, emquanto êste fôr o Sr. C...; quando o Sr. C... cessar as suas funções, esta percentagem ficará à disposição do Conselho de Administração, que fará dela o emprêgo que julgar conveniente;
 
 2.º 15 por cento para o Conselho de Administração ; 3.º O saldo para as acções, à titulo de dividendo suplementar. Contudo, por proposta do Conselho, a assentblea geral pode, ou dispor de qualquer quantia dêste saldo ou transportá-la para o ano seguinto, ou aplicá-la à criação ou refôrço de quaisquer fundos de previdência ou de reservas especiais.
 

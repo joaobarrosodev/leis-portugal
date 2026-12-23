@@ -28,8 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
-  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
-  ao título seguinte; pode ter erros. Faz fé o PDF.'
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -77,11 +78,11 @@ article_structure:
 derived_material:
   machine_generated: true
   notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
-    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
-    pelo URL e SHA-256.
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-12-23T14:47:31Z'
+  checked_at: '2026-12-23T16:39:15Z'
   warnings:
   - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
@@ -89,8 +90,8 @@ validation:
 
 # Decreto n.º 6026
 
-> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/08/16200/18851885.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/08/16200/18851885.pdf)
 
-Sob proposta do Ministro da Justiça e dos Cultos, e nos termos do artigo 104.º da lei de 20 do Abril de 1911 o artigo 6.º da lei n.º 420, de 11 de Setembro de 1915: hei por bem autorizar a comissão delegada da Comissão Central de Execução da Lei da Separação no 1.º Bairro do Lisboa a arrendar ao Liceu de Gil Vicente as dependências do Paço Patriarcal de S. Vicente, até agora ocupadas com as instalações do pintor Batistini, mediante uma renda anual nunca inferior à actual, principiando a vigorar êste novo arrendamento desdo a data do termo do contrato anteriormente existente e que foi em devido tempo denunciado.
+Sob proposta do Ministro da Justiça e dos Cultos, e nos termos do artigo 104.º da lei de 20 do Abril de 1911 o artigo 6.º da lei n.º 420, de 11 de Setembro de 1915: hei por bem autorizar a comissão delegada da Comissão Central de Execução da Lei da Separação no 1.º Bairro do Lisboa a arrendar ao Liceu de Gil Vicente as dependências do Paço Patriarcal de S. Vicente, até agora ocupadas com as instalações do pintor B..., mediante uma renda anual nunca inferior à actual, principiando a vigorar êste novo arrendamento desdo a data do termo do contrato anteriormente existente e que foi em devido tempo denunciado.
 
 Paços do Govêrno da República, 15 do Agosto de 1919. —. João no Canto E Castro SILVA ANTUNES — Artur Alberto Camacho Lopes Cardoso.

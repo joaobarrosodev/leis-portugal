@@ -111,7 +111,7 @@ function desenharEscolhas() {
     const titulo = el("strong", p.nome);
     const selo = nome === estado.medido.provedor ? el("span", "medido: cerca de 95%", "selo selo-medido") : el("span", "não medido", "selo selo-nao");
     titulo.append(selo);
-    b.append(titulo, el("span", nome === estado.medido.provedor ? `Recomendado. Modelo ${estado.medido.modelo}, o único com qualidade medida.` : `Modelo ${p.modelo}. Funciona da mesma forma, mas a qualidade não foi medida.`));
+    b.append(titulo, el("span", nome === estado.medido.provedor ? `Recomendado. Modelo ${estado.medido.modelo}, com qualidade medida.` : `Modelo ${p.modelo}. Funciona da mesma forma, mas a qualidade não foi medida.`));
     b.addEventListener("click", () => {
       escolhida = nome;
       desenharEscolhas();
@@ -142,7 +142,7 @@ function prepararModelos(select, nome, atual) {
   const p = estado.provedores[nome];
   select.replaceChildren();
   for (const m of p.modelos) {
-    const o = el("option", m === estado.medido.modelo ? `${m} (medido)` : m);
+    const o = el("option", estado.medido.modelos.includes(m) ? `${m} (medido)` : m);
     o.value = m;
     select.append(o);
   }

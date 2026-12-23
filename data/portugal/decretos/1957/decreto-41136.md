@@ -82,7 +82,7 @@ derived_material:
     do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-12-23T14:49:04Z'
+  checked_at: '2026-12-23T16:39:15Z'
   warnings:
   - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
@@ -100,7 +100,7 @@ Tendo em vista o disposto no § único do artigo 4.º do Decreto-Lei n.º 27 563
 
 Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
 
-Artigo 1.º É autorizado o conselho administrativo do Aquário Vasco da Gama a celebrar contrato com Sehiappa M. de Carvalho para a execução de obras em betão armado pela importância total de 196.000$.
+Artigo 1.º É autorizado o conselho administrativo do Aquário Vasco da Gama a celebrar contrato com S... M... de C... para a execução de obras em betão armado pela importância total de 196.000$.
 
 Art. 2.º Seja qual for o valor das obras a realizar, não poderá o conselho administrativo do Aquário Vasco da Gama despender com pagamentos relativos às obras executadas, por virtude de contrato, mais de 116.000$ no corrente ano e de 80.000$, ou do que se apurar como saldo, no ano de 1958.
 
