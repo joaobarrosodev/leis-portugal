@@ -70,6 +70,23 @@ O sumário de cada número do Diário traz, num só pedido, o tipo, o emissor, o
 - **«Outros» não se deve deitar fora:** 7 em 50 traziam regras gerais que o sumário não mostra bem (por exemplo, uma declaração de situação de alerta).
 - **Sem sumário:** nos dias da amostra até 2004 nenhum aviso ou despacho tem sumário, e em 2005-2009 falta em cerca de 30 %. Aqui o índice só dá o emissor e o título, e é preciso outro critério.
 
+## Portarias de 2015 a 2021: textos recolhidos e nomes limpos, por publicar
+
+A 23/12/2026 recolheram-se os textos das 3.946 portarias em falta (fora as 1.482 que a triagem deu como «pessoas»), sem falhas. Passaram pelo filtro da recolha diária da 2.ª Série (`atos_com_pessoas`, no PR 40), e as que ele reteve foram revistas uma a uma pelas expressões que o fizeram reter.
+
+| Resultado | Portarias |
+|---|--:|
+| Passam no filtro, texto inteiro | 3.155 |
+| Retidas pelo filtro e libertadas na revisão (quem assina, lugares, instituições, autores de monumentos) | 720 |
+| Com nomes de particulares, trocados por iniciais | 35 |
+| Ficam de fora: ingressos, promoções e louvores de militares, nomeações para comissões | 36 |
+
+- **O que escapa:** em 300 ao acaso das 3.155 e em 150 ao acaso das 755 revistas ou cortadas não se encontrou nenhum nome, morada ou contacto de um particular. Zero em 300 é compatível com uma taxa real até cerca de 1 %, e zero em 150 até cerca de 2 %.
+- **Como se verificou:** pela lista de todas as expressões com maiúscula que incluem um nome, um apelido ou uma palavra rara, mais os números longos e os e-mails. Não se leram os textos por inteiro. Só leu um leitor (o Claude), o mesmo que fez a revisão.
+- **Por decidir:** 28 das 35 cortadas identificam o prédio (morada, número do registo predial ou lotes), quase todas delimitações do domínio público hídrico e reversões de expropriações. Sem o nome, o prédio ainda pode levar ao dono; sem o prédio, o ato deixa de se perceber.
+
+Nada disto está no `data/`. Os textos ficam fora do git até quem mantém o projeto decidir.
+
 ## Ordem proposta
 
 1. portarias e outros tipos principais em falta;
