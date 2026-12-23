@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '90'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-008-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2008-008-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3-2008-31488980
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3-2008-31488980
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-008-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6b0cfa53c752f353f5037924e1532a12b549d2cbd04e817fa10e0e5f5457331d
+  source_sha256: 39c7b8a9c427b00bd0ef011354e4f2d32cc832f793a3ab92e889c62af2174a9c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,20 +70,45 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 3
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:21Z'
+  checked_at: '2026-12-23T01:23:25Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 3/2008
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2008-008-S0.pdf)
+
+Considerando que a Igreja do Colégio dos Jesuítas, em Ponta Delgada é um imóvel classificado de Interesse Público pelo Decreto nº 39175, de 17 de Abril de 1953;
+
+Considerando que se revela adequado à sua salvaguarda o estabelecimento de uma zona especial de protecção;
+
+Considerando que foram cumpridas as formalidades no âmbito de audiência de interessados, tal como previsto no Código do Procedimento Administrativo;
+
+Manda o Governo Regional da Região Autónoma dos Açores, pelo Presidente do Governo Regional, ao abrigo do disposto na alínea dd) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e na alínea e) do n.º 6 do artigo 5.º do Decreto Regulamentar Regional n.º 38-A/2004/A, de 11 de Dezembro, na redacção dada pelo Decreto Regulamentar Regional n.º 19/2006/A, de 5 de Junho, e nos termos n.º 2 do artigo 43.º da Lei n.º 107/2001, de 8 de Setembro, e do artigo 54.º do Decreto Legislativo Regional n.º 29/2004/A, de 24 de Agosto, o seguinte:
+
+###### Artigo 1.º — Objecto
+
+É fixado, conforme planta anexa a esta portaria, da qual faz parte integrante, o perímetro da zona especial de protecção da Igreja do Colégio de Ponta Delgada, imóvel classificado de Interesse Público pelo Decreto n.º 39175, de 17 de Abril de 1953.
+
+###### Artigo 2.º — Delimitações
+
+A área especial de protecção da Igreja do Colégio dos Jesuítas de Ponta Delgada inclui o Jardim Antero de Quental, Largo do Colégio e todos os imóveis com frente para estes, compreendidos entre a Rua dos Foros e a Rua Pedro Homem.
+
+###### Artigo 3.º — Entrada em vigor
+
+A presente portaria entra imediatamente em vigor
+
+Assinada em 4 de Janeiro de 2008.
+
+O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

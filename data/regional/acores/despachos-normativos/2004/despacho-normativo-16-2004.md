@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '622'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-014-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2004-014-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2004-31189390
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2004-31189390
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-014-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: de30757629ae70ab8e9e7d4babc71edd1c0af4cadf3b73b42e3a865a9b7719f8
+  source_sha256: 177b2271212b4b11c9d2799e9a5c4c8b3577977a0870d3b835f048c239a6e066
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:59Z'
+  checked_at: '2026-12-23T01:23:21Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 16/2004
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2004-014-S0.pdf)
+
+Considerando que a Resolução n.º 46/96, de 21 de Março, com as alterações introduzidas pelas Resoluções n.ºs 41//2001, de 12 de Abril, e 4/2002, de 10 de Janeiro, define as regras de criação de um sistema de controlo do abastecimento de gasóleo à Pesca Artesanal;
+
+Considerando que a Resolução n.º 44/2001, de 12 de Abril, criou um sistema de apoio ao abastecimento de gasóleo à frota de pesca costeira de convés fechado, e do largo;
+
+Considerando as variações registadas no preço do petróleo no mercado internacional, justifica-se proceder a um ligeiro ajustamento do preço de venda ao público do gasóleo consumido na pesca;
+
+Nestes termos, manda o Governo da Região Autónoma dos Açores pelos Secretários Regionais da Economia e da Agricultura e Pescas, ao abrigo do n.º 1 da Portaria n.º 13//2002, de 7 de Fevereiro, o seguinte:
+
+1 - O preço máximo de venda ao público do gasóleo, consumido na pesca artesanal é fixado em € 0,34 € por litro.
+
+2 - O preço máximo de venda ao público do gasóleo consumido pela frota de pesca costeira de convés fechado e do largo é de € 0,25 por litro.
+
+3 - O presente despacho normativo entra em vigor às zero horas do dia 2 de Abril de 2004.
+
+25 de Março de 2004. - O Secretário Regional da Economia, Duarte José Botelho da Ponte. - O Secretário Regional da Agricultura e Pescas, Vasco Ilídio Alves Cordeiro.

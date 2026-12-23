@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '256'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-016-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1990-016-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/64-1990-30936013
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/64-1990-30936013
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-016-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e21fff08d140da81f9205e0c97c11f06302477e3a728c2e9ab11ebdf94c8a6d0
+  source_sha256: dac6711d78011d7054a33a8c89e57df29a831c975174035ae19842682b0baa53
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:01Z'
+  checked_at: '2026-12-23T01:22:57Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 64/90
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1990-016-S0.pdf)
+
+Considerando que o aumento das capturas de atum é um dos objectivos da política regional de pescas, fundamentado no aproveitamento do recurso mais abundante que ocorre nas nossas águas e no consequente fomento da criação de emprego e riqueza da Região;
+
+Considerando que a detecção aérea se tem revelado, em todo o mundo, como um dos meios mais eficazes para a concretização deste objectivo, contribuindo, igualmente, para uma maior eficiência das frotas, com a consequente repercussão nos rendimentos dos produtores;
+
+Considerando, ainda, que se revela oportuno lançar uma operação experimental desta natureza em conjugação com os produtores de base, através da "Associação de Produtores de Atum e Similares dos Açores";
+
+Considerando, finalmente, que a empresa INTER-
+
+- THON Mediterrenée, SARL, foi a empresa especializada em serviços de detecção aérea que conseguiu responder simultaneamente às exigências de largaexperiência com frotas comunitárias com características similares às nossas, melhor preço e disponibilidade no período da safra nos Açores.
+
+Assim, ao abrigo do disposto no artigo 1.º, n.º 1, alínea q), e n.º 2 do Decreto Legislativo Regional n.º 8/88/A, de 28 de Março, no artigo 17.º, n.º 1, alínea g) 'do Decreto Regulamentar Regional n.º 3/90/A, de 30 de Janeiro, no artigo 5.º do Decreto Regulamentar Regional n.º 19/89/A, de 22 de Maio, o Governo resolve:
+
+1 - Adjudicar, por ajuste directo, a prestação de serviços de detecção aérea de atum, à empresa INTER -
+
+- THON Mediterranée, SARL, com sede em Séte, França, pelo valor máximo de 160 000 000$.
+
+2 - Autorizar a celebração entre, por um lado, a Região Autónoma dos Açores, através da Secretaria Regional da Agricultura e Pescas, e a "Associação de Produtores de Atum e Similares dos Açores" e, por outro lado, a adjudicatária, INTER-THON Mediterranée, SARL, do contrato para a “Prestação de serviços de detecção aérea de atum na ZEE Açores”.
+
+3 - Aprovar a minuta do respectivo contrato.
+
+4 - Delegar poderes no Secretário Regional da Agricultura e Pescas, Dr. Adolfo Ribeiro Lima, para outorgar, no mencionado contrato, em representação da Região Autónoma dos Açores.
+
+Aprovada em Conselho, Ponta Delgada, 4 de Abril de 1990. - O Presidente do Governo, João Bosco Mota Amaral.

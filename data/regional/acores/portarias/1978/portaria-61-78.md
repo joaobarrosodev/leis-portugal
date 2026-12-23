@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '318'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-026-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1978-026-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/61-1978-31008915
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/61-1978-31008915
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-026-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b2ec791b2ee8473ea3bad55d71e32a797e94647c2ab1f3295be115d2d723b5fa
+  source_sha256: 73ce560b754746d97f2ef4b9e7d2b29254b729a9553f6c7f6b4c4de7e1f5039d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:00Z'
+  checked_at: '2026-12-23T01:22:44Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 61/78
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1978-026-S0.pdf)
+
+À política do Governo Regional tem sempre procurado fomentar todas as actividades produtoras de riqueza e. como tais, capazes de dar contributo para o progresso e desenvolvimento económico da Região, bem como para o melhoramento das condições de vida dos seus habitantes.
+
+Para que tal fomento se processe harmoniosamente e, portanto, na melhor defesa dos interesses de produtores e consumidores, necessário se torna o conhecimento, tanto quanto possível exacto, do que se produz e do que se vende ou possa vender-se.
+
+O controlo da produção e dos circuitos comerciais afigura-se, assim, constituir o melhor método para o estudo, que se impõe, da prospecção de novos mercados. com vista a maiores e mais vantajosas possibilidades de escoamento para os produtos regionais.
+
+Nestes termos, considerando o estabelecimento na alíena d) do artigo 229.º da Constituição e usando da competência conferida pelo artigo 4.º do Decreto-Lei n.º 100/76, de 3 de Fevereiro, tendo em conta o artigo 7º deste diploma, aplicável por força do disposto no n.º 2 do artigo 64.º do Estatuto Provisório da Região Autónoma dos Açores, manda o Governo Regional dos Açores, pelo Secretário Regional do Comércio e Indústria, O seguinte:
+
+1.º — Todas as unidades industriais e cooperativas que laborem produtos de lacticínios deverão enviar à Secretaria Regional do Comércio e Indústria um mapa, do qual constem:
+
+a) quantidades de leite adquirido à produção;
+
+b) quantidades de leite em natureza vendido ao público;
+
+c) quantidades de queijo, (por tipo), manteiga, leite em pó e produtos dietéticos colocados nos mercados dos Açores, Madeira, Continente Português e Estrangeiro;
+
+d) quantidades dos produtos de que trata a alínea anterior, conservados em armazém.
+
+2.º — Os mapas serão organizados quinzenalmente, (do dia 1 ao dia 15, e do dia 16 ao fim do mês), deverão dar entrada na Secretaria Regional do Comércio e Indústria até cinco dias após o termo de cada quinzena.
+
+3.º — O não cumprimento do estabelecido na presente portaria impedirá a passagem do boletim de saída dos produtos, a que se refere a Portaria n.º 50/78, com a consequência ali consignada, no seu n.º 7.
+
+4.º — Esta portaria entra em vigor na data da sua publicação.
+
+Secretaria Regional do Comércio e Indústria, 21 de
+
+Agosto de 1978. — O Secretário Regional do Comércio e Indústria, Américo Natalino de Viveiros.
+
+DESSE EEE EEE EE EEE EEE
+
+SS

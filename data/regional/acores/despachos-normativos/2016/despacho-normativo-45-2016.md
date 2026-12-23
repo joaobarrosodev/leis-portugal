@@ -27,12 +27,13 @@ publication:
   series: I
   supplement: null
   pages: 4246-4247
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2016-152-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2016-152-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -51,14 +52,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/45-2016-105691077
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/45-2016-105691077
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2016-152-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:19:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 74b0393b94d6c41faff0d5bd0759d71232f193ca2d066e3723ede3d3c0286875
+  source_sha256: 1353449bbb8ede4af9ee79274953f19710dcc449e24d12f799a7b83cdd4d0ea9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -77,18 +78,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:19:19Z'
+  checked_at: '2026-12-23T01:23:36Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 45/2016
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2016-152-S0.pdf)
+
+Considerando que a Resolução n.º 46/96, de 21 de março, com as alterações introduzidas pelas Resoluções n.ºs 41/2001, de 12 de abril, e 4/2002, de 10 de janeiro, define as regras de criação de um sistema de controlo do abastecimento de gasóleo à agricultura e à pesca artesanal;
+
+Considerando que a Resolução n.º 20/2016, de 22 de janeiro, retificada pela Declaração de Retificação n.º 1/2016, de 1 de fevereiro, aprovou os mecanismos de comercialização do gasóleo colorido e marcado na Região Autónoma dos Açores, o qual só pode ser adquirido pelos beneficiários do sistema de abastecimento de gasóleo à agricultura e às pescas;
+
+Considerando que a comercialização do gasóleo colorido e marcado se iniciou a 1 de junho de 2016, conforme Despacho Normativo n.º 16/2016, de 27 de abril;
+
+Considerando as recentes variações no mercado internacional das cotações de referência dos produtos petrolíferos e energéticos e a importância do sector agrícola e do sector das pescas no contexto da economia regional, justifica-se proceder a um ajustamento no preço máximo de venda ao público do gasóleo colorido e marcado a adquirir pelos beneficiários do sistema de abastecimento de gasóleo à agricultura e às pescas.
+
+Assim, nos termos conjugados do artigo 3.º do Decreto Legislativo Regional n.º 6/91/A, de 8 de março, do artigo 1.º da Portaria n.º 62/2014, de 19 de setembro, e do n.º 3 do artigo 2.º do anexo da Resolução n.º 15/2010, de 27 de janeiro, manda o Governo Regional pelo Vice-Presidente do Governo Regional e pelos Secretários Regionais dos Transportes e Obras Públicas, do Mar, Ciência e Tecnologia, da Energia, Ambiente e Turismo e da Agricultura e Florestas, o seguinte:
+
+1 - O preço máximo de venda ao público do gasóleo colorido e marcado consumido na agricultura é fixado em € 0,65 por litro.
+
+2 - O preço máximo de venda ao público do gasóleo colorido e marcado consumido na pesca artesanal é fixado em € 0,45 por litro.
+
+3 - O preço máximo de venda ao público do gasóleo colorido e marcado consumido pela frota de pesca costeira de convés fechado e do largo é fixado em € 0,45 por litro.
+
+4 - Os preços indicados nos n.ºs 1 e 2 incluem Impostos sobre o Valor Acrescentado (IVA), à taxa legal em vigor, enquanto o preço indicado no n.º 3 está isento de IVA, nos termos da alínea e) do artigo 14.º do Código do IVA (CIVA), e entram em vigor na Região Autónoma dos Açores a partir das zero horas do dia 1 de janeiro de 2017.
+
+5 - É revogado o Despacho Normativo n.º 42/2016, de 15 de dezembro.
+
+28 de dezembro de 2016. - O Vice-Presidente do Governo Regional, Sérgio Humberto Rocha de Ávila. - O Secretário Regional dos Transportes e Obras Públicas, Vítor Manuel Ângelo de Fraga. - O Secretário Regional do Mar, Ciência e Tecnologia, Gui Manuel Machado Menezes. - A Secretária Regional da Energia, Ambiente e Turismo, Marta Isabel Vieira Guerreiro. - O Secretário Regional da Agricultura e Florestas, João António Ferreira Ponte.

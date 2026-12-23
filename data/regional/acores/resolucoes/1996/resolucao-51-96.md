@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '216'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-014-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-014-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/51-1996-30928716
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/51-1996-30928716
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-014-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 1a0c7824650f381541f720c47b2215764427cf7ec9e6e4f79c36897a5539c17e
+  source_sha256: c7289f5385ef9418b87560e6002b733ffa288ded93b2d3db362c65a031a8ab68
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:16Z'
+  checked_at: '2026-12-23T01:23:06Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 51/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-014-S0.pdf)
+
+Considerando o pedido da Instituição Particular da Solidariedade Social - Centro de Bem-Estar Social João XXIII, de cedência de um prédio urbano, em Ponta Delgada, para funcionamento de um Centro de Apoio à Criança e à Juventude;
+
+Considerando que a Região Autónoma dos Açores dispõe de um prédio urbano naquela cidade, que não é necessário para a instalação de serviços públicos;
+
+Considerando, finalmente, o interesse público da cedência solicitada por aquele Centro Social.
+
+Assim, ao abrigo da alínea h) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+1- Ceder à Instituição Particular de Solidariedade Social-Centro de Bem-Estar Social João XXIII, a título precário e gratuito, o prédio urbano sito à Rua da Arquinha, 71 a 73, em Ponta Delgada, inscrito na matriz predial da freguesia da Matriz sob os artigos 705 e 706, descrito na Conservatória do Registo Predial de Ponta Delgada sob o n.º 00538 e inscrito a favor da Região Autónoma dos Açores pela inscrição G1, Ap 41/191090.
+
+2- A cedência, ora autorizada, destina-se à instalação de um Centro de Apoio à Criança e à Juventude, ficando a cargo da cessionária a conservação do edifício.
+
+3- O imóvel regressa à posse e administração da Região se deixar de ser necessário ao fim para que é cedido, se não forem cumpridas as condições da cessão e, ainda, se a Região dele vier a necessitar.
+
+4- O auto de cessão, a elaborar pelos serviços competentes da Secretaria Regional das Finanças, Planeamento e Administração Pública, fixará as demais condições a que a presente cessão fica sujeita.
+
+Aprovada em Conselho, Angra do Heroísmo, 20 de Março de 1995. - O Presidente do Governo, Alberto Romão Madruga da Costa.

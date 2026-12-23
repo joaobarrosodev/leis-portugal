@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '663'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-039-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-039-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/66-1995-30922635
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/66-1995-30922635
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-039-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:39:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0b9ce2b6de18f55e3d54a398309b47f7837015867f14b1bb0cbb6d81aeed5ab2
+  source_sha256: 6189b571b1ade4b81892a008b81bf72655ac9f604034c2dac854262658821a4a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:39:52Z'
+  checked_at: '2026-12-23T01:23:05Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 66/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-039-S0.pdf)
+
+A Portaria n.º 57/89, de 8 de Agosto, criou um sistema de incentivos para a utilização de energias renováveis no sector doméstico.
+
+Considerando que foram plenamente alcançados os objectivos previstos na mencionada Portaria n.º 57/89, de 8 de Agosto. .
+
+Considerando que a política energética do Governo privilegia a canalização de verbas para o Programa Energia, criado pelo Decreto-Lei n.º 195/94, de 19 de Julho, que visa promover o aumento da eficiência energética no quadro de desenvolvimento de novas formas de produção, conversão e utilização de energia.
+
+Assim, manda o Govemo da Região Autónoma dos Açores, pelo Secretário Regional da Juventude, Emprego, Comércio, Indústria e Energia, ao abrigo da alinea 9), do n.º 1, do artigo 229.º da Constituição, o seguinte:
+
+1.º- Revogar a Portaria n.º 57/89, de 8 de Agosto.
+
+2.º. A revogação mencionada no número anterior produz efeitos a partir de 1 de Janeiro de 1996.
+
+Secretaria Regional da Juventude, Emprego, Comércio, Indústria e Energia.
+
+Assinada em 15 de Setembro de 1995.
+
+O Secretário Regional da Juventude, Emprego, Comércio, Indústria e Energia, António José Gaspar da Silva.

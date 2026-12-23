@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '355'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-031-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2009-031-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/43-2009-31591934
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/43-2009-31591934
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-031-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6179c1eee505c6110769889b04940c7d31bcaba3c184af018b4919791818b473
+  source_sha256: a569447f647a3226c8f0d193687a0a1bc8b056b705d4142364d60acd77390deb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:05Z'
+  checked_at: '2026-12-23T01:23:27Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 43/2009
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2009-031-S0.pdf)
+
+A Região Autónoma dos Açores é proprietária de um antigo Moinho situado no Beco das Alcaçarias/Rua da Memória, no concelho de Angra do Heroísmo, actualmente em ruínas;
+
+Considerando que a Câmara Municipal de Angra do Heroísmo manifestou disponibilidade em recuperar as ruínas deste Moinho e integrá-lo no seu projecto de requalificação do Jardim Municipal;
+
+Considerando que o Museu de Angra do Heroísmo, em cujo património este imóvel está incluído, se pronunciou favoravelmente à sua cedência à Câmara Municipal de Angra do Heroísmo, para que seja recuperado e integrado no Jardim Municipal de Angra do Heroísmo;
+
+Assim, nos termos da alínea e) do nº 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e do n.º 1 do artigo 7.º do Decreto Legislativo Regional n.º 11/2008/A, de 19 de Maio, o Conselho do Governo resolve:
+
+1. Autorizar a cedência, a título definitivo e gratuito, à Câmara Municipal de Angra do Heroísmo, do antigo Moinho situado no Beco das Alcaçarias/Rua da Memória, concelho Angra do Heroísmo, prédio urbano, inscrito na respectiva matriz predial sob o artigo 456 e descrito na Conservatória do Registo Predial de Angra do Heroísmo sob o n.º 559.
+
+2. A cedência ora autorizada destina-se à recuperação das ruínas que constituem o antigo Moinho e à sua futura integração no projecto da Câmara Municipal de Angra do Heroísmo de requalificação do Jardim Municipal.
+
+3. O auto de cessão será elaborado pela Direcção de Serviços do Património e constitui título bastante para efeitos de registo.
+
+Aprovada em Conselho do Governo Regional, em Angra do Heroísmo, em 11 de Fevereiro de 2009. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

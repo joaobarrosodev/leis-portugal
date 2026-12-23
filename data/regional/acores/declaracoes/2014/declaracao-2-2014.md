@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: 1476-1496
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-084-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2014-084-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/2-2014-59191098
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/2-2014-59191098
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-084-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:05:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 94375eaa1e63005feba01ad92e93647f73a2fd3deb30bad819fd65e0775e47ee
+  source_sha256: 49699f3d7085695b385245de1fdb1f04dc49e9093c2e5c914bd567f30549eae4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,23 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:05:45Z'
+  checked_at: '2026-12-23T01:23:35Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Declaração n.º 2/2014
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2014-084-S0.pdf)
+
+Em cumprimento do disposto no n.º 1 do artigo 5.º do Decreto-Lei n.º 71/95, de 15 de Abril, publicam-se os Mapas IV, V, VI, VII, VIII, IX e X, modificados em virtude das alterações orçamentais efetuadas até 30 de junho, respeitantes ao Orçamento da Região Autónoma dos Açores para 2014.
+
+17 de julho de 2014. - O Diretor Regional do Orçamento e Tesouro, José António Gomes.

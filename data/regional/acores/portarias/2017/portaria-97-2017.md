@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: 2700-2700
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-125-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2017-125-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/97-2017-114381081
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/97-2017-114381081
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-125-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:44:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a3b6120ac88987d1d5eb0e75786c0b0a8736ae123fbf989fda048a57dc2e94cd
+  source_sha256: 142d8dffb953fe58e250ef027897e4f2b5e2bbd16928656722fc283af83e84a6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:44:58Z'
+  checked_at: '2026-12-23T01:23:37Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 97/2017
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2017-125-S0.pdf)
+
+Considerando a ocorrência de um novo surto da Doença Hemorrágica Viral (DHV) na ilha de São Miguel, que está a afetar a população local de coelho-bravo (Oryctolagus cuniculus L.);
+
+Considerando que se torna necessário minimizar a disseminação da doença através do exercício da caça ou da circulação de cães de caça, até que seja determinado o fim do surto e que os seus efeitos, na população de coelho-bravo local, sejam devidamente avaliados;
+
+Considerando que a salvaguarda das culturas agrícolas, em situações pontuais e localizadas, será sempre possível com o recurso à correção da densidade populacional do coelho-bravo;
+
+Assim, ao abrigo do disposto no n.º 4 artigo 32.º do Decreto Regulamentar Regional 4/2009/A, de 5 de maio, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Florestas, o seguinte:
+
+Artigo Artigo 1.º
+
+Fica proibido o exercício da caça, em toda a ilha de São Miguel.
+
+Artigo Artigo 2.º
+
+Fica proibida a libertação de cães de caça, em qualquer tipo de terrenos onde exista ou ocorra fauna cinegética.
+
+Artigo Artigo 3.º
+
+A presente portaria entra em vigor no dia imediato ao da sua publicação.
+
+Secretaria Regional da Agricultura e Florestas.
+
+Assinada a 28 de dezembro de 2017.
+
+O Secretário Regional da Agricultura e Florestas, João António Ferreira Ponte.

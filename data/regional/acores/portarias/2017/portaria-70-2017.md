@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: 1916-1916
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-091-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2017-091-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/70-2017-108221275
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/70-2017-108221275
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-091-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:44:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 514e8774c787dee0c2e2a53f09a02b4d1b080d8eddcd6dbb7ae164b6d6104147
+  source_sha256: fd3676c109f14323d6ef75b4b2bf10369edfcc53df7e0c3838f6e87470aca144
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +72,45 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:44:56Z'
+  checked_at: '2026-12-23T01:23:37Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 70/2017
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2017-091-S0.pdf)
+
+Considerando que nos termos do artigo 106.º do Decreto Regulamentar Regional n.º 4/2009/A, de 5 de maio, não é permitida a caça nos dias em que se realizem atos eleitorais;
+
+Considerando que no dia 1 de outubro do corrente ano, se realizará o ato eleitoral para eleição dos órgãos autárquicos;
+
+Considerando que a interdição em causa implicará a redução do número de dias para a caça, estipulado através do calendário venatório, definido para cada ilha;
+
+Considerando que a possibilidade de se poder substituir o domingo de caça, correspondente ao dia em que se realizará o ato eleitoral, pelo sábado que o antecede, não implicará nenhum aumento ao nível do esforço de caça previsto nos calendários venatórios, não colocando em causa os princípios da gestão sustentável dos recursos cinegéticos e da atividade cinegética na Região Autónoma dos Açores;
+
+Assim, ao abrigo da alínea d) do n.º1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, manda o Governo Regional dos Açores, pelo Secretário Regional da Agricultura e Florestas, o seguinte:
+
+###### Artigo 1.º
+
+É excecionalmente permitido, no sábado, dia 30 de setembro de 2017, o exercício da caça das mesmas espécies e nos mesmos termos previstos para o domingo, dia 1 de outubro de 2017, de acordo com o disposto no calendário venatório da respetiva ilha.
+
+###### Artigo 2.º
+
+O presente diploma entra em vigor à data da sua publicação.
+
+Secretaria Regional da Agricultura e Florestas.
+
+Assinada a 25 de setembro de 2017.
+
+O Secretário Regional da Agricultura e Florestas, João António Ferreira Ponte.

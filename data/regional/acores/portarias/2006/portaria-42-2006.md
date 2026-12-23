@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '770'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-021-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2006-021-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/42-2006-31322755
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/42-2006-31322755
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-021-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 8770a49bb32c9e94b4569643d4bd83ce88b0ef2f5b78b10c9e9025b573a37071
+  source_sha256: cce0791f1d40a1209f9d9c23af434efc90e63e7748fc8070c06e605cd3989a57
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:10Z'
+  checked_at: '2026-12-23T01:23:24Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 42/2006
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2006-021-S0.pdf)
+
+Considerando que através da Portaria n.º 12/2006, de 26 de Janeiro, foram criadas condições para que os profissionais que exercem funções de guia-intérprete regional possam, a título excepcional, adquirir formação suficiente para a emissão de carteira profissional;
+
+Considerando que o artigo 9.º do Regulamento anexo àquela portaria, estabeleceu o número máximo de 30 formandos por acção de formação;
+
+Considerando que até à data limite para a inscrição na acção, o número de candidatos inscritos ficou aquém do estabelecido;
+
+Assim, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Educação e Ciência e Secretário Regional da Economia, em conformidade com a alínea z) do artigo 60.º do Estatuto Político Administrativo da Região Autónoma dos Açores, o seguinte:
+
+1 – O prazo, previsto no ponto 9 da Portaria n.º 12/2006, de 26 de Janeiro, para inscrição de candidatos no Curso de Certificação Profissional de Guia-Intérprete Regional, é prorrogado até ao dia 30 de Junho de 2006.
+
+2 – O presente diploma entra em vigor no dia da sua publicação.
+
+Secretarias Regionais da Educação e Ciência e da Economia.
+
+Assinada em 18 de Abril de 2006.
+
+O Secretário Regional da Educação e Ciência, José Gabriel do Álamo Meneses. - O Secretário Regional da Economia, Duarte José Botelho da Ponte.

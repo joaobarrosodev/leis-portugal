@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '872'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-052-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1994-052-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/285-1994-30921442
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/285-1994-30921442
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-052-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:11:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: bc6f7424b529bdf56c02db036521766c60c24b8888136d385a1808812c679580
+  source_sha256: 8253fc5256f7acd973e9a295b069573445ed36144020bad869b05fa34dd9711d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:11:57Z'
+  checked_at: '2026-12-23T01:23:04Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 285/94
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1994-052-S1.pdf)
+
+A remuneração dos membros do conselhos de administração dos centros de saúde da Região, fixada pelo Despacho Normativo n.º 251/90, de 26 de Dezembro, sofreu uma depreciação, designadamente no que se refere aos vogais administrativos, face à revalorização dos vencimentos dos cargos dirigentes da Administração Pública.
+
+Deste modo, toma-se necessário proceder a uma alteração daquele despacho normativo por forma a permitir uma correcção dos referidos valores, obviando-se uma situação de desiquilibrio e incoerência a quem tem a responsabilidade de dirigir e gerir uma organização.
+
+Assim, nos termos do artigo 62.º do Decreto Regulamentar Regional n.º 3/86/A, de 24 de Janeiro, com a redacção constante do Decreto Regulamentar Regional n.º 6/90/A, de 24 de Fevereiro, determina-se que a remuneração dos vogais administrativos dos conselhos de administração estabelecida no Despacho Normativo n.º 251/90, de 26 de Dezembro, passa a ser a seguinte:
+
+1. Doscentros de saúde de Ponta Delgada e Angra do Heroísmo a remuneração corresponde à auferida pelo director de serviços.
+
+2. Doscentros de saúde da Ribeira Grande, Vila Franca do Campo, Praia da Vitória e Horta a remuneração corresponde à auferida pelo chefe de divisão.
+
+3. Dos centros de saúde de Vila do Porto, Nordeste, Povoação, Santa Cruz da Graciosa, Calheta, Velas, Lajes, Madalena, São Roque e Santa Cruz das Flores, a remuneração corresponde a 85% à auferida pelo chefe de divisão.
+
+4. Opresente despacho normativo produz efeitos desde 1 de Janeiro de 1994.
+
+17 de Dezembro de 1994. - O Secretário Regional das Finanças, Planeamento e Administração Pública, Joaquim José Santos de Bastos e Silva. - O Secretário Regional da Saúde e Segurança Social, António Manuel Goulart Lemos de Menezes.

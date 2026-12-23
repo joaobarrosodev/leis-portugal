@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '678'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-052-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1990-052-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/192-1990-30947015
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/192-1990-30947015
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-052-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:59:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6df50a3336923d7c14e00f3b43c78ff6196143996c31df759631bfb896f91c15
+  source_sha256: 1d8724345e077a5c7dc728dd49e7f41da976bef464760f3540719c5345e20906
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:59:15Z'
+  checked_at: '2026-12-23T01:22:57Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 192/90
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1990-052-S1.pdf)
+
+Considerando que a Região Autónoma dos Açores, adquiriu, em 9 de Maio de 1979, por contrato de compra e venda, uma parcela de terreno, sita no lugar de Corpo Santo, freguesia e concelho de Santa Cruz da Graciosa, com a finalidade de ser ali construída uma casa de matança;
+
+Considerando que, por força da alínea d) do artigo 105.º do Estatuto, o referido terreno integra o domínio privado da Região;
+
+Considerando, ainda, que o citado terreno já não é necessário para os fins que motivaram a sua aquisição e que a Câmara Municipal de Santa Cruz da Graciosa tem demonsirado todo o interesse justificado no seu aproveitamento para a construção de oficinas gerais e refeitório dos seus funcionários.
+
+Assim, no uso da faculdade conferida pelo artigo 56.º, alinea A), do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+1 - Ceder, a título definitivo e gratuito, à Câmara Municipal de Santa Cruz da Graciosa,uma parcela de terreno com a área de 48 ares e 40 centiares, sito no lugar de Corpo Santo, freguesia e concelho de Santa Cruz da Graciosa, inscrita na respectiva matriz sob o artigo 1599.º,
+
+2- A Cessão, ora autorizada, fica sujeita às seguintes condições:
+
+a)O terreno da presente resolução destina-se, exclusivamente, à implantação das oficinas gerais daquela Edilidade e refeitório dos respectivos funcionários;
+
+b) O terreno objecto voltará para a propriedade e posse da Região Autónoma dos Açores, se lhe for dada aplicação diversa daquela para que foi cedido.
+
+3 - O auto de cessão, a elaborar pelos serviços competentes da Secretaria Regional das Finanças e Planeamento, constituirá título bastante para a realização necessários dos registos.
+
+Aprovada em Conselho, Vila do Porta, 19 de Dezembro de 1990. - O Presidente do Governo, João Bosco Mota Amaral.

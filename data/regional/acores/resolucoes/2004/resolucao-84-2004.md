@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '990'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-028-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2004-028-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/84-2004-31200488
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/84-2004-31200488
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-028-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4c0a9cf226138b530ebb6cfd0d94c1993b7271321b11ac37b9f764f5d21cc21a
+  source_sha256: 7a0b46d33eeb43da381a85774e5680e02e00f3d12acffcae715aab1fb6518461
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,59 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 3
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:54Z'
+  checked_at: '2026-12-23T01:23:22Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 84/2004
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2004-028-S0.pdf)
+
+A Resolução n.º 113/2003, de 11 de Setembro, foi publicada com algumas inexactidões, nomeadamente no que concerne à referência feita no n.º 3 do artigo 4.º do Regulamento do Sistema de Incentivos à Iniciativa Privada Social, à Portaria n.º 476/94, de 1 de Julho, a qual foi revogada pela Portaria n.º 196-A/2001, de 10 de Março, e à referência feita á Direcção Regional da Juventude, Emprego e Formação Profissional no artigo n.º 17.º, com omissão da palavra Juventude.
+
+De igual forma a alínea c) do artigo 4º do Regulamento do sistema de incentivos à Iniciativa Privada Social, aprovado pela Resolução nº 113/2003, de 11 de Setembro, estabelece que as entidades promotoras dos projectos devem ter a sua situação regularizada perante a Direcção de Serviços do Trabalho, quando o que se pretendia era assegurar que aquelas entidades não se encontrem em situação de incumprimento, nem sejam devedoras no âmbito de programas de emprego ou ocupacionais e de medidas cofinanciadas por fundos comunitários.
+
+Por outro lado, entendeu-se que deve ser condição para a concessão dos apoios à criação de postos de trabalho, previstos no artigo 10º do Regulamento do Sistema de Incentivos à Iniciativa Privada Social, aprovado pela Resolução nº 113/2003, de 11 de Setembro, a inscrição dos desempregados que irão preencher aqueles postos, nas Agências para a Qualificação e Emprego há mais de seis meses, à semelhança do que já acontece em Programas da mesma natureza.
+
+Existia ainda a necessidade de proceder à publicação dos formulários de candidatura às Medidas I e II do Sistema de incentivos à Iniciativa Privada Social, criado pela Resolução nº 113/2003, de 11 de Setembro, que seu se refere o artigo
+
+13º do Regulamento do Sistema de Incentivos à Iniciativa Privada Social, aprovado por aquela Portaria.
+
+Assim, nos termos da alínea z) do artigo 60.º do Estatuto Político-Adminsitrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+Os artigos 4.º, 10.º e 17.º do Regulamento do Sistema de Incentivos à Iniciativa Privada Social, aprovado pela Resolução n.º 113/2003, de 11 de Setembro, passam a ter a seguinte redacção:
+
+###### Artigo 4.º
+
+Condições de acesso das entidades promotoras As entidades promotoras dos projectos devem reunir, à data da apresentação da candidatura, as seguintes condições:
+
+a) ........................................................................................... b ) ………………...............................................................…
+
+c) Não se encontrarem em situação de incumprimento, nem serem devedoras no âmbito de programas de emprego ou ocupacionais e de medidas cofinanciadas por fundos comunitários;
+
+d) Não se encontrarem em situação de não pagamento da retribuição devida aos seus trabalhadores;
+
+e) Disporem de capacidade organizativa para promover o projecto para que solicitam apoio.
+
+###### Artigo 10.º — Apoios à criação de postos de trabalho
+
+1. Sem prejuízo do disposto n.º 2 do artigo 7.º, por cada posto de trabalho criado, até ao limite máximo de 10, no âmbito do presente diploma, por uma das entidades referidas no artigo 3º e preenchido por um desempregado inscrito na Agência para a Qualificação e Emprego há mais de seis meses, contratado por tempo indeterminado, é concedido, pela Direcção Regional da Juventude, Emprego e Formação Profissional, um apoio financeiro, sob a forma de subsídio a fundo perdido, de montante correspondente a 18 vezes o salário mínimo regional.
+
+3. O apoio financeiro previsto nos números anteriores é cumulável com o pagamento, por uma só vez, do subsídio de desemprego.
+
+###### Artigo 17.º — Financiamento do SIIPS
+
+A execução do SIIPS será financiada através de verbas a inscrever, para o efeito, na rubrica de acção social do orçamento da segurança social e no orçamento privativo do Fundo Regional de Emprego.
+
+Aprovada em Conselho do Governo Regional, Ponta Delgada, 21 de Junho de 2004. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

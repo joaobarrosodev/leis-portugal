@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '508'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-043-S5.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1980-043-S5.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/171-1980-31003776
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/171-1980-31003776
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-043-S5.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:16:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 1b7c8258c80b690d759ae282f80290bcf70888b5df754bb6761f57560393a664
+  source_sha256: d9cf52a420c142a13e9eac882bdf174f5995844161ff46fa51fa511bcb53f257
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,209 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:16:10Z'
+  checked_at: '2026-12-23T01:22:45Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 171/80
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1980-043-S5.pdf)
+
+Ao abrigo da resolução n.º 165 7.80 do Governo Regional dos Açores, de 19 de Dezembro de 1980 e nos termos do art.º 3.º do Decreto Regulamentar Regional n.º 234774, de 4 de Agosto, são efectuadas as seguintes
+
+transterências de verbas no Orçamento da Secretaria Regional do Trabalho em vigor:
+
+RUBRICAS
+
+SECRETARIA REGIONAL DO TRABALHO
+
+ul GABINETE DO SECRETÁRIO REGIONAL, SECÇÃO DE SERhá VIÇOS ADMINISTRATIVOS, GABINETE DE HIGIENE E SEGU-RANÇA DO TRABALHO
+
+ULUU Remunerações certas e permanentes:
+
+ULU2 Pessoal dos quadros aprovados por lei UL.U4 Pessoal contratado não pertencente aos quadros Ul.46 Subsídios de térias e de Natal
+
+UL.47 Diutumidades
+
+10.03 Outras prestações directas:
+
+10.03 A Prestações complementares (Dec-Lei n.º 197477, de 17 de Maio)
+
+14.00 Deslocações-Compensação de encargos
+
+28.00 Aquisição de serviços-Encargos das instalações
+
+30.00 Aquisição de serviços-Transportes e comunicações uz DIRECÇÃO REGIONAL DO TRABALHO
+
+ULOU Remunerações certas e permanentes:
+
+uLuZ Pessoal dos quadros aprovados por lei
+
+10.00 Prestações directas-Previdência social:
+
+I0.UL Abono de tamília
+
+14.00 Deslocações-Compensação de encargos
+
+us DELEGAÇÃO DA DIRECÇÃO REGIONAL DO TRABALHO DE PONTA DELGADA
+
+10.03 Prestações directas-Previdência social:
+
+10.03 A Prestações complementares (Dec-Lei n.º 1977 77 de 17 de Maio
+
+14.00 Deslocações-Compensação de encargos
+
+20.00 Bens não duradouros-Consumos de secretaria
+
+30.00 Aquisição de serviços-Transportes'e comunicações
+
+31.00 Aquisição de serviços-Não especiticados
+
+wu DELEGAÇÃO DA DIRECÇÃO REGIONAL DO TRABALHO DE ANGRA DO HEROISMO
+
+ULOU Remunerações cenas e permanentes
+
+UL.43 Gratificações certas e permanentes
+
+10.00 Prestações directas- Previdência social:
+
+10.01 Abono de lamília
+
+14.00 Deslocações-Compensação de encargos
+
+29.00 i
+
+30.00 ção de serviços-Transportes e comunicações
+
+31.00 Aquisição de serviços-Não especificados
+
+REFORÇOS ]
+
+OU |: ANULAÇÕES
+
+INSCRIÇÕES
+
+20 000$00
+
+125 000500
+
+35 000800
+
+15 000500
+
+10 000500
+
+10 000$00
+
+“30 000800
+
+10 000500
+
+10 000500
+
+40 000$00
+
+15 000800
+
+10 000$00
+
+50 000500
+
+10 000800
+
+15 000$00
+
+20 000300
+
+110 000500
+
+50 000500
+
+30 000800
+
+31 DE DEZEMBRO DE 1980 a 508 (31)
+
+os DELEGAÇÃO DA DIRECÇÃO REGIONAL DO TRABALHO DA HORTA
+
+01.00 Remunerações certas e permanentes:
+
+01.02 Pessoa) dos quadros aprovados por lei 30 000$00
+
+01.43 Gratificações certas e permanentes 10 000800
+
+01.46 Subsktios de férias e de Natal 15 000800
+
+03.00 Horas extraordinárias 10 000800
+
+10.00 Prestações directas-Previdência social:
+
+10.01 Abono de família 20 000800
+
+12.00 Alimentação e alojamento-Compensação de encargos 75 000800
+
+14.00 Deslocações-Compensação de encargos 10-000$00
+
+21.00 Bens duradouros 10 000$00
+
+23.00 Bens não duradouros-Combustíveis e lubrificantes 30 000800 07 CENTRO DE EMPREGO DE PONTA DELGADA
+
+10.03 Outras prestações directas:
+
+10.03 A Prestações complementares (Dec-Lei n.º 197/77 de 17 de Maio 20 000800
+
+26.00 Bens não duradouros-Consumos de secretaria 10 000500
+
+27.00 Bens não duradouros-Outros 5 000$00
+
+31.00 Aquisição de serviços-Não especificados 30 000800 09 CENTRO DE EMPREGO DA HORTA
+
+31.00 Aquisição de serviços-Não especificados 18 000400 10 CENTRO DE FORMAÇÃO PROFISSIONAL DOS AÇORES
+
+01.00 Remunerações certas e permanentes:
+
+01.02 Pessoal dos quadros aprovados por lei 261 000500
+
+01.43 Gratificações certas e permanentes 16 000500
+
+01.46 Subsídios de féfias e de Natal 7 000800
+
+01.47 Diutumidades : : 12 uuosou
+
+03.00 Horas extraordinárias 45 000800
+
+10.00 Prestações directas-Previdência social: .
+
+10.01 Abono de família 17 UMA0O
+
+10.03 Outras prestações directas:
+
+14.00 Deslocações-Compensação de encargos 80 000800
+
+15.00 Abonos diversos-Compensação de encargos 20 000Suu
+
+23.00 Bens não duradouros-Combustiveis e lubrificantes 110 000500
+
+25.00 Bens não duradouros-Alimentação, roupas € calçado 40 000500
+
+26.00 Bens não duradouros-Consumos de secretaria 30 000800
+
+27.00 Bens não duradouros-Outros 20 000800
+
+28.00 Aquisição de serviços-Encargos das instalações 90 000$00
+
+30.00 Aquisição de serviços-Transportes e comunicações 130 000$00
+
+31.00 Aquisição de serviços-Não especificados 60 000800
+
+44.09 A | Cursos de formação e estágios 1 490 000800 TOTAL 1798000800 | 1798 000800
+
+Secretarias Regionais das Finanças e do Trabalho, 19 de Dezembro de 1980. — O Secretário Regional das Finanças, Raúl Gomes dos Santos. — O Secretário Regional do Trabalho, António Gentil Lagarto.

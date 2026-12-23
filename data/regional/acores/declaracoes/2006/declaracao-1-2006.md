@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '461'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-011-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2006-011-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/1-2006-31322692
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/1-2006-31322692
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-011-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:05:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 169cf594cad39bb599663f6fac3b209e82ebfeacaf0e59be4cdc2fb4105300a8
+  source_sha256: a57149f55fe89a3490e377f3e0dad7d28b3edce3a0188ea9e4982aa4184b8291
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,55 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:05:34Z'
+  checked_at: '2026-12-23T01:23:24Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Declaração n.º 1/2006
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2006-011-S0.pdf)
+
+Por ter saído com inexactidões a seguir se publica novamente o ponto 2 da Resolução nº 26/2006, de 16 de Fevereiro, que apoia o Sporting Club da Horta no projecto de desenvolvimento desportivo de actividade competitiva de âmbito internacional para participar na Taça Challenge Fases eliminatórias 1/4 de final, Andebol Sénior Masculino, publicada no Jornal Oficial I Série nº 7, de 16 de Fevereiro de
+
+Assim, onde se lê:
+
+“2. Determinar que o apoio total para esta eliminatória é de €23.769,00 (dezasseis mil setecentos e vinte euros), a suportar pelo orçamento do Fundo Regional do Desporto.”, deve ler-se:
+
+REFORÇOS
+
+Dep.Cap. Código Designação Inscrições Anulações (Euros) (Euros)
+
+01 07.00.00
+
+Aquisição de bens
+
+de capital:
+
+07.01.00 Investimentos:
+
+07.01.08
+
+Software
+
+informático 25 000,00
+
+07.01.15
+
+Outros
+
+investimentos 25 000,00
+
+Total 25 000,00 25 000,00
+
+“2. Determinar que o apoio total para esta eliminatória é de €23.769,00 (vinte três mil setecentos e sessenta e nove euros), a suportar pelo orçamento do Fundo Regional do Desporto.”.
+
+8 de Março de 2006. - O Chefe do Gabinete, Luís Jorge de Araújo Soares.

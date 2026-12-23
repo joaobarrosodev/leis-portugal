@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '703'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-036-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-036-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/200-1996-30925807
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/200-1996-30925807
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-036-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: be346f2af0205b6486659b1c1d70e93330b846aab38e5c80965251b5a47b1e25
+  source_sha256: 46be8c35df533ee0b2add63427c5b9941c88250308c4d334fe315034baccc229
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:42Z'
+  checked_at: '2026-12-23T01:23:07Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 200/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-036-S0.pdf)
+
+Considerando que, com as restrições orçamentais verificadas, durante o período do Plano a Médio Prazo 1993/11996, foi necessário suprimir alguns trabalhos da empreitada de Construção do Núcleo de Pescas do Porto da Praia da Vitória, sem no entanto comprometer a eficiência das obras construidas e a construir;
+
+Considerando que as obras estão em fase de conclusão;
+
+Considerando que, apesar de estar garantida a operacionalidade desta infraestrutura, o núcleo de pescas entrará em serviço com algumas restrições.
+
+Assim, ao abrigo do disposto nos artigos 7.º e 8.º do Decreto--Lein.º 55/95, de 29 de Março, conjugado com a alinea h) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e nos termos da alinea 9) do n.º 1 do Decreto Regulamentar Regional n.º 18/96/A, de 12 de Abril, o Governo resolve:
+
+1- Autorizar a execução dos trabalhos previstos retirados da empreitada, referente a redes gerais, acessos viários, estacionamentos e pavimentações; canalização de mais um troço da Ribeira de Santa Catarina; acesso viário e pavimentação da zona de estacionamento em terra, incluindo drenagens; portaria e vedação, cujo custo total se estima em 280 000 0008, a acrescentar a revisão de preços, e o IVA à taxa legal em vigor, e com o prazo de seis meses.
+
+2- Apresente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho, Ponta Delgada, 14 de Agosto de 1996. - O Presidente do Governo, Alberto Romão Madruga da Costa.

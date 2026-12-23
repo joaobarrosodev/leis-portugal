@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '288'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-027-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1980-027-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/75-1980-31000756
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/75-1980-31000756
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-027-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:02:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ea5042d212e902c9130f35179fd4075ad698f73bc10814a04ca7efb3487a4f2a
+  source_sha256: 90ce10cde9389d03e402d3178882ba0ce4f2ae477067b95a54dcba5ef53873e3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:02:27Z'
+  checked_at: '2026-12-23T01:22:45Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 75/80
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1980-027-S0.pdf)
+
+\+
+
+Considerando a inegável função social das igrejas implantadas numa população na sua esmagadora maioria católica; .
+
+Considerando o interesse cultural desses edifícios que são elementos imprescindíveis à preservação da paisagem das ilhas;
+
+Considerando ainda que muitos deles são mesmo o melhor património arquitectónico insular:
+
+O Governo Regional dos Açores, reunido em Conselho, no dia 1 de Julho de 1980, resolve:
+
+— Reedificar as igrejas que são propriedade do Estado, com interesse cultural e que foram danificadas pelo sismo de Janeiro de 1980;
+
+— Comparticipar na reedificação e reparação das igrejas que, embora propriedade privada, também ficaram danificadas pelo sismo.
+
+A comparticipação referida será monetária e de assistência técnica na elabóração de projectos e acompanhamentos de obras.
+
+A comparticipação monetária poderá atingir 0s.50% nos casos de edifícios não classificados e poderá atingir os 90% no caso de edifícios classificados pelo seu interesse cultural.
+
+O regulamento para a aplicação desta resolução é o mesmo que foi elaborado para a comparticipação na reconstrução de edifícios particulares com interesse cultural e edifícios que são propriedade de associações culturais e desportivas.
+
+Presidência do Governo Regional, 1 de Julho de 1980.
+
+— O Presidente do Governo Regional, João Bosco Mota Amaral.

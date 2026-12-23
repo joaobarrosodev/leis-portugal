@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '459'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-032-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1987-032-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/230-1987-30964932
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/230-1987-30964932
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-032-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:59:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6b51cd48e55df87b5e2f0ae3a9b3acc22743b14542ae9d2e89664c3ec314c764
+  source_sha256: f2264856c7ea0869af893cd8957a736e48c5566cfe7d3f70bbb9400b4a4249f0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,27 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:59:38Z'
+  checked_at: '2026-12-23T01:22:53Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 230/87
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1987-032-S0.pdf)
+
+O Governo resolve:
+
+1. — Rectificar para 8 443 680$00, o valor da adjudicação da elaboração do "Projecto para recuperação do imóvel destinado às instalações do Serviço | Regional de Estatística dos Açores, em Angra do Heroismo", adjudicado pela Resolução nº. 43/87, aprovada em Conselho de 15 de Janeiro de 1987, e
+
+: 2. — Aprovar as alterações efectuadas na minuta do respectivo contrato acelebrar, aprovada pela Re-É solução nº. 93/87, de 7 de Abril de 1987.
+
+, Aprovada em Conselho, Ponta Delgada 23 de Ju-E: lho de 1987 - Pel'O Presidente do Governo - João FBosco Mota Amaral - O Secretário Regional das É Finanças - Álvaro Cordeiro Dâmaso.

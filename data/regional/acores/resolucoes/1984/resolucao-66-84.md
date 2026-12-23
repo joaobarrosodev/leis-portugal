@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '237'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-014-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1984-014-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/66-1984-30972061
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/66-1984-30972061
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-014-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:00:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: fb4f3f32118dc3123eaf5b9b359221b0d0be6b6240667dbf1bb8d241ca4bf154
+  source_sha256: 122a9b10009fb1ffad50a2aa67d2a3a47a293ede2483b580fc4076230016f4f4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:00:20Z'
+  checked_at: '2026-12-23T01:22:49Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 66/84
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1984-014-S0.pdf)
+
+À produção de açúcar de beterraba no ano de 1983 foi melhor do que a de 1982, crescendo em cerca de
+
+Todavia a quantidade de açúcar produzido não chegou ainda para garantir o abastecimento anual da Região.
+
+Os consumos mantêm-se e por isso é necessário providenciar no sentido de garantir o abastecimento relativo a parte do mês de Junho, Julho e parte de Agosto.
+
+A aproximação da campanha de laboração da beterraba que terá lugar nos primeiros dias de Agosto e a inexistência de qualquer acordo firmado ainda com a Sinaga, leva-nos a que se opte pela aquisição de açúcar já refinado.
+
+Assim, o Governo resolve:
+
+1º — Autorizar a importação de 1600 toneladas de açúcar, dividida em duas partidas, devendo para efeito o Serviço Regional do Açúcar e do Alcool proceder às consultas necessárias, e depois de analisadas as propostas, submeter ao Conselho de Governo o processo para deliberação.
+
+2º — Fica o Conselho Directivo do Serviço Regional do Açúcar e do Alcool autorizado a estabelecer os contactos necessários com as Instituições de crédito para financiamento da operação.
+
+Aprovada em Conselho, em 18 de Abril de 1984. — O Presidente do Governo Regional, João Bosco Mota Amaral.

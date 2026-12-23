@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '215'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-016-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-016-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/83-1997-30907569
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/83-1997-30907569
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-016-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:10:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9c99d79b07ab3dcd0c78b45a5455c0845d1b3e7062497468146ba2761dc46d79
+  source_sha256: 860adb07605fa25088db0a1536de6b30b45f55511e3d1303d0fa773b3012139f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:10:32Z'
+  checked_at: '2026-12-23T01:23:08Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 83/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-016-S0.pdf)
+
+Considerando a necessidade de promover uma maior proximidade entre os cidadãos e os serviços, particularmente em áreas socialmente sensíveis como são a juventude, o trabalho, o emprego e a formação profissional;
+
+Considerando que apenas existem serviços directamente dependentes das Direcções Regionais da Juventude e Emprego e da Inspecção Regional do Trabalho em Ponta Delgada, Angra do Heroismo e Horta;
+
+Considerando que importa esclarecer as formas de colaboração inter-sectorial;
+
+Considerando a necessidade de, nas ilhas onde não existam esses serviços, ser prestado apoio logístico à actividade externa das referidas entidades, determina-se, até à publicação da nova orgânica:
+
+1. Nas localidades onde não existam postos de atendimento dos serviços de trabalho e emprego, o primeiro atendimento e encaminhamento será feito pelos terminais locais da Segurança Social.
+
+2. Nasocalidades onde não existam postos de atendimento dos serviços de juventude e de formação profissional, o primeiro atendimento e encaminhamento será feito pelas escolas dos 2.º e 3.º ciclos e secundário.
+
+3. Nas ilhas onde não existam estruturas da IRT ou das direcções regionais referidas, o apoio logístico aos serviços daquelas entidades será feito pelas estruturas da Segurança Social.
+
+4 de Abril de 1997. - O Secretário Regional da Educação e Assuntos Sociais, José Gabriel do Álamo de Meneses.
+
+Suplementos
+
+Foi publicado um 2.º suplemento ao Jornal Oficial, | série, n.º 52, de 26 de Dezembro, de 1996, inserindo o seguinte
+
+Presidência do Governo - Resolução n.º 328/96 - “Declara de utilidade pública urgente das parcelas de terreno necessárias à construção de uma variante à actual Estrada Regional na Vila de Nordeste.
+
+Presidência do Governo - Resolução n.º 329/96 - -Delega no Secretário Regional da Habitação e Equipamentos poderes para outorgar em nome representação da Região Autónoma dos Açores na escritura de compra e venda de prédio rústico sito à Abelheira de Cima, freguesia de Faja de Baixo.
+
+Presidência do Governo - Resolução n.º 330/96 - “Delega no Director Regional de Obras Públicas poderes necessários para intervir em representação da Região Autónoma dos Açores nos processos de expropriação das parcelas de terreno necessárias à construção da Estrada Regional de ligação Ponta Delgada-Capelas.

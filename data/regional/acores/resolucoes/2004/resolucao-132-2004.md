@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1317'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-038-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2004-038-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/132-2004-31200567
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/132-2004-31200567
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-038-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ec2001ca448f7485420299d62f2d240ec1f10e65d4f63fa5bccd8bcc46d70506
+  source_sha256: 20399e161a1a233a5a075c68736707abfedc99c61a09c6850bcef8c1363d5395
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:59Z'
+  checked_at: '2026-12-23T01:23:22Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 132/2004
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2004-038-S0.pdf)
+
+Pelo Decreto Regulamentar Regional n.º 19/2002/A, de 19 de Dezembro foi criada a Escola Básica Integrada dos Ginetes, englobando a Escola Básica 2,3 dos Ginetes, criada pelo mesmo diploma, e os restantes estabelecimentos de educação pré-escolar e do 1º ciclo do ensino básico, com os respectivos quadros de pessoal.
+
+No que se refere a pessoal não docente, relativamente a determinados grupos de pessoal, os lugares criados foram preenchidos pelos funcionários afectos à ex-Área Escolar dos Ginetes que transitaram para a nova escola.
+
+Porém, relativamente ao grupo de pessoal do apoio educativo ter-se-á de proceder ao provimento dos lugares, dada a inexistência de pessoal neste grupo, sem o qual a escola não pode funcionar.
+
+Para o efeito, foram fixadas dez quotas de descongelamento para a carreira de assistente de acção educativa pela Resolução n.º 148/2003, de 27 de Novembro, tendo nessa sequência sido autorizada a abertura de concurso externo de ingresso, que veio a ser posteriormente anulado.
+
+Deste modo, e por se manteram os pressupostos que levaram à aprovação da Resolução n.º 148/2003, de 27 de Novembro, torna-se necessário manter para o presente ano económico as quotas de descongelamento referentes à carreira de assistente de acção educativa e aprovadas por aquela Resolução.
+
+Assim, nos termos dos artigos 12.º e 13º do Decreto-Lei n.º 41/84, de 3 de Fevereiro, aplicado à Região pelo Decreto Legislativo Regional n.º 5/87/A, de 26 de Maio, o Conselho do Governo resolve:
+
+1. É fixada uma quota parcial de descongelamentos, com carácter excepcional, para a Secretaria Regional da Educação e Cultura, para o ano de 2004, de acordo com o mapa anexo à presente Resolução, da qual faz parte integrante.
+
+2. A utilização pelo serviço das respectivas quotas está condicionada à prévia existência de cobertura orçamental em matéria de pessoal.
+
+3. A presente resolução produz efeitos a partir do dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, Ponta Delgada, 30 de Agosto de 2004. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.
+
+Anexo
+
+Mapa a que se refere o n.º 1
+
+Grupo de Pessoal Número de Quotas Total
+
+Pessoal de Apoio 10 10
+
+Educativo
+
+Total 10 10

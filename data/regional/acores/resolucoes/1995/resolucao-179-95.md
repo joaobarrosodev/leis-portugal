@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '718'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-042-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-042-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/179-1995-30925200
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/179-1995-30925200
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-042-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 1182257e74f63edfb016eb71d78d8b2d119dcb9b86026dd5a6486f38a49b10d1
+  source_sha256: 4f2b6c4a89a060c604021c9623a2a5785aa1929925013e489115fe92fbd0f559
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,79 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:38Z'
+  checked_at: '2026-12-23T01:23:05Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 179/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-042-S0.pdf)
+
+Considerando o regime de cooperação técnica e financeira entre a Administração Regional Autónoma e Administração Local, prevista no Decreto Legislativo Regional n.º 6/95/A, de 28 de Abril;
+
+Considerando que a forma de cooperação financeira indirecta, prevista na alínea a) do artigo 5.º do referido Decreto Legislativo Regional n.º 6/95/A, bem como o facto de os empeendimentos municipais, nas áreas do saneamento básico, rede viária municipal e ordenamento muncipal, nas áreas do sanemaneto básico, rede vária municipal e ordenamento municipal do território, poderem ser objecto de cooperação financeira indirecta, de acordo com o n.º 1 de artigo 4.º do citado diploma;
+
+Considerando, por outro lado, que os investimentos constantes do quadro anexo a esta resolução são também objecto de comparticipação comunitária, encontrando-se incluídos no Programa Específico de Desenvolvimento da Região Autónoma dos Açores (PEDRAA II), situação que constitui condição de acesso à cooperação financeira indirecta, nos termos do n.º 2 do artigo 4.º do Decreto Legislativo Regional n.º 6/95/A;
+
+Considerando, finalmente, o protocolo de abertura de uma linha de crédito bonificado para investimentos municipais, assinado em 2 de Agosto de 1994, com diversas entidades bancárias regionais.
+
+Assim, ao abrigo do disposto na alínea 9) do n.º 1 do artigo
+
+229.º da Constituição, conjugado com a alínea h) do artigo
+
+56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Govemo resolve:
+
+1- Aprovar a inclusão dos investimentos referidos no quadro anexo no programa de cooperação
+
+financeira indirecta, integrado no Programa 28.2 do Plano Anual e de Médio Prazo da Região.
+
+2- A comparticipação financeira do Governo Regional nos empreendimentos abrangidos pela presente ISÉRIE - N.º 42 - 19-10-1995 719
+
+resolução corresponderá a uma bonificação de juros, traduzida no pagamento de 70% dos juros devidos pelos municípios, pelos empréstimos contraídos para financiamento dos mencionados projectos, sendo esse pagamento efectuado pela Secretaria Regional das Finanças, Planea-
+
+3- A concretização das comparticipações previstas nesta resolução fica dependente da celebração de Contratos ARAAL entre a Administração Regional Autónoma, representada pela Secretaria Regional das Finanças, Planeamento e Administração
+
+Pública, e os municípios contemplados.
+
+mento e Administração Pública, semestralmente e directamente a favor da entidade bancária cre- Aprovada em Conselho, Ponta Delgada, 11 de Outubro de dora. 1995. - O Presidente do Govemo, João Bosco Mota Amaral.
+
+Anexo
+
+Cooperação Financeira Indirecta (Escudos)
+
+. Obras Investimento |Comparticipação | Empréstimo a Elegível PEDRAA II contrair
+
+LAG! Lig. rede viária entre o Rosário e o Cabouco - corr. caminho do Cabouco 59 154 004 50 280 903 8 873 000
+
+Rectificação e pavimentação dos Cinco Cami-nhos ao Cabouco 87 723 000 74 564 550 | 13 158 000
+
+22 031 000
+
+56 210 000
+
+11 389 000
+
+67 599 000
+
+[Do Tot] 146 877 004 | 124 845 453
+
+Remod., ample. e EEE OE ag asa aaa caudal do abast. de àg. aos aglom, do conselho 374 738 000 | 318 527 300 Reabil, dos caminhos do Calhau, do Cruzeiro e do Fundo/Baixa da Ribeira = 529 os 58 139 150
+
+376 666 450
+
+LP
+
+MAD] Reabilitação da rede viária do concelho - 1.º fase dr 608 200 116 966 800 | 20 641 000 Capt. ág. subter. por perfur. profunda ao aquítero de base na Criação Velha 65 500 000 55 675 000 9 825 000
+
+205 708 000 | 172 645 806 | 36 466 000
+
+795 252 OA | 74 165 703 [120 065006

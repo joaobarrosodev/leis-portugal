@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '470'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-028-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-028-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/166-1995-30916006
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/166-1995-30916006
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-028-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:10:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: fd8312fa27d30c96f7329cec35370ad5ec764ce3ddc6f6d43e372742a66631ab
+  source_sha256: 3b77e108259427ac214b1744f398f304d9d958d3bcf92c9ad7e8a18a70e7bd1d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:10:47Z'
+  checked_at: '2026-12-23T01:23:05Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 166/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-028-S0.pdf)
+
+O Governo assegurou, pela Resolução n.º 77/95, de 8 de Junho, os meios financeiros necessários à prorrogação da medida 1 - ocupação de desempregados, das Medidas Especiais de Fomento do Emprego (MEFE), criadas pela Resolução n.º 125/93, de 11 de Novembro.
+
+Em consequência, o presente diploma fixa o segundo período de vigência, no ano de 1995, da referida medida.
+
+Assim, ao abrigo do disposto na alínea a) do n.º 6, da Resolução n.º 125/93, de 11 de Novembro, e tendo em conta o disposto no artigo 25.º do Despacho Normativo n.º 68/94, de 17 de Fevereiro, determina-se:
+
+1- O segundo período de vigência, durante o ano de 1995, da medida 1 - ocupação de desempregados, na vertente de ocupação de desempregados
+
+inscritos nos Centros de Emprego, das Medidas Especiais de Fomento do Emprego, criadas pela Resolução n.º 125/93, de 11 de Novembro, tem o seuinício em 1 de Julho e termo em 31 de Dezembro.
+
+2- Os promotores de projectos que terminam em 30 de Junho de 1995 podem pedir a sua prorrogação, aplicando-se, com as necessárias adaptações, o disposto no artigo 6.º do Despacho Normativo n.º 68/94, de 17 de Fevereiro.
+
+3- No caso previsto no número anterior, pode ser dispensada a selecção de novos participantes, a pedido do promotor, mantendo-se os inicialmente afectos ao projecto.
+
+4- O presente diploma entra imediatamente em vigor.
+
+29 de Junho de 1995. - O Secretário Regional da Juventude, Emprego, Comércio, Indústria e Energia, António José Gaspar da Silva.

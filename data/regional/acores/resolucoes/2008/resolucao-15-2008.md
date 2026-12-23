@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '474'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-024-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2008-024-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/15-2008-31489004
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/15-2008-31489004
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-024-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f0316bfd62ba45b16db7eec0ffaaa2906124e008d2c4c7693a97dbd8e2987d46
+  source_sha256: 10b56321c96e396ac2b242be32b51d90496ab1ff6934e12bd1c3aee498c372c3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,57 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:48Z'
+  checked_at: '2026-12-23T01:23:25Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 15/2008
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2008-024-S0.pdf)
+
+Considerando que o domínio público da Região Autónoma dos Açores integra inúmeras nascentes de águas termais que, devidamente exploradas, são um inestimável instrumento de valorização do património natural e do destino turístico Açores;
+
+Considerando que os estabelecimentos termais associados à exploração das águas mineromedicinais de nascente de água termal visam satisfazer necessidades colectivas e prosseguem fins de utilidade pública;
+
+Considerando que as Termas da Ferraria e do Carapacho necessitam de obras de construção, recuperação e de reabilitação, tendo em atenção as novas tendências do mercado na área do termalismo;
+
+Considerando que, no âmbito do Plano de Ordenamento da Orla Costeira, Troço Feteiras - Fenais da Luz - Lomba de São Pedro, aprovado pelo Decreto Regulamentar Regional n.º 6/2005/A, de 17 de Fevereiro, importa construir um muro de protecção da estrada da Ponta da Ferraria, bem como proceder à requalificação da zona balnear;
+
+Assim, no uso dos poderes que lhe são conferidos pelas alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e ao abrigo das disposições conjugadas da alínea e) do n.º 1 e do n.º 2 do artigo 20.º do Decreto Legislativo Regional n.º 1/2007/A, de 23 de Janeiro, da alínea a) do n.º 1 do artigo 17.º do Decreto Regulamentar Regional n.º 7/2007/A, de 9 de Março, dos artigos 35.º e 36.º do Código de Procedimento Administrativo, dos artigos 4.º, 27.º e do n.º 1 do artigo 79.º do Decreto-Lei n.º 197/99, de 8 de Junho, e ainda dos artigos 47.º, n.º 1 e n.º 2, 48.º, n.º 1, n.º 2 alínea a) e n.º 3, 59.º, 60.º e 62.º todos do Decreto-Lei n.º 59/99, de 2 de Março, o Conselho do Governo resolve:
+
+1. Autorizar a abertura de um concurso público para a adjudicação da “Empreitada de Recuperação e Requalificação das Termas do Carapacho”, na Ilha Graciosa, com o preço base de € 1.350.000,00 (um milhão e trezentos e cinquenta mil euros).
+
+2. Autorizar a abertura de um concurso público para a adjudicação da “Empreitada de Remodelação e Exploração das Termas e Requalificação da Zona Balnear da Ferraria – Paisagismo, Construções de Apoio e Contenção de Taludes”, na Ilha de S. Miguel, com o preço base de € 3.040.000,00 (três milhões e quarenta mil euros).
+
+3. Delegar competências no Secretário Regional da Economia, com faculdade de subdelegação, para aprovar os respectivos processos de concurso, bem como para praticar todos os restantes actos atinentes a estes procedimentos que, nos termos da lei, sejam
+
+cometidos à entidade adjudicante, nestes se incluindo o de adjudicação e de autorização da realização da correspondente despesa.
+
+4. O procedimento de concurso público e a execução da empreitada referida no ponto 2, serão acompanhados pela Secretaria Regional do Ambiente e do Mar.
+
+5. Os encargos com a realização do concurso público referido no ponto 1 serão suportados por conta das dotações inscritas no Orçamento da Região, no Capítulo 40 – Despesas do Plano, Programa 12 - Desenvolvimento do Turismo, Projecto 03 – Investimentos Estratégicos, acção 03 – Desenvolvimento dos Recursos Termais, Programa 13 - Desenvolvimento Industrial, Projecto 01 – Inovação Tecnológica e Gestão de Recursos, acção 03 – Valorização das Águas Minerais e Termais e Programa 15 - Promoção do Investimento e Coesão, Projecto
+
+01 – Sistemas de Incentivos e Apoio à Coesão, acção 03 - Apoio à Coesão e Parcerias Público-Privadas.
+
+6. Os encargos com a realização do concurso público referido no ponto 2 serão suportados:
+
+a) € 2.150.000,00 por conta das dotações inscritas no Orçamento da Região Autónoma, no
+
+Capítulo 40 – Despesas do Plano, Programa 12 – Desenvolvimento do Turismo, Projecto 03 – Investimentos Estratégicos, acção 03 – Desenvolvimento dos Recursos Termais, Programa 13
+
+- Desenvolvimento Industrial, Projecto 01 – Inovação Tecnológica e Gestão de Recursos, acção 03 – Valorização das Águas Minerais e Termais e Programa 15 - Promoção do Investimento e Coesão, Projecto 01, acção 03 - Apoio à Coesão e Parcerias Público-Privadas;
+
+b) € 890.000,00 por conta das dotações inscritas no Orçamento da Região, no Capítulo 40 – Despesas do Plano, Programa 21 – Ordenamento do Território e Qualidade Ambiental, Projecto 01 – Ordenamento do Território, Acção 05 – Protecção da Orla Costeira na RAA.
+
+7. A presente Resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 3 de Janeiro de 2008. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

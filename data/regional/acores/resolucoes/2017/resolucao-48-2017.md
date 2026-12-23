@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: 1185-1185
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-049-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2017-049-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/48-2017-107097275
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/48-2017-107097275
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-049-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:08:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 827014d48e6b3bb060aeee9a074a8303c0db4e15f8a9a01e6c012f4761c4f0ab
+  source_sha256: c9628e5f5efa852c6673a83b3dc0c76d430d8fde6286cb1e48d0b8a3695c2355
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,29 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:08:01Z'
+  checked_at: '2026-12-23T01:23:36Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 48/2017
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2017-049-S0.pdf)
+
+O Decreto Legislativo Regional n.º 3/2017/A, de 13 de abril, que aprovou o Orçamento da Região Autónoma dos Açores para 2017, no seu artigo 35.º, autoriza o Governo Regional a conceder subsídios e outras formas de apoio a entidades públicas e privadas no âmbito das ações e projetos de desenvolvimento que visem a melhoria da qualidade de vida, tenham enquadramento nos objetivos do plano da Região, designadamente para a construção, reabilitação e equipamento de infraestruturas públicas, e que se revistam de interesse público;
+
+Considerando que foram requeridos à Secretaria Regional dos Transportes e Obras Públicas, por entidades públicas e privadas sem fins lucrativos, diversos apoios destinados à realização de obras e outros investimentos que contribuem para a promoção do desenvolvimento social e do bem-estar e qualidade de vida dos cidadãos, revestindo, por isso, inegável interesse público;
+
+Considerando que, nos termos do n.º 5 do mencionado artigo 35.º, a concessão dos apoios é precedida de resolução do Conselho do Governo Regional, na qual é fixado o limite máximo orçamental dos apoios a conceder e indicada a finalidade destes, o enquadramento orçamental da despesa inerente, bem como o departamento do Governo Regional responsável pela sua atribuição.
+
+Assim, nos termos das alíneas d) e e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e do artigo 35.º do Decreto Legislativo Regional n.º 3/2017/A, de 13 de abril, o Conselho do Governo resolve:
+
+1- Fixar em €2.149.000,00 (dois milhões, cento e quarenta e nove mil euros) o limite máximo orçamental dos apoios financeiros a conceder no ano de 2017, pela Secretaria Regional dos Transportes e Obras Públicas, a entidades públicas e privadas sem fins lucrativos, com vista à realização de obras diversas e outros investimentos de interesse público, ao abrigo do artigo 35.º do

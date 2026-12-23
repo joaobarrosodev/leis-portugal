@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '883'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-031-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-031-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/130-1999-31015863
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/130-1999-31015863
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-031-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a7fead7b38e5defe8e3ad69cd6a498f1d80bf09306139edca961d61109d70751
+  source_sha256: 951ecbc42cdd3fd1f27bbc0c907bae276ee8a52d8b4dc7822f46ee58814bd72c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:24Z'
+  checked_at: '2026-12-23T01:23:14Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 130/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-031-S0.pdf)
+
+Considerando que a Resolução n.º 72/99, de 29 de Abril, para além de autorizar o Secretário Regional da Economia a proceder à abertura de concurso público para a empreitada do Parque de Campismo das Furnas, delegou naquele membro do Governo Regional outros poderes relacionados com o mesmo procedimento;
+
+Considerando que a necessidade de imprimir ao processo uma maior celeridade torna aconselhável alargar o âmbito da delegação de poderes contemplada naquela resolução;
+
+Assim, no uso das competências que lhe são conferidas pelas alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e ao abrigo das disposições conjugadas do n.º 4 do artigo 9.º do Decreto- -Lein.º 55/95, de 29 de Março, n.º 2 do artigo 8.º do Decreto Legislativo Regional n.º 19-A/98/A, de 31 de Dezembro, e alínea a) do n.º 1 do artigo 19.º do Decreto Regulamentar Regional n.º 2-A/99/A, de 16 de Março, o Governo Regional resolve o seguinte:
+
+1. On.º2 da Resolução n.º 72/99, de 29 de Abril, passa a ter a seguinte redacção:
+
+“2 - Delegar no Secretário Regional da Economia poderes para praticar todos os demais actos que se mostrem necessários à realização do referido concurso público, bem como o de autorizar a correspondente despesa pública”.
+
+2. A presente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho do Governo, Angra do Heroismo, 5 de Julho de 1999. — O Presidente do Governo, Carlos Manuel Martins do Vale César.

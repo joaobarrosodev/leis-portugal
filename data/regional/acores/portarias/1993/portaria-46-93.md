@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '593'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-039-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1993-039-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/46-1993-30924000
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/46-1993-30924000
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-039-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e2a44cbbe91258a0ce73727a9f55de36781c95b45fd4e617bb111fdf66884f05
+  source_sha256: 83e43f9c14832898b28bb86a0a6e21968dede21cc277b41fa0f480d524abbca7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,20 +71,63 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 3
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:00Z'
+  checked_at: '2026-12-23T01:23:02Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 46/93
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1993-039-S0.pdf)
+
+Considerando o excedente de maracujá existente na ilha de São Miguel que no ano em curso não pode ser escoado para a indústria transformadora, nem absorvido pelo consumo local;
+
+Considerando a impossibilidade do maracujá dos Açores competir nos mercados exteriores à Região Autónoma dos Açores, com produtos concorrentes, devido aos elevados custos de transporte que a sua comercialização implica;
+
+Considerando ser esta situação francamente prejudicial para os rendimentos dos produtores, que face a um excedente de oferta vêem reduzir-se drasticamente os preços pagos à produção;
+
+Por fim, considerando a necessidade imperiosa de tomar medidas tendo em vista a regularização do mercado, bem como as implicações sociais que medeiam esta matéria, porquanto tem constituído uma prioridade do Governo Regional assegurar a manutenção dos rendimentos dos agricultores;
+
+Assim, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Pescas, ao abrigo do artigo 229.º alinea 9) da Constituição da República Portuguesa, o seguinte:
+
+###### Artigo 1.º
+
+É concedido um subsídio de 508/quilograma de peso líquido à comercialização de maracujá, devidamente certificado.
+
+###### Artigo 2.º
+
+1, Este subsídio aplica-se às quantidades de maracujá comercializado para fora da Região Autónoma dos Açores, durante os meses de Setembro, Outubro e Novembro.
+
+2. Os produtores interessados deverão apresentar o seu requerimento no IAMA - Instituto de Alimentação e Mercados Agrícolas, com uma antecedência mínima de cinco dias, antes do início das operações de embarque do produto.
+
+3. Dentro do prazo referido no número anterior, o IAMA procederá à verificação das quantidades efectivamente exportadas.
+
+4. O pagamento será efectuado após a apresentação ao IAMA dos documentos comprovativos da concretização da comercialização, designadamente, os documentos de transporte, facturas ou outros documentos semelhantes, após quinze dias a contar da data da efectivação da operação.
+
+Artigo 3.2
+
+Os subsídios previstos no presente diploma serão pagos até ao limite máximo de 40 toneladas de maracujá.
+
+###### Artigo 4.º
+
+O pagamento deste subsídio é suportado pelo orçamento do exercício corrente do IAMA, no âmbito do programa 1 - -agricultura, projecto 1.9 - transformação e comercialização.
+
+Artigo 5.2
+
+O presente diploma produz efeitos a partir de 1 de Setembro de 1993.
+
+Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 13 de Setembro de 1993.
+
+O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.

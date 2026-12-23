@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '434'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-015-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2002-015-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/61-2002-31081241
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/61-2002-31081241
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-015-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: af8a4efd3a220d3d8f2760a1099193fc98a897aec61fa38f87d3dcc0f0c50abe
+  source_sha256: 934e210111b31ebb1c93af1af0806f81145097f79f0516152d38b4d5d904109c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,59 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:13Z'
+  checked_at: '2026-12-23T01:23:19Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 61/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-015-S0.pdf)
+
+O n.º 1 do artigo 1.º do Decreto Legislativo Regional n.º 2//84/A, de 13 de Janeiro, prevê a criação de incentivos para a fixação ou deslocação de pessoal para a Região ou dentro desta, “...relativamente às profissões e/ou áreas geográficas onde a fixação e o recrutamento de pessoal para os serviços e organismos da administração regional autónoma apresentem dificuldades...”.
+
+Por seu turno, o n.º 3 do mesmo preceito determina que a atribuição daqueles incentivos dependerá do maior ou menor grau de dificuldade “...e apenas vigorará enquanto as circunstâncias o justificarem”.
+
+No que respeita ao subsídio de fixação, a alínea d) do n.º 3 do artigo 3.º daquele diploma, preceitua que é “...de carácter periódico, traduzido num correctivo ao vencimento, de forma a adequá-lo, enquanto se mantiverem, às condições especiais de mercado de trabalho em certas áreas profissionais e ou geográficas”.
+
+Assim, por força do artigo 5.º do mesmo diploma, foi publicada a Resolução n.º 65/86, de 6 de Maio, na qual se estabelecem, para o pessoal integrado nas carreiras técnica superior e técnica, percentagens do subsídio de fixação, nos seguintes termos:
+
+a) 25% e 30%, para as ilhas São Jorge, Graciosa, Pico e Santa Maria;
+
+b) 30% e 40%, para as ilhas Flores e Corvo. Estas variações de percentagens dependem de 3 anos de serviço.
+
+Contudo, o artigo 7.º daquela resolução estabelece que “O abono do subsídio de fixação perdurará, enquanto se mantiverem as condições justificativas da sua atribuição, sem prejuízo de se fazer, por um período mínimo de 3 anos”.
+
+Decorridos que foram 15 anos após a implementação do subsídio de fixação, tem-se verificado profundas modificações no contexto sócio-profissional que esteve na base da criação daquele subsídio, assim como se verificou uma significativa alteração do mercado de trabalho, designadamente no que respeita ao crescente número de indivíduos possuidores de curso superior, pelo que não se verifica dificuldades no seu recrutamento.
+
+Consequentemente, não se justifica a necessidade de manutenção daquela medida, razão pela qual se procede, no presente diploma, à sua extinção.
+
+Porém, e atento ao facto de se pretender atenuar os efeitos do impacto resultante da extinção imediata do subsídio de fixação, optou-se por uma solução de redução gradual, a ocorrer no período de 5 anos consecutivos, na percentagem de 20% ao ano.
+
+Assim, nos termos da alínea cc) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e do artigo 7.º do Decreto Legislativo Regional n.º 2/84/A, de 13 de Fevereiro, o Governo Regional resolve o seguinte:
+
+1. Fica congelado o montante do subsídio de fixação atribuído aos técnicos superiores e técnicos nos termos da Resolução n.º 65/86, de 6 de Maio,
+
+reportando-se o seu pagamento ao valor que resulta da actualização salarial ocorrida, no presente ano, para a função pública.
+
+2. O montante referido no número anterior será extinto gradualmente, durante o período de cinco anos, nos termos seguintes:
+
+a) A partir de 1 de Julho de 2002, é reduzido em
+
+b) Em 1 de Janeiro de cada um dos anos subsequentes, é reduzido em 20% do montante
+
+referido no n.º 1, até à sua total extinção.
+
+3. É revogada a Resolução n.º 65/86, de 6 de Maio.
+
+4. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo, Ponta Delgada, 27 de Março de 2002. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

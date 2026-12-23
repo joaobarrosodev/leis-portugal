@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '582'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-033-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1991-033-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/157-1991-30942975
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/157-1991-30942975
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-033-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7dfb884308a4e52a1f2793627ccb15e8a0801d4b22b07765e24eb6a8658d7857
+  source_sha256: 6fc66f2d26d44ea73c23c4a582040ce1271152876ba4021509173cde962c785c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:46Z'
+  checked_at: '2026-12-23T01:22:58Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 157/91
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1991-033-S0.pdf)
+
+Considerando que foram adjudicados por decisão do Conselho do Governo, os trabalhos de construção da variante à ER 1-2.º entre o lacete das Manadas e Urzelina e as obras de pavimentação das estradas regionais entre Velas/Nortes/!Calhetas, Ribeira Seca/Topo e transversal entre Santo António/Pico das Caldeirinhas, obras comparticipadas pelos fundos comunitários.
+
+Considerando a necessidade de dispôr de uma equipa técnica, na ilha de São Jorge, capaz de proceder ao controlo e fiscalização das obras referidas.
+
+Assim, ao abrigo do artigo 17.º, n.º 1, alínea 9), do Decreto Regulamentar Regional n.º 3/90/A, de 30 de Janeiro, o Govemo resolve:
+
+1 - Adjudicar, face ao resultado do concurso limitado realizado, a empreitada de “Fiscalização e controlo da empreitada de construção e pavimentação de Estradas Regionais na Ilha de São Jorge” pela quantia de 48 194 400$ à Norma-Açores, à qual acrescerá o IVA à taxa legal.
+
+2 - Aprovar a minuta do respectivo contrato.
+
+3 - Autorizar a celebração, entre a Região Autónoma dos Açores, através da Secretaria Regional da Habitação e Obras Públicas, e a Norma-Agores do contrato para a execução da referida empreitada.
+
+4 - Delegar no director regional de Estradas Eng.º Jaime
+
+Carvalho de Medeiros, competência para outorgar, no referido contrato, em representação da Região Autónoma dos Açores.
+
+Aprovada em Conselho, São Jorge, 19 de Julho de 1991.
+
+- O Presidente do Governo, João Bosco Mota Amaral,

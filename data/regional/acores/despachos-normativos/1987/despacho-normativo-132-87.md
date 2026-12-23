@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '453'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-031-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1987-031-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/132-1987-30964903
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/132-1987-30964903
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-031-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:13:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 8bb11a5f5807bd995d7da302cd783f9de0110ea8f80db51df555785e7c3c2deb
+  source_sha256: 361e36c521d2a647c2e2dc20373d8f9a768897fa797f8c5faf804671fc2be84f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,53 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:13:56Z'
+  checked_at: '2026-12-23T01:22:53Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 132/87
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1987-031-S0.pdf)
+
+Considerando o disposto na alínea b) do nº. 1 do artigo 188. do Decreto Legislativo Regional nº.
+
+16/83/A, de 28 de Abril, e no nº. 1 do artigo
+
+31º. do Despacho Normativo nº. 142/84, de 14 de Agosto, determina-se que os programas de provas para concurso de ingresso na cateporia de telefonista de 2\*, classe do quadro de pessoal da Secretaria Regional dos Transportes e Turismo incidem sobre as matérias a seguir indicadas: a
+
+1) Prova de conhecimentos com duração de 2 horas
+
+1 - Prova de língua portuguesa com a duração de 1 hora
+
+a) Resumo escrito de texto dado;
+
+b) Escrita do texto ditado;
+
+c) Passagem de frases ou vocábulos do singular para o plural ou vice-versa;
+
+d) Simples composição sobre tema dado.
+
+Il - Prova de matemática com a duração de 1 hora
+
+a) Operações elementares com números inteiros;
+
+b) Resolução de problemas simples envolvendo pagamentos e trocos ou outras situações similares.
+
+2) A provateráaclassificação de 20 valores, devendo o respectivo texto indicar a colação atribuída a cada um dos respectivos problemas ou questões.
+
+Serão excluídos os candidatos que obtenham média inferior a 10 valores. Os textos das provas de conhecimentos serão mantidos no maior sigilo em envelopes lacrados que apenas serão abertos no momento do início das respectivas provas.
+
+Os candidatos deverão numerar e rubricar todas as folhas que integram a sua prova, as quais serão agrafadas e rubricadas pelos membros do júri presentes ou pelos funcionários ou agentes designados para a entrega, recolha e vigilância das provas.
+
+- 20 de Julho de 1987 - O Secretário Regional dos Transportes e Turismo - Tomaz Garcia Duarte Júnior - O Secretário Regional da Administração
+
+Pública - António Manuel Lemos de Menezes.

@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '1468'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-053-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-053-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/348-1998-31020565
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/348-1998-31020565
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-053-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b09a4851b4ef8ecd7bd989fb4b451d0b8545d2c244f9c2466ceca42cacde70ec
+  source_sha256: a60dffaece424df79566937fd74bfc8756935573985ab593340488a8b11704df
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,57 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:26Z'
+  checked_at: '2026-12-23T01:23:12Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 348/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-053-S0.pdf)
+
+Ao abrigo do disposto no n.º 2, do artigo 12.º do Decreto Regulamentar Regional n.º 1-B/98/A, de 12 de Fevereiro e por proposta do Presidente do Governo Regional, autorizo a seguinte transferência de verbas no orçamento em vigor, da Secretaria Regional da Educação e Assuntos Sociais:
+
+emma o e q A 6 A O A O A O O A a 0 da
+
+«1 C Ls - REFORÇOS “
+
+“E nr CE. Na DESIGNAÇÕES = ANULAÇÕES +
+
+E OUR = = INSCRIÇÕESC(I) -
+
+e A A A A 6 6 A
+
+- 04 SECRETARIA REGIONAL DA EDUCAÇÃO E ASSUNTOS SOCIAIS = ”
+
+- o GABINETE DO SECRETÁRIO = “
+
+- o3 INSPECÇÃO REGIONAL DO TRABALHO = ”
+
+- 01.00.00 DESPESAS COM O PESSOAL: = ”
+
+« 61.01.00 REMUNERAÇÕES CERTAS E PERMANENTES: = ” a 01.01.01 PESSOAL DOS QUADROS - 1 000 +»
+
+- 01.01.03 PESSQAL CONTRATADO A PRAZO = 399 " o1.01.10 SUBSIDIO DE REFEIÇÃO - 160 » « 02.00.00 AQUISIÇÃO DE BENS E SERVIÇOS CORRENTES: = ” ” 02.02.00 BENS NÃO DURADOUROS: = ”
+
+- 02.02.02 COMBUSTIVEIS E LUBRIFICANTES = st e " 02.03.00 AQUISIÇÃO DE SERVIÇOS: = ”
+
+" 02.03.01 ENCARGOS DAS INSTALAÇÕES - +09 - ” 02.03.06 COMUNICAÇÕES = 700 ”
+
+- 02.03.07 TRANSPORTES - 700 ”
+
+- 02.03.10 OUTROS SERVIÇOS = 100 ”
+
+- = TOTAL DA ALTERAÇÃO NR. 160 = 1 600 1600 «
+
+q a A 6 A A 6 2 6 6 6 a e
+
+23 de Novembro de 1998. — O Director Regional do Orçamento e Tesouro, José António Gomes.

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '445'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-015-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-015-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/76-2000-31066178
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/76-2000-31066178
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-015-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 49170a66c80fb8a410697fc4296c8481a13f5221d21657ca13075ca7e1c600f3
+  source_sha256: 3a94fded164967f588faec5c82a97c7ddcce9ac137d3bd94d2c5538838e7d770
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:40Z'
+  checked_at: '2026-12-23T01:23:15Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 76/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-015-S0.pdf)
+
+A Portaria n.º 100/97, de 18 de Dezembro, regulamenta a organização e funcionamento dos cursos de educação extra-escolar e fixa o tipo de cursos que podem ser criados nesta área da educação.
+
+O financiamento destes cursos, na parte não abrangida pelo co-financiamento do Fundo Social Europeu, é comparticipado pelo orçamento da Secretaria Regional da Educação e Assuntos Sociais, sendo o valor da comparticipação horária fixado por despacho do Secretário Regional da Educação e Assuntos Sociais, de acordo com as alterações que se verifiquem anualmente, tornando-se necessário fixá--lo para o ano de 2000.
+
+Por outro lado, considerando que a matéria constante do Despacho Normativo n.º 41/99, de 4 de Fevereiro, faz parte integrante da Portaria n.º 100/97, de 18 de Dezembro, pretende-se também revogar aquele normativo.
+
+Ao abrigo do disposto no n.º 5 do artigo 16.º da Portaria n.º 100/97, de 18 de Dezembro, determino:
+
+t. A comparticipação horária a que se referem os n.ºs 2 e 5 do artigo 16.º da Portaria n.º 100/97, de 18 de Dezembro é fixada em 3, 5 % da remuneração mínima mensal legalmente estabelecida em cada ano, arredondada à centena por excesso.
+
+2. Considerando as especificidades próprias de cada curso, ouvida a Comissão de Análise de Candidaturas, poderá esta comparticipação ser majorada até 4% daquele valor.
+
+3. É revogado o Despacho Normativo n.º 41/99, de 4 de Fevereiro.
+
+4. O presente despacho normativo produz efeitos a partir de 1 de Janeiro de 2000.
+
+31 de Março de 2000. - O Secretário Regional da Educação e Assuntos Sociais, José Gabriel do Alamo de Meneses.

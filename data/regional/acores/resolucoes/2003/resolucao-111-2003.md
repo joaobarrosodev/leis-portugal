@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '1180'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-037-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-037-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/111-2003-31161200
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/111-2003-31161200
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-037-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 42ee920a09ddd4867466eb4674e526290d5383a5110d275a41ca2d013182e84a
+  source_sha256: 405dd787a3e9871d5dbebd61439e4497021c3aef60cea40ec1db6e3b2cd7ee49
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,53 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:44Z'
+  checked_at: '2026-12-23T01:23:21Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 111/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-037-S0.pdf)
+
+Considerando que o Governo Regional deu início ao processo conducente à construção de um novo hospital em Angra do Heroísmo, pela Resolução n.º 129/2000, de 17-8--2000, tendo sido criado um grupo de trabalho com o objectivo de estudar e propor:
+
+a) As modalidades de construção a adoptar;
+
+b) As etapas e iniciativas necessárias à concretização da construção.
+
+Considerando que importa prosseguir aquele objectivo, conferindo àquele grupo uma natureza mais especializada tendo, em conta o tipo de tarefas a prosseguir Nos termos da alínea z) do artigo 60.º do Estatuto Político--Administrativo da Região Autónoma dos Açores, o conselho do Governo resolve:
+
+1. É extinto o grupo de trabalho criado pela Resolução n.º 129/2000, de 17 de Agosto, com a composição constante do Despacho n.º D/DRS/2000/31, publicado na II série do Jornal Oficial, n.º 38, de 19 de Setembro.
+
+2. É constituída uma comissão, designada «Comissão para o lançamento do novo hospital de Angra do Heroísmo», com a seguinte composição:
+
+a) O Director Regional de Saúde, que presidirá;
+
+b) Dois Adjuntos do Gabinete do membro do Governo Regional da tutela;
+
+c) Dois representantes do Hospital de Santo Espírito de Angra do Heroísmo, a designar por despacho do membro do Governo Regional da tutela, após indicação, no prazo de 15 dias, pelo conselho de administração;
+
+d) Dois representantes do Instituto de Gestão Financeira da Saúde, a designar por despacho do membro do Governo Regional da tutela.
+
+3. Compete à comissão ora criada propor, no prazo de 60 dias, a localização definitiva do novo hospital.
+
+4. A comissão deverá ainda propor, no prazo de 180 dias:
+
+a) As etapas e iniciativas necessárias à concretização da construção do novo hospital;
+
+b) A dimensão e a tipologia do equipamento a construir, compreendendo o número e o tipo de valências.
+
+5. A comissão poderá propor ao membro do Governo Regional da tutela o recurso à contratação de assessorias técnicas, sempre que tal se justifique, face às exigências próprias do projecto.
+
+6. As despesas relacionadas com o funcionamento da Comissão são suportadas pelo Instituto de Gestão Financeira da Saúde, a quem compete igualmente assegurar o apoio administrativo necessário.
+
+Aprovada em Conselho do Governo Regional, Ponta Delgada, 25 de Agosto de 2003. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

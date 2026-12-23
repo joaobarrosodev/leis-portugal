@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '263'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-027-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-027-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/27-1989-30942414
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/27-1989-30942414
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-027-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c735b348c700064577f822d45e8174b46df8ed3200547aab10147c1243cab054
+  source_sha256: 1402b278e16a0f2ef1eb8e5fc43eb6633247755e68cd88f7aa199e831467707c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +72,43 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 4
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:34Z'
+  checked_at: '2026-12-23T01:22:56Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 27/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-027-S0.pdf)
+
+Por que se continuam a verificar iguais razões motivadoras da concessão de apoios estimuladores do emprego de sementes híbridas na cultura do milho.
+
+nda o Governo da Região Autónoma dos Açores, pelos Secretários Regionais das Finanças e Planeamen-— to e da Agricultura e Pescas, o seguinte:
+
+###### Artigo 1.º
+
+Será concedido um subsídio a fundo perdido no montante de 60$, por quilo de semente certificada de milho híbrido, para as variedades indicadas pela Direcção Regional do Desenvolvimento Agrário.
+
+###### Artigo 2.º
+
+O processamento deste subsídio será efectuado pela Direcção Regional do Desenvolvimento Agrário, através das Associações de Agricultores.
+
+###### Artigo 3.º
+
+Os encargos decorrentes da aplicação do disposto no presente diploma serão suportadas por conta das verbas inscritas no Programa 22 - desenvolvimento agrícola, do plano de investimentos da Secretaria Regional da Agricultura e Pescas.
+
+###### Artigo 4.º
+
+O presente diploma entra em vigor no dia imediato ao da sua publicação.
+
+18 de Maio de 1989. - O Secretário Regional das Finanças e Planeamento, Gualter José Andrade Furtado. - O Secretário Regional da Agriculturae Pescas, Adolfo Ribeiro Lima.

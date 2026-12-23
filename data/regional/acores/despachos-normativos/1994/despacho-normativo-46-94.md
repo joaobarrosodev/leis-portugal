@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '106'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-004-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1994-004-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/46-1994-30924583
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/46-1994-30924583
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-004-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 1415b5f83919c136726dbe17778499dc9eacdbd1b6910cc9152c053f1e8d8d34
+  source_sha256: 78a89b5fdc87b648139e7a47cf33983342d285c62480f3cb155d0c175f4a39e0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:02Z'
+  checked_at: '2026-12-23T01:23:02Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 46/94
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1994-004-S0.pdf)
+
+Considerando a necessidade de efectuar um ajustamento de vendas a nível de Projectos do Plano da Região para 1993, ao abrigo da alínea 9), do n2 1, do artigo 229.2 da Constituição, determinam-se as seguintes transferências:
+
+1 000 escudos
+
+Designação Reforço Anulação
+
+Programa 3 - Desenvolvimento Turístico
+
+Projecto 3.1 - Apoio Financeiro às Empresas... 16 591
+
+Projecto 3.2 - Estruturas Físicas Turísticas... 11 000
+
+Projecto 3.3 - Formação Profissional na Área no Turi 428
+
+Projecto 3.4 - Promoção e Animação Turística 6019
+
+Programa 18 - Ambiente
+
+Projecto 18.1 - Conservação da Natureza .... 4 016
+
+Projecto 18.2 - Recursos Naturais ........ o 100
+
+Projecto 18.3 - Qualidade do Ambiente. 1478
+
+Projecto 18.4 - Educação e Divulgação 5394
+
+Total. 2 513 2513
+
+30 de Dezembro de 1993. - O Presidente do Govemo, João Bosco Mota Amaral. - O Secretário Regional das Finanças, Planeamento e Administração Pública, Joaquim José Santos de Bastos e Silva.

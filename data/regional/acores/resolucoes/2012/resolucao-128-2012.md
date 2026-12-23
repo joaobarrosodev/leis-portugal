@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '3247'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-143-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2012-143-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/128-2012-31920099
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/128-2012-31920099
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-143-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: be86ceab59d344fe66e8d9864cb7e20310c84c1489cf32b08c7ce091d775d612
+  source_sha256: de0783468f06da1c72a335b9909e52618c0e07b2a450183795199572005dda1f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,73 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:58Z'
+  checked_at: '2026-12-23T01:23:33Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 128/2012
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2012-143-S0.pdf)
+
+Considerando o regime da cooperação técnica e financeira entre a administração regional e a administração local, aprovado pelo Decreto Legislativo Regional n.º 32/2002/A, de 8 de agosto;
+
+Considerando que nos termos da alínea c) do n.º 1 do artigo 3.º podem ser celebrados contratos de cooperação técnica e financeira entre a administração regional e as autarquias locais na realização de investimentos de âmbito das competências conjuntas da administração regional e das autarquias locais;
+
+Considerando que nos termos do artigo 22.º do mencionado diploma, a coordenação concretiza-se através da celebração de contratos ARAAL cujo objeto respeite à execução de projetos integrados de investimento que, envolvendo competências conjuntas da administração regional e dos municípios, respeitem a áreas definidas no n.º 1 do artigo 4.º e no artigo 19.º do mesmo diploma;
+
+Considerando que na parte respeitante aos investimentos a que se refere o n.º 1 do artigo 4.º, a comparticipação do governo Regional fica sujeita às regras dos contratos ARAAL de cooperação definidas no diploma referido;
+
+Considerando que as obras de construção da Escola EB/JI 1,2,3 de Água de Pau, Concelho da Lagoa, na parte respeitante à construção do arruamento de acesso envolve competências conjuntas da administração regional e da Câmara Municipal da Lagoa, podendo ser objeto de contrato ARAAL de Coordenação, nos termos do disposto nos n.ºs 1 e 2 do artigo 22.º do mencionado diploma;
+
+Assim, nos termos da alínea e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1 - Aprovar a inclusão do investimento constante do quadro anexo à presente resolução, da qual faz parte integrante, no programa de cooperação financeira, no âmbito do Capítulo 50, Programa 01, Projeto 01.07, Ação 01.01.07/G - “Construção da EBI de Água de Pau ”, Classificação Económica 08.05.02Y.
+
+2 - Prever que a comparticipação financeira do Governo Regional no empreendimento abrangido pela presente Resolução, corresponderá a € 100.000,00 (Cem mil euros).
+
+3 - Estabelecer que a concretização da comparticipação prevista nesta Resolução fica dependente da celebração de contrato ARAAL entre a Administração Regional Autónoma, representada pela Vice-Presidência do Governo Regional, a Secretaria Regional da Educação e Formação e a Câmara Municipal da Lagoa.
+
+4 - A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 9 de setembro de 2012.
+
+- O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.
+
+Anexo
+
+Cooperação Financeira
+
+Câmara
+
+Municipal
+
+Projeto Total do investimento Comparticipação da SREF
+
+C â m a r a
+
+Municipal
+
+da Lagoa
+
+Obras de Construção
+
+da Escola EB/JI 1,2,3
+
+de Água de Pau, na
+
+parte respeitante à
+
+construção do
+
+arruamento de acesso
+
+€ 150 000,00 € 100 000,00

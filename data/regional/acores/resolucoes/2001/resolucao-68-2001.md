@@ -24,12 +24,14 @@ publication:
   series: I
   supplement: null
   pages: '340'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-020-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2001-020-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +50,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/68-2001-31060054
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/68-2001-31060054
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-020-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 8f533f182d15a83a5942f9d2bb607edc4954c9d735df2421071c5e3354bbe4ee
+  source_sha256: 78ee7481fec4b7d3b9c799cf689d4d09d69eb37070dd9411828bd35da3d7b72d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +76,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:53Z'
+  checked_at: '2026-12-23T01:23:17Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 68/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-020-S0.pdf)
+
+Considerando que a definição dos grandes objectivos do Plano Regional de Médio Prazo 2001-2004 teve subjacente uma perspectiva de coesão económica e de aproximação da Região aos níveis médios de desenvolvimento dos espaços nacional e comunitário, para o que concorrem o desenvolvimento das infra-estruturas rodoviárias e o incremento das acessibilidades.
+
+Considerando que constitui objectivo do Governo Regional dos Açores a associação com outras entidades que detenham interesses convergentes e capacidade técnica para, em parceria, prosseguirem as tarefas conducentes ao progresso e desenvolvimento da Região.
+
+Considerando que as parcerias entre o sector público e o sector privado são entendidas como instrumentos privilegiados de:
+
+- Criação de estruturas de base empresarial que, através do aproveitamento da capacidade técnica e de gestão dos parceiros privados, permitam obter ganhos de modernidade e de eficiência e melhoria da qualidade dos serviços prestados aos utentes;
+
+- Optimização da alocação de riscos entre o sector público e o sector privado;
+
+- Aceleração do ritmo de investimento;
+
+- Redução do peso do sector público na economia e abertura à iniciativa privada;
+
+- Minimização do impacto das operações ao nível das finanças regionais mediante a redução de custos e riscos.
+
+Assim, nos termos da alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1. Introduzir a possibilidade de desenvolvimento das infra-estruturas rodoviárias regionais através da atribuição de concessões em regime de portagem Sem Cobrança aos Utilizadores (SCUT), com financiamento por recurso a um modelo de Parceria Público-Privada (PPP) cuja abrangência, numa primeira fase, deverá corresponder às vias, construídas e a construir, integradas nos eixos estruturantes da ilha de São Miguel.
+
+2. Incumbir o Secretário Regional da Presidência para as Finanças e Planeamento de desenvolver todas as acções necessárias à realização da referida Parceria, designadamente o estudo e concepção da solução jurídico-financeira a adoptar e a definição da estratégia de montagem e colocação da operação e sua execução, incluindo a identificação de potenciais investidores privados.
+
+3. Incumbir o Secretário Regional da Habitação e Equipamentos de definir as vias abrangidas pela Parceria e de promover a recolha e o fornecimento dos correspondentes elementos caracterizadores.
+
+4. Autorizar que todas as despesas relacionadas com a montagem e execução da Parceria sejam suportadas por conta das dotações do Orçamento da Região.
+
+5. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo, Ponta Delgada, 7 de Maio de 2001. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

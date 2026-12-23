@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '342'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-020-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2001-020-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/71-2001-31060057
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/71-2001-31060057
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-020-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4bb1d9360ad5afd606e8078b5ec30379ca02b948eff7448717773308e21a1ac6
+  source_sha256: 78ee7481fec4b7d3b9c799cf689d4d09d69eb37070dd9411828bd35da3d7b72d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:53Z'
+  checked_at: '2026-12-23T01:23:17Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 71/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-020-S0.pdf)
+
+Considerando que a Junta de Freguesia de Calhetas é proprietária de um imóvel sito à Rua do Porto, 15 da referida freguesia de Calhetas do concelho de Ribeira Grande, o qual se encontra inscrito na respectiva matriz predial urbana no artigo 894 e descrito na Conservatória do Registo Predial de Ribeira Grande com o número 00503/Calhetas, com a superfície coberta de 80 m? e descoberta de 2.762 m?,
+
+Considerando que a Junta de Freguesia de Calhetas deliberou em Assembleia, em 2 de Março de 2000, ceder à Região Autónoma dos Açores o referido imóvel sito à Rua do Porto, 15 da freguesia de Calhetas do concelho de Ribeira Grande, para implantação de um loteamento urbano;
+
+Assim, nos termos da alínea b) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1. Aceitar a doação do imóvel sito à Rua do Porto, 15 da freguesia de Calhetas do concelho de Ribeira Grande, o qual se encontra inscrito na respectiva matriz predial urbana no artigo 894 e descrito na Conservatória do Registo Predial de Ribeira Grande com o número 00503/Calhetas.
+
+2. O imóvel objecto da doação destina-se exclusivamente à construção de um conjunto habitacional.
+
+3. Delegar poderes no Director Regional da Habitação da Secretaria Regional da Habitação e Equipamentos, para em nome e representação da Região Autónoma dos Açores outorgar na referida escritura de doação:
+
+Aprovada em Conselho do Governo, Ponta Delgada, 7 de Maio de 2001. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

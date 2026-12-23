@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '466'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-028-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-028-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/113-1995-30922033
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/113-1995-30922033
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-028-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d3b2fdc4203a5218759de134264827551a325eed57887ad2f7d2d72992b4cec4
+  source_sha256: 3b77e108259427ac214b1744f398f304d9d958d3bcf92c9ad7e8a18a70e7bd1d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:26Z'
+  checked_at: '2026-12-23T01:23:05Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 113/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-028-S0.pdf)
+
+Considerando que, pela Resolução n.º 24/95, de 16 de Fevereiro, o Governo resolveu adjudicar, no âmbito da empreitada de concepção, projecto e execução do hospital do Divino Espírito Santo, a elaboração do projecto de instalação de baterias de arrefecimento nas unidades de tratamento de ar das enfermarias, pelo valor de 7 480 0008, a preços de Abril de 1989, acrescidos de IVA, ao Adjudicatário Engil, SA, CE Rodrigues, SA, Marques, Lda., em ACE, com dispensa de contrato escrito;
+
+Considerando, por outro lado, o parecer e análise efectuada pela assessoria desta empreitada, garantida pelo consórcio “Norma-Açores, SA, Empresa Geral do Fomento, SA, Partex, SA”, bem como a análise do Conselho de Gestão da proposta apresentada pelo adjudicatário.
+
+Assim, no uso dos poderes que são conferidos pela alínea
+
+h) do artigo 56.º do Estatuto Político- Administrativo da Região Autónoma dos Açores, conjugada com o artigo 6.º e 7.º do Decreto Regulamentar Regional n.º 19/89/A, de 22 de Maio, o Govemo resolve:
+
+1- Adjudicar os trabalhos complementares relativos à instalação de baterias de arrefecimento nas unidades de tratamento de ar das enfermarias, pelo valor de 89 534 3008, a preços de Abril de 1989, acrescidos de IVA, ao adjudicatário no âmbito da
+
+empreitada de concepção, projecto e execução do Hospital do Divino Espírito Santo, Engil, SA, Marques, Lda., em ACE, com dispensa de contrato escrito.
+
+2- A presente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho, Vila Nova, Corvo, 28 de Junho de 1995. - O Presidente do Governo, João Bosco Mota Amaral.

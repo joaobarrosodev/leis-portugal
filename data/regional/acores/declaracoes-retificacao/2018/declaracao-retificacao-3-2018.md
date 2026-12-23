@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: 2575-2577
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2018-109-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2018-109-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/3-2018-116165726
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/3-2018-116165726
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2018-109-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:20:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5bcfb07d063fbda6d6a7038d4bdb593cc78fe95031bac0c1e4364295b0637b94
+  source_sha256: 760e33af638594237746b78d4e56182555ef9887ace380e810a139df1ba5c078
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,129 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:20:08Z'
+  checked_at: '2026-12-23T01:23:38Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Declaração de Rectificação n.º 3/2018
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2018-109-S0.pdf)
+
+Nos termos dos n.ºs 1 e 2, do artigo 5.º do Decreto Legislativo Regional n.º 25/2003/A, de 27 de maio, alterado e republicado pelo Decreto Legislativo Regional n.º 14/2007/A, de 25 de junho, declara-se que a Portaria n.º 78/2018, de 2 de julho, que estabelece o calendário venatório para a ilha de São Jorge, para a época de 2018/2019, e que se encontra publicada no I Série, n.º 83, de 2 de julho de 2018, saiu com a seguinte inexatidão que, mediante declaração da entidade emitente, assim se retifica:
+
+20 de agosto de 2018. - O Secretário Regional da Agricultura e Florestas, João António Ferreira Ponte.
+
+Onde se lê:
+
+“ANEXO
+
+Calendário Venatório da ilha de São Jorge, para a época 2018/2019 Espécie Processo de caça Período venatório Horário Limite diário de abates
+
+… … … … …
+
+…
+
+… …
+
+…
+
+…
+
+… … …
+
+Galinhola
+
+(Scolopax rusticola) Salto (c/ cão de parar)
+
+De 18 a 9 de dezembro (apenas aos domingos) … …
+
+… … …
+
+…
+
+… …
+
+…
+
+…
+
+… … …
+
+… …
+
+…
+
+… …
+
+…
+
+…
+
+… … …
+
+… … … … …
+
+”
+
+Deve ler-se:
+
+“ANEXO
+
+Calendário Venatório da ilha de São Jorge, para a época 2018/2019 Espécie Processo de caça Período venatório Horário Limite diário de abates
+
+… … … … …
+
+…
+
+… …
+
+…
+
+…
+
+… … …
+
+Galinhola
+
+(Scolopax rusticola) Salto (c/ cão de parar)
+
+De 18 de novembro a 9 de dezembro
+
+(apenas aos domingos) … …
+
+… … …
+
+…
+
+… …
+
+…
+
+…
+
+… … …
+
+… …
+
+…
+
+… …
+
+…
+
+…
+
+… … …
+
+… … … … …
+
+”

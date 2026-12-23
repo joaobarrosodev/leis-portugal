@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '619'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-016-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2006-016-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/29-2006-31322718
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/29-2006-31322718
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-016-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3db042b0c46341e4712d6e839277ba30c5dc240475d42aa5c0ca85c5f38f8a6d
+  source_sha256: 5f6ee3bb3978057e87f97601e0ef247ebe8f3f992815b80aa5692a2c2d18f4b0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,45 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 3
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:09Z'
+  checked_at: '2026-12-23T01:23:24Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 29/2006
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2006-016-S0.pdf)
+
+O Decreto Legislativo Regional n.º 8/2000/A, de 9 de Maio, que adaptou à Região Autónoma dos Açores o Decreto-Lei n.º 297/99, de 4 de Agosto, consagra no seu artigo 3.º que o valor da taxa a cobrar pela instalação de dispositivos de alarme que possuam sirene deve ser fixado e actualizado anualmente por portaria da Vice-Presidência do Governo Regional.
+
+Considerando a necessidade de determinação de um critério uniforme e objectivo, a actualização do valor referido na Portaria n.º 46/2005, de 16 de Junho é, no presente ano, calculada em função do coeficiente de actualização aplicável ao regime geral das rendas habitacionais fixado no Aviso n.º 8457/2005 (2.ª série), de 30 de Setembro.
+
+Assim, manda o Governo da Região Autónoma dos Açores, pelo Vice-Presidente do Governo Regional, ao abrigo do disposto no artigo 3.º do Decreto Legislativo Regional n.º 8/2000/A, de 9 de Maio, o seguinte:
+
+###### Artigo 1.º — Valor da taxa
+
+O valor da taxa a pagar aquando da comunicação da instalação de um alarme com sirene à Vice-Presidência do Governo Regional é de € 6,44.
+
+###### Artigo 2.º — Norma revogatória
+
+É revogada a Portaria n.º 46/2005, de 16 de Junho.
+
+###### Artigo 3.º — Entrada em vigor
+
+O presente diploma entra em vigor no dia seguinte ao da sua publicação.
+
+Vice-Presidência do Governo Regional.
+
+Assinada em 11 de Abril de 2006.
+
+O Vice-Presidente do Governo Regional, Sérgio Humberto Rocha de Ávila.

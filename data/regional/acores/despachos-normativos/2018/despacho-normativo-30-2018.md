@@ -27,12 +27,11 @@ publication:
   series: I
   supplement: null
   pages: 3401-3401
-  pdf_url: null
+  pdf_url: https://files.diariodarepublica.pt/bases_especiais/legacor/2018/12/28/117506403.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+notes: []
 language: por
 version:
   kind: original
@@ -53,18 +52,18 @@ source:
   metadata_url: null
   content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/30-2018-117506403
   consolidated_url: null
-  retrieved_at: '2026-10-23T19:19:25Z'
+  retrieved_at: '2026-12-23T01:21:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 654210a5f53800ddaf14c0efaad51866aafb1189fb12bc2c2b686e54f3263fb2
+  source_sha256: 6de769449e0932fe1f5b6f43a42fd43e752ae77e8f8db8dc787ee72d34baa27a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T19:19:25Z'
+  generated_at: '2026-12-23T01:21:04Z'
   notes: null
 reuse:
   status: permitted
@@ -80,15 +79,37 @@ article_structure:
   extraction_method: Classes de parágrafo do TextoFormatado do DRE
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:19:25Z'
+  checked_at: '2026-12-23T01:21:04Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Sem TextoFormatado; usado o texto simples do DRE.
   errors: []
 ---
 
 # Despacho Normativo n.º 30/2018
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+Despacho Normativo n.º 30/2018 de 28 de dezembro de 2018
+
+ Considerando que a Resolução n.º 46/96, de 21 de março, com as alterações introduzidas pelas Resoluções n.ºs 41/2001, de 12 de abril, e 4/2002, de 10 de janeiro, define as regras de criação de um sistema de controlo do abastecimento de gasóleo à agricultura e à pesca artesanal;
+
+Considerando que a Resolução n.º 20/2016, de 22 de janeiro, retificada pela Declaração de Retificação n.º 1/2016, de 1 de fevereiro, aprovou os mecanismos de comercialização do gasóleo colorido e marcado na Região Autónoma dos Açores, o qual só pode ser adquirido pelos beneficiários do sistema de abastecimento de gasóleo à agricultura e às pescas;
+
+Considerando que a comercialização do gasóleo colorido e marcado se iniciou a 1 de junho de 2016, conforme Despacho Normativo n.º 16/2016, de 27 de abril;
+
+Considerando as recentes variações no mercado internacional das cotações de referência dos produtos petrolíferos e energéticos e a importância do sector agrícola e do sector das pescas no contexto da economia regional, justifica-se proceder a um ajustamento no preço máximo de venda ao público do gasóleo colorido e marcado a adquirir pelos beneficiários do sistema de abastecimento de gasóleo à agricultura e às pescas.
+
+Assim, nos termos conjugados do artigo 3.º do Decreto Legislativo Regional n.º 6/91/A, de 8 de março, do artigo 1.º da Portaria n.º 25/2018, de 23 de março, e do n.º 2 do artigo 2.º do anexo da Resolução n.º 15/2010, de 27 de janeiro, manda o Governo Regional pelo Vice-Presidente do Governo Regional e pelos Secretários Regionais dos Transportes e Obras Públicas, do Mar, Ciência e Tecnologia, da Energia, Ambiente e Turismo e da Agricultura e Florestas, o seguinte:
+
+1 - O preço máximo de venda ao público do gasóleo colorido e marcado consumido na agricultura é fixado em € 0,75 por litro.
+
+2 - O preço máximo de venda ao público do gasóleo colorido e marcado consumido na pesca artesanal é fixado em € 0,56 por litro.
+
+3 - O preço máximo de venda ao público do gasóleo colorido e marcado consumido pela frota de pesca costeira de convés fechado e do largo é fixado em € 0,56 por litro.
+
+4 - Os preços indicados nos n.ºs 1 e 2 incluem Impostos sobre o Valor Acrescentado (IVA), à taxa legal em vigor, enquanto o preço indicado no n.º 3 está isento de IVA, nos termos da alínea e) do artigo 14.º do Código do IVA (CIVA), e entram em vigor na Região Autónoma dos Açores a partir das zero horas do dia 1 de janeiro de 2019.
+
+5 - É revogado o Despacho Normativo n.º 27/2018, de 30 de novembro.
+
+26 de dezembro  de 2018. - O Vice-Presidente do Governo Regional, Sérgio Humberto Rocha de Ávila. - A Secretária Regional dos Transportes e Obras Públicas, Ana Rêgo-Costa Amorim da Cunha. - O Secretário Regional do Mar, Ciência e Tecnologia, Gui Manuel Machado Menezes. - A Secretária Regional da Energia, Ambiente e Turismo, Marta Isabel Vieira Guerreiro. - O Secretário Regional da Agricultura e Florestas, João António Ferreira Ponte.

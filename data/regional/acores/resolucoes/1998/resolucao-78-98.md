@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '449'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-019-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-019-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/78-1998-31012226
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/78-1998-31012226
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-019-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3f250d785bd51e77ac06114d628135e4cbc382645843b16ea4fb078e685a764a
+  source_sha256: f2082a8ae52c5d699e680eceeaba38b67db7bf990c099bf51ce9ba1fa70e18dd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:08Z'
+  checked_at: '2026-12-23T01:23:11Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 78/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-019-S0.pdf)
+
+Considerando a necessidade de prosseguir de uma forma coordenada os trabalhos, já em curso, de elaboração do Programa Específico de Desenvolvimento da Região Autónoma dos Açores 2.000/2.006 (PEDRAA Il!) e tendo em vista a sua articulação e coordenação com os instrumentos financeiros associados ao Ill Quadro Comunitário de Apoio para o mesmo período;
+
+Considerando que este processo deverá desenvolver-se de uma forma interactiva, englobando a Administração Pública Regional, a Administração Local e os diversos agentes económicos e parceiros sociais representativos da Região;
+
+Considerando, ainda, a necessidade deste processo se articular e compatibilizar com a elaboração do Plano Nacional de Desenvolvimento Económico e Social de Médio Prazo, em curso no âmbito do Ministério do Equipamento, do Planeamento e da Administração do Território.
+
+Assim:
+
+Nos termos da alínea 0) do artigo 56.º do Estatuto Político Administrativo da Região Autónoma dos Açores, aprovado pela Lein.º 9/87, de 26 de Março, o Governo Regional resolve:
+
+1. O calendário de elaboração do PEDRAA III, a cargo da DREPA, será o seguinte:
+
+a) Diagnóstico da situação económica e social e
+
+definição dos grandes objectivos do Piano - até
+
+31 de Maio;
+
+b) Definição da estratégia de desenvolvimento - até 30 de Setembro;
+
+c) Programação financeira - até 31 de Dezembro.
+
+2. O Grupo Sectorial Permanente dos Fundos Comunitários, criado pela Resolução n.º 126/97, de 28 de Junho, poderá funcionar em subgrupos de especialização temática, devendo o calendário das suas reuniões ser fixado por forma a que os diversos contributos sectoriais correspondam ao faseamento definido no número anterior.
+
+3. À programação financeira do PEDRAA III será feita ao nível de cada medida, com a indicação precisa das fontes de financiamento previstas e sua repartição temporal.
+
+4. No final da fase prevista na alínea c) do n.º 1., o documento elaborado será submetido a parecer do Conselho Regionai de Concertação Social, sem prejuízo de, ao longo de todo o processo, serem feitas consultas às organizações representativas dos parceiros sociais, e Autarquias Locais.
+
+5. No final de cada uma das fases previstas no n.º 1, a DREPA submeterá à apreciação do Conselho de Governo um relatório de progresso dos trabalhos efectuados.
+
+Aprovada em Conselho do Governo, Ponta Delgada, 10 de Março de 1998. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

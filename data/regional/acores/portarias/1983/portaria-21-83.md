@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '86'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-015-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1983-015-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/21-1983-30975774
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/21-1983-30975774
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-015-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e339b97fa4510d5d146c3cde733f7c3fc667150e8ea5badf3ba15aa785817a8d
+  source_sha256: 438f43cb5572c03a767f2ec950f4c170ebb2f354a291f9fcaa6a76a9039d5237
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:09Z'
+  checked_at: '2026-12-23T01:22:47Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 21/83
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1983-015-S0.pdf)
+
+Manda o Governo Regional dos Açores, pelo Secretaro Regional do Equipamento Social, alterar o art” 8 do Regulamento do Serviço de Abastecimento de Agua ao Concelho da Ribeira Grande aprovado por portaria de 4 de Junho de 1970, publicada no Diário do Governo, nº 171, Il Serie, de 24 de Julho de 1970.
+
+PARTE |
+
+Disposições Gerais
+
+Capitulo Il
+
+Obrigatoredade de consumo e de ugação a rede
+
+publica de abastecimento de agua.
+
+An. 4º...
+
+Arte 5º
+
+Arte. 6º... -
+
+Anº. 7º... : -
+
+Arté 8º — Repartição de encargos de conservação reparação das instalações — são da responsabilidade dos proprietários e usufrutuários dos prédios os encargos de conservação., reparação e remodelação da rede interior particular da distribuição de Agua. Contudo, a reparação de pequenas avarias dos dispositivos de utilização (torneiras, autoclismos, etc) resultantes do seu uso corrente pelos inquilinos compete a estes.
+
+A entidade responsável cabe conservar e reparar a rede publica e os ramais de ligação sua pertença.
+
+$ unico — Quando as reparações a fazer na rede geral ou nos ramis de ligação resultem de danos causados por pessoas alheias à entidade responsável, os respectivos encargos serão de conta dessa pessoa ou dos seus responsáveis.
+
+Secretaria Regional do Equipamento Social, 11 de Março de 1983. — O Secretário Regionaido Equipamento Social, Victor Manuel Lemos Macedo da Silva.
+
+Tea ventre re ve a ai o eia aa Si a aeee ro

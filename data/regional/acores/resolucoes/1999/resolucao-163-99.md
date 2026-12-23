@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '1132'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-040-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-040-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/163-1999-31014488
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/163-1999-31014488
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-040-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 983dc4e078b8e2bc57b66d009796f9f15340aabbc093ead0e93a95bac563ba0e
+  source_sha256: 38f62575327f79f034e8006d7ec82632b4a00a7a3eb95a480c4fd7de899205d8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:14Z'
+  checked_at: '2026-12-23T01:23:14Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 163/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-040-S0.pdf)
+
+Considerando que pelas Resoluções do Conselho do Governo Regional n.ºs 72/99, de 29 de Abril e 130/99, de 5 de Agosto, foi o Secretário Regional da Economia autorizado a proceder à abertura do concurso público para a arrematação da empreitada de construção do parque de campismo, sitio das Queimadas, freguesia das Furnas, concelho da Povoação, São Miguel - Açores — 1.º fase, tendo naquele sido delegados poderes para a prática de todos os actos necessários à realização do referido concurso, incluindo os de autorizar a correspondente despesa pública;
+
+Considerando que do concurso anteriormente referido, não resultou qualquer adjudicação, uma vez que a única proposta susceptível de apreciação e consequentemente de adjudicação oferecia um preço consideravelmente superior o preço estipulado para efeitos de concurso, que se estimava, então, em 360 000 0008;
+
+Considerando continuar a ser de interesse público a construção deste empreendimento.
+
+Assim, no uso da competência que lhe é conferida pelas alíneas b) e Z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, conjugado com o disposto no n.º 1, alinea e) e no nº2 do artigo 8.º do Decreto Legislativo Regional n.º 19-A/98/A, de 31 de Dezembro, e na alínea a) do n.º 1 do artigo 19.º do Decreto Regulamentar Regional n.º 2-A/99/A, de 16 de Março, o Governo Regional resolve o seguinte:
+
+1- Autorizar o Secretário Regional da Economia a proceder à abertura de um novo concurso público com vista à adjudicação da empreitada de construção do parque de campismo, sitio das Queimadas, freguesia das Furnas, concelho da Povoação, São Miguel--Açores — 1.º fase;
+
+2 - Delegar no Secretário Regional da Economia a competência para, no âmbito do concurso público referido no número anterior, praticar todos os actos que nos termos da lei sejam cometidos à entidade adjudicante, neles se incluindo a autorização da correspondente despesa.
+
+3- A presente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho do Governo, Angra do Heroísmo, 28 de Setembro de 1999. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

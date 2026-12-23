@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '546'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-029-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1992-029-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/130-1992-30941047
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/130-1992-30941047
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-029-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 739ff582a7f014835ef0da0aff56a4979a5f0d9cc1764a34c73fc72ad0940816
+  source_sha256: 17b217d61218549996e7fd31cd5faf31077b167277947af93335bea0920b9173
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:34Z'
+  checked_at: '2026-12-23T01:23:00Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 130/92
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1992-029-S0.pdf)
+
+Considerando a apreciação feita às propostas recebidas e assegurada a garantia de capacidade técnica e económico - financeira de todos os concorrentes;
+
+Considerando, também, as condições mais vantajosas de preço e prazo, bem como a respectiva capacidade de execução.
+
+Assim, no uso da faculdade conterida pelo artigo 56.º, alínea h), do Estatuto Político-Administrativo da Região Autónoma dos Açores, conjugado com o artigo 18.8, n.º 1, alínea 9), do Decreto Regulamentar Regional n.º 12/92/A, de 18 de Março, o Governo resolve:
+
+1- Adjudicar à firma A M Furtado, Lda., com sede em Ponta Delgada, a empreitada de ampliação do laboratório de sanidade vegetal no Serviço de Desenvolvimento Agrário de São Miguel, pelo regime de preço global, e pela quantia de
+
+142 977 3758, acrescidos de IVA à taxa de 12%, ou seja, 160 134 6608, e com o prazo de execução de dezasseis meses.
+
+2- Autorizar a elaboração da respectiva minuta do contrato, para efeitos do previsto no n.º 1 do artigo
+
+96.º do Decreto-Lei n.º 235/86, de 18 de Agosto.
+
+Aprovada em Conselho, Ponta Delgada, 26 de Junho de 1992. - Pelo Presidente do Governo, O Secretário Regional da Administração Interna, Carlos Henrique da Costa Neves.

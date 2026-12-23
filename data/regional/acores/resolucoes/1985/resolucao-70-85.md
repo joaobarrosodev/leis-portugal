@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '201'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-020-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1985-020-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/70-1985-30976447
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/70-1985-30976447
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-020-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:00:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 83f2a5ad39b558b2f80a4299489c239fecbd8ea0818ff0867d38d6f4b2ca87ac
+  source_sha256: 41c50b5ddfcfd88db3a7b039d9a2e750b9263fe334b267015cfcb145938eebfd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,29 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:00:41Z'
+  checked_at: '2026-12-23T01:22:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 70/85
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1985-020-S0.pdf)
+
+Considerando a conveniência de proporcionar facilidades para os indispensáveis contactos, é autorizada a transferência para a NORMA-AÇORES — Sociedade de Estudo e Apoio ao Desenvolvimento Regional, SARL, com sede em Ponta Delgada, com todas as obrigações e direitos inerentes e com efeito a partir de 1 de Janeiro de 1985, da posição da Sociedade de Estudos para o Desenvolvimento de Empresas NORMA, SARL, no contrato celebrado em consórcio com a CONSULMAR-—Construtores para Estruturas e Instalações Portuárias, Limitada, em 30 de Dezembro de 1982, com a Região Autónoma dos Açores, para O «Planeamento, coordenação, controlo e fiscalização da empreitada de construção do molhe sul da Baía da Praia da Vitória — Ilha Terceira».
+
+Aprovada em Conselho, em 27 de Maio de 1985. — O Presidente do Governo Regional, João Bosco Mota Amaral.
+
+[WD
+
+\=D] [[]]D——-——
+
+[WWW] |

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '308'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-007-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-007-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/29-2000-31057333
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/29-2000-31057333
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-007-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a047c5d5939a6b44d8b40b9e5935da327461561d9da4070bf3d65094c6b8537e
+  source_sha256: c1495fbc14edd8d46afc395a61464e3929e7c2f88b66ee7b2e520a3b16e25a6e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:47Z'
+  checked_at: '2026-12-23T01:23:15Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 29/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-007-S0.pdf)
+
+Pela Resolução n.º 200/97, de 9 de Outubro, o Conselho do Governo autorizou a abertura de um concurso público para a arrematação da empreitada de execução do sistema integrado de abastecimento de água ao Perímetro de Ordenamento Agrário da Feteira/Castelo Branco — captação e armazenamento em reservatório lagoa (100.000 m3), cuja adjudicação à empresa Marques, Lda., pelo preço de 348.129.972$00, acrescido do IVA, foi objecto da Resolução n.º 85/98, de 14 de Maio.
+
+No decurso da empreitada verificou-se a necessidade de se efectuarem trabalhos não previstos no projecto, designadamente movimentações de terras, remoção de solos e aterros representando 43,97% do valor da adjudicação, implicando um valor acumulado dos trabalhos a mais que não ultrapassa o limite quantitativo previsto no n.º 2 do artigo 26.º do Decreto-Lei n.º 405/93, de 10 de Dezembro.
+
+Assim, no uso dos poderes que lhe são conferidos pela alinea b) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e ao abrigo das disposições conjugadas dos artigos 278.º do Decreto-Lei n.º 59/99, de 2 de Março, 7.º,n.º 1,10.º,n.º3,13.º,n.º 1 e 1083.º do Decreto-Lei n.º 55/95, de 29 de Março, e dos n.ºs 1 e 2 do artigo 26.º, do n.º 4 do artigo 111.º e artigo 133.º do Decreto-Lei n.º 405//93, de 10 de Dezembro, alinea e) do artigo 9.º e 10.º do Decreto Legislativo Regional n.º 19-A/98/A, de 31 de Dezembro, o Governo Regional resolve o seguinte:
+
+1- Autorizar os trabalhos a mais a realizar pela empresa adjudicatária Marques, Lda., no âmbito da empreitada de execução do sistema integrado de abastecimento de água ao Perímetro de Ordenamento Agrário da Feteira / Castelo Branco— captação e armazenamento em reservatório lagoa (100.000 m3), cuja adjudicação à empresa Marques, Lda., pelo custo global de 153 059 601$, ao qual acrescerá o IVA à taxa legal em vigor.
+
+2 - Aprovar a minuta do adicional ao respectivo contrato de empreitada, autorizando a celebração do mesmo entre o IROA - Instituto Regional de Ordenamento Agrário e a empresa adjudicatária.
+
+Aprovada em Conselho do Governo, Angra do Heroísmo, 25 de Janeiro de 2000. - O Presidente do Governo, Carlos Manuel! Martins do Vale César.

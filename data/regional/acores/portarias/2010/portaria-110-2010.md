@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '4026'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-198-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2010-198-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/110-2010-31778172
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/110-2010-31778172
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-198-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 28d0ac077e44076995126f0d6f3c5d0543764d49bfa46f93900da44a3f796a9a
+  source_sha256: f93b9859b0fc07d1d91eb049588b5f42d8a4b8dd5d9f756bf02396d5fee602c5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:47Z'
+  checked_at: '2026-12-23T01:23:30Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 110/2010
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2010-198-S0.pdf)
+
+De acordo com o Plano Estratégico de Gestão de Resíduos dos Açores, aprovado pelo Decreto Legislativo Regional n.º 10/2008/A, de 12 de Maio, a política de planeamento e gestão de resíduos constitui um dos pilares fundamentais em que se baseia a estratégia de desenvolvimento sustentável para a Região Autónoma dos Açores.
+
+Com efeito, em consonância com razões de valorização da qualidade ambiental e de salvaguarda da saúde pública, a gestão de resíduos deve proporcionar uma elevada protecção do ambiente e da saúde humana e contribuir para o reforço da competitividade da Região, conferindo-lhe uma mais-valia adicional.
+
+Tendo em conta a realidade inerente a um território insular, disperso e localizado a uma distância significativa do Continente, é ainda necessário que se desenvolvam esforços para exportar os resíduos que, não podendo ser objecto de gestão integrada e em segurança na própria ilha ou Região, o possam ser noutro território.
+
+Considerando que se mantêm os pressupostos que levaram à criação do sistema de apoio financeiro ao transporte marítimo de resíduos originários da Região Autónoma dos Açores, instituído pela Portaria n.º 58/2009, de 13 de Julho.
+
+Nestes termos, manda o Governo Regional dos Açores, pelo Secretário Regional do Ambiente e do Mar, ao abrigo da alínea d) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o seguinte:
+
+1. É alargado o prazo validade do regime de apoio à exportação de resíduos criado pela Portaria n.º 58/2009 e com as alterações introduzidas pela Portaria n.º 3/2010, mantendo-se em aplicação até 30 de Junho de 2011.
+
+2. A presente portaria produz efeitos a 1 de Janeiro de 2011.
+
+Secretaria Regional do Ambiente e do Mar.
+
+Assinada em 23 de Dezembro de 2010.
+
+O Secretário Regional do Ambiente e do Mar, José Gabriel Álamo Meneses.

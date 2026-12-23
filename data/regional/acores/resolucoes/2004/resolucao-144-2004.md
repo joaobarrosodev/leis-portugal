@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1365'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-042-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2004-042-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/144-2004-31223892
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/144-2004-31223892
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-042-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ba1afba4b44313e1f6ceddf42d487c1226a2fe87ea4e3afbf290f8a3f26a41c2
+  source_sha256: 4352c6d8763646e6e0db342e6e464f720d842b406dbe3089a736bceaa0d01bec
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:00Z'
+  checked_at: '2026-12-23T01:23:22Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 144/2004
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2004-042-S0.pdf)
+
+Considerando que, não obstante se dever manter uma política de contenção de admissões de pessoal, importa ter presente a carência de recursos humanos ao nível do Serviço Regional de Saúde e em especial os tecnicamente qualificados que desempenham funções ao nível da prestação de cuidados de Saúde;
+
+Considerando que os encargos resultantes da admissão de novos elementos na carreira em apreço são, parcialmente, compensados com a redução quer dos regimes de horários acrescidos quer do número de horas extraordinárias, prestadas nas unidades de saúde, quer do número de contratos existentes.
+
+Considerando, por último, que importa rentabilizar ao máximo quotas de descongelamento atribuídas, em 2003 e que por, algum motivo, não foi possível aproveitar.
+
+Assim, nos termos dos artigos 12.º e 13.º do Decreto-Lei n.º 41/84, de 3 de Fevereiro, aplicado à Região pelo Decreto Legislativo Regional n.º 5/87/A, de 26 de Maio, o Conselho do Governo resolve:
+
+1. É fixada, para o corrente ano, uma quota parcial de descongelamentos, para a Secretaria Regional dos Assuntos Sociais, Direcção Regional da Saúde, resultante das quotas atribuídas e não utilizadas em 2003, de acordo com o mapa anexo à presente Resolução, da qual faz parte integrante.
+
+2. A utilização das quotas está condicionada à prévia existência de cobertura orçamental em matéria de pessoal, e à prévia afectação interna pelo diversos serviços de saúde.
+
+3. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, Ponta Delgada, 30 de Setembro de 2004. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.
+
+Anexo
+
+(Mapa a que se refere o n.º 1)
+
+Pessoal Médico – 17
+
+Pessoal Técnico Superior ou Equiparado – 1 Pessoal Técnico Superior de Saúde – 4
+
+Pessoal de Enfermagem / Enfermeiro Especialista – 1 Pessoal Técnico de Diagnóstico e Terapêutica – 5 Pessoal Técnico Profissional – 1
+
+Pessoal de Apoio Geral – 1

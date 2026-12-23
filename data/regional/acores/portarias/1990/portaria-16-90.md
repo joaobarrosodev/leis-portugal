@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '250'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-015-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1990-015-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16-1990-30935991
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16-1990-30935991
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-015-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 98b8b7219f4f155736149bd1f7912940206533659fa0aec8782467399c1ed388
+  source_sha256: eb3ff12d7b7358798694237a5ee8601020d1c43211617d3c0c91b4ad6a1d024c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +72,85 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 5
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:14Z'
+  checked_at: '2026-12-23T01:22:56Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16/90
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1990-015-S0.pdf)
+
+A Informatização das Redacções, a Modernização dos Parques Gráficos e dos Equipamentos das Estações de Rádio, a Expansão da Impensa e da Rádio são objectivos que o Sistema de Apoio aos Órgãos de Comunicação
+
+ocial dos Sectores Privado e Cooperativo na Região Autónoma dos Açores, criado pelo Decreto Legislativo Regional n.º 24/89/A, de 29 de Novembro, visa alcan-Th pos moldes, respectivamente, dos seus Capítulos
+
+, e vi.
+
+A Expansão da Imprensae da Rádio prevê aatribuição de subsídios às comunicações telefônicas efectuadas em serviço exclusivo das redacções. Para tanto importa que a cada redacção tenha uma linha de rede própria, a fim de facilitar a sua facturação.
+
+A atribuição de qualquer dos apoios previstos no Sistema deverá ser divulgada pelos jornais beneficiários.
+
+Assim, ao abrigo do Despacho Normativo n.º 2/89, de 31 de Janeiro, e em execução do Decreto Legislativo Regional n.º 24/89/A, de 29 de Novembro, respectivamente dos seus artigos 5.º, 11.2, 14.2, 24.ºe 26.º, manda o Governo da Região Autónoma dos Açores, pelo Subsecretário Regional da Comunicação Social, o seguinte:
+
+###### Artigo 1.º
+
+1 - A fixação dos montantes das comparticipações financeiras directas, mencionadas nos artigos 11.ºe
+
+14.2 do Decreto Legislativo Regional n.º 24/89/A, de 29 de Novembro, e sem prezuízo dos limites neles previstos, é determinada pela seguinte fórmula:
+
+(E+A+N) x 0,006
+
+ue:
+
+E - Tiragem média do trimestre imediatamente anterior x 3; ou potência radiada instalada x 200.
+
+A - Antiguidade aferida em anos, pela publicação ou emissão ininterrupta.
+
+N - Número de órgãos abrangidos pelo apoio x 500.
+
+0,006 - Constante.
+
+2 - o órgão de comunicação social, candidato à comparticipação financeira, deverá obrigatóriamente:
+
+a) Apresentar factura proforma descritiva da despesa a efectuar; -
+
+b) Apresentar documento comprovativo da despesa efectivamente feita, no prazo de 90 dias, a partir da concessão da comparticipação financeira;
+
+c) Manter a sua publicação ou emissão pelo menos durante dois anos, após a atribuição da comparticipação.
+
+3 - O não cumprimento do disposto na alínea c) do número anterior determina o reembolso total do montante da comparticipação.
+
+###### Artigo 2.º — Para efeitos do artigo 24.º, cada redacção fica obrigada l
+
+a, no prazo de 90 dias, utilizar uma linha de rede própria.
+
+###### Artigo 3.º
+
+1- O jornal beneficiário dos apoios previstos no Sistema fica obrigado a apor, no respectivo cabeçalho, em corpo 10, a negro alto, o timbre da Região, a legenda: Região Autónoma dos Açores e por baixo destes, em itálico, corpo 8, a negro alto, a inscrição centrada: “OCS subsidiado”.
+
+2 - Na fichatécnica do jornal, é obrigatóriaa indicasão da tiragem média do mês anterior, bem como da tiragem do respectivo número.
+
+###### Artigo 4.º
+
+[O] prazo previsto no artigo 26.º é prorrogado até ao fim do mês seguinte, relativamente às comparticipações das assinaturas dos serviços fornecidos pelas Agências Noticiosas e comunicações teicfónicas.
+
+###### Artigo 5.º
+
+A presente portaria entra em vigor na data da sua publicação.
+
+Gabinete do Subsecretário Regional da Comunicação Social.
+
+Assinada em, 26 de Março de 1990.
+
+O Subsecretário Regional da Comunicação Social, José Joaquim Ferreira Machado.

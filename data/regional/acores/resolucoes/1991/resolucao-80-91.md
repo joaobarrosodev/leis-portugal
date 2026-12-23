@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '382'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-017-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1991-017-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/80-1991-30935294
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/80-1991-30935294
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-017-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ad0d63f1fa5179719e2f4f4619d1657e16286cd5eab4f808984d25e6444f0b97
+  source_sha256: 12d3dae5ee489e061f42c681d43e849382dcf202eb2eb8c037e0cbe6fce367ea
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:56Z'
+  checked_at: '2026-12-23T01:22:58Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 80/91
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1991-017-S0.pdf)
+
+Pela Resolução n.º 79/89, de 29 de Junho, foi adjudicada a empreitada de "Construção do Centro de Saúde de São Roque do Pico”, à sociedade de Construções Soares da Costa, SA, pela quantia de 488 109 397$, incluindo IVA.
+
+Entretanto, e por circunstâncias supervenientes, foi necessário rever as bases programáticas do projecto, o que determinou a necessidade de elaborar um outro novo, porquanto as alterações a introduzir não se coadunavam com o que havia sido posto a concurso.
+
+Assim, no uso da faculdade conferida pelo artigo 56.º, alínea h), do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+1 - Anular o acto de adjudicação da empreitada de "Construção do centro de saúde de São Roque do Pico” à sociedade
+
+de Construções Soares da Costa, SA, operada pela Resolução nº 79/89, de 29 de Junho.
+
+2- A presente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho, Ponta Delgada, 10 de Abril de 1991. - O Presidente do Governo, em exercício, Carlos Henrque da Costa Neves.

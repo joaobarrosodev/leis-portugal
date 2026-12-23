@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '455'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-023-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1991-023-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/109-1991-30901599
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/109-1991-30901599
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-023-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:10:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c072d064cb33a10485f1c62227cb4e02dc8f65c9e9c59076514a200b4143a407
+  source_sha256: 57fadd09fe43ecc7a4a3d77f5a22f3962127f1547672a48141fdd3826510d449
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,61 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:10:10Z'
+  checked_at: '2026-12-23T01:22:58Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 109/91
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1991-023-S0.pdf)
+
+Nostermos do n.º 2 da Resolução n.º 41/91, de 12 de Março
+
+8 para efeitos de determinação dos encargos a suportar pelo Fundo Regionalde Abastecimento, são fixados, para o ano de
+
+1991, eparacada associação de bombeiros, os limites máximos de aquisição de combustíveis a serem utilizados indiferentemente em gasóleo ou gasolina:
+
+Associações:
+
+Santa Maria ............ss scenes 195 000$00 Ponta Delgada... . 1,650 000$00
+
+Ribeira Grande .. 740 000$00
+
+Povoação 235 000$00
+
+Nordeste 195 000$00
+
+Vila Franca do Campo . 290 000800
+
+Angra do Heroismo 760 000$00
+
+Praia da Vitória 495 000$00
+
+Santa Cruz da Graciosa . 195 000$00
+
+Velas... stereo 195 000$00
+
+Calheta .... 195 000$00
+
+São Roque .. 195 000$00
+
+Lajes do Pico . 195 000$00
+
+Madalena. 195 000$00
+
+Horta. 435 000$00
+
+Corvo 45 000$00
+
+Santa Cruz das Flores. 195 000$00
+
+4 de Abril de 1991. - O Secretário Regional da Administração Interna, Carlos Henrique da Costa Neves. - O Secretário Regional das Finanças e Planeamento, Gualter José Andrade Furtado. - O Secretário Regional da Economia, Humberto Trindade Borges de Melo.

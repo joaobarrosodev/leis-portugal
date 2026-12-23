@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '942'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-041-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-041-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/156-2000-31091908
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/156-2000-31091908
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-041-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6ec2885d283054fd07505949bd281bc3eb6efba47b7b2686df0e01c90414da35
+  source_sha256: b1f7873d88d6b360b7f56d6d50e9ddea7144347e629209ba909947ad25a6da7a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:21Z'
+  checked_at: '2026-12-23T01:23:16Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 156/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-041-S0.pdf)
+
+Considerando que pela Resolução n.º 153/97, de 7 de Agosto, o Conselho do Governo Regional autorizou a abertura de um concurso público para a arrematação da empreitada de construção e beneficiação dos caminhos agrícolas no perímetro de ordenamento de Altares/Raminho - CP1 e CP2, na ilha Terceira, cuja adjudicação à empresa Jaime Ribeiro & Filhos, SA, pelo preço global de 41.144.216$00, sem IVA, foi objecto da Resolução n.º 21/98, de 15 de Janeiro;
+
+Considerando que, no decurso da empreitada se verificou a necessidade de se efectuarem trabalhos a mais de pavimentação na quantidade de 1474 m2, destinados a pavimentar sobre - larguras em determinadas curvas e cruzamentos, de modo a aumentar a sua segurança, e cujo custo representa 6,2 % do valor da adjudicação;
+
+Assim, no uso dos poderes que lhe são conferidos pela alinea b) do artigo 60.º do Estatuto Politico-Administrativo da Região Autónoma dos Açores e ao abrigo das disposições conjugadas dos artigos 10.º, n.º 1 alínea e) do Decreto Legislativo Regional n.º 4/2000/A, de 18 de Janeiro, artigo 278.º do Decreto-Lei n.º 59/99, de 2 de Março, e do n.º 2 do artigo 26.º do Decreto-Lei n.º 405/93, de 10 de Dezembro, o Governo Regional resolve o seguinte:
+
+1. Autorizar os trabalhos a mais a realizar pela empresa adjudicatária Jaime Ribeiro & Filhos, SA, no âmbito da empreitada de construção e beneficiação de caminhos agrícolãs no perímetro de ordenamento de Altares/Raminho - CP1 o CP2, na Ilha Terceira, pelo valor de 2 539 7028, ao qual acrescerá o IVA à taxa legal em vigor.
+
+2. Aprovar a minuta do adicional ao respectivo contrato de empreitada, autorizando a celebração do mesmo entre o IROA - Instituto Regional de Ordenamento Agrário e a empresa adjudicatária.
+
+3. Apresente Resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo, Angra do Heroismo, 25 de Setembro de 2000. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

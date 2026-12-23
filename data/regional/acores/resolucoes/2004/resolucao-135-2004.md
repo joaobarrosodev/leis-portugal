@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1318'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-038-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2004-038-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/135-2004-31200570
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/135-2004-31200570
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-038-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 1e955626804dc9beb8367e94363fdc01da8ef21d6eee78573c19bff541aedd39
+  source_sha256: 20399e161a1a233a5a075c68736707abfedc99c61a09c6850bcef8c1363d5395
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:59Z'
+  checked_at: '2026-12-23T01:23:22Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 135/2004
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2004-038-S0.pdf)
+
+Considerando o Acordo de Colaboração celebrado entre o Instituto de Gestão e Alienação do Património do Estado, o Instituto Nacional da Habitação, a Região Autónoma dos Açores e a Câmara Municipal da Ribeira Grande, o qual, num Plano de Intervenção a Médio Prazo, tem por objectivo definir, quantificar, programar e financiar a construção de 205 fogos de habitação social, num conjunto de projectos a executar no concelho da Ribeira Grande, destinados ao realojamento de famílias que ocupam barracas e fogos de construção precária, ou em situação de sobreocupação, além dos fogos demolidos para obras de urbanização;
+
+Considerando que, no âmbito do referido Acordo de Colaboração, a Região Autónoma dos Açores se comprometeu a transferir para a Câmara Municipal da Ribeira Grande a propriedade dos terrenos necessários à construção dos fogos anteriormente referidos.
+
+Assim, nos termos das alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1. Autorizar a cedência, a título definitivo e gratuito, à Câmara Municipal da Ribeira Grande, 10 lotes de terreno, com os n.ºs 1, 2, 3, 4, 5, 6, 29, 30, 31, e 32, constantes do Alvará de Loteamento n.º 5/2000, da Secretaria Região da Habitação e Equipamentos, sitos ao Pico da Lapinha - Rua da Ribeira Grande, na Vila de Rabo de Peixe, concelho da Ribeira Grande, inscritos na matriz predial urbana nos artigos 3012 a 3017 e 3040 a 3043, e descritos na
+
+Conservatória do Registo Predial de Ribeira Grande com os n.ºs 2741 a 2746 e 2769 a 2772/Rabo de Peixe, para construção de habitação social, destinada a realojamentos.
+
+2. Delegar no Director Regional da Habitação, os poderes necessários para, em nome e representação da Região Autónoma dos Açores, outorgar o auto de cessão.
+
+3. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, Ponta Delgada, 30 de Agosto de 2004. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

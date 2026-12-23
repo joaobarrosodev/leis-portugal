@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '849'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-052-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1993-052-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/148-1993-30930375
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/148-1993-30930375
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-052-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 35d72714bf1cfee2f14e9184896e9a392a320ba52cfd521f67b3e9aba3d9da50
+  source_sha256: 4eab4e270e064f376c922a8f1bb84b62ef4c8a0cbf4f600eb511f52a554e117e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:32Z'
+  checked_at: '2026-12-23T01:23:02Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 148/93
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1993-052-S0.pdf)
+
+Através da Resolução n.º 100/93, de 23 de Setembro, o Governo determinou o enquadramento financeiro, no que Concemne à afectação das verbas provenientes do programa 850 SÉRIE -Nº52 - 30.12 -1998
+
+Poseima, previstas pela Decisão 91/315/CEE do Conselho, destinadas a compensar o sobrecusto do abastecimento petrolifero da Região.
+
+Por outro lado, a Sociedade Geotérmica dos Açores - -SOGEO, SA, apresentou um projecto de investimento, com o objectivo de complementar 9 financiamento da terceira Sondagem geotérmica, na zona de Cachaço-Lombadas (CL3).
+
+Assim, nos termos do nº 4 da Resolução n.º 100/98, de 23 de Setembro, o Governo resohve:
+
+1- Atribuir à Sociedade Geotérmica dos Açores, SA, a comparticipação financeira, até ao montante de 236 500 0008, destinada a complementar 9 financiamento do furo geotérmico CL3, de acordo com o Projecto de investimento apresentado por esta empresa.
+
+2- A presente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho, Horta, 15 de Dezembro de 1993.-
+
+- O Presidente do Governo, João Bosco Mota Amaral.

@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1997'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-089-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2012-089-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/75-2012-31908551
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/75-2012-31908551
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-089-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e9a916553bed9a87792b0404db212199bb11e159989760756d8d10b6be2d13e0
+  source_sha256: e97316b9da499cbf8d5ffd6c42a325f3075ae8fa5c04dbbf7f6cd1e9154f5e23
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:53Z'
+  checked_at: '2026-12-23T01:23:32Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 75/2012
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2012-089-S0.pdf)
+
+A Resolução n.º 142/2005, de 8 de setembro, deu início ao processo para a construção de um novo centro de saúde na Madalena, na ilha do Pico, tendo sido, para esse efeito, criado um grupo de trabalho com objetivo de estudar e propor a localização, as modalidades de construção a adotar bem como as etapas e iniciativas necessárias à concretização da construção.
+
+O grupo de trabalho apresentou o seu relatório final, propondo a localização da nova unidade de saúde nos terrenos identificados no anexo à presente resolução, como a área mais adequada por possuir as melhores condições para a construção do novo centro de saúde.
+
+Definida a proposta de localização, aquele grupo de trabalho solicitou pareceres a diversas entidades, entre as quais, Câmara Municipal da Madalena, Bombeiros Voluntários daquela Ilha e Proteção Civil, que se revelaram favoráveis à proposta de localização em causa.
+
+Os terrenos em causa foram desafetados do perímetro da Reserva Agrícola Regional, pelo Decreto Regulamentar Regional n.º 23/2005/A, de 17 de outubro, que ratificou o Plano Diretor Municipal daquela Vila.
+
+A proposta da localização da construção do novo centro de saúde da Madalena, na ilha do Pico, foi precedida de parâmetros rigorosos de avaliação com adoção de Critérios de Localização, Características Físicas do Terreno e Disponibilidade de Custos, os quais servem de adequado suporte técnico à tomada de decisão do Governo Regional na matéria, de acordo com os objetivos fixados.
+
+A Resolução do Conselho do Governo n.º 132/2006, de 6 de outubro, concordou com a proposta apresentada pelo Grupo de Trabalho, criado pela Resolução n.º 142/2005, de 8 de setembro, e decidiu considerar os terrenos, com uma área aproximada de 4 000 m², situado a cerca de 400 metros do atual Centro de Saúde da Madalena, confrontando a Norte com terrenos particulares, a Sul com a Estrada Longitudinal Madalena – Corre Água, a Leste com a nova variante à Vila da Madalena em fase preparatória e a Oeste com o Caminho Municipal e constante do mapa anexo à mesma resolução como de inequívoco interesse público para aquisição, tendo em vista o interesse público subjacente à obra de construção do novo centro de saúde da Madalena, na ilha do Pico.
+
+Também autorizou a Direção Regional de Orçamento e Tesouro, Direção dos Serviços do Património, a instruir o processo, tendo em vista promover todas as diligências necessárias à aquisição dos referidos terrenos e declarou a utilidade pública da expropriação dos mesmos.
+
+Acontece que a aquisição dos terrenos por via do direito privado não teve êxito completo, uma vez que não foi possível adquirir a parcela nº 3 por recusa de um dos comproprietários e, entretanto, a declaração de utilidade pública caducou, por decurso do prazo legal.
+
+Torna-se, portanto, necessário proceder a uma nova declaração da utilidade pública, agora restrita à parcela n.º 3.
+
+As obras já estão programadas, pelo que é também necessário atribuir carácter de urgência à expropriação.
+
+Assim, nos termos da alínea i) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo e n.º 1 do artigo 90.º do Código das Expropriações, o Conselho do Governo resolve:
+
+1. Declarar a utilidade pública, com carácter de urgência, da expropriação da parcela n.º 3 do terreno identificado no mapa anexo à presente resolução, necessário à construção do centro de saúde da Madalena, na ilha do Pico, ao abrigo do disposto nos artigos 13.º e 15.º do Código das Expropriações, (identificação do prédio e dos proprietários):
+
+2. O encargo previsto com a expropriação é de €171.795,12.
+
+3. Conferir ao dirigente máximo do serviço com competência em matéria de saúde, com autorização para subdelegar, os poderes para intervir, em representação da Região Autónoma dos Açores, no processo de expropriação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 31 de maio de 2012. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.
+
+Anexo

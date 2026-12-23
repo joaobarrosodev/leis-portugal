@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '601'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-038-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-038-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/104-1989-30945225
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/104-1989-30945225
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-038-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:59:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0f4e5539980bfbe520a3d3e50c14c6c829c0eec87e1f6f7654bd51b9d3ad6ba3
+  source_sha256: 72fe372cb6939252401803dac780f1c4bfcdd0f55cbb94915af24bcd9ede205a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:59:06Z'
+  checked_at: '2026-12-23T01:22:56Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 104/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-038-S0.pdf)
+
+Considerando o elevado interesse de que se reveste a construção de estruturas desportivas e de animação turística, com vista ao desenvolvimento qualitativo da oferta turística regional;
+
+Considerando, por outro lado, a importante contribuição que a construção de campos de golfe proporcionará para a atenuação da sazonalidade da procura turística, para o alargamento da estadia e consumo
+
+- médios por turista, bem como o seu efeito multiplicador na indústria turística do arquipélago dos Açores.
+
+Assim, no uso dos poderes conferidos pela alínea £g), do n.º 1 do artigo 229.º da Constituição, o Governo resolve:
+
+1 - Atribuir, por verbaa ser processada pela dotação inscrita no capítulo 40, classificação económica
+
+62.99, do programa 29 - Apoio à Actividade Turística, do orçamento da Secretaria Regional do Turismo e Ambiente, para O corrente ano, à Sociedade Verde Golf - Campos de Golf dos Açores, SA, a importância de 209 000 000$, para incorporar no capital social daquela sociedade, verba essa destinada a suportar despesas com a construção do campo de golfe da Batalha e aquisição dos terrenos necessários à ampliação do campo de golfe das Furnas.
+
+2 - A participação mencionada no ponto anterior será processada através de tranches, de-acordo com as diferentes fases do investimento.
+
+Aprovada em Conselho, Ponta Delgada, 23 de Agosto de 1989. - O Presidente do Governo, João Bosco Mota Amaral.

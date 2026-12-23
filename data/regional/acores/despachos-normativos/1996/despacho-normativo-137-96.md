@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '541'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-029-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-029-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/137-1996-30914407
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/137-1996-30914407
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-029-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:10:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 23c00009e06deb538af7e4ac034a7ca7919ee29aaaf1502e3411d1567ce7af7a
+  source_sha256: e288769835cf63b953f609a1d2e7b30c93ec6d241c5c3375b831f0ac907ae250
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:10:39Z'
+  checked_at: '2026-12-23T01:23:07Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 137/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-029-S0.pdf)
+
+. Considerando que o ensino recorrente de adultos, destinado aos individuos que já não se encontram em idade normal de frequência dos Ensinos Básico e Ensino Secundário, tem vindo a reestruturar-se nos vários ciclos do Ensino Básico e no Ensino Secundário por forma a estabelecer planos curriculares em função das diferentes características e necessidades dos destinatários;
+
+. Considerando que a Direcção Regional da Educação tem responsabilidades pelo desenvolvimento da educação de jovens e adultos;
+
+. Considerando que à Direcção Regional da Educação compete organizar e acompanhar a generalização das experiências que se têm vindo a concretizar no âmbito do ensino recorrente,
+
+. Considerando que o Despacho Normativo n.º 141/93, de 15 de Julho assegura aos jovens e adultos da Região uma educação equivalente aos nove anos de escolaridade;
+
+. Considerando que o Despacho Normativo n.º 142/93, de 22 de Julho criou, em regime experimental, na Escola Secundária Geral e Básica de Antero de Quental, cursos do Ensino Secundário Recorrente por Unidades Capitalizáveis que adoptaram e respeitaram o plano curricular constante do anexo I do Despacho n.º 273/ME/92, de 10 de Novembro;
+
+Assim, determino:
+
+1. Ageneralização, a todas as escolas onde sejam ministrados os cursos complementares nocturnos, de cursos do ensino secundário recorrente por unidades capitalizáveis geral e técnico com a extinção do
+
+1.º ano do curso complementar nocturno.
+
+2. Noanode generalização do Ensino Secundário Recorrente não são permitidas matriculas no 1.º ano dos cursos complementares nocturnos, bem como no
+
+1.º ano dos Cursos Técnico-Profissionais/Pós-Laborais.
+
+3. Para possibilitar que os alunos concluam por frequência os planos curriculares que iniciaram, está previsto em todos os cursos, o funcionamento do último ano durante mais um ano.
+
+4. Paraefeitos de conclusão dos cursos, e nos dois anos subsequentes à sua extinção, os alunos poderão, ainda, candidatar-se a exame como autopropostos às disciplinas em falta.
+
+5. Apartir da publicação do presente despacho normativo e até final de 99/2000, os alunos poderão candidatar--se a exame em 2.º fase, a todas as disciplinas.
+
+28 de Maio de 1996.- O Secretário Regional da Educação e Cultura, António Bento Fraga Barcelos.

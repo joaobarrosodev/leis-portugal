@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '802'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-041-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-041-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/244-1996-30926441
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/244-1996-30926441
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-041-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7ec566c12635d6745519439268164cddc2db94fc90b40f3239ddc0a1c1dcfa17
+  source_sha256: b6edeea67a85edb687aa8c44e863617be5050b2c77392d18708024f78f6c9da9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,69 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:53Z'
+  checked_at: '2026-12-23T01:23:07Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 244/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-041-S0.pdf)
+
+Considerando que foi renovado o financiamento avalizado ao abrigo da Resolução n.º 57/96, de 4 de Abril, e que se mantêm as razões para que seja autorizada a concessão de aval da Região, para a nova operação de crédito.
+
+Assim, ao abrigo do disposto no n.º 1 do artigo 8.º do Decreto Legislativo Regional n.º 23/87/A, de 3 de Dezembro, o Governo resolve:
+
+1- Autorizar a concessão de um aval à SOGEO, SA, nas condições constantes da ficha técnica anexa, a qual faz parte integrante desta resolução.
+
+2- A presente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho, Lajes, Pico, 13 de Julho de 1996. - -O Presidente do Governo, Alberto Romão Madruga da Costa.
+
+Ficha técnica
+
+Mutuante: Deutsche Bank de Investimento, SA;
+
+Mutuário: Sogeo, SA - Sociedade Geotérmica dos Açores Montante: PTE 2215 200 000;
+
+Prazo: 1 ano, sendo a data de vencimento, 14 de Julho de 1997;
+
+Divisa: Escudo Português (PTE):
+
+Taxa de juro: LISBOR, 6 meses acrescida de 0,75%, arredondada para o oitavo de ponto percentual
+
+superior;
+
+Período de
+
+contagem
+
+e pagamento
+
+de juros: Semestral e postecipadamente;
+
+Reembolso: Pela totalidade do empréstimo, numa única prestação, em 14 de Julho de 1997; mediante acordo expresso por escrito de ambas as
+
+partes, a SOGEO, poderá nas datas de
+
+pagamento de juros proceder ao reembolso
+
+antecipado da totalidade ou parte do crédito em divida;
+
+Titulação: Aditamento ao contrato de abertura de crédito multidivisas assinado em 13 de Julho de 1992;
+
+Garantia: Aval da Região Autónoma dos Açores, prestado através do órgão competente do Governo
+
+Regional, garantindo como fiador e principal pagador o pronto e integral pagamento de
+
+quaisquer montantes devidos e não pagos pela SOGEO - Sociedade Geotérmica dos Açores,
+
+SA ao abrigo do contrato.

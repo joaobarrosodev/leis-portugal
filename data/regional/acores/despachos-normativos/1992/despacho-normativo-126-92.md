@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '547'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-029-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1992-029-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/126-1992-30932318
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/126-1992-30932318
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-029-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5cceaff71e76d167b4988253f90cf601142637de7f3876d716bb04dbe74f2c23
+  source_sha256: 17b217d61218549996e7fd31cd5faf31077b167277947af93335bea0920b9173
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:25Z'
+  checked_at: '2026-12-23T01:23:00Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 126/92
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1992-029-S0.pdf)
+
+Nos termos do artigo 2.º do Decreto Legislativo Regional n.º 6/92/A, de 28 de Fevereiro, e ao abrigo do disposto no n.º 3 do
+
+artigo 4.º do Decreto Legislativo Regional n.º 36/88/A, de 28 de Novembro, por proposta dos Secretários Regionais das Finanças e Planeamento e da tutela, determino a aprovação do orçamento suplementar, para 1992, do seguinte serviço autónomo:
+
+ae e e em mm rem
+
+Receita Despesa
+
+Organismo Orçamento
+
+Contas Contas
+
+Correntes Capital de Ordem Correntes Capital de Ordem
+
+1 [WWW —————————
+
+Junta Autónoma do
+
+Porto de Angra do 1.º supl. 50 230 7 970 61 700 -3 500
+
+Heroísmo
+
+a e eee
+
+6 de Julho de 1992. - O Presidente do Governo, João Bosco Mota Amaral,

@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '292'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-006-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-006-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/13-2000-31057324
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/13-2000-31057324
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-006-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c89289bebaf59f7080e1b220120eac7d8d3ed1fc7e4cee9dabf74433559b6611
+  source_sha256: 4e6e459a9a529a0ccdf575d3c1c7a50fc93d7ed3e30c14f033bea43f99aae03e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,121 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:21Z'
+  checked_at: '2026-12-23T01:23:15Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 13/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-006-S0.pdf)
+
+No âmbito da política de modernização levada a cabo pelo Governo Regional dos Açores e da necessidade de alterar a forma de gestão dos recursos financeiros do Serviço Regional de Saúde, como forma de controlar o crescimento da despesa e sua flexibilização, foi criado o Instituto de Gestão Financeira da Saúde, pessoa colectiva de direito público, dotado de autonomia administrativa e financeira e património próprio.
+
+A adopção pelo Instituto de Gestão Financeira da Saúde de um símbolo de identificação — logotipo -, facilmente identificável por todos os que pretendam com ele relacionar-se, contribuirá para que seja reconhecida, à semelhança de outros congéneres, no mundo da Administração Pública.
+
+Assim:
+
+Ão abrigo dos Decreto Legislativo Regional n.º 9/98/A, de 13 de Abril e Decreto Regulamentar Regional n.º 22/98/A, de 15 de Julho.
+
+Manda o Governo, peio Secretário Regional da Educação e Assuntos Sociais, 0 seguinte:
+
+1.º - O Instituto de Gestão Financeira da Saúde adopta como simbolo de identificação o logotipo reproduzido no anexo | desta portaria.
+
+\+
+
+h!
+
+:
+
+Y
+
+$
+
+i
+
+\+
+
+\+
+
+'
+
+'
+
+\+
+
+'
+
+]
+
+t
+
+h
+
+'
+
+r
+
+r
+
+,
+
+FLFCAÇOS
+
+INSCRIÇÕES. 1) "
+
+CREAM Rm mm mem ts mm do rem mma mea remecna scr auras
+
+Leva ca tra
+
+DADA DA E Rm a
+
+na
+
+ra
+
+RM
+
+\+“
+
+Tola Ur ALTEF-es pi
+
+2.º - Fica interdito o uso, reprodução ou imitação, no todo ou em parte, do simbolo referido no número anterior por quaisquer outras entidades públicas ou privadas que não tenham sido expressamente autorizadas pelo IGFS .
+
+3.º - No caso de aplicação a cores do logotipo, deverão ser utilizados os elementos descritos no anexo !l.
+
+Anexo |
+
+Instituto de Gestão Financeira da Saúde
+
+Anexo Il
+
+Pantone Process Black C: na parte do selo da Região Autónoma dos Açores que aparece fora da imagem da cruz e no texto « Instituto de Gestão Financeira da Saúde » «
+
+Pantone Grey 421 U: Zona do selo que aparece sob a parte transparente esquerda da cruz Pantone Yellow 012 C: nas quatro estrelas que aparecem na parte visível do selo sob o lado esquerdo transparente da cruz
+
+Pantone Blue 293 U: na delimitação da imagem da cruz e Assinada em 31 de Janeiro de 2000. da sua parte direita opaca
+
+Pantone Red 032C: nas letras IGFS
+
+O Secretário Regional da Educação e Assuntos Sociais, Secretaria Regional da Educação e Assuntos Sociais. José Gabriel do Álamo de Meneses.
+
+AVISO
+
+Em 2000 mantêm-se em vigor os preços de assinatura do ano anterior, tal como consta da tabela
+
+abaixo indicada.
+
+A sua assinatura deverá ser paga impreterivelmente até ao dia 29 de Fevereiro de 2000.
+
+Recordamos que o pagamento pode ser efectuado por depósito ou transferência bancária, para o Banco Comercial dos Açores, conta n.º 11873853.30.1. Em caso de pagamento por cheque ou vale postal, os mesmos devem ser remetidos à ordem do Jornal Oficial da Região Autónoma dos Açores.
+
+Para benefício do Gabinete de Edição do Jornal Oficial e seu próprio solicitamos a sua maior atenção para o cumprimento do prazo estabelecido.

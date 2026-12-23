@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '193'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-010-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1984-010-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/48-1984-30969011
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/48-1984-30969011
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-010-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:00:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e02da8b9f4a6683af4a2141397a44e4dff7d5b0c5c7de131d9607ca2f703f26e
+  source_sha256: 6b8267de8941d6aa891096de238ee6f2a8e26eac498707f554094840fa4abd4e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,65 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:00:01Z'
+  checked_at: '2026-12-23T01:22:49Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 48/84
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1984-010-S0.pdf)
+
+O principio da revisão anual do valor do salário mínimo nacional consignado nos diplomas que procedem à sua fixação, obriga à actualização anual dos escalões de rendimentos da tabela constante da Resolução nº 54/81 de 22 de Maio, que aprovou as regras para a cedência, por acordo directo, em regime de propriedade plena, de terrenos destinados a empreendimentos relativos a edifícios para habitação própria, posteriormente actualizada pela Resolução nº 31/83 de
+
+RENDIMENTO ANUAL TLTQUIDO DO AGREGADO FAMILIAR
+
+8 de Março, e alterada pela Resolução nº 138/83 de 28 de Julho.
+
+Considerando ainda que se verifica um desajustamento entre os escalões de rendimento referidos: é os Correspondentes relativos ao «Programa de Apoio à Auto-Construção», constantes da Resolução nº 207/83 de 9 de Novembro, optou-se para além da actualização
+
+dos valores de entrada da tabela, pelo seu ajustamento.
+
+Assim, o Govemo resolve alterar a referida tabela de acordo com os valores que abaixo se indicam:
+
+PERCEN-
+
+TAGEM
+
+PER-CAPITA
+
+Ate 327 600$00
+
+de 327 600$00 a 436 g00$00
+
+de 436 &00$00 a 655 200$00
+
+de 655 200$00 a 70? 000$00
+
+de 702 000$00 a 780 o00t00
+
+Ate 65 520$00
+
+de 65 520$00 a &7 360$00
+
+de 87 360$00 a 131 040$00
+
+de 131 040$00 a 140 400$00
+
+de 140 400$00 a 156 000$00
+
+Aprovada em Conselho, em 13 de Março de 1984. — O Presidente do Governo Regional, João Bosco Mota
+
+Amaral.
+
+2] JJ)]W]L)]D]D]D][][][][————
+
+Tens NY >>> >>] WWW III

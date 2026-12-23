@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '511'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-028-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1991-028-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/140-1991-30941057
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/140-1991-30941057
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-028-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7b46feaa602bc806111b8ffeaa860897dca6ebd5f5ada8e6924380663360de88
+  source_sha256: 7f0aee1bed607c1df48d258a1f3c5103dda4cb5451667b6980c795432717c57d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:35Z'
+  checked_at: '2026-12-23T01:22:58Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 140/91
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1991-028-S0.pdf)
+
+A Câmara Municipal de Nordeste detem, desde 1975, aadministração de um prédio rústico, sito às Courelas, freguesia e concelho de Nordeste, com a área de 16 727 m?, onde instalou o complexo desportivo concelhio, prédio este que foi adquirido pela extinta Junta Geral do Distrito Autónomo de Ponta Delgada, por escritura de 11 de Setembro de 1974.
+
+Considerando que, por força do disposto na alínea b) do artigo 105.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o prédio rústico referido integra o domínio privado da Região;
+
+Considerando, ainda, que a Câmara Municipal de Nordeste vem agora solicitar a cedôncia a título definitivo e gratuito do prédio em questão.
+
+Assim, ao abrigo da alínea h) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Govemo resolve:
+
+1 - Ceder, atítulo definitivo e gratuito, à Câmara Municipal de Nordeste, o prédio rústico supra referido, sito às Courelas, freguesia e concelho de Nordeste, com a área de 16 727 nº, inscrito na matriz predial rústica da referida freguesia sob o artigo 1582 e descrito na Conservatória do Registo Predial de Nordeste sob o n.º 00763.
+
+2 - A cessão ora autorizada fica sujeita à observância das condições constantes das alíneas seguintes:
+
+a) O prédio rústico cedido destina-se, exclusivamente, ao
+
+desenvolvimento das actividades da Câmara Munici-
+
+- pal de Nordeste;
+
+b) O prédio voltará a propriedade e posse da Região Autónoma dos Açores, por resolução do Governo Regional, se lhe for dada aplicação diversa daquela para que foi cedido.
+
+3 - A presente resolução constituirá título bastante para a realização dos necessários registos.
+
+Aprovada em Conselho, Horta, 26 de Junho de 1991. - O Presidente do Governo, João Bosco Mota Amaral.

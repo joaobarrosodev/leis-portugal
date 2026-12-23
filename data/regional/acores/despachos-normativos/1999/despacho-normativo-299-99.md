@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '1318'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-049-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-049-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/299-1999-31013254
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/299-1999-31013254
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-049-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:16:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: fc54f62d7dd727fc1aad19206ebd6e64038860587f543212a411d2c5ccf18f42
+  source_sha256: 292c6df07173fd694d16dc8981d59d8750c9f33663c5ec0aa2acf1ca0dafd4a9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,67 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:16:49Z'
+  checked_at: '2026-12-23T01:23:15Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 299/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-049-S0.pdf)
+
+Ao abrigo do disposto n.º 2, do artigo 12.º do Decreto Regulamentar Regional n.º 2-A/99/A, de 16 de Março e por proposta do Secretário Regional da tutela, autorizo a seguinte transferência de verbas no orçamento em vigor da Secretária Regional da Habitação e Equipamentos:
+
+- MAPA DE ALTERAÇÕES ORÇAMENTAIS DE 1071171999 NRO DE ALTERAÇÃO : 15] » “D E DS - REFORÇOS ”
+
+»E & ID CE. N/A = DESIGNAÇÕES ANULAÇÕES
+
+PRM U - = INSCRIÇÕES(I) “
+
+” 08 = SECRETARIA REGIONAL DA HABITAÇÃO E EQUIPAMENTOS ” ” o! = GABINETE DO SECRETÁRIO “
+
+“ ot = CENTRO COMUM DO GABINETE DO SECRETÁRIO ” “ 02.00.00 = AQUISIÇÃO DE BENS E SERVIÇOS CORRENTES: ”
+
+- 02.01.00 = BENS DURADOUROS: ”
+
+” oz.01.04 = MATERIAL DE CULTURA 100 \*
+
+“ 02.01.05 = QUTROS BENS DURADOUROS 2a "
+
+“ 02.02.00 = BENS NÃO DURADOUROS: ”
+
+ad 02.02.05 = ROUPAS E CAiLÇADO 12 ”
+
+” 02.02.08 = OUTROS BENS NÃO DURADOUROS 700 » ” 02.03.00 = AQUISIÇÃO DE SERVIÇOS: -
+
+” 02.03.03 = LOCAÇÃO DE EDIFICIOS 1 200 «
+
+- 02.03.06 = COMUNICAÇÕES 500 +
+
+” 02.03.10 = OUTROS SERVIÇOS 2465 -
+
+” o7 = DELEGAÇÃO DA ILHA DO FATAL “
+
+” 01.00.00 = DESPESAS COM O PESSOAL: - “
+
+” 01.01.00 = REMUNERAÇÕES CERTAS E PERMANENTES: = ” ” 01.01.01 = PESSOAL DOS QUADROS - z BO 4
+
+“ O1.0t.1t = SUBSIDIOS DE FERIAS E DE NATAL = 2 300 ” ad 01.03.00 = SEGURANÇA SOCIAL : = ”
+
+” 01.09.04 \< CONTRIBUIÇÕES PARA A SEGURANÇA SOCIAL = soo “
+
+. TOTAL DA ALTERAÇÃO NR. 151 = s 300 5 300 =
+
+a a O a RSS DU DM a
+
+- = TOTAL DAS ALTERAÇÕES = 432 602 . 439 BOZ +»
+
+10 de Novembro de 1999. — O Director Regional do Orçamento e Tesouro, José António Gomes.

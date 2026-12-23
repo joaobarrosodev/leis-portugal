@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '250'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-006-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-006-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4-2003-31114762
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4-2003-31114762
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-006-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a0c5f5488ccd2596cddc59e4712037956ca35fe7dc2139f032657334b1ffc627
+  source_sha256: 63b5724c9041d783a1420affc5a24c99c1345d3fa60065bdeaea2c62de779813
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +72,41 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:42Z'
+  checked_at: '2026-12-23T01:23:20Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 4/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-006-S0.pdf)
+
+Considerando a desvalorização da carne proveniente de bovinos com mais de 30 meses;
+
+Atendendo à necessidade de incentivar a sua comercialização no exterior da Região Autónoma dos Açores.
+
+Uma vez que as taxas de matadouro constituem um custo de produção e a sua isenção tem consequências no preço da carne;
+
+Assim, ao abrigo do Decreto-Lei n.º 242/78, de 19 de Agosto, do artigo 31.º do Decreto Regulamentar Regional n.º 47/92/A e do artigo 103.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Pescas, o seguinte:
+
+###### Artigo 1.º
+
+Aos bovinos com mais de 30 meses apresentados para abate nos matadouros públicos da Região Autónoma dos Açores, destinados a expedição para fora da região, entre os dias 1 de Janeiro de 2003 e 31 de Março de 2003, não serão cobrados os custos fixados na Portaria n.º 12/93, de 1 de Abril.
+
+###### Artigo 2.º
+
+A presente portaria entra imediatamente em vigor Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 7 de Janeiro de 2003.
+
+O Secretário Regional da Agricultura e Pescas, Ricardo Manuel Amaral Rodrigues.

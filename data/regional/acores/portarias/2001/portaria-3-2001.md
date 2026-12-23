@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '45'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-004-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2001-004-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3-2001-31055596
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3-2001-31055596
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-004-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9ea983f820c1e7b437199f36d3e425f1180df3d7e34b56c1f0b00c595852d34f
+  source_sha256: fdbf8ad64fbc0ccdf1de28a6baede1bf5224b21b49a249192ba7712680ef3d2d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,67 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:19Z'
+  checked_at: '2026-12-23T01:23:17Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-004-S0.pdf)
+
+Conforme decorre do artigo 39.º e seguintes do Regulamento de Concurso do Pessoal Docente aprovado pelo Decreto Regulamentar Regional n.º 1-A/2000/A, de 3 de Janeiro, as escolas e áreas escolares, depois de esgotada a lista de candidatos opositores ao recrutamento para contratação realizado pela Direcção Regional da Educação, e sempre que necessário, poderão contratar pessoal docente que preencha os requisitos gerais, especiais e habilitacionais exigidos para o exercício de funções docentes.
+
+Tendo presente essa realidade, e prevendo-se que possam continuar a ocorrer situações de necessidade de contratar pessoal sem habilitação legal em determinados grupos, importa definir os critérios a utilizar para efeitos de ordenação.
+
+Foram ouvidas as organizações sindicais representativas do pessoal docente.
+
+Assim, e considerando o disposto no artigo 57.º do Regulamento de Concurso do Pessoal Docente da Educação Fré-Escolar e dos Ensinos Básico e Secundário, aprovado pelo Decreto Regulamentar Regional n.º 1-A/2000/A, de 3 de Janeiro, manda o Governo Regional pelo Secretário Regional da Educação e Cultura, o seguinte.
+
+1. Atramitação processual do recrutamento para contratação de pessoal sem habilitação legal para o exercicio de funções docentes obedece aos mesinos procedimentos dos outros contratos, sem prejuízo do disposto no Regulamento de Concurso do Pessoal Docente e nas normas constantes da presente Pertaria.
+
+2. Para efeitos de ordenação, por grupo de docência, dos candidatos sem habilitação legal, são utilizados os seguintes critérios:
+
+a) Habilitação profissional para a docência, com pelo menos 120 dias de leccionação efectiva da disciplina a que se candidatam,
+
+b) Habilitação de grau superior, zom pelo menos 120dias de leccionação efectiva da disciplina a que se candidatam;
+
+c) Cinco cadeiras anuais ou dez semestrais das licenciaturas ou cursos previstos na legistação em vigor sobre habilitação para a docência que conferem, quando completos, habilitação profissional para a disciplina a que se candidatam;
+
+d) Habilitação de grau não superior, com experiência de pelo menos dois anos lectivos de leccionação da disciplina a que se candidatam.
+
+3. Não podem ser admitidos a contratação candidatos que não se enquadrem em qualquer das alíneas constantes do número anterior.
+
+4. Em cada critério, para efeitos de ordenação, devem ser consideradas as seguintes prioridades:
+
+a) Tempo de serviço na disciplina a que concorre;
+
+b) Experiência de serviço docente;
+
+c) Nota académica do curso ou das habilitações detidas;
+
+ao) Nota académica da disciplina que vai ijeccionar;
+
+e) Idade.
+
+5. Aos contratados colocados em regime de substituição temporária que denunciem o contrato, para aceitarem colocação em horário completo ou mais favorável ou que ocorra até final do ano escolar, não é aplicada a penalidade prevista no artigo 52.º do Regulamento de Concurso do Pessoal Docente, aprovado pelo Decreto Regulamentar Regional n.º 1-A/2000/A, de 3 de Janeiro.
+
+6. Os casos não previstos nos critérios constantes do n.º 2 serão resolvidos por despacho do Director Regional da Educação.
+
+7. É revogada a Portaria n.º 34/2000, de 1 de Junho.
+
+8. A presente portaria produz efeitos a partir do ano escolar de 2001/2002.
+
+Secretaria Regional da Educação e Cultura
+
+Assinada em 15 de Janeiro de 2001.
+
+O Secretário Regional da Educação e Cultura, José Gabriel do Álamo Meneses.

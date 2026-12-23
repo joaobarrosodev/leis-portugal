@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '178'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-007-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1994-007-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/64-1994-30924641
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/64-1994-30924641
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-007-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6e67e79d10c662d7a56a64c705b6a5e6117aa136e5a6bcd312c18615e3b34648
+  source_sha256: 7a96d9d852bf84d958f2e58f94b9688e93971042c46fa0062bb202cead3d58f6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,63 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:04Z'
+  checked_at: '2026-12-23T01:23:02Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 64/94
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1994-007-S0.pdf)
+
+Ao abrigo do disposto no n22, do artigo 11.º, do Decreto Regulamentar Regional n.º 16/93/A, de 3 de Setembro e por proposta do Secretário Regional da tutela, autorizo a seguinte transferência de verbas no orçamento em vigor da Secretaria Regional da Saúde e Segurança Social:
+
+o O 0 0 O O O O 0 0 2 0 8 0 0 0 0 0 08 0
+
+“DC DS = = REFORÇOS -
+
+“E A ID CE NA= DESIGNAÇÕES = ANULAÇÕES =
+
+P.P.U uv. = = INSCRIÇÕES(D) “
+
+UnC na aaa RADAR DARREN ARENA UAU CERCA ANO U NANA NA RENDEU ana nana ne mn nn ana “ = = -
+
+-“ 06 = SECRETARIA REGIONAL DA SAUDE E SEGURANÇA SOCIAL = - “ = - .
+
+- o1 = GABINETE DO SECRETARIO = -
+
+“ = - -
+
+- ol = CENTRO COMUM DO GABINETE DO SECRETARIO = “ “ = DESPESAS COM O PESSOAL: = -
+
+” = REMUNERAÇÕES CERTAS E PERMANENTES: = -
+
+” = PESSOAL CONTRATADO A PRAZO = Soo «
+
+“ = ABONOS VARIAVEIS DU EVENTUAIS: = -
+
+- = OUTROS ABONOS EM NUMERARIO OU ESPECIE = -
+
+- = REMUNERAÇÃO COMPLEMENTAR - 500 =
+
+“ = AQUISIÇÃO DE BENS E SERVIÇOS CORRENTES: “
+
+- = AQUISIÇÃO DE SERVIÇOS: = “
+
+“ = OUTROS SERVIÇOS = 1 000 “
+
+. = = “
+
+. - TOTAL DA ALTERAÇÃO NR. 107 = 1 000 à 000 =
+
+o 0 6 00 ça 0 O O 0 0 O 6 O 1 0 0 0 0 0 0 0 O 0 6 61600404 004640400 0
+
+28 de Dezembro de 19983. - O Secretário Regional das Finanças, Planeamento e Administração Pública, Joaquim José Santos de Bastos e Silva.

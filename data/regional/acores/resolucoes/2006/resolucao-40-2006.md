@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '610'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-016-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2006-016-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/40-2006-31322705
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/40-2006-31322705
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-016-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 48b92d8ab156b55f45fdfa316175c9b9e1b98181b7bf2ddc8d6af0a5049026d6
+  source_sha256: 5f6ee3bb3978057e87f97601e0ef247ebe8f3f992815b80aa5692a2c2d18f4b0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,29 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:21Z'
+  checked_at: '2026-12-23T01:23:24Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 40/2006
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2006-016-S0.pdf)
+
+Pela Resolução n.º 39/2006, de 20 de Abril, o Governo Regional aprovou a alteração ao n.º 1 da cláusula 1.ª do contrato de gestão de serviços de interesse económico geral relativo à construção e exploração de navios de transporte de veículos e passageiros entre as ilhas do arquipélago dos Açores, celebrado em 8 de Novembro de 2005, entre a Região Autónoma dos Açores, a Atlânticoline, S. A. e o Fundo Regional de Apoio às Actividades Económicas.
+
+Considerando que nos termos do disposto na alínea b) do n.º 1 da cláusula 1.ª do mencionado contrato cabe à Atlânticoline, S. A., propor ao Governo Regional o lançamento dos concursos públicos internacionais relativos à construção de navios, monocasco, com as características técnicas e de segurança apropriadas à cabotagem marítima no arquipélago dos Açores, o respectivo programa, caderno de encargos e demais peças concursais.
+
+Assim, nos termos das alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1. Aprovar os anúncios, programas e cadernos de encargos dos concursos públicos internacionais um relativo ao fornecimento de um navio monocasco, com as seguintes características de referência:
+
+97 metros de comprimento, 18 nós de velocidade cruzeiro e capacidade para 750 passageiros e 140 viaturas; e outro relativo ao fornecimento de uma embarcação com as seguintes características de referência: 60 metros de comprimento, 17 nós de velocidade de cruzeiro e capacidade para 394 passageiros e 32 viaturas, nos termos do disposto na alínea b) do n.º 1 da cláusula 1.ª do contrato de gestão de serviços de interesse económico geral relativo à construção e exploração de navios de transporte de veículos e passageiros entre as ilhas do arquipélago dos Açores, celebrado entre a Região Autónoma dos Açores, o Fundo Regional de Apoio às Actividades Económicas e a Atlânticoline, S. A, na sequência da Resolução n.º 152/2005, de 3 de Novembro, com as alterações introduzidas

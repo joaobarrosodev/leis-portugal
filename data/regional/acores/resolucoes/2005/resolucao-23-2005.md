@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '67'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-005-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-005-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/23-2005-31223968
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/23-2005-31223968
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-005-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ab31de05a2b1d52eb1def17099025a40967e6cdcff9a139c264e984741015238
+  source_sha256: 45b91452f0294ba5fc4a93ffe08e9d73acb348a20a5ec21cb0dd205ca8e744b9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:03Z'
+  checked_at: '2026-12-23T01:23:23Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 23/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-005-S0.pdf)
+
+Considerando que, pela Portaria n.º 17/92, de 30 de Abril, foi criado o Perímetro de Ordenamento Agrário de Ponta Delgada, na ilha de São Miguel, na prossecução da politica de ordenamento agrário desta ilha;
+
+Considerando que a melhoria das acessibilidades às explorações agro-pecuárias constitui um dos objectivos principais do ordenamento agrário, como forma de melhoria das condições de trabalho dos agricultores e rentabilização das respectivas explorações;
+
+Considerando, ainda, que os caminhos agrícolas contribuem fortemente para o melhoramento da rede viária neste perímetro de ordenamento agrário,
+
+Assim, no uso dos poderes que lhe são conferidos pelas alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e ao abrigo do disposto na alínea e) do n.º 1 do artigo 9.º do Decreto Legislativo Regional n.º 3/2004/A, de 28 de Janeiro, mantido em vigor por força do disposto no n.º 1 do artigo 15.º da Lei n.º 79/98, de 24 de Novembro, em conjugação com o preceituado nos artigos 4.º e 27.º, e do n.º 1 do artigo 79.º do Decreto-Lei n.º 197/99, de 8 de Junho, e dos artigos 47.º, n.º 1 e n.º 2, 48.º, n.º 1, n.º 2 alínea a) e n.º 3, 59.º, 60.º e 62.º do Decreto-Lei n.º 59/99, de 2 de Março, o Governo Regional resolve o seguinte:
+
+1. Autorizar a abertura de um concurso público para adjudicação da empreitada de «Construção e
+
+Beneficiação dos Caminhos Agrícolas CS 28, CS 38 e CP 11 do Perímetro de Ordenamento Agrário da Bacia Leiteira de Ponta Delgada, ilha de São Miguel», pelo preço base de €1.200.000,00 (um milhão e duzentos mil euros) e com o prazo de execução de dez meses;
+
+2. Aprovar o programa de concurso e caderno de encargos, e delegar competências no Presidente do Instituto Regional de Ordenamento Agrário para proceder à nomeação das comissões de acompanhamento do concurso;
+
+3. Os encargos decorrentes da presente empreitada serão suportados por conta das dotações afectas ao Capítulo 40 – Despesas do Plano, Programa 1 -
+
+- Fomento Agrícola, Projecto 1.1 – Infra-estruturas Agrícolas, Acção 1.1.2 – Caminhos Agrícolas, Rubrica 07.01.07, do Orçamento do Instituto Regional do Ordenamento Agrário;
+
+4. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, Angra do Heroísmo, 20 de Janeiro de 2005. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

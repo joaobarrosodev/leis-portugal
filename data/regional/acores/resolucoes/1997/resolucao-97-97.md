@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '259'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-020-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-020-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/97-1997-30912049
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/97-1997-30912049
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-020-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 272b0bdc447314c2dd8da22250f7e790d6603bfa0bd000330734f0f6591b641c
+  source_sha256: b0a073e8cb31e1c562cfbda5a9e47434a8be059f2fe43aa710df56186166523d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:23Z'
+  checked_at: '2026-12-23T01:23:09Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 97/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-020-S0.pdf)
+
+Considerando as disposições combinadas do n.º 1 do artigo 3.º do Estatuto das Vias de Comunicação Terrestre na Região Autónoma dos Açores, aprovado pelo Decreto Legislativo Regional n.º 26/94/A, de 30 de Novembro, com a alínea c) do n.º 1 do artigo 4.º e alínea c) do n.º 1 do artigo 1.º do Decreto Regulamentar Regional n.º 8/95/A, de 21 de Março, compete ao Governo Regional, através do Secretário Regional da Habitação e Equipamentos, a construção, ampliação, manutenção e gestão da rede viária regional;
+
+Considerando que compete ao Fundo Regional dos Transportes assegurar a execução de todos os apoios financeiros e técnicos aos transportes, em consonância com 9 previsto no artigo 2.º do Decreto Legislativo Regional n.º 5/90/A, de 16 de Maio;
+
+Considerando a necessidade permanente de se complementar, actualizar, conservar e substituir a sinalização vertical e horizontal nas estradas regionais;
+
+Considerando que a falta de sinalização, aliada e actos de vandalismo dos particulares está, por vezes, na origem de vários acidentes, os quais provocam danos, designadamente, nos muros e placas de protecção das vias, sem que sejam reparados oportunamente pelos causadores;
+
+Considerando o risco que tais situações acarretam para a segurança rodoviária, para além do desagradável efeito estético que provocam;
+
+Considerando que o Governo Regional dispõe de competência para autorizar a criação, alteração ou extinção de quaisquer fontes de receitas do Fundo Regional dos Transportes;
+
+Assim,no uso da competência que lhe é conferida pela alinea 0) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo resalve:
+
+1. O Fundo Regional dos Transportes poderá custear as despesas com a colocação e reparação de sinalização vertical e horizontal na rede viária regional, bem como com a reparação e reposição das infra-estruturas existentes na referida rede viária regional, mediante despacho do Secretário Regional. da Habitação e Equipamentos.
+
+2. No caso das despesas, referidas no número anterior, terem resultado de acidentes de viação, ou de actos de vandalismo, a Região Autónoma dos Açores exercerá o direito de regresso contra os respectivos agentes, revertendo as importâncias para o Fundo Regional dos Transportes.
+
+3. A presente resolução entra em vigor no dia da sua publicação.
+
+Aprovada em Conselho, Santa Cruz da Graciosa, 25 de Abril de 1997. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

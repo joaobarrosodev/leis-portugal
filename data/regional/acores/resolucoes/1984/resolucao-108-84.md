@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '314'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-022-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1984-022-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/108-1984-30974417
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/108-1984-30974417
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-022-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:00:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 2498d4a81043397df0f1e9644442c10165be732638b1f9efea48edf798c0ac36
+  source_sha256: 4513fd27528c8e6bd2ed4303f06affea9ff3539205382e91ab712497169e97be
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,61 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:00:28Z'
+  checked_at: '2026-12-23T01:22:49Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 108/84
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1984-022-S0.pdf)
+
+Considerando que o preço do petróleo tem sofrido vários agravamentos sem que se hajam verificado, na Região, as correspondentes actualizações nos preços de venda dos combustíveis líquidos e gasosos;
+
+Considerando que urge fazer face ao actual desequilíbrio financeiro da conta de combustíveis.
+
+O Governo Regional resolve o seguinte:
+
+1.º — São fixados os seguintes preços de venda ao público para os combustíveis líquidos e para o gás de petróleo liquefeito, na Região Autónoma dos Açores:
+
+Gasolina Super — 80$00/Litro
+
+Gasolina Normal — 77$50/Litro
+
+Gás butano no revendedor — 54$00/Kg
+
+Gás butano a granel — 54$00/Kg
+
+Gás butano no domicílio — 56$00/Kg
+
+Fuel Oil — 27$00/Kg.
+
+Gasóleo — 45$00/Litro
+
+Petróleo iluminante — 45$00/Litro
+
+Petróleo carburante — 45$50/Litro
+
+2.º — Os preços de venda à Empresa de Electricidade dos Açores — EP. serão os seguintes:
+
+Fuel Ol — 18$00/kg.
+
+Gasóleo — 45$00/Litro
+
+3.º — Ao preço do petróleo iluminante fixado acrescerá uma margem de comercialização de 1$30/Litro.
+
+4.º — Estes preços entram em vigor às O horas do dia 26 do mês de Junho.
+
+Aprovado em Conselho, em 13 de Junho de 1984. — O Presidente do Governo Regional, João Bosco Mota Amaral.
+
+GA ii Tae a Es 2 a
+
+DD 9 AA RA 0 E OT SEO PO DO PR 1 rp Ud re nad ça

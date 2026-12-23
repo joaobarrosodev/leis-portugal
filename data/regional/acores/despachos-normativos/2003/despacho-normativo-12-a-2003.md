@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '630'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-017-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2003-017-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/12-a-2003-31139254
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/12-a-2003-31139254
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-017-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 77323e70d8f1bbf7a94fb5fb48e5e31b9191f8a7dfa4a36592ae64e733dc8399
+  source_sha256: 4653c31aee00b6a22e2100678a6e11c6e9dde117ca64564e015d7bb7ff64070a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:53Z'
+  checked_at: '2026-12-23T01:23:20Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 12-A/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-017-S1.pdf)
+
+Os preços dos combustíveis têm incidência no custo de vida das populações, razão pela qual o Governo Regional procura que sejam os mais baixos possíveis.
+
+Considerando as variações do preço do barril de petróleo no mercado internacional, justifica-se proceder a uma correcção ao preço máximo de venda ao público do fuelóleo para a produção de electricidade.
+
+Assim, nos termos conjugados do artigo 3.º do Decreto Legistativo Regional n.º 6/91/A, de 8 de Março, n.º 1.º da Portaria n.º 13/2002, de 7 de Fevereiro, en." 7 don? 2.º do anexo à Resolução n.º 186-B/2002, de 19 de Dezembro, determino:
+
+1. A alínea d) do n.º 1 do Despacho Normativo n.º 6-A//2008, de 27 de Fevereiro, diploma republicado em anexo ao Despacho Normativo n.º 10-B/2003, de 3 de Abril, passa a ter a seguinte redacção:
+
+“d) Fuelóteo para a produção de electricidade, fornecido a granel nas instalações das companhias distribuidoras em cada ilha:
+
+São Miguel — 0,26 €/kg
+
+Terceira — 0,30 €/kg
+
+Pico — 0,30 €kg
+
+Faial — 0,29 €/kg
+
+2. Os preços alterados por força do n.º 1 do presente diploma incluem Imposto sobre o Valor Acrescentado (IVA) e entram em vigor na Região Autónoma dos Açores às zero horas do dia 1 de Maio de 2003.
+
+23 de Abril de 2008. - O Secretário Regional da Economia, Duarte José Botelho da Ponte.

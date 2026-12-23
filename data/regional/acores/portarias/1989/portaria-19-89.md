@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '156'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-016-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-016-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/19-1989-30940393
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/19-1989-30940393
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-016-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 801e3b45f294b216a9facd00ccbbcf9f539c892d14670823d97efcc3e0c0a25a
+  source_sha256: 652f5045d891c8c0a4c0daae72b08b3f496aa4740d52d775fc9071391c93aa84
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:28Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 19/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-016-S0.pdf)
+
+Pelo presente diploma procede-se à actualização, para 1989, do subsídio de refeição, cujo montante é idêntico ao estabelecido para a Administração Central, bem como à fixação do preço de venda das refeições fornecidas nos refeitórios dos serviços sociais ou em serviços e organismos da Administração Regional Autónoma dos Açores.
+
+Nestes termos, manda o Governo da Região Autónoma dos Aores, pelos Secretários Regionais da Administração Interna e das Finanças e Planeamento, ao abrigo do nº. 3 do artigo 5º. e do artigo 8º. do Decreto Regulamentar Regional nº. 14/84/A, de 4 de Abril, o seguinte:
+
+1º. O montante do subsídio de refeição diário é de 310$, a partir de 1 de Janeiro de 1989.
+
+2º. O preço de venda da refeição tipo a fornecer aos funcionários e agentes nos refeitórios de serviços sociais ou em serviços e organismos ua Administração Regional Autónoma dos Açores, bem como dos institutos públicos regionais que revistam a natureza de serviços personalizados ou de fundos públicos, é fixado em 310$, incluindo o imposto sobre o valor acrescentado.
+
+3º. O disposto no número anterior entra em vigor na data da publicação do presente diploma.
+
+15 de Março de 1989. O Secretário Regional da Administração Interna, Carlos Henrique da Costa Neves. O Secretário Regional das Finanças e Planeamento, Gualter José Andrade Furtado.

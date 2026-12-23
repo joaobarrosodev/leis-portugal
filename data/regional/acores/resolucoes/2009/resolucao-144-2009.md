@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '2744'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-140-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2009-140-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/144-2009-31650059
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/144-2009-31650059
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-140-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 30a181e18eedd322b764372aa6a06973edd56e439c332e4579b2d97e17b35e79
+  source_sha256: ea7dd8b8456037e6f91866632cf8f983a069774686aac0f23ea61dd358645c9b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:14Z'
+  checked_at: '2026-12-23T01:23:28Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 144/2009
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2009-140-S0.pdf)
+
+Considerando que a Região Autónoma dos Açores é proprietária de dois prédios um com
+
+2.200 m2, sito no Caminho da Serra para o Facho e outro com 850 m2, sito à Canada da Bica ambos do concelho da Praia da Vitória, destinados à construção de reservatórios de água, o primeiro inscrito na respectiva matriz predial no artigo 3.618, e descrito na Conservatória do
+
+Registo Predial de Praia da Vitória sob o n.º 03794/170504, inscrito a favor da R.A.A. pela inscrição G1 e o segundo inscrito na matriz predial no artigo 2.127, e descrito na mesma Conservatória sob o n.º 1771/Fonte Bastardo, inscrito a favor da R.A.A. pela inscrição G2;
+
+Considerando que os referidos prédios foram adquiridos através da então Secretaria Regional da Habitação e Equipamentos, tendo neles sido construídos dois reservatórios de água, e que esta propõe a cedência dos mesmos à Câmara Municipal da Praia da Vitória;
+
+Considerando, finalmente, o facto da Câmara Municipal da Praia da Vitória estar já a explorar os dois reservatórios de água;
+
+Assim, no uso das competências que lhe são atribuídas pela alínea e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e ao abrigo do disposto no artigo 7.º do Decreto Legislativo Regional nº. 11/2008/A, de 19 de Maio, o Conselho do Governo resolve:
+
+1 – Autorizar a cedência, a título definitivo e gratuito, ao Município da Praia da Vitória, sob o regime do Decreto Legislativo Regional n.º 11/2008/A, de 19 de Maio, dos prédios um com
+
+2.200 m2, sito no Caminho da Serra para o Facho e outro com 850 m2, sito à Canada da Bica ambos do concelho da Praia da Vitória, destinados à construção de reservatórios de água, o primeiro inscrito na respectiva matriz predial no artigo 3.618, e descrito na Conservatória do Registo Predial de Praia da Vitória sob o n.º 03794/170504, inscrito a favor da Região Autónoma dos Açores pela inscrição G1 e o segundo inscrito na matriz predial no artigo 2.127, e descrito na mesma Conservatória sob o n.º 1771/Fonte Bastardo, inscrito a favor da Região Autónoma dos Açores pela inscrição G2;
+
+2 – A cedência dos prédios acima identificados destinam-se ao abastecimento de água para a Urbanização da Serra de Santiago e também abastecimento de água para o Porto da Praia da Vitória;
+
+3 – Os prédios objecto do presente Auto de Cessão, reverterão para o património da Região Autónoma dos Açores se não lhe for dado o fim a que se destina a presente cedência, ficando ainda sujeitos às restrições ao direito de propriedade definidas no artigo 8.º do Decreto Legislativo Regional n.º 11/2008, de 19 de Maio, que são objecto de registo, nos termos da mencionada disposição legal;
+
+4 – O auto de cessão será elaborado pela Direcção de Serviços do Património, e constitui título bastante para efeitos de registo.
+
+Aprovada em Conselho do Governo Regional, em Vila do Porto – Santa Maria, em 3 de Setembro de 2009. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

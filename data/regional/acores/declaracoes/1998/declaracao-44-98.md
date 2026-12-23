@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '1459'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-052-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-052-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/44-1998-31020552
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/44-1998-31020552
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-052-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:05:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 87ac3cdcfd6d4d0db483c88cf4043679275a07faa24832fde159055c9bcd1d48
+  source_sha256: 57d188a101a7db7f356154f2b7be9e05347335fd8cf954f1e19f739a26db071a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:05:05Z'
+  checked_at: '2026-12-23T01:23:12Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Declaração n.º 44/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-052-S0.pdf)
+
+O Despacho Normativo n.º 337/98, de 17 de Dezembro, que define a utilização do Guia do Diabético, publicado no Jornal Oficial, | série, n.º 51, de 17 de Dezembro de 1998, contém um lapso que se rectifica.
+
+Assim no ponto 1 do referido despacho normativo, onde se lê:
+
+“1 — (...), no âmbito do Serviço Regional de Saúde, (...)”; deverá ler-se
+
+“1 — (...), no âmbito do Serviço Regional de Saúde e dos
+
+beneficiários dos subsistemas, (...)”.
+
+18 de Dezembro de 1998. - O Secretário-Geral, António Oliveira Rodrigues.

@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '902'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-032-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2002-032-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/139-2002-31098833
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/139-2002-31098833
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-032-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: aff5fea87092d9e34dcdc4e7554b92373be728bfa7f9503c43681cb5ffca38cd
+  source_sha256: 7cc0a911835b0a5a8a00aaae105840ab74d06886402b084e1a48bfc91e31d013
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:26Z'
+  checked_at: '2026-12-23T01:23:19Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 139/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-032-S0.pdf)
+
+Ao abrigo do Decreto Legislativo Regional n.º 26/2000/A, de 10 de Agosto, que criou o Sistema de Incentivos para O Desenvolvimento Regional dos Açores (SIDER) e do Decreto Regulamentar Regional n.º 5/2001/A, de 6 de Junho, que regulamenta o Subsistema de Prémios (SIDEP), foram considerados elegíveis e seleccionados pela Comissão de Selecção do SIDEP, na reunião de 22 de Abril de 2002, diversos projectos de investimento no âmbito daquele subsistema.
+
+Assim, ao abrigo do n.º 3 do artigo 14.º do Decreto Regulamentar Regional n.º 5/2001/A, de 6 de Junho, em conjugação com o preceituado na alínea e) do n.º 1 do artigo
+
+10.º do Decreto Legislativo Regional n.º 2/2002/A, de 11 de Janeiro, e sob proposta do Secretário Regional da Economia, o Governo Regional resolve o seguinte:
+
+1. Aprovar, nos termos e fundamentos da proposta apresentada, os projectos de investimento no âmbito do SIDEP - Subsistema de Prémios, cujas condições constam do mapa anexo à presente resolução, da qual faz parte integrante.
+
+2. Os encargos resultantes dos referidos projectos serão suportados pelo Programa 10 — Sistemas de Incentivos, do Plano da Região.
+
+Aprovada em Conselho do Governo Regional, Santa Cruz da Graciosa, 12 de Julho de 2002.
+
+O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.
+
+32 - 8-8-2002
+
+SIDER - Sistema de Incentivos para o Desenvolvimento Regional dos Açores SIDEP - Subsistema de Prémios - Tipologia A
+
+Promotor Ne Proc.
+
+Azores International Tourism Club, SA
+
+Populo e Mar - Sociedade de Exploração Turistica, SA

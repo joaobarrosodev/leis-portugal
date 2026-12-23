@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '12'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1977-003-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1977-003-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/10-1977-31004505
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/10-1977-31004505
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1977-003-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:16:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 83daad1e1fd17ab8525033b6f33995fb82fe700c9b68809e90f9012e42b6bd52
+  source_sha256: 38f10be4569021e8b118ef871e93aafe97aefeb4649cad9a0835bd1c54374ae1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,27 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:16:14Z'
+  checked_at: '2026-12-23T01:22:43Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 10/77
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1977-003-S0.pdf)
+
+Nos termos do art.º 1.º do Decreto-Lei n.º 36 820 de
+
+7.4.1948 e ao abrigo do disposto na Base VI da Lei n.º 5/70 de 6 de Junho, usando da faculdade conferida pelo art.º 4.º, n.º 2 do Decreto-Lei n.º 100/76 de 3 de Fevereiro, autorizo que, enquanto não forem alterados os direitos de importação de Tabaco nas Ilhas Adjacentes, se mantenham em vigor durante o ano de 1977, na Região Autónoma dos Açores as Taxas para assistência sobre o Tabaco, constantes da tabela aprovada por despacho ministerial de 1.3.1950, publicado no Diário do Governo 1.º Série n.º 42 de 1.3.50.
+
+Secretaria Regional das Finanças, 28 de Março de 1977.
+
+— O Secretário Regional das Finanças, Raul! Gomes dos Santos.

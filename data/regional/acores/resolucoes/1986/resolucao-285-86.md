@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '951'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-050-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1986-050-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/285-1986-30986650
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/285-1986-30986650
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-050-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:01:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f5a90f96ebe5ec2d2f003159f6220b6310b98776edf627413a2118dcf8b2c503
+  source_sha256: b70a7488f7047e00b27b1773004b72bc2f0f2254b7bc6d869aa9c6e476f2edf1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:01:23Z'
+  checked_at: '2026-12-23T01:22:52Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 285/86
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1986-050-S0.pdf)
+
+O Governo resolve efectuar as seguintes alterações no Plano da Região Autónoma para 1986:
+
+1 000 Contos
+
+DESIGNAÇÃO REFORÇOS ANULAÇÃO
+
+Projecto 6.2 Construção do Parque Desportivo de Angra do Heroismo .........+ 19 800 Projecto 6.4 Conclusão de Recintos Desportivos não Oficiais ..... ARE 19 809
+
+Projecto 7.2 Montagem de Casas de Etnografia 2 000 Projecto 7.3 Apoio às Filarmônicas ......... 2 000
+
+Aprovada em Conselho, Santa Cruz das Flores, 27 de Novembro de 1986. — O Presidente do Governo, João Bosco Mota Amaral.

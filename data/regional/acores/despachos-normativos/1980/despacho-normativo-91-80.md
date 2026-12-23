@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '301'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-028-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1980-028-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/91-1980-31002216
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/91-1980-31002216
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-028-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:16:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 25e5551d117f1f4b5c3d68e2989a69221eb4ed2f3863e14a13612f4848b88117
+  source_sha256: 796fc20a9664e46429e1b14107526ff31e3ad4bee0e35a33ce31912e90e1972e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,53 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:16:03Z'
+  checked_at: '2026-12-23T01:22:45Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 91/80
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1980-028-S0.pdf)
+
+Há que corrigir a tabela tarifária respeitante às carreiras urbanas da cidade de Ponta Delgada, essencialmente para contemplar as condições do concurso público há pouco efectuado para atribuição da correspondente exploração.
+
+Nestes termos, conforme o disposto no n.º 8 da Portaria n.º 13/80, de 8 de Abril, determino o seguinte:
+
+1 — É fixado em Esc. 6$00 (uma zona) e 7850 (duas zonas) o preço do bilhete das carreiras urbanas em exploração dentro da cidade de Ponta Delgada;
+
+2 — Qualquer bilhete de uma destas carreiras poderá ser sempre utilizado noutra carreira urbana da cidade, sem pagamento de qualquer sobretaxa e mediante bilhete de transbordo solicitado pelo utente, em prosseguimento de viagem e sempre dentro do mesmo número de zonas, desde que a utilização se processe dentro do prazo de uma hora;
+
+3 — É mantido o sistema do bilhete pre- comprado, em cadernetas de dez bilhetes com o desconto de 10%; ,
+
+4 — Os bilhetes de assinatura ou passes sociais, que poderão ser adquiridos por qualquer categoria de utente, obedecerão ao esquema seguinte:
+
+4.1 — Os semanais serão válidos para 10, 12, 20 ou 22 viagens e terão a redução de 30%;
+
+4.2 — Os mensais serão por sua vez válidos para 44, 52, 88 ou 96 viabens e terão igualmente uma redução de 30%;
+
+4.3 — Aqueles para m número mensal ilimitado de viagens terão os preços de Esc. 520800 (uma zona 650300 (duas zonas); ( je
+
+4.4 — O passe mensal da terceira idade passa a custar 260$00 (uma zona) e 325$00 (duas zonas); este passe é válido para individuos de idade igual ou superior a 65 anos, aos sábados, domingos e feriados e também de segunda a sexta-feira, excepto entre as 06,30 e as 09,30 horas e entre as 16,00 e as 20,00 horas.
+
+Secretaria Regional dos Transportes e Turismo, 22 de Julho de 1980. — O Secretário Regional dos Transportes e Turismo, Alberto Romão Madruga da Costa.
+
+”
+
+r
+
+“
+
+«Tods a correspondência, quer oficial, . ASSINATURAS «O preço dos anúncios é de 10$ a linha, quer relativa a anúncios e a assinaturas do As duas series Ano IU00S Semestre ssus acrescido do respectivo Imposto de Selo, Jornal Oficial deve ser dirigida à Secretaria AT sene o OUS us dependendo a sua publicação do pagada Presidência do Governo Regional dos | \*SÍNnc cus \*8 | mento antecipado » efectuar na Secretaria Açores, Palácio da Conceição, Ponta Deiga- Da o nata 16 a da Presidência do Governo Regional dos da. S Miguel, Açores » A estes velores acrescem 03 portes de correio Açores»
+
+Composição. Montagem e Impressão -
+
+IMPRAÇOR - SARI. — Ponta Delgada

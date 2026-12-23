@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '43'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-005-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-005-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/19-1997-30905523
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/19-1997-30905523
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-005-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:10:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0167a09aff7023494abf3bf5dc5ff90e9d3c2e43331b2a21fe044e0a218c9f0f
+  source_sha256: 26aeb58eb610ec1f0a6f7171034ae0300522f2bc321d60b25983984d81f2d19b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,67 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:10:20Z'
+  checked_at: '2026-12-23T01:23:08Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 19/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-005-S0.pdf)
+
+Ao abrigo do disposto no n.º 2, do artigo 11.º, do Decreto Regulamentar Regional n.º 18/96/A, de 12 de Abril, autorizo a seguinte transferência de verbas no orçamento em vigor da Secretaria Regional das Finanças, Planeamento e Administração Publica.
+
+DO q O O O O O O DO O 0 O 00 0 O 0 006 0 0 A
+
+\*D CD'S = “ REFORÇOS “
+
+“E A ID CE. N/A = DESIGNAÇÕES = - ANULAÇÕES “PP Vu. = = INSCRIÇÕES(I) ”
+
+e e A O O O O O O O Dad 0 0
+
+» 03 = SECRETARIA REGIONAL DAS FINANÇAS, PLANEAMENTO E ADMINISTRAÇÃO PÚBLICA = -
+
+- os = INSPECÇÃO REGIONAL = ”
+
+- = - ”
+
+- o = CENTRO COMUM DA INSPECÇÃO REGIONAL \* “ « = = ”
+
+- 01.00.00 = DESPESAS COM O PESSOAL: = ” ” 01.01.00 = REMUNERAÇÕES CERTAS E PERMANENTES: = a
+
+- 01.01.02 = PESSOAL ALEM DOS QUADROS = zs0 » ” 02.00.00 = AQUISIÇÃO DE BENS E SERVIÇOS CORRENTES: . -
+
+- 02.03.00 = BQUISIÇÃO DE SERVIÇOS: = - ” 02.03.07 = TRANSPORTES = so "
+
+“ 02.03.10 = QUTROS SERVIÇOS = 200 «
+
+- . = “
+
+- . - ”
+
+“ = - “
+
+“ = - “
+
+a - = ”
+
+“ = - “
+
+pa « - ”
+
+. - mensnnann nine nona noa "
+
+- = TOTAL DA ALTERAÇÃO NR. 176 = 250 250 »
+
+o e e O 0 O 6 O O O O O 0 O O
+
+19 de Dezembro de 1996.- O Secretário Regional da Presidência para as Finanças e Planeamento. Roberio de Sousa Rocha Amaral.

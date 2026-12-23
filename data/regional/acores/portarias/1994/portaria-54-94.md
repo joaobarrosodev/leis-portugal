@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '619'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-040-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1994-040-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/54-1994-30925776
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/54-1994-30925776
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-040-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 1de5b45ff040aa0a07bb548da135bdaa84b029dfc9b15a815123b09643862bb8
+  source_sha256: 17981a4d8d6c2355760b9437908ec1b441bbc413508f00f170cefe86f5a2564f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,20 +71,81 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 5
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:06Z'
+  checked_at: '2026-12-23T01:23:03Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 54/94
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1994-040-S0.pdf)
+
+Considerando a conveniência de criar para todos os funcionários dos serviços do Instituto de Alimentação e Mercados Agricolas um meio eficaz que permita o fácil reconhecimento da sua qualidade;
+
+Manda o Governo da Região Autónoma dos Açores pelo Secretário Regional da Agricultura e Pescas, ao abrigo do disposto na alínea 9) do n.º 1, do artigo 229.º da Constituição da República Portuguesa e do artigo 50.º do Decreto Regulamentar Regional n.º 47/92/A, de 27 de Novembro, o seguinte:
+
+###### Artigo 1.º
+
+1 - São criados cartões de identificação para credenciar e identificar os funcionários do Instituto de Alimentação e Mercados Agrícolas (IAMA).
+
+2. Os cartões são pessoais e intransmissíveis.
+
+###### Artigo 2.º
+
+1. Os cartões serão dos modelos anexos a esta portaria e sobre o canto inferior esquerdo da fotografia do titular será aposto o selo branco em uso no IAMA, sendo os mesmos autenticados com a assinatura do presidente da direcção do IAMA.
+
+2. Os cartões serão brancos, impressos a verde.
+
+###### Artigo 3.º
+
+1. Os cartões serão substituidos quando se verifique qualquer alteração nos cargos ou categorias dos seus titulares e recolhidos quando estes deixarem de os exercer.
+
+2. À Repartição dos Serviços Administrativos deste Instituto competirá promover a atribuição do número do cartão de identificação, assim como, organizar e manter actualizado o cadastro de cartões emitidos e recolhidos.
+
+###### Artigo 4.º
+
+Será passada uma segunda via em caso de extravio,
+
+deterioração ou destruição, de que fará referência expressa o cartão, mantendo, no entanto, o mesmo número.
+
+###### Artigo 5.º
+
+Os funcionários podem ser portadores de outros cartões de identidade, nomeadamente o previsto na Portaria n.º 19/177, de 25 de Maio.
+
+Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 14 de Setembro de 1994.
+
+O Secretário Regional da Agricultura e Pescas, Adolfo
+
+Ribeiro Lima.
+
+Anexo
+
+SECRETARIA REGIONAL DA AGRICULTURA E PESCAS
+
+ENSTITUTO DE ALIMENTAÇÃO E MERCADOS AGRÍCOLAS IAMA
+
+CARTÃO DE IDENTIFICAÇÃO Nº,
+
+Nome
+
+Cargo
+
+Assinatura do Titular
+
+de
+
+PortariaNº 194
+
+Formato: 100 mm x 55 mm.

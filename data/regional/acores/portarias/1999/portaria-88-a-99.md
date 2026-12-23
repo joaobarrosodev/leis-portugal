@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '1384'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-051-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-051-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/88-a-1999-31013205
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/88-a-1999-31013205
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-051-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3715d1ec72aa9af7ab5005ac6d886dbf007ad1b7a7cfc778e80ecd8314c18933
+  source_sha256: ec884236a6027f30839cfc973499ec2b40552f7975df08e76292c771ff634e96
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,53 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:03Z'
+  checked_at: '2026-12-23T01:23:15Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 88-A/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-051-S1.pdf)
+
+Considerando que foram apresentados à Iniciativa Comunitária Pesca 17 projectos de investimento destinados à Modernização dos Equipamentos Portuários, que não seriam aprovados por indisponibilidade de verbas daquele programa;
+
+Considerando que a Medida Pescas que se encontra inserida no Programa Específico de Desenvolvimento da Região Autónoma dos Açores (PEDRAA Il), do Quadro Comunitário de Apoio para o período de 1994 — 1999, possuí verbas disponíveis que permitem financiar aqueles projectos;
+
+Designação
+
+Despesa
+
+Reforços
+
+inscrições
+
+(contos)
+
+Anulações
+
+(contos)
+
+5 500
+
+Total
+
+Manda o Governo da Região Autónoma dos Açores pelo Secretário Regiona! da Agricultura, Pescas e Ambiente, o seguinte:
+
+1. É fixada em 30 de Dezembro de 1999 a data limite para apresentação de candidaturas à concessão de ajudas comunitárias e regionais regulamentadas pela Portaria n.º 17/95, de 27 de Abril, da Secretaria Regional da Agricultura, Pescas e Ambiente, e a que sereferea Portarian.º 39/99, de 17 de Junho, publicada na | série do Jornal Oficial, n.º 24, de 17 de Junho.
+
+2. A presente portaria entra imediatamente em vigor.
+
+Secretaria Regional da Agricultura, Pescas e Ambiente.
+
+Assinada em 22 de Dezembro de 1999.
+
+O Secretário Regional da Agricultura, Pescas e Ambiente, Fernando Rosa Rodrigues Lopes.

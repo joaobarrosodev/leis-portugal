@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '1292'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-050-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2002-050-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/111-2002-31114700
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/111-2002-31114700
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-050-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 2710dfeead0f086d325bcb874d0422516794054019470e717106b855c8b116de
+  source_sha256: a8679cdfe67fde0789d85a617e73ce8c1a92dda9d0c9e70b885239f8bcdf9793
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,75 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:41Z'
+  checked_at: '2026-12-23T01:23:20Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 111/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-050-S0.pdf)
+
+Anexos à Portaria n.º 3/2002, de 17 de Janeiro, foram publicados os quadros de escola de pessoal docente da educação pré-escolar e dos ensinos básico, secundário e artístico, para o ano escolar de 2002/2003.
+
+Porque nos mapas IV e V anexos àquela portaria foram abatidos os lugares que, para efeitos de concurso, deviam ser considerados como negativos dada a diminuição de carga horária em determinados grupos, e porque não se verificou a efectiva vacatura dos lugares, torna-se necessário corrigir essa diferença, republicando-se os mapas IV e V -
+
+- quadros de escola dos 2.º e 3.º ciclos dos ensinos básico e ensino secundário.
+
+Assim sendo, em execução do disposto no n.º 2 do artigo
+
+5.º e no n.º 4 do artigo 6.º, ambos do Regulamento de Concurso de Pessoal Docente, aprovado pelo Decreto Regulamentar Regional n.º 1-A/2000/A, de 3 de Janeiro, manda o Governo Regional pelo Secretário Regional da Educação e Cultura, o seguinte:
+
+Os mapas IV e V (quadros de Escola dos 2.º e 3.º Ciclos do Ensino Básico e Ensino Secundário), anexos à Portaria n.º 3/2002, de 17 de Janeiro, são republicados fazendo parte integrante da presente portaria.
+
+Secretaria Regional da Educação e Cultura.
+
+Assinada em 4 de Dezembro de 2002.
+
+O Secretário Regional da Educação e Cultura, José Gabriel do Álamo de Meneses.
+
+Tipo de instalação Nível de competição Taxa Nacional/Internacional €250,00
+
+Regional €100,00
+
+Campo relvado/sintético
+
+Outros €50,00
+
+Campo em piso estabilizado €50,00
+
+Pavilhão €100,00
+
+Piscina €100,00
+
+Outras instalações €50,00
+
+Tipo de instalação Taxa
+
+Eventos desportivos €2,00
+
+Estacionamento de ligeiros
+
+Outros espectáculos €2,50
+
+Outros períodos €0,50
+
+Laboral (8:00-17:30) €1,00
+
+Balneários (por utente)
+
+Pós-laboral/Feriado €1,50
+
+Sauna (hora) Por utente €5,00
+
+Integral €20,00
+
+Hidromassagem Integral (hora) €15,00

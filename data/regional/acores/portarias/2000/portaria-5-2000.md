@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '33'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-003-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-003-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5-2000-31021672
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5-2000-31021672
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-003-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b7005d61da6955ee80070411544309e42a0965202c59d5d2cf1d0be72acfaa37
+  source_sha256: 135e09be10916894e8220fff826a6a69466635f701b1e890553d6a1bf8e47a47
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:18Z'
+  checked_at: '2026-12-23T01:23:15Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-003-S0.pdf)
+
+Um dos princípios preconizados no Decreto Regulamentar Regional n.º 14/98/A, de 13 de Maio, da Direcção Regional das Comunidades é dar maior atenção, acompanhamento e aprofundar o apoio e relacionamento as comunidades açorianas dispersas pelo mundo, designadamente nos aspectos económico, cultural, político, social e profissional,
+
+Este princípio deve ser reforçado por uma imagem comum a todos os organismos, de forma fácil e claramente identificável por parte de todos os públicos alvo directa ou indirectamente, relacionados com a sua área de actuação.
+
+Visando este objectivo, torna-se conveniente criar um logotipo que traduza imageticamente a área da preservação e identidade cultural da diáspora açoriana junto das comunidades dispersas pelo mundo e a sua terra natal.
+
+Assim ao abrigo da alínea f) do n.º 2 do artigo 4.º do Decreto Legislativo Regional! no 29-A/96/A, de 3 de Dezembro, manda o Governo da Região Autónoma dos Açores pelo seu Presidente, o seguinte:
+
+1 - ADirecção Regional das Comunidades adopta como simbolo de identificação o logotipo abaixo reproduzido, de acordo com a breve descrição constante do anexo à presente portaria.
+
+2- O referido logotipo é obrigatoriamente utilizado por todos os serviços e gabinetes desta Direcção Regional, em todas as comunicações emanadas por estes, bem como em todos os suportes que lhe façam referência.
+
+3- Este logotipo é constituído pelo icone e pela designação da Direcção Regional das Comunidades, nunca devendo ser alterado, e só em algumas situações excepcionais, devidamente fundamentadas, poderá o icone ser utilizado separadamente.
+
+4- Fica interdita a reprodução ou imitação do logotipo, no todo ou em parte ou em acréscimo, para quaisquer fins, que não os desta Portaria.
+
+5 - A interdição abrange todos os símbolos que, de algum modo, possam facilmente induzir em erro ou suscitar confusão com o símbolo agora adoptado pela Direcção Regional das Comunidades.
+
+6- A presente portaria entra em vigor no dia seguinte ao da sua publicação.
+
+Presidência do Governo.
+
+Assinada em 11 de Janeiro de 2000.
+
+O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.
+
+Anexo
+
+Considerando que incumbe ao Governo Regional dos Açores, através da Direcção Regional das Comunidades o relacionamento e aprofundamento com as comunidades açorianas dispersas pelo mundo e demais áreas, é imperioso que, de um modo gráfico relativamente concentrado, facilmente se transmita o conceito imagético de ligação das referidas áreas.
+
+Assim a nível de simbologia, e optando pelo recurso a nidades, permitem uma rápida identificação com a Região uma imagem circular de um globo terrestre, foram utiliza- Autónoma e as Comunidades Açorianas dispersas pelo mundos nove símbolos e onze cores, incluindo no seu inte- do. rior a configuração das nove ilhas da região cada uma Por outro lado, a designação das Comunidades prima pela com a sua cor, que em ligação com a designação Comu- | simplicidade e facilidade de leitura.

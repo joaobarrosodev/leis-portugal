@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '568'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-013-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2004-013-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/24-2004-31181269
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/24-2004-31181269
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-013-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ceedff7848f8c688c37cf9c8a4629d20bf7fc193567ff33e3e130a8fa5725e57
+  source_sha256: b78cc2fa4f4592de51047ba402f02c433b5408a74667301fc3bda851d0562ef7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,23 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:53Z'
+  checked_at: '2026-12-23T01:23:21Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 24/2004
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2004-013-S0.pdf)
+
+O adequado planeamento e ordenamento do território insular, constitui uma linha de orientação do Governo Regional dos Açores, para a consecução de uma política do Ambiente que garanta um desenvolvimento sócio económico sustentado e articulado com as justas aspirações da comunidade açoriana. Considera-se, assim, poder concertar o desiderato global da melhoria da qualidade de vida das populações com o correcto aproveitamento das aptidões naturais e potencialidades de cada ilha, através de uma gestão responsável dos recursos naturais e a protecção do meio ambiente.
+
+Neste contexto, através da Resolução n.º 43/2003, de 10 de Abril, o Governo Regional decidiu retomar a elaboração do Plano Regional de Ordenamento do Território dos Açores (PROTA) tendo agora em conta o enquadramento legal estabelecido pela Lei n.º 48/98, de 11 de Agosto, pelo Decreto-Lei n.º 380/99, de 22 de Setembro, com a redacção que lhe foi conferida pelo Decreto-Lei n.º 310/2003, de 10 de Dezembro, e ainda pelo Decreto Legislativo Regional n.º 14//2000/A, de 23 de Maio, pela redacção que foi conferida pelo

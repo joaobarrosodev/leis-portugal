@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '1398'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-075-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2009-075-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/34-2009-31617410
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/34-2009-31617410
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-075-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: cce21d5af51a30deb36e6c90101bc9b91a5ef2ccf05e3e9fe6961e727395b102
+  source_sha256: 91c58700075efee174473281236650633c7cddd2722f6714e42b9bceb681e66f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +72,51 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:31Z'
+  checked_at: '2026-12-23T01:23:27Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 34/2009
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2009-075-S0.pdf)
+
+A Portaria n.º 38/2008, de 13 de Maio aprovou em anexo, o Regulamento de aplicação da Medida 1.2 “Instalação de Jovens Agricultores”, do Eixo 1 ”Aumento da Competitividade dos Sectores Agrícola e Florestal”, do Programa de Desenvolvimento Rural da Região Autónoma dos Açores 2007-2013, abreviadamente designado por PRORURAL.
+
+Considerando a complexidade de implementação da política comunitária inerente à nova programação, associada à necessidade de alterar os modelos de intervenção e as estruturas de gestão e de execução instituídas no anterior quadro comunitário, urge proceder à alteração do período transitório fixado para a apresentação de pedidos de apoio à presente medida, promovendo a adaptação e incentivando a aplicação dos novos instrumentos de programação pelos respectivos beneficiários.
+
+Assim, manda o Governo Regional dos Açores, pelo Secretário Regional da Agricultura e Florestas, ao abrigo da alínea l) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o seguinte:
+
+###### Artigo 1.º
+
+O artigo 26.º do Regulamento de aplicação da Medida 1.2 “Instalação de Jovens Agricultores”, do Eixo 1 ”Aumento da Competitividade dos Sectores Agrícola e Florestal”, do PRORURAL, aprovado pela Portaria n.º 38/2008, de 13 de Maio, passa a ter a seguinte redacção:
+
+«Artigo 26.º
+
+Disposições transitórias
+
+a) O pedido de apoio seja apresentado até 15 de Junho de 2009;
+
+b) ………………………………………………………….
+
+c) ………………………………………………………….
+
+###### Artigo 2.º
+
+A presente portaria entra em vigor no dia seguinte ao da sua publicação e produz efeitos à data da entrada em vigor da Portaria n.º 38/2008, de 13 de Maio.
+
+Secretaria Regional da Agricultura e Florestas.
+
+Assinada em 8 de Maio de 2009.
+
+O Secretário Regional da Agricultura e Florestas, Noé Venceslau Pereira Rodrigues.

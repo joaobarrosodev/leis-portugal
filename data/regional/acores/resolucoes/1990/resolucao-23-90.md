@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '130'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-009-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1990-009-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/23-1990-30933629
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/23-1990-30933629
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-009-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: df1f30529bdc4a60c88a9dfdb02adbe0bb496296fda04ab03ddd21182935c62f
+  source_sha256: 6482878b288bc184fef77e3da6b039cf5ffdc6f62483c8ec538bb74dede6c5d9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:47Z'
+  checked_at: '2026-12-23T01:22:56Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 23/90
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1990-009-S0.pdf)
+
+A criação e implementação de projectos e programas experimentais, no âmbito da política da promoção dos recursos humanos, têm evidenciado um contributo muito positivo no combate a situações específicas da realidade açoriana.
+
+Sobretudo ao nível sectorial da política deemprego, os objectivos definem-se me prioridades, através da identificação da situação do mercado de emprego e dos aspectos da realidade que mais urge influenciar. Aqui, colocam-se os problemas ligados ao risco de desemprego e ao próprio desemprego, incluindo o Desemprego de Longa Duração, que, apesar de na Região não apresentarem índices preocupantes, têm tido uma atenção acrescida no que se refere a medidas e linhas de sustentação.
+
+Assim, o Governo, nos termos do decreto Regional n.º 23/82/A, de 1 de Setembro, e ao abrigo daalínea
+
+a) do artigo 2.º do Decreto Regulamentar Regional n.º 70/88/A, de 17 de Novembro, e dos artigos 21.º e 24.º do Decreto Regulamentar Regional n.º 35/86/A, de 30 de Setembro, resolve:
+
+1 - Criar, durante o ano de 1990, o Programa de Ocupação de Trabalhadores Desempregados (OTD/90).
+
+2 - O OTD/90, da responsabilidade da Secretaria Regional da Juventude e Recursos Humanos, através da Direcção Regional do Emprego e Formação Profissional, estender-se-á a toda a Região e funcionará durante sete meses consecutivos, sendo seus destinatários os inscritos nos Centros de Emprego, com idade igual ou superior a 25 anos, e desde que estejam desempregados há mais doze meses, à data do início do Programa.
+
+3 — Tal acção desenvolver-se-á junto de organismos da Administração Regional Autónoma, Autarquias Locais, Instituições de Solidariedade Social e entidades privadas, que, para o efeito, apresentarão os respectivos projectos.
+
+4 — Autorizar a afectação, pelo Gabinete de Gestão Financeira do Emprego, de uma verba até ao montante de 20 000 000$, destinado a custear o presente Programa.
+
+5 - A atribuição da compensação financeira, a determinação de condições e a regulamentação do Programa serão objecto de despacho do Secretário Regional da Juventude e Recursos Humanos.
+
+Aprovado em Conselho, Ponta Delgada, 7 de Fevereiro de 1990. - O Presidente do Governo, João Bosco Motá Amaral.

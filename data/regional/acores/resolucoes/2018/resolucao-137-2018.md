@@ -16,17 +16,16 @@ official_date: '2018-12-12'
 publication_date: '2018-12-17'
 publication:
   gazette: Jornal Oficial dos Açores
-  reference: JORNAL OFICIAL DOS AÇORES - 1.ª SÉRIE, Nº 152/2018, de 2018-12-17, Pág. 3296 - 3297
-  number: 152/2018
+  reference: JORNAL OFICIAL DOS AÇORES - 1.ª SÉRIE, Nº 152, de 2018-12-17, Pág. 3296 - 3297
+  number: '152'
   series: I
   supplement: null
   pages: 3296-3297
-  pdf_url: null
+  pdf_url: https://files.diariodarepublica.pt/bases_especiais/legacor/2018/12/17/117427375.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+notes: []
 language: por
 version:
   kind: original
@@ -47,18 +46,18 @@ source:
   metadata_url: null
   content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/137-2018-117427375
   consolidated_url: null
-  retrieved_at: '2026-10-23T19:08:21Z'
+  retrieved_at: '2026-12-23T01:21:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c54c09886f835e37d9c70d61425cbd9d1babb7d3870ed29439dcac4f1401965e
+  source_sha256: 7c08028c1f92947913e06f644a51885b8a78a9ddf479f1eb1fbc35499334f59d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T19:08:21Z'
+  generated_at: '2026-12-23T01:21:06Z'
   notes: null
 reuse:
   status: permitted
@@ -74,15 +73,38 @@ article_structure:
   extraction_method: Classes de parágrafo do TextoFormatado do DRE
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:08:21Z'
+  checked_at: '2026-12-23T01:21:06Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Sem TextoFormatado; usado o texto simples do DRE.
   errors: []
 ---
 
 # Resolução n.º 137/2018
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+Resolução do Conselho do Governo n.º 137/2018 de 17 de dezembro de 2018
+
+Considerando que a SATA Air Açores – Sociedade Açoriana de Transportes Aéreos, S.A. é uma pessoa coletiva de direito público de natureza empresarial, que tem como objeto principal a exploração da atividade de transporte aéreo de passageiros, carga e correio, bem como a prestação de serviços e a realização das operações comerciais, industriais e financeiras, relacionadas, direta ou indiretamente, no todo ou em parte, com a referida exploração e que sejam suscetíveis de favorecer a sua realização;
+
+Considerando que a atividade da SATA Air Açores – Sociedade Açoriana de Transportes Aéreos, S.A. é essencial para garantir o transporte interilhas;
+
+Considerando que a concessão do aval é condição necessária para a realização da operação de financiamento a realizar através da emissão de obrigações pela SATA Air Açores – Sociedade Açoriana de Transportes Aéreos, S.A. e que a sua aprovação respeita o limite máximo previsto no artigo 17.º do Decreto Legislativo Regional n.º 1/2018/A;
+
+Considerando, que o pedido de concessão de Aval está instruído com os elementos exigidos pelos artigos 7.º, 8.º e 9.º do Decreto Legislativo Regional n.º 23/87/A, de 3 de dezembro, que estabelece o regime de concessão de avales da Região Autónoma dos Açores;
+
+Assim, nos termos do n.º 1 do artigo 8.º do Decreto Legislativo Regional n.º 23/87/A, de 3 de dezembro, o Conselho do Governo Regional resolve:
+
+1- Autorizar a concessão de um aval à SATA Air Açores – Sociedade Açoriana de Transportes Aéreos, S.A. nas condições constantes da ficha técnica anexa à presente resolução, da qual faz parte integrante.
+
+2- Delegar no Vice-Presidente do Governo Regional a competência para autorizar alterações às condições da ficha técnica anexa à presente resolução, à exceção das relativas ao montante, à taxa ou à maturidade, quando as mesmas se traduzam em aumentos, bem como para praticar todos os atos necessários ou convenientes à concessão do aval e assinar todos os documentos necessários ou convenientes com relação à emissão das obrigações a emitir pela SATA Air Açores – Sociedade Açoriana de Transportes Aéreos, S.A. nas condições constantes da ficha técnica anexa à presente resolução, da qual faz parte integrante, e à prestação do aval.
+
+3- A presente resolução produz efeitos à data da sua aprovação.
+
+Aprovada em Conselho do Governo Regional, na Horta, em 12 de dezembro de 2018. - O Presidente do Governo Regional, em substituição, Sérgio Humberto Rocha de Ávila.
+
+Anexos
+Anexo 1
+
+[Aceder ao PDF]

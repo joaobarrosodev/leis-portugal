@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '451'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-035-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1987-035-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/268-1987-30965578
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/268-1987-30965578
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-035-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:59:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 66739d27774b02ffc07a1152f2af5e8c5374f10e7224deb4aab6057c37c81af7
+  source_sha256: e8b958b265ced80d38605995ceadbe63d64f7237751472cd58b1b3155245129a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:59:42Z'
+  checked_at: '2026-12-23T01:22:53Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 268/87
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1987-035-S0.pdf)
+
+Na sequência do contrato, celebrado entre o Estado e a Região Autónoma dos Açores, de cedência de
+
+1.000.000 de titulos representativos de direito à indemnização de bens nacionalizados ou expropriados na posse do Estado, para aumento do Capital Social do BCA e considerando que o reembolso do valor dos referidos títulos se fará em 8 prestações anuais e iguais, com inicio em 1988,
+
+O Governo resolve:
+
+1. Afectar os resultados de exercício do Banco Comercial dos Açores nos próximos oito anos à amortização de 1.000.000 de contos, valor dos títulos representativos de direito à indemnização de bens nacionalizados ou expropriados na posse de Estado, adquiridos pelo Governo Regional para elevação do Capital estatutário daquele Banco, mediante asuaarrecadação em conta de receita do Orçamento da Região Autónoma dos Açores.
+
+2. Autorizar o Secretário Regional das Finanças a adquirir com os resultados de exercício do BCA, às melhores condições do mercado, títulos de indemnização da natureza dos Transferidos pelo Estado para a Região Autónoma dos Açores com vistaao cumprimento do objectivo previsto no número anterior.
+
+Aprovada em Conselho de Governo, Ponta Delgada,
+
+27 de Agosto de 1987 - O Presidente do Governo
+
+- João Bosco Mota Amaral.

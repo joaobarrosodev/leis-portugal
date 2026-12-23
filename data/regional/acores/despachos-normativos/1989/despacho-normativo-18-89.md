@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '97'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-011-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-011-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/18-1989-30939842
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/18-1989-30939842
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-011-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: dbfd5eaa083a520bfc9e44f6bfdafed799006764a700ae4ea095d59bed9b69e2
+  source_sha256: 189a36f760623ec2d68529e231f4526a399990e23ebdaa78f16fed2666b3d153
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:51Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 18/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-011-S0.pdf)
+
+Considerando que as medidas anteriormente estabelecidas foram insuficientes para se conseguir uma redução da densidade do coelho na Ilha Terceira;
+
+Considerando os prejuízos que continuam a ser causados nas culturas e pastagens por aquela espécie.
+
+Ao abrigo do disposto no nº. 5 do artigo 19º. do Decreto Regulamentar Regional nº. 4/85/A, de 27 de Março, determino:
+
+1 - Fica permitida a caça ao coelho com o uso do candeio e do laço, na zona Poente da Ilha Terceira, actualmente zona de caça permanente, constante do artigo 2º. da Portaria nº. 51/88, de 2 de Agosto, delimitada a Norte pela Ribeira da Agualva e a Sul pelo troço da Estrada Regional nº. 2 - 12., desde o Caminho da Nasce- Água até à Ribeira dos Calrinhos, seguindo por esta Ribeira até à sua foz, na freguesia de São Bento.
+
+2 - A presente autorização é válida até 31 de Maio do corrente ano.
+
+3 - Fica excluída da presente autorização toda a área abrangida pelo Perímetro Florestal da Ilha Terceira.
+
+20 de Fevereiro de 1989. O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.

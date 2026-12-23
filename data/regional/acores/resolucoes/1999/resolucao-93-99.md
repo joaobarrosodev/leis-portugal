@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '656'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-020-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-020-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/93-1999-31018921
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/93-1999-31018921
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-020-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 47917c40280275b96a188dbec0e3422848308aeac939f878d472c4782f0103e0
+  source_sha256: cdbf686502778d21c2231dc836fb05e4c8025dcdb2d7312c86d1920f7de3df5d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:34Z'
+  checked_at: '2026-12-23T01:23:13Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 93/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-020-S0.pdf)
+
+Considerando que deverá manter-se a política de contenção das admissões de pessoal, através do controle do crescimento anual dos efectivos da Administração Regional Autónoma;
+
+Considerando a carência de enfermeiros no Serviço Regional de Saúde, elementos essenciais na qualidade da prestação de cuidados de saúde;
+
+Considerando que os encargos com a admissão de novos enfermeiros é parcialmente compensada com a redução dos horários e do trabalho extraordinário prestado nas unidades de saúde;
+
+Considerando, finalmente, que as Escolas Superiores de Enfermagem da Região, em Angra do Heroismo e Ponta Delgada se concluem este ano três cursos de enfermagem, um dos quais terminou no mês de Abril;
+
+Assim, nos termos dos artigos 12.º e 13.º do Decreto-Lei n.º 41/84, de 3 de Fevereiro, aplicado à Região pelo Decreto Legislativo Regional n.º 5/87/A, de 26 de Maio, o Governo Regional resolve o seguinte:
+
+1- É fixada a quota de descongelamento para o ano de 1999 em 120 lugares para a admissão de pessoal da carreira de enfermagem, no âmbito dos Serviços de Saúde da Secretaria Regional da Educação e Assuntos Sociais.
+
+2- A utilização das quotas está condicionada à prévia existência de cobertura orçamental em matéria de pessoal.
+
+3- A presente resolução produz efeitos a partir do dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo, Ponta Delgada, 10 de Maio de 1999. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

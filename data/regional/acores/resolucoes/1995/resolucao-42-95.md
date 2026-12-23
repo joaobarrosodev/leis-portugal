@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '160'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-010-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-010-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/42-1995-30928159
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/42-1995-30928159
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-010-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7e00700539b5f6425abe038974e42b266827a9b21ce17e4b3196905d6aa9a334
+  source_sha256: 3b86c960bb628283f953dd998204d43ab6064b5b6b0a3a70e0b504fb2e833097
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:11Z'
+  checked_at: '2026-12-23T01:23:04Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 42/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-010-S1.pdf)
+
+Considerando que a Região Autónoma dos Açores é titular de um prédio urbano, sito à ex-Colónia Alemã, na freguesia de Angústias, cidade da Horta, em cuja cave está instalada uma arrecadação, com 150 m2 de superfície, e com acesso directo para a via pública, construída pela Câmara Municipal da Horta, que desaterrou, pavimentou e beneficiou o espaço deixado sob o imóvel, quando da sua construção;
+
+Considerando que a Câmara Municipal da Horta, que
+
+. detinha a gestão do imóvel, então da propriedade do ex-“Fundo de Fomento da Habitação, tem vindo a utilizar a mencionada cave, para armazenamento do equipamento utilizado na “Semana do Mar,
+
+Considerando, ainda, a solicitação da Câmara Municipal da Horta para que lhe seja feita a cedência definitiva daquela
+
+fracção autónoma do imóvel e a utilização que aquela edilidade tem dado, e pretende continuar a dar, ao espaço em questão.
+
+Assim, no uso da faculdade de administrar e dispor do património regional, que lhe é conferida pelo artigo 56.º, alinea A), do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+1 - Cederã Câmara Municipal da Horta, a título definitivo e gratuito, em propriedade plena, livre de quaisquer ónus ou encargos, a cave constituída por uma arrecadação com 150 m2 de superfície, com acesso directo para a via pública, a que corresponde a fracção S do prédio urbano, sito à ex-Colónia Alemã, inscrito na matriz predial da freguesia de Angústias, sob o artigo 1 420, fracção S, e descrito na conservatória do Registo Predial da Cidade da Horta com o n.º 00696/fAngústias-S.
+
+2- Delegar na Directora Regional da Habitação, ou em quem ela designe, os poderes necessários para representar a Região Autónoma dos Açores no auto de cessão da mencionada fracção autónoma.
+
+Aprovada em Conselho, Santa Cruz da Graciosa, 9 de Março de 1995. - O Presidente do Governo, João Bosco Mota Amaral.

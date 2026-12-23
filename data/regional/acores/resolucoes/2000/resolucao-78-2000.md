@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '494'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-018-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-018-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/78-2000-31066268
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/78-2000-31066268
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-018-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 1ddc56e044597834b645dcced04cef68560c64bfb13547c8a120eca6333b48ec
+  source_sha256: b9bff5702b6db46a457ab7e88f2a9851c61d414023f3fae4f4334c600c0213e9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:03Z'
+  checked_at: '2026-12-23T01:23:16Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 78/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-018-S0.pdf)
+
+Considerando que a Casa de Infância de Santo António tem desenvolvido actividades de grande relevância social no apoio à infância e juventude, merecendo o reconhecimento do Governo Regional e a disponibilidade para manter e reforçar o apoio técnico e financeiro que lhe tem vindo a ser prestado;
+
+Considerando que as actuais instalações onde funciona a creche e o lar feminino são bastante precárias, pelo que se torna necessário a criação de condições condignas para o funcionamento dos equipamentos sociais;
+
+Considerando que o projecto foi já aprovado;
+
+Assim, nos termos das alíneas b) e Z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, da alínea e) do n.º 1 do artigo 8º e do artigo 10.º, ambos do Decreto Legislativo Regional n.º 26-B/97/A, de 30 de Dezembro, o Governo Regional resolve o seguinte:
+
+Ponto único: Autorizar o Director Regional da Solidariedade e Segurança Social a celebrar um acordo de investimento com a Casa de Infância de Santo António, na Horta, com o objectivo de assegurar O financiamento necessário para a obra de Construção de Moradias do Internato e Remodelação e Ampliação do edifício da Creche e respectivo equipamento, até ao montante de 225 000 0008.
+
+Aprovada em Conselho do Governo, Horta, 4 de Abril de 2000. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

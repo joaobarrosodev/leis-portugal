@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '40'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-003-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-003-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-1996-30915980
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-1996-30915980
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-003-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:10:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f4a23ea5f846b43ae91ca9545a5616eb542d2aabf235d79541f6034bc8127440
+  source_sha256: 7dd53e1a73a3e38d8d0801ab6d9145fed912640f1ef6555b3311b05775072182
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,73 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:10:45Z'
+  checked_at: '2026-12-23T01:23:06Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 16/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-003-S0.pdf)
+
+Ao abrigo do disposto no n.º 2, do artigo 11.º, do Decreto Regulamentar Regional n.º 2/95/A, de 6 de Fevereiro e por proposta do Presidente do Govemo, autorizo a seguinte transferência de verbas no orçamento em vigor da Presidência do Governo:
+
+CAMORanaL Ema Naa nas nan EmA OA DRAMA NORMAL ENA OURO ANNA RONAN DEU NRO nun r anne anna ne nunnma cnunnmaanana “DC DS = = REFORÇOS -
+
+“E A ID C.E. N/A = DESIGNAÇÕES = ANULAÇÕES
+
+“PPU.U. = = INSCRIÇÕESCI) .
+
+e md Mena nan anna nas Mana nan usaram uni mn anna
+
+oz PRESIDENCIA DO GOVERNO REGIONAL
+
+o! GABINETE DO PRESIDENTE, GABINETE DOS SUBSECRETARIOS, SECRETARIA GERAL, PALACIO CAPITRES GENERAIS E GABINETE EMIGRACAO APOIO COMUN. ACOREANAS o! CENTRO COMUM DO GABINETE DO PRESIDENTE, GABINETE DO SUBSECRETARIO E SE CRETARIA GERAL E PALACIO DOS CAPITRES GENERAIS
+
+DESPESAS COM DO PESSOAL:
+
+REMUNERAÇÕES CERTAS E PERMANENTES:
+
+PESSOAL DOS QUADROS
+
+REPRESENTAÇÃO
+
+ABONOS VARIAVEIS OU EVENTUAIS:
+
+HORAS EXTRADRDINARIAS
+
+AQUISIÇÃO DE BENS E SERVIÇOS CORRENTES:
+
+BENS DURADOUROS :
+
+COMBUSTIVEIS E LUBRIFICANTES
+
+CONSUMOS DE SECRETARIA
+
+OUTROS BENS NÃO DURADOUROS
+
+AQUISIÇÃO DE SERVIÇOS:
+
+LOCAÇÃO DE MATERIAL DE INFORMATICA
+
+FREFEEFER EEE)
+
+à
+
+MEAN R D U
+
+ê
+
+EXISESESELALCEIEACEESCCENISSESARS ST!
+
+\= TOTAL DA ALTERAÇÃO NR. 151
+
+14 de Dezembro de 1995. - A Secretária Regional das Finanças, Planeamento e Administração Pública, Berta Maria Correia de Almeida de Melo Cabral.

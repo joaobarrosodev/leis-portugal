@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '1132'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-042-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-042-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/205-d-1998-31019899
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/205-d-1998-31019899
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-042-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: fac4fee44216924a70d3d85aea2289c313961cedcc5de02cc1ddfa441374913d
+  source_sha256: 64c4aa5beb2e92d21b981f28fb55d114e2af14142f694e2353e3edaeff781507
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,53 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:36Z'
+  checked_at: '2026-12-23T01:23:11Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 205-D/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-042-S1.pdf)
+
+Considerando que pela Resolução n.º 215/97, de 6 de Novembro, o Conselho de Governo Regional autorizou a abertura de um concurso público tendo em vista a arrematação da empreitada de construção de um bloco destinado à instalação de serviços: Unidade de Cuidados Intermédios, Hemodiálise e Hemato-Oncologia, do Hospital da Horta;
+
+IoEHiE-Ndeclothiv 0 mm o
+
+Considerando que foram cumpridos todos os trâmites legais para que se possa proceder à adjudicação da referida empreitada;
+
+Considerando, por outro lado, a concordância com as conclusões do relatório de análise de propostas do qual se conelui como sendo a mais vantajosa a proposta apresentada pelo concorrente Edifer/Ediçor;
+
+Assim, ao abrigo das disposições conjugadas da alínea e) do n.º 1 do artigo 8.º e do artigo t0.º, ambos do Decreto Legislativo Regional n.º 26-B/97/A, de 30 de Dezembro, do artigo 20.º do Decreto Regulamentar Regional n.º 1-B/98/A, de 12 de Fevereiro, do n.º 4 do artigo 9.º, do artigo 11.8, do nº 3 do artigo 13.º, dos n.ºs 1 e 4 do artigo 15.º, dos artigos 69.º, 70.º, n.º1 alínea a)e artigo 103.8, todos do Decreto-“Lei nº 55/95, de 26 de Março, com as alterações dos Decretos-Lei n.º 80/96, de 21 de Junho, e 128/98, de 13 de Maio, do n.º 1 do artigo 97.º, do n.º 1 do artigo 102.º, do Decreto-Lei n.º 405/93, de 10 de Dezembro, e no uso dos poderes que lhe são conferidos pela alínea b) do artigo 60.2 do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1. Proceder ãadjudicação da empreitada de construção de um bloco destinado à instalação de serviços:
+
+Unidade de Cuidados Intermédios, Hemodiálise e
+
+Hemato-Oncologia, do Hospital da Horta ao
+
+concorrente “Edifter — Construções Pires Coelho & Fernando, SA/Ediçor — Edificadora Açoriana Lda.,” pelo valor de 465 295 1558, aos quais acresce IVA à taxa de 12%, no valor de 55 835 4188, perfazendo o encargo global de 521 130 5748, e com um prazo de execução de 540 dias.
+
+2. Autorizar a seguinte repartição de encargos por
+
+anos económicos:
+
+- 1998 — 37 000 000800.
+
+- 1999 — 353 847 931800.
+
+- 2000 — 130 282 643500.
+
+3. Delegar competências no Secretário Regional da Educação e Assuntos Sociais para aprovar a minuta do contrato, autorizar a sua celebração e nele outorgar em representação da Região Autónoma dos Açores.
+
+4. Apresente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho do Governo, Angra do Heroísmo, 2 de Outubro de 1998. — O Presidente do Governo, Carlos Manuet Martins do Vale César.

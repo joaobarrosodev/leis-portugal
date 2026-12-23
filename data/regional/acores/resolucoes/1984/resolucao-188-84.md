@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '428'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-032-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1984-032-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/188-1984-30985035
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/188-1984-30985035
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-032-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:01:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9acb01b6c2e9f20226d0d8d1aa58ca167fe631addf2a1bacae4a89e9405fb9e5
+  source_sha256: 354ef64540f1fd0aaee6ac9f5aa4e73ebe15306d468b097024d4ef84a3c26d81
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:01:16Z'
+  checked_at: '2026-12-23T01:22:49Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 188/84
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1984-032-S0.pdf)
+
+Considerando o disposto no nº 4 do artigo 2º, do Decreto Regional nº. 9/80/A. de 5 de Abril; :
+
+Considerando que nos termos do nº 2 do artigo 7º,
+
+do Decreto Regulamentar Regional nº. 12/83/A, de 21 de Abril o cargo de Director do Gabinete Tecnico e equiparado a Director de Serviços;
+
+Considerando que se toma impossivel satisfazer o preceituado na alinea a), do nº 2, do artigo 2º do citado Decreto Regional nº. 9/80/A;
+
+Considerando, ainda, a necessidade urgente de se proceder ao preenchimento do referido cargo;
+
+O Governo resolve o seguinte:
+
+E alargarda a área de recrutamento para o lugar de Director do Gabinete Técnico da Secretaria Regional da Agricultura e Pescas, aos Tecnicos Superiores de
+
+1º classe do quadro daquela Secretaria Regional.
+
+Aprovado em Conselho, em 10 de Agosto de 1984.
+
+— O Presidente do Governo Regional, João Bosco da
+
+Mota Amaral.

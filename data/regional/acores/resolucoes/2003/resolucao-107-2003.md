@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1155'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-036-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-036-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/107-2003-31161185
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/107-2003-31161185
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-036-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: faa6a45a5955f71b2904af95d2d2f6c06ebe793e6f70ffe63e6f31f2f61f844e
+  source_sha256: 15fdb55118c492f7bcd8586138da9a7701f1248360f1bc34fc2cf74a794c77cd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:43Z'
+  checked_at: '2026-12-23T01:23:21Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 107/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-036-S0.pdf)
+
+Nos termos do n.º 1 do artigo 7.º, em conjugação com o disposto nos artigos 17.º e seguintes do Decreto Regulamentar Regional n.º 29/2000/A, de 13 de Setembro, sob proposta do Secretário Regional da Educação e Cultura, e mediante o parecer favorável da Comissão Regional do Mercado Social de Emprego, o Conselho do Governo resolve:
+
+1 - Atribuir à Casa de Saúde de São Miguel, pessoa colectiva n.º 500 927 731, com sede na Rua São João de Deus, freguesia de Fajã de Baixo, concelho da Ponta Delgada, à qual foi reconhecido o estatuto de empresa de inserção, no âmbito do Mercado Social de Emprego, um apoio financeiro no montante total de • 98.554,64 (noventa e oito mil, quinhentos e cinquenta e quatro euros e sessenta e quatro cêntimos), referente ao processo de inserção de nove desempregados em situação de desfavorecimento face ao mercado de trabalho, descriminado da seguinte forma:
+
+- Apoio financeiro ao investimento:
+
+. Montante não reembolsável – • 2.880,14;
+
+. Montante reembolsável – • 1.440,07, sob a forma de empréstimo, sem juros, por sete anos, incluindo dois de carência.
+
+- Apoio financeiro ao funcionamento:
+
+. Comparticipação da remuneração decorrente dos contratos de trabalho a termo certo -
+
+- • 94.234,44, sendo ajustado em cada ano civil ao valor do salário mínimo, com o acréscimo previsto para a Região.
+
+6 - O apoio referido no número anterior constitui encargo do orçamento privativo do Fundo Regional do Emprego.
+
+Aprovada em Conselho do Governo Regional, Ponta Delgada, 25 de Agosto de 2003. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

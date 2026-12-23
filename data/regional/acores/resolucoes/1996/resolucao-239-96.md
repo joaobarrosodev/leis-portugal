@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '780'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-040-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-040-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/239-1996-30926434
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/239-1996-30926434
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-040-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ee636a3cf7563f7e983edff1547dabc8e83b2b73005b560efd48f2277ac09adb
+  source_sha256: dfee864517caf268af7644c95b95d45824450dedcd009126d6603975c1aae691
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:52Z'
+  checked_at: '2026-12-23T01:23:07Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 239/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-040-S0.pdf)
+
+Considerando que, pela Resolução n.º 119/93, de 21 de Novembro, o Governo autorizou o lançamento do concurso público para arrematação da empreitadada de recuperação e adaptação do polivalente de Água de Pau - ilha de São Miguel, cuja adjudicação foi objecto da Resolução n.º 88/94, de 3 de Junho, pelo valor de 26 240 9528, acrescido de IVA, e com o prazo de execução de dez meses;
+
+Considerando que, pela Resolução n.º 161/96, de 16 de Agosto, o Governo aprovou os trabalhos a mais resultantes da reformulação do projecto, a realizar pelo adjudicatário Proinsula, Lda., no valor de 47 240 5278, acrescidos de IVA, bem como os consequentes trabalhos a menos, no valor de 17 736 1758, acrescidos de IVA;
+
+Considerando, por outro lado, que o adjudicatário, ao abrigo do artigo 13.º do Decreto-Lei n.º 405//93, de 10 de Dezembro, reclama “erros e omissões” do projecto, os quais foram devidamente avaliados pelo projectista e fiscalização, e que se encontram em condições de ser aprovados;
+
+Considerando, finalmente, a necessidade de realizar um conjunto de trabalhos a mais, não incluídos no contrato e indispensáveis à concretização desta empreitada, os quais foram objecto de avaliação pelo projectista e fiscalização, encontrando-se os mesmos em condições de ser aprovados.
+
+Assim, no uso dos poderes que lhe são conferidos pela alinea
+
+h) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e ao abrigo da alinea 9) do n.º 1 do artigo 18.º do Decreto Regulamentar Regional n.º 18/96/A, de 12 de Abril, o Governo resolve:
+
+1- Aprovar os “erros e omissões” da empreitada de recuperação e adaptação do polivalente de Água de Pau - ilha de São Miguel, a realizar pelo adjudicatário Proinsula, Lda., no valor de 9 489 959$, acrescidos de IVA.
+
+2- Aprovar os trabalhos a mais, a realizar pelo adjudicatário Proinsula, Lda., no valor de 5 444 8068, acrescidos de IVA.
+
+3- Aprovar a minuta do respectivo adicional ao contrato, bem como autorizar a sua respectiva celebração.
+
+4- Delegar no Director Regional de Obras Públicas os poderes necessários para a outorga, em representação da Região Autónoma dos Açores, do referido contrato.
+
+Aprovada em Conselho, Angra do Heroismo, 16 de Setembro de 1996.- O Presidente do Governo, Alberto Romão Madruga da Costa.

@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '548'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-018-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2002-018-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/76-2002-31081267
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/76-2002-31081267
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-018-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 46e9a3a55e237e52b49ae61994fd2bfdcc1baf98d680dadc2454930286743808
+  source_sha256: 02752b2ff6e5355be4c37efc807f35e8907e5e664cb61d3f3736805bf5d27047
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,67 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:14Z'
+  checked_at: '2026-12-23T01:23:19Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 76/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-018-S0.pdf)
+
+Considerando que o Programa do VIII Governo Regional dos Açores preconiza o desenvolvimento de acções e programas que visem encorajar a mobilidade dos jovens, individualmente ou em grupo, como processo educativo, facilitador de conhecimentos e aprendizagens ao longo da vida.
+
+Considerando que a mobilidade e o intercâmbio juvenil reúne jovens de diferentes regiões, proporcionando-lhes uma oportunidade de se conhecerem, debaterem e confrontarem pontos de vista sobre variados temas, promovendo, em simultâneo elos de ligação que se traduzem em relações sólidas que, em diferentes níveis, perdurem no tempo.
+
+Considerando que, através do contacto com outras culturas e realidades, os jovens poderão aprender uns com os outros, descobrindo e explorando similitudes e diferenças, potenciando o combate a preconceitos e a estereótipos.
+
+Considerando que a educação não-formal assume, cada vez mais, importância determinante no processo de educação dos jovens como cidadãos conhecedores dos seus direitos e cumpridores dos seus deveres cívicos.
+
+Considerando que a mobilidade e o intercâmbio juvenil poderá suscitar uma sensibilização mais positiva para as outras culturas e ter repercussões não apenas nos jovens, mas também nas comunidades locais.
+
+Assim, nos termos da alínea z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1. CriaroProgramadeIntercâmbioeMobilidadeJuvenil.
+
+2. O Programa de Intercâmbio e Mobilidade Juvenil visa os seguintes objectivos:
+
+a) Fomentar a política de mobilidade e intercâmbio juvenil pela cooperação estreita e solidária entre os jovens das várias ilhas do Arquipélago dos Açores como garantia de solidariedade e de coesão, determinantes para o futuro da Região;
+
+b) Promover a mobilidade dos jovens açorianos em todo o território nacional, contribuindo, pela aproximação a vivências e realidades sócio--culturais diferentes, para aprofundar a sua identidade nacional;
+
+c) Proporcionar condições aos jovens dos Açores para estabelecerem intercâmbios com jovens das comunidades açorianas, radicadas nos
+
+Estados Unidos da América e no Canadá,
+
+permitindo-lhes a vivência de realidades sócioculturais e económicas diferentes, fomentando a troca de experiências, hábitos e tradições.
+
+3. O Programa de Mobilidade e Intercâmbio Juvenil é desenvolvido através das seguintes medidas:
+
+a) Medida I: Projectos de Mobilidade nos Açores e no restante Território Nacional;
+
+b) Medida II:Projectos de Intercâmbio nos Açores;
+
+c) Medida III: Projectos de Intercâmbio dos jovens dos Açores com os jovens das comunidades
+
+açorianas, radicadas nos Estados Unidos da América e no Canadá.
+
+4. O Programa de Mobilidade e Intercâmbio Juvenil destina-se a jovens com idades compreendidas entre os 12 e os 25 anos.
+
+5. OsencargosdecorrentesdoProgramadeMobilidade e Intercâmbio Juvenil são suportados pelo Plano, Programa Juventude – Mobilidade Juvenil.
+
+6. O regulamento do Programa de Mobilidade e Intercâmbio Juvenil, será aprovado por despacho normativo do Secretário Regional da Educação e Cultura.
+
+7. É revogada a Resolução n.º 71/2000, de 20 de Abril.
+
+8. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo, Horta, 19 de Abril de 2002. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

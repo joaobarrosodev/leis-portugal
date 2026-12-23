@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '10'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-002-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2001-002-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/3-2001-31055576
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/3-2001-31055576
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-002-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 23fbf4adf6c550af880434397db2ae497575125bb3cead161008d0f2d246b0e0
+  source_sha256: 13e3e1f363e54c5034ebf1a3843a7ca9cf83c31dc3e7eb0a9a020f00a6bb9738
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:42Z'
+  checked_at: '2026-12-23T01:23:17Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 3/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-002-S0.pdf)
+
+Considerando que o Governo Regional, através da Resolução n.º 142/2000, de 17 de Agosto, autorizou a Junta Autónoma do Porto de Angra do Heroísmo a lançar concurso público internacional, com vista à aquisição de uma máquina para movimentação de contentores e outros, do tipo Grua Automóvel Todo-o-Terreno para o porto da Praia, na ilha Graciosa;
+
+Considerando que pelo aviso A/JAPAH/2000/15, publicado na Il série do Jornal Oficial, n.º 37, de 12 de Setembro de 2000, na Ill série do Diário da República, n.º 211, de 12 de
+
+Setembro de 2000, e no Jornal das Comunidades n.º 8169 de 5 de Setembro de 2000, foi lançado concurso público internacional;
+
+Considerando que foram cumpridos todos os trâmites legais para que se possa proceder à adjudicação do referido fornecimento;
+
+Considerando, por outro lado, a concordância com as conclusões do Júri que procedeu à análise das propostas segundo os critérios de apreciação fixados no processo de concurso;
+
+Considerando que no Relatório de Análise de Propostas se conclui como sendo a mais vantajosa a proposta apresentada pela empresa “FACIL — Fornecedores Açoreanos de Comércio e Indústria, Lda”;
+
+Assim, no uso dos poderes que lhe são conferidos pelo artigo 60.º, alínea b) do Estatuto Político-Administrativo da Região Autónoma dos Açores e ao abrigo das disposições
+
+conjugadas da alínea e) do n.º 1 do artigo 10.º do Decreto Legislativo Regional n.º 4/2000/A, de 18 de Janeiro, dos artigos 27.º, 54.º, 55.º e 64.º, do Decreto-Lei n.º 197/99, de 8 de Junho, o Governo Regional resolve o seguinte:
+
+1. Adjudicar à empresa “FACIL — Fornecedores Açoreanos de Comércio e Indústria, Lda”, o fornecimento do referido equipamento para a Junta Autónoma do Porto de Angra do Heroísmo, pelo valor de 183 501 1748, ao qual acresce IVA à taxa de 12%.
+
+2. Aprovar a respectiva minuta do contrato e a autorizar a sua celebração.
+
+3. A presente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho do Governo, Angra do Heroísmo, 14 de Dezembro de 2000. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '66'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1977-006-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1977-006-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7-1977-31005079
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7-1977-31005079
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1977-006-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9ada609ea3d67069b7111eb0e6f2941a2e6f15566bdacedeaee74c6be9f279fe
+  source_sha256: 30942103aebff374797a18dc921b56aa396b89a79e98a20eb219034703fe32c4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,20 +71,99 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 4
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:51Z'
+  checked_at: '2026-12-23T01:22:43Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7/77
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1977-006-S0.pdf)
+
+Pelo Decreto Regulamentar Regional n.º 9/77/A, de 15 de Abril, está criada, na Presidência do Govemo, a Direcção Regional da Comunicação Social que integra o Gabinete de Imprensa dos Açores com um quadro de pessoal a nível da Região.
+
+Sem prejuízo de posteriores medidas reguladoras das orgânicas, quer da Direcção Regional quer do Gabinete de Imprensa, urge contudo ir regulamentando alguns aspectos tendentes ao provimento de lugares e também à organização interna.
+
+Assim, usando da competência conferida pelo despacho n.º 15/77, de 31 de Março, de Sua Excelência o Presidente do Govemo Regional, manda o Governo Regional dos Açores pelo Subsecretário Regional Adjunto da Presidência:
+
+###### Artigo 1.º
+
+O quadro de pessoal do Gabinete de Imprensa dos Açores é desdobrado, de modo a que se assegurem os serviços indispensáveis na Sede em Ponta Delgada e nas Delegações de Angra do Heroísmo e Horta conforme mapas (I. Il e IH) anexos. :
+
+ET ro ra
+
+###### Artigo 2.º
+
+Para a imediata prossecução dos objectivos para que foi criado o Gabinete de Imprensa dos Açores, deverá orientar--se a sua organização tendo em conta os seguintes serviços:
+
+— Telecomunicações
+
+— Informação e Divulgação
+
+— Expediente e Arquivo
+
+###### Artigo 3.º
+
+Adentro dos serviços de Informação e Divulgação deverá ter-se em conta a necessidade de ir dimensionando, lenta mas progressivamente, o sector de Divulgação, virado para um melhor esclarecimento do público sobre temas de âmbito mais geral, e para levar até às Comunidades de Emigrantes Açorianos a divulgação dos actos mais relevantes da vida do
+
+Arquipélago.
+
+###### Artigo 4.º
+
+Os concursos deverão ser abertos a nível da Região, tornando-se antecipadamente pública a localização das vagas.
+
+MAPA 1
+
+SEDE — PONTA DELGADA
+
+Classificação e Designação
+
+Redactores
+
+Oper. telecomunicações 2.º clas.
+
+Oper. telecomunicações 3.º clas.
+
+Terceiro Oficial
+
+Escriturários -dactilógrafos
+
+Litógrafo de Offset
+
+Continuo
+
+MAPA
+
+DELEGAÇÃO DE ANGRA DO HEROÍSMO
+
+Redactor
+
+Oper. telecomunicações 2.º clas.
+
+Continuo
+
+MAPA III
+
+DELEGAÇÃO DA HORTA
+
+Classificação e Designação
+
+Redactor
+
+Oper. telecomunicações 2.º clas.
+
+Oper, telecomunicações 3.º clas.
+
+Contínuo
+
+Presidência do Governo Regional, 30 de Abril de 1977. — O Subsecretário Regional Adjunto da Presidência, João Vasco da Luz Botelho de Paiva.

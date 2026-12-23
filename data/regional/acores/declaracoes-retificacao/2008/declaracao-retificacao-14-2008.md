@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '4114'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-225-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2008-225-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/14-2008-31562540
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/14-2008-31562540
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-225-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:19:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 36fbd6f08c98d19c509b4508d4bc13878bd8bd2435ee163f5f30a5d6c4531cf2
+  source_sha256: 1661394f7159f741fa08c0436199cd6ecacae9eef331abadc549df0f38fe8dba
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:19:57Z'
+  checked_at: '2026-12-23T01:23:27Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Declaração de Rectificação n.º 14/2008
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2008-225-S0.pdf)
+
+Considerando que no texto da Resolução do Conselho do Governo n.º 152/2008, de dia 18 de Novembro, que altera as alíneas a) e b) do n.º 1 da Resolução n.º 226/96, de 26 de Novembro e publicada no Jornal Oficial, I série, n.º 220, de 18 de Novembro de 2008, se verificaram divergências em relação ao texto original, nos termos do artigo 5.º do Decreto Legislativo Regional n.º 14/2007/A de 25 de Junho, procede-se à seguinte rectificação:
+
+Ponto Único: O Ponto 1. da Resolução do Conselho do Governo n.º 152/2008, de 18 de Novembro, passa a ler-se nos termos seguintes:
+
+“1. As alíneas a) e b do n.º 1 da Resolução n.º 226/96, de 26 de Setembro, passam a ter a seguinte redacção:
+
+a)€ 410,000 por 1.000 litros, aplicável à gasolina com teor de chumbo igual ou inferior a 0,013 g por litro, classificada pelos códigos da Nomenclatura Combinada (NC) 2710 11 45;
+
+b)€ 410,000 por 1.000 litros, aplicável à gasolina com teor de chumbo igual ou inferior a 0,013 g por litro, classificada pelos códigos da Nomenclatura Combinada (NC) 2710 11 49;
+
+c)(…)”
+
+25 de Novembro de 2008. - O Chefe do Gabinete, Luís Soares.

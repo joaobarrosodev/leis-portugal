@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '748'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-042-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1988-042-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/215-1988-30939121
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/215-1988-30939121
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-042-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: bcf330b8b5e2773c134828477b5dcc4b885b8e3f05004f3bb484aecbd2cf164f
+  source_sha256: 13d07f6ad546bc9880ce134ff5da94d7ca59100fddb9ac41dab8536511d607fa
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,55 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:19Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 215/88
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1988-042-S0.pdf)
+
+CONSTRUÇÃO DO NOVO HOSPITAL DE
+
+PONTA DELGADA
+
+Em 24 de Fevereiro de 1988 o Conselho do Governo Regional resolve: “Autorizar o Assessor Geral - Consórcio de Norma/Açores, Partex-CPS e Empresa Geral de Fomento - a elaborar, negociar e submeter à apreciação e aprovação do Governo, uma munita de contrato com a firma White + Partners, AB seguindo as recomendações das "Instruções para o Cálculo dos Honorários referentes a0s Projectos de Obras Públicas" em vigor e conduzindo as negociações no sentido de majorar a comparticipação nacional, comcontrolo assegurado pela Secretaria Regional dos Assuntos Sociais, através do próprio Assessor Geral".
+
+Decorrido o período de negociações em que foram analisadas a proposta da W.P. eas várias rectificações e reformulações apresentadas conclui-se não haver condições aceitáveis para o cumprimento do objectivo determinado - Cenário C da Resolução nº. 53/88 e concurso limitado previsto na Resolução nº.
+
+155/88.
+
+Assim e considerando que:
+
+- Os valores de honorários propostos pela W.P. estão muito além dos máximos indicados pelas tabelas portuguesas em vigor;
+
+- Não existe base legal para a utilização das tabelas internacionais propostas pela W.P.;
+
+- O calendário proposto para a elaboração do anteprojecto se afasta demasiado da expectativa inicial;
+
+A experiência mais recente indica a adopção de processos de concepção/construção, como o modo mais eficiente para executar grandes empreendimentos e deste modo foram adjudicados os Hospitais de Matosinhos e Amadora/Sintra.
+
+Usando das faculdades conferidas pelosartigos 21º.
+
+e 22º. do Decreto Legislativo Regional nº. 3/88/A, de 13 de Fevereiro, o Governo resolve:
+
+- Anularas resoluções nº. 53/88, de 24 de Fevereiro de 1988 e 155/88, de 6 de Julho de 1988, publicadas respectivamente nos Jornais Oficiaisnº. 13, Isérie, de 29 de Março de 1988 e nº. 31, I série, de 2 de Agosto de 1988;
+
+- Autorizar a SRAS, através do seu Assessor Geral-
+
+- Consórcio de Norma/Açores - Partex-EGF, aabrir um Concurso Público Internacional no âmbito da CEE para "Projecto e construção do Novo Hospital de Ponta Delgada”, a partir de um Programa Base a fornecer pelo Dono da obra;
+
+- Aprovar a Proposta do Anúncio do Concurso;
+
+- Autorizar uma Comissão composta por elementos do Grupo Coordenador do Empreendimento e do Assessor Geral, a apreciar as propostas e propôr a adjudicação à consideração do Conselho do Governo Regionai.
+
+Aprovado em Conselho, Velas, 21 de Setembro de 1988. O Presidente do Governo, João Bosco Mota Amaral.

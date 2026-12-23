@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '310'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-030-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-030-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/71-1989-30942446
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/71-1989-30942446
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-030-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6c7d74c92b738c201652cf4ce3d6f8ea4b16f1cb116dbc8d1c6687a3735e7856
+  source_sha256: 4ad660e910a14ae4c4346b76e5a8a032352c6c36ae049d3b0bc42511d1899d39
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:55Z'
+  checked_at: '2026-12-23T01:22:56Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 71/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-030-S0.pdf)
+
+Considerando a recente extensão dos incentivos previstos no Decreto Regional n.º 18/81/A, de 27 de Outubro, aos projectos de construção ou aquisição
+
+de navios de pesca, de onze metros de comprimento, fora a fora;
+
+Considerando que os incentivos a projectos respeitantes a navios de dimensão inferior à referida previstos na Portaria n.º 40/84, de 10 de Julho, não são tão vantajosos, na perspectiva dos beneficiários, e não estão concebidos em ordem a responsabilizar os mesmos, pelos dinheiros públicos afectos aos projectos respectivos, importando sanar algumas situações emergentes da sua aplicação.
+
+Assim, determina-se:
+
+1 - Os incentivos financeiros previsto no Decreto Regional n.º 18/81/A, de 27 de Outubro, e sua regulamentação, passam a ser extensivos aos armadores/proprietários de navios de pesca, com o comprimento mínimo de onze metros, fora a fora, e que tenham beneficiado dos empréstimos previstos na Portaria n.º 40/84, de 10 de Julho, ou nos diplomas revogados por esta, desde que aceitem prestar a totalidade das importâncias em dívida à Região, no prazo e no modo que for estabelecido pelo director regional das pescas.
+
+2 - Os incentivos aatribuir, nos termos do número anterior, podem sê-lo por compensação com os créditos da Região sobre os beneficiários, emergentes da execução da Portaria n.º 40/84, de 10 de Julho ou dos diplomas revogados por esta.
+
+3 - Este diploma caduca em 1 de Janeiro de 1990.
+
+19 de Junho de 1989. - O Secretário Regional das Finanças e do Planeamento. Gualter Furtado.
+
+O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.

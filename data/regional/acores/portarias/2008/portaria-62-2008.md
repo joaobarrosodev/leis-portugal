@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '2638'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-137-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2008-137-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/62-2008-31544813
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/62-2008-31544813
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-137-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: fc94b4403a09a27e17edf1985a12bb4ebbb2d29de823b23c23d4ab008709facd
+  source_sha256: 5888f7a3a3bc02d1416f5cd10f59c22525dd5ddf075848afd8dbeae390207e24
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:26Z'
+  checked_at: '2026-12-23T01:23:26Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 62/2008
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2008-137-S0.pdf)
+
+O Plano Regional de Vacinação (PRV), actualmente em vigor na Região Autónoma dos Açores, foi aprovado pela Portaria nº 30/2005, de 21 de Abril.
+
+No entanto, a recente alteração do Plano Nacional de Vacinação (PNV), constante do Despacho nº 8378/2008, publicado no Diário da República II Série nº 57, de 20 de Março de 2008, recomenda a alteração do actual Plano Regional de Vacinação, através da actualização do esquema recomendado e posterior alteração do modelo de Boletim Individual de Vacinas em uso na Região.
+
+Nestes termos e ao abrigo do disposto no nº 2 do artigo 1º do Decreto Legislativo Regional nº 28/99/A, de 31 de Julho, na redacção dada pelo Decreto Legislativo Regional nº 2/2007/A, de 18 de Dezembro e alínea a) do artigo 60º do Estatuto Político-Administrativo da Região Autónoma dos Açores, manda o Governo Regional, pelo Secretário Regional dos Assuntos Sociais o seguinte:
+
+1 - É aprovado o novo Plano Regional de Vacinação, adiante designado por PRV, e respectivo calendário de imunização universal de rotina, constante do anexo à presente Portaria e que dela faz parte integrante.
+
+2 - O novo calendário passa a incluir, a partir de Setembro de 2008, uma vacina contra as infecções por Vírus - do Papiloma Humano (HPV), aplicável por rotina, à coorte de raparigas que atinjam os 13 anos no respectivo ano civil.
+
+3 – O disposto no número anterior, aplica-se igualmente às raparigas que atinjam os 17 anos respectivamente em 2009, 2010 e 2011 (nascidas em 1992, 1993 e 1994).
+
+4 – É revogado o anterior PRV, aprovado pela Portaria nº 30/2005, de 21 de Abril.
+
+5 – Contudo, enquanto não for aprovado o novo modelo de Boletim Individual de Vacinas, deve ser utilizado o modelo actualmente em uso na Região.
+
+6 - A presente portaria produz efeitos a partir do dia 1 de Setembro de 2008.
+
+Secretaria Regional dos Assuntos Sociais.
+
+Assinada em 21 de Julho de 2008.
+
+O Secretário Regional dos Assuntos Sociais, Domingos Manuel Cristiano Oliveira da Cunha.
+
+Anexo
+
+Plano Regional de Vacinação
+
+Vacinação Universal – Esquema Recomendado

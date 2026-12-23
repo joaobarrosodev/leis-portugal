@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '205'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-007-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-007-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/39-1998-31011583
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/39-1998-31011583
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-007-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 45cb4d4cc0c1956fe22f1a3772f31c196eea379e0dd11bbbc02b170004ac7527
+  source_sha256: b0fb02ca13224886b0c54d3c11a8cbf72fa26973d89745cf2408b89550f5c4b0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,29 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:04Z'
+  checked_at: '2026-12-23T01:23:10Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 39/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-007-S0.pdf)
+
+Pela Resolução n.º 83/95, de 16 de Junho, o Conselho do Governo autorizou a abertura de um concurso público para a arrematação da empreitada de execução da 2.º fase das obras de abastecimento de água à pecuária - Ramo do CarvãorTiçoas, cuja adjudicação foi objecto da Resolução n.º 171/95, de 6 de Outubro;
+
+Estando a referida empreitada em fase adiantada de execução, verifica-se a necessidade de proceder a alguns ajustamentos aos trabalhos previstos, designadamente a consideração de trabalhos a mais e a não realização de outros inicialmente previstos;
+
+Assim, no uso dos poderes que lhe são conferidos pela alinea h) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e ao abrigo do disposto no n.º 3 do artigo 10.º do Decreto-Lei n.º 55/95, de 29 de Março, o Governo Regional resolve o seguinte:
+
+$ único: Autorizar os trabalhos a mais a realizar pela empresa adjudicatária A. R. Casanova no âmbito da empreitada de execução da 2.º fase das obras de abastecimento de água à pecuária - Ramo do Carvão/“Tiçoas, na ilha de São Miguel, pelo custo global de 20 298 0788.
+
+Aprovada em Conselho do Governo, Angra do Heroismo, 16 de Janeiro de 1998. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

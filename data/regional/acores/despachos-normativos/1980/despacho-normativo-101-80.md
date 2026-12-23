@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '388'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-033-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1980-033-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/101-1980-31002245
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/101-1980-31002245
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-033-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:16:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: bf49f2ccff457b2037cc77f1dd41b1c3ff5f4ed2847c0a24fe404d3079820cc9
+  source_sha256: beabff00167af413aedf80d68751a8aaf24624ecb06898098cc6c89703cf9864
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,115 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:16:04Z'
+  checked_at: '2026-12-23T01:22:45Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 101/80
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1980-033-S1.pdf)
+
+Considerando que o binómio beterraba sacarina/indústria transformadora contribui de forma sobremaneira significativa para o fortalecimento da nossa economia;
+
+Considerando a necessidade de se salvaguardarem os interesses da produção da beterraba, da indústria transformadora e do consumo de açúcar — este como bem essencial para a alimentação das populações.
+
+Os Secretários Regionais da Agricultura e Pescas e do Comércio e Indústria, no uso das suas respectivas competências, determinam 9 seguinte:
+
+1.º — O preço a pagar à produção da beterraba para a campanha para 1980/81 é fixado em 2$20 o quilo, na base de 13% de teor de sacarose, o qua sera acrescido ou reduzido de $02 por cada 0,1 de polarização a mais ou menos, até ao mínimo
+
+de 10% de sacarose.
+
+2.º — Compete ao Instituto de Apoio Comercial à Agricultura, Pecuária e Silvicultura, (IACAPS), a prática das seguintes operações:
+
+a) Anúncio da abertura das inscrições para a cultura da beterraba;
+
+b) Celebração dos contratos com os cultivadores;
+
+c) Fornecimento de sementes de beterraba sacarina, adubos e pesticidas aos cultivadores;
+
+d) Elaboração do plano de entrega do produto cultivado;
+
+e) Fixação das datas de início e termo da campanha;
+
+f) Compra e pagamento da beterraba.
+
+3.º — Toda a experimentação e a indicação das quantidades e variedades de sementes, como dos tipos de adubos e pesticidas específicus para a cultura competirá aos Serviços Agrícolas da Ilha e S.Miguel, da Secretaria Regional da Agricultura e Pescas
+
+4.º — Toda a vulgarização e assistência técnica de apoio à cultura será da competência da Direcção Regional de Extensão Rural da referida Secretaria.
+
+5.º — Os financiamentos necessários à concretização das aquisições de sementes, adubos e pesticidas serão processados através de verbas disponíveis do Serviço Regional do Açúcar e do Álcool, (S.R.A.), que delas será reembolsado mediante dedução ao valor da beterraba entregue pelos cultivadores, quando do pagamento a efectuar a estes, altura em que também serão liquidadas as comparticipações nos transportes da beterraba para a fábrica, de acordo com a tabela anexa ao presente Despacho.
+
+6.º — Constitui igualmente encargo ressarcível do Serviço Regional do Açúcar e do Álcool, (SRA), o decorrente do pagamento dos serviços prestados pelos encarregados, nas diversas localidades onde se efectuar a cultura.
+
+7.º — Todos os produtores terão direito ao levantamento de 25% do peso de beterraba entregue para laboração em polpa prensada, a qual lhes será vendida a $80 por quilograma, assumindo eles o compromisso do seu levantamento no prazo máximo de 5 dias, findo o qual o produto será vendido livremente.
+
+8.º — Os cultivadores de beterraba poderão, no seu róprio interesse, organizar-se sob qualquer orma de associativismo, para nomearem delegados seus que fiscalizem e participem na determinação das percentagens de descontos de terras e coroas, bem como dos teores de sacarose, cabendo a representação do Governo Regional, em todas as acções, ao Serviço Regional do Açúcar e do Álcool, (SRA), e a9 Instituto de Apoio Comercial à Agricultura, Pecuária e Silvicultura, (IACAPS).
+
+9.º — Tanto a polpa como o melaço produzido pela beterraba entregue serão pertença do Serviço Regional do Açúcar e do Álcool, (SRA).
+
+10.º — Em Despacho Normativo e tendo em conta os custos de exploração será oportunamente fixada à SINAGA uma taxa de laboração para transformação da beterraba em açúcar.
+
+11.º — A SINAGA puderá aproveitar a sua capacidade industrial para transformar ramas e colocar o produto acabado no exterior, por sua própria conta, submetendo, para 9 efeito, o respectivo plano à autorização prévia do Secretário Regional do Comércio e Indústria.
+
+D"[>"——— A SEME — NUMERO 33
+
+TABELA DAS COMPARTICIPAÇÕES DO TRANSPORTE DA BETERRABA
+
+Localidades Esc Localidades Esc.
+
+Arroba Arroba
+
+Achada 5860 Livramento 1810
+
+Achadinha 5$60 Lomba da Maia 3$70
+
+Água de Pau 2830 L.de S.Barbara 2$00 Água Retorta 6850 L.de S.Pedro 4870
+
+Algarvia 5$90 Lombinha da Maia 3850
+
+Arrifes 1$10 Maia 3$10
+
+Bretanha 2880 Mosteiros 3$00
+
+Calhetas 1$60 Nordeste 6890
+
+Candelária 1$70 Pico da Pedra 1$60
+
+Capelas 1560 Ponta Delgada 1$10
+
+Covoada 1510 Ponta Garça 3$/0
+
+Faial da Terra 6830 Porto Formoso 3810 Fajã de Baixo 1$10 Povoação 6800
+
+Fajã de Cima 1s10 Rabo de Peixe 1870 F.do Nordeste 685c Relva '$s10
+
+Fenais da Ajuda 48560 Ribeira Grande 2500 Fenais da Luz 1$60 Ribeira Seca 2$00 Feteira Grande 5$90 Ribeirinha 2810
+
+Feteira Pequena 5$90 Salga 4860
+
+Feteiras 1$70 Santo António 1$70
+
+Furnas 5$40 São Roque 1$10
+
+Ginetes 2800 Várzea 2850
+
+Lagoa 1$60 S.Vicente 1$60
+
+V.F.do Campo 3530
+
+Secretarias Regionais da Agricultura e Pescas e do Comércio e Industria, 1 de Setembro de 1980. — O
+
+Secretário Regional da Agricultura e Pescas, Ezequiel de Melo Moreira da Silva. — O Secretário Regional do Comércio e Indústria, Américo Natalino de Viveiros.
+
+CESTO TETE E care eae ti
+
+O

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '411'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-030-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1984-030-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/51-1984-30985008
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/51-1984-30985008
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-030-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 45da786480e03379cefeed1e54752e637a2afdfd059e7cd4c055a98c9bb9d181
+  source_sha256: 0f9a557041b2719e9315c42575a385736513a482293a1381ff595bd91ad6a80f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,139 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:22Z'
+  checked_at: '2026-12-23T01:22:49Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 51/84
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1984-030-S0.pdf)
+
+ALTERA O TARIFÁRIO DOS AUTOMÓVEIS
+
+LIGEIROS DE PASSAGEIROS DE ALUGUER COM
+
+CONDUTOR
+
+A última revisão do sistema tarifário aplicável ao transporte de passageiros em automóveis ligeiros de aluguer, com ou sem distintivo, foi efectuada pela Portaria nº. 43/83, de 19 de Julho.
+
+Verifica-se, porém, que os custos da exploração da indústria apresentam actualmente uma estr'tura agravada face àquela que fundamento: os valores aprovados pela Portaria referida.
+
+Torna-se, por isso, necessário prozeder a uma revisão do sistema tarifário em causa.
+
+Nestes termos, manda o Governo Regional dos Açores, através das Secretarias Regionais dos Transportes
+
+e Turismo e do Comércio e Indústria, ao abrigo do '
+
+disposto na alínea d) do artigo 229º da Constituição, o seguinte:
+
+1 — Os serviços de transporte de passageiros em veículos automóveis ligeiros de aluguer serão remunerados de acordo com as tabelas seguintes:
+
+TABELAI
+
+x SERVIÇO À HORA
+
+A) Automóveis de aluguer com distintivo e cor padrão
+
+AUTOMÓVEIS DE QUATRO LUGARES
+
+À primeira hora ou fracção
+
+Cada meia hora ou fracção
+
+AUTOMÓVEIS DE SEIS LUGARES
+
+A primeira hora ou fracção .
+
+Cada meia hora ou fracção ....
+
+B) Automóveis de aluguer sem distintivo e cor padrão -
+
+AUTOMÓVEIS DE QUATRO LUGARES
+
+À primeira nora ou fracção
+
+Cada meia hora ou fracção
+
+AUTOMÓVEIS DE SEIS LUGARES
+
+A primeira hora ou fracção
+
+Cada meia hora ou fracção ....
+
+TABELA II
+
+SERVIÇO A QUILÓMETRO
+
+A) Automóveis de aluguer com distintivo e cor
+
+padrão
+
+AUTOMÓVEIS DE QUATRO LUGARES
+
+Por quilómetro ou fracção .. .... 16800 Mínimo de cobrança .... - 100800
+
+AUTOMÓVEIS DE SEIS LUGARES
+
+Por quilómetro ou fracção .... 20850
+
+Minimo d'º cobrança ........ 1309800
+
+B) Automóveis de aluguer sem distintivo e cor
+
+padrao
+
+AUTOMÓVEIS DE QUATRO LUGARES
+
+Por quilómetro ou fracção .. ... 19850
+
+Mínimo de cobrança 125800
+
+AUTOMÓVEIS DE SEIS LUGARES
+
+Por quilómetro ou fracção .... 22800
+
+Minimo de cobrança 145800
+
+2— O mínimo ae cobrança dá direito à utilização pelo stente de um percurso de 3 quilómetros, emida e volta.
+
+Este mínimo de cobrança será sempre adicionado ao
+
+«alor resultante da aplicação dq tarifário, agora aprova; -
+
+do, ao número de quilómetros utilizado além de três.
+
+3 — O serviço à hora só é permitido em serviços prestados por ocasião de espectáculos públicos (incluindo ida, espera e retorno), casamentos baptizados e enterros ou em transportes de excursionistas e noutros casos especiais a fixar pelas Câmaras Municipais.
+
+4 — No serviço de transporte de passageiros em veículos automóveis ligeiros, em regimen de aluguer ao quilómetro, a espera será cobrada à razão de 5800 ou 5$50 por minuto ou fracção, conforme se trate respectivamente de veículos de quatro ou seis passageiros.
+
+5 — Para efeitos de cobrança, o percurso dos serviços de aluguer ao quilómetro começa a ser contado no local em que se encontrar o veículo à disposição do público e, se o utente der por terminado o serviço fora desse local, deverá incluir-se no preço final o percurso de retorno pelo caminho mais curto.
+
+6 — Nos automóveis ligeiros de passageiros de aluuer é obrigatório o transporte de bagagem gratuito dos utentes até ao peso de 30 Kg; o transporte de bagagem de peso superior fica sujeito a uma sobretaxa, a acordar
+
+mediante ajuste prévio, que não poderá exceder Os linites seguintes:
+
+a) Em percurso urbanos “
+
+b) Em percursos interurbanos ...
+
+7 -— O serviço nocturno, entendendo-se como tal tc do aquele efectuado entre as 22h00 e as 06h00, fica sujeito a uma sobretaxa de 20%.
+
+8 — As transgressões às disposições dos números anteriores serão punidas nos termos da alínea e) do aitigo 211º. do Regulamento de Transportes em Automóveis, aprovado pelo Decreto nº. 37.272, de 31 de D 3zembro de 1948, observando-se em todos os casos o disposto no corpo do artigo 218º do reterido Regulamento.
+
+9 — Fica revogada a Portaria nº. 43/83, de 19 de Julho.
+
+10 — Esta Portaria entra em vigor na data da sua pt blicação.
+
+Secretarias Regionais dos Transportes e Turismo e dc Comércio e Indústria, 31 de Julho de 1984. — O Secretário Regional dos Transportes e Turismo, Alberto Romão Madruga da Costa. — O Secretário Regional de Comércio e Indústria, Américo Natalino de Viveiros
+
+i ICN tee O ao e e te O RO O O DD E a Ro Ee

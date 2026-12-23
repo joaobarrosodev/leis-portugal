@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '150'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-004-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-004-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/5-2000-31055641
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/5-2000-31055641
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-004-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6a7068525e44fea24520f883a8c36d44ab7614fa8f8ecbc1547f0f5a2d8cbd93
+  source_sha256: 29c70690c8c9f99eb6d677087b8f83cc807be209ba58af82b7c67c85299b22a6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:44Z'
+  checked_at: '2026-12-23T01:23:15Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 5/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-004-S0.pdf)
+
+O Governo Regional tem vindo a suportar os custos de transporte marítimo de adubo para a Região Autónoma dos Açores.
+
+Com esta medida, pretende-se assegurar as condições para a prática de preços uniformes em todo o mercado regional e evitar a repercussão do custo de transporte no preço de venda ao público do adubo.
+
+Assim, nos termos das alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e tendo em conta o disposto no n.º 2 da Resolução n.º 61/91, de 2 de Abril, o Governo Regional resolve o seguinte:
+
+1- Subsidiar, durante o primeiro semestre de 2000, os encargos relativos ao transporte marítimo de adubo para a Região Autónoma dos Açores, até ao montante correspon-dente às tabelas de fretes em carga convencional para as ilhas de São Miguel e Terceira, e, para as restantes ilhas, até ao montante correspondente às tabelas de fretes para o transporte de contentores.
+
+2- O subsídio anteriormente referido será suportado pelo orçamento privativo do Fundo Regional de Abastecimento, mediante a apresentação de documentos comprovativos pelas empresas transportadoras.
+
+Aprovada em Conselho do Governo, Ponta Delgada, 6 de Janeiro de 2000. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

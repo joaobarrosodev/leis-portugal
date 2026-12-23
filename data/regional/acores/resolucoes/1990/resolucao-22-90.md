@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '130'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-009-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1990-009-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/22-1990-30933622
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/22-1990-30933622
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-009-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 8f2da54e48a7882d67df0539fa0981ccfc7f7bc1eee85150837b848305a45e6b
+  source_sha256: 6482878b288bc184fef77e3da6b039cf5ffdc6f62483c8ec538bb74dede6c5d9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:47Z'
+  checked_at: '2026-12-23T01:22:56Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 22/90
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1990-009-S0.pdf)
+
+O desenvolvimento tecnológico acelerado no sector portuário tem vindo a tornar obsoletos os sistemas de trabalho praticados, provocando excedentes de mão--de-obra e, consequentemente, um empolamento dos custos portuários, com expressão significativa nesta variável.
+
+Por esta razão, considera-se da maior importância e prioridade a redução dos excedentes de mão-de-obra e a flexibilidade da sua gestão, como única forma de optimização dos custos portuários.
+
+Por outro lado, decorrem, desde 1986, a nível do Continente, negociações entre o Governo e os parceiros sociais, no sentido de se encontrarem soluções para os problemas identificados.
+
+As soluções consideradas, das várias possíveis, e dados os condicionalismos deste sector, foram a antecipação da reforma dos trabalhadores portuários por desasjustamento tecnológico ou, em alternativa, acessação da sua inscrição como trabalhador portuário por acordo, mediante uma compensação pecuniária a título de indemnização.
+
+A nível dos Portos dos Açores, a necessidade deadoptar idênticas medidas é ainda maior, tendo em consideração que mais de 90% dos produtos entrados e saídos na Região e da movimentação de mercadorias inter--ilhas, se faz por via marítima.
+
+Assim, no uso da competência atribuida pelo n.º 4 do artigo 9.º do Decreto-Lei n.º 15-A/88, de 18 de Janeiro, aplicado à Região Autónoma dos Açores pelo Decreto Legislativo Regional n.º 31/88/A, de 23 de Julho, o Governo resolve:
+
+1 - Autorizar o Secretário Regional da Saúdee Segurança Social e o Secretário Regional da Economia, a definirem um regime de pensão extraordinária por desasjustamento tecnológico para os trabalhadores que prestem serviço nos portos da Ilha Terceira abrangidos pelo regime geral da Segurança Social, idêntica ao definido a nível nacional.
+
+2 - Autorizar o Secretário Regional da Economia a conceder uma compensação pecuniária correspondente um mês de remuneração base por cada ano de serviço ou por cada ano de descontos para a Segurança Social, por Trabalho exercido no sector, para os trabalhadores que não puderem ou não quiserem optar pelo regime previsto no ponto anterior.
+
+Aprovada em Conselho, Ponta Delgada, 7 de Fevereiro de 1990. - O Presidente do Governo, João Bosco Mota Amaral.

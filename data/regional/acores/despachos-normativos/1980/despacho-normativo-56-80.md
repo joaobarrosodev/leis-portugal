@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '239'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-022-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1980-022-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/56-1980-30997616
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/56-1980-30997616
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-022-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:15:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4dd996430b610a386419a12d31aa040d8271ff76b1c30fef8a11c8c2997cf5f0
+  source_sha256: 8b5f6515a0dc99764117964decb7c7ede3e1ad5957c26665e783541b3f4b5afd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,93 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:15:42Z'
+  checked_at: '2026-12-23T01:22:45Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 56/80
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1980-022-S0.pdf)
+
+Ao abrigo da resolução n.º 47/80 do Governo Regio-
+
+Vestuário e artigos is
+
+sação de encargos —
+
+SECRETARIA REGIONAL DOS
+
+TRANSPORTES E TURISMO
+
+GABINETE DO SECRETÁRIO, GA-BINETE TÉCNICO E SECRETARIA
+
+Aquisição de serviços-Locação de bens Aquisição de serviços-Não especifinal dos Açores, de 14 de Maio de 1980 e nos termos do
+
+do Decreto Regulamentar Regional n.º 23/77/A, de 4 de são efectuadas as seguintes . rências de verbas no Orçamento da Secretaria Regional dos Transportes e Turismo em vigor: E
+
+240 . 1 SERIE — NUMERO 22
+
+DIRECÇÃO REGIONAL DOS
+
+TRANSPORTES TERRESTRES
+
+Investimentes-Material de transporte Investimentes-Maquinaria e equipamento
+
+DELEGAÇÃO DE VIAÇÃO E
+
+TRANSPORTES DE
+
+PONTA DELGADA
+
+Remunerações certas e permanentes:
+
+Remunerações do pessoal diverso Diururnidades º
+
+des directas-Previdência social Abono de família
+
+Abonos diverses-Compensação de
+
+secretaria
+
+Aquisição de serviços-Transportes e comunica -
+
+Aquisição de serviços-Não especificados
+
+DELEGAÇÃO DE VIAÇÃO E
+
+TRANSPORTES DE ANGRA
+
+DO HEROÍSMO
+
+Remunerações certas e permanentes Pessoal dos quadros aprovados por lei
+
+Remunerações do pessoal diverso Bens não duradoures-Consumos de secretaria
+
+Transterências-Sector público OG.
+
+Polícia de Segurança Pública (Dec.-Lei n.º 173/75 de 1 de Abril)
+
+.
+
+DIRECÇÃO REGIONAL DE
+
+TURISMO
+
+Remunerações certas e permanentes:
+
+Remunerações do pessoal diverso
+
+OL00 Contribuições para instituições-Pre-
+
+OLA dência social 115 000$00
+
+Secretarias Regionais das Finanças e dos Transportes Regional das Finanças, Raul Gomes dos Santos. — O e Turismo, 14 de Maio de 1980. — O Secretário — Secretário Regional dos Transportes e Turismo, Alberto Romão Madruga da Costa.

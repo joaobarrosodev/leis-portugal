@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '30'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-005-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-005-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3-1989-30939784
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3-1989-30939784
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-005-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 524b2b05a4eaa22cb3e78e2acedb7a064ab3fd9223d5cca3375b44839b58d26e
+  source_sha256: 7a8b774d83591a2763f985b393b2183d64bf991900c9cc9cb7a9a06b3da84d4a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:25Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-005-S0.pdf)
+
+Considerando que o lugar de Chefe de Divisão de Estudos e Formação, do quadro de pessoal da Direcção Regional do Emprego e Formação Profissional, da Secretaria Regional da Juventude e Recursos Humanos, não está provido, e importa que o seja, para um cabal funcionamento daquela Direcção Regional;
+
+“Considerando que a Direcção Regional do Emprego « Formação Profissicrsl não possui, no seu quadro,
+
+assessores ou técnicos superiores principais disponíveis, não sendo possível, por consequência, dar cumprimento ao disposto na alínea b) do nº. 2 doartigo
+
+2º, do Decreto Regional nº. 9/80/A, de 5 de Abril.
+
+Assim:
+
+Manda o Governo da Região Autónoma dos Açores, pelo seu Presidente, nos termos do nº. 4 do artigo
+
+2º. do Decreto Regional nt. 9/80/A, de 5 de Abril, conjugado com o nº. 3 do artigo 4º. do Decreto Legislativo Regional nº. 36/88/A, de 28 de Novembro, por proposta do Secretário Regional da Juventude e Recursos Humanos e ouvido o Secretário Regional da Administração Interna, o seguinte:
+
+1º. - É alargada a área de recrutamento para o lugar de Chefe de Divisão de Estudos e Formação, do quadro de pessoal da Direcção Regional do Emprego e Formação Profissional - Secretaria Regional da Juventude e Recursos Humanos, constante do quadro anexo”ao Decreto Regulamentar Regional nº. 35/86/A, de 30 de Setembro, a técnicos superiores de 2º. classe, dos quadros da Administração Regional Autónoma, com perfil adequado ao cargo a prover.
+
+22. - A presente Portaria entra em vigor na data da sua publicação.
+
+12 de Janeiro de 1989. O Presidente do Governo, João Bosco Mota Amaral.

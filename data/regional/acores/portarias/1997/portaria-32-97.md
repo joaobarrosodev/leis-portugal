@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '252'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-019-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-019-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/32-1997-30908113
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/32-1997-30908113
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-019-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:39:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: fa8652ca83f7f5c765b74fb4c2a4c8b18ef10957f60a4c10df540325cfd6491d
+  source_sha256: d3fa2dc618a08b92c167a9397a7f038ca56fb7be9e284c89177300c272589bbe
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,20 +71,55 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:39:35Z'
+  checked_at: '2026-12-23T01:23:09Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 32/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-019-S0.pdf)
+
+Considerando a Portaria n.º 41/96, de 4 de Julho, que aprova o calendário venatório da ilha da Terceira;
+
+Considerando a necessidade de proceder à alteração dessa portaria, nomeadamente o seu artigo 2.º;
+
+Assim, ao abrigo do disposto no n.º 1 do artigo 15.º do Decreto Legislativo Regional n.º 11/92/A, de 15 de Abril, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura, Pescas e Ambiente, o seguinte:
+
+###### Artigo 1.º
+
+O artigo 2.º da Portaria 41/96, de 4 de Julho, passa a ter a seguinte redacção:
+
+2. São definidas duas zonas de caça ao coelho, detimitadas do seguinte modo:
+
+Zona A - Zona compreendida entre as barrocas do mar e a seguinte delimitação:
+
+Partindo do cruzamento da Barraca segue a Via Rápida até à Vinha Brava continuando para a Ladeira da Pateira em direcção à Grota do Medo, descendo
+
+até ao Posto Santo, seguindo pela caminho do Posto Santo até à Boa Hora, onde flecte aí para Oeste, passando pela Terra Chã e continuando pela Canada das Guerrilhas e pelo Caminho de Clma até ao cruzamento da Ribeira das Nove, flectindo para Norte até à Estrada das Doze, seguindo nesta até ao cruzamento com a E.R. n.º 1 - 1.2, seguindo para Leste até ao caminho da Ribeira do Borges por onde prossegue, contorna o Pico do Borges, sobe o caminho dos Dois Mois, segue pelo caminho florestal do Raminho e caminho florestal da Queimada - -Altares até ao posto de leite da Queimada, prossegue pelo caminho abaixo da casa da Queimada, entroncando no camingo Cancela -
+
+- Tamujal, atravessa a E.R. n.º 3 - 1.º, segue no caminho Caparica - Farroco, prosseguindo na E.R. nº1-126 ER. n.º4-2.º, passando na Agualva e no clube de Golfe até ao ponto de partida.
+
+Zona B - Partindo do cruzamento da Estrada Militar que dá acesso à Serra do Cume coma E.N.2- 1.2, segue por esta até à Canada das Pedreiras, flectindo aí para Este por uma linha imaginária até ao cimo da Canada dos Pastos, continua por esta até à E.N.
+
+1-1.8, flectindo para Sul até ao cruzamento com a EN.3 - 2.º, segue por esta até ao Caminho Novo do Paúl, continuando em direcção à E.N. 2 - 1.º, seguindo por esta até ao ponto de partida”.
+
+###### Artigo 2.º
+
+O presente diploma entra imediatamente em vigor.
+
+Secretaria Regional da Agricultura, Pescas e Ambiente.
+
+Assinada em 11 de Abril de 1997.
+
+O Secretário Regional da Agricultura, Pescas e Ambiente, Fernando Rosa Rodrigues Lopes.

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '337'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-018-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1992-018-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16-1992-30935309
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16-1992-30935309
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-018-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 2f96d98fbf78bfcc5620f14bf7fabacf0451c1ef8a4bb3c76f330f300fb7c301
+  source_sha256: 71779dc0fa94407974dce448bfee2eb24d381dae4e3c54ee74cb8d83f0e1e70b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:13Z'
+  checked_at: '2026-12-23T01:22:59Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16/92
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1992-018-S0.pdf)
+
+Considerando que a ilha do Corvo não possui nenhuma escola onde sejam ministrados os 2.º e 3.º ciclos do ensino básico - escolaridade obrigatória;
+
+Considerando que, por tal motivo, os alunos residentes nesta ilha estão obrigados a deslocarem-se para cumprir a referida escolaridade;
+
+Considerando que os auxílios económicos directos que vêm sendo prestados a estes alunos, nos termos do Despacho n.º 144/82, de 23 de Novembro, se revelam desactualizados;
+
+Considerando o disposto no n.º 3 do artigo 27º do Decreto Legislativo Regional n.º 18/90/A, de 8 de Novembro.
+
+Manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Educação e Cultura ao abrigo da alínea 9) n.º 1 do artigo 229.º da Constituição o seguinte:
+
+1 - Aos alunos residentes na ilha do Corvo que se desloquem para outra ilha a fim de frequentarem a escolaridade obrigatória, é concedida uma passagem de ida e volta por ano escolar.
+
+2 - Aos alunos referidos no número anterior é, cumulativamente, concedido um subsídio de 10 000$, como forma de auxílio nos encargos com o alojamento na ilha para onde se deslocarem, a atribuir durante dez meses do ano escolar.
+
+3 - Os encargos advenientes da aplicação da presente Portaria serão suportados pelo orçamento do fundo regional de Acção Social Escolar.
+
+4 - É revogado o Despacho Normativo n.º 144/82, de 23 de Novembro.
+
+5 - À presente portaria produz efeitos ao início do ano escolar de 1991/92.
+
+6 de Abril de 1992. - O Secretário Regional da Educação e Cultura, Aurélio Henrique Silva Franco da Fonseca.

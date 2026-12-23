@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '1160'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-041-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-041-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/234-1999-31014481
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/234-1999-31014481
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-041-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:16:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a36f44f156c7dfd6d281c51698e9d6eda5fb2bef020132b8c76bac9e3e4539c1
+  source_sha256: e3c7c7ef4abcba401c7991c22683287bd0126f14c8bda060d597b9f1eb155a8f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:16:56Z'
+  checked_at: '2026-12-23T01:23:14Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 234/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-041-S0.pdf)
+
+de t4 de Outubro
+
+Ao abrigo do disposto no n.º 2, do artigo 12.º, do Decreto Regulamentar Regional n.º 2-A/99/A, de 16 de Março, autorizo a seguinte transferência de verbas no orçamento em vigor do Secretário Regional da Presidência para as Finanças e Planeamento:
+
+OUTROS ENCARGOS CORRENTES DA DIVIDA:
+
+\= REFORÇOS ”
+
+DESIGNAÇÕES = ANULAÇÕES »
+
+\= INSCRIÇÕES(I) ”
+
+” 03 = SECRETÁRIO REGIONAL DA PRESIDÊNCIA PARA AS FINANÇAS E PLANEAMENTO = ”
+
+- o1 = GABINETE DO SECRETÁRIO = ”
+
+“ o2 = ENCARGOS DA DÍVIDA PÚBLICA - “
+
+” = ENCARGOS CORRENTES DA DIVIDA: = ”
+
+” = JUROS: = -
+
+” = EXTERIOR — CEE = to zoo ”
+
+" = DESPESAS DIVERSAS = 10 200 »
+
+” TOTAL DA ALTERAÇÃO NR. 105 o 10 200 »
+
+” TOTAL DAS ALTERAÇÕES o 10 200 “
+
+27 de Setembro de 1999. — O Director Regional do Orçamento e Tesouro, José António Gomes.

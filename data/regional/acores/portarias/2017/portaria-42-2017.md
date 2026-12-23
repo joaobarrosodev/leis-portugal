@@ -24,12 +24,13 @@ publication:
   series: I
   supplement: null
   pages: 1222-1223
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-051-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2017-051-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/42-2017-107105277
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/42-2017-107105277
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-051-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:44:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d4ce21f4fe3752cda75dda333e60630420beb341ac13bff953b427181d2c8919
+  source_sha256: 6fdf6a27c3fdd8079b7924eb566ae0fd4502ef70f717f454da79581037355715
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,20 +73,63 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 5
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:44:53Z'
+  checked_at: '2026-12-23T01:23:36Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 42/2017
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2017-051-S0.pdf)
+
+Considerando a Resolução n.º 49/2017, de 26 de maio, que autoriza a Secretaria Regional da Agricultura e Florestas a conceder apoios financeiros nos domínios da agricultura, pecuária, promoção da saúde e bem-estar animal e proteção dos animais de companhia e define os termos gerais da respetiva atribuição;
+
+Considerando que a determinação dos prazos de candidatura e a definição da tramitação dos processos são da responsabilidade do membro do Governo competente na área de agricultura e florestas;
+
+Assim, ao abrigo do disposto no ponto 9 da Resolução n.º 49/2017, de 26 de maio, manda o Governo Regional dos Açores, através do Secretário Regional da Agricultura e Florestas, o seguinte:
+
+###### Artigo 1.º — Apresentação de candidaturas
+
+O acesso aos formulários de candidatura bem como a respetiva entrega, acompanhada de todos os documentos exigidos, deve ser efetuada por via eletrónica, através do endereço http://servicos-sraa. azores.gov.pt/form/RCG492017
+
+###### Artigo 2.º — Prazo de entrega
+
+O prazo de entrega de candidaturas é de 20 dias seguidos contados a partir da data de entrada em vigor da presente portaria.
+
+###### Artigo 3.º — Análise das candidaturas
+
+1. As candidaturas são objeto de análise e parecer dos serviços competentes da Secretaria Regional da Agricultura e Florestas no prazo máximo de 20 dias seguidos a contar da data-limite de entrega definida no artigo anterior.
+
+2. Podem ser solicitados aos candidatos elementos ou documentos adicionais considerados relevantes para a análise e emissão de parecer sobre a candidatura apresentada.
+
+3. A não entrega dos documentos ou elementos mencionados no número anterior dentro do prazo estabelecido para o efeito, salvo motivo devidamente justificado e aceite pelo serviço competente, bem como o não cumprimento dos critérios de elegibilidade fixados nos termos da Resolução n.º 49/2017, de 26 de maio, determinam a exclusão da candidatura.
+
+4.O parecer mencionado no nº1 deve conter uma proposta de decisão sobre a candidatura analisada.
+
+###### Artigo 4.º — Decisão
+
+1. A decisão final sobre as candidaturas compete ao Secretário Regional da Agricultura e Florestas.
+
+2.A decisão de aprovação está sempre condicionada pela existência de cobertura orçamental para assegurar o respetivo financiamento.
+
+3.A decisão final é comunicada, por escrito, aos interessados.
+
+###### Artigo 5.º — Entrada em vigor
+
+A presente portaria entra em vigor no dia imediato ao da sua publicação.
+
+Secretaria Regional da Agricultura e Florestas.
+
+Assinada em 26 de maio de 2017.
+
+O Secretário Regional da Agricultura e Florestas, João António Ferreira Ponte.

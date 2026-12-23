@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '40'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-002-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2002-002-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/22-2002-31075705
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/22-2002-31075705
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-002-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e8431fbd2171dce711778f65b3f85b0ee1dfe55d6603f7f239d152f75cb001be
+  source_sha256: 84dcce2ec50a5b1a54b2a8b74bd4cebe01f50f2a3eaa891324df70f043a80a00
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:08Z'
+  checked_at: '2026-12-23T01:23:18Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 22/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-002-S0.pdf)
+
+Considerando que o adjudicatário “Tecnovia, Sociedade de Empreitadas, SA”, solicitou a prorrogação do prazo de execução da empreitada de ampliação da Marina da Horta;
+
+Considerando que tal pedido é fundamentado no facto do levantamento topo-hidrográfico preliminar da zona dos
+
+trabalhos realizado pelo empreiteiro ter evidenciado diferenças significativas em relação à informação de base do projecto de execução, o que deu origem a um projecto de alterações, na necessidade de reformulação do layout dos passadiços da estrutura flutuante e nos condicionalismos da execução dos trabalhos, derivados da ocorrência de actividades náuticas recreativas, nomeadamente nas associadas à “Semana do Mar”, o que atrasou as obras de dragagem da bacia sul daquela Marina;
+
+Considerando que o pedido do adjudicatário tem por base as disposições previstas na cláusula 5.2.1 das Cláusulas Jurídicas e Administrativas do Caderno de Encargos, que serve de base à empreitada;
+
+Considerando a análise detalhada do pedido de prorrogação do prazo e dos seus fundamentos, efectuada pela fiscalização da empreitada e pelo dono da obra;
+
+Considerando que o empreiteiro propõe o dia 7 de Janeiro de 2002, como data final da execução da empreitada;
+
+Assim, nos termos da alínea b) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1. Conceder ao adjudicatário, “Tecnovia, Sociedade de Empreitadas, SA”, uma prorrogação graciosa do prazo de execução da empreitada de ampliação da Marina da Horta, até 7 de Janeiro de 2002.
+
+2. Aprovar o novo plano de trabalhos e o cronograma financeiro correspondente.
+
+3. A presente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho do Governo, Ponta Delgada , 19 de Dezembro de 2001. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

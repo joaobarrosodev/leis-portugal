@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '180'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-024-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1983-024-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/33-1983-30978205
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/33-1983-30978205
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-024-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 1e3846b6541680cca69603c78b479f8b61c8a213c87c5c6809e0b7d689b7d53c
+  source_sha256: d252bdbbb15963df5f0b727223c37969ac80c51e3b789b29742b0e1b5b98c146
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,55 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:13Z'
+  checked_at: '2026-12-23T01:22:48Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 33/83
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1983-024-S0.pdf)
+
+Decorridos dois anos da fixação dos preços de águas minerais de produção local, torna-se necessário à sua revisão por via de agravam entos de custos. nomeadamente mão de obra, transporte e distribuição.
+
+Com a publicação deste diploma altera-se o regime de preços na produção, mantendo-se fixadas as margens de comercialização. Espera-se que este novo regime de preços possa funcionar como instrumento de defesa da concorrência na venda de águas.
+
+Nestes termos, manda o Governo Regional dos Açores pelo Secretário Regional do Comércio e Industria, ao abrigo do disposto da alínea d) do art.º 229.º da Constituição, o seguinte:
+
+1.º — Fica sujeita ao regime de preços declarados a venda ao retalhista de águas de mesa e
+
+minero-;nedicionais.
+
+2º— A declaração de preços e obrigatória para o
+
+produto local e para o proveniente do exterior e será efectuada pelo produtor-distribuidor ou pelo importador-distribuidor.
+
+3.º — O preço de venda ao público de águas de mesa e minero-medicinais forma-se adicionado & preços aprovados nos termos do
+
+números anteriores as margens abaixo
+
+indicadas:
+
+Venda para consumo fora do estabelecimento 30%
+
+Venda para consumo no estabelecimento:
+
+de 2.º categoria 6$00
+
+de 3.º categoria 4$50
+
+Não classificados 3$50
+
+4º — A faita de declaração de preços será punida com multa de 20.000$00 a 100.000$00.
+
+5.º — Fica revogada a Portaria n.º 9/81, de 9 de Abril
+
+Secretaria Regional do Comércio e Indústria, 7 de Junho de 1983. — O Secretario Regional do Comércio e Indústria. Américo Natalino de Viveiros.

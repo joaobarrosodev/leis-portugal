@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1426'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-046-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2004-046-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/51-2004-31223912
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/51-2004-31223912
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-046-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:18:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 03eeef3047acb264c527f9c0fc39c44d65bf6277995def44a16bd3c69a118b8e
+  source_sha256: b4de3e0e09937f7d0f07f3446395e81c085683d8ea5a8bb6e052e5ab9298646c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,63 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:18:02Z'
+  checked_at: '2026-12-23T01:23:22Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 51/2004
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2004-046-S0.pdf)
+
+Considerando que, pelo Decreto Legislativo Regional n.º 14/2003/A, de 27 de Março, se aplicou à Região Autónoma dos Açores o disposto no Decreto-Lei n.º 39/2002, de 26 de Fevereiro, quanto ao que respeita, nomeadamente à designação dos órgãos de direcção técnica dos hospitais e composição dos respectivos conselhos técnicos;
+
+Considerando que, nos termos do artigo 3.º do decreto legislativo regional, os representantes dos médicos e enfermeiros no Conselho Técnico são eleitos pelos respectivos grupos profissionais;
+
+Considerando que, o processo eleitoral em causa, não foi objecto de regulamentação especial;
+
+Assim e tendo em vista a aplicação do mesmo processo nas três unidades hospitalares da Região Autónoma dos Açores, determino o seguinte:
+
+1. O processo eleitoral conducente à escolha do médico e do enfermeiro que representarão o respectivo sector profissional no Conselho Técnico, obedecerá aos critérios que a seguir se enunciam:
+
+a) O processo eleitoral deverá ter lugar no mês de Janeiro.
+
+b ) O inicio do processo eleitoral, da responsabilidade dos Conselhos de Administração, far-se-à através de publicitação, nos lugares habituais de divulgação da informação nas instituições, de Aviso do qual conste:
+
+(i) O grupo profissional a que se refere a eleição;
+
+(ii) A data – em dia útil – e horas em que ocorrerá a eleição;
+
+(iii) Os profissionais que farão parte da mesa de voto;
+
+(iv) A forma e data de transmissão dos resultados eleitorais;
+
+c) Para efeitos da eleição, o Conselho de Administração deverá elaborar listas nominativas integrando todos os profissionais do respectivo sector (médicos e enfermeiros) em efectividade de funções, independentemente do seu vínculo laboral, não se considerando, para estes efeitos, por força da lei, os contratados em regime de prestação de serviços. A lista nominativa deverá ser feita em modelo, tipo impresso boletim de voto, por forma a que os eleitores escolham, de entre todos, o nome do profissional que merecerá o respectivo voto;
+
+d) São eleitores todos os profissionais que podem ser eleitos;
+
+e) Caberá ao Conselho de Administração a escolha dos profissionais que integrarão a mesa de voto -
+
+- em número de três – e que distribuirão, entre si, as tarefas inerentes ao acto eleitoral, designadamente no que se refere à presidência da mesma;
+
+f) As votações são secretas e efectuam-se mediante a aposição de uma cruz no quadrado que se encontra frente ao nome do profissional em quem se vota, sendo a lista, posteriormente, introduzida na urna de voto. Não são admitidas votações por procuração ou correspondência;
+
+g) Após o encerramento das urnas caberá à mesa eleitoral a contagem dos votos e a elaboração da acta de que constem os resultados eleitorais bem como todos os factos que merecerem ser evidenciados. A acta deverá ser entregue, no próprio dia, ao Conselho de Administração;
+
+h) É eleito o profissional que obtiver maior números de votos expressos;
+
+i) Em caso de empate, deverá ser designado o profissional mais antigo na carreira;
+
+j) Qualquer reclamação sobre procedimentos que ocorreram durante o acto eleitoral deverá ser objecto de análise por parte de uma comissão arbitral constituída por um elemento designado pelo Conselho de Administração, por um outro elemento designado pela Comissão Médica ou pela Comissão de Enfermagem, conforme os casos, e por um elemento escolhido por ambas as partes.
+
+2. O presente despacho normativo entra em vigor na data da sua publicação.
+
+4 de Agosto de 2004. - O Secretário Regional dos Assuntos Sociais, Francisco Manuel Coelho Lopes Cabral.

@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '3999'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-200-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2009-200-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/108-2009-31713775
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/108-2009-31713775
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-200-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 40a29a7277adc090117811970bdb19fa1f162cfaa3ea2ad3f5feb116713ab283
+  source_sha256: 19204971242fbad1182a4231451c10721dd23514456de9bff12cfa5613419993
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,135 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:38Z'
+  checked_at: '2026-12-23T01:23:28Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 108/2009
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2009-200-S0.pdf)
+
+IDENTIFICAÇÃO DO OPERADOR
+
+ECONÓMICO
+
+Denominação da firma
+
+Endereço
+
+Código
+
+Postal
+
+Localidade
+
+Telefone Fax
+
+Email Pag.
+
+Web
+
+Nº Contribuinte N.I.B.
+
+Pessoa a
+
+contactar
+
+Vem solicitar a concessão de uma comparticipação financeira ao abrigo da Portaria nº. xx/2009, de x de Dezembro, pelo que se junta a seguinte documentação:
+
+CONDIÇÕES DE
+
+ACESSO
+
+\* Declaração de que não é devedor à Segurança Social
+
+\* Declaração de que não é devedor à Administração Fiscal
+
+DOCUMENTOS DO PROCESSO - A APRESENTAR POR CANDIDATURA
+
+1. Escoamento
+
+\* Cópia da factura de venda da
+
+mercadoria
+
+\* Documento comprovativo do recebimento dos valores facturados
+
+\* Original da factura e recibo das despesas de transporte, ou cópia
+
+do documento bancário comprovativo do pagamento das despesas
+
+\* Cópia do conhecimento de embarque ou carta de porte aéreo
+
+\* Cópia da declaração de expedição
+
+internacional
+
+\* Cópia do Certificado de Origem e Salubridade emitido pelas autoridades
+
+regionais
+
+competentes
+
+\* Cópia do Documento Aduaneiro Único (DAU) \* Cópia do manifesto de carga com identificação dos produtos objecto de
+
+apoio e respectivas quantidades, peso ou volume
+
+2. Concepção e execução de rótulos e embalagens
+
+\* Original da factura e do recibo ou cópia do documento bancário comprovativo
+
+do pagamento das despesas
+
+\* Exemplar do rótulo e
+
+embalagem
+
+3. Participação em feiras, exposições e outros eventos de carácter promocional
+
+\* Documento comprovativo da inscrição no evento
+
+\* Cópia das passagens aéreas
+
+e talão de embarque
+
+\* Original da factura e do recibo ou cópia do documento bancário comprovativo
+
+do pagamento das despesas
+
+4. Realização de campanhas e acções promocionais \* Cópia da revista, jornal, publicação, cartaz ou panfleto ou outro material
+
+de
+
+divulgação
+
+\* Original da factura e do recibo ou cópia do documento bancário comprovativo
+
+do pagamento das despesas
+
+\* Outros
+
+elementos
+
+(Marcar com um x os elementos apresentados e na, quando não aplicável)
+
+Declaro, ainda, sobre compromisso de honra, que o presente processo não será objecto
+
+de apoio por qualquer outro programa de natureza idêntica.
+
+Data
+
+\_\_\_\_\_/\_\_\_\_\_/\_\_\_\_
+
+\_
+
+Assinatura \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ \_

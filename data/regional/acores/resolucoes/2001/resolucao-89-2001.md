@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '500'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-028-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2001-028-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/89-2001-31062310
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/89-2001-31062310
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-028-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c827c9d9ee9ff924d43232c03cd523bfa66f6ceb9b5207e9459e07111cbf1566
+  source_sha256: 81ed4855c71bb72dbd7dd217503e3d0a9d99a1c7a6bd59eec64d1aee4d09e28b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:55Z'
+  checked_at: '2026-12-23T01:23:17Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 89/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-028-S0.pdf)
+
+Considerando que a Região Autónoma dos Açores é proprietária dos lotes de terrenc do Parque Industrial da Ribeira Grande com os n.ºs 27, 44 e 45, respectivamente com as áreas de 580 mº, 9.770 m? e 14.600 m?, num total de
+
+24.950 mº, inscritos na respectiva matriz predial sob os artigos
+
+977.º, 994.º e 995.º da freguesia da Conceição, concelho da Ribeira Grande e descritos na Conservatória do Registo Predial da Ribeira Grande sob os n.ºs 00393/900615, 410//900615 e 411/900615 — freguesia da Conceição.
+
+Considerando que a Câmara Municipal da Ribeira Grande disponibilizou-se para assegurar a gestão do referido Parque Industrial, pretendendo, como contrapartida, a cedência, a título definitivo e gratuito, dos lotes de terrenos atrás referidos.
+
+Considerando, por último, que a Câmara Municipal da Ribeira Grande reúne as condições necessárias à gestão daquele Parque Industrial, tendo, por diversas vezes, participado, técnica e financeiramente, com o Governo Regional dos Açores na conservação e beneficiação do mencionado Parque Industrial.
+
+Assim, nos termos da alínea b) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, O Governo Regional resolve o seguinte:
+
+1. Autorizar a cedência, a título definitivo e gratuito, sob o regime jurídico do Decreto-Lei n.º 97/70, de 13 de Março, dos lotes de terreno do Parque Industrial da Ribeira Grande, propriedade da Região Autónoma dos Açores, com os n.ºs 27,44 e 45, respectivamente com as áreas de 580 m?, 9.770 m? e 14.600 mê, num total de 24.950 m?, atrás descritos, como contrapartida pelo facto da Câmara Municipal da Ribeira Grande passar a gerir o referido Parque Industrial.
+
+2. Os terrenos em causa regressam ao património da Região Autónoma dos Açores se a Câmara Municipal da Ribeira Grande deixar de gerir o Parque Industrial em causa ou deixar de cumprir qualquer das condições a que se obriga com a assunção da gestão do Parque Industrial.
+
+3. O auto de cessão será elaborado pela Direcção de Serviços do Património, o qual constitui título bastante para a realização dos necessários registos.
+
+Aprovada em Conselho do Governo, Ponta Delgada, 29 de Junho de 2001.- O Presidente do Governo, Carlos Manuel Martins do Vale César.

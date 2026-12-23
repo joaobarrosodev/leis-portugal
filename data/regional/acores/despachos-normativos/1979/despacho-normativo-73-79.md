@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '185'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1979-022-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1979-022-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/73-1979-31000684
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/73-1979-31000684
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1979-022-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:15:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6f38bd97d0e20cb89973e5668de3988dee285150f9cf533dbe2736a725110100
+  source_sha256: 1b0b91764198703a8ddc120c41a75f8211a61fe9d044e8a5311e9906d66e28af
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:15:55Z'
+  checked_at: '2026-12-23T01:22:44Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 73/79
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1979-022-S0.pdf)
+
+Há que divulgar o mais possível, para conveniente salvaguarda dos utentes dos automóveis ligeiros de passageiros de aluguer, os preços gerais em vigor nesta modalidade de transporte público. -
+
+Recentemente tomou-se uma medida neste sentido, relativa à afixação no para-brisas dos preços-base (quilómetro e minimo de cobrança); mas poderá ir-se um pouco mais longe, tornando obrigatoriamente mais acessível “aos utentes o esquema geral que define o cálculo do custo do serviço.
+
+Nestes termos, ao abrigo do disposto no art.º 15.º do
+
+Regulamento de Transportes em Automóveis, aprovado pelo Decreto n.º 37272, de 31 de Dezembro de 1948, determino o seguinte:
+
+1 — Além da tabela de preços e dos deveres dos condutores, referida no art.º 30.º do citado Regulamento, na Região Autónoma dos Açores os automóveis ligeiros de aluguer ara O transporte de passageiros devem ter també: bem patente na zona do assento posterior uma cópia da mesma tabela de preços; para o efeito devem ser utilizadas ou as costas dos assentos da frente ou os paineis traseiros interiores;
+
+2 — Esta cópia da tabela de preços será fornecida pela Direcção Regional de Transportes Terrestres. '
+
+Secretaria Regional dos Transportes e Turismo, 20 de Julho de 1979. — O Secretário Regional dos Transportes e Turismo, Manuel António Meireles Martins Mota
+
+DD qa ado as ES a ta CER a Ven A [E a a]

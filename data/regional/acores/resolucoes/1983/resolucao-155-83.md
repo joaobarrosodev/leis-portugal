@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '281'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-035-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1983-035-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/155-1983-30979509
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/155-1983-30979509
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-035-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:00:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f54bfbdb6290f9d16d66bd65b5a2afc4562ad749c24953770c007034a7a8c1b3
+  source_sha256: d5397350a0a28117e7ac5562df74d5ce7020b35cb6243e4b038d251fb47ef78e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:00:51Z'
+  checked_at: '2026-12-23T01:22:48Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 155/83
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1983-035-S0.pdf)
+
+Considerando que constitui atribuição do Serviço Regional do Açúcar e do Álcool, SRA, nos termos da alínea a) do artigo 2.º do Decreto Regional n.º 14/79/A, de 16de Agosto, assegurar o abastecimento de açúcar à Região;
+
+Considerando que para garantir o regular abastecimento de açúcar, o Serviço Regional do Açúcar e do Álcool procedeu à aquisição de 2.000 toneladas de ramas, ao abrigo da alínea b) do artigo 2.º do citado diploma, e bem assim à aquisição da beterraba que foi contratada ao abrigo do Despacho Normativo n.º 131/82, de 17 de Setembro;
+
+Considerando que para a aquisição de ramas de beterraba são necessários avultados meios financeiros para os quais o SRA não tem disponibilidades;
+
+Considerando ainda a necessidade que o SRA tem de proçeder ao pagamento à Sinaga dos custos variáveis, resultantes da transformação das ramas e da beterraba, de acordo com o contrato estabelecido entre o SRAe Sinaga;
+
+O Govemo, reunido no dia 1 de Setembro de 1983 resolve:
+
+Autorizar o Serviço Regional do Açúcar e do Álcool, a contrair um empréstimo bancário no montante de
+
+375.000 contos e repartido da seguinte forma:
+
+— 75.000 contos destinados à aquisição de 2.000 toneladas de ramas;
+
+— 170.000 contos destinados aos encargos da campanha da heterraba de 1982/1983;
+
+— 130.000 contos destinaaos ao pagamento dos custos de laboração devidos à SINAGA e resultantes de contrato celebrado entre esta e o Govemo através da Secretaria Regional do Comércio e Indústria.
+
+Aprovada em Conselho, em 1 de Setembro de 1983.
+
+— O Presidente do Govemo Regional, João Bosco Mota Amaral.

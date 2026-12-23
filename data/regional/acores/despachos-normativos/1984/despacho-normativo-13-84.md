@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '31'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-003-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1984-003-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/13-1984-30966282
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/13-1984-30966282
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-003-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:14:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: fd9eb097471bf5a0233aef5dbdc3fc82811f285c28cc305d84984f6f9b7b6f48
+  source_sha256: 9938e5fce2bc33388751e182aa0dc36c8a50f9c5da1763cbfabfef15cad46401
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:14:00Z'
+  checked_at: '2026-12-23T01:22:48Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 13/84
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1984-003-S0.pdf)
+
+Considerando o teor do parecer da Procuradoria-Geral da República, processo nº 165/82, livro nº 62, publicado no Diário da República, Il Série, nº 147, de 29 de Junho de 1983, e que versa sobre a contagem de tempo de serviço para efeitos de antiguidade, prevista no Decreto-Lei nº 90/72, de 18 de Março;
+
+Considerando que o entendimento expresso no referido parecer é o mais adequado com o sentido das disposições legais vigentes e a natureza da licença para férias,
+
+Considerando que a homologação do parecer em causa por Sua Excelência o Ministro da Justiça somente obriga os serviços dependentes do respectivo ministério;
+
+Considerando que importa estabelecer idêntica orientação para os serviços da Administração Regional Autónoma dos Açores:
+
+Determina-se que, para efeitos do desconto previsto na alínea b), do nº 1, do artigo 1º do Decreto-Lei nº 90/72, de 18 de Março, as ausências do serviço dos funcionários e agentes da Administração Regional Autónoma dos Açores para gozo da respectiva licença para férias não têm a natureza de faltas justificadas, pelo que não são relevantes para o cômputo dos trinta dias previsto no citado preceito.
+
+Presidência do Governo e Secretaria Regional da Administração Pública, 20 de Janeiro de 1984. — O Presidente do Governo Regional, João Bosco Mota Amaral. — O Secretário Regional da Administração Pública, Carios Henrique Botelho Neves.
+
+e———eemma
+
+mam]

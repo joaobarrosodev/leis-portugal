@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '393'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-016-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-016-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/111-1998-31012192
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/111-1998-31012192
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-016-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:16:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 2e479b2f66483d4b0eec41a0d223d101471fbe15e0d69e2adc94ac08435939a9
+  source_sha256: 41905db54ac7889877fec112b1d53b45d5563bbc44ec5923a6176a5de18c394f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,77 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:16:41Z'
+  checked_at: '2026-12-23T01:23:10Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 111/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-016-S0.pdf)
+
+Montantes máximos
+
+de 16 de Abril
+
+Realização de diagnósticos 3 000 000800 Considerando a elevada densidade do coelho bravo que
+
+Reforço do sistema de qualidade 7 000 000800 se verifica, actualmente, na ilha Graciosa;
+
+Obtenção formal da certificação 2 000 000800 Considerando a tendência para, nos meses de Março, Abril e Maio, verificar-se um aumento significativo da população
+
+Anexo IH destes animais, o que poderá comprometer decisivamente a
+
+. vo viabilidade das culturas de Primavera;
+
+A que sé refere o artigo 48.º, n.º 2 Considerando que o Calendário Venatório desta ilha,
+
+aprovado pela Portaria n.º 54/97, de 10 de Julho, se revela insuficiente para, em algumas zonas, evitar a interferência do coelho no normal desenvolvimento das referidas produções agrícolas;
+
+Considerando o interesse e a necessidade de salvaguardar os investimentos realizados na agricultura local;
+
+Assim, ao abrigo do n.º 7 do artigo 13.º da Portaria n.º 8/194, de 21 de Abril, determino o seguinte:
+
+15000 000800
+
+Diagnóstico global da
+
+empresa e plano de acção
+
+Estudos de diagnóstico ou
+
+auditorias
+
+Sistemas de informação e
+
+gestão
+
+10000 000800
+
+Empresas agro-alimentares
+
+1- Fica permitida a caça ao coelho, todos os dias, com uso de candeio, até 30 de Junho do corrente ano.
+
+2 - Este método de caça não poderá ser aplicado nos Núcleos Florestais da Caldeira e Serra Branca, bem como nos terrenos do interior da ilha, de acordo com a seguinte delimitação:
+
+Canada do Sul, Tanque, Caminho do Gretão,
+
+Caminho da Serrinha, Pedras Brancas, Estrada
+
+Nova, Limeira e Estrada Regional n.º 1.
+
+3- O presente despacho normativo entra imeditamente
+
+em vigor.
+
+30 de Março de 1998. - O Secretário Regional da Agricultura, Pescas e Ambiente, Fernando Rosa Rodrigues
+
+Lopes.

@@ -24,12 +24,14 @@ publication:
   series: I
   supplement: null
   pages: '349'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-029-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1985-029-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +50,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/93-1985-30980091
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/93-1985-30980091
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-029-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:14:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 10fc5b8c7eeb08741ce385ddad6143eff29c07f98a439d7d03f13cc7adfd1f85
+  source_sha256: 1889e7e5dc4c1103bd376b5d2c6d93e9c1d9f89854a7d99748b1b7f97f474ec4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +76,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:14:43Z'
+  checked_at: '2026-12-23T01:22:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 93/85
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1985-029-S0.pdf)
+
+Terminada a «Feira Regional — Açores 85 — Agricultura — Indústria — Ambiente», e considerando a necessidade de finalizar os trabalhos do recinto da mesma e de organizar um sistema de protecção à zona onde a Feira está instalada, determina-se o seguinte:
+
+1. A Comissão Permanente nomeada pelo Despacho Normativo nº. 266/84, de 26 de Dezembro, continuará em funções, cabendo-lhe apresentar um plano dos trabalhos ainda a executar no recinto da Feira por forma a completar as instalações até à próxima Feira Regional a efectuar em S.Miguel.
+
+2. À Comissão Permanente deverá também apresentar uma proposta no sentido de resolver a situação relativa à protecção das instalações, assim como uma proposta de regulamento de utilização dessas mesmas instalações por outras entidades públicas ou privadas.
+
+Secretarias Regionais da Agricultura e Pescas, de Comércio e Indústria e do Equipamento Social, 15 de
+
+UR TA O
+
+Julho de 1985. — O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima. — O Secretário Regional do Comércio e Industria, António da Costa Santos. — O Secretário Regional do Equipamento Social, Germano da Silva Domingos.
+
+———— me
+
+e e eee em ee mr
+
+\=D] mm

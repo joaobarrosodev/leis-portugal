@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '998'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-031-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-031-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/99-2003-31148363
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/99-2003-31148363
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-031-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ff4c680b7a0badcb489972900ca47246aac91498e62daa96baaeccb20c228d37
+  source_sha256: 2fd6c406020dfdf926dde94cd23f960baacf6eadbdcadf09d1fb9036cf2f808d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:42Z'
+  checked_at: '2026-12-23T01:23:21Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 99/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-031-S0.pdf)
+
+Considerando que, através dos n.ºs 4 a 8 da Resolução n.º 75/98, de 2 de Abril, foi autorizada a cedência, a título precário e gratuito, à Agespi – Associação para a Gestão do Parque Industrial da Ilha Terceira, das parcelas de terreno afectas a esse Parque Industrial, sito à freguesia do Cabo da Praia, concelho da Praia da Vitória, inscritas na respectiva matriz predial sob os artigos rústicos 91.º, 1760.º a 1763.º, 1970.º, 176.º, 1798.º, 201.º, 191.º, 192.º, 198.º e 1611.º e descritas na Conservatória do Registo Predial da Praia da Vitória, sob os n.ºs 32048, 30128, 30129, 30425, 30130, 32500, 737, 32499, 4206, 1027, 32529, 31716 e 31715;
+
+Considerando que se torna necessária a constituição do direito de superfície sobre as parcelas atrás referidas a favor da Agespi;
+
+Assim, nos termos da alínea b) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1. Autorizar a constituição do direito de superfície a favor da Agespi – Associação para a Gestão do Parque Industrial da Ilha Terceira, sobre as parcelas de terreno que integram o Parque Industrial da Ilha Terceira, inscritas na matriz predial rústica da freguesia do Cabo da Praia, concelho da Praia da Vitória, sob os artigos 91.º, 1760.º, 1761.º, 1762.º, 1763.º, 1970.º, 176.º, 1798.º, 201.º, 191.º, 192.º, 198.º e 1611.º e descritos na Conservatória do Registo Predial da Praia da Vitória sob os n.ºs 32048, 30128, 30129, 30425, 30130, 32500, 737, 1066, 1052, 1027, 1067, 1054 e 1053, respectivamente.
+
+2. O direito de superfície é constituído por um prazo de cinquenta anos, findo o qual, salvo se a Região Autónoma dos Açores necessitar das parcelas de terreno em causa para fins de interesse público, poderá ser prorrogado por períodos de dez anos, desde que a Agespi – Associação para a Gestão do Parque Industrial da Ilha Terceira não renuncie expressamente a tal prorrogação.
+
+3. O direito de superfície é atribuído à Agespi mediante o pagamento de uma receita anual de 2% da receita bruta obtida com a gestão e exploração do Parque Industrial da Ilha Terceira, entendendo-se por receita bruta todas as receitas provenientes da aplicação do tarifário a ser aprovado pelo Governo Regional dos Açores ou entidade que por ele for designada, ficando a Agespi isenta do pagamento da quantia atrás referida nos dois primeiros anos após a constituição do direito de superfície.
+
+4. Delegar no Secretário Regional da Presidência para as Finanças e Planeamento competência para
+
+aprovar a minuta do respectivo contrato.
+
+5. São revogados os n.ºs 4 a 8 da Resolução n.º 75/98, de 2 de Abril.
+
+Aprovada em Conselho do Governo Regional, Ponta Delgada, 10 de Julho de 2003. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

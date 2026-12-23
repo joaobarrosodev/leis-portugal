@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '209'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-011-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1993-011-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/10-1993-30923358
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/10-1993-30923358
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-011-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:39:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: fab6779ab03327e6ab9b8a76e73744a9d41d52d80cbd32cad6f2cb59d9441f86
+  source_sha256: 16320c75091660910bc499f1bcfd0b1b150db0588dcbb70a425200a3e7272825
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +73,77 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 3
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:39:56Z'
+  checked_at: '2026-12-23T01:23:01Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 10/93
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1993-011-S0.pdf)
+
+Considerando que é essencial assegurar o funcionamento do posto de turismo da ilha de Santa Maria, emconformidade como movimento diário de passageiros no aeroporto da ilha;
+
+Considerando que o horário normal de trabalho em vigor é inadequado para esse efeito, impondo-se, portando, a aprovação de horários específicos, aplicáveis aos funcionários, agentes ou trablhadores abrangidos pelo regime geral do direito laboral, afectos ao referido posto;
+
+Manda o Governo da Região Autónoma dos Açores pelos Secretários Regionais da Administração Interna, das Finanças e Planeamento e do Turismo e Ambiente e ao abrigo do disposto nos n.ºs 2 e 3 do artigo 11.º do Decreto-Lei n.? 187/188, de 27 de Maio, o seguinte:
+
+###### Artigo 1.º
+
+São aprovados os horários de trabalho específicos seguintes, aplicáveis aos funcionáros, agentes ou trabalhadores abrangidos pelo regime geraldo direito laboral, afectos ao posto de turismo de Santa Maria, da direcção regional de Turismo.
+
+a) Meses de Abril a Outubro, inclusivé:
+
+- 07h00- 10h30
+
+16h30 - 20h00
+
+09h00 - 11h30
+
+13h00 - 17h30
+
+2.ºfeira...
+
+5.8 feira... e rerereeseereecererererresa 07h00 - 10h30 16h00 - 19h30
+
+6 feira........... sistem 09h00 - 12h30
+
+16h00 - 19h30
+
+b) Meses de Novembro a Março, inclusivé:
+
+2 feira... srererserererrererereerenes 07h00 - 10h30 15h00 - 18h30
+
+3H feira.....geereremererereererererararena 09h00 - 12h30 14h00 - 17h30
+
+4 feira... ssrereeeerereecerererreros 09h00 - 12h30 16h30 - 20h00
+
+5.º feira... rsrereeseneeresensenersares 07h00 - 10h30 16h30 - 20h00
+
+6. feira... rrerereerererereeeses 09h30 - 12h30
+
+16h00 - 20h00
+
+###### Artigo 2.º
+
+Por despacho do director regional de Turismo, os horários estabelecidos no artigo anterior poderão ser ajustados aos horários dos vôos da empresa de transporte aéreo que assegura as ligações ao Aeroporto de Santa Maria, sendo vedada a tixação da duração diária de trabalho em mais de sete horas ou de períodos contínuos de trabalho superiores a quatro horas.
+
+###### Artigo 3.º
+
+Este diploma entra em vigor no dia seguinte ao da sua publicação.
+
+Secretarias Regionais das Finanças, Planeamento e Administração Pública e do Turismo e Ambiente.
+
+Assinada em 18 de Janeiro de 1993.
+
+O Secretário Regional das Finanças, Planeamento e Administração Pública, Gualter José Andrade Furtado. - O Secretário Regional do Turismo e Ambiente, Eugénio Manuel Pereira Leal.

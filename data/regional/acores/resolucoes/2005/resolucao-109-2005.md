@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '645'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-027-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-027-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/109-2005-31271247
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/109-2005-31271247
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-027-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: fb212aa95c64269dedcfa50f968cc6f65084a3ddd9591009405ef0db89f74e5e
+  source_sha256: db8d3ed3765cf6d149c3a59c8630c50c5521aa0c28c201ecc5fbf72c3831373a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:10Z'
+  checked_at: '2026-12-23T01:23:23Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 109/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-027-S0.pdf)
+
+A área do Vulcão dos Capelinhos apresenta-se hoje unicamente como percurso turístico, ruína de uma vivência e memória de um fenómeno natural ocorrido há quase meio século, sem qualquer elemento interpretativo capaz de explicitar o que o olhar capta.
+
+Considerando que a erupção e as suas consequências, importante momento histórico e de compreensão da formação deste arquipélago, deverão ser exaltadas numa intervenção que preencha a lacuna existente.
+
+Considerando a necessidade de transformação do farol e área envolvente com o intuito de instalar um centro de interpretação, o qual preservando a ruína, recupere paisagisticamente a zona, sacralizando a imagem actual e proporcionando a compreensão de todas as fases, desde a construção do farol até aos dias de hoje.
+
+Assim, nos termos das alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo, o Conselho do Governo resolve:
+
+1. Autorizar a abertura de um concurso público para adjudicação da empreitada de “Requalificação do Farol dos Capelinhos – Centro de Interpretação -
+
+- ilha do Faial», com o preço base de € 2.038.068,33 (dois milhões, trinta e oito mil e sessenta e oito euros e trinta e três cêntimos) e com o prazo de execução de 550 dias, nos termos do disposto nos artigos 4.º e 17.º do Decreto-Lei n.º 197/99, de 8 de Junho, e nos n.os 1 e 2 do artigo 47.º e nos n.os 1 e 3, alínea
+
+a), do artigo 48.º do Decreto-Lei n.º 59/99, de 2 de Março, conjugados com a alínea e) do artigo 9.º do Decreto Legislativo Regional n.º 8/2005/A, de 20 de Maio.
+
+2. Delegar competências na Secretária Regional de Ambiente e do Mar para aprovar o Processo de Concurso, nomear o Júri do mesmo e proceder à audiência prévia dos concorrentes, bem como para praticar todos os restantes actos atinentes a este procedimento que, nos termos da lei, sejam cometidos à entidade adjudicante, com excepção da adjudicação.
+
+3. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Santa Cruz da Graciosa, em 21 de Junho de 2005. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

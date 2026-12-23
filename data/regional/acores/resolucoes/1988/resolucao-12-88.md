@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '41'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-006-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1988-006-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/12-1988-30933605
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/12-1988-30933605
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-006-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e6fcf09c4c4ce56c5f8c7b48eef13b5baba75da9304081bcf76297df5e48f8c8
+  source_sha256: 4fdd6c41f45a661337fd96bc590e923fcf30ab3323bf2288cf4730e38ae189f8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:46Z'
+  checked_at: '2026-12-23T01:22:54Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 12/88
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1988-006-S0.pdf)
+
+Considerando que, o cargo de Adjunto do Inspector recenteriente criado pelo Decreto Regulamentar Regional nº.32/87/A, de 19 de Novembro, diploma que reestrutura a Inspecção Regional de Bombeiros, é equiparado a chefe de divisão ecoadjuva o Inspector Regional de Bombeiros, sendo o seu substituto legal;
+
+Considerando a impossibilidade de se dar cumprimento ao preceituado na alínea b) do número 2 do artigo 2º. do Decreto Regional nº. 9/80/A, de 5 de Abril;
+
+Considerando, ser da maior conveniência para o serviço que O recrutamento para aquele cargo se faça de entre funcionários que reúnam larga experiência nas áreas de inspecção formação profissional, organização, instalação e equipamento dos corpos de bombeiros;
+
+Nestes termos, o Governo resolve, ao abrigo do número 4 do artigo 2º. do Decreto Regional nº.
+
+9/80/A, de S de Abril, o seguinte:
+
+- Alargar a área de recrutamento para O lugar de Adjunto do Inspector da Inspecção Regional de Bombeiros dos Açores a técnicos superiores, técnicos e técnicos auxiliares principais da Administração Regional, que possuam comprovadaexperiência nos domínios de inspecção profissional, organização, instalação e equipamento dos corpos de bombeiros, e que desempenhem funções nessas áreas há pelo menos cinco anos.
+
+Aprovada em Conselho, Horta, 20 de Janeiro de 1988. O Presidente do Governo, João Bosco Mota Amaral.

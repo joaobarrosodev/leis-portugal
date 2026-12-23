@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '554'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-035-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1993-035-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/43-1993-30923997
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/43-1993-30923997
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-035-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:39:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: bdac0f9a91a9e02054ddf36cde28e2f563dd475d43eb8fad7aba9828f4ae2db3
+  source_sha256: 02f1dc79aeacbd34ccd6069f9a53630dd094213d19e1b60207948b54bf15080a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:39:59Z'
+  checked_at: '2026-12-23T01:23:02Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 43/93
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1993-035-S0.pdf)
+
+Considerando o Decreto Regulamentar Regional nº 14/I93/A, de 31 de Julho, o qual veio estabelecer o regime de apanha de moluscos univalves em todas as ilhas e ilhéus dos Açores;
+
+Considerando que o referido diploma remete para portaria do Secretário Regional da Agricultura e Pescas a fixação das condições de apanha sem fins comerciais;
+
+Assim, manda o Govemo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Pescas, ao abrigo do disposto na alínea c) do artigo 11.2 do Decreto Regulamentar Regional n.º 14/93/A, de 31 de Julho, o seguinte:
+
+1.º A captura de moluscos univalves sem fins comerciais é permitida nas seguintes condições:
+
+a) Só pode incidir sobre lapa mansa e apenas na zona entre marés, com as limitações respeitantes às zonas, período de defeso e tamanhos mínimos fixados, respectivamente, nos artigos 4.2, 5.2, 62 e 72 do Decreto Regulamentar Regional n£ 14/!93/A, de 31 de Julho;
+
+b) Apenas pode ser efectuada aos sábados, domingos e feriados;
+
+c) Não pode exceder um kg, de lapas por dia e por apanhador.
+
+2º O presente diploma entra em vigor no dia seguinte ao da sua publicação.
+
+Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 20 de Agosto de 1993.
+
+O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.

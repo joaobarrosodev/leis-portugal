@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '964'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-045-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-045-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/156-2005-31282447
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/156-2005-31282447
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-045-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 336e9685a2ee67a8f72d478781c1fa52497f682ecde5b86a84a85cd03bd71054
+  source_sha256: a62b649332e0f4e27f220380584bd5005abc716cb83f4c53a8210c7cca26a597
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,63 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:14Z'
+  checked_at: '2026-12-23T01:23:24Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 156/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-045-S0.pdf)
+
+A Resolução n.º 183/2002, de 7 de Novembro, determinou a elaboração dum plano sectorial para o turismo regional (POTRAA);
+
+Considerando que deve ser actualizada a composição da Comissão Mista de Coordenação então criada, em função das importantes alterações entretanto verificadas na estrutura departamental do Governo Regional, bem como o prazo de conclusão do referido Plano;
+
+Assim, nos termos da alínea z) do artigo 60.º do Estatuto Político-Administrativo, o Conselho do Governo resolve:
+
+1. Prorrogar o prazo estabelecido no n.º 1 da Resolução n.º 183/2002, de 7 de Novembro, até 31 de Dezembro de 2005;
+
+2. Determinar que a Comissão Mista de Coordenação, prevista no n.º 5 da Resolução n.º 183/2002, de 7 de Novembro, passa a integrar representantes dos seguintes órgãos e entidades:
+
+a) Departamento do Governo Regional competente em matéria de finanças, planeamento e administração local;
+
+b) Departamento do Governo Regional competente em matéria de educação e ciência;
+
+c) Departamento do Governo Regional competente em matéria de habitação e obras públicas;
+
+d) Departamento do Governo Regional competente em matéria de turismo;
+
+e) Departamento do Governo Regional competente em matéria de assuntos sociais;
+
+f) Departamento do Governo Regional competente em matéria de agricultura e florestas;
+
+g) Departamento do Governo Regional competente em matéria de ambiente e mar;
+
+h) Instituto Regional de Ordenamento Agrário;
+
+i) Associação de Municípios da Região Autónoma dos Açores;
+
+j) Universidade dos Açores;
+
+k) Câmara do Comércio e Indústria dos Açores;
+
+l) Federação Agrícola dos Açores;
+
+m) Organizações não governamentais de ambiente;
+
+n) Outras entidades cuja participação o membro do Governo Regional competente em matéria de turismo considere relevante.
+
+3. Atribuir a Presidência da Comissão Mista de Coordenação ao representante do departamento do Governo Regional competente em matéria de turismo.
+
+4. Determinar que a presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Vila do Porto – Santa Maria, em 26 de Outubro de 2005. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

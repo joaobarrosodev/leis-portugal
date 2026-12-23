@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '2399'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-128-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2008-128-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/60-2008-31544792
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/60-2008-31544792
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-128-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ddb0bd687d56ca06ea3b1fc6a90812550cf511a6a01598b09c7a9053e1643895
+  source_sha256: 27a019274b3fa93ac37d7c5d36ad398e83664e4f9ec8ecede7082b0e80a2f9f1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,51 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:26Z'
+  checked_at: '2026-12-23T01:23:26Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 60/2008
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2008-128-S0.pdf)
+
+Pela Decisão C (2007) 6162, de 4 de Dezembro de 2007, da Comissão Europeia, foi aprovado o Programa de Desenvolvimento Rural da Região Autónoma dos Açores 2007-2013,
+
+abreviadamente designado por PRORURAL, que contempla os apoios a atribuir no âmbito do Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER);
+
+O PRORURAL inclui no Eixo 2: “Melhoria do Ambiente e da Paisagem Rural”, a Medida 2.2.:
+
+“Pagamentos Agro-Ambientais e Natura 2000” que integra uma Intervenção destinada a apoiar a Agricultura Biológica na Região, já tendo decorrido o período de candidaturas para o ano
+
+Considerando que a Portaria nº 28/98, de 9 de Julho, alterada pela Portaria nº 61/2006, de 6 de Julho, estabelece o regime de ajudas à agricultura conduzida segundo métodos de produção biológica, e que esta se destinava a colmatar a lacuna existente nos anteriores programas regionais de âmbito comunitário;
+
+Considerando que estas ajudas passaram a estar enquadradas no apoios concedidos no âmbito do FEADER, importa agora revogar a Portaria nº 28/98, de 9 de Julho;
+
+Assim, ao abrigo do disposto na alínea a) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e do artigo 14º do Decreto Regulamentar Regional n.º
+
+38-A/2004/A, de 11 de Dezembro, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Florestas, o seguinte:
+
+###### Artigo 1.º
+
+É revogada a Portaria n.º 28/98, de 9 de Julho, com as alterações introduzidas pela Portaria n.º 61/2006, de 6 de Julho.
+
+###### Artigo 2.º
+
+O presente diploma entra em vigor no dia seguinte ao da sua publicação.
+
+Secretaria Regional da Agricultura e Florestas.
+
+Assinada em 2 de Julho de 2008
+
+O Secretário Regional da Agricultura e Florestas, Noé Venceslau Pereira Rodrigues.

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '431'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-031-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-031-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/150-1997-30909147
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/150-1997-30909147
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-031-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6718c85a5ef79b3bc4f313a9de8818161930deeb2c45de0d156b6eb338428c34
+  source_sha256: fe41785d765b50c5090c430e707f1a4de71e112255566d5b9569598da2f46ec2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:06Z'
+  checked_at: '2026-12-23T01:23:09Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 150/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-031-S0.pdf)
+
+Considerando que o Concelho da Povoação foi, dos mais afectados pelos temporais de Dezembro passado, o que obrigou a um grande esforço de investimento por parte da autarquia;
+
+Considerando que as obras de reconstrução levadas a efeito pela Câmara Municipal da Povoação nestes primeiros meses de 1997 têm sido, fundamentalmente, em regime de administração directa; .
+
+Considerando que, até ao momento, estas obras de reconstrução em regime de administração directa atingem o montante de 111 mil contos;
+
+Considerando que foi disponibilizada pelo Govemo Regional à Câmara Municipal da Povoação uma comparticipação extraordinária de 270 mil contos, a ser utilizada em projectos de investimento no âmbito do PEDRAA II;
+
+Considerando que a Câmara Municipal da Povoação solicitou ao Governo Regional a substituição daquele “plafont”
+
+de comparticipação por um financiamento a fundo perdido, como forma de obviar as dificuldades de tesouraria que está a ter;
+
+Assim, e no uso das faculdades conferidas pelo artigo 56.º, alíneas h) e o) do Estatuto Político-dministrativo da Região Autónoma dos Açores, o Governo resolve:
+
+Atribuir à Câmara Municipal da Povoação a importância de 80 mil contos, a fundo perdido, para financiamento parcial dos investimentos de reconstrução já levados a efeito pela autarquia em regime de administração directa, verba esta a assumir pela dotação inscrita no programa
+
+31 - “Auxílio de emergência para catástrofes” em substituição do “plafont” de 270 mil contos, que lhe tinha sido atribuído no âmbito do PEDRAA II.
+
+Aprovada em Conselho do Governo Regional, Povoação, 4 de Julho de 1997.- O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

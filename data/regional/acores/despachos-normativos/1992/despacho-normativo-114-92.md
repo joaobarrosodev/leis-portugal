@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '503'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-025-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1992-025-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/114-1992-30932306
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/114-1992-30932306
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-025-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5f3a57e23beb2e47e7af1e0c1fa7e4f389aa45819335588cc90b0369fb2a6446
+  source_sha256: b037370bbbe0853777d8b5b2e112016d4b8ac3e51a73535e6f94234149844eb3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:24Z'
+  checked_at: '2026-12-23T01:23:00Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 114/92
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1992-025-S0.pdf)
+
+Considerando que a educação permanente integra etapas da formação, da educação de jovens e adultos;
+
+Considerando que o ensino recorrente se apresenta como uma segunda oportunidade de educação para os que dela não usulruiram em idade própria;
+
+Considerando que o ensino recorrente compreende como níveis, o ensino básico e o ensino secundário nos termos da Lei de Bases do Sistema Educativo;
+
+Considerando que importa assegurar aos jovens e adultos da Região uma educação equivalente aos nove anos de escolaridade obrigatória;
+
+Determino:
+
+1- É criado, em regime de experiência, o 3.º ciclo do ensino básico nocturno por unidades capitalizáveis.
+
+2 - Esta experiência funcionará, no ano lectivo de 1992/93 nas seguintes escolas:
+
+Escola Preparatória C+S de Lajes do Pico
+
+Escola Preparatória C+S de Santa Cruz da Graciosa Escola Secundária Antero de Quental
+
+3 - Os planos curriculares e as normas regulamentadoras do funcionamento do 3.º ciclo do ensino básico nocturno por unidades capitalizáveis são as constantes no Despacho Normativo n.º 42/88, de 15 de Junho e demais legislatura complementar.
+
+27 de Maio de 1992, - O Secretário Regional da Educação e Cultura, Aurólio Henrique Silva Franco da Fonseca.

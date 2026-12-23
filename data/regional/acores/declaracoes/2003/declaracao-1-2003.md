@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '62'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-003-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-003-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/1-2003-31114756
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/1-2003-31114756
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-003-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:05:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3655f82e6691432ab31b788252e9e88b767298d873da09833795302df6b6f1a2
+  source_sha256: b8d121a173e4914ec7e79f019ca77710b3c77cbc699c7b1942bb221d42e17453
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:05:25Z'
+  checked_at: '2026-12-23T01:23:20Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Declaração n.º 1/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-003-S0.pdf)
+
+A Resolução n.º 186-B/2002, de 19 de Dezembro, que aprova os mecanismos de formação dos preços máximos de venda ao público dos óleos minerais vendidos na Região Autónoma dos Açores, publicada no Jornal Oficial, I série, n.º 51, suplemento, de 19 de Dezembro de 2002, p.1324 (2), contém uma incorrecção que se rectifica.
+
+Assim, no ponto 2.º, n.º 4, onde se lê:
+
+“ … à importação do produto e imposições aduaneiras (2,6% x CIF); “,
+
+deverá ler-se:
+
+“ … à importação do produto e imposições aduaneiras (2,06% x CIF ) ; ...”.
+
+9 de Janeiro de 2003. – O Director Regional da Ciência e Tecnologia, Henrique Schanderl.

@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '1150'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-067-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2011-067-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/65-2011-31804109
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/65-2011-31804109
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-067-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 2d28a16b9489d48e9cf087ad5daa38390c081a1889c45e9108f36dd7c0548d78
+  source_sha256: bea762cd1426b88ae80feb384fe860d3d54953c3038515de759ed32058100a33
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:39Z'
+  checked_at: '2026-12-23T01:23:31Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 65/2011
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2011-067-S0.pdf)
+
+A estratégia que está definida e a ser posta em prática no Turismo dos Açores, enquadrada nas orientações do Programa do X Governo dos Açores e do Plano para 2011, é a de que o trabalho a desenvolver durante o corrente ano é de importância decisiva junto dos seus principais mercados turísticos, quer com o objectivo de reforçar a sua imagem nesses mesmos mercados, quer com o objectivo de atenuar os efeitos da sazonalidade que ainda marca o sector.
+
+Assim, no uso dos poderes que lhe são conferidos pelas alíneas d) e e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e ao abrigo das disposições conjugadas, da alínea e) do n.º 1 e do n.º 2 do artigo 20.º e do artigo 22.º, ambos do Decreto Legislativo Regional n.º 34/2010/A, de 29 de Dezembro, da alínea a) do n.º 1 do artigo 16.º do Decreto Regulamentar Regional n.º 1/2011/A, de 26 de Janeiro, e ainda dos artigos 20º, número 1, alínea b), 36.º, 38.º e do n.º 1 do artigo 109.º do Código dos Contratos Públicos, aprovado pelo Decreto-Lei n.º 18/2008, de 29 de Janeiro, bem como do Decreto Legislativo Regional n.º 34/2008/A, de 28 de Julho, alterado e republicado pelo Decreto Legislativo Regional n.º 15/2009/A, de 6 de Agosto, o Conselho do Governo resolve:
+
+1- Delegar no Secretário Regional da Economia, com faculdade de subdelegação, nos termos do Código dos Contratos Públicos, a decisão de contratar a aquisição de serviços de Produção, Planeamento, Execução, Acompanhamento e Compra de Espaço para a Campanha de Promoção do Destino Açores.
+
+2- Delegar no Secretário Regional da Economia, com faculdade de subdelegação os poderes para:
+
+a) Aprovar as peças do procedimento e designar o júri do procedimento, bem como para praticar todos os demais actos que, nos termos da lei incumbam à entidade competente para a decisão de contratar;
+
+b) Proceder à adjudicação, de acordo com o relatório final do júri;
+
+c) Autorizar a correspondente despesa;
+
+d) Aprovar a minuta do contrato a celebrar e nele outorgar em representação da Região.
+
+3- Determinar que os encargos com a prossecução do objecto do referido contrato, no valor até € 10.000 000,00 (dez milhões de euros), serão integralmente suportados pelas dotações do Programa 10, Projecto 1, Acção 6, do Plano da Secretaria Regional da Economia, para o ano
+
+4- Revogar a Resolução n.º 10/2011, de 2 de Fevereiro.
+
+5- A presente Resolução produz efeitos à data da sua aprovação.
+
+Aprovada em Conselho do Governo Regional, em Angra do Heroísmo, em 4 de Abril de 2011.
+
+- O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

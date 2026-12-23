@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '2497'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-124-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2010-124-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/72-2010-31761239
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/72-2010-31761239
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-124-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9fc382b24ffd6cd307a4d2978f8fff8a87ab737ce0d2a00a1f4bf93b1ccc1f87
+  source_sha256: 45f20d36b054114051c80716ffa266422d4e6206d15bfede10ccaf2c0123bdc4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,189 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:43Z'
+  checked_at: '2026-12-23T01:23:30Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 72/2010
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2010-124-S0.pdf)
+
+O afastamento dos principais mercados com os quais a economia açoriana mantém relações comerciais; a reduzida dimensão e fragmentação do mercado regional, associado à limitada capacidade de produção das unidades produtivas açorianas; a especificidade e a qualidade dos produtos regionais; e o incentivo ao desenvolvimento das ilhas cujo tecido empresarial se apresenta mais frágil, contribuindo para a redução das suas desvantagens estruturais, promovendo o reforço da coesão económica, constituíram as condições objectivas que formataram os princípios e finalidades subjacentes à Portaria n.º 108/2009, de 31 de Dezembro.
+
+O Programa do X Governo dos Açores assume a renovação dessas prioridades ao perspectivar e modelar todas as políticas públicas de âmbito geral, incluindo as de natureza sectorial e os actos mais correntes da governação, em função das diferenças e disparidades relevantes entre as diversas parcelas do território regional, de modo a obter-se um equilíbrio nos resultados produzidos.
+
+Importa, por isso, continuar a aliar os incentivos públicos ao empreendorismo e à diversificação dos produtos regionais a mecanismos de compensação que assegurem níveis acrescidos de competitividade nos seus mercados de destino.
+
+Nestes termos, manda o Governo Regional dos Açores, pelo Secretário Regional da Economia, ao abrigo da alínea d) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o seguinte:
+
+1.º
+
+Sistema de apoio à promoção de produtos açorianos
+
+É instituído um sistema de apoio à promoção de produtos originários da Região Autónoma dos Açores, que tem por finalidade apoiar:
+
+a)O escoamento de produtos regionais;
+
+b)A concepção e execução de rótulos e embalagens;
+
+c)A participação dos produtos regionais em feiras, exposições e outros eventos de carácter promocional.
+
+d)A realização de campanhas e acções promocionais.
+
+2.º
+
+Produto originário da Região Autónoma dos Açores
+
+Consideram-se produtos originários da Região Autónoma dos Açores as mercadorias inteiramente obtidas e/ou produzidas na mesma ou que sofreram nos Açores a última transformação ou operação de complemento de fabrico substancial, economicamente justificada, efectuada numa empresa equipada para esse efeito, e que resulte na obtenção de um novo produto ou represente uma fase importante do fabrico, nas condições estabelecidas nos artigos 23.º e 24.º do Regulamento (CE) n.º 2913/92, do Conselho, de 12 de Outubro de
+
+3.º
+
+Condições de acesso
+
+1.Podem candidatar-se aos apoios previstos neste diploma todos os operadores económicos que satisfaçam, cumulativamente, os seguintes requisitos:
+
+a)Estar legalmente constituídos à data da apresentação da candidatura;
+
+b)Cumprir as condições legais necessárias ao exercício da respectiva actividade, nomeadamente em matéria de licenciamento;
+
+c)Possuir a situação regularizada face à administração fiscal e à segurança social;
+
+d)Serem consideradas PME´s, de acordo com a definição conferida pela legislação comunitária, para efeitos de benefício dos apoios financeiros previstos nas alíneas b) a d) do número 1.º
+
+2.As condições previstas no número anterior são objecto de verificação anual.
+
+4.º
+
+Despesas elegíveis
+
+Para efeitos da presente portaria, e nos termos do seu Anexo I, consideram-se despesas elegíveis:
+
+a)Despesas de transporte de produtos regionais das ilhas de Santa Maria, Graciosa, São Jorge, Pico, Flores e Corvo para as restantes ilhas do arquipélago e de todas as ilhas para o exterior da Região.
+
+b)Concepção e execução de rótulos e embalagens para a comercialização dos produtos no exterior.
+
+c) Participação em feiras, exposições e outros eventos de carácter promocional no exterior:
+
+a)Inscrição na feira ou exposição;
+
+b)Montagem do stand;
+
+c)Transporte dos produtos para exposição;
+
+d)Passagens aéreas, até ao máximo de duas pessoas por empresa e por evento;
+
+e)Estadia, até ao máximo de duas pessoas por empresa, durante o período de realização do evento.
+
+d)Realização de campanhas e acções promocionais no exterior:
+
+a)Jornais ou outras publicações, rádio, televisão ou outros órgãos de comunicação;
+
+b)Elaboração de vídeos, panfletos, cartazes ou outro tipo de material promocional.
+
+5.º
+
+Natureza e montante do apoio financeiro
+
+1.Os produtos regionais objecto de apoio, em função do mercado de comercialização, são os indicados no anexo I à presente portaria, da qual faz parte integrante.
+
+2.Os apoios financeiros previstos no n.º 1.º da presente portaria assumirão a forma de subvenção a fundo perdido, mediante a comparticipação sobre as despesas elegíveis, com a aplicação das seguintes taxas:
+
+a)90% para os operadores estabelecidos nas ilhas de Santa Maria, Graciosa, São Jorge, Pico, Flores e Corvo;
+
+b)75% para os operadores estabelecidos nas ilhas de São Miguel, Terceira e Faial, na comercialização de frutas, flores e plantas ornamentais;
+
+c)50% para os operadores estabelecidos nas ilhas de São Miguel, Terceira e Faial, na comercialização dos restantes produtos.
+
+3.O valor dos apoios financeiros a conceder por operador não poderão exceder os seguintes montantes:
+
+a)200.000,00 euros para os operadores estabelecidos nas ilhas de Santa Maria, Graciosa, São Jorge, Pico, Flores e Corvo, por um período de três anos;
+
+b)50.000,00 euros para os operadores estabelecidos nas ilhas de São Miguel, Terceira e Faial, por ano, ou 100.000,00 euros, no caso de cooperativas sedeadas naquelas ilhas.
+
+6.º
+
+Processo de candidatura
+
+1.Os formulários de candidatura, conforme modelo do anexo II à presente portaria, da qual faz parte integrante, podem ser obtidos electronicamente na página www.azores.gov.pt, na
+
+Direcção Regional de Apoio ao Investimento e à Competitividade ou nos Serviços de Ilha da Secretaria Regional da Economia.
+
+2.O processo de candidatura pode ser entregue na Direcção Regional de Apoio ao Investimento e à Competitividade, nos Serviços de Ilha da Secretaria Regional da Economia ou nos Postos de Atendimento ao Cidadão da RIAC - Rede Integrada de Apoio ao Cidadão, acompanhado dos seguintes documentos:
+
+a) Escoamento de produtos regionais:
+
+i)Factura de venda da mercadoria e documento bancário comprovativo do recebimento dos valores facturados ao cliente;
+
+ii)Original da factura e recibo da empresa transportadora ou cópia do documento bancário comprovativo do pagamento da despesa de transporte;
+
+iii)Conhecimento de embarque ou carta de porte aéreo e declaração de expedição internacional, quando aplicável;
+
+iv)Certificado de origem e salubridade emitido pelas autoridades regionais competentes, quando aplicável;
+
+v)Documento Aduaneiro Único (DAU), quando aplicável;
+
+vi)Manifesto de carga com identificação dos produtos objecto de apoio e respectivas quantidades, peso ou volume, quando aplicável.
+
+b) Concepção e execução de rótulos e embalagens:
+
+i)Original da factura e do recibo ou cópia do documento bancário comprovativo do pagamento das despesas;
+
+ii)Exemplar do rótulo e/ou embalagem.
+
+c) Participação em feiras, exposições e outros eventos de carácter promocional no exterior:
+
+i)Documento comprovativo da inscrição no evento;
+
+ii)Cópia das passagens aéreas e talão de embarque;
+
+iii)Original da factura e do recibo ou cópia do documento bancário comprovativo do pagamento das despesas.
+
+d) Realização de campanhas e acções promocionais.
+
+i)Cópia da revista, jornal, publicação, cartaz, panfleto ou outro material promocional;
+
+ii)Original da factura e do recibo ou cópia do documento bancário comprovativo do pagamento das despesas.
+
+3.Só serão aceites os documentos comprovativos das despesas suportadas desde que apresentados durante o período de um ano após a data da sua emissão.
+
+4.A Direcção Regional de Apoio ao Investimento e à Competitividade, poderá solicitar o envio de outros elementos, sempre que necessário, para melhor fundamentar o processo de candidatura.
+
+5.Sempre que as candidaturas não se encontrem devidamente instruídas, depois de solicitado o envio dos elementos em falta pela Direcção Regional de Apoio ao Investimento e à Competitividade, os candidatos deverão proceder à regularização do processo no prazo máximo de noventa dias, após a data da referida notificação, findo o qual o pedido de apoio será indeferido.
+
+7.º
+
+Acumulação de apoios financeiros
+
+É vedada a acumulação dos benefícios conferidos pela presente portaria com outros de natureza idêntica.
+
+8.º
+
+Revogação
+
+É revogada a Portaria n.º 108/2009, de 31 de Dezembro.
+
+9.º
+
+Entrada em vigor
+
+A presente portaria entra em vigor no dia seguinte à da sua publicação.
+
+Secretaria Regional da Economia.
+
+Assinada em 28 de Julho de 2010.
+
+O Secretário Regional da Economia, Vasco Ilídio Alves Cordeiro.
+
+Anexo I
+
+Anexo II

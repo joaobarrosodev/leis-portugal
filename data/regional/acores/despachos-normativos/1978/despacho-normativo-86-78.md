@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '364'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-031-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1978-031-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/86-1978-31008956
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/86-1978-31008956
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-031-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:16:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 31d3f9d188d64dbaade30c91b54da898e291f9aa34e111c26b79f6eab0b0cd15
+  source_sha256: f8f3f410162cc8328a6483cfdd71b92fd62196e33d0a41aa7310e9664ae7e500
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:16:28Z'
+  checked_at: '2026-12-23T01:22:44Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 86/78
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1978-031-S0.pdf)
+
+Considerando a exiguidade das receitas da colectividades e dos clubes desportivos regionais,
+
+Considerando a necessidade de se apoiar os que constituem um sector de saúde publica, e as actividades não lucrativas a que se dedicam,
+
+Considerando a necessidade de ser verificar o maior aproveitamento possível das instalações desportivas existentes na Região,
+
+Considerando ainda o teor-do despacho conjunto n.º 125/77 de 9 de Maio das' Secretarias de Estado da Juventude e dos Desportos e da Administração Escolar, determino que:
+
+A cedência das instalações desportivas escolares, ponderadas as possibilidades reais existentes em cada estabelecimento de ensino, não será onerada com taxas de utilização.
+
+Na sequência do despacho conjunto das Secretarias Regionais da Administração Pública e da Educação e Cultura de 24 de Outubro de 1977 à competência prevista no artigo 3.º do despacho n.º 125/77 é transerida para o Secretário Regional da Educação e Cultu-
+
+- Ta, para quem os Conselhos directivos e direcções escolares devem canalizar as solicitações apresentadas, devidamente informadas.
+
+Secretaria Regional da Educação e Cultura, 25 de Setembro de 1978. — O Secretário Regional da Educação e Cultura, José Guilherme Reis Leite.

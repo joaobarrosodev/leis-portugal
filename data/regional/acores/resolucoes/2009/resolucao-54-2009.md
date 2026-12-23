@@ -24,12 +24,13 @@ publication:
   series: I
   supplement: null
   pages: '695'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-041-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2009-041-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/54-2009-31591956
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/54-2009-31591956
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-041-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f77cfefc22275beb4ca0bec59909fa90826d14f1ea87348b7b5ee9cc22f2f53f
+  source_sha256: 5e35a09fea7ba863f58e8a0323fc4d5c112bcc91aca9607cf6b4e1bd6498af10
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +75,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:06Z'
+  checked_at: '2026-12-23T01:23:27Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 54/2009
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2009-041-S0.pdf)
+
+Considerando que a Região Autónoma dos Açores é proprietária de um prédio rústico com a área de 1.040,00 m2, sito à Canada do Atalho, em Rabo de Peixe e um prédio urbano na Rua do Rosário, nº. 35/37, igualmente em Rabo de Peixe;
+
+Considerando que os referidos prédios foram adquiridos através da então Secretaria Regional da Habitação e Equipamentos, e que esta propõe a cedência dos mesmos à Câmara Municipal da Ribeira Grande;
+
+Considerando, finalmente, o facto da Câmara Municipal da Ribeira Grande necessitar que os referidos prédios situados na Vila de Rabo de Peixe lhe sejam cedidos a, título definitivo e gratuito, para construção de um parque de estacionamento na Rua do Rosário, de modo a melhorar a circulação automóvel naquela Vila;
+
+Assim, no uso das competências que lhe são atribuídas pela alínea e) do nº. 1do artigo 90.º do Estatuto Político - Administrativo da Região Autónoma dos Açores, e do n.º 1 do artigo 7.º do Decreto Legislativo Regional nº. 11/2008/A, de 19 de Maio, o Conselho do Governo resolve:
+
+1. Autorizar a cedência, a título definitivo e gratuito, ao Município da Ribeira Grande, ao abrigo do disposto nos n.ºs 1, 2 alínea e) e n.º 3 do artigo 6.º do Decreto Legislativo Regional nº.
+
+11/2008/A, de 19 de Maio, do prédio rústico com a área de 1.040,00 m2, sito à Canada do
+
+Atalho, freguesia de Rabo de Peixe, concelho de Ribeira Grande, inscrito na matriz predial rústica sob o artigo 219 secção B, com o valor patrimonial de 105,35 €, e do prédio urbano com a área coberta de 96 m2 e descoberta de 200 m2, sito na Rua do Rosário, n.º 35/37, freguesia de Rabo de Peixe, concelho de Ribeira Grande, inscrito na matriz predial urbana sob o artigo n.º 607, com o valor patrimonial de € 830,82, ambos em fase de regularização registral;
+
+2. A cedência dos prédios acima identificados destina-se à construção de um parque de estacionamento na Rua do Rosário, de modo a melhorar a circulação automóvel na Vila de Rabo de Peixe;
+
+3. Os prédios objecto do presente Auto de Cessão, reverterão para o património da Região Autónoma dos Açores se não lhe for dado o fim a que se destina a presente cedência, ficando ainda sujeitos às restrições ao direito de propriedade definidas no artigo 8º. do Decreto Legislativo Regional nº. 11/2008/A, de 19 de Maio, que são objecto de registo, nos termos da mencionada disposição legal;
+
+4. O auto de cessão será elaborado pela Direcção de Serviços do Património, e constitui título bastante para efeitos de registo.
+
+Aprovada em Conselho do Governo Regional, em Angra do Heroísmo, em 11 de Fevereiro de 2009. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

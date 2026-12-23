@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '254'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-005-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-005-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/19-2000-31057303
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/19-2000-31057303
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-005-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 197b619e367dcd37432bf3eb6d69f780bd3eb6ebd1fc9f5c5d593e8cedf668bb
+  source_sha256: 46ae6c5de4a0bda0b251b918a0d782d75680c0842869f958588f0d36fdae3f4b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:46Z'
+  checked_at: '2026-12-23T01:23:15Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 19/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-005-S0.pdf)
+
+Pela Resolução n.º 37/89, de 22 de Maio, posteriormente aiterada pela Resolução n.º 72/90, de 29 de Maio, e pela Resolução n.º 115/98, de 4 de Junho, foi facultado ao SINTABA/AÇORES -— Sindicato dos Trabalhadores Agro-Alimentares da Região Autónoma dos Açores, um apoio tinanceiro reembolsável para aquisição de um imóvel destinado à respectiva sede.
+
+Nos termos da assunção do apoio, e após significativo esforço para cumprimento das obrigações assumidas num contexto de acentuada diminuição de receitas, por redução de quotas de trabalhadores e contributo de associações congéneres, veio esta associação pugnar pela alteração do plano de reembolso.
+
+Efectivamente, a circunstância da entidade financiar a sua actividade apenas com recurso aos meios gerados internamente, implica um desequilíbrio financeiro imediato, aspecto que, face à eminente função social da associação, importa acautelar, sem prejuizo da obrigação de integral reembolso do apoio atribuído.
+
+Assim, nos termos das alíneas b) e 2), do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1 - O reembolso da importância residual de 900 0008, facultada ao SINTABA/AÇORES - Sindicato dos Trabalhadores Agro-Alimentares da Região Autónoma dos Açores, para aquisição de um imóvet destinado à instalação da respectiva sede, é efectuado em prestações mensais e sucessivas até integral pagamento, no valor correspondente à remuneração minima mensal mais elevada vigente na Região Autónoma dos Açores, correspondendo a última prestação ao valor residual em dívida, vencendo-se a primeira prestação no primeiro dia útil do mês seguinte ao da entrada em vigor da presente resolução.
+
+2- Apresente resolução entra em vigor no mês seguinte ao da sua publicação em Jornal Oficial.
+
+Aprovada em Conselho do Governo, Angra do Heroísmo, 25 de Janeiro de 2000. - O Presidente do Governo, Carlos Manuel! Martins do Vale César.
+
+tie dh Maestro a eo tee a mera ima

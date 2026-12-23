@@ -24,12 +24,13 @@ publication:
   series: I
   supplement: null
   pages: '1026'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-051-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2001-051-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/58-2001-31073543
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/58-2001-31073543
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-051-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6841086ae8218354923ba19f78ec493648a527ed7f2095fa0011940cc9f7e9d8
+  source_sha256: 7a48afd7195d6406e099a776f33aa69562e126843bde20138b623831ed11b96f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +75,63 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:42Z'
+  checked_at: '2026-12-23T01:23:18Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 58/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-051-S0.pdf)
+
+Considerando que a Secretaria Regional da Agricultura e Pescas, através da Direcção Regional das Pescas, se encontra envolvida no processo de candidaturas a acções de formação co-financiadas pelo Fundo Social Europeu;
+
+Considerando que a movimentação e gestão das verbas a atribuir, no âmbito da prossecução de tais objectivos, levanta questões de ordem administrativa, cuja solução passa pela necessária autonomia neste domínio;
+
+Considerando que o Decreto Regulamentar Regional n.º 16//91/A, de 2 de Maio, ao contemplar esta matéria, veio criar as condições necessárias à atribuição da referida autonomia;
+
+Assim, ao abrigo do disposto n.º 2 do artigo 1.º do Decreto Regulamentar Regional n.º 16/91/A, de 2 de Maio, os Secretários Regionais da Presidência para as Finanças e Planeamento, da Educação e Cultura e da Agricultura e Pescas, determinam o seguinte:
+
+1. É atribuída autonomia administrativa parcial à Direcção Regional das Pescas (DRP) para movimentar as verbas, provenientes do Fundo Social Europeu, destinadas ao co-financiamento de acções de formação profissional.
+
+2. Paraefeitosdonúmeroanterior,écriadoumconselho administrativo, na dependência do Director Regional das Pescas, o qual tem a seguinte composição:
+
+Presidente: Marcelo Leal Pamplona, Director Regional das Pescas.
+
+Vogais: ConceiçãoMariaStattmillerSaldanhaSoares Machado Lourenço, Chefe de Divisão
+
+de Planeamento dos Meios da DRP;
+
+João Carlos Correia de Lemos Bettencourt,
+
+técnico superior de 2.ª classe, da Direcção de Serviços de Gestão e Recursos da DRP.
+
+3. O conselho administrativo terá as competências que lhe estão atribuídas pelo n.º 3 do artigo 3.º do Decreto Regulamentar Regional n.º 16/91/A, de 2 de Maio, e funcionará de acordo com as seguintes regras:
+
+3.1. O conselho administrativo reúne ordinariamente uma vez por mês, e, extraordinariamente sempre que convocado pelo presidente ou por solicitação da maioria dos seus membros;
+
+3.2. As reuniões deste conselho são secretariadas por um funcionário da DRP, a designar por despacho do presidente;
+
+3.3 Poderão participar nestas reuniões quaisquer funcionários da Secretaria Regional da Agricultura e Pescas, para tal convocados, desde que o presidente entende por conveniente;
+
+3.4 As deliberações do conselho administrativo são tomadas por maioria dos votos dos membros
+
+presentes, tendo o presidente voto de qualidade em caso de desempate;
+
+3.5 Os membros do conselho administrativo são solidariamente responsáveis pelas deliberações tomadas, salvo se fizerem exarar, em acta, voto de vencido, devidamente fundamentado, ou se, não tendo comparecido à reunião em que a
+
+deliberação tiver sido tomada, tiverem feito, ao presidente comunicação impossibilidade da sua comparência.
+
+4. O regime de autonomia, criado por este despacho, cessa logo que deixem de verificar-se os pressupostos que levaram à sua concessão.
+
+5. O presente despacho normativo produz efeitos à data da sua publicação.
+
+30 de Novembro, de 2001. - O Secretário Regional da Presidência para as Finanças e Planeamento, Roberto de Sousa Rocha Amaral. – O Secretário Regional da Educação e Cultura, José Gabriel do Álamo de Meneses. – O Secretário Regional da Agricultura e Pescas, Ricardo Manuel de Amaral Rodrigues.

@@ -24,12 +24,13 @@ publication:
   series: I
   supplement: null
   pages: '3822'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-209-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2008-209-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/149-2008-31562523
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/149-2008-31562523
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-209-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7b76e78e0a801a1db3cc4c0a11dc2767dac7af5424e3bda688d10eab540b64b8
+  source_sha256: 13345d43a7fb6f3246f5b53b6c1478cb93b0ee8698a435025560e84b7cbfebc7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +75,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:00Z'
+  checked_at: '2026-12-23T01:23:27Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 149/2008
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2008-209-S0.pdf)
+
+Considerando a política do IX Governo Regional de apoio a instituições de solidariedade social nomeadamente àquelas que se dedicam ao desenvolvimento e valorização das pessoas com deficiência;
+
+Considerando que a Associação Seara do Trigo, considerada uma Instituição Particular de Solidariedade Social, à qual foi reconhecida a natureza de pessoa colectiva de utilidade pública, ao abrigo do Decreto-Lei n.º 119/83, de 25 de Fevereiro, adaptado à Região Autónoma dos Açores pelo Decreto Legislativo Regional n.º 26/84/A, de 28 de Agosto, que tem como fins e objectos, entre outros, estimular e facilitar o desenvolvimento global da pessoa com deficiência no sentido da sua valorização pessoal e autónoma, bem como minimizar os encargos psico-sociais das famílias das pessoas com deficiência;
+
+Considerando o interesse da Associação Seara do Trigo na cedência, definitiva e gratuita, de um terreno com vista à construção de uma Unidade Residencial para apoio permanente ou temporário a jovens e adultos com deficiência em situação sócio-familiar complexa, que se encontram impedidos de residir no seu meio familiar;
+
+Considerando que o Instituto de Acção Social já efectuou um programa preliminar do qual constam os espaços funcionais e respectivas áreas, elaborado de acordo com o Regulamento das Condições de Organização, Instalação e Funcionamento das Estruturas Residenciais para Pessoas com Deficiência;
+
+Considerando que a Região Autónoma dos Açores é proprietária de um lote de terreno, com área de 729 m2, destinado a construção urbana, sito nos Valados, freguesia da Relva, no concelho de Ponta Delgada, inscrito na respectiva matriz predial urbana no artigo 2258, e descrito na Conservatória do Registo Predial de Ponta Delgada sob n.º 1638/Relva;
+
+Considerando que, por motivo de interesse público, os bens imóveis do domínio privado da Região Autónoma dos Açores são susceptíveis de cedência, a titulo definitivo e gratuito, nos termos do Decreto Legislativo Regional n.º 11/2008/A, de 19 de Maio;
+
+Considerando que, nos termos da alínea b) do n.º 2 do artigo 6.º do diploma anteriormente referido, constitui motivo de interesse público a afectação de bens imóveis a fins assistenciais, filantrópicos e de solidariedade social.
+
+Assim, nos termos da alínea b) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e dos artigos 6.º a 9.º do Decreto Legislativo Regional n.º 11/2008/A, de 19 de Maio, o Conselho do Governo resolve:
+
+1. Autorizar a cedência, a título definitivo e gratuito, do lote de terreno, com área de 729 m2, destinado a construção urbana, sito nos Valados, freguesia da Relva, no concelho de Ponta Delgada, inscrito na respectiva matriz predial urbana no artigo 2258, e descrito na Conservatória do Registo Predial de Ponta Delgada sob n.º 1638/Relva, à Associação Seara do Trigo, Instituição Particular de Solidariedade Social, a fim desta construir uma Unidade Residencial para apoio permanente ou temporário a jovens e adultos com deficiência.
+
+2. O bem imóvel referido no número anterior fica sujeito às restrições previstas nas alíneas a),
+
+b) e c) do artigo 6.º do Decreto Legislativo Regional n.º 11/2008/A, de 19 de Maio, as quais deverão constar do auto de cessão, que será lavrado pelo notário privativo da Secretaria Regional da Habitação e Equipamentos.
+
+3. Delegar no Vice-Presidente do Governo Regional os poderes necessários para praticar o acto de autorização a que se refere a alínea b) do artigo 8.º do Decreto Legislativo Regional n.º 11/2008/A, de 19 de Maio.
+
+4. Conferir ao Secretário Regional da Habitação e Equipamentos, com a faculdade de subdelegar, os poderes necessários para, em nome e em representação da Região Autónoma dos Açores, outorgar o auto de cessão.
+
+5. A presente resolução entra em vigor no da seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 12 de Setembro de 2008. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

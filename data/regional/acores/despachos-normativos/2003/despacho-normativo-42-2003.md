@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1396'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-048-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-048-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/42-2003-31181177
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/42-2003-31181177
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-048-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0a3b584f783e17f32f8234b32f30e80c5c45b70338a41423058d660125e5b8a2
+  source_sha256: 7fc1bf80b1a1a9389ec0cb265a31208e2cfde191079b4f3c242f366688c0764d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,67 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:57Z'
+  checked_at: '2026-12-23T01:23:21Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 42/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-048-S0.pdf)
+
+O Despacho Normativo n.º 89/98, de 26 de Março e o Despacho Normativo n.º 319/98, de 3 de Dezembro, da Escalão Capitação a) Subsídio a)
+
+A Até 15% 60%
+
+B De 15% até 20% 45%
+
+C De 20% até 30% 35%
+
+D Mais de 30% 30%
+
+Presidência do Governo e da então Secretaria Regional da Educação e Assuntos Sociais, aprovaram as cláusulas gerais dos sistemas de pagamento das dívidas das Unidades de Saúde (US) às farmácias (SPF), aos armazenistas de produtos farmacêuticos (SPA), aos convencionados (SPC) e a fornecedores estratégicos (SPFE).
+
+Nos termos do n.º 2 da cláusula 5.ª das referidas cláusulas gerais se as US não pagarem as dívidas no prazo estipulado, a instituição de crédito fica autorizada a debitar na conta das mesmos juros à taxa contratada.
+
+Atendendo a que, entretanto, os condicionalismos dos mercados financeiros se alteraram significativamente, urge rever a taxa de juros de mora então fixada.
+
+Assim, determina-se:
+
+1. A taxa a que se refere o n.º 2 da cláusula 5.ª dos anexos I, II e III do Despacho Normativo n.º 89/98, de 26 de Março bem como do Anexo I do Despacho Normativo n.º 319/98, de 3 de Dezembro é a seguinte a. Referencial base: Euribor a um mês, acrescida das seguintes margens financeiras:
+
+Pagamentos efectuados até 6 meses – 0,25
+
+pontos percentuais;
+
+Pagamentos efectuados entre os 6 meses
+
+e até aos 10 meses – 0,50 pontos percentuais;
+
+Pagamentos efectuados a partir dos 10 meses – 1 ponto percentual.
+
+2. O pagamento dos juros de mora será feito mensalmente.
+
+3. O referencial base será actualizado mensalmente.
+
+4. Não serão aceites pelas Unidade de Saúde qualquer outro referencial para o débito de juros de mora que não os fixados no ponto1 do presente Despacho Normativo.
+
+5. A cláusula 1.ª do Anexo I do Despacho Normativo n.º 319/98, de 3 de Dezembro, passa a ter a seguinte redacção:
+
+“Cláusula 1.ª
+
+Sistemas de pagamentos a fornecedores estratégicos
+
+1. O sistema de pagamento a fornecedores estratégicos (SPFE) regula o pagamento, através das instituições de crédito, da facturação emitida pelos fornecedores de produtos alimentares, de refeições a doentes e funcionários, de bens e serviços de higiene, limpeza, tratamento de lixos, e serviços de vigilância de instalações, de combustíveis e de passagens aéreas.
+
+6. O presente despacho produz efeitos a 1 de Novembro de 2003.
+
+17 de Novembro de 2003. - O Secretário Regional da Presidência para as Finanças e Planeamento, Roberto de Sousa Rocha Amaral. - O Secretário Regional dos Assuntos Sociais, Francisco Manuel Coelho Lopes Cabral.

@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: 1768-1768
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-079-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2017-079-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/86-2017-107975379
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/86-2017-107975379
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-079-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:08:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ce269d3e81c037cf6ff27100b2b28a0d133160891d2d42c7e7fb4ee7e8ba01b3
+  source_sha256: 06b7347352b063e0e802b8bd9f49df47021715d9b605bd0ae42a17352635a26b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:08:04Z'
+  checked_at: '2026-12-23T01:23:36Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 86/2017
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2017-079-S0.pdf)
+
+A Região Autónoma dos Açores conta com uma rede de 9 entrepostos frigoríficos, distribuídos pelas 9 ilhas do arquipélago, onde são prestados serviços de congelação, refrigeração e conservação do pescado, sendo todos eles explorados pela empresa de capitais exclusivamente públicos LOTAÇOR – Serviço de Lotas dos Açores, S.A. (LOTAÇOR), ou por associações representativas do setor da pesca, por protocolo celebrado com aquela empresa.
+
+A empreitada de construção do Entreposto Frigorífico de Ponta Delgada foi concluída em dezembro de 2015 e, desde essa data, a exploração do edifício está a ser feita pela LOTAÇOR, no âmbito das competências que lhe estão legalmente cometidas.
+
+Considerando que o artigo 3.º do Decreto Legislativo Regional n.º 19/2005/A, de 22 de julho, que criou a empresa, dispõe que a LOTAÇOR tem por objeto, entre outros, a exploração das instalações e equipamentos frigoríficos destinados a congelação, conservação, distribuição e comercialização de pescado na Região Autónoma dos Açores;
+
+Considerando a autorização de transferência da titularidade da operação beneficiária de cofinanciamento comunitário do Programa Operacional PROPESCAS, relativa ao investimento executado no entreposto frigorífico, por parte da Autoridade de Gestão.
+
+Cumpre agora ao Governo Regional dos Açores, no âmbito do regime jurídico de gestão dos imóveis do domínio privado da Região Autónoma dos Açores, transferir a propriedade do Entreposto Frigorífico de Ponta Delgada para a LOTAÇOR.
+
+Assim, nos termos do disposto na alínea e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1- Ceder à LOTAÇOR a propriedade do prédio urbano, com a área total de 13.458 m², sito na 2.ª Rua de Santa Clara, freguesia de São José, concelho de Ponta Delgada, inscrito na respetiva matriz predial sob o artigo 4584, com o valor patrimonial de € 1.413.473,33 (um milhão, quatrocentos e treze mil euros, quatrocentos e setenta e três euros e trinta e três cêntimos), descrito na Conservatória do Registo Predial sob o n.º 2944/20080509 e inscrito a favor da Região Autónoma dos Açores pela Ap. 408 de 2011/06/16, no qual foi construído o Entreposto Frigorífico de Ponta Delgada.
+
+2- Determinar que a referida cedência seja convertida em aumento de capital social da LOTAÇOR pelo valor da correspondente avaliação, nos termos dos artigos 28.º e 89.º do Código das Sociedades Comerciais.
+
+3- O interesse público da presente cedência justifica-se pela necessidade de transferir para a LOTAÇOR a responsabilidade total sobre o Entreposto Frigorífico de Ponta Delgada, à semelhança do que já acontece com a maioria dos entrepostos da Região.
+
+4- A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Vila do Porto, em 31 de julho de 2017. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '4104'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-070-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-26).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2007-070-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/8-2007-31452594
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/8-2007-31452594
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-070-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-26T12:00:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 09031eced07132a1b59c5748368f07415c5fed526b7061c1124d8d9f7d6234ae
+  source_sha256: 97a697aadcccabd89b104116d90d839a0d4282cadf3a9fe63d52cba5bcd6655b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,25 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-26T12:00:49Z'
+  checked_at: '2026-12-23T01:23:25Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Declaração n.º 8/2007
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2007-070-S0.pdf)
+
+O Decreto Regulamentar Regional n.º 18/2007/A, de 18 de Setembro, que procedeu a alterações ao Decreto Regulamentar Regional n.º 9/2006/A, de 9 de Fevereiro, que estabelece a orgânica dos serviços dependentes da Vice-Presidência do Governo Regional dos Açores, transcrito no Jornal Oficial, I série, n.º 57, de 19 de Setembro de 2007, p. 3962, omitiu, por lapso, um dos quadros anexos ao referido decreto regulamentar.
+
+É este quadro que se publica agora:
+
+1 de Outubro de 2007. – O Chefe de Gabinete do Secretário Regional da Presidência, Hermenegildo Galante.

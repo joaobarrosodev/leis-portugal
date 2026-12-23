@@ -25,12 +25,14 @@ publication:
   series: I
   supplement: null
   pages: '93'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1977-007-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1977-007-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -49,14 +51,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/20-1977-31005084
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/20-1977-31005084
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1977-007-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 24b2dffda7a39342608a21095c770c3700e2d55e4fb6aa0253e792e1df069b7f
+  source_sha256: 3795000953469d65f69bc025a8457eee59884aa2fef1b88074cf68429d16eb0b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +77,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:52Z'
+  checked_at: '2026-12-23T01:22:43Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 20/77
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1977-007-S0.pdf)
+
+Ao abrigo do disposto no n.º 2 do art. 64.º do Estatuto Provisório da Região Autónoma dos Açorés:-:FiDecisto-Lei
+
+318-B/76, de 30 de Abril, com as alterações Afitrodiizidas pelo Decreto-Lei 427-B/76, de 1 de Junho, conjugado com o Decreto-Lei 100/76 — e do Decreto Regulamentar Regional n.º 13/77/A de 16 de Abril:
+
+Manda o Governo Regional dos Açores pelo Secretário Regional do Trabalho: :
+
+1.º A regulamentação das condições de trabalho de âmbito regional por via administrativa é da competência da Secretaria Regional do Trabalho, que as fará publicar no Jornal Oficial da Região;
+
+2.º As Convenções Colectivas dé Trabalho, as decisões arbitrais e os acordos de adesão de âmbito regional bem como os estatutos das associações sindicais e patronais, serão registados e depositados na Secretaria Regional do Trabalho que promoverá a sua publicação no Jornal Oficial da Região;
+
+3.º A regulamentação do trabalho de âmbito nacional, que tenha reflexos consideráveis na Região, após audição do Govemo Regional, nos termos do
+
+art. 231º da Constituição, será obrigatoriamente publicada no Jornal Oficial da Região;
+
+4.º Os instrumentos de regulamentação de trabalho referidos nos pontos anteriores entrarão em vigor após a sua publicação, nos mesmos termos das leis.
+
+Secretaria Regional de Trabalho, 20 de Junho de 1977. — O Secretário Regional do Trabalho, António Gentil Lagarto.

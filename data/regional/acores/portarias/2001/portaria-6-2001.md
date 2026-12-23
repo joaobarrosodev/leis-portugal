@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '46'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-004-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2001-004-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6-2001-31055603
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6-2001-31055603
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-004-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d2074c73e160740d57102f58fb4395c112ea41bbc8a3bb272f105e421337f250
+  source_sha256: fdbf8ad64fbc0ccdf1de28a6baede1bf5224b21b49a249192ba7712680ef3d2d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,107 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:19Z'
+  checked_at: '2026-12-23T01:23:17Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 6/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-004-S0.pdf)
+
+Ao longo das últimas duas décadas as escolas recorreram a um elevado número de professores sem habilitação legal, ou apenas com habilitação suficiente, para o exercício da docência de várias disciplinas paras quais não existiam docentes devidamente habilitados. Com o rápido preenchimento dos quadros docentes que se verificou nos últimos anos estes contratados ficaram na situação de desemprego, com a agravante de, dada a tipologia dos contratos, não serem abrangidos por qualquer regime de protecção social no desemprego.
+
+Para minorar os inconvenientes sociais resultantes de tal situação, foi estendido a estes docentes o programa PROSA, criado peta Resolução n.º 42/98, de 9 de Agosto, através de
+
+Despachos Normativos n.º 236/99, de 4 ae Outubro, e n.º 108/2000, de 3 de Agosto. Apesar de já poderem beneficiar deste mecanismo de apoio, acontece que alguns desses desempregados estão a frequentar cursos superiores, existindo condições para uma rápida reintegração profissional após conclusão dos mesmos.
+
+Assim, no âmbito das actividades ocupacionais previstas no Despacho Normativo n.º 108/2000, de 3 de Agosto, é criada a possibilidade de, quando satisfeitas as condições estabelecidas no presente regulamento, os trabalhadores ocupados optarem por um regime específico destinado à conclusão de cursos superiores.
+
+Considerando o disposto nas alíneas e) e ) do n.º 4 do artigo 2.º do Decreto Regional n.º 16/82/A, de 9 de Agosto, ao abrigo do disposto no n.º 5 da Resolução n.º 42/98, de 19 de Fevereiro, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Educação e Cultura:
+
+1 Pogem beneficiar do regime específico para comple tamento de cursos superiores previsto no presente regulamerto os desempregados que. cumulativamente. satisfaçam as seguintes condições
+
+a) Tenham sido integrados num projecto ocupacional
+
+ao abrigo do disposto no Despacho Normativo
+
+n.º 236/99, de 14 de Outubro, ou do Despacho
+
+Normativo n.º 1C8/2000, de 5 de Agosto;
+
+Tenham prestado pelo menos seis anos de serviço
+
+docente em escolas da Região Autónoma dos
+
+Açores;
+
+Tenham exercido funções docentes num escola
+
+pública da Região Autónoma dos Açores durante
+
+o ano lectivo 1998/1999;
+
+Frequentem à data de entrada em vigor do presente
+
+regulamento um curso conferente de grau numa
+
+instituição de ensino superior portuguesa;
+
+e) Aceitem cumprir integralmente as obrigações estabelecidas no n.º 3 do presente regulamento.
+
+b)
+
+c)
+
+[e))
+
+2. Os desempregados que adiram ao regime de completamento de habilitações beneficiam do regime estabelecido pelo Despacho Normativo n.º 108/2000, de 3 de Agosto, com as seguintes modificações:
+
+a) Redução, face à carga lectiva efectiva a que estejam obrigados no estabelecimento de ensino superior, de até 75% da duração semanal prevista no n.º 3 do artigo 7.º do Despacho Normativo n.º 108/2000, de 3 de Agosto;
+
+b) Dispensa de até 90 dias úteis por ano civil para frequência de aulas práticas e preparação e realização de exames e outras formas de avaliação, alargada para 120 dias úteis por ano civil quando o estabelecimento de ensino superior frequentado se situar fora da ilha de residência do desempregado.
+
+Os desempregados que beneficiem do regime estabelecido no número anterior obrigam-se a:
+
+a) Fazer prova junto do Gabinete de Gestão Financeira do Emprego, até 30 dias após o início do ano lectivo na instituição de ensino superior que frequentem, de que se encontram matriculados e que obtiveram aproveitamento no ano anterior;
+
+b) Informar o Gabinete de Gestão Financeira do Emprego, até 30 dias após a ocorrência, de quaisquer factos que alterem a sua situação escolar;
+
+c) Prestar com lealdade todos os esclarecimentos sobre a sua situação escolar que lhes sejam solicitados pelo Gabinete de Gestão Financeira do Emprego ou pela entidade promotora do projecto ocupacional em que se integrem.
+
+O acordo de ocupação cessa sempre que o desempregado incorra em qualquer das seguintes situações:
+
+a) Não ubtenha aproveitamento;
+
+b) Deixe de cumprir qualquer das condições constan tes no número anterior;
+
+c) Utilize meios fraudulentos na sua relação com a administração regional ou com a entidade promotora;
+
+d) Passe a exercer qualquer actividade remunerada ou adquira o direito a beneficiar de subsídio de desemprego.
+
+Os desempregados integrados no programa PROSA que satisfaçam as condições estabelecidas no presente regulamento podem requerer a integração no regime de completamento de habilitações agora criado até 30 dias após a entrada em vigor do presente despacho, ao Director Regional da Juventude, Emprego e Formação Profissional.
+
+O requerimento a que se refere o número anterior deve ser acompanhado de documentação que prove a situação escolar do desempregado.
+
+A redução a que se refere a alínea b) do n.º 2 do presente regulamento é determinada pelo Director Regional da Juventude, Emprego e Formação Profissional face à documentação apresentada.
+
+As contribuições para a segurança social a que se refere o n.º 3 do artigo 11.º do Despacho Normativo n.º 108/2000. de 3 de Agosto, referentes aos
+
+beneficiários do regime de completamento de habilitações são suportadas pelo Gabinete de Gestão Financeira do Emprego.
+
+9. O presente regulamento entra em vigor no dia seguinte ao da sua publicação.
+
+Secretaria Regional da Educação e Cultura.
+
+Assinada em 15 de Janeiro de 2001.
+
+O Secretário Regional da Educação e Cultura, José Gabriel do Alamo de Meneses.

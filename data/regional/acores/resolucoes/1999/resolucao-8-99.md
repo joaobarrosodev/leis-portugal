@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '142'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-006-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-006-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/8-1999-31014511
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/8-1999-31014511
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-006-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6d302c50407ab30ea41e0ef051f9e600091fd5575c6a60ebf6a187ba6d474420
+  source_sha256: aba23045b89ee7d6cc0432983957b69ac4be01bba2ac985660c374060538c798
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:15Z'
+  checked_at: '2026-12-23T01:23:12Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 8/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-006-S0.pdf)
+
+Considerando que o último recenseamento da Função
+
+Pública Regional se procedeu com referência a 1 de Outubro de 1996;
+
+Considerando a necessidade de se proceder, igualmente à actualização do recenseamento dos funcionários e agentes da Administração Local da Região Autónoma dos Açores, o quai se reporta a 31 de Outubro de 1993;
+
+Considerando a necessidade da Administração Regional e Local, da Região Autónoma dos Açores, possuir dados actualizados sobre o pessoa! afecto que lhe permita uma gestão adequada dos seus recursos humanos.
+
+Assim, nos termos das alíneas d) e 1) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, 0 Governo Regional resolve o seguinte:
+
+1- Actualização do recenseamento do Ficheiro Central de Pessoal da Administração Regional e Local da Região Autónoma dos Açores será feita à data de referência de 31 de Março de 1999.
+
+2- ADirecção Regional de Organização e Administração Pública, dependente do Secretário Regional Adjunto da Presidência, fica encarregue de coordenar a actualização dos dados, que será feita, de forma descentralizada, por cada um dos Departamentos e Organismos.
+
+3- Para a concretização do ponto anterior, os membros do Governo Regional designarão, de entre o respectivo pessoal de Gabinete ou Dirigente, um responsável que servirá de interlocutor com a Direcção Regional de Organização e Administração Pública, ficando responsabilizado pelo cumprimento dos prazos e fiabilidade dos dados do seu próprio departamento.
+
+4- A Direcção Regional de Organização e Administração Pública deverá elaborar e divulgar, junto de todos os departamentos, circular consagrando as normas e calendarização necessárias ao bom desempenho desta missão.
+
+5- Os dados profissionais necessários ao Recenseamento Geral da Função Pública, no respeito pela confidencialidade que a lei impõe sobre esta matéria, serão facultados à Presidência do Conselho de Ministros.
+
+Aprovada em Conselho do Governo, Horta, 25 de Janeiro de 1999. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

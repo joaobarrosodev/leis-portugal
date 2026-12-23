@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '3580'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-182-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2008-182-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/84-2008-31562477
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/84-2008-31562477
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-182-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:18:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 2c9db64d22b876c6a4c01ba2ab371bba399b36d6fe59b1071e23b6f37e651ecc
+  source_sha256: f9361c1bf950568fcbd900ee8cb37b3663de3c485b203852316cf51bbe8d7427
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:18:25Z'
+  checked_at: '2026-12-23T01:23:26Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 84/2008
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2008-182-S0.pdf)
+
+Os preços dos combustíveis têm incidência no custo de vida das populações, razão pela qual o Governo Regional procura que sejam os mais baixos possíveis.
+
+Considerando as variações do preço do petróleo no mercado internacional bem como a cotação do euro face ao dólar, justifica-se proceder a uma correcção no preço máximo de venda ao público do fuelóleo para a produção de electricidade.
+
+Assim, nos termos conjugados do artigo 3.º do Decreto Legislativo Regional n.º 6/91/A, de 8 de Março, n.º 1.º da Portaria n.º 73/2007, de 7 de Novembro, e n.º 7 do n.º 2.º do anexo à Resolução n.º 186-B/2002, de 19 de Dezembro, determino:
+
+1-Fixar os seguintes preços máximos de venda ao público do fuelóleo para a produção de electricidade, fornecido a granel nas instalações das companhias distribuidoras em cada ilha:
+
+São Miguel – 0,56 €/kg
+
+Terceira – 0,58 €/kg
+
+Pico – 0,62 €/kg
+
+Faial – 0,64 €/kg
+
+2-Os preços agora fixados incluem Imposto sobre o Valor Acrescentado (IVA) e entram em vigor na Região Autónoma dos Açores às zero horas do dia 1 de Outubro de 2008.
+
+3-É revogado o Despacho Normativo nº 74/2008, de 27 de Agosto.
+
+22 de Setembro de 2008. - O Secretário Regional da Economia, Duarte José Botelho da Ponte.

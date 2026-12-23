@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '616'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-040-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-040-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/197-1997-30905531
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/197-1997-30905531
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-040-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:10:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a166f530a2fab13b5337f2c3c2312ed72cd0b830dd63e92805463ce758962230
+  source_sha256: 50c5bc6d7ce9169d21c95790a6812800a3ec8faa8d2934846f3697095e04d92a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:10:21Z'
+  checked_at: '2026-12-23T01:23:09Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 197/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-040-S0.pdf)
+
+Considerando que o desenvolvimento desportivo na Região se encontra em grande expansão, de acordo com alguns
+
+indicadores desportivos, designadamente, o crescimento do número de praticantes desportivos que se consubstancia no aumento constante da prática organizada e codificada resultando um aumento do número de atletas federados.
+
+Considerando fundamentalmente as prestações desportivas alcançadas de âmbito nacional que levaram à atribuição por parte das Federações Portuguesas de Judo e de Atletismo a alguns atletas da Região do Estatuto de Atleta no percurso para a ALTA COMPETIÇÃO.
+
+Considerando a progressiva e consistente organização das estruturas associativas da vela a nível regional e a sua afirmação a nível nacional, conjugada com os incentivos e apoios federativos e ainda com as condições naturais existentes na Região, facilitadoras do desenvolvimento da vela.
+
+Atendendo a que é fundamental não enjeitar esta dinâmica de desenvolvimento e crescimento desportivo que potencia o aparecimento de jovens praticantes, os quais quando devidamente enquadrados poderão atingir níveis superiores de competição.
+
+Assim, o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Educação e Assuntos Sociais, determina, nos termos do artigo 229.º, n.º 1 alinea 9), da Constituição da República Portuguesa o seguinte:
+
+1- O ponto 1.3.1 do Despacho Normativo n.º 118/94, de 28 de Abril, passa a ter a seguinte redacção:
+
+1.3.1. - Parao presente ciclo olimpico (1996-2000)m são consideradas modalidades prioritárias
+
+o atletismo, o judo e a vela.
+
+2- O presente despacho normativo entra imediatamente
+
+em vigor.
+
+13 de Setembro de 1997. - O Secretário Regional da Educação e Assuntos Sociais, José Gabriel do Álamo Meneses.

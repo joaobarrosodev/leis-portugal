@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '91'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-011-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-011-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/15-1989-30939846
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/15-1989-30939846
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-011-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ba0681633b1944e09061920e11cffe7de8f0f5675ee2731dbb7d8b7482a7e371
+  source_sha256: 189a36f760623ec2d68529e231f4526a399990e23ebdaa78f16fed2666b3d153
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:23Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 15/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-011-S0.pdf)
+
+Considerando que os trabalhos respeitantes ao projecto geotérmico obrigam à realização de obras susceptíveis de produzirem impacto paisagístico e ambiental;
+
+Considerando, ainda, que convém acautelar a qualidade de vida e o bem-estar da população e evitar que se forme, na opinião pública, uma ideia não fundamentada, quanto à relevância do projecto geotérmico para a economia, o qual visa possibilitar a
+
+utilização de uma fonte alternativa de energia não poluente.
+
+Assim, no uso das faculdades conferidas pelo artigo
+
+562., alínea 0), do Estatuto Político- Administrativo da Região, o Governo resolve:
+
+1 - Constituir uma comissão interdepartamental, composta por representantes da Secretaria Regional da Economia, da Secretaria Regional do Turismo e Ambiente, da Secretaria Regional da Habitação e Obras Públicas e da Câmara Municipal da Ribeira Grande, com as seguintes atribuições:
+
+a) Elaborar, no prazo de 30 dias, um relatório circunstanciado sobre as eventuais implicações da realização do projecto geotérmico no ambiente e na qualidade de abastecimento de água à cidade da Ribeira Grande;
+
+Propor as soluções que considere adequadas para resolver os problemas detectados e prevenir a ocorrência de perturbações relacionadas com as novas fases do projecto geotérmico.
+
+b)
+
+2 - A comissão deverá, para os efeitos da alínea a) do número anterior, proceder à recolha de todas as análises laboratoriais efectuadas à qualidade da água de abastecimento público à Ribeira Grande, junto das entidades que as subscreveram ou se limitaram a divulgá-las.
+
+3 - Para o desempenho das suas funções, a comissão poderá solicitar quaisquer elementos e informações aos departamentos governamentais e a outras entidades, públicas e privadas, envolvidas no projecto geotérmico ou que de alguma forma nele intervieram.
+
+4 - A representação da Secretaria Regional da Economia competirá ao responsável do Centro Laboratorial de Ponta Delgada do Laboratório de Análises
+
+e Ensaios que superintenderá nos trabalhos da comissão.
+
+Aprovada em Conselho, Ponta Delgada, 8 de Fevereiro de 1989. O Presidente do Governo, João Bosco Mota Amaral.

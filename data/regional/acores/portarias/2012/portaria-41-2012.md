@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '1154'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-055-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2012-055-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/41-2012-31843704
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/41-2012-31843704
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-055-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 8155e34d8074a621cdba565ff2fc54b41080ac97f7c1ee067850746ff1e5e48d
+  source_sha256: 132e2a14222c424804374584c90fa2457397ec21d889ab3e4b180e2fc4241c9b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +72,81 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 7
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:59Z'
+  checked_at: '2026-12-23T01:23:32Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 41/2012
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2012-055-S0.pdf)
+
+Considerando a Portaria n.º 82/2011, de 3 de outubro, que fixa uma comparticipação financeira à organização de produtores da ilha do Pico, como contrapartida pela execução, através do seu serviço médico-veterinário de campo, das intradermotuberculinizações comparadas, ao efetivo bovino daquela ilha;
+
+Considerando que é necessário proceder a algumas alterações ao regime ali previsto;
+
+Assim, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Florestas, ao abrigo da alínea d) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o seguinte:
+
+###### Artigo 1.º
+
+São alterados os artigos 2.º, 4.º, 5.º da Portaria n.º 82/2011, de 3 de outubro que passam a ter a seguinte redação:
+
+“Artigo 2.º
+
+Por cada intradermotuberculinização comparada efetuada em bovinos nas explorações, nos termos do artigo anterior, é atribuído o montante de 3,00 € (três euros) até ao limite de 20.000 (vinte mil) bovinos.
+
+Artigo 4.º
+
+Os encargos resultantes do estipulado na presente Portaria serão suportados pelo capítulo 50, programa 07 – Aumento da Competitividade dos Setores Agrícola e Florestal, Projeto 07.02
+
+– Modernização das Explorações Agrícolas e Florestais, Ação 7.2.1 Sanidade Animal, do orçamento da Secretaria Regional da Agricultura e Florestas, para o ano de 2012.
+
+Artigo 5.º
+
+O presente diploma entra em vigor no dia seguinte ao da sua publicação e produz efeitos a partir de 01 de janeiro de 2012.”.
+
+###### Artigo 2.º
+
+É republicada em anexo a Portaria n.º 82/2011, de 3 de outubro, com a redação resultante do presente diploma.
+
+Secretaria Regional da Agricultura e Florestas.
+
+Assinada em 27 de março de 2012.
+
+O Secretário Regional da Agricultura e Florestas, Noé Venceslau Pereira Rodrigues.
+
+Anexo
+
+###### Artigo 1.º
+
+1. É fixada uma comparticipação financeira à organização de produtores da ilha do Pico, como contrapartida pela execução, através do seu serviço médico-veterinário de campo, das intradermotuberculinizações comparadas, ao efetivo bovino daquela ilha.
+
+2. A realização das intradermotuberculinizações comparadas será executada pela organização de produtores da ilha do Pico nos termos definidos em protocolo / regulamento a celebrar para o efeito com a Direção Regional do Desenvolvimento Agrário.
+
+###### Artigo 2.º
+
+Por cada intradermotuberculinização comparada efetuada em bovinos nas explorações, nos termos do artigo anterior, é atribuído o montante de 3,00 € (três euros) até ao limite de 20.000 (vinte mil) bovinos.
+
+###### Artigo 3.º
+
+As comparticipações previstas na presente Portaria serão pagas à organização de produtores da ilha do Pico, por despacho do Secretário Regional da Agricultura e Florestas.
+
+###### Artigo 4.º
+
+Os encargos resultantes do estipulado na presente Portaria serão suportados pelo capítulo 50, programa 07 – Aumento da Competitividade dos Setores Agrícola e Florestal, Projeto 07.02
+
+– Modernização das Explorações Agrícolas e Florestais, Ação 7.2.1 Sanidade Animal, do orçamento da Secretaria Regional da Agricultura e Florestas, para o ano de 2012.
+
+###### Artigo 5.º
+
+O presente diploma entra em vigor no dia seguinte ao da sua publicação e produz efeitos a partir de 01 de janeiro de 2012.

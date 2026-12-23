@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '953'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-026-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2006-026-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/77-2006-31351280
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/77-2006-31351280
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-026-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 35177830d5a9aea89a4349141ec027ee036828ad6956ebcba395aded434b7dfc
+  source_sha256: 623741b48554afa4b919e505634e5e8e993dabedfb00f41b74761874fb759b69
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:25Z'
+  checked_at: '2026-12-23T01:23:24Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 77/2006
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2006-026-S0.pdf)
+
+O Decreto Legislativo Regional n.º 31/2002/A, de 17 de Julho, instituiu o Fundo Regional de Apoio às Actividades Económicas - FRAE, fundo público dotado de personalidade jurídica e de autonomia administrativa e financeira e fixou as suas atribuições.
+
+Entre estas destacam-se a colaboração na execução das políticas de desenvolvimento na área da economia, o apoio e custeio das políticas de abastecimento de bens essenciais à população das diferentes ilhas dos Açores, a promoção da instalação das infra-estruturas de armazenagem, designadamente na área dos combustíveis e o pagamento dos apoios financeiros atribuídos ao abrigo de sistemas de incentivos, cuja gestão na Região caiba ao departamento governamental com competência em matéria da economia.
+
+Para cumprimento dos objectivos enunciados, é necessário dotar o FRAE dos recursos económicos essenciais à prossecução dos fins que originaram a sua constituição.
+
+Assim, nos termos das alíneas b), z) e aa) do artigo 60.º do Estatuto Político-Administrativo e do artigo 18.º da Lei n.º 79//98, de 24 de Novembro, o Conselho do Governo resolve:
+
+1 - Autorizar o Secretário Regional da Economia a transferir para o Fundo Regional de Apoio às Actividades Económicas – FRAE, verbas até ao montante
+
+máximo de €32.500.000,00 (trinta e dois milhões e quinhentos mil euros), inscritas no Orçamento da Região Autónoma dos Açores para o ano de 2006, Departamento 06, Capítulo 40, Divisão 15.
+
+2 - A presente Resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Velas -
+
+- São Jorge, em 13 de Junho de 2006. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

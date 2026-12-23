@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '5'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-001-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-001-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/7-2005-31223937
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/7-2005-31223937
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-001-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 19f22ac2855445c61ed0964af0e9d66254d91177675a8088c37e81e4a28e78a9
+  source_sha256: 921ab54978012cf34d1a17bbdeae6636a2ee79443a81fd382faef4daf65efc89
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:02Z'
+  checked_at: '2026-12-23T01:23:22Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 7/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-001-S0.pdf)
+
+Considerando que a Região Autónoma dos Açores possui, no Loteamento da Lombinha, sito na freguesia de Água D´Alto, um lote de terreno com o n.º 69, destinado a equipamentos sociais;
+
+Considerando o interesse manifestado pela Santa Casa da Misericórdia de Vila Franca do Campo no sentido de lhe ser cedido o referido lote para construção de instalações de apoio a crianças e jovens;
+
+Considerando que a pretensão da Santa Casa da Misericórdia de Vila Franca do Campo se reveste de manifesto interesse público.
+
+Assim, nos termos das alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1. Autorizar a cedência, a título definitivo e gratuito, à Santa Casa da Misericórdia de Vila Franca do Campo, do lote n.º 69, do Loteamento da Lombinha, sito na freguesia de Água D’Alto, com área de
+
+1.284,50 m2, propriedade da Região Autónoma dos Açores, descrito na Conservatória do Registo Predial de Vila Franca do Campo no n.º 1572, e inscrito na respectiva matriz predial no artigo provisório P1204, nas condições seguintes:
+
+a) O lote destina-se, exclusivamente, à construção, pela cessionária, de instalações de apoio a crianças e jovens, não lhe podendo ser dado fim diverso;
+
+b) O incumprimento do disposto na alínea a) determina a reversão para a Região Autónoma dos Açores do lote cedido, livre de quaisquer ónus e encargos.
+
+2. Delegar no director regional da Habitação, os poderes necessários para, em nome e representação da Região Autónoma dos Açores, outorgar o auto de cessão respectivo, cuja minuta será previamente aprovada pelo Secretário Regional da Habitação e Equipamentos.
+
+3. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, Ponta Delgada, 21 de Dezembro de 2004. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

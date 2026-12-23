@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '379'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-023-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-023-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/102-1996-30921981
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/102-1996-30921981
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-023-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 46692b0a6edb566d56c8e247f45d2867910b0064c942a4fb291bd60689eee126
+  source_sha256: 7c72ebcc557567186402dd9dfe7ed7a56c0d80bd5b2ab094daa90aaa924ff948
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:24Z'
+  checked_at: '2026-12-23T01:23:06Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 102/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-023-S0.pdf)
+
+Em 24 de Maio de 1995, foi celebrado um protocolo entre o Governo Regional e as câmaras municipais, em cujo ponto 2, se reconhecia estarem reunidas suficientes condições que justificavam o início de um processo gradual de transferência, para as câmaras municipais, das competências previstas no artigo 8.º do Decreto-Lei n.º 77/84, de 8 de Março, que foram assumidas pela Administração Regional Autónoma, por força do Decreto Legislativo Regional n.º 33/84/A, de 11 de Novembro.
+
+Os dominios susceptíveis de transferência, na área da energia, previstos naquele diploma, são a distribuição de energia eléctrica em baixa tensão e a iluminação pública em baixa tensão.
+
+O grupo de trabalho constitui no âmbito do referido protocolo, formado por representantes do Governo Regional, câmaras municipais e EDA - Empresa de Electricidade dos Açores, EP, concluiram, unanimamente, não se justificar transfêrencias na área da energia, dada a sua dimensão técnica-industrial e os sobrecustos sociais e financeiros que acarretaria.
+
+Resta, contudo, resolver o problema pendente, relativo ao fornecimento de iluminação pública que desde 1980, vem sendo assegurado pela EDA, EP, quer nos dominios públicos, sob jurisdição do Governo Regional, quer nos locais públicos, sob Administração Municipal.
+
+Assim, ao abrigo do disposto na alinea o) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+1- Incumbir os Secretários Regionais das Finanças, Planeamento e Administração Pública, e da Juventude, Emprego, Comércio, Indústria e Energia de
+
+celebrarem, em articulação com as câmaras
+
+municipais e a EDA, EP. um protocolo, visando a regularização do problema pendente, relativo à iluminação pública, sob jurisdição municipal.
+
+2- Incumbir, igualmente, os Secretários Regionais das Finanças, Planeamento e Administração Pública, da Habitação, Obras Públicas, Transportes e
+
+Comunicações, e da Juventude, Emprego, Comércio, Industria e Energia de, em articulação com a EDA, EP, celebrarem um protocolo, tendo em vista a regularização do problema pendente, relativo à iluminação pública, nos domínios públicos, sob jurisdição do Governo Regional.
+
+Aprovada em Conselho, Horta, 21 de Maio de 1996. - O Presidente do Governo, Alberto Romão Madruga da Costa.

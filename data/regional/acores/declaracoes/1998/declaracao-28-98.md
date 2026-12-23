@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '972'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-035-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-26).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-035-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/28-1998-31018312
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/28-1998-31018312
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-035-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-26T12:01:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 07f4c4ca04a3d2713eca5a5116efd31fadee08f1382fba136ec10f7d72493dcf
+  source_sha256: 08c89eeb7e48825026a4dd1302c4cd9b9c2f2ac2653257ad4d2eebe3ce3e19f1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-26T12:01:05Z'
+  checked_at: '2026-12-23T01:23:11Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Declaração n.º 28/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-035-S0.pdf)
+
+É rectificada a Declaração de rectificação n.º 11-H/98, de 30 de Junho, publicada no Diário da República, | série-B, n.º 148, 3.º suplemento, de 30 de Junho de 1998, e transcrita no Jornal Oficial, | série, n.º 31, de 30 de Julho de 1998, p. 868, contém uma incorrecção, que se rectifica. Assim onde se lê:
+
+“. Doze Ribeiras, Porto Santo,...”;
+
+deverá ler-se:
+
+“. Doze Ribeiras, Posto Santo,...”.
+
+18 de Agosto de 1998. - O Secretário-Geral, António de Oliveira Rodrigues.
+
+[WWE 222

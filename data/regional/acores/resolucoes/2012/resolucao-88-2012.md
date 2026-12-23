@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '2249'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-101-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2012-101-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/88-2012-31912146
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/88-2012-31912146
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-101-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ee61874ad6ac895c6747bf3edd7395f702d400c0989fe45103946cb7c4b78c50
+  source_sha256: db444feca66d82e71b70fa1aa2f32dfcc3b60d5aa7ed9a9b9bf2b828263aabe8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:54Z'
+  checked_at: '2026-12-23T01:23:33Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 88/2012
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2012-101-S0.pdf)
+
+Considerando que a Resolução do Conselho do Governo n.º 60/2012, de 21 de maio, autorizou a celebração de um contrato-programa, destinado à implementação do Programa de Valorização do Emprego, entre a Região Autónoma dos Açores e a empresa Ilhas de Valor, SA;
+
+Considerando que nos termos da cláusula 4.ª do anexo à referida Resolução a Região Autónoma dos Açores obrigou-se a transferir para a empresa Ilhas de Valor, SA, um montante de 8.000.000,00€ (oito milhões de euros) para o ano de 2012, como entidade gestora desse programa;
+
+Considerando a necessidade de reforçar o montante inicialmente previsto para fazer face à grande adesão das empresas regionais;
+
+Assim, ao abrigo do disposto nas alíneas a), d) e e) do n.º1 do artigo 90.º do Estatuto Político-Administrativo, o Conselho do Governo resolve:
+
+1. Reforçar em 2.000.000,00 (dois milhões de euros) a verba contratualizada no contrato-programa aprovado pela Resolução n.º 60/2012, de 21 de maio que autorizou a celebração de um contrato-programa, destinado à implementação do Programa de Valorização do Emprego, entre a Região Autónoma dos Açores e a empresa Ilhas de Valor, SA.
+
+2. Os encargos daqui resultantes serão integralmente suportados pelas dotações do Capítulo 50, Programa 21, Projeto 21.6. Ação 21.6.5.
+
+3. A presente resolução produz efeitos no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Santa Cruz da Graciosa, em 21 de junho de 2012. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

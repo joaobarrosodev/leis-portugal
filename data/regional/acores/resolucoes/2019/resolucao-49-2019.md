@@ -18,17 +18,16 @@ official_date: '2019-03-27'
 publication_date: '2019-04-04'
 publication:
   gazette: Jornal Oficial dos Açores
-  reference: JORNAL OFICIAL DOS AÇORES - 1.ª SÉRIE, Nº 41/2019, de 2019-04-04, Pág. 1075 - 1077
-  number: 41/2019
+  reference: JORNAL OFICIAL DOS AÇORES - 1.ª SÉRIE, Nº 41, de 2019-04-04, Pág. 1075 - 1077
+  number: '41'
   series: I
   supplement: null
   pages: 1075-1077
-  pdf_url: null
+  pdf_url: https://files.diariodarepublica.pt/bases_especiais/legacor/2019/04/04/122014270.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+notes: []
 language: por
 version:
   kind: original
@@ -49,18 +48,18 @@ source:
   metadata_url: null
   content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/49-2019-122014270
   consolidated_url: null
-  retrieved_at: '2026-10-23T19:08:25Z'
+  retrieved_at: '2026-12-23T01:21:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9b46a0a1b41cf75a56a095fbc8165b694fefa5378a8432e940ba8e4acb2d6906
+  source_sha256: 40a15bf3a303cedbe6af8bde51e59a06ff70928d43018d10d05b4466d36b2fbe
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T19:08:25Z'
+  generated_at: '2026-12-23T01:21:55Z'
   notes: null
 reuse:
   status: permitted
@@ -76,15 +75,36 @@ article_structure:
   extraction_method: Classes de parágrafo do TextoFormatado do DRE
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:08:25Z'
+  checked_at: '2026-12-23T01:21:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Sem TextoFormatado; usado o texto simples do DRE.
   errors: []
 ---
 
 # Resolução n.º 49/2019
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+Resolução do Conselho do Governo n.º 49/2019 de 4 de abril de 2019
+
+Considerando que a Resolução do Conselho do Governo n.º 64/2018, de 6 de junho, aprovou a minuta do contrato-programa entre a Região Autónoma dos Açores e a Pousadas de Juventude dos Açores, S.A., destinada a promover a gestão do Cartão Interjovem na operação 2018;
+
+Considerando que a minuta aprovada na referida resolução não previu a revisão do montante atribuído de comparticipação financeira pela Região Autónoma dos Açores, caso se verifique que o valor é excessivo ou insuficiente;
+
+Considerando a necessidade de reprogramação financeira do contrato-programa celebrado ao abrigo da referida resolução;
+
+Assim, nos termos das alíneas a), d) e e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, em conjugação com o disposto na alínea c) do artigo 90.º, e no artigo 93.º do Decreto Legislativo Regional n.º 18/2008/A, de 7 de julho, o Conselho do Governo resolve:
+
+1 - Aprovar o aditamento ao contrato-programa aprovado pela Resolução do Conselho do Governo n.º 64/2018, de 6 de junho, anexo à presente resolução, da qual faz parte integrante.
+
+2 - Delegar no Vice-Presidente do Governo Regional e no Secretário Regional Adjunto da Presidência para os Assuntos Parlamentares os poderes necessários para, em nome e representação da Região Autónoma dos Açores, outorgarem o aditamento ao contrato-programa anteriormente referido.
+
+3 - A presente resolução entra em vigor no dia seguinte ao da sua publicação e produz efeitos à data da entrada em vigor da Resolução do Conselho do Governo n.º 64/2018, de 6 de junho.
+
+Aprovada em Conselho do Governo Regional, em Santa Cruz das Flores, em 27 de março de 2019. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.
+
+Anexos
+Anexo 1
+
+[Aceder ao PDF]

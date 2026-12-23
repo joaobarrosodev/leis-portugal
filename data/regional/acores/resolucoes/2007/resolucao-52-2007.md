@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '739'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-021-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2007-021-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/52-2007-31379970
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/52-2007-31379970
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-021-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: bfd63ae2e5ad95f82d1678c166a0b5ab4a47122c0a4223f9c0c4e075192da910
+  source_sha256: f9cf780898c87a0e2f5e65e811d05ca229964f64496cf811072bf134e61028fb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:37Z'
+  checked_at: '2026-12-23T01:23:25Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 52/2007
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2007-021-S0.pdf)
+
+O Governo Regional dos Açores, através da Secretaria Regional da Habitação e Equipamentos, procedeu à abertura de um concurso para a cedência de 40 lotes de terreno, numerados de 17 a 56, com a área total de 8.157,00 m2, destinados à construção de 40 fogos unifamiliares no regime de custos controlados, no loteamento da Região Autónoma dos Açores, sito à Estrada dos Pavões, na freguesia de Covoada, concelho de Ponta Delgada;
+
+Considerando que ao abrigo do referido procedimento concursal foi seleccionada a empresa A. M. Furtado, S.A.;
+
+Assim, nos termos da alínea b) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo Regional resolve:
+
+1. Autorizar a cedência de 40 lotes de terreno, numerados de 17 a 56, à firma A. M. Furtado, S.A., destinados à construção de 40 fogos unifamiliares no
+
+regime de custos controlados, ao abrigo dos contratos de desenvolvimento para habitação, sitos ao loteamento da Região Autónoma dos Açores, na Estrada dos Pavões, freguesia de Covoada, concelho de Ponta Delgada, constantes do Alvará de Loteamento n.º 02/2005 e respectivo Aditamento, datados de 17 de Março de 2005 e 7 de Junho de 2006, respectivamente, inscritos na matriz predial urbana nos artigos 25 a 64 da freguesia de Covoada, e descritos na Conservatória do Registo Predial de Ponta Delgada sob os n.ºs 452/20061009 a 491//20061009, nos termos do Decreto-Lei n.º 165/93, de 7 de Maio, do Decreto Legislativo Regional n.º 14/95/A, de 22 de Agosto, e da Portaria n.º 500//97, de 21 de Julho.
+
+2. Determinar que aos lotes de terreno referidos no número anterior não poderá ser dado fim diferente, sob pena de reversão para a Região Autónoma dos Açores.
+
+3. Conferir ao Secretário Regional da Habitação e Equipamentos, com a faculdade de subdelegação, os poderes necessários para, em nome e em representação da Região Autónoma dos Açores, fixar os demais termos e condições de cedência, aprovar a minuta da escritura e proceder à outorga da mesma.
+
+4. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, nas Velas – São Jorge, em 3 de Maio de 2007. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

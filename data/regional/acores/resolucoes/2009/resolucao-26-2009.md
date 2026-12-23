@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '137'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-015-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2009-015-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/26-2009-31591904
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/26-2009-31591904
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-015-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 76826c3202d4623e0e707ac27ca03fa1f2f15f24d52bb89d7f489b012c0cd348
+  source_sha256: b344fe719b67ac388e7a139246a0bdbea9fbcafb83c6cb3d8270b8495bd23f30
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:04Z'
+  checked_at: '2026-12-23T01:23:27Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 26/2009
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2009-015-S0.pdf)
+
+Considerando que o crescimento económico sustentável dos Açores, tem na agricultura, um dos seus principais alicerces, pelo que a solidez deste sector é determinante para o reforço da competitividade da nossa economia.
+
+Considerando que os indicadores do sector agrícola têm evoluído favoravelmente nos últimos anos, em consequência da prossecução das orientações definidas e do investimento público que tem sido executado, mas também do muito investimento privado que tem ocorrido, particularmente promovido pelos empresários agrícolas, com vista à modernização das suas explorações.
+
+Considerando o clima generalizado de investimento no sector, a estabilidade dos encargos decorrentes do recurso ao crédito é um elemento de grande importância para o sucesso das operações empreendidas e do rendimento das explorações agrícolas.
+
+Considerando que a evolução verificada nas taxas de juro nos últimos anos, provocou alguns desequilíbrios na execução financeira dos investimentos realizados ou em curso nas explorações agrícolas e colocou o serviço da dívida em níveis imprevistos à data da contratação dos investimentos, reduzindo a libertação de recursos e o rendimento das explorações.
+
+Assim, ao abrigo do disposto nas alíneas a) e d) do n.º 1 do artigo 90.º do Estatuto Politico-Administrativo da Região Autónoma dos Açores, com as alterações introduzidas pela Lei n.º 2/2009, de 12 de Janeiro, o Conselho do Governo resolve:
+
+1. Criar o Sistema de Apoio Financeiro à Agricultura dos Açores, abreviadamente designado de SAFIAGRI.
+
+2. O SAFIAGRI consiste numa linha de compensação financeira dos encargos com empréstimos relativos a investimentos realizados nas explorações agrícolas da Região, destinada a reduzir o impacto negativo da subida das taxas de juro na estrutura de custos de produção e na rentabilidade da actividade agrícola, e numa linha de crédito de curto prazo que visa reforçar o desenvolvimento e melhoria das condições orgânicas e funcionais da actividade do sector agrícola nos Açores.
+
+3. O cálculo do apoio a atribuir ao abrigo das referidas linhas, bem como as respectivas condições e procedimentos, serão definidos por despacho conjunto dos membros do governo regional com competência nas áreas das finanças e da agricultura e florestas.
+
+4. O montante global do crédito abrangido pelas linhas constantes do ponto 2 não pode exceder 80 milhões de euros.
+
+5. Os encargos resultantes da presente Resolução serão suportados por conta das dotações inscritas no Plano Regional Anual e afectas ao Aumento da Competitividade dos Sectores Agrícola e Florestal, Acção – Modernização das Explorações Agrícolas.
+
+6. A presente Resolução entra em vigor no dia imediato ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 16 de Janeiro de 2009.
+
+- O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

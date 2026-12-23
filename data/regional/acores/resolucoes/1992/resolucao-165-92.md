@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '669'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-035-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1992-035-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/165-1992-30942471
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/165-1992-30942471
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-035-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e564d9a34898447972da9b4956fa8110a9030e6b84a15c11da5cf2cc4b3d70e1
+  source_sha256: fe5439ff27db2c5f00bd0ad1c46faca3ae427b5ca09a3b09205d968be756d097
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:46Z'
+  checked_at: '2026-12-23T01:23:00Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 165/92
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1992-035-S0.pdf)
+
+Considerando que, pela Resolução n.º 78/92, de 22 de Abril, o Governo resolveu autorizar a abertuga do concurso público internacional, no âmbito da Comunidade Europeia, para a arrematação do fornecimento de um navio de pesquisas para a Região;
+
+Considerando, por outro lado, as conclusões produzidas pela comissão de Análise das Propostas apresentadas.
+
+Assim, no uso da faculdade conferida pela alínea h) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, conjugada com o n.º 1 do artigo 5.º do Decreto Regulamentar Regional n.º 19/89/A, de 22 de Maio, e com a alínea 9) do n.º 1 do artigo 18.º do Decreto Regulamentar Regional nº 12/92/A, de 18 de Março, o Governo resolve:
+
+1- Adjudicar o fornecimento de um navio de pesquisas para a Região Autónoma dos Açores, à empresa Polyships, SA., pelo valor global de 384 117 5008, acrescido de IVA à taxa legal em vigor.
+
+2- Autorizar a celebração do contrato de fornecimento de um navio de pesquisas, entre a referida adjudicatária e a Região Autónoma dos Açores, através da Secretaria Regional da Agricultura e Pescas.
+
+3- Aprovar a minuta do respectivo contrato.
+
+4 Designar o Secretário Regional da Agricultura e Pescas, para outorgar no mencionado contrato, em representação da Região Autónoma dos
+
+Açores.
+
+Aprovada em Conselho, Ponta Delgada, 11 de Agosto de 1992. - O Presidente do Governo, João Bosco Mota Amaral.

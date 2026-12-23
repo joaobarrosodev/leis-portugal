@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '142'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-008-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1983-008-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/20-1983-30975709
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/20-1983-30975709
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-008-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:14:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c81103884d8b0d43be05fa9fdac50c9a0e175fc4760865389c0ed376efdf1523
+  source_sha256: 6e9f0651e58959ca00f36343a8796ef4c92e969b073b3e50168173487864ef6a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,69 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:14:31Z'
+  checked_at: '2026-12-23T01:22:47Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 20/83
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1983-008-S1.pdf)
+
+Usando das faculdades conferidas pelo Estatuto da Região Autónoma dos Açores — Lei n.º 39/80, de 5 de Agosto;
+
+Manda o Govemo Regional dos Açores, pelo Secretário Regional dos Assuntos Sociais:
+
+Artigo único: — É homologado o Protocolo de Acordo
+
+celebrado entre a Secretaria de Estado da Saúde e a Secretaria Regional dos Assuntos Sociais, anexo ao presente despacho.
+
+Secretaria Regional dos Assuntos Sociais, 20 de Dezembro de 1982. — O Secretário Regional dos Assuntos Sociais, Carlos Henrique da Costa Neves.
+
+PROTOCOLO DE ACORDO ENTRE A SECRETARIA
+
+DE ESTADO DA SAÚDE E A SECRETARIA
+
+REGIONAL -DOS ASSUNTOS SOCIAIS DOS AÇORES
+
+1. Os Açores enfrentam sensíveis dificuldades Emergentes da carência de recursos humanos, designadamente,
+
+no domínio das carreiras médicas, situação que é agravada insularidade que caracteriza aquela Região Autó
+
+Esta circunstância implica um fluxo de doentes para o continente que os afasta dos seus meios familiar e comunitário normais; para além de acarretar encargos financeiros que, em alternativa, poderão vir a ser aplicados na melhoria física da rede dos serviços de saúde, na formação de pessoal e em investigação.
+
+- O Despacho Conjunto dos Ministérios das Finanças € do Plano, dos Assuntos Sociais e da Reforma Administrativa, de 31 de Maio de 1982, poderá induzir efeitos paliativos importantes, mas dadas as dificuldades de fazer deslocar equipes médicas à Região Autónoma dos Açores, deve ser encarado como medida transitória. Impõe-se, assim, o estabelecimento de um sistema que, a prazo, venha solucionar a questão. Tal só acontecerá quando a Região Autónoma fossiaçores dispuser dos especialistas residentes que,
+
+Lud
+
+» pela re;
+
+processo de concessão de bolsas de estudo aos médicos que vão frequentar o internato complementar.
+
+Todavia, esta medida é insuficiente, já que cumulativamente, é indispensável assegurar aos candidatos da Região Autónoma dos Açores, o ingresso no internato complementar das especialidades em que se verificar
+
+4. Assim, o Secretário de Estado da Saúde e o Secretário Regional dos Assuntos Sociais acordam no seguinte:
+
+A) A Secretaria de Estado da Saúde compromete-se:
+
+1 — Dentro da capacidade lectiva dos serviços, abrir vagas de intematos das respectivas carreiras para os candidatos indicados pelo Governo da Região Autónoma dos Açores.
+
+2 — Caso a selecção para ingresso nos internatos complementares seja mediante prova escrita, de tipo teste de respostas múltiplas, a prova elaborada por júri nacional será prestada na Região Autónoma e classifi-Cada por esse júri, em lista
+
+3 — Não autorizar a contratação dos bolseiros da RAA para qualquer lugar dos quadros da Secretaria de Estado da Saúde, não só durante o período de internato, como depois deste, enquanto se mantiverem Os compromissos assumidos com a Região Autónoma.
+
+B) A Secretaria Regional dos Assuntos Sociais compromete-se:
+
+1 — A que os candidatos seleccionados dentro do previsto nos n.ºs 1 e 2 da alínea ay façam o seu Região
+
+Secretário
+
+Sociais, Carlos Henrique da Costa Neves.

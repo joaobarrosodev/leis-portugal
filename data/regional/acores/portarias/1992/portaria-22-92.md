@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '402'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-020-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1992-020-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/22-1992-30940436
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/22-1992-30940436
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-020-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 419f7d9d11e5714772ce8e9ce0f09a15a516e910731d81f2182f586b3b3712b8
+  source_sha256: 6d97e7979e26ce5ba2419f3695674a6f1131f3a9728fd289d5bf93d26f7d1d04
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +72,61 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 4
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:28Z'
+  checked_at: '2026-12-23T01:23:00Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 22/92
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1992-020-S0.pdf)
+
+Considerando que o Decreto Legislativo Regional n.º 17//89/A, de 20 de Setembro, prevê, na alínea b) do n.º 1 do artigo
+
+2.º, a cobertura das pastagens permanentes de altitude pelo seguro agrícola de colheitas;
+
+Considerando a necessidade de alterar o Regulamento do Seguro de Colheitas, constante da Portaria n.º 30-A/91, de 25 de Junho, no sentido de incluir, nas culturas abrangidas pelo seguro, as pastagens permanentes de altitude;
+
+Assim, ao abrigo do disposto no artigo 11.º do Decreto Legislativo Regional n.º 17/89/A, de 20 de Setembro, manda o Governo da Região Autónoma dos Açores, pelo Secretários Regionais das Finanças e Planeamento e da Agricultura e Pescas, o seguinte:
+
+###### Artigo 1.º
+
+É aditada uma alínea 0) ao ponto 1 do Regulamento do Seguro de Colheitas, constante da Portaria n.º 30-A/91, de 25 de Junho, com a seguinte redacção:
+
+“o) - Pastagens permanentes de altitude”
+
+###### Artigo 2.º
+
+É editado um ponto 6-A à Portaria n.º 30-A/91, de 25 de Junho, com a seguinte redacção:
+
+"6 - A. Consideram-se pastagens permanentes de altitude as situadas a 200 m, acima do nível médio das águas do mar.”
+
+###### Artigo 3.º
+
+A alínea f) do ponto 10 da Portaria n.º 30-A/91, de 25 de Junho, é alterada, ficando com a seguinte redacção:
+
+“h - Seca manifesta e continuada
+
+Quebra da produção superior a 20% da produção possível e que tenha como origem um período estival com precipitação inferior a 20 mm, ou 200 m3/ha, num período superior a 30 dias e inferior a 90".
+
+###### Artigo 4.º
+
+O presente diploma entra em vigor à data da sua publicação.
+
+Secretarias Regionais das Finanças e Planeamento e da Agricultura e Pescas.
+
+Assinada em 30 de Abril de 1992.
+
+O Secretário Regional das Finanças e Planeamento, Gualter
+
+José Andrade Furtado. O Secretário Regional da Agricultura e Pescas, Adolo Ribeiro Lima.

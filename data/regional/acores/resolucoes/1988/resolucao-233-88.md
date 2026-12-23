@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '996'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-049-S2.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1988-049-S2.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/233-1988-30939150
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/233-1988-30939150
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-049-S2.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: af0b5d85a882f85cc9abe660e09c3afb2b10773c2a0a156fc620e68373b7a72b
+  source_sha256: 510d49c7906c931b534f78049368a06b99102a468f7d8cc1dd9e2d1cfea4a336
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:20Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 233/88
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1988-049-S2.pdf)
+
+Considerando que importa preencher os cargos de Directores de Serviços da Direcção do Orçamento e Contabilidade, e da Direcção Regional do Tesouro, para a prossecução dos objectivos a cumprir pelos respectivos serviços.
+
+onsiderando a impossibilidade de se dar cumprimento ao preceituado na alínea à) do nº. 2 doartigo
+
+2º. do Decreto Regional nº. 9/80/A, de 5 de Abril.
+
+O Governo, ao abrigo do nº. 4 do artigo 2º. do Decreto Regional nº. 9/80/A, de 5 de Abril, resolve:
+
+1 - Alargar a área de recrutamento para o cargo de Director de Serviços do Património, da Direcção Regional do Tesouro, da Secretaria Regional das Finanças e Planeamento, a não licenciados, sem vínculo à função pública, com a experiência técnica e profissional comprovada em empresas públicas regionais, no domínio da gestão patrimonial.
+
+2 - Alargar a área de recrutamento para o cargo de Director de Serviços do Orçamento Regional, a técnicos superiores dos quadros da Administração Regional Autónoma com experiência comprovada no domínio da gestão orçamental.
+
+3 — Alargar a área de recrutamento para o cargo de Director de Serviços da Contabilidade Pública Regional a técnicos superiores com experiência comprovada na área da contabilidade pública.
+
+4 - A presente Resolução entra em vigor na data da sua publicação.
+
+Aprovada em Conselho, Angra do Heroísmo, 30 de Novembro de 1988. O Presidente do Governo, João Bosco Mota Amaral.

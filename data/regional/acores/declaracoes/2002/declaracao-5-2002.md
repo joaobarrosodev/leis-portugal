@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '305'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-009-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2002-009-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/5-2002-31081178
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/5-2002-31081178
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-009-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:05:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0596a942387313d91044cb9b5a3f1270ff49265b5f7e61a9dcbf188e48c5ab1b
+  source_sha256: 0d1e3f6bafe2ea9423540c96e1cbedd288d469e3d5ee1d6abc08c3adf64de4ca
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:05:15Z'
+  checked_at: '2026-12-23T01:23:18Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Declaração n.º 5/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-009-S0.pdf)
+
+A Portaria n.º 78/2001, de 27 de Dezembro, que aprova o modelo de cartão de identidade e livre trânsito para uso do Inspector Regional das Pescas e do pessoal das carreiras de inspecção de pesca, publicada no Jornal Oficial, I série, n.º 52, de 27 de Dezembro de 2001, p. 1067 e ss., contém no seu anexo algumas incorrecções que importa rectificar.
+
+Assim, onde se lê:
+
+“O Inspector Regional das Pescas
+
+António Manuel do Santos Raposo”,
+
+deverá ler-se:
+
+“O Inspector Regional das Pescas"
+
+E onde se lê:
+
+“As autoridades administrativas e políciais ...”, deverá ler-se:
+
+“As autoridades administrativas e policiais...”.
+
+14 de Fevereiro de 2002. – O Director Regional da Ciência e Tecnologia, Henrique Schanderl.

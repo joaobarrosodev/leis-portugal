@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '122'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-007-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2001-007-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/4-2001-31055636
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/4-2001-31055636
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-007-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:05:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: df1acf4b794d53275317f89ac312ddce1149911fa170cc249b04df74d6962bc0
+  source_sha256: 6e0747e7e47ba4691df09c8b5d43dbd87c0755533ec8f7f43ee2fd0da25fbdc9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,55 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:05:06Z'
+  checked_at: '2026-12-23T01:23:17Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Declaração n.º 4/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-007-S0.pdf)
+
+A Portaria n.º 9/2001, de 1 de Fevereiro, que aprova o Regulamento de Aplicação das Acções 2.21 — Apoio ao investimento nas explorações agrícolas e 2.2.2 — Apoio à instalação de jovens agricultores, Medida 2.2 — Incentivos à modernização e diversificação do sector agro-florestal, Eixo 2 — Incrementar a modernização da base produtiva tradicio-nal, do PRODESA — Programa Operacional de Desenvolvimento Económico e Social dos Açores, publicada no Jornal Oficial, | série, n.º 5, de 1 de Fevereiro de 2001, p.78, contém algumas incorrecções que se rectificam.
+
+Assim, onde se lê:
+
+\* Quadro 3 — Horticultura”,
+
+deverá ler-se: —
+
+“ Quadro 3 — Fruticultura “.
+
+Publica-se agora o Quadro 2 — Horticultura, que por lapso não foi publicado.
+
+Quadro 2 - Horticultura
+
+Acções Elegíveis Despesas elegíveis Montantes Máximos Elegíveis
+
+Euro Escudo
+
+1. Aquisição e instalação de estruturas | e Preparação do terreno destinado à
+
+para produção de culturas protegidas instalação das estruturas sob- coberto, | nomeadamente as acções de
+
+despedrega e nivelamento €0,50/mº 1008/m?
+
+e Aquisição e construção de estruturas
+
+sob-coberto €z4,94 5.0008/m?
+
+2. Instalação de sistemas' de rega, |e Aquisição de sistemas de rega e1,50m” 30034 construção eJou aquisição de) + — Aquisição de reservatórios de água €74,82mº 15.0008/m? resesvarórios de água \* Construção de reservatórios de água €49,88/m\* 10.0008/m”
+
+3. Aquisição de máquinas
+
+equipamentos compatíveis com a - Custo de mercado | Custo de mercado actividade |
+
+8 de fevereiro de 2001. - O Secretano-Geral, Aniónio de Cliveira Rodrigues.

@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '1108'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-052-S3.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-052-S3.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/81-1996-30922670
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/81-1996-30922670
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-052-S3.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:39:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f3b76ad81217d74f8921afa1c90651cc021956adbe46ab5ba13ec35c1e82c0e8
+  source_sha256: 59415ec992c966718139e7eb1075870031571fba4c117db6bbd4c168f45b96c3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:39:55Z'
+  checked_at: '2026-12-23T01:23:08Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 81/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-052-S3.pdf)
+
+Considerando o excedente de batata de consumo que se verifica na Região;
+
+Considerando que os actuais mercados tradicionais, nomeadamente o da Região Autónoma da Madeira e o do Continente Português, estão a praticar preços que não permitem aos comerciantes regionais operarem junto da produção com preços satisfatórios para o produtor;
+
+Considerando que a regularização do mercado passa necessariamente pela intervenção do Governo Regional em tempo oportuno, por forma a evitar que o produto comece a deteriorar-se;
+
+Assim, ao abrigo do disposto na alinea 0) do artigo 56.º do Estatuto Politico-Administrativo da Região Autónoma dos Açores, manda o Governo da Região Autónoma dos Açores, através do Secretário Regional da Agricultura, Pescas e Ambiente, o seguinte:
+
+1- É concedido um subsídio de 15$00/Kg de peso liquido à comercialização da batata de consumo, devidamente certificada.
+
+2. O subsídio aplica-se a uma quantidade máxima de
+
+1.000 toneladas de batata comercializada para os mercados do Continente Português e Região Autónoma da Madeira e vigorará de 1 de Janeiro a 28 de Fevereiro de 1997.
+
+3. Ospedidos de concessão de subsídio serão acompanhados de documentação comprovativa da origem do produto e da concretização da comercialização, a entregar no Instituto de Alimentação e Mercados Agricolas - IAMA, até quinze dias a contar da data da efectivação da operação.
+
+4. Ospedidos de concessão de subsídio, serão considerados, por ordem de entrada no IAMA, até ao limite previsto no ponto 2.
+
+5. Os encargos inerentes ao disposto na presente portaria serão suportados pelo orçamento privativo do IAMA.
+
+6. Apresente portaria produz efeitos a partir de 1 de Janeiro de 1997.
+
+Secretaria Regional da Agricultura, Pescas e Ambiente.
+
+Assinada em 23 de Dezembro de 1996.
+
+O Secretário Regional da Agricultura, Pesca e Ambiente, Fernando Rosa Rodrigues Lopes.

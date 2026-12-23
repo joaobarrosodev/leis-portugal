@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: 4137-4138
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2016-148-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2016-148-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/154-2016-105589475
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/154-2016-105589475
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2016-148-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:07:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6309f194e240bb34857b2d84b11bc552ea7ba7bec61bfc1e683f9e149ad320bd
+  source_sha256: 7c0af16800a853eb78651d613e587ad36f300b4c01533f65b3572c5908a7fde6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:07:55Z'
+  checked_at: '2026-12-23T01:23:36Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 154/2016
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2016-148-S0.pdf)
+
+Considerando que a UNILEITE – União de Cooperativas Agrícolas de Lacticínios da Ilha de São Miguel, UCRL, requereu o reconhecimento como Projeto de Interesse Regional (PIR) do projeto de investimento, a desenvolver no concelho de Ponta Delgada, ilha de São Miguel, que visa adequar a sua capacidade produtiva aos crescentes volumes de leite recolhido e transformado, através de uma linha de tratamento e embalamento de leite UHT com capacidade de 15.000 lts/h, o dobro da capacidade atual, assim como reforçar e dar sustentabilidade à exploração de leite UHT, através do lançamento de um novo leite selecionado ou premium gerador de valor acrescentado adicional e de forte notoriedade da marca Nova Açores;
+
+Considerando que o projeto em apreço, no valor superior a nove milhões de euros, integra as prioridades de desenvolvimento definidas nos planos de orientação estratégica regionais, nomeadamente a orientação regional para o sector agrícola e agroindustrial que define como um dos seus vetores estratégicos o reforço da competitividade e da articulação a montante e a jusante entre as empresas agroindustriais de raiz cooperativa e a produção agrícola;
+
+Considerando que o projeto apresenta impacto positivo ao nível da produção de bens e serviços transacionáveis, assim como ao nível do efeito de arrastamento em atividades a montante ou a jusante, principalmente nas pequenas e médias empresas através do estímulo à abertura a novos canais de distribuição e do incremento da cadeia de valor do processo produtivo;
+
+Considerando que se encontra prevista a criação de doze novos postos de trabalho diretos em áreas afetas ao projeto;
+
+Considerando o elevado valor do investimento realizado em matéria de eficiência energética e o recurso a medidas de comprovada sustentabilidade ambiental;
+
+Considerando que foi apresentado o respetivo pedido de reconhecimento de PIR em conformidade com o disposto no n.º 1 do artigo 3.º do Decreto Regulamentar Regional n.º 6/2011/A, de 15 de fevereiro, na sua redação atual;
+
+Assim, nos termos da alínea d) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e ao abrigo do disposto no n.º 1 do artigo 7.º do Decreto Regulamentar Regional n.º 6/2011/A, de 15 de fevereiro, alterado pelos Decretos Regulamentares Regionais n.ºs 23/2014/A, de 15 de dezembro, e 5/2015/A, de 2 de março, o Conselho do Governo resolve:
+
+1- Reconhecer o projeto “Reforço da competitividade e da base tecnológica do leite UHT com lançamento de novos produtos”, promovido pela empresa Unileite – União de Cooperativas Agrícolas de Lacticínios da Ilha de São Miguel, UCRL, como Projeto de Interesse Regional.
+
+2- Determinar que o presente reconhecimento seja válido até 30 de setembro de 2019.
+
+3- Determinar que, caso se verifiquem alterações nos pressupostos iniciais do projeto apresentado ou incumprimento por motivos imputáveis ao promotor, haverá lugar à revogação imediata do presente reconhecimento.
+
+4- A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Angra do Heroísmo, em 16 de dezembro de 2016. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '712'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-045-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-045-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/215-a-1997-31678099
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/215-a-1997-31678099
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-045-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: cb1e6e5c29b4fc781530c474065ef3eb251ed42f0bea77f584ad64abc719c46a
+  source_sha256: 6901e84e736d3534f7d6e3516abc8b6d846fee0ad43f62c9ffb062295f5dd2a6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:16Z'
+  checked_at: '2026-12-23T01:23:09Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 215-A/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-045-S1.pdf)
+
+A Santa Casa da Misericórdia de Angra do Heroismo, para além das actividades de apoio social de carácter tradicionai, que desenvolve com assinalável mérito, tem manifestado um grande dinamismo na criação de respostas a novas necessidade sociais.
+
+Inserida neste espírito, a criação de um Centro Geriátrico facultará aos idosos dependentes um tratamento mais humanizado, ao mesmo tempo que libertará as unidades de saúde de alguns internamentos prolongados, motivados por razões humanitárias, mas a que correspondem grandes custos e nenhumas vantagens do ponto de vista médico.
+
+A Santa Casa da Misericórdia de Angra do Heroismo tem suporte financeiro para uma parte do investimento a realizar, incumbindo à Região suportar a parte restante do custo relacionado com esta necessidade colectiva.
+
+Assim, nos termos da alinea 0) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1- Aprovar o acordo de investimento celebrado entre a Secretaria Regional da Educação e Assuntos Sociais, representada pelo Director Regional de Segurança Social, e a Santa Casa da Misericórdia de Angra do Heroísmo, tendo em vista assegurar o financiamento necessário para a construção de um Centro Geriátrico e a remodelação do Lar de Idosos desta instituição.
+
+2- O montante global do financiamento será de 340 000 0008.
+
+Aprovada em Conselho do Governo, Angra do Heroismo, 24 de Outubro de 1997. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

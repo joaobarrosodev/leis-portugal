@@ -24,12 +24,14 @@ publication:
   series: I
   supplement: null
   pages: '654'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-028-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-028-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +50,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/46-2000-31075773
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/46-2000-31075773
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-028-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 117b10eb09ebb90dc21cb1d342ab9d2e3772f015227869241a016338638dbf51
+  source_sha256: 77db0adf3a65e53763781f60ce8cf657adec4fd12f4c6a4059740c96ca681087
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +76,69 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:30Z'
+  checked_at: '2026-12-23T01:23:16Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 46/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-028-S0.pdf)
+
+A Portaria n.º 20/89, de 18 de Abril, veio regular e unitormizar o regime de preço dos serviços de prevenção, praticados pelos piquetes dos corpos de bombeiros , aquando das recargas de combustíveis transportados a granel , no diversos portos da Região Autónoma dos Açores.
+
+Prevendo o parágrafo segundo, uma actualização anual da tabeta anexa àquela Portaria, com efeitos a partir de 1 de Janeiro de cada ano;
+
+Manda o Governo Regional dos Açores, pelos Secretários Regionais da Presidência para as Finanças e Planeamento, da Economia e da Habitação e Equipamentos, ao abrigo da alínea d) do artigo 229.º da Constituição e alínea 0) do artigo 60.º do Estatuto Político Administrativo da Região Autónoma dos Açores, o seguinte:
+
+1.º - Os preços a praticar pelas Associações de Bombeiros, como remuneração pela comparência, nos portos da Região, de piquetes de prevenção à descarga de combustíveis transportados a granel, são os constantes da tabela anexa.
+
+2.º- A presente portaria produz efeitos desde 1 de Janeiro de 2000.
+
+Secretário Regional da presidência para as Finanças e Planeamento e Secretarias Regionais da Economia e da Habitação e Equipamentos.
+
+Assinada em 18 de Maio de 2000.
+
+O Secretário Regional da Presidência para as Finanças e Planeamento, Roberio de Sousa Rocha Amaral. - O Secretário Regional da Economia, Duarte José Botelho da Ponte. -
+
+- O Secretário Regional da Habitação e Equipamentos, José António Vieira da Silva Contente.
+
+Tabela de preços
+
+dos serviços do piquete de bombeiros
+
+de prevenção às descargas de combustível a granel
+
+Preço/Hora ou fracção superior a 15 minutos (s/IVA)
+
+Diurno
+
+Líquidos
+
+Gás/Petróleo
+
+Liquefeito GPL
+
+10 151$00 12 183800 13 540$00
+
+13 202800 15 849$00
+
+Dias úteis
+
+Períodos
+
+Nocturno
+
+19H00/08H00
+
+17 763$00
+
+17 599800 | 23 102800

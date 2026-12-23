@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1079'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-048-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-048-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/81-2005-31304185
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/81-2005-31304185
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-048-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 78cbc247ace2e39bb037a3ebfd1c4635e210ecb4a5e0311578a147bfe274ec10
+  source_sha256: c3f3cbfba9aaa791d50ba4594a73baab97f4cdca555402e49f26800ed9dc4bd6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:06Z'
+  checked_at: '2026-12-23T01:23:24Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 81/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-048-S0.pdf)
+
+Considerando que o Decreto Legislativo Regional n.º 31//2003/A, de 1 de Julho, determinou a aplicação ao pessoal das Administrações Portuárias da Região Autónoma dos Açores, do Estatuto de Pessoal das Administrações Portuárias (EPAP), aprovado pelo Decreto-Lei n.º 421/99, de 21 de Outubro;
+
+Considerando que, nos termos do n.º 2 do artigo 3.º do Decreto-Lei n.º 421/99, de 21 de Outubro, compete ao Ministro do Equipamento, do Planeamento e da Administração do Território aprovar as tabelas salariais e quaisquer outras disposições de natureza remuneratória do pessoal das administrações portuárias;
+
+Considerando que, nos termos do artigo 31.º do Estatuto de Pessoal das Administrações Portuárias, aprovado em anexo ao Decreto-Lei n.º 421/99, de 21 de Outubro, compete ao Ministro do Equipamento, do Planeamento e da Administração do Território aprovar, por portaria, o regime e condições de atribuição das remunerações específicas, designadamente do trabalho por turnos, da isenção de horário de trabalho, da prevenção, do trabalho extraordinário e trabalho nocturno, do trabalho em regime de tempo parcial e do abono para falhas, bem como o regime de ajudas de custo e diuturnidades do pessoal das administrações portuárias;
+
+Considerando que os n.º 1 e 2 do artigo 2.º do Decreto Legislativo Regional n.º 31/2003/A, de 1 de Julho, estabelecem que as referências feitas ao Ministro do Equipamento, do Planeamento e da Administração do Território, no n.º 2 do artigo 3.º do Decreto-Lei n.º 421/99, de 21 de Outubro, e no artigo 31.º do Estatuto de Pessoal das Administrações Portuárias, aprovado em anexo ao Decreto-Lei n.º 421/99, de 21 de Outubro, reportam-se na Região Autónoma dos Açores, ao membro do Governo Regional com tutela no sector portuário;
+
+Considerando que nos termos da Orgânica de Secretaria Regional da Economia, aprovada pelo Decreto Regulamentar Regional n.º 29/2002/A, de 2 de Outubro, o Secretário Regional da Economia é o membro do Governo Regional com tutela no sector portuário;
+
+Considerando que o Governo da República, através do Ministro das Obras Públicas, Transportes e Comunicações, que tutela actualmente o sector dos transportes, aprovou a Portaria n.º 1146/2005, de 8 de Novembro, que procedeu à actualização das remunerações dos trabalhadores das administrações portuárias, e que produzirão efeitos a 1 de Janeiro de 2005;
+
+Assim, ao abrigo do disposto nos n.º 1 e 2 do artigo 2.º do Decreto Legislativo Regional n.º 31/2003/A, de 1 de Julho, manda o Governo Regional dos Açores, pelo Secretário Regional da Economia, o seguinte:
+
+1. O disposto na Portaria n.º 1146/2005, de 8 de Novembro, aplica-se aos trabalhadores das administrações portuárias da Região Autónoma dos Açores,
+
+produzindo efeitos a 1 de Janeiro de 2005.
+
+2. A presente portaria entra em vigor no dia seguinte ao da sua publicação.
+
+Secretaria Regional da Economia.
+
+Assinada em 17 de Novembro de 2005.
+
+O Secretário Regional da Economia, Duarte José Botelho da Ponte.

@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '2777'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-156-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2011-156-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/132-2011-31823595
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/132-2011-31823595
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-156-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4c4c3b0e4ae2df98ba2df2a727a3ad65be7441e009aedca987ec207ca9829ec8
+  source_sha256: f628546ef63cda002a05a44d6b5ba66c6886837d649137ba20970f5efd0176e4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:44Z'
+  checked_at: '2026-12-23T01:23:31Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 132/2011
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2011-156-S0.pdf)
+
+No âmbito da reestruturação do Sector Público Empresarial Regional o Governo Regional dos Açores está a proceder a uma redução significativa das participações sociais detidas pela Neste sentido, foi promovida uma análise às diversas entidades com participação pública, donde resultou um plano de alienações, fusões e extinções detalhado em anexo à presente Resolução.
+
+Deste plano já se encontram concretizadas (i) a alienação da participação pública na DTS, SA, autorizada pela Resolução do Conselho de Governo n.º 175/2011; (ii) a fusão por incorporação das anteriores administrações portuárias APTO, SA, APSM, SA e APTG, SA na Portos dos Açores, SA, permitida pelo Decreto Legislativo Regional n.º 24/2011/A, de 22 de Agosto, e a fusão da SPRAçores, SA, na Azorina, SA; (iii) a extinção da ARENA, por deliberação da Assembleia Geral Extraordinária, de 14 de Julho de 2011.
+
+Há ainda um conjunto de alienações, fusões e extinções cuja concretização se pretende concluída nas datas previstas no quadro anexo a esta resolução.
+
+A concretização da totalidade do plano de reestruturação do Sector Publico Empresarial Regional resultará na redução de 21 participações sociais detidas, de forma directa ou indireta, pela Região Autónoma dos Açores.
+
+Assim, nos termos da alínea h) do n.º 1 do artigo 90.º do Estatuto Politico Administrativo da Região Autónoma dos Açores, aprovado pela Lei n.º 39/80, de 5 de Agosto, alterado e republicado pela Lei n.º 2/2009, de 12 de Janeiro e n.º 2 do artigo 12.º do Decreto Legislativo Regional n.º 7/2008/A, de 24 de Março o Conselho do Governo resolve:
+
+1 – São mandatados os Conselhos de Administração das sociedades identificadas no quadro anexo à presente Resolução para iniciarem os adequados procedimentos com vista à alienação de participações sociais, fusão ou extinção de empresas.
+
+2 – Dispensa-se, desde já, o estudo demonstrativo do interesse e viabilidade da operação, a que se refere o n.º 2 do artigo 46.º do Decreto Legislativo Regional n.º 7/2008/A, de 24 de Março, sempre que o valor da participação pública, calculado com base nas últimas Demonstração Financeiras, for inferior a € 100.000,00 (cem mil euros).
+
+3 – A Secretaria Regional do Trabalho e Solidariedade Social deve promover a extinção da AAFTH – Associação Açoriana de Formação Turística e Hotelaria, assegurando, em conjunto com a Secretaria da Economia, que as respetivas atribuições são integradas na ATA – Associação Turismo dos Açores - Convention & Visitors Bureau.
+
+4 – A Secretaria Regional da Ciência, Tecnologia e Equipamentos deve promover a dissolução e liquidação da ETCSM – Empresa de Transportes Coletivos de Santa Maria, Lda.
+
+5 – A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Vila do Porto – Santa Maria, em 28 de Outubro de 2011. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.
+
+Quadro anexo
+
+Plano de Reestruturação do Sector Público Empresarial Regional
+
+Reestruturação concretizada
+
+Reestruturação prevista

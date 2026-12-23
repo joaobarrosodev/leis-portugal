@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: 1393-1394
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-061-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2017-061-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/21-2017-107558679
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/21-2017-107558679
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-061-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:19:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e209ac4a31c6d83d69f75f7440be0dfcb26358ffbb8de053717668b4c30f05f2
+  source_sha256: 7ec50068c02a6bf04e390e4767b1896f0e0753063477731adcfcd1e000f9e172
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +72,75 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 7
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:19:21Z'
+  checked_at: '2026-12-23T01:23:36Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 21/2017
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2017-061-S0.pdf)
+
+O Decreto Legislativo Regional n.º 18/2016/A, de 29 de setembro, que estabelece o regime jurídico de licenciamento, organização e fiscalização do exercício da atividade de ama na Região Autónoma dos Açores, determina no n.º 3 do artigo 31.º que o valor da comparticipação mensal é anualmente fixado por despacho do membro do Governo Regional competente em matéria de solidariedade social.
+
+Nestes termos, ao abrigo do n.º 3 do artigo 31.º do Decreto Legislativo Regional n.º 18/2016/A, de 29 de setembro, determino o seguinte:
+
+###### Artigo 1.º — Comparticipação mensal
+
+1 - O valor da comparticipação mensal ( ) a que alude o n.º 3 do artigo 31.º do Decreto Legislativo Cm
+
+Regional n.º 18/2016/A, de 29 de setembro, para determinação do montante da retribuição mensal devida às amas, é fixado em 157,68 Euros, por criança.
+
+2 - O valor da retribuição mensal ( ), resultante da aplicação da fórmula prevista no n.º 1 do artigo Rm
+
+31.º do Decreto Legislativo Regional n.º 18/2016/A, de 29 de setembro, é de 183,96 Euros por criança.
+
+###### Artigo 2.º — Complemento de acolhimento
+
+1 - Quando se verifique o acolhimento de três ou quatro crianças, a ama terá direito a um complemento de 20 Euros, no que respeita a cada uma destas crianças, do que resulta, no máximo, um complemento no valor de 40 Euros.
+
+2 - Quando o número de crianças inscritas, na instituição de enquadramento da zona geográfica em que a ama está inserida não permita o acolhimento de mais de duas crianças, a ama terá direito a um complemento de 20 Euros, no que respeita à primeira e à segunda criança, do que resulta, no máximo, um complemento no valor de 40 Euros.
+
+3 - A atribuição do acréscimo na retribuição referido no número anterior depende de parecer favorável do organismo competente em matéria de ação social.
+
+4 - O acréscimo na retribuição referido é atribuído durante 11 meses.
+
+###### Artigo 3.º — Acolhimento de crianças com deficiência
+
+O acolhimento de crianças com deficiência confere à ama uma retribuição mensal, no valor de 367,92 Euros por criança, que corresponde a duas vezes a retribuição mensal (RM) por criança, resultante da aplicação da fórmula prevista no n.º 1 do artigo 31.º do Decreto Legislativo Regional n.º 18/2016/A, de 29 de setembro.
+
+###### Artigo 4.º — Subsídio para reforço da alimentação
+
+1 - O valor do subsídio para reforço da alimentação da criança a que se refere o n.º 1 do artigo 33.º do Decreto Legislativo Regional n.º 18/2016/A, de 29 de setembro, é fixado em 15 Euros por criança/mês.
+
+2 - A atribuição do subsídio previsto no número anterior depende de parecer favorável do organismo competente em matéria de ação social.
+
+###### Artigo 5.º — Subsídio de alimentação
+
+1 - Sempre que a família não assegure o fornecimento da refeição principal, é devido um subsídio de alimentação à ama, fixado em 60 Euros por criança/mês, tendo em vista assegurar um regime alimentar adequado à criança.
+
+2 - O subsídio previsto no número anterior não é cumulativo com o subsídio para reforço da alimentação previsto no artigo 4.º.
+
+3 - A atribuição do subsídio previsto no número anterior depende de parecer favorável do organismo competente em matéria de ação social.
+
+###### Artigo 6.º — Revogação
+
+É revogado o Despacho Normativo n.º 57/2007, de 20 de dezembro.
+
+###### Artigo 7.º — Entrada em vigor
+
+O presente despacho normativo entra em vigor no dia seguinte ao da sua publicação.
+
+19 de junho de 2017. - A Secretária Regional da Solidariedade Social, Andreia Martins Cardoso da Costa.
+
+Secretário Regional Adjunto da Presidência para os Assuntos Parlamentares

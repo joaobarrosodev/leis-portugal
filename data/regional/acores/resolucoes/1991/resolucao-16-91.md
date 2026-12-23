@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '47'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-004-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1991-004-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/16-1991-30932938
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/16-1991-30932938
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-004-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d6bf445300669110d4418a604649974eb208c12422889f96899bee152943b15c
+  source_sha256: 62c7093e49d4e170ab2191c134742797236d790d97d22ab482284ce419893834
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:42Z'
+  checked_at: '2026-12-23T01:22:57Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 16/91
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1991-004-S0.pdf)
+
+Na prossecução da política de habitação definida pelo Covero, a Região Autónoma dos Açores tem vindo a adquirir glebas de terreno que, depois de urbanizadas, se destinam à sua cedância em propriodade plena, em condições de preço que nunca ultrapasse os custos do terreno e das respectivas infraestruturas para empreendimentos relativos à construção de habitações em regime de custos controlados.
+
+Considerando a necessidade de incentivar a indústria de construção civil regional, com vista a aumentar a oferta de habitação nas zonas mais carenciadas;
+
+Considerando, por outro lado, que o Governo Regional, através da Resolução n.º 166/90, de 4 de Dezembro, declarou a utilidade pública de uma parcela com 11.712 metros quadrados, sita ao Loreto, na freguesia da Fajá de Baixo, concelho de Ponta Delgada.
+
+Assim, no uso das faculdades de administrar e dispor do património regional que lhe são conferidas pela alínea h) do artigo 56º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+1 - Autorizar a Secretaria Regional da Habitação e Obras Públicas a efectuar uma consulta a empresas de construção civil para apresentação de propostas, tendo por objectivo a cedârcia de terreno supra mencionado, destinado à construção de blocos habitacionais, cuja venda dos fogos será promovida, posteriormente, pelo cessionário, em regime de preços controlados.
+
+2 - Autorizar as Secretarias Regionais das Finanças e Planeamento, e da Habitação e Obras Públicas a procederem à cedência, em propriedade plena, à empresa seleccionada em consequência da referida consulta, do aludido terreno, nos termos e condições constantes do respectivo programa de consulta.
+
+3 - Delegar poderes nos Directores Regionais do Tesouro, e da Habitação, para outorgarem no contrato de cessão, em nome e em representação da Região Autónoma dos Açores.
+
+Aprovada em Conselho, Ponta Delgada, 9 de Janeiro de 1991. - O Presidente do Govemo, João Bosco Mota Amaral,

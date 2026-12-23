@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '406'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-029-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1984-029-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/173-1984-30984994
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/173-1984-30984994
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-029-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:01:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4265ca7a9017b589b474a670a28cb77d26b723c5727e605dc39718b18f741e4c
+  source_sha256: 408c4fcf46d6ad84cdf1baf6d0c36ada99284e1d024690b6f360b4f7968d781b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:01:15Z'
+  checked_at: '2026-12-23T01:22:49Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 173/84
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1984-029-S0.pdf)
+
+Considerando que us alunos dos Cursos de Enfermagem Geral, ministrados nas Escolas de Enfermagem da Região Autónoma dos Açores, durante os periodos teóricos de aprendizagem beneficiam da autorização de tomar as stas refeições ao preço praticado nas cantinas da Universidade dos Açores;
+
+Considerando que durante os períodos de aprendizagem prática os alunos em causa necessitam utilizar os refeitórios dos Hospitais de Angra do Heroismo e Ponta Delgada:
+
+Considerando, finalmente, que os preços estipulados para os funcionários hospitalares ultrapassam as disponibilidades financeiras dos mesmos alunos;
+
+O Governo resolve o seguinte:
+
+Durante os períodos de estágio, os alunos das Escolas de Enfermagem da Região Autónoma dos Açores, ficam autorizados a pagar, pelas refeições tomadas nos Hospitais de Angra do Heroismo e de Ponta Delgada, o preço praticado nas cantinas da Universidade dos Açores.
+
+Aprovada em Conselho, em 27 de Julho de 1984. — O Presidente do Governo Regional, João Bosco Mota Amaral.

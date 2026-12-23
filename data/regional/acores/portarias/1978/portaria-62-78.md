@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '326'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-027-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1978-027-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/62-1978-31008923
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/62-1978-31008923
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-027-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 2d77d3cb5d31811829e932fc6207c0e8a4e4b14825013f53403ba039d3388cae
+  source_sha256: 3ed87ac40a13d02a3b205f9bf3fa4a6c8d082c2ce14fe1b91e8882c65f01deef
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:00Z'
+  checked_at: '2026-12-23T01:22:44Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 62/78
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1978-027-S0.pdf)
+
+Considerando que:
+
+| — Compete à Secretaria Regional dos Assuntos Sociais orientar a politica de Saúde nesta Região Autónoma;
+
+|
+
+2 — Na estruturação dos diferentes níveis de prestação de serviço é atribuido aos Hospitais Concehios/Centros de Saúde o suporte administrativo dos postos de saúde da respectiva área;
+
+3 — Actualmente a única estrutura dos Serviços de
+
+Saúde da ilha do Corvo se limita a um Posto de Saúde.
+
+Usando das faculdades conferidas pelo Estatuto Provisório da Região Autónoma dos Açores — Decreto-Lei N.º 318-B/ de 30 de Abril, com as alterações introduzidas pelo Decreto-Lei N.º
+
+427-D/76 de | de Junho, manda o Governo Regional dos Açores, pelo Secretário Regional dos Assuntos Sociais, o seguinte:
+
+1.º O Posto de Saúde da Vila do Corvo é integrado, provisoriamente, , para efeitos de suporte administrativo, no Hospital Concelhio de St.º Cruz das Flores.
+
+2.º Este diploma entra em vigor na data da publicação.
+
+Secretaria Regional dos Assuntos Sociais, 28 de Julho de 1978, — O Secretário Regional dos Assuntos Sociais, Rui Manuel Miranda de Mesquita.

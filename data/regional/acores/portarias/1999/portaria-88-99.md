@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '1384'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-051-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-051-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/88-1999-31013207
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/88-1999-31013207
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-051-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 88e40c7754d80d36b3be31dc5259cb7f0974b9ce5037643cb64afead7935f175
+  source_sha256: d4cbec25ea9e40adda259845323386fe0f2cfec2a2890dc6f3ffa753cb616db5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:03Z'
+  checked_at: '2026-12-23T01:23:15Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 88/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-051-S0.pdf)
+
+Considerando que a Portaria n.º 98/97 estabeleceu os critérios para a comparticipação nas despesas com transporte, alojamento e alimentação para os utentes do Serviço Regional de Saúdé com patologia que não é susceptível de ser tratada próximo do local de residência por inexistência de recursos humanos e de equipamentos;
+
+Considerando que a aplicação da referida portaria tem originado situações de injustiça relativamente aos acompanhantes dos doentes, nomeadamente dos doentes com insuficiência renal crónica, situações essas que urge corrigir;
+
+Considerando o princípio da equidade no acesso aos cuidados de saúde em que se deve basear o Serviço Regional de Saúde, procurando apoiar os doentes e acompanhantes de forma a minorar os custos que a situação determina.
+
+Assim, ao abrigo da alínea z) do artigo 60.º do Estatuiu Político-Administrativo da Região, manda o Governo Regional, pelo Secretário Regional da Educação e Assuntos Sociais o seguinte:
+
+1. On.º 4 da Portaria n.º 98/97 de 18 de Dezembro passa a ter a seguinte redacção:
+
+“4.1. Aos acompanhantes destes doentes, quando deslocados em permanência da sua residência
+
+habitual, é concedida comparticipação que terá por limite o salário minimo nacional mais elevado, desde que verificadas, cumulativamente, as seguintes condições:
+
+a) Não sejam pensionistas ou reformados;
+
+b) Não exerçam no local de residência qualquer actividade remunerada.
+
+4.2. Quando os acompanhantes sejam pensionistas ou reformados e a pensão que usufruem seja
+
+inferior ao salário mínimo nacional, são comparticipados na diferença;
+
+4.3. O disposto no número anterior tem efeitos retroactivos a 1 de Janeiro de 1998:
+
+2.A presente portaria entra em vigor no dia seguinte ao da publicação.
+
+Secretaria Regional da Educação e Assuntos Sociais.
+
+Assinada em 10 de Dezembro de 1999.
+
+O Secretário Regional da Educação e Assuntos Sociais, José Gabriel do Álamo de Meneses.

@@ -25,12 +25,13 @@ publication:
   series: I
   supplement: null
   pages: '35'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-004-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2009-004-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -49,14 +50,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/3-2009-31562574
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/3-2009-31562574
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-004-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: dec8871a0f43d3921c3c3a984289a4f987f99da8d94be0b8f2d536526c6a550a
+  source_sha256: b7e4eeb4158273befb06bb495d53faafa9b4975869853f80f6587660c8410461
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +76,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:02Z'
+  checked_at: '2026-12-23T01:23:27Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 3/2009
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2009-004-S0.pdf)
+
+Considerando que a Administração deve, sempre que possível, adoptar procedimentos que garantam a celeridade, a economia e a eficiência das suas decisões, em ordem a prosseguir eficazmente a realização do interesse público;
+
+Considerando que compete à Secretaria Regional da Ciência, Tecnologia e Equipamentos elaborar e executar, tendencialmente, todos os projectos de obras públicas promovidos pela administração regional;
+
+Considerando que o Código dos Contratos Públicos só é aplicável aos procedimentos de formação de contratos públicos iniciados após a data da sua entrada em vigor e à execução dos contratos que revistam a natureza de contrato administrativo celebrados na sequência de procedimentos de formação iniciados após essa data, conforme previsto no n.º 1 do artigo 16.º do Decreto-Lei n.º 18/2008, de 29 de Janeiro;
+
+Considerando que o Código dos Contratos Públicos também não se aplica a prorrogações, expressas ou tácitas, do prazo de execução das prestações que constituem o objecto de contratos públicos cujo procedimento tenha sido iniciado previamente à data de entrada em vigor daquele, conforme previsto no n.º 2 do artigo 16.º do diploma anteriormente referido.
+
+Assim, nos termos das alíneas a) e b) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, do artigo 35.º e seguintes do Código do Procedimento Administrativo, aprovado pelo Decreto-Lei n.º 442/91, de 15 de Novembro, na redacção dada pelo Decreto-Lei n.º 6/96, de 31 de Janeiro, da alínea e) do n.º 1 e do n.º 2 do artigo 18.º do Decreto Legislativo Regional n.º 30/2007/A, de 27 de Dezembro, e da alínea a) do n.º 1 do artigo 17.º do Decreto Regulamentar Regional n.º 1/2008/A, de 28 de Janeiro, o Conselho do Governo resolve:
+
+1. Delegar no Secretário Regional da Ciência, Tecnologia e Equipamentos, José António Vieira da Silva Contente, com poderes de subdelegação, competências para, no âmbito dos contratos de empreitada de obras públicas, cuja preparação ou execução esteja, ou venha a ser, cometida à Secretaria Regional da Ciência, Tecnologia e Equipamentos, e dos contratos de locação ou aquisição de bens móveis e de aquisição de serviços associados à prossecução ou realização daqueles contratos de empreitada, praticar todos os actos que o Código dos Contratos Públicos, aprovado pelo Decreto-Lei n.º 18/2008, de 29 de Janeiro, e o Decreto Legislativo Regional n.º 34/2008/A, de 28 de Julho, atribuem ao órgão competente para a decisão de contratar, que o Decreto-Lei n.º 59/99, de 2 de Março, atribui ao dono da obra, e que o Decreto-Lei n.º 197/99, de 8 de Junho, atribui à entidade pública contratante, incluindo a autorização da respectiva despesa, independentemente do seu valor.
+
+2. A presente delegação de poderes aplica-se aos contratos e procedimentos de contratação em curso.
+
+3. É revogada a Resolução n.º 12/2005, de 20 de Janeiro.
+
+4. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 6 de Janeiro de 2009. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

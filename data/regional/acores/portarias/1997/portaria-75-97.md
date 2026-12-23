@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '609'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-039-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-039-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/75-1997-30908160
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/75-1997-30908160
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-039-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:39:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b8e76863d23fd7ed7fb0414ca0ce05da1e7d146bfcdafa7af5d243e34fc9f370
+  source_sha256: 3c3825f3ba12d6ceb2f14bb47cf8f4a31c3ba7028e3f731ea16d16d0c9c94f60
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +73,41 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:39:39Z'
+  checked_at: '2026-12-23T01:23:09Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 75/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-039-S0.pdf)
+
+Considerando o n.º 1 do artigo 12.º do Regulamento (CE) n.º 951/97, do Conselho, de 20 de Maio, o qual veio substituir o Regulamento (CEE) n.º 866/90, do Conselho, de 29 de Março, que estabelece que «os investimentos devem contribuir para a melhoria da situação dos sectores de produção de base em causa; nomeadamente, e tendo em conta a especificidade de cada sector, devem assegurar uma participação adequada e duradoura dos produtores de produtos de base nos benefícios económicos que deles decorram».
+
+Considerando que a exclusão dos investimentos estabelecida no último parágrafo do ponto Il do Anexo | da Portaria n.º 58/95, de 10 de Agosto, pela qual é aprovado o Regulamento de Aplicação da Actividade “Estrutura de Transformação e Comercialização” - Regulamentos (CEE) n.ºs 866/190 e 867/90, não se adequa aos objectivos acima referidos, na medida em que não contribui para a melhoria dos sectores a produção de base da Região e inviabiliza o financiamento de projectos de investimentos em determinado sectores económicos;
+
+Assim, ao abrigo do n.º 2 do artigo 3.º do Decreto Legislativo Regional n.º 24/94/A, de 30 de Novembro, manda o Govemo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura, Pescas e Ambiente, o seguinte:
+
+###### Artigo 1.º — É revogado o último parágrafo do ponto Il do Anexo | da
+
+Portaria n.º 58/95, de 10 de Agosto.
+
+###### Artigo 2.º
+
+A presente portaria produz efeitos à data da sua publicação.
+
+Secretaria Regional da Agricultura, Pescas e Ambiente.
+
+Assinada em 9 de Setembro de 1997.
+
+O Secretário Regional da Agricultura, Pescas e Ambiente, Fernando Rosa Rodrigues Lopes.

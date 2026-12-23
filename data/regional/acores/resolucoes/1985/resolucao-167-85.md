@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '591'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-040-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1985-040-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/167-1985-30988909
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/167-1985-30988909
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-040-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:01:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5aa69bc0b29b1f2b4f23e8584caf54b7654de8b45ee716140bef8f526baec2b8
+  source_sha256: 37a46171c84c0090cf13fb9c3117cb32803dcfc68f6770ef16d63a98636f13fa
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,25 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:01:38Z'
+  checked_at: '2026-12-23T01:22:51Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 167/85
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1985-040-S0.pdf)
+
+Considerando o resultado do concurso limitado realizado pela Secretaria Regional dos Transportes e Turismo, para a concessão de serviço publico de Transportes Colectivos de Passageiros, o Governo resolve:
+
+— Conceder à Firma CAETANO, RAPOSO & PE-REIRAS, LD\*. a exploração da rede de carreiras urbanas da cidade de Ponta Delgada.
+
+Aprovada em Conselho, em 9 de Outubro de 1985. — O Presidente do Governo Regional, João Bosco Mota Amaral.

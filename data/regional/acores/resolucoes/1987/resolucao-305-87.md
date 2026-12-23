@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '508'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-039-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1987-039-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/305-1987-30965640
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/305-1987-30965640
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-039-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:59:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: db87bc7029e6693810a5be2bd6e94a55f9b183c028fa00e15e04ae91153266ee
+  source_sha256: 3665aa88106d9f5922ca6941e643c31a52845edaf03db31c4c93f70370cc3191
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:59:45Z'
+  checked_at: '2026-12-23T01:22:53Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 305/87
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1987-039-S0.pdf)
+
+Considerando que o Instituto Histórico da Ilha
+
+Terceira cuja utilidade pública está oficialmente reconhecida, tem a sua sede instalada no edifício do Museu de Angra do Heroísmo (antigo Convento de S.Francisco), em duas salas cedidas em 1970
+
+Considerando, por um lado, que as referidas instalações não se apresentam funcionais para os fins pretendidos, por outro que a sua ocupação dificulta a organização espacial do Museu;
+
+onsiderando ainda a existência do acordo firmado pela Secretaria Regional da Educação e Cultura com a Ordem Terceira de S.Francisco a favor do Museu de Angra do Heroismo;
+
+Considerando que é possível proceder a uma troca de instalações no espaço do Museu e que tal troca está de acordo com a Direcção daquela instituição;
+
+Sob proposta do Instituto Histórico da Ilha Terceira, veiculada pelo Secretário Regional da Educação e Cultura, o Governo resolve:
+
+Autorizar a troca das actuais instalações cedidas àquele Instituto pelo edifício anexo da Igreja de S.Francisco, que passará a funcionar como sede da referida Instituição Cultural.
+
+Aprovada em Conselho, Horta, 22 de Setembro de 1987 - O Presidente do Governo - João Bosco Mota Amaral.

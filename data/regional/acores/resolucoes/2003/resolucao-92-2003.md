@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '965'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-029-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-029-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/92-2003-31148348
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/92-2003-31148348
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-029-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7dafd0166e7b5974ad5378889aec6daf0c0112c9c7af829d43f1219d72237ce7
+  source_sha256: ed03e1099b6c421b6d265547a8addc599e5da587474c1b05b44b22b53f0a704e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:42Z'
+  checked_at: '2026-12-23T01:23:21Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 92/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-029-S0.pdf)
+
+Considerando que a Região Autónoma dos Açores é proprietária de uma parcela de terreno, com a área de 8.245 m2, sita à Rua Nova, na freguesia de Água de Pau, concelho de Lagoa, designada por zona de reserva no alvará de loteamento n.º 2/99, posteriormente alterado pelo alvará n.º 8/99;
+
+Considerando a solicitação da Junta de Freguesia de Água de Pau no sentido de lhe ser cedida a referida parcela de terreno para construção de um campo de jogos, parques infantis e de merendas e jardins;
+
+Considerando o interesse público subjacente à pretensão da Junta de Freguesia de Água de Pau, na medida em que a mesma contribuirá significativamente para a melhoria da qualidade de vida dos cidadãos residentes na freguesia.
+
+Assim;
+
+Nos termos das alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo Regional resolve:
+
+1 - Autorizar a cedência, a título definitivo e gratuito, à Junta de Freguesia de Água de Pau, de uma parcela de terreno, com área de 8.245 m2, propriedade
+
+da Região Autónoma dos Açores, sito à Rua Nova, freguesia de Água de Pau, concelho de Lagoa, a desanexar do prédio urbano descrito na Conservatória do Registo Predial de Lagoa com o n.º 01184/Água de Pau, inscrita na respectiva matriz predial urbana no artigo 1537, nos termos e nas condições seguintes:
+
+a) A parcela de terreno cedida destina-se, exclusivamente, à construção de um campo de jogos, parques infantis e de merendas e jardins, não lhe podendo ser dado fim diverso;
+
+b) A cessionária terá de iniciar a construção destes equipamentos no prazo de um ano a contar da data da outorga do respectivo contrato de cessão e conclui-la no prazo máximo de dois anos a contar dessa mesma data;
+
+c) O incumprimento do disposto nas alíneas anteriores, determinará a reversão para a Região Autónoma dos Açores da parcela de terreno
+
+cedida, livre de ónus e encargos.
+
+2 - Delegar no Director Regional da Habitação, os poderes necessários para, em nome e representação da Região Autónoma dos Açores, outorgar o contrato de cessão a que alude a alínea b) do número anterior, cuja minuta será previamente aprovada pelo Secretário Regional da Habitação e Equipamentos.
+
+3 - A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, Angra do Heroísmo, 25 de Junho de 2003. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

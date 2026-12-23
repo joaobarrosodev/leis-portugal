@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '67'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-005-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-005-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12-1997-30908091
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12-1997-30908091
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-005-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:39:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4d522fc0cfa131303d0f43461e2c36ab9fd58520b214d050c5ad0aa9a927e5b7
+  source_sha256: 26aeb58eb610ec1f0a6f7171034ae0300522f2bc321d60b25983984d81f2d19b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,20 +71,47 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:39:33Z'
+  checked_at: '2026-12-23T01:23:08Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-005-S0.pdf)
+
+Considerando que a Decisão 96/598/CE, da Comissão das Comunidades Europeias, de 14 de Outubro de 1996, relativa à lista de programas de erradicação e controlo das doenças de animais elegíveis para uma participação financeira da Comunidade em 1997, contempla, para Portugal, a brucelose bovina;
+
+Considerando que o Plano de Erradicação da Brucelose Bovina para Portugal no ano de 1997, foi objecto de aprovação pelo Comité Veterinário Permanente, em 4 de Novembro de 1996.
+
+Considerando que foi alterada a comparticipação das entidades envolvidas no montante da indemnização a atribuir, tornando-se necessário proceder ao ajustamento do regime constante da Portaria n.º 62/94, de 17 de Novembro, a qual foi objecto de alterações pelas Portarias n.ºs 88/95, 37/96 e 73/96, de 21 de Dezembro, 27 de Junho e 24 de Outubro, respectivamente:
+
+Assim, no abrigo da alinea 9) do n. 1 do artigo 229.º da Constituição da República Portuguesa e da alinea 0) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, manda o Governo da Região Autónoma dos Açores através do Secretário Regional da Agricultura, Pescas e Ambiente, o seguinte:
+
+###### Artigo 1.º
+
+O artigo 3.º da Portaria n.º 63/94, de 17 de Novembro, com a redacção que lhe foi dada pelas Portarias n.ºs 88/95, de 21 de Dezembro, e 37/96, de 27 de Junho é alterado, passando a ter a seguinte redacção:
+
+“Artigo 3.º
+
+1. A indemnização prevista nos termos do número anterior será paga pelo Instituto de Financiamento e Apoio ao Desenvolvimento da Agricultura e Pescas (IFADAP), no montante de 250 0008, para o qual a Secretaria Regional da Agricultura, Pescas e Ambiente transferirá as verbas correspondentes à comparticipação suportada pelo orçamento da Região.
+
+###### Artigo 2.º
+
+A presente portaria entra em vigor no dia imediato ao da sua publicação e os seus efeitos reportam-se a 1 de Janeiro de 1997.
+
+Secretaria Regional da Agricultura, Pescas e Ambiente.
+
+Assinada em 21 de Janeiro de 1997.
+
+O Secretário Regional da Agricultura, Pescas e Ambiente, Fernando Rosa Rodrigues Lopes.

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '567'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-020-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-020-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/17-1998-31012234
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/17-1998-31012234
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-020-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9923ae881d3a3ca7b029597d5edff821536111234f3c5c54d1f08d341334e465
+  source_sha256: 35f306aced1a82c6d45e54372022a0cec85f61d3ecc9571f4e02bf0ab66d23d2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +72,49 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:03Z'
+  checked_at: '2026-12-23T01:23:11Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 17/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-020-S0.pdf)
+
+Considerando o Regulamento (CEE) n.º 1600/92, do Conselho, de 15 de Junho, o qual estabelece medidas específicas,
+
+relativas a determinados produtos agricolas, a favor dos arquipélagos dos Açores e da Madeira, nomeadamente o seu artigo 29.º que prevê a atribuição de uma ajuda destinada à manutenção da cultura da vinha orientada para a produção de vaprd, nas zonas de produção tradicional;
+
+Considerando o Regulamento (CEE) n.º 3233/92, da Comissão, de 5 de Novembro, que estabelece as regras de execução do regime específico relativo às ajudas a conceder a favor destes arquipélagos, para o sector vitivinícola;
+
+Considerando que a Comissão Vitivinícola Regional dos Açores é a entidade receptora desta ajuda, conforme resulta do disposto nos artigos 1.º e 9.º da Portaria n.º 6/98, de 12 de Fevereiro;
+
+Atendendo à necessidade de clarificar que o IAMA é a única entidade a quem são atribuídas competên-cias em matéria de controlo administrativo;
+
+Assim, manda o Governo da Região Autónoma dos Açores, através do Secretário Regional da Agricultura, Pescas e Ambiente, o seguinte:
+
+###### Artigo 1.º
+
+O artigo 6.º da Portaria n.º 6/98. de 12 de Fevereiro, é alterado, passando a ter a seguinte redacção:
+
+“Artigo 6.º
+
+O IAMA procederá a um controlo administrativo, de forma sistemática, dos requerimentos dos viticultores. depositados na CVRAçores, a qual deverá prestar toda a colaboração de que os agentes de controlo careçam”.
+
+###### Artigo 2.º — A presente portaria produz efeitos a 12 de Fevereiro de
+
+Secretaria Regional da Agricultura, Pescas e Ambiente.
+
+Assinada em 24 de Abril de 1998.
+
+O Secretário Regional da Agricultura, Pescas e Ambiente, Fernando Rosa Rodrigues Lopes.

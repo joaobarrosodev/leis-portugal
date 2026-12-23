@@ -22,12 +22,13 @@ publication:
   series: II
   supplement: null
   pages: 7244-7244
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/II-2021-127-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/II-2021-127-S0.pdf, 2026-12-23): texto do
+  próprio PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/23-2021-166265139
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/23-2021-166265139
+  content_url: https://jo.azores.gov.pt/pdf/jornais/II-2021-127-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:19:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: aa6271f9b3ad079e079202bd72bae1240f30d6863bca2d19de8109b93fc854a6
+  source_sha256: 0633102e28caf6070d8fd83bfe11267bb88ef1c3d635b26b5035ed6c3513b611
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:19:43Z'
+  checked_at: '2026-12-23T01:23:39Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Declaração de Rectificação n.º 23/2021
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/II-2021-127-S0.pdf)
+
+O Despacho n.º 625/2021, de 31 de março, publicado no , II Série, n.º 63, de 31 de março de 2021, carece de correção por erro material proveniente de divergência entre o texto original e o texto editado.
+
+Assim, nos termos dos n.ºs 1 e 2 do artigo 5.º do Decreto Legislativo Regional n.º 25/2003/A, de 27 de maio, na sua redação em vigor, e no uso dos poderes que nos foram delegados pelo Despacho n.º 28 /2021, de 7 de janeiro, publicado no , II Série, n.º 4, de 7 de janeiro de 2021, e pelo Despacho n.º 81/2021, de 14 de janeiro, publicado no , II Série, n.º 9, de 14 de janeiro de 2021, procede-se à retificação do suprarreferido Despacho, nos termos seguintes:
+
+No corpo do Despacho n.º 625/2021, de 31 de março, publicado no , II Série, n.º 63, de 31 de março de 2021, onde se lê:
+
+«Considerando que, em conjunto com aquela solicitação, foi apresentada uma proposta de composição da comissão, portadora do enquadramento legal e fundamento requeridos, e que em subsequente concertação com a edilidade foi completada a definição dessa composição;
+
+Considerando a anuência à participação na comissão manifestada pelas entidades respetivas;»
+
+Deve ler-se:
+
+«Considerando que a Câmara Municipal de Vila Franca do Campo deliberou, em 13 de novembro de 2019, proceder à segunda revisão do Plano Diretor Municipal em vigor no concelho;
+
+Considerando que a autarquia solicitou a constituição da correspondente comissão de acompanhamento, nos termos do n.º 3 do artigo 100.º do Decreto Legislativo Regional n.º 35/2012/A, de 16 de agosto;
+
+Considerando que em conjunto com aquela solicitação, foi apresentada uma proposta de composição da comissão, portadora do enquadramento legal e fundamento requeridos, e que em subsequente concertação com a edilidade foi completada a definição dessa composição;
+
+Considerando a anuência à participação na comissão manifestada pelas entidades respetivas;».
+
+18 de junho de 2021. - A Chefe do Gabinete do Vice-Presidente do Governo Regional, Lúcia Maria . – O Chefe do Gabinete do Secretário Regional do Ambiente e Alterações Climáticas, Espínola Moniz
+
+.
+
+João Paulo da Silva Carvalho

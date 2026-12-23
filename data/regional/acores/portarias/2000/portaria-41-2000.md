@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '618'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-026-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-026-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/41-2000-31075679
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/41-2000-31075679
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-026-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5a1e8a2a73066ba49325c762c9e59f0f7e373f1c99e805690d2bed3ac68ad0b5
+  source_sha256: 62b259a0656e2ca1c4a0e578882f285995fad33a0439498b557c4b0543c0c528
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:29Z'
+  checked_at: '2026-12-23T01:23:16Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 41/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-026-S0.pdf)
+
+A nível comunitário foi estabelecido, para 2000, um Total Admissível de Captura (TAC) para a unidade populacional de espadarte (Xiphias glaudius) no oceano Atlântico a norte de 5º de latitude norte.
+
+A Portaria n.º 297/2000, de 26 de Maio, fixou em 236 t O total máximo de espadarte a ser capturado a norte do paralelo 5.º norte, pelas embarcações registadas nos portos da Região Autónoma dos Açores, definido algumas medidas respeitantes ao controlo efectivo das capturas de espadarte e o modo de gestão da respectiva parte da quota.
+
+Assim, ao abrigo do disposto no artigo 10.2, n.º 2, “ex vi” da alínea e) do n.º 1 do artigo 34.º do Decreto-Lei 278/87, de 7 de Julho, com as alterações que lhe foram introduzidas pelo Decreto-Lei n.º 383/98, de 27 de Novembro, e usando dos poderes que a lei lhe confere:
+
+Manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura , Pescas e Ambiente, o seguinte:
+
+1 — Todas as capturas de espadarte efectuadas pelas embarcações registadas nos portos da Região Autónoma, no Atlântico Norte, terão de ser comunicadas semanalmente à Direcção Regional das Pescas, através do envio dos respectivos diários de pesca.
+
+2 É da responsabilidade do armador o envio atempado da informação referida no ponto 1.
+
+3- As capturas de espadarte descarregadas para primeira venda no Serviço Açoriano de Lotas -
+
+- Lotaçor , EP ficam isentas da comunicação referida no ponto 1.
+
+4-— Atingida a quota de 236 toneladas atribuída à R.Ã.A. será proibido, através de emanação de portaria adequada, capturar, vender, manter a bordo, transbordar e desembarcar espadarte capturado no Atlântico Norte.
+
+5 — As infracções ao disposto neste diploma são punidas de acordo com o estabelecido nas Secções Il e HI do Capítulo V do Decreto-Lei n.º 278/87, de 7 de Julho, na redacção que lhe deu o Decreto-Lei n.º 383/98, de 27 de Novembro.
+
+6 A presente portaria vigorará durante o corrente ano.
+
+Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 9 de Junho de 2000.
+
+O Secretário Regional da Agricultura e Pescas, Fernando Rosa Rodrigues Lopes.

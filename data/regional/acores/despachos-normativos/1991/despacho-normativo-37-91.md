@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '195'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-009-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1991-009-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/37-1991-30949651
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/37-1991-30949651
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-009-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:13:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7a4c0bdd2d6acb4bf7a938321816f8d13d9e7e92b43305c471b389e58f4f745f
+  source_sha256: ef7fa10f0629dc37a8a34a4c07bcb1124073d97505a5649321fea931228bdeab
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:13:25Z'
+  checked_at: '2026-12-23T01:22:58Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 37/91
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1991-009-S0.pdf)
+
+O Decreto-Lei n.º 69/90, de 2 de Março, impõe a realização, aprovação e ratificação dos Planos Directores Municipais. A legislação vigente não se afigura totalmente explicita quanto aos processos de selecção de candidatos para elaboração de planos desta natureza.
+
+No sentido de clarificar eventuais dúvidas que possam surgir, de promover a transparência e a celeridade dos processos de selecção de candidatos a elaboração dos planos, e, simultaneamente, garantir a necessária qualidade técnico-gestora e científica dos mesmos, determina-se:
+
+1 - Nos termos da legislação em vigor respeitante ao fomecimento de serviços à administração local, a selecção de candidatos para elaboração do Plano Director Municipal, adiante designado por PDM, deverá efectuar-se mediante concurso público, concurso limitado ou ajuste directo.
+
+2 Quando se opte por concurço limitado, às entidades expressamente convidadas a apresentarem propostas para a elaboração do PDM deverá ser reconhecida capacidade técnico-gestora e científica para a
+
+prestação do serviço pretendido, devendo estas observar o estipulado no programa de concurço e cader-no de encargos respectivos e sujeitar-se ao conteúdo dos mesmos.
+
+3 - Para efeitos do númeroanterior, a apreciação das propostas dos candidatos poderá realizar-se de modo faseado, efectuando-se em primeiro lugar a apreciação por critérios da capacidade técnico-gestora e científica dos concorrentes, e, posteriormente, a análise das propostas de honorários e as condições do seu pagamento.
+
+a) Constituição da equipa técnica, respectivos currículos e tempos de afectação previstos para cada elemento da equipa; .
+
+b) Qualidade da memória descritiva e justificativa da metodologia a empregar na elaboração do PDM, respectivo conteúdo e aspectos técnicos, programação geral do desenvolvimento dos trabalhos e correspondente cronograma, bem como a adaptação às condições locais;
+
+cj Experiência precedente do proponente em serviços prestados similares aos pretendidos, em natureza e di-
+
+4 - Os critérios de apreciação da capacidade técnico--gestora e científica dos concorrentes, sem prejuízo de outros especificados nos documentos do concurso, deverão ser:
+
+mensão, realizados ou em curso.
+
+28 de Janeiro de 1991.- O Secretário Regional da Administração Interna, Carlos Henrique da Costa Neves.

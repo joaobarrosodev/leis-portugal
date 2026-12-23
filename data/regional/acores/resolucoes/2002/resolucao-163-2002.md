@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1117'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-042-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2002-042-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/163-2002-31104644
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/163-2002-31104644
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-042-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 60682607189bfe16b7e7e9f341e6023f46d3a581c76b30b852c23557e8d95ae2
+  source_sha256: 20c60e1dd103267ecf6980672791a261a1c4d17975a1163be943a70fdb016536
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:29Z'
+  checked_at: '2026-12-23T01:23:19Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 163/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-042-S0.pdf)
+
+Considerando a política de habitação do VIII Governo Regional no âmbito do apoio à habitação a custos controlados;
+
+Considerando que a Região Autónoma dos Açores, através da Secretaria Regional da Habitação e Equipamentos, procedeu à abertura de um concurso destinado à cedência de 16 lotes de terrenos, com a área total de 3.690m2, para construção de habitação a custos controlados, no loteamento da Região em São João de Deus, freguesia de Santa Luzia, concelho de Angra do Heroísmo, ao abrigo do regime dos Contratos de Desenvolvimento para a Habitação, previsto no Decreto-Lei n.º 165/93, de 7 de Maio, e na Portaria n.º 500/97, de 21 de Julho;
+
+Considerando que, de harmonia com os critérios de avaliação das propostas, adoptados no concurso anteriormente referido, a firma Ediçor, Edificadora Açoreana, SA, foi aquela que, de uma forma conjugada, apresentou a melhor proposta em termos de qualidade arquitectónica e urbanística, qualidade funcional dos espaços e de acabamentos e valor de venda;
+
+Assim, nos termos da alínea b) do artigo 60.º do Estatuto--Político Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1. Autorizar a cedência de 16 lotes de terreno, numerados de 1 a 16, omissos na respectiva matriz predial urbana, por se destinarem à construção urbana, mas participados em 7 de Março de 2001, e descritos na Conservatória do Registo Predial de Angra do Heroísmo, com os n.ºs 681 a 696, destinados à construção de outras tantas habitações unifamiliares, em regime de custos controlados, à firma Ediçor, Edificadora Açoreana SA.
+
+2. Aos lotes a ceder, não poderá ser dado fim diferente do referido no número anterior, sob pena de reversão da propriedade dos mesmos para a Região
+
+Autónoma dos Açores, livre de qualquer ónus e encargo, sem direito a qualquer indemnização a pagar ao cessionário.
+
+3. Autorizar a celebração do contrato de cedência, nos termos do estipulado no ponto 2 das Cláusulas Gerais do Caderno de Encargos patenteado no concurso para a cedência dos lotes já mencionados, cuja minuta deverá ser previamente aprovada pelo Secretário Regional da Habitação e Equipamentos.
+
+4. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, Ponta Delgada, 7 de Outubro de 2002. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

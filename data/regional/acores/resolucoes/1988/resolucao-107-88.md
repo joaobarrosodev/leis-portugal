@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '447'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-025-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1988-025-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/107-1988-30936738
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/107-1988-30936738
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-025-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7082ac973e26d819d74c85b5b1192836fc04a3802240be895a5cb4207943c209
+  source_sha256: 4863ff78b7fd24378c2c5ea39389f8efc5c74a0b25214f78944451af1e62da33
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:05Z'
+  checked_at: '2026-12-23T01:22:54Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 107/88
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1988-025-S0.pdf)
+
+Considerando que o relatório final da Comissão nomeada para proceder à análise das propostas do concurso para concessão da pesquisa de objectos históricos, arqueológicos e artísticos existentes nas águas jurisdicionais da Região Autónoma, de acordo com o Decreto Legislativo Regional nº. 30/83/A, de 20 de Outubro e o Decreto Regulamentar Regional nº.
+
+1/86/A de 14 de Janeiro, levanta consideráveis dificuldades e dúvidas na escolha de um dos candidatos;
+
+Considerando que as informações diversas que sobre o assunto a referida Comissão solicitou foram dadas sob muita reserva, apesar das inúmeras diligências efectuadas no âmbito regional e nacional, nomeadamente no que se refere aos equipamentos a utilizar pelos concorrentes;
+
+Considerando que a Administração deverá estar mais bem preparada para a concessão e fiscalização deste tipo de actividade, atendendo à sua novidade, tanto ao nível de meios técnicos e humanos como de conheci - mentos científicos, de molde a acautelar questões de grande delicadeza e melindre.
+
+Assim:
+
+O Governo, nos termos do anúncio de abertura de concurso, publicado no Jornal Oficial, Il Série, nº. 18, de 15 de Maio de 1986, e no uso das faculdades conferidas pelo artigo 1º, do Decreto Regulamentar Regional nº. 1/86/A, de 14 de Janeiro, resolve:
+
+Não adjudicar, a qualquer um dos concorrentes ao referido concurso, a concessão, durante O período de um ano, da pesquisa, em áreas definidas nas águas jurisdicionais da Região Autónoma dos Açores, de objectos com valor histórico, arqueológico ou artístico que em tais águas se encontrem, por entender que o interesse público assim o exige.
+
+Aprovada em Conselho, Angra do Heroismo, 13 de Abril de 1988. O Presidente do Governo, João Bosco Mota Amaral.

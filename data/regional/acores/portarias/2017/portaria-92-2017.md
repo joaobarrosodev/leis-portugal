@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: 2656-2664
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-120-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2017-120-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/92-2017-114298977
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/92-2017-114298977
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-120-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:44:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: def2d2cc6b4e067036ff3b2d06dc639e13bb17760633a14c6899cd7af7a46122
+  source_sha256: fe22a1e71df544ce60d3efeb5fab04f69505688e9447d63d266ca90708daeecc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,49 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 3
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:44:57Z'
+  checked_at: '2026-12-23T01:23:37Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 92/2017
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2017-120-S0.pdf)
+
+Considerando o disposto no Regulamento (UE) n.º 228/2013 do Parlamento Europeu e do Conselho de 13 de março, que estabelece medidas especificas no domínio da agricultura a favor das regiões ultraperiféricas da União e revoga o Regulamento (CE) n.º 247/2007 do Conselho.
+
+Considerando o Regulamento Delegado (UE) n.º 179/2014 da Comissão, de 6 de novembro, que complementa o Regulamento (UE) n. º 228/2013 do Parlamento Europeu e do Conselho.
+
+Considerando o Regulamento de Execução (UE) n.º 180/2014 da Comissão, de 20 de fevereiro de 2014, que estabelece normas de execução do Regulamento (UE) n.º 228/2013 do Parlamento Europeu e do Conselho.
+
+Considerando que o Subprograma para a Região Autónoma dos Açores, do Programa Global de Portugal, no âmbito do Regulamento (UE) n.º 228/2013 do Parlamento Europeu e do Conselho de 13 de março, foi devidamente aprovado por Decisão da Comissão.
+
+Assim, ao abrigo do disposto na alínea c), do n.º 1, do artigo 89.º do Estatuto Politico Administrativo da Região Autónoma dos Açores e do disposto no artigo 2.º do Decreto Regulamentar Regional n.º 11 /2013/A, de 2 de agosto, manda o Governo da Região Autónoma dos Açores pelo Secretário Regional da Agricultura e Florestas o seguinte:
+
+###### Artigo 1.º
+
+A presente portaria aprova em anexo o regulamento que estabelece o regime da aplicação da ação Ajudas à Inovação e Qualidade das Produções Pecuárias Açorianas, da medida Prémios às Produções Animais.
+
+###### Artigo 2.º
+
+É revogada a Portaria n.º 70/2015 de 2 de junho de 2015.
+
+###### Artigo 3.º
+
+A presente portaria produz efeitos a partir de 01 de janeiro de 2017.
+
+Secretaria Regional da Agricultura e Florestas.
+
+Assinada em 5 de dezembro.
+
+O Secretário Regional da Agricultura e Florestas, João António Ferreira Ponte.

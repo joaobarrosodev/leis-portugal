@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '64'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-009-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-009-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8-1989-30939826
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8-1989-30939826
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-009-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f85ed324559ed2bb580e959ea70f97efb8d47f3a1553146665bf21da7b91c7fb
+  source_sha256: 5a68bd4684e6d228ecd9a16d19059ab5c2f9e73487cb59b80e873bc8ed474ad6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:26Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-009-S0.pdf)
+
+Considerando que a Direcção Regional de Saúde tem vindo a proceder à revisão das tabelas de comparticipação aplicáveis aos acordos com entidades privadas para a prestação de cuidados de saúde;
+
+Considerando que até à presente data, não foram elaboradas, para a Região, tabelas de comparticipação para as Próteses Otológicas;
+
+Manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Saúdee Segurança Social, ao abrigo da alínead) doartigo 229º. da Constituisão, o seguinte:
+
+12. É aprovada a tabela, respeitante à comparticipação das Próteses Otológicas, efectuadas por entidades privadas aos utentes do Serviço Regional de Saúde, anexa à presente Portaria.
+
+2º. Os serviços de saúde da Região poderão recorrer a entidades privadas, apenas quando a respectiva capacidade de resposta estiver esgotada.
+
+3º. A presente Portaria entraem vigor no dia seguinte ao da sua assinatura.
+
+12 de Janeiro de 1989. O Secretário Regional da
+
+Saúde e Segurança Social, António Manuel Goulart Lemos de Menezes.
+
+ANEXO
+
+Tabelas de Próteses Otológicas
+
+Kk2
+
+1 - Aparelho de Audição = aparelho de correcção de surdez (incluindo auricular):
+
+- Unilateral ..
+
+- Bilateral ...
+
+2 - Auricular (adaptador até aos 18 anos). 20
+
+3 - Laringe Electrónica ...........................

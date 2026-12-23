@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '615'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-032-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1988-032-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/95-1988-30932937
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/95-1988-30932937
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-032-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5d6543c55e05879606758c1c6b06ecf800b4cb87ae1c388657631fdc5af8d4cf
+  source_sha256: 36562a7f0475ac3c306319846935fcbd1261d1a6514c0f0dde63373662369fbd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,85 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:32Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 95/88
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1988-032-S0.pdf)
+
+Nos termos e em execução do artigo 55º, do Estatuto da Inspecção Regional do Trabalho, aprovado pelo Decreto Regulamentar Regional nº. 13/85/A, de 22 de Agosto, determina-se:
+
+1 - O pessoal dirigente e técnico de inspecção da Inspecção Regional do Trabalho, quando em serviço, tem direito à utilização gratuita de transportes públicos colectivos rodoviários e marítimos.
+
+2 - A utilização de transportes é concedida:
+
+REGIÃO AUTÔNOMA DOS AÇORES
+
+INSPECÇÃO REGIONAL DO TRABALHO
+
+LNRE TRÂNSITO
+
+EM TRANSPORTES PÚBLICOS COLECUIVOS
+
+Corão ré. Emtidoom. 47 4
+
+Nome.
+
+Categoria
+
+Validade
+
+O INSPECTOR REGIONAL DO TRABALHO
+
+a) Para toda a Região, ao Inspector Regional do mabalho e ao Subinspector Regional do Trabao,
+
+b) Para a área de jurisdição do respectivo Serviço, ao seu pessoal dirigente e técnico de inspecção.
+
+3 - O cartão de livre trânsito, de modelo anexo ao presente despacho, obedecerá às seguintes características:
+
+a) Dimensões de 90mmX65mm;
+
+b) Cor azul clara com impressão a preto;
+
+c) Faixa azul escura e branca;
+
+d) Nome e categoria do titular;
+
+e) Validade territorial;
+
+f) Número e data de emissão;
+
+4 - No verso do cartão de livre trânsito serão discriminadas as condições da sua utilização.
+
+5 - A emissão e registos dos cartões será feita pela Inspecção Regional do Trabalho.
+
+6 - Em caso de extravio, destruição ou deterioração, será passada uma 2º, via, de que se fará referência
+
+expressa, mantendo-se o número anterior.
+
+7 - O cartão do Inspector Regional do Trabalho será assinado pelo Secretário Regional do Trabalho e os do restante pessoal pelo Inspector Regional do Trabalho, devendo a assinatura ser autenticada com o respec— tivo selo branco por forma a que este marque o canto inferior esquerdo da fotografia do titular.
+
+8 - O cartão serásubstituído sempre que haja qualquer alteração na situação funcional do respectivo titular e recolhido quando se verifique cessação ou suspensão de funções.
+
+9 - Incorre em infracção disciplinar o funcionário que utilize indevidamente o cartão ou que não o devolva quedo se verifique a situação referida no número anterior.
+
+1 de Junho de 1988. O Secretário Regional do Trabalho, Manuel Ribeiro Arruda. O Secretário Regional dos Transportes e Turismo, Tomaz Garcia Duarte Júnior.
+
+Nos termos e para efeitos do dispostc
+
+no artigo 55º do Estatuto da I.R.T., apro vado pelo Decreto Regulamentar Regional nº 13/85/A, de 22 de Agosta, e do Despacho Normativo nº /88, dos Secretários Regio nais do Trabalho e dos Transportes e Tu rismo, destina-se este cartão ao conheci mento da identidade do portador e do seu direita, dentro da área indicada no anver so, a:
+
+“Utilização de transportes públicts colec tivos rodoviários e maritimos de qual
+
+quer categoria. ASSINATURA DO TITULAR

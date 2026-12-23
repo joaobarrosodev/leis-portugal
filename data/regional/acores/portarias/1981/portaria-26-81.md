@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '159'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1981-022-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1981-022-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/26-1981-30994508
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/26-1981-30994508
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1981-022-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3eea3e88c1430af716fca31baff2c3f743d7fcb580113070f8cde5802e35e6b0
+  source_sha256: 4efa1b2309455c5cb3c40e9b60f3ba833ba71f5a1a267f3a316ba50d7da5901d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:36Z'
+  checked_at: '2026-12-23T01:22:46Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 26/81
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1981-022-S0.pdf)
+
+Considerando a conveniência de permitir aos contribuintes a liquidação das respectivas contribuições do Regime Geral e do Clero Diocesano com conhecimento prévio do seu real valor;
+
+Considerando que tal só será viável após conferência das respectivas folhas de ordenados e salários pelos serviços de segurança social;
+
+. Considerando que o açtual sistema prevê a entrega das folhas atrás referidas após o último dia do recebimento das contribuições;
+
+Usando das faculdades conferidas pelo Estatuto da Região Autónoma dos Açores — Lei nº 39/80 de 5 de Agosto;
+
+Manda o Governo Regional dos Açores pelo Secretário Regional dos Assuntos Sociais que:
+
+1 — a) As contribuições devidas em resultado de inscri-
+
+ES caio TO vam aa
+
+ção obrigatória no Regime Geral e do Clero Diocesano, sejam liquidadas até ao dia 12 do mês seguinte àquele a que se reportam.
+
+“b) As contribuições devidas em resultado de insori-“ção em regimes em que as contribuições e posições salariais constem do mesmo modelo, sejam entregues também até ao dia 12 do mês seguinte àquele a que se reportam.
+
+As folhas de ordenados e salários do Regime Geral e do Clero Diocesano, sejam entregues até ao
+
+" dia 11 do mês seguinte âquele a que se reportam os respectivos salários.
+
+Secretaria Regional dos Assuntos Sociais, 19 de Maio de 1981. — O Secretário Regional dos Assuntos Sociais,
+
+Carlos Henrique da Costa Neves. '

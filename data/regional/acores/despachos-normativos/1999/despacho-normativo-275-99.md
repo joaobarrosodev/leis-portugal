@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '1273'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-049-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-049-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/275-1999-31013781
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/275-1999-31013781
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-049-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:16:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a10814e8e25b7d383a20204e1bb7fccd10a2c3fae812d0690777e8586930607f
+  source_sha256: 292c6df07173fd694d16dc8981d59d8750c9f33663c5ec0aa2acf1ca0dafd4a9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:16:51Z'
+  checked_at: '2026-12-23T01:23:14Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 275/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-049-S0.pdf)
+
+Pessoal operário:
+
+de 9 de Dezembro
+
+2 | Ajudante de cozinha, cozinheiro, cozinheiro-chefe .. (c)
+
+Nos termos do disposto na alinea 9) do artigo 227.º da
+
+Pessoal auxiliar: Constituição e na alínea b) do n.º 1 do artigo 2.º do Decreto--Lei n.º 87/99, de 19 de Março, conjugados com o n.º 1 do
+
+(a) 2 (eje(f) artigo 4.º do Decreto Legislativo Regional n.º 29-A/96/A, de 7 | Auxiliar de acção educativa (c) 3 de Dezembro, determino o seguinte:
+
+Outro pessoal:
+
+Auxiliar de educação (9) e (h) 1. Autorizar a “Abraço, Associação de Apoio a Pessoas
+
+com HIV/SIDA” com sede na Travessa do Noronha,
+
+(a) Remuneração nos termos do Decreto-Lei n.º 34/90, de 24 de Janeiro. 5-4.º esq.º, Lisboa, a angariar receitas na Região (b) A extinguir quando vagar. Autónoma dos Açores no âmbito do Dia Mundial (c) Remuneração nos termos do Decreto Regulamentar n.º 30-A/98, de Luta Contra a SIDA, através do IV peditório naciode 31 de Dezembro. nal, que decorrera de 1 a 5 de Dezembro de 1999.
+
+(d) Lugares a extinguir quando vagarem e a acrescer à carreira de 2. A entidade agora autorizada fica obrigada a presauxiliar de acção educativa. tação de contas nos termos do n.º 1 do artigo 3.º do (6) Remuneração nos termos do Decreto-Lei n.º 404-A/98, de 18 de Decreto-Lei n.º 87/99, de 19 de Março.
+
+Dezembro, para a categoria de assistente administrativo.
+
+(t) A progressão faz-se segundo módulos de quatro anos.
+
+(g) Remuneração nos termos do Decreto Regulamentar n.º 15/91,
+
+de 11 de Abril. 29 de Novembro de 1999. - O Presidente do Governo,
+
+(h) A progressão faz-se segundo módulos de três anos. Carlos Manuel Martins do Vale César.

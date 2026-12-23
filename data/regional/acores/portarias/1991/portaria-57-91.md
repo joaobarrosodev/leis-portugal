@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '802'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-043-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1991-043-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/57-1991-30944060
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/57-1991-30944060
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-043-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d859d804dae80d7cb7125892720b8119760f64c9eff7c85ddadea25d5d98403d
+  source_sha256: f5fe49e678b6a5568a5c134cd8a9ff95ea013f394330143295346c2b11b598ba
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:39Z'
+  checked_at: '2026-12-23T01:22:59Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 57/91
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1991-043-S0.pdf)
+
+O Decreto-Lei nº 118/83, de 25 de Fevereiro, regulamenta o funcionamento e o esquema debenefícios da Direcção-“Geral de Protecção aos Funcionários e Agentes da Administração Pública (ADSE).
+
+Os funcionários e agentes das autarquias locais gozam dos benefícios concedidos pela ADSE nos mesmos termos que o pessoal da administração central do Estado, sendo os respectivos encargos satisfeitos por conta dos orçamentos próprios, regulando-se por tabelas publicadas em Diário da República.
+
+Considerando-se, no entanto, que na administração regional, os valores das comparticipações relativas à aposentadoria e transportes, estabelecidos pelo Governo Regional,
+
+Designação
+
+Aquisição de serviços
+
+Encargos das instalações
+
+Reforços
+
+inscrições
+
+(Contos)
+
+Anulações
+
+(Contos)
+
+através de portaria, são mais favoráveis do que os referidos anteriormente;
+
+Considerando ser conveniente, atendendo à identidade da situação dos utentes, possibilitar que o mesmo regime seja extensivo aos funcionários e agentes das autarquias locais;
+
+Manda o Govemo da Região Autónoma dos Açores, pelos Secretários Regionais da Administração Interna e da Saúde e Segurança Social, o seguinte:
+
+Poderão as autarquias locais, mediante deliberação do respectivo órgão executivo, aplicar aos seus funcionários e agentes os valores das comparticipações relativas à aposentadoria e transportes estabelecidos para a administração regional, desde que respeitem as normas do regulamento da deslocação de beneficiários da ADSE inter-ilhas e ao continente, aprovado pela Portaria n.º 16/84, de 27 de Março, e as Normas Reguladoras do Acesso dos Funcionários e Agentes dos Serviços Regionais, Beneficiários da ADSE, às Juntas Médicas do Serviço Regional de Saúde, constante do Despacho Normativo n.º 95/84, de 17 de Julho.
+
+4 de Outubro de 1991. - O Secretário Regional da Administração Intema, Carlos Henrique da Costa Neves. - O Secretáro Regional da Saúde e Segurança Social, António Manuel Goulart Lemos de Menezes.

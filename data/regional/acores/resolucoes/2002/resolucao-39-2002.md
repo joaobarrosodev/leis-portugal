@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: 311-311
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-011-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2002-011-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/39-2002-31081189
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/39-2002-31081189
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-011-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 61cc187bbb37c64184269e6f9599c5bbe8697f101889a549108786871a5ec4c3
+  source_sha256: 0b10ce305d07b82b79f05e4325740c0254e940cabb02f50ecf4af5e65812f985
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,53 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:11Z'
+  checked_at: '2026-12-23T01:23:18Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 39/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-011-S0.pdf)
+
+O Governo Regional tem prosseguido, nos últimos anos, uma política restritiva na contratação de pessoal para os diversos serviços e organismos da Administração Pública Regional dos Açores.
+
+Tal medida, visando a contenção das despesas públicas em matéria de pessoal, tem vindo a assumir um carácter casuístico na respectiva apreciação por parte dos competentes departamentos governamentais.
+
+No entanto, importa estabelecer um conjunto de orientações, de carácter gestionário, em matéria de contratação de pessoal em regime de contrato a termo certo, assim como em regime de tarefa e avença, a serem observadas por todos os serviços e organismos da Administração Pública Regional, incluindo institutos públicos regionais que revistam a natureza de serviços personalizados ou fundos públicos.
+
+Assim, nos termos das alíneas a), e) e r) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1. Determinar o reforço dos mecanismos de controlo relativos à contratação de pessoal, fixando as seguintes orientações:
+
+a) O recurso à contratação de pessoal a termo certo, nos termos do n.º 2 do artigo 18.º do Decreto--Lei n.º 427/89, de 7 de Dezembro, adaptado à Região pelo Decreto Legislativo Regional n.º 12//90/A, de 27 de Julho, na redacção que lhe foi dada pelo Decreto-Lei n.º 218/98, de 17 de Julho, tem carácter excepcional, devendo
+
+restringir-se, tão-só, às situações previstas nas suas alíneas a), b) e e), ficando a contratação prevista nesta última alínea dependente de prévia anuência do secretário regional da tutela, isto sem prejuízo das necessárias autorizações dos secretários regionais que tutelam as áreas das finanças e da administração pública, desde que se tenha verificado a inviabilidade de utilização dos mecanismos de mobilidade;
+
+b) Fica suspensa até final do ano de 2002 a contratação de pessoal a termo certo ao abrigo das alíneas c) e d) do n.º 2 do artigo 18.º do diploma referido na alínea anterior;
+
+c) A necessidade de recrutamento por recurso a contrato a termo certo, para além da publicidade prevista na lei, é obrigatoriamente comunicada à Agência para a Qualificação e Emprego da área do respectivo serviço;
+
+d) A celebração de contratos de tarefa e avença só deve ser autorizada em casos excepcionais, devidamente fundamentados, para além do
+
+pressuposto legal de que no próprio serviço não existam funcionários ou agentes com as
+
+qualificações adequadas ao exercício das
+
+funções objecto da tarefa ou avença, de acordo com o disposto nos n.ºs 2 e 3 do artigo 17.º do Decreto-Lei n.º 41/84, de 3 de Fevereiro, adaptado à Região pelo Decreto Legislativo Regional n.º 5/87/A, de 26 de Maio, na redacção dada pelo Decreto-Lei n.º 299/85, de 29 de Julho;
+
+2. O membro do Governo que tutela a função pública promoverá, através da Inspecção Administrativa Regional (IAR), a realização das auditorias consideradas necessárias a um eficaz controlo do recurso a contratos a termo certo ou a outras formas precárias de contratação de pessoal;
+
+3. Os instrumentos adequados ao acompanhamento e controlo do recurso à contratação de pessoal são aprovadospordespachoconjuntodoSecretárioRegional da Presidência para as Finanças e Planeamento e do Secretário Regional Adjunto da Presidência, sem prejuízo da imediata observância das orientações previstas na presente resolução.
+
+4. A presente resolução entra em vigor no dia seguinte à da sua publicação.
+
+Aprovada em Conselho do Governo, Angra do Heroísmo, 28 de Fevereiro de 2002. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

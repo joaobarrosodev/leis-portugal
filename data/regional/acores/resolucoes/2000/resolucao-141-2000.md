@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '794'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-033-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-033-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/141-2000-31086659
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/141-2000-31086659
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-033-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 2a1c1058f79e6eb8e70c9d1f350729ea4bef2066ea46c7f49e0d2e2726aabd51
+  source_sha256: 2f66b23a1222a54bd59d592a46c65ef62d806001a3aaeed9d7b377f49a7c842c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:19Z'
+  checked_at: '2026-12-23T01:23:16Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 141/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-033-S0.pdf)
+
+Considerando que, ao abrigo do Decreto Regional n.º 8/ITTIA, de 17 de Maio, na redacção dada pelo Decreto Legislativo Regional n.º 19/86/A, de 19 de Agosto, os membros do Governo Regional têm direito a habitação fornecida pela administração regional sempre que para o exercício das suas funções tenham de mudar de residência, deslocando-se para a Região, ou dela, de uma ilha para a outra;
+
+Considerando que o Dr. Ricardo Manuel de Amaral Rodrigues, ao ter sido nomeado Secretário Regional do Ambiente, beneficia do direito acima referido, uma vez que, para o exercício desse cargo, teve de mudar a sua residência para a Ilha do Faial, por força do disposto no artigo 1.º do Decreto Regulamentar Regional n.º 2-A/2000/A, de 25 de Janeiro.
+
+Assim, nos termos do artigo 6.º, n.ºs 1 e 3, alinea a), do Decreto Regional n.º 8/77/A, de 17 de Maio, na redacção
+
+dada pelo artigo 1.º do Decreto Legislativo Regional n.º 19//86/A, de 19 de Agosto, o Governo Regional resolve o seguinte:
+
+1. Reconhecer ao Dr. Ricardo Manuel de Amaral Rodrigues, Secretário Regional do Ambiente, o direito a habitação.
+
+2. O reconhecimento do direito referido no número anterior retroage à data de nomeação deste membro do Governo Regional.
+
+Aprovada em Conselho do Governo, Ponta Delgada, 25 de Julho de 2000. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

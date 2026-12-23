@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '301'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1982-031-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1982-031-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/49-1982-30996221
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/49-1982-30996221
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1982-031-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 26c83e97a57d9a674938e14447bfec508d30c9696b7169f4d7d470ae46ac7d98
+  source_sha256: 0efac920d753decdce1af62d3b509bc9e7b0f2f1920e8b407f7399c09b4fd280
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:38Z'
+  checked_at: '2026-12-23T01:22:47Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 49/82
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1982-031-S0.pdf)
+
+“Muitas das unidades da frota pesqueira industrial da Região. embora tenham mais de 7 anos de idade, reunem ainda condições para serem beneficiadas.
+
+Admitindo-se. pois. ser justificável que os respectivos armadores possam disfrutar de condições especiais para o financiamento de projectos de modificação dessas unidades ou de aquisição de maquinaria. equipamento, artes e apetrechos a elas destinados.
+
+Nos termos do n.º 5 do artigo 2.º do Decreto Regulamen-«ar Regional n.º 7/82/A, de 4 de Março, manda o Governo Regional dos Açores. pelos Secretários Regionais das Finanças e da Agricultura e Pescas, o seguinte: -
+
+Am. 1º
+
+O n.º 4 do artigo 2.º do Decreto Regulamentar Regional n.º 7/82/A, de 4 de Março, passa a ter a seguinte redacção:
+
+«4 — Não serão contemplados pelo disposto na presente diploma os projectos de aquisição de embarcações com mais de 7 anos de idade.
+
+Quando respeitem a embarcações com mais de 7 anos de idade. os projectos dos Tipos 2 e 3 só 'poderão ser contemplados pelo disposto no presente diploma desde que uma Comissão Técnica. composta por 3 elementos, a nomear, para cada projecto, pelo Secretário Regional da Agricultura e Pescas. o considere justificável».
+
+Atz
+
+O disposto no presente diploma entra em vigor no primeiro dia do mês imediato ao da sua publicação.
+
+Secretarias Regionais das Finanças e da Agricultura e Pescas. 23 de Junho de 1982. — O Secretário Regional das Finanças. Raúl Gomes dos Santos. — O Secretário R&gional da Agricultura e Pescas. Adolfo Ribeiro Lima.

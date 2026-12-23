@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '928'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-052-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-052-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/90-1995-30923281
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/90-1995-30923281
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-052-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:39:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0c8e923e70534be34496ba845036c4a5193982b1fe3ece2a2cb2c4b037ad7529
+  source_sha256: 9dbf518bc7f1b55502f3b7b68748d69d97ad225bcae72afe7d307baabfa283ee
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:39:56Z'
+  checked_at: '2026-12-23T01:23:06Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 90/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-052-S1.pdf)
+
+A Portaria n.º 3/95, de 19 de Janeiro, sujeitou o leite pasteurizado especial e ultrapasteurizado ao regime de preços vigiados, no estádio de produção, retirando-os do regime de preços declarados. Relativamente ao leite pasteurizado corrente, este continuou inserido no regime de preços declarados, no estádio de produção, pela Portaria n.º 76/91, de 19 de Dezembro. Tal diferença de tratamento é justificada, não tanto pelas condições do mercado, mas, sobretudo, pelo facto deste tipo de leite ter continuado a beneficiar de um subsídio destinado ao consumo, disciplinado por regulamentação comunitária. De facto, o Regulamento (CEE) n.º 3658/90, do Conselho, de 11 de Dezembro de 1990, instituiu uma ajuda a ser concedida às empresas produtoras de leite pasteurizado corrente, devendo tal apoio ser repercutido no preço à porta da fábrica.
+
+Tal facto, levou à necessidade de manter este bem num regime de preços intervencionista, no sentido de se assegurar que a exigência da repercussão do subsídio no preço de venda praticado pelas fábricas de lacticínios regionais fosse integralmente cumprida. Por este facto, o subsídio vigorou desde 1991, tendo sido imposta uma degressividade de 20% ao ano, verificando-se o seu termo em 31 de Dezembro de 1995, pelo que, a partir dessa data, já não se entende necessário um controlo tão rigoroso sobre este bem.
+
+Assim, considerando que o Govemotem vindo aimplementar uma política de progressiva liberalização de preços, pois a competição no mercado contribui para uma crescente eficiência económica;
+
+Considerando que, para o produto acima referido se verificam condições de concorrencialidade satisfatórias, e que a necessidade de se efectuar um acompanhamento permanente do mercado de forma a evitar fenómenos de especulação na formação dos preços, aconselha a sua integração no regime de preços vigiados.
+
+Nestes termos, manda o Govemo da Região Autónoma dos Açores, pelos Secretários Regionais da Juventude, Emprego, Comércio, Indústria e Energia e da Agricultura e Pescas, ao abrigo do artigo 8.º do Decreto Legislativo Regional n.º 6/91/fA, de 8 de Março, o seguinte:
+
+1.2 - É introduzido na fista anexa à Portaria n.º 75/91, de 19 de Dezembro, o aditamento constante do anexo à presente portaria.
+
+2.º Obem constante do anexo à presente portaria é retirado do anexo à Portaria n.º 76/91, de 19 de Dezembro.
+
+3.º A presente portaria entra em vigor no dia 1 de Janeiro de 1996.
+
+20 de Dezembro de 1995. - O Secretário Regional da Juventude, Emprego, Comércio, Indústria e Energia, António José Gaspar da Silva. - O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.
+
+Anexo
+
+- Leite pasteurizado corrente (estádio de produção)

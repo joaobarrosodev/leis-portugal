@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '424'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-036-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1980-036-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/113-1980-31002273
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/113-1980-31002273
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-036-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:16:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5fb9ff4fecdfe9a790b5dec7e1767a989a6ade456fab62a832f833ccd4697b0e
+  source_sha256: d034db6bb9700d561967215ec0326c49c2a8cff081060302d8df5457d961b657
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,53 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:16:05Z'
+  checked_at: '2026-12-23T01:22:45Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 113/80
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1980-036-S1.pdf)
+
+Considerando que, nas Escolas do Ensino Preparatório e Secundário de algumas localidades da Região
+
+Açores onde existe uma população estudantil mais numerosa, alguns professores de Religião e. Moral têm um horário cujos tempos oscilam entre 15 e 22 horas;
+
+Considerando que essas horas correspondem ao mesmo número de turmas;
+
+Considerando que as Reuniões de Conselho de Turma se realizam normalmente no espaço de uma semana;
+
+Considerando que alguns professores de Religião e Moral chegam a ter 42 horas de Trabalho;
+
+Considerando quk essas Reuniões de Conselho de Turma são normalmente conduzidas no sentido de fornecer, por parte dos Professores, dados informativos de aproveitdmento ou filão em ordem à atribuição do nível do aluno no fim de cada período estando a disciplina de Religião e Moral fora desse campo;
+
+DETERMINA-SE:
+
+1 — Os Protessores de Religião e Moral são dispensados de comparecer às Reuniões de Conselho de Turma, salvaguardando-se os seguintes casos:
+
+-1-1 — Reuniões de Conselho de Turma de fim de ano,
+
+não deixando de preencher os referidos Boletins Informativos no fim dos três períodos.
+
+-1-2 — Reuniões de Conselho Disciplinar
+
+-1-3 — Sempre que o Director de Turma achar conveniente e útil a participação do Professor de Religião e Moral.
+
+1-4 — O Professor de Religião e Moral por sua vez, sempre que detectar algum problema na turma de que é professor não deixará de informar o respectivo Director do que se passa e pode eventualmente tomar parte na Reunião de Conselho que estará aberta sempre que o Professor de Religião e Moral desejar participar.
+
+Secretaria Regional da Educação e Cultura, 15 de Outubro de 1980. — O Secretário Regional da Educação e Cultura, José Guilherme Reis Leite.
+
+CE." 227 eee SS er
+
+eee DD e
+
+a rea

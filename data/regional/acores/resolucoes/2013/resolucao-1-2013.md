@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '8'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-003-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2013-003-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/1-2013-31931170
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/1-2013-31931170
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-003-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:07:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f4d0088c2a51a89a10059f21f56034e4bf48d802eada50ae76ad03cd0c60c3f4
+  source_sha256: fd38b7ba8b11d3699220f96540c21d5f0c047039f2e14c913c8b14b3c1f7df1c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:07:02Z'
+  checked_at: '2026-12-23T01:23:33Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 1/2013
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2013-003-S0.pdf)
+
+A Agenda Açoriana para a Criação de Emprego e Competitividade Empresarial preconiza um Programa de Incentivo à contratação do Estagiar L e Estagiar T, para os estágios com termo a 31 de dezembro de 2012, considerando a necessidade de um período transitório que permita materializar e operacionalizar o novo Programa, designadamente prorrogando os estágios do Programa Estagiar L e T, que terminam a 31 de dezembro de 2012;
+
+Assim, nos termos das alíneas a) e d) do artigo 90.º do Estatuto-Político Administrativo da Região Autónoma dos Açores, conjugado com disposto nos artigos 6.º e 16.º do Decreto Legislativo Regional n.º 24/2010/A, de 22 de julho, o Conselho do Governo resolve o seguinte:
+
+1 - Os estágios do Programa Estagiar L e T, que terminam a 31 de dezembro de 2012, são prorrogados por mais dois meses.
+
+2 - A presente resolução produz efeitos à data da sua aprovação.
+
+Aprovada em Conselho de Governo Regional, em Ponta Delgada, a 17 de dezembro de 2012.
+
+- O Presidente do Governo Regional, Vasco Idílio Alves Cordeiro.

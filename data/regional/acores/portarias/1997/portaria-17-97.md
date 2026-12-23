@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '103'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-009-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-009-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/17-1997-30908096
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/17-1997-30908096
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-009-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:39:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 53c3fc091d9efd0f981d2b91ee6fb0c1fc7f214b25085a0e0ffde6b10d2c1cac
+  source_sha256: 3e3cce6edde7e2893fb53763b5f2174db3656ffc8bae880f7cb3b7cf0f41565a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +72,61 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:39:34Z'
+  checked_at: '2026-12-23T01:23:08Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 17/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-009-S0.pdf)
+
+A Portaria n.º 27/86. de 6 de Maio. que regulamenta a atribuição de habitação a determinadas categorias de
+
+funcionários e agentes da Administração dos Açores, carece de revisão no respeitante à tixação das percentagens para o cálculo da importância devida pela utilização das habitações.
+
+No cáiculo daquela importância tomou-se em consideração as percentagens fixadas pela Portaria n.º 30/83, de 28 de Junho, com as adaptações julgadas adequadas.
+
+Assim, em execução do Decreto Regional n.º 22/80/A, de 11 de Setembro, manda o Governo da Região Autónoma dos Açores, pelos Secretários Regionais da Presidência para as Finanças e Planeamento e da Habitação e Equipamentos, o seguinte:
+
+###### Artigo 1.º
+
+O artigo 19.º da Portaria n.º 27/86, de 6 de Maio, com as alterações que lhe foram introduzidas pelas Portarias n.ºs 35/88, 45/89 e 13/90, de 28 de Junho, 11 de Julho e 27 de Março, respectivamente, passa a ter a seguinte redacção:
+
+“Artigo 19.º
+
+1- Pela utilização das habitações atribuídas ao abrigo dos artigos 3.º e 11.º será devida uma importância mensal, resultante da incidência sobre a remuneração base, determinada pelo índice correspondente à categoria e escalão em que o funcionário ou agente está posicionado e que o habilita à sua utilização.
+
+2- Para as habitações atribuídas ao abrigo do artigo 3.º as percentagens são as seguintes:
+
+a) T1t- 18%:
+
+b) T2-20%;
+
+o T3-22%;
+
+od) T4-25%.
+
+3 - Exceptuam-se do disposto no número anterior as habitações pré-fabricadas, sitas na canada do Célis, em Angra do Heroismo, para as quais a percentagem é de 15%, independentemente da tipologia.
+
+4- Para as habitações atribuídas em regime de coabitação, a percentagem é de 10%.”.
+
+###### Artigo 2.º
+
+O disposto no artigo 19.º da Portaria n.º 27/86, de 6 de Maio, com a redacção dada pelo artigo 1.º da presente portaria produz efeitos a partir do dia 1 do mês seguinte à sua publicação.
+
+Presidência do Governo e Secretaria Regional da Habitação e Equipamentos.
+
+Assinada em 14 de Fevereiro de 1997.
+
+O Secretário Regional da Presidência para as Finanças e Planeamento, Roberto de Sousa Rocha Amaral. - O Secretário Regional da Habitação e Equipamentos, José António Vieira da Silva Contente.

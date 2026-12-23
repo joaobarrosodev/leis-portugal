@@ -24,12 +24,13 @@ publication:
   series: I
   supplement: null
   pages: 3025-3026
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-151-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2010-151-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/90-2010-31778088
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/90-2010-31778088
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-151-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 2cdebd948367db29a7d9782c5a576e93c67dec06f020c09786732b833f1fca0c
+  source_sha256: 65d286aec23d3c4691548de25b2a169c725abc41c5f16e7d9ac67f2848bc936b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +75,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:45Z'
+  checked_at: '2026-12-23T01:23:30Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 90/2010
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2010-151-S0.pdf)
+
+Considerando que, no âmbito do ordenamento do espaço rural, a Portaria n.º 17/1992, de 30 de Abril, veio criar o Perímetro de Ordenamento da Bacia Leiteira de Ponta Delgada, posteriormente alargado através da Portaria n.º 10/1994, de 28 de Abril;
+
+Considerando a necessidade de fazer face aos estrangulamentos estruturais e infraestruturais que condicionam a actividade agrícola e as vantagens da sua modernização, equacionada num quadro integrado e articulado com as medidas técnicas em implementação no Perímetro de Ordenamento Agrário da Bacia Leiteira de Ponta Delgada;
+
+Assim, ao abrigo do disposto na alínea a) do artigo 3.º do Decreto Legislativo Regional n.º 3/2007/A, de 24 de Janeiro, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Florestas, o seguinte:
+
+1-O Perímetro de Ordenamento da Bacia Leiteira de Ponta Delgada, criado pela Portaria n.º 17/1992, de 30 de Abril, alargado pela Portaria n.º 10/1994, de 28 de Abril, passa a integrar uma área contígua de 2560 ha, ficando com uma área total de 9890 ha, de acordo com a localização que consta da planta anexa a esta portaria, e que dela faz parte integrante, ficando em depósito na sede do IROA, S.A. à escala 1:25000;
+
+2-Compete ao Instituto Regional de Ordenamento Agrário (IROA) promover o estudo definitivo e a elaboração de projectos da área agora considerada, com vista a assegurar, para a totalidade do Perímetro, de forma integrada, operações de emparcelamento rural e instalação de infraestruturas físicas (caminhos agrícolas, abastecimento de água e electrificação agrícola).
+
+Secretaria Regional da Agricultura e Florestas.
+
+Assinada em 13 de Setembro de 2010.
+
+O Secretário Regional da Agricultura e Florestas, Noé Venceslau Pereira Rodrigues.
+
+Anexo

@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '433'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-012-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2007-012-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/21-2007-31379908
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/21-2007-31379908
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-012-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7fca4a682f651d10973bc20af1f577fd686341efdd89baa7f12b7281872ddb67
+  source_sha256: cc45e64bd1f1c8d21a9488064a7091d94610b8d893d855b98080b4614770fdaf
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,53 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:34Z'
+  checked_at: '2026-12-23T01:23:24Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 21/2007
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2007-012-S0.pdf)
+
+A 15 de Abril de 2003 foi celebrado com a ASTA – Sociedade de Turismo e Animação, SA, um contrato tendo por objecto a concessão do exclusivo da exploração dos jogos de fortuna e azar num casino em S. Miguel.
+
+Considerando que, no âmbito desse contrato, a ASTA não só assumiu aquele exclusivo como se vinculou a várias obrigações, entre as quais as de beneficiação, de adaptação, de exploração turística e de gestão das termas das Furnas;
+
+Considerando que a ASTA apresentou um projecto de arquitectura contemplando uma ampliação física do actual Centro Termal das Furnas, de forma a abranger um terreno destinado à instalação de um restaurante e outro destinado a zona de lazer, projecto que mereceu a aprovação de entidades públicas, como a Câmara Municipal da Povoação e a Comissão para Apreciação de Projectos de Obras da Inspecção – Geral de Jogos;
+
+Considerando que a ASTA requereu, para o efeito, a constituição a seu favor do direito de superfície sobre aqueles terrenos, não afectos ao referido Centro Termal mas pertencentes ao domínio privado da Região;
+
+Considerando que o Centro Termal das Furnas prossegue fins de interesse público, já que o termalismo se traduz no uso da água natural e outros meios complementares para fins de prevenção, terapêutica, reabilitação e bem-estar das populações, além do importante papel que desempenha no sector do turismo e na economia das localidades onde se situam os recursos hidrominerais;
+
+Considerando que tais fins revestem intensidade superior aos que a Região prossegue actualmente através das aludidas parcelas;
+
+Assim, nos termos da alínea b) do artigo 60.º do Estatuto Político – Administrativo da Região Autónoma dos Açores e da alínea a) do n.º 1 do artigo 29.º do Decreto-Lei n.º 794/76, de 5 de Novembro, o Conselho do Governo resolve:
+
+1. Reconhecer o interesse público do Centro Termal das Furnas, tendo em conta a importância do termalismo no domínio da saúde pública e os seus reflexos no desenvolvimento do turismo.
+
+2. Autorizar a cedência à ASTA – Sociedade de Turismo e Animação, SA, dada a sua indispensabilidade para uma adequada exploração do Centro Termal das Furnas, das parcelas de terreno assinaladas na planta anexa, à presente Resolução da qual faz parte integrante, com as letras B e C, mediante a constituição a seu favor do direito de superfície sobre as mesmas.
+
+3. A ASTA, enquanto superficiária das aludidas parcelas, ficará obrigada a, designadamente:
+
+a) Construir, na parcela B, o restaurante e, na parcela C, a zona de lazer do Centro Termal da Furnas;
+
+b) Submeter à aprovação do Secretário Regional da Economia os projectos de obras a executar;
+
+c) Entregar à Região, uma vez caducado ou extinto o contrato de concessão do exclusivo da exploração dos jogos de fortuna e azar num casino em S. Miguel, e sem direito a qualquer indemnização, os referidos terrenos, com as obras que neles tenham sido construídas;
+
+4. As referidas obrigações e outras que, sem prejuízo destas, mereçam o consenso da Região e da ASTA, designadamente a relativa ao preço devido pela cedência de direitos sobre os mencionados terrenos, serão incluídas no contrato de constituição do direito de superfície.
+
+5. O contrato será outorgado, em representação da Região Autónoma dos Açores, pelo Vice-Presidente do Governo Regional e pelo Secretário Regional da Economia, ou por entidade por eles designada.
+
+6. A presente resolução entra em vigor no dia imediato ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 12 de Março de 2007. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

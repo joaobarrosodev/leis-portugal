@@ -25,12 +25,13 @@ publication:
   series: I
   supplement: null
   pages: 868-869
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2018-033-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2018-033-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -49,14 +50,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/23-2018-114836777
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/23-2018-114836777
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2018-033-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:45:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 54da3ae7b0690dd5924c54f5ed7da8b2566ac7d23c49b264da25346634f3ae11
+  source_sha256: d79a6529560a598b634682767239fcc5979d01fbf1ced7a882e499dc92ae61fa
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,20 +74,59 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 3
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:45:00Z'
+  checked_at: '2026-12-23T01:23:37Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 23/2018
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2018-033-S0.pdf)
+
+Considerando que a crescente representatividade do alojamento local na oferta de alojamento turístico da Região Autónoma dos Açores justifica que se procure aferir de forma completa e temporalmente assertiva o respetivo impacto económico e social;
+
+Considerando que, para tal fim, é indispensável que a recolha de informação estatística passe a observar as mesmas regras que já se aplicam aos empreendimentos turísticos, nomeadamente em termos de prazos e conteúdo da informação a disponibilizar;
+
+Considerando que o forte predomínio das microempresas, no universo dos titulares da exploração de unidades de alojamento local, justifica uma aplicação faseada das novas regras sobre reporte estatístico dos dados relevantes da atividade;
+
+Assim, manda o Governo Regional, pela Secretária Regional da Energia, Ambiente e Turismo, nos termos do n.º 1 do artigo 4.º do Decreto Legislativo Regional n.º 7/2012/A, de 1 de março, alterado e republicado pelo Decreto Legislativo Regional n.º 23/2012/A, de 31 de maio, e alterado pelo Decreto Legislativo Regional n.º 1/2016/A, de 8 de janeiro, o seguinte:
+
+###### Artigo 1.º — Alteração ao regulamento do alojamento local
+
+O artigo 9.º da Portaria n.º 83/2016, de 4 de agosto, passa a ter a seguinte redação:
+
+«Artigo 9.º
+
+[…]
+
+1 - Os titulares dos estabelecimentos devem proceder a um registo mensal obrigatório, nomeadamente, do número de hóspedes e dormidas ou noites, discriminado por nacionalidades, bem como os proveitos gerados e o pessoal afeto à atividade, de acordo com o formulário eletrónico disponibilizado pelo Serviço Regional de Estatística dos Açores.
+
+2 - A informação deve ser prestada diretamente na plataforma eletrónica daquele Serviço, até ao oitavo dia útil do mês seguinte àquele a que se reporta.»
+
+###### Artigo 2.º — Norma transitória
+
+O artigo 9.º da Portaria n.º 83/2016, de 4 de agosto, com a redação decorrente do presente diploma, produz efeitos de acordo com o seguinte faseamento:
+
+a) Na data da entrada em vigor do presente diploma, para as pessoas singulares ou coletivas que explorem estabelecimentos de alojamento local, cuja capacidade total seja igual ou superior a 10 camas;
+
+b) No dia 1 de janeiro de 2019, para as pessoas singulares ou coletivas que explorem estabelecimentos de alojamento local, cuja capacidade total seja inferior a 10 camas.
+
+###### Artigo 3.º — Vigência
+
+O presente diploma produz efeitos a 1 de março de 2018.
+
+Secretaria Regional da Energia, Ambiente e Turismo.
+
+Assinada a 12 de março de 2018.
+
+A Secretária Regional da Energia, Ambiente e Turismo, Marta Isabel Vieira Guerreiro.

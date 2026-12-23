@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '747'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-049-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-049-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/146-1989-30946980
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/146-1989-30946980
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-049-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:59:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 018ccce69f53b2b6809209e9e806a7cac2649b51f61cc908645988207a2a0031
+  source_sha256: 0ade33a6e848b93f51f765bc75de57def6855e2a48a07a8f14ae466bab852109
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:59:12Z'
+  checked_at: '2026-12-23T01:22:56Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 146/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-049-S0.pdf)
+
+Considerando as negociações que decorreram entre a Secretaria Regional da Habitação e Obras Públicas e a Empresa Cipraçor, para construir 24 habitações na Urbanização do Calço da Má Cara, na cidade de Ponta Delgada, de harmonia com o regime de construção a custos controlados, e fixados que foram os preços de venda de cada apartamento para a respectiva tipologia.
+
+Assim, no uso da faculdade conferida pelo artigo
+
+56.2, alínea k), do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+1 - Autorizar a Secretaria Regional da Habitação e Obras Públicas a suportar os custos calculados para o terreno e Infraestruturas da Urbanização do Calço da Má Cara, no valor de 20 346 contos, verba esta que será transferida para a empresa construtora.
+
+2 - Autorizar a celebração do contrato para a execução das referidas construções.
+
+3 - Aprovaraminuta do respectivo contrato a outorgar entre a Secretaria Regional da Habitação e Obras
+
+Públicas e a"Cipraçor - Comércio e Indústria de Construção Civil, Lda”. .
+
+4 - Delegar poderes no Director Regional da Habitação para outorgar no citado contrato, em representação da Região Autónoma dos Açores.
+
+.
+
+Aprovada em Conselho, Angra do Heroismo, 8 de Novembro de 1989. - O Presidente do Governo, João Bosco Mota Amaral.

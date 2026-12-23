@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '96'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-012-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-012-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/18-1989-30939858
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/18-1989-30939858
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-012-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 21852514be4db007ab080b06d8162edf0f660b933ad5258dcae0b50e7046de2c
+  source_sha256: ac4814b9683bb3985336047ff1373a595a9aa1cc535887c7eb76e9e941ea3f23
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:24Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 18/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-012-S0.pdf)
+
+Considerando que a pavimentação inicialmente projectada para o Porto da Praia da Vitória não suportaria as grandes operações de carga e descarga de mercadorias, razão por que foi elaborado um novo projecto que prevê três tipos de pavimentação, um dos quais destinado ao parqueamento e manuseamento de contentores, envolvendo, por isso, mais valias;
+
+Considerando que durante a vigência do III Governo foram efectuadas alterações ao projecto, necessárias à execução técnica da obrae de que resultaram trabalhos a mais;
+
+Considerando, finalmente, que, com a definição da localização do armazém de forma a permitir isolar a zona dos contentores da restante zona do caisea definição também do projecto de pavimentação, estão agora criadas as condições para a celebração do contrato da empreitada da terceira fase da construção do porto.
+
+Assim:
+
+O Governo resolve:
+
+1 — Aprovar a opção proposta pelo Conselho de Gestão das Obras do Porto da Praia da Vitória para a pavimentação da zona do cais e bem assim o valor resultante dos trabalhos a mais da alteração, computado em 200 000 000%.
+
+2 - Homolegar os trabalhos a mais já efectuados, os quais resultaram de alterações ao projecto e que ascendem ao montante de 128 720 739$, e, finalmente;
+
+3 - Aprovar a minuta do contrato de empreitada da terceira fase, adjudicada pela Resolução nº. 202/88, de 11 de Outubro;
+
+4 - Autorizar a celebração entrc a Região Autónoma dos Açores, através da Secretaria Regional da Habitação e Obras Públicas e a Sociedade de Empreitadas Somague, S.A., do contsato para a execução da "Empreitadas de Construção das Instalações de Apoio em Terra ao Sector Sul do Porto da Praia da Vitória".
+
+[1 [[WwW]D—
+
+Aprovada em Conselho, Angra do Heroismo, 22 de Fevereiro de 1989. O Presidente do Governo, João Bosco Mota Amaral.

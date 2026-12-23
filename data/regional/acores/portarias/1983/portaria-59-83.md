@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '233'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-029-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1983-029-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/59-1983-30979476
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/59-1983-30979476
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-029-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e649af736a17fc07c5911ccfe74985ac46cf1e168a8f09f4749d647305e83cd1
+  source_sha256: a7c6192f46fd3abcf00e9d05a2c77c372c719bb76b41607b10e37c6b97b4bd3f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:15Z'
+  checked_at: '2026-12-23T01:22:48Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 59/83
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1983-029-S0.pdf)
+
+De acordo com a legislação já publicada, pretendeu--se, ão publicar neste diploma a margem a aplicar na venda de pneus relembrar a obrigatoriedade de deciaração de preços para o produto importado bem como o interesse em respeitar o ciclo normal de comercialização, de modo a evitar maiores custos e agravamentos de preço final. .
+
+Nestes termos, rnanda o Govemo Regional dos Açores, pelo Secretário Regional do Comércio e Indústria, ao abrigo do disposto na alínea d) do art.º 229.º da
+
+Constituição, O seguinte
+
+de preços de pneus é obrigatófia parao inportador dever contr a dec
+
+minação dos custos e a caracterização do produto por marcas, modelos, referências,
+
+2º — e O preço de venda ao público de pneus e câmaras de ar forma-se pela aplicação
+
+da margem máxima de 23% sobre os
+
+preços de tabela de fabricante, ou sobre os preços declarados conforme o n.º 1.º,
+
+acrescido das inerentes ao '
+
+transporte até ao cais de destino quando as houver.
+
+2— Aos preços resultantes da aplicação da margem acima fixada será adicionado o
+
+valor do Imposto de Transacção.
+
+Secretaria Regional do Comércio e Indústria, aos 15 de Julho de 1983. — O Secretário do Comércio e Indústria, Américo Natalino de Viveiros.

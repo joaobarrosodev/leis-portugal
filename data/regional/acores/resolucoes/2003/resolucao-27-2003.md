@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '402'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-010-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-010-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/27-2003-31139250
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/27-2003-31139250
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-010-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 043ea9af66edd3a345f73fcf28b4fd7ffd34e3aaf833e79e7c0cd8b1eea54d29
+  source_sha256: 61e34e8448d30ae634232590c1b3c04a1b3c377599fab0f15bfe10bc15ac8844
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:38Z'
+  checked_at: '2026-12-23T01:23:20Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 27/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-010-S0.pdf)
+
+Considerando que um dos objectivos do VIII Governo Regional é o desenvolvimento turístico e a qualificação da oferta turística da Região Autónoma dos Açores;
+
+Considerando que a realização desses objectivos gerais de política de turismo passam, forçosamente, pela concepção e execução de acções de promoção turística do destino Açores, em estreita parceria com as organizações empresariais e os demais agentes do sector turístico
+
+Considerando que a forma institucionalmente mais adequada de concretizar aquela parceria consiste na participação da Região numa associação privada, cujos fins, não lucrativos, são a promoção da Região, como destino turístico, e a qualificação da oferta turística regional;
+
+Assim, nos termos das alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1. Autorizar a participação da Região Autónoma dos Açores na fundação da Associação para a Promoção e Qualificação do Turismo dos Açores;
+
+2. Aprovar o projecto de estatutos da Associação a constituir;
+
+3. Autorizar a Secretaria Regional da Economia a pagar à referida Associação, após a sua constituição formal, uma contribuição inicial especial no valor de 25 000;
+
+4. A contribuição especial mencionada será suportada pelas verbas do Plano da Região, programa 7 -
+
+- desenvolvimento do turismo, projecto 01 - promoção turística, classificação económica 06.03.00;
+
+5. Delegar no Secretário Regional da Economia os poderes para outorgar, em representação da Região Autónoma dos Açores, no acto de constituição da Associação e para nomear os representantes da Região nos respectivos órgãos sociais;
+
+6. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, Horta, 21 de Fevereiro de 2003. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

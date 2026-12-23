@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '390'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-029-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-029-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/133-1997-30909127
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/133-1997-30909127
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-029-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a60323e8d0507b0e0e5e74e1c072dd0c754a7b2c5a7ecfc648fe89e41549d8df
+  source_sha256: 2a73af1cdc88a712884abe5fcd5d8776a23fa544156b6040246644cf4bbdea61
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:04Z'
+  checked_at: '2026-12-23T01:23:09Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 133/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-029-S0.pdf)
+
+A Região Autónoma dos Açores encontra-se, presentemente, em situação de calamidade pública, nos termos da Resolução do Conselho de Ministros n.º 2/97, publicada em 10 de Janeiro, próximo, passado.
+
+Tendo em vista a rápida normalização das condições de vida, foi criado um regime excepcional para a realização de empreitadas de obras públicas em sectores vitais como estradas, como decorre do disposto na alínea a) do artigo 1.º do Decreto-Lei n.º 85/97, de 18 de Abril.
+
+Assim, considerando a necessidade urgente de reparar o piso em 20 Km de estradas regionais, na ilha do Pico, danificadas por força dos temporais que assolaram a Região no final do ano transacto, bem como o facto de tal reparação ter sido estimada num valor inferior a 350 000 0008, o Governo Regional dos Açores resolve, ao abrigo do artigo 2.º e da alínea c) do artigo 3.º ambos do Decreto-Lei n.º 85/97, “supra” citado.
+
+1- Proceder a ajuste directo, com vista à realização da empreitada de pavimentação de 20 Km de estradas regionais na ilha do Pico;
+
+2- Consultar cinco empresas, nos termos da lei.
+
+Aprovada em Conselho, Vila das Lajes do Pico, 28 de Junho de 1997. - O Presidente do Govemo, Carlos Manuel Martins do Vale César.

@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '37'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-002-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2002-002-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/16-2002-31075699
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/16-2002-31075699
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-002-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e441e1675225c9729c86aa6a4ac8e75a581f9a756a01ce327098a0a55be41c23
+  source_sha256: 84dcce2ec50a5b1a54b2a8b74bd4cebe01f50f2a3eaa891324df70f043a80a00
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:07Z'
+  checked_at: '2026-12-23T01:23:18Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 16/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-002-S0.pdf)
+
+Considerando que a Região Autónoma dos Açores é proprietária de um imóvel sito em Santa Clara, freguesia de São José, concelho de Ponta Delgada, onde em tempos funcionou o Hospital de Isolamento, composto por vários edifícios, estando alguns deles cedidos, a título precário, a diversas entidades;
+
+Considerando que a Direcção Regional da Juventude, Emprego e Formação Profissional manifestou empenho na cedência de dois edifícios e uma garagem, do imóvel acima referido, à Junta do Núcleo de São Miguel do Corpo Nacional de Escutas;
+
+Considerando, finalmente, que os edifícios pretendidos pela Junta do Núcleo de São Miguel do Corpo Nacional de Escutas se encontram desocupados e a Região não necessita dos mesmos.
+
+Assim, nos termos da alínea b) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e do Decreto-Lei n.º 24.489, de 13 de Setembro de 1934, o Governo Regional resolve o seguinte:
+
+1 - Autorizar a cedência, à Junta do Núcleo de São Miguel do Corpo Nacional de Escutas, de dois edifícios e uma garagem, com a área coberta de 493 m2 e descoberta de 3.987 m2, o que perfaz uma área total de 4.480 m2, que fazem parte do imóvel situado em Santa Clara, freguesia de São José, concelho de Ponta Delgada, onde em tempos funcionou o Hospital de Isolamento;
+
+2 - A presente cedência é feita a título precário e gratuito, destinando-se à instalação da Junta do Núcleo de São Miguel do Corpo Nacional de Escutas;
+
+3 - A Junta do Núcleo de São Miguel do Corpo Nacional de Escutas fica obrigada à manutenção das zonas verdes, sebes vivas e muros, e à reabilitação e conservação dos edifícios cedidos e respectivos acessos e, ainda, à colocação da placa de identificação prevista na Resolução nº 99/2001, de 2 de Agosto;
+
+4 - O imóvel regressará à posse da Região Autónoma dos Açores se lhe for dado destino diferente do fixado na presente Resolução, se não for respeitada alguma das condições previstas nessa Resolução ou se a Região dele necessitar, desde que notifique a cessionária com a antecedência mínima de 90 dias;
+
+5 - O auto de cessão será elaborado pela Direcção de Serviços do Património.
+
+Aprovada em Conselho do Governo, Ponta Delgada , 19 de Dezembro de 2001. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

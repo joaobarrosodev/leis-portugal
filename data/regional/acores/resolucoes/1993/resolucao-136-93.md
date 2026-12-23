@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '759'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-049-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1993-049-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/136-1993-30929552
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/136-1993-30929552
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-049-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c5b2705de9d385fc08d2a8556ad826db211f0767411c1df1393870dacc0ef486
+  source_sha256: 27a4075689f04d73489bf3d4ad9f4b2b97358203a14a1b0df6b6ffc250a4011a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,29 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:30Z'
+  checked_at: '2026-12-23T01:23:02Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 136/93
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1993-049-S0.pdf)
+
+Tendo em consideração o estabelecido na Portaria n.º 88//83, de 15 de Novembro, e ao abrigo do artigo 182, nº 1, alinea 9), do Decreto Regulamentar Regional nº 16/93/A, de 3 de Setembro, o Governo resolve:
+
+1- Reforçar o orçamento, para 1993, das despesas a efectuar pelo Serviço Açoriano de Lotas EP - LO-TAÇOR, no âmbito do protocolo de cooperação celebrado entre aquela empresa pública e a direcção regional das Pescas, no montante de 80 000 G00S.
+
+2- A importância referida no número anterior será suportada por verbas inscritas no programa 2 - pescas - «transferências - empresas públicas - LOTAÇOR.
+
+3- À presente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho, Angra do Heroísmo, 25 de Novembro de 1993. - O Presidente da Governo, João Bosco Mota Amaral.

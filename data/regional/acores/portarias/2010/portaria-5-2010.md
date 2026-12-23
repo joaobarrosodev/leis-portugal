@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '126'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-009-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2010-009-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5-2010-31713800
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5-2010-31713800
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-009-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9d15d19247cea43503410d28fd753c0ee6c97bf21bf10534aaea877240448654
+  source_sha256: 76aa7179dfcb825c247df05ed132cd80ce59db66f47b4d2d5c043e540e6b3165
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:38Z'
+  checked_at: '2026-12-23T01:23:29Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 5/2010
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2010-009-S0.pdf)
+
+Os quadros de pessoal docente devem ser revistos anualmente, de forma a permitir o ajustamento do número de lugares à satisfação das necessidades permanentes de pessoal docente nas unidades orgânicas do sistema educativo regional. No corrente ano, tal ajustamento é feito por redistribuição e extinção de alguns dos lugares de quadro existentes, diminuindo assim o total de lugares no conjunto dos quadros docentes.
+
+Face à evolução do número de alunos foi também necessário proceder a alguns reajustamentos nos níveis e ciclos de ensino, com vista a dotar as unidades orgânicas dos lugares de quadro, determinados de acordo com o número de alunos e horários completos previstos para o ano escolar 2010/2011, que garantam continuidade nos anos escolares subsequentes.
+
+Considerando a extinção dos quadros de zona pedagógica à medida que vagarem, operada pelo Decreto Legislativo Regional n.º 21/2007/A, de 30 de Agosto, mantém-se a necessidade de dotar as unidades orgânicas de lugares, com vista a integração dos docentes dos quadros de zona pedagógica.
+
+Assim:
+
+Manda o Governo Regional, pela Secretária Regional da Educação e Formação, nos termos do disposto no n.º 2 do artigo 43.º do Estatuto da Carreira Docente, aprovado pelo Decreto Legislativo Regional n.º 21/2007/A, de 30 de Agosto, alterado e republicado pelos Decretos Legislativos Regionais n.ºs 4/2009/A e 11/2009/A, respectivamente de 20 de Abril e 21 de Julho, o seguinte:
+
+1 - Os quadros de escola de pessoal docente da Educação Pré-Escolar e dos Ensinos Básico, Secundário e Artístico são os constantes dos mapas I, II e III, anexos à presente Portaria, da qual fazem parte integrante.
+
+2 - O número de lugares, a extinguir quando vagarem, de cada um dos quadros de zona pedagógica da Educação Pré-Escolar e dos Ensinos Básico e Secundário consta do Mapa IV, anexo à presente Portaria, da qual faz parte integrante.
+
+3 - A integração do pessoal docente nos quadros a que se refere o número 1 da presente portaria faz-se nos termos do disposto no Regulamento de Concurso do Pessoal Docente, aprovado pelo Decreto Legislativo Regional n.º 27/2003/A, de 9 de Junho.
+
+4- É revogada a Portaria n.º 3/2009, de 23 de Janeiro.
+
+5- A presente portaria entra em vigor no dia seguinte ao da sua publicação.
+
+Secretaria Regional da Educação e Formação.
+
+Assinada em 15 de Janeiro de 2010.
+
+A Secretária Regional da Educação e Formação, Maria Lina Pires Sousa Mendes.

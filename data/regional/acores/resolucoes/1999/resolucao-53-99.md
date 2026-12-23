@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '292'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-013-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-013-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/53-1999-31017520
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/53-1999-31017520
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-013-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f3c543a060fd9263d4b55201a28841a490fd0add94ab66ff9571be34b1d83073
+  source_sha256: 4814090382053f01710fdc8b90dfc2d52eb0ba62f6c808aaaaf2bea787fe13a3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:29Z'
+  checked_at: '2026-12-23T01:23:13Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 53/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-013-S0.pdf)
+
+A Resolução n.º 45/94, de 17 de Novembro, alterada pelas Resoluções n.ºs 264/96, de 10 de Outubro, e 24/97, de 6 de Fevereiro, adaptou à Região o PROCOM-Programa de Apoio à Modernização do Comércio, estabelecendo o quadro institucional de gestão deste sistema de incentivos.
+
+A experiência colhida ao longo da vigência do PROCOM aconselha a introduzir alguns ajustamentos na tramitação processual das candidaturas ao referido programa, designadamente no que concerne à intervenção do CRI — Conselho Regional de Incentivos e à articulação entre as entidades regionais responsáveis pelo PROCOM e os organismos gestores a nívei nacional.
+
+Assim, nos termos da alínea z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e tendo em conta o disposto no artigo 41.º do Decreto-Lei n.º 184/94, de 1 de Julho, o Governo Regional resolve o seguinte:
+
+1- On.º5 da Resolução n.º 145/94, de 17 de Novembro, passa a ter a seguinte redacção:
+
+“5 —Compete aos Secretários Regionais da Presidência para as Finanças e Planeamento e da Economia submeter à apreciação do Conselho do Governo Regional as candidaturas ao PRO-COM, ouvido o C.R.l., após apreciação dos
+
+processo pela comissão de avaliação”.
+
+2-— A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo, Horta, de 15 de Março de 1999. — O Presidente do Governo, Carlos Manuel Martins do Vale César.
+
+Assim, nos termos da alínea z) do Estatuto Político-Administrativo da Região Autónoma dos Açores, e tendo em conta o disposto no artigo 23.º do Decreto-Lei n.º 77/94, de 27 de Junho, o Governo Regional resolve o seguinte:
+
+1- On.º 4 da Resolução n.º 142/94, de 3 de Novembro, passa a ter a seguinte redacção:
+
+“4 - Compete aos Secretários Regionais da Presidência para as Finanças e Planeamento e da Economia submeter à apreciação do Conselho do Governo Regional as candidaturas ao PEDIP Il, ouvido o CRI após apreciação dos processos pelas correspondentes comissões nacionais de selecção”.
+
+2— A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo, Horta, 15 de Março de 1999. — O Presidente do Governo, Carlos Manuet Martins do Vale César.

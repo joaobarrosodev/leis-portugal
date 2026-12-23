@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '722'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-038-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1992-038-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/196-1992-30951421
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/196-1992-30951421
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-038-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:59:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b094344bcb8fe421a4d2d9c2c866a9779153cedbc743a6c5fc24bc5be9e89f7e
+  source_sha256: 10e7404f5222e9d47114ac047516319cebf03a731d9f25ad324133309c1a6d8a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,65 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:59:19Z'
+  checked_at: '2026-12-23T01:23:00Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 196/92
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1992-038-S0.pdf)
+
+Considerando a necessidade de ser mantida a política de contenção nas admissões de pessoal, através do controlo do crescimento anual dos efectivos da Administração Regional Autónoma;
+
+Considerando, por outro lado, que o descongelamento efectuado na Secretaria Regional da Saúde e Segurança Social, pela Resolução n.º 54/92, de 9 de Abril, para utilização do excedente da quota de descongelamento do ano de 1991, não é suficiente.
+
+Assim, ao abrigo dos artigos 12.2 e 13º do Decreto-Lei n.º 41/84, de 3 de Fevereiro, aplicado à Região pelo Decreto Legislativo Regional n.º 5/87/A, de 26 de Maio, o Governo resolve:
+
+1- É fixada a quota de descongelamento para os serviços dependentes da Secretaria Regional da Saúde e Segurança Social, para além da que consta da Resolução n.º 54/92, de 9 de Abril, para o ano de 1992, de acordo com o mapa anexo à presente resolução, da qual faz parte integrante.
+
+2- A utilização, pelos serviços, das respectivas quotas está condicionada à prévia existência de cobertura orçamerntal em matéria de pessoal e ao esgotamento dos mecanismos de mobilidade
+
+previstos na lei, designadamente, a transferência e a permuta,
+
+3- A presente resolução produz efeitos a partir de 1 de Janeiro de 1992.
+
+Aprovada em Conselho, Ponta. Delgada, 8 de Setembro de 1992. - O Presidente do Governo, João Bosco Mota Amaral.
+
+e a permuta. Anexo
+
+Aprovada em Conselho, Ponta Delgada, 8 de Setembro de 1992. - O Presidente do Governo, João Bosco Mota Amaral, Pessoal técnico superior ou equiparado 9
+
+Anexo Pessoal técnico superior de saúde 7
+
+Pessoal técnico superior ou equiparado 3 Pessoal médico 8 Pessoal técnico - profissional 1 Pessoal técnico-profissional 20
+
+!
+
+é
+
+(
+
+LA
+
+(Continuação) Anexo
+
+Pessoal de enfermagem 49
+
+Pessoal de informática 3
+
+Pessoal técnico de diagnóstico e terapêutica 1 Pessoal de apoio geral 168
+
+Pessoal auxiliar 9
+
+Pessoal operário 1
+
+Pessoal de educação de infância 1
