@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/37543-1949-265314
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/37543-1949-265314
+  content_url: https://files.diariodarepublica.pt/1s/1949/09/19600/06520652.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:20:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7317f93ca73e1bac1520e3c8afc86f4f216d9b3e77d2dda1e6946b4c78ccdb39
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:20:20Z'
+  checked_at: '2026-12-23T19:05:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 37543
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/09/19600/06520652.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/09/19600/06520652.pdf)
+
+Tendo os Serviços Federados Municipais da Região de B... requerido a declaração de utilidade pública das suas instalações destinadas à distribuição de energia eléetrica para iluminação pública e particular, força motriz
+
+€ outros usos;
+
+EmprENSA NACIONAL DE LISBOA
+
+Realizado o inquérito administrativo nos termos regulamentares ;
+
+Ouvido o Conselho Superior de Electricidade ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta 6 eu promulgo o seguinte:
+
+Artigo 1.º São declaradas de utilidade pública as instalações estabelecidas e a estabelecer pelos Serviços Federados Municipais da Região de B... na área dos concelhos de Celorico, C... M... B..., destinadas à distribuição de energia eléctrica para iluminação pública e particular, força motriz e outros usos.
+
+Art. 2.º A exploração destas instalações é regulada em portaria do Ministro da Economia.
+
+Art, 3.º As taxas fixas mensais estabelecidas nas condições de venda aprovadas pela portaria de 31 de Março de 1947, publicada no Diário do Governo n.º 143, 2.º série, de 23 de Junho do mesmo ano, ficam substituídas pelas que constam da tabela anexa à Portaria n.º 12:823, de 18 de Maio de 1949.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 7 de Setembro de 1949. — AxróxiIO Óscar DE FRAGoso CARMONA — António de Oliveira Salazar — Augusto Cancella de Abreu — António Júlio de Castro Fernandes.

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7858-1921-579146
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7858-1921-579146
+  content_url: https://files.diariodarepublica.pt/1s/1921/12/24300/14351436.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:17:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9646defa9a5c512fa5a910ac684f701d08476426ea7255261bfb814b1bfeb972
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:17:52Z'
+  checked_at: '2026-12-23T19:04:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7858
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/12/24300/14351436.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/12/24300/14351436.pdf)
+
+Em virtude de as familias das vítimas enunciadas no decreto n.º 7:857 terem dispensado os funerais nacionais, mas tendo-se realizado por conta do Estado despesas relativas a êsses funerais e ainda com os do capitiv de fragata C... F... S... e do coronel B... V..., é alterado pela forma .que segue O artigo 2.º desse decreto:
+
+Artigo 2.º Pura satisfação das despesas a fazer com os funerais é aberto no Ministério das Finanças, à favor do Ministério do Interior, um crédito especial da quantia de 10.000$, a inserever nas despesas extraordinárias , sob o capitulo 8.º da propostá orçamental para o ano. econômico de 1921-1922 sob a rubrica de «Despesas eom funerais dos cidadão António Joaquim Granjo, A... M... A... M... S..., J... C... da Maia, C... F... S..., é coronel B... V...».
+
+O Presidente do Ministério e Ministro do Interior e os Ministros de todas as Repartições assim o tenham entehdido e façam executar. Paços do Govêrno da República, 30 de Novembro de 1921. Antróxio Josóá DE AL-MEIDA — Carlos Henrique da Silva Maia Pinto — Vasco Guedes de Vasconcelos — Francisco Aavier Peres Trancoso— João E. Pinto de Magalhães — João Manuel de Carvalho — Alberto da Veiga Simões — Vusco Borges — Tomás Fernandes — Francisco Alberto da Costa Cabral — Antão Fernandes de Carvalho.
+
+D... DDD T...

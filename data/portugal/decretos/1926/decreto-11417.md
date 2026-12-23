@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11417-1926-208856
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11417-1926-208856
+  content_url: https://files.diariodarepublica.pt/1s/1926/01/02100/00830083.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:12:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 672e9a8d3165fc7b7f52a38a0db6d75dc86617f6a599544a701aaad1a4acb0c2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:12:12Z'
+  checked_at: '2026-12-23T19:04:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11417
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/01/02100/00830083.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/01/02100/00830083.pdf)
+
+Considerando que pelo decreto n.º 10:478, de 19 de Janeiro de 1925, foi definitivamente cedida à Junta de F... N... C..., concelho de Oliveira de Azeméis, distrito de Aveiro, parte do terreno do passal conhecida por Horta do Passal, com a área de 565 metros quadrados, para formação de um largo arborizado em frente ao adro da igreja paroquial e à antiga residência e, bem assim, para alargamento da estrada distrital n.º 65;
+
+Considerando que as obras em projecto não podem realizar-se sem que seja autorizada a permuta do terreno cedido com parte de um prédio urbano de M... T... M..., pois só assim épossível regularizar o traçado da referida estrada, em frente a êste prédio;
+
+Considerando que, autorizada esta permuta, fica disponível um trato de terreno do actual leito da estrada, com a área de 56"2,25, que pode ser integrado no contíguo terreno do antigo passal;
+
+Atendendo a que a Administração Geral das Estradas e Tarismo julga conveniente que, para regularizar o traçado da estrada distrital n.º 65, se faça a troca dos 567225 do actual leito dessa estrada, e do terreno da Horta do Passal, pela frente do prédio urbano de M... T... M..., que deve ser demolida, ficando aqueles 5672,25 na posse e administração da Comissão Central de Execução da Lei da Separação;
+
+Sob proposta dos Ministros da Justiça e dos Cultos e do Comércio e Comunicações, nos termos do artigo 104.º da lei de 20 de Abril de 1911, e ouvida a Administração Execução da Lei da Separação;
+
+Hei por bem decretar que seja autorizada a Junta dg F... N... C..., concelho de Oliveira de Azeméis, distrito de Aveiro, a permutar o terreno denominado Horta do Passal, que lhe foi cedido pelo decreto n.º 10:478, de 19 de Janeiro de 1925, com a parte do prédio urbano de. M... T... M..., que é necessário demolir para regularizar o traçado da estrada distrital n.º 65, como se vô da planta que faz parte do processo de permuta, sob a fiscalização da Comissão de Administração dos Bens das Igrejas no concelho de Oliveira de Azeméis, ficando na posse e administração da Comissão Central de Execução da Lei da Separação e integrada no terreno do passal, contíguo à antiga residência do pároco, a área de 5672,25 do leito do caminho de ligação dos dois troços da referida estrada já construídos, fronteiro ao prédio de M... T... M....
+
+Os Ministros da Justiça e dos Cultos e do Comércio é Comunicações assim o tenham entendido e façam executar. Paços do Govêrno da República, 26 de Janeiro de 1926. — BERNARDINO MACHADO — João Catanho de Meneses — Manuel Gaspar de Lemos. ” GOSTADO | CCE

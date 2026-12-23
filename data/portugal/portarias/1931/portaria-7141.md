@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7141-1931-530438
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7141-1931-530438
+  content_url: https://files.diariodarepublica.pt/1s/1931/07/15200/13891389.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:15:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: dfadf1dc90ba87de9676a12d3c9d154a1c3b748268732478df8022f3a7423ddb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:15:19Z'
+  checked_at: '2026-12-23T19:05:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7141
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/07/15200/13891389.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/07/15200/13891389.pdf)
+
+Tendo a Companhia Portuguesa de Mármores e Cantarias, sociedade anónima de responsabilidade limitada, com sede em P... P..., S..., e escritório central em Lisboa, ....º, pedido antorização para emitir 1:500.000$ de obrigações, em títulos de 1.000$ cada uma, ao juro de 7 por cento ao ano, pagável aos semestres, no primeiro dia útil dos meses de Janeiro e Julho de cada ano, amortizáveis progressivamente no prazo másimo de vinte e nove anos e meio, por sorteios a realizar nos dias 30 de Junho e Dezembro de cada ano, a começar em Junho de 1938, com a faculdade de antecipação;
+
+Tendo cumprido os preceitos legais exigidos no artigo. 7.º do regulamento da lei de 3 de Abril de 1896, aprovado por decreto de 27 de Agosto do mesmo ano;
+
+Atondendo ao que estabelece o artigo 9.º dêsse regulamento;
+
+Observado o disposto no decreto n.º 9:602, de 17 de Abril de 1924: x ,
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Comércio e Comunicações, que seja autorizada a Companhia Portuguesa. de Mármores e Cantarias, sosiedade anónima de responsabilidade limitada, com sede em P... P..., S..., e escritório central em Lisboa, ....º, a emitir 1:500.000$ de obrigações, em títulos de 1.000$ cada uma, ao juro de 7 por cento ao ano, pagável aos semestres, no primeiro dia útil dos meses de Janeiro e Julho de cada ano, amorti-“záveis progressivamente no prazo máximo de vinte o nove anos e meio, por sorteios a realizar nos dias 30 de Junho e Dezembro de cada ano, a começar em Junho de 1933, com a faculdade de antecipação.
+
+Esta autorização é dada nas seguintes condições: 1.º Que da emissão nenhuma responsabilidade de qualquer natureza ou espécie resultará para o Estado;
+
+2.º Que a emissão só poderá ter lugar depois de dar entrada na Repartição do Comércio o documento compravativo de ter sido feito-o competente registo no Tribunal do Comércio, como dispõe o artigo 49.º do Código - Comercial; -
+
+3.º Nas importâncias dos juros são deduzidas as dos impostos que lhes respeitem ;
+
+4.º O plano de amortização será publicado no Diário do Govêrno por conta da sociedade requerente;
+
+5.º A autorização dada é válida pelo prazo de noventa dias contados da data da publicação no Diário do Govêrno.
+
+Paços do Govêrno da República, 1 de Julho de 1931.— O Ministro do Comércio e Comunicações, João Antunes Guimardis. :
+
+a a
+
+Aúministração Geral dos Correios e Telégrafos

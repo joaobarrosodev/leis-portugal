@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10400-1924-562869
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10400-1924-562869
+  content_url: https://files.diariodarepublica.pt/1s/1924/12/28300/18701870.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:03:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7390be4a39c10673cba316bb754e8da005474d419d78fa8bd0a5674923f5efe6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:03:14Z'
+  checked_at: '2026-12-23T19:04:12Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10400
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/12/28300/18701870.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/12/28300/18701870.pdf)
+
+Com fundamento no & 4.º do artigo 59.º do decreto n.º 7:027, de 15 de Outubro de 1920: hei por bem, sob proposta dos Ministros do Interior e da Agricultura, e tendo ouvido o Conselho de Ministros, decretar a transferência, das verbas inscritas no capítulo 2.º, artigo 3.º-A, da «Desposa ordinária» e no capítulo 1.º da «Despesa extraordinária» da proposta orçamental do Ministério do Interior para o ano económico de 1924-1925, das quantias, respectivamente, de 6008 e 5.775, das quais a primeira reforçará a dotação do capítulo 2.º, artigo 6.º, «Vencimentos do pessoal do quadro especial» e a segunda a do capítulo 14.º, artigo 38.º, «Melhoria de vencimentos por carestia de vida, ao pessoal do Ministério da Agricultura», ambas descritas na proposta orçamental do Ministério da Agricultura em vigor, a fim de ocorrer ao pagamento do vencimento e respectiva melhoria, respeitantes aos meses de Setembro de 1924 a Junho de 1925, do terceiro oficial do quadro especial E... S..., transferido daquele Ministério por decreto de 16 de Agosto último. :
+
+O Presidente do Ministério e Ministro do Interior e os Ministros das demais Repartições assim o tenham entendido e façam executar. F... do Gtovêrno da República, . 20 de Dezembro de 1924.— MANUEL TEIXEIRA GoMES — José Domingues dos Santos — Pedro Augusto Pereira de Castro — Manuel Gregório Pestana Júnior — Helder Armando dos Santos Ribeiro— João de Barros — P... O... de Sant'A... S...— Carlos Eugénio de Vasconcelos — António Joaquim de Sousa Júnior — João de Deus Ramos — Ezequiel de Campos.

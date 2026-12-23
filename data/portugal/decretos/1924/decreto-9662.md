@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9662-1924-545436
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9662-1924-545436
+  content_url: https://files.diariodarepublica.pt/1s/1924/05/10200/06270628.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:37:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e191cf345b812c24d3e24fb5779097004a6137803dd3496d7688bfa6b1abda41
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:37:30Z'
+  checked_at: '2026-12-23T19:04:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9662
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/10200/06270628.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/10200/06270628.pdf)
+
+Tendo a lei n.º 1:552, de 1 de Março do corrente ano, aumentado as taxas do imposto do sêlo e havendo a sua execução determinado uma nova emissão de estampilhas . fiscais correspondentes às novas taxas;
+
+Considerando que posteriormente a lei n.º 1:591, de 21 de Abril também do corrente ano, incluíu nas leis do sêlo em vigor uma nova verba aplicável ao tabaco pôsto à venda ao público, importado de países estrangeiros, para o que foi necessário emitir estampilhas fiscais especiais ;
+
+Considerando que a média de produção diária das novas estampilhas nas oficinas da Casa da Moeda e Valores Selados, realizada num período de horas normais, é | insuficionte para as necessidades e exigências do público;
+
+Havendo conveniência em intensificar a emissão diária | das estampilhas fiscais das novas taxas pelo aumento extraordinário das horas de trabalho cotidiano;
+
+Sendo certo que não se tomando esta medida não só o público é forçado a faltar ao cumprimento da lei, mas ainda é o Tesouro prejudicado pela não cobrança imediata das receitas dessa proveniência;
+
+Usando da faculdade conferida pela lei n.º 1:545, de 7 de Fevereiro de 1924:
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º É o Ministro das Finanças autorizado a permitir que na Casa da Moeda e Valores Selados se realizem trabalhos extraordinários nos diferentes serviços e oficinas a fim de aumentar a produção dos valores a emitir para execução plena das leis vigentes.
+
+Art. 2.º A despesa com a remuneração dêsses trabalhos efectuar-se há em conta da verba inscrita sob a rubrica «Abonos variáveis», artigo 82.º, capítulo 17.º, do orçamento da despesa do Ministério das Finanças para o corrente ano econômico.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+O Presidente do Ministério e Ministro das Finanças e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 9 de Maio de 1924. — MANUEL TEIXEIRA GOMES —
+
+6.8
+
+- Álvaro Xavier de Castro — Alfredo Ernesto de Sá Cardoso — José Domingues dos Santos — Américo Olavo Correia de Azevedo — Fernando Augusto Pereira da Silva — Doiningos Leite Pereira — Nuno Simões — M... M... — H... A... dos . S... R... — J... E... nesto de L... D... — J... A... M... e Cas-— tro R.... ,

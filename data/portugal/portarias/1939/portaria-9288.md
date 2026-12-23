@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/9288-1939-199992
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/9288-1939-199992
+  content_url: https://files.diariodarepublica.pt/1s/1939/08/18600/08690869.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:19:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 86c8b708ec8134ddc477246e3d002e5f52db6bed12da98c054035d1e13ed95a1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:19:32Z'
+  checked_at: '2026-12-23T19:05:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 9288
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/08/18600/08690869.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/08/18600/08690869.pdf)
+
+T... H... G..., na qualidade de delegado om Portugal da Companhia Produtora dos Nitratos do Chile, requerido a inclusão de um novo adubo, denominado nitrato natural sódico-potássico. na respectiva tabela do regulamento aprovado pelo decreto n.º 21:204, de 4 de Maio de 1932; tendo sido feitas as devidas análises e cumprido o disposto no mesmo regulamento : manda o Govêrno da República Portuguesa, pelo Ministro da Agricultura, que seja incluído na tabela do axtigo 4.º do supracitado regulamento, tabela respeitante aos adubos compostos, o adubo nitrato natural sódico-potássico, com as seguintes caracteristicas :
+
+eee eee re me rea Nome c designação Elementos Estado de assimi- Mínimo comercial dos adubos fertilizudores lação dos elementos de percentagem compostos fevtilizadores dos elementos fortilizadores S... uatural | azoto (N) . . | Nítrico ... 15
+
+S... | Potássio em | Sóluvel em 15 kK2 0. água.
+
+Ministério da Agricultura, 10 de Agosto de 1939. — O Ministro da Agricultura, Rafuel da Silva Neves Duque.

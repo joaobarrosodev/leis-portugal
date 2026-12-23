@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/16540-1929-358539
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/16540-1929-358539
+  content_url: https://files.diariodarepublica.pt/1s/1929/02/04600/05850585.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:15:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c3474abed665c9f6fbd7e805302a38f0b618961dd498be2573cd847eb4aa7f63
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:15:42Z'
+  checked_at: '2026-12-23T19:04:55Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 16540
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/02/04600/05850585.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/02/04600/05850585.pdf)
+
+Tornando-se necessário abrir na colónia de Timor um crédito especial para pagamento das gratificações que, segundo os acórdãos do Conselho Superior das Colónias n.º 324 o 358, respectivamente de 29 de Março e de 24 de Maio de 1928, são devidas aos bacharéis B... A... P... O... A... J... F... pelo cargo que lá desempenharam de juiz do tribunal miditar; ,
+
+Tendo em vista o decreto n.º 15:853, de 15 de Agosto de 1928, que retira a antonomia financeira à colónia de Timor, e o disposto nas bases 8.º e 27.º das bases orgãnieas da administração colonial;
+
+Usando da faculdade que me confere o n.º 2.º do artigo ;.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril do 1928;
+
+Sob proposta do Ministro das Colônias:
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º É aberto na colônia de Timor o crédito especial da quantia necessária para inteira execução e comprimento dos acórdãos n.º 324 é 358, respectivamente de 29 de Março e de 24 de Maio de 1928, do Conselho Superior das Colónias, em que foram recorrentes, também respectivamente, os bacharéis B... A... P... O... A... J... F....
+
+Art. 2.º Para custear o encargo a que se refere o artigo anterior será inscrita, no próximo orçamento da colónia, a quantia necessária na verba de exercícios findos.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+O Ministro das Colónias assim o tenha entendido é faça executar.
+
+Para ser publicado no «Boletim Oficial» da colónia de Timor.
+
+Paços do Govêrno da República, 30 de Janeiro de 1929. — Axrósio Óscar DE Fragoso CARMONA — José Bacelar Bebiano.
+
+Imrransa NacionaL Do LISBOA

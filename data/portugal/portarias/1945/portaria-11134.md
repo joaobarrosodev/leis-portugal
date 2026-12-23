@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/11134-1945-468196
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/11134-1945-468196
+  content_url: https://files.diariodarepublica.pt/1s/1945/10/22700/08120812.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:47:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 38fc113ae1f553df5dc9e2ef3da1b221b8ba9dacdb32a6016ecd884d25d2c12a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:47:16Z'
+  checked_at: '2026-12-23T19:05:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 11134
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/10/22700/08120812.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/10/22700/08120812.pdf)
+
+Mania o Govêrno da República Portuguesa, pelo Ministro das Obras Públicas o Comunicações, que, ao abrigo “das disposições do n.º 2.º do artigo 31.º do decreto com fórça de lei n.º 5:786, de 10 de Maio de 1919, o. nos termos do artigo 1.º do decreto-lei n.º 28:940, de 25 de Agosto de 1938:
+
+q) Seja criada e posta em circulação uma sério de selos de franquia postal com a efígie de Sua lixcelência o Presidente da República, general António Oscar de Fragoso Carmona, com as dimensões de 24 por 29 milimetros, das taxas, côres 6 quantidades seguintes:
+
+810 — violeta 4..000:000 830 — castanho 1.500:000 3355 — verde . 1.000:000 550 — verde azeitona . 10.000:000 1500 — vermelho 1.500:000 1575 — azul 1.500:000 2800 — carmesinr" . +... 1.000:000 - 3850 — ardósia +... .... 1.000:000 b) Sejam emitidos e postos em circulação 50:000 blocos com um sélo de cada taxa, a vender ao público pelo * prego unitário de 155.
+
+Ministério das Obras Públicas e Comunicações, 12 de Outubro de 1945. — O Ministro das Obras Públicas e Comunicações, Augusto Cançela de Abreu, re E meremem

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5103-1927-681007
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5103-1927-681007
+  content_url: https://files.diariodarepublica.pt/1s/1927/12/27300/23332334.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:29:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2fc6ba764c95ee0930d158ccdf9a8539021420577d8ad017af68a6743cae4e2b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,100 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:29:09Z'
+  checked_at: '2026-12-23T19:05:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5103
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/12/27300/23332334.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/12/27300/23332334.pdf)
+
+Manda o Governo da República Portuguesa, pelo Mi nistro do Comércio e Comunicações, nos termos do artigo 82.º .do decreto n.º 7:086, publicar o programa à seguir transcrito, das matérias. sôbre que tem de versar
+
+2ss4 o cóncurso para à admissão: de chefes de conservação de 2.º elasse no quadro do pessoal auziliar do serviço de obras públicas privativo da Administração Geral dos Serviços Hidráulicos. j
+
+- Pagos do Govêrno da República, 30, de Novembro de 1927, — O Ministro do. Comércio e Comunicações, Artur Ivens Ferraz.
+
+(Para o: engenheiro administrador geral dos serviços hidráulicos).
+
+Programa das matérias sôbre que tem de versar 0 concurso para admissão de chefes de conservação de 2.º classe (artigo 82.º do - deoreto n.º 7:036, de 21 de Outubro de 1920):
+
+Serviço de secretaria q) Expediente:
+
+Ofícios e informações sôbre objecto dos serviços de conservação e polícia,
+
+Processos de concurso de fornecimento de materiais. m Autos de consignação, de exame e medição de trabaos. hit
+
+Processos de concurso em hasta pública pars venda de quaisquer objectos. Respectivos termos.
+
+Processos de arrendamento ou venda de terrenos públicos.
+
+Termos de arrendamento.
+
+Requisições de materiais e objectos necessários para O serviço. .
+
+Intimações por factos que são proibidos pelas leis o regulamentos de conservação e polícia.
+
+Autos de transgressão e notícia.
+
+Processos para o pagamento voluntário das multas, Mapas do pessoal permanente de conservação.
+
+Mapas de instrumentos, ferramentas e utensílios de serviço.
+
+Autos de inutilização de artigos de serviço.
+
+Mapas regulamentares reforentos ao serviço de construção e policia. '
+
+Livros de registo dos serviços de conservação.
+
+b) Contabilidade :
+
+Ponto do pessoal operário. Fôlhas de salários do pessoal operário e do pessoal permanente de conservação.
+
+Fôlhas de tarefas operárias. Documentos de fornecimentos, tarefas ou empreitadas, por contrato ou por ajuste particular. Caderneta de medição de trabalhos ou fornecimentos. Contas, corrente e final, de uma empreitada, tarsfa ou fornecimento de material,
+
+Serviços técnicos a) Materiais de construção:
+
+Materiais empregados na construção de obras de arte e pavimento das estradas submergíveis. Pedras de cantaria. Cascões. Pedra de alvenaria. Pedra para calçada. e para brita, sua natureza e dimensões. Tejolos. Adôbo. Cal, sua extinção e emprêgo nas argamassas e caiações. Areia e saibro. Argamassas mais usadas e suas dosagens. Cimento e cal hidráulica. Betom.
+
+b) Estradas submergíveis :
+
+Directriz. Eixo da estrada. Planta geral. Planta parcelar. Perfil longitudinal. Perfis transversais (em atérro, - escavação e mixto). Escalas. Taxa de rolagem. Compreensão de cálculos de volumes. Compreensão de dis-'tribuição de terras. Angulos, limite mínimo dos raios de curvas, concordância e limite máximo das inclinações. Canos de rega o aquedutos. Restabelecimento dos traça-
+
+T S...! sis dos. Protecção de bermas é valetas. Pavimentos. Em. pedramento. C... à portuguesa. Lajedo. Muros. Generalidades sôbre muros. Muros de suporte, espera é revestimento. Fórmulas práticas para espessuras. Passeios e guardas. Implantação de uma ligeira obra de arte. Serventias. Obras o acessórios. Conhecimentos gerais de pontes provisórias de madeira. Ponte com tabuleiro de madeira, encontros e pilares de pedra. Abóbadas. Tragado das curvas de intradorso. Simples.
+
+e) Conhecimentos de alguns instramentos de campo e seu uso:
+
+Bandeivolas. Fitas-cadeias de medir. Miras de alvo é falantes. Nivel de bôlha de ar. Nivel de água. Cruzetas. Pantómetro.
+
+d) Máquinas:
+
+Máquinas normalmente empregadas nas construções. Britadeiras, betoneiras e aparelhos para elevação de materiais. Bate-estacas. Dragas. Máquinas para elevação de águas e seu esgôto. Bombas, sna utilidade conhecimento, da sua constituição e modo de trabalhar. Representação esquemática de um corpo de bomba. Sifões.
+
+e) Projectos, medições e orçamentos :
+
+Cópia do desenho do projecto de uma obra de arte de pequena importância, sua descrição, medição e orçamento. Cópia de desenho do projecto de um pequeno edifício e sua descrição. Desenhar o perfil longitudinal e transversal duma linha de água e avaliar a sua secção de vazio. Cálculo do volume de escavação e atêrro. Marcar o avaliar as superfícios de expropriação na planta pareelar.
+
+P) Bios:
+
+Determinação das cotas dos rios q sens perfis. Natureza dos rios. Margens, sua protecção e revestimento. Canais de derivação, alimentação e regas. Açudes e barragens. Portadas de navegação. Zona marítima. Drenagem e defesa dos terrenos. Compartas e eclusas, forma do seu funcionamento.
+
+9) Disposições regulamentares :
+
+Conhecimento geral da lei e dos regulamentos de hidráulica. Pessoal superior de conservação. Pessoal permanente. Chefes de conservagio, suas atribuições. Cabos. de eantoneiros, condições para a sua nomeação, suas atribuições. Salários nos casos ordinários e no caso do doença. Licenças, prémios o recompensas, reforma. Penas disciplinares. Obrigações dos transeuntes e de outros em relação à margem do rio. Direitos e obrigações dos proprietários confinantes com os rios. Disposições. penais.
+
+h) Serviços de polícia e conservação :
+
+Polícia de rios, lagos, lagoas, valas, canais e mais correntes de água. Polícia de campos inundados, matas, florestas, plantações, terrenos arborizados. Polícia de estradas submergívois. Polícia do navegação interior e flutuação. Polícia de pesca. Polícia dos aproveitamentos hidráulicos. Processos e penalidades por transgressão da ' lei de águas e seu regulamento, do regulamento de 19 . de Dezembro de 1892, dos serviços agúícolas e outros em vigor.
+
+Administração Geral dos Serviços Hidráulicos, 30 de Novembro de 1927. —0 Engenheiro Administrador Geral, Jogo A... L... G....

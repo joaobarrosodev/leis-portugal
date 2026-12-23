@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4859-1918-176682
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4859-1918-176682
+  content_url: https://files.diariodarepublica.pt/1s/1918/10/21500/17491749.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:23:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: baa8aff551b8e92ae1e3b3b3ff665dca506c192614a6b2bea3d18bf80421a7ae
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:23:18Z'
+  checked_at: '2026-12-23T19:04:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4859
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/10/21500/17491749.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/10/21500/17491749.pdf)
+
+T... J... M... L... O..., A... V... A... e outros, residentes no ..., pedido autorização para constituir naquela cidade uma sociedade anónima de responsabilidade limitada sob a denominação do Companhia de Crédito Comercial, com o capital de 500 contos, destinada ao exercício do operações bancárias;
+
+Atendendo ao disposto no artigo 18.º da lei de 3 de Abril de 1896:
+
+Hei por bem conceder a autorização pedida com as seguintes condições:
+
+1.º,0 capital deverá ser imediatamente realizado na totalidade e em dinheiro, devendo a realização total do capital e forma dessa realização constar da escritura do constituição da sociedade.
+
+2.2 A sociedado começará à funcionar dentro do corrente ano.
+
+3.º Dos estatutos de fundação da sociedade ce reformas dos mesmos constará a disposição de que os relatórios anuais serão acompanhados duma relação diseritiva dos valores circulantes de cotação variável, conforme dispõe - o artigo 44.º do regulamento aprovado por decreto do
+
+27 do Agosto de 1896, compreendendo-so nele os papéis de crédito, que constituam caução vu penhor de créditos do Banco.
+
+O Secretário de Estado do Comércio o faça publicar. Paços do Governo da República, 30 de Setembro de 1918. — Srpónio Pais — Joaguêm Aendes do Amaral.
+
+——0300———
+
+Repartição de Instrução Industrial e Comercial

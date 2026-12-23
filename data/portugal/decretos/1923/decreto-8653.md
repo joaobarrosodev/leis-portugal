@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8653-1923-338404
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8653-1923-338404
+  content_url: https://files.diariodarepublica.pt/1s/1923/02/03400/01580158.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:38:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ab4cbb6fa3a1c013a5d2153a50ce201beef9f8b7c8af1057601e5a347e5c35b0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:38:41Z'
+  checked_at: '2026-12-23T19:04:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8653
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/02/03400/01580158.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/02/03400/01580158.pdf)
+
+Considerando que depois da promulgação da lei n.º 1:284, de 10 de Julho último, que extinguiu a Sceretaria Geral do Ministério do Trabalho, não se justifica a conservação do único lugar de chefe do repartição que existe no quadro de que trata o artigo 43.º do decreto n.º 641, de 13 de Julho de 1918, que reorganizou os serviços do Ministétio.acima mencionado ; '
+
+Considerando que o Poder Exceutivo, para dofesa dos interêsses do Estado e sem prejuízo do serviço público, pode extinguir, desds já, o referido lugar, ao abrigo da autorização que lhe concede o artigo 1.º da lei n.º 1:344, de 26 de Agosto próximo passado;
+
+Considerando que da prática de tal medida resulta a passagem à situação de adido, prevista no artigo 1.º do decreto n.º 8:469, de 6 do corrente, de um chefe de repartição, que deve, para boa regularidade do serviço e sem prejuízo dos seus direitos adquiridos, ser colocado imediatamente, em conformidade com o disposto nos artigos 2.º é 3.º e seus $$ únicos do já citado decreto n.º 8:469, na vaga de igual categoria que, presentemente, existe num dos quadros dos serviços de secretaria do Ministério do Trabalho;
+
+Considerando também que a exigência do n.º 1.º do artigo 6.º do decreto com tôrca de lei de 26 do Maio de 1911, respeitante às condições a observar para O provimento da aludida vacatura, não obsta a que se efectivo O fim que se tem em vista, não só porque o lugar a preencher não é de natureza técnica, como ainda porque aquela disposição legal não obriga, taxativamente, O chefe da Repartição de Saúde a ser formado em direito, mas apenas exige, decerto para suprir a falta, que então havia, de um consultor jurídico, que êle ou um dos primeiros oficiais da repartição seja bacharel em direito ;
+
+Considerando que mesmo a razão que se supõe ter presidido ao critério estabelecido tem de ser posta de parte, devido a existir actaalmento um consuitor jurídico para apreciar as questões relativas aos serviços de todas as Direcções Gerais do Ministério que careçam de profundo conhecimento de direito:
+
+Hei por bem, usando da faculdade que me conferem os n.º 3.º é 4.º do artigo 47.º da Constituição Política da República Portuguesa, sob proposta do Ministro do Trabalho, ouvido o Conselho de Ministros e tendo em vista as disposições da lei n.º 1:344 e decreto n.º 8:469, decretar o seguinte:
+
+1.º A extinção do lugar de chefe de repartição do quadro privativo do Ministério do Trabalho, ficando assim na situação de adido o funcionário que chefiava os serviços suprimidos pela lei n.º 1:284, de 10 de Julho de 1922; .
+
+2.º À colocação imediata e definitiva, por conveniência urgente de serviço público, no lugar de chefo do Repartição de Saúde, vago pelo falecimento de J... J... G..., do chefe de repartição a que se refere o n.º 1.º daste diploma, J... P... M..., que reúne as condições indispensáveis para o desempenho do mencionado cargo.
+
+O Presidente do Ministério e Ministro do Interior e os Ministro das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 28 de Novembro de 1922. — AnTÓxIO JOSÉ DE ALsEIDA — António Maria da Silva — João Catanho de Meneses— Vitorino Máximo de Carvalho Guimarães — António Xavier Correia Barreto — Vitor Hugo de Azevedo Coutinho — José Huria Vilhena Barbosa de Magalhães — Alfredo Rodrigues Gaspar — Augusto Pereira Nobre — Vasco Borges — Ernesto Júlio Navarro.
+
+(Visado em sessão do Conselho Superior de Finanças, de 6 de Janeiro de 1923).
+
+C... P... PL 4 E 828 PPS SPP A... PIS

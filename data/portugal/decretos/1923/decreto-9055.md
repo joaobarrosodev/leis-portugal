@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9055-1923-317733
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9055-1923-317733
+  content_url: https://files.diariodarepublica.pt/1s/1923/08/17400/08920893.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:18:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 50095d21aecc6e4748908ec6d7e25fb75c19120095b9190a71deaa574351a01c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,80 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:18:27Z'
+  checked_at: '2026-12-23T19:04:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9055
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/08/17400/08920893.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/08/17400/08920893.pdf)
+
+Atendendo à faculdade conferida ao Govêrno pelo artigo 43.º da lei n.º 1:355 e pelo artigo 9.º da lei n.º 1:356; .
+
+Tendo ouvido as comissões a que se refere o artigo 9.º do decreto n.º 8:306; e ,
+
+Usando da faculdade que me confero o n.º 8.º do artigo 4.º da Constituição Política da República Portyuusa :
+
+8 Hei por bem decretar que os vencimentos melhorados dos funcionários “ahaixo mencionados dependentes” do Ministério do Comércio e Comunicações sejam calculados nos seguintes termos:
+
+a) Serviços de Obras Públicas;
+
+Artigo 1.º Os engenheiros inspeztores continuam a ter a equiparação estabelvcida pelo decreto n.º 7:112, de. 13 de Novembro de 1920.
+
+“Art. 2.º OQ vencimento * dos enga! leirog civis de 1t DÊ AGOSTO DE 1993
+
+RR o OA 1.º classe será calculado por interpclação, tomando-se a média aritmética entre o vencimento melhorado dos engenheiros inspectores e dos engenheiros civis de 2.º classe, não podendo, todavia, ser inferior ao do director dos Serviços Técnicos da. Administração Geral dos Correios e Telégrafos.
+
+Art. 3.4 Os engenheiros civis de 2.º classe e os arquitectos e engenheiros auxiliares de 1.º classe são equiparados a chefes de Repartição dos Ministérios.
+
+Art. 4.º O vencimento dos arquitectos e engenheiros auxiliares de 2.º classe será calculado por interpolação, tomando-se a média aritmética dos vencimentos melhorados das classes entre as quais estão "ompreendidos.
+
+Art. 5.º Os arquitectos e engenheiros auxiliares de 8.º classe são equiparados a primeiros oficiais dos Ministérios.
+
+Art. 6.º O vencimento melhorado dos desenhadores de 2.º classo será rectificado como foi o dos segundos oficiais dos Ministérios. .
+
+Art. 7.º Os chefes de conservação e os escriturários de 1.2 clásse continuam equiparados aos terceiros oficiais dos Ministérios. º rt. 8.º O vencimento melhorado dos apontadores de E classe e dos escriturários e chefes de conservação e 2.º classe serão calculados por interpolação tendo em atenção a sua subvenção diferencial.
+
+Art. 9.º Os apontadores de 2.º classe continuam equiparados às dactilógrafas de 1.º classe.
+
+b) Fiscalização dos Serviços de Caminhos de Ferro: Art. 10.º Os inspectores do Material e Tracção são equiparados a primeiros oficiais.
+
+Art. 11.º Os inspectores de Movimento e Tráfego » o pagador são equiparados a segundos oficiais.
+
+- Art. 12.º Os fiscais de Via e Obras e do Movimento e Tráfego são équiparados a terceiros vficiais.
+
+Art. 13.º Os chefes de circunscrição na disponibilidade são equiparados a dactilógrafas de 1.º classe.
+
+e) Serviços Geodésicos, Topográficos e Cadastrais:
+
+Art. 14.º O vencimento melhorado de foto-gravador será obtido por interpolação atendendo-se à subvenção diferencial.
+
+Art. 15.º O vencimento melhorado do fiel chefe do pessoal menor será igual ao dos apontadores de 1.º classe dos Serviços de Obras Públicas.
+
+Art. 16.º O. ajudante do fiel continua equiparado aos correios do Ministério.
+
+Art. 17.º Os encarregados dos marégrafos e os serventes das oficinas são equiparados aos contínuos dos Ministérios.
+
+d) Armazéns Gerais e Industriais :
+
+Art. 18.º O ámanuense continua equiparado aos apontadores de 1.º classe do Serviço de Óbras Públicas.
+
+Art. 19.º As equiparações constantes dêste decreto São só para o éfeito de vencimentos.
+
+Art. 20.º À fim de ser mantido o princípio de equiparação expresso ha lei n.º 1:355, nós quantitativos mensais, liquidos de imposições legais, consideram-se compreendidos o abono para itúpostó de rendimento e o abono denominado choras» que percebem alguns fanciotrários: . )
+
+Art. 21.º Os vencimentos melhorados a que Este decreto se refere serão calculados pela comissão de reclafnações do Ministério, que remeterá uma relação dôsses vencimentos à 8.º Repartição Geral da Contabilidade Pública.
+
+Art. 22.º Os vencimentos melhorados a que se refere o presente decreto são devidos a partir de 1 de Julho de 1922. , . Art. 23.º Ficam revogadas as disposições em contrário:
+
+Os Ministros das Finanças e do Comércio e Comanicações assim o tenham entendido e façam executar. - Pagos do Govérno da República, 12 de Agosto de 1923. — ANTONIO JOSÉ DE ALMEIDA — Vitorino Múgimo de Carvalho Guimarães — Jodo Teixeira de Queiroz Vuz Guedes.

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/395-1915-410082
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/395-1915-410082
+  content_url: https://files.diariodarepublica.pt/1s/1915/06/12000/05710571.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:07:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3b1c8d4dd454e53e2a8e89f1458452fc005116fa7f96cc73fb7251ea137b3b4d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:07:04Z'
+  checked_at: '2026-12-23T19:04:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 395
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/06/12000/05710571.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/06/12000/05710571.pdf)
+
+Atendendo ao que representou a Comissão Administrativa da Misericórdia A Hospital de S. Marcos da RI dade de Braga;
+
+Vistas as informações oficiais é o disposto no § 2.º do artigo 5.º do decreto de 25 de Maio de 1911: *
+
+Manda o Governo da República Portuguesa que ela seja autorizada a aceitar os seguintes legados com que últimamente tem sido contemplada:
+
+2005 de L... R... F..., com obrigação de uma missa anual;
+
+Metade do remanescente da herança de D... J... P... M..., do valor nominal de 22,/759517 com o encargo de 105 mensais a uma cunhada;
+
+DOS de A... J... M..., com a obrigação de uma missa anual, e ainda 1005 do mesmo senhor para o seu rendimento ser entregue à Junta de Paróquia de Celeirós, para auxiliar o custeamento das missas das almas da mesma freguesia;
+
+3.000$ de J... C... O..., com a obrigação de uma missa anual, de mandar limpar todos os anos a catacumba em que fôr depositado e de dar todos os anos, no dia 25 de Dezembro, doze cobertores de lã a igual número de pobres;
+
+1.000$ de D. F... X... M... A..., com o encargo de uma missa anual;
+
+3005 de J... O..., de ..., com o mesmo encargo.
+
+Dada nos Paços do Govêrno da República, e publicada em 24 de Junho de 1915. — O Ministro do Interior, José Augusto Ferreira da Silva.

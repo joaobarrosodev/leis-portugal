@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/496-1915-418273
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/496-1915-418273
+  content_url: https://files.diariodarepublica.pt/1s/1915/10/20800/11411141.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:15:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 51b6327a1674ef73e9424c9d8c9e3940b8048f779a61582cfc0a520b8c1ba8c7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,62 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:15:28Z'
+  checked_at: '2026-12-23T19:05:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 496
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/10/20800/11411141.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/10/20800/11411141.pdf)
+
+Devendo proceder-se à distribuição do contingente para o serviço da armada no ano de 1915, e em conformidade com o disposto no artigo 124.º do regulamento dos serviços do recrutamento de 23 de Agosto de 1911: manda o Govêrno da República Portuguesa, pelo Ministro da
+
+Guerra, publicar a tabela da distribuição do" contingente para a armadá pelas circunscrições de divisão e comando territoriais das ilhas e pelos distritos de recrutamento para o ano de 1915.
+
+Dada nos Paços do Grovêrno da República em 12, e publicada: em 14 de Outubro de 1915.— O Ministro da
+
+Guerra, José Mendes Ribeiro Norton de Mitos.
+
+nas PL A... ADS AÍA DID L SIP I...
+
+. ' os
+
+OPEN , 4:007
+
+4:458 Se aço sqe . . . . . a . 5:081 te ai, a, to e, ta a, A a, a e e mm a
+
+Aveiro . . a. ,
+
+Figueira da Foz. .... 5:139 | 35.
+
+Santa Comba Dão . ...,
+
+Vila Rial qo Go ago goGO fá Fá =Tepiies pa Mirandela. . +... g. | 4:485 a o. a. .a su 5:061 35 |
+
+Castelo Branco: . . ...
+
+Abrantes .
+
+jo fed 8 |B... . ta.
+
+8a... 5:181
+
+3 |V... do Castelo ... |
+
+G... B... ; MI 9 O GO Açõres. | | Angra do Heroismo 2:066 14
+
+Ponta Delgada
+
+Madeira | Funchal 1:761 12 | [o
+
+43:985. 300 Secretaria da Guerra, em 12 de Outubro de 1915. —: Pelo Director Geral, António Eustáquio de Azevedo e Silva, coronel.

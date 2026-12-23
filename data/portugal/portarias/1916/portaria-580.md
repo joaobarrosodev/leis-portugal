@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/580-1916-612195
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/580-1916-612195
+  content_url: https://files.diariodarepublica.pt/1s/1916/02/02400/00650065.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:27:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c2b3e317cf9c9911a1ca3617e06fa1b2279b32a93da1d6234174cb25d71b7bb4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:27:15Z'
+  checked_at: '2026-12-23T19:04:08Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 580
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/02/02400/00650065.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/02/02400/00650065.pdf)
+
+Atendendo ao pedido feito pela Companhia do Caminho de Ferro do Mondego, por intermédio da Companhia dos
+
+O preço dos nnúncios é de 06 n linha, acres-Semestre "eco 2550 cido de f01 de sêlo por cada um, devendo vir
+
+" III 3550 acompanhados das respectivas importâncias. Às Bo cao 2850 Publicações literárias de que se recebam 2 exemplares anunciam-se gratuitamente.
+
+Caminhos de Ferro Portugueses, arrendatária da linha fórrea de Coimbra à Lousã, para a expropriação por utilidade pública do terreno necessário para consolidação do encontro direito da ponte da Portela ao quilómetro 5,5 da referida linha, e atendendo à que essa obra de consolidação é indispensável para segurança da aludida ponte: manda o Govêrno da República Portuguesa, conforman-' do-se com o parecer do Conselho Superior de Obras Públicas e Minas, que seja declarada de utilidade pública e urgente a expropriação de 1:140 metros quadrados de terreno lavradio pertencente a D. M... M... B... C... (...), ficando êsse terveno pertencente ao Caminho de Ferro de Coimbra à ousã.
+
+Paços do Crovêrno da República, 10 de Fevereiro do 1916.— O Ministro do Fomento, António Maria da Silva.
+
+Para o Director Fiscal de Exploração de Caminhos de Ferro.

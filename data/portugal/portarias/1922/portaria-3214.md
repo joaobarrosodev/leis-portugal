@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3214-1922-173724
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3214-1922-173724
+  content_url: https://files.diariodarepublica.pt/1s/1922/06/11900/05770577.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:00:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: da732663054925037fac9cc968d20769d92c3c52da56d7552fa61e6024dc20fa
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:00:47Z'
+  checked_at: '2026-12-23T19:05:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3214
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/06/11900/05770577.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/06/11900/05770577.pdf)
+
+Tondo a mesa da Santa Casa da Misericórdia do Porto pedido autorização para aceitar a doação duma inscrição do Govêrno Português, de 1.000$ nominais, feita por M... S... C..., como preito de homenagem à memória do falecido Dr. A... J... O... M..., a fim de pelo seu juro anual serem dadas perpêtuamente, no dia do aniversário do falecimento do homenageado (12'de Abril), dozo esmolas de 15, a igual número de pobres, e mandar celebrar, em sufrágio da sua alma, uma missa da esmola de 2550;
+
+Vistas as informações oficiais:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Trabalho, conceder à referida corporação a autorização solicitada, nos termos e para os efeitos acima designados. .
+
+Paços do Governo da República, 15 do Junho de 1922. — O Ministro do Trabalho, Vasco Borges.

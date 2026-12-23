@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4420-1925-213583
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4420-1925-213583
+  content_url: https://files.diariodarepublica.pt/1s/1925/06/12500/06320632.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:34:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 746bd997c7d9647b6841116921dc574fb5ff8cfcc7fbe559af5952e817d6a308
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:34:32Z'
+  checked_at: '2026-12-23T19:05:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4420
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/06/12500/06320632.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/06/12500/06320632.pdf)
+
+Considerando que, por portaria de 2 de Ontubro de 1924, foi dado o nome do ilustre professor de ensino técnico indústrial T... B... P... à escola de carpintaria e serralhuria que para ali havia sido transferida da vila de Mirandela ;
+
+Considerando que aquela transferência foi anulada pelo decreto n.º 10:467, de 15 de Janeiro do corrente ano, havendo sido criada em Alcobaça uma escola de artes e ofícios peló decreto n.º 10:469, da mesma data:
+
+Manda o Govêrro da República Portuguesa, pelo Ministro do Comércio e Comunicações, que a Escola de * Artes 6 Ofícios de Alcobaça se denomine Escola de Artes e Ofícios de T... B... P....
+
+P... do Govêrno da República, 6 de Junho de 1925. — O Ministro do Comércio e Comunicações, Frederico António Ferreira de Simas.

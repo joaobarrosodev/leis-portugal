@@ -1,0 +1,978 @@
+---
+schema_version: '1.0'
+id: pt:camara:moimenta-da-beira:document/1881
+title: Anexo I - Tabela Taxas 2018
+short_title: null
+summary: null
+jurisdiction: municipal
+territory: null
+document_type: tabela-taxas-municipal
+document_type_label: Tabela de taxas ou tarifas municipal
+issuing_authority:
+- Município de Moimenta da Beira
+proposing_entity: null
+official_number: null
+official_date: null
+publication_date: null
+publication: null
+entry_into_force_dates: []
+end_of_validity_date: null
+legal_status: unknown
+notes:
+- 'O site da câmara nem sempre diz se o documento está em vigor: confirma na câmara.'
+- 'Pasta no site: Taxas Municipais'
+language: por
+version:
+  kind: original
+  label: Texto do documento publicado no site da câmara municipal
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: null
+  eli: null
+  oj: null
+  dre: null
+  dre_path: null
+  internal: pt:camara:moimenta-da-beira:document/1881
+source:
+  id: camaras-municipais
+  name: Município de Moimenta da Beira (site da câmara municipal)
+  official_url: https://www.cm-moimenta.pt/cmmoimentadabeira/uploads/document/file/1881/Anexo_I_-_Tabela_Taxas_2018.pdf
+  metadata_url: https://www.cm-moimenta.pt/municipio/camara-municipal/administracao-e-gestao-municipal/regulamentos-municipais
+  content_url: https://www.cm-moimenta.pt/cmmoimentadabeira/uploads/document/file/1881/Anexo_I_-_Tabela_Taxas_2018.pdf
+  consolidated_url: null
+  retrieved_at: '2026-12-23T16:50:33Z'
+  retrieval_method: Página de regulamentos do site da câmara e descarga de cada ficheiro; não é uma API
+  source_modified_at: null
+integrity:
+  source_sha256: bda04324bb0c8a29913b5e837d1535684be92e9c6d1dba331a97f861ea333c19
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal câmaras
+  collector_version: 0.1.0
+  generated_by: scripts/publicar_camaras.py
+  generated_at: '2026-12-23T16:50:33Z'
+  notes: null
+reuse:
+  status: unresolved
+  attribution: Município de Moimenta da Beira
+  reference: https://www.cm-moimenta.pt/municipio/camara-municipal/administracao-e-gestao-municipal/regulamentos-municipais
+  notes: Nas páginas lidas a 23/12/2026 não se encontrou nada contra a recolha; a câmara não deu autorização expressa. Faz
+    fé o documento publicado pela câmara.
+subjects: []
+relationships: []
+article_structure: null
+derived_material:
+  machine_generated: true
+  notes: Texto extraído automaticamente; o conteúdo-fonte é o ficheiro da câmara (URL e SHA-256).
+validation:
+  status: validated
+  checked_at: '2026-12-23T16:50:33Z'
+  warnings:
+  - Texto tirado do ficheiro publicado pela câmara; os quadros podem estar desformatados.
+  errors: []
+---
+
+# Anexo I - Tabela Taxas 2018
+
+> Texto tirado do ficheiro publicado pela câmara, com os dados de particulares cortados por regra. Faz fé o documento original. [Ver o documento](https://www.cm-moimenta.pt/cmmoimentadabeira/uploads/document/file/1881/Anexo_I_-_Tabela_Taxas_2018.pdf)
+
+ARTIGO NÚMERO ALÍNEA SUB-ALÍNEA DESCRITIVO DA PRESTAÇÃO TRIBUTÁVEL TAXA 2018
+1.º Balcão único eletrónico e outras plataformas para submeissão eletrónica de permissões administrativas
+1 Receção de comunicação 10,10 €
+2
+Receção da mera comunicação prévia - Apreciação dos elementos instrutórios submetidos via portal do
+empreendedor relativos a meras comunicações prévias (exclui receção da mera comunicação prévia de
+estabelecimentos de tipo 3, no âmbito do decreto-lei n.º 169/2012, de 1 de agosto)
+15,15 €
+3 Reapreciação dos elementos instrutórios relativos a meras comunicações prévias quando reenviados na sequência de notificação electrónica para suprir lacunas ou não conformidades 10,10 €
+4 Pela apreciação de pedidos de comunicação prévia com prazo 75,75 €
+5 Pelo cada acesso mediado 7,58 €
+6 Balcão do empreendedor - notificação:
+a) Notificação via SMS 0,51 €
+b) Notificação via correio postal 4,55 €
+ARTIGO NÚMERO ALÍNEA SUB-ALÍNEA DESCRITIVO DA PRESTAÇÃO TRIBUTÁVEL TAXA 2018
+2.º Taxas a cobrar pela prestação dos serviços e emissão dos documentos seguintes
+1 Serviços de âmbito geral
+a)
+Alvarás não especialmente contemplados na presente tabela,excepto os de nomeação ou de exoneração
+nos termos do art. 94.º, da lei n.º 169/99, de 18 de setembro com a redacção introduzida pela lei n.º 5-
+A/2002, de 11 de janeiro
+51,21 €
+b) Atestados ou documentos análogos e suas confirmações - cada 15,40 €
+c) Autos ou termos de qualquer espécie - cada 12,83 €
+d) Segundas-vias de documentos de acordo com a acepção do art.º 369.º, e n.º 1, do art.º 370.º, do código civil, fazendo prova plena, nos termos do art.º 371.º, do mesmo código 12,83 €
+e) Autenticação de documentos apresentados por particulares, cujos originais estejam na posse do município 10,25 €
+i) Por cada face acresce 0,51 €
+f) Outros serviços ou actos de natureza burocráticos não especialmente previstos nesta tabela ou em legislação especial - cada 12,83 €
+g) Confiança de processos, requerida por advogado para exame no seu escritório - por cada processo:
+i) Por período de 48 horas ou fracção 15,40 €
+ii) Por cada período de 24 horas além do referido no número anterior 25,60 €
+h) Licença concedida nos termos da alínea a), do nº 1, do artigo 1.º, do decreto-lei nº 139/89, de 28 de abril - acções de destruição do revestimento vegetal que não tenham fins agrícolas
+i) Com fins de arborização, utilizando espécies de crescimento rápido, por hectare 46,11 €
+TAXA
+2018
+CAPÍTULO I
+SERVIÇOS, ACTIVIDADES E LICENCIAMENTOS DIVERSOS
+SECÇÃO I
+BALCÃO ÚNICO ELETRÓNICO E OUTRAS PLATAFORMAS PARA SUBMISSÃO DE PERMISSÕES
+ADMINISTRATIVAS
+SERVIÇOS COMUNS
+SECÇÃO II
+ARTIGO NÚMERO ALÍNEA SUB- ALÍNEA DESCRIÇÃO/DESIGNAÇÃO DA PRESTAÇÃO TRIBUTÁVEL
+1 de 22
+
+TAXA
+2018ARTIGO NÚMERO ALÍNEA SUB- ALÍNEA DESCRIÇÃO/DESIGNAÇÃO DA PRESTAÇÃO TRIBUTÁVEL
+ii) Com fins de arborização utilizando outras espécies, por hectare 46,11 €
+iii) Às taxas previstas nas alíneas anteriores ( i e ii ), acresce por propriedade / artigo matricial 5,15 €
+iv) Para acções de aterros ou escavação que conduzam a alterações do relevo natural e das camadas de solo arável, por cada 100 m2 ou fracção 46,11 €
+i) Licença concedida para acções de arborização com espécies de rápido crescimento
+i) Por cada licenciamento até um hectare, ou fração 25,25 €
+ii) Por cada hectare ou fração a mais 50,50 €
+j) Processos de arranque de árvores - por cada 41,01 €
+h) Emissão de pareceres não expressamente previstos na presente tabela 12,83 €
+l) Passagem de declarações para fins diversos, cada 12,83 €
+i) Se obrigar a deslocação, acresce 20,50 €
+m) Pesquisa de documentos, sem fins académicos ou científicos, no arquivo municipal (buscas) 7,73 €
+n) Registo de cidadãos estrangeiros da união europeia nos termos dos artigos n.º 14.º e 29.º, da lei nº 37/2006, de 9 de agosto, e da portaria n.º 1334-D/2010, de 31 de dezembro
+i) Emissão de certificado 15,15 €
+ii) Segunda via de certificado, em caso de extravio, roubo ou deteriorização 10,10 €
+iii) Realização de serviço externo nos termos do n.º 2, do art.º 7.º, da portaria n.º 1334-D/2010, de 31 de dezembro 35,35 €
+o) Averbamento de processo ou alvarás em nome de novo titular 12,12 €
+p) Averbamento de novo requerente, comunicante ou detentor de título para todas as operações urbanísticas 12,12 €
+q) Outros averbamentos não expressamente previstos 12,12 €
+2 Emissões de certidões
+a) Certidões de teor ou narrativa - pela 1.º página 12,83 €
+i) Por cada face acresce 0,51 €
+b) Certidões/declarações de idoneidade (quando sejam da expressa competência do município), cada 12,83 €
+i) Por cada face acresce 0,51 €
+c) Certidão comprovativa de que a edificação foi construída antes da entrada em vigor do RGEU 12,83 €
+d) Certidão/declaração de compropriedade 30,75 €
+i) Por cada artigo para além do primeiro 5,05 €
+e) Certidão/declaração de destaque de parcela 12,83 €
+i) Por cada face acresce 0,51 €
+f) Certidão de não existência de documentos no arquivo municipal 12,83 €
+i) Por cada face acresce 0,51 €
+g) Renovação de teor de certidão 12,83 €
+3.º Cópias, extractos, reproduções, formulários e outros
+1 Fotocópias simples / impressão de documentos arquivados, por emissão 5,15 €
+2 de 22
+
+TAXA
+2018ARTIGO NÚMERO ALÍNEA SUB- ALÍNEA DESCRIÇÃO/DESIGNAÇÃO DA PRESTAÇÃO TRIBUTÁVEL
+a) Em papel A5 - a partir de 10 páginas, acresce por página 0,15 €
+b) Em papel A4 -a partir de 10 páginas, acresce por página 0,15 €
+c) Em papel A3 - a partir de 10 páginas, acresce por página 0,30 €
+d) Em papel A2 - acresce por página 1,06 €
+e) Em papel A1 - acresce por página 2,07 €
+f) Em papel A0 - acresce por página 4,14 €
+2 Fotocópias / impressões autenticadas de documentos arquivados, por emissão 8,23 €
+a) Em papel A5 - a partir de 10 páginas, acresce por página 0,15 €
+b) Em papel A4 - a partir de 10 páginas, acresce por página 0,15 €
+c) Em papel A3 - a partir de 10 páginas, acresce por página 0,30 €
+d) Em papel A2 - acresce por página 1,06 €
+e) Em papel A1 - acresce por página 2,07 €
+f) Em papel A0 - acresce por página 4,14 €
+3 Fornecimento de coordenadas geográficas
+a) A partir de cartografia, por cada ponto 2,02 €
+b) A partir do local por GPS, por cada localização 204,83 €
+4 Cópias heliográficas à peça - papel transparente (VG ou equivalente), por m2 6,16 €
+5 Cópias de cartografia municipal (designadamente extratos de PDM, mapas de ruído, ortofotomapas, cartografia militar)
+a) Dimensão A4 10,10 €
+b) Dimensão A3 12,12 €
+c) Dimensão A2 20,20 €
+d) Dimensão A1 30,30 €
+e) Dimensão A0 40,40 €
+6 Reproduções noutros suportes:
+a) Gravação em DVD/R 5,15 €
+b) Gravação em CD/R 5,15 €
+c) Reprodução e envio em formato electrónico 5,05 €
+d) Outros formatos 5,05 €
+7 Fornecimento de avisos (2.ª via ou seguintes), designadamente os previstos nas portarias n.° 216-C/2008 e 216-F/2008, de 3 de março 5,86 €
+8 Disponibilidade e acesso ao livro de obra em conformidade com o art.º 19.º, da portaria n.º 1268/2008, de 6 de novembro:
+a) Em suporte papel 6,16 €
+b) Em formato electrónico 12,83 €
+9 2.ª via de livro de obra em papel 15,15 €
+3 de 22
+
+TAXA
+2018ARTIGO NÚMERO ALÍNEA SUB- ALÍNEA DESCRIÇÃO/DESIGNAÇÃO DA PRESTAÇÃO TRIBUTÁVEL
+4.º Emissão de pareceres:
+1 Emissão de parecer sobre a constituição de compropriedade em prédios rústicos, nos termos do artigo 54.º, da lei n.º 64/2003, de 23 de agosto 25,25 €
+2 Outros pareceres 12,83 €
+5.º Termos de responsabilidade, pedidos de exoneração e substituição de responsabilidade
+1 Pedidos de exoneração de responsabilidade pela execução de obras, quer sejam formuladas pelo dono da obra, quer pelo empreiteiro ou construtor civil, cada: 35,86 €
+2 Pedidos de substituição de responsabilidade técnica 35,86 €
+6.º Implantação da construção e alinhamentos e cota da soleira, por fogo ou unidade de ocupação 51,21 €
+7.º Marcação de alinhamentos e nivelamento de pavimento, por cada 10 metros lineares ou fracção 10,10 €
+8.º Ficha técnica de habitação
+1 Depósito - por cada ficha 14,34 €
+2 Pedido de 2.ª via 14,34 €
+ARTIGO NÚMERO ALÍNEA SUB-ALÍNEA DESCRITIVO DA PRESTAÇÃO TRIBUTÁVEL TAXA 2018
+9.º Horários de funcionamento
+1 Pela apreciação de alterações excepcionais ao horário de funcionamento (prolongamento de horário para além dos limites) 10,25 €
+ARTIGO NÚMERO ALÍNEA SUB-ALÍNEA DESCRITIVO DA PRESTAÇÃO TRIBUTÁVEL TAXA 2018
+10.º Estabelecimentos de venda ao público e de prestação de serviços:
+1 Alteração do titular da exploração do estabelecimento 25,60 €
+2 Alteração do nome /designação/insignia do estabelecimento 5,15 €
+3 2ª via de alvará e/ou autorização de utilização 25,60 €
+ARTIGO NÚMERO ALÍNEA SUB-ALÍNEA DESCRITIVO DA PRESTAÇÃO TRIBUTÁVEL TAXA 2018
+11.º Taxas devidas pelos pedidos e pretensões em que o município é a entidade coordenadora, nos termos da lei n.º 12/2004, de 30 de março
+1 As previstas na portaria n.º 620/2004, de 7 de junho
+ARTIGO NÚMERO ALÍNEA SUB-ALÍNEA DESCRITIVO DA PRESTAÇÃO TRIBUTÁVEL TAXA 2018
+12.º Exercício da atividade de comércio a retalho (feirantes e vendedores ambulantes) não sedentário, em conformidade com a lei n.º 27/2013, de 12 de abril
+1 Atribuição de espaço de venda concedida por tempo determinado 40,40 €
+SECÇÃO III
+OUTROS LICENCIAMENTOS E ACTIVIDADES
+SUB-SECÇÃO I
+HORÁRIO DE FUNCIONAMENTO
+SUB-SECÇÃO II
+ESTABELECIMENTOS DE VENDA AO PÚBLICO E DE PRESTAÇÃO DE SERVIÇOS
+SUB-SECÇÃO III
+INSTALAÇÃO DE COMÉRCIO A RETALHO E POR GROSSO
+SUB-SECÇÃO IV
+EXERCÍCIO DA ATIVIDADE DE COMÉRCIO A RETALHO E POR GROSSO NÃO SEDENTÁRIA
+4 de 22
+
+TAXA
+2018ARTIGO NÚMERO ALÍNEA SUB- ALÍNEA DESCRIÇÃO/DESIGNAÇÃO DA PRESTAÇÃO TRIBUTÁVEL
+a) Acresce por m2 de terrado e por dia 1,01 €
+2 Autorização para a realização e gestão de feiras por entidades privadas em conformidade com o n.º 3, do art.º 21.º, da lei n.º 27/2013, de 12 de abril 580,75 €
+13.º Exercício de atividade de comércio por grosso não sedentário, em conformidade com o decreto-lei n.º 173/2012, de 2 de agosto
+1 Atribuição de espaço de venda concedida por tempo determinado, aplicam-se as taxas previstas no art.º 12.º 40,40 €
+2 Autorização para a realização e gestão de feiras grossistas por entidades privadas, em conformidade com o n.º 2, do art.º 4.º, do decreto-lei n.º 173/2012, de 2 de agosto 20,20 €
+3 Registo dos comerciantes que exercem a atividade de venda por grosso em feiras na área do respetivo município 12,12 €
+ARTIGO NÚMERO ALÍNEA SUB-ALÍNEA DESCRITIVO DA PRESTAÇÃO TRIBUTÁVEL TAXA 2018
+14.º Controlo metrológico dos instrumentos de medição
+1
+As taxas devidas pelo controlo metrológico de instrumentos de medição são publicadas por despacho do
+secretário de estado adjunto, da indústria e da inovação, nos termos do art.º 12.º, do decreto-lei n.º
+291/90, de 20 de setembro.
+ARTIGO NÚMERO ALÍNEA SUB-ALÍNEA DESCRITIVO DA PRESTAÇÃO TRIBUTÁVEL TAXA 2018
+15.º Taxas devidas pelas inspecções a ascensores, montacargas, escadas mecânicas e tapetes rolantes, cada
+1 Inspecções periódicas 122,92 €
+2 Reinspecções 112,67 €
+3 Inspecções extraordinárias 122,92 €
+4 Inquéritos, peritagens e selagens 179,22 €
+ARTIGO NÚMERO ALÍNEA SUB-ALÍNEA DESCRITIVO DA PRESTAÇÃO TRIBUTÁVEL TAXA 2018
+16.º Funcionamento das comissões arbitrais municipais, nos termos do decreto-lei n.º 266-B/2012, de 31 de dezembro
+1 Taxa de determinação do coeficiente de conservação 102,41 €
+2 Taxa de definição de obras necessárias para a obtenção de nível de conservação superior 51,21 €
+3 Taxa de submissão de um litígio a decisão da CAM, no âmbito da respectiva competência decisória 102,41 €
+ARTIGO NÚMERO ALÍNEA SUB-ALÍNEA DESCRITIVO DA PRESTAÇÃO TRIBUTÁVEL TAXA 2018
+17.º Licença municipal de estabelecimentos para exploração de pedreiras ou outros materiais inertes:
+1 Por licenciamento 126,25 €
+2 Por metro cúbico ou fracção de materiais a explorar e por ano 1,01 €
+3 Vistoria à exploração 101,00 €
+4 Vistoria trienal 101,00 €
+5 Vistoria para encerramento da pedreira 101,00 €
+SUB-SECÇÃO V
+CONTROLO METROLÓGICO
+SUB-SECÇÃO VI
+INSPECÇÃO A ASCENSORES, MONTACARGAS, ESCADAS MECÂNICAS E TAPETES ROLANTES
+SUB-SECÇÃO VII
+COMISSÕES ARBITRAIS MUNICIPAIS
+SUB-SECÇÃO VIII
+SUSTENTABILIDADE LOCAL
+5 de 22
+
+TAXA
+2018ARTIGO NÚMERO ALÍNEA SUB- ALÍNEA DESCRIÇÃO/DESIGNAÇÃO DA PRESTAÇÃO TRIBUTÁVEL
+6 Licença para fusão de pedreiras 101,00 €
+7 Transmissão das licenças de exploração 15,15 €
+8 Mudança de responsável técnico 20,20 €
+18.º Infraestruturas de suporte das estações de radiocomunicações e respectivos acessórios
+1 Apreciação dos pedidos de aprovação dos projetos de instalação de infraestruturas de suporte das estações radiocomunicações, por pedido 50,50 €
+2 Autorização de instalação de infraestruturas de suporte das estações de radiocomunicações, por unidade e por ano 101,00 €
+19.º Infraestruturas de suporte das estações de telecomunicações e respectivos acessórios
+1 Apreciação dos pedidos de aprovação dos projetos de instalação de infraestruturas de telecomunicações, por unidade 101,00 €
+2 Autorização de instalação de infraestruturas de telecomunicações, por unidade e por ano 5 050,00 €
+20.º Infraestruturas destinadas à instalação de parques eólicos
+1 Apreciação de pedido de aprovação dos projetos de instalação de parques eólicos 102,41 €
+a) Acresce por cada aerogerador 51,21 €
+2 Licenciamento de instalação de parques eólicos
+a) Taxa geral e fixa 505,71 €
+b) Por cada aerogerador (incluindo a fundação) e por ano 5 120,70 €
+c) Por cada edifício de comando e subestação, por metro quadrado de área construída ou fração e por ano 10,25 €
+d) Por cada período de 30 dias, ou fracção de prazo concedido para a instalação 7,73 €
+21.º Infraestruturas destinadas à instalação redes elétricas
+1 Apreciação de pedido de aprovação dos projetos de instalação de redes elétricas 101,00 €
+2 Licenciamento de instalação de redes elétricas
+a) Instalação de postes de altura igual ou superior a 5 metros (incluindo os apoios), por cada e por ano 5,05 €
+b) Instalação de postes de altura inferior a 5 metros (incluindo os apoios), por cada e por ano 3,03 €
+3 Redes elétricas - por metro linear de linha e por ano
+a) Média tensão 1,01 €
+b) Alta tensão 1,52 €
+c) Muito alta tensão 2,02 €
+22.º Mini-hídricas, renda de 2,5% sobre o pagamento mensal feito pela entidade receptora da electricidade produzida, em cada instalação, aplicando-se supletivamente o previsto para as centrais éolicas
+ARTIGO NÚMERO ALÍNEA SUB-ALÍNEA DESCRITIVO DA PRESTAÇÃO TRIBUTÁVEL TAXA 2018
+23.º Depósito de declaração prévia referente a estabelecimentos de restauração ou de bebidas, em conformidade com o art.º 11.º, do decreto-lei n.º 234/2007, de 19 de junho 12,83 €
+24.º Depósito de declaração prévia de instalação, modificação e encerramento de estabelecimentos comerciais, nos termos do art.º 4.º, do decreto-lei n.º 259/2007, de 17 de junho 12,83 €
+25.º
+Emprendimentos turísticos e alojamento local, em conformidade com o decreto-lei n.º 39/2008, de 7
+de março, alterado pelo decreto-lei n.º 228/2009, de 14 de setembro, e portaria n.º 138/2012 de 14 de
+maio
+SUB-SECÇÃO IX
+ATIVIDADES DIVERSAS
+6 de 22
+
+TAXA
+2018ARTIGO NÚMERO ALÍNEA SUB- ALÍNEA DESCRIÇÃO/DESIGNAÇÃO DA PRESTAÇÃO TRIBUTÁVEL
+1 Auditoria para efeitos de fixação da capacidade máxima e atribuição de classificação dos empreendimentos de turismo de habitação 92,21 €
+2 Auditoria para efeitos de fixação da capacidade máxima e atribuição de classificação dos empreendimentos de turismo rural, com excepção de hotéis rurais 92,21 €
+3 Auditoria para efeitos de fixação da capacidade máxima e atribuição de classificação de parques de campismo ou caravanismo 92,21 €
+4 Vistoria para verificação do cumprimento de requisitos no alojamento local 92,21 €
+5 Placa identificativa (aquisição) 40,40 €
+26.º Transporte de aluguer em veículos de passageiros (taxi)
+1 Licença de ocupação do contingente e emissão do alvará:
+a) 1ª via 256,04 €
+b) 2ª via 10,25 €
+c) Renovação 10,10 €
+2 Por cada averbamento à licença 17,93 €
+27.º Registo de máquinas de diversão
+1 Comunicação do registo de máquinas de diversão - por cada 22,22 €
+2 Comunicação das alterações de propriedade 20,20 €
+3 Segunda via do recibo de registo de máquina de diversão - por cada 12,83 €
+28.º Licenciamento do exercício da actividade de vendedor de lotarias, em conformidade com o disposto no decreto-lei n.º 310/2002, de 18 de dezembro
+1 Apreciação do processo 10,10 €
+2 Emissão de cartão de vendedor de lotarias 7,73 €
+3 Renovação anual de cartão de vendedor de lotarias 7,73 €
+4 Segunda via de cartão de vendedor de lotarias 12,83 €
+29.º Licenciamento de actividades ocasionais / divertimentos públicos
+1 Licença para o exercício de actividade de acampamentos ocasionais, fora dos locais próprios para a prática de campismo e caravanismo - por cada período de 24 horas ou fracção 18,48 €
+2 Licenciamento do exercício da actividade de realização de espectáculos de natureza desportiva e de divertimentos públicos
+a) Provas desportivas, por dia 17,68 €
+b) Arraiais, romarias, bailes e outros divertimentos, por dia 12,32 €
+30.º Licença de instalação e funcionamento dos recintos itinerantes e improvisados, conforme decreto-lei n.º 268/09, de 29 de setembro - por cada um e por dia
+1 Licença de instalação e funcionamento de recintos itinerantes - por cada um e por dia 15,40 €
+2 Licença de instalação e funcionamento de recintos improvisados - por cada um e por dia 15,40 €
+3 Vistoria para efeitos de emissão de licença de instalação e funcionamento 30,30 €
+31.º Arrumador de automóveis
+1 Apreciação do processo 25,25 €
+2 Concessão da licença para o exercício da actividade, por ano 15,40 €
+3 Renovação da licença 7,73 €
+32.º Licenciamento do exercício da actividade de guarda-nocturno
+7 de 22
+
+TAXA
+2018ARTIGO NÚMERO ALÍNEA SUB- ALÍNEA DESCRIÇÃO/DESIGNAÇÃO DA PRESTAÇÃO TRIBUTÁVEL
+1 Apreciação do processo 25,25 €
+2 Concessão da licença para o exercício da actividade, por ano 15,40 €
+3 Renovação da licença 7,73 €
+33.º Concessão de licença especial de ruído, ao abrigo do art.º 15.º, do decreto-lei n.º 9/2007, de 17 janeiro, taxa fixa 25,25 €
+1 Período diurno — das 7 às 20 horas, acresce por hora 5,05 €
+2 Período do entardecer — das 20 às 23 horas, acresce por hora 7,58 €
+3 Período nocturno — das 23 às 7 horas, acresce por hora 10,10 €
+34.º Fogueiras, queimadas, foguetes e outras formas de fogo
+1 Apreciação do processo 15,15 €
+2 Licenciamento de fogueiras tradicionais (natal e festas populares), em conformidade com o n.º 2, do art.º 39.º, do decreto-lei 310/2002 de 18 de dezembro - por cada 10,25 €
+3 Licenciamento para a realização de queimadas, em conformidade com o n.º 2, do art.º 27.º, do decreto- lei n.º 124/2006, de 28 de junho - por cada 5,15 €
+4 Autorização prévia para a realização de fogo de artifício e outros artefactos pirotécnicos, em conformidade com o n.º 2, do art.º 29.º, do decreto-lei n.º 124/2006, de 28 de junho 5,15 €
+ARTIGO NÚMERO ALÍNEA SUB-ALÍNEA DESCRITIVO DA PRESTAÇÃO TRIBUTÁVEL TAXA 2018
+35.º Inumações:
+1 Em sepulturas temporárias, cada 102,41 €
+2 Em sepulturas perpétuas, cada 51,21 €
+36.º Inumações em jazigos, cada 30,75 €
+37.º Exumação, por cada ossada, incluindo limpeza 102,41 €
+38.º Trasladações dentro do cemitério 51,21 €
+39.º Concessão de terrenos
+1 Para sepulturas perpétuas 358,45 €
+2 Para jazigos:
+a) Os primeiros 5 m2 ou fracção 512,07 €
+b) Cada m2 ou fracção a mais 204,83 €
+3 Para ossários 153,62 €
+40.º Utilização da capela - por cada período de 24 horas, ou fracção 5,15 €
+41.º Averbamentos
+1 Averbamento em alvarás de concessão de terrenos, em nome do novo concessionário, quando se trate de cônjuge, descendentes, ascendentes, irmãos e seus descendentes e outros colaterais até ao 4.º grau
+a) Para sepulturas perpétuas 25,60 €
+b) Para jazigos 51,21 €
+2 Averbamento de alvarás de concessão de terrenos, em nome do novo concessionário, quando se trate de pessoas diversas das referidas no ponto anterior aplica-se a taxa prevista no art.º 39.º
+CAPÍTULO III
+CAPÍTULO II
+CEMITÉRIOS
+8 de 22
+
+TAXA
+2018ARTIGO NÚMERO ALÍNEA SUB- ALÍNEA DESCRIÇÃO/DESIGNAÇÃO DA PRESTAÇÃO TRIBUTÁVEL
+ARTIGO NÚMERO ALÍNEA SUB-ALÍNEA DESCRITIVO DA PRESTAÇÃO TRIBUTÁVEL TAXA 2018
+42.º Certidão onde se identifique o n.º da licença, tipo de veículo, data de emissão e validade, emitida em conformidade com o n.º 2, do art.º 3.º, do decreto-lei n.º 313/2009, de 27 de outubro 15,15 €
+ARTIGO NÚMERO ALÍNEA SUB-ALÍNEA DESCRITIVO DA PRESTAÇÃO TRIBUTÁVEL TAXA 2018
+43.º
+Pelo bloqueamento, remoção e depósito de veículos aplicam-se as taxas previstas na portaria n.º 1334-
+F/2010, de 31 de dezembro (actualizados automaticamente, em 1 de março de cada ano, em função da
+variação – quando esta for positiva – do índice médio de preços no consumidor, excluindo a habitação,
+no continente, relativo ao ano anterior e publicado pelo Instituto Nacional de Estatística, arredondando-
+ARTIGO NÚMERO ALÍNEA SUB-ALÍNEA DESCRITIVO DA PRESTAÇÃO TRIBUTÁVEL TAXA 2018
+44.º Destaque de parcela, por cada pedido 80,80 €
+45.º Loteamento, com ou sem obras de urbanização, por cada pedido
+1 Taxa geral e fixa pela apreciação do pedido 51,21 €
+2 Acresce por cada lote 5,15 €
+46.º Obras de urbanização - cada pedido
+1 Taxa geral e fixa pela apreciação do pedido 41,01 €
+2 Acresce por cada lote 3,08 €
+3 Acresce por cada lote 2,07 €
+47.º Edificação e demolição, por cada pedido de apreciação ou alteração
+1 Habitação
+a) Taxa geral e fixa pela apreciação do pedido 25,60 €
+i) Acresce por fogo 5,15 €
+2 Taxa geral e fixa pela apreciação do pedido para comércio, indústria, serviços ou armazém 51,21 €
+a) Até 250 m2, de área bruta de construção 20,50 €
+b) De 251 m2, a 500 m2 de área bruta de construção 30,75 €
+c) Superior a 500 m2, de área bruta de construção 51,21 €
+d) Acresce por fracção de 500 m2, a partir de 1000 m2 51,21 €
+3 Empreendimento turistico e estabelecimento de hospedagem
+a) Taxa geral e fixa pela apreciação do pedido 51,21 €
+i) Acresce por cada quarto ou unidade de ocupação 3,08 €
+4
+Anexos, garagens ou lugares de aparcamento, telheiros, hangares, barracões, alpendres e outras
+construções congéneres, inseridos, ou não, em processos referentes a edificios identificados nos
+numeros anteriores, por m2
+0,25 €
+TRÂNSITO
+SECÇÃO I
+CONDUÇÃO E TRÂNSITO DE VEÍCULOS
+SECÇÃO II
+BLOQUEAMENTO, REMOÇÃO E DEPÓSITO DE VEÍCULOS
+CAPÍTULO IV
+EDIFICAÇÃO E URBANIZAÇÃO
+SECÇÃO I
+PEDIDOS DE INFORMAÇÃO PRÉVIA
+9 de 22
+
+TAXA
+2018ARTIGO NÚMERO ALÍNEA SUB- ALÍNEA DESCRIÇÃO/DESIGNAÇÃO DA PRESTAÇÃO TRIBUTÁVEL
+5 Muros de suporte ou de vedação ou outro tipo de vedações, inseridos, ou não, em processos referentes a edificios identificados nos numeros anteriores, por metro linear 1,06 €
+6 Para outras finalidades, por cada pedido 92,21 €
+48.º Possibilidade de alteração de utilização, por cada pedido e por unidade de ocupação 51,21 €
+49.º Pedido de declaração nos termos do artigo 17.º, n.º 3, do RJUE 51,21 €
+50.º Apresentação de elementos para aperfeiçoamento ou alteração de pedido 41,01 €
+ARTIGO NÚMERO ALÍNEA SUB-ALÍNEA DESCRITIVO DA PRESTAÇÃO TRIBUTÁVEL TAXA 2018
+51.º Se o pedido de apreciação for precedido de pedido de informação prévia favorável e em vigor as taxas indicadas nos artigos seguintes serão reduzidas a 50% do valor apurado
+52.º Taxa pela apreciação de pedido de operação de loteamento com ou sem obras de urbanização
+1 Taxa geral e fixa pela apreciação do pedido 51,21 €
+a) Acresce por cada lote 4,14 €
+b) Acresce por fogo ou unidade de ocupação 2,58 €
+c) No caso de o loteamento se encontrar sujeito a consulta pública, nos termos do artigo 22.º, do RJUE, (acresce, ainda, o preço da publicação) 512,07 €
+2 Taxa geral e fixa por cada alteração ao projecto de loteamento 51,21 €
+a) No caso de a alteração gerar aumento de lotes, acresce por cada lote 5,15 €
+b) No caso de a alteração gerar aumento de fogos ou unidade de ocupação, acresce por cada fogo ou unidade de ocupação 2,58 €
+3 Renovação da licença, autorização ou comunicação prévia 71,71 €
+4 Reapreciação do pedido da operação de loteamento 76,81 €
+53.º Taxa pela apreciação e alterações de pedido de obras de urbanização
+1 Taxa geral e fixa 25,60 €
+a) Acresce por lote e por fogo ou unidade de ocupação 2,58 €
+2 Renovação da licença, autorização ou comunicação prévia (art.º 72.º, do RJUE) 61,46 €
+3 Reapreciação do pedido (artigo 25.º, do RJUE) 61,46 €
+54.º Apresentação de elementos para aperfeiçoamento ou alteração de pedido 20,20 €
+ARTIGO NÚMERO ALÍNEA SUB-ALÍNEA DESCRITIVO DA PRESTAÇÃO TRIBUTÁVEL TAXA 2018
+55.º Taxa pela emissão de título (alvará de licença ou admissão de comunicação prévia) - operações de loteamento, com ou sem obras de urbanização
+1 Taxa geral pela emissão de titulo 66,61 €
+a) Acresce por cada lote e fogo ou unidade de ocupação 25,60 €
+SUB-SECÇÃO II
+EMISSÃO DE TITULO (ALVARÁ OU RECIBO DE ADMISSÃO)
+SECÇÃO II
+OPERAÇÕES DE LOTEAMENTO E OBRAS DE URBANIZAÇÃO
+SUB-SECÇÃO I
+APRECIAÇÃO
+10 de 22
+
+TAXA
+2018ARTIGO NÚMERO ALÍNEA SUB- ALÍNEA DESCRIÇÃO/DESIGNAÇÃO DA PRESTAÇÃO TRIBUTÁVEL
+b) Acresce por m2, de área bruta de construção 1,06 €
+c) Acresce por cada mês ou fracção do prazo de execução das obras 5,15 €
+2 Emissão de aditamento ao alvará por alteração da licença, nos termos previstos no n.º 7, do artigo 27.º, do RJUE
+a) Emissão de aditamento 25,60 €
+b) No caso do aditamento gerar aumento de lotes e/ou fogos, acresce por cada novo lote e/ou fogo 25,60 €
+c) Acresce por m2, de área bruta de construção 1,06 €
+56.º Taxa pela emissão de título (alvará de licença ou admissão de comunicação prévia) - obras de urbanização
+1 Taxa geral e fixa pela emissão do titulo 70,65 €
+a) Acresce por lote e por fogo ou unidade de ocupação 20,20 €
+b) Acresce por cada mês ou fracção do prazo de execução das obras 5,15 €
+2 Emissão de aditamento ao alvará por alteração da licença, nos termos previstos no n.º 7, do artigo 27.º, do RJUE
+a) Emissão de aditamento 25,60 €
+b) No caso do aditamento gerar aumento de lotes e/ou fogos acresce por cada novo lote ou fogo 25,60 €
+3 Taxa geral e fixa para prorrogação de prazo para a execução das obras de urbanização 25,60 €
+a) Pela primeira prorrogação de prazo, acresce ao valor referido no n.º 3, por cada mês ou fracção 7,73 €
+b) Para a segunda prorrogação de prazo referente ao n.º 4, do artigo 53.º, do RJUE, acresce ao valor referido no n.º 3, por cada mês ou fracção 10,25 €
+4
+Compensação pela não cedência de parcelas para instalação de equipamentos públicos e realização de
+espaços verdes em operações de loteamento, em que tal não se justifique, calculada de acordo com a
+seguinte formula: Tc=A\*K\*V (Tc=taxa de compensação; A= área não cedida; K= coeficiente de localização
+(CIMI); V= valor base do terreno); sendo o valor base do terreno (V) de 75,00 €
+5
+Taxas de infraestruturas urbanisticas é calculada com a seguinte formula : T = AC\*C\*K1 (T= taxa de
+urbanização; AC= área de construção ou ampliação; K1=coeficiente de incidência infra-estrutural; C= valor
+por m2 de construção ou ampliação)
+a) Habitação - por m2 de área construida 2,07 €
+b) Indústria, comércio e armazenagem - por m2 de área construida 2,58 €
+ARTIGO NÚMERO ALÍNEA SUB-ALÍNEA DESCRITIVO DA PRESTAÇÃO TRIBUTÁVEL TAXA 2018
+57.º Se o pedido de apreciação for precedido de pedido de informação prévia favorável e em vigor, as taxas indicadas nos artigos seguintes serão reduzidas a 50% do valor apurado
+58.º Por cada pedido de apreciação
+1 Taxa geral e fixa pela apreciação do pedido 25,60 €
+a) Habitação unifamiliar, bifamiliar, multifamiliar e misto, - acresce por fogo ou unidade de ocupação 15,40 €
+b) Indústria ou armazém - acresce
+i) Até 500 m2, de área bruta de construção 35,86 €
+ii) De 501 m2 a 1000 m2, de área bruta de construção 41,01 €
+iii) Acresce por fracção de 500 m2, a partir de 1000 m2 41,01 €
+c) Edificio destinado a comércio e ou serviços - acresce
+SECÇÃO III
+EDIFICAÇÕES
+SUB-SECÇÃO I
+APRECIAÇÃO DE OPERAÇÕES DE CONSTRUÇÃO, AMPLIAÇÃO, RECONSTRUÇÃO E ALTERAÇÃO
+11 de 22
+
+TAXA
+2018ARTIGO NÚMERO ALÍNEA SUB- ALÍNEA DESCRIÇÃO/DESIGNAÇÃO DA PRESTAÇÃO TRIBUTÁVEL
+i) Até 250 m2 de área bruta de construção 35,86 €
+ii) De 251 m2 a 500 m2 de área bruta de construção 41,01 €
+iii) Acresce por fracção de 250 m2, a partir de 500 m2 41,01 €
+d) Estabelecimento regulado pelo decreto-lei n.º 370/99, de 18 de setembro - acresce por unidade de ocupação 10,10 €
+e) Empreendimento turistico - acresce por cada unidade de ocupação 15,40 €
+f) Outros usos ou finalidades não previstos nas alíneas anteriores - acresce por unidade de ocupação 2,53 €
+2 Muros de suporte ou de vedação, ou outro tipo de vedações, inseridos, ou não, em processos referentes a edificios identificados nos numeros anteriores 25,60 €
+3
+Anexos, garagens ou lugares de aparcamento, telheiros, hangares, barracões, alpendres e outras
+construções congéneres, inseridos, ou não, em processos referentes a edificios identificados nos
+numeros anteriores
+25,60 €
+4 Terraços no prolongamento dos edificios ou quando sirvam de cobertura utilizável ou esplanada, inseridos, ou não, em processos referentes a edificios identificados nos numeros anteriores 25,60 €
+Alteração das fachadas dos edificios licenciados com a abertura, ampliação, ou fechamento de vãos de e
+janelas portas ou janelas
+25,60 €
+59.º Por cada pedido de alteração ao projecto inicial 25,60 €
+60.º
+No caso de a alteração implicar um aumento de área bruta de construção ou do número de unidades de
+ocupação ou fogos, aplica-se a componente variável da taxa prevista para a apreciação do pedido inicial
+apenas sobre o aumento requerido
+0,00 €
+61.º Renovação de licença ao abrigo do artigo 72.º, do RJUE 20,50 €
+62.º Apresentação de elementos para aperfeiçoamento ou alteração de pedido 20,20 €
+ARTIGO NÚMERO ALÍNEA SUB-ALÍNEA DESCRITIVO DA PRESTAÇÃO TRIBUTÁVEL TAXA 2018
+63.º
+A apreciação de operações de reconstrução, de acordo com o RJUE, ou legislação em vigor aplicavel,
+beneficia de uma redução de 25 % relativamente às taxas aplicadas na apreciação de operações de
+construção, alteração e ampliação.
+64.º A apreciação de operações de reconstrução, de acordo com o RJUE, ou legislação em vigor aplicavel, em edificios construídos em data anterior a 1951, beneficia de isenção total de taxas.
+ARTIGO NÚMERO ALÍNEA SUB-ALÍNEA DESCRITIVO DA PRESTAÇÃO TRIBUTÁVEL TAXA 2018
+65.º Licença parcial para construção de estrutura 51,21 €
+66.º Licença ou comunicação prévia para construção faseada 51,21 €
+67.º Licença ou comunicação prévia para obras inacabadas 51,21 €
+68.º Licença de obras de demolição de edificio ou outras construções 51,21 €
+69.º licença de obras de escavação e contenção periférica, prevista no artigo 81.º, do RJUE 51,21 €
+70º Constituição de propriedade horizontal, por fracção 20,20 €
+71.º Licença ou comunicação prévia de trabalhos de remodelação de terrenos 35,86 €
+72.º Pedido de destaque de parcela de terreno 60,60 €
+73.º Pedido de prorrogação para a entrega de elementos, designadamente em pedidos de licenciamento, autorização ou comunicação prévia 15,40 €
+APRECIAÇÃO DE OPERAÇÕES DE RECONSTRUÇÃO
+SUB-SECÇÃO III
+APRECIAÇÃO DE OUTROS PEDIDOS
+SUB-SECÇÃO II
+12 de 22
+
+TAXA
+2018ARTIGO NÚMERO ALÍNEA SUB- ALÍNEA DESCRIÇÃO/DESIGNAÇÃO DA PRESTAÇÃO TRIBUTÁVEL
+74.º Pedido de prorrogação de prazo para a emissão de alvarás de licença ou de autorização 15,15 €
+75.º Pedidos de reapreciação de processo de licenciamento ou de comunicação prévia, nos termos do artigo 25.º, do RJUE 25,60 €
+76.º Apresentação de elementos para aperfeiçoamento ou alteração de pedido 20,20 €
+ARTIGO NÚMERO ALÍNEA SUB-ALÍNEA DESCRITIVO DA PRESTAÇÃO TRIBUTÁVEL TAXA 2018
+77.º Emissão de certidão de constituição de propriedade horizontal por fracção
+78.º 1 Taxa geral e fixa 20,50 €
+a) Para habitação 10,25 €
+b) Para serviços / comércio / industria 15,40 €
+c) Para aparcamento 2,07 €
+79.º Licença ou admissão de comunicação prévia em obras de edificação, alteração ou reconstrução
+1 Emissão de alvará de licença ou admissão de comunicação prévia (taxa geral) 30,75 €
+a) Habitação unifamiliar, bifamiliar, multifamiliar e misto - acresce por m2 0,61 €
+b) Edificio destinado a comércio e ou serviços - acresce por m2 0,81 €
+c) Outros usos ou finalidades não previstos nas alíneas anteriores - acresce por m2 0,81 €
+d) Muros de suporte ou de vedação, ou outro tipo de vedações, por metro linear, inseridos, ou não, em processos referentes a edificios identificados nos numeros anteriores 0,56 €
+e)
+Anexos, garagens ou lugares de aparcamento, telheiros, hangares, barracões, alpendres e outras
+construções congéneres, inseridos, ou não, em processos referentes a edificios identificados nos
+numeros anteriores, acresce por m2
+0,30 €
+f) Terraços no prolongamento dos edificios ou quando sirvam de cobertura utilizável ou esplanada, por m2, inseridos, ou não, em processos referentes a edificios identificados nos numeros anteriores 2,07 €
+g) Alteração das fachadas dos edificios licenciados com a abertura, ampliação, ou fechamento de vãos de e janelas portas ou janelas por m2 2,58 €
+2 Prazo de execução da obra, por cada mês ou fracção 7,73 €
+3 Emissão de aditamento ao alvará 30,75 €
+a) No caso do aditamento gerar aumento de área bruta de construção, acresce por cada m2 adicional 0,61 €
+80.º
+Para o valor de C, a aplicar na fórmula referente à taxa de infra-estruturas urbanisticas ( T=
+AC\*C\*K1), relativa aos encargos decorrentes da construção de novos edificios, reconstruções e
+ampliações, fora dos loteamentos titulados por alvarás, envolvendo ou não reforço ou
+redimensionamento das infra-estruturas urbanas, consideram-se os seguintes valores:
+1 Habitação - por m2 de área construida 2,07 €
+2 Indústria, comércio e armazenagem - por m2 de área construida 2,58 €
+81.º
+As obras de reconstrução, de acordo com o RJUE, ou legislação em vigor aplicável, beneficiam de uma
+redução de 25 %, relativamente às taxas aplicadas à emissão de titulo de operações de construção,
+alteração e ampliação.
+82.º As obras de reconstrução, de acordo com o RJUE, ou legislação em vigor aplicável, em edificios construídos em data anterior a 1951, beneficiam de isenção total de taxas.
+83.º Taxa geral e fixa pela prorrogações de prazo de licença 25,25 €
+1 Pelo averbamento da primeira prorrogação de prazo, por cada mês ou fracção 7,73 €
+2 Pelo averbamento da prorrogação de prazo referente ao n.º 6, do artigo 58.º, do RJUE, por cada mês ou fracção 10,25 €
+84.º Licença parcial para a construção faseada ou de estrutura
+SUB-SECÇÃO IV
+EMISSÃO DE TITULO (CERTIDÃO, LICENÇA OU ADMISSÃO DE COMUNICAÇÃO PRÉVIA)
+13 de 22
+
+TAXA
+2018ARTIGO NÚMERO ALÍNEA SUB- ALÍNEA DESCRIÇÃO/DESIGNAÇÃO DA PRESTAÇÃO TRIBUTÁVEL
+1 Emissão de alvará de licença parcial, para habitação, por m2 0,61 €
+2 Emissão de alvará de licença parcial, para outros usos, por m2 0,76 €
+3 Prazo de execução da obra, acresce por cada mês ou fracção 7,73 €
+85.º Licença especial ou admissão de comunicação prévia para a conclusão de obra inacabada
+1 Emissão de alvará de licença ou admissão de comunicação prévia para conclusão de obras inacabadas 51,21 €
+2 Prazo de execução da obra, acresce por cada mês ou fracção 7,73 €
+86.º Licença para a realização de obras de demolição
+1 Emissão de alvará de licença 30,75 €
+2 Prazo de execução dos trabalhos, acresce por mês ou fracção 7,73 €
+87.º Licença ou admissão de comunicação prévia para a realização de trabalhos de remodelação de terrenos incluindo o derrube de árvores
+1 Emissão de alvará de licença de admissão ou comunicação prévia 30,30 €
+a) Acresce por cada 100 m2 7,73 €
+b) Prazo de execução dos trabalhos, acresce por mês ou fracção 7,73 €
+ARTIGO NÚMERO ALÍNEA SUB-ALÍNEA DESCRITIVO DA PRESTAÇÃO TRIBUTÁVEL TAXA 2018
+88.º Apreciação de autorização e/ou alteração de utilização 51,21 €
+1 Habitação unifamiliar, bifamiliar, multifamiliar e misto - acresce por fogo ou unidade de ocupação 5,15 €
+2 Edificio destinado a comércio e ou serviços - acresce por unidade de ocupação 15,40 €
+3 Estabelecimento regulado pelo decreto-lei n.º 370/99, de 18 de setembro - acresce por unidade de ocupação 3,03 €
+4 Empreendimento turistico - acresce por cada quarto 2,53 €
+5 Outros usos ou finalidades não previstos nas alíneas anteriores - acresce por unidade de ocupação 76,81 €
+89.º Concessão de autorização de utilização (taxa geral) 25,60 €
+1 Para habitação, por fogo e por cada fracção de 50m2, acresce 5,15 €
+2 Para comércio e ou serviços, por unidade de ocupação, e por cada fracção de 50m2, acresce 7,73 €
+3 Para indústrias ou armazéns, por unidade de ocupação, e por cada fracção de 50m2, acresce 7,73 €
+4 Anexos e garagens ou lugares de aparcamento, acresce 5,15 €
+a) Por cada 50 m2, acresce 2,58 €
+5 Por quarto, nos empreendimentos turísticos, acresce por cada 20,20 €
+90.º Autorização de utilização para edificios com licenciamento especial
+1 Recinto de diversão e espectáculos de natureza não artistica (ao abrigo da legislação em vigor) 153,62 €
+2 Edificio destinado a estabelecimento de restauração ou de bebidas 51,21 €
+3 Edificio destinado a restauração e bebidas com dança 153,62 €
+4 Para empreendimentos turisticos, por cada unidade de acupação ou quarto
+SUB-SECÇÃO V
+AUTORIZAÇÃO DE UTILIZAÇÃO
+14 de 22
+
+TAXA
+2018ARTIGO NÚMERO ALÍNEA SUB- ALÍNEA DESCRIÇÃO/DESIGNAÇÃO DA PRESTAÇÃO TRIBUTÁVEL
+a) Hoteis, pensões, estalagens, moteis e pousadas
+i) Taxa geral e fixa 204,83 €
+ii) Acresce por quarto 15,40 €
+b) Parques de campismo, taxa geral e fixa 25,25 €
+c) Conjuntos turisticos 153,62 €
+d) Turismo rural, turismo de habitação, casas de campo e outras formas de turismo rural
+i) Taxa geral e fixa 25,60 €
+ii) Acresce por quarto ou unidade de ocupação 5,15 €
+5 Estabelecimentos de hospedagem, por cada unidade de ocupação
+a) Alojamento local
+i) Taxa geral e fixa 25,60 €
+ii) Acresce por quarto 5,15 €
+b) Quartos particulares 15,40 €
+91.º Alteração de utilização de edificios e suas fracções
+1 Emissão autorização de alteração de utilização 20,50 €
+a) Para habitação, por fogo, acresce 5,15 €
+b) Para comércio e ou serviços, por unidade de ocupação, acresce 7,73 €
+2 Para indústria e armazéns 51,21 €
+3 Para outros fins não integrados nos números anteriores 51,21 €
+ARTIGO NÚMERO ALÍNEA SUB-ALÍNEA DESCRITIVO DA PRESTAÇÃO TRIBUTÁVEL TAXA 2018
+92.º Vistorias para efeitos de emissão de autorização, ou alteração de utilização
+1 Taxa geral para a realização de vistorias para efeitos de emissão de autorização de utilização 51,21 €
+a) Habitação unifamiliar, bifamiliar, multifamiliar e misto - acresce por fogo ou unidade de ocupação 7,73 €
+b) Indústria ou armazém - acresce por unidade 10,25 €
+c) Edificio destinado a comércio e ou serviços - acresce por unidade de ocupação 10,25 €
+d) Estabelecimento regulado pelo decreto-lei n.º 370/99, de 18 de setembro - acresce por unidade de ocupação 10,10 €
+e) Empreendimento turistico - acresce por cada quarto 10,25 €
+f) Para outras usos ou finalidades - acresce por unidade de ocupação 10,25 €
+93.º Vistoria a obras de urbanização para efeitos de recepção provisória ou definitiva
+1 Primeiro pedido 25,60 €
+a) Por cada lote acresce 5,15 €
+2 Pedidos subsequentes 25,60 €
+SECÇÃO IV
+VISTORIAS
+15 de 22
+
+TAXA
+2018ARTIGO NÚMERO ALÍNEA SUB- ALÍNEA DESCRIÇÃO/DESIGNAÇÃO DA PRESTAÇÃO TRIBUTÁVEL
+a) Por cada lote acresce 5,15 €
+94.º Outras vistorias
+1 Para constituição de propriedade horizontal
+a) Até 5 fracções 25,60 €
+b) Mais de 5 fracções, acresce por cada fracção 5,15 €
+2 Para demolição de edificios ou outras construções 35,86 €
+3 Para vistorias de segurança, salubridade e arranjo estético, previstas no art.º 89.º, do RJUE 35,86 €
+4 Para vistorias de certificação do estado de conservação do edificio, por cada artigo matricial ou fracção 35,86 €
+5 Pela realização de outras vistorias 35,86 €
+ARTIGO NÚMERO ALÍNEA SUB-ALÍNEA DESCRITIVO DA PRESTAÇÃO TRIBUTÁVEL TAXA 2018
+95.º Taxas e despesas de controlo (conforme art.º 79.º, do decreto-lei n.º 169/2012, de 1 de agosto)
+1 Receção da mera comunicação prévia de estabelecimentos de tipo 3 95,87 €
+2 Pronuncia sobre o pedido de conversão em ZER 35,35 €
+3
+Apreciação dos pedidos de renovação ou aditamento da licença ambiental para estabelecimentos
+industriais existentes, que não envolvam pedido de alteração dos mesmos e apreciação dos pedidos de
+exclusão do regime de prevenção e controlo integrados da poluição
+55,55 €
+4 Vistorias em que a entidade coordenadora seja a câmara municipal 75,75 €
+5 Selagem e desselagem de máquinas, aparelhos e demais equipamentos 60,60 €
+ARTIGO NÚMERO ALÍNEA SUB-ALÍNEA DESCRITIVO DA PRESTAÇÃO TRIBUTÁVEL TAXA 2018
+96.º Apreciação dos pedidos de aprovação dos projetos de construção e de alteração cujo licenciamento é competência do município
+1 Apreciação dos projectos
+a) Instalações de armazenamento de produtos do petróleo 303,00 €
+b) Instalações de abastecimento de combustíveis líquidos 101,00 €
+2 Apresentação dos projectos de engenharia das especialidades 20,20 €
+97.º Pela realização de vistorias cujo licenciamento é competência do município
+1
+Vistorias relativas ao procedimento administrativo, para verificação do cumprimento de medidas
+impostas nas decisões proferidas sobre reclamações, periódicas ou para verificação das condições
+impostas (repetição)
+a) Sujeitos a licenciamento não simplificado 50,50 €
+b) Sujeitos a licenciamento simplificado
+i. Classe A1 202,00 €
+ii. Classe A2 202,00 €
+CAPÍTULO VI
+LICENCIAMENTO DE INSTALAÇÕES DE ARMAZENAMENTO DE PRODUTOS DE PETRÓLEO, POSTOS DE
+ABASTECIMENTO DE COMBUSTÍVEIS NÃO LOCALIZADOS NAS REDES VIÁRIAS REGIONAL E NACIONAL E
+CAPÍTULO V
+SISTEMA DE INDÚSTRIA RESPONSÁVEL
+16 de 22
+
+TAXA
+2018ARTIGO NÚMERO ALÍNEA SUB- ALÍNEA DESCRIÇÃO/DESIGNAÇÃO DA PRESTAÇÃO TRIBUTÁVEL
+iii. Classe A3 202,00 €
+98.º Averbamentos 5,05 €
+99.º Emissão de autorização de utilização (titula o funcionamento e a exploração das instalações)
+1 Instalações de armazenamento de produtos do petróleo 20,20 €
+2 Instalações de abastecimento de combustíveis líquidos 20,20 €
+100.º
+Redes e ramais de distribuição sujeitos ao regime estabelecido no decreto-lei n.º 125/97, de 23 de
+maio, alterado pelo decreto-lei n.º 389/2007, de 30 de novembro, e em conformidade com o decretolei n.º 267/2002, de 26 de novembro, alterado pelo decreto-lei n.º 195/2008, de 6 de outubro
+1 Autorização de execução 15,15 €
+2 Autorização de entrada em funcionamento 15,15 €
+ARTIGO NÚMERO ALÍNEA SUB-ALÍNEA DESCRITIVO DA PRESTAÇÃO TRIBUTÁVEL TAXA 2018
+101.º Serviços prestados
+1 Emissão de cartão de utente
+a) 1ª. via 2,58 €
+b) 2ª. via 5,15 €
+2 Fotocópias
+a) A4 - só frente 0,15 €
+b) A4 - frente e verso 0,20 €
+c) A3 - só frente 0,25 €
+d) A3 - frente e verso 0,35 €
+e) Acetato 0,15 €
+f) Cartões de fotocópias (1ª. via) 1,57 €
+3 Impressões
+a) A4 - preto e branco 0,30 €
+b) A4 - cores 0,56 €
+c) Acetato - preto e branco 0,66 €
+d) Acetato - cores 0,91 €
+4 Fax
+a) Envio da 1ª. página 1,06 €
+CAPÍTULO VII
+UTILIZAÇÃO, APROVEITAMENTO E OCUPAÇÃO ESPAÇOS E BENS DE DOMÍNIO PÚBLICO E PRIVADO
+MUNICIPAL
+BIBLIOTECA MUNICIPAL
+SECÇÃO I
+UTILIZAÇÃO E SERVIÇOS CONEXOS DE INFRAESTRUTURAS E EQUIPAMENTOS DESPORTIVOS, CULTURAIS E DE
+LAZER
+SUB-SECÇÃO I
+17 de 22
+
+TAXA
+2018ARTIGO NÚMERO ALÍNEA SUB- ALÍNEA DESCRIÇÃO/DESIGNAÇÃO DA PRESTAÇÃO TRIBUTÁVEL
+b) Por cada página a mais, acresce 0,56 €
+5 Digitalizações
+a) A4 0,30 €
+b) A3 0,56 €
+6 Aluguer espaço de armazenamento de dados - Por cada 100 MB
+a) 1 semana 1,06 €
+b) 1 mês 2,07 €
+c) 1 ano 10,25 €
+ARTIGO NÚMERO ALÍNEA SUB-ALÍNEA DESCRITIVO DA PRESTAÇÃO TRIBUTÁVEL TAXA 2018
+102.º Utilização do pavilhão desportivo municipal - nave
+1 Actividade de treino, formação ou ensino desportivo curricular (estabelecimentos de ensino pré-primário e 1º ciclo, do município) isento
+2 Actividades desenvolvidas ou promovidas por entidades, instituições ou associações do município, sem entradas pagas, por hora 10,25 €
+3 Actividades desenvolvidas ou promovidas por entidades, instituições ou associações de fora do município, sem entradas pagas, por hora 25,60 €
+4 Actividades desenvolvidas ou promovidas por entidades, instituições ou associações, de nível local e regional, com entradas pagas, por hora 51,21 €
+5 Actividades desenvolvidas ou promovidas por entidades, instituições, associações ou federações, de nível nacional e internacional, com entradas pagas, por hora 102,41 €
+6 Clubes, associações do município com actividade regular federada de enquadramento exclusivo em pavilhão 5,15 €
+103.º Utilização da sala de musculação (com ou sem utilização de balneários e com acompanhamento técnico)
+1 Acesso de utentes, individual e por sessão 3,08 €
+2 Mensalidade (utilização 1 x semana/sessão) 10,25 €
+3 Mensalidade (utilização 2 x semana/sessão) 17,93 €
+4 Mensalidade (utilização 3 x semana/sessão) 25,60 €
+5 Mensalidade - livre trânsito (acesso à sala de fitness e sala de musculação) 28,18 €
+6 Clubes, associações do município, com actividade regular, até 10 utilizadores e por hora 10,25 €
+7 Clubes, associações de fora do município, com actividade regular, até 10 utilizadores e por hora 20,50 €
+104.º Utilização da sala de fitness / ginásio (com ou sem utilização de balneários)
+1 Acesso de utentes, individual e por sessão 2,58 €
+2 Mensalidade (utilização 1 x semana/sessão) 8,23 €
+3 Mensalidade (utilização 2 x semana/sessão) 12,32 €
+4 Mensalidade (utilização 3 x semana/sessão) 15,40 €
+5 Grupos organizados, até 10 utilizadores, com actividade regular, por hora 10,25 €
+6 Clubes, associações de fora do município, com actividade regular, até 10 utilizadores e por hora 20,50 €
+SUB-SECÇÃO II
+PAVILHÃO GIMNODESPORTIVO E PISCINA MUNICIPAL
+18 de 22
+
+TAXA
+2018ARTIGO NÚMERO ALÍNEA SUB- ALÍNEA DESCRIÇÃO/DESIGNAÇÃO DA PRESTAÇÃO TRIBUTÁVEL
+105.º Utilização exclusiva dos balneários do pavilhão municipal
+1 Utilização pelos estabelicimentos de ensino pré-primário e 1º ciclo, do municipio, por balneário e por horas isento
+2 Utilização pelas entidades/instituições/associações, por balneário e por hora 8,23 €
+3 Utilização pelos clubes, associações do município com actividade regular federada, por balneário e por hora 4,14 €
+106.º Utilização das piscinas municipais cobertas (incluindo banhos)
+1 No regime livre - períodos de 60 minutos/por pessoa
+a) Uma senha por hora
+i) Até aos 4 anos 0,56 €
+ii) Até aos 4 anos (época balnear) 1,57 €
+iii) Até aos 12 anos 1,06 €
+iv) Até aos 12 anos (época balnear) 2,07 €
+v) Dos 13 aos 15 anos 1,31 €
+vi) Dos 16 aos 60 anos 1,57 €
+vii) Com mais de 60 anos e ou deficientes 0,56 €
+b) Cadernetas de senhas para 20 entradas/hora (validade 3 meses) 20,50 €
+2 Aulas de natação/hidroginástica
+a) Mensalidade
+i) natação, 1 x por semana 15,40 €
+ii) natação, 2 x por semana 20,50 €
+iii) Hidroginástica, 2 x semana 25,60 €
+107.º Utilização do cartão municípal de desporto, de acordo com o respectivo regulamento:
+1 Mensalidade 30,75 €
+2 Mensalidade para 2º familiar directo (pai, mãe, filhos) 20,50 €
+3 Mensalidade a partir do 3º familiar directo 15,40 €
+ARTIGO NÚMERO ALÍNEA SUB-ALÍNEA DESCRITIVO DA PRESTAÇÃO TRIBUTÁVEL TAXA 2018
+108.º Venda de bilhetes, para sessão de cinema, por cada 2,58 €
+1 Até aos 12 anos - 50% de desconto
+2 Grupos familiares (pais, filhos, irmãos menores, ≥ 3 utentes) - 30% de desconto
+109.º Cedência para congressos, festividades e afins (por hora) 51,21 €
+110.º Cedência para congressos, festividades e afins, sem fins lucrativos isento
+111.º Associações culturais e recreativas do município 41,01 €
+SUB-SECÇÃO III
+CINEMA / AUDITORIO / OUTROS
+19 de 22
+
+TAXA
+2018ARTIGO NÚMERO ALÍNEA SUB- ALÍNEA DESCRIÇÃO/DESIGNAÇÃO DA PRESTAÇÃO TRIBUTÁVEL
+112.º Associações culturais e recreativas, sem fins lucrativos, do município isento
+113.º Outras organizações de utilidade pública isento
+114.º Cedência de outras instalações, por m2 / hora 0,56 €
+ARTIGO NÚMERO ALÍNEA SUB-ALÍNEA DESCRITIVO DA PRESTAÇÃO TRIBUTÁVEL TAXA 2018
+115.º
+Pela apreciação de pedidos de licenciamento de mensagens publicitárias de natureza comercial,
+excluindo as previstas no n.º 3, do art.º 1.º, da lei n.º 97/88, de 17 de agosto, alterada pela lei n.º
+23/2000, de 23 de agosto, com a redacção introduzida pelo art.º 31.º, do decreto-lei n.º 48/2011, de 1
+de abril, e demais normas regulamentares.
+25,60 €
+116º. Pela emissão de alvará de licença de mensagens publicitárias de natureza comercial 10,25 €
+ARTIGO NÚMERO ALÍNEA SUB-ALÍNEA DESCRITIVO DA PRESTAÇÃO TRIBUTÁVEL TAXA 2018
+117.º Publicidade sonora difundida na ou para a via pública através de altifalantes ou de outros aparelhos sonoros
+1 Por cada local e por dia ou fracção 5,05 €
+2 Se difundida em veículos por hora ou fracção 2,02 €
+ARTIGO NÚMERO ALÍNEA SUB-ALÍNEA DESCRITIVO DA PRESTAÇÃO TRIBUTÁVEL TAXA 2018
+118.º Afixação ou incrição de mensagens publicitárias
+1
+Sendo mensurável em unidade de medida quadrática (por metro quadrado ou fracção da superficie ou
+de um poligno rectangular envolvente da superficie do suporte publicitário considerado na sua
+globalidade)
+a) Até 12 metros quadrados
+i) Por metro quadrado ou fracção e por ano 7,07 €
+ii) Por metro quadrado ou fracção e por mês ou fracção 1,01 €
+b) Mais de 12 metros quadrados
+i) Por metro quadrado ou fracção e por ano 101,00 €
+ii) Por metro quadrado ou fracção e por mês ou fracção 10,10 €
+2 Quando não mensurável de harmonia com as alíneas anteriores - por anúncio ou reclame
+a) Por ano 84,84 €
+b) Por mês ou fracção 12,12 €
+3 Impressos publicitários distribuídos na via pública - por dia e por milhar ou fracção 25,25 €
+COMPONENTE VARIÁVEL (ACRESCE À TAXA PREVISTA NO ARTIGO 116.º)
+SUB-SECÇÃO I
+PUBLICIDADE SONORA - COMPONENTE VARIÁVEL (ACRESCE À TAXA PREVISTA NO ARTIGO 116.º)
+CAPÍTULO VIII
+PUBLICIDADE
+SECÇÃO I
+TAXA FIXA PELA APRECIAÇÃO E EMISSÃO DE LICENÇA DE PEDIDOS DE LICENCIAMENTO DE MENSAGENS
+PUBLICITÁRIAS DE NATUREZA COMERCIAL
+SECÇÃO II
+SUB-SECÇÃO II
+PUBLICIDADE ESTÁTICA - COMPONENTE VARIÁVEL (ACRESCE À TAXA PREVISTA NO ARTIGO 116.º)
+20 de 22
+
+TAXA
+2018ARTIGO NÚMERO ALÍNEA SUB- ALÍNEA DESCRIÇÃO/DESIGNAÇÃO DA PRESTAÇÃO TRIBUTÁVEL
+119.º Anúncios electrónicos e eletromagnéticos (letreiros e painéis)
+1 Por metro quadrado ou fracção da superficie ou de um poligno rectangular envolvente da superficie do suporte publicitário considerado na sua globalidade, e por ano 6,06 €
+2 Por metro quadrado ou fracção da superficie ou de um poligno rectangular envolvente da superficie do suporte publicitário considerado na sua globalidade, e por mês ou fracção 0,71 €
+ARTIGO NÚMERO ALÍNEA SUB-ALÍNEA DESCRITIVO DA PRESTAÇÃO TRIBUTÁVEL TAXA 2018
+120.º Publicidade em meios de locomoção terrestre e aéreos 0,00 €
+1 Meios de locomoção terrestres independentemente da sua natureza 0,00 €
+a) Por m2 ou fracção e por ano 12,12 €
+b) Por m2 ou fracção e por mês ou fracção 2,02 €
+2 Meios aéreos 0,00 €
+a) Por semana ou fracção 4,04 €
+b) Por mês 15,15 €
+ARTIGO NÚMERO ALÍNEA SUB-ALÍNEA DESCRITIVO DA PRESTAÇÃO TRIBUTÁVEL TAXA 2018
+121.º Pela renovação da licença de publicidade
+1 Reapreciação 25,60 €
+2 Ao valor referido no n.º anterior acresce o valor variável, apurado nos termos do artigo 117.º e seguintes
+ARTIGO NÚMERO ALÍNEA SUB-ALÍNEA DESCRITIVO DA PRESTAÇÃO TRIBUTÁVEL TAXA 2018
+122.º Pela apreciação de pedidos de ocupação do espaço público - regime geral de ocupação do espaço público 58,58 €
+123.º Pela emissão de licença 10,25 €
+ARTIGO NÚMERO ALÍNEA SUB-ALÍNEA DESCRITIVO DA PRESTAÇÃO TRIBUTÁVEL TAXA 2018
+124.º Ocupação do espaço público
+1 Por motivo de obras
+CAPÍTULO IX
+UTILIZAÇÃO, APROVEITAMENTO E OCUPAÇÃO ESPAÇOS E BENS DE DOMÍNIO PÚBLICO E PRIVADO
+MUNICIPAL
+SECÇÃO I
+OCUPAÇÃO DO ESPAÇO PÚBLICO
+SUB-SECÇÃO I
+OCUPAÇÃO DO ESPAÇO PÚBLICO - COMPONENTE FIXA
+SUB-SECÇÃO II
+OCUPAÇÃO DO ESPAÇO PÚBLICO - COMPONENTE VARIÁVEL (ACRESCE À TAXA PREVISTA NO ART.º 1.º E NO
+ART.º. 123.º, CONSOANTE SE TRATE, RESPECTIVAMENTE, DE REGIME GERAL DE OCUPAÇÃO DO ESPAÇO
+PÚBLICO, COMUNICAÇÃO PRÉVIA COM PRAZO OU MERA COMUNICAÇÃO PRÉVIA)
+SUB-SECÇÃO III
+PUBLICIDADE MÓVEL - COMPONENTE VARIÁVEL (ACRESCE À TAXA PREVISTA NO ARTIGO 116.º
+SECÇÃO III
+RENOVAÇÃO DA LICENÇA DE PUBLICIDADE
+21 de 22
+
+TAXA
+2018ARTIGO NÚMERO ALÍNEA SUB- ALÍNEA DESCRIÇÃO/DESIGNAÇÃO DA PRESTAÇÃO TRIBUTÁVEL
+a) Tapumes ou outros resgardos, por mês e por m2 1,21 €
+b) Andaimes, por mês e por m2 1,01 €
+c) Gruas, por mês e por m2 1,21 €
+d) Outras ocupações por motivo de obras, por mês e por m2 2,53 €
+2 Outras ocupações, sendo mensurável em unidade de medida quadrática:
+a) Por metro quadrado ou fracção de ocupação/projecção sobre o espaço público, incluindo subsolo, e por ano 24,24 €
+b) Por metro quadrado ou fracção de ocupação/projecção sobre o espaço público, incluindo subsolo, e por mês 2,02 €
+3 Outras ocupações, sendo mensurável em unidade de medida cúbica
+a) Por metro cúbico ou fracção de ocupação do subsolo, e por ano 8,08 €
+b) Por metro cúbico ou fracção de ocupação do subsolo, e por mês ou fracção 0,71 €
+4 Outras ocupações, sendo mensurável linearmente
+a) Por metro linear ou fracção de ocupação/projecção sobre o espaço público, incluindo solo, subsolo e espaço aéreo, e por ano 1,01 €
+b) Por metro linear ou fracção de ocupação/projecção sobre o espaço público, incluindo solo, subsolo e espaço aéreo, e por mês ou fracção 0,10 €
+ARTIGO NÚMERO ALÍNEA SUB-ALÍNEA DESCRITIVO DA PRESTAÇÃO TRIBUTÁVEL TAXA 2018
+125.º Canídeos, felídeos e outros animais
+1 Recolha ao domicilio de cadáveres de animais
+a) Pequenos animais (até 7 Kg) 20,20 €
+b) Animais de grande porte (acima de 7 kg) 25,25 €
+2 Utilização do canil
+a) Utilização do canil, nos oito primeiros dias após a apreensão do canídeo, por cada dia ou fracção 5,05 €
+b) Utilização do canil, para além do oitavo dia, desde que não se tenha procedido ao abate do animal, por cada dia ou fracção --- 1,01 €
+3 Vacinação aquando da devolução do animal ao seu dono, por cada vacina (acresce o custo da vacina) 5,05 €
+4 Outros atos exercidos pelo médico veterinário municipal (acresce o custo dos produtos médicosantários utilizados) 12,12 €
+a) Se obrigar a deslocação, acresce 10,10 €
+ARTIGO NÚMERO ALÍNEA SUB-ALÍNEA DESCRITIVO DA PRESTAÇÃO TRIBUTÁVEL TAXA 2018
+126.º Vistorias, inspecções sanitárias e pareceres
+1 Vistorias iniciais e conjuntas com a comissão de vistorias aos estabelecimentos comerciais, para obtenção do alvará de autorização de utilização 81,96 €
+2 Outras vistorias inseridas em acções de inspecção e controlo higio-sanitário, informações técnicas e pareceres diversos, a realizar pelo médico veterinário municipal 81,96 €
+HIGIENE PÚBLICA E SALUBRIDADE
+SECÇÃO I
+PROFILAXIA SANITÁRIA
+CAPÍTULO X
+VISTORIAS, INSPECÇÕES SANITÁRIAS E PARECERES
+SECÇÃO II
+…
+22 de 22

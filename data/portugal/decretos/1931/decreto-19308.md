@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/19308-1931-210397
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/19308-1931-210397
+  content_url: https://files.diariodarepublica.pt/1s/1931/02/02900/02410241.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:15:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 72edfb5b85eb13eb8526178336863e9ec9201d299003b63dab98c9913b7a8e82
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:15:54Z'
+  checked_at: '2026-12-23T19:05:00Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 19308
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/02/02900/02410241.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/02/02900/02410241.pdf)
+
+Atendendo ao que representou a Venerável Ordem Terceira de S. Francisco da c.dade de Barcelos, pedindo que nela sejam encorporados todos os haveres, tanto | móveis como imóveis, que constituem os fundos do R... A... M... D..., também conhecido por R... Á... I... D... M... D... (sexo feminino), e da O... M... D... (sexo masculino) ;
+
+Considerando que a direcção permanente e gerência do referido Recolhimento e Á..., bem como todos os sens bens e documentos, já tinham sido entregues àquela corporação de assistência pelo decreto n.º 16:096, do 29 de Outubro de 1928, publicado no Diário do Govêrno n.º 252, 1.º série, de 1 de Novembro de 1928;
+
+Vistas as informações oficiais e tendo em atenção os superiores interêsses da assistência local;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928;
+
+Hei por bem, sob proposta do Ministro do Interior determinar o seguinto:
+
+Artigo 1.º Todos os bens, tanto móveis como imóveis, quo, à data da publicação deste decreto, constituem o fundo do R... Á... M... D..., também conhecido por R... A... I... D... M... D..., e bem assim o da O... M... D..., ambos de Barcelos, são encorporados definitivamente no fundo da Venerável Ordem Terceira de S. Francisco da mesma cidade, devendo a sua mesa administrativa, ou quem legalmente a represente, promover e requerer'os respectivos averbamentos.
+
+Art. 2.º Fica a Venerável Ordem Terceira de 8. Francisco da cidade de Barcelos obrigada a manter o funcionamento do Recolhimento e Asilo e a restabelecer o funcionamento da Escola-Á..... -
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+O Ministro do Interior assim o tenha entendido e faça executar. Paços do Govêrno da República, 30 de Janeiro de 1931. — AntTÓNIO OscAR DE FBAgoso CaR-MONA — Antônio Lopes Mateus.

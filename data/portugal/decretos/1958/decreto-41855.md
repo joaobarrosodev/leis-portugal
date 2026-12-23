@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/41855-1958-351286
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/41855-1958-351286
+  content_url: https://files.diariodarepublica.pt/1s/1958/09/19600/09630964.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:02:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 34d198d2a9f6e4d43620fdab3a4b86d54e5f6afee0bcc12fe7f3f70774b7d137
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:02:40Z'
+  checked_at: '2026-12-23T19:05:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 41855
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/09/19600/09630964.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/09/19600/09630964.pdf)
+
+Considerando que foi adjudicada a J... H... a empreitada designada por «Rede de esgotos, casa da guarda e outras obras no campo de tiro de Alcochete»;
+
+Considerando que para a execução de tais obras está fixado um prazo que abrange parte dos anos económicos de 1958 e 1959;
+
+Tendo em vista o disposto no artigo 22.º e seu § 1.º do Decreto-Lei n.º 41 375, de 19 de Novembro de 1957;
+
+Usando da faculdade: conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+"Artigo 1.º É autorizado o conselho administrativo da Direcção da Arma de Engenharia do Ministério do Exército a celebrar contrato com J... H... para a execução da empreitada designada por «Rede de esgotos, casa da guarda e outras obras no campo de tiro de Alcochete», pela importância de 706.528$10, acrescida de 35.326$40 para despesas de expediente e administração. |
+
+Art. 2.º Seja qual for o valor dos trabalhos a realizar, não poderá o conselho administrativo da Direcção da Arma de Engenharia do Ministério do Exército despender com pagamentos relativos aos trabalhos executados, por virtude deste contrato, e a. despesa de expediente e administração mais do-que as importâncias abaixo indicadas:
+
+Em 1958 — 630.000$ ;
+
+Em 1959 — 111.854$50, ou o que se apurar como saldo no ano de 1958.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 12 de Setembro de 1958. — Américo Deus hRopricuEs T... — António de Oliveira Salazar — António Manuel Pinto Barbosa — Afonso Magalhães de Almeida Fernandes.

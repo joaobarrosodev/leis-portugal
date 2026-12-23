@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8793-1923-341227
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8793-1923-341227
+  content_url: https://files.diariodarepublica.pt/1s/1923/05/09200/04850485.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:44:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1b8f1ba887a6e608d21ec71590bfcfbb70866a064704f9a625a551dd1302019c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:44:12Z'
+  checked_at: '2026-12-23T19:04:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8793
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/05/09200/04850485.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/05/09200/04850485.pdf)
+
+Não se tendo realizado por falta de comparência de eleitores à eleição das Juntas de Freguesia de Carrazeda de Anciães o Vila Chã, do concelho de Miranda do Douro, e tendo sido anuladas, por sentença da auditoria administrativa, as eloições das Juntas de Freguesia de Cerejais, Vilarelhos, Parada, Alfândega, Vilares da Vilariça, Sambade, V... P..., S... da Serra, Vale Pereiro e Vilar Chão, do concelho do Alfândega da Fó; Ribalonga, Mogo de Malta, Fontelonga, Marzagão, Selores, V... C..., Beiragrande, Linhares, Seixo de Anciães, Amoedo é Belver, do concelho de Carrazeda de Anciães; Cicouro, Sendim, Miranda, Malhadas, Ifanes, Palaçoulo, Duas Igrejas, Atenor, Picote, Póvoa, P... S. M..., do concelho de Miranda do Douro; Chacim, Podence, Burga, Espadanedo, Carrapatas, Santa Combinha, Lamalonga, Vilarinho do Monte, Salselas, Ferreira, Peredo, V... A... B..., do concelho de Macedo de Cavaleiros; S... M..., B... T..., do concelho de Vila Flor: hei por bem, usando da facaldade que me confere o n.º 3.º do artigo 47.º da Constituíção Política da República Portuguesa, fixar o dia 17 de Junho próximo para a realização das mencionadas eleições.
+
+“O Ministro do Interior assim o tenha entendido e faça execntar. Paços do Govêrno da República, 2 de Maio de 1923. — ANTÓNIO JOSÉ DE ALMEIDA — António Maria da

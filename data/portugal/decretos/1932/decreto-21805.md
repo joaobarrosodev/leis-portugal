@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21805-1932-599358
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21805-1932-599358
+  content_url: https://files.diariodarepublica.pt/1s/1932/10/25400/21002100.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:55:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fbdfb1588ffd95db6ddce434cee0f06ef0fd5b6b07fee6006dfdc7617e7a4f00
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:55:35Z'
+  checked_at: '2026-12-23T19:05:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21805
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/10/25400/21002100.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/10/25400/21002100.pdf)
+
+- Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928: hei por bem, sob proposta do Ministro do Interior e de harmonia com o artigo 438.º do Código Administrativo do 1896, aprovar o quadro do pessoal da Santa Casa da Misericórdia de Portalegre, e bem assim os respectivos vencimentos anuais, o qual fica constituído da maneira seguinte:
+
+1 médico da enfermaria de cirurgia .. 600500 1 médico da enfermaria de medicina . . 600500 1 médico radiologista . .. ... 600800 1 médico analista. . . ....... 600500 2 módicos assistentes (a) — serviço gratuito.
+
+À cartorário +... cc... 0... . 4200500 1 farmacêutico . ....cc.c... 1.620$00 1 capelão ....clclccc..... 720800 1 enfermeiro chefe ..... 6.000$00 1 enfermeiro (b). . . ....c... 2.160$00 2 ajudantes de enfermeiro, cada um com (Db). ..cccc.c lc. 1.560$00 l enfermeira (b). .....cc.. 2.160$00 2 ajudantes de enfermeira, cada uma com (Db) +... cs. 0... 1.560$00
+
+4 serventes das enfermarias, 2 de cada sexo, cada um com (c). +... 720800 1 empregado do balneário e cobrador decotas. . .......... O...
+
+Asilo João Augusto Alves lfiscal(co). .... 480500 I servente(c) .... 720800 1 guarda-portão (c) . +... ..... 90800 1 cozinheira (e). .......... 900800 1 ajudante de cozinheira (c). . . ... 780500 1 lavandeira (c). . ......... 849500 1 barbeiro. .....c...... 600800 1 guarda-portão da Santa Casa (c) .. 480500 (a) Os clínicos assistentes auxiliam os efectivos, ficando com o direito a ser providos nas vagas que se derem.
+
+(b) Têm alimentação na Santa Casa ou o subsídio para alimentação de 1808 mensais. .
+
+(e) Têm alimentação na Santa Casa.
+
+O Ministro do Interior assim o tenha entendido é faça executar. Paços do Govêrno da República, 24 de Outubra de 1932. — AntÓNIO ÓSCAR DE FRAGOSO CARMONA — Albino Soares Pinto dos Reis Júnior.

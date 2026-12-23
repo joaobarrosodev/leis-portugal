@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1224-1914-507213
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1224-1914-507213
+  content_url: https://files.diariodarepublica.pt/1s/1914/12/24600/14801480.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:49:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: aaa78f6f05be01f63961bbda27b1121792c55a226df0f8491938675e6ac6840e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:49:37Z'
+  checked_at: '2026-12-23T19:04:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1224
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/12/24600/14801480.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/12/24600/14801480.pdf)
+
+Sob proposta do Ministro da Justiça, e nós termos do artigo 104.º do decreto com fôrça de lei de 20 de Abril de 1911: hei por bem decretar que à Câmara Municipal dó concelho de Guimarães, distrito de Braga, sejam cedidos, a título de arrendamento, os presbitérios de S. Clándio do Barco e 8. F... V..., do dito concelho, abrangendo, porêm, esta cedência sómente a parte urbana, sem o quintal anexo, a fim de neles se estabelecerem escolas de ensino primário, mediante a renda anual de 154, pelo primeiro, e de 208, pelo segundo, que serão entregues pela mencionada Câmara. Municipal à Comissão Central de execução da citada lei, por intermédio da sua delegada no mencionado concelho, ficando a cessionária obrigada à despesa de seguro dos prédios cedidos e às da sua adaptação e conservação, . bem como a qualquer contribuição que neles venha a incidir.
+
+Dado nos Paços do Govêrno da República, e publicado em 30 de Dezembro de 1914.== Manuel de Avrriaga== José Maria Vilhena Barbosa de Magalhães.

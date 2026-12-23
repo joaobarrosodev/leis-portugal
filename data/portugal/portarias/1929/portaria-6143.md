@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6143-1929-297261
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6143-1929-297261
+  content_url: https://files.diariodarepublica.pt/1s/1929/05/10800/11691169.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:37:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 35ca8dac1057d9e5117e26b929114d7e3d184ddb1f50578931248ac1022b6674
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:37:43Z'
+  checked_at: '2026-12-23T19:05:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 6143
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/05/10800/11691169.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/05/10800/11691169.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Comércio e Comunicações, ao abrigo do n.º 4.º do artigo 81.º da organização dos serviços postais, telegráficos, telefônicos e fiscalização das indústrias eléctricas, quê sejam criados e abertos à exploração os postos telefônicos públicos de P... M... F... O..., côncelho da Calheta, distrito do Funchal, c que às conversações originárias dos mesmos postos sejam aplicadas as taxas seguintes:
+
+F... O... para P... M.... 1500 F... O... P... M... para Calheta 2800 D... F... O... P... M... para qualquer outra localidade, as taxas aplicáveis a Calheta, para idênticas conversações, aumentadas de 14.
+
+Paços do (Govêrno da República, 15 de Maio de 1929. — O Ministro do Comércio e Comunicações, José Vicente de Freitas.
+
+(Para U engeilheiro administrador geral dos cor:
+
+enios & tplgnralos):

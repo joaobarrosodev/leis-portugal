@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/32852-1943-397135
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/32852-1943-397135
+  content_url: https://files.diariodarepublica.pt/1s/1943/06/12400/03770377.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:55:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a7805d27380bdd001a4fd4bc1aa564bc22f82ffc9ae09f97c768839ffe933be3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:55:20Z'
+  checked_at: '2026-12-23T19:05:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 32852
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/06/12400/03770377.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/06/12400/03770377.pdf)
+
+. Com fundamento nas disposições do artigo 3.º do decreto-lei n.º 24:914, de 10 de Janeiro do 1935, e mediante proposta aprovada pelo Ministro das Finanças, nos termos do mesmo artigo; vs
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. É autorizada a 7.º Repartição da Direcção Geral da Contabilidade Pública a satisfazer, em conta da verba inscrita no n.º 1) do artigo 45.º do capitulo 5.º do orçamento do Ministério dos Negócios Estrangeiros' para o corrente ano económico, as quantias abaixo designadas, provenientes de despesas de anos económicos findos e que excederam as respectivas dotações orçamentais:
+
+Ao Consulado de Portugal no Rio de Janeiro —
+
+Cruzeiros $ 3:980,00.
+
+Ao Consulado de Portugal em S. Francisco, Cali-« fórnia — Dólares americanos $ 170,62.
+
+À Legação de Portugal em Vichy — Francos fran-. ceses 1:418,00.
+
+À Legação de Portugal em Vichy — Francos franceses 5:141$,00.
+
+A Embaixada de Portugal em Madrid — Pesetas 322,35.
+
+A Legação de Portugal em Santiago do Chile — . Pesos chilenos 5 343,75.
+
+À Companhia Portuguesa Rádio Marconi — 40.232$.
+
+(Telegramas expedidos pela Legação de Portugal em Tóquio nos meses de Novembro e Dezembro de 1942).
+
+Publique-se e cumpra-se como nêle se contém.
+
+Pagos do Govêrno da República, 16 de Junho de 1943. — António Óscar DE Fragoso CARMONA — Á... O... Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — J... P... C... Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.
+
+D... O...:0000000002090D0049 VOO C... D...

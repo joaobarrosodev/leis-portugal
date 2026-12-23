@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/35810-1946-156053
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/35810-1946-156053
+  content_url: https://files.diariodarepublica.pt/1s/1946/08/18400/07420742.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:51:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 67a321f087c5b3f3a517939c39169d04be820e5f5278637804e6d7936260be2d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:51:36Z'
+  checked_at: '2026-12-23T19:05:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 35810
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/08/18400/07420742.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/08/18400/07420742.pdf)
+
+Considerando que foram adjudicadas à firma Baptista & A... J... as obras de construção de um edifício destinado a padaria e depósitos na Escola de Mecânicos, em Vila Franca de Kira;
+
+Considerando que para a execução de tais obras, como se verifica do respectivo caderno de encargos, está fixado o prazo de duzentos e quarenta dias, que abrange parte do ano económico de 1946 e do de 1947;
+
+Tendo cm vista o disposto no § único do artigo 4.º do decreto n.º 27:563, de 13 de Março do 19837;
+
+. Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º É antorizada a Direcção Geral dos Ediftcios e Monumentos Nacionais a celebrar contrato com a firma Baptista & A... J... para execução das obras de construção de um edifício destinado a padaria e depósitos na Escola de Mecânicos, em Vila Franca de Xira, pela importância de 615.000$.
+
+Art. 2.º Seja qual for o valor das obras a realizar, não poderá a Direcção Geral dos ldifícios é Monumentos Nacionais despendor com pagamentos relativos às obras executadas, por virtude de contrato, mais de 515.000$ no corrente ano e 100.000$, ou o que se apurar como saldo, no ano de 1947.
+
+Publique-se e cumpra:se como nele se contém.
+
+Paços do Governo da República, 16 de Agosto de 1946. — AntTÓNIO OscaR DE IF'RAGOSO CARMONA — António de Oliveira Salazar — João Pinto da Costa Leite— - Augusto Cancella de Abreu.

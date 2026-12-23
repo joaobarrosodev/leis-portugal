@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3664-b-1917-197769
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3664-b-1917-197769
+  content_url: https://files.diariodarepublica.pt/1s/1917/12/21302/1366C1366C.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:43:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 16c87429a251bc4e0582f7cb08541ba47c646fd16c7cc1302d269af51fa077dd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:43:47Z'
+  checked_at: '2026-12-23T19:04:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3664-B
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/12/21302/1366C1366C.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/12/21302/1366C1366C.pdf)
+
+Tendo passado ao quadro auxiliar, nos termos da loi n.º 788, de 24 de Agosto do corrente ano, o demonstrador de máquinas da Escola Naval e Escola Auxiliar de Marinha, o capitão-tenento engenheiro maquinista J... P..., e não podendo o oficial nomeado para o substituir tomar conta do cargo, mas tornando-se conveniente que a referida demonstração não seja interrompida;
+
+Usando da faculdade que me confere a lei n.º 491, de 12 de Março de 1916:
+
+Hei por bem, sob proposta do Ministro da Marinha, decretar que ao referido demonstrador de máquinas seja aplicável o disposto no artigo 2.º do decreto n.º 3:451, de 13 de Outubro próximo passado.
+
+O Ministro da Marinha assim o tenha entendido e faça executar. Paços do Govérno da República, 5 de Dezembro de 1917. — BrRNaRDINO MACHADO — José António Arantes Pedroso.

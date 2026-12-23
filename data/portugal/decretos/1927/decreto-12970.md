@@ -27,6 +27,10 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12970-1927-252461
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12970-1927-252461
+  content_url: https://files.diariodarepublica.pt/1s/1927/01/00200/00070007.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:02:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 97d2c5e1a86476577014057c89c6ddaf1d002a0f62f4014dcfa81277e421b703
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:02:01Z'
+  checked_at: '2026-12-23T19:04:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12970
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/01/00200/00070007.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/01/00200/00070007.pdf)
+
+Em cumprimento das disposições testamentárias do benemérito cidadão B... R... C..., que legou à Academia de Belas Artes de Lisboa (de que o Conselho de Arte e Arqueologia da 1.º Circunscrição é o continuador), 32 inscrições de dívida inteçna do valor nominal de 1.000$ e de 5004 e juro de 3 por cento, para anualmente um prémio denominado «R... C...», que será dado ao artista português, masculino ou feminino, que apresentar a melhor obra de arte em pintura ou escultura por ele executada, e conferido por um júri: o Governo da República Portuguesa, sob proposta do Ministro da Instrução Pública, decreta que seja aprovado o seguinte regulamento:
+
+Artigo 1.º Em cumprimento do legado do benemérito cidadão B... R... C..., será conferido anualmente, pelo Conselho de Arte e Arqueologia da 1.º Circunscrição, um prémio pecuniário denominado «R... C...», ao autor da obra de pintura ou escultura de mais elevadas intenções e de melhor técnica que figurar nas exposições anuais da Sociedade Nacional de Belas Artes ou nas da corporação que porventara a venha à substituir com idênticos iatuitos, ou ainda em exposições oficiais.
+
+§ único. Em igualdade de circunstâncias será preferido o artista mais novo.
+
+Árt. 2.º A importância deste prómio nunca será inferior a 6005.
+
+Art. 3.º Êsto prémio não poderá incidir no mesmo artista senão com intervalos não inferiores a cinco anos.
+
+Art. 4.º Da obra de arte premiada entregará o autor ao Conselho de Arte e Arqueologia da 1.º Circunscrição ' uma reprodução fotográfica, perfeita, de dimensões não inferiores a 13x. 18.
+
+Art, 5.º A classificação será feita pela comissão executiva do mesmo Conselho de Arte e Arqueologia, constituída em júri,
+
+O Ministro da Instrução Pública assim o tenha entendido e faça executar. Paços do Govêrno da República, 24 de Dezembro de 1926. — AntTÓNIO ÓsCAR DE FRAgoso CARMONA — José Alfredo Mendes de Magalhães.

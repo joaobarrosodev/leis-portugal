@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/26298-1936-685872
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/26298-1936-685872
+  content_url: https://files.diariodarepublica.pt/1s/1936/01/02500/01310132.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:28:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ec5082c017a20f7488ff40e8e941789da553e8de0579af79cfacdb610402afae
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:28:34Z'
+  checked_at: '2026-12-23T19:05:09Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 26298
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/01/02500/01310132.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/01/02500/01310132.pdf)
+
+A Câmara Municipal de Moimenta da Beira requereu a expropriação, por utilidade pública urgente, dos terrenos necessários para 0 alargamento do respectivo cemitório e construção de uma rua on avenida de acesso ao mesmo, ligando-o com a estrada nacional n.º 29-2.º
+
+Atendendo a que na organização do respectivo processo foram cumpridas todas as formalidades legais, que junto ao mesmo se encontram pareceres favoráveis do Ministro da Justiça e do Conselho Superior de Obras Públicas e ainda que o Conselho de Ministros julgou urgente e de utilidade pública a expíopriação;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º Fica autorizada a Câmara Municipal de Moimenta da Beira a expropriar, por utilidade pública urgente, nos termos do decreto n.º 17:508, de 22 de Outubro de 1929, com destino ao alargamento do cemitério daquela vila, 3:000 metros quadrados de terreno pertencente a M... G... M... e confrontando do norte, sul e poente com terreno do mesmo proprietário e do nascente com terrenos municipais, e, com destino à construção de uma ...:500 metros quadrados de terreno pertencente àquele proprietário e confrontando do nascente, sul e poente com o mesmo e do norte com terrenos municipais.
+
+Art. 2.º As obras a que se refere o artigo anterior terão início dentro do prazo de noventa dias, contado da data em que a Câmara Municipal interessada entrar na posse efectiva dos terrenos, e deverão estar conclnídas dentro do prazo de dezóito meses, contado da data em que tiverem comêço.
+
+Publique-se e cumpra se como nêle se contém.
+
+Paços do Govêrno da República, 30 de Janeiro de 1936. — AxtóxIO ÓSCAR DE FRsGgoso CarmoNa — AÂntónio de Oliveira Salazar.
+
+E... C...

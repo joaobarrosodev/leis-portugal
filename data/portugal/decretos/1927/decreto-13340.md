@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/13340-1927-458466
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/13340-1927-458466
+  content_url: https://files.diariodarepublica.pt/1s/1927/03/06300/04470448.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:00:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d02cf6407b830caf8b2e96b5998a7718ec2257b4e9847ace7b686cf9e0e197b6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:00:36Z'
+  checked_at: '2026-12-23T19:04:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 13340
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/03/06300/04470448.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/03/06300/04470448.pdf)
+
+Tendo o decreto n.º 12:679, de 18 de Novembro de 1926, tornado extensivas ao pessoal aposentado ou quo vier a aposentar-se do quadro da Direcção Geral da Imprensa Nacional de Lisboa, a contar de 1 de Julho do mesmo ano, todas as disposições que regulam a aposentação dos funcionários civis com ponsão paga pela Caixa da Aposentações, criada pelo deeroto n.º 1 de 17 de Julho de 1886;
+
+Considerando que o artigo 2.º do referido decreto n.º 12:679 determina que as pensões de aposentação dos citados funcionários continuam sendo pagas pela Caixa de Socorros da Imprensa Nacional, e as respectivas melhorias pelo Tesouro Público ;
+
+E atendendo a que ao secretário aposentado do mesmo estabelecimento, A... N... A..., foi fixado, por decreto de 17 de Fevereiro do 1927, o abono de */ da totalidade dos vencimentos percebidos pelo funcionário da sua categoria e do sen quadro em activo serviço, acrescida de 8 por cento, estabelecidos pelo § 1.º do ar» tigo 6.º da lei n.º 888, de 18 do Setembro de 1919, a partir de 1 do citado mês de Julho do ano findo, nos termos do decreto n.º 12:459, de 11 de Novembro último ;-
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta do Ministro de Interior :
+
+Hei por bem decretar, com fundamento no n.º 1.º do artigo 34.º da carta de lei de 9 de Setembro de 1908, e de harmonia com o mencionado decreto n.º 12:879, de 18 de Novembro do ano findo, que no Ministério das Finanças seja aberto, a favor do Ministério do Interior, um crédito especial da quantia de 8.360$, que irá reforgar a respectiva dotação inscrita no capítulo 1.º da despesa extraordinária do orçamento do segundo dos citados Ministérios para o ano econômico de 1926-1927.
+
+ste crédito foi rogistado na Direcção Geral da Contabilidade Pública, nos termos do artigo 1.º do decreto n.º 2 de 15 de Dezombro de 1894, e examinado e visado pelo Conselho Superior de Finanças, de harmonia com as disposições da alínea «) do n.º 2.º do artigo 10.º do pe ereto com fôrça do lei n.º 5:525, de 8 de Maio de
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do CGovêrno da República, 26 de Março de 1927. — António Óscar DE Fragoso CARMONA — Adriano da Costa Macedo — Manuel Rodrigues Júnior — João José Sinel de Cordes — Abílio Augusto Valdês de Passos e Sousa — J... d... — Antônio Maria de Bettencourt Rodrigues — úlio César de Carvalho Teixeira — João Belo — José Alfredo Mendes de Magalhães — Felisberto Alves Perosa.

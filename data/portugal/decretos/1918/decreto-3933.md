@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3933-1918-403495
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3933-1918-403495
+  content_url: https://files.diariodarepublica.pt/1s/1918/03/05400/02030203.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:00:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: dd957ca879f14bafd5195613ec24acbbff2889a74206550f43522b6c198b191d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:00:36Z'
+  checked_at: '2026-12-23T19:04:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3933
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/03/05400/02030203.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/03/05400/02030203.pdf)
+
+-O decreto n.º 3:907, de 11 de Março corrente, dispôs que podem exercer o direito de voto, alêm dos cidadãos inscritos no recenseamento, todos aqueles que se apresentarem munidos de um certificado de eleitor, que será gratuitamente passado no prazo de três dias pelo presidente da respectiva Câmara Municipal, ou por quem suas vezes fizer, desde que os interessados lhe requei-
+
+DO G...
+
+O prego das quúngios é de p2Ãa linda, acres- Semenre cc bo “| cido de 902 de sélo por cada am, devendo vir º avompauhados das respectivas imporiânotas, As . o 8350 publiuações literárias de que se rescobam 2 exem: cada À de 2 pág. a mais, $02 | plares anunciam-se gratuitamente.
+
+ram, apresentando os documentos indicados no artigo6.º do citado decreto. E tambêm será passado o certificado de eleitor a todos os que mostrarem completar 21 anos de idade até o dia da eleição, e satisfizerem as mais prescrições legais, nos termos do & 2.º do mesmo artigo.
+
+Para a conveniente execução e devida regulamentação das referidas. disposições:
+
+Iei por bem decretar o seguinte:
+
+Artigo 1.º O certificado de eleitor ou- eleitoral, a que se referem os artigos 6.º, 7.º, 8.º e 10.º do decreto n.º 3:907, de. 11 de Março de 1918, será lavrado sôbre impresso. fornecido pela Imprensa Nacional, segundo modelo. fixado no artigo 5.º deste deereto.
+
+Art. 2.º Para que, até cinco dias antes da eleição,. possam ser passados os certificados eleitorais requeridos até oito dias antes do acto eleitoral, nos termos do artigo 9.º do decreto n.º 3:907, o direetor geral da Imprensa Nacional fará. já imprimir, por conta do Ministéxio do Interior, 200:000 exemplares de impressos para certificados eleitorais, e remeterá a cada governador civil do continente-e ilhas adjacentes 6:000 dassos impressos até o dia. 31 de Março de 1918, destinados às respectivas câmaras municipais.
+
+- Art. 3.º Nos Pagos do Concelho, até dais dias antes do: acto eleitoral, fará afixar o presidente da Câmara Munieipal, em lugar público, a relação. por edital dos nomes de todos os eleitores em favor de quem tenham sido passados os certificados. eleitorais.
+
+Art. 4.º A decisão judicial a que se refere o artigo. 13.º do decreta n.º 3:907, quando favorável à reclamação sôbre recusa do certificado eleitoral, obriga o presidente da respectiva Câmara Municipal, ou quem o represente, a passar imediatamente o certificado eleitoral mediante a apresentação da decisão judicial.
+
+Art. 5.º O certificado eleitoral medirá 0",14><0",10, e terá no anverso, além do múmero de ordem, a inserição: .
+
+«República Portuguesa — Distrito de .. . Concelho. de . . « —- Certificado eleitoral passado em favor de ... estado . .. profissão ... morador em ...-— A... blea eleitoral (ou secção de voto) de . .. natural de... nascido aos... dó... de... — Data .... de... de... —O Representante da Câmara Municipal ...o.
+
+E no reverso conterá » segninte declaração:
+
+«Êste certificado eleitoral é intransmissível; o seu portador tem. o direito de votar para os. cargos administrativos-e políticos na. respectiva assemblea ou secção de: voto da sua residência, (Decreto n.º 3:907, de 11 de Março de 1918).
+
+Art. 6.º Ficam rovogadas às disposições em contrário.
+
+O Ministro do Interior assim o tenha entendido e faça executar. Paços do Govêrno da República, 16 de Março de. 1918. — Sidónio Pais — Henrigue Forbes de Bessa,

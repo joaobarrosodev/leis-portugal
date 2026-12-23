@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4101-1924-542193
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4101-1924-542193
+  content_url: https://files.diariodarepublica.pt/1s/1924/06/13800/08780878.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:26:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 14022be63c24b012c0f549bd8a55db214f03e26630c37bbab860e250cec13de3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:26:56Z'
+  checked_at: '2026-12-23T19:04:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4101
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/06/13800/08780878.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/06/13800/08780878.pdf)
+
+Tendo as associações de socorros mútuos L... M... P... J... L..., ambas com sede em L..., representado no sentido de lhes ser homologada a fusão, deliberada pelas suas respectivas assembleas gerais, de 3 de Março e 3 de F... do corrente ano, pela qual os sócios, bem como todo wu activo e passivo da Associação de Socorros Mútuos P... J... L..., passam para a Liberdade Autual, que continuará regulando-se pelos estatutos aprovados por alvará de 26 de Setes.bro de 1914: manda o Govêrno da República Portuguesa, pelo Ministro do Trabalho, que seja homologada a fusão das associações de socorros mútuos Li berdade M... P... J... L....
+
+P... do Govêrno da República, 23 de Junho de 1924.— O Ministro do Trabalho, Júlio Ernesto de Lima Duque.

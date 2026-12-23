@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5805-1919-363124
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5805-1919-363124
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/10300/13821382.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:26:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 524e02e43d5c8acb5538a2e22ca3bcb54bea6d7f20b19ab86d6bf2331ebe6a6d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:26:09Z'
+  checked_at: '2026-12-23T19:04:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5805
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/10300/13821382.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/10300/13821382.pdf)
+
+Hei por bem decretar, sob proposta do Ministro dó Comércio o Comunicações, nos termos do n.º 6.º do ax» tigo 2.º da lei de 26 de Julho de 1912, sôbre a expropriação por utilidade pública, que seja considerada de utilidade pública e urgente, para o estabelecimento do Instituto Industrial de Lisboa, a expropriação de um terreno situado na cidade de Lisboa, 4.º bairro, designado pela letra A na planta que fica grquivada no Ministério do Comércio e Comunicações, medindo aproximadamente 47:000 metros quadrados e pertencente a D. M... L... B... L... D. M... A... P... A..., º
+
+Os Ministros do Comércio e Comunicações, da Justiça e-das Finanças assim o tenham entendido e façam executar. Paços do Govêrno da República, 29 de Maio de 1919. — João Do Canto E CastRO Siva ANTUXES — Domingos Leite Pereira — António Joaquim Granjo — Amilcar da Silva Ramada Curto — Antônio Maria Baptista — Vitor José de Deus de Macedo Pinto — Xavier da Silva - húxior — Júlio do Patrocínio Martins — João Lopes Soares — Leonurdo José Coimbra — Jorge de Vasconcelos Nunes — Luts de Brito Guimarães.

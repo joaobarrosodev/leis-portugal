@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7711-1933-329036
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7711-1933-329036
+  content_url: https://files.diariodarepublica.pt/1s/1933/11/25900/18721872.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:59:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6b8d3eccd65dd953376aa0b9a70abf45a988f63911b8f232ebc9ff42390e7a80
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:59:18Z'
+  checked_at: '2026-12-23T19:05:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7711
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/11/25900/18721872.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/11/25900/18721872.pdf)
+
+Tendo a Vidago, Melgaço & Pedras Salgadas, sociedade anónima de responsabilidade limitada, domiciliada no ..., pedido autorização para emitir 30:000 obrigações de 1008 cada uma, ao juro de 7,5 por cento ao ano, pagável em 31 de Março e 30 de Sotembro de cada ano, a começar em 31 de Março de 1934, amortizáveis no prazo máximo de trinta anos, por sorteio ou compra no mercado, nos dias 31 de Março e 30 do Setembro de cada ano, a começar em 31 de Março de 1934;
+
+“Tendo cumprido os preceitos legais exigidos no ar- tigo. 7.º do regulamento da lei de 3 de Abril de 1896, aprovado por decreto de 27 de Agosto do mesmo ano;
+
+Observado o disposto no decreto n.º 9:602, de 17 de Abril do 1924:
+
+Manda o Govêrno da República Portuguesa, pelo Mi- . nistro do Comércio e Indústria, que seja autorizada a | Vidago, Melgaço & Pedras Salgadas, sociedade anónima de responsabilidade limitada, domiciliada no ..., a emitir 30:000 obrigações de 1008 cada uma, ao juro de 7,5 por cento ao ano, pagável em 31 de Março e 30 de Setembro de cada ano, a começar em 31 de Março de 1934, amortizáveis no prazo máximo de trinta anos, por sorteio ou compra no mercado, nos dias 31 de Março e 30 de Setembro de cada ano, a começar em 31 de Março de 1934.
+
+Esta autorização é dada nas seguintes condiçõos:
+
+1.º Que da emissão nenhuma responsabilidade de qual-Quer naturoza ou espécie resultará para o Estado; E
+
+2.º Que a emissão só.poderá ter lagar depois de darem entrada na Repartição do Comércio o docaomento comprovativo de ter sido feito o competente registo na Conservatória Comercial, como dispõe o artigo 49.º do Código Comercial, e um cxemplar do Diário do Govêrno -em que a sociedade tenha feito publicar o respectivo plano de amortização ;
+
+3.º Fica à responsabilidade da sociedade o pagamento dos impostos que competem aos portadores destas obrigações, quo serão calculados sempre em referência à importância do juro iliquido;
+
+4.º A autorização dada é válida pelo prazo de noventa dias contados da data da publicação no Diário do Govêrno. .
+
+Ministério do Comércio e Indústria, 13 de Novembro de 1933. — O Ministro do Comércio e Indústria, Sebastião Garcia Ramires.

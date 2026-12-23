@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3446-1923-327089
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3446-1923-327089
+  content_url: https://files.diariodarepublica.pt/1s/1923/01/01700/01060106.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:58:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 06d6b38b77674cfe54dc4f48777b859baa6ba604ddef9241fff50d92247915be
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:58:28Z'
+  checked_at: '2026-12-23T19:04:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3446
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/01/01700/01060106.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/01/01700/01060106.pdf)
+
+Tendo a Irmandade do S... S... de Nossa Senhora do Amparo de Bemfica, do distrito de Lisboa, pedido autorização para aceitar à doação que lhe pretende fazer D. A... A... A... S..., do jazigo n.º 41, que possui no cemitério de Bemfica, e de setonta e cinco obrigações prediais de 6 por cento da sórie A, da Companhia Geral do Crédito Predial Português, com as condições estipuladas na acta da sua sessão ordinária de 7 de Janeiro de 1923: manda o Govêrno da República Portuguesa, pelo Ministro do Trabalho, conceder, nestes termos, à referida corporação a autorização .solicitada. .
+
+Paços do Govêrno da República, 25 de Janeiro de 1923. —- O Ministro do Trabalho, Alberto da Cunha Rocha Saraiva, R

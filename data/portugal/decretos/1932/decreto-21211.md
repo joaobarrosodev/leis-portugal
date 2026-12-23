@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21211-1932-557846
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21211-1932-557846
+  content_url: https://files.diariodarepublica.pt/1s/1932/05/10500/08140814.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:51:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cbdf239a23fec41f4f50f055e234daa70047bb7b245654f641dc7ab92ef772b3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,110 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:51:04Z'
+  checked_at: '2026-12-23T19:05:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21211
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/05/10500/08140814.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/05/10500/08140814.pdf)
+
+Sendo necessário reforçar as verbas do orçamento do
+
+Ministério da Agricultura para o corrento ano económico de 1981-1932 destinadas ao pagamento dos vencimentos do pessoal adido que foi colocado na efectividade do serviço;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 do Novembro de
+
+E 8 : Da aniana Por número Por artigo
+
+SI Í...
+
+Preparador:
+
+2.0 | 10.º/ 1) | F... A... S... S.... . +... o. 724836
+
+Agente de fiscalização principal:
+
+A... F... F.... cc. cce. 1.283$10
+
+Agente de fiscalização de 2.º classe:
+
+A... J... F... C... . . + cc. 785846
+
+Dos saldos existentes. +. 7.862$67 10.155$59
+
+Terceiro oficial adido:
+
+2.º |10.º | 2) | J... H... B... .. 785846
+
+Agentes de fiscalização adidos:
+
+A... C... R... 785546
+
+D... H... M... 785846
+
+J... P.... +. +... 785846
+
+Fiel pesador adido:
+
+A... J... S... P.... . cc... 785346
+
+Dos saldos existentes. . +... 10093425 14.020$55
+
+24.116$15
+
+192, por fôrça do disposto no artigo 1.º do decreto o 1: 381, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte: Artigo 1.º São transferidas no desenvolvimento do orcamento da despesa do Ministério da Agricultura para o corrente ano económico de 1931-1932 as verbas constantes do mapa junto, anexo ao presente decreto, e que dêle faz parte integrante, e baixa assinado pelos Ministros das Finanças e da Agricultura, ficando dêste modo rectificadas as respectivas dotações fixadas no mesmo desenvolvimento, de harmonia com o decreto com fôrça de lei º 20:796, de 21 de Janeiro de 1932.
+
+É art, 2.º Fica revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir é guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 5 de Maio de 1932. — ANTÓNIO ÔOscAR DE Fragoso Carmona — Domingos Augusto Álves da Costa Oliveira — Mário Pais de Sousa — José de Almeida Eusébio — António de Oliveira Salazar — Antônio Lopes Muteus — Lutz António de Magalháis Correia — Fernando Augusto Branco — João Antunes Guimarãis — Gustavo Cordeiro Ramos — Henrique Linhares de Lima.
+
+N... a que se refere o decreto n.º 21:211
+
+E É Ê Da ta Por número Por artigo
+
+Preparador:
+
+2.º) 9.º | 1) | F... A... deSousa e S.... . .. cc... 3.739$42
+
+Agente de fiscalização principal:
+
+A... F... F.... ciclo. 3.618$41
+
+Agente de fiscalização de 2.º classe :
+
+A... J... F... C... . +... 2797576 10.155$59
+
+Terceiro oficial adido:
+
+2.º | 9.º 12) | J... H... B... .. 2,0814854
+
+Agentes de fiscalização adidos:
+
+A... C... R... | 2.500$88
+
+D... H... M... | 2797876
+
+J... P.... . . ... 4,3839800
+
+Fiel pesador adido:
+
+A... J... S... P.... «cc. cc... 2298837 14.020$55
+
+24.176$14 Paços do Govôrno da República, 5 de Maio de 1932.— O Ministro das Finanças, António de Oliveira Salazar.-— O Ministro da Agricultura, Henrique Linhares de Lima.
+
+I... N... DR L...

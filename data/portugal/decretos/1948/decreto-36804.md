@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/36804-1948-151737
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/36804-1948-151737
+  content_url: https://files.diariodarepublica.pt/1s/1948/03/06800/02030204.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:46:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 81dc7ab0fa07539026b7daeddf4f12d52814d7fcb9f32bed2d9d379cf20a5d7d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,94 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:46:12Z'
+  checked_at: '2026-12-23T19:05:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 36804
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/03/06800/02030204.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/03/06800/02030204.pdf)
+
+Com fundamento nas disposições do artigo 3.º do dscreto-lei n.º 24:914, de 10 de Janeiro de 1935, e mediante proposta aprovada pelo Ministro das Finanças, nos termos do mesmo artigo ;
+
+Usando da faculdade conferida pelo n.º 8.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo único. São autorizadas as Repartições da Direcção Geral da Contabilidade Pública junto dos Ministórios abaixo designados a mandar satisfazer, em conta da verba de despesas de anos econômicos findos, inscrita nos respectivos orçamentos do ano económico, as quantias seguintes:
+
+Ministério das Finanças
+
+Diferenças de abonos relativas aos anos de 1946 é
+
+1947 em dívida ao primeiro-oficial da Junta do
+
+Crédito Público, E... M... C... P... . ...ccclccccccc ca 7.460$80
+
+Ministério do Interior
+
+Chamadas telefônicas efectuadas no ano de 1946 pela secção da guarda nacional republicana nas Caldas da Rainha e em dívida à respectiva Câmara Municipal . cc cccc cre. 408830
+
+Consumo de energia eléctrica relativo ao ano de 1947 em dívida pela Secretaria Geral do Ministério às Companhias Reunidas Gás e Electricidade 4.813$20
+
+Aquisição de fardamentos para o pessoal menor do Parque Sanitário efectuada no ano de 1947 à firma R...
+
+. 9.600$00
+
+& R... . cc... cce... 14.821$50
+
+Ministério da Justiça
+
+Fornecimento de pneus à Comissão do Trabalho Prisional e Correccional, efectuado no ano de 1946 pelo Comissariado do Desemprego. . . 35.840$00
+
+Ministério da Guerra
+
+Abonos relativos ao período de 6 de Julho a 31 de
+
+Dezembro de 1946 em divida ao tenente, na situação de reserva, L... L... A.... . . 10.287$30
+
+Ministério dos Negócios Estrangeiros
+
+Excesso de consumo de energia eléctrica relativo ao mês de Dezembro de 1945 em divida pelo Ministério às Companhias Reunidas Gás e Electricidade 8.826,860
+
+Despesas efectuadas no ano findo com à reparação de três salas do Palácio das Necessidades 52.302$75
+
+61.129$35 Ministério das Obras Públicas
+
+Transportes relativos ao ano de 1947 fornecidos pela
+
+Companhia dos Caminhos de Ferro Portugueses ao
+
+Gabinete do Ministério. +... ....c.c.c.c.. 115540
+
+Ministério da Educação Nacional
+
+Exemplares de provas do projecto de alterações do ensino técnico forneei- * dos no mês de Outubro de 1946 à Secretaria Geral do Ministério pela
+
+Imprensa Nacional. .. . 780800
+
+Diferenças de pensões provisórias de aposentação a diversos professores do ensino primário, abonos de vencimento de exercício perdido, diferenças de vencimentos por concessão de diuturnidades, gratificações a regentes escolares e ajudas de custo com o serviço de exame respeitantes aos anos de 1948 e 1947 .....c.... 12.380$52
+
+Chamadas telefónicas efectuadas em
+
+1947 pela Direcção Geral do Ensino
+
+Liceal e em dívida à Companhia dos
+
+“Telefones. ........ ... 1.250$50
+
+Gratificações por acumulação de regências e por regências de cursos práticos não abonadas no ano de 1947 pela Faculdade de Ciências da Universidade de Coimbra ....... 130.524$96
+
+Despesas com o internamento nos Hospitais Civis de Lisboa da auxiliar dos serviços de limpeza do Liceu Camões, L... C... L... 546800 145.481$98
+
+275.086$33 Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 23 de Março de 1948. — António Óscar DE Fragoso CARMONA — Ántónio de Oliveira Salazar — Augusto Canceilla de Abreu — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto du Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — José Frederico do Casal Ribeiro Ulrich — Teófilo Duarte — Fernando Andrade Pires de Lima — Damel Maria Vieira Barbosa — Manuel Gomes de Araújo.

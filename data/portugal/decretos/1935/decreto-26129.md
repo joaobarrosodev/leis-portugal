@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/26129-1935-538993
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/26129-1935-538993
+  content_url: https://files.diariodarepublica.pt/1s/1935/12/28200/18611862.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:30:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f5ee7a0f912d1f9bf2f7798ec0bab918aee499a62571a444d812aa4ff639c3a1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:30:38Z'
+  checked_at: '2026-12-23T19:05:09Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 26129
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/12/28200/18611862.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/12/28200/18611862.pdf)
+
+A Câmara Municipal de Espinho representou ao Govêrno sôbre a necessidade e urgência de proceder aos trabalhos de captação das águas destinadas ao abastecimento da vila, de harmonia com o projecto aprovado, trabalhos para a execução dos quais já o Govêrno concedeu uma comparticipação de 87.000$ por portaria de 12 de Agosto último.
+
+Tratando-se de um importante melhoramento que não pode ser realizado pela acção exclusiva da Câmara, entende o Govêrno que lhe compete proporcionar facilidades para a rápida solução do problema.
+
+Nestes termos:
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o CGovêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º A Camara Municipal de Espinho obriga-se a executar, conforme o projecto aprovado pelo Govêrno, os trabalhos de captação necessários para o abastecimento de águas à vila de Espinho.
+
+8 1.º As obras poderão ser executadas por adminis-. tração directa, devendo ficar concluídas dentro do prazo de oito meses. .
+
+8 2.º A Direcção Geral de Saúde fixará os termos em que deverá ser feito o tratamento das águas, quando necessário, competindo-lhe também fixar o perímetro de protecção das águas na zona de captação, depois de concluída a abertúra das respectivas galerias.
+
+§ 3.º Independentemente da fiscalização exercida pela Câmara, o (Ctovêrno exercerá a fiscalização técnica e administrativa das obras por intermédio da Administração Cteral dos Serviços Hidráulicos e Eléctricos.
+
+Art. 2.º De harmonia com o disposto no decreto-lei n.º 24:859, de 7 de Janeiro do corrente ano, fica autorizada a Câmara Municipal de Espinho a utilizar para abastecimento da vila de Espinho as águas das nascentes das Caçufas, situadas no planalto do mesmo nome, da freguesia de Anta, pertencentes aos herdeiros de F... P... M... R... e outros, conforme o projecto a que se refere o artigo 1.º
+
+Art. 3.º É declarada de utilidade pública e urgente a expropriação das águas e terrenos necessários para a execução do projecto, observando-se no processo de expropriação as disposições da lei de expropriação por utilidade pública de 26 de Julho de 1912 on do decreto n.º 17:508, de 22 de Outubro de 1929.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrao da República, 4 de Dezembro de 1935. — AntTÓNIO Óscar DE FRAGOSO CARMONA — Antónto de Oliveira Salazar — Duarte Pacheco.
+
+mma TD Tem
+
+Administração Geral dos Correios e Telégrafos

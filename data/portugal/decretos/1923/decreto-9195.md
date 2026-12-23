@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9195-1923-377563
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9195-1923-377563
+  content_url: https://files.diariodarepublica.pt/1s/1923/10/22800/12551256.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:44:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fc94f16bd91003b0abf01c1ba2ea415042672cae967eb26136556306df49b953
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:44:45Z'
+  checked_at: '2026-12-23T19:04:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9195
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/10/22800/12551256.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/10/22800/12551256.pdf)
+
+Sob proposta do Ministro do Interior e do Ministro da Agricultura, com fundamento no § 4.º do artigo 59.º do decreto n.º 7:027, de 15 de Outabro de 1920:
+
+Hei por bem, tendo ouvido o Conselho de Ministros, decretar o seguinte:
+
+São transferidas das verbas inseritas no capítulo 2.º, artigo 6.º, e no capitalo 15.º, artigo 39.º, do orçamento do Ministério da Agricultura aprovado para O ano económico de 1923-1924, as quantias de 5508 e 4.898$79, respectivamente, pata. o orçamento do Ministério .do Interior aprovado para o aludido ano económico, devendo u importância de: 5D0Á ser inscrita no capítulo 4.º, Segurança pública, artigo 28.º-A (artigo vovo, «Pes:
+
+soal transferido do Ministério da Agricultura», e a de
+
+4.893$79 reforçar a verba inscrita no capítulo 1.º da despesa extraordinária, actualmente destinada à satisfacão de melhoria de vencimentos.
+
+Às referidas importâncias transferidas do orçamento do Ministério da Agricultura para o do Interior respeitam aos vencimentos e melhorias respectivos a que têm direito, nos-meses de Agosto de 1923 a Junho de 1924, o terceiro oficial do quadro especial A... S... L... M..., transferido para o Ministério do Inrior por decreto de 16 de Julho do corrente ano, puhlicado no Diário do Govêrno n.º 170, de 25 de Julho último.
+
+O Presidente do Ministério e Ministro do Interior .e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Governo da República, 4 de Outubro de 1923. — AntóniO Jos DE ÀL-
+
+MEIDA — Antônio Maria da Silva — Antônio de Abranches
+
+F... — Francisco Gonçalves Velhinho Correia — A...
+
+F... C...— Domingos Leite Pereira — J...
+
+T... Q... V... G... — A... R...
+
+G... — João José da Conceição Camoesas — Alberto da Cunha Rocha Saraiva — J... A... M... e
+
+C... R....
+
+e P... AMA A A... ud

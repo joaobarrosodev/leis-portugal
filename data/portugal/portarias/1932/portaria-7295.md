@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7295-1932-523266
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7295-1932-523266
+  content_url: https://files.diariodarepublica.pt/1s/1932/02/04400/03570357.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:07:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5759a5665411d1a1b0d953d787d3b4824bead357f44da6de9d7b9ecf95cfe85c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:07:34Z'
+  checked_at: '2026-12-23T19:05:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7295
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/02/04400/03570357.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/02/04400/03570357.pdf)
+
+Tendo a viúva do cidadão J... C... C... C..., D. C... A... P... C..., manifestado na escritura de doação ao Estado do edifício escolar que juntamente com seus filhos mandou construir na freguesia de Mouquim, concelho de Vila Nova de Famalicão, o desejo de que à escola ali instalada fósse dado o nome de seu marido, à memória do qual foi construída: manda o Govêrno da República Portuguesa, pelo Ministro da Instrução Pública, que a escola do ensino primário elementar mixta da freguesia de Mouquim, concoelho de Vila Nova de Famalicão, se denomine Escola de José de Carvalho, conforme foi deliberado em Conselho de Ministros de 5 do corrente, de harmonia com o disposto no artigo 1.º do decreto n.º 20:573.
+
+Paços do Govêrno da República, 16 de Fevereiro de 1982.— O Ministro da Instrução Pública, Gustavo Cordeiro Ramos.

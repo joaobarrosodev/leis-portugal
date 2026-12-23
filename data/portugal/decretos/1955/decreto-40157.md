@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/40157-1955-235521
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/40157-1955-235521
+  content_url: https://files.diariodarepublica.pt/1s/1955/05/10200/03790379.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:44:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4d58a4af55152beadaed217317b02f3d455ef975aeb06668b07d976d6abb1f28
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:44:41Z'
+  checked_at: '2026-12-23T19:05:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 40157
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/05/10200/03790379.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/05/10200/03790379.pdf)
+
+I. Segundo os elementos colhidos pela Inspecção Superior dos Serviços Judiciários, o movimento notarial nas comarcas. de Lourenço Marques e Luanda tem vindo a aumentar extraordinàâriamente, impondo o interesse das populações e as conveniências da Administração que os quadros dos respectivos serviços sejam aumentados.
+
+II. O grande movimento processual da comarca de Lourenço Marques não permite qne o escrivão de cada um dos ofícios das respectivas varas dê conta cabal das obrigações do seu cargo. Necessário se torna, por isso, criar em cada um dos aludidos ofícios um lugar de ajudante de escrivão.
+
+Assim :
+
+Ouvido o Conselho Ultramarino ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, nos termos do § 2.º do artigo 80.º, o seguinte:
+
+Artigo 1.º São criados mais trôs lugares de notário no ultramar, sendo um na sede da comarca de Lourenço Marques e dois na sede da comarca de Luanda.
+
+Art. 2.º Em cada um dos ofícios das três varas da comarca de Lourenço Marques é criado um lugar de ajudante de escrivão.
+
+Art. 3.º O provimento dos lugares referidos nos artigos anteriores será feito nos termos da legislação em vigor.
+
+Art. 4.º O governador-geral de Moçambique fica autorizado a abrir os créditos necessários que a execução deste decreto exigir.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 10 de Maio de 1955. — ANTÓNIO DE OLIVEIRA SALAZAR.
+
+Para ser publicado no Boletim Oficial de todas as províncias ultramarinas.— Oliveira Salazar.

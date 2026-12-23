@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3913-1918-403350
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3913-1918-403350
+  content_url: https://files.diariodarepublica.pt/1s/1918/03/04700/01810181.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:00:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 346282eb5e3213411bbc43ffca1f2d6b0338354174249c9ce11c83be4257f111
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:00:13Z'
+  checked_at: '2026-12-23T19:04:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3913
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/03/04700/01810181.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/03/04700/01810181.pdf)
+
+Tendo sido pela lei n.º Ti4, de 18 de Agosto de 1917, ampliada a todos os oficiais do exército em serviço activo, incluindo os alferes, a concessão do subsídio para renda de casa, que até então vigorava tam sómente para os oficiais arregimentados ;
+
+Considerando que tal ampliação .teve o fim de melhorar quanto possível as condições 'de vida dos oficiais, agravadas pela crise económica resultante do estado de guerra;
+
+Considerando não ser justo nem equitativo que os oficiais do exército em serviço no Ministério das Colónias sejam excluídos de tal concessão :
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, e eu promulgo, para valer como lei, o seguinte :
+
+Artigo 1.º Todos os oficiais do exército metropolitano na efectividade do serviço, prestando serviço militar nas Repartições do Ministério das Colónias ou delas dependentes, têm direito ao abgno do subsídio de renda de casa a que se refere a lei n.º 774, de 18 de Agosto de 1917, desde a data da publicação da referida lei.
+
+Art. 2.º No actual ano económico serão pagos estes subsídios pelas sobras dos artigos da tabela de despesa por onde os aludidos oficiais percebem os seus vencimentos.
+
+Art, 3.º Fica revogada a legislação em contrário.
+
+O Ministro das Colónias o faça publicar. Paças do Govêrno da República, 28 de Fevereiro de 1918. — Sidónio Pais — Antônio Maria de Azevedo Machado Santos — Alberto de Moura Pinto — A... S... Piegas — A... Aresta Branco— Francisco Xavier Esteves — João Tamagnini de Sousa Barbosa — José Alfredo Mendes de Magalhites — José Feliciano da Costa Júnior.

@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1939-1919-366257
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1939-1919-366257
+  content_url: https://files.diariodarepublica.pt/1s/1919/08/15400/18591859.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:41:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7cbd2735f4812803a2af87dc9931460167d2b5bc09c018f816481b10d76a45ee
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:41:08Z'
+  checked_at: '2026-12-23T19:04:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1939
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/08/15400/18591859.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/08/15400/18591859.pdf)
+
+Atendendo ao que representou A... T... A..., em representação de sua filha menor F... R... A..., pedindo que fósse pôsto em praça o domínio útil de um prazo. constituído por uma terra de semeadura, no sítio de Belver, limite da vila das Caldas da Rainha, confrontando do norte, sul, poente e nascente com caminhos, de que 6 possuldor o Hospital do D. L... e senhoria directa a mesma menor: .
+
+Ouvidas as estações oficiais:
+
+Manda q Govêrno da República Portuguesa, pelo Ministro do Trabalho, que seja autorizada a referida alienacão, nos termos das leis especiais de desamortização, devendo porêm condicionar-se a venda com as seguintes elánsulas, que constarão do anúncio respectivo:
+
+1.º Que o hospital fica com direito a continuar, no terreno a vender, à exploração e condução subterrânea de água pela forma que julgar mais conveniente para se captar e juntar à que de ali se abastece agora; 6
+
+2.º A proceder aos trabalhos necessários para a conservação das, galerias subterrâneas, que estão abertas.
+
+Paços do Govêrno da República, 4 de Agosto de 1919. — O Ministro do Trabalho, .José Domingues dos Santos.
+
+e LL L... LD DSL S... DDD SDS D... LS

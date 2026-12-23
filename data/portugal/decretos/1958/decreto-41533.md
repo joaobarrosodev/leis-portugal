@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/41533-1958-304334
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/41533-1958-304334
+  content_url: https://files.diariodarepublica.pt/1s/1958/02/03300/00790079.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:11:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 46375ea8ba1023e126ac669ff09b84d5c59aa55d0a31cb23c82d76cd9e137a0d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -86,18 +90,36 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:11:33Z'
+  checked_at: '2026-12-23T19:04:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 41533
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/02/03300/00790079.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/02/03300/00790079.pdf)
+
+Nos termos dos n.º 1 e 2 da base vu da Lei n.º 2082, de 4 de Junho de 1956, e do n.º 1 e & único do artigo 1.º do Decreto n.º 41 035, de 20 de Março de 1957, e ao abrigo do n.º 1 da base vim daquela lei e do n.º 2 do artigo 2.º do referido decreto, considera o Governo conveniente a criação de uma região de turismo com o centro na serra do Marão e compreendendo a área que engloba os concelhos de Amarante, Baião, Celorico de Basto, Marco de Canaveses, Mesão Frio, M... B... V... R....
+
+À criação da região foi pedida pelas câmaras municipais interessadas, tendo merecido parecer favorável do Conselho Nacional de Turismo.
+
+Nestes termos: |
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo único. É criada a região de turismo da serra do Marão, constituída pela área.dos concelhos de Amarante, Baião, Celorico de Basto, Marco de Canaveses, Mesão Frio, M... B... V... R....
+
+§ único. À região de turismo da serra do Marão terá à sua sede administrativa em Vila Real.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 19 de Fevereiro de 1958. — FraNcISCO HiGINO CraAvEIRO LOPES — António de Oliveira Salazar — Marcello Caetano — António Manuel Pinto Barbosa.

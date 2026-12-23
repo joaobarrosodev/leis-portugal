@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1412-1918-170572
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1412-1918-170572
+  content_url: https://files.diariodarepublica.pt/1s/1918/06/14000/09640964.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:59:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 27c5ddec84e1278548c8e5cfcb9d17926f91508f9ab92c10ade26fd7ee720c8b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,90 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:59:16Z'
+  checked_at: '2026-12-23T19:05:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1412
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/06/14000/09640964.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/06/14000/09640964.pdf)
+
+Manda o Govêrno da República Portugussa, pelo Secretário de Estado da,Marinha, que a canhoneira Mandovi passe ao estado de completo armamento, com a lotação que faz parte desta portaria, e baixa assinada pelo vice-almirante Major General da Armada.
+
+Paços do Govêrno da República, 21 de Junho de 1918. — O Secretário de Estado da Marinha, José Carlos da Maia.
+
+Lotação da canhoneira Mandovi a que se refere a portaria desta data
+
+Estado maior
+
+Comandante, capitão-tenente ou primeiro tenente. . Imediato, primeiro ou segundo eenente. Rr Segundo tenente ou guarda-marinha maduinista .
+
+Segundo tenente on guarda-marinha da administracão naval +... cc. e.
+
+Praças da armada
+
+1.º Brigada
+
+Primeiro ou segundo sargento artilheiro . ..... 1 Primeiros artilheiros. . ....ccccccc.. 6 Segundos artilheiros ......ccccc.. 5
+
+2.º Brigada
+
+Primeiros sargentos condutores de máquinas . ..
+
+Segundo sargento condutor de míquinas . +...
+
+“Cabo fogueiro .....cclcllcl cu.
+
+Primeiros fogueiros . . .. cc. . OS pai há O CGU -Segundos fogueiros . . .. lc lc.
+
+Chegadores . ....cccclcl cs
+
+3.º Brigada
+
+Primeiro on segundo sargento de manobra. . ..
+
+Cabos marinheiros . ....ccccccc...
+
+Primeiros marinheiros. '. . .... cc...
+
+Segundos marinheiros. . . ...ccccc cs
+
+Primeiros ou segundos grumetes . ....... bed Segundos marinheiros T. S. . ......c.c..
+
+“Telegrafista . ....ccccec ct,
+
+4º Brigada
+
+Primeiro torpedeiro electricista . . ......
+
+Segundos torpedeiros electricistas. +... ...
+
+5.º Brigada
+
+Primeiro ou segundo sargento do S. G. . ....
+
+Primeiro ou segundo sargento artífice, carpinteiro
+
+Primeiro ou segundo sargento enfermeiro. . ...
+
+Despenseiro de 1.º classe . .....c0.c... jpai pi ps pa ps fi Fa Primeiro cozinheiro . . . 2.22 lclccso
+
+Segundo cozinheiro . . . ....ccc cc.
+
+Criado de câmara.
+
+P.... .......
+
+Total. .. cc cu Ta -Majoria General da Armada, 21 de Junho de 1918. — O Major General da Armada, A... A... C... F....
+
+SECRETARIA DE ESTADO DA INSTRUÇÃO PÚBLICA

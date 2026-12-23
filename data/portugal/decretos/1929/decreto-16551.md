@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/16551-1929-358328
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/16551-1929-358328
+  content_url: https://files.diariodarepublica.pt/1s/1929/03/04900/05940594.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:15:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8b2c37bf9464787e8928d9517805fc4f7e81e07a8be130daab4284a71ec3db71
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:15:15Z'
+  checked_at: '2026-12-23T19:04:55Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 16551
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/03/04900/05940594.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/03/04900/05940594.pdf)
+
+Quando se criaram os serviços de radiologia nos hos-Pitais civis, não havia dinda conhecimento do perigo a que se sujeitavam as pessoas que lidavam com osraios X, e, conhecido mais tarde, por muitos anos foram insufi- | cientes os meios de defesa, só recentemento mais eficazes. .
+
+À acção prolongada dugnele agente fisico determina não só perturbações de ordem geral como ainda mais especialmente o aparecimento de lesões locais, radiodermite e outras, cujas consegiências são por vezes a origem de graves mutilações.
+
+O ajudante técnico de radiologia B... F..., que, desde 'o início, há mais de trinta anos, com uma assiduidade invulgar, vem exercendo as suas funções com o maior zêlo e competência, encontra-se sofrendo de Tadiodermite, eujos efeitos vão sucessivamente progredindo.
+
+Não deve o Estado negar recompensa condigna a quem no trabalho constante se sacrificou em prol da Humanidade; pelo que, |
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 do Novembro 'de 1926, por fôrça. do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições :
+
+Hei por bem decretar 0 seguinto:
+
+Artigo 1.º É concedida ao ajudante tecnico de radiologia B... F..., a contar de 1 de Janciro do corrente ano,, além dos seus vencimentos, emquanto vivo fôr e qualquer que seja a situação cm que se encontre, a subvenção mensal de +004.
+
+- Art. 2.º Esta subvenção será paga por conta da re-. ceita criada pelo artigo 1.º do decreto n.º 16:225, de 8 de Dezembro de 1928.
+
+Art. 3.º A Direcção dos Hospitais Civis do Lisboa fica desde já autorizada a proceder à organização do respectivo orçamento suplementar.
+
+Art. 4.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o. conhecimento e execução do presente decreto cem fôrça. de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 1 de Março de 1929. — A... Ós-CAR DE F... CARMONA — José Vicente de Freitas — Mário de Figueiredo — Antônio de Oliveira Salazar — Jilio Ernesto de Morais Sarmento — Anibal de Mesquita Guimarães — Manuel Carlos Quintão Meireles — José Bacelar Bebiano — Gustavo Cordeiro Ramos —. Pedro de Castro Pinto Bravo.
+
+CRESC DDD TODOS

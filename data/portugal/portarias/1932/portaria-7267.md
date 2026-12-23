@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7267-1932-522443
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7267-1932-522443
+  content_url: https://files.diariodarepublica.pt/1s/1932/01/01500/01530153.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:07:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d2748ebd5b0b6f7c3e9a7de79e64b2cf0ac9fe72944d39898eaeb5203dfd289c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:07:17Z'
+  checked_at: '2026-12-23T19:05:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7267
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/01/01500/01530153.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/01/01500/01530153.pdf)
+
+Atendendo à representação das comissões administrativas das Juntas de Freguesia de Barreiros, Cavernãis, Cepões e Côta, do concelho de Viseu, e a que a povoação de Cavernãis tom uma melhor situação para sode de um lugar de notário do que a de 8. Pedro do France, e tendo-se em vista as necessidades e comodidades dos povos: manda o Govêrno da República Portuguesa, pelo Ministro da Justiça e dos Cultos, nos termos do 8 2.º do artigo 273.º do Código do Notariado, que a sede do lugar de notário que actualmente é em S. Podro de France, do concelho de Viseu, seja transferida para a povoação de Cavernãis, do mesmo concelho.
+
+Paços do Govêrno da República, 19 de Janeiro de 1932. —O Ministro da Justiça e dos Cultos, José de Almeida Eusébio,

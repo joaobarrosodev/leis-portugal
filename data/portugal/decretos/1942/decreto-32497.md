@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/32497-1942-341595
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/32497-1942-341595
+  content_url: https://files.diariodarepublica.pt/1s/1942/12/28700/15251525.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:44:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f7eefe5404ace7a1fa14743fa1a2ffc1805b1587232175f95258b3340e076d31
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:44:57Z'
+  checked_at: '2026-12-23T19:05:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 32497
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/12/28700/15251525.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/12/28700/15251525.pdf)
+
+Com fundamento nas disposições do artigo 2.º do decreto-lei n.º 24:914, de 10 de Janeiro de 1935, mediante proposta aprovada pelo Ministro das Finanças, nos termos do mesmo artigo;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta c eu promulgo o seguinte:
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor do Ministério dos Negócios Estrangeiros, um crédito especial da quantia de 500.000$, destinado a reforcar a verba inscrita no orçamento do segundo dos mencionados Ministórios no n.º 2) do artigo 22.º do capítulo 3.º em vigor no corrente ano económico, e consignada à «Despesas de representação do Ministério dos Negócios Estrangeiros ocasionadas pelas relações internacionais, a pagar no País».
+
+Art. 2.º É anulada a quantia de 500.000$ na verba do orçamento do Ministério das Finanças inscrita no n.º 2), do artigo 7.º do capítulo 1.º
+
+Art. 3.º Ê... decreto entra imediatamente em vigor. isto cródito foi registado na Direcção Geral da Contabilidade: Pública o a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas, como preceitua o § único do artigo 36.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços «lo Govêrno da República, 12 de Dezembro de 1942. — ANTÓNIO ÓSCAR DE Fragoso CARMONA — Á... O...: S... — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — J... P... C... Leite — Manuel Qrtins de Bettencourt — Duarte Pacheco — Francisco José Caeiro — Mário de Figueiredo — Rafael da Silva Neves Duque.
+
+DOGODOVOVOOGOD000000HD000G090000000000000000G00€

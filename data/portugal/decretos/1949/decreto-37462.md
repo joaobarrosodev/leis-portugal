@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/37462-1949-261101
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/37462-1949-261101
+  content_url: https://files.diariodarepublica.pt/1s/1949/07/14300/04770477.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:15:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: aedbfd1d958ac89106c186499cef22a32d2f145ecdf4162d6ad66f8c9df9221b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:15:41Z'
+  checked_at: '2026-12-23T19:05:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 37462
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/07/14300/04770477.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/07/14300/04770477.pdf)
+
+A Junta de Freguesia de Padroso, concelho de Arcos de Valdevez, requereu ao Governo o reconhecimento da utilidade pública e urgência da expropriaçãoíde um terreno necessário para a construção de uma escola do Plano dos Centenários, no lugar de Q..., da referida freguesia.
+
+O processo, organizado e instruído com rigorosa observância das disposições legais que regulam o assunto, mereceu os pareceres favoráveis do Conselho Superior de Obras Públicas e do Ministro da Justiça e o Conselho de Ministros deu deferimento à pretensão, ao abrigo do disposto no artigo 2.º do Decreto com força de lei n.º 17:508, de 22 de Outubro de 1929, por seu despacho de 29 de Junho último.
+
+* Nestes termos:
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizada a Junta de Freguesia de Padroso, concelho de Arcos de Valdevez, a expropriar, per utilidade pública urgente, ao abrigo das disposições do Decreto com força de lei n.º 17:508, de 22 de Outubro de 1929, com destino à construção de uma escola do Plano dos Centenários, uma parcela de terreno com a superfície de 1:050 metros quadrados, escolhida para o efeito pelos peritos da Direcção-Geral dos Edifícios e Monumentos Nacionais, a destacar da propriedade denominada Leira da Longa, situada no lugar de Quintães, da referida freguesia, pertencente a J... (G... e sua mulher, F... R... C... G..., residentes no ..., que se encontra inscrita na respectiva matriz predial rústica sob o artigo 1:198 e é omissa na conservatória do registo predial, com as seguintes confrontações : do norte, com caminho público; do sul e nascente, com C... F..., e, do poente, com M... R... G....
+
+Art. 2.º As obras deverio ser iniciadas dentro do prazo de três meses, contados da data em que a entidade expropriante entrar na posse efectiva da parcela a expropriar e a sua duração não excederá um ano, a contar da data em que tiverem começado.
+
+Publique-se e cumpra-se como nele se contém.
+
+Pagos do Governo da República, 2 de Julho de 1949. — António Oscar DE FRAGoso CARMONA — Á... O... Salazar.

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/15660-1928-590136
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/15660-1928-590136
+  content_url: https://files.diariodarepublica.pt/1s/1928/06/14800/14371437.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:35:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ae9f7f219ee665b082d21bb0b54a21962a2ea33ca1a2538d89b08094a2e1ffe8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:35:50Z'
+  checked_at: '2026-12-23T19:04:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 15660
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/06/14800/14371437.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/06/14800/14371437.pdf)
+
+“Considerando que se torna absolutamente necessário que a Comissão Central de Viticultura tenha sob a sua alçada eficazes elementos de fiscalização para fazer cumprir o disposto nos decretos n.º* 12:214, 15:313, 15:492 e 15:524;
+
+Considerando que da garantia de origem e genuinidade e da boa qualidade dos nossos vinhos comuns licorosos e espumosos, quer para consumo no País, quer especialmente para exportação, depende o seu crédito e assim a sua expansão comercial;
+
+Considerando que as diferentes regiões vinícolas demarcadas, entre elas a dos vinhos generosos do Douro, têm diplomas e regulamentos cspeciais que garantem a origem, genuinidade e boa qualidado dos seus produtos ;
+
+Considerando que se torna também indispensável dar a maior garantia de genuinidade e do boa qualidade às aguardentes vinicas, porque do sen emprêgo no fabrico c preparo dos vinhos, principalmente generosos, como os do Pôrto, dependo a sua conservação e desenvolvimento das suas apreciáveis qualidades;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º.12:740, de 26 de Novembro de 1926, sob proposta do Ministro da Agricultura:
+
+Hei por bem decretar:
+
+Artigo 1.º O chefe de repartição do quadro adido J... S... C... J... passa a prestar servigo na Comissão Central de Viticultura, à qual fica exclusivamente subordinado.
+
+8 1.º Os serviços que estavam a cargo daquele funcionário serio desempenhados, até a reorganização da fiscalização dos produtos agricolas, pelo cheie de repartição do quadro adido A... A... L... D....
+
+8 2.º O chefe de repartição a que so refere êste artigo escolhorá um número de agentes da fiscalização dos produtos agrícolas, não superior a vinte, o que, constituindo uma brigada, exercerá a sua acção sob as ordens do mesmo funcionário o indicações da Comissão Central do Viticultura.
+
+§ 3.º O pessoal a quo so refere êste artigo seri nomeado pelo Ministro da Agricultura sob proposta da Comissão Central de Vitienltura, ficando-lho garantidos os direitos e regalias a que legalmente tenha direito.
+
+Art. 2.º As despesas de vencimento, de ajudas de custo o dc transporte, bem como as de expediente, impressos e telegramas, ou quaisquer outras necessárias e legais, continuam a sor abonadas pela Bólsa Agricola.
+
+Art. 3.º O conselho de administração da Bolsa Agrícola providenciará imediatamente para que tenha a devida instalação o pessoal de fiscalização a que so refere este decreto. :
+
+Art, 4.º P... revogada a legislação em contrário.
+
+O Ministro da Agricultura assim o tenha entendido e faça oxecutar. Paços do Govârno da Ropública, 28 de Junho de 1928. — Axtóxio Óscar DE Fragoso Cax-MoNA — Joaquim Nunes Mexia,

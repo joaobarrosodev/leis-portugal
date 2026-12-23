@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/42214-1959-585838
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/42214-1959-585838
+  content_url: https://files.diariodarepublica.pt/1s/1959/04/08500/03890390.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:24:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9cc45efa5d8d2663b8220bf9b15c0a2e94fd9d2213c5296036d749d744a997ee
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -93,18 +97,52 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:24:54Z'
+  checked_at: '2026-12-23T19:05:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 42214
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/04/08500/03890390.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/04/08500/03890390.pdf)
+
+Servidão militar da zona das instalações de M... G... V...-se que, para a execução de instalações previstas no plano de defesa nacional, se torna necessário estabelecer o regime de servidão militar na área de terreno do distrito de Setúbal a seguir definida e referenciada na carta n.º 453, escala 1/25 000, dos Serviços Cartográficos do Exército;
+
+Tendo em vista o que dispõe a Lei n.º 2078, de 11 de Julho de 1955; o
+
+Usando da faculdade conferida pelo n.º 8.º do artigo: 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º A zona a seguir delimitada, situada no distrito de Setúbal, concelhos de Almada e Sesimbra, fica sujeita a servidão militar, nos termos do artigo 1.º e do:§ único do artigo 6.º da Lei n.º 2078, de 11 de Julho de 1955.
+
+Art. 2.º À área sobre que incide a servidão militar fica assim delimitada: cruzamento das estradas nacionais n.º 378 e 377 em M... G..., estrada nacional n.º 877 até ao ramal para Apostiça; alinhamentos: cruzamento com o ramal para Apostiça-Pedras Negras A-“L... M...-cruzamento de caminhos a. noroeste da Fonte do Arneiro-ponto de coordenadas (115-179) quilómetro 10 da estrada nacional n.º 378-“estrada nacional n.º 377 até M... G....
+
+Art. 3.º Na área delimitada no artigo 2.º e nostermos do artigo 13.º da Lei n.º 2078 é proibida a execução, sem licença da autoridade militar compe-., tente, dos trabalhos e actividades seguintes:
+
+a) Construções de qualquer natureza, mesme que sejam enterradas, subterrâneas ou aquáticas;
+
+b) Alterações de qualquer forma, por meio de escavações e aterros, do relevo e da configuração do solo;
+
+c) Depósitos permanentes ou temporários de materiais explosivos ou inflamáveis;
+
+d) Trabalhos de levantamento fotográfico, topográfico ou hidrográfico; .
+
+e) Outros trabalhos ou actividades que possam inequivocamente prejudicar à segurança das instalações militares.
+
+§ único. A proibição esarada neste artigo não abrange as obras de conservação de edifícios.
+
+Art. 4.º Compete ao Ministério da Marinha, pela Superintendência dos Serviços da Armada, ouvido O Estado-Maior da Armada, a concessão das licenças. a que se refere o artigo 3.º o
+
+Art. 5.º Das decisões tomadas ao abrigo do artigo 4.º poderão os interessados recorrer para o Ministro da Defesa Nacional.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 15 de Abril de 1959. — Américo Deus Roprigues THomaz — António de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — Arnaldo Schulz — João de Matos “Antunes Varela — António Manuel Pinto Barbosa — Afonso Magalhães de Almeida Fernandes — Fernando Quintanilha Mendonça Dias — Eduardo de Arantes e Oliveira. .

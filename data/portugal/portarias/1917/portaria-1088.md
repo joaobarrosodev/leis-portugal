@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1088-1917-497650
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1088-1917-497650
+  content_url: https://files.diariodarepublica.pt/1s/1917/09/15700/08340834.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:56:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 07b33f61f0ac6866c04eddb0eb49ce586394e3a13e9b957ddcb2fd1fcb1f61e3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,54 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:56:58Z'
+  checked_at: '2026-12-23T19:05:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1088
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/09/15700/08340834.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/09/15700/08340834.pdf)
+
+Tendo sido por decreto de 13 de Junho último criada a 32.º Secção Agricola, com sede em Nelas, e consequentemente alteradas as áreas que compõem a 10.º é 11.2 Secção Agrícola, com sedes respectivamente om Lamego é Viseu, e havendo a experiência evidenciado a . conveniência de aperfeiçoar e rectificar a divisão regional das mencionadas secções, mandada adoptar pela portaria n.º 71, de 21 de Novembro de 1913;
+
+Tomando em consideração a proposta da Direcção dos Serviços Agrícolas do Norte, ouvido o respectivo Conselho Técnico ; :
+
+“Tendo em vista o disposto no artigo 61.º da lei n.º 26, de 9 de Julho de 1913: : - Manda o Govêrno da República Portuguesa, pelo Ministro do Fomento, que, para os efeitos do artigos 62.º e 147.º da mesma lei, seja modificada a citada divisão regional, adoptando-se a seguinte para as 10.º, 11.º e 32.º Secções Agrícolas:
+
+186." Região
+
+Lamego (sede) — compreendendo os concelhos de - Armamar, Lamego, Resende, Sinfães e Tarouca.
+
+17.º Região
+
+Moimenta da Beira (sede) — compreendendo os concelhos de Moimenta da Beira, Penedono, 8. João da Pesqueira, Sernancelhe e Tabuiço.
+
+18.º Região
+
+Castro Daire (sede) — compreendendo os concelhos de Castro Daire, O... de Frades, 8. P... S... V....
+
+19.º Região ,
+
+Viseu (sede) — compreendendo os concelhos de Vila
+
+Nova de Paiva e Viseu.
+
+19.4 Região
+
+Santa Comba Dão (sede) — compreendendo os concelhos de Mortágua, Santa Comba Dão e Tondela.
+
+19.--B Região
+
+“Nelas (sede) - compreendendo os concelhos de Carregal do Sal, Mangualde, Nelas, Ponalva e Sátão.
+
+Paços do Govêrno da República, 13 de Setembro de 1917. — O Ministro do Fomento, Herculano Jorge Galhardo. ADO

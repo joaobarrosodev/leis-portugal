@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1550-1915-287664
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1550-1915-287664
+  content_url: https://files.diariodarepublica.pt/1s/1915/05/08800/04130413.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:48:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 00b172ec755330cdbb76f38b9733cf61dffcd3f3114b0fe0ccf47caa70fb207a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:48:54Z'
+  checked_at: '2026-12-23T19:04:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1550
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/05/08800/04130413.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/05/08800/04130413.pdf)
+
+- Sendo-me presente a consulta do Supremo Tribunal Administrativo, acêrca do recurso n.º 12:975, em que é recorrente a Câmara Municipal do -Pôrto, recorrida a Companhia Carris de Ferro da mesma cidade, sociedade anônima de responsabilidade limitadá, e de que foi relator, o vogal efectivo, Dr. João Marques Vidal.
+
+Da sentença do auditor administrativo do distrito do Porto, que julgou procedente o provada a reclamação da. Companhia Carris de Ferro contra as deliberações da Câmara Municipal da mesma cidade, de 7 e 14 de Março de 1907, que anulou, vem oportunamente interposto por esta o presente récurso. .
+
+O presidente interino da Câmara Municipal, ora recortente, não se mostrou autorizado por deliberação da referida- Câmara .a seguir c interpôr o presente recurso.
+
+Vistas as alegações: da recorrente e da recorrida, ouvido o Ministério Público e tudo ponderado:
+
+Considerando que aos. tribunais cumpre, cm primeiro lugar, certificar-se da legitimidade das partes;
+
+Considerando que os presidentes das câmaras não tem legitimidade nem competência para as representar em juízo, nem para, em nome delas, recorrer das decisões, dos tribunais, sem quo preceda deliberação da mesma câmara que os autorize, como eram expressos os artigos 51.º, n.º 11.º, e 62.º, § 1.º, n.º 4.º, do Código Admiposto o presente recurso;
+
+Considerando que, provando-se as deliberações dos cor-Pos o corporações administrativas pelas respectivas actas, aos autos não se juntou certidão do.qualquer deliberação que tivesse autorizado o presidente da Câmara Municipal do Pôrto a recorrer: da sentença, de H. ... do auditor administrativo, procedendo assim a ilegitimidade alégada pela Companhia recorrida:
+
+Hei por bem, sób proposta do Ministro do Interior, e conformando-me com a consulta do Supremo Tribunal Administrativo, decretar a rejoição do presente recurso por ter sido interposto por pessoa ilegítima.
+
+O Ministro do Intorior assim o faça imprimir, publicar e correr. Dado nos Paços do Govêrno da República, o publicado em 5 de Maio de 1915. — Manuel de Arriaga — Pedro. Gomes Teixeira.

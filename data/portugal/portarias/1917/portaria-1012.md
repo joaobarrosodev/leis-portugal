@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1012-1917-500067
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1012-1917-500067
+  content_url: https://files.diariodarepublica.pt/1s/1917/07/10900/05130513.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:58:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b3a9b4a0200315c17c1c877b2dde3e4df0e59085c8a2620d05f5c0cf7d17365f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:58:11Z'
+  checked_at: '2026-12-23T19:05:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1012
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/07/10900/05130513.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/07/10900/05130513.pdf)
+
+Sendo de urgento necessidade providenciar quanto ao destino que deve dar-se a diferentes objectos do culto pertencentes à extinta Colegiada de Nossa S... O..., de Guimarães e que, alêm do seu valor real, o tem também artístico e histórico;
+
+tral do execução da lei de 20 de Abril de 191] eo Con selho de Arte e Arqueologia da 3.º Circunscrição ;
+
+E havendo naquela cidade um Museu Regional (da Sociédade de M... S...) que, embora seja particalar, satisfaz perfeitamente ao preceituado- no artigo 76.º da citada lei, e onde já se encontram condignamente expostos os elementos até agora coligidos do patrimônio artístico da região:
+
+Manda o Govêrno da República, pelo Ministro da, Justiça e dos Cultos:
+
+1.º Que seja nomeada uma comissão incumbida de seleccionar os objectos de valor artístico e histórico da mencionada Colegiada extinta e da sua colocação no Museu da Sociedade de M... S... ;
+
+2.º Que essa comissão seja composta do presidente do Senado Municipal, que a ela presidirá, do director do aludido Museu, do advogado e antigo Deputado bacharel E... A..., de um vogal do Conselho de Arte e Arqueologia, por êste escolhido, e do presidente da Comissão de Administração dos Bens das Igrejas no concelho de Guimarães; .
+
+3.º Que de todos os objectos seleccionados e transferidos para o Museu se faça um inventário em duplicado, devendo ser um dos exemplares enviado à Comissão Central acima mencionada, para ser arquivado juntamente com o arrolamento;
+
+4.º Que a comissão encarregada de escolher os objectos do culto de que se trata só dará por finda a sua missão quando haja sido levada a efeito a colocação é exposição dos objectos seleccionados, como fôr mais conveniente, e em condições de completa segurança;
+
+5.º Esta cedência é feita a titulo de depósito, porque êsses objectos são pertença do Estado, e sôbre êles ficará superintendendo superiormente o Conselho de Arte e Arqueologia da 3.º Circunscrição.
+
+Paços do Govêrno da República, 6 de Julho de 1917. — O Ministro da Justiça e dos Cultos, Alexandre Braga.

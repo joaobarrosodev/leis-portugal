@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7401-1921-360540
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7401-1921-360540
+  content_url: https://files.diariodarepublica.pt/1s/1921/03/05900/03430343.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:20:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 71c70af8f68ddc1bba19dc78b45338718940d839959b4be550d9cfa502bdc159
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:20:14Z'
+  checked_at: '2026-12-23T19:04:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7401
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/03/05900/03430343.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/03/05900/03430343.pdf)
+
+Com fundamento no artigo 6.º da lei n.º 1:122, de 27 de Fevereiro último, tendo ouvido o Conselho de Miaistros, e sob proposta do Ministro da Justiça e dos Cultos: hei por bem decretar que a dotação do orçamento do Ministério da Justiça e dos Cultos, proposta para o corrente ano econômico de 1920-1921, seja acrescida da importância de 32.9564570, no que respeita aos encargos de Julho de 1920 a Março corrente na despesa ordinária, sendo 5.851$76 para reforçar a verba consignada no capítulo 4.º, artigo 10.º, «Diversas despesas da Inspeccão do Registo Civil»; 6.480$ para ocorrer à satisfação dos vencimentos do pessoal do Tribunal Especial, criado pela lei n.º 969, de 11 de Maio de 1920, a inscrever no capítulo 5.º, artigo 11.º, «Vencimentos do pessoal dos quadros dos serviços de justiça», e 20.024$94 para reforçar a dotação consignada no capitulo 8.º, artigo 28.º, com aplicação a material e diversas despesas do Instituto de Medicina Legal de Lisboa.
+
+Estes reforços tornaram-se indispensáveis para que se execute a citada lei n.º 969, e bem assim para manter a regularidade dos serviços públicos devido ao agravamento sempre crescente dos encargos que incidem na execução dos mesmos serviços.
+
+O Presidente do Ministério e os Ministros de todas as Repartições assim o tenham entendido e façam executar. A... J... DE A... — Bernardino Luis Machado Guimarães — Artur Alberto Camacho Lopes Cardoso — António Maria da Silva — Álvaro Xavier de Castro — Fernando Brederode — Domingos Leite Pereira — António Joaquim Ferreira da Fonseca — Antório de Paiva Gomes — Júlio do Patrocinio Martins — José Domingues dos Santos.

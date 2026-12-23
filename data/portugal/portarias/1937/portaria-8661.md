@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8661-1937-418585
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8661-1937-418585
+  content_url: https://files.diariodarepublica.pt/1s/1937/03/06800/02760276.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:15:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 97b19f7f2d2c2f0eafd9e4cee97655baab297c5fb3b5b18f40f2062b0de90168
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:15:42Z'
+  checked_at: '2026-12-23T19:05:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8661
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/03/06800/02760276.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/03/06800/02760276.pdf)
+
+Atendendo a que, quanto ao dia 27 do corrente mês, se verificam as mesmas circunstâncias que determinaram o Govêrno a publicar as portarias n.º 7:252, 8:915 e 8:580, respectivamento de 19 de Dezembro de 1931 e de 16 o 22 de Dezembro de 1936: manda o Govêrno da República Portuguesa, pelo À Ministro da Justiça, que as repartições ondo têm lugar os protestos de letras, livrangas, chegues, oxtractos do facturas O quaisquer outros títulos que 'a lei sujeito a protesto estejam cneerradas, para êsse 'efoito, no dia 27 do corrento mês, podendo a upresentagão a protesto eujo prazo terminar nesse dia | tor lagar no dia 29 do mesmo mês.
+
+Ministério da Justiça, 23 do Março de 1937. — O Mipistro da Justiça, M... R... J....

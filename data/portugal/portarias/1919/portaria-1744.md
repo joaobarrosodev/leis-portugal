@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1744-1919-204188
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1744-1919-204188
+  content_url: https://files.diariodarepublica.pt/1s/1919/04/08000/06500651.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:23:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 98f6a8f097484f4851e6e3ebb5cde62f14ecbb29d23a38d1e4e7822bee74ce96
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:23:23Z'
+  checked_at: '2026-12-23T19:05:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1744
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/04/08000/06500651.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/04/08000/06500651.pdf)
+
+Atendendo a que as Escolas Normais Superiores preparando professores para as Escolas Normais Primárias — o assim tambêm, embora indirectamente, para as escolas primárias — para as Escolas Primárias Superiores e para os Liceus, devem ser centros do alta cultura pedagógica e acrisolado patriotismo, devendo corresponder dum modo tam perfeito quanto possível às necessidades do presente e às aspirações do futuro ; . * Considerando que na organização das Escolas Normais Superiores se tem quási exclusivamente atendido à preparação de alunos provindos das Faculdades de Letras e de Sciências, e destinando-se a professores das disciplinas correspondentes às suas licenciaturas em estabelecimentos de ensino oficial:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Instrução Pública, nomear uma comissão constituída pelos cidadãos:
+
+J... M... Q... V... L... A... P... S... E... I... S... A... R... T... P... A... M... S... B... M... S... C... A... G... A... L...,
+
+L... M... P... S... R... R... F... N... A... M... J... M... F... P... M... A... A... R... T... V... B... D. M... C... B... A... S... e por um representanto da Federação Académica de Lisboa, que será presidida pelo primeiro, e estudará e proporá ao Governo as medidas necessárias para que as
+
+Escolas Normais Superiores desempenhem cabalmente a vital fanção que na República lhes pertence.
+
+A comissão concretizará e distinguirá três espécies de medidas :
+
+a) Aquelas cuja realização reputa de necessidáde e não trazem aumento de despesa;
+
+b) Aquelas que reputa de imediata necessidade, mas que provocam aumento de despesa, apresentando para cada uma o orçamento aproximado ; .
+
+c) Aquelas cuja realização pode ou deve efectivar-se mais tarde, indicando quanto possível a ordem por que
+
+LIDE DIS DAP SDS ASS a EIS DDD devem ser postas em prática; de modo a constituir-se um objectivo a atingir, quer por parte das Escolas, quer por parte dos Governos da República.
+
+Para seu esclarecimento e completo desempenho do seu mandato, poderá a comissão realizar inquéritos, corresponder-se directamente com quaisquer entidades, quer oficiais, quer particulares, e requisitar um empregado ao Ministério da Instrução Pública.
+
+A fim de,não sofrerem interrupção os trabalhos da comissão, esta escolherá, de entre os seus membros, aquele que dirigirá os mesmos, nos impedimentos do seu presidente.
+
+O Director Geral do Ensino Superior provideneiará para que a comissão reúna no mais breve prazo possivel e para que os seus trabalhos prossigam com a continuidade e presteza compatível com a alta missão que lhe é confiada.
+
+Paços do Governo da República, 17 de Abril de 1919. — O Ministro da Instrução Pública, Leonardo José Coimbra.

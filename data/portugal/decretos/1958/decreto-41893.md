@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/41893-1958-337803
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/41893-1958-337803
+  content_url: https://files.diariodarepublica.pt/1s/1958/10/21600/10861086.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:37:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9c8541c1d81da72a778d1a1fa269a699f667155d4ec1d685ed20682673ad7f4e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:37:42Z'
+  checked_at: '2026-12-23T19:05:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 41893
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/10/21600/10861086.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/10/21600/10861086.pdf)
+
+Tendo o Governo-Geral de Moçambique solicitado a necessária autorização para que os serviços autónomos dos correios, telégrafos e telefones daquela província possam contrair na Caixa Económica Postal da mesma província um empréstimo de 60:000.000$, ao juro anual de 2,5 por cento e por trinta anos, destinado à ampliação das redes telefónicas automáticas de L... M... B...;
+
+Mostrando-se necessárias tais ampliações e visto o
+
+- disposto ma alínea 1) do n.º I-da base x e do n.º 1 da base rx1 da Lei Orgânica do Ultramar Português;
+
+Ouvido o Conselho Ultramarino;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 150.º da Constituição, o Ministro do Ultramar decreta e eu promulgo o seguinte:
+
+Artigo 1.º E autorizado o conselho de administração dos serviços autónomos dos correios, telégrafos e telefones da província de Moçambique a contrair na Caixa
+
+Económica Postal da mesma província um empréstimo até ao montante de 60:000.000$, destinado às obras de lwprensa NacIoNAL DE LISBOA ampliação das redes telefónicas uutomáticas de L... M... B....
+
+Art. 2.º Este empréstimo será levantado em três prestações de valor não excedente a 20:000.000$ cada uma, seudo a primeira durante o ano corrente e us outras com intervalos de três anos, vencendo cada uma delas o juro de 2,5 por cento ao ano.
+
+Art. 3.º À importância devida pelo dito empréstimo será reembolsada no prazo de trinta anos, em prestações anuais e sucessivas a partir do ano seguinte ao do terceiro e último levantamento, podendo, todavia, o governador-geral de Moçambique determinar a antecipação das amortizações sempre que 0 julgar conveniente.
+
+Art. 4.º Os encargos do empréstimo a que este diploma se refere constituem despesa obrigatória dos serviços autónomos dos correios, telégrafos e telefones da província de Moçambique, devendo anualmente ser inscritas nos orçamentos as verbas necessárias à sua liquidação.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 6 de Outubro de 1958. — Américo Deus RoprIiGuEs THomaz — Antómio de Oliveira Salazar — Vasco Lopes Alves.
+
+Para ser publicado no Boletim Oficial de Mocambique. — Vasco Lopes Alves.
+
+POVGGOGSGISSGUSSSGSGSSSSUSSGSGUSSGGSSGSOSSSGSSOS

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3517-1917-495930
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3517-1917-495930
+  content_url: https://files.diariodarepublica.pt/1s/1917/11/19100/10671068.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:37:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1758c4724d06983cff435a58da7e594fbefe4eeb0a482c9890e0341bc8a71058
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:37:54Z'
+  checked_at: '2026-12-23T19:04:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3517
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/11/19100/10671068.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/11/19100/10671068.pdf)
+
+Sob proposta do Ministro da Justiça e dos Cultos, é tendo em vista o disposto nos artigos 2:328 e seguintes do Código Civil, hei por bem decretar o seguinte: .
+
+a) O Estado cede, a título definitivo, a A... D... M..., proprietário e residente em ..., como requereu, à área sôbre que assenta o muro que separa uma propriedade do requerente de dependências do edifício da Sé daquela cidade, que é designado na planta junta ao processo pelas letras AC, e que mede 12728, da qual pagará metade, 672,15, à razão de 1860, o que perfaz b) O Estado cede tambêm, a título definitivo, ao mesmo A... D... M..., a parte do muro designada na planta junta ao processo pelas letras 4 C, já construída, com o volume de 31"3,21, da qual pagará igualmente metade, 15"2,60, à razão de 1460 por cada metro cúbico, o que perfaz 24896;
+
+e) O cessionário obriga-se a elevar de 2 metros acima da sua actual altura a parte do muro designada na planta junta ao processo pelas letras B C, no prazo máximo e improrrogável de noventa dias, a partir da data da assinatura da escritura da cessão; e a construir a parede sôbre a parte do muro designada na planta pelas letras AB, no prazo máximo e improrrogável de um ano, a partir da mesma data;
+
+d) O Estado fica com o direito de meação na parede e muro construidos e a construir, e igual direito é reconhecido ao cessionário, podendo qualquer das duas partes contratantes, cedeênte e cessionário, elevar tanto à parede como o muro, sem direito, porêm, nem um nem outro, à abertura de portas ou janelas;
+
+e) O cessionário obriga-se a desviar o pilar, que se encontra nó ponto W da planta junta ao processo, de modo a continuar encostado à parede que pretende construir, e semelhantemente o muro da varanda que deita para o quintal;
+
+f) O cessionário entregará à delegada da Comissão Central de execução da lei de 20 de Abril de 1911 no concelho de ..., a fim de pela mesma Comissão serem vendidos em hasta pública, os materiais provenientes da demolição da parte da varanda designada na planta junta ao processo pelas letras D F;
+
+9) Às despesas de escritura de cessão e quaisquer outras inerentes correm por conta do cessionário ;
+
+h) A importância por que se faz a cedência deve ser entregue à delegada da dita Comissão Central no concelho de ... no acto da assinatura da escritura;
+
+2) Na escritura da cessão outorgará por parte da mencionada Comissão Central, como representante do Estado, o presidente da Comissão de Administração dos Bens das Igrejas do concelho de ...;
+
+4) A cedência considera-se nula se o concessionário não cumprir integralmente as condições em que é feita, sem direito a restituição da importância que tem de pagar no acto da escritura.
+
+Paços do Govêrno da República, 5 de Novembro de 1917. — BernarDINO MACHADO — Alexandre Braga.

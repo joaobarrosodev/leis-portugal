@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/24325-1934-458455
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/24325-1934-458455
+  content_url: https://files.diariodarepublica.pt/1s/1934/08/18600/15001500.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:00:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a442feb5ffdbf0f597fad1fbe99108b262a81758a626da86d99104c81a6a8649
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:00:34Z'
+  checked_at: '2026-12-23T19:05:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 24325
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/08/18600/15001500.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/08/18600/15001500.pdf)
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo o seguinte: |,
+
+Artigo 1.º E cedido ao Ministério das Obras Páblicas e Comunicações, por intermédio da Junta Autônoma de Estradas, o edifício conhecido pelo nome de Casa da Confraria, sito na freguesia de Parada de Ester, coucelho de C... Daire, distrito de Viseu, a fim de ser demolido e construido o lanço de estrada nacional n.º 31-2.º, de P... E... ao Cabril, mediante a indemnização única, para os efeitos do artigo 104.º da lei de 20 de Abril de 1911, de 9.000$, que serão pagos pela Junta Autónoma de Estradas à Comissão Jurisdicional dos Bens Cultuais, directamente ou por intermédio da comissão sua delegada no concelho de Castro Daire, logo após a publicação dêste diploma. .
+
+Art. 2.º O presente decreto ficará sem efeito, não sendo devida restituíçio ou indemnização à entidade cessionária, se ao prédio cedido não fôr dada a aplicação aqui consignada.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 9 de Agosto de 1934. — Axróxio Óscar DE Fragoso CarMoNa — Manuel Rodrigues Júnior.
+
+C... E... T... C...

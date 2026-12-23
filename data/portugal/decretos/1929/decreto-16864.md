@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/16864-1929-296575
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/16864-1929-296575
+  content_url: https://files.diariodarepublica.pt/1s/1929/05/11300/12061206.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:05:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 23d798bb1cf0ceffc1fd72e6f7a3e52f3d74d155e5f794c3dc110a1cca108108
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,54 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:05:56Z'
+  checked_at: '2026-12-23T19:04:55Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 16864
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/05/11300/12061206.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/05/11300/12061206.pdf)
+
+Tendo, pelo decreto n.º 16:662, de 27 de Março de 1929, sido transforido o Instituto Médico-Pedagógico para o Ministério da Instrução Pública, e preceituando o artigo 4.º do mesmo decreto que para ocorrer às despesas com o pessoal, alimentação dos alunos, material e divorsos serão transferidas do orçamento do Ministério do Interior para o da Instrução Pública as verbas correspondentes ;
+
+Usando da faenldade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740; do 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições :
+
+Hei por bem decretar, para valer como lei, o seguinte: Artigo 1.º É transferida da verba inscrita no capítulo 6.º, artigo 59.º, do orçamento do Ministério do Interior autorizado para o ano económico de 1928-1929, sob a rubrica: «Casa P... L... — Sua participação nos lncros das lotarias (artigo 13.º do decreto n.º 12:790, de 13 de Novembro de 1926)», a quantia de 37.909$30, a fim de ocorrer ao pagamento das despesas com Os diferentes serviços do Instituto Médico-P... A... A... C... F..., que, nos termos do decreto n.º 16:662, de 27 de Março do 1929, passou à constituir dependência do Ministério da Instrução Pablica.
+
+Art. 2.º A verba transferida com aplicação às despesas fixadas no artigo 1.º do presente decreto será descrita no orçamento do Ministério da Instrução Pública autorizado para o ano económico de 1928-1929 nos termos seguintes:
+
+CAPÍTULO 3.º
+
+Instrução primária e normal
+
+' Artigo 18.º
+
+Pessoal
+
+Instituto de António Aurélio da Costa Ferreira
+
+1 professor. . cc cc BASTOS 1 facultativo +... cc cc. 652586
+
+Artigo 18.º-A
+
+Pessoal assalariado . 2... 00. 85995982
+
+Artigo 19.º
+
+Para pagamento das despesas com o custeamento do Instituto . . 25.211$76
+
+37.9095880 Art. 8.º Fica revogada a legislação em contrário. Determina-se portanto a todas as antoridades a quem o conhecimento e execução do presente decreto com fórça de lei pertencer o cumpram e façam cumprir o guardar tam inteiramente como nôle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 21 de Maio de 1929. — AnTÔNIO ÚsCAR DE Fragoso CarMoNA — José Vicente de Freitas — Mário de Figueiredo — António de Oliveira Salazar— Júlio Ernesto de Morais Sarmento — Anibal de Mesquita Guimarães — Gustavo Cordeiro Ramos — Pedro de Castro Pinto Bravo. CO SDS
+
+N... DA AGRICULTURA

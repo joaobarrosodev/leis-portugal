@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1198-1918-240413
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1198-1918-240413
+  content_url: https://files.diariodarepublica.pt/1s/1918/01/00600/00160016.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:51:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2c2b6413db928cb4b973c14780f76184b6dea3b1b7938da5dce7011859fd41f0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:51:25Z'
+  checked_at: '2026-12-23T19:05:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1198
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/01/00600/00160016.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/01/00600/00160016.pdf)
+
+Atendendo ao pedido feito pelo proprietário F... P... S... para construir uma casa em terreno adquirido à Companhia dos Caminhos de Ferro Portugueses da Beira Alta e confinante com o pátio da estação da sua linha em Fornos de Algodres :
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Comércio, conformando-se com o parecer do Conselho Superior de Obras Públicas, quo o mencionado terreno seja declarado sobrante, e que na edificação projectada não seja permitida a abertura de portas na fachada para o pátio da estação, reservando o Govêrno o direito a quaisquer obras de interêss6 geral no referido pátio, sem que qualquer indemnização seja devida ao mencionado proprietário.
+
+Paços do Govêrno da República, 4 de Janeiro de 1918. — O Ministro do Comércio, Francisco Xavier Esteves.
+
+p Para o Director Fiscal de Exploração de Caminhos de erro.
+
+P... PP IPA A Da

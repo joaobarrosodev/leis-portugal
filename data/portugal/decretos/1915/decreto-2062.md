@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2062-1915-418010
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2062-1915-418010
+  content_url: https://files.diariodarepublica.pt/1s/1915/11/23700/12771277.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:17:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d321dbdba0487205783b892c00c4aa9baf31e450c162178484e52354020d8002
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:17:26Z'
+  checked_at: '2026-12-23T19:04:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2062
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/11/23700/12771277.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/11/23700/12771277.pdf)
+
+Atendendo ao que representou o governador geral da provincia de Moçambique sôbre a conveniência de se conceder amnistia a todos os delitos de imprensa praticados na mesma província, é que principalmente derivaram do combate contra a ditadura que teve epílogo cm 14 de Maio do, corrente ano: .
+
+Hei por bem, sob proposta do Ministro das Colónias, tendo ouvido o Conselho de Ministros; c usando da faculdade que me confere o artigo 87.º da Constituição Politica da República Portuguesa, decretar o seguinte :
+
+Artigo 1.º | concedida amnistia a todos os delitos de imprensa, praticados na província de Moçambique até à data do presente decreto. .
+
+Art. 2.º Os processos instaurados pelos delitos de que trata O artigo antecedente ficam de nenhum efeito e os réus que estiverem presos serão imediatamente soltos.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+O Ministro das Colônias assim o tenha entendido-e faça executar. Dado nos Pagos do Govêrno “da República “em 15, e publicado em 18 de Novembro de 1915. -— Bernardino Machado —“Alfredo Rodrigues Cuspur.

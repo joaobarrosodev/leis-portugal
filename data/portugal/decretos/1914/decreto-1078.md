@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1078-1914-485470
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1078-1914-485470
+  content_url: https://files.diariodarepublica.pt/1s/1914/11/21800/12781278.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:27:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b623ac11fa95a8743bda9a96d00f63d2f2708a820e9049ce23bdf3c63f2ad71c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:27:57Z'
+  checked_at: '2026-12-23T19:04:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1078
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/11/21800/12781278.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/11/21800/12781278.pdf)
+
+Atendendo ao que me representou a gerência da Sociedade Artística do Teatro Nacional «Almeida Garrett» ;
+
+Considerando .a evidente crise e a anormalidade com que se apresenta a actual época teatral:
+
+Convindo fazer colaborar na exploração artística do Teatro Nacional elementos de reconhecido mérito, mas, estranhos à sociedade dêsse teatro, tornando possivel a renovação do seu repertório e permitindo à administração do teatro dispensar, em determinadas circunstâncias e transitóriamente, os artistas societários de que não careça:
+
+Ouvido, nos termos da lei, o comissário do Govêrno, junto do teatro; :
+
+Hei por bem, sob proposta do Ministro de Instrução Pública, decretar o seguinte:
+
+* Artigo 1.º É o Govêrno autorizado a permitir no Teatro Nacional «Almeida Garrett», sob parecer favorável “do comissário do Govêrno, junto do mesmo teatro, a representação de artistas estranhos aos seus quadros.
+
+Art. 2.º Durante a época de 1914-1915 o Ministro de Instrução Pública, ouvido o comissário do Govêrno, junto do Teatro Nacional «Almeida Garrett», poderá permitir que quaisquer societários, à seu requerimento, e sob proposta do gerente, sejam transitóriamente dispensados de serviço do teatro, podendo nesse caso, e só nele, tomar parte em outros espectáculos em teatros de Lisboa ou Pórto.
+
+§ 1.º Êstes períodos de licença não serão contados para efeitos de reforma ou aposentação dos societários.
+
+§ 2.º As licenças a conceder não deverão exceder o período de trinta dias, e não poderão dela aproveitar-se, de cada vez, mais de dois societários.
+
+Art. 8.º Fica o' comissário do Govêrno autorizado a permitir ao gerente do teatro o aluguer de scenários, mobiliário e pertences de scena, guarda-roupa e mais material necessário à exibição das peças, acautelados que sejam os interêsses do Estado.
+
+O Ministro de Instrução Pública assim o tenha entendido e faça executar. Dado nos Paços do Govêrno da República, e publicado em 20 de Novembro de 1914.== Manuel de Arriaga= José de Matos Sobral Cid.

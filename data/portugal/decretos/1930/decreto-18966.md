@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/18966-1930-658418
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/18966-1930-658418
+  content_url: https://files.diariodarepublica.pt/1s/1930/10/25100/22052205.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:03:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b918d6a67c87cb11e5367fdb83081d15fc8fad6c012109e99aada9dd200c6914
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:03:02Z'
+  checked_at: '2026-12-23T19:04:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 18966
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/10/25100/22052205.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/10/25100/22052205.pdf)
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de
+
+1926, por fôrga do dispostó no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, com fundamento no 8 1.º do artigo 17.º do decreto n.º 16:670, de 27 de Março de 1929: hei por bem decretar o seguinte:
+
+| transferida a importância de 8408 da verba de 721.684$80 inscrita no capítulo 13.º, artigo 180.º, n.º 1), do orçamento em vigor no corrente ano econômico e destinada aos vencimentos do pessoal do quadro da Direcção Geral das Alfândegas, onde se encontram descritas as importâncias de 1.200$ e 1.500$, destinadas respectivamente para pagamento ao analista e ajudantes, a fim de constituir dotação do n.º 1) do artigo 182.º do mesmo capítulo, na rubrica «Para gratificações ao unalista o ajudantes de analista da Direcção Geral das AJ: fândegas quando se dêem as circunstâncias indicadas nas observações 2.º e 3.º da tabela n.º 1, anexa ao decreto - n.º 5:581, de 10 de Maio de 1919».
+
+Este decreto será registado na Direcção Geral da Con-“ tabilidade Pública antes de publicado no Diário, do Govêrno,
+
+O Ministro das Finanças assim o tenha entendido e faça executar. Paços do Govêrno da República, 28 de Outubro de 1930. — Axróxio Oscau DE Fragoso Can-MONA — António de Oliveira Salazar,
+
+. Deoreto n.º 18:967
+
+Tornando-se necessário providenciar no sentido de poderem ser satisfeitos no actual ano económico os vencimentos a que tiver direito o terceiro oficial, adido, C... A... V... S... F..., que, por despacho de 9 de Janeiro do 1930, foi mandada prestar servico na " Direcção Geral das Alfândegas ;

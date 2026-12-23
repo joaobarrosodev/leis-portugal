@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2847-1921-509798
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2847-1921-509798
+  content_url: https://files.diariodarepublica.pt/1s/1921/07/15100/09890990.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:01:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 110cf11349b1bbbd05db0aa27f21af651353731dbd6b22b857b381e3f116a39f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:01:36Z'
+  checked_at: '2026-12-23T19:05:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2847
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/07/15100/09890990.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/07/15100/09890990.pdf)
+
+Com fundamento no artigo 2.º do decreto-lei n.º 5:782, de 10 de Maio de 1919, e ao abrigo do disposto no attigo 2.º do decreto-lei n.º 5:174, de 26 de Fevereiro do mesmo ano: mandao Govêrno da República Portaguesa, pelo Ministro do Trabalho:
+
+1.º Que pela verba destinada no artigo 33.º, capitulo 15.º, do orçamento da despesa extraordinária do Ministério do 'Trabalho, para o corrente ano econômico, ao pagamento de subsídios e despesas de materiais e outras relativas à crise de trabalho sejam concedidos os seguintes subsídios para melhoramentos locais, etc. :
+
+Manicómio da Idanha (a pagar em Lisboa) —
+
+- para obras de conservação . . . ..... 3.000$00 Câmara Municipal do concelho de Vila Nova de Ourém — para melhoramentos locais. . 2.000$00 Juntas das Freguesias de:
+
+Benavente — para melhoramentos locais 500500 Santo Estêvão (Benavente) —idem. . . 500300 Samora Correia (Benavente) —idem . . 500800 Vinha da Rainha (Soure)-—idem. . . . 2.000$00 Samuel (Soure) —idem. . . ..... 500500 Cever (Santa Marta de Penaguião) — para construção de uma fonte no lugar de
+
+Concieiro. . +... cc... c. . - 24000800 Cumieira (Santa Marta de Penaguião) — para alargamento do cemitério 1.500$00 Hospital de Ílhavo -—-para obras. . . ... 2.000$00 Creche da Murtosa (Estarreja) — para melhoramenios sanitários . +... . + + 1.000$00
+
+Total . «0. 15.500$00 2.º Que as referidas importâncias sejam processadas pela Repartição da Secretaria Geral do Ministério do Trabalho, nos termos da portaria n.º 1:796, de 27 do referido mês de Maio.
+
+3.º Que sejam remetidos mensalmente à 11.º Repartição da Direcção Geral da Contabilidade Pública os documentos comprovativos da aplicação das importâncias dos mencionados subsídios.
+
+Paços do Govêrno da República, 30 de Junho de 1921. — O Ministro do Trabalho, Júlio Emesto de Lima Duque.

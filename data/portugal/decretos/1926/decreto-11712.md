@@ -28,6 +28,10 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11712-1926-153746
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11712-1926-153746
+  content_url: https://files.diariodarepublica.pt/1s/1926/06/12300/05630563.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:48:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: dcf483cb7a1277a399c128e616daee96691331989585820c7301dcde56132e1b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:48:17Z'
+  checked_at: '2026-12-23T19:04:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11712
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/06/12300/05630563.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/06/12300/05630563.pdf)
+
+Usando da faculdade que nos concedem os artigos 98.º, 8 3.º, e 47.º, n.º 1.º, da Constituição Politica da República Portuguesa: havemos por bem exonerar o cidadão A... C... P..., de Ministro do Comércio e Comunicações, cargo de que não tomou posse, e no-“mear o cidadão Abilio Augusto Valdez de Passos e Sousa, Ministro do Comércio e Comunicações.
+
+Paços do Govêrno da República, 11 de Junho de “1926. — José Mendes Cabeçadas Jinior — Manuel Rodrigues Júnior — Manuel de Oliveira Gomes da Costa —
+
+[3 TA E
+
+ERO — $60
+
+ASBINTATURAS |
+
+O preço dos anúncica (pagamento adiantado; | Semestre . » ce. “a 6 de 2850 a linha, acresciao do respectivo im-
+
+.... 48
+
+» cvs 4 posto do sêlo. Or anúncios a que se referem 08 1) oc. 485 55 1.º e 8.º do artigo 2.º do decreto n.º 10:113, de 24-1x-1924, tâm 40 por cento de abatimentto. J... A...—António Óscar de Fragoso Carmona — Joaquim Mendes dos Remédios — Felisberto Alves Pe-

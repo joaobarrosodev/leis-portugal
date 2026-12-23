@@ -28,6 +28,10 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/361-1914-663715
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/361-1914-663715
+  content_url: https://files.diariodarepublica.pt/1s/1914/03/03700/01470147.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:05:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c098ac48b94ed8f5e83afa9152e9ebce9a2faac5dd52e3f56e6a3eb6bf445164
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:05:47Z'
+  checked_at: '2026-12-23T19:04:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 361
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/03/03700/01470147.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/03/03700/01470147.pdf)
+
+Sendo-me presente a consulta do Supremo Tribunal Administrativo, acêrca do recurso n.º 14:422, cm que é recorrente M... F... G..., e recorrido o Conselho da Direcção Geral das Contribuições e Impostos: .
+
+Mostram os autos que o presente recurso vem interposto do acórdão proferido pelo Conselho da Direcção Geral das Contribuições e Impostos, confirmando o despacho do secretário de finanças do 2.º bairro de Lisboa, que julgou subsistente a transgressão do n.º 39 da tabela da carta de lei de 24 de Maio de 1902, praticada por M... F... G..., por empiegar no serviço da sua casa comercial uma carroça de mão com dois anúncios pintados do teor seguinte: «Águas de mesa das Caldas de Monchique — Telefone n.º 752 — Minerágua».
+
+Ouvidos o Conselho recorrido e o Ministério Público: Considerando que o recurso não se oferece como interposto pelo interessado, M... F... G..., nem por seu bastante procurador nos termos do artigo 11.º do regulamento de 25 de Novembro de 1886, nem se verificando que na sua interposição se observasse 0 prazo designado na lei:
+
+Hei por bem, conformando-me com a consulta referida, e nos termos dos artigos 354.º, n.º 2.º e 355.º do Código Administrativo de 1896, rejeitar o recurso.
+
+O Ministro das Finanças assim o faça imprimir, publicar e torrer. Dado nos Paços do Govêrno da República, e publicado em 11 de Março de 1914.==Manutl de Arriaga== Tomás Cabreira.

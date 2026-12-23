@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/33603-1944-273786
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/33603-1944-273786
+  content_url: https://files.diariodarepublica.pt/1s/1944/04/07400/03650365.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:38:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5ce04aa8457a0599578006b3eed84523c429a452a7e8ace8d866554af6e51570
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:38:08Z'
+  checked_at: '2026-12-23T19:05:18Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 33603
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/04/07400/03650365.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/04/07400/03650365.pdf)
+
+Considerando que foram adjudicadas a A... F... as obras de conservação e melhoramentos do edifício do Hospital Militar Regional n.º 1, da cidade do | Porto;
+
+Considerando que para a execução de tais obras, como se verifica do respectivo caderno de encargos, está
+
+Tendo em vista o disposto no § único do artigo 4.º do decreto n.º 27:563, de 13 de Março de 1987;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizada a Direcção Geral dos Edificios e Monumentos Nacionais a celebrar contrato com A... F... para a execução das obras de conservação e melhoramentos do edifício do Hospital Militar Regional n.º 1, da cidade do Pôrto, pela importância de 1:095.000$.
+
+Art. 2.º Seja qual fôr o valor das obras a realizar, não poderá a Direcção Geral dos Edifícios e Monumentos Nacionais despender com pagamentos relativos às obras executadas, por virtude de contrato, mais de 500.000$ no corrente ano e de 595.000$, ou o que se apurar como saldo, no ano de 1945.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 10 de Abril de 1944. AnTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — João Pinto da Costa Leite.

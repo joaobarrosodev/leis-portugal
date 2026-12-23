@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/26568-1936-362299
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/26568-1936-362299
+  content_url: https://files.diariodarepublica.pt/1s/1936/05/10300/04760476.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:24:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b2250e9d6ecc5135c429d1524923399c3c91e011fdf14da7a7dbd026735c2040
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:24:01Z'
+  checked_at: '2026-12-23T19:05:09Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 26568
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/05/10300/04760476.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/05/10300/04760476.pdf)
+
+Tornando-se necessário estabelecer um período durante o qual se providencie no sentido de dar satisfação completa ao preceituado nos artigos 239.º e 243.º do decreto n.º 26:162, sem que quaisquer perturbações oriundas de resoluções precipitadas venham prejudicar, quer o regular andamento dos serviços, quer os objectivos salutares do decreto n.º 26:162, no que se refere à instalação dos postos diplomáticos e consulares portugueses no estrangeiro ;
+
+Convindo providenciar no sentido de se proceder à classificação dos consulados e distribuição das verbas que lhes competem, conforme o estabelecido no artigo 270.º do mesmo decreto, que as exigências de serviço diplomático não permitiram executar até 31 de Março último, e sendo indispensável ocorrer nc intervalo a algumas exigências inadiáveis do serviço;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte: .
+
+Artigo 1.º É prorrogado até 30 do Junho de 1936 o prazo fixado no artigo 270.º do decreto n.º 26:162, de 28 de Dezembro de 1935.
+
+Art. 2.º E transferida para Buenos Aires a sede do Consulado de carreira em S... S... e a sua classificação será feita até 30 de Junho de 1936, de harmonia com o disposto no artigo antecedente.
+
+S. único. Até à mesma data as dotações consignadas no orçamento em vigor ao Consulado em S... S... serão aplicadas ao Consulado em Buenos Aires.
+
+Art. 8.º É restabelecido o Consulado de 4.º classe (não de carreira) em S... S..., 20 qual fica atribuído o subsídio consignado no orçamento em vigor ao Consulado em Bilbao.
+
+Art. 4.º Até ao mês de J... de 1936, o abono das verbas inscritas no orçamento do Ministério dos Negócios Estrangeiros para rendas das casas onde estiverem instalados os postos diplomáticos e consulares portugueses poderá ser feito mediante a apresentação de documento comprovativo de arrendamento ou de pagamento da renda considerado bastante.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 4 de Maio de 1936. — Asróxro Óscar pe F... CARMONA — António de Oliveira Salazar — Armindo Rodrigues Monteiro.

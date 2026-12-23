@@ -28,7 +28,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (9 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/28510-1938-229955
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/28510-1938-229955
+  content_url: https://files.diariodarepublica.pt/1s/1938/03/05100/05370545.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:41:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 30017de10f3b81c7147bf3b2e4c6f7c81339683229fef69a7618377d01147b2b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +76,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:41:25Z'
+  checked_at: '2026-12-23T19:05:12Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 28510
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/03/05100/05370545.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/03/05100/05370545.pdf)
+
+Por alvará de 8 de Abril de 1926 foi concedida a J... C... N..., engenheiro, residente em ..., autorização para proceder aos estudos necessários à elaboração do projecto definitivo 'do aproveitamento das águas da ribeira de Nisa, no trôço compreendido entre a ponte da estrada de Nisa a Montalvão e um ponto imediatamente a jusante da ponte da estrada de Nisa para Vila Velha de Ródão, e por outro alvará da mesma data foi concedida ao mesmo engenheiro autorização para proceder aos estudos necessários à elaboração do projecto definitivo do aproveitamento das águas da referida ribeira, no trôço compreendido entre à ponte da estrada de Nisa a Vila Velha de Ródão e um ponto 1:000 metros a montante da confluência da ribeira de Nisa com o rio Tejo.
+
+O pedido relativo ao primeiro alvará tinha sido registado sob o n.º 275-A e o relativo ao segundo sob on 275-B. .
+
+Em 7 de Outubro de 1926, havendo o interessado reconhecido, pelos estudos feitos, que um aproveitamento único, abrangendo o mesmo perímetro hidráulico correspondendo aos dois pedidos anteriores, era mais económico, requereu para elaborar o projecto definitivo nesta conformidade. ,
+
+Tal requerimento obteve despacho favorável em 20 do mesmo mês e ano, pelo que os dois pedidos passaram a constituir um único, designado por n.º 275.
+
+Os direitos do requerente ao aproveitamento foram depois transferidos para a Hidro-Eléctrica Alto Alentejo, sociedade anónima de responsabilidade limitada, com sede em ..., por motivo de despacho favorável de 23 de Dezembro de 1926. ,
+
+Em 7 de Abril de 1927 a Hidro-Eléctrica Alto Alentejo apresentou o projecto definitivo, o qual foi em seguida submetido a inquérito público (Agosto a Outu-. bro de 1927), não tendo havido reclamações. .
+
+Em Novembro de 1927 a Direcção Géral do Ensino e Fomento e a Repartição dos Serviços Eléctricos deram informações favoráveis pelo lado que lhes dizia respeito.
+
+Sob o ponto de vista das bbras hidráulicas o projecto porém não satisfazia, e por isso, depois de devidamente avisada, apresentou a Hidro-Eléctrica Alto Alentejo novo projecto em 28 de Agosto de 1933, com um aditamento de 22 de Março de 1934. no
+
+Sôbre êste projecto recaíu' a informação do antigo Gabinete de Estudos de 5 de Abril de 1934; a qual, embora notando-lhe deficiências secundárias, mostrou-se favorável à sua aprovação. Sôbre o assunto pronunciou-se ainda fayorâvelmente. em 7 de Jéheiro de 1937 a Repartição de Estudos Hidráulicos.
+
+Tendo sido elaborado o caderno de encargos, foi êste, com o projecto, enviado ao Conselho Superiór de Obras Públicas, que em 28 de Outubro de 1937 foi de parecér «ue o projecto merecia aprovação e que a concessão requerida podia ser instituída nos termos do caderno de encargos que acompanhou o projecto, devendo porém o preço-base a que se refere o artigo 15.º do cadérno de” encargos ser fixado em $95.
+
+" Poy despacho de 8 de Novembro de 1937, o Ministro: das Obras Públicas e Comunicações homologou 'o referido parecer do Conselho Superior de Obras Públicas, pelo que foi definitivamente redigido o caderno. de. encargos e elaborado o decreto outorgando a concessão.

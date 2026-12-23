@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1659-1919-207070
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1659-1919-207070
+  content_url: https://files.diariodarepublica.pt/1s/1919/02/02400/01770177.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:27:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6a24ff15bd0ea84a61f33c509eb3c78b0b8b5e50e31fa42ec222a31fa066db84
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,64 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:27:29Z'
+  checked_at: '2026-12-23T19:05:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1659
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/02/02400/01770177.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/02/02400/01770177.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Marinha, aprovar a lotação igual para os quatro submersíveis Espadurte, Foca, G... E..., que jaz parte desta portaria e baixa assinada pelo vice-almirante Major General da Armada.
+
+Paços do Govêrno da República, «4 de Fevereiro de 1919. —0 Ministro da Marinha, Tito Augusto de. Morais.
+
+Lotação igual para os quatro submersiveis «Espadarte», «Foca»
+
+«Golânho» 6 «Hidra», quo faz parto da portaria desta data
+
+Estado maior
+
+Capitão-tenente ou primeiro tenente, comandante. . 1 Primeiro on segundo tenente, imediato. . +... 4 Primeiro ou segundo tenente, engenheiro maguinista
+
+GOVERNO +38
+
+Semestre. . . ce» 12550 O preço dos anfincios é de 824 a linha, acres
+
+Do core ro GÊ00 ido, de GUL(5) de sêto por cada um, devendo vir Portes ' são | feompanhados das respeoiivas Importênoias. As Avulso: Número da 9 pág., 805; . publisações Htorárias de que so recebam 2 exemplates anunciam-se gratuitamente.
+
+“Praças de marinhagem
+
+2* Brigada
+
+Primeiro sargento condutor de máquinas. ..... 1 Cabos ou primeiros fogueiros. . css. v. 2
+
+. 3º Brigada
+
+Cabo ou primeiro telegrafista ecra 1
+
+Ja . 4» Brigada
+
+Primeiro sargento torpedoiro electricista . . ...
+
+Segundos sargentos ou cabos torpedeiros olectricistas. crcccrrcrrrr caca.
+
+Cabos ou primeiros torpedeiros olectricistas. . .. tra o rSNÇ O Primeiros ou segundos sargentos artífices torpedeiros elecetricistas. . .. cla cc
+
+Arsenal da Marinha
+
+Operário da oficina de máquinas, montador de máquinas sao sera da areia ua vio a
+
+Total ..clccc oc.
+
+Majoria General da Armada, 4 do Fevereiro de 1919. — O Major General da Armada, Á... C... F..., vice-almirante. : .

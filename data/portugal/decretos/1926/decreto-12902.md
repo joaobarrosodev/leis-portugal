@@ -28,6 +28,10 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12902-1926-142763
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12902-1926-142763
+  content_url: https://files.diariodarepublica.pt/1s/1926/12/28900/23632363.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:39:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 191692d1df8cc104f08fa2348af852baae3a2fa24aaf0f118f3ba93002851049
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:39:20Z'
+  checked_at: '2026-12-23T19:04:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12902
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/12/28900/23632363.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/12/28900/23632363.pdf)
+
+De harmonia com o disposto no n.º 6.º do artigo 10.º do decreto regulamentar n.º 5:859, de conformidade com os artigos 3.º.e 9.º da lei n.º 1:42, de 20 de Julho de 1923, e em virtude da criação do concelho de 8, J... da Madeira, ordenada pelo decreto n.º 12:456, de 11 de Outubro último, classificado de 3.º alasse, para os efeitos fiscais, pelo decreto n.º 12:901, de 17 do corrente:
+
+Em nome da Nação, o Governo da República Portu= guesa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º O quadro do pessoal da Direcção Geral das Contribuições e Impostos, fixado pelo decreto n.º 5:524, do 8 de Maio de 1919, é aumentado de um secretário: de finanças de 3.º .classe, um aspirante, que ficam competindo à Repartição de Finanças do referido concelho de 8. Joy .da Madeira, o de um chefe fiscal e um fiscal, que ficam competindo à secção fiscal do mesmo concelho.
+
+Art. 2.º Fica revogada a legislação em contrério. Determina-se pórtanto a todas as autoridades a quem o. conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle sé contém.
+
+Os Ministros de todas as Repartições 9 façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 17 de Dezembro de 1926. — A... Os-CAR DE F... CARMONA — José Ribeiro Castanho — Manuel Rodrigues Júnior — João José Sinel de Cordes — Abílio Augusto Valdês de Passos e Sousa — Jaime Afreixo — António Maria de Bettencourt Rodrigues — Júlio César de Carvalho Teixeira — João Belo — Josê Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa. - o o

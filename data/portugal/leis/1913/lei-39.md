@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/lei/39-1913-590756
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/lei/39-1913-590756
+  content_url: https://files.diariodarepublica.pt/1s/1913/07/16100/25942594.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:56:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1f442fa09e97848ac3ea9d0e0236743b8e6d21598ad14d7d16a776794f0b8403
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +77,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:56:30Z'
+  checked_at: '2026-12-23T19:04:09Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Lei n.º 39
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/07/16100/25942594.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/07/16100/25942594.pdf)
+
+Em nome da Nação, o Congresso da República decreta, o eu promulgo, a lei seguinte:
+
+Artigo 1.º As nomeações provisórias, ou interinas, de professores de qualquer estabelecimento de ensino público poderão recair em indivíduos que tenham exercido as mesmas funções com nomeação de carácter não definitivo.
+
+Amt. 2.º Fica revogada a legislação em contrário.
+
+Os Ministros do Interior, Justiça, Guerra, Marinha, Fomento e Colónias, a façam imprimir, publicar e correr. Dada nos Paços do Govêrno da República, e publicada em 12 de Julho de 1913. == Manuel de Arriaga = lodrigo José Rodrigues == Álvaro de Castro == João Pereira Dastos==José de Freitas Libeiro == António Muria da Silva== Artur R. de Abmeida Ribeiro.
+
+-——— e
+
+Por despacho ministerial de hoje:
+
+Substituído na presidôncia do júri de exames da 7.º classe
+
+(do seiências), do Liceu de Alexandre Herculano, o professor da Faculdade de Direito da Universidade de Coimbra, Dr. F... D... S... A... R..., pelo professor do Liceu de Emídio Garcia, em comissão no de P... M..., E... D... C... C..., devendo êste, por sua vez, ser substituído na prosidência dos júris de exames da 7.º classe do Liceu de Sá da Bandeira, para que havia sido nomeado, pelo professor da Faculdade de Letras da Universidade de Lisboa, A... A....
+
+Direcção Geral da Instrução Secundária, Superior e Especial, em 11 de Julho de 1913. Director Geral, intorino, J, M. de Q... V....

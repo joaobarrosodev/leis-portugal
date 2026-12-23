@@ -28,6 +28,10 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5735-1919-275004
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5735-1919-275004
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09811/11481148.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:39:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 59971ae821764b8e77a03a330525022956ef6de06b58b96f36db69817e1bae6a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:39:59Z'
+  checked_at: '2026-12-23T19:04:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5735
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09811/11481148.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09811/11481148.pdf)
+
+Tendo: sido. reconhecido .ao engenheiro de obras públicas e caminho de ferro da província do Angola, J... A... A... F... T..., nos termos do decreto: de .22 de. Julho do -1905 o: direito ao abono da importâacia de 127314, correspondente à ajnda de custo permanente, no-período de. 19 de Maio a 30 de.Junho de'1913, na qualidade de director da:fiscalização do Caminho de-Ferro de Benguela:
+
+Em nome da.Nação, o Govêrno da:República Portuguesa decreta, e eu promulgo, para valer como lei, o seguinta:
+
+Artigo 1.º Será aberto na protíneia de. Angola um crédito especial da quantia de 127874, para pagamento, nos termos do decreto de 22 de Julho de 1905, da ajuda de custo permanente, devida ao engenheiro J... A... A... F... T..., pelo exercício. do cargo de di- . rector da Fiscalização .do Caminho de Ferro de Benguela, durante-o período decorrido de.19 de Março a 30 de. Junho. de 1918.
+
+Art. 2.º A importância.do crédito, a que-se Tefere o artigo 1.º, deverá ser adicionada à verba inscrita no artigo 62.º do capítulo 18.º da despesa ordinária do orçamento geral da mesma província, em vigor.no corrente ano económico, «Despesas do.amo econômico de 1917 -1918», e deduzida das sobras da verba inscrita na secção 3.º, artigo 56.º do capítulo 17.º da despesa, também ordinária do mencionado orçamento, «Para trabalhos de investigação histórica e etnográfica».
+
+Art. 3.º Fica revogada a legislação em contrário. "-Determina-se portanto que todas as autoridades, a quem o conhecimento e a execução do presente decreto com.fôrça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente.como nele se contêm.
+
+'Os Ministros de todas as Repartições o façam publicar. Paços do Govêrno da República, 10 de Maio de 1919. — João po Caxto E CasrRO SILVA ANTUNES — Domingos Leite Pereira — António Joaquim Granjo — A...: da S... R... Curto — António Maria Baptista — Vitor José de Deus de Mucedo Pinto Xavier da Silva Jánior— Júlio do Patrocinio Martina — João Lopes Soaves — Leonardo José Coimbra — J... de ' Vasconcelos Nunes — Luis de Brito Guimarães.

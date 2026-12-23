@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11645-1926-205665
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11645-1926-205665
+  content_url: https://files.diariodarepublica.pt/1s/1926/05/09600/04800480.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:01:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f8174c7931fcc29e2c39b9aa4c2f689af8bb74f5017f70beae418b68985b31c6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:01:56Z'
+  checked_at: '2026-12-23T19:04:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11645
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/05/09600/04800480.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/05/09600/04800480.pdf)
+
+Convindo dar mais completa execução ao disposto no artigo 10.º do decreto n.º 9:148, de 25 de Setembro de 1923, que criou as Escolas Práticas de Agricultra de C... M... M... P..., respectivamente com sede em Viseu o Mirandela: hei por bem, sob proposta do Ministro da Agricultura, e usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa, em vigor, decretar o seguinte :
+
+Artigo 1.º A Escola Prática de Agricultura de C... M... será instalada nos terrenos e edificios que hoje constituem o Pôsto Agrário de Viseu e a Escola Prática de Agricultura de M... P... nos terrenos e edifícios onde funciona o Pósto Agrário de Mirandela.
+
+Art. 2.º O funcionamento das duas Escolas obedecerá gentricamente ao que está estabelecido para as Escolas Práticas de Agricultura do país, devendo as particularidades relativas a cada uma delas serem objecto de diplomas especiais, ouvido o Conselho de Instrução Agricola.
+
+Art. 3.º Para o efeito do disposto no artigo 17.º do decreto n.º 10:349, de 21 de Novembro de 1924, a primeira das Escolas mencionadas fica subordinada à Estacão Agrária da Beira Litoral e a segunda aos Serviços Agronómieos do Além-Douro Transmontano. .
+
+Art. 4.º O pessoal fixo de cada uma das duas Escolas será: um director, um adjunto, dois professores técnicos, um técnico auxiliar, um escriturário, um fiel de armazém e dois guardas, é ainda um prefeito, professor primário, para a Escola de Meneses Pimentel.
+
+Art. 5.º Fica revogada a legislação em contrário.
+
+O Presidente do Ministério o Ministro do Interior é os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 5 de Maio de 1926. —BERNARDINO MACHADO— Án tónio Maria da Silva—João Catanho de Meneses— Armando Marques Quedes—José Esteves da Conceição Mascarenhas— Fernando Augusto Pereira da Silva— Vasco Borges— Manuel Gaspar de Lemos — Ernesto Maria Vieira da Rocha—Eduardo Ferreira dos Santos Silva— Antônio Alberto Tórres Garcia.
+
+I... N... pm Lisos

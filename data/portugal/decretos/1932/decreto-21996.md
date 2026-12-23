@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21996-1932-597703
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21996-1932-597703
+  content_url: https://files.diariodarepublica.pt/1s/1932/12/29500/24952495.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:52:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7e657d213a27d2e7c74107923643a7f9523fd6111cc629e29fedc72f8670368a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:52:00Z'
+  checked_at: '2026-12-23T19:05:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21996
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/12/29500/24952495.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/12/29500/24952495.pdf)
+
+Tendo em vista o parecer do Conselho Superior de Belas Artes que baixa assinado pelo director geral do ensino superior e das bclas artes, e de harmonia com o artigo 15.º do decreto n.º 20:985, de 7 de Março do corrente ano;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta do Ministro da Instrução Pública :
+
+Hei por bem decretar que a igreja e convento de Santa Maria de Aguiar, de Riba Coa, concelho de Figueira de Castelo Rodrigo, seja classificado como monumento nacional.
+
+O Ministro da Instrução Pública assim o tenha entendido e faça executar. Paços do Govêrno da República, 2 de Dezembro de 1932. — AnTÓNIO ÓsCAR DE FRAGOSO CARMONA — Gustavo Cordeiro Ramos.
+
+Parecer do Conselho Superior de Belas Artes
+
+É presente ao Conselho Superior de Belas Artes a proposta da Direcção Geral dos Edifícios e Monumentos Nacionais para a classificação como monumento nacional da igreja e convento de Santa Maria de Aguiar, em F... C... R... Coa.
+
+Tanto a igreja como o convento sofreram importantes estragos, devidos mais à ignorância dos homens do que à erosão dos séculos,
+
+No que resta, que muito é ainda, e que importa, pelo menos, preservar de atentados futuros, podemos observar um exemplar curioso pela sua simplicidade de arquitectura românica, de transição para ogival. É a arquitectura característica dos templos cistercienses, de que o Mosteiro de Alcobaça é o exemplar mais portentoso na sua grandeza e na sua sobriedade.
+
+Alterado o altar da capela-mor, onde um revestimento de excelente talha dourada, datado de 1636, lhe dá um semblante de anacronismo, perdeu a igreja a sua magnificência, mais acentuada ainda esta adulteração com a sobreposição de uma abóbada de arco pleno, em desacôrdo com a traça primitiva do templo.
+
+A notar ainda na igreja o cadeiral do côro em talha, datado de 1713. '
+
+Anexo à igreja, o convento de Aguiar, de que só res-. tam as paredes, apresenta alguns motivos interossantes de arquitectura ogival, notâvelmento a entrada da casa do capítulo e o claustro.
+
+Um último detalhe arquitectónico merece menção especial pela sua sóbria estrutura, modêlo das varandas tam frequentes em terras da B...: é a varanda da antiga hospedaria.
+
+Sobre êste real mosteiro de Santa Maria de Aguiar (Santa Maria de Aquilis ou T... A...) publicou o conservador do Museu de Arte Antiga, Dr. J... C..., uma interessanto monografia, em 1927 (ed. Tipografia Progresso, Pôrto) onde o estudioso encontrará mais amplos detalhes e basta documentação sôbre esta casa da Ordem de Cister.
+
+Pelo exposto, é o Conselho Superior de Belas Artes de parecer que:
+
+Deve ser classificado como monumento nacional a igreja e convento do Santa Maria do Aguiar, em F... C... R... Coa. — P. 4. M... B..., relator — José de Figueiredo — Júlio Dantas — José Veloso Salgado — Diogo de Macedo — Azevedo Neves — Manuel Heleno Júnior — R... L... — A... S... L... —... J, E. Dias Costa.
+
+. Direcção Geral do Ensino Superior e das Belas Artes, 12 de Dezembro de 1932. —0 Director Geral, P. A. M... B....

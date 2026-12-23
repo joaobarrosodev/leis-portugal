@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/33-1913-591924
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/33-1913-591924
+  content_url: https://files.diariodarepublica.pt/1s/1913/08/18300/29192919.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:07:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bbfac9420a3bf8be2f704827ba47d16328243f1b1640578a6a22fc5dd9b01755
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:07:29Z'
+  checked_at: '2026-12-23T19:04:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 33
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/08/18300/29192919.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/08/18300/29192919.pdf)
+
+Coustando ao Govêrno da República Portuguesa que algumas autoridades administrativas levantam dúvidas para a concessão de licenças de uso e porte de armas a indivíduos maiores de catorze anos, mas menores do vinte e um, que queiram exercitar-se no recreio da caça e para tanto possam obter a licença réspectiva, nos termos e preceitos da lei n.º 16; e, não havendo, tanto vo decreto de 25 de Outubro de 1836, como nos diplomas posteriores sôbro o mesmo assunto, disposição que proíba a concessão do licenças de uso e porte de armas a quem não ' seja de maior idade: manda 'o Govêrno da República Portuguesa, pelo Ministro do Interior, que sempre que o impetrante de tais licenças, embora menor de vinte e um anos, mas maior de catorze, se ache munido da autorização de seus pais ou tutores e de fiador idôneo, a autoridade administrativa possa passar-lhe a licença para uso e porte de armas, nos termos e preceitos do decreto de 25 de Outubro de 1836.
+
+Dada nos Paços" do Governo da República, e publicada em 7 de Agosto de 1913.==0 Ministro do Interior, Rodrigo José Rodrigues.
+
+Sociedade Portuguesa da Cruz Vermelha
+
+Sócios a quem, nos termos do capítulo vu dos estatutos da mesma benemérita Sociedade, foi conferida, por portaria de 4 de Agosto do corrente ano, a C... Vermelha de 2.º classe:
+
+D. A... G... C....
+
+M... K....
+
+J... M... L... Q....
+
+F... J... C... D....
+
+- Ministério do Interior, em 5 de Agosto de 1913.==Pelo Director Geral, António Maria de Carvalho de Almeida Serra.
+
+Direoção Geral de Saúde

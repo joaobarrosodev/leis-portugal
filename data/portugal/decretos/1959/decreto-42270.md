@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/42270-1959-423580
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/42270-1959-423580
+  content_url: https://files.diariodarepublica.pt/1s/1959/05/11400/05280528.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:22:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d3b36d12edfcb939518dea696e98729b0476d0b39019c572cc7fdd6cdb3b1cb8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:22:09Z'
+  checked_at: '2026-12-23T19:05:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 42270
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/05/11400/05280528.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/05/11400/05280528.pdf)
+
+Tendo em vista o disposto no artigo 15.º do Decreto-Lei n.º 40 904, de 15 de Dezembro de 1956;
+
+Usando da faculdade conferida pelo n.º 3.º do iartigo 109.º da Constituição, o Góverno decreta e eu promulgo o seguinte: o º
+
+Artigo único. Nos termos do artígo 52.º do Decreto n.º 5787-IIII, de 10 de Maio de 1919, e da condição 17.2 do caderno de encargos da concessão do aproveitamento hidroeléctrico das águas da ribeira dos Tam-. bores, outorgada por decreto de 28 de Janeiro de .1928 a M... P... V..., engenheiro, residente em ..., fica autorizada a transferêntia da referida concessão, com todos os seus direitos e encargos, para a Federação dos Municípios da Ilha de 8. Miguel.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 19 de Maio de 1959. — Américo Deus Ronricues THOMAZ — Antómio de Oliveira Salazar — João de Matos Antunes Varela — António Manuel Pinto Barbosa — Eduardo de Arantes e Oliveira — José do Nascimento Ferreira Dias Júnior.

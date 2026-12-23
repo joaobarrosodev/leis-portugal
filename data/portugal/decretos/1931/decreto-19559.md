@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/19559-1931-212215
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/19559-1931-212215
+  content_url: https://files.diariodarepublica.pt/1s/1931/04/07900/05770577.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:21:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d913d21a2f69b91b17369c22deffa08b5a674eaef94b4670a55f45c498c7fcd7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +77,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:21:36Z'
+  checked_at: '2026-12-23T19:04:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 19559
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/04/07900/05770577.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/04/07900/05770577.pdf)
+
+Considerando que o delegado especial do Govêrno nas ilhas adjacentes se acha neste momento privado da liberdade precisa para exercer as funções para que foi nomeado pelo decreto de 6 de Fevereiro de 1931 e estabelecidas no decreto-lei n.º 19:315, da mesma data;
+
+Considerando que a ordem pública foi alterada no arquipélago da Madeira;
+
+Usando da faculdade que me confere o n.º 2.º do artizo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte: Artigo 1.º As funções de delegado especial do Govêrno nas ilhas adjacentes estabelecidas no decreto n.º 19:315, de 6 de Fevereiro de 1931, são confiadas, até nova resolução do Govêrno, ao coronel de infantaria com o curso do estado maior F... A... B... J..., comandante das fôrças enviadas para restabelecer a ordem pública no arquipélago da Madeira.
+
+Art. 2.º É declarado o estado de sítio no arquipélago da Madeira, com suspensão total de garantias individuais.
+
+Art. 3.º Éste decreto entra imediatamente em vigor e revoga a legislação em contrário.
+
+Os Ministros de todas as Repartições o façam impri-: mir, publicar e correr. Dado nos Paços do Govôêrno da DE F... CARMONA — Domingos Augusto Alves da Costa Oliveira— António Lopes Mateus — José de Al meida E... — António de Oliveira Salazar— Júlio Alberto de Sousa Schiappa de Azevedo— Luís António de Magalhães Correia— Fernando Augusto Branco— João Antunes Guimarães — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos — Henrique Linhares de

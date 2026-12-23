@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4074-1924-544145
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4074-1924-544145
+  content_url: https://files.diariodarepublica.pt/1s/1924/06/12700/08100811.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:29:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ca0e797a47a85eadde8cfe1e24eaba7e315649ecb13b03bd3d6532a7cd0d13e7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:29:49Z'
+  checked_at: '2026-12-23T19:05:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4074
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/06/12700/08100811.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/06/12700/08100811.pdf)
+
+Manda e Govêrno da República Portuguesa, pelo Ministro do Trabalho, que, nos termos do § único do artigo 53.º do regulamento para o aproveitamento das MO tt eia meet tr mm águas mínero-medicinais, aprovado por decreto de 5 de Julho de 1894, e em conformidade com o parecer do Conselho Superior de Minas :e Serviços Geológicos (Seccão de Aguas), seja aprovado o aumento de precário para aplicações terapêuticas e higiênicas das nascentes de águas mínero-medicinais Luso, situadas na freguesia “de Luso, concelho de Mealhada, distrito de Aveiro, como foi requerido pela Sociedade das Águas dó Luso, que é concessionária, e conforme a.tabela junta:.
+
+Tahela de preços
+
+Anscrição para uso das águas... .......... 20300
+
+Estabelecimento principal
+
+Banho de imersão : .
+
+Del. classe . ....... era cara
+
+De 2.º classe .......... PRP 2800 De3.º classe ......cicccc(. PR 2500 drrigações ......... P... v... 8... “Banhos de imersão a indigentes — gratis,
+
+Estabelecimento anexo
+
+Banho de imersão . ....ccccclcc o.
+
+Duche ....ccccl cl. 8300 Irrigações ....cccccscccunar ce. “8800 Banho de piscina +... ......... err 1450 Banho de imersão ... . .cLcccriccrccces 7850 Duche ........... ee 7450 Lençol. ....ccccllLl 812 Toalha. ......, 1. PP . g40) Fato de banho ...cclLll 1500 Preço de água para exportação:
+
+Em garrafões— cada litro... ......c.... 1520 Em garrafas:
+
+Delitro.......... caca. 50 De.lla litro . . ... PP 40 Delílitro. ....cccccllcccc. go Paços do Govêrno da República, 7 de Junho de 1924. — O Ministro do Trabalho, «Júlio Ernesto de Lima Duque.

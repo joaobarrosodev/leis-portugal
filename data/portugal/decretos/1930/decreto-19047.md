@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/19047-1930-656635
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/19047-1930-656635
+  content_url: https://files.diariodarepublica.pt/1s/1930/11/26800/23112311.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:58:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d94cbaf67e800d36bbd71b63829e588d09ae778492b0d8b7294992a175cec3f4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,70 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:58:24Z'
+  checked_at: '2026-12-23T19:04:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 19047
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/11/26800/23112311.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/11/26800/23112311.pdf)
+
+Tendo a comissão administrativa da Câmara Municipal do concelho da Póvoa de Varzim, distrito do Porto, representado no sentido de ser autorizada a alienar um . prédio rústico que possui, com a superfície aproximada
+
+P... P... Varzim, concessionária do exclusivo do jôgo na zona temporária da Póvoa de Varzim, para a construção de um hotel.e de um casino; o
+
+. Considerando que a referida Câmara Municipal faz parte da mencionada emprêsa concessionária;
+
+* Considerando que, dada a natureza e-especial fim |, desta alienação, não pode observar-se o disposto no artigo 28.º da lei n.º 621, de 23 de Junho de 1921;
+
+Usando da faculdade que me confere o n.º 2.º do ar-
+
+" tigo 2:º do decreto n.º 12:740, de 26 de Novembro de
+
+1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+- - Hei por bem decretar, para valer como lei, o se-.
+
+guinte: “ .
+
+Artigo 1.º É a Camara Municipal do concelho da Póvoa de Varzim, distrito do Pôrto, autorizada a alienar à
+
+Emprêsa de Turismo P... P... Varzim, independendrnnnto T... BE UN I... TA!s AA A... A
+
+V... LA ACAO ANDA A... L... L... NA RUN? A... N... R... S... dh dat Cetera ad da hasta pública, um prédio rústico que possui na vila . da Póvoa de Varzim, com a superfície-aproximada de
+
+- 4:400 metros quadrados, e confrontando pelo norte e nascente com a Rua do Tenente Valadim, pelo sul com a Rua da Capitania e pelo poente com a Avenida de Braga e Largo do Cego do Maio.. “ oo
+
+“ Art. 2.º Êste decreto entra imediatamente em vigor e revoga a legislação em contrário. ' .
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir 6 guardar tam inteiramente cómo nêle se contém. :
+
+Os. Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da
+
+República, em 14 de Novembro de 1930. — A... Os-
+
+CAR DE F... Carmona — D... A... A... da-Costa O... — António Lopes Mateus — L... M...
+
+L... F... — A... O... Salazar — João
+
+Namorado de Aguiar — Luis Antônio de Magalhães Correia— Fernando Augusto Branco — João Antunes Guimarâães — Eduardo Augusto Marques — Gustavo Cordeiro
+
+Ramos — Henrique Linhares de Lima.
+
+LESS DGDIDIDSDDDS OSS
+
+MINISTÉRIO DA INSTRUÇÃO PÚBLICA
+
+C... P... » .
+
+o . ' “Portaria n.º 6:951 o. :

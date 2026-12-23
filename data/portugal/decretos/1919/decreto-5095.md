@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5095-1919-237581
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5095-1919-237581
+  content_url: https://files.diariodarepublica.pt/1s/1919/01/00700/00570057.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:46:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5afce321a118e87b8e0677ddb9d99866afce1004dfcbf5080cb1a73c5b0a14fa
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:46:32Z'
+  checked_at: '2026-12-23T19:04:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5095
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/01/00700/00570057.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/01/00700/00570057.pdf)
+
+Tendo sido aprovada e mandada pôr em execução à organização das Bases Navais, por decreto n.º 5:087, de
+
+3 de Janeiro de 1919, criando-se nos comandos das Bases Navais, de harmonia com o disposto no artigo 49.º do decreto com fórça de lei n.º 4:451, de 16 de Junho de 1918, as superintendências de defesa, sendo de carác-
+
+" ter permanente a Superintendência da Defesa Marítima na Base Naval de Lisboa, e de carácter eventual as Superintendências da Defesa Marítima vas Bases Navais de
+
+Ponta Delgada, pôrto de Leixões e S. Vicente de Cabo
+
+Verde, e em cumprimento do disposto no artigo 50.º do
+
+IMPRENSA trACIONAL BE L... referido decreto com força de lei n.º 4:451, de 16 do J... de 1918: hei por bem, sob proposta do Ministro da Marinha, decretar o seguinte:
+
+Artigo 1.º São dissolvidos o Comando Central de Defesa Marítima, criado por decreto com fórça de lei n.º 3:678, de 20 de Dezembro de 1917, e reorganizado pelo decreto com fôrça de lei n.º 3:771, de 20 de Janeiro de 1918, o Comando da Defesa Maritima dos Açõres e todos os outros criados por motivo da guerra, nas ilhas adjacentes e em S. Vicente do Cabo Verde.
+
+Art. 2.º Ficam revogadas as disposições em contrário.
+
+O Ministro da Marimha assim o tenha entendido e faça executar. Paços do Covêrno da República, 6 de Janeiro de 1919. — João po Canto E Castro SILVA ÂNTUNES — José Dionisio Carneiro de Sousa e Faro.
+
+Rectificação
+
+Tendo saido com inexactidões o decreto n.º 5:086, de 3 de Janeiro corrente, publicado no Diário do Govêrno n.º 4, de 7 do referido mês, rectifica-se que, entre as palavras: «om Cabo Verde» e «seja concedida uma medalha,» se deve ler: «e na Comissão de Aprovisionamento de Tropas».
+
+Repartição do Gabinete, 9 de Janeiro de 1919. — O Chefe do Gabinete, J... A... A..., capitão-te-

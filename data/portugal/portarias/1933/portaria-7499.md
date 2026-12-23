@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7499-1933-479026
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7499-1933-479026
+  content_url: https://files.diariodarepublica.pt/1s/1933/01/00300/00130013.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:48:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b1482e08243904594bab7273588e549d69f15ff4b9142e12b11c74e12f98d5bb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:48:20Z'
+  checked_at: '2026-12-23T19:05:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7499
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/01/00300/00130013.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/01/00300/00130013.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Obras Públicas e Comunicações, que, ao abrigo do n.º 4.º do artigo 81.º da organização dos serviços postais, tolográficos, telefónicos, somafóricos e da fiscalização das indústrias eléctricas, em vigor, seja criado o aborto à exploração o pôsto telefónico público do Agua de Pena, concelho do Machico, distrito do Funchal, e quo às suas conversações sejam aplicadas as seguintes taxas :
+
+Para Machico o Caniçal . 1500
+
+.... q. a. a
+
+Para Porto da Cruz, Santa Cruz, Santo An tónio da S..., Cruzinhas, S. João de Latião, Sítio da Igreja e S. Roque (Faial). .
+
+Para Funchal, Faial, Santana o 8. Jorge. .
+
+Para Arco de 8. Jorge, Camacha, Câmara, do Lôbos, C... S... A... (Funchal) +. .cccc lc ca
+
+Para Boaventura, Estreito, Ponta Delgada,
+
+Ribeira Brava, 8. Vicento, Tabua, Campanário, Canhas, M... M..., Ponta do S... S.... . . . cc. cc... 3550 Para Calheta, Estroito (Culhota), Prazeres,
+
+Fajã da Ovelha, Pôrto Moniz, Jardim do
+
+Mar o Arco da Calheta . ....... 4500 Para P... M... o Ponta do Pargo +... 4850 Paços do Govêrno da República, 29 de Dezembro de 1932. — O Ministro das Obras Públicas e Comunicações, Duarte Pacheco.
+
+Para o engonheiro administrador geral dos correios o telégrafos.

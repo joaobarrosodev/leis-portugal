@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6590-1930-531198
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6590-1930-531198
+  content_url: https://files.diariodarepublica.pt/1s/1930/01/01000/00540054.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:16:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f366a7e3ef70587a71322f9aa89335d98004d77fecd25f68ae7f2dcf2b30ddca
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:16:09Z'
+  checked_at: '2026-12-23T19:04:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 6590
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/01/01000/00540054.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/01/01000/00540054.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Justiça e dos Cultos, nos termos dos artigos 10.º e 11.º do decreto n.º 11:887, de 6 de Julho de 1926, que à corporação encarregada do culto católico, na freguesia da vila e concelho de Fafe, distrito de Braga, sejam entregues, em uso e administração, a igreja paroquial, com todas as suas dependências, adro, jardim, sineira, sinos e relógio, a capela de Santo Ovídio, com seu adro, estadório e anexos, os objectos cultuais da igreja e da capela e uma igreja em construção, que a corporação cultual fica obrigada a concluir no prazo de.três anos, contados da publicação dêste diploma, na Praça de José Florêncio Soares, ocupando a superfície de 2:168"2,45, devendo, antes da sua abertura ao culto, ser dada execução ao determinado no n.º 4.º da portaria n.º 2:775, de 4 de Junho de 1921, bens estes oportuna: mente arrolados por efeito da lei de 20 de Abril de 1911, cuja entrega será feita, mediante inventário, pelo administrador dó concelho e com intervenção das entidades a quem-a sua guarda ou administração está actual: mente confiada.' .
+
+À corporação cultual declarará, no competente auto de entrega, que se responsabiliza pelas despesas anuais. com a guarda, conservação e-reparação dos bens que recebe, ficando obrigada a apresentar no Ministério da Justiça e dos Cultos um dnplicado do referido auto de entrega, no prazo de três meses.
+
+Esta entrega caducará caso se dê a hipótese do artigó 13.º do decreto n.º 11:887, ou se deixarem'de ser cumpridas as obrigações aqui consignadas, nos prazos marcados, que' começam a decorrer desde a publicação dêste diploma...
+
+Paços do Govêrno da República, 8 de Janeiro de 1980. — O Ministro da Justiça e dos Cultos, Luís Maria Lopes da Funseca.

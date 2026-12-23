@@ -29,6 +29,10 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/28428-1938-230752
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/28428-1938-230752
+  content_url: https://files.diariodarepublica.pt/1s/1938/01/01700/00750076.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:42:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 712d4a0617bb4588ba2b72d9ea6fbbdbc4db70618643655bc3614d3d8050da61
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +76,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:42:10Z'
+  checked_at: '2026-12-23T19:05:11Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 28428
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/01/01700/00750076.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/01/01700/00750076.pdf)
+
+Considerando que pelo decreto-lei n.º 28:291, de 21 “de Dezembro último, foi aberto no Ministério das Finanças, a favor do das Obras Públicas e Comunicações, um crédito especial de 900.000$, destinado a custear as obras a executar para reparação dos estragos causados pelas últimas invernias ; :
+
+Considerando porém que, devido a estar quási findo o ano económico, não chegaram a ser distribuídas nenhumas dotações para aquele efeito, o que urge efectuar, para o que se torna mester transferir para o actual ano - econômico o referido crédito, nos termos da parte final do artigo 2.º do mesmo decreto;
+
+Com fundamento no artigo 2.º do decreto-lei n.º 28:291, de 21 de Dezembro de 1937;
+
+Usando da fáculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta é eu promulgo o seguinte:
+
+Artigo 1.º É transferida para o actual orcamento do Ministério das Obras Públicas e Comunicações, ande constituirá o capitulo 16.º «Temporais do inverno de 1937-1938», a totalidade da verba de 900.000$ inscrita no orçamento do mesmo Ministério para o ano antecedente, conforme o decreto-lei n.º 28:29], de 21 de Dezembro de 1937, por não ter sido possível dar-lhe aplicação até ao fim do mesmo ano.
+
+Art. 2.º A referida despesa continuará tendo como contrapartida o saldo de anos económicos findos, para o que será inscrita igual quantia no artigo 241.º, capitulo 9.º, do orçamento das receitas do Estado para o corrente ano económico,
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços. do Gavêruo da República, 21 de Janeiro de 1938. — AxtTóNIO Oscar DE FRagõso CarMoxA — A... O... Salazar — J... J... A... é S... A....

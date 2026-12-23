@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2729-1916-257780
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2729-1916-257780
+  content_url: https://files.diariodarepublica.pt/1s/1916/11/22500/10031003.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:11:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e4d8d28675a089102b4dca19bf5d09bbd856807157799fd16848ea41e8ed839c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:11:44Z'
+  checked_at: '2026-12-23T19:04:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2729
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/11/22500/10031003.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/11/22500/10031003.pdf)
+
+Atendendo ao que requereu o engenheiro agrônomo, A... S... B... F..., chefe dos serviços agricolas e de arborização da colónia de Cabo Verde, para lhe serem mantidos os vencimentos consignados no artigo 11.º do decreto, com fôrga de lei, de 7 de Setembro de 1912;
+
+Considerando que o decreto, com fórga de lei, de 23 de Outubro de 1913, reduzin o vencimento de exercício do requerente a 9008, deixou de mencionar a gratificação de 3008 pelos serviços de arborização, e elevou a trezentos o número máximo de dias para o recebimento de ajuda de custo;
+
+Considerando mais, que o vencimento de exercício foi estabelecido para os engenheiros agrónomos ou silvicultores e médicos veterinários, e que sendo, portanto, destinado a retribuir o exercício de funcionários de várias classes, não deve ser modificado, não sucedendo outro tanto com o número máximo de dias em que sé pode dar a deslocação, o qual não deve ultrapassar duzentos ;
+
+Considerando, por último, que é de justiça restabelecer o abúno da gratificação que remunere, em especial, os serviços de arborização do arquipélago ; '
+
+Ouvido o Conselho Colonial e o Conselho do Ministros, e usando da faculdade conferida pelo artigo 87.º da Cons: titulção Política da República Portuguesa:
+
+Hei por bem, sob proposta do Ministro das Colónias, decretar o seguinto:
+
+Artigo 1.º Os vencimentos anuais de engenheiro agrónomo ou silvicultor, chefe dos serviços agrícolas e de arborização da colônia de Cabo Verde, são constituídos pela seguinte forma;
+
+Categoria +... +... - 200800
+
+Exercício. . .... .... 200800
+
+Gratificação pela direcção dos serviços de arborização, .. 800300
+
+2.100$00
+
+§ único. À ajuda de custo por deslocação, a mais de 10 quilômetros da sede da residência oficial, será de 39 diários pelo período máximo de duzentos dias em cada ano, um térgo destinado a serviços na Ilha de 8. Tiago e dois terços nas restantes ilhas do arquipélago.
+
+Art. 2.º Fica revogada a legislação em contrário, O Ministro das Colônias assim o tenha entendido e faça executar, Pagos do Govêrno da República, 7 de Novembro de 1916. — BernaRDINO MACHADO — António José de Almeida, + ,

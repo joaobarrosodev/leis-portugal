@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/14945-1954-634337
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/14945-1954-634337
+  content_url: https://files.diariodarepublica.pt/1s/1954/06/14000/07100710.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:42:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e8ed3881be47df9702562c0bb2d61ae63a82fcbdc75bbbe888a329c8200872e8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:42:05Z'
+  checked_at: '2026-12-23T19:05:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 14945
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/06/14000/07100710.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/06/14000/07100710.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro da Educação Nacional, aprovar o R... P... E... A... G... R... C..., que baixa assinado pelo director-geral do Ensino Superior e das Belas-Artes.
+
+Ministério da Educação Nacional, 29 de Junho de 1954. — Pelo Ministro da Educação Nacional, Henrique Veiga de Macedo, Subsecretário de Estado da Educação Nacional.
+
+Megulamento do Prómio E... A... G... R... 6 C... Artigo 1.º O P... E... A... G... R... C... destina-se a desenvolver nos alunos pobres da Escola de Farmácia da Universidade de Lisboa o gosto pelos estudos de Farmácia Galénica.
+
+Art. 2.º O prémio será atribuído ao aluno pobre que no 3.º ano do curso alcançar nota mais elevada na cadeira de Farmácia Galénica e obtiver aprovação nas restantes cadeiras com média não inferior a 14 valores.
+
+§ 1.º Considera-se pobre o aluno que estiver nas condições económicas exigidas para a concessão do beneficio da isenção de propinas.
+
+§ 2.º Em hipótese alguma poderá o prémio ser atribuído a quem obtiver classificação inferior a 14 valores na cadeira de Farmácia Galénica, do 3.º ano.
+
+8 3.º No caso de igualdade de classificação terá preferência o aluno em condições económicas mais desfavoráveis,
+
+Art. 3.º O prémio será constituído pelo rendimento anual de importância destinada à sua instituição e convertida em certificado de renda perpétua assentado à Escola de Farmácia da Universidade de Lisboa.
+
+Art. 4.º O conselho da Escola de Farmácia da Universidade de Lisboa reunirá todos os anos, depois de terminados os exames académicos da segunda época, para designar o aluno a quem o prémio deve ser atribuído.
+
+Art. 5.º Se em qualquer ano não houver aluno que satisfaça às condições fixadas no artigo 2.º, o prémio não será adjudicado e a respectiva importância acrescerá à do primeiro prémio que depois disso for atribuiído.
+
+Direcção-Geral do Ensino Superior e das Belas-Artes, 29 de Junho de 1954. — O Director-Geral, João Alegandre Ferreira de Almeida.

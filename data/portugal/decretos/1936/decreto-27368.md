@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/27368-1936-331810
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/27368-1936-331810
+  content_url: https://files.diariodarepublica.pt/1s/1936/12/30000/16801681.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:36:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 14b19603249e66fca65209a6178d6f079b4f4a8733efb4582eb937a5f58844b3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:36:18Z'
+  checked_at: '2026-12-23T19:05:10Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 27368
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/12/30000/16801681.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/12/30000/16801681.pdf)
+
+“ Com fundamento nas disposições do artigo 2.º do decreto-lei n.º 24:914, de 10 de Janeiro de 1935, e me-28 DE DEZEMBRO DE 1936 diante proposta-apivvada pelo Ministro das Finanças, nos termos do mesmo artigo;
+
+Usando “da “faculdade conferida pelo n.º 3.º do ar tigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+"Artigo 1.º H aberto no Ministério das Finanças, a favor do Ministério da Marinha, um crédito especial da quantia de 620.000, destinada à reforçar com as quantias de 500. 000$ e 120.000$, respectivamente, as verbas de 2:200. 000$ e 900.000$ inscritas no orçamento do segundo dos citados Ministérios para o ano económico de 1936, no capítuto 4.º «Superintendência dos Serviços da Armada — Oficiais da corporação da armada», artigo 33. * abtitras despesas com o pessoal», a primeira no n.º 'L)oe Ajudas de custo, despésas de deslocação, subsídios de viagem e de marcha, subsídios de embarque, éter era última no n:º 8) «Rações a oficiais, guardasimisiinhas e aspirantes, nos termos do deoreto n.º 12:098$. tic.
+
+Art 218. anulada a quantia de 620. 0008 na verba de. 26:105.128$ inscrita nos mesmos capítulo e orçamento,. “«Corpo . de marinheiros da armada», axtigo 37.º - «Remunerações certas ao pessoal em exercicio», n.º 1) «Pessoal dos quadros aprovados por lei».
+
+fiste trédito foi registado na Direcção Geral da Coutabilidade Pública e a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas, como preceitua 0,8 único do artigo 36.º do decreto n.º 18:38], de, 24. de M... de 1930.
+
+Publignesse S:Gumpra-se como. “nêle. se contém.
+
+Paços" do Gúvêrno. da República, 23 de Dezembro de 1936: -L... Ó... DE - RAGOSO CARMONA — Á... O... Salazar — Mário Pais de Sousa — M...: B... J... -— Manuel Ortins de Bettencourt — Joaquim José de Andrade e Silva Abranches — Francisco José Vieira Machado — António Faria Corneiro Pacheço — Pedro Teotónio Pereira — Rafael da Silva Neves uque.

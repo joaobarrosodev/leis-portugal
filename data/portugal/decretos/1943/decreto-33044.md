@@ -29,6 +29,10 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/33044-1943-400415
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/33044-1943-400415
+  content_url: https://files.diariodarepublica.pt/1s/1943/09/19800/06030603.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:58:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9eeaf87ea084cd58224af6be17e385ee7db557a1cb05895115c22b294f715ebc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +76,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:58:40Z'
+  checked_at: '2026-12-23T19:05:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 33044
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/09/19800/06030603.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/09/19800/06030603.pdf)
+
+Tendo a Câmara Municipal de Guimarãis celebrado «om a sociedade B... J..., Filhos & C.º, Limitada, com sede em Guimarãis, uma escritura de concessão, com declaração de utilidade pública, para distribuição de energia eléctrica em parte da área do concelho de Guimarãis;
+
+Realizado o inquérito administrativo, nos termos da legislação em vigor;
+
+Ouvido o Conselho Superior de Obras Públicas ; Usando da “faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. É aprovada e declarada de utilidade pública a concessão outorgada pela Câmara Municipal de Guimarãis à sociedade B... J..., Filhos & C., Limitada, com sede em Guimarãis, para distribuição de energia eléctrica para iluminação pública e particular, fôrça motriz e outros usos na área do concelho de Guimarãis, com exclusão das freguesias de Airão (Santa Maria), Airão (S. João Baptista), Brito, Caldas de Vizela (8. João), Caldas de Vizela (S. Miguel), Candoso (S. Martinho), Candoso (Santiago), Conde, Gandarela, Gondar, Guardizela, Lordelo, M... C..., Óleiros, Ronfe, Selho (8. Cristóvão), Selho (S. Jorge), Serzedelo, Vermil, Atãis, Rendufe e S. Tor-cato, nos termos da respectiva escritura, datada de 17 de Março de 1948.
+
+§ único. As três últimas freguesias, A..., Rendufe e S. Torcato, ficarão automáticamente incluídas na área da concessão desde que a concessionária adquira por qualquer titulo as instalações de distribução de energia eléctrica actualmente exploradas por A... P... M... na freguesia de S. Torcato.
+
+Publique-se e cumpra-se como nêle se contém. Paços do Govêrno da República, 14 de Setembro de 1943. — Axtvóxio Óscar DE Fragoso CARMONA — Ántónio de Oliveira Salazar — Mário Pais de Sousa — . Duarte Pacheco.

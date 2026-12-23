@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/14569-1927-679589
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/14569-1927-679589
+  content_url: https://files.diariodarepublica.pt/1s/1927/11/25100/22012201.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:22:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fb87737cafa51ff0e50de13cea1bc23e380c253e7e7f0d8915ebec9fce9e1f2f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:22:56Z'
+  checked_at: '2026-12-23T19:04:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 14569
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/11/25100/22012201.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/11/25100/22012201.pdf)
+
+Atendendo ao que propôs o governador da colónia da Guiné para que seja anulada a concessão de 25:000 hoetares de terreno feita a B... W... E... B..., no arquipélago de Bijagoz, por decreto de 11 de Novembro de 1914;
+
+Considerando que o concessionário nada fez para O aproveitamento da área concedida, estando portanto incurso nas sanções do artigo 162.º do regulamento de 2 de Setembro de 1901, em vigor ao tempo em que foi decretada a concessão, e do artigo 46.º do regulamento aprovado por portaria provincial de 3 de Dezembro de
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta do Ministro das Colónias :
+
+Hei por bem decretar que seja anulada a referida concessão de 25:000 hectares de terreno feita ao supraeitado B... W... E... B..., em seis das ilhas que constituem o arquipélago de Bijagoz, na colónia da Guiné, por decreto de 11 de Novembro de 1914.
+
+. O Ministro das Colónias assim o tenha entendido e faça executar.
+
+Para ser publicado no «Boletim Oficial» da colónia da Quiné.
+
+Paços do Govêrno da República, 14 de Novembro de 1927. — António ÓsCAR DE Fragoso CARMONA —.João Belo.

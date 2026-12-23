@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/13597-1951-583022
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/13597-1951-583022
+  content_url: https://files.diariodarepublica.pt/1s/1951/07/14000/05800580.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:52:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 09915bb05538c3e3896d19cb6cfea75370b74df505ef61be332d508358bb451a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:52:57Z'
+  checked_at: '2026-12-23T19:05:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 13597
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/07/14000/05800580.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/07/14000/05800580.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro do Ultramar, nos termos do § 2.º do artigo 91.º da Carta Orgânica, aprovada pelo Decreto-Lei n.º 25:228, de 15 de Novembro de 1933, que se publique nas províncias ultramarinas, para nelas ter execução, o Deereto-Let n.º 38:267, de 26 de Maio de 1951, com observância do seguinte: .
+
+1.º À referência feita no artigo 3.º à junta médica da Caixa de Aposentações considera-se como feita à competente junta médica do ultramar.
+
+2.º Para o pagamento das pensões dos militares e funcionários reintegrados nas situações de reforma e de aposentação que, nos termos da legislação em vigor, tiver de ser satisfeito pelas províncias ultramarinas” ficam os respectivos Governos autorizados a abrir os créditos necessários, no caso de tais encargos não poderem ser suportados pelas sobras das verbas destinadas a pagamento de pensões.
+
+Ministério do Ultramar, 7 de Julho de 1951.— O Ministro do Ultramar, Manuel Maria Sarmento Rodrigues.
+
+Para ser publicada no Rofetim Oficial de todas as províncias ultramarinas. — 17. ). S... R....
+
+Imvrensa NAcIoNaT. DE LISBOA

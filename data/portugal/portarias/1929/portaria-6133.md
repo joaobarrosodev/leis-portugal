@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6133-1929-297073
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6133-1929-297073
+  content_url: https://files.diariodarepublica.pt/1s/1929/05/10200/11271127.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:37:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 66635efc50a8616799c95630cff771731866f97d3b243eda8f5665d2e3131437
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:37:23Z'
+  checked_at: '2026-12-23T19:04:55Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 6133
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/05/10200/11271127.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/05/10200/11271127.pdf)
+
+Tendo sido fixado em três, pelo mapa anexo ao Estatuto Judiciário (decreto n.º 15:344, de 10 de Abril de 1928), o número de escrivães do juízo de direito da comarca do Tondela, e tendo ficado suprimido um dos quatro ofícios do mesmo juízo pela transferência do escrivão do primeiro ofício, bacharel M... A... C... R... P..., por decreto de 10 de Abril último, publicado em 17 do mesmo mês: manda o Govêrno da República Portuguesa, pelo Ministro da Justiça e dos Cultos, nos termos do § único do artigo 284.º 6 artigo 4.º das disposições transitórias do mesmo Estatuto, que o oficio do juízo de direito da comarca de Tondela que se considera suprimido é o primeiro, devendo o respectivo cartório ser distribuído pelos três ofícios restantes ; que o antigo quarto ofício passe a denominar-se primeiro, conservando o segundo 6 o terceiro as mesmas denominações, e que, emquanto existirem quatro oficiais de diligências, seja o respectivo serviço por êles distribuído igualmente, contorme determinação do juiz de direito.
+
+Paços do Govêrno da República, 80 de Abril de 1929. O Ministro da Justiça e dos Cultos, Mário de Figueiredo.
+
+mca a peter

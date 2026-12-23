@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5480-1928-587835
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5480-1928-587835
+  content_url: https://files.diariodarepublica.pt/1s/1928/08/17600/16311631.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:00:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 92e38b31361c4ad37547bb0c7876f67bffa98f2af31b0c47884b459c2d27e77a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:00:25Z'
+  checked_at: '2026-12-23T19:05:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5480
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/08/17600/16311631.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/08/17600/16311631.pdf)
+
+Tendo sido fixado em três, pelo mapa anexo ao Estatuto Judiciário (decreto n.º 15:344, de 10 de Abril último), o número de escrivães do juízo de direito da comarca do Sabugal e tendo ficado suprimido um dos quatro ofícios do mesmo juízo pela aposentação do escrivão do primeiro ofício M... L... C...: manda o Govêrno da República Portuguesa, pelo Ministro da Justiça e dos Cultos, nos termos do 8 único do artigo 284.º e artigo 4.º das disposições transitórias do mesmo Estatuto, que o ofício de escrivão do juízo de direito da comarca do Sabugal que fica desde já extinto seja o primeiro, devendo o respectivo cartório ser distribuído pelos três ofícios restantes; que o antigo quarto ofício passe a denominar-se primeiro, conservando o segundo e terceiro a mesma denominação, e que continue prestando serviço no primeiro ofício, conforme determinou a portaria n.º 5:466, de 20 de Julho último, o oficial do diligências do antigo 4.º ofício J... A... L....
+
+P... do Govêrno da República, 3 de Agosto de 1928. -O Ministro da Justiça e dos Caltos, José da Silva Monteiro.

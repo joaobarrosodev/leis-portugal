@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2122-1915-420397
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2122-1915-420397
+  content_url: https://files.diariodarepublica.pt/1s/1915/12/24900/13301330.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:21:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6cc8f8e59192ab10d5afda4299a0b4b25c981debdcea466b3c653931453be033
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,54 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:21:11Z'
+  checked_at: '2026-12-23T19:04:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2122
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/12/24900/13301330.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/12/24900/13301330.pdf)
+
+Atendendo ao que me representou a Junta de Paróquia Civil do Luso, concelho dé Mealhada, pedindo a verificação e declaração de utilidade pública urgente de um terrerio com a ároa dé 1:213"2,0058, pertencente a A... P... S... F..., para nele construir um mercado diário;
+
+Considerando que a referida Junta de "Paróquia apresentou um projecto bem organizado' do citado mercado, o qual obteve aprovação superior;
+
+- Considerando que a expropriação pedida se acha .incluída na lei de 26 de Junho de 1912:
+
+Hei por bem, concordando como parecer do Conselho Superior de Obras Públicas e Minas, declarar de utilidade pública e urgente, nós termos das leis de 23 de Julho de 1850 e 8 de Junho de 1859, a expropriação do mencionado . terreno marcado na planta parcelar, que baixa com'o presento decreto, assinado pelo Ministro do Fomento, e dêle faz parte integrante.
+
+O mesmo. Ministro assim o tenha entendido e faça executar. Dado nos Paços do Govêrno da República em 27 de Novembro, e publicado em 6 de Dezembro de 1915. — Bernardino Machado — Manuel Monteiro.
+
+Rectificação
+
+Por.ter saído com .álgumas inexactidões o decreto n.º.2:106, publicado no Diário do Govêrno n.º 245, 1.º série, de 30 de Novembro último, se publica a seguinte rectificação:
+
+Na página 1317, 2.º coluna, linha 17.º, onde se diz: «§ 2.º» é ag 10.%.
+
+Na linha 27.º, da mesma coluna, onde se diz: «executado», deve ser: «executados».
+
+e gnt 30: da ;mesma coluna, onde se lê: «§ 1.º» é «§ 8.º.
+
+. Em:3 de Dezembro de 1915. — O Chefe da 1.º Repartição, M... S... B.... ae rem
+
+Direcção Geral da Agricultura.
+
+" Repartição Técnica.
+
+Secção/dos Serviços Floreátais
+
+Rectificação
+
+No Diário dó Govêrno: n.º 242, de 25 de: Novembro, página . 1298, 2.º coluna, decreto n.º 2:084, publicado pela Repartição Técnica, Secção dos Serviços Florestais, deve.ler'se: «A... J... C....
+
+Direcção Geral 'da Agricultura, em 2 de Dezembro de 1915. 0 Director Geral, J. Câmara: P...,

@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3393-1922-207436
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3393-1922-207436
+  content_url: https://files.diariodarepublica.pt/1s/1922/11/24800/14121412.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:28:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e01418c6008f20df30527152081d52e58e537ce4098771eb9e74e6f80a3b4229
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:28:01Z'
+  checked_at: '2026-12-23T19:04:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3393
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/11/24800/14121412.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/11/24800/14121412.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro du Justiça e dus Cultos, que, nos termos do artigo 5.º do decreto n.º 3:850, de 22 de Fevereiro de 1918, com referência ao artigo 89.º da lei de 20 de Abril de 1911, e de conformidade com as portarias n.º 1:244, de 4 de Março de 1918, e 3:092, de 18 de Fevereiro de 1922, seja cedida a título precário e gratuito, para o exercício do culto público católico, à Confraria da Ordem Terceira de S. Francisco de Assis, da freguesia de Câmara de Lôbos, concelho da mesma denominação, distrito do Funchal, a capela do Espirito Santo, da referida fregucsia, construída pelo descobridor da Ilha da Muleira, J... G... Z..., em 14380.
+
+A entrega da capela, agora cedida, será feita pela Junta da Freguesia de Câmara de L..., tom intervenção da autoridade administrativa, mediante inventário em triplicado, acompanhadd de têrmo de responsabilidade, em que se mencionará a quantia que a Confraria da Ordem Terceira de S. Francisco de Assis se obriga a inscrever no seu orçamento anual para ocorrer às despe- 8as com a guarda, conservação e seguro, em nome do Estudo, do edifício agora cedido, observando-se o disposto nos artigos 107.º e 108.º da citada lei de 20 de Abril de 1911. '
+
+Paços do Govêrno da República, 29 de Novembro de 1922.-- O Ministro da Justiça e dos Cultos, Jodo Catanho de Meneses.
+
+GOSOCDCDOS IODO

@@ -66,7 +66,7 @@ Ressalvas:
 
 ## Digitalizações e dados pessoais
 
-A 23/12/2026 passaram-se a texto as digitalizações e cortaram-se os dados de particulares nos 4.678 documentos. Nada disto está no repositório nem foi publicado.
+A 23/12/2026 passaram-se a texto as digitalizações e cortaram-se os dados de particulares nos 4.678 documentos. Os 3.700 limpos estão em `data/municipios/` desde esse dia, com o sim do João; os restantes não estão no repositório.
 
 **Digitalizações.** Dos 815 documentos com menos de 86 palavras, leram-se 756 por OCR (Tesseract, português; 8.042 páginas) e 49 eram ficheiros Office. Ficaram 10 por ler: 5 PDF estragados na origem e 5 desenhos, vídeos ou arquivos. Releram-se também 150 em que o PDF trazia o texto estragado. A medida da qualidade é só a parte das palavras que também aparecem noutras câmaras: mediana de 93 % (n = 701). Não se comparou o OCR com o original, e os números podem ter erros.
 
@@ -81,11 +81,23 @@ A 23/12/2026 passaram-se a texto as digitalizações e cortaram-se os dados de p
 | Retidos: atos sobre pessoas (candidaturas, medalhas, participações) | 79 |
 | Sem texto útil (plantas, formulários em branco) | 81 |
 
-Muitos dos retidos são páginas inteiras do DR, que trazem ao lado do regulamento avisos de pessoal de outras entidades.
+A tabela é a da primeira passagem.
 
-**O que escapa.** Nos 3.700 limpos listaram-se todos os nomes completos com um nome próprio conhecido que não fossem de ruas, e os que não estavam junto de um cargo público leram-se um a um: nenhum era de um particular. Em 30 excertos tirados à sorte também não apareceu nenhum. Nos retidos apareceu pelo menos um, e por isso ficam retidos.
+**Os 3.700, antes de publicar.** Passou-se uma regra mais dura, que cortou ainda dois trabalhadores que a primeira tinha deixado (um deles em 28 documentos). Voltaram a listar-se todos os nomes completos com um nome próprio conhecido e sem cargo público à vista (133, em 158 documentos) e leram-se um a um: eram lugares, instituições e titulares de cargos. Há 83 documentos que repetem um ficheiro já presente com outro endereço.
+
+**Os 897 retidos, corrigidos no mesmo dia.** Muitos eram páginas inteiras do DR, com avisos de pessoal de outras entidades ao lado do regulamento. Recortou-se só o que é da própria câmara, releram-se as páginas com texto estragado e voltou a cortar-se tudo a partir dos originais.
+
+| Resultado | Documentos |
+|---|--:|
+| Corrigidos, por publicar | 793 |
+| Retidos: continuam mal lidos | 27 |
+| Retidos: são sobre pessoas (candidatos, reclamações, atas) | 16 |
+| Sem texto útil (sobretudo plantas) | 61 |
+
+Nos 793, leram-se os nomes completos sem cargo público à vista e os apelidos isolados que as regras assinalaram. Eram lugares, autores citados, figuras históricas e titulares de cargos, salvo restos de duas assinaturas mal lidas, que se cortaram. Em 30 excertos tirados à sorte não apareceu nenhum nome de particular.
 
 Ressalvas:
 - Isto não prova que a taxa seja zero. A lista só vê nomes próprios conhecidos: um nome raro, um apelido sozinho ou um nome mal lido pelo OCR pode ter ficado, e os apelidos isolados só se procuraram por regras.
 - Ficaram alguns nomes próprios sozinhos.
+- Em alguns dos 793 ainda há bocados de atos de outras entidades, já sem os nomes, quando o recorte não era seguro.
 - Corta-se a mais: algumas terras, plantas e programas com nome de pessoa saíram como `[nome]`. Não se mediu quanto.

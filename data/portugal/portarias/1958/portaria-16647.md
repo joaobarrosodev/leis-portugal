@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16647-1958-305036
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16647-1958-305036
+  content_url: https://files.diariodarepublica.pt/1s/1958/03/06400/01860186.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:44:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e0bc8ede8d6dd914f7e5116d83ade7b0700155bc66b095efe8683a614bc784b2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,64 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:44:17Z'
+  checked_at: '2026-12-23T19:05:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16647
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/03/06400/01860186.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/03/06400/01860186.pdf)
+
+Convindo dar cumprimento ao estabelecido na segunda parte do artigo 44.º do Decreto-Lei n.º 41 492, de 31 de Dezembro de 1957, no respeitante a designações e localização :
+
+Manda o Governo da República Portuguesa, pelos Ministros da Defesa Nacional e do Ultramar, que se observe o seguinte:
+
+As designações e a localização dos centros de recrutamento da 2.º e 3.º regiões aéreas e das unidades referidas nos artigos 39.º e 40.º do mesmo decreto-lei são as seguintes : i
+
+Designação Finalidade Localização a) Na dependência do director do Serviço de Recrutamento e Instrução Centro de recruta- | Para recrutamento de pes- | Luanda.
+
+mento n.º 2. soa! na 2.º região aérea.
+
+Centro de recruta- | Para recrutamento de pes- | L... . M... n.º 3. soal na 3.º região aérea. ques.
+
+b) Na dependência do comandante da 2.º região aérea
+
+Base aérea n.º 7. .| Para enquadramento nor- | Nova Lisboa.
+
+mal de unidades de caça, de caças-bombardeiros e anti-submarinas.
+
+Aeródromo-base | Para enquadramento nor- | Luanda.
+
+n.º 7, mal de unidades de ligação e transporte.
+
+Asródromo-base | Para apoio de aviões em Guiné.
+
+n.º 5. , trânsito.
+
+Aeródromo-base | Para apoio de aviões em 8. Tomé.
+
+n.º 6. trânsito.
+
+c) Na dependência do comandante da 3.º região aérea
+
+Base aérea n.º 8. .| Para enquadramento nor- | B....
+
+mal de unidades de caça, de caças-bombardeiros e anti-submarinas.
+
+Aeródromo-base | Para enquadramento nor- L... M... 8, mal de unidades de liga- ques.
+
+ção e transporte.
+
+Presidência do Conselho e Ministério do Ultramar, 27 de Março de 1958. — O Ministro da Defesa Nacional, Fernando dos Santos Costa. — O Ministro do Ultramar, Raul Jorge Rodrigues Ventura.
+
+Para ser publicada no Boletim Oficial das províncias da Guiné, S. Tomé e Príncipe, Angola e Moçambique. — R. V....

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16034-1956-298803
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16034-1956-298803
+  content_url: https://files.diariodarepublica.pt/1s/1956/11/24100/17461746.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:39:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b3c40f9c5a3aff091ab37a6862a5f86060206be8e075354a96e9ee7471c2fd69
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:39:09Z'
+  checked_at: '2026-12-23T19:05:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16034
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/11/24100/17461746.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/11/24100/17461746.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro do Ultramar, o seguinte:
+
+1.º Nos termos do 8 1.º do artigo 4.º do Decreto-Lei n.º 28 326, de 27 de Dezembro de 1937, reforçar com 20.000$ a verba do capítulo único, artigo 13.º «Diversos encargos — Despesas com serviços técnicos, incluindo assistência fitossanitária», da tabela de despesa do orçamento privativo em vigor no Jardim e Museu Agrícola do Ultramar, tomando como contrapartida igual importância da verba do capítulo único, artigo 112.º «Diversos encargos — Visitas de estudo ao ultramar e ao estrangeiro», da mesma tabela de despesa.
+
+2.º Nos termos do artigo 5.º do Decreto-Lei n.º 28 326, de 27 de Dezembro de 1937, abrir um crédito especial de 57.473$70, destinado a reforçar a verba do capitulo único, artigo 22.º «Diversos encargos — Bolsas de estudo», da tabela de despesa do orçamento privativo em vigor no Instituto de Medicina Tropical, tomando como contrapartida igual importância da verba do capítalo único, artigo 1.º, n.º 1), alinea a) «Despesas com o pessoal — Remunerações certas ao pessoal em exercício -— Pessoal dos quadros aprovados por lei — Vencimentos», da mesma tabela de despesa.
+
+Ministério do Ultramar, 7 de Novembro de 1956. — O Ministro do Ultramar, Raul Jorge Rodrigues Ventura.
+
+Junta das Missões Geográficas e de Investigações do Ultramar
+
+Comissão Executiva
+
+Declara-se que, por despacho ministerial de 23 de Outubro de 1956, foram autorizadas, nos termos do § 1.º * do artigo 34.º do Decreto-Lei n.º 35 395, de 20 de Dezembro de 1945, as seguintes transferências de verbas inscritas no orçamento de receita e despesa privativo da missão de biologia marítima, publicado no Diário do Governo n.º 221, 1.º série, de 13 de Outubro de 1956:
+
+Da rubrica do artigo 1.º «Despesas com o pessoal» para a rubrica do artigo 2.º «Despesas com omaterial. . ... cc... 0... 60.000$00 Da rubrica do artigo 3.º «Pagamento de ser- = viços e diversos encargos» para à rubrica do artigo 2.º «Despesas com o material» . 140.000$00 Junta das Missões Geográficas e de Investigações do Ultramar, Comissão Executiva, 27 de Outubro de 1956. —- O Presidente, J. C... S... C....

@@ -28,6 +28,10 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7508-1921-513375
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7508-1921-513375
+  content_url: https://files.diariodarepublica.pt/1s/1921/05/10500/07490750.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:56:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1a59828e44f4b0626ed32e48fc3e4d1790f68d6a7d09287801223a13991f6484
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:56:19Z'
+  checked_at: '2026-12-23T19:04:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7508
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/05/10500/07490750.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/05/10500/07490750.pdf)
+
+Em virtude do processo disciplinar foi por despacho de 25 de J... de 1919, publicado no Diário do Govêrno n.º 145, 2.º sério, o confirmado pelo de 7 de Agosto do mesmo ano, n.º 182, 2.º série, demitido do lugar de secretário da administração do concelho de Guimarães, M... F... A..., por ter embandeirado a sua residência com a bandeira azul e branca na ocasião em que a administração do mesmo concelho estava entregue aos monárquicos.
+
+Pelo mesmo M... F... A... foi pedida a revisão e anulação do respectivo processo com o fundamento principal de não ter havido despacho da suspensão de funções, preterindo-se a defesa. ,
+
+E, considerando que por despacho do Ministro do Interior, de 21 de Outubro de 1920, foi indeferido tal pedido por já não haver lugar à revisão por se tratar dum processo ultimado ;
+
+Considerando, todavia, que nesse mesmo despacho se alvitra que a pena de demissão pode ser comutada na de aposentação, visto a avançada idade do funcionário demitido, hoje com mais de setenta anos de idade, tendo quarenta de serviço, o seu precário estado de saúde, circunstâncias que podem atenuar a sua responsabilidade por não ter reagido contra a fôrça dos factos que se lhe impunham; e
+
+' Atendendo ao que me representou o Ministro do Interior:
+
+Hei por bem, no uso da faculdade que me confere o n.º 8.º do artigo 1.º da lei n.º 891, que alterou a Constituíção Política da República Portugnesa, decretar o seguinteo:
+
+Artigo 1.º É comutada a pena de demissão do secretário da administração do concelho de Guimarêes, imposta a M... F... A..., na de aposentação do mesmo lagar com 50 por cento do vencimento, nos termos do decreto n.º 5:368, de 8 de Abril de 1919, e cujos efeitos se contarão da data da publicação dêste decreto.
+
+Art. 2.º Fica revogada a legislação em contrário. Paços do Govêrno da República, 21 de Maio de 1921. — [nome] — [nome].

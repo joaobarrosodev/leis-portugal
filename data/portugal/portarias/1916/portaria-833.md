@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/833-1916-261747
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/833-1916-261747
+  content_url: https://files.diariodarepublica.pt/1s/1916/12/25000/11541154.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:11:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 85c0c9c140d6d9630c0cfece645cf8a885cc2220aa351511f765f2c808e64781
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:11:02Z'
+  checked_at: '2026-12-23T19:05:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 833
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/12/25000/11541154.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/12/25000/11541154.pdf)
+
+Considerando que depois da portaria n.º 71, de 21 de Novembro de 1913, que dividiu o país em regiões agricolas, foram já criados no distrito de Leiria mais dois concelhos, o de Castanheira de Pera e o do Bombarral;
+
+Considerando que é de interôsse para o Estado e para os serviços uma nova divisão regional, em vista das distâneias à que se encontram das actuais sedes de regiões os concelhos mais extremos daquele distrito:
+
+Manda o Govêrno da República, pelo Ministro do Fomento, que, para os efeitos dos artigos 62.º e 147.º da lei n.º 26, seja adoptada a seguinte divisão regional, pata o distrito de Leiria, até que possa ser convenientemente aperfeiçoada e rectificada, nos termos do artigo 61.º da mesma lei:
+
+16.º Sreção — Leiria
+
+29.º Região — Leiria (sede), Pombal, Batalha e Porto de Mós.
+
+29.º-A Região — Alvaiázere (sede), Ancião, Figueiró dos Vinhos, P... G... C... P....
+
+80.º Região Alcobaça (sede), Caldas da Rainha, Nazaró, Obidos, Bombarral e Peniche.
+
+Paços do Govêrno da República, 14 de Dezembro de 1916. — O Ministro do Fomento, Francisco José Fernandes Costa.
+
+1 S... — NOHERO 250

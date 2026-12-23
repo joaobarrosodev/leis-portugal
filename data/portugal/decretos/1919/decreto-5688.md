@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5688-1919-271617
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5688-1919-271617
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09809/10811081.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:35:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 21eea3c333c65cfd62955fe1205304030e5a2ecc02a2f7c37ec57ecbb8b5837f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:35:57Z'
+  checked_at: '2026-12-23T19:04:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5688
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09809/10811081.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09809/10811081.pdf)
+
+Convindo proceder com a maior brevidade à construção do edifício destinado ao Liceu de Rodrigues de Freitas, no Pôrto: manda o Govêrno da República Portuguesa o seguinte:
+
+1.º Que seja adoptado, para ser devidamente desenvolvido em projecto definitivo, o ante-projecto do edifício do Liceu, elaborado pelo arquitecto J... M... S...;
+
+2.º Que uma comissão, composta do reitor e do médico escolar daquele Liceu e do arquitecto J... M... S... e dos professores M... M... T... O... D... J... R... B..., seja encarregada de determinar e fazer a aquisição do terreno necessário à construção do edifício, devendo tambêm estabelecer as condições a que devem obedecer as propostas dos construtores nos concursos que oportunamente serão abertos perante a respectiva feitoria, nos termos da lei em vigor;
+
+3.º Que à mesma-comissão seje. confiado o encargo de redigir o projecto definitivo e de superintender na construção das obras, regulamentando o processo das despesas e provendo no mais que fôr necessário para a boa execução das ditas obras ;
+
+4.º Que o arquitecto J... M... S... organize o projecto: definitivo, elabore o caderno de encargos e as peças necessárias às adjudicações, ficando encarregado da direcção dos trabalhos da execução e tendo direito ao pagamento dos honorários estabelecidos pelo artigo 13.º do regulamento da Sociedade dos Arquitectos Portugueses.
+
+Os Ministros de todas as. Repartições assim o tenham entendido e façam executar. Paços do Governo da República, 10 de Maio de 1919. — João po Canto E Cas-TRO SiLva ANTUNES — Domingos Leite Pereira — António Joaquim Granjo — Amilcar da Silva Ramada Curto — António Maria Baptista — Vitor José de Deus de Macedo Pinto — Xavier da Silva Júnior — Júlio do Patrocinio Martins — João Lopes Soares — Leonardo José Coimbra — Jorge de Vasconcelos Nunes — Luis de Brito Gui-

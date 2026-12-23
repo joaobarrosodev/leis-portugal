@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/20508-1931-505843
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/20508-1931-505843
+  content_url: https://files.diariodarepublica.pt/1s/1931/11/26300/25012501.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:47:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 45251061f195b154e2d0b187c59e249fedb03eb5e044553618f3ddf466ae64c3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:47:09Z'
+  checked_at: '2026-12-23T19:05:02Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 20508
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/11/26300/25012501.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/11/26300/25012501.pdf)
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, do 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto “n.º 15:881, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições: hei por bem decretar, para valer como lei, o seguinte: .
+
+“Artigo 1.º O artigo 7.º do decreto n.º 13:303, de 22 de Março de 1927, fica assim redigido:
+
+Artigo 7.º Todos os funcionários da Administra-, cão e Inspecção Geral das Prisões e dos estabelecimentos que dela dependem serão nomeados pelo Ministro da Justiça e dos Cultos, mediante proposta do Conselho Penal e Prisional. ,
+
+§ único. Exceptuam-se os guardas do quadro definitivo, que são de livre nomeação, e o pessoal contratado e assalariado, que é da escolha dos directores ou chefes de serviço, mediante prévia aprova» ção do administrador geral das prisões.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com força de lei pertencer o cumpram. e façam cumprir o guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Pagos do Govêrno da República, em. 14 de Novembro de 1931. — AntTÓNIO Óscar DE Fragoso CARMONA — Domingos Augusto Alvesda Costa Oliveira — Mário Pais de Sousa — J... A...-" meida E... — A... O... Salazar — A...
+
+L... M... — Luiz António de Magalhãis Correia — -Fernando Augusto Branco — J... A... Guimardis — Gustavo Cordeiro Ramos — Henrique Linhares de Lima, E... OO O...

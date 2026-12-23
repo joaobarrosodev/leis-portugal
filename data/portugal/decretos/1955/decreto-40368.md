@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/40368-1955-247731
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/40368-1955-247731
+  content_url: https://files.diariodarepublica.pt/1s/1955/11/24000/09550955.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:59:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 96222511a493c2a49469fc522060ea521f5946ab2ce30f715eed877c6e0c25a1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:59:34Z'
+  checked_at: '2026-12-23T19:05:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 40368
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/11/24000/09550955.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/11/24000/09550955.pdf)
+
+Considerando que foi adjudicada ao engenheiro L... s... T... R... a obra de construção de um edifício destinado a caserna no aquartelamento da base aérea n.º 4, nas Lajes;
+
+Considerando que para a execução de tal obra está fixado o prazo de duzentos dias, que abrange parte do ano económico de 1955 e do de 1956;
+
+Tendo em vista o disposto no § único do artigo 4.º do Decreto-Lei n.º 27 563, de 13 de Março de 1937;
+
+Usando da faculdade conferida pelo n.º 3.º do ar-tigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizado o conselho administrativo da Direcção-Geral do Subsecretariado de Estado da Aeronáutica a elaborar contrato com o engenheiro L... Ó... T... R... para execução da obra de construção de um edifício destinado a caserna no aquartelamento da base aérea n.º 4, nas Lajes.
+
+Art. 2.º Seja qual for o valor dos trabalhos a realizar, não poderá o conselho administrativo da Direcção-“Geral do Subsecretariado de Estado da Aeronáutica despender com pagamentos relativos ao trabalho executado, por virtude do contrato, mais de 1:400.000$ no corrente ano e 419.092$, ou o que se apurar como saldo, no ano de 1956.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 4 de Novembro de 1955. — Fraxcisco Hieixo CravEIRO LoPEs — António de Oliveira Salazar — Fernando dos Santos Costa — António Manuel Pinto Barbosa.

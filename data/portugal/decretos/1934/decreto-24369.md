@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/24369-1934-457627
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/24369-1934-457627
+  content_url: https://files.diariodarepublica.pt/1s/1934/08/19200/15771577.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:58:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f1ba399e1582f53fe7bc549764607ad0103e7d77f1227d37d5911faf4a6e7813
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:58:23Z'
+  checked_at: '2026-12-23T19:05:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 24369
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/08/19200/15771577.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/08/19200/15771577.pdf)
+
+O Estatuto do Ensino Secundário determinou que a conversão em normal do Liceu do Dr. Júlio Henriques só se tornasse efectiva depois da instalação definitiva dêsse Liceu em edifício próprio e que entretanto funcionasse como liceu normal o Liceu de José Falcão.
+
+de prever que a instalação do liceu naquele edificio, que está em via de conclusão, se tenha de efectuar no decurso do próximo ano escolar, se não por completo, ao menos parcialmente; e não seria possível começar-se a instalação sem a prévia conversão do Liceu do Dr. Júlio Henriques em liceu normal, visto que está funcionando como liceu normal não êsse Liceu, mas 0 de José Falcão. E convém providenciar antes do comêço do novo ano escolar.
+
+Nestes termos, tendo em vista o disposto no artigo 200.º, 8 único, daquele Estatuto, aprovado pelo decreto-lei n.º 20:741, de 18 de Dezembro de 1931, e no artigo 47.º do decreto n.º 18:973, de 16 de Outubro de 1930;
+
+Usando da autorização conferida pelo artigo 108.º, n.º 3.º, da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º O Liceu do Dr. Júlio Henriques, em Coimbra, passa a funcionar como liceu normal a partir do próximo ano escolar de 1984-1935, sendo regulado pelas disposições legais sôbre liceus normais, e sendo-lhe também aplicável o disposto nos artigos 219.º, § único, 2.º parto, 228.º, § único, e 238.º do Estatuto do Ensino Secundário, aprovado pelo. decreto-lei n.º 20:741, de 18 de Dezembro de 1931.
+
+Art. 2.º O actual reitor do Liceu de José Falcão e todos os professores metodólogos em serviço nesse Liceu transitam, independentemente de nova nomeação e posse, para o Liceu do Dr. Júlio Henriques, conservando como professores os seus lugares nos quadros dos liceus a que pertencem, e o reitor e professores do Liceu do Dr. Júlio Henriques transitam, também independentemente de nova nomeação e posse, para o Liceu de José Falcão.
+
+Art. 3.º Não poderão frequentar o Liceu de José Falcão alunos do sexo feminino; as alunas dos cursos complementares frequentarão todas o Liceu do Dr. Júlio Henriques e do curso geral haverá no mesmo Liceu uma turma feminina em cada uma das classes 3.º, 4.º e 5.º
+
+S único. Na organização das turmas femininas atender-se-á, de preferência, às pretensões das alunas, e do mesmo modo se procederá quanto à matrícula de alunos, mas a lotação do Liceu do Dr. Júlio Henriques será sempre preenchida, podendo o reitor dêsse Liceu requisitar aos outros reitores os alunos que forem necessários.
+
+Art. 4.º No próximo ano escolar o Liceu do Dr. Júlio Henriques funcionará apenas com nove turmas e não terá alunas no curso geral, e, emquanto não estiver instalado inteiramente no novo edifício, poderá utilizar-se dos gabinetos e do material do Liceu de José Falcão que sejam necessários.
+
+Publique-se é cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 16 de Agosto de 1934. — Axróxio Óscar DE FRAgoso CARMONA — Manuel Rodrigues Júnior.
+
+L... DSL

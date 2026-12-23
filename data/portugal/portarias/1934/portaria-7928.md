@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7928-1934-446091
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7928-1934-446091
+  content_url: https://files.diariodarepublica.pt/1s/1934/11/27000/19981998.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:37:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c39cfd0cd5af5b2c831b37f5774f25838622c87b24ac3b5354ac2a41a07c0029
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:37:59Z'
+  checked_at: '2026-12-23T19:05:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7928
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/11/27000/19981998.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/11/27000/19981998.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Obras Públicas e Comunicações, que, ao abrigo do n.º 4.º do artigo 31.º da organização dos serviços postais, telegráficos, telefônicos, semafóricos e da fisca.lização das indústrias eléctricas em vigor, a dotação da estação teloiónica do Beja seja aumentada de uma telefonista, ficando com um total de três telefonistas.
+
+Ministério das Obras Públicas e Comunicações, 16 de Novembro de 1934. — O Ministro das Obras Públicas e Comunicações, Duarte Pacheco.
+
+—— DES
+
+Direcção Geral dos Serviços de V...
+
+Para os devidos efeitos se declara que, por despacho de S, Ex.” o Ministro das Obras Públicas e Comunicações do 29 do Outubro findo, anotado pelo Tribunal de Contas em 5 de Novembro corrente, foi autorizada, nos termos do 2.º do artigo 17.º do decreto-lei n.º 16:670, de 27 de Março de 1929, a transferência da quantia de 98.022$25 nos artigos 92.º, 93.º e 101.º do capítulo 6.º do orçamento do Ministério das Obras Páblicas e Comunicações em vigor no actual ano económico, sendo:
+
+No artigo 92º — Remuncrações certas ao pessoal em exercicio:
+
+Do n.º 1) «Pessonl dos quadros aprovados por lei» para o n.º 2) «Pessoal dos conselhos deliberativos ou consultivos». +... cs... 346565 No artigo 93.º — Remunerações acidentais:
+
+Da verba para pagamento da gratificação a um consultor jurílico para a de vencimento do.
+
+pessoal eventual, contratado ou assalariado. . 2.400$00
+
+Fiscalização de trânsito nas estradas:
+
+Artigo 101.º — Remunerações certas ao pessoal em exercício:
+
+Da alinea a) «Vencimento do oficial comandante do corpo de policia dasestralaso . ... cc... 3.163$00
+
+Da alínea c) «Para pagamento ao essoal dos postos fixos de fiscaizaçãov a Dc... 1... 92.712$60 95 875860 Para a alínea d) «Pessoal da polícia de segurança pública empregado na fiscalização de trânsito nas estradas».
+
+Direcção Geral dos Serviços de Viação, 7 de Novembro de 1934. — O Engenheiro Director Geral, José Antómio Miranda Coutinho.

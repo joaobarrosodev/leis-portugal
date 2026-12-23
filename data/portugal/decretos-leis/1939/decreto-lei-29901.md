@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/29901-1939-187165
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/29901-1939-187165
+  content_url: https://files.diariodarepublica.pt/1s/1939/09/20900/09620962.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:43:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4373145df2a931088f6535677fe933765e56b92d3a9bd5ab8a79cb9ebcbf6816
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -78,18 +82,34 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:43:22Z'
+  checked_at: '2026-12-23T19:04:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 29901
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/09/20900/09620962.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/09/20900/09620962.pdf)
+
+Sendo de grande conveniência para as populações a eliminação de ruídos incómodos, que constituem factores de perturbação do seu repouso, e considerando que de tal perturbação. é elemento primordial a circulação de veículos automóveis munidos de aparelhagem sonora destinada a propaganda comercial que pode ser feita por meios silenciosos, e atendendo ainda aos prejuízos que o andamento moderado de tais veículos causa à restante circulação;
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, nos termos do & 2.º do seu artigo 80.º, para valer como lei, o seguinte:
+
+Artigo 1.º É proibida, dentro das localidades, a circulação de veículos automóveis munidos de aparelhos emissores e ampliadores de sons, destinados a propaganda comercial.
+
+Art. 2.º À transgressão ao disposto no artigo anterior será punida com a multa de 500%, acrescida de um têrço por cada reincidência.
+
+& único. .O produto das multas constituirá receita do Estado, nos termos do Código da Estrada.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços. do Govêrno da República, 6 de Setembro de 1939.— A... DE O... SALAZAR — Mário Pais de Sousa— Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Duarte Pacheco — António Faria Carneiro Pacheco — J... P... C... Leite — Rafael da Silva Neves Duque.

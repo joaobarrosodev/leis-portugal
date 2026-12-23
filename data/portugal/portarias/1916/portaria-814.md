@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/814-1916-257831
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/814-1916-257831
+  content_url: https://files.diariodarepublica.pt/1s/1916/11/22700/10211021.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:08:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 52751feecb795731b255fa49f58fa7060df3093d8b475a5126e3f3f422296b7f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:08:00Z'
+  checked_at: '2026-12-23T19:04:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 814
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/11/22700/10211021.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/11/22700/10211021.pdf)
+
+Atendendo ao ue representou. a direcção do Asilo Montemorense de fância Desvalida, pedindo autoriza-ABBINATURAS : O preço dos muúncios é de 906 & linha, acres.
+
+Semestre +... .. 9850 oido de f01 de sêla por cada um, devendo vir acompanhados das respectivas importâncias. As publisações literárias de quo se recebam 2 sxemplares anunciam-se gratuitamente.
+
+cão para vender duas inscrições do valor nominal de 1008 cada uma, com os n.ºº 150:034 e 150:035, e duas do valor nominal de 5008 cada, com os n.º 57:780 e 63:680, inscrições que lhe foram legadas por D. M... J... M... F..., a fim de aplicar o respectivo produto à compra de roupas com destino ao mesmo estabelecimento;
+
+Vistas as informações oficiais:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Interior, que seja concedida a autorização solicitada, nos termos e para os efeitos acima designados, devendo ficar sem efeito a anterior portaria sôbre êste mesmo assunto, publicada no Diário do Govêrno n.º 201, 1.º série, do 3 de Outubro último.
+
+Paços do Govêrno da República, 10 de Novembro de 1916. --O Ministro do Interior, 3rás Mousinho de Alhuquerque. tom

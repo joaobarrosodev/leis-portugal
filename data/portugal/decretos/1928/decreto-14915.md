@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/14915-1928-652344
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/14915-1928-652344
+  content_url: https://files.diariodarepublica.pt/1s/1928/01/01500/01510152.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:52:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1f4622ac31edfecc789aaf24ba13ce9270e99eede0270f29c553e5ae2121d86e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:52:45Z'
+  checked_at: '2026-12-23T19:04:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 14915
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/01/01500/01510152.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/01/01500/01510152.pdf)
+
+Considerando que a Comissão Liquidatária dos Caminhos de Ferro do Estado tem lutado com uma grande falta de pessoal;
+
+“Considerando quo têm sido inúmoros os processos consultados e quo de tais consultas tom resultado muito expediente;
+
+Considerando amo para dar vencimento ao expediente trocado entro várias entidades tem sido insuficiento o estórço do pouco possoul dactilográfico da referida Comissão Liquidatária;
+
+Considerando que para ter em dia o serviço do dactilografia tom sido necessário que uma dactilógrafa traba- . lhe fora das horas regulamentaros do serviço ;
+
+Considerando que pela verba destinada para o ano econômico corronte para o pessoal adido dos Caminhos do Ferro do Estado pode sor suportada a remuneração do referido trabalho;
+
+Usando da faculdado que me confero o n.º 2.º do artigo 2.º do docreto n.º 12:740, de 26 do Novembro do 1926, sob proposta do Ministro do Comércio o Comuuicações, ouvido o Conselho de Ministros, com fundamento no & 5.º do artigo 6.º do decreto-lei n.º 13:872, do 1 do Julho do 1927:
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º É autorizado o pagamonto do trabalho extraordinário cfectuado pela dactilógrafa do 2.º classo P... P... M... O... T....
+
+§ único. Os referidos trabalhos serio pagos cm harmonia com o disposto no & 5.º do artigo 6.º do decreto-“lei n.º 13:872, do 1 do Julho último, pelas disponibilidades da vorba do capítulo 19.º, artigo 158.º, do orçamonto do Ministério do Comércio e Comunicações actual. monte em vigor.
+
+O Ministro do Comércio e Comunicações assim o tenha entendido e faça exocutar. Paços do Govêrno da República, 7 do Janeiro do 1923.— AnTÓNIO ÓSCAR DE FRAcoso Carmona — Artur Ivens Ferraz.

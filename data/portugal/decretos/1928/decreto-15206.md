@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/15206-1928-646759
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/15206-1928-646759
+  content_url: https://files.diariodarepublica.pt/1s/1928/03/06500/05510551.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:41:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 18fc5d66889b7d37b6aa14355d074432220838258791a0a14f1028c58bab75d8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:41:37Z'
+  checked_at: '2026-12-23T19:04:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 15206
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/03/06500/05510551.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/03/06500/05510551.pdf)
+
+Tendo sido interpretado pelo Conselho Superior de Finanças o despacho ministerial de 19 de Julho de 1921, inserto no Diário do Govêrno n.º 168, 2.º série, de 23 do mesmo mês, no sentido de que êle se referia a diplomas anteriores a essa data e não. àqueles que fôssem expedidos pelas Direcções dos Hospitais Civis de Lisboa depois da sua publicação ;
+
+Considerando que tal interpretação pode ocasionar prejuízos a fancionários que nenhuma responsabilidade têm na falta da rigorosa observância de certos preceitos legais ;
+
+Atendendo ao que nesse sentido me representou o enfermeiro-mor dos Hospitais Civis de Lisboa;
+
+Usando da faculdade que mo confere:o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º São consideradas válidas, para todos os efoitos legais, as nomeações feitas pelas Adminisirações do Hospital de 8. J... A... D... H... C... L... anteriormente ao despacho ministerial de 19 de Julho de 1921, inserto no Diário do Govêrno n.º 168, 2.º sério, de 23 do mesmo mês.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+* Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fórça de lei pertencer o cumpram o façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de' todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 20 de Março de 1928. — AnTÓNIO Óscar DE Fragoso CarMoNA-— José Vicente de Freitas — Manuel Rodrigues Júnior — Abilio Augusto Valdês de Passos e Sousa — Ágnelo Portela-— António Maria de Bettencourt Rodrigues — Alfredo Augusto de Oliveira Machado e Costa—osé Alfredo Mendes de Magalhães — Felisdberto Alves Pedrosa. .
+
+Rectificação ao decreto n.º 15:160, de [3 de Riarço de 1928
+
+Na alínea db) do artigo 1.º, onde se lê: «...:104$, deve ler-se: «...:103$.
+
+- Direcção dos Hospitais Civis de Lisboa, 16 de Março . do 1928. — O Enfermeiro-mor, J... N... F....

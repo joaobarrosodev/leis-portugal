@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/20117-1931-529613
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/20117-1931-529613
+  content_url: https://files.diariodarepublica.pt/1s/1931/07/17300/17441745.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:13:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 553756d3e2afd07455a9d2235999ab8f5cc2621541e0f625920c2b22faaec366
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:13:41Z'
+  checked_at: '2026-12-23T19:05:01Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 20117
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/07/17300/17441745.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/07/17300/17441745.pdf)
+
+Considerando que foi mandado prestar serviço, como agente fiscal no corpo de fiscalização privativa dos fósforos o assentador de 2.º classe, adido, da extinta Direcção dos Caminhos de Ferro do M... D..., J... F..., que começou 'a prestar serviço em 29 de Abril ndo;
+
+Considerando que se torna necessário providenciar no “sentido de serem satisfeitos os vencimêntos devidos ao: referido funcionário ;
+
+Usando da faculdade quo ne confere o n.º 2.º “do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de o por fôrga do disposto no artigo 1.º do decreto º 15.331, de O de Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para, valer como lei, o .seguinte: '
+
+Artigo 1.º O vencimento mensal-de 416510, compreendendo 314840 de vencimento de categoria, 86510 de vencimento de exercício e 155 de diuturnidade,, a que tem direito o assentador de 2.º classe, adido, da extinta - Direcção dos Caminhos de Ferro do M... D..., J... F..., em serviço, como agente fiscal, no corpo de fiscalização privativa da Inspecção Geral dos Fósforos, será satisfeito pelas sobras, da verba de 296.940$ ins-“erita no capítulo 19.º, «Inspecção Geral dos Fósforos», artigo 303.º «Remunerações certas ao pessoal em exercício»; n.º 1) «Pessoal dos quadros aprovados por lei», do orçamento dêsto Ministério decretado para o ano económico de 1930-1981,
+
+Art. 2.º Este decreto entra imediatamonte em vigor e “revoga a legislação | em contrário.
+
+Determina-se portanto a todas as autoridades a quem "o conhecimento e execução do presente dvereto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contérr,
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Goyêrno da República, em 28 de Julho de 1931, — AxTóxiO OsCAR DE Fragoso CARMONA — Domingos Augusto Alves da Costa Oliveira — António Lope sébio — «António de Oliveira Salazar - Luiz António “do Mugalhãis Correia Fernando Augusto, Branco — João Antunes Cuimarãis — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ieamos — Ilenvique Linhares de Lima.
+
+Por ter saido com m inexactidões, novamente se publica o seguinte:.

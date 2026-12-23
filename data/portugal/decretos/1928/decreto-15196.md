@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/15196-1928-646879
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/15196-1928-646879
+  content_url: https://files.diariodarepublica.pt/1s/1928/03/06300/05320532.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:41:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ff523c3737753669fbba6ae6eeacd6dd0a8c6e7d41b7eea0a119647ce2ede743
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:41:52Z'
+  checked_at: '2026-12-23T19:04:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 15196
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/03/06300/05320532.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/03/06300/05320532.pdf)
+
+Considerando que o movimento judicial na comarca do Sabugal não justifica a existência de quatro ofícios de escrivães de direito;
+
+Considerando que se acham actualmente providos os quatro lugares de escrivães e os respectivos lugares de oficiais de diligências; e
+
+Atendendo à informação do juiz de direito da referida comarca e ao parecor do Conselho Superior Judiciário, favoráveis à extinção de um dos ofícios:
+
+Hei por bem decretar, sob proposta do Ministro da Justiça e dos Cultos e fundado no artigo 284.º e § único do Estatuto Judiciário, o seguinte:
+
+Artigo 1.º Dos actuais quatro ofícios de escrivães do juízo de direito da comarca do Sabugal ficará extinto aquele que primeiro vagar, sendo então u respectivo cartório distribuído pelos bntros três, os quais ficarão à denominar-se, observada a sua actual ordem, primeiro, segundo e terceiro ofícios, mas de forma que o actual segundo, não sendo o extinto, conserve a mesma denominação.
+
+Art. 2.º Não será preenchido o primeiro lugar de oficial de diligências que vagar no juízo de direito da comarca do Sabugal, e se tal vaga se der antes de se ter tornado efectiva a extinção a que se refere o artigo anterior será o serviço dos quatro cartórios distribuído igualmente pelos três oficiais de diligências que ficarem servindo, conforme determinação do juiz de direito da mesma comarca.
+
+Art. 3.º Se a extinção do ofício de escrivão vier a efectivar-se antes de ter vagado qualquer lugar de oficial de diligências da comarca referida, emquanto existirem providos ossquatro lugares de oficiais, será o serviço dos três cartórios pertencente aos oficiais de diligências distribuído igualmente pelos quatro, também conforme determinação do respectivo juiz de direito.
+
+O Ministro da Justiça e dos Cultos assim o tenha entendido e faça executar. Paços dó Govêrno da República, 17 de Março de 1928. — ANTÓNIO ÓSCAR DE FRAcoso Carmona — Manuel Rodrigues Júnior.

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2162-1915-419063
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2162-1915-419063
+  content_url: https://files.diariodarepublica.pt/1s/1915/12/26400/13771377.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:19:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2def4ed9888b2d9b19f4ccb96f27dfa10eb5952eb68e785792a56b78028d475f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:19:48Z'
+  checked_at: '2026-12-23T19:04:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2162
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/12/26400/13771377.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/12/26400/13771377.pdf)
+
+* Tendo em vista o requerimento em que a 'Sociedade Anónima de Responsabilidade Limitada Estoril, actual possuidora da Quinta do Estoril, solicita à transferência para seu. nome dos direitos e obrigações que, pelo res gime de simples polícia florestal, resultam para aquela propriedadade, em virtude dos decretos de 11 de Outubro de 1913 e de 29 de Dezembro do 1914;
+
+Atendendo a que o Conselho Superior Técnico da Direcção Geral de Agricultura emitiu o parecer de que, presentemente, subsistôm as razões quo motivaram a inclusão daquela propricdade no regime de simples polícia florestal; e * o ' * Sob proposta do Ministro do Fomento :
+
+" Hei por bem decretar a transferência dos direitôs e obrigações resultântes dos decrétos de 11 de Oútubro de 1913 e 29 de Desembro de 1914; de submissão ao rel gimo de simples polícia florestal da propriedade Quinta do Estoril, situada na freguesia de Nossa Senhora de. Assunção, concelho de Cascais, distrito. de Lisboa, da firma F... S..., Limitada, para a Sociedade Anónima de Responsabitidade Limitada Estoril, sua actual proprietária, a qual, para todos os efeitos, inteiramente substitui a primitiva possuidora no gôzo e responsabilidades dos referidos direitos e obrigações: vo - O Ministro do Fomento assim o tenha entendido e faça, executar. Dado nos Paços.do Govêrno: da República: em 24, e publicado em 30 de Dezembro de 1915. — Bernardino Machado — António Maria da Silva. o,

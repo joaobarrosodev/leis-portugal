@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16600-1958-304298
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16600-1958-304298
+  content_url: https://files.diariodarepublica.pt/1s/1958/02/03800/00970097.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:42:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 157f4bd028626f2e66f1245114961115642aa9cab82a30792bb360054130d7b0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:42:51Z'
+  checked_at: '2026-12-23T19:05:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16600
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/02/03800/00970097.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/02/03800/00970097.pdf)
+
+Tendo, pelo Decreto-Lei n.º 41 353, de 9 de Novembro de 1957, o presidente do Supremo Tribunal Militar passado”a ser abonado dos vencimentos mensais fixados ne grupo A' do artigo 12.º do Decreto-Lei n.º 26 115, do 23 de Novembro de 1935;
+
+Tornando-se necessário fixar os distintivos correspondentes à sua hierarquia e tendo em atenção o que se dispõe no artigo 32.º do Decreto n.º 39 833, de 1 de Outubro de 1954, para marechais e chefe de Estado-Maior General das Forças Armadas:
+
+Manda o Governo da República Portuguesa, pelo Ministro da Defesa Nacional é interino do Exército:
+
+1.º O presidente do Supremo Tribunal Militar, quando general do Exército ou da Aeronáutica, usará como distintivo no uniforme n.º 1 e no uniforme de campanha quatro estrelas de ouro, dispostas em trapézio, com a base maior .para baixo, e no uniforme de gala, na jaqueta e na peliça, dois galões de ouro do padrão regulamentar. .
+
+2.º Os oficiais generais que deixarem o cargo de presidente do Supremo Tribunal Militar, mesmo quando não transitem para a situação de reserva, manterão o direito ao uso dos distintivos estabelecidos no número anterior.
+
+Presidência do Conselho, 25 de Fevereiro de 1958. — O Ministro da Defesa Nacional é interino do Exército, Fernando dos Santos Costa.
+
+o MINISTÉRIO DA JUSTIÇA

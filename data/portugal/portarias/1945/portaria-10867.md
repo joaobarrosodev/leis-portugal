@@ -29,7 +29,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,13 +52,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/10867-1945-624775
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/10867-1945-624775
+  content_url: https://files.diariodarepublica.pt/1s/1945/02/03400/00850085.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:35:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c08e68e28b08429c18ec38c715106fd9279f41892a15da300fa52c4d11c4a1cf
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +77,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:35:35Z'
+  checked_at: '2026-12-23T19:05:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 10867
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/02/03400/00850085.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/02/03400/00850085.pdf)
+
+Considerando-se praticamente esgotado o fornecimento de 1ô toneladas de prata que em. 1943 o Grémio dos Industriais de Ourivesaria do Norte, devidamente autorizado, adquiriu no mercado estrangeiro, com o fim de dotar a indústria com aquela matéria prima, que ra-Teava no mercado interno, e evitar a suspensão do labor industrial e a consequente crise de trabalho;
+
+Atendendo a que, por idênticos fandamentos, foi agora, autorizada a importação de mais 10 toneladas de prata com destino à indústria de ourivesaria, designadamente a do norte, e em que figura como comprador o mencionado Grémio;
+
+Atendendo a que subsistem os motivos que levaram à criação de um fundo de compensação, constituído nos grémios respectivos do norte e do sul e alimentado pelo produto de uma taxa sôbre o pêso da prata manufacturada, conforme dispaseram as portarias n.º 10:650 e 10:660:
+
+Manda o Governo da República Portuguesa, pelos Ministros das Finanças e da Economia e Sub-Secretário de Estado das Corporações e Previdência Social, ao abrigo da autorização que lhe foi concedida pelo decreto-“lei n.º 29:904, de 7 de Setembro de 1939, nomeadamente nos seus n.º 3.º e 4.º, que nos Grémios dos Industriaís de Ourivesaria do Norte e do Sul seja mantido o regime do fundo de compensação, criado pelas portarias n.º 10:650, de 21 de Abril, e 10:660, de 11 de - Maio de 1944, e sustentado com o produto da cobrança aos agremiados dos referidos organismos corporativos da taxa de 20% por cada quilograma de prata de objeetos manufacturados pelos mesmos, fundo que se destinará a compensar os eventuais prejuízos que os grémios possam vir a sofrer com a venda da nova importação de 10 toneladas de prata, recentemente negociada pelo Grémio dos Industriais de Ourivesaria do Norte como comprador.
+
+Ministérios das Finanças e da Economia, 15 de Fevereiro de 1945. — O Ministro das Finanças, João Pinto da Costa Leite — O Ministro da Economia, Clotário Lutz Supico Ribeiro Pinto. — O Sub-Secretário de Estado das Corporações e Previdência Social, A... | J... C... F....
