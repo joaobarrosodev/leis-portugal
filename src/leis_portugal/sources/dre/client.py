@@ -16,6 +16,7 @@ modelo do acervo está em `sources.dre.mapper`.
 
 from __future__ import annotations
 
+import json
 import re
 from typing import Any
 
@@ -44,6 +45,12 @@ _VIEW_CONSOLIDATED = "LegislacaoConsolidada.LegCons_Detalhe"
 # ação lógica -> (ficheiro JS do ecrã, prefixos conhecidos do nome, viewName)
 ACTIONS: dict[str, tuple[str, tuple[str, ...], str]] = {
     "documents_by_date": ("dr.Home.WB_Serie1_List.mvc.js", ("DataActionGetDataAndApplicationSettings",), _VIEW_HOME),
+    "series2_by_date": ("dr.Home.WB_Serie2_List.mvc.js", ("DataActionObterDiarioDoDiaSerie2",), _VIEW_HOME),
+    "issue_acts": (
+        "dr.Legislacao_Conteudos.Conteudo_Det_Diario.mvc.js",
+        ("DataActionGetDadosAndApplicationSettings",),
+        _VIEW_PUBLISHED,
+    ),
     "published_detail": (
         "dr.Legislacao_Conteudos.Conteudo_Detalhe.mvc.js",
         ("DataActionGetAllConteudoDetalhe", "DataActionGetConteudoData"),
@@ -337,6 +344,97 @@ class DreClient:
         return [
             document for issue in self.issues_by_date(iso_date) for document in ((issue.get("DiplomaLegiList") or {}).get("List") or [])
         ]
+
+    # ----------------------------------------------------------------- Série II
+
+    def series2_issues(self, iso_date: str) -> list[dict[str, Any]]:
+        """Os números da 2.ª Série publicados numa data (com suplementos): identificador, número e título.
+
+        O DRE responde de duas formas: uma lista já montada, nos dias recentes, ou a resposta em bruto do
+        motor de pesquisa, em texto, nos outros."""
+        data = self.session.call(
+            "series2_by_date",
+            {
+                "ErrorOccurred": False,
+                "HasFetched": False,
+                "DataSelecionada": iso_date,
+                "_dataSelecionadaInDataFetchStatus": 1,
+                "IsPageTracked": True,
+                "_isPageTrackedInDataFetchStatus": 1,
+            },
+        )
+        listed = (data.get("DiarioByDiaList") or {}).get("List")
+        if listed is None or data.get("ErrorMessage"):
+            raise DreApiError(f"series2_by_date({iso_date}): {data.get('ErrorMessage') or f'sem DiarioByDiaList; chaves: {sorted(data)}'}")
+        issues = [{"id": str(item["DiarioRepublicaId"]), "numero": item.get("Numero"), "titulo": item.get("Title")} for item in listed]
+        if not issues and data.get("Resultado"):
+            try:
+                answer = json.loads(data["Resultado"])
+                hits, total = answer["hits"]["hits"], answer["hits"]["total"]["value"]
+                issues = [
+                    {
+                        "id": str(hit["_source"]["dbId"]),
+                        "numero": hit["_source"].get("numero"),
+                        "titulo": hit["_source"].get("conteudoTitle"),
+                    }
+                    for hit in hits
+                ]
+            except (ValueError, KeyError, TypeError) as exc:
+                raise DreApiError(f"series2_by_date({iso_date}): resposta do motor de pesquisa por ler ({exc!r})") from exc
+            if answer.get("timed_out") or total != len(issues):
+                raise DreApiError(f"series2_by_date({iso_date}): {len(issues)} número(s) na resposta e {total} no total")
+        return issues
+
+    def issue_acts(self, issue_id: str) -> list[dict[str, Any]]:
+        """O sumário de um número do Diário: tipo, número, emissor, sumário e caminho de cada ato."""
+        data = self.session.call(
+            "issue_acts",
+            {
+                "Diplomas_DetalheConteudo": {"List": [], "EmptyListItem": {}},
+                "ParteIdAux": "0",
+                "IsFinished": False,
+                "DiplomaIds": {"List": [], "EmptyListItem": "0"},
+                "ShowZoom": False,
+                "DiarioIdAux": issue_id,
+                "EmissorVar": "",
+                "PesquisaAvancada_Struct": _EMPTY_SEARCH,
+                "ResultsByPage": "",
+                "StartIndex": 0,
+                "MaxRecords": 25,
+                "SumarioCompleto": True,
+                "Emissor_DesignacaoAux": "",
+                "IsToPrintAux": False,
+                "HaveSubscription": False,
+                "SubscricaoServicoId": "0",
+                "DiarioId": issue_id,
+                "_diarioIdInDataFetchStatus": 1,
+                "ParteId": "0",
+                "_parteIdInDataFetchStatus": 1,
+                "IsSerieI": False,
+                "_isSerieIInDataFetchStatus": 1,
+                "ScrollTo": "",
+                "_scrollToInDataFetchStatus": 1,
+                "CurrentZoom": "1",
+                "_currentZoomInDataFetchStatus": 1,
+                "Footer": "",
+                "_footerInDataFetchStatus": 1,
+                "Diario_DetalheConteudo": {},
+                "_diario_DetalheConteudoInDataFetchStatus": 1,
+                "ELI_HTML": "",
+                "_eLI_HTMLInDataFetchStatus": 1,
+                "Emissor_Designacao": "",
+                "_emissor_DesignacaoInDataFetchStatus": 1,
+                "IsPrint": False,
+                "_isPrintInDataFetchStatus": 1,
+            },
+        )
+        acts = (data.get("DetalheConteudo") or {}).get("List")
+        if acts is None:
+            raise DreApiError(f"issue_acts({issue_id}) sem DetalheConteudo; chaves: {sorted(data)}")
+        # `Count` é o total do número: uma lista mais curta seria uma lacuna sem aviso.
+        if str(data.get("Count", len(acts))) != str(len(acts)):
+            raise DreApiError(f"issue_acts({issue_id}): {len(acts)} ato(s) na resposta e {data.get('Count')} no total")
+        return acts
 
     def published_detail(self, ref: str) -> dict[str, Any]:
         tipo, key = split_sitemap_ref(ref)

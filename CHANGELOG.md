@@ -6,6 +6,10 @@ O esquema dos registos é [`schemas/legal_document.schema.json`](schemas/legal_d
 
 ## 2026-12-23
 
+### 2.ª Série do DR: índice por número do Diário
+- `collect dre-serie2 indice|contar|textos` (novo) lê o sumário de cada número da 2.ª Série e recolhe os textos por classe para `recolhas/dr-serie2/`, fora do git. Não escreve no `data/`.
+- O README deixa de usar os sitemaps do DRE como total da legislação portuguesa, porque não listam muitos atos da 2.ª Série (`reports/serie-ii-por-recolher.md`).
+
 ### Contagens do site, do README e do COMUNICACAO.md
 - `leis-portugal contagens` (novo) acerta-as pelo `reports/coverage.json`. Corre a seguir ao `reports` na atualização diária e na recolha semanal, que passam a publicar também estes ficheiros, e o site volta a ser publicado no fim de cada uma.
 

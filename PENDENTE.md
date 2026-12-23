@@ -192,6 +192,14 @@ O relatório está em `rag/resultados/lexifina-2026-12-01.md` (medido em local, 
 - **2.ª Série de tipos que a atualização diária não pede, por decidir (João):** portarias, resoluções, despachos normativos e declarações de retificação da 2.ª Série, e o catálogo dos Açores, só entram com `collect dre --missing`. A 23/12 recolheram-se os que faltavam desde 27/10. Ficaram de fora 104 que o DR publica com nomes de pessoas (`reports/dre-2serie-com-nomes.jsonl`). Pôr estes tipos na atualização diária publicava esses nomes todos os dias. As deliberações, que já lá estão, também os trazem.
 - **Texto mudado por causa de dados pessoais (23/12):** o nome do recorrente no Acórdão n.º 405/2004 passou a iniciais, e saiu o endereço de correio de um trabalhador em avisos de Pombal. Cada registo di-lo em `notes`. Recolher outra vez estes registos repõe o original.
 
+## 2.ª Série do DR: faltam mais atos do que os sitemaps dizem (23/12)
+
+- **O achado:** os sitemaps do DRE deixam de fora a maior parte dos avisos de 2000 a 2021 e muitos despachos de 2015 a 2021. Também faltam portarias e declarações de retificação da 2.ª Série. Números, amostra e ressalvas em `reports/serie-ii-por-recolher.md`.
+- **Âmbito:** todos os atos da 2.ª Série desde 1977. O índice (`collect dre-serie2 indice`) está feito quando cada dia, fins de semana incluídos, estiver lido ou tiver o motivo registado.
+- **Feito a 23/12:** o índice dos dias úteis de 2015 a 2026 (3.124 dias, 804.986 atos) e a medição da triagem em 200 atos de 2020, 2021 e 2026.
+- **Por fazer:** acabar o índice; medir a triagem nos anos anteriores a 2020; recolher os textos pela ordem do relatório, a começar pelas portarias; limpar e medir os nomes antes de publicar.
+- **Por decidir (João):** o que fazer aos atos sobre pessoas.
+
 ## Numeração dos artigos
 
 - A recolha do DRE corrige as gralhas isoladas dos registos novos, mas não os números repetidos. Se um dos 34 repetidos (`reports/numeracao_artigos_corrigidos.jsonl`) voltar a ser recolhido, perde a correção: corre-se outra vez `scripts/corrigir_numeracao.py --repetidos --escrever`.
