@@ -96,6 +96,10 @@ SITES: dict[str, Site] = {
             "https://www.cm-carregal.pt/municipio/camara-municipal/documentacao/regulamentos-e-planos",
         ),
         Site("chaves", "Município de Chaves", "https://www.chaves.pt/viver/normas-e-regulamentos-municipais"),
+        Site(
+            "esposende", "Município de Esposende",
+            "https://www.municipio.esposende.pt/municipio/camara-municipal/atos-oficiais-e-documentacao/regulamentos",
+        ),
         Site("gois", "Município de Góis", "https://www.cm-gois.pt/balcao-digital/regulamentos-municipais"),
         Site(
             "grandola", "Município de Grândola",
