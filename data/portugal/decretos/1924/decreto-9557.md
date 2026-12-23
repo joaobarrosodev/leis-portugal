@@ -4,8 +4,7 @@ id: pt:dre:651718:por
 title: Decreto n.º 9557
 short_title: null
 summary: Determina o abono de ajudas de custo de vida e melhorias ao tesoureiro pagador do distrito de Coimbra, na situação
-  de disponibilidade, Adriano Pompílio Teixeira Barbosa, sendo pelas importâncias abonadas o Estado reembolsado pelo Banco
-  de Portugal
+  de disponibilidade, [nome], sendo pelas importâncias abonadas o Estado reembolsado pelo Banco de Portugal
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

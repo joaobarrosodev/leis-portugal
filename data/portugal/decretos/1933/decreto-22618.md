@@ -4,7 +4,7 @@ id: pt:dre:320140:por
 title: Decreto n.º 22618
 short_title: null
 summary: Classifica como edifício de interêsse público o Recolhimento dos Órfãos, situado em frente do Jardim de S. Lázaro,
-  da cidade do Pôrto, e que foi fundado em 1722 pelo padre Manuel dos Passos Castro
+  da cidade do Pôrto, e que foi fundado em 1722 pelo padre [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

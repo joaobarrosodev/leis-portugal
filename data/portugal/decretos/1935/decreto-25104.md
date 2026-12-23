@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:380139:por
 title: Decreto n.º 25104
 short_title: null
-summary: Mantém a nomeação do bacharel Sebastião José Coelho de Carvalho Júnior para o cargo de juiz suplente junto da secção
-  do contencioso administrativo do Supremo Tribunal Administrativo
+summary: Mantém a nomeação do bacharel [nome] para o cargo de juiz suplente junto da secção do contencioso administrativo
+  do Supremo Tribunal Administrativo
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

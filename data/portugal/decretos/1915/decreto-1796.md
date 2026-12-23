@@ -4,7 +4,7 @@ id: pt:dre:410696:por
 title: Decreto n.º 1796
 short_title: null
 summary: Decreto n.º 1796, resolvendo, sob consulta do Supremo Tribunal Administrativo, o recursos n.º 15109, em que era recorrente
-  Manuel Francisco da Veiga
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

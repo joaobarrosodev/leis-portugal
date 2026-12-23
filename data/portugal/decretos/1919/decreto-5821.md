@@ -4,7 +4,7 @@ id: pt:dre:363501:por
 title: Decreto n.º 5821
 short_title: null
 summary: Decreto n.º 5821, tornando extensivas as disposições do decreto n.º 5787-Z, de 10 de Maio de 1919, ao sargento ajudante
-  de marinha n.º 4, reformado no pôsto de guarda-marinha auxiliar do serviço naval, José Ventura
+  de marinha n.º 4, reformado no pôsto de guarda-marinha auxiliar do serviço naval, [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -28,6 +28,7 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o nome do diploma que consta no sumário e o que consta no texto respectivo.
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

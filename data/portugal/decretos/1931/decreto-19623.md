@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:213274:por
 title: Decreto n.º 19623
 short_title: null
-summary: Concede a D. Carlota Emília Teles, irmã do falecido publicista Basílio Teles, a pensão do Tesouro da importância
-  de 500$00 mensais
+summary: Concede a [nome], irmã do falecido publicista [nome], a pensão do Tesouro da importância de 500$00 mensais
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -28,6 +27,7 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

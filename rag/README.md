@@ -953,6 +953,27 @@ Pergunta a pergunta:
 - **Decisão (João, 23/12):** o 5.6 passa a ser o modelo por omissão da aplicação. Os resultados publicados continuam a ser os do 5.5, com esse nome.
 - **Consumo:** cerca de 3,3 milhões de tokens em 18 sessões (6 a responder, 12 a julgar).
 
+## Respostas escritas com o Fable 5.2, contra o Opus 5.6 e o Opus 5.5 (23/12/2026)
+
+As mesmas 120 perguntas da comparação entre o 5.6 e o 5.5, com os mesmos 8 artigos e as mesmas instruções. O Fable 5.2 respondeu em 6 sessões que só leram os seus lotes. As respostas dos três modelos foram julgadas todas de novo, lado a lado, sem se saber de quem eram e por ordem baralhada, por três juízes (dois rigorosos e um cético, Opus 5.6). Certa só se os três a dão como correta e fundamentada. Resumo em `rag/resultados/fable52-120.json`.
+
+| Tipo | n | Opus 5.5: certas / não certas / «não sei» | Opus 5.6 | Fable 5.2 |
+|---|--:|--:|--:|--:|
+| Reais | 60 | 48 / 7 / 5 | 49 / 4 / 7 | 46 / 6 / 8 |
+| Compostas | 20 | 15 / 1 / 4 | 15 / 0 / 5 | 15 / 0 / 5 |
+| Premissa errada | 10 | 10 / 0 / 0 | 10 / 0 / 0 | 9 / 1 / 0 |
+| Texto alterado | 20 | 0 / 0 / 20 | 0 / 0 / 20 | 0 / 0 / 20 |
+| **Total com fonte** | **110** | **73 / 8 / 29** | **74 / 4 / 32** | **70 / 7 / 33** |
+| Sem resposta (respondidas) | 10 | 1 | 0 | 0 |
+
+- **O Fable 5.2 não foi melhor.** Contra o 5.6, não ganhou nenhuma pergunta e perdeu 4 (pre-029, real-011, real-249, real-257). Contra o 5.5, ganhou 4 e perdeu 7.
+- **Quando responde, acerta** em 70 de 77 (91 %, limite inferior 82 %); o 5.6, em 74 de 78 (95 %, 88 %); o 5.5, em 73 de 81 (90 %, 82 %). Diferenças deste tamanho cabem no ruído de uma corrida.
+- **Uma das 4 perdas é de pormenor:** em real-257 o conteúdo está certo, mas diz «Código Penal», nome que não aparece nos artigos vistos.
+- **Custo:** o Fable 5.2 custa o dobro por token (8 e 40 dólares por milhão, contra 4 e 20 do Opus 5.6).
+- **Os juízes variam pouco:** das 159 respostas do 5.5 e do 5.6 já julgadas na ronda anterior, 7 mudaram de resultado. Por isso o 5.5 tem aqui 73 certas e lá 74.
+- **Ressalvas:** uma corrida só; juízes do mesmo modelo que uma das partes (Opus 5.6), que viram as três respostas lado a lado; ninguém da área do direito reviu; foi feito com sessões e não pela API, por isso o esforço pode não ser o da aplicação; o texto do pedido às sessões foi reescrito, porque o da ronda anterior não ficou guardado; desta vez os juízes viram a data de referência, o que não acontecia na ronda anterior.
+- **Consumo:** cerca de 3,2 milhões de tokens em 18 sessões (6 a responder, 12 a julgar).
+
 ## Candidatos ao reranker e pesquisa semântica (19/11/2026)
 
 As 1.298 perguntas no índice de 17/11, com `--reranker cruzado --limiar 3`, sem LLM. Resumos em `rag/resultados/max15-1711.json`, `max30-1711.json`, `max50-1711.json`, `sem1711-com.json` e `sem1711-sem.json`.

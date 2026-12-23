@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:512062:por
 title: Decreto n.º 3581
 short_title: null
-summary: Decreto n.º 3581, concedendo a José Manuel de Azevedo, amanuense de 2.ª classe da Curadoria dos Indígenas na Rodésia,
-  a aposentação anual de 360$00, correspondente ao vencímento de categoria do referido lugar
+summary: Decreto n.º 3581, concedendo a [nome], amanuense de 2.ª classe da Curadoria dos Indígenas na Rodésia, a aposentação
+  anual de 360$00, correspondente ao vencímento de categoria do referido lugar
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

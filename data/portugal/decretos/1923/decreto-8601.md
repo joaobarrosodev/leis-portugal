@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:326970:por
 title: Decreto n.º 8601
 short_title: null
-summary: Autoriza o Banco Internacional do Comércio e a firma Correia Leite, Santos & C.ª, com sede em Lisboa, a emitir guias-ouro
+summary: Autoriza o Banco Internacional do Comércio e a firma [nome], Santos & C.ª, com sede em Lisboa, a emitir guias-ouro
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -25,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

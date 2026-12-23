@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:324502:por
 title: Decreto n.º 23259
 short_title: null
-summary: Autoriza a Junta Autónoma das Obras do Pôrto e Barra de Setúbal e do Rio Sado a celebrar o contrato com Germano Gonçalves
-  dos Santos para a execução da empreitada dos calcetamentos do pôrto de pesca de Setúbal
+summary: Autoriza a Junta Autónoma das Obras do Pôrto e Barra de Setúbal e do Rio Sado a celebrar o contrato com [nome] para
+  a execução da empreitada dos calcetamentos do pôrto de pesca de Setúbal
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

@@ -4,7 +4,7 @@ id: pt:dre:333783:por
 title: Decreto n.º 5982-B
 short_title: null
 summary: Decreto n.º 5982-B, transferindo a quantia de 273$33 no orçamento do Ministério das Finanças decretado para o ano
-  económico de 1918-1919, a fim de se ocorrer ao pagamento de vencimentos em dívida a Adriano Mendes de Vasconcelos
+  económico de 1918-1919, a fim de se ocorrer ao pagamento de vencimentos em dívida a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:349517:por
 title: Decreto n.º 29141
 short_title: null
-summary: Autoriza a 6.ª Repartição da Direcção Geral da Contabilidade Pública a mandar satisfazer à firma João Félix da Silva
-  Capucho a importância de que aquela firma é credora pelo fornecimento feito em Janeiro de 1936 à Direcção das Contruções
-  Navais de três aparelhos diferenciais
+summary: Autoriza a 6.ª Repartição da Direcção Geral da Contabilidade Pública a mandar satisfazer à firma [nome] a importância
+  de que aquela firma é credora pelo fornecimento feito em Janeiro de 1936 à Direcção das Contruções Navais de três aparelhos
+  diferenciais
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

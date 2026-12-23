@@ -4,8 +4,8 @@ id: pt:dre:465832:por
 title: Decreto n.º 35085
 short_title: null
 summary: Autoriza o Ministério, por intermédio do conselho administrativo da Direcção do Serviço de Electricidade e Comunicações,
-  a celebrar contratos com as firmas Standard Eléctrica, Casa Serras, Alfredo Pires Martins e E. Pinto Basto & C.ª, Limitada,
-  para aquisição de material radiotelegráfico
+  a celebrar contratos com as firmas Standard Eléctrica, Casa Serras, [nome] e E. Pinto Basto & C.ª, Limitada, para aquisição
+  de material radiotelegráfico
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

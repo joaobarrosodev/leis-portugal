@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:413262:por
 title: Decreto n.º 31231
 short_title: null
-summary: Abre um crédito destinado à indemnização a pagar a Manuel da Assunção arbitrada pelo acórdão de 8 de Fevereiro de
-  1935 do Tribunal Judicial da comarca de Figueiró dos Vinhos
+summary: Abre um crédito destinado à indemnização a pagar a [nome] arbitrada pelo acórdão de 8 de Fevereiro de 1935 do Tribunal
+  Judicial da comarca de Figueiró dos Vinhos
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

@@ -4,7 +4,7 @@ id: pt:dre:664326:por
 title: Decreto n.º 402
 short_title: null
 summary: Decreto n.º 402, resolvendo, sôbre consulta do Supremo Tribunal Administrativo, os recursos n.os 13765 e 13407, em
-  que eram recorrentes António de Sousa e Silva, Domingos de Sousa e Silva e Luís Baptista Dinis
+  que eram recorrentes [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

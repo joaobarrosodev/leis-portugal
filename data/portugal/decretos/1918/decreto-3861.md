@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:405120:por
 title: Decreto n.º 3861
 short_title: null
-summary: Decreto n.º 3861, investindo o professor da Faculdade de Medicina de Lisboa, Augusto de Almeida Monjardino, no exercício
-  das funções de comissário do Govêrno no distrito do Pôrto com superintendência e direcção imediatas sôbre todos os serviços
-  que directa ou indirectamente se relacionem com a debelação da epidemia do tifo exantemático e saneamento da cidade do Pôrto
+summary: Decreto n.º 3861, investindo o professor da Faculdade de Medicina de Lisboa, [nome], no exercício das funções de
+  comissário do Govêrno no distrito do Pôrto com superintendência e direcção imediatas sôbre todos os serviços que directa
+  ou indirectamente se relacionem com a debelação da epidemia do tifo exantemático e saneamento da cidade do Pôrto
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

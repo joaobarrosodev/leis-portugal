@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:330432:por
 title: Decreto n.º 31362
 short_title: null
-summary: Abre um crédito destinado a restituir uma importância a Maria José da Silva, de harmonia com a sentença do tribunal
-  judicial da 7.ª vara da comarca de Lisboa
+summary: Abre um crédito destinado a restituir uma importância a [nome], de harmonia com a sentença do tribunal judicial da
+  7.ª vara da comarca de Lisboa
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

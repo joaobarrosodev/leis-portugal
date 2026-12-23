@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:529455:por
 title: Portaria n.º 10971
 short_title: null
-summary: Abre um crédito destinado ao pagamento da pensão de preço de sangue a Irene Coelho da Costa Moutinho, viúva de um
-  segundo oficial dos correios e telégrafos da colónia de Cabo Verde, desde 12 de Novembro de 1943 até 31 de Dezembro do corrente
-  ano
+summary: Abre um crédito destinado ao pagamento da pensão de preço de sangue a [nome], viúva de um segundo oficial dos correios
+  e telégrafos da colónia de Cabo Verde, desde 12 de Novembro de 1943 até 31 de Dezembro do corrente ano
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

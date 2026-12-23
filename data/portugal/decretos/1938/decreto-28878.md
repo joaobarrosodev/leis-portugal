@@ -4,8 +4,8 @@ id: pt:dre:363559:por
 title: Decreto n.º 28878
 short_title: null
 summary: Autoriza o Ministério, por intermédio do conselho administrativo da Direcção da Aeronáutica Naval, a celebrar com
-  a casa A. V. Roe & Cº, representada pelo Sr. João Júdice de Vasconcelos, o contrato para o fornecimento de quatro aviões
-  Avro 626, equipamento militar e sobressalentes do motor e célula
+  a casa A. V. Roe & Cº, representada pelo Sr. [nome], o contrato para o fornecimento de quatro aviões Avro 626, equipamento
+  militar e sobressalentes do motor e célula
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

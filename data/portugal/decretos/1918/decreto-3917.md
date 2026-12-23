@@ -4,8 +4,8 @@ id: pt:dre:403353:por
 title: Decreto n.º 3917
 short_title: null
 summary: Decreto n.º 3917, abrindo, na província de Cabo Verde, um crédito especial para pagamento do subsídio devido ao funcionário
-  dos correios da metrópole Joaquim Pires Ferreira Chaves, pela comissão que desempenhou durante o período decorrido de 1
-  de Fevereiro de 1908 a 29 de Julho de 1911
+  dos correios da metrópole [nome], pela comissão que desempenhou durante o período decorrido de 1 de Fevereiro de 1908 a
+  29 de Julho de 1911
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

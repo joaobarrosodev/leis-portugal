@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:557005:por
 title: Decreto n.º 21258
 short_title: null
-summary: Autoriza o Govêrno a aceitar do cidadão Manuel da Rocha Melo diversos títulos de dívida pública destinados à manutenção
-  das cantinas escolares de Bostelo e Novelas e bem assim 20000$00 como auxílio para a construção dos respectivos edifícios
-  escolares, e determina que às referidas cantinas seja dado o nome de Rocha Melo
+summary: Autoriza o Govêrno a aceitar do cidadão [nome] diversos títulos de dívida pública destinados à manutenção das cantinas
+  escolares de Bostelo e Novelas e bem assim 20000$00 como auxílio para a construção dos respectivos edifícios escolares,
+  e determina que às referidas cantinas seja dado o nome de [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

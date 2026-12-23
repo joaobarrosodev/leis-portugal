@@ -2,7 +2,7 @@
 
 Textos prontos para apresentar o projeto (redes sociais, apresentações, candidaturas, imprensa), com números que estão medidos. Para mudar um número, confirma-o primeiro na fonte indicada; se não estiver medido, não entra.
 
-Contagens do acervo conferidas a 19 de dezembro de 2026 com o [`reports/COBERTURA.md`](reports/COBERTURA.md) (o número de diplomas só com PDF mudou a 18/12, depois do OCR de 7/12). Números da qualidade das respostas de 12 de novembro de 2026.
+Contagens do acervo conferidas a 23 de dezembro de 2026 com o [`reports/COBERTURA.md`](reports/COBERTURA.md) (o número de diplomas só com PDF mudou a 23/12, com o texto por OCR de 49 mil). Números da qualidade das respostas de 12 de novembro de 2026.
 
 ## Numa frase
 
@@ -20,7 +20,7 @@ Contagens do acervo conferidas a 19 de dezembro de 2026 com o [`reports/COBERTUR
 
 ## Em três parágrafos (apresentação, candidatura)
 
-> O leis-portugal é um projeto open-source que reúne a legislação portuguesa num repositório público, em texto legível por pessoas e por máquinas. Tem mais de 530 mil registos: a 1.ª Série do Diário da República desde 1833, praticamente completa, legislação regional dos Açores e da Madeira, cerca de 120 mil atos da União Europeia e mais de 29 mil acórdãos do Tribunal Constitucional. Atualiza-se todos os dias a partir das fontes oficiais.
+> O leis-portugal é um projeto open-source que reúne a legislação portuguesa num repositório público, em texto legível por pessoas e por máquinas. Tem mais de 530 mil registos: a 1.ª Série do Diário da República desde 1833, praticamente completa, legislação regional dos Açores e da Madeira, cerca de 127 mil atos da União Europeia e mais de 29 mil acórdãos do Tribunal Constitucional. Atualiza-se todos os dias a partir das fontes oficiais.
 >
 > Além do texto publicado, o projeto liga os diplomas entre si (cerca de 1,6 milhões de relações de alteração, revogação e citação) e guarda as versões, para se poder ler a lei como estava numa data. Nos diplomas alterados que o Diário da República não consolida, produz o texto em vigor, verificado às cegas e marcado como sem valor oficial.
 >
@@ -32,7 +32,7 @@ Contagens do acervo conferidas a 19 de dezembro de 2026 com o [`reports/COBERTUR
 |---|---|
 | Mais de 530 mil diplomas e atos | [README](README.md#o-que-já-existe-dezembro-de-2026), [`reports/COBERTURA.md`](reports/COBERTURA.md) |
 | 1.ª Série do Diário da República desde 1833, praticamente completa | [README](README.md#cobertura-e-progresso) |
-| Cerca de 120 mil atos da UE (incluindo 96% dos que estão em vigor) | [README](README.md#cobertura-e-progresso) |
+| Cerca de 127 mil atos da UE (incluindo 96% dos que estão em vigor) | [README](README.md#cobertura-e-progresso) |
 | Mais de 29 mil acórdãos do Tribunal Constitucional (1983–2026) | [README](README.md#cobertura-e-progresso) |
 | Cerca de 1,6 milhões de relações entre diplomas | [README](README.md#o-que-já-existe-dezembro-de-2026) |
 | Atualização diária, automática | [README](README.md#atualização-automática) |
@@ -47,7 +47,7 @@ Contagens do acervo conferidas a 19 de dezembro de 2026 com o [`reports/COBERTUR
 |---|---|---|
 | "Responde a 95% das perguntas de um advogado" | Os 95% contam só as perguntas a que responde. Não foi testado com perguntas de advogados e nenhum jurista reviu as respostas. | "Quando responde, acerta em cerca de 95%" |
 | "Substitui um advogado", "aconselhamento jurídico", "consulta jurídica", "advogado virtual", "analisa o teu caso", "diz-te o que fazer" | Promover atos de advogados sem estar autorizado é contraordenação (Lei n.º 10/2024, art. 12.º); ver a secção abaixo. A aplicação não analisa casos, e o fluxo de caso do repositório é experimental. No modo público, só explica a lei. | "Ajuda a encontrar o que diz a lei, com o artigo e a fonte" |
-| "Toda a legislação portuguesa" | Falta legislação local, parte da 2.ª Série e o texto de cerca de 70 mil diplomas antigos que só existem em PDF digitalizado. | "Praticamente toda a 1.ª Série desde 1833" |
+| "Toda a legislação portuguesa" | Falta legislação local, parte da 2.ª Série e o texto de cerca de 20 mil diplomas antigos que só existem em PDF digitalizado. | "Praticamente toda a 1.ª Série desde 1833" |
 | "Texto oficial" ou "versão oficial" | O texto em vigor produzido pelo projeto não tem valor oficial. A fonte oficial é o Diário da República. | "Com ligação à fonte oficial" |
 | "Validado por juristas" | As respostas foram julgadas por modelos de IA, às cegas, e não por juristas. | "Medido às cegas" |
 | "Sem erros" ou "100%" | Nenhuma medição dá 100% em perguntas novas, e a conversão automática pode ter erros. | O número medido, com a ressalva |
@@ -96,11 +96,11 @@ Só a legislação. As decisões do Tribunal Constitucional e da CNPD ficam de f
 
 Descrição:
 
-> Legislação portuguesa e da União Europeia num repositório público e gratuito, com um ficheiro Markdown por diploma e os metadados em YAML. Tem mais de 530 mil registos: a 1.ª Série do Diário da República desde 1833, praticamente completa, parte da 2.ª Série, legislação regional dos Açores e da Madeira e cerca de 120 mil atos da União Europeia.
+> Legislação portuguesa e da União Europeia num repositório público e gratuito, com um ficheiro Markdown por diploma e os metadados em YAML. Tem mais de 530 mil registos: a 1.ª Série do Diário da República desde 1833, praticamente completa, parte da 2.ª Série, legislação regional dos Açores e da Madeira e cerca de 127 mil atos da União Europeia.
 >
 > Cada registo liga à fonte oficial. Os diplomas estão ligados entre si por cerca de 1,6 milhões de relações (alterações, revogações, citações, transposições), e cerca de 10 mil têm o histórico de versões, para se ler a lei como estava numa data. Atualiza-se todos os dias a partir do Diário da República Eletrónico e do EUR-Lex.
 >
-> Não é a legislação toda: falta legislação local, parte da 2.ª Série e o texto de cerca de 70 mil diplomas que só existem em PDF digitalizado. Os textos não têm valor oficial: a versão que faz fé é a do Diário da República. Não é aconselhamento jurídico.
+> Não é a legislação toda: falta legislação local, parte da 2.ª Série e o texto de cerca de 20 mil diplomas que só existem em PDF digitalizado. Os textos não têm valor oficial: a versão que faz fé é a do Diário da República. Não é aconselhamento jurídico.
 
 Recursos a juntar:
 

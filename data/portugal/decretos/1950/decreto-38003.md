@@ -28,8 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
-  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
-  ao título seguinte; pode ter erros. Faz fé o PDF.'
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -77,11 +78,11 @@ article_structure:
 derived_material:
   machine_generated: true
   notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
-    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
-    pelo URL e SHA-256.
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-12-23T14:48:59Z'
+  checked_at: '2026-12-23T16:49:57Z'
   warnings:
   - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
@@ -89,9 +90,9 @@ validation:
 
 # Decreto n.º 38003
 
-> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/10/21000/09070908.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/10/21000/09070908.pdf)
 
-Considerando que foi adjudicada a M. Bandeira dos - Santos a empreitada de reparações e beneficiações no Instituto Bacteriológico Dr. Câmara Pestana;
+Considerando que foi adjudicada a M... B... S... a empreitada de reparações e beneficiações no Instituto Bacteriológico Dr. Câmara Pestana;
 
 Considerando que para a execução de tais obras, como se verifica do respectivo caderno de encargos, está fixado o prazo de cento e oitenta dias, que abrange parte do ano econômico de 1950 e do de 1951;
 
@@ -99,7 +100,7 @@ Tendo em vista o disposto no § único do artigo 4.º do Decreto n.º 27:563, de
 
 Usando da faculdade conferida pelo n.º 3.º do axtigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
 
-Artigo 1.º É autorizada a Direcção-Geral dos Edificios e Monumentos Nacionais a celebrar contrato com M. Bandeira dos Santos para a execução da empreitada de reparações e beneficiações no Instituto Bacteriológico Dr. Camara Pestana, pela importância de 388.800$.
+Artigo 1.º É autorizada a Direcção-Geral dos Edificios e Monumentos Nacionais a celebrar contrato com M... B... S... para a execução da empreitada de reparações e beneficiações no Instituto Bacteriológico Dr. Camara Pestana, pela importância de 388.800$.
 
 Art. 2.º Seja qual for o valor das obras a realizar, não poderá a Direcção-Geral dos Edifícios e Monumentos Nacionais despender com pagamentos relativos às obras executadas, por virtude do contrato, mais de 100.000$ no corrente ano e 288.800$, ou o que se apurar como saldo, no ano de 1951.
 

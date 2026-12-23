@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:345723:por
 title: Decreto n.º 31765
 short_title: null
-summary: Abre um crédito para pagamento a Domingos Pedro, ou Domingos Pedro Bruno, da indemnização arbitrada por sentença
-  do tribunal judicial da comarca de Sintra de 14 de Dezembro de 1938
+summary: Abre um crédito para pagamento a [nome], ou [nome], da indemnização arbitrada por sentença do tribunal judicial da
+  comarca de Sintra de 14 de Dezembro de 1938
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

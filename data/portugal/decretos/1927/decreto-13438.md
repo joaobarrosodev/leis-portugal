@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:457808:por
 title: Decreto n.º 13438
 short_title: null
-summary: Regula a situação do primeiro tenente engenheiro maquinista António Joaquim Ferreira, habilitado com o curso de engenheiro
-  naval e mecânico da Universidade de Glasgow
+summary: Regula a situação do primeiro tenente engenheiro maquinista [nome], habilitado com o curso de engenheiro naval e
+  mecânico da Universidade de Glasgow
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

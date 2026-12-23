@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:267871:por
 title: Decreto n.º 22102
 short_title: null
-summary: Autoriza a 3.ª Repartição da Direcção Geral da Contabilidade Pública a satisfazer a João Pedro Ruivo as diferenças
-  de complemento de vencimentos entre o lugar que exerceu de amanuense e o de secretário da extinta Administração do concelho
-  de Campo Maior, relativas ao período de 23 de Maio de 1927 a 4 de Março de 1929
+summary: Autoriza a 3.ª Repartição da Direcção Geral da Contabilidade Pública a satisfazer a [nome] as diferenças de complemento
+  de vencimentos entre o lugar que exerceu de amanuense e o de secretário da extinta Administração do concelho de Campo Maior,
+  relativas ao período de 23 de Maio de 1927 a 4 de Março de 1929
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

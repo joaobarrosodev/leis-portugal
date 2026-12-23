@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:586400:por
 title: Lei n.º 14
 short_title: null
-summary: Lei n.º 14, concedendo a reforma ao actor Miguel Verdial
+summary: Lei n.º 14, concedendo a reforma ao actor [nome]
 jurisdiction: portugal
 territory: null
 document_type: lei
@@ -25,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

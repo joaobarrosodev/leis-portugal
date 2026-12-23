@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:267400:por
 title: Decreto n.º 22226
 short_title: null
-summary: Autoriza o Cofre de Subsídios e Socorros do Teatro Nacional de Almeida Garrett a restituir à actriz Mercedes Blasco
-  as importâncias das cotas pagas durante o tempo em que foi sua associada
+summary: Autoriza o Cofre de Subsídios e Socorros do Teatro Nacional de Almeida Garrett a restituir à actriz [nome] as importâncias
+  das cotas pagas durante o tempo em que foi sua associada
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

@@ -4,8 +4,7 @@ id: pt:dre:163393:por
 title: Decreto n.º 11984
 short_title: null
 summary: Concede, nos termos do decreto n.º 3632, de 29 de Novembro de 1917, a pensão de sangue à mãe do falecido tenente
-  de cavalaria Raúl Carlos Ferreira da Costa, em substituïção da pensão que lhe foi concedida pela lei n.º 134, de 7 de Abril
-  de 1914
+  de cavalaria [nome], em substituïção da pensão que lhe foi concedida pela lei n.º 134, de 7 de Abril de 1914
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

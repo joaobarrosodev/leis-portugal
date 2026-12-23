@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:347493:por
 title: Decreto n.º 6669
 short_title: null
-summary: Decreto n.º 6669, determinando que faça parte do Consórcio Bancário a firma comercial Domingos Dias Machado, Sucessor,
-  da praça de Ponta Delgada
+summary: Decreto n.º 6669, determinando que faça parte do Consórcio Bancário a firma comercial [nome], Sucessor, da praça
+  de Ponta Delgada
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

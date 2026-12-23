@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:426149:por
 title: Decreto n.º 27696
 short_title: null
-summary: Mantém a validade do contrato a celebrar entre a Junta Autónoma das Obras de Hidráulica Agrícola e Vergílio Preto,
-  por si e como representante de Entreprises des Grands Travaux Hydrauliques e Omnium d'Entreprises de Travaux Publics, para
-  a adjudicação da empreitada da obra de rega da campina da Idanha
+summary: Mantém a validade do contrato a celebrar entre a Junta Autónoma das Obras de Hidráulica Agrícola e [nome], por si
+  e como representante de Entreprises des Grands Travaux Hydrauliques e Omnium d'Entreprises de Travaux Publics, para a adjudicação
+  da empreitada da obra de rega da campina da Idanha
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

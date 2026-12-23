@@ -15,6 +15,8 @@ from leis_portugal.domain.identifiers import pt_record_id
 from leis_portugal.errors import LeisPortugalError, NoSourceText, SkipDocument
 from leis_portugal.infrastructure.repository import PORTUGUESE_SCOPES, Acervo, WriteResult
 from leis_portugal.services.common import PORTUGUESE_POLICY, Progress, failure, note_source_gap, run_parallel, silent
+from leis_portugal.services.limpeza_serie2 import clean_collected
+from leis_portugal.sources.content import SourceDocument
 from leis_portugal.sources.dre.client import DreEmptyRecord, dre_id_from_ref
 from leis_portugal.sources.dre.source import DreSource
 
@@ -70,9 +72,14 @@ class DreIngestion:
         self.with_relations = with_relations
         self.with_subjects = with_subjects
 
+    def _save(self, document: SourceDocument) -> WriteResult:
+        """Grava um documento recolhido, sem os dados de particulares se for da 2.ª Série."""
+        document = clean_collected(self.acervo.root, document)
+        return self.acervo.save(document.record, document.body, policy=PORTUGUESE_POLICY)
+
     def ingest(self, ref: str, source: DreSource | None = None) -> WriteResult:
         document = (source or self.source).collect(ref, with_relations=self.with_relations, with_subjects=self.with_subjects)
-        return self.acervo.save(document.record, document.body, policy=PORTUGUESE_POLICY)
+        return self._save(document)
 
     def keep_without_text(self, exc: NoSourceText) -> WriteResult | None:
         """A fonte não tem o texto. Um registo que já existe mantém o seu texto e ganha uma
@@ -83,7 +90,7 @@ class DreIngestion:
             return None
         if exc.document is None:
             return None
-        return self.acervo.save(exc.document.record, exc.document.body, policy=PORTUGUESE_POLICY)
+        return self._save(exc.document)
 
     def ingest_listed(self, ref: str, day: date) -> WriteResult | None:
         """Um diploma cuja página vem vazia no DRE, só com os dados da lista do Diário da
@@ -91,7 +98,7 @@ class DreIngestion:
         document = self.source.collect_listed(ref, day.isoformat())
         if document.record.id in self.acervo.index():
             return None
-        return self.acervo.save(document.record, document.body, policy=PORTUGUESE_POLICY)
+        return self._save(document)
 
     def _ingest_or_alternative(self, ref: str, alternatives: list[str], source: DreSource) -> tuple[WriteResult, str]:
         """Recolhe `ref`; se o DRE a devolver vazia, tenta as outras chaves do mesmo

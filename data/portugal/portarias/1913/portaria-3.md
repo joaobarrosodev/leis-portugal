@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:586584:por
 title: Portaria n.º 3
 short_title: null
-summary: Portaria n.º 3, louvando os cidadãos Afonso Coutinho Caldeira, Luís de Barros e Casimiro Augusto Nunes, por serviços
-  relevantes prestados à instrução popular
+summary: Portaria n.º 3, louvando os cidadãos [nome], por serviços relevantes prestados à instrução popular
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

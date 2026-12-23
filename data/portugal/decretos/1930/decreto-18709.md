@@ -4,7 +4,7 @@ id: pt:dre:224468:por
 title: Decreto n.º 18709
 short_title: null
 summary: Autoriza a Universidade de Coimbra a constituir um fundo denominado «Fundo Sá Pinto», com o produto que lhe couber
-  na herança de Alexandre Sá Pinto
+  na herança de [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

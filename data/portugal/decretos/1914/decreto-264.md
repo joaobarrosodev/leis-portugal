@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:220349:por
 title: Decreto n.º 264
 short_title: null
-summary: Decreto n.º 264, resolvendo o recurso n.º 14342, em que era recorrente Atmarama Purxotoma, do Estado da Índia
+summary: Decreto n.º 264, resolvendo o recurso n.º 14342, em que era recorrente [nome], do Estado da Índia
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -25,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

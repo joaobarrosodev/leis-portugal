@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:370793:por
 title: Decreto n.º 31534
 short_title: null
-summary: Mantém o contrato celebrado com o Dr. Helmut Helling para desempenhar as funções de assistente além do quadro do
-  3.º grupo da 3.ª secção da Faculdade de Ciências da Universidade de Coimbra
+summary: Mantém o contrato celebrado com o Dr. [nome] para desempenhar as funções de assistente além do quadro do 3.º grupo
+  da 3.ª secção da Faculdade de Ciências da Universidade de Coimbra
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

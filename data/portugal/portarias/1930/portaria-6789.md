@@ -4,8 +4,7 @@ id: pt:dre:532975:por
 title: Portaria n.º 6789
 short_title: null
 summary: Estabelece as condições segundo as quais deve ser anualmente conferido o «Prémio Gomes de Sousa», instituído em cumprimento
-  de disposições testamentárias de D. Maria Honorina Gomes de Sousa e cuja execução ficou cometida à Santa Casa da Misericórdia
-  do Pôrto
+  de disposições testamentárias de [nome] e cuja execução ficou cometida à Santa Casa da Misericórdia do Pôrto
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

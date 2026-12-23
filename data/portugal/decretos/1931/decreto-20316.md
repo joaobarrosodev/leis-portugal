@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:501785:por
 title: Decreto n.º 20316
 short_title: null
-summary: Determina que a liquidação da casa Henrique Figueira da Silva, do Funchal, seja feita no prazo de dois anos, a contar
-  da data da posse da comissão liquidatária
+summary: Determina que a liquidação da casa [nome], do [morada], seja feita no prazo de dois anos, a contar da data da posse
+  da comissão liquidatária
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

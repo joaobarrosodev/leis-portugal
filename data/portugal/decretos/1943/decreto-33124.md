@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:256249:por
 title: Decreto n.º 33124
 short_title: null
-summary: Abre um crédito destinado ao pagamento a José dos Anjos Pires de indemnização por injusta condenação
+summary: Abre um crédito destinado ao pagamento a [nome] de indemnização por injusta condenação
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -25,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

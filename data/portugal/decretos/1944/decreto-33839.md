@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:551440:por
 title: Decreto n.º 33839
 short_title: null
-summary: Abre um crédito para pagamento a Isaura de Sousa Maia de uma indemnização arbitrada por acórdão do tribunal colectivo
-  da comarca de Lagos
+summary: Abre um crédito para pagamento a [nome] de uma indemnização arbitrada por acórdão do tribunal colectivo da comarca
+  de Lagos
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

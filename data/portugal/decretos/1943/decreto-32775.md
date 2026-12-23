@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:595928:por
 title: Decreto n.º 32775
 short_title: null
-summary: Abre um crédito destinado ao pagamento de indemnização a Joaquim dos Santos Maia, conforme acórdão do Supremo Tribunal
-  de Justiça de 29 de Julho de 1941
+summary: Abre um crédito destinado ao pagamento de indemnização a [nome], conforme acórdão do Supremo Tribunal de Justiça
+  de 29 de Julho de 1941
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

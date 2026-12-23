@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:204257:por
 title: Decreto n.º 5435
 short_title: null
-summary: Decreto n.º 5435, concedendo uma pensão vitalícia anual de 625$00 (ouro) ao cônsul de 4.ª classe Henry Volt Watters
+summary: Decreto n.º 5435, concedendo uma pensão vitalícia anual de 625$00 (ouro) ao cônsul de 4.ª classe [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -25,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

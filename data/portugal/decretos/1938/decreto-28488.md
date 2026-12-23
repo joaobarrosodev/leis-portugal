@@ -4,8 +4,8 @@ id: pt:dre:230548:por
 title: Decreto n.º 28488
 short_title: null
 summary: Declara de nenhum efeito a portaria de 10 de Abril de 1937 que considerava vago o cargo de inspector administrativo
-  das colónias, em que fôra provido o capitão José Salvação Barreto, e mantida a sua recondução nesse lugar, desde a data
-  em que findara os dois primeiros anos de exercício do lugar
+  das colónias, em que fôra provido o capitão [nome], e mantida a sua recondução nesse lugar, desde a data em que findara
+  os dois primeiros anos de exercício do lugar
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

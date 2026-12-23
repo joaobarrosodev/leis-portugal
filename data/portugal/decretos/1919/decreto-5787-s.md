@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:274595:por
 title: Decreto n.º 5787-S
 short_title: null
-summary: Decreto n.º 5787-S, considerando adido ao quadro da Direcção Geral do Congresso da República o cidadão Abílio de
-  Lobão Soeiro, antigo chefe da 2.ª Secção da 1.ª Repartição da referida Direcção Geral
+summary: Decreto n.º 5787-S, considerando adido ao quadro da Direcção Geral do Congresso da República o cidadão [nome], antigo
+  chefe da 2.ª Secção da 1.ª Repartição da referida Direcção Geral
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

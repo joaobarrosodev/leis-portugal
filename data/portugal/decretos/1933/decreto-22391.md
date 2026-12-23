@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:255863:por
 title: Decreto n.º 22391
 short_title: null
-summary: Regula a situação no exército do mecânico de aeronáutica Manuel António Gouveia
+summary: Regula a situação no exército do mecânico de aeronáutica [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -25,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

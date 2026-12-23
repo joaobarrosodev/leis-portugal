@@ -5,7 +5,7 @@ title: Decreto n.º 36570
 short_title: null
 summary: Mantém a validade e determina a execução, nos termos legais, com dispensa de visto do Tribunal de Contas, do contrato
   de arrendamento do Grande Hotel do Buçaco, actualmente Palace Hotel do Buçaco, e seus anexos, celebrado entre o director
-  geral dos serviços florestais e aquícolas, em representação do Estado, e à sociedade Hotéis Alexandre de Almeida, Limitada
+  geral dos serviços florestais e aquícolas, em representação do Estado, e à sociedade Hotéis [nome], Limitada
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

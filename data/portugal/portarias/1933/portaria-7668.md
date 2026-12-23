@@ -4,7 +4,7 @@ id: pt:dre:319502:por
 title: Portaria n.º 7668
 short_title: null
 summary: Esclarece dúvidas sôbre a contagem do tempo de serviço, para o efeito da promoção à 2.ª classe no respectivo quadro,
-  dos engenheiros agrónomos António Augusto Montalvão Machado e José Pereira Fialho Júnior
+  dos engenheiros agrónomos [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

@@ -4,8 +4,7 @@ id: pt:dre:529241:por
 title: Decreto n.º 20195
 short_title: null
 summary: Autoriza a 3.ª Repartição da Direcção Geral da Contabilidade Pública a satisfazer, em conta da verba de «Despesas
-  de anos económicos findos», as despesas efectuadas com a realização do funeral do coronel de infantaria João Maria Ferreira
-  do Amaral
+  de anos económicos findos», as despesas efectuadas com a realização do funeral do coronel de infantaria [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
