@@ -33,6 +33,7 @@ from rag.fontes import RAIZ, efeitos_da_revogacao, nota_revoga, revogacoes_em_pa
 
 
 PASTA = Path(__file__).resolve().parent / "perguntas_artigo"
+MODELO = "claude-opus-5-6"  # o das sessões de agora; as perguntas de novembro de 2026 são do claude-opus-5-5
 
 
 @dataclass(frozen=True)
@@ -337,7 +338,7 @@ def _ler_jsonl(caminho: Path) -> list[dict]:
     return [json.loads(linha) for linha in caminho.read_text(encoding="utf-8").splitlines() if linha.strip()]
 
 
-def importar(pasta: Path, destino: Path = PASTA, *, modelo: str = "claude-opus-5-5", gerado: str | None = None) -> dict:
+def importar(pasta: Path, destino: Path = PASTA, *, modelo: str = MODELO, gerado: str | None = None) -> dict:
     """Valida as `saida-NN.jsonl` contra as `entrada-NN.jsonl` e grava um JSONL por bloco do âmbito.
 
     Só mexe nos blocos com artigos nas entradas da `pasta`, e neles guarda as linhas que já lá estavam de
@@ -488,6 +489,7 @@ def main(argv: list[str] | None = None) -> int:
     i = sub.add_parser("importar")
     i.add_argument("--pasta", type=Path, required=True)
     i.add_argument("--destino", type=Path, default=PASTA)
+    i.add_argument("--modelo", default=MODELO, help="O modelo que escreveu as perguntas desta pasta.")
     j = sub.add_parser("juntar")
     j.add_argument("--indice", type=Path, required=True)
     j.add_argument("--saida", type=Path, required=True)
@@ -505,7 +507,7 @@ def main(argv: list[str] | None = None) -> int:
                 print(f"{nome}: {len(problemas)} problemas; {problemas[0]}")
         print(f"{sum(not p for p in r.values())}/{len(r)} lotes validados")
     elif args.comando == "importar":
-        r = importar(args.pasta, args.destino)
+        r = importar(args.pasta, args.destino, modelo=args.modelo)
         for onde, problemas in r["recusadas"].items():
             print(f"recusada {onde}: {'; '.join(problemas)}", file=sys.stderr)
         print(f"{r['importados']}/{r['artigos']} artigos, {r['perguntas']} perguntas; em falta: {len(r['em_falta'])}")
