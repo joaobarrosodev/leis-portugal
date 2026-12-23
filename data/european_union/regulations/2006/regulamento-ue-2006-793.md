@@ -115,6 +115,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/dc7302c0-29dc-4c30-b730-6122048380e7
   date: '2006-02-16'
+- type: cited_by
+  target: pt:dre:122014584:por
+  label: null
+  source: null
 - type: cites
   target: celex:31990R0386
   label: null
